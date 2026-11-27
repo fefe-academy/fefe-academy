@@ -133,6 +133,27 @@ organised that way.
   thumbnail, the title, the status and the length. One screen, one
   decision.
 
+### 3.3b The level page is a topic page too
+
+The brief asks for a title, a video, the theory, the formulas, the
+animations and the problems **at every level as well as at every
+topic**. So a level page carries the same blocks, one level up:
+
+- the level's title and a sentence on what a learner can do at that
+  level,
+- an **intro video** for the level, with the same facade or placeholder
+  as a topic (there is no reason to publish a level video before it
+  exists — the placeholder states what it will cover),
+- the theory of the level as a short **map**: what the units are, what
+  order they come in, and what the level assumes you already know,
+- the formulas that appear anywhere in the level, collected,
+- the animations that recur across the level, collected,
+- and then the units and their topics.
+
+The formulas index and the animations index fall out of this for free:
+the same blocks, filtered to a level. That is why the formula table is
+a data file rather than a paragraph — §4.3.
+
 ### 3.4 The subject axis is designed in from the start
 
 `subject` is a field in the data, not a hard-coded branch. On day one
