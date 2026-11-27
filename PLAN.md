@@ -1,0 +1,652 @@
+# FEFE ACADEMY — the site, and the course map
+
+**Status: plan. Nothing is built yet.**
+Owner: `fefe-academy` (GitHub user, not an org) · target domain `fefe.academy`
+Project home: `/home/grf/PycharmProjects/fefe-academy`
+Written: 2026-11-26
+
+---
+
+## 0. What this document is
+
+The owner asked for a plan before any code, because the site has to be
+clean: five levels, six subjects eventually, and one topic page per
+lesson, with a video, the theory, the formulas, the animations and the
+problems with their solutions.
+
+This document is that plan. It answers four questions:
+
+1. **What is the structure of the site** (sections 3–7)?
+2. **What is in the course, level by level** (section 8)?
+3. **In what order is it built** (section 9)?
+4. **What do I need from the owner** (section 10)?
+
+Nothing here is decided by me alone where it matters. The four
+decisions in section 10 are the ones that change the shape of the
+work.
+
+---
+
+## 1. The governing rule: levels, not school years
+
+The videos never mention a school year, a curriculum or a syllabus,
+and the website must not either. It is the same audience rule applied
+to a second surface: the course reads as a free educational series for
+anyone who wants to learn, and the internal school context stays
+internal.
+
+| public on the site | internal, in the production repo only |
+|---|---|
+| **Level 1** … **Level 5** | 2º ESO, 3º ESO, 4º ESO, 1º Bachillerato, 2º Bachillerato |
+| Physics · Chemistry | Física · Química |
+| "Unit A — Scientific Thinking and Measurement" | the block and the standard it comes from |
+| "Lesson 27 — Newton's Second Law" | the topic and its standard code |
+
+**Where the mapping lives.** In the FEFE production repository, in
+`14_DOCUMENTATION/COURSE_LEVEL_MAP.md` — a table that maps every public
+topic id to its syllabus block and standard. It is not published. The
+website's data files carry only the public names.
+
+**Consequence for the content:** a topic's public title must not leak
+its origin. "Newton's Second Law: Force, Mass and Acceleration" ✓.
+Not "Newton's Second Law (1º ESO standard 6.2.4)" ✗.
+
+**One thing this costs us:** the site cannot advertise "the complete
+2º ESO syllabus". It advertises "a complete five-level course in
+physics and chemistry". That is a better sentence anyway.
+
+---
+
+## 2. The owner's requirements, itemised
+
+Every line of the brief is answered by a specific part of the plan.
+
+| the brief | where it is answered |
+|---|---|
+| A webpage in the FEFE theme | §7, the design system: the banner's own palette, navy ground, the four letter colours used categorically |
+| Explaining all the topics we will make videos about | §8, the course map: 5 levels × 2 subjects, Level 1 physics already verified at 72 lessons |
+| Starting from 2º ESO, without telling anybody | §1: Level 1, and the mapping stays internal |
+| Level 1 physics **and** Level 1 chemistry | §8.1 and §8.2 |
+| A roadmap for 3º ESO → Level 2 physics and chemistry | §8.3 |
+| 4º ESO → Level 3 physics and chemistry | §8.4 |
+| 1º Bachillerato → Level 4 physics and chemistry | §8.5 |
+| 2º Bachillerato, already split in the syllabus → Level 5 physics and chemistry | §8.6, with the four itinerarios as paths |
+| A GitHub project at github.com/fefe-academy | §9.1: the repo, the Actions workflow, the CNAME |
+| GitHub Pages → fefe.academy | §9.1: the workflow, the domain, and the one DNS record the owner has to add |
+| Saved in /home/grf/PycharmProjects | §9.1 |
+| A plan first, not a messy website | this document, and §9's phases: the skeleton ships with every level and every topic visible before any content is written |
+| All levels clearly accessible | §3.3: the level index is on the home page, not buried |
+| The video at the beginning of the topic, embedded, or a placeholder | §4.1: the video block is the first thing under the title |
+| Theory, formulas, animations | §4.2–§4.4 |
+| Problems and solutions | §4.5, collapsible, no JavaScript needed |
+| Biology, geology and maths later | §3.4 and §8.7: the data model has a subject axis from day one, so adding a subject is a data change and not a code change |
+| Modern, works on a phone and a computer | §7.3: mobile-first, one breakpoint, tested at 360 px and 1440 px |
+
+---
+
+## 3. The information architecture
+
+### 3.1 The shape
+
+```
+Level 1 ──► Physics ──► Unit A ──► Lesson ──► the video, the theory,
+          └► Chemistry      B            │        the formulas, the
+                            C            │        animations, the
+Level 2 ──► ...                        problems and their solutions
+Level 3 ──► ...
+Level 4 ──► ...
+Level 5 ──► ... (four paths)
+```
+
+Three axes, in this order: **level → subject → unit → topic**. The
+level comes first because that is how a learner thinks about it — "I
+am at level 2, what comes next" — and because the syllabus is
+organised that way.
+
+### 3.2 The pages
+
+| route | what it is |
+|---|---|
+| `/` | the hero, the promise, the five levels, the subjects, "start here" |
+| `/levels/` | every level, every subject, every unit, every topic, with counts |
+| `/level/1/` … `/level/5/` | one level: its subjects, its units, its topics |
+| `/subject/physics/` | the whole physics course across the five levels, in reading order |
+| `/subject/chemistry/` | the whole chemistry course |
+| `/path/scientific/` … | the Level 5 itinerarios |
+| `/topic/<subject>-<n>-<slug>/` | **the topic page** — see §4 |
+| `/exercises/` | every exercise sheet, by level and subject |
+| `/search/` | full-text search across every topic |
+| `/about/` | what FEFE is, who makes it, how to support it |
+
+### 3.3 Navigation: no dead ends
+
+- The **level switcher** is in the header on every page, always visible,
+  and it is the only global navigation. Five items, labelled with the
+  level number and its name.
+- The **subject tabs** sit under the level, and they persist as you
+  go deeper, so switching between physics and chemistry never loses
+  your place.
+- **The topic page carries its own position**: "Unit C · Lesson 27 of
+  72", with previous and next at the foot. A learner who lands on a
+  topic from search knows exactly where they are and what comes next.
+- **The unit pages list every topic in their unit**, with the video
+  thumbnail, the title, the status and the length. One screen, one
+  decision.
+
+### 3.4 The subject axis is designed in from the start
+
+`subject` is a field in the data, not a hard-coded branch. On day one
+the site ships Physics and Chemistry; when Biology, Geology and Maths
+arrive, they are:
+
+1. a new entry in `subjects.json`,
+2. a new level entry in `levels.json`,
+3. new topic files.
+
+No template, no route, no CSS changes. The home page, the level pages,
+the subject pages, the search and the sitemap all pick them up.
+
+---
+
+## 4. The topic page: the anatomy
+
+This is the page the brief describes: *"a title, the video or the
+placeholder, the theory formulas and animations if corresponding, and
+some problems and solutions too."*
+
+```
+┌──────────────────────────────────────────────────────────────┐
+│  Level 2 · Chemistry · Unit C · Lesson 14        [available] │
+│  Chemical Equations and How to Balance Them                  │
+├──────────────────────────────────────────────────────────────┤
+│  ┌────────────────────────────────────────────────────────┐  │
+│  │              ▶   THE VIDEO (or the placeholder)       │  │
+│  └────────────────────────────────────────────────────────┘  │
+│  caption: One YouTube embed, or a designed card with the    │
+│  topic's title, its unit and its state.                     │
+├──────────────────────────────────────────────────────────────┤
+│  THE THEORY      long-form Markdown, KaTeX formulas inline  │
+│  ────────────    figures, callouts, worked examples         │
+├──────────────────────────────────────────────────────────────┤
+│  THE FORMULAS    symbol | what it means | units | when to use │
+├──────────────────────────────────────────────────────────────┤
+│  THE ANIMATIONS  embedded interactive or looping visuals     │
+├──────────────────────────────────────────────────────────────┤
+│  PROBLEMS        4 numbered problems, each with a collapsible │
+│                  solution and a worked final answer          │
+├──────────────────────────────────────────────────────────────┤
+│  ← Lesson 13     prerequisite · length · transcript · PDF    │
+└──────────────────────────────────────────────────────────────┘
+```
+
+### 4.1 The video block: first, always
+
+- **Published episode** → a `lite-youtube` facade: the FEFE thumbnail
+  with a play button, and the YouTube iframe loads only when the
+  visitor clicks. No YouTube cookies, no YouTube JavaScript on page
+  load, and the page stays fast on a phone.
+- **Not published yet** → a **designed placeholder**, not an empty
+  grey box: the topic's title, the unit, a line of what the lesson
+  will cover, and a small "in production" state. The placeholder is
+  the same shape as the real embed, so the page never jumps when a
+  lesson goes live.
+
+The state is one field in the topic's front matter: `video: none` or
+`video: <youtube id>`. Nothing else changes when a video is published.
+
+### 4.2 The theory
+
+Markdown, written once, rendered at build time. Not a CMS, not a
+database — the content lives in the repository as files next to the
+code, versioned with it, and reviewed in a pull request.
+
+Inline formulas are KaTeX (`$F = ma$`). Figures are SVG in the
+repository. Callouts (the "Common mistake" box, the "In the real
+world" box) are a custom Markdown component.
+
+### 4.3 The formulas
+
+A small structured table, not a paragraph: **symbol | what it means |
+units | when you use it**. This is the part a learner comes back to
+before an exercise, so it gets its own block and its own anchor.
+
+The formula table is a separate data file per topic (`formulas.yaml`),
+so it can also be collected into a single "all the formulas in the
+course" page later — a page I expect to be genuinely popular and
+which costs almost nothing once the data is structured this way.
+
+### 4.4 The animations
+
+Where a topic has one, it is embedded in the page: an SVG with a
+script, a looping animation, or a small interactive. If the animation
+only exists as a video episode, the page links to that lesson instead
+and says so. The brief says "if corresponding", and the rule is:
+**never show an animation placeholder where nothing was ever
+produced** — either the animation is there, or the block is not.
+
+### 4.5 The problems and their solutions
+
+Every topic carries 3–6 problems. Each is a `<details>` element: the
+question is visible, the solution expands. This means:
+
+- it works with JavaScript disabled,
+- it works on a phone,
+- it is indexable by the search,
+- the whole page stays short.
+
+The solutions are worked, not just final answers: the substitution, the
+units, the sanity check at the end ("the value is about 2 m, which is
+about the height of the table").
+
+The exercise **PDF** that already exists in the production repository
+is linked from the page and can also be hosted in the site repository
+as a downloadable file.
+
+### 4.6 Status
+
+Four states, shown as a small pill: `available`, `in production`,
+`scripted`, `planned`. The site is honest about what exists, which is
+also the only way to ship 400+ topic pages without them looking broken.
+
+---
+
+## 5. The content model
+
+Everything the site renders comes from two sources: **topic files**
+(one Markdown file per topic, with front matter) and **the maps**
+(`levels`, `subjects`, `units`).
+
+```
+fefe-academy/
+├── PLAN.md                     ← this document
+├── README.md
+├── CNAME                       ← "fefe.academy"
+├── package.json
+├── astro.config.mjs
+├── .github/workflows/deploy.yml
+├── src/
+│   ├── content.config.ts       ← the content collections
+│   ├── data/
+│   │   ├── levels.json         ← 5 levels: name, order, blurb
+│   │   ├── subjects.json       ← physics, chemistry, (biology, geology, maths)
+│   │   └── units.json          ← unit id, title, level, subject, order
+│   ├── content/
+│   │   └── topics/
+│   │       ├── physics-1-001-what-is-physics.md
+│   │       ├── physics-1-002-how-scientists-think.md
+│   │       └── …
+│   ├── components/             ← VideoBlock, FormulaTable, Problems,
+│   │                              Animation, UnitList, LevelSwitcher…
+│   ├── layouts/
+│   └── pages/
+│       ├── index.astro
+│       ├── levels.astro
+│       ├── level/[level].astro
+│       ├── subject/[subject].astro
+│       ├── topic/[...slug].astro
+│       └── search.astro
+├── public/
+│   ├── brand/                  ← the banner, the logo, the favicon
+│   ├── exercises/              ← the PDF sheets
+│   └── fonts/
+└── scripts/
+    └── check-content.mjs       ← a build-time lint: every topic in a
+                                  unit exists, no duplicate ids, every
+                                  video id is 11 characters, every
+                                  problem has a solution
+```
+
+**Front matter of a topic file:**
+
+```yaml
+---
+title: How Scientists Think: Observations, Questions and Experiments
+level: 1
+subject: physics
+unit: A
+order: 2
+status: available          # available | in-production | scripted | planned
+video: 6Xm7vQe0mA          # or null
+duration: "3:48"
+prerequisites: [physics-1-001]
+formulas: formulas.yaml
+transcript: captions.vtt
+---
+```
+
+**The build-time lint is the anti-messiness guarantee.** It fails the
+build if a unit references a topic that does not exist, if two topics
+share an id, if a video id is malformed, if a problem has no solution,
+or if a level has no subject. With 400+ topic pages coming, this is
+what keeps the site from rotting.
+
+---
+
+## 6. The stack, and why
+
+**Astro 7 + Tailwind CSS 4 + KaTeX + Pagefind**, deployed to GitHub
+Pages by a GitHub Actions workflow.
+
+| choice | why |
+|---|---|
+| **Astro** | Static output: the whole site is HTML and CSS, so it is fast on a phone and free to host. Content collections give the Markdown-plus-front-matter model above with no CMS and no database. Interactive parts are islands, so the only JavaScript on a topic page is the search box and the video facade. |
+| **Tailwind** | The design system lives in one config file with the FEFE palette as tokens. A new page is consistent by default instead of by discipline. |
+| **KaTeX** | Formulas are the product here. KaTeX renders them at build time to HTML and CSS — no client-side maths library, no flash of unstyled formula, and the formulas are in the page source for the search index. |
+| **Pagefind** | A static search index built after the site, so search works with no server and no third-party script. It indexes the rendered HTML, so it searches the formulas' rendered text too. |
+| **lite-youtube** | The video facade. The thumbnail and a play button; the YouTube iframe only on click. |
+
+**Why not the alternatives**
+
+- **Jekyll** — native to Pages, but it is the least pleasant authoring
+  experience of the four and its component model is dated.
+- **Next.js** — needs a server for the good parts; the static export
+  is workable but adds a build layer that earns nothing here.
+- **Plain Vite + React** — perfectly good, but then the content is a
+  data file the renderer walks, and every topic page becomes a code
+  path. With 400+ topics, Markdown files are much easier to write,
+  review and diff.
+
+**One constraint to decide early:** GitHub Pages only serves **public**
+repositories on the free plan. `fefe-academy` is currently private. So
+either the repository becomes public (the course site is public anyway,
+and the content is the point) or the site lives in a second, public
+repository. See §10.
+
+---
+
+## 7. The design system
+
+### 7.1 The palette
+
+Taken from the channel's own banner, not invented:
+
+| role | hex |
+|---|---|
+| the ground — navy | `#011E63` |
+| wave blue | `#0184FE` |
+| F — blue | `#009AFE` |
+| E — green | `#30F974` |
+| F — yellow | `#FEC402` |
+| E — pink | `#FB37A5` |
+| body text on navy | `#FFFFFF` |
+| muted text | `#7FD4F5` |
+
+The site is **dark by default**, because the channel is: the videos are
+navy, the banner is navy, and a course site that looks like the
+channel is worth more than one that looks like a textbook.
+
+The four letter colours are used **categorically**, exactly as in the
+videos: one colour per concept, the same colour for the same concept
+across the whole site. Blue is the thing being explained, green is the
+correct or positive state, yellow is the variable or the question, pink
+is the surprising or counterintuitive part.
+
+### 7.2 The levels
+
+Five levels, four accent colours. The levels are numbered and named,
+and the number does the work — the colour is a secondary cue:
+
+| level | name | accent |
+|---|---|---|
+| 1 | Foundation | blue `#009AFE` |
+| 2 | Core | green `#30F974` |
+| 3 | Advanced | yellow `#FEC402` |
+| 4 | Specialised | pink `#FB37A5` |
+| 5 | Pathways | blue on a navy tile, with the four itinerarios in the four colours |
+
+### 7.3 Mobile and desktop
+
+Mobile-first, one breakpoint at 768 px, because the only layouts that
+matter are the list and the topic page.
+
+- The header is a single row: the wordmark, the level switcher as a
+  horizontal scroller, and a search icon.
+- On a phone the level switcher scrolls sideways rather than collapsing
+  into a hamburger: the level is the primary navigation and must never
+  be two taps away.
+- Topic cards are a single column; the video is always full width and
+  16:9.
+- The formula table becomes a stacked list on a phone, one row per
+  symbol.
+- Every tap target is at least 44 px.
+- Type scales with `clamp()`, so the same layout works from 360 px to
+  2560 px without a media query for each size.
+
+### 7.4 Accessibility
+
+- Contrast: every text colour is checked against its background at
+  4.5:1 or better. The pink on navy is the one to watch.
+- Focus is visible on every interactive element; the play button is a
+  real `<button>`.
+- The video facade is a labelled button; the YouTube iframe is
+  `title`d.
+- `<details>` for the solutions, so they work with a keyboard and with
+  a screen reader.
+- Semantic headings, one `h1` per page, landmarks.
+- A skip link to the content.
+
+### 7.5 The components
+
+`VideoBlock` · `FormulaTable` · `ProblemList` (collapsible solutions) ·
+`Animation` · `TopicCard` · `UnitList` · `LevelSwitcher` ·
+`SubjectTabs` · `StatusPill` · `Callout` · `Breadcrumbs` · `PrevNext` ·
+`SearchBox` · `Footer` with the channel links.
+
+---
+
+## 8. The course map
+
+### 8.1 Level 1 · Physics — **verified, 72 lessons**
+
+This already exists and is checked: `14_DOCUMENTATION/PHYSICS_COURSE_ROADMAP.md`,
+cross-checked against `course-map.md` on 2026-11-22 — 72 headings, 001
+to 072, no gaps, no duplicates.
+
+| unit | title | lessons |
+|---|---|---|
+| A | Scientific Thinking and Measurement | 001–008 |
+| B | Motion | 009–016 |
+| C | Forces and Interactions | 017–030 |
+| D | Gravity | 031–036 |
+| E | Energy | 037–045 |
+| F | Heat and Temperature | 046–051 |
+| G | Electricity | 052–062 |
+| H | Magnetism and Electromagnetism | 063–068 |
+| I | Physical Changes and Materials | 069–072 |
+
+Lessons 001 and 002 are produced; 001 and 002 are the two masters in
+this repository.
+
+**Two gaps the roadmap itself records**, to be decided by the owner:
+no lesson covers energy in an electromagnetic or chemical form until
+045, and Unit I is only four lessons and sits far from where its
+content belongs. Both are roadmap edits, not site work.
+
+### 8.2 Level 1 · Chemistry — to be drafted
+
+The draft unit structure (12–14 lessons), to be checked against the
+official block in Phase 4:
+
+| unit | title | lessons |
+|---|---|---|
+| A | What Matter Is Made Of: The Atom and the Elements | 3–4 |
+| B | The Periodic Table: Reading the Patterns | 2–3 |
+| C | How Atoms Bond: Ionic, Covalent and Metallic | 3–4 |
+| D | Chemical Formulas and How to Read Them | 2–3 |
+| E | Chemical Reactions and the Law of Conservation of Mass | 3–4 |
+| F | Reaction Rates: What Makes a Reaction Faster | 2 |
+| G | Acids, Bases and Salts | 3–4 |
+| H | Changes of State and the Chemistry of Daily Life | 2–3 |
+| I | Laboratory Techniques and Safety | 2 |
+
+### 8.3 Level 2 (3º ESO) — to be drafted
+
+| Physics | lessons | Chemistry | lessons |
+|---|---|---|---|
+| The sound: waves, pitch, loudness and how sound travels | 3 | The atomic model and the periodic table | 3 |
+| Light: how we see, the electromagnetic spectrum, reflection and refraction | 4 | Chemical bonds and the formulae that follow from them | 3 |
+| The nucleus and nuclear energy | 3 | The mole: counting atoms and calculating with masses | 4 |
+| Review: forces, motion and energy | 2 | Gases: the kinetic model, pressure, volume and temperature | 3 |
+| | | Reactions and their energy; acids, bases and salts | 4 |
+| | | Carbon chemistry: hydrocarbons and materials | 3 |
+
+### 8.4 Level 3 (4º ESO) — to be drafted
+
+| Physics | lessons | Chemistry | lessons |
+|---|---|---|---|
+| Waves and sound in depth | 3 | The atomic model and the periodic trends | 3 |
+| Optics: lenses, mirrors and the formation of images | 3 | Chemical bonding and the mole in stoichiometry | 4 |
+| Relativity of time, mass and energy | 2 | Reaction kinetics and chemical equilibrium | 3 |
+| The atomic nucleus: radioactivity, fission and fusion | 3 | Acids, bases and pH | 3 |
+| | | Organic chemistry and materials | 4 |
+
+### 8.5 Level 4 (1º Bachillerato) — to be drafted
+
+| Physics | lessons | Chemistry | lessons |
+|---|---|---|---|
+| Mechanics: kinematics and dynamics | 5 | The quantum model and the periodic trends | 4 |
+| Universal gravitation and the motion of the sky | 3 | Chemical bond, the mole and stoichiometry | 4 |
+| Work, energy, momentum and collisions | 5 | Reaction rates and equilibrium | 3 |
+| Fluids and the kinetic theory of gases | 3 | Acid–base equilibrium, weak acids and buffers | 3 |
+| Thermodynamics | 3 | Electrochemistry: redox, batteries and electrolysis | 4 |
+| Waves, sound and light | 4 | Organic chemistry: functional groups and isomerism | 5 |
+| Atomic physics, relativity and the nucleus | 4 | | |
+
+### 8.6 Level 5 (2º Bachillerato) — the syllabus's own split
+
+The owner is right that this year is already divided. It becomes
+**paths**: the common core is shared by everybody, and each itinerary
+adds its own topics.
+
+**The common core**
+
+| Physics | Chemistry |
+|---|---|
+| Mechanics and gravitation | The atomic model, bonding and the periodic trends |
+| Fluid mechanics and thermodynamics | Stoichiometry and the mole |
+| Waves, sound and light | Kinetics and equilibrium; acid–base equilibria |
+| Relativity and nuclear physics | Redox and electrochemistry; organic chemistry |
+
+**The four paths** (each with its own extra topics, ~6–10 lessons)
+
+| path | adds |
+|---|---|
+| **Sciences** | General physics II: the electromagnetic spectrum in depth, quantum physics, nuclear models; General chemistry II: coordination chemistry, the chemistry of the environment, instrumental techniques |
+| **Technology** | Applied mechanics, solids and fluids, thermal engineering, electronics; applied chemistry: materials, polymers, chemical engineering |
+| **Economics** | The chemistry of plastics and polymers, the chemistry of food and medicine, the chemistry of the environment; the physics of energy and its uses |
+| **Humanities** | The history of physics and of chemistry, the big questions; the physics and chemistry of the environment, sustainability and energy |
+
+**A note on the site:** the paths are shown as four tiles on Level 5,
+and a visitor can take the common core plus one path. A topic belongs
+to one path or to the core, and the topic page says which — so the
+level page reads as a menu, not a list.
+
+### 8.7 The subjects still to come
+
+| subject | where it starts | notes |
+|---|---|---|
+| **Biology** | Level 1, alongside physics and chemistry | the natural companion; cells, genetics, ecosystems |
+| **Geology** | Level 2, where Earth sciences appear | rocks, plate tectonics, the interior of the Earth, geological time |
+| **Mathematics** | cross-cutting, from Level 1 | the tool the physics and chemistry lessons assume: algebra, trigonometry, functions, calculus; the site can cross-link "the maths you need for this topic" |
+
+For mathematics the right model is **not** another subject column but a
+tag: a topic can list the maths it uses, and the maths pages are
+reached from there. That is how learners actually use it.
+
+---
+
+## 9. The phases
+
+Each phase ends with something you can open and look at.
+
+### Phase 0 — the plan *(this document)*
+**Output:** this plan, the decisions in §10, and the course map drafted.
+**Time:** now.
+
+### Phase 1 — the skeleton, with everything visible
+**Output:** the repository, the Astro project, the design system, the
+home page, the level pages, the subject pages, the topic page
+template, and **every level and unit listed with its topics and their
+status** — the content is the roadmap, and most of it is placeholders.
+**Why first:** the whole point is to avoid a messy site. This phase
+builds the shape and proves the navigation before a single paragraph
+of theory is written. When the content arrives later, it drops into a
+structure that already works.
+**Time:** 2–3 days.
+
+### Phase 2 — the content model and the real Level 1 physics
+**Output:** the 72 Level 1 physics topics as real files, with the two
+produced episodes carrying their video embeds and their captions, the
+others as placeholders.
+**Time:** 2 days.
+
+### Phase 3 — the teaching layer
+**Output:** the theory pages with formulas and animations, the problems
+with their solutions, the search, the formulas index, the exercise
+PDFs.
+**Time:** 2 days, plus the writing time for the first real topics.
+
+### Phase 4 — the rest of the course map
+**Output:** Level 1 chemistry and Levels 2–5 physics and chemistry as
+verified maps, checked against the official syllabus with sources
+recorded in the internal mapping file.
+**Time:** 3–4 days.
+
+### Phase 5 — the domain
+**Output:** the GitHub Actions workflow, the CNAME, the DNS record,
+`fefe.academy` serving the site.
+**Time:** half a day, plus the DNS propagation.
+
+### Phase 6 — the continuing pipeline
+**Output:** a documented way to publish a lesson: write the topic file,
+add the video id, push, and the site updates itself.
+**Time:** half a day.
+
+---
+
+## 10. The four decisions I need
+
+1. **Repository visibility.** GitHub Pages on the free plan only serves
+   public repositories, and `fefe-academy` is private. My
+   recommendation: make it public — the course is the point of it, and
+   everything in it is meant to be free. The alternative is a second
+   public repository that builds from this one.
+2. **The language of the site.** The videos are in English, so the site
+   should be in English, and the level names are English ("Foundation",
+   "Core", …). Confirm, or say if you want the Spanish names after
+   all — but then the level structure is visible in a way the videos
+   deliberately avoid.
+3. **The dark theme only, or dark and light?** The palette is a dark
+   one. A light mode is possible but doubles the colour work and the
+   contrast checking. My recommendation: dark only, done properly.
+4. **Do the 24 legacy episodes appear on the site?** They are real
+   videos of the same course, in the old production style, and the
+   legacy numbering map ties them to the current 001–072. They could be
+   listed as "earlier series" on the Level 1 physics pages, or left
+   out.
+
+---
+
+## 11. What could go wrong, and what I would do
+
+| risk | what I would do |
+|---|---|
+| The site is built before the content exists, and looks empty | Phase 1 ships the whole navigation with roadmap-level content, so it looks complete from day one and fills in |
+| 400+ topic pages, most of them placeholders, look like a dead site | The status pill is honest, and each placeholder says what the lesson will cover, so a roadmap reads as a promise rather than a gap |
+| The syllabus leaks into the public wording | The mapping lives only in the production repository, and the content lint checks the public titles for the school-year strings |
+| YouTube slows the site down | The facade loads nothing until clicked; the site itself has no third-party JavaScript except the search |
+| The search is useless with mostly placeholder pages | Search only indexes topics with real content, and says so |
+| The owner reviews a big website at once | Every phase ends with a small, openable thing, and the phases are ordered so that the shape is settled before the volume |
+
+---
+
+## 12. What is not in this plan
+
+- **Publishing the videos.** Nothing is published to YouTube without
+  explicit permission, and the site only embeds what is already
+  public.
+- **The exercises as a full learning platform.** The site hosts the
+  problems and their solutions; it is not a course-management system.
+- **Accounts, logins, progress tracking.** Everything is readable by
+  anyone, with no data collected.
+- **Translations.** English, one language, for now.
