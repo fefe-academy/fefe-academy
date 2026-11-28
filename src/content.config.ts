@@ -26,6 +26,8 @@ const topics = defineCollection({
     duration: z.string().nullable().default(null),
     cover: z.string().optional(),
     prerequisites: z.array(z.string()).default([]),
+    /** the printable exercise sheet, hosted under /exercises */
+    exerciseSheet: z.string().nullable().default(null),
   }),
 });
 

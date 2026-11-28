@@ -56,7 +56,7 @@ for (const file of files) {
   }
   const fm = {};
   for (const line of m[1].split("\n")) {
-    const kv = line.match(/^([a-z_]+):\s*(.*)$/);
+    const kv = line.match(/^([a-zA-Z_][a-zA-Z0-9_]*):\s*(.*)$/);
     if (!kv) continue;
     let v = kv[2].trim();
     if (v === "null") v = null;
@@ -84,6 +84,15 @@ for (const file of files) {
   if (fm.video !== null && fm.video !== undefined) {
     if (!/^[A-Za-z0-9_-]{11}$/.test(String(fm.video)))
       fail(`${file}: "${fm.video}" is not a YouTube video id`);
+  }
+
+  // The printable exercise sheet must actually exist, or the link on
+  // the topic page is a dead end.
+  if (fm.exerciseSheet) {
+    if (!fm.exerciseSheet.startsWith("/"))
+      fail(`${file}: the exercise sheet "${fm.exerciseSheet}" is not an absolute path`);
+    else if (!existsSync(join(ROOT, "public", fm.exerciseSheet)))
+      fail(`${file}: the exercise sheet public${fm.exerciseSheet} does not exist`);
   }
 
   const status = fm.status;

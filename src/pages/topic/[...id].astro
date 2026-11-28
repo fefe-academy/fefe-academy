@@ -93,6 +93,26 @@ const animations = animationsFor(topic.id);
           )
         }
 
+        <!-- the printable sheet, with the answer key -->
+        {
+          d.exerciseSheet && (
+            <div class="mt-8">
+              <a
+                href={d.exerciseSheet}
+                class="inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 font-semibold"
+                style="border-color: var(--border)"
+                download
+              >
+                <span aria-hidden="true">↓</span>
+                The exercise sheet (PDF)
+              </a>
+              <p class="mt-2 text-sm" style="color: var(--faint)">
+                A printable page with room to work, and the answer key at the back.
+              </p>
+            </div>
+          )
+        }
+
         <!-- where it sits, and what comes next -->
         <nav class="mt-12 grid gap-3 border-t pt-6 sm:grid-cols-2" style="border-color: var(--border)">
           {

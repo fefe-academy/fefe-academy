@@ -7,6 +7,7 @@ order: 2
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-002-how-scientists-think.pdf"
 cover: "How scientists actually think: what you observed, what you concluded, and how to tell the two apart."
 ---
 Two sheets of the same paper. One is flat, the other crumpled, and when you

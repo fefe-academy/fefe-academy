@@ -2,6 +2,7 @@
 import { defineConfig } from "astro/config";
 
 import tailwindcss from "@tailwindcss/vite";
+import sitemap from "@astrojs/sitemap";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 
@@ -22,6 +23,9 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
+  // The sitemap picks up every route automatically, so a new subject or
+  // level appears in it without anyone remembering to add it.
+  integrations: [sitemap()],
   markdown: {
     // The maths is rendered at build time with remark-math and
     // rehype-katex, so a formula is HTML and CSS in the page: no
