@@ -24,6 +24,8 @@ jobs:
       # can be the only thing needed to publish. It also reads the CNAME file,
       # which is how the custom domain gets set.
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - uses: actions/setup-node@v4
         with:
