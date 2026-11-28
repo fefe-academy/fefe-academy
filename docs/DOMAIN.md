@@ -5,9 +5,9 @@ the **DNS** (so the domain points at it).
 
 ---
 
-## 1. The push: add the deploy key
+## 1. The push: the repository
 
-The project already has a key on this machine. The **public** key is
+The project already has an SSH key on this machine. The **public** key is
 safe to paste — it is the half that goes on GitHub:
 
 ```
@@ -34,13 +34,19 @@ If you would rather use a token instead, a **fine-grained personal
 access token** with `Contents: read and write` on this repository
 would also work — but a deploy key is the smaller door.
 
-### Then, one setting in the repository
+### Then, two settings in the repository
 
 **Settings → Pages → Build and deployment → Source: GitHub Actions.**
 
 The workflow in `.github/workflows/deploy.yml` builds and deploys on
 every push to `main`. The `CNAME` file in `public/` is copied into the
-built site, so the custom domain is set automatically.
+built site, so the custom domain picks itself up.
+
+**Settings → Pages → Custom domain → `fefe.academy` → Save.**
+
+Do this **before** the DNS change below. GitHub asks for this order for
+a reason: it proves you control the domain before you point traffic at
+it, and it stops anyone else from claiming the domain in the gap.
 
 ### And the repository must be public
 
@@ -77,12 +83,33 @@ You can raise it back to 4 hours afterwards.
 | CNAME | www | `ext-sq.squarespace.com` | Squarespace's web server |
 | HTTPS | @ | `alpn="h2,http/1.1" ipv4hint="…"` | Squarespace's own certificate hint |
 
-### Add these two records
+### Add four A records for the bare domain
+
+A bare domain (`fefe.academy`) is an **apex**, and an apex cannot be a
+CNAME. GitHub's documentation for an apex domain asks for A records
+pointing at the four Pages servers:
 
 | type | name | data | TTL |
 |---|---|---|---|
-| **CNAME** | **@** | **`fefe-academy.github.io`** | 5 min |
+| **A** | **@** | **`185.199.108.153`** | 5 min |
+| **A** | **@** | **`185.199.109.153`** | 5 min |
+| **A** | **@** | **`185.199.110.153`** | 5 min |
+| **A** | **@** | **`185.199.111.153`** | 5 min |
+
+Squarespace also offers an **ALIAS** record, which does the same job in
+one line. If you would rather have one record than four, add an
+**ALIAS** at `@` pointing to `fefe-academy.github.io` instead of the
+four A records — but not both.
+
+### Add one CNAME for `www`
+
+| type | name | data | TTL |
+|---|---|---|---|
 | **CNAME** | **www** | **`fefe-academy.github.io`** | 5 min |
+
+The value points at the **account's** Pages domain, with no repository
+name in it. With the apex and `www` both configured this way, GitHub
+redirects one to the other automatically.
 
 ### Leave these alone
 
@@ -103,7 +130,7 @@ domain at its own websites.
 
 1. The DNS change takes a few minutes to propagate. Check it with
    `dig fefe.academy` — you want to see
-   `fefe-academy.github.io`.
+   `185.199.108.153` (and the other three).
 2. GitHub Pages sees the domain, issues a TLS certificate for
    `fefe.academy` automatically, and serves the site over HTTPS.
 3. Turn on **Settings → Pages → Enforce HTTPS** once the certificate
@@ -114,18 +141,16 @@ another site" warning if the domain was pointed at a Pages site
 before. If that happens, remove the old assignment in the old
 repository, or ask — it is a one-click fix in the GitHub settings.
 
-**To redirect `www` to the bare domain** (or the other way round):
-**Settings → Pages → Custom domain → Redirects**.
-
 ---
 
 ## 4. Checking it worked
 
 ```bash
-dig +short fefe.academy          # → fefe-academy.github.io
+dig +short fefe.academy          # → 185.199.108.153 (and the other three)
+dig +short www.fefe.academy       # → fefe-academy.github.io
 curl -I https://fefe.academy     # → 200, and an HTTP/2 response
 ```
 
 And in the GitHub repository: **Actions** shows the deploy run, and
 **Settings → Pages** shows the deployment as "served from
-`fefe-academy.github.io`".
+`fefe.academy`".
