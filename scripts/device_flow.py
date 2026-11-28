@@ -26,6 +26,13 @@ TOKEN_URL = "https://github.com/login/oauth/access_token"
 
 
 def post(url, data):
+    """POST and return the decoded JSON.
+
+    A network failure (a timeout, a dropped connection) is returned as
+    {"error": "network"} rather than raised. The caller decides whether to
+    retry; the flow must survive a flaky network without losing the
+    device code the owner is in the middle of typing.
+    """
     req = urllib.request.Request(
         url,
         data=urllib.parse.urlencode(data).encode(),
@@ -39,11 +46,27 @@ def post(url, data):
         with urllib.request.urlopen(req, timeout=25) as r:
             return json.loads(r.read().decode())
     except urllib.error.HTTPError as e:
-        return json.loads(e.read().decode() or "{}")
+        # A 4xx/5xx still carries a JSON body, which may hold the real error.
+        try:
+            return json.loads(e.read().decode() or "{}")
+        except ValueError:
+            return {"error": "http_%s" % e.code}
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        return {"error": "network", "detail": str(e)[:120]}
 
 
-def issue():
-    return post(DEVICE_URL, {"client_id": CLIENT_ID, "scope": SCOPE})
+def issue(retries=6):
+    """Get a device code, retrying through a flaky network."""
+    for attempt in range(retries):
+        result = post(DEVICE_URL, {"client_id": CLIENT_ID, "scope": SCOPE})
+        if result.get("device_code"):
+            return result
+        print(
+            "could not reach GitHub for a device code (%s); retrying" % result.get("error"),
+            flush=True,
+        )
+        time.sleep(5 * (attempt + 1))
+    raise SystemExit("no device code could be issued")
 
 
 def poll(device_code, interval):
@@ -55,6 +78,14 @@ def poll(device_code, interval):
             "grant_type": "urn:ietf:params:oauth:grant-type:device_code",
         },
     )
+
+
+def interval_of(device):
+    """The polling interval, as a number."""
+    try:
+        return max(5, int(device.get("interval", 5)))
+    except (TypeError, ValueError):
+        return 5
 
 
 def write_state(path, device):
@@ -84,7 +115,7 @@ def main():
     print("a device code is ready: %s" % device["user_code"], flush=True)
 
     while True:
-        result = poll(device["device_code"], device.get("interval", 5))
+        result = poll(device["device_code"], interval_of(device))
         if result.get("access_token"):
             write_token(token_path, result)
             print("TOKEN RECEIVED (stored, not printed)", flush=True)
@@ -97,7 +128,14 @@ def main():
             print("the code expired; a fresh one is ready: %s" % device["user_code"], flush=True)
             continue
 
-        time.sleep(device.get("interval", 5))
+        if err == "network":
+            # The network hiccuped, not the authorization. Keep the same code
+            # and try again; the owner may be typing it right now.
+            print("the network hiccuped; still waiting for %s" % device["user_code"], flush=True)
+            time.sleep(5)
+            continue
+
+        time.sleep(interval_of(device))
 
 
 if __name__ == "__main__":
