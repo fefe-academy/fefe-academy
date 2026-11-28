@@ -1,0 +1,65 @@
+---
+import Base from "../../layouts/Base.astro";
+import UnitBlock from "../../components/UnitBlock.astro";
+import { SUBJECTS, subjectById, unitsFor, LEVELS } from "../../lib/course";
+import { getCollection } from "astro:content";
+
+export function getStaticPaths() {
+  return SUBJECTS.map((s) => ({ params: { subject: s.id } }));
+}
+
+const subject = subjectById(Astro.params.subject);
+const units = unitsFor(0, subject.id).length ? unitsFor(0, subject.id) : [];
+const allUnits = LEVELS.flatMap((l) => unitsFor(l.id, subject.id));
+const all = await getCollection("topics");
+const topics = all.filter((t) => t.data.subject === subject.id);
+const byUnit = new Map<string, typeof topics>();
+for (const t of topics) {
+  const key = `${t.data.level}-${t.data.unit}`;
+  if (!byUnit.has(key)) byUnit.set(key, []);
+  byUnit.get(key)!.push(t);
+}
+---
+<Base
+  title={subject.name}
+  description={subject.blurb}
+  trail={[{ href: "/", label: "Home" }, { href: `/subject/${subject.id}`, label: subject.name }]}
+>
+  <div class="mx-auto max-w-6xl px-4 pt-10">
+    <h1 class="text-3xl sm:text-5xl">{subject.name}</h1>
+    <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{subject.blurb}</p>
+    {subject.note && (
+      <p class="mt-4 max-w-2xl text-sm leading-relaxed" style="color: var(--faint)">{subject.note}</p>
+    )}
+
+    {
+      LEVELS.map((l) => {
+        const lu = allUnits.filter((u) => u.level === l.id);
+        if (lu.length === 0) return null;
+        return (
+          <div class="mt-10">
+            <p class="text-xs font-black tracking-widest" style="color: var(--faint)">
+              LEVEL {l.id} · {l.name}
+            </p>
+            {lu.map((u) => (
+              <UnitBlock
+                letter={u.letter}
+                title={u.title}
+                status={u.status}
+                accent={subject.accent}
+                topics={(byUnit.get(`${l.id}-${u.letter}`) ?? []).map((t) => ({
+                  id: t.id,
+                  title: t.data.title,
+                  status: t.data.status,
+                  order: t.data.order,
+                  cover: t.data.cover,
+                  duration: t.data.duration,
+                }))}
+              />
+            ))}
+          </div>
+        );
+      })
+    }
+  </div>
+</Base>

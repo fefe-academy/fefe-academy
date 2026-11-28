@@ -1,0 +1,46 @@
+{
+  "$comment": "The subject axis. It is data, not a branch in the code: adding a subject is a new entry here and a new set of topic files, and every page that lists subjects picks it up.",
+  "subjects": [
+    {
+      "id": "physics",
+      "name": "Physics",
+      "order": 1,
+      "status": "available",
+      "blurb": "How the universe behaves, and how you can test what you think it does.",
+      "accent": "blue"
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "order": 2,
+      "status": "in-production",
+      "blurb": "What matter is made of, how it rearranges itself, and how to work with it safely.",
+      "accent": "green"
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "order": 3,
+      "status": "planned",
+      "blurb": "The other half of the natural sciences, and a natural companion to chemistry.",
+      "accent": "yellow"
+    },
+    {
+      "id": "geology",
+      "name": "Geology",
+      "order": 4,
+      "status": "planned",
+      "blurb": "The Earth as a system: its materials, its interior, and the very long story of its surface.",
+      "accent": "pink"
+    },
+    {
+      "id": "maths",
+      "name": "Mathematics",
+      "order": 5,
+      "status": "planned",
+      "blurb": "The tool the physics and the chemistry assume. On this site mathematics is a tag on every topic rather than a column of its own: you find it from the lesson that needs it.",
+      "accent": "blue",
+      "note": "Modelled as a tag on each topic, not a separate subject column. The maths pages are reached from the lesson that uses them, which is how a learner actually meets them."
+    }
+  ]
+}

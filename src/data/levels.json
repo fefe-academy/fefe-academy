@@ -1,0 +1,40 @@
+{
+  "$comment": "The five levels of the course. Public names only: the school year each one comes from is internal and lives in the production repository, not here.",
+  "levels": [
+    {
+      "id": 1,
+      "name": "Foundation",
+      "tagline": "How the world is measured, described and tested",
+      "blurb": "Where the course starts. You learn what physics and chemistry are, how to measure and calculate with them, and how to think about a question that can be settled by an experiment.",
+      "accent": "blue"
+    },
+    {
+      "id": 2,
+      "name": "Core",
+      "tagline": "The ideas that everything else is built on",
+      "blurb": "The middle of the course, and the deepest it goes on the fundamentals: sound and light, the atom and the mole, forces and energy, and the chemistry of the substances around you.",
+      "accent": "green"
+    },
+    {
+      "id": 3,
+      "name": "Advanced",
+      "tagline": "When the simple models start to break",
+      "blurb": "Optics and waves, relativity, the nucleus, equilibrium and pH, and organic chemistry. This is where the picture gets more accurate and more interesting, and where the calculations get longer.",
+      "accent": "yellow"
+    },
+    {
+      "id": 4,
+      "name": "Specialised",
+      "tagline": "The full secondary course, in depth",
+      "blurb": "The most demanding material in the course: mechanics and gravitation, fluid mechanics and thermodynamics, quantum ideas, chemical equilibrium, electrochemistry and the chemistry of carbon.",
+      "accent": "pink"
+    },
+    {
+      "id": 5,
+      "name": "Pathways",
+      "tagline": "A common core, then your own direction",
+      "blurb": "The final level splits, the way the syllabus splits. Everyone takes the common core of physics and chemistry, and then you choose one of four pathways and go deeper into it.",
+      "accent": "blue"
+    }
+  ]
+}

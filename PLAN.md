@@ -377,24 +377,39 @@ repository. See §10.
 
 ## 7. The design system
 
-### 7.1 The palette
+### 7.1 The palette, in two themes
 
-Taken from the channel's own banner, not invented:
+Taken from the channel's own banner, not invented. Every colour is a
+**token with a dark value and a light value**, so the two themes are
+one design rather than two. Dark is the default.
 
-| role | hex |
-|---|---|
-| the ground — navy | `#011E63` |
-| wave blue | `#0184FE` |
-| F — blue | `#009AFE` |
-| E — green | `#30F974` |
-| F — yellow | `#FEC402` |
-| E — pink | `#FB37A5` |
-| body text on navy | `#FFFFFF` |
-| muted text | `#7FD4F5` |
+| role | dark | light |
+|---|---|---|
+| the ground | `#011E63` navy | `#F7F8FC` paper |
+| the raised surface | `#16235A` | `#FFFFFF` |
+| the card surface | `#0B1020` | `#FFFFFF` |
+| F — blue | `#009AFE` | `#0066C4` |
+| E — green | `#30F974` | `#0B7A3E` |
+| F — yellow | `#FEC402` | `#8A6100` |
+| E — pink | `#FB37A5` | `#B01C72` |
+| wave blue | `#0184FE` | `#0052B0` |
+| body text | `#FFFFFF` | `#101828` |
+| muted text | `#7FD4F5` | `#4A5568` |
+| the border | `#2A3A7A` | `#D7DEEC` |
 
-The site is **dark by default**, because the channel is: the videos are
-navy, the banner is navy, and a course site that looks like the
-channel is worth more than one that looks like a textbook.
+**The light theme is not the dark theme with the brightness turned
+up.** The four accent colours are lighter and more saturated on navy
+than they can be on white — the yellow and the green in particular
+lose their contrast the moment the ground changes — so each one has
+its own darker value for the light theme. The blue, the green, the
+yellow and the pink keep their meaning across both themes, which is
+the whole point of using them categorically.
+
+The toggle is a single button in the header, it stores the choice in
+`localStorage`, and the site's own CSS honours the stored choice
+before the page paints, so there is no flash of the wrong theme on
+load. Without JavaScript the dark theme renders, which is the default
+and is the channel.
 
 The four letter colours are used **categorically**, exactly as in the
 videos: one colour per concept, the same colour for the same concept
@@ -436,7 +451,11 @@ matter are the list and the topic page.
 ### 7.4 Accessibility
 
 - Contrast: every text colour is checked against its background at
-  4.5:1 or better. The pink on navy is the one to watch.
+  4.5:1 or better, **in both themes**. The pink on navy and the yellow
+  on white are the two to watch — the light theme uses the darker
+  values above precisely for that reason.
+- The theme toggle carries a label and announces the state, and it
+  respects `prefers-color-scheme` until the visitor chooses.
 - Focus is visible on every interactive element; the play button is a
   real `<button>`.
 - The video facade is a labelled button; the YouTube iframe is
@@ -584,7 +603,7 @@ Each phase ends with something you can open and look at.
 **Output:** this plan, the decisions in §10, and the course map drafted.
 **Time:** now.
 
-### Phase 1 — the skeleton, with everything visible
+### Phase 1 — the skeleton, with everything visible — **DONE 2026-11-27**
 **Output:** the repository, the Astro project, the design system, the
 home page, the level pages, the subject pages, the topic page
 template, and **every level and unit listed with its topics and their
@@ -594,6 +613,16 @@ builds the shape and proves the navigation before a single paragraph
 of theory is written. When the content arrives later, it drops into a
 structure that already works.
 **Time:** 2–3 days.
+
+**What was built:** 87 pages, 5.3 MB, building in about three seconds.
+The five levels and the five subjects are on the home page; Level 1
+physics carries all 72 verified lessons as real topic pages, and the
+two produced lessons carry their theory, their formulas and their
+problems. Both themes work and the toggle remembers the choice. The
+content lint runs before every build and fails it on a duplicate id, a
+missing unit, a malformed video id or a question without a solution.
+The search index is built with the site, so the search works with no
+server and no third-party script.
 
 ### Phase 2 — the content model and the real Level 1 physics
 **Output:** the 72 Level 1 physics topics as real files, with the two
@@ -625,28 +654,20 @@ add the video id, push, and the site updates itself.
 
 ---
 
-## 10. The four decisions I need
+## 10. The decisions, taken
 
-1. **Repository visibility.** GitHub Pages on the free plan only serves
-   public repositories, and `fefe-academy` is private. My
-   recommendation: make it public — the course is the point of it, and
-   everything in it is meant to be free. The alternative is a second
-   public repository that builds from this one.
-2. **The language of the site.** The videos are in English, so the site
-   should be in English, and the level names are English ("Foundation",
-   "Core", …). Confirm, or say if you want the Spanish names after
-   all — but then the level structure is visible in a way the videos
-   deliberately avoid.
-3. **The dark theme only, or dark and light?** The palette is a dark
-   one. A light mode is possible but doubles the colour work and the
-   contrast checking. My recommendation: dark only, done properly.
-4. **Do the 24 legacy episodes appear on the site?** They are real
-   videos of the same course, in the old production style, and the
-   legacy numbering map ties them to the current 001–072. They could be
-   listed as "earlier series" on the Level 1 physics pages, or left
-   out.
+**All four are settled.** 2026-11-27.
 
----
+| the question | the decision |
+|---|---|
+| The repository is private, and GitHub Pages only serves public repositories on the free plan | **Make `fefe-academy` public.** The course is the point of it, and everything in it is meant to be free. |
+| The language of the site | **English throughout**, matching the videos. The levels are named in English: Foundation, Core, Advanced, Specialised, Pathways. |
+| How many themes | **Both, light and dark, done properly. Dark is the default.** The dark theme is the channel's own navy; the light theme is the same system with a paper ground, and the two share one set of tokens so neither is a second design. |
+| The 24 older episodes | **They do not go on the site.** They are a different production line, and listing them only confuses the course. The master files stay on disk in the production repository, untouched and unpublished, exactly as they are. |
+
+The light theme changes the design work, so §7 carries the revision:
+the palette becomes a set of tokens with a dark and a light value for
+each one, and every colour pair is checked for contrast in both.
 
 ## 11. What could go wrong, and what I would do
 
@@ -666,6 +687,8 @@ add the video id, push, and the site updates itself.
 - **Publishing the videos.** Nothing is published to YouTube without
   explicit permission, and the site only embeds what is already
   public.
+- **The 24 older episodes.** They are not listed on the site. Their
+  master files stay on disk in the production repository, untouched.
 - **The exercises as a full learning platform.** The site hosts the
   problems and their solutions; it is not a course-management system.
 - **Accounts, logins, progress tracking.** Everything is readable by

@@ -1,0 +1,439 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   FEFE ACADEMY — the design system.
+
+   One system, two themes. Every colour is a token with a dark value
+   and a light value, so light and dark are the same design rather
+   than two designs. Dark is the default: the channel is navy, the
+   banner is navy, and the videos are navy.
+
+   The four letter colours of the wordmark are used CATEGORICALLY,
+   exactly as in the videos: blue is the thing being explained, green
+   is the correct or positive state, yellow is the variable or the
+   question, pink is the surprising or counterintuitive part.
+   ------------------------------------------------------------------ */
+
+:root {
+  /* the ground and the surfaces */
+  --bg: #011e63;
+  --bg-deep: #010f3a;
+  --surface: #16235a;
+  --card: #0b1020;
+  --border: #2a3a7a;
+  --border-soft: #1d2c66;
+
+  /* the four letter colours */
+  --blue: #009afe;
+  --green: #30f974;
+  --yellow: #fec402;
+  --pink: #fb37a5;
+  --wave: #0184fe;
+
+  /* text */
+  --text: #ffffff;
+  --muted: #7fd4f5;
+  --faint: #a9b8e6;
+
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 12px 32px rgb(0 0 0 / 0.28);
+  --radius: 14px;
+}
+
+:root[data-theme="light"] {
+  --bg: #f7f8fc;
+  --bg-deep: #eef1f9;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --border: #d7deec;
+  --border-soft: #e8edf7;
+
+  /* the same four colours, darkened so they hold their contrast on
+     white: the yellow and the green in particular cannot carry the
+     dark theme's values on a light ground */
+  --blue: #0066c4;
+  --green: #0b7a3e;
+  --yellow: #8a6100;
+  --pink: #b01c72;
+  --wave: #0052b0;
+
+  --text: #101828;
+  --muted: #4a5568;
+  --faint: #6b7688;
+
+  --shadow: 0 1px 2px rgb(16 24 40 / 0.05), 0 12px 28px rgb(16 24 40 / 0.08);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-deep: var(--bg-deep);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-line: var(--border);
+  --color-line-soft: var(--border-soft);
+
+  --color-blue: var(--blue);
+  --color-green: var(--green);
+  --color-yellow: var(--yellow);
+  --color-pink: var(--pink);
+  --color-wave: var(--wave);
+
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+
+  --radius-card: var(--radius);
+}
+
+html {
+  background: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-synthesis-weight: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+p { text-wrap: pretty; }
+
+a { color: var(--blue); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::selection { background: var(--wave); color: #ffffff; }
+
+/* ------------------------------------------------------------------
+   The wordmark: four letters, four colours. The letters keep their
+   colours in both themes, because they are the brand and not a
+   semantic colour.
+   ------------------------------------------------------------------ */
+.wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.06em;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  font-size: 1.35rem;
+  text-decoration: none;
+}
+.wordmark .f1 { color: var(--blue); }
+.wordmark .f2 { color: var(--green); }
+.wordmark .f3 { color: var(--yellow); }
+.wordmark .f4 { color: var(--pink); }
+:root[data-theme="light"] .wordmark .f3 { color: #b07f00; }
+:root[data-theme="light"] .wordmark .f4 { color: #b01c72; }
+
+/* ------------------------------------------------------------------
+   The level switcher: the only global navigation. It scrolls sideways
+   on a phone rather than collapsing behind a menu, because the level
+   is the primary way a visitor moves around the course.
+   ------------------------------------------------------------------ */
+.levelbar {
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.levelbar::-webkit-scrollbar { display: none; }
+
+.levelpill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  white-space: nowrap;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  min-height: 44px;
+}
+.levelpill:hover { border-color: var(--wave); color: var(--text); }
+.levelpill[aria-current="page"] {
+  border-color: var(--blue);
+  color: var(--text);
+  background: color-mix(in srgb, var(--blue) 14%, var(--card));
+}
+.levelpill .n {
+  font-weight: 800;
+  color: var(--blue);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------------
+   Cards
+   ------------------------------------------------------------------ */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.tile {
+  display: block;
+  padding: 1.1rem 1.15rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.tile:hover { border-color: var(--wave); transform: translateY(-2px); }
+
+.tile .accent-rail {
+  height: 4px;
+  width: 2.4rem;
+  border-radius: 2px;
+  margin-bottom: 0.7rem;
+}
+
+/* ------------------------------------------------------------------
+   The status pill. The site is honest about what exists.
+   ------------------------------------------------------------------ */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+.pill.available { border-color: var(--green); color: var(--green); }
+.pill.in-production { border-color: var(--yellow); color: var(--yellow); }
+.pill.scripted { border-color: var(--blue); color: var(--blue); }
+.pill.planned { border-color: var(--border); color: var(--faint); }
+.pill.draft { border-color: var(--pink); color: var(--pink); }
+
+/* ------------------------------------------------------------------
+   The video block: the facade loads nothing until it is clicked, and
+   the placeholder is the same shape as the real thing, so the page
+   never jumps when a lesson goes live.
+   ------------------------------------------------------------------ */
+.videoblock {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-deep);
+}
+.videoblock img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.videoblock .play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: #fff;
+}
+.videoblock .play span {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgb(1 14 58 / 0.78);
+  border: 2px solid #fff;
+}
+.videoblock iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.4rem;
+  padding: 1.2rem;
+  background:
+    radial-gradient(120% 90% at 12% 0%, color-mix(in srgb, var(--wave) 22%, transparent), transparent 62%),
+    linear-gradient(160deg, var(--bg-deep), var(--surface));
+}
+.placeholder .tag {
+  align-self: flex-start;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: var(--muted);
+}
+.placeholder .name { font-weight: 700; font-size: 1.02rem; line-height: 1.25; }
+
+/* ------------------------------------------------------------------
+   The formulas table: symbol, what it means, units, when to use it.
+   ------------------------------------------------------------------ */
+.formula {
+  display: grid;
+  grid-template-columns: minmax(5rem, auto) 1fr;
+  gap: 0.25rem 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border-soft);
+}
+.formula:last-child { border-bottom: 0; }
+.formula .sym { font-weight: 700; color: var(--text); }
+.formula .what { color: var(--muted); }
+.formula .units { color: var(--faint); font-size: 0.9rem; }
+
+@media (min-width: 700px) {
+  .formula {
+    grid-template-columns: minmax(6rem, 10rem) 1.4fr 0.7fr 1.2fr;
+    align-items: baseline;
+  }
+}
+
+/* ------------------------------------------------------------------
+   The problems: <details>, so they work with the keyboard, with a
+   screen reader, and with JavaScript switched off.
+   ------------------------------------------------------------------ */
+.problem {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  background: var(--card);
+}
+.problem + .problem { margin-top: 0.7rem; }
+.problem > summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  gap: 0.6rem;
+  min-height: 44px;
+  align-items: flex-start;
+}
+.problem > summary::-webkit-details-marker { display: none; }
+.problem > summary::before {
+  content: "▸";
+  color: var(--green);
+  transition: transform 0.15s ease;
+  flex: none;
+}
+.problem[open] > summary::before { transform: rotate(90deg); }
+.problem .solution {
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 1px dashed var(--border);
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------------
+   The theme toggle. The stored choice is honoured before the page
+   paints, so there is no flash of the wrong theme.
+   ------------------------------------------------------------------ */
+.themetoggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted);
+  cursor: pointer;
+}
+.themetoggle:hover { color: var(--text); border-color: var(--wave); }
+.themetoggle .sun { display: none; }
+:root[data-theme="light"] .themetoggle .sun { display: block; }
+:root[data-theme="light"] .themetoggle .moon { display: none; }
+
+/* ------------------------------------------------------------------
+   KaTeX: the formulas are the product, so they get room to breathe.
+   ------------------------------------------------------------------ */
+.katex { font-size: 1.06em; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.4rem 0; }
+
+.prose-fefe { color: var(--text); }
+.prose-fefe h2 {
+  margin-top: 2.2rem;
+  margin-bottom: 0.7rem;
+  font-size: 1.35rem;
+  border-bottom: 1px solid var(--border-soft);
+  padding-bottom: 0.4rem;
+}
+.prose-fefe h3 { margin-top: 1.6rem; margin-bottom: 0.5rem; font-size: 1.1rem; }
+.prose-fefe p { margin: 0.85rem 0; line-height: 1.75; }
+.prose-fefe ul, .prose-fefe ol { margin: 0.85rem 0; padding-left: 1.3rem; }
+.prose-fefe li { margin: 0.35rem 0; line-height: 1.7; }
+.prose-fefe blockquote {
+  margin: 1.2rem 0;
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid var(--yellow);
+  background: var(--surface);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+.prose-fefe code {
+  background: var(--surface);
+  padding: 0.1rem 0.35rem;
+  border-radius: 5px;
+  font-size: 0.92em;
+}
+
+.prose-fefe details {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.8rem 1rem;
+  background: var(--card);
+  margin: 0.8rem 0;
+}
+.prose-fefe details > summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  gap: 0.6rem;
+  min-height: 44px;
+  align-items: flex-start;
+}
+.prose-fefe details > summary::-webkit-details-marker { display: none; }
+.prose-fefe details > summary::before {
+  content: "\25B8";
+  color: var(--green);
+  flex: none;
+  transition: transform 0.15s ease;
+}
+.prose-fefe details[open] > summary::before { transform: rotate(90deg); }
+.prose-fefe details > *:not(summary) {
+  margin-top: 0.7rem;
+  padding-top: 0.7rem;
+  border-top: 1px dashed var(--border);
+  color: var(--muted);
+}
+.prose-fefe h3 { color: var(--text); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  html { scroll-behavior: auto; }
+}

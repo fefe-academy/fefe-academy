@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#011E63"/>
+  <text x="8" y="44" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="800" fill="#009AFE">F</text>
+  <text x="21" y="44" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="800" fill="#30F974">E</text>
+  <text x="34" y="44" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="800" fill="#FEC402">F</text>
+  <text x="47" y="44" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="800" fill="#FB37A5">E</text>
+</svg>

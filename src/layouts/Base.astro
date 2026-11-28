@@ -1,0 +1,197 @@
+---
+import "katex/dist/katex.min.css";
+import "../styles/global.css";
+import { LEVELS } from "../lib/course";
+
+interface Props {
+  title: string;
+  description?: string;
+  /** the level the visitor is currently in, for the switcher */
+  currentLevel?: number;
+  /** the breadcrumb trail above the title */
+  trail?: { href: string; label: string }[];
+}
+
+const {
+  title,
+  description = "A free course in physics and chemistry, in five levels.",
+  currentLevel,
+  trail = [],
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · FEFE Academy</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astro.url.pathname} />
+    <meta property="og:title" content={`${title} · FEFE Academy`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#011E63" />
+    <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml" />
+
+    <!--
+      The theme is chosen before the page paints, so there is no flash
+      of the wrong one. Dark is the default: the channel is navy.
+    -->
+    <script is:inline>
+      (function () {
+        try {
+          // Dark is the default: the channel is navy, the banner is
+          // navy, and the videos are navy. The visitor's choice, once
+          // made, is remembered.
+          var stored = localStorage.getItem("fefe-theme");
+          document.documentElement.dataset.theme = stored === "light" ? "light" : "dark";
+        } catch (e) {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+  </head>
+
+  <body class="min-h-screen flex flex-col">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2 focus:rounded"
+      style="background: var(--card); border: 1px solid var(--border); color: var(--text)"
+      >Skip to the content</a
+    >
+
+    <header
+      class="sticky top-0 z-40 border-b"
+      style="background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); border-color: var(--border)"
+    >
+      <div class="mx-auto max-w-6xl px-4">
+        <div class="flex items-center justify-between gap-3 py-3">
+          <a href="/" class="wordmark" aria-label="FEFE Academy, home">
+            <span class="f1">F</span><span class="f2">E</span><span class="f3">F</span><span class="f4">E</span>
+            <span style="color: var(--muted); font-weight: 600; margin-left: 0.45rem">Academy</span>
+          </a>
+
+          <div class="flex items-center gap-2">
+            <a
+              href="/search"
+              class="levelpill"
+              style="min-width: 44px; justify-content: center"
+              aria-label="Search the course"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            </a>
+            <button
+              type="button"
+              class="themetoggle"
+              id="theme-toggle"
+              aria-label="Switch between the dark and the light theme"
+            >
+              <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path
+                  d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" /></svg>
+              <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4" /><path
+                  d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" /></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- The level switcher: the only global navigation. -->
+        <nav class="levelbar pb-3" aria-label="Course levels">
+          {
+            LEVELS.map((l) => (
+              <a
+                href={`/level/${l.id}`}
+                class="levelpill"
+                aria-current={currentLevel === l.id ? "page" : undefined}
+              >
+                <span class="n">{l.id}</span>
+                <span>{l.name}</span>
+              </a>
+            ))
+          }
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="flex-1" data-pagefind-body>
+      {
+        trail.length > 0 && (
+          <nav aria-label="Breadcrumb" class="mx-auto max-w-6xl px-4 pt-6">
+            <ol class="flex flex-wrap items-center gap-1 text-sm" style="color: var(--faint)">
+              {trail.map((t, i) => (
+                <li class="flex items-center gap-1">
+                  {i > 0 && <span aria-hidden="true">/</span>}
+                  <a href={t.href} style="color: var(--muted)">{t.label}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )
+      }
+      <slot />
+    </main>
+
+    <footer class="border-t mt-20" style="border-color: var(--border)">
+      <div class="mx-auto max-w-6xl px-4 py-10">
+        <div class="flex flex-wrap items-start justify-between gap-8">
+          <div class="max-w-sm">
+            <div class="wordmark mb-3">
+              <span class="f1">F</span><span class="f2">E</span><span class="f3">F</span><span class="f4">E</span>
+            </div>
+            <p class="text-sm leading-relaxed" style="color: var(--muted)">
+              Free Education For Everyone. A complete course in physics and chemistry,
+              in five levels, free for anyone who wants to learn it.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-x-10 gap-y-4 text-sm">
+            <div>
+              <p class="font-semibold mb-2" style="color: var(--text)">The course</p>
+              <ul class="space-y-1.5" style="color: var(--muted)">
+                {LEVELS.map((l) => (
+                  <li><a href={`/level/${l.id}`}>{l.name}</a></li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p class="font-semibold mb-2" style="color: var(--text)">Subjects</p>
+              <ul class="space-y-1.5" style="color: var(--muted)">
+                {["physics", "chemistry", "biology", "geology", "maths"].map((s) => (
+                  <li><a href={`/subject/${s}`}>{s[0].toUpperCase() + s.slice(1)}</a></li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p class="font-semibold mb-2" style="color: var(--text)">More</p>
+              <ul class="space-y-1.5" style="color: var(--muted)">
+                <li><a href="/levels">Every level</a></li>
+                <li><a href="/exercises">Exercise sheets</a></li>
+                <li><a href="/search">Search</a></li>
+                <li><a href="/about">About FEFE</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p class="mt-10 text-xs" style="color: var(--faint)">
+          Every lesson is free. Everything here can be read without an account, and nothing is
+          tracked.
+        </p>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (function () {
+        var btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var next =
+            document.documentElement.dataset.theme === "light" ? "dark" : "light";
+          document.documentElement.dataset.theme = next;
+          try { localStorage.setItem("fefe-theme", next); } catch (e) {}
+        });
+      })();
+    </script>
+  </body>
+</html>

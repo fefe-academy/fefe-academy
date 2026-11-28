@@ -1,0 +1,145 @@
+---
+import Base from "../layouts/Base.astro";
+import { LEVELS, SUBJECTS, unitsFor, accentOf } from "../lib/course";
+import { getCollection } from "astro:content";
+
+const topics = await getCollection("topics");
+const published = topics.filter((t) => t.data.status === "available");
+const totalTopics = topics.length;
+---
+
+<Base
+  title="Free physics and chemistry, in five levels"
+  description="A complete, free course in physics and chemistry. Five levels, hundreds of lessons, each with the video, the theory, the formulas and the problems."
+>
+  <!-- the hero -->
+  <section class="relative overflow-hidden">
+    <div
+      class="pointer-events-none absolute inset-0 opacity-70"
+      style="background: radial-gradient(90% 70% at 8% 0%, color-mix(in srgb, var(--wave) 26%, transparent), transparent 60%), radial-gradient(70% 60% at 100% 10%, color-mix(in srgb, var(--pink) 16%, transparent), transparent 65%)"
+    >
+    </div>
+    <div class="relative mx-auto max-w-6xl px-4 pt-14 pb-12 sm:pt-20">
+      <p class="text-sm font-bold uppercase tracking-[0.18em]" style="color: var(--muted)">
+        Free Education For Everyone
+      </p>
+      <h1 class="mt-4 max-w-3xl text-4xl leading-[1.08] sm:text-6xl">
+        Learn physics and chemistry properly.{" "}
+        <span style="color: var(--blue)">Free</span>, from the beginning.
+      </h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed" style="color: var(--muted)">
+        Five levels, from what physics even is to the quantum model and the chemistry of carbon.
+        Every lesson has the video, the theory, the formulas, the animations and the problems
+        with their solutions.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a
+          href="/level/1"
+          class="inline-flex min-h-[44px] items-center rounded-full px-6 font-semibold"
+          style="background: var(--blue); color: #fff"
+        >
+          Start at Level 1
+        </a>
+        <a
+          href="/levels"
+          class="inline-flex min-h-[44px] items-center rounded-full border px-6 font-semibold"
+          style="border-color: var(--border); color: var(--text)"
+        >
+          See every level
+        </a>
+      </div>
+      <p class="mt-6 text-sm" style="color: var(--faint)">
+        {published.length} of {totalTopics} lessons are published. The rest are mapped and
+        on their way.
+      </p>
+    </div>
+  </section>
+
+  <!-- the five levels -->
+  <section class="mx-auto max-w-6xl px-4 pt-8">
+    <h2 class="text-2xl sm:text-3xl">The five levels</h2>
+    <p class="mt-2 max-w-2xl" style="color: var(--muted)">
+      The course climbs in order. You can start anywhere, but each level assumes the one before it.
+    </p>
+    <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        LEVELS.map((l) => (
+          <a href={`/level/${l.id}`} class="tile">
+            <span
+              class="accent-rail"
+              style={`background: ${accentOf(l.accent)}`}
+            />
+            <div class="flex items-baseline gap-2">
+              <span class="text-xs font-black tabular-nums" style="color: var(--faint)">
+                LEVEL {l.id}
+              </span>
+            </div>
+            <p class="mt-1 text-lg font-bold">{l.name}</p>
+            <p class="mt-1 text-sm leading-relaxed" style="color: var(--muted)">
+              {l.tagline}
+            </p>
+            <p class="mt-3 text-xs" style="color: var(--faint)">
+              {unitsFor(l.id).length} units ·{" "}
+              {unitsFor(l.id)
+                .map((u) => u.subject)
+                .filter((v, i, a) => a.indexOf(v) === i).length} subjects
+            </p>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- the subjects -->
+  <section class="mx-auto max-w-6xl px-4 pt-16">
+    <h2 class="text-2xl sm:text-3xl">The subjects</h2>
+    <p class="mt-2 max-w-2xl" style="color: var(--muted)">
+      Physics and chemistry are running now. Biology, geology and mathematics are on their way,
+      and they slot into the same levels.
+    </p>
+    <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        SUBJECTS.map((s) => (
+          <a href={`/subject/${s.id}`} class="tile">
+            <span class="accent-rail" style={`background: ${accentOf(s.accent)}`} />
+            <div class="flex items-center justify-between gap-3">
+              <p class="font-bold">{s.name}</p>
+              <span
+                class={`pill ${s.status === "available" ? "available" : s.status === "in-production" ? "in-production" : "planned"}`}
+              >
+                {s.status === "available"
+                  ? "running"
+                  : s.status === "in-production"
+                    ? "in production"
+                    : "planned"}
+              </span>
+            </div>
+            <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">{s.blurb}</p>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- the promise -->
+  <section class="mx-auto max-w-6xl px-4 pt-16">
+    <div class="card p-6 sm:p-8">
+      <h2 class="text-2xl">What every lesson gives you</h2>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          [
+            ["The video", "The lesson itself, at the top of the page, with the theory under it."],
+            ["The formulas", "Symbol, what it means, its units, and when you use it."],
+            ["The animations", "The ideas that are easier to see than to describe, shown."],
+            ["The problems", "Three to six, each with a worked solution you can open when you want it."],
+          ].map(([h, p]) => (
+            <div>
+              <h3 class="font-bold" style="color: var(--green)">{h}</h3>
+              <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">{p}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</Base>
