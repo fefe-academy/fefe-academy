@@ -20,6 +20,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # This creates the Pages site when it does not exist yet, so the workflow
+      # can be the only thing needed to publish. It also reads the CNAME file,
+      # which is how the custom domain gets set.
+      - uses: actions/configure-pages@v5
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
