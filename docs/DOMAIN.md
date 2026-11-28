@@ -7,8 +7,19 @@ the **DNS** (so the domain points at it).
 
 ## 1. The push: the repository
 
-The project already has an SSH key on this machine. The **public** key is
-safe to paste — it is the half that goes on GitHub:
+**This step is already done.** The SSH key is registered on the
+`fefe-academy` account, and the site is pushed, deployed and live.
+
+The key is an **account-level** key (it appears in the account's own key
+list, not in a repository's deploy-key list), so it authenticates as
+`fefe-academy` itself:
+
+```
+ssh -T git@github.com
+→ Hi fefe-academy! You've successfully authenticated...
+```
+
+The **public** half, for the record:
 
 ```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAIgkMdMq9TcaLaEmHzX9Blao3uNBKcffhqtuKfq7hqq fefe-academy deploy key
@@ -17,24 +28,26 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAIgkMdMq9TcaLaEmHzX9Blao3uNBKcffhqtuKfq7hqq
 Fingerprint, so you can check it matches:
 `SHA256:I7NQ71pTzwUnGaa10C6G9Z4lPsOAhYRda2ZpZxb9Dn0`
 
-**Where to paste it:** in the repository `fefe-academy/fefe-academy`:
-**Settings → Deploy keys → Add deploy key**.
+The private half never leaves this machine, and there is no token to
+store, rotate or revoke.
+
+### The repository
 
 | field | value |
 |---|---|
-| title | `fefe-academy deploy key` |
-| key | the line above |
-| **Allow write access** | **on** — the workflow pushes the built site back |
+| the name | `fefe-academy` |
+| the owner | the `fefe-academy` account |
+| the visibility | public — GitHub Pages on the free plan serves public repositories only |
+| the description | The FEFE Academy: a free course in physics and chemistry, in five levels. |
 
-A **deploy key** is scoped to this one repository, so it cannot touch
-anything else on your account. The private half never leaves this
-machine, and there is no token to store, rotate or revoke.
+It was created through the official GitHub MCP server, which is the same
+server Hermes is wired to. The Pages site is already enabled on the
+Actions workflow, and the custom domain is already set to
+`fefe.academy` — GitHub is waiting for the DNS below.
 
-If you would rather use a token instead, a **fine-grained personal
-access token** with `Contents: read and write` on this repository
-would also work — but a deploy key is the smaller door.
-
-### Then, two settings in the repository
+**Settings → Pages → Build and deployment → Source: GitHub Actions** is
+already set. The workflow in `.github/workflows/deploy.yml` builds and
+deploys on every push to `main`.
 
 **Settings → Pages → Build and deployment → Source: GitHub Actions.**
 
@@ -42,20 +55,22 @@ The workflow in `.github/workflows/deploy.yml` builds and deploys on
 every push to `main`. The `CNAME` file in `public/` is copied into the
 built site, so the custom domain picks itself up.
 
-**Settings → Pages → Custom domain → `fefe.academy` → Save.**
+**Settings → Pages → Custom domain → `fefe.academy` → Save** — also
+already done.
 
-Do this **before** the DNS change below. GitHub asks for this order for
-a reason: it proves you control the domain before you point traffic at
-it, and it stops anyone else from claiming the domain in the gap.
-
-### And the repository must be public
-
-GitHub Pages on the free plan only serves public repositories.
-**Settings → General → Danger Zone → Change visibility → Public.**
+That was set **before** the DNS change below, on purpose. GitHub asks
+for this order for a reason: it proves you control the domain before
+you point traffic at it, and it stops anyone else from claiming the
+domain in the gap.
 
 ---
 
 ## 2. The DNS: what to change in Squarespace
+
+**One note before you start.** Squarespace asks for a verification code
+by email before it lets you change DNS records, and it sends that code
+to the address on the account. That is a step only you can take: read
+the code from the email and type it into the box Squarespace shows.
 
 Your domain is registered and hosted at Squarespace, and the DNS
 records you are looking at are Squarespace's defaults — they point
