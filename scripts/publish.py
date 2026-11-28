@@ -60,8 +60,8 @@ def main():
     name = REPO.split("/", 1)[1]
 
     print("== 1. who the MCP is acting as ==")
-    me = mcp_call(token_file, "get_me", {})[:200]
-    print("  ", me)
+    me = mcp_call(token_file, "get_me", {})
+    print("  ", me[:200])
     # create_repository puts the repository under the token's own account. If the
     # token belongs to somebody else, the repository lands on the wrong account
     # and has to be removed, so check before going any further.
