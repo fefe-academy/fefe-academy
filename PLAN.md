@@ -647,6 +647,12 @@ recorded in the internal mapping file.
 `fefe.academy` serving the site.
 **Time:** half a day, plus the DNS propagation.
 
+**The concrete steps are in `docs/DOMAIN.md`:** the deploy key to add
+to the repository, the two records to add in Squarespace
+(`CNAME @ → fefe-academy.github.io` and `CNAME www → …`), the six
+Squarespace records to delete, and the settings that have to be
+touched on both sides.
+
 ### Phase 6 — the continuing pipeline
 **Output:** a documented way to publish a lesson: write the topic file,
 add the video id, push, and the site updates itself.
