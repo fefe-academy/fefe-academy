@@ -1,0 +1,116 @@
+<svg viewBox="0 0 660 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tbTitle tbDesc">
+  <title id="tbTitle">Two balls dropped side by side</title>
+  <desc id="tbDesc">On the left, a heavy ball and a light ball fall at the same rate and land together. On the right, the same drop as most people expect it, with the heavy ball falling faster and landing first.</desc>
+
+  <style>
+    /* The drop is a constant acceleration from rest, so the distance
+       grows with the square of the time: at a quarter of the way
+       through the fall it has covered a sixteenth of the height. */
+    @keyframes tb-fall {
+      0%     { transform: translateY(0); }
+      10%    { transform: translateY(0); }
+      29.5%  { transform: translateY(calc(var(--drop) * 0.0625)); }
+      49%    { transform: translateY(calc(var(--drop) * 0.25)); }
+      68.5%  { transform: translateY(calc(var(--drop) * 0.5625)); }
+      88%    { transform: translateY(var(--drop)); }
+      100%   { transform: translateY(var(--drop)); }
+    }
+    /* The guess: a steady speed, so it covers the ground sooner. */
+    @keyframes tb-fall-steady {
+      0%     { transform: translateY(0); }
+      10%    { transform: translateY(0); }
+      40%    { transform: translateY(calc(var(--drop) * 0.5)); }
+      70%    { transform: translateY(var(--drop)); }
+      100%   { transform: translateY(var(--drop)); }
+    }
+    @keyframes tb-thud {
+      0%, 87% { opacity: 0; }
+      91%     { opacity: 1; }
+      100%    { opacity: 1; }
+    }
+    @keyframes tb-thud-early {
+      0%, 69% { opacity: 0; }
+      73%     { opacity: 1; }
+      100%    { opacity: 1; }
+    }
+
+    .tb-ball  { animation: tb-fall 4s linear infinite; }
+    .tb-steady { animation: tb-fall-steady 4s linear infinite; }
+    .tb-thud  { animation: tb-thud 4s linear infinite; }
+    .tb-thud-early { animation: tb-thud-early 4s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tb-ball, .tb-steady, .tb-thud, .tb-thud-early { animation: none; }
+      .tb-ball, .tb-steady { transform: translateY(var(--drop)); }
+      .tb-thud, .tb-thud-early { opacity: 1; }
+    }
+
+    .tb-frame  { fill: var(--surface, #16235a); stroke: var(--border, #2a3a7a); stroke-width: 1.5; }
+    .tb-title  { fill: var(--text, #fff); font: 700 17px ui-sans-serif, system-ui, sans-serif; }
+    .tb-sub    { fill: var(--muted, #7fd4f5); font: 400 13px ui-sans-serif, system-ui, sans-serif; }
+    .tb-ground { stroke: var(--border, #2a3a7a); stroke-width: 2.5; stroke-linecap: round; }
+    .tb-heavy  { fill: var(--blue, #009afe); }
+    .tb-light  { fill: var(--muted, #7fd4f5); }
+    .tb-guessball { fill: var(--pink, #fb37a5); }
+    .tb-right  { fill: var(--green, #30f974); }
+    .tb-wrong  { fill: var(--pink, #fb37a5); }
+    .tb-label  { fill: var(--faint, #a9b8e6); font: 600 11px ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em; }
+    .tb-note   { fill: var(--faint, #a9b8e6); font: 400 12.5px ui-sans-serif, system-ui, sans-serif; }
+    /* The labels sit on the balls, so they need the page's ground
+       colour behind them. A class rule beats a fill attribute, so
+       this has to be a rule of its own. */
+    .tb-onball {
+      fill: var(--bg, #011e63);
+      font: 700 13px ui-sans-serif, system-ui, sans-serif;
+    }
+  </style>
+
+  <!-- ============ the panels ============ -->
+  <rect class="tb-frame" x="16"  y="16" width="304" height="330" rx="14" />
+  <rect class="tb-frame" x="340" y="16" width="304" height="330" rx="14" />
+
+  <text class="tb-title" x="168" y="48" text-anchor="middle">What happens</text>
+  <text class="tb-sub"   x="168" y="68" text-anchor="middle">they land together</text>
+  <text class="tb-title" x="492" y="48" text-anchor="middle">What most people expect</text>
+  <text class="tb-sub"   x="492" y="68" text-anchor="middle">the heavy one lands first</text>
+
+  <!-- the ground -->
+  <line class="tb-ground" x1="40"  y1="306" x2="296" y2="306" />
+  <line class="tb-ground" x1="364" y1="306" x2="620" y2="306" />
+
+  <text class="tb-label" x="46"  y="294">ground</text>
+  <text class="tb-label" x="370" y="294">ground</text>
+
+  <!-- ================= LEFT: the truth ================= -->
+  <!-- the heavy ball drops 183 units so its underside meets the ground -->
+  <g class="tb-ball" style="--drop: 183px">
+    <circle class="tb-heavy" cx="120" cy="96" r="27" />
+    <text class="tb-onball" x="120" y="101" text-anchor="middle">heavy</text>
+  </g>
+  <!-- the light ball drops 193 units, so the two land together -->
+  <g class="tb-ball" style="--drop: 193px">
+    <circle class="tb-light" cx="216" cy="96" r="17" />
+    <text class="tb-onball" x="216" y="101" text-anchor="middle">light</text>
+  </g>
+  <g class="tb-thud">
+    <text class="tb-right" x="168" y="334" text-anchor="middle" font="700 13px ui-sans-serif, system-ui, sans-serif">both land together</text>
+  </g>
+
+  <!-- ================= RIGHT: the guess ================= -->
+  <g class="tb-steady" style="--drop: 183px">
+    <circle class="tb-guessball" cx="444" cy="96" r="27" />
+    <text class="tb-onball" x="444" y="101" text-anchor="middle">heavy</text>
+  </g>
+  <g class="tb-ball" style="--drop: 193px">
+    <circle class="tb-light" cx="540" cy="96" r="17" />
+    <text class="tb-onball" x="540" y="101" text-anchor="middle">light</text>
+  </g>
+  <g class="tb-thud-early">
+    <text class="tb-wrong" x="444" y="334" text-anchor="middle" font="700 13px ui-sans-serif, system-ui, sans-serif">lands first</text>
+  </g>
+
+  <!-- the footer -->
+  <text class="tb-note" x="330" y="372" text-anchor="middle">
+    Gravity pulls every mass the same way. The heavy one has more inertia, and that is exactly why the two cancel.
+  </text>
+</svg>

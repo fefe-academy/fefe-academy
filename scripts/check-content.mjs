@@ -11,22 +11,29 @@
  *   - a topic's order falls outside its unit,
  *   - a video id is not a YouTube id,
  *   - a "Problems" section has a question without a solution,
- *   - a level has no subjects, or a subject has no units.
+ *   - a level has no subjects, or a subject has no units,
+ *   - a formula or an animation points at a topic that does not exist,
+ *   - a formula is missing a field, or an animation file is missing,
+ *   - a problems file points at a topic that does not exist.
  *
  *   node scripts/check-content.mjs
  */
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..");
 const TOPICS = join(ROOT, "src/content/topics");
+const PROBLEMS = join(ROOT, "src/content/problems");
+const ANIMATION_FILES = join(ROOT, "src/animations");
 
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
 const levels = read(join(ROOT, "src/data/levels.json")).levels;
 const subjects = read(join(ROOT, "src/data/subjects.json")).subjects;
 const units = read(join(ROOT, "src/data/units.json")).units;
+const formulas = read(join(ROOT, "src/data/formulas.json")).formulas;
+const animations = read(join(ROOT, "src/data/animations.json")).animations;
 
 const problems = [];
 const fail = (msg) => problems.push(msg);
@@ -83,12 +90,9 @@ for (const file of files) {
   if (!["available", "in-production", "scripted", "planned"].includes(status))
     fail(`${file}: unknown status "${status}"`);
 
-  // the problems and their solutions
-  const body = raw.slice(m[0].length);
-  const questions = (body.match(/^### /gm) || []).length;
-  const solutions = (body.match(/<details>/g) || []).length;
-  if (questions !== solutions)
-    fail(`${file}: ${questions} questions but ${solutions} solutions`);
+  // The problems live in their own collection, so they are checked
+  // there. A topic that has a problems file must be marked available,
+  // and that is checked below.
 
   const key = unitId;
   if (!perUnit.has(key)) perUnit.set(key, []);
@@ -114,6 +118,87 @@ for (const s of subjects) {
   if (us.length === 0) fail(`subject ${s.id} has no units`);
 }
 
+/* --- the formulas ----------------------------------------------------- */
+/* A formula table is data, so it can be collected into a level page and
+   into the all-the-formulas index. That only works if every row is
+   complete and points at a topic that exists. */
+const topicIds = new Set([...seen.keys()].map((id) => id.toLowerCase()));
+for (const f of formulas) {
+  const where = `formula "${f.symbol}"`;
+  if (!f.topic) fail(`${where}: no topic`);
+  else if (!topicIds.has(f.topic.toLowerCase()))
+    fail(`${where}: the topic "${f.topic}" does not exist`);
+  for (const field of ["symbol", "latex", "meaning", "units", "when"]) {
+    if (!f[field] || !String(f[field]).trim()) fail(`${where}: the "${field}" is empty`);
+  }
+}
+const formulaKeys = new Set();
+for (const f of formulas) {
+  const key = `${f.topic}|${f.latex}`;
+  if (formulaKeys.has(key)) fail(`formula "${f.symbol}" is listed twice for the same topic`);
+  formulaKeys.add(key);
+}
+
+/* --- the animations ---------------------------------------------------- */
+/* The rule from the plan: never show an animation placeholder where
+   nothing was ever produced. Either the animation is there, or the
+   block is not. So every entry must point at a real file. */
+const animationIds = new Set();
+for (const a of animations) {
+  const where = `animation "${a.id}"`;
+  if (!a.topic) fail(`${where}: no topic`);
+  else if (!topicIds.has(a.topic.toLowerCase()))
+    fail(`${where}: the topic "${a.topic}" does not exist`);
+  for (const field of ["id", "title", "caption", "file"]) {
+    if (!a[field] || !String(a[field]).trim()) fail(`${where}: the "${field}" is empty`);
+  }
+  if (a.file && !existsSync(join(ANIMATION_FILES, a.file)))
+    fail(`${where}: the file src/animations/${a.file} does not exist`);
+  if (animationIds.has(a.id)) fail(`the animation id "${a.id}" is used twice`);
+  animationIds.add(a.id);
+}
+
+/* --- the problems ------------------------------------------------------ */
+/* A problems file points at the topic it belongs to. Every question
+   must have a solution: a question without one is a dead end for the
+   learner. */
+const problemFiles = existsSync(PROBLEMS)
+  ? readdirSync(PROBLEMS).filter((f) => f.endsWith(".md"))
+  : [];
+for (const file of problemFiles) {
+  const raw = readFileSync(join(PROBLEMS, file), "utf8");
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  if (!m) {
+    fail(`problems/${file}: no front matter`);
+    continue;
+  }
+  const t = (m[1].match(/^topic:\s*"?([^"\n]+)"?/m) || [])[1];
+  if (!t) fail(`problems/${file}: no topic`);
+  else if (!topicIds.has(t.trim().toLowerCase()))
+    fail(`problems/${file}: the topic "${t.trim()}" does not exist`);
+
+  const body = m[2];
+  const questions = (body.match(/^### /gm) || []).length;
+  const solutions = (body.match(/<details>/g) || []).length;
+  if (questions !== solutions)
+    fail(`problems/${file}: ${questions} questions but ${solutions} solutions`);
+  if (questions === 0) fail(`problems/${file}: no problems`);
+}
+
+/* --- a topic that has problems must be marked as available ----------- */
+for (const file of problemFiles) {
+  const raw = readFileSync(join(PROBLEMS, file), "utf8");
+  const t = (raw.match(/^topic:\s*"?([^"\n]+)"?/m) || [])[1];
+  if (!t) continue;
+  const id = t.trim().toLowerCase();
+  const topicFile = seen.get(id);
+  if (!topicFile) continue;
+  const topicRaw = readFileSync(join(TOPICS, topicFile), "utf8");
+  const status = (topicRaw.match(/^status:\s*"?([^"\n]+)"?/m) || [])[1];
+  if (status && status !== "available")
+    fail(`${topicFile}: it has problems but its status is "${status}", not "available"`);
+}
+
 /* --- the order inside a unit must be continuous ------------------------ */
 for (const [key, orders] of perUnit) {
   const sorted = [...orders].sort((a, b) => a - b);
@@ -127,6 +212,8 @@ for (const [key, orders] of perUnit) {
 console.log(`topics: ${files.length}`);
 console.log(`units with lessons: ${perUnit.size} of ${units.length}`);
 console.log(`levels: ${levels.length} | subjects: ${subjects.length}`);
+console.log(`formulas: ${formulas.length} | animations: ${animations.length}`);
+console.log(`topics with problems: ${problemFiles.length}`);
 if (problems.length) {
   console.log(`\n${problems.length} PROBLEM${problems.length === 1 ? "" : "S"}:\n`);
   for (const p of problems) console.log("  - " + p);

@@ -1,0 +1,309 @@
+{
+  "$comment": "The formulas, per topic. This is the table a learner comes back to before an exercise: symbol, what it means, the units, and when to reach for it. Kept as data rather than prose so the same table can be collected into a level page and into an all-the-formulas index.",
+  "formulas": [
+    {
+      "topic": "physics-1-a-001-what-is-physics-and-why-should-you-care",
+      "symbol": "F = ma",
+      "latex": "F = ma",
+      "meaning": "the net force on an object equals its mass times its acceleration",
+      "units": "N, kg, m/s²",
+      "when": "whenever something is being pushed, pulled or falling, and you want to know how it moves"
+    },
+    {
+      "topic": "physics-1-a-001-what-is-physics-and-why-should-you-care",
+      "symbol": "s = ut + ½at²",
+      "latex": "s = ut + \\tfrac{1}{2}at^2",
+      "meaning": "the distance travelled in a given time, when the acceleration is constant",
+      "units": "m, m/s, m/s², s",
+      "when": "when you know the starting speed, the acceleration and the time"
+    },
+    {
+      "topic": "physics-1-a-002-how-scientists-think-observations-questions-and-experiments",
+      "symbol": "d = ut + ½at²",
+      "latex": "d = ut + \\tfrac{1}{2}at^2",
+      "meaning": "the distance an object travels in a time, under constant acceleration",
+      "units": "m, m/s, m/s², s",
+      "when": "when you drop something, or it rolls down a slope, and want to know how far it went"
+    },
+    {
+      "topic": "physics-1-a-002-how-scientists-think-observations-questions-and-experiments",
+      "symbol": "v = u + at",
+      "latex": "v = u + at",
+      "meaning": "the final speed, from the starting speed, the acceleration and the time",
+      "units": "m/s, m/s, m/s², s",
+      "when": "when you know how long something accelerated for and want its speed at the end"
+    },
+    {
+      "topic": "physics-1-b-009-position-distance-and-displacement",
+      "symbol": "s = ut + ½at²",
+      "latex": "s = ut + \\tfrac{1}{2}at^2",
+      "meaning": "the displacement in a given time, under constant acceleration",
+      "units": "m, m/s, m/s², s",
+      "when": "when you want where something ended up, not just how far it trudged"
+    },
+    {
+      "topic": "physics-1-b-010-speed-and-average-speed",
+      "symbol": "v = d / t",
+      "latex": "v = \\frac{d}{t}",
+      "meaning": "average speed is the distance travelled divided by the time taken",
+      "units": "m/s, m, s",
+      "when": "when you know the whole journey and want one number for it"
+    },
+    {
+      "topic": "physics-1-b-012-acceleration-a-change-in-velocity",
+      "symbol": "a = Δv / t",
+      "latex": "a = \\frac{\\Delta v}{t}",
+      "meaning": "acceleration is the change in velocity divided by the time it took",
+      "units": "m/s², m/s, s",
+      "when": "when you know how much the speed changed and over what time"
+    },
+    {
+      "topic": "physics-1-b-013-describing-accelerated-motion-falling-objects-and-everyday-examples",
+      "symbol": "g ≈ 9.8 m/s²",
+      "latex": "g \\approx 9.8\\ \\text{m/s}^2",
+      "meaning": "the acceleration of a falling object near the surface of the Earth",
+      "units": "m/s²",
+      "when": "when something falls, and you want to work out how fast it is going or how far it has dropped"
+    },
+    {
+      "topic": "physics-1-b-013-describing-accelerated-motion-falling-objects-and-everyday-examples",
+      "symbol": "v = u + at",
+      "latex": "v = u + at",
+      "meaning": "the speed after a time, under constant acceleration",
+      "units": "m/s, m/s, m/s², s",
+      "when": "when you drop something from rest, so u is zero and v = at"
+    },
+    {
+      "topic": "physics-1-c-017-what-is-a-force",
+      "symbol": "F = ma",
+      "latex": "F = ma",
+      "meaning": "the net force on an object equals its mass times its acceleration",
+      "units": "N, kg, m/s²",
+      "when": "whenever you want to know what force is needed, or what a force will do"
+    },
+    {
+      "topic": "physics-1-c-020-mass-and-weight-what-they-mean-and-why-they-differ",
+      "symbol": "W = mg",
+      "latex": "W = mg",
+      "meaning": "weight is the gravitational force on a mass",
+      "units": "N, kg, m/s²",
+      "when": "when you convert between a mass in kilograms and a weight in newtons"
+    },
+    {
+      "topic": "physics-1-c-021-gravity-and-gravitational-attraction",
+      "symbol": "F = G m₁m₂ / r²",
+      "latex": "F = G\\frac{m_1 m_2}{r^2}",
+      "meaning": "the gravitational attraction between two masses, each of mass m₁ and m₂, separated by a distance r",
+      "units": "N, N·m²/kg², kg, m",
+      "when": "when the distance between two objects matters, and you want the pull between them"
+    },
+    {
+      "topic": "physics-1-c-027-newton-s-second-law-force-mass-and-acceleration",
+      "symbol": "F = ma",
+      "latex": "F = ma",
+      "meaning": "the net force on an object equals its mass times its acceleration",
+      "units": "N, kg, m/s²",
+      "when": "when you know the mass and the acceleration, and want the force — or the other way round"
+    },
+    {
+      "topic": "physics-1-c-029-force-diagrams-and-vectors",
+      "symbol": "Fₙ = Fₖ + Fₓ",
+      "latex": "F_x = F\\cos\\theta",
+      "meaning": "the component of a force along a chosen direction, where θ is the angle to that direction",
+      "units": "N",
+      "when": "when a force does not point the way you are looking, and you want the part that does"
+    },
+    {
+      "topic": "physics-1-d-032-why-do-objects-fall",
+      "symbol": "F = mg",
+      "latex": "F = mg",
+      "meaning": "the gravitational force on a mass m near the Earth's surface",
+      "units": "N, kg, m/s²",
+      "when": "when you want the pull of the Earth on something, rather than its weight"
+    },
+    {
+      "topic": "physics-1-d-033-why-weight-depends-on-where-you-are",
+      "symbol": "g = GM / r²",
+      "latex": "g = \\frac{GM}{r^2}",
+      "meaning": "the gravitational field strength at a distance r from a body of mass M",
+      "units": "m/s², N·m²/kg², kg, m",
+      "when": "when you want to know how strong the pull is somewhere other than the Earth's surface"
+    },
+    {
+      "topic": "physics-1-d-035-gravity-on-earth-and-other-worlds",
+      "symbol": "g = GM / r²",
+      "latex": "g = \\frac{GM}{r^2}",
+      "meaning": "the gravitational field strength at a distance r from a body of mass M",
+      "units": "m/s², N·m²/kg², kg, m",
+      "when": "when you compare the pull on different worlds, or at different heights"
+    },
+    {
+      "topic": "physics-1-e-037-what-is-energy",
+      "symbol": "E = mc²",
+      "latex": "E = mc^2",
+      "meaning": "the energy an object holds because of its mass",
+      "units": "J, kg, m/s",
+      "when": "when you want to see that mass and energy are the same thing wearing different clothes"
+    },
+    {
+      "topic": "physics-1-e-038-the-forms-of-energy",
+      "symbol": "Eₖ = ½mv²",
+      "latex": "E_k = \\tfrac{1}{2}mv^2",
+      "meaning": "the kinetic energy of a moving object",
+      "units": "J, kg, m/s",
+      "when": "when you want the energy something carries because it is moving"
+    },
+    {
+      "topic": "physics-1-e-038-the-forms-of-energy",
+      "symbol": "Eₚ = mgh",
+      "latex": "E_p = mgh",
+      "meaning": "the gravitational potential energy of a mass, raised a height h above the reference level",
+      "units": "J, kg, m/s², m",
+      "when": "when something is lifted, or is above where it would otherwise fall"
+    },
+    {
+      "topic": "physics-1-e-040-the-conservation-of-energy",
+      "symbol": "Eₖ + Eₚ = constant",
+      "latex": "E_k + E_p = \\text{constant}",
+      "meaning": "the total mechanical energy of an isolated object stays the same",
+      "units": "J",
+      "when": "when something is speeding up as it slows down, and you want to show the trade"
+    },
+    {
+      "topic": "physics-1-e-042-work-how-energy-gets-transferred",
+      "symbol": "W = Fs",
+      "latex": "W = Fs",
+      "meaning": "work done when a force moves an object a distance, with the force along the movement",
+      "units": "J, N, m",
+      "when": "when you want to know how much energy a force transferred"
+    },
+    {
+      "topic": "physics-1-e-043-power-the-rate-of-energy-transfer",
+      "symbol": "P = W / t",
+      "latex": "P = \\frac{W}{t}",
+      "meaning": "power is the rate at which energy is transferred",
+      "units": "W, J, s",
+      "when": "when you care about how fast the energy arrives, not just how much"
+    },
+    {
+      "topic": "physics-1-e-043-power-the-rate-of-energy-transfer",
+      "symbol": "P = Fv",
+      "latex": "P = Fv",
+      "meaning": "the power delivered when a force drives something at a steady speed",
+      "units": "W, N, m/s",
+      "when": "when you know the force and the speed — for example the power of an engine"
+    },
+    {
+      "topic": "physics-1-f-046-heat-and-temperature-the-difference-that-confuses-everyone",
+      "symbol": "ΔT = T₂ − T₁",
+      "latex": "\\Delta T = T_2 - T_1",
+      "meaning": "the temperature difference between two states",
+      "units": "K, °C",
+      "when": "when you are comparing a hot thing with a cold one"
+    },
+    {
+      "topic": "physics-1-f-047-how-we-measure-temperature",
+      "symbol": "T(K) = T(°C) + 273.15",
+      "latex": "T\\text{(K)} = T\\text{(°C)} + 273.15",
+      "meaning": "the Kelvin temperature, from the Celsius temperature",
+      "units": "K, °C",
+      "when": "when you are doing a calculation and want the scale without its awkward zero"
+    },
+    {
+      "topic": "physics-1-f-048-thermal-energy-and-particle-motion",
+      "symbol": "Eₖ = ½mv²",
+      "latex": "E_k = \\tfrac{1}{2}mv^2",
+      "meaning": "the kinetic energy of a moving object",
+      "units": "J, kg, m/s",
+      "when": "when you want the energy something carries because it is moving"
+    },
+    {
+      "topic": "physics-1-f-049-how-heat-moves-conduction-convection-and-radiation",
+      "symbol": "Q = mcΔT",
+      "latex": "Q = mc\\Delta T",
+      "meaning": "the energy needed to raise the temperature of a substance",
+      "units": "J, J/kg·K, kg, K",
+      "when": "when you want to know how much energy it takes to heat something up"
+    },
+    {
+      "topic": "physics-1-f-050-expansion-and-contraction",
+      "symbol": "L = L₀(1 + αΔT)",
+      "latex": "L = L_0(1 + \\alpha\\Delta T)",
+      "meaning": "the new length of a rod after its temperature changes, where α is the expansion coefficient",
+      "units": "m, m, °C⁻¹, K",
+      "when": "when you want to know by how much something grows when it warms up"
+    },
+    {
+      "topic": "physics-1-f-051-changes-of-state-and-the-energy-they-take",
+      "symbol": "Q = mL",
+      "latex": "Q = mL",
+      "meaning": "the energy needed to change the state of a mass m, where L is the specific latent heat",
+      "units": "J, kg, J/kg",
+      "when": "when something melts, boils or freezes"
+    },
+    {
+      "topic": "physics-1-g-056-electric-current-voltage-and-resistance",
+      "symbol": "V = IR",
+      "latex": "V = IR",
+      "meaning": "the voltage across a component is the current through it times its resistance",
+      "units": "V, A, Ω",
+      "when": "whenever you have a circuit and want to work out what is happening in it"
+    },
+    {
+      "topic": "physics-1-g-056-electric-current-voltage-and-resistance",
+      "symbol": "Q = It",
+      "latex": "Q = It",
+      "meaning": "the charge that passes a point when a current flows for a time",
+      "units": "C, A, s",
+      "when": "when you want the amount of charge that has moved"
+    },
+    {
+      "topic": "physics-1-g-059-series-and-parallel-circuits",
+      "symbol": "Rₜ = R₁ + R₂",
+      "latex": "R_t = R_1 + R_2",
+      "meaning": "the total resistance of resistors in series",
+      "units": "Ω",
+      "when": "when the current has only one path to follow"
+    },
+    {
+      "topic": "physics-1-g-062-simple-circuit-calculations",
+      "symbol": "P = IV",
+      "latex": "P = IV",
+      "meaning": "the power used by a component, from the voltage across it and the current through it",
+      "units": "W, V, A",
+      "when": "when you want to know how much energy an appliance uses each second"
+    },
+    {
+      "topic": "physics-1-g-062-simple-circuit-calculations",
+      "symbol": "E = Pt",
+      "latex": "E = Pt",
+      "meaning": "the energy used by an appliance running at a power for a time",
+      "units": "J, W, s",
+      "when": "when you want the total energy, and then the cost"
+    },
+    {
+      "topic": "physics-1-h-063-magnets-and-magnetic-poles",
+      "symbol": "F ∝ 1/r²",
+      "latex": "F \\propto \\frac{1}{r^2}",
+      "meaning": "the magnetic force between two poles falls away with the square of the distance",
+      "units": "N, m",
+      "when": "when you want to know how quickly the magnetic pull weakens with distance"
+    },
+    {
+      "topic": "physics-1-h-065-how-electricity-creates-magnetism",
+      "symbol": "F = BIL",
+      "latex": "F = BIL",
+      "meaning": "the force on a current-carrying wire in a magnetic field",
+      "units": "N, T, A, m",
+      "when": "when you want the push on a wire that carries current across a magnetic field"
+    },
+    {
+      "topic": "physics-1-i-071-how-temperature-and-forces-change-materials",
+      "symbol": "σ = F / A",
+      "latex": "\\sigma = \\frac{F}{A}",
+      "meaning": "the stress on a material, from the force over the cross-sectional area",
+      "units": "Pa, N, m²",
+      "when": "when you want to know how hard a material is being worked"
+    }
+  ]
+}

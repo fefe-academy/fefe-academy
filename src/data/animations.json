@@ -1,0 +1,19 @@
+{
+  "$comment": "The animations, per topic. The rule from the plan: never show an animation placeholder where nothing was ever produced. Either the animation is there, or the block is not. So a topic with no entry here simply has no animations block at all.",
+  "animations": [
+    {
+      "topic": "physics-1-a-001-what-is-physics-and-why-should-you-care",
+      "id": "two-balls",
+      "title": "Two balls, dropped side by side",
+      "caption": "The heavy ball and the light ball land together. The heavy one has more inertia, and it also has more gravitational force pulling on it — the two effects cancel exactly.",
+      "file": "two-balls.svg"
+    },
+    {
+      "topic": "physics-1-a-002-how-scientists-think-observations-questions-and-experiments",
+      "id": "method-cycle",
+      "title": "The method as a loop, not a line",
+      "caption": "A test that comes back negative sends you back to the observation, not to the answer. That is the loop doing its job.",
+      "file": "method-cycle.svg"
+    }
+  ]
+}

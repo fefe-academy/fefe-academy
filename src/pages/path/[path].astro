@@ -1,0 +1,75 @@
+---
+import Base from "../../layouts/Base.astro";
+import UnitBlock from "../../components/UnitBlock.astro";
+import { PATHS, UNITS } from "../../lib/course";
+import { getCollection } from "astro:content";
+
+/**
+ * One pathway through Level 5.
+ *
+ * Level 5 splits: everybody takes the common core, and then everyone
+ * chooses one of the four itinerarios. This page is that choice, with
+ * the units it holds.
+ */
+export function getStaticPaths() {
+  return PATHS.map((p) => ({ params: { path: p.id }, props: { path: p } }));
+}
+
+const { path } = Astro.props;
+const all = await getCollection("topics");
+const topics = all.filter((t) => t.data.level === 5);
+
+const units = UNITS.filter((u) => u.level === 5 && u.path === path.id).sort(
+  (a, b) => a.order - b.order,
+);
+const byUnit = new Map<string, typeof topics>();
+for (const t of topics) {
+  if (!byUnit.has(t.data.unit)) byUnit.set(t.data.unit, []);
+  byUnit.get(t.data.unit)!.push(t);
+}
+---
+
+<Base
+  title={`Level 5 · ${path.name}`}
+  description={path.blurb}
+  currentLevel={5}
+  trail={[
+    { href: "/levels", label: "Levels" },
+    { href: "/level/5", label: "Level 5" },
+    { href: `/path/${path.id}`, label: path.name },
+  ]}
+>
+  <div class="mx-auto max-w-6xl px-4 pt-10">
+    <p class="text-sm font-black tracking-widest" style="color: var(--faint)">
+      LEVEL 5 · PATHWAY
+    </p>
+    <h1 class="mt-2 text-3xl sm:text-5xl">{path.name}</h1>
+    <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{path.blurb}</p>
+
+    <p class="mt-6 max-w-2xl" style="color: var(--faint)">
+      Everyone takes <a href="/path/core">the common core</a> first. This pathway is what
+      comes after it.
+    </p>
+
+    <div class="mt-4">
+      {
+        units.map((u) => (
+          <UnitBlock
+            letter={u.letter}
+            title={u.title}
+            status={u.status}
+            accent="pink"
+            topics={(byUnit.get(u.letter) ?? []).map((t) => ({
+              id: t.id,
+              title: t.data.title,
+              status: t.data.status,
+              order: t.data.order,
+              cover: t.data.cover,
+              duration: t.data.duration,
+            }))}
+          />
+        ))
+      }
+    </div>
+  </div>
+</Base>

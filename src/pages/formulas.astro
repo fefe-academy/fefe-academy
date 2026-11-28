@@ -1,0 +1,68 @@
+---
+import Base from "../layouts/Base.astro";
+import FormulaTable from "../components/FormulaTable.astro";
+import { FORMULAS, LEVELS, levelById } from "../lib/course";
+import { getCollection } from "astro:content";
+
+/**
+ * Every formula in the course, in one place.
+ *
+ * The plan calls this "a page I expect to be genuinely popular", and it
+ * costs almost nothing once the formula table is data rather than prose.
+ * It is grouped by level, because that is how a learner comes back to it:
+ * "what is the formula I need at this level?"
+ */
+const all = await getCollection("topics");
+const titleOf = new Map(all.map((t) => [t.id, t.data.title]));
+const levelOf = new Map(all.map((t) => [t.id, t.data.level]));
+
+const byLevel = LEVELS.map((l) => ({
+  level: l,
+  formulas: FORMULAS.filter((f) => levelOf.get(f.topic) === l.id),
+})).filter((g) => g.formulas.length > 0);
+
+const total = FORMULAS.length;
+---
+
+<Base
+  title="All the formulas"
+  description="Every formula in the FEFE Academy course, in one table: the symbol, what it means, the units, and when to reach for it."
+>
+  <div class="mx-auto max-w-6xl px-4 pt-12">
+    <p class="text-sm font-black tracking-widest" style="color: var(--faint)">REFERENCE</p>
+    <h1 class="mt-2 text-3xl sm:text-5xl">All the formulas</h1>
+    <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">
+      Every formula in the course, with what it means, the units it works in, and the
+      situation that calls for it. It is worth learning what each one <em>means</em> rather
+      than memorising it: a formula you understand is a formula you can use when the
+      textbook version does not fit.
+    </p>
+    <p class="mt-3 text-sm" style="color: var(--faint)">
+      {total} {total === 1 ? "formula" : "formulas"} so far. The course is still being written.
+    </p>
+
+    {
+      byLevel.map((g) => (
+        <section class="mt-12">
+          <div class="flex flex-wrap items-baseline gap-3">
+            <h2 class="text-xl sm:text-2xl">
+              <a href={`/level/${g.level.id}`}>Level {g.level.id} · {g.level.name}</a>
+            </h2>
+            <span class="text-xs" style="color: var(--faint)">
+              {g.formulas.length} {g.formulas.length === 1 ? "formula" : "formulas"}
+            </span>
+          </div>
+          <FormulaTable formulas={g.formulas} heading="" />
+        </section>
+      ))
+    }
+
+    {
+      total === 0 && (
+        <p class="mt-8 text-sm" style="color: var(--faint)">
+          The formulas are being written. They appear here as soon as the lessons that use them.
+        </p>
+      )
+    }
+  </div>
+</Base>

@@ -2,7 +2,12 @@ import { defineCollection, z } from "astro:content";
 import { glob } from "astro/loaders";
 
 /**
- * One collection, one file per topic.
+ * Two collections, one topic each.
+ *
+ * A topic's body is its theory. Its problems live in a separate file,
+ * named the same, so the page can put the blocks in the order the
+ * course sets out: the video, the theory, the formulas, the
+ * animations, the problems.
  *
  * The front matter is the contract. The build fails if a topic does
  * not satisfy it, which is what keeps 400+ pages from drifting apart
@@ -24,4 +29,17 @@ const topics = defineCollection({
   }),
 });
 
-export const collections = { topics };
+/**
+ * The problems, one file per topic, named the same as the topic.
+ *
+ * The body is the questions and their collapsible solutions. The lint
+ * checks that every question has a solution.
+ */
+const problems = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/problems" }),
+  schema: z.object({
+    topic: z.string(),
+  }),
+});
+
+export const collections = { topics, problems };

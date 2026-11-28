@@ -1,0 +1,83 @@
+<svg viewBox="0 0 680 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="smTitle smDesc">
+  <title id="smTitle">The scientific method as a cycle</title>
+  <desc id="smDesc">Four stages in a loop: observe, question, hypothesise, test. A marker travels the loop. When a test comes back positive the answer holds and you stop; when it comes back negative you go back to the observation rather than to the answer.</desc>
+
+  <style>
+    .sm-loop   { fill: none; stroke: var(--border, #2a3a7a); stroke-width: 2.5; marker-end: url(#smHead); }
+    .sm-loopback { fill: none; stroke: var(--pink, #fb37a5); stroke-width: 2.5; marker-end: url(#smHeadPink); }
+    .sm-out    { fill: none; stroke: var(--green, #30f974); stroke-width: 2.5; marker-end: url(#smHeadGreen); }
+    .sm-box    { fill: var(--surface, #16235a); stroke: var(--border, #2a3a7a); stroke-width: 1.5; }
+    .sm-step   { fill: var(--faint, #a9b8e6); font: 700 10.5px ui-sans-serif, system-ui, sans-serif; letter-spacing: .1em; }
+    .sm-name   { fill: var(--text, #fff); font: 700 16px ui-sans-serif, system-ui, sans-serif; }
+    .sm-note   { fill: var(--muted, #7fd4f5); font: 400 13px ui-sans-serif, system-ui, sans-serif; }
+    .sm-yes    { fill: var(--green, #30f974); font: 700 13px ui-sans-serif, system-ui, sans-serif; }
+    .sm-no     { fill: var(--pink, #fb37a5); font: 700 13px ui-sans-serif, system-ui, sans-serif; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sm-marker { display: none; }
+    }
+  </style>
+
+  <defs>
+    <marker id="smHead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--border,#2a3a7a)" />
+    </marker>
+    <marker id="smHeadPink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--pink,#fb37a5)" />
+    </marker>
+    <marker id="smHeadGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--green,#30f974)" />
+    </marker>
+    <!-- the path the marker travels. It runs through the gaps between
+         the boxes, so it never passes under one of them. -->
+    <path id="smCycle" d="M 245 90 L 435 90 Q 510 90 510 118 L 510 262 Q 510 290 435 290 L 245 290 Q 170 290 170 262 L 170 118 Q 170 90 245 90 Z" />
+  </defs>
+
+  <!-- the four stages, at the corners -->
+  <g>
+    <rect class="sm-box" x="95" y="62" width="150" height="56" rx="12" />
+    <text class="sm-step" x="170" y="84" text-anchor="middle">STEP 1</text>
+    <text class="sm-name" x="170" y="106" text-anchor="middle">Observe</text>
+  </g>
+  <g>
+    <rect class="sm-box" x="435" y="62" width="150" height="56" rx="12" />
+    <text class="sm-step" x="510" y="84" text-anchor="middle">STEP 2</text>
+    <text class="sm-name" x="510" y="106" text-anchor="middle">Question</text>
+  </g>
+  <g>
+    <rect class="sm-box" x="435" y="262" width="150" height="56" rx="12" />
+    <text class="sm-step" x="510" y="284" text-anchor="middle">STEP 3</text>
+    <text class="sm-name" x="510" y="306" text-anchor="middle">Hypothesise</text>
+  </g>
+  <g>
+    <rect class="sm-box" x="95" y="262" width="150" height="56" rx="12" />
+    <text class="sm-step" x="170" y="284" text-anchor="middle">STEP 4</text>
+    <text class="sm-name" x="170" y="306" text-anchor="middle">Test</text>
+  </g>
+
+  <!-- the direction of travel -->
+  <path class="sm-loop" d="M 265 90 L 415 90" />
+  <path class="sm-loop" d="M 510 138 L 510 242" />
+  <path class="sm-loop" d="M 415 290 L 265 290" />
+  <!-- back to the observation: the test did not support the hypothesis -->
+  <path class="sm-loopback" d="M 170 242 L 170 138" />
+
+  <!-- the marker travelling the loop -->
+  <circle class="sm-marker" r="9" fill="var(--yellow,#fec402)" stroke="var(--bg,#011e63)" stroke-width="2">
+    <animateMotion dur="12s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#smCycle" />
+    </animateMotion>
+  </circle>
+
+  <!-- the two ways out of the test -->
+  <path class="sm-out" d="M 170 322 L 170 400" />
+  <text class="sm-yes" x="186" y="368">supported — it holds up</text>
+
+  <text class="sm-no" x="186" y="164">not supported —</text>
+  <text class="sm-no" x="186" y="182">back to the observation</text>
+
+  <!-- the footer -->
+  <text class="sm-note" x="340" y="440" text-anchor="middle">
+    A failed test is not a failed method. It is the method working, and telling you where to look next.
+  </text>
+</svg>

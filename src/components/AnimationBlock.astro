@@ -1,0 +1,86 @@
+---
+interface Animation {
+  id: string;
+  title: string;
+  caption: string;
+  file: string;
+}
+
+interface Props {
+  animations: Animation[];
+  heading?: string;
+}
+
+const { animations, heading = "The animations" } = Astro.props;
+
+/**
+ * The animations.
+ *
+ * The SVGs are inlined rather than linked, so they inherit the page's
+ * colour variables: the same animation is dark on the dark theme and
+ * light on the light one, without a second file.
+ *
+ * The rule from the plan: never show a placeholder where nothing was
+ * produced. If a topic has no animation, it has no block.
+ */
+const svgs = import.meta.glob("../animations/*.svg", {
+  query: "?raw",
+  import: "default",
+  eager: true,
+}) as Record<string, string>;
+---
+
+{
+  animations.length > 0 && (
+    <section class="mt-10">
+      <h2 class="text-xl sm:text-2xl" id="the-animations">
+        {heading}
+      </h2>
+      <div class="mt-4 space-y-6">
+        {animations.map((a) => {
+          const raw = svgs[`../animations/${a.file}`];
+          return (
+            <figure class="anim">
+              {raw ? (
+                <div class="anim-frame" set:html={raw} />
+              ) : (
+                <p class="text-sm" style="color: var(--pink)">
+                  The animation file for {a.id} is missing.
+                </p>
+              )}
+              <figcaption>
+                <p class="font-semibold">{a.title}</p>
+                <p class="mt-1 text-sm" style="color: var(--muted)">
+                  {a.caption}
+                </p>
+              </figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    </section>
+  )
+}
+
+<style>
+  .anim {
+    margin: 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--card);
+    overflow: hidden;
+  }
+  .anim-frame {
+    padding: 0.5rem;
+    background: var(--bg-deep);
+  }
+  .anim-frame :global(svg) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  figcaption {
+    padding: 0.9rem 1.1rem 1.1rem;
+    border-top: 1px solid var(--border-soft);
+  }
+</style>

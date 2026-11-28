@@ -1,0 +1,119 @@
+---
+import katex from "katex";
+
+interface Formula {
+  symbol: string;
+  latex: string;
+  meaning: string;
+  units: string;
+  when: string;
+}
+
+interface Props {
+  formulas: Formula[];
+  /** the heading above the table */
+  heading?: string;
+  /** a short line under the heading */
+  intro?: string;
+}
+
+const { formulas, heading = "The formulas", intro } = Astro.props;
+
+/**
+ * The formula table.
+ *
+ * This is the block a learner comes back to before an exercise, so it is
+ * a table and not a paragraph: symbol | what it means | units | when to
+ * use it. The maths is rendered at build time with KaTeX, so the page
+ * ships HTML and CSS, and the formula text is in the page source for
+ * the search index.
+ *
+ * An empty heading means the table is being placed under a heading the
+ * page already has, so no heading is rendered at all.
+ */
+const rows = formulas.map((f) => ({
+  ...f,
+  html: katex.renderToString(f.latex, {
+    throwOnError: false,
+    displayMode: false,
+    output: "html",
+  }),
+}));
+---
+
+{
+  rows.length > 0 && (
+    <section class="mt-10">
+      {heading && (
+        <h2 class="text-xl sm:text-2xl" id="the-formulas">
+          {heading}
+        </h2>
+      )}
+      {intro && (
+        <p class="mt-2 max-w-2xl" style="color: var(--muted)">
+          {intro}
+        </p>
+      )}
+      <div class="mt-4 overflow-x-auto">
+        <table class="formula-table">
+          <thead>
+            <tr>
+              <th scope="col">Symbol</th>
+              <th scope="col">What it means</th>
+              <th scope="col">Units</th>
+              <th scope="col">When to use it</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr>
+                <td class="symbol" set:html={r.html} />
+                <td>{r.meaning}</td>
+                <td class="units">{r.units}</td>
+                <td style="color: var(--muted)">{r.when}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+<style>
+  .formula-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .formula-table th {
+    text-align: left;
+    padding: 0.55rem 0.8rem 0.55rem 0;
+    border-bottom: 2px solid var(--border);
+    color: var(--faint);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .formula-table td {
+    padding: 0.85rem 0.8rem 0.85rem 0;
+    border-bottom: 1px solid var(--border-soft);
+    vertical-align: top;
+  }
+  .formula-table tr:last-child td {
+    border-bottom: 0;
+  }
+  .formula-table .symbol {
+    white-space: nowrap;
+    font-size: 1.02rem;
+    padding-right: 1.2rem;
+  }
+  .formula-table .units {
+    white-space: nowrap;
+    color: var(--faint);
+    font-variant-numeric: tabular-nums;
+    padding-right: 1.2rem;
+  }
+</style>

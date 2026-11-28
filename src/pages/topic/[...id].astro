@@ -3,7 +3,9 @@ import { render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import VideoBlock from "../../components/VideoBlock.astro";
 import StatusPill from "../../components/StatusPill.astro";
-import { levelById, subjectById, unitById } from "../../lib/course";
+import FormulaTable from "../../components/FormulaTable.astro";
+import AnimationBlock from "../../components/AnimationBlock.astro";
+import { levelById, subjectById, unitById, formulasFor, animationsFor } from "../../lib/course";
 import { getCollection } from "astro:content";
 
 export async function getStaticPaths() {
@@ -25,9 +27,14 @@ const siblings = all
 const idx = siblings.findIndex((t) => t.id === topic.id);
 const prev = idx > 0 ? siblings[idx - 1] : null;
 const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : null;
-const position = all
-  .filter((t) => t.data.level === d.level && t.data.subject === d.subject)
-  .length;
+
+// the problems live in their own collection, named after the topic
+const problemFiles = await getCollection("problems");
+const problemEntry = problemFiles.find((p) => p.data.topic === topic.id);
+const Problems = problemEntry ? (await render(problemEntry)).Content : null;
+
+const formulas = formulasFor(topic.id);
+const animations = animationsFor(topic.id);
 ---
 <Base
   title={d.title}
@@ -57,10 +64,34 @@ const position = all
           <VideoBlock video={d.video} title={d.title} level={d.level} unit={d.unit} />
         </div>
 
-        <!-- the theory, the formulas, the problems -->
+        <!-- the theory -->
         <article class="prose-fefe mt-8 max-w-none">
           <Content />
         </article>
+
+        <!-- the formulas, as a table a learner can come back to -->
+        <FormulaTable formulas={formulas} />
+
+        <!-- the animations -->
+        <AnimationBlock animations={animations} />
+
+        <!-- the problems, each with its solution -->
+        {
+          Problems && (
+            <section class="mt-10">
+              <h2 class="text-xl sm:text-2xl" id="the-problems">
+                The problems
+              </h2>
+              <p class="mt-2 max-w-2xl" style="color: var(--muted)">
+                Try each one before you open the solution. The solution shows the working, not
+                just the answer.
+              </p>
+              <div class="prose-fefe max-w-none">
+                <Problems />
+              </div>
+            </section>
+          )
+        }
 
         <!-- where it sits, and what comes next -->
         <nav class="mt-12 grid gap-3 border-t pt-6 sm:grid-cols-2" style="border-color: var(--border)">
@@ -112,6 +143,18 @@ const position = all
               <div class="flex justify-between gap-3">
                 <dt style="color: var(--faint)">Length</dt>
                 <dd class="font-semibold">{d.duration}</dd>
+              </div>
+            )}
+            {formulas.length > 0 && (
+              <div class="flex justify-between gap-3">
+                <dt style="color: var(--faint)">Formulas</dt>
+                <dd class="font-semibold">{formulas.length}</dd>
+              </div>
+            )}
+            {animations.length > 0 && (
+              <div class="flex justify-between gap-3">
+                <dt style="color: var(--faint)">Animations</dt>
+                <dd class="font-semibold">{animations.length}</dd>
               </div>
             )}
           </dl>

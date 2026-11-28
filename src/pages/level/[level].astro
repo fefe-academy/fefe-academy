@@ -1,7 +1,10 @@
 ---
 import Base from "../../layouts/Base.astro";
 import UnitBlock from "../../components/UnitBlock.astro";
-import { LEVELS, levelById, unitsFor, accentOf } from "../../lib/course";
+import VideoBlock from "../../components/VideoBlock.astro";
+import FormulaTable from "../../components/FormulaTable.astro";
+import AnimationBlock from "../../components/AnimationBlock.astro";
+import { LEVELS, levelById, unitsFor, accentOf, FORMULAS, ANIMATIONS, PATHS } from "../../lib/course";
 import { getCollection } from "astro:content";
 
 export function getStaticPaths() {
@@ -20,6 +23,18 @@ for (const t of topics) {
   byUnit.get(t.data.unit)!.push(t);
 }
 const subjectsHere = [...new Set(units.map((u) => u.subject))];
+
+// The formulas and the animations of this level, collected. The plan
+// says a level page carries the same blocks as a topic page, one level
+// up: the video, the theory, the formulas, the animations, the units.
+const topicIds = new Set(topics.map((t) => t.id));
+const levelFormulas = FORMULAS.filter((f) => topicIds.has(f.topic));
+const levelAnimations = ANIMATIONS.filter((a) => topicIds.has(a.topic));
+const accent = accentOf(level.accent);
+const accentName =
+  level.accent === "green" || level.accent === "yellow" || level.accent === "pink"
+    ? level.accent
+    : "blue";
 ---
 <Base
   title={`Level ${level.id} · ${level.name}`}
@@ -30,6 +45,7 @@ const subjectsHere = [...new Set(units.map((u) => u.subject))];
   <div class="mx-auto max-w-6xl px-4 pt-10">
     <p class="text-sm font-black tracking-widest" style="color: var(--faint)">LEVEL {level.id}</p>
     <h1 class="mt-2 text-3xl sm:text-5xl">{level.name}</h1>
+    <p class="mt-2 font-semibold" style={`color: ${accent}`}>{level.tagline}</p>
     <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{level.blurb}</p>
 
     <!-- the subject tabs: they persist as you go deeper -->
@@ -43,6 +59,59 @@ const subjectsHere = [...new Set(units.map((u) => u.subject))];
       }
     </nav>
 
+    <!-- The level's video. It is constrained to a card, not the full
+         width: the topic page's video is the main event and deserves
+         the whole column, but this one is a placeholder for a video
+         that does not exist yet, and a wall of empty space would say
+         "missing" rather than "coming". -->
+    <div class="mt-8 max-w-xl">
+      <VideoBlock
+        video={null}
+        title={`Level ${level.id}: ${level.name}`}
+        level={level.id}
+        accent={accentName}
+      />
+    </div>
+
+    <!-- what this level assumes you already know -->
+    <section class="mt-8">
+      <h2 class="text-xl sm:text-2xl">What this level assumes</h2>
+      <p class="mt-2 max-w-2xl" style="color: var(--muted)">{level.assumes}</p>
+    </section>
+
+    <!-- the formulas of the level, collected -->
+    <FormulaTable
+      formulas={levelFormulas}
+      heading="The formulas in this level"
+      intro="Every formula used in this level, in one table: the symbol, what it means, the units, and when to reach for it."
+    />
+
+    <!-- the animations of the level, collected -->
+    <AnimationBlock animations={levelAnimations} heading="The animations in this level" />
+
+    <!-- the pathways: level 5 splits, and this is where you choose -->
+    {
+      level.id === 5 && (
+        <section class="mt-10">
+          <h2 class="text-xl sm:text-2xl">The pathways</h2>
+          <p class="mt-2 max-w-2xl" style="color: var(--muted)">
+            Everyone takes the common core. Then you choose one of the four itinerarios, and it
+            shapes the second half of the course.
+          </p>
+          <div class="mt-4 grid gap-3 sm:grid-cols-2">
+            {PATHS.map((p) => (
+              <a href={`/path/${p.id}`} class="tile">
+                <p class="font-semibold">{p.name}</p>
+                <p class="mt-1 text-sm" style="color: var(--muted)">
+                  {p.blurb}
+                </p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
     <div class="mt-4">
       {
         units.map((u) => (
@@ -50,7 +119,7 @@ const subjectsHere = [...new Set(units.map((u) => u.subject))];
             letter={u.letter}
             title={u.title}
             status={u.status}
-            accent="blue"
+            accent={accentName}
             topics={(byUnit.get(u.letter) ?? []).map((t) => ({
               id: t.id,
               title: t.data.title,
