@@ -81,6 +81,9 @@ def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "plan"
     ws, js = cdp()
     raw = read_records(js)
+    if not isinstance(raw, str):
+        print("the DNS table could not be read")
+        return 1
     try:
         rows = json.loads(raw)
     except Exception:
