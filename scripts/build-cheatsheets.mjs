@@ -18,6 +18,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import katex from "katex";
+import { createHash } from "node:crypto";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..");
@@ -69,6 +70,23 @@ const katexCss = (() => {
   css = css.replace(/url\(fonts\/([^)]+?)\)/g, (_m, f) => `url(file://${join(fontDir, f)})`);
   return css;
 })();
+
+/**
+ * A hash of everything the sheets are built from: the formulas and the
+ * topic titles. If any of it changes, the sheets have to be rebuilt.
+ */
+export function inputHash() {
+  const payload = JSON.stringify({
+    formulas: formulas
+      .map((f) => [f.topic, f.latex, f.symbol, f.meaning, f.units, f.when])
+      .sort(),
+    topics: [...topicTitles.entries()].sort(),
+    units: units.map((u) => [u.id, u.title]),
+    levels: levels.map((l) => [l.id, l.name]),
+    subjects: subjects.map((s) => [s.id, s.name]),
+  });
+  return createHash("sha256").update(payload).digest("hex").slice(0, 32);
+}
 
 const esc = (s) =>
   String(s ?? "")
@@ -234,6 +252,18 @@ function build() {
     });
   }
 
+  // The manifest records what the sheets were built from, so the check can
+  // tell whether they are still in step with the data. It is a hash of
+  // the inputs, not of the PDFs, because a PDF is not byte-stable
+  // between renders.
+  const manifest = {
+    generatedFrom: "src/data/formulas.json + the topic files",
+    formulas: formulas.length,
+    sheets: jobs.map((j) => j.file),
+    inputHash: inputHash(),
+  };
+  writeFileSync(join(OUT, "manifest.json"), JSON.stringify(manifest, null, 1) + "\n");
+
   const made = [];
   for (const job of jobs) {
     const htmlPath = join(WORK, job.file.replace(/\.pdf$/, ".html"));
@@ -266,4 +296,6 @@ function build() {
   console.log(`cheatsheets: ${made.length}`);
 }
 
-build();
+// Building is a side effect, so it only happens when the script is run
+// directly, not when it is imported for its hash.
+if (process.argv[1] && process.argv[1].endsWith("build-cheatsheets.mjs")) build();
