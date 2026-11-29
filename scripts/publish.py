@@ -28,6 +28,32 @@ PUSH_SSH = os.environ.get("FEFE_PUSH_SSH", "1") == "1"
 SITE = sys.argv[2] if len(sys.argv) > 2 else "/home/grf/PycharmProjects/fefe-academy"
 
 
+def remote_names(remote, repo):
+    """Does this push URL point at exactly this owner/repo?
+
+    The owner and the repository have to match, whatever form the URL
+    takes: SSH, HTTPS, with or without a scheme, with or without a
+    trailing ".git". A URL naming a different owner, or a different
+    repository under the right owner, is not the one that was authorised.
+    """
+    # Strip the scheme and the credentials, then read the path. The SSH
+    # form has no scheme and separates the host from the path with a
+    # colon, so it is handled first.
+    if "@" in remote and ":" in remote.split("@", 1)[-1]:
+        path = remote.split("@", 1)[-1].split(":", 1)[-1]
+    else:
+        without_scheme = remote.split("://", 1)[-1]
+        without_credentials = without_scheme.split("@", 1)[-1]
+        path = without_credentials.split("/", 1)[-1] if "/" in without_credentials else ""
+    path = path.strip("/")
+    if path.endswith(".git"):
+        path = path[:-4]
+    wanted = repo.rstrip("/")
+    if wanted.endswith(".git"):
+        wanted = wanted[:-4]
+    return path == wanted
+
+
 def api(token, path, method="GET", body=None):
     req = urllib.request.Request("https://api.github.com" + path, method=method)
     req.add_header("Authorization", "Bearer " + token)
@@ -89,9 +115,24 @@ def main():
     env["GIT_SSH_COMMAND"] = (
         "ssh -o BatchMode=yes -o IdentitiesOnly=yes -i %s -o StrictHostKeyChecking=accept-new" % SSH_KEY
     )
+    # The remote is fixed. It is never taken from the environment without
+    # a check, because pushing the site to the wrong account is the one
+    # mistake that cannot be undone by deleting the repository.
+    owner = REPO.split("/", 1)[0]
     remote = "git@github.com:%s.git" % REPO
     if not PUSH_SSH:
         remote = os.environ["FEFE_PUSH_URL"]
+        # An override is allowed, but it has to name the same
+        # repository. The check is on the owner/repo path in the URL, not
+        # on a loose substring: "grfone" appears inside a correct URL for
+        # fefe-academy too, and a substring test would wave that through.
+        # The point of the check is that the site never lands on an
+        # account nobody authorised.
+        if not remote_names(remote, REPO):
+            raise SystemExit(
+                "the push URL does not name %r, so the site would be "
+                "published to the wrong owner. Refusing." % REPO
+            )
     subprocess.run(["git", "-C", SITE, "remote", "remove", "origin"], env=env)
     subprocess.run(["git", "-C", SITE, "remote", "add", "origin", remote], env=env)
     if PUSH_SSH:
