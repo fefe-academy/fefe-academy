@@ -98,7 +98,7 @@ table.
 
 **Group 2 metals** form a **2+** ion. Magnesium, calcium.
 
-**Aluminium** forms **3+**.
+**Aluminum** forms **3+**.
 
 **Group 7 non-metals** form a **1−** ion. Chlorine, fluorine, iodine.
 
@@ -121,8 +121,8 @@ common factor of 2.
 **A: why is the formula of sodium chloride NaCl and not Na₂Cl₂?** Because
 the formula gives the simplest ratio, and 1:1 is already the simplest.
 
-**A: why does aluminium oxide need the 2?** Al³⁺ and O²⁻. For the
-charges to cancel, you need two aluminium ions for every three oxide
+**A: why does aluminum oxide need the 2?** Al³⁺ and O²⁻. For the
+charges to cancel, you need two aluminum ions for every three oxide
 ions. So the formula is Al₂O₃.
 
 **A: why can an ionic compound not have a coefficient in its formula?**

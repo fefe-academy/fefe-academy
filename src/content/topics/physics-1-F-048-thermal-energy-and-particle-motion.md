@@ -76,7 +76,7 @@ larger temperature difference means a faster transfer.
 
 And here is a point that catches people. **Temperature is an average.**
 
-Any individual particle might be moving very fast while its neighbour is
+Any individual particle might be moving very fast while its neighbor is
 almost still. In a liquid at room temperature, some molecules are moving
 much faster than the average and some much slower.
 

@@ -28,7 +28,7 @@ careful definition buys us something important: it tells us what to look
 for.
 
 Forces are measured in **newtons**, written N. One newton is the force
-that accelerates a one-kilogram mass at one metre per second squared. The
+that accelerates a one-kilogram mass at one meter per second squared. The
 unit is named after Isaac Newton, who worked out the rules forces obey.
 
 ## The three things a force can do
@@ -39,7 +39,7 @@ whole unit.
 **It can change how fast the object is moving.** Push a shopping trolley
 and it speeds up. Hit the brakes and it slows down.
 
-**It can change which way the object is moving.** Hit a ball off-centre
+**It can change which way the object is moving.** Hit a ball off-center
 and it veers off in a new direction, even though it might be just as
 fast.
 
@@ -80,8 +80,8 @@ ruler lifts your hair.
 A footballer kicks a ball. The boot is in contact with the ball, so this
 is a contact force.
 
-The ball's **speed** changes — from nothing at all to twenty metres per
-second. Its **direction** changes, because the kick was off-centre. And
+The ball's **speed** changes — from nothing at all to twenty meters per
+second. Its **direction** changes, because the kick was off-center. And
 its **shape** changes too: the ball squashes flat on impact and springs
 back out.
 

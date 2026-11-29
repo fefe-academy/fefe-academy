@@ -39,14 +39,14 @@ $$
 
 This is the acceleration due to gravity at a place. Three things in it:
 the gravitational constant $G$, the mass $M$ of the body you are standing
-on, and the radius $r$ — your distance from its centre.
+on, and the radius $r$ — your distance from its center.
 
 Now the three ways your weight changes.
 
 **Height.** As you go up, $r$ gets bigger and $g$ gets smaller. The
 higher you go, the less you weigh.
 
-A number worth having: at the top of Everest, about 8,848 metres above
+A number worth having: at the top of Everest, about 8,848 meters above
 sea level, you weigh about a third of a percent less than you do at sea
 level. You would not notice. Your body would.
 

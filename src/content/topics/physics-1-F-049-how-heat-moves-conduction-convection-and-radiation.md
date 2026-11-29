@@ -22,8 +22,8 @@ particles — molecules, or lattice waves in a solid — through the boundary
 between two systems.
 
 In practice, conduction is the energy passing along a chain of
-neighbouring particles by collision. The hot end's particles are moving
-fast; they hit their neighbours hard; those neighbours move faster; and
+neighboring particles by collision. The hot end's particles are moving
+fast; they hit their neighbors hard; those neighbors move faster; and
 so on along the rod.
 
 **Metals conduct well** because they have free electrons — a sea of
@@ -65,7 +65,7 @@ electromagnetic waves. It travels through a vacuum, or any transparent
 medium — solid, liquid or gas.
 
 This is the one that works everywhere. The Sun's energy crosses 150
-million kilometres of empty space to warm your face, and it is all
+million kilometers of empty space to warm your face, and it is all
 radiation.
 
 Radiation is also the only mechanism that works with no matter in between
@@ -137,7 +137,7 @@ with cooler air from the room, so the heat has further to go.
 
 ## What to take away
 
-Conduction passes energy along neighbouring particles. Convection carries
+Conduction passes energy along neighboring particles. Convection carries
 it in a moving fluid, and the movement is often driven by buoyancy.
 Radiation carries it as photons, and is the only one that works through
 a vacuum. Heat always flows from hot to cold, until thermal equilibrium.

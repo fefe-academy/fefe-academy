@@ -100,10 +100,10 @@ up on the hull.
 
 **D: the Moon pulling on the Earth's oceans.** Non-contact — that is
 gravity, and the Moon is about three hundred and eighty thousand
-kilometres away.
+kilometers away.
 
 **E: a charged balloon lifting your hair.** Non-contact — static
-electricity, across a gap of a centimetre or two.
+electricity, across a gap of a centimeter or two.
 
 **F: a skateboard rolling along the road.** Contact — the road pushes up
 on the wheels and grips them.

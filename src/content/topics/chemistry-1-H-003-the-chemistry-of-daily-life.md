@@ -59,7 +59,7 @@ the batter, and the batter sets around it.
 
 **Vinegar.** A solution of ethanoic acid, CH₃COOH, in water.
 
-Ethanoic acid is a **weak acid** — it only partly ionises in water, which
+Ethanoic acid is a **weak acid** — it only partly ionizes in water, which
 is what makes it safe to have in a kitchen.
 
 And when it meets sodium bicarbonate:
@@ -98,7 +98,7 @@ biodegradable detergent.
 
 **Sodium hypochlorite, NaOCl.** A solution of it is bleach.
 
-And it works by **oxidation**. It breaks down the molecules of coloured
+And it works by **oxidation**. It breaks down the molecules of colored
 and odorous compounds — which is why it removes stains and smells.
 
 **And it is a strong oxidising agent, which is why it must never be
@@ -117,9 +117,9 @@ bread. Amino acids react with reducing sugars at high temperature, and
 they produce hundreds of different compounds — mostly brown polymers,
 but also the ones that smell like roast meat.
 
-**Caramelisation** is what happens to sugar itself. The sugar breaks
+**Caramelization** is what happens to sugar itself. The sugar breaks
 down into smaller compounds and water comes off. Different temperatures
-give different sugars and different colours.
+give different sugars and different colors.
 
 **And neither is a chemical change in the sense of conservation of mass
 failing** — both are perfectly ordinary chemical reactions with atoms

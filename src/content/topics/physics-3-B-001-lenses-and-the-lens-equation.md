@@ -23,7 +23,7 @@ This lesson is about that equation and what it means.
 
 **And before the equation, the mechanism. A lens works because it
 changes the direction of light rays as they cross a curved boundary, and
-it does it differently at the centre than at the edge.**
+it does it differently at the center than at the edge.**
 
 **For a biconvex or plano-convex lens in a lower-index medium, a
 collimated beam of light passing through the lens converges to a spot
@@ -94,8 +94,8 @@ the magnification formula is the bookkeeping for it.
 the glass and the index of refraction of the glass.**
 
 **The reciprocal of the focal length is the optical power of the lens.
-If the focal length is in metres, this gives the optical power in
-dioptres (reciprocal metres).**
+If the focal length is in meters, this gives the optical power in
+diopters (reciprocal meters).**
 
 **And the shape of the glass gives the focal length through the
 lensmaker's equation. For a lens in air, $f$ is given by:**

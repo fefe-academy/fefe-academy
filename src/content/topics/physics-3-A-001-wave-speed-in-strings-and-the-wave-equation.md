@@ -7,7 +7,7 @@ order: 1
 status: "available"
 video: null
 duration: null
-cover: "A wave on a string moves at the square root of tension over mass per metre, and you can derive that from scratch."
+cover: "A wave on a string moves at the square root of tension over mass per meter, and you can derive that from scratch."
 ---
 A stretched guitar string and a plank of steel carry a wave in exactly the
 same way: a disturbance travels along the material, and the material
@@ -177,7 +177,7 @@ hundred times denser.**
 **A: you double the tension of a string. By what factor does its wave
 speed change?** By $\sqrt{2} \approx 1.41$.
 
-**A: a rope is twice as heavy per metre as another rope of the same
+**A: a rope is twice as heavy per meter as another rope of the same
 material and diameter, and both are stretched to the same tension. Which
 carries the faster wave?** The lighter one, by a factor of $\sqrt{2}$.
 

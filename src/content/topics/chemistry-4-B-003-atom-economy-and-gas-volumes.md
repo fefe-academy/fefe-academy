@@ -173,8 +173,8 @@ $$
 
 **And so the answer is 1.13 dm³ of carbon dioxide, and the check is easy.**
 Five grams of marble gives a bit under a mole of carbon dioxide, and a bit
-under a mole of any gas at standard conditions is a bit under 22.7 litres.
-About 1.1 litres is right.
+under a mole of any gas at standard conditions is a bit under 22.7 liters.
+About 1.1 liters is right.
 
 **And the ratio version is faster and just as exact.** One mole of
 carbon dioxide comes from one mole of calcium carbonate, and one mole of

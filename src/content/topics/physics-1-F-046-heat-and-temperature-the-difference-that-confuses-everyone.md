@@ -70,8 +70,8 @@ because heat is not a state function.
 
 Here is the case that makes the difference concrete.
 
-Two pans of water. One holds a litre at twenty degrees. The other holds
-two litres at twenty degrees.
+Two pans of water. One holds a liter at twenty degrees. The other holds
+two liters at twenty degrees.
 
 **Same temperature.** So the same average kinetic energy per molecule.
 

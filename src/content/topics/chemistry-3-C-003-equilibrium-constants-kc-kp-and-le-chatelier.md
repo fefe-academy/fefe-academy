@@ -247,7 +247,7 @@ The equilibrium constant is the value the reaction quotient takes at
 equilibrium, and it does not depend on where you started from, only on the
 temperature. $K_c$ uses concentrations and $K_p$ uses partial pressures,
 and the two are connected by $K_p = K_c(RT)^{\Delta n}$, which is why the
-sign of $\Delta n$ decides whether pressure favours the products. Le
+sign of $\Delta n$ decides whether pressure favors the products. Le
 Chatelier's principle then follows from the mathematics rather than
 preceding it: any disturbance moves the reaction quotient away from $K$,
 and the reaction runs in whichever direction brings it back.

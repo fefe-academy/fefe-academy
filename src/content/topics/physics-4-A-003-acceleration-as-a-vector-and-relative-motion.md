@@ -22,7 +22,7 @@ a motorway feels nothing at all. The same passenger in a car doing
 ## What acceleration actually measures
 
 **Acceleration is the rate at which the velocity vector changes, and
-it is measured in metres per second squared.**
+it is measured in meters per second squared.**
 
 And the average form is the familiar one:
 
@@ -170,7 +170,7 @@ and the normal component $v^2/r$, which changes the direction.
 **A: a body travels round a circle of radius 10 m at 5 m/s. What is the
 inward acceleration?** $v^2/r = 25/10 = 2.5$ m/s².
 
-**A: a train is travelling at 60 m/s and the cars behind it are at
+**A: a train is traveling at 60 m/s and the cars behind it are at
 55 m/s. What is the acceleration of the train?** Zero. The speeds are
 constant, so the velocities are constant, so the acceleration is zero
 however large the difference between them.

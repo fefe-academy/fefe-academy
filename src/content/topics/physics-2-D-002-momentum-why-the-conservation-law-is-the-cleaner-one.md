@@ -32,7 +32,7 @@ $$
 **And the name comes from the Latin *pellere*, "push, drive".**
 
 **And in the International System of Units (SI), the unit of measurement
-of momentum is the kilogram metre per second (kg·m/s), which is
+of momentum is the kilogram meter per second (kg·m/s), which is
 dimensionally equivalent to the newton-second.**
 
 **And the vector nature is worth being careful about.** A 2 kg object

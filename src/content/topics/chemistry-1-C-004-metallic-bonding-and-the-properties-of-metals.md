@@ -18,7 +18,7 @@ This lesson is about metallic bonding.
 
 ## The picture
 
-**In a metal, the outer electrons are delocalised** — free to move
+**In a metal, the outer electrons are delocalized** — free to move
 throughout the material.
 
 **The metal is a lattice of positive ions in a sea of these mobile
@@ -37,7 +37,7 @@ makes a metallic bond different in kind from an ionic or a covalent one.
 
 ## Why metals conduct
 
-**The delocalised electrons are free to move**, so an applied electric
+**The delocalized electrons are free to move**, so an applied electric
 field pushes them along, and that is a current.
 
 And the heat version: **the same mobile electrons carry thermal energy**,
@@ -52,7 +52,7 @@ absence of electricity. It is the same electrons doing both jobs.
 each other when you hit them with a hammer.
 
 **And the sea of electrons keeps holding everything together** — every
-ion is still surrounded by electrons and by its neighbours, whatever
+ion is still surrounded by electrons and by its neighbors, whatever
 their arrangement. So the metal deforms without breaking.
 
 **And that is the difference from an ionic solid.** Move a layer of
@@ -64,7 +64,7 @@ direction: they can be drawn into a wire.
 
 ## Why metals are shiny
 
-**Metals are shiny because the delocalised electrons absorb and re-emit
+**Metals are shiny because the delocalized electrons absorb and re-emit
 light very easily.** A layer of free electrons absorbs incoming photons
 and re-emits them at the surface — which is what "reflective" means at
 the atomic level.
@@ -73,7 +73,7 @@ And this is also why metals look different when they are rough. A smooth
 surface reflects the light in one direction, so you see a clear image.
 A rough surface scatters it in every direction, and it looks dull.
 
-**And why gold and copper look different from silver.** The colour comes
+**And why gold and copper look different from silver.** The color comes
 from which wavelengths the free electrons absorb. Gold's electrons absorb
 blue and green and reflect the rest, so gold looks yellow. Copper's
 absorb blue, so copper looks red.
@@ -91,12 +91,12 @@ Cu⁺ and Cu²⁺. And the reason is the d electrons: there are five d
 orbitals, and they fill one at a time, so different numbers of d
 electrons are available to lose.
 
-**Their compounds are often coloured.** And again the reason is the d
+**Their compounds are often colored.** And again the reason is the d
 electrons. A d electron can absorb a photon and jump to a higher d
 orbital, and that absorption is in the visible range — so the compound
-looks coloured.
+looks colored.
 
-**They form coloured compounds** because the energy gap between the d
+**They form colored compounds** because the energy gap between the d
 orbitals falls in the visible range.
 
 **And they are hard and have high melting points.** The d electrons
@@ -138,15 +138,15 @@ layers sliding.
 **A: why does a metal feel cold to the touch?** The free electrons carry
 heat away from your skin very quickly.
 
-**A: why is copper used for wire and not aluminium?** Copper conducts
-better. Aluminium is used where the weight matters, because it is much
+**A: why is copper used for wire and not aluminum?** Copper conducts
+better. Aluminum is used where the weight matters, because it is much
 lighter for the same conductivity.
 
 ## What to take away
 
-Metallic bonding is a sea of delocalised electrons holding a lattice of
+Metallic bonding is a sea of delocalized electrons holding a lattice of
 positive ions, and it explains conductivity, malleability, ductility and
 shine all at once. The transition metals get their variable oxidation
-states and their coloured compounds from their d electrons. And brittleness
+states and their colored compounds from their d electrons. And brittleness
 comes from a lattice that lets like charges meet — which is why alloys
 work by stopping the layers from sliding.

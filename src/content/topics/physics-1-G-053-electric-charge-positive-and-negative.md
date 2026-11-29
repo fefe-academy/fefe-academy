@@ -20,7 +20,7 @@ This lesson is about charge itself.
 There are exactly two kinds of electric charge, and they are called
 positive and negative.
 
-You can define which is which by the behaviour: **like charges repel, and
+You can define which is which by the behavior: **like charges repel, and
 unlike charges attract.** That is not a definition of positive and
 negative — it is a definition of the *interaction*, and the names are
 assigned by convention.

@@ -113,7 +113,7 @@ same temperature move more slowly.** A helium atom at room temperature
 moves about four times faster than a nitrogen molecule, because it has
 one quarter of the mass and the same kinetic energy.
 
-**And it also explains the strange behaviour of liquid nitrogen and
+**And it also explains the strange behavior of liquid nitrogen and
 liquid helium when they are poured.** A flask of liquid nitrogen boils
 off in minutes, because the nitrogen molecules are moving fast enough to
 escape into the room, and they carry away a lot of heat with them. **The
@@ -141,7 +141,7 @@ gives $\frac{1}{2}m\overline{u^2} = \frac{3}{2}kT$, and multiplying
 them out gives $PV = NkT$ — and with $n = N/N_A$, the familiar form.
 
 **And the gas laws were found empirically first, long before anyone
-had the model.** **The physical laws describing the behaviour of gases
+had the model.** **The physical laws describing the behavior of gases
 under fixed pressure, volume, amount of gas, and absolute temperature
 conditions are called gas laws. The basic gas laws were discovered by
 the end of the 18th century when scientists found out that relationships
@@ -209,4 +209,4 @@ elastic collisions and no forces between them. From that picture,
 pressure comes from collisions with the walls, temperature from the
 average kinetic energy, and the ideal gas law falls out of the two. The
 model is a simplification — real gases deviate at high pressure and low
-temperature — but it explains the behaviour accurately over a wide range.
+temperature — but it explains the behavior accurately over a wide range.

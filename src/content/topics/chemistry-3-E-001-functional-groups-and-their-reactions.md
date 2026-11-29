@@ -98,7 +98,7 @@ acid-catalyzed conditions, carboxylic acids will react with alcohols to
 form esters via the Fischer esterification reaction, which is also an
 equilibrium process.
 
-**And esters, RCOOR′, are the mirror image of that, and they hydrolyse
+**And esters, RCOOR′, are the mirror image of that, and they hydrolyze
 back.** Acid-catalyzed hydrolysis of esters is also an equilibrium process,
 essentially the reverse of the Fischer esterification reaction, while
 basic hydrolysis of esters, known as saponification, is not an equilibrium
@@ -199,10 +199,10 @@ can modify it.
 **A: what is the molar mass of C₂H₆O, and of C₆H₆?** 46.07 g/mol and
 78.11 g/mol.
 
-**A: why does an ester hydrolyse back to an acid and an alcohol?** Because
+**A: why does an ester hydrolyze back to an acid and an alcohol?** Because
 the hydrolysis is the reverse of the esterification, and both are
 equilibrium processes under acid catalysis, so the equilibrium runs in
-whichever direction the conditions favour.
+whichever direction the conditions favor.
 
 **A: which is stronger as a base, an amine or an amide, and how do you
 tell from the pKa table?** An amine, by a long way. The pKa of the

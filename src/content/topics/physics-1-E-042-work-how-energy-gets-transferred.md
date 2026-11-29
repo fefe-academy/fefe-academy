@@ -107,7 +107,7 @@ work against friction, but the weight does none.
 
 The SI unit of work is the **joule** — the same unit as energy, and that
 is not a coincidence. **Work is the transfer of energy.** One joule is
-one newton acting through one metre.
+one newton acting through one meter.
 
 ## Your turn
 

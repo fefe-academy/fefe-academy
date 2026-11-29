@@ -10,7 +10,7 @@ duration: null
 exerciseSheet: "/exercises/episode-012-acceleration-a-change-in-velocity.pdf"
 cover: "What acceleration means, how to measure it, and why turning a corner counts as speeding up."
 ---
-A cyclist is going round a bend at a steady twenty kilometres per hour.
+A cyclist is going round a bend at a steady twenty kilometers per hour.
 His speedometer does not move at all. Is he accelerating?
 
 Yes. And that surprises almost everybody. Acceleration is not only about
@@ -32,9 +32,9 @@ accelerating.
 
 ## The unit
 
-The unit of acceleration is **metres per second squared**. Read it as
-metres per second, per second. It means: for every second that goes by,
-your speed changes by that many metres per second.
+The unit of acceleration is **meters per second squared**. Read it as
+meters per second, per second. It means: for every second that goes by,
+your speed changes by that many meters per second.
 
 ## The formula
 
@@ -55,26 +55,26 @@ nothing about your motion is changing, the acceleration is zero.
 
 ## Two worked examples
 
-A car going from rest up to 20 metres per second in 4 seconds. Find its
+A car going from rest up to 20 meters per second in 4 seconds. Find its
 acceleration.
 
 *Step one, find the question:* the acceleration. *Step two, the givens:*
-the velocity starts at zero and ends at 20 metres per second, over 4
-seconds. So the change in velocity is 20 minus zero, which is 20 metres
+the velocity starts at zero and ends at 20 meters per second, over 4
+seconds. So the change in velocity is 20 minus zero, which is 20 meters
 per second. *Step three, the formula:* $a = \Delta v / \Delta t$. *Step
 four, substitute:* 20 divided by 4, which is 5.
 
-*Step five, the check:* 5 metres per second squared. Read it out: every
-second, the car's speed goes up by 5 metres per second. After one second
+*Step five, the check:* 5 meters per second squared. Read it out: every
+second, the car's speed goes up by 5 meters per second. After one second
 it is doing 5, after two seconds 10, after four seconds 20. It fits.
 
 That is a fairly brisk acceleration. A family car can manage it. A
 shopping trolley would have a hard time.
 
-Now the second one, where the sign matters. A train is doing 30 metres per
-second, and it slows down to 10 metres per second over 8 seconds.
+Now the second one, where the sign matters. A train is doing 30 meters per
+second, and it slows down to 10 meters per second over 8 seconds.
 
-The change in velocity is 10 minus 30, which is minus 20 metres per
+The change in velocity is 10 minus 30, which is minus 20 meters per
 second. And the time is 8 seconds.
 
 
@@ -84,7 +84,7 @@ $$
 
 
 The minus sign is not a mistake. It tells you the velocity is going down.
-The magnitude, the size of the change, is 2.5 metres per second squared
+The magnitude, the size of the change, is 2.5 meters per second squared
 each second. So a train braking is accelerating at minus 2.5.
 
 ## The ways your motion can change
@@ -98,18 +98,18 @@ Then the acceleration is zero.
 
 ## How big accelerations get
 
-A family car going from nought to a hundred kilometres an hour in about
-nine seconds is pulling at around three metres per second squared. A
+A family car going from nought to a hundred kilometers an hour in about
+nine seconds is pulling at around three meters per second squared. A
 supercar doing the same in two and a half seconds manages about fifteen.
 
 Now compare that with braking. A Formula One car braking hard can pull six
-times gravity, and gravity is about ten metres per second squared, so that
+times gravity, and gravity is about ten meters per second squared, so that
 is around sixty. And in a serious car crash the deceleration can be more
-than a hundred times gravity — over a thousand metres per second squared.
+than a hundred times gravity — over a thousand meters per second squared.
 
 ## What to take away
 
 Acceleration is the change in velocity divided by the time taken, in
-metres per second squared. Positive means speeding up, negative means
+meters per second squared. Positive means speeding up, negative means
 slowing down, and changing direction counts as acceleration too. Zero
 acceleration means steady speed and a straight line.

@@ -39,7 +39,7 @@ material the wave travels through.
 **And that is what the bell in the jar shows.** A sound wave is a
 **local deformation (strain) in some physical medium that propagates from
 particle to particle by creating local stresses that cause strain in
-neighbouring particles too.** The bell's vibration is passed to the air
+neighboring particles too.** The bell's vibration is passed to the air
 touching it, that air pushes the air next to it, and so on.
 
 **Nothing is carried from the bell to your ear except the disturbance
@@ -98,7 +98,7 @@ alternation, passing along at a fixed speed, is the wave.
 
 **And here is the part that matters for how sound behaves: the speed of
 sound in a medium depends on the medium.** Sound travels at about **343
-metres per second in air at 20 °C**, about **1,480 m/s in water** and
+meters per second in air at 20 °C**, about **1,480 m/s in water** and
 about **5,100 m/s in steel**.
 
 **Which is why you hear the chain of a domino topple before you hear the

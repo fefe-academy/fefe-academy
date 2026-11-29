@@ -76,7 +76,7 @@ one to the other, and the field between them is strong. **They attract.**
 so does the interaction.
 
 This is a much better way to think about the interaction than trying to
-memorise the rule. **Look at the field lines.** If they join up between
+memorize the rule. **Look at the field lines.** If they join up between
 the magnets, they attract. If they bow away, they repel.
 
 ## The field around a current

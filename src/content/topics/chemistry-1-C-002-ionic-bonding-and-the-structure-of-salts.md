@@ -55,7 +55,7 @@ particle.
 Which is why:
 
 **Sodium chloride has a high melting point, 801 °C.** You have to overcome
-the attraction between every ion and every neighbour at once.
+the attraction between every ion and every neighbor at once.
 
 **Sodium chloride is hard and brittle.** Move a layer of ions and the
 charges that were aligned are now misaligned, and the lattice shatters.
@@ -77,7 +77,7 @@ So:
 | Sodium chloride | Na⁺, Cl⁻ | NaCl |
 | Magnesium oxide | Mg²⁺, O²⁻ | MgO |
 | Magnesium chloride | Mg²⁺, Cl⁻ | MgCl₂ |
-| Aluminium oxide | Al³⁺, O²⁻ | Al₂O₃ |
+| Aluminum oxide | Al³⁺, O²⁻ | Al₂O₃ |
 | Calcium phosphate | Ca²⁺, PO₄³⁻ | Ca₃(PO₄)₂ |
 
 And **the brackets in Ca₃(PO₄)₂ matter** — the 2 applies to the whole
@@ -97,7 +97,7 @@ cannot carry charge.
 **In the melt, the ions are free to move**, and they do: the positive
 sodium ions drift towards the cathode and the negative chloride ions
 drift towards the anode. The conductivity is not from electrons being
-freed, as in a metal. It is from whole ions travelling.
+freed, as in a metal. It is from whole ions traveling.
 
 **And that is the strongest evidence that salt is a lattice of ions
 rather than a substance made of molecules.** If it were made of NaCl
@@ -137,7 +137,7 @@ by the same sea of electrons, so it holds.
 **A: why does molten sodium chloride conduct but solid does not?** The
 ions are fixed in the solid and free in the melt.
 
-**A: why is aluminium oxide so hard?** Al³⁺ and O²⁻ — small ions with
+**A: why is aluminum oxide so hard?** Al³⁺ and O²⁻ — small ions with
 large charges, so a very strong lattice.
 
 **A: why does a solution of sodium chloride conduct?** The ions have

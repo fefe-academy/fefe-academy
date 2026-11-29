@@ -38,7 +38,7 @@ classified as bases**, such as sodium hydroxide and potassium oxide.
 
 And here is the part worth slowing down on.
 
-**Individual ions within a salt usually have multiple near neighbours,
+**Individual ions within a salt usually have multiple near neighbors,
 so they are not considered to be part of molecules, but instead part of a
 continuous three-dimensional network.**
 
@@ -66,7 +66,7 @@ cannot carry charge.
 to move and carry the charge.
 
 **That contrast is the cleanest demonstration of ionic bonding there
-is**, and it is the reason molten salt is used to electrolyse aluminium
+is**, and it is the reason molten salt is used to electrolyse aluminum
 rather than solid.
 
 ## The properties that follow from the ion
@@ -82,10 +82,10 @@ except those of sodium, potassium, ammonium and calcium.**
 **That pattern is worth learning as a set, because solubility is what
 decides whether a precipitation reaction happens at all.**
 
-**And colour.** And this one surprises people: **a salt is white or
-colourless unless one of its ions is coloured.** Sodium chloride is
+**And color.** And this one surprises people: **a salt is white or
+colourless unless one of its ions is colored.** Sodium chloride is
 white. Copper sulfate is blue. And it is the copper ion, not the sulfate,
-that gives the colour.
+that gives the color.
 
 ## How salts are made
 
@@ -175,9 +175,9 @@ preserve food.
 ## Your turn
 
 **A: why is sodium chloride white while copper sulfate is blue?** The
-colour comes from the metal ion. Copper(II) is coloured, sodium is not.
+color comes from the metal ion. Copper(II) is colored, sodium is not.
 
-**A: why is molten sodium chloride used to make aluminium rather than
+**A: why is molten sodium chloride used to make aluminum rather than
 solid?** Because the ions must be free to move to carry the charge, and
 in a solid they are locked in place.
 
@@ -198,7 +198,7 @@ are poor in sodium.
 A salt is a lattice of cations and anions held together by electrostatic
 attraction, and every one of its properties — the high melting point,
 the brittleness, the conductivity when molten — follows from that
-structure. The solubility rules and the colour rules tell you which ion
-is responsible for which behaviour. And salt matters beyond the kitchen:
+structure. The solubility rules and the color rules tell you which ion
+is responsible for which behavior. And salt matters beyond the kitchen:
 it preserves food, it feeds the chemical industry, and it has been
 traded and taxed and fought over for six thousand years.

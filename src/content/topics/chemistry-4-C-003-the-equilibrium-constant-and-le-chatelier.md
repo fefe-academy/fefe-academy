@@ -201,7 +201,7 @@ the extra iodine has been almost entirely consumed.
 reaction with fewer gas molecules on the right shifts it right, because
 $Q$ falls when every concentration is multiplied by the same factor and
 there are more concentrations in the denominator. Lowering the temperature
-favours the exothermic direction, and the van 't Hoff equation shows why:
+favors the exothermic direction, and the van 't Hoff equation shows why:
 for an exothermic reaction, when temperature increases $K$ decreases, in
 accordance with Le Chatelier's principle.
 
@@ -213,7 +213,7 @@ compressing it.
 ## Your turn
 
 **A: a reaction has $K_c = 4.0 \times 10^{-3}$. Is the equilibrium
-favoured by reactants or products?** Reactants, because $K_c$ is much less
+favored by reactants or products?** Reactants, because $K_c$ is much less
 than 1.
 
 **A: what does a value of $Q$ of 0.2 mean when $K_c$ is 4.0?** The system

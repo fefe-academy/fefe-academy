@@ -365,7 +365,7 @@
    "topic": "physics-1-E-037-what-is-energy",
    "symbol": "1 J = 1 N·m",
    "latex": "1\\ \\text{J} = 1\\ \\text{N}\\cdot\\text{m}",
-   "meaning": "one joule is one newton acting through one metre",
+   "meaning": "one joule is one newton acting through one meter",
    "units": "J, N, m",
    "when": "to get a feel for how small the unit of energy is"
   },
@@ -2512,6 +2512,254 @@
    "meaning": "the Compton wavelength of the electron, the constant that sets the scale of the shift",
    "units": "m",
    "when": "for putting a Compton shift on a scale"
+  },
+  {
+   "topic": "chemistry-3-A-001-ionization-energy-what-it-is-and-how-it-is-measured",
+   "symbol": "X(g) + energy → X⁺(g) + e⁻",
+   "latex": "\\mathrm{X(g)} + \\text{energy} \\rightarrow \\mathrm{X^+(g)} + e^-",
+   "meaning": "the ionization of a gaseous atom: the energy needed to remove one electron",
+   "units": "kJ/mol or eV",
+   "when": "for every ionization energy calculation, and when comparing how tightly atoms hold their outer electrons"
+  },
+  {
+   "topic": "chemistry-3-A-001-ionization-energy-what-it-is-and-how-it-is-measured",
+   "symbol": "Eₙ = −13.6 Z²/n²",
+   "latex": "E_n = -13.6\\,\\frac{Z^2}{n^2}",
+   "meaning": "the energy of the nth level of a hydrogen-like atom in the Bohr model",
+   "units": "eV",
+   "when": "for the ionization energies of hydrogen and hydrogen-like ions such as He⁺"
+  },
+  {
+   "topic": "chemistry-3-A-001-ionization-energy-what-it-is-and-how-it-is-measured",
+   "symbol": "1 eV = 96.485 kJ/mol",
+   "latex": "1\\ \\mathrm{eV} = 96.485\\ \\mathrm{kJ\\,mol^{-1}}",
+   "meaning": "the conversion between electronvolts and kilojoules per mole",
+   "units": "eV, kJ/mol",
+   "when": "whenever an ionization energy is quoted in electronvolts and you need kilojoules per mole, or the reverse"
+  },
+  {
+   "topic": "chemistry-3-A-002-electron-affinity-and-electronegativity",
+   "symbol": "X(g) + e⁻ → X⁻(g) + energy",
+   "latex": "\\mathrm{X(g)} + e^- \\rightarrow \\mathrm{X^-(g)} + \\text{energy}",
+   "meaning": "electron capture by a gaseous atom, releasing energy",
+   "units": "kJ/mol",
+   "when": "for electron affinity calculations and for explaining why halogens are so reactive"
+  },
+  {
+   "topic": "chemistry-3-A-002-electron-affinity-and-electronegativity",
+   "symbol": "Eea = −ΔE(attach)",
+   "latex": "E_{\\text{ea}} = -\\Delta E(\\text{attach})",
+   "meaning": "the sign convention that makes a positive electron affinity mean energy released",
+   "units": "kJ/mol",
+   "when": "whenever you read an electron affinity off a table and need to know what the sign means"
+  },
+  {
+   "topic": "chemistry-3-A-002-electron-affinity-and-electronegativity",
+   "symbol": "|χA − χB| = √(Ed(AB) − ½[Ed(AA) + Ed(BB)])",
+   "latex": "\\lvert\\chi_A - \\chi_B \\rvert = \\sqrt{E_d(\\text{AB}) - \\frac{E_d(\\text{AA}) + E_d(\\text{BB})}{2}}",
+   "meaning": "the Pauling electronegativity difference, from the extra strength of a heteronuclear bond",
+   "units": "dimensionless; bond energies in eV",
+   "when": "for calculating a Pauling electronegativity difference from bond dissociation energies"
+  },
+  {
+   "topic": "chemistry-3-A-002-electron-affinity-and-electronegativity",
+   "symbol": "χ = (Ei + Eea)/2",
+   "latex": "\\chi = \\frac{E_i + E_{\\text{ea}}}{2}",
+   "meaning": "the Mulliken absolute electronegativity, the mean of the ionization energy and the electron affinity",
+   "units": "kJ/mol or eV",
+   "when": "for an absolute measure of electronegativity that needs no reference substance"
+  },
+  {
+   "topic": "chemistry-3-A-003-atomic-spectra-shielding-and-the-shape-of-the-table",
+   "symbol": "1/λ = RH(1/n₁² − 1/n₂²)",
+   "latex": "\\frac{1}{\\lambda} = R_H\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)",
+   "meaning": "the Rydberg formula for the wavelength of a spectral line of hydrogen",
+   "units": "m⁻¹, with RH in m⁻¹ and λ in m",
+   "when": "for calculating the wavelength of an emission line, and for locating the ionization energy as the series limit"
+  },
+  {
+   "topic": "chemistry-3-A-003-atomic-spectra-shielding-and-the-shape-of-the-table",
+   "symbol": "Zeff = Z − S",
+   "latex": "Z_{\\text{eff}} = Z - S",
+   "meaning": "the effective nuclear charge on an electron: the nuclear charge minus the shielding constant",
+   "units": "dimensionless",
+   "when": "for explaining the direction of every periodic trend, and for the exceptions to the ionization energy trend"
+  },
+  {
+   "topic": "chemistry-3-B-001-coordinate-bonds-fajans-rules-and-where-the-line-is",
+   "symbol": "Δlat U = −(NA M z⁺z⁻ e²/4πε₀r₀)(1 − 1/n)",
+   "latex": "\\Delta_{\\text{lat}}U = -\\frac{N_A M z^+ z^- e^2}{4\\pi\\varepsilon_0 r_0}\\left(1 - \\frac{1}{n}\\right)",
+   "meaning": "the Born–Landé equation for the lattice energy of an ionic crystal",
+   "units": "J/mol; r₀ in m, n dimensionless",
+   "when": "for predicting how the lattice energy changes with ionic charge and ionic separation"
+  },
+  {
+   "topic": "chemistry-3-B-001-coordinate-bonds-fajans-rules-and-where-the-line-is",
+   "symbol": "H₃N → BF₃",
+   "latex": "\\mathrm{H_3N} \\longrightarrow \\mathrm{BF_3}",
+   "meaning": "a coordinate bond, in which both electrons of the pair come from the nitrogen lone pair",
+   "units": "dimensionless",
+   "when": "for writing coordinate bonds and for Lewis acid–base reactions"
+  },
+  {
+   "topic": "chemistry-3-B-002-limiting-reagents-yields-and-purity",
+   "symbol": "percentage yield = (actual yield / theoretical yield) × 100",
+   "latex": "\\text{percentage yield} = \\frac{\\text{actual yield}}{\\text{theoretical yield}} \\times 100",
+   "meaning": "how much of the possible product was actually obtained",
+   "units": "%",
+   "when": "for every laboratory synthesis, and for judging whether a reaction is worth running again"
+  },
+  {
+   "topic": "chemistry-3-B-002-limiting-reagents-yields-and-purity",
+   "symbol": "n(CaCO₃)/1 = n(HCl)/2",
+   "latex": "\\frac{n(\\mathrm{CaCO_3})}{1} = \\frac{n(\\mathrm{HCl})}{2}",
+   "meaning": "the comparison that identifies the limiting reagent: the product each reactant could form",
+   "units": "mol",
+   "when": "for finding the limiting reagent in any reaction with more than one reactant"
+  },
+  {
+   "topic": "chemistry-3-B-003-from-combustion-data-to-a-molecular-formula",
+   "symbol": "n(C) = n(CO₂), n(H) = 2n(H₂O)",
+   "latex": "n(\\mathrm{C}) = n(\\mathrm{CO_2}), \\qquad n(\\mathrm{H}) = 2n(\\mathrm{H_2O})",
+   "meaning": "the stoichiometric link between the combustion products and the atoms in the original compound",
+   "units": "mol",
+   "when": "for combustion analysis, when converting measured masses of gas into moles of carbon and hydrogen"
+  },
+  {
+   "topic": "chemistry-3-B-003-from-combustion-data-to-a-molecular-formula",
+   "symbol": "empirical formula mass × n = molecular formula mass",
+   "latex": "M_{\\text{empirical}} \\times n = M_{\\text{molecular}}",
+   "meaning": "the multiplier that turns an empirical formula into a molecular formula",
+   "units": "g/mol",
+   "when": "for converting an empirical formula into a molecular formula once the molar mass is known"
+  },
+  {
+   "topic": "chemistry-3-C-001-the-rate-equation-orders-and-half-lives",
+   "symbol": "v₀ = k[A]ˣ[B]ʸ",
+   "latex": "v_0 = k[\\mathrm{A}]^x[\\mathrm{B}]^y",
+   "meaning": "the rate equation, with x and y the partial orders and their sum the overall order",
+   "units": "mol dm⁻³ s⁻¹, with k carrying units set by the overall order",
+   "when": "for every rate calculation, and for predicting how a rate responds to a change in concentration"
+  },
+  {
+   "topic": "chemistry-3-C-001-the-rate-equation-orders-and-half-lives",
+   "symbol": "t½ = 0.693/k",
+   "latex": "t_{1/2} = \\frac{\\ln 2}{k} = \\frac{0.693}{k}",
+   "meaning": "the half-life of a first-order reaction, independent of the starting concentration",
+   "units": "s, with k in s⁻¹",
+   "when": "for first-order reactions, and for converting a rate constant into a waiting time"
+  },
+  {
+   "topic": "chemistry-3-C-002-activation-energy-and-the-arrhenius-equation",
+   "symbol": "k = A e^(−Ea/RT)",
+   "latex": "k = A\\,e^{-E_a/(RT)}",
+   "meaning": "the Arrhenius equation: the rate constant as the collision frequency times the fraction with enough energy",
+   "units": "same as k; Ea in J/mol, T in K",
+   "when": "for every temperature dependence of a rate constant, and for comparing a catalyzed reaction with an uncatalyzed one"
+  },
+  {
+   "topic": "chemistry-3-C-002-activation-energy-and-the-arrhenius-equation",
+   "symbol": "ln(k₂/k₁) = (Ea/R)(1/T₁ − 1/T₂)",
+   "latex": "\\ln\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)",
+   "meaning": "the two-temperature form of the Arrhenius equation, for finding Ea from two rate constants",
+   "units": "J/mol, with R in J mol⁻¹ K⁻¹",
+   "when": "for calculating an activation energy from two measured rate constants"
+  },
+  {
+   "topic": "chemistry-3-C-003-equilibrium-constants-kc-kp-and-le-chatelier",
+   "symbol": "Kc = [R]ρ[S]σ / ([A]α[B]β)",
+   "latex": "K_c = \\frac{[\\mathrm{R}]^{\\rho}[\\mathrm{S}]^{\\sigma}}{[\\mathrm{A}]^{\\alpha}[\\mathrm{B}]^{\\beta}}",
+   "meaning": "the equilibrium constant in terms of concentrations, with the stoichiometric coefficients as powers",
+   "units": "mol⁻¹ dm³, set by the change in moles of gas",
+   "when": "for every equilibrium calculation, and for setting up an ICE table"
+  },
+  {
+   "topic": "chemistry-3-C-003-equilibrium-constants-kc-kp-and-le-chatelier",
+   "symbol": "Kp = Kc(RT)^Δn",
+   "latex": "K_p = K_c(RT)^{\\Delta n}",
+   "meaning": "the relation between the pressure form and the concentration form of the equilibrium constant",
+   "units": "atm⁻¹, set by Δn",
+   "when": "for converting between Kc and Kp, and for working out how pressure shifts an equilibrium"
+  },
+  {
+   "topic": "chemistry-3-D-001-weak-acids-and-bases-quantitatively",
+   "symbol": "Ka = [A⁻][H⁺]/[HA]",
+   "latex": "K_a = \\frac{[\\mathrm{A}^-][\\mathrm{H}^+]}{[\\mathrm{HA}]}",
+   "meaning": "the acid dissociation constant, the quantitative measure of acid strength",
+   "units": "mol dm⁻³, set by the stoichiometry",
+   "when": "for calculating the pH of a weak acid, and for pH values of polyprotic acids"
+  },
+  {
+   "topic": "chemistry-3-D-001-weak-acids-and-bases-quantitatively",
+   "symbol": "KaKb = Kw = 1.0×10⁻¹⁴",
+   "latex": "K_a K_b = K_w = 1.0\\times10^{-14}",
+   "meaning": "the link between the strength of an acid and the strength of its conjugate base",
+   "units": "mol² dm⁻⁶",
+   "when": "for finding the base constant of a weak base from the pKa of its conjugate acid"
+  },
+  {
+   "topic": "chemistry-3-D-002-buffers-and-titration-curves",
+   "symbol": "pH = pKa + log([base]/[acid])",
+   "latex": "\\text{pH} = pK_a + \\log_{10}\\frac{[\\mathrm{A}^-]}{[\\mathrm{HA}]}",
+   "meaning": "the Henderson–Hasselbalch equation, which runs a buffer",
+   "units": "dimensionless",
+   "when": "for buffer calculations, and for finding the pKa from the half-neutralization point of a titration"
+  },
+  {
+   "topic": "chemistry-3-D-002-buffers-and-titration-curves",
+   "symbol": "β = Δn/ΔpH",
+   "latex": "\\beta = \\frac{\\Delta n}{\\Delta pH}",
+   "meaning": "the buffer capacity: how much strong acid or base the buffer can absorb per unit of pH change",
+   "units": "mol per pH unit, or mol dm⁻³ per pH unit when the volume is included",
+   "when": "for comparing buffers and for designing a mixture that resists pH change"
+  },
+  {
+   "topic": "chemistry-3-D-003-solubility-products-and-precipitation",
+   "symbol": "Ksp = [A]ᵖ[B]ᑫ",
+   "latex": "K_{sp} = [\\mathrm{A}]^{p}[\\mathrm{B}]^{q}",
+   "meaning": "the solubility product of a salt, the equilibrium constant for its dissolution",
+   "units": "mol^(p+q) dm^(−3(p+q))",
+   "when": "for calculating solubilities, and for deciding whether a precipitate will form"
+  },
+  {
+   "topic": "chemistry-3-D-003-solubility-products-and-precipitation",
+   "symbol": "Q = [A]ᵖ[B]ᑫ",
+   "latex": "Q = [\\mathrm{A}]^{p}[\\mathrm{B}]^{q}",
+   "meaning": "the ion product, compared against Ksp to decide whether a precipitate forms",
+   "units": "mol^(p+q) dm^(−3(p+q))",
+   "when": "for every question of the form will this precipitate, before you mix anything"
+  },
+  {
+   "topic": "chemistry-3-E-001-functional-groups-and-their-reactions",
+   "symbol": "CnH2n+2 + (n+1)O₂ → (n+1)H₂O + nCO₂",
+   "latex": "\\mathrm{C_nH_{2n+2}} + (n+1)\\mathrm{O_2} \\rightarrow (n+1)\\mathrm{H_2O} + n\\mathrm{CO_2}",
+   "meaning": "the complete combustion of an alkane",
+   "units": "mol",
+   "when": "for the combustion of hydrocarbons, and for calculating their heat of combustion from bond energies"
+  },
+  {
+   "topic": "chemistry-3-E-002-isomers-and-the-shape-of-molecules",
+   "symbol": "N = 2ⁿ",
+   "latex": "N = 2^{n}",
+   "meaning": "the maximum number of stereoisomers of a molecule with n independent chiral centers",
+   "units": "stereoisomers",
+   "when": "for counting stereoisomers, before subtracting any meso forms the molecule can have"
+  },
+  {
+   "topic": "chemistry-3-E-003-polymers-and-the-materials-they-make",
+   "symbol": "DP = Mn / M(repeat unit)",
+   "latex": "DP = \\frac{M_n}{M_{\\text{repeat}}}",
+   "meaning": "the degree of polymerization: the number of repeat units in one polymer chain",
+   "units": "dimensionless",
+   "when": "for converting a polymer's molar mass into a chain length, and for explaining its properties"
+  },
+  {
+   "topic": "chemistry-3-E-003-polymers-and-the-materials-they-make",
+   "symbol": "monomers → (polymer) + small molecule",
+   "latex": "\\text{monomers} \\longrightarrow (\\text{polymer}) + \\text{small molecule}",
+   "meaning": "the general form of a condensation polymerization, in which a small molecule is lost per repeat unit",
+   "units": "mol",
+   "when": "for step-growth polymerizations such as PET and nylon, and for calculating the mass lost"
   }
  ]
 }

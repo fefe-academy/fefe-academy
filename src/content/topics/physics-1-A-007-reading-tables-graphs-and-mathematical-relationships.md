@@ -24,14 +24,14 @@ A table is information arranged in rows and columns. And before you use
 one, you have to find two things: what each column measures, and what
 unit it is in.
 
-Look at the headings. Time, seconds. Distance, metres. Those headings
+Look at the headings. Time, seconds. Distance, meters. Those headings
 are the key to the table. Without them the numbers are just numbers.
 
 And the units have to be there. Ten and a half what? Ten and a half
-seconds is a completely different walk from ten and a half metres.
+seconds is a completely different walk from ten and a half meters.
 
-And here is the classic trap. A table measured in metres, and a formula
-that wants centimetres. Mix those up and your answer is wrong by a factor
+And here is the classic trap. A table measured in meters, and a formula
+that wants centimeters. Mix those up and your answer is wrong by a factor
 of a hundred. Convert before you calculate, not after.
 
 ## Plotting it
@@ -59,8 +59,8 @@ it is the rise over the run: the change in $y$ divided by the change in
 $x$.
 
 Let's read it off this graph. Take two points on the line: zero seconds
-and zero metres, and ten seconds and thirty metres. The rise is thirty
-metres. The run is ten seconds.
+and zero meters, and ten seconds and thirty meters. The rise is thirty
+meters. The run is ten seconds.
 
 
 $$
@@ -93,8 +93,8 @@ The other kind you will meet is **inverse proportion**. Two quantities are
 inversely proportional when their product stays the same — when $y$ is
 proportional to $1/x$.
 
-Here is one from real life. You have to cover a hundred kilometres. At
-fifty kilometres an hour it takes two hours. At a hundred kilometres an
+Here is one from real life. You have to cover a hundred kilometers. At
+fifty kilometers an hour it takes two hours. At a hundred kilometers an
 hour it takes one hour. At twenty-five, it takes four hours. Double the
 speed, and the time halves. And speed times time is always the same: a
 hundred.
@@ -114,7 +114,7 @@ other one halves. But the product of the two columns never changes.
 ## Three mistakes to catch
 
 **That a steeper graph always means a bigger quantity.** It does not. The
-gradient depends on the axes you chose. Plot centimetres instead of metres
+gradient depends on the axes you chose. Plot centimeters instead of meters
 and the same journey looks ten times steeper.
 
 **Joining the dots.** The dots are measurements, and measurements wobble.
@@ -126,13 +126,13 @@ curve and you will get a number that means nothing.
 
 ## Worked example
 
-A sprinter. At two seconds she has run ten metres. At four seconds,
-twenty metres. At six seconds, thirty metres. Plot it, and find the
+A sprinter. At two seconds she has run ten meters. At four seconds,
+twenty meters. At six seconds, thirty meters. Plot it, and find the
 speed.
 
 The points fall on a straight line through the origin, so this is direct
 proportion. Rise over run: from the origin to six seconds and thirty
-metres. The rise is thirty metres, the run is six seconds.
+meters. The rise is thirty meters, the run is six seconds.
 
 
 $$
@@ -140,8 +140,8 @@ $$
 $$
 
 
-Five metres per second is about eighteen kilometres per hour. That is a
-fast sprint, and a six-second thirty-metre sprint is a good one. So the
+Five meters per second is about eighteen kilometers per hour. That is a
+fast sprint, and a six-second thirty-meter sprint is a good one. So the
 answer feels right, and you got it from the shape of the data.
 
 ## What to take away

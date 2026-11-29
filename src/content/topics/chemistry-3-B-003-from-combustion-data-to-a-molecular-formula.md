@@ -50,7 +50,7 @@ compound 1/2 equivalent of water is produced, and for every carbon atom
 in the compound 1 equivalent of carbon dioxide is produced.
 
 **And nowadays, modern instruments are sufficiently automated to be able
-to do these analyses routinely. Samples required are also extremely small,
+to do these analyzes routinely. Samples required are also extremely small,
 0.5 mg of sample can be sufficient to give satisfactory CHN analysis.** The
 instrument calculates the percentages of elemental concentrations based on
 the Dumas method, using flash combustion of the sample to cause an

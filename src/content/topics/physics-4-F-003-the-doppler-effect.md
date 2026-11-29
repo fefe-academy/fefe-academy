@@ -116,7 +116,7 @@ to travel.
 
 **And a second worked example.** And the police radar. And a police
 radar operates at 24.15 GHz in the K band, and it detects a vehicle
-travelling at 30 m/s. And the Doppler shift is:
+traveling at 30 m/s. And the Doppler shift is:
 
 
 $$

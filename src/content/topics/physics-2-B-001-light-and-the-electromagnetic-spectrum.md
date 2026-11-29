@@ -35,7 +35,7 @@ matter, and their practical applications.**
 And it is worth going through them, because the order carries the physics.
 
 **Radio waves, at the low-frequency end of the spectrum, have the lowest
-photon energy and the longest wavelengths — thousands of kilometres, or
+photon energy and the longest wavelengths — thousands of kilometers, or
 more. They can be emitted and received by antennas, and pass through the
 atmosphere, foliage, and most building materials.**
 
@@ -70,8 +70,8 @@ enough to break an electron loose from an atom. Above it, they are.
 
 **And that boundary is why X-rays are dangerous in a way that visible
 light is not.** A visible photon cannot damage a cell's chemistry
-directly. An X-ray photon can, and a gamma ray can ionise atoms
-through several centimetres of tissue.
+directly. An X-ray photon can, and a gamma ray can ionize atoms
+through several centimeters of tissue.
 
 ## The history
 
@@ -79,8 +79,8 @@ And the story of how we found this out is one of the better pieces of
 scientific history.
 
 **In 1672 Isaac Newton submitted his first paper to the Royal Society,
-describing the range of colours that white light could be split into with
-a prism using the term spectrum. Newton showed that these colours were
+describing the range of colors that white light could be split into with
+a prism using the term spectrum. Newton showed that these colors were
 intrinsic to light and could be combined to recreate white light.**
 
 **Around 1801, Thomas Young performed a number of interference
@@ -130,7 +130,7 @@ $$
 
 **And this is what makes the spectrum a spectrum.** The frequency sets
 the wavelength, the wavelength sets the energy, and the energy sets what
-the radiation can do. **Low energy means it cannot ionise atoms. High
+the radiation can do. **Low energy means it cannot ionize atoms. High
 energy means it can.**
 
 **And it also sets what the radiation can do to matter.** A radio wave
@@ -150,7 +150,7 @@ it?** Its light carries absorption lines at hydrogen's frequencies, and
 nothing else produces lines in exactly those places.
 
 **A: why is visible light not dangerous to your cells while X-rays
-are?** A visible photon carries too little energy to ionise an atom, so
+are?** A visible photon carries too little energy to ionize an atom, so
 it cannot break the chemistry of a cell. An X-ray photon can.
 
 **A: why do gamma rays have the shortest wavelengths?** Because
@@ -165,5 +165,5 @@ electrons in the material's atoms, so they pass straight through.
 The electromagnetic spectrum is one phenomenon across an enormous range
 of frequencies. The bands are named for how they are made and how they
 behave, and the boundary that matters is the ionising one: above it, a
-photon carries enough energy to ionise an atom and to damage tissue.
+photon carries enough energy to ionize an atom and to damage tissue.
 Everything else follows from how much energy the photon has.

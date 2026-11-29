@@ -155,7 +155,7 @@ counted them at, say, one per second, it would take roughly five
 thousand million years.**
 
 **And the reason that number is worth sitting with: the molecules in a
-tablespoon of water are not a special substance. Every cubic centimetre of
+tablespoon of water are not a special substance. Every cubic centimeter of
 ordinary air around you contains about 10²² molecules.** The number is
 just what a mole is.
 

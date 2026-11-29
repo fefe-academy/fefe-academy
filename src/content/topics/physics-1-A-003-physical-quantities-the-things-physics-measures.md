@@ -13,10 +13,10 @@ cover: "The quantities physics measures, what each one means, and the units that
 Here is a completely true fact about a pencil. The pencil is 15.
 
 Fifteen. And that is the whole sentence, which is obviously wrong.
-Fifteen what? Fifteen centimetres? Fifteen millimetres? Fifteen of
+Fifteen what? Fifteen centimeters? Fifteen millimetres? Fifteen of
 something nobody has measured yet?
 
-Here is a second version. The pencil is 15 centimetres long. Now it is a
+Here is a second version. The pencil is 15 centimeters long. Now it is a
 real fact. The number did not change. All that changed is that we said
 what kind of fifteen we meant.
 
@@ -33,14 +33,14 @@ much charge it is carrying.
 Here is the part that trips people up. A physical quantity never has a
 value on its own. Its value is a pair: a number, and a unit, together.
 Always. A number on its own is just a number. Pair it with a unit and it
-becomes a measurement — fifteen centimetres, two kilograms, nine point
+becomes a measurement — fifteen centimeters, two kilograms, nine point
 eight seconds.
 
 So the answer to a physics question always has two halves. If one of
 them is missing, you have not finished answering. You have got halfway.
 
 Some quantities need a little more than a number and a unit. **Speed**
-is a good example: 30 metres per second tells you how fast, but not
+is a good example: 30 meters per second tells you how fast, but not
 which way. When direction matters as well, the quantity is a **vector**,
 and a vector needs a magnitude and a direction. Mass and temperature are
 **scalars** — a single number describes them completely.
@@ -56,7 +56,7 @@ Three of them do most of the heavy lifting in this whole course:
 
 | the quantity | the unit | the symbol |
 |---|---|---|
-| length | the metre | m |
+| length | the meter | m |
 | mass | the kilogram | kg |
 | time | the second | s |
 
@@ -71,8 +71,8 @@ other's work.
 
 ### The three big ones in the wild
 
-**Length.** The metre. That is the unit on a ruler, and it is a bit wider
-than a standard doorway. Since 2019 the metre has not been defined by
+**Length.** The meter. That is the unit on a ruler, and it is a bit wider
+than a standard doorway. Since 2019 the meter has not been defined by
 anything physical at all. It is defined by light: the distance light
 travels in a vacuum in one 299 792 458th of a second.
 
@@ -110,11 +110,11 @@ a speck you could not even see. This is exactly why physics likes powers
 of ten, and they get their own lesson shortly.
 
 Let's use that instinct on a real number. Somebody writes: *the area of a
-football pitch is four and a half million square metres.* Is that right?
+football pitch is four and a half million square meters.* Is that right?
 
 First we need the truth. For international matches, the laws of football
-say the pitch is between 100 and 110 metres long, and between 64 and 75
-metres wide. Let's take the middle of both: 105 by 68.
+say the pitch is between 100 and 110 meters long, and between 64 and 75
+meters wide. Let's take the middle of both: 105 by 68.
 
 $105 \times 68 = 7{,}140 \text{ m}^2$.
 
@@ -123,8 +123,8 @@ hundred and forty is about six hundred and thirty. So the number is six
 hundred and thirty times too big.
 
 And here is another way to see it. If four and a half million square
-metres were a perfect square, each side would be about two thousand one
-hundred metres — over two kilometres. That is around twenty football
+meters were a perfect square, each side would be about two thousand one
+hundred meters — over two kilometers. That is around twenty football
 pitches laid end to end.
 
 So no. That is not a football pitch. That is a park. And catching that
@@ -138,6 +138,6 @@ A physical quantity is a property of something you can measure. Its
 value is a number and a unit together, and the unit is never optional.
 And before you trust a number, check it against what you already know.
 
-Your units have to be the world's units. The metre, the kilogram, the
+Your units have to be the world's units. The meter, the kilogram, the
 second. The same ones in every laboratory on Earth, so that anyone can
 check anyone's work.

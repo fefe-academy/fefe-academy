@@ -276,6 +276,72 @@ for (const file of ["level/[level].astro", "subject/[subject].astro", "path/[pat
   if (!existsSync(path)) continue;
   scanPublic(readFileSync(path, "utf8"), `src/pages/${file}`);
 }
+/* --- the spelling ------------------------------------------------------ */
+/* The course is written in American English. These are the spellings that
+   differ, and the plural and past forms of each. A word that is the same
+   in both, like "catalyst" or "electrolysis", is not in this list. */
+const BRITISH = new Map(Object.entries({
+  metre: "meter", colour: "color", behaviour: "behavior", favour: "favor",
+  centre: "center", vapour: "vapor", analyse: "analyze", recognise: "recognize",
+  memorise: "memorize", organise: "organize", realise: "realize", grey: "gray",
+  aluminium: "aluminum", sulphur: "sulfur", sulphate: "sulfate",
+  sulphuric: "sulfuric", defence: "defense", offence: "offense",
+  licence: "license", programme: "program", catalogue: "catalog",
+  travelling: "traveling", modelling: "modeling", artefact: "artifact",
+  litre: "liter", centimetre: "centimeter", kilometre: "kilometer",
+  micrometre: "micrometer", picometre: "picometer", exametre: "exameter",
+  petametre: "petameter", terametre: "terameter", labelled: "labeled",
+  fuelled: "fueled", cancelled: "canceled", neighbour: "neighbor",
+  harbour: "harbor", flavour: "flavor", honour: "honor", humour: "humor",
+  labour: "labor", rumour: "rumor", endeavour: "endeavor", skilful: "skillful",
+  wilful: "willful", fulfil: "fulfill", distil: "distill", mould: "mold",
+  plough: "plow", sceptical: "skeptical", summarise: "summarize",
+  emphasise: "emphasize", apologise: "apologize", criticise: "criticize",
+  categorise: "categorize", standardise: "standardize",
+  symbolise: "symbolize", paralyse: "paralyze", catalyse: "catalyze",
+  hydrolyse: "hydrolyze", isomerise: "isomerize", oxidise: "oxidize",
+  polymerise: "polymerize", ionise: "ionize", ionisation: "ionization",
+  electrolysed: "electrolyzed", electrolysing: "electrolyzing",
+  uncatalysed: "uncatalyzed", quantised: "quantized",
+  deionised: "deionized", delocalised: "delocalized",
+  synthesiser: "synthesizer", caramelisation: "caramelization",
+  titre: "titer", dioptres: "diopters", microlitres: "microliters",
+  marvellous: "marvelous", woollen: "woolen", speciality: "specialty",
+  cheque: "check", cosy: "cozy", jewellery: "jewelry",
+}));
+
+function americanise(word) {
+  const lower = word.toLowerCase();
+  if (BRITISH.has(lower)) return BRITISH.get(lower);
+  for (const [suffix, tail] of [
+    ["s", "s"], ["es", "es"], ["ed", "ed"], ["ing", "ing"],
+    ["isation", "ization"], ["ised", "ized"], ["ising", "izing"],
+  ]) {
+    if (!lower.endsWith(suffix)) continue;
+    const base = lower.slice(0, -suffix.length);
+    if (!BRITISH.has(base)) continue;
+    const fixed = BRITISH.get(base) + tail;
+    return word[0] === word[0].toUpperCase()
+      ? fixed[0].toUpperCase() + fixed.slice(1)
+      : fixed;
+  }
+  return null;
+}
+
+for (const file of files) {
+  const raw = readFileSync(join(TOPICS, file), "utf8");
+  const body = raw.replace(/^---[\s\S]*?---\n/, "");
+  const seen = new Set();
+  for (const word of body.match(/[A-Za-z]+/g) ?? []) {
+    const fixed = americanise(word);
+    if (fixed && fixed !== word && !seen.has(fixed)) {
+      seen.add(fixed);
+      fail(`${file}: "${word}" is the British spelling; the course is in American English, so it should be "${fixed}"`);
+    }
+  }
+}
+
+
 
 /* --- report ----------------------------------------------------------- */
 console.log(`topics: ${files.length}`);

@@ -63,7 +63,7 @@ Now the physics, and it is genuinely strange.
 An atom has a nucleus of protons and neutrons, with electrons around it.
 The nucleus is **about ten thousand times smaller in volume** than the
 whole atom. So if an atom were a stadium, the nucleus would be a pea at
-the centre, and the electrons would be somewhere out in the upper tiers.
+the center, and the electrons would be somewhere out in the upper tiers.
 
 **Matter is overwhelmingly empty space.**
 
@@ -71,11 +71,11 @@ And the electrons are not in fixed orbits. Quantum mechanics says they
 occupy orbitals — regions where you have a high probability of finding
 them. But the picture that works for this unit is simpler:
 
-**The outer electrons are not tightly bound.** They are delocalised —
+**The outer electrons are not tightly bound.** They are delocalized —
 free to move through the material.
 
 And that is the whole of the electrical story of matter. **A conductor is
-a material with delocalised electrons. An insulator is a material whose
+a material with delocalized electrons. An insulator is a material whose
 electrons are stuck to their atoms.**
 
 ## Charge
@@ -110,7 +110,7 @@ So the charge carriers are not always electrons. What they always are is
 ## Your turn
 
 **A: why does a metal conduct and plastic not?** In the metal the outer
-electrons are delocalised and free to move, so an applied field can push
+electrons are delocalized and free to move, so an applied field can push
 them along. In the plastic every electron is bound to its own molecule,
 and there is nothing free to push.
 

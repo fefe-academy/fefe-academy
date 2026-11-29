@@ -42,7 +42,7 @@ attracted by magnetic fields and can be magnetised to become a permanent
 magnet, producing a magnetic field itself. **Iron, cobalt, nickel and
 their alloys** are the common ones.
 
-**Paramagnetism.** Materials such as aluminium and oxygen are weakly
+**Paramagnetism.** Materials such as aluminum and oxygen are weakly
 attracted to an applied magnetic field.
 
 **Diamagnetism.** Materials such as copper and carbon are weakly

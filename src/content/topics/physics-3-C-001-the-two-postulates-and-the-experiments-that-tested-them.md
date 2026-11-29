@@ -97,7 +97,7 @@ strong evidence against some aether theories.** And there is a lovely
 footnote: **after the "failed" experiment, Michelson and Morley ceased
 their aether drift measurements and started to use their newly
 developed technique to establish the wavelength of light as a standard
-of length.** The null result became the foundation of the metre.
+of length.** The null result became the foundation of the meter.
 
 **The Kennedy–Thorndike experiment, 1932.** **This was a modified form
 of the Michelson–Morley procedure, testing special relativity. The

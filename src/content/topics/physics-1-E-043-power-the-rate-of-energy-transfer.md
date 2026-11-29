@@ -71,7 +71,7 @@ times how fast you are going.**
 ## The worked example
 
 A lorry accelerates a load. Its engine applies a driving force of 2000
-newtons, and the lorry moves at 20 metres per second.
+newtons, and the lorry moves at 20 meters per second.
 
 
 $$
@@ -145,18 +145,18 @@ Energy is a total. A battery holding 50,000 joules is a store, and
 stores are hard to compare. Power is a rate, and rates are what actually
 matter in practice.
 
-**A light bulb** is labelled in watts because that is what tells you how
+**A light bulb** is labeled in watts because that is what tells you how
 fast it uses energy — and therefore how much it will cost to run and how
 bright it will be.
 
 **A car** is quoted in horsepower or kilowatts because that is what
 determines how fast it can go and how quickly it can overtake.
 
-**A phone charger** is labelled in watts for the same reason. A 20-watt
+**A phone charger** is labeled in watts for the same reason. A 20-watt
 charger puts energy into the battery twice as fast as a 10-watt one.
 
 **A kettle** is usually rated around 3000 watts. That is a genuinely
-large amount of power — enough to heat a litre of water from cold to
+large amount of power — enough to heat a liter of water from cold to
 boiling in about a minute and a half.
 
 And here is a useful check on those figures. A person eating 2000

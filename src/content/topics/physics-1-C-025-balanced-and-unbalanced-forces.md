@@ -110,7 +110,7 @@ drag suddenly becomes far larger than the weight, so the resultant force
 is upwards and they slow down sharply.
 
 **C: a book on a desk, and you push it gently but steadily.** Unbalanced.
-Your push is not cancelled by friction, so the book slides.
+Your push is not canceled by friction, so the book slides.
 
 **D: a cyclist coasting down a hill with no pedalling.** Unbalanced. The
 component of the weight along the slope is bigger than the resistance, so

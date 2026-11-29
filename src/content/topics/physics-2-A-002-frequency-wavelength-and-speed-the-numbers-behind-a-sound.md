@@ -48,7 +48,7 @@ surprising.
 the wavelength.
 
 **And the speed is set by the medium, not by the source.** A tuning fork
-at 440 Hz in air and one at 880 Hz in air both produce waves travelling at
+at 440 Hz in air and one at 880 Hz in air both produce waves traveling at
 343 m/s. The second one just has shorter wavelengths.
 
 **Which means you can change the pitch of a sound by changing the
@@ -87,9 +87,9 @@ $$
 $$
 
 
-**So the compressions are 78 centimetres apart.**
+**So the compressions are 78 centimeters apart.**
 
-**And check it.** A wavelength of 0.78 m is a little under a metre, and
+**And check it.** A wavelength of 0.78 m is a little under a meter, and
 a note at 440 Hz is the A above middle C — a note with a wavelength
 roughly the size of a piano's soundboard. That is the right order of
 magnitude.
@@ -113,7 +113,7 @@ about the size of the ear canal, and it is why high frequencies are
 directional and why you can localise a hiss but not a rumble.
 
 **So the whole audible range, from the lowest note to the highest, spans
-wavelengths from 17 metres down to 1.7 centimetres — a factor of a
+wavelengths from 17 meters down to 1.7 centimeters — a factor of a
 thousand.**
 
 ## Standing waves
@@ -159,9 +159,9 @@ the same sound in air?** Sound travels faster in water, and $v = f\lambda$
 with the frequency unchanged, so the wavelength must be shorter.
 
 **A: why can you hear a bass note from round a corner but not a
-treble?** The bass note has a wavelength of several metres, and a wave
+treble?** The bass note has a wavelength of several meters, and a wave
 that long diffracts around the corner almost completely. The treble's
-centimetre-scale wavelength is blocked by the wall.
+centimeter-scale wavelength is blocked by the wall.
 
 **A: an organ pipe is 1.37 m long and open at both ends. What note does
 it play?** Half a wavelength fits, so $\lambda = 2.74$ m, and

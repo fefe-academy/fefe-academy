@@ -34,8 +34,8 @@ particular object, and in which direction?
 
 A free body diagram for an object usually has these on it:
 
-**The weight.** Always straight down. Always. It points at the centre of
-the Earth, not down a slope and not towards the centre of the object.
+**The weight.** Always straight down. Always. It points at the center of
+the Earth, not down a slope and not towards the center of the object.
 
 **The normal force.** Where there is a surface, straight out from it, at
 right angles.

@@ -76,7 +76,7 @@ And Lavoisier's contribution was not just the result. It was the method.
 
 Before him, the dominant idea was **phlogiston** — the idea that things burned because they gave off a substance called phlogiston, and that the mass of a burnt thing went down because phlogiston had left it.
 
-**Lavoisier showed that the mass went UP.** Burning wood produces ash that weighs less than the wood, but the missing mass had gone into the air as carbon dioxide and water vapour. He closed the system, and the mass stopped changing.
+**Lavoisier showed that the mass went UP.** Burning wood produces ash that weighs less than the wood, but the missing mass had gone into the air as carbon dioxide and water vapor. He closed the system, and the mass stopped changing.
 
 That is the real achievement: **not a new theory, but a way of measuring.** And he was executed in 1794, on the guillotine, for his work as a tax collector for the French Revolution.
 
@@ -106,7 +106,7 @@ approximation that works because chemical energies are small.**
 
 **A: why does a candle in a sealed jar go out after a while?** The oxygen has been used up. There is only so much of it, and when it runs out there is nothing left to support the flame.
 
-**A: why did the mass of burning wood decrease before Lavoisier sealed the apparatus?** Because the products — carbon dioxide and water vapour — escaped into the air. The mass was conserved; the system was not closed.
+**A: why did the mass of burning wood decrease before Lavoisier sealed the apparatus?** Because the products — carbon dioxide and water vapor — escaped into the air. The mass was conserved; the system was not closed.
 
 ## What to take away
 

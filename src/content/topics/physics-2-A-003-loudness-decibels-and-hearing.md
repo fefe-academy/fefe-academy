@@ -23,7 +23,7 @@ And the problem is worth understanding, because it drives everything
 else.
 
 **Sound intensity is the power carried per unit area by the sound wave,
-measured in watts per square metre.**
+measured in watts per square meter.**
 
 **And intensity is not what people mean by "loud".** What people mean by
 loud is closer to how much the sound *feels*, and the ear's response is
@@ -133,7 +133,7 @@ nearly a pure tone; a violin playing the same note has a rich set of
 overtones**, and the ear reads that mixture as the instrument's identity.
 
 **And that is why two notes at the same pitch and the same loudness can
-still sound completely different**, and why a synthesiser has to
+still sound completely different**, and why a synthesizer has to
 reproduce the overtones rather than just the fundamental to sound like a
 real instrument.
 

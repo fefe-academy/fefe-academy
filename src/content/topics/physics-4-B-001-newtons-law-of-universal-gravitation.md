@@ -146,7 +146,7 @@ And yet the tides follow the Moon, not the Sun. And the reason is
 that a tide is not about the strength of the pull but about the
 difference in the pull across the Earth. And that difference falls off
 much faster than the pull itself, and it is the subject of a later
-lesson in this unit.
+lesson on escape velocity and tidal forces.
 
 ## Your turn
 

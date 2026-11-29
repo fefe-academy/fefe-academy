@@ -39,7 +39,7 @@ image of the acid definition.
 
 And what a base does that you can feel and see.
 
-**They are slippery to the touch, can taste bitter, and change the colour
+**They are slippery to the touch, can taste bitter, and change the color
 of pH indicators** — red litmus paper turns blue.
 
 **And in water, by altering the autoionization equilibrium, bases yield
@@ -81,7 +81,7 @@ doing nothing.
 
 **And that is why neutralisation is the reaction used for two entirely
 different jobs.** In the laboratory it is how you find out how much acid
-is in a solution, by titrating with a base of known concentration until the indicator changes colour.
+is in a solution, by titrating with a base of known concentration until the indicator changes color.
 
 **And in the body it is how you control your blood pH.** The stomach
 produces acid, and the pancreas produces bicarbonate to neutralise it in
@@ -98,7 +98,7 @@ the most useful techniques in chemistry.
 flask holding the acid of unknown concentration, with a few drops of
 indicator.
 
-**The method:** run the base in from the burette, swirling the flask, until the indicator changes colour permanently. That is the **endpoint**. And the volume of base used is the measurement.
+**The method:** run the base in from the burette, swirling the flask, until the indicator changes color permanently. That is the **endpoint**. And the volume of base used is the measurement.
 
 **The calculation:** at the endpoint, the acid and the base have reacted exactly, so the moles of acid equal the moles of base, adjusted for the ratio in the equation.
 
@@ -129,7 +129,7 @@ the fizz.
 **A strong base dissociates almost completely.** Sodium hydroxide is
 fully ionised in water.
 
-**A weak base only partly ionises.** Ammonia is the classic one — about
+**A weak base only partly ionizes.** Ammonia is the classic one — about
 1% ionised, which is why ammonia solution is a mild thing to smell rather
 than a caustic one.
 
@@ -146,9 +146,9 @@ stomach.
 **A: why is sodium carbonate used to clean a pan?** It is a base, and it
 neutralises the acids in the cooked food.
 
-**A: why does a titration need the endpoint to be a permanent colour
+**A: why does a titration need the endpoint to be a permanent color
 change?** Because you are looking for the point at which the acid and the
-base have just cancelled. A flash of colour that goes back means you
+base have just canceled. A flash of color that goes back means you
 have not reached it yet.
 
 **A: why do you do a rough titration first?** To find roughly where the

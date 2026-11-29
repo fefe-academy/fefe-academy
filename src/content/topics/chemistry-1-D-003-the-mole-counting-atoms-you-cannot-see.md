@@ -90,7 +90,7 @@ coefficients are not just numbers — they are amounts.
 
 **And the concentration of a solution is commonly expressed by its molar
 concentration**, defined as the amount of dissolved substance per unit
-volume of solution, for which the unit typically used is mole per litre,
+volume of solution, for which the unit typically used is mole per liter,
 mol/L.
 
 ## The two working equations

@@ -10,7 +10,7 @@ duration: null
 cover: "A kilogram of matter contains about 90 trillion joules. Turning that into a useful number took Einstein a paper."
 ---
 Ordinary mechanics says an object's energy is $\frac{1}{2}mv^2$, and
-that it gets very hard to make anything go faster than a few kilometres
+that it gets very hard to make anything go faster than a few kilometers
 per second.
 
 Special relativity says energy is a different thing, mass is a different
@@ -32,7 +32,7 @@ described by Albert Einstein's formula: $E = mc^2$.**
 formula implies that a small amount of mass corresponds to an enormous
 amount of energy.** **One kilogram of mass, converted entirely to
 energy, gives $E = 1 \times (3.00 \times 10^8)^2 = 9.0 \times 10^{16}$
-J.** And $c$ is exactly 299,792,458 m/s, because the metre is defined
+J.** And $c$ is exactly 299,792,458 m/s, because the meter is defined
 as the distance light travels in $1/299\,792\,458$ of a second.
 
 **And in nuclear physics the effect is the engine.** **The nuclear
@@ -102,7 +102,7 @@ still carries energy and momentum.
 
 **And the first fact is that the speed of light in vacuum is a universal
 physical constant denoted $c$, exactly equal to 299,792,458 m/s.** It
-is exact because, by international agreement, a metre is defined as the
+is exact because, by international agreement, a meter is defined as the
 length of the path travelled by light in vacuum during a time interval
 of $1/299\,792\,458$ second.
 

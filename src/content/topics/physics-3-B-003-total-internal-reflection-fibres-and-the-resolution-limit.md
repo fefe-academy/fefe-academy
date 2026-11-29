@@ -9,14 +9,14 @@ video: null
 duration: null
 cover: "A fibre optic cable is a glass thread that carries light by refusing to let it out."
 ---
-A ray of light travelling in water at a steep angle to the surface
+A ray of light traveling in water at a steep angle to the surface
 cannot get out. It hits the boundary and comes straight back.
 
 This is the reason a fibre optic cable works, the reason a diamond
 sparkles, and the reason a lens has a hard limit on how sharply it can
 focus.
 
-This lesson is about that boundary behaviour, about the fibres built on
+This lesson is about that boundary behavior, about the fibres built on
 it, and about the diffraction limit that no lens can beat.
 
 ## When the ray cannot leave
@@ -98,7 +98,7 @@ angles, but it increases dispersion, because rays at different angles
 take different paths and therefore different times to get to the end.
 
 **And single-mode fibre wins on distance.** **Single-mode fibers are
-used for most communication links longer than 1,050 metres**, because
+used for most communication links longer than 1,050 meters**, because
 there is only one path, so there is no dispersion penalty at all.
 
 ## The resolution limit
@@ -193,7 +193,7 @@ diffraction order available at 500 nm?** $m \leq d/\lambda =
 
 ## What to take away
 
-Light travelling in a dense medium hits a boundary at a steep enough
+Light traveling in a dense medium hits a boundary at a steep enough
 angle and cannot escape at all; it is entirely reflected. That is total
 internal reflection, and it is what keeps light inside a fibre and what
 makes a cut diamond bright. And the same wave physics that produced

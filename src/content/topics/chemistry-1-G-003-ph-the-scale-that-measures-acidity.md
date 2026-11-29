@@ -93,7 +93,7 @@ range of possible acidities made a logarithmic scale the obvious choice.
 
 And there are two ways, and one of them is better.
 
-**Universal indicator** — a mixture of indicators that changes colour
+**Universal indicator** — a mixture of indicators that changes color
 through the whole range. It gives you a rough reading, and it is the
 one you use in the lab with test papers.
 
@@ -134,7 +134,7 @@ did to thousands of lakes in the 1970s and 80s.
 
 ## Indicators
 
-And the coloured substances that let you see pH.
+And the colored substances that let you see pH.
 
 **Litmus** is the classic: red in acid, blue in base.
 
@@ -145,7 +145,7 @@ it is used for strong acid to weak acid titrations.
 10.0, so it is used for weak acid to strong base titrations.
 
 **And the choice of indicator in a titration is not arbitrary.** You need
-the colour change to fall inside the steep part of the pH curve at the
+the color change to fall inside the steep part of the pH curve at the
 equivalence point.
 
 ## Your turn

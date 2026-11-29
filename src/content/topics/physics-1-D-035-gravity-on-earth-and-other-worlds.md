@@ -29,7 +29,7 @@ $$
 **The mass $M$** makes the pull stronger. More mass, more gravity.
 
 **The radius $r$** makes it weaker. A bigger planet has its mass spread
-over a much bigger surface, and you are further from the centre.
+over a much bigger surface, and you are further from the center.
 
 So a planet with more mass pulls harder, and a planet with a bigger
 radius pulls weaker. Which wins depends on the ratio.
@@ -108,7 +108,7 @@ where people have actually stood and jumped.
 creates a centrifugal effect pushing objects outwards, strongest at the
 equator. The effective gravity is slightly less there.
 
-**The altitude.** Further from the centre means less gravity. On the
+**The altitude.** Further from the center means less gravity. On the
 surface of a planet, $r$ is the radius. In a mountain-top observatory, $r$
 is a little bigger, and your weight is a little smaller.
 

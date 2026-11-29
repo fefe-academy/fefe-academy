@@ -34,7 +34,7 @@ water evaporate.
 ## What counts as a physical change
 
 A physical change involves a change in **physical properties**. And here
-is the list of the ones you need to recognise:
+is the list of the ones you need to recognize:
 
 - melting
 - transition to a gas
@@ -44,7 +44,7 @@ is the list of the ones you need to recognise:
 - textural change
 - shape
 - size
-- colour
+- color
 - volume
 - density
 
@@ -59,7 +59,7 @@ And here are five ways to spot one, which is what you need in an exam.
 water back and you have the same water.
 
 **Test two: is the substance still the same?** Melt lead, and it is
-still lead. You can pour it back into a mould and have a lead brick.
+still lead. You can pour it back into a mold and have a lead brick.
 
 **Test three: is there a new substance?** No new substance means a
 physical change.
@@ -69,12 +69,12 @@ changes, so this does not discriminate on its own — but it does tell you
 something. Melting ice absorbs latent heat; the temperature does not
 change.
 
-**Test five: does it produce a gas, a colour change or an odour?** This
+**Test five: does it produce a gas, a color change or an odour?** This
 is where it gets tricky, and the article is blunt about it: **many
 chemical changes are irreversible, and many physical changes are
 reversible, but reversibility is not a certain criterion for
 classification.** And **although chemical changes may be recognised by an
-indication such as odour, colour change, or production of a gas, every
+indication such as odour, color change, or production of a gas, every
 one of these indicators can result from physical change.**
 
 So a fizzy tablet is a chemical change (new substances, and the gas is
@@ -134,7 +134,7 @@ products of the reaction — and you cannot un-rust it.
 comes out of solution, and the carbon dioxide in the water is unchanged.
 
 **D: paper burning.** Chemical. New substances — ash, carbon dioxide,
-water vapour — and the paper does not come back.
+water vapor — and the paper does not come back.
 
 **E: a diamond turning into graphite.** Physical by composition, because
 it is still pure carbon. But it takes an enormous amount of time, and
@@ -143,6 +143,6 @@ that is why a diamond is effectively permanent.
 ## What to take away
 
 A physical change alters the form of a substance, not its chemical
-composition. Look for changes in shape, size, state, density, colour or
+composition. Look for changes in shape, size, state, density, color or
 crystal structure with no new substance. And remember that every sign
 that usually means a chemical change can also come from a physical one.

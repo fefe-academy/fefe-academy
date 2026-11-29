@@ -22,7 +22,7 @@ This lesson is about the families.
 And the reason is a single number: **they have the same number of
 electrons in their outer shell.**
 
-That is the whole explanation for the columnar behaviour of the table.
+That is the whole explanation for the columnar behavior of the table.
 
 **The number of outer electrons is called the valence number**, and it is
 the single most useful fact about an element for predicting its
@@ -112,7 +112,7 @@ go into an s orbital, and there are two of them.
 **The d-block** is the ten columns in the middle, and it is where the
 transition metals live — iron, copper, zinc. Their d orbitals fill in
 here, which is what gives them their variable oxidation states and
-their coloured compounds.
+their colored compounds.
 
 **The f-block** is the two rows at the bottom, the lanthanides and the
 actinides. **And a recognisably modern form of the table was reached in

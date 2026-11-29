@@ -7,7 +7,7 @@ order: 1
 status: "available"
 video: null
 duration: null
-cover: "Pressure is not a property of a material. It is what the surrounding material does to a surface, and it grows by ρg for every metre you go down."
+cover: "Pressure is not a property of a material. It is what the surrounding material does to a surface, and it grows by ρg for every meter you go down."
 ---
 Stand in a swimming pool 2 m down and feel the pressure on your ears.
 Fill a bucket, put it under a tap, and cover it with a board. And then
@@ -20,7 +20,7 @@ on it with a force far larger than its weight.
 ## Pressure
 
 **Pressure is the force acting on a unit area, measured in pascals,
-where one pascal is one newton per square metre.**
+where one pascal is one newton per square meter.**
 
 
 $$
@@ -96,7 +96,7 @@ hydraulic press can lift a car.
 area 2.0 cm² and a large piston of area 400 cm². And you push down on
 the small piston with a force of 300 N.
 
-**Step one, convert the areas to square metres.**
+**Step one, convert the areas to square meters.**
 
 
 $$
@@ -149,7 +149,7 @@ communicate at the same depth.
 **And the classic demonstration is the famous Magdeburg hemispheres.**
 Sixteen horses could not pull two hemispheres apart, because the
 atmospheric pressure holding them together was about 100,000 N per
-square metre of contact area. And when the air was pumped out from
+square meter of contact area. And when the air was pumped out from
 inside, they came apart easily. And Otto von Guericke performed that
 demonstration in 1654, in front of the Holy Roman Emperor, and the
 Emperor is supposed to have been unimpressed.

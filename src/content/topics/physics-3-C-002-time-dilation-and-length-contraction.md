@@ -76,7 +76,7 @@ can keep a proton in a circle at all.**
 ## The evidence: muons and aeroplanes
 
 **And the first convincing evidence came from the sky.** **And the
-classical prediction is what makes it dramatic:** a muon travelling at
+classical prediction is what makes it dramatic:** a muon traveling at
 98% of light speed covers the 10 km from the top of the atmosphere to
 the ground in about 34 μs, which is less than a sixteenth of its own
 rest-frame lifetime, so classically it should not arrive at all.
@@ -102,7 +102,7 @@ agree to within a percent or so.**
 measured to be shorter than its proper length, which is the length as
 measured in the object's own rest frame.** It is also known as Lorentz
 contraction or Lorentz–FitzGerald contraction, and **length contraction
-is only measured in the direction in which the body is travelling.**
+is only measured in the direction in which the body is traveling.**
 
 **And the formula is:**
 
@@ -137,7 +137,7 @@ with a number attached to it, and the number came out.
 
 ## Worked example
 
-**A muon is travelling at 0.95c past you. Its proper lifetime is
+**A muon is traveling at 0.95c past you. Its proper lifetime is
 2.197 μs. How long does it live in your frame?**
 
 **Step one, the Lorentz factor.**

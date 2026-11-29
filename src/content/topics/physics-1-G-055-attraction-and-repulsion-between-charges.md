@@ -112,7 +112,7 @@ and why a hollow charged conductor has no field at all inside the hollow
 
 And it is why a lightning rod works: it is a conductor, so the charge on
 it stays on the outside, and its sharp point concentrates the field so
-strongly that the air ionises and the charge leaks away continuously,
+strongly that the air ionizes and the charge leaks away continuously,
 instead of building up and discharging as a bolt.
 
 ## Your turn

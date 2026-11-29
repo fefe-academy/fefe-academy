@@ -145,7 +145,7 @@ V = \frac{2.0 \times 10^7}{1025} = 19512 \text{ m}^3
 $$
 
 
-**And that is about 19,500 cubic metres of seawater pushed aside.** And
+**And that is about 19,500 cubic meters of seawater pushed aside.** And
 it does not matter how the ship is shaped, or how deep it sits, or
 what the weather is doing. The ship displaces its own weight in
 seawater, and it floats.
@@ -162,7 +162,7 @@ overlook because it acts over a surface rather than through a volume.
 
 **Surface tension is the tendency of a liquid surface to minimize its
 own area, and it arises because molecules at the surface have fewer
-neighbours than molecules inside the liquid.**
+neighbors than molecules inside the liquid.**
 
 And for water, the molecules attract each other through a network of
 hydrogen bonds, and that gives water a surface tension of 72.8

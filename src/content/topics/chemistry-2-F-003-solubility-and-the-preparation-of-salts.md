@@ -32,7 +32,7 @@ because the rates match.
 
 **And the units are worth knowing, because tables use several.** Chemical
 handbooks often express solubility as grams of solute per 100 millilitres
-of solvent, written g/100 ml, or per litre, or per 100 grams of solvent.
+of solvent, written g/100 ml, or per liter, or per 100 grams of solvent.
 
 **And the descriptive words are in use too, and they are graded:**
 
@@ -79,7 +79,7 @@ x = \sqrt{1.77\times10^{-10}} = 1.33\times10^{-5}\ \text{mol dm}^{-3}
 $$
 
 
-**And so one litre of water can dissolve about 1.3×10⁻⁵ moles of silver
+**And so one liter of water can dissolve about 1.3×10⁻⁵ moles of silver
 chloride**, which is a very small amount, and it is why silver chloride is
 one of the least soluble salts there is.
 

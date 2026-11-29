@@ -43,13 +43,13 @@ Move the decimal point until there is exactly one digit in front of it,
 and count how many places you moved.
 
 The distance to the Moon is three hundred and eighty-four thousand four
-hundred kilometres. Move the point five places to the left, and you get
+hundred kilometers. Move the point five places to the left, and you get
 three point eight four four times ten to the five.
 
 Now the other way. Here is a number: zero point zero zero zero zero zero
 zero zero zero zero one. Move the point ten places to the right and you
 get one. Ten places right, so ten to the minus ten. One times ten to the
-minus ten metres.
+minus ten meters.
 
 And here is the check you can do in your head. A positive exponent means
 a big number. A negative exponent means a small one. Before you write the
@@ -94,16 +94,16 @@ scale of the world.
 | the distance to the Moon | $3.844 \times 10^5 \ \text{km}$ |
 | the speed of sound in air | $3.43 \times 10^2 \ \text{m/s}$ |
 
-The speed of light is three hundred million metres every second, which is
+The speed of light is three hundred million meters every second, which is
 about seven and a half times around the Earth. In one second.
 
-The width of an atom is a hundred billion times smaller than a metre. And
+The width of an atom is a hundred billion times smaller than a meter. And
 the speed of light is three times ten to the eighteen times bigger than
 that. The gap between those two numbers is one of the biggest in all of
 physics.
 
 The speed of sound in air, on a warm day, is about three hundred and
-forty metres every second, which is why you see the flash of a distant
+forty meters every second, which is why you see the flash of a distant
 explosion before you hear it.
 
 ## The order of magnitude
@@ -118,7 +118,7 @@ two orders of magnitude apart.
 
 And this is how you check an answer. If a question asks for the speed of
 sound in air, and your answer comes out as three point four times ten to
-the eight metres per second, then you have mixed it up with the speed of
+the eight meters per second, then you have mixed it up with the speed of
 light. The order of magnitude caught it before anyone else did.
 
 ## Three mistakes to catch
@@ -137,12 +137,12 @@ not optional.
 
 ## Worked example
 
-The Earth's diameter is about twelve thousand seven hundred kilometres.
+The Earth's diameter is about twelve thousand seven hundred kilometers.
 Write it in standard form, and give its order of magnitude.
 
 Move the point four places to the left: $1.27 \times 10^4 \ \text{km}$.
 And the order of magnitude is $10^4$, because the coefficient sits between
-one and ten. A ten-thousand kilometre ball, which is about what you
+one and ten. A ten-thousand kilometer ball, which is about what you
 would expect.
 
 ## What to take away

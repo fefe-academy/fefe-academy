@@ -12,7 +12,7 @@ cover: "Every element has a spectral fingerprint, and the reason two elements br
 Put a piece of sodium salt in a flame and it goes yellow. Put indium in the
 same flame and it goes blue.
 
-And no other element gives you either of those colours. That is not a
+And no other element gives you either of those colors. That is not a
 coincidence of chemistry, it is the closest thing chemistry has to a
 fingerprint, and it is how we know what stars are made of.
 
@@ -227,7 +227,7 @@ to ionize than beryllium, and why oxygen is easier to ionize than
 nitrogen.
 
 **And the same reasoning explains the drops within the third period.** The
-magnesium to aluminium drop is the 3p electron of aluminium appearing
+magnesium to aluminum drop is the 3p electron of aluminum appearing
 against the 3s electrons of magnesium, and the zinc 9.4 eV to gallium
 6.0 eV drop is the same story in the d-block.
 
@@ -245,8 +245,8 @@ line, the transition from n = 2 to n = 1?** 1/λ = 1.09677583 × 10⁷ × (1 −
 how much shielding does it experience?** The table gives 5.758, and since
 neon has Z = 10 the shielding constant is 10 − 5.758 = 4.242.
 
-**A: why is the second ionization energy of aluminium, 1816 kJ/mol, so
-much larger than the first, 577 kJ/mol?** Aluminium is [Ne]3s²3p¹, so the
+**A: why is the second ionization energy of aluminum, 1816 kJ/mol, so
+much larger than the first, 577 kJ/mol?** Aluminum is [Ne]3s²3p¹, so the
 second electron to go has to come out of the filled 3s subshell much
 closer to the nucleus, with no inner p electron screening it.
 

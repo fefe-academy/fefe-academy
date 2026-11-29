@@ -21,7 +21,7 @@ This lesson is about the gas laws and what they say.
 **And the first thing to know is that you can only vary so much at a
 time.**
 
-**The physical laws describing the behaviour of gases under fixed
+**The physical laws describing the behavior of gases under fixed
 pressure, volume, amount of gas, and absolute temperature conditions are
 called gas laws.**
 
@@ -65,7 +65,7 @@ $$
 syringe with the tip closed and the pressure inside drops, so the
 plunger comes back when you let go. Push it in and the pressure rises.
 The air is not springy in the way rubber is — but in the range you can
-reach with a syringe, the behaviour is the same, and Boyle's law
+reach with a syringe, the behavior is the same, and Boyle's law
 predicts it exactly.**
 
 **And the limit is worth knowing: real gases stop obeying Boyle's law at
@@ -122,7 +122,7 @@ numbers of molecules** — whatever the molecules are like.
 
 **And you can see it with nitrogen dioxide.** **Nitrogen dioxide is
 brown. If you take two flasks of equal volume and double the amount of
-nitrogen dioxide in one of them, the darker one stays darker. The colour
+nitrogen dioxide in one of them, the darker one stays darker. The color
 intensity measures the concentration, and it does not change, because the
 extra gas was made by letting some of it out and the pressure went back
 to the same value.**
@@ -161,7 +161,7 @@ of a gas in a liquid is said to be driven by differences in partial
 pressure (not concentration).**
 
 **And that is why the oxygen in your blood is measured in millimetres of
-mercury and not in moles per litre.** **And in chemistry and
+mercury and not in moles per liter.** **And in chemistry and
 thermodynamics, this concept is generalized to non-ideal gases and
 instead called fugacity. The partial pressure of a real gas is a measure
 of its thermodynamic activity.**

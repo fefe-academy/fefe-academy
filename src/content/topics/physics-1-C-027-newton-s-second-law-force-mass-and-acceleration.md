@@ -56,7 +56,7 @@ mass, so it has a twentieth of the acceleration.
 the most marks in every physics course ever written. If the net force is
 zero, then the acceleration is zero — whatever the object is doing.
 
-An aircraft cruising at nine hundred kilometres an hour has a net force of
+An aircraft cruising at nine hundred kilometers an hour has a net force of
 exactly zero. The engines push forward, and the wings push back just as
 hard. Balanced, so the acceleration is zero, so it goes on at the same
 speed.
@@ -89,11 +89,11 @@ thousand six hundred newtons.
 
 *Step three, substitute:* $3600 / 1200 = 3$.
 
-*Step four, the answer:* three metres per second squared.
+*Step four, the answer:* three meters per second squared.
 
 *Step five, the check:* for every second that goes by, the car's speed
-changes by three metres per second. If it starts at rest, after ten
-seconds it is doing thirty metres per second — about a hundred kilometres
+changes by three meters per second. If it starts at rest, after ten
+seconds it is doing thirty meters per second — about a hundred kilometers
 an hour. That feels about right for a car with that much power.
 
 ## Mass, weight, and the difference

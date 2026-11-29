@@ -49,7 +49,7 @@ out.
 
 **And like ionization energy, this is a gas-phase property.** You cannot
 measure the electron affinity of an atom sitting in a crystal, because its
-energy levels have been changed by contact with its neighbours.
+energy levels have been changed by contact with its neighbors.
 
 ## The trend, and the exceptions worth explaining
 

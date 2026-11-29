@@ -126,7 +126,7 @@ resistance and drag.
 ## The zero, and why it is arbitrary
 
 One detail worth knowing. The zero of gravitational potential energy is
-your choice. You can set it at the ground, or at the centre of the
+your choice. You can set it at the ground, or at the center of the
 Earth, or anywhere.
 
 And that is fine, because **only differences matter.** The potential

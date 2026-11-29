@@ -20,9 +20,9 @@ Two axes. Time across the bottom, distance up the side. And the rule for
 drawing one is simple: every so often, ask where the person is, and plot
 that.
 
-Say you walk at a steady five metres per second. Every second you are
-five metres further on. So the points march up in a straight line: five
-metres at one second, ten at two, fifteen at three.
+Say you walk at a steady five meters per second. Every second you are
+five meters further on. So the points march up in a straight line: five
+meters at one second, ten at two, fifteen at three.
 
 Join those points with a smooth line, and you have the graph of the whole
 journey. And because the speed was constant, the line is straight.
@@ -51,8 +51,8 @@ the run.
 Take the run from one point to another along the bottom, and the rise
 from one point to another up the side. Then divide the rise by the run.
 
-Let's do one. This line goes from the origin up to thirty metres at six
-seconds. The run is six seconds and the rise is thirty metres.
+Let's do one. This line goes from the origin up to thirty meters at six
+seconds. The run is six seconds and the rise is thirty meters.
 
 
 $$

@@ -190,7 +190,7 @@ velocity for deep water waves?** $\sin(19.47°) = 1/3$, and since $v_g =
 v_p/2$ the ratio is 0.5. And the wake geometry involves $v_p/(2v_g)$, which
 gives $1/3$.
 
-**A: what happens to the dispersion of a pulse travelling through glass as
+**A: what happens to the dispersion of a pulse traveling through glass as
 it gets longer?** It spreads more, because the different frequency
 components accumulate more separation over a longer distance.
 

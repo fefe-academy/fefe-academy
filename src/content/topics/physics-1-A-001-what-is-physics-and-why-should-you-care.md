@@ -11,7 +11,7 @@ exerciseSheet: "/exercises/episode-001-what-is-physics-and-why-should-you-care.p
 cover: "What physics is, why it is worth your time, and what you are allowed to expect from the course."
 ---
 Physics is the science of how the universe behaves. It is not a list of
-formulas to memorise; it is a way of finding out what the world does, by
+formulas to memorize; it is a way of finding out what the world does, by
 making a guess and then going and checking it.
 
 That is the whole promise of the course, and this first lesson makes it

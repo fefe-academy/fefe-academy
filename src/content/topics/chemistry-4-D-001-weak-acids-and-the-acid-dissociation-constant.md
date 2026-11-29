@@ -194,7 +194,7 @@ free energy of ionization, compressed onto a scale you can read.
 titration**, although for values of pKa less than about 2 or more than
 about 11, spectrophotometric or NMR measurements may be required.
 
-**And the quantitative behaviour of acids and bases in solution can be
+**And the quantitative behavior of acids and bases in solution can be
 understood only if their pKa values are known.** The pH of a solution can
 be predicted when the analytical concentration and pKa values of all acids
 and bases are known, and conversely the equilibrium concentrations can be

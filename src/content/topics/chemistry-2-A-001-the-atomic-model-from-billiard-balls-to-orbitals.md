@@ -129,7 +129,7 @@ meaning that the 1s, 2s, and 2p subshells are occupied by two, two, and
 six electrons, respectively.**
 
 **And that is a complete description of the atom, in the sense that it
-determines its chemistry.** An atom's chemical behaviour comes from its
+determines its chemistry.** An atom's chemical behavior comes from its
 valence electrons — the ones in the outermost shell — and everything
 below is core.
 

@@ -7,7 +7,7 @@ order: 2
 status: "available"
 video: null
 duration: null
-cover: "Every particle has a wavelength, and for a fast electron it is a hundred picometres across. That single line of algebra gave us electron microscopes."
+cover: "Every particle has a wavelength, and for a fast electron it is a hundred picometers across. That single line of algebra gave us electron microscopes."
 ---
 In 1924 a doctoral student at the University of Paris proposed that
 electrons, and atoms, and everything else, might have a wavelength
@@ -100,7 +100,7 @@ $$
 $$
 
 
-**And that is 100 picometres, which is about the size of an atom.**
+**And that is 100 picometers, which is about the size of an atom.**
 And that is the whole reason electron microscopes work. A light
 microscope is limited by the wavelength of visible light, about 500 nm,
 so it cannot resolve anything smaller than a few hundred nanometres. An
@@ -207,7 +207,7 @@ than some unrelated mathematical construct.
 
 Every particle has a de Broglie wavelength, $\lambda = h/p$, and the
 group velocity of the corresponding wave is the particle's own velocity.
-And because the wavelength of a fast electron is a hundred picometres
+And because the wavelength of a fast electron is a hundred picometers
 or less, electrons diffract and interfere, which is what makes the
 electron microscope possible. And what the interference pattern
 measures is not the path of the particle but the shape of its

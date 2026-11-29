@@ -36,7 +36,7 @@ measuring cylinder.
 **Measuring a mass lost per second.** Carbon dioxide from a marble and
 acid, on a balance, losing mass as the gas escapes.
 
-**Timing a colour change.** The iodine clock, where a starch turns blue
+**Timing a color change.** The iodine clock, where a starch turns blue
 the moment the thiosulfate is used up.
 
 And **for most reactions, the rate decreases as the reaction proceeds**,
@@ -141,7 +141,7 @@ leave the rest of the cell alone.
 
 **Catalytic converters in cars.** The exhaust contains carbon monoxide,
 nitrogen oxides and unburned hydrocarbons. **Platinum, palladium and
-rhodium catalyse their conversion into carbon dioxide, nitrogen and
+rhodium catalyze their conversion into carbon dioxide, nitrogen and
 water**, which are far less harmful.
 
 **The iron in the Haber process.** **And the specific details of the Haber process are a good illustration:** finely divided iron is used because it has a large surface area, and the conditions are a high pressure of about 200 atmospheres, a temperature of about 450 °C, and a continuously removed product — because the equilibrium is not infinite.

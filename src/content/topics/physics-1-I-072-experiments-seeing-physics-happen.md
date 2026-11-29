@@ -55,7 +55,7 @@ measure. And this is where the good experiments are won.
 stated. Two or three significant figures is usually right. More digits
 than your instrument can justify is not precision, it is decoration.
 
-**Step six: analyse.** Graphs are better than tables of numbers, because
+**Step six: analyze.** Graphs are better than tables of numbers, because
 a graph shows you the shape of the relationship and lets you read off
 values you never measured.
 

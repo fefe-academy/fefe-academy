@@ -108,7 +108,7 @@ so it cannot build up enough to discharge through the aircraft.
 And one thing worth knowing, because it is a genuine risk.
 
 **Flammable atmospheres.** In a fuel tanker, a static charge igniting
-vapour is a serious hazard. That is why tanker trucks have bonding
+vapor is a serious hazard. That is why tanker trucks have bonding
 cables — a thin copper wire connecting the tanker to the ground, so
 charge cannot build up as it moves.
 

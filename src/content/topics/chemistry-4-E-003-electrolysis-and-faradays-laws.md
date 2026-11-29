@@ -10,7 +10,7 @@ duration: null
 cover: "Push a current through a solution and you can make a metal, a gas, or a bleach. How much you get depends on one number: the charge."
 ---
 Every industrial metal that does not come out of the ground as a metal
-came out of an electrolytic cell. Aluminium, copper, zinc, silver, gold.
+came out of an electrolytic cell. Aluminum, copper, zinc, silver, gold.
 
 And the rule that tells you how much you get is 190 years old and still
 exact.
@@ -37,12 +37,12 @@ bubbles.**
 **And then Davy used the technique to discover elements.** In 1808,
 potassium, sodium, barium, calcium and magnesium were discovered by Humphry
 Davy using electrolysis, and in 1886 Ferdinand Moissan produced fluorine
-by electrolysing anhydrous hydrogen fluoride.
+by electrolyzing anhydrous hydrogen fluoride.
 
 **And the modern industrial version came in 1886**, when Charles Martin Hall
 and Paul Héroult both filed for American patents for the electrolysis of
-aluminium, and the result was the Hall–Héroult process, which dropped the
-price of aluminium from four dollars to thirty cents per pound.
+aluminum, and the result was the Hall–Héroult process, which dropped the
+price of aluminum from four dollars to thirty cents per pound.
 
 **And the components are always the same.** Electrolysis is the passing of
 a direct electric current through an electrolyte which is producing
@@ -212,7 +212,7 @@ per oxygen molecule, so $n(O_2) = 0.0140$ mol.
 weights?** Because the charge is shared between the ions, and the valency
 decides how many electrons each ion needs.
 
-**A: an aqueous solution of copper sulfate is electrolysed with platinum
+**A: an aqueous solution of copper sulfate is electrolyzed with platinum
 electrodes. Which electrode dissolves?** The anode, because the copper
 deposited on the cathode comes from the anode going into solution.
 

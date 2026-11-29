@@ -103,7 +103,7 @@ forward.
 molecules.
 
 And the Haber process — making ammonia from nitrogen and hydrogen — uses
-all of this: high pressure to favour the products, a catalyst to speed
+all of this: high pressure to favor the products, a catalyst to speed
 the reaction, and continuous removal of the ammonia to push the
 equilibrium further forward.
 

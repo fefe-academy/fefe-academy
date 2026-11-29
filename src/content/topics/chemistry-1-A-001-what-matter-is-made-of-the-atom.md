@@ -15,7 +15,7 @@ smaller in volume than the whole thing, surrounded by a cloud of
 electrons.
 
 That is where this course starts. Not with a list of substances to
-memorise, but with what matter actually is.
+memorize, but with what matter actually is.
 
 ## Atoms
 
@@ -39,7 +39,7 @@ changes what an element *is*.
 And here is the scale, because it is genuinely hard to hold in your head.
 
 **Atoms are typically around 100 picometers across** — a picometer is a
-trillionth of a metre.
+trillionth of a meter.
 
 **A human hair is about a million carbon atoms wide.**
 
@@ -48,7 +48,7 @@ means humans cannot see atoms with conventional microscopes at all. A
 microscope resolves by wavelength, and visible light cannot resolve
 anything that small.
 
-They are so small that **accurately predicting their behaviour using
+They are so small that **accurately predicting their behavior using
 classical physics is not possible due to quantum effects.** The electron
 is not a little ball on a track. It is a probability distribution, and
 most of this course exists because that is true.
@@ -60,7 +60,7 @@ most of this course exists because that is true.
 Everything else — all the electrons, all the space between them — is
 almost nothing by weight.
 
-Think of a stadium. If the nucleus were a pea at the centre, the
+Think of a stadium. If the nucleus were a pea at the center, the
 electrons would be scattered somewhere in the upper tiers. And the pea
 would weigh more than everything in the stadium put together.
 

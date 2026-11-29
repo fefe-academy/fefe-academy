@@ -42,7 +42,7 @@ the formula.
 
 **London dispersion forces.** Present in every atom and molecule.
 **Temporary unevenness in the electron distribution creates an
-instantaneous dipole that attracts a neighbouring instantaneous dipole.**
+instantaneous dipole that attracts a neighboring instantaneous dipole.**
 Always present.
 
 **Permanent dipoles.** A molecule with a permanent dipole — a polar

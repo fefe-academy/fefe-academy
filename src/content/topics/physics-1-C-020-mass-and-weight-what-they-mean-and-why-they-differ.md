@@ -32,7 +32,7 @@ Weight is a different thing entirely. Weight is **the force of gravity
 acting on an object** — and it is measured in newtons.
 
 And a force is something that can change motion, or change shape. So
-weight is a force, pulling your suitcase down towards the centre of the
+weight is a force, pulling your suitcase down towards the center of the
 Earth.
 
 And here is the key difference. Weight is not a property of the object on
@@ -79,7 +79,7 @@ And that is also why heavy and big get confused. A foam armchair is
 enormous and weighs almost nothing. A steel ball is tiny and heavy. Mass
 is not size. Weight is not size either.
 
-## The two side by side, and travelling
+## The two side by side, and traveling
 
 **Mass:** constant. Wherever you go and whatever you do — sixty kilograms.
 It is the amount of stuff.

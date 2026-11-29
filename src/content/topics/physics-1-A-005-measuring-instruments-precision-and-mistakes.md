@@ -26,7 +26,7 @@ Length, you measure with a ruler. Mass, with a balance. Time, with a
 stopwatch. Temperature, with a thermometer.
 
 And every instrument has a smallest step it can show. That is called its
-**least count**. A metre rule has millimetre divisions, so its least
+**least count**. A meter rule has millimetre divisions, so its least
 count is one millimetre. A micrometer screw gauge goes down to a
 hundredth of a millimetre.
 
@@ -93,7 +93,7 @@ the liquid surface appears higher than it really is. From the side, it is
 true. This mistake has a name: parallax.
 
 And for a liquid, read the bottom of the meniscus, that little curve
-where the liquid climbs up the glass. At eye level, the centre of that
+where the liquid climbs up the glass. At eye level, the center of that
 curve is your reading.
 
 Second habit: **report one more digit than you are sure of**. If your
@@ -114,7 +114,7 @@ from a millimetre ruler, you have not measured better. You have made up
 two digits.
 
 So the honest way to write it is one hundred and fourteen millimetres, or
-eleven point four centimetres, and to say which instrument you used.
+eleven point four centimeters, and to say which instrument you used.
 
 ## Reporting a measurement
 

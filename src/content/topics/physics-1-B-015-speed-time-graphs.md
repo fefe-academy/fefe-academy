@@ -22,7 +22,7 @@ Two axes again. Time across the bottom, speed up the side. And the shape
 tells you what is happening, instantly.
 
 **A flat line up high** means the speed is constant, and constant at a
-high value. A steady thirty metres per second for the whole journey.
+high value. A steady thirty meters per second for the whole journey.
 
 **A line sloping upwards** means the speed is increasing, and the slope
 is the acceleration.
@@ -37,9 +37,9 @@ acceleration. Two different things, read off the same picture.
 
 Same idea as before: rise over run.
 
-Here is a car accelerating from rest to twenty metres per second in four
+Here is a car accelerating from rest to twenty meters per second in four
 seconds. The line goes from zero up to twenty, over four seconds. The
-rise is twenty metres per second. The run is four seconds.
+rise is twenty meters per second. The run is four seconds.
 
 
 $$
@@ -50,8 +50,8 @@ $$
 That is the acceleration.
 
 And a downward slope gives a negative number. This train slows from
-thirty metres per second to ten over eight seconds. The gradient is minus
-twenty over eight, which is minus two and a half metres per second
+thirty meters per second to ten over eight seconds. The gradient is minus
+twenty over eight, which is minus two and a half meters per second
 squared. The negative sign says it is slowing down.
 
 ## The area under the line
@@ -60,12 +60,12 @@ Now the surprising part. **The area under the speed–time graph is the
 distance travelled.**
 
 Here is why it works. Imagine the journey is one second long and you are
-doing ten metres per second. The distance is ten metres. On the graph that
+doing ten meters per second. The distance is ten meters. On the graph that
 is a rectangle one second wide and ten high — and the area of that
 rectangle is ten. Same number.
 
 So the area under the line gives you the distance, as long as your axes
-are in seconds and metres per second.
+are in seconds and meters per second.
 
 And when the speed is changing, the area is a triangle or a trapezium
 instead of a rectangle. The area of a triangle is half the base times the
@@ -73,18 +73,18 @@ height.
 
 ## A full journey
 
-A car accelerates from rest at five metres per second squared for four
-seconds, then holds a steady twenty metres per second for ten seconds.
+A car accelerates from rest at five meters per second squared for four
+seconds, then holds a steady twenty meters per second for ten seconds.
 
-**First part.** The line goes up to twenty metres per second over four
+**First part.** The line goes up to twenty meters per second over four
 seconds. The area under it is a triangle: half of four times twenty,
-which is forty metres.
+which is forty meters.
 
 **Second part.** A rectangle, ten seconds wide and twenty high. Its area
-is two hundred metres.
+is two hundred meters.
 
-Total distance: two hundred and forty metres. And the gradient of the
-first part is twenty divided by four, which is five metres per second
+Total distance: two hundred and forty meters. And the gradient of the
+first part is twenty divided by four, which is five meters per second
 squared — the acceleration, exactly as we said.
 
 ## The same journey, two ways
@@ -110,16 +110,16 @@ sloping down means slowing down.
 ## Your turn
 
 A lorry accelerates from rest for six seconds, then brakes to a stop over
-four seconds. Its top speed is twelve metres per second. What distance
+four seconds. Its top speed is twelve meters per second. What distance
 does it travel?
 
 *Step one, the shape:* a triangle going up over six seconds, then a
 triangle coming down over four.
 
 *Step two, the first area:* half of six times twelve, which is thirty-six
-metres.
+meters.
 
 *Step three, the second:* half of four times twelve, which is
-twenty-four metres.
+twenty-four meters.
 
-Total: sixty metres.
+Total: sixty meters.

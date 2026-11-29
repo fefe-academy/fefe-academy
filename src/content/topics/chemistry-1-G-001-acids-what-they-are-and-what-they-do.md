@@ -102,7 +102,7 @@ because it means "acid" and "corrosive" are not the same thing.
 
 **Hydrochloric acid** — a solution of hydrogen chloride. **Found in gastric
 acid in the stomach, where it activates digestive enzymes.** The
-stomach makes about 2 litres of it a day, at pH 1.5 to 3.5, and it is
+stomach makes about 2 liters of it a day, at pH 1.5 to 3.5, and it is
 strong enough to dissolve metal.
 
 **Acetic acid** — vinegar is a dilute aqueous solution of it. It is a
@@ -148,11 +148,11 @@ in water.
 
 **And the strength of an acid is not the same as its concentration.**
 Concentration is how much you have dissolved; strength is how completely
-it ionises when you do.
+it ionizes when you do.
 
 **And strength matters because of the pH.** The pH of a strong acid
 depends on its concentration. The pH of a weak acid does not, because it
-is the ionisation that sets it.
+is the ionization that sets it.
 
 ## Your turn
 
@@ -168,7 +168,7 @@ secreted in a way that keeps it away from the stomach wall until it is
 needed, and the cells are protected by a layer of mucus and bicarbonate.
 
 **A: why is ethanoic acid safer than hydrochloric acid?** Because it is
-weak — it only partly ionises, so it is a gentler acid, and it is not
+weak — it only partly ionizes, so it is a gentler acid, and it is not
 corrosive in the same way.
 
 ## What to take away
@@ -176,7 +176,7 @@ corrosive in the same way.
 An acid is a proton donor in the Brønsted–Lowry sense, which is the most
 useful, and an electron pair acceptor in the Lewis sense, which is the
 most general and covers metal complexes. Acids come in strong and weak
-varieties, which is about how completely they ionise and not how
+varieties, which is about how completely they ionize and not how
 concentrated they are. And the four reactions they do — with metals,
 carbonates, oxides and bases — are the core of most of practical
 chemistry.

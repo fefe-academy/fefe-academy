@@ -184,7 +184,7 @@ at the same temperature of 300 K. The ratio of the rates is:
 
 
 $$
-\frac{k_{catalysed}}{k_{uncatalysed}} = e^{(E_a - E_a')/RT} = e^{(46418 - 20000)/(8.314 \times 300)} = e^{10.60}
+\frac{k_{catalysed}}{k_{uncatalyzed}} = e^{(E_a - E_a')/RT} = e^{(46418 - 20000)/(8.314 \times 300)} = e^{10.60}
 $$
 
 

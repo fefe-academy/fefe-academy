@@ -36,7 +36,7 @@ And the most startling consequence, which Newton checked himself: **the
 gravity of the Earth on the Moon is the same law as the gravity of the
 Earth on an apple.**
 
-The Moon is about 384,000 kilometres away, and the apple is in your hand.
+The Moon is about 384,000 kilometers away, and the apple is in your hand.
 The force is fantastically different in size. But it is the *same law*,
 and the same constant.
 

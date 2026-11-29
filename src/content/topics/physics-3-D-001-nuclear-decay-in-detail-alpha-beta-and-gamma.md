@@ -44,7 +44,7 @@ state by emitting a gamma ray photon, in a process called gamma decay.**
 **And an alpha particle is a helium-4 nucleus: two protons and two
 neutrons, with a charge of +2e.** **Alpha particles have a typical
 kinetic energy of 5 MeV, and they do not travel far: they are stopped
-by a sheet of paper or a few centimetres of air.**
+by a sheet of paper or a few centimeters of air.**
 
 **And the mechanism is quantum tunneling.** The alpha particle is
 confined inside the nucleus by a barrier it does not have the energy to
@@ -66,9 +66,9 @@ a daughter is a different chemical element.**
 **And beta decay is where the weak force shows up, and it is the most
 subtle of the four.**
 
-**And the mechanism is a quark changing its flavour.** **Nucleons are
+**And the mechanism is a quark changing its flavor.** **Nucleons are
 composed of up quarks and down quarks, and the weak force allows a quark
-to change its flavour by means of a virtual W boson leading to creation
+to change its flavor by means of a virtual W boson leading to creation
 of an electron/antineutrino or positron/neutrino pair.** **For example,
 a neutron, composed of two down quarks and an up quark, decays to a
 proton composed of a down quark and two up quarks.**

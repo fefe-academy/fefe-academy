@@ -24,7 +24,7 @@ And here is the honest list.
 laboratory accidents requires great care and constant vigilance.**
 
 **Examples of risk factors include high voltages, high and low pressures
-and temperatures, corrosive and toxic chemicals and chemical vapours,
+and temperatures, corrosive and toxic chemicals and chemical vapors,
 radiation, fire, explosions, and biohazards including infective organisms
 and their toxins.**
 
@@ -54,7 +54,7 @@ equipment**, and **the use of the buddy system for particularly risky
 operations.**
 
 **And notice which of those is a piece of equipment.** Three of the four
-are behaviour. **The equipment is the easy part; the discipline is the
+are behavior. **The equipment is the easy part; the discipline is the
 part that keeps people alive.**
 
 **And in many countries, laboratory work is subject to health and safety
@@ -152,7 +152,7 @@ comes on the second.
 
 **A: why do you work at the sash of a fume cupboard?** Because the air
 is drawn in at the front and out through the top, so your face is not
-in the draught of air carrying the vapour.
+in the draught of air carrying the vapor.
 
 **A: why is a small spill the person who made it?** Because it is at its
 worst immediately, and because they know what it is.
@@ -163,7 +163,7 @@ for the film left in the bore.
 
 ## What to take away
 
-The risks are real and they are ordinary: corrosives, toxic vapours,
+The risks are real and they are ordinary: corrosives, toxic vapors,
 fire, and the chemicals that do not hurt until the second time. The
 protections are training, reviewed procedures, protective equipment and
 working with a partner. And in an emergency the answers are simple:

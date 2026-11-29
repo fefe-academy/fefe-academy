@@ -63,7 +63,7 @@ resistance. The pull downwards wins, and the ball speeds up.
 But as it gets faster, it pushes more air, so the resistance gets bigger.
 
 Eventually the two forces become exactly equal. The pull down is
-cancelled by the push up. And once the forces balance, the object stops
+canceled by the push up. And once the forces balance, the object stops
 speeding up. It falls at a steady speed from then on.
 
 ## Terminal velocity

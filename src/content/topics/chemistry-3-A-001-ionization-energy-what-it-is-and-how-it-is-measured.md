@@ -66,13 +66,13 @@ X²⁺, and the third is for X²⁺ to X³⁺.
 
 **And these numbers are not similar, and the way they differ is one of the
 most informative facts in the table.** Here are the first four ionization
-energies of sodium, magnesium and aluminium, in kJ/mol:
+energies of sodium, magnesium and aluminum, in kJ/mol:
 
 | Element | 1st | 2nd | 3rd | 4th |
 |---|---|---|---|---|
 | Sodium | 496 | 4560 | — | — |
 | Magnesium | 738 | 1450 | 7730 | — |
-| Aluminium | 577 | 1816 | 2881 | 11600 |
+| Aluminum | 577 | 1816 | 2881 | 11600 |
 
 **And look at magnesium.** The first two ionizations cost 738 and 1450
 kJ/mol, and then the third one costs 7730 kJ/mol, which is more than five

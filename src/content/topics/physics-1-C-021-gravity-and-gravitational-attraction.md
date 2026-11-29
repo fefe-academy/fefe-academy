@@ -10,7 +10,7 @@ duration: null
 exerciseSheet: "/exercises/episode-021-gravity-and-gravitational-attraction.pdf"
 cover: "The rule that governs every pull in the universe, why everything falls down, and how it was first measured."
 ---
-Put two heavy steel balls on a table, a few centimetres apart, and roll one
+Put two heavy steel balls on a table, a few centimeters apart, and roll one
 gently towards the other. Now watch. As it gets close, the second ball
 starts to move — before the first one has ever touched it.
 
@@ -49,7 +49,7 @@ tiny — but it is not zero, and it is exactly the same size.
 
 So the Earth moves towards the apple, just very slightly. And the apple
 moves towards the Earth a lot — because we are close to the surface and
-an enormous distance from the Earth's centre.
+an enormous distance from the Earth's center.
 
 The rule is symmetrical. **The bigger mass pulls harder — and the bigger
 mass moves less.**
@@ -78,7 +78,7 @@ Here is a thought experiment for later. If you found a planet ten times
 the radius of the Earth, would you weigh more, or less?
 
 It is not as obvious as it looks. A bigger planet has far more mass,
-which pulls harder. But its centre is much further away, which pulls
+which pulls harder. But its center is much further away, which pulls
 weaker. Those two effects push in opposite directions.
 
 Which one wins depends on what the planet is made of, and on how it was
@@ -103,7 +103,7 @@ smaller — four ninths of what it was.
 
 **D: you swap a small planet for one of ten times the mass but the same
 radius.** Stronger — ten times the mass at the same radius means ten
-times the pull, because the distance to the centre has not changed.
+times the pull, because the distance to the center has not changed.
 
 ## What to take away
 

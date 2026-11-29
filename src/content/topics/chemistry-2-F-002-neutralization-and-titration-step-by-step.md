@@ -55,7 +55,7 @@ one in soil chemistry.
 
 **And the technique is called volumetric analysis**, and the word
 "titration" comes from the French word tiltre, meaning the proportion
-of gold or silver in coins. Joseph Louis Gay-Lussac first used titre as
+of gold or silver in coins. Joseph Louis Gay-Lussac first used titer as
 a verb, to determine the concentration of a sample, in 1828.
 
 **And the hardware is a burette, a graduated tube with a tap at the bottom,
@@ -122,7 +122,7 @@ titrated with 0.100 mol/dm³ hydrochloric acid, and the endpoint is
 reached after 23.45 cm³ of acid has been added.**
 
 **And step one is the moles of base, and the volume has to be in
-litres.** Concentrations are in mol/dm³, so:
+liters.** Concentrations are in mol/dm³, so:
 
 
 $$

@@ -41,7 +41,7 @@ so there is an acceleration.
 
 And where does that acceleration come from? **From the lean.** The
 cyclist leans inwards so that the resultant of the two forces on them —
-weight down, and the road's push up — points towards the centre of the
+weight down, and the road's push up — points towards the center of the
 corner.
 
 That road push is at an angle because the cyclist is tilted. That tilted
@@ -97,9 +97,9 @@ Third law, in the air.
 
 And a car crash is where all of this becomes very clear.
 
-Your body is travelling at thirteen metres per second. The car comes to a
+Your body is traveling at thirteen meters per second. The car comes to a
 stop in a fraction of a second. **Your body does not.** It keeps going,
-at thirteen metres per second, until the seatbelt, the airbag or the
+at thirteen meters per second, until the seatbelt, the airbag or the
 dashboard stops it.
 
 And that is a force acting on you — a large one, over a very short

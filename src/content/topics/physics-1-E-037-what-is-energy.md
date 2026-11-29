@@ -37,10 +37,10 @@ can change form — and it always does — but the total never changes.
 ## The unit
 
 The SI unit is the **joule**, written J. One joule is one newton acting
-through one metre, so it is the same unit as work.
+through one meter, so it is the same unit as work.
 
 It is a small unit. One joule is enough to lift a small apple about a
-metre off the ground. A human being uses roughly a thousand joules every
+meter off the ground. A human being uses roughly a thousand joules every
 second just to stay alive and upright. A lit light bulb uses about sixty
 watts, which means sixty joules of energy every second.
 

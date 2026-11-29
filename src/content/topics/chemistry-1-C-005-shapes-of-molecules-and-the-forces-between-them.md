@@ -100,12 +100,12 @@ despite having polar bonds.
 cancel. H₂O, NH₃, SO₂, OF₂.
 
 **And the rule of thumb: if the molecule has identical atoms around the
-centre and a symmetric shape, it is non-polar; if it is lopsided, it is
+center and a symmetric shape, it is non-polar; if it is lopsided, it is
 polar.**
 
 ## Why it matters
 
-And here is the payoff, because shape decides behaviour.
+And here is the payoff, because shape decides behavior.
 
 **Polarity decides solubility.** "Like dissolves like." A polar
 molecule dissolves in a polar solvent; a non-polar molecule dissolves in
@@ -140,9 +140,9 @@ liquid, so it does not dissolve in oil either.
 
 **A: what shape is PCl₅?** Trigonal bipyramidal. Five regions.
 
-**A: why is iodine a violet vapour rather than a colourless one?** The
+**A: why is iodine a violet vapor rather than a colourless one?** The
 iodine molecules absorb visible light and re-emit it, and the violet
-colour comes from the light that survives the absorption.
+color comes from the light that survives the absorption.
 
 ## What to take away
 

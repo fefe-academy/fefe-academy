@@ -119,7 +119,7 @@ disruptive than building a new power station. Efficient motors, LED
 lighting, and vehicles that do not need so much energy to move are all
 ways of meeting the same demand with less.
 
-Most analyses of the energy transition conclude that the three levers —
+Most analyzes of the energy transition conclude that the three levers —
 **use less, waste less, generate clean** — have to be pulled together.
 Any one of them alone is not enough.
 

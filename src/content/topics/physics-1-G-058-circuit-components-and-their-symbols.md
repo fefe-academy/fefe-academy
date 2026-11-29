@@ -7,7 +7,7 @@ order: 58
 status: "available"
 video: null
 duration: null
-cover: "The components every circuit is built from, what each one does, and the symbols that let a diagram say it in a square centimetre."
+cover: "The components every circuit is built from, what each one does, and the symbols that let a diagram say it in a square centimeter."
 ---
 Every circuit you will ever meet is built from a handful of components.
 A battery, some wires, a switch, a lamp or a resistor. Learn these and

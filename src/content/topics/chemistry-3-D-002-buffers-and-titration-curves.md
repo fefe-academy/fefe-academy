@@ -152,7 +152,7 @@ $$
 
 
 **And now look at what has happened: 0.0100 mol of strong acid was added
-to a whole litre, and the pH moved by five hundredths of a unit.** Without
+to a whole liter, and the pH moved by five hundredths of a unit.** Without
 the buffer, 0.0100 mol of HCl in 1.00 dm³ would have driven the pH to 2.00.
 **The buffer has absorbed the acid and given up five hundredths of a pH
 unit instead of two units.**
@@ -299,7 +299,7 @@ so pH = 4.76 + log(0.150/0.250) = 4.76 − 0.222 = 4.54.
 
 **A: what is the pH at the equivalence point of 25.0 cm³ of 0.100 mol
 dm⁻³ acetic acid with 0.100 mol dm⁻³ sodium hydroxide?** 8.73, because
-the acetate at 0.0500 mol dm⁻³ hydrolyses to give [OH⁻] = 5.34×10⁻⁶.
+the acetate at 0.0500 mol dm⁻³ hydrolyzes to give [OH⁻] = 5.34×10⁻⁶.
 
 **A: why is a pH meter better than an indicator for a weak acid titrated
 with a weak base?** Because the curve is very irregular and there is no

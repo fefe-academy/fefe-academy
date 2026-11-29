@@ -10,9 +10,9 @@ duration: null
 exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"
 cover: "The seven base units, the metric prefix ladder, and how to convert between them without a calculator."
 ---
-Two numbers. One thousand millimetres. And one metre. Which is longer?
+Two numbers. One thousand millimetres. And one meter. Which is longer?
 
-They are exactly the same. One metre is one thousand millimetres. The
+They are exactly the same. One meter is one thousand millimetres. The
 digits did not change at all. Only the unit did.
 
 And here is what makes this easy. Every prefix in the metric system is a
@@ -21,7 +21,7 @@ is not arithmetic; it is moving a decimal point.
 
 ## The seven base units
 
-The metre, m. The kilogram, kg. The second, s. The kelvin, K. The
+The meter, m. The kilogram, kg. The second, s. The kelvin, K. The
 ampere, A. The mole, mol. And the candela, cd.
 
 Look closely at the symbols. A unit symbol is one letter, or two, and it
@@ -40,30 +40,30 @@ it. Every step is a factor of ten.
 
 | prefix | factor | example |
 |---|---|---|
-| kilo | $10^3$ | kilometre |
+| kilo | $10^3$ | kilometer |
 | mega | $10^6$ | megametre |
 | giga | $10^9$ | gigametre |
-| tera | $10^{12}$ | terametre |
-| peta | $10^{15}$ | petametre |
-| exa | $10^{18}$ | exametre |
+| tera | $10^{12}$ | terameter |
+| peta | $10^{15}$ | petameter |
+| exa | $10^{18}$ | exameter |
 | deci | $10^{-1}$ | decimetre |
-| centi | $10^{-2}$ | centimetre |
+| centi | $10^{-2}$ | centimeter |
 | milli | $10^{-3}$ | millimetre |
-| micro | $10^{-6}$ | micrometre |
+| micro | $10^{-6}$ | micrometer |
 | nano | $10^{-9}$ | nanometre |
-| pico | $10^{-12}$ | picometre |
+| pico | $10^{-12}$ | picometer |
 
 Here is the trick that makes it stick. The prefix tells you how many
 places to move the decimal point. Kilo is three, so three places. Milli
 is minus three, so three places the other way. That is the whole rule.
 
-Two point five kilometres. Kilo is three places. So it is two point five
-thousand metres. Two thousand five hundred metres.
+Two point five kilometers. Kilo is three places. So it is two point five
+thousand meters. Two thousand five hundred meters.
 
-Let's do a proper one. Convert two and a half kilometres into metres.
+Let's do a proper one. Convert two and a half kilometers into meters.
 
-One kilometre is one thousand metres, because kilo means a thousand. So
-two and a half kilometres is two and a half thousand metres. Two thousand
+One kilometer is one thousand meters, because kilo means a thousand. So
+two and a half kilometers is two and a half thousand meters. Two thousand
 five hundred.
 
 Now try one that is less tidy. Three point two hours into seconds. There
@@ -80,12 +80,12 @@ point two hours. That is right.
 
 Not everything is a power of ten.
 
-One litre is one thousand cubic centimetres. That is because a litre is a
-cubic decimetre, and a decimetre is ten centimetres on each edge, so it
+One liter is one thousand cubic centimeters. That is because a liter is a
+cubic decimetre, and a decimetre is ten centimeters on each edge, so it
 is ten times ten times ten small cubes. A thousand of them fit.
 
-So one and a half litres is one and a half thousand cubic centimetres. One
-thousand five hundred centimetres cubed.
+So one and a half liters is one and a half thousand cubic centimeters. One
+thousand five hundred centimeters cubed.
 
 And a minute is sixty seconds, because that is how the clock was built.
 Twenty-four hours to a day, sixty minutes to an hour, sixty seconds to a
@@ -97,21 +97,21 @@ your head.
 
 ## A chain, which is where conversions get fun
 
-A car is doing thirty metres per second. What is that in kilometres per
+A car is doing thirty meters per second. What is that in kilometers per
 hour?
 
-**Step one.** The metres have to become kilometres, so divide by a
-thousand. Thirty metres per second is zero point zero three kilometres
+**Step one.** The meters have to become kilometers, so divide by a
+thousand. Thirty meters per second is zero point zero three kilometers
 per second.
 
 **Step two.** Now the seconds have to become hours, so multiply by three
 thousand six hundred. Zero point zero three times three thousand six
 hundred is one hundred and eight.
 
-So the car is doing one hundred and eight kilometres per hour.
+So the car is doing one hundred and eight kilometers per hour.
 
-Check it. One hundred and eight kilometres per hour is about sixty-seven
-miles an hour, which is a motorway speed. For a car doing thirty metres
+Check it. One hundred and eight kilometers per hour is about sixty-seven
+miles an hour, which is a motorway speed. For a car doing thirty meters
 per second, that feels exactly right.
 
 Two habits stop this going wrong. **Convert before you calculate**, not
@@ -124,8 +124,8 @@ which quantity you are converting.
 millisecond is not a shorter second. It is a smaller unit of time.
 
 **Converting after you calculate.** If you divide a hundred and twenty by
-ten, get twelve, and only then decide the units were kilometres and
-metres per second, you have no idea whether the answer is twelve or
+ten, get twelve, and only then decide the units were kilometers and
+meters per second, you have no idea whether the answer is twelve or
 twelve thousand. Convert first.
 
 **Thinking a number tells you how big it is.** Eight seconds is a short
@@ -136,5 +136,5 @@ tonnes is heavier than most ships. The unit decides what a number means.
 
 The seven base units and their symbols. Prefixes are powers of ten, and
 the prefix tells you how many places to move the decimal point. Not
-everything is a power of ten, so learn the litre and the minute. And
+everything is a power of ten, so learn the liter and the minute. And
 convert before you calculate.

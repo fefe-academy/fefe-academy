@@ -20,7 +20,7 @@ This lesson is about what decides.
 It comes straight back to the atomic model from the first lesson of this
 unit.
 
-**A conductor has delocalised electrons** — outer electrons that are free
+**A conductor has delocalized electrons** — outer electrons that are free
 to move through the material. **An insulator has none**; every electron
 is bound to its own atom.
 
@@ -30,7 +30,7 @@ That is the whole rule. Everything else is detail.
 
 Metals conduct, and they conduct well.
 
-**Why.** In a metal, the outer electrons are delocalised. The atoms have
+**Why.** In a metal, the outer electrons are delocalized. The atoms have
 lost them into a shared sea — which is why metals are actually a lattice
 of positive ions in a cloud of electrons, not atoms.
 
@@ -40,7 +40,7 @@ whole length of the metal.
 
 **Copper, silver and gold** are the best conductors. Copper is used for
 wiring because it is nearly as good as silver and a great deal cheaper.
-Aluminium is used for overhead power lines for the same reason: it is
+Aluminum is used for overhead power lines for the same reason: it is
 light, and the weight of the cable matters over long spans.
 
 And **why are metals good at carrying heat too?** The same free electrons
@@ -111,7 +111,7 @@ how a defibrillator works — both send current through you, and both
 depend on you being conductive enough for the current to arrive.
 
 **Air** normally does not conduct. But when the field is strong enough,
-the molecules in the air ionise and it becomes a conductor — and that is
+the molecules in the air ionize and it becomes a conductor — and that is
 a spark. And that is lightning. The same threshold is what a lightning
 rod is designed to reach deliberately, and bleed off.
 
@@ -137,8 +137,8 @@ the comb.
 
 ## What to take away
 
-Conductors have delocalised electrons and insulators have none.
+Conductors have delocalized electrons and insulators have none.
 Semiconductors can be doped to control their conductivity, and that is
 what every transistor is. And in practice the boundary is not clean:
 water conducts because of its dissolved salts, and air conducts once the
-field is strong enough to ionise it.
+field is strong enough to ionize it.

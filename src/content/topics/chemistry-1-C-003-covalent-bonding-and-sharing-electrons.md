@@ -102,7 +102,7 @@ the interesting shapes come from.
 
 **Methane, CH₄.** Four bonding pairs, no lone pairs, tetrahedral. Every
 H–C–H angle is 109.5°. And it is the same shape as the carbon atom's
-neighbours in diamond, which is why diamond is the hardest substance
+neighbors in diamond, which is why diamond is the hardest substance
 there is.
 
 **Water, H₂O.** Two bonding pairs and two lone pairs on the oxygen. Four

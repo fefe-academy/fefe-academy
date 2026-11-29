@@ -21,8 +21,8 @@ numbers actually matter.
 
 ## The two halves
 
-You are driving along the road at thirty-six kilometres per hour, which is
-ten metres per second. Something happens ahead of you. You see it — and
+You are driving along the road at thirty-six kilometers per hour, which is
+ten meters per second. Something happens ahead of you. You see it — and
 then you stop.
 
 The distance your car travels between those two moments is the stopping
@@ -42,10 +42,10 @@ important part: the two parts do not grow in the same way at all.
 This one is easy. It is your speed multiplied by your **reaction time** —
 the seconds between seeing something and doing something about it.
 
-At thirty-six kilometres per hour — ten metres per second — a reaction
-time of one second gives a thinking distance of ten metres. At
-seventy-two kilometres per hour, that same second of reaction carries you
-twenty metres.
+At thirty-six kilometers per hour — ten meters per second — a reaction
+time of one second gives a thinking distance of ten meters. At
+seventy-two kilometers per hour, that same second of reaction carries you
+twenty meters.
 
 So the thinking distance grows in direct proportion to speed. Double the
 speed, double the thinking distance.
@@ -66,25 +66,25 @@ control, and the part most people get wrong.
 And here is the surprise: it does not grow in direct proportion to speed.
 **It grows much, much faster.**
 
-Let's use the graph from the last lesson. A car doing ten metres per
-second brakes at five metres per second squared. On the speed–time graph,
+Let's use the graph from the last lesson. A car doing ten meters per
+second brakes at five meters per second squared. On the speed–time graph,
 the speed falls from ten to zero as a straight line — and it takes two
 seconds to do that.
 
 The braking distance is the area under that triangle. Half of two times
-ten, which is ten metres.
+ten, which is ten meters.
 
-Now the same car doing twenty metres per second. It takes four seconds to
+Now the same car doing twenty meters per second. It takes four seconds to
 stop — twice as long. And the triangle is twice as tall as well. So the
 area is four times bigger: half of four times twenty, which is forty
-metres.
+meters.
 
 ## Putting the halves together
 
-Double the speed. The thinking distance doubles, from ten metres to
-twenty. The braking distance quadruples, from ten metres to forty.
+Double the speed. The thinking distance doubles, from ten meters to
+twenty. The braking distance quadruples, from ten meters to forty.
 
-So the total stopping distance goes from twenty metres to sixty metres.
+So the total stopping distance goes from twenty meters to sixty meters.
 Three times as far, for twice the speed. And that is not a special rule —
 it is just the arithmetic of a triangle, twice as tall and twice as wide.
 
@@ -104,7 +104,7 @@ Code says it can double. The maths has not changed — what changed is how
 hard the road can push back on the tyres.
 
 And the same thing happens on foot. A sprinter pushes hard off the blocks,
-and covers their first few metres faster than they cover their last few —
+and covers their first few meters faster than they cover their last few —
 the acceleration is biggest right at the start, and then falls away as they
 approach their top speed. We are going to look properly at friction in a
 later lesson. For now, the takeaway: grip is a resource, and on a slippery
@@ -125,14 +125,14 @@ suggestion.
 
 ## Your turn
 
-A car is travelling at fifty-four kilometres per hour, which is fifteen
-metres per second. It brakes at five metres per second squared, and the
+A car is traveling at fifty-four kilometers per hour, which is fifteen
+meters per second. It brakes at five meters per second squared, and the
 driver reacts in one second. What is the stopping distance?
 
-Thinking distance first: fifteen metres per second for one second, so
-fifteen metres. Then the braking: it takes fifteen divided by five, which
+Thinking distance first: fifteen meters per second for one second, so
+fifteen meters. Then the braking: it takes fifteen divided by five, which
 is three seconds to stop. The area of that triangle is half of three times
-fifteen, which is twenty-two and a half metres.
+fifteen, which is twenty-two and a half meters.
 
 
 $$

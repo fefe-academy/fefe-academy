@@ -7,7 +7,7 @@ order: 2
 status: "available"
 video: null
 duration: null
-cover: "A concave mirror can make an image ten times the size of the object and five metres behind you. One equation decides which."
+cover: "A concave mirror can make an image ten times the size of the object and five meters behind you. One equation decides which."
 ---
 The side mirror in a car is convex on purpose. A make-up mirror is
 concave on purpose. A satellite dish is parabolic. Three very different
@@ -30,7 +30,7 @@ stating plainly.**
 reflective surface bulges towards the light source. Convex mirrors
 reflect light outwards, therefore they are not used to focus light.
 Such mirrors always form a virtual image, since the focal point and the
-centre of curvature are both imaginary points "inside" the mirror, that
+center of curvature are both imaginary points "inside" the mirror, that
 can't be reached.**
 
 **A concave mirror, or converging mirror, has a reflecting surface that is
@@ -89,11 +89,11 @@ actually passed through the image; their extensions do), diminished
 several different kinds of image depending on where you put the
 object.** And it is the sign of $d_i$ that tells you which.
 
-**Object beyond the centre of curvature.** The image is real, inverted,
+**Object beyond the center of curvature.** The image is real, inverted,
 and diminished, between $f$ and $2f$.
 
-**Object at the centre of curvature.** The image is real, inverted, and
-the same size, right back at the centre of curvature.
+**Object at the center of curvature.** The image is real, inverted, and
+the same size, right back at the center of curvature.
 
 **Object between $C$ and $F$.** The image is real, inverted, magnified,
 and beyond $C$.
@@ -119,12 +119,12 @@ curvature, because the geometry of reflection gives it.**
 
 **Take a ray parallel to the principal axis hitting a concave spherical
 mirror. The normal to the surface at the point of incidence passes
-through the centre of curvature. By the law of reflection the ray is
+through the center of curvature. By the law of reflection the ray is
 deflected through twice the angle between the ray and the normal, and
 where it crosses the axis is the focus — at half the radius.**
 
 **And that gives the real-world trick.** **A spherical mirror has a
-centre of curvature at twice its focal length.** If you want to know
+center of curvature at twice its focal length.** If you want to know
 where the focus of a shaving mirror is, and you can just see the edge of
 the mirror, hold a pencil against the mirror and move your eye until
 the pencil's reflection is just out of sight — that is the focal point.
@@ -143,8 +143,8 @@ can.**
 
 **And the same is true of lenses.** A spherical lens gathers parallel
 rays into a blur rather than a point, for exactly the same geometric
-reason: rays hitting further from the centre are bent less than rays
-hitting near the centre, because the surface normal tilts more.
+reason: rays hitting further from the center are bent less than rays
+hitting near the center, because the surface normal tilts more.
 
 **And this is why the world's largest reflecting telescope, whose mirror
 is 6.5 m across, has a parabolic shape rather than a spherical one**,

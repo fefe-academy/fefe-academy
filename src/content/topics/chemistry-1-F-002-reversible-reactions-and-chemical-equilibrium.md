@@ -137,7 +137,7 @@ And every condition in the industrial plant is Le Chatelier's principle
 put to work.
 
 **High pressure, about 200 atmospheres.** Fewer gas molecules on the
-right than on the left, so high pressure favours the ammonia.
+right than on the left, so high pressure favors the ammonia.
 
 **A temperature of about 450 °C.** A compromise — higher would give a
 faster reaction and a better yield, lower would give a better yield and

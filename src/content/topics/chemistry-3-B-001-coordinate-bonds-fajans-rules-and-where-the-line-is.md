@@ -67,16 +67,16 @@ is easy to polarize.
 interesting one.** A cation with a noble gas configuration offers better
 shielding and thus less polarizing power, even if it is small.
 
-**And the clearest way to see all of this is a pair of aluminium
-compounds.** In aluminium iodide the aluminium has a net charge of +3, and
+**And the clearest way to see all of this is a pair of aluminum
+compounds.** In aluminum iodide the aluminum has a net charge of +3, and
 this creates a pull on the electron cloud of the iodine. Since the iodine
 atom is relatively large, its outer shell electrons are well shielded from
 the nuclear charge and hence more polarizable, and the electron cloud of
-the iodine distorts so much as it nears the aluminium cation that it
-cancels out the positive charge of the aluminium cation. This produces an
+the iodine distorts so much as it nears the aluminum cation that it
+cancels out the positive charge of the aluminum cation. This produces an
 ionic bond with covalent character, and the compound is largely covalent.
 
-**And aluminium fluoride is the opposite.** Fluorine is relatively small
+**And aluminum fluoride is the opposite.** Fluorine is relatively small
 and highly electronegate, so its electron cloud is less shielded from the
 nuclear charge and will thus be less polarizable, and the result is an
 ionic compound with only a slight covalent character.
@@ -196,7 +196,7 @@ differs slightly between the two compounds.**
 
 ## Your turn
 
-**A: why is aluminium iodide largely covalent while aluminium fluoride
+**A: why is aluminum iodide largely covalent while aluminum fluoride
 is ionic?** The iodide ion is large and easily polarized, so the small
 Al³⁺ distorts its electron cloud severely; the fluoride ion is small and
 holds its electrons tightly, so it cannot be polarized nearly as much.

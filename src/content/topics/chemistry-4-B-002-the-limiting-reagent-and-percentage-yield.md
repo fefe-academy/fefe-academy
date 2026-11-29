@@ -135,12 +135,12 @@ acid, $0.0204/1 = 0.0204$. And the smaller one is the limiting reagent.
 
 **And that shortcut earns its keep when the coefficients are not all 1.**
 Take the thermite reaction, $Fe_2O_3 + 2Al \rightarrow 2Fe + Al_2O_3$,
-with 20.0 g of iron(III) oxide and 8.00 g of aluminium. The molar mass of
+with 20.0 g of iron(III) oxide and 8.00 g of aluminum. The molar mass of
 Fe₂O₃ is 159.7 g/mol and of Al is 26.98 g/mol, so $n(Fe_2O_3) = 0.125$
 mol and $n(Al) = 0.297$ mol. Divide by the coefficients: $0.125/1 = 0.125$
 and $0.297/2 = 0.149$. **And 0.125 is smaller, so the iron(III) oxide is
 limiting**, which agrees with the calculation by product amounts: the oxide
-gives 0.125 × 2 = 0.250 mol of iron while the aluminium would give
+gives 0.125 × 2 = 0.250 mol of iron while the aluminum would give
 $0.297 \times 2/2 = 0.297$ mol.
 
 ## Percentage yield

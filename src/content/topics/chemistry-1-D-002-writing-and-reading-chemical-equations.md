@@ -199,4 +199,4 @@ no amount of balancing will fix that.
 An equation is a recipe, and it must balance because mass is conserved.
 Only the coefficients may be changed, never the formulas. Use the states,
 the heat symbol and the reversible arrow, and know the four patterns so
-you can recognise what you are looking at.
+you can recognize what you are looking at.

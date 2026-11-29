@@ -72,7 +72,7 @@ bigger.** This is the key to a whole family of physical properties.
 **Hydrogen bonds.** The strongest of the three weak bonds, and special.
 They form when hydrogen is bonded to nitrogen, oxygen or fluorine — three
 small atoms that hold on to their electrons very tightly — and that
-hydrogen then attracts the lone pair on a neighbouring molecule.
+hydrogen then attracts the lone pair on a neighboring molecule.
 
 ## The consequences
 

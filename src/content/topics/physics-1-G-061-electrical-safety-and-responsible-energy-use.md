@@ -111,7 +111,7 @@ And then there is the part that is not about safety at all.
 
 **Electricity is the most flexible form of energy we have.** It can be
 generated from almost anything, converted to almost anything, and moved
-almost anywhere. That flexibility is why electrification is at the centre
+almost anywhere. That flexibility is why electrification is at the center
 of the energy transition.
 
 **And it is the most wasteful form, in one important sense.** Generating

@@ -51,13 +51,13 @@ charge carriers, and you can measure how well they do their job.**
 | Silver | 1.59×10⁻⁸ | 63.0×10⁶ |
 | Copper | 1.68×10⁻⁸ | 59.6×10⁶ |
 | Gold | 2.44×10⁻⁸ | 41.1×10⁶ |
-| Aluminium | 2.82×10⁻⁸ | 35.5×10⁶ |
+| Aluminum | 2.82×10⁻⁸ | 35.5×10⁶ |
 | Tungsten | 5.60×10⁻⁸ | 17.9×10⁶ |
 | Iron | 9.70×10⁻⁸ | 10.3×10⁶ |
 | Mercury | 98.0×10⁻⁸ | 1.02×10⁶ |
 | Carbon (graphite), along the layers | 250×10⁻⁸ | 2×10⁵ |
 | Sea water | 2.1×10⁻¹ | 4.8 |
-| Deionised water | 1.8×10⁵ | 4.2×10⁻⁵ |
+| Deionized water | 1.8×10⁵ | 4.2×10⁻⁵ |
 | Diamond | 10¹² | about 10⁻¹³ |
 
 **And metals sit eleven orders of magnitude away from insulators, and
@@ -134,7 +134,7 @@ resistance as it warms up.
 much charge a metal can carry.**
 
 **And for copper, the density is 8.935 g/cm³ and the molar mass is
-63.546 g/mol, so one cubic centimetre holds:**
+63.546 g/mol, so one cubic centimeter holds:**
 
 
 $$
@@ -143,8 +143,8 @@ $$
 
 
 **And each copper atom contributes its single 4s electron to the sea, so
-the conduction electron density is 8.47×10²⁸ electrons per cubic metre.**
-That is an enormous number of charge carriers in every cubic centimetre
+the conduction electron density is 8.47×10²⁸ electrons per cubic meter.**
+That is an enormous number of charge carriers in every cubic centimeter
 of metal you own.
 
 ## Beyond the simple picture
@@ -183,7 +183,7 @@ reacting with oxygen, so the small loss in conductivity is worth it.
 4.04×10⁻³ K⁻¹.
 
 **A: what is the conduction electron density in copper?** 8.47×10²⁸
-electrons per cubic metre, from the density of 8.935 g/cm³ and a molar
+electrons per cubic meter, from the density of 8.935 g/cm³ and a molar
 mass of 63.546 g/mol.
 
 **A: why is a heating element made of constantan rather than of copper?**

@@ -9,7 +9,7 @@ video: null
 duration: null
 cover: "Two waves crossing in a pond do not bounce off each other. They pass through, and where they overlap they add."
 ---
-Drop two stones into a pond a metre apart. The ripples cross, and for a
+Drop two stones into a pond a meter apart. The ripples cross, and for a
 moment there is a region where the water is pushed up harder than either
 stone alone could push it, and a region where the water is pulled down
 harder than either stone alone could pull it.
@@ -29,7 +29,7 @@ wave is the vector sum of the amplitudes of the individual waves.**
 ordinary media, the waves pass through each other and carry on
 unchanged. **Two sound waves cross and each is still there afterwards.**
 
-**And the sum is what produces the two behaviours worth naming.**
+**And the sum is what produces the two behaviors worth naming.**
 **If a crest of a wave meets a crest of another wave of the same
 frequency at the same point, then the amplitude is the sum of the
 individual amplitudes — this is constructive interference. If a crest of
@@ -102,7 +102,7 @@ different distance to the screen, and they interfere.
 
 **And the rule of thumb that decides when you see it is simple: the
 diffraction pattern is pronounced when the aperture is comparable to the
-wavelength.** A doorway a metre wide diffracts visible light by a
+wavelength.** A doorway a meter wide diffracts visible light by a
 fraction of a millimetre, and you do not notice. A slit a micron wide
 sends light around corners.
 

@@ -44,7 +44,7 @@ from the bottom left of the periodic table to the top right.**
 
 **Diagonal.** These are the hardest to see and the most interesting,
 because they are where the compromises are. The diagonal relationship
-between lithium and oxygen, or between beryllium and aluminium, is not a
+between lithium and oxygen, or between beryllium and aluminum, is not a
 coincidence of layout.
 
 ## The three trends that explain almost everything
@@ -60,7 +60,7 @@ roughly the same, so the nucleus pulls the outer electrons in tighter.
 Down a group: each step down adds a whole new shell, so the outer
 electrons are further out and further from the nucleus.
 
-**Ionisation energy.** The energy needed to remove an electron from an
+**Ionization energy.** The energy needed to remove an electron from an
 outer atom. It **increases across a period** and **decreases down a
 group** — the mirror image of the atomic radius, and for the same
 reason.
@@ -162,7 +162,7 @@ readily.
 
 ## What to take away
 
-The table is a map, not a list. The trends in atomic radius, ionisation
+The table is a map, not a list. The trends in atomic radius, ionization
 energy and electronegativity all run the same way, and between them they
 tell you which elements will bond ionically, which will bond covalently,
 and how reactive each will be.

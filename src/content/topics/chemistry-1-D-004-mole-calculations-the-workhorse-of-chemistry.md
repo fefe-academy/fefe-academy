@@ -7,7 +7,7 @@ order: 4
 status: "available"
 video: null
 duration: null
-cover: "How to get from grams to molecules to litres of gas, and back again, without losing your place."
+cover: "How to get from grams to molecules to liters of gas, and back again, without losing your place."
 ---
 Almost every quantitative question in chemistry comes down to the same
 few steps: get the amount in moles, use the mole ratio, convert back.
@@ -81,7 +81,7 @@ The extra mass comes from the oxygen, which is correct. **36 grams.**
 
 ## Worked example two
 
-**How many litres of carbon dioxide are produced at room temperature and
+**How many liters of carbon dioxide are produced at room temperature and
 pressure by burning 22 grams of methane?**
 
 **Step two.** 22 g of CH₄ is 22/16 = 1.375 moles.
@@ -89,11 +89,11 @@ pressure by burning 22 grams of methane?**
 **Step three.** The ratio is 1:1, so 1.375 moles of CO₂.
 
 **Step four.** **The molar volume of a gas at room temperature and
-pressure is about 24 litres per mole.** So the volume is 1.375 × 24 =
-33 litres.
+pressure is about 24 liters per mole.** So the volume is 1.375 × 24 =
+33 liters.
 
 **Step five, check.** Burning a bit more than a mole of methane gives a
-bit more than a mole of gas, and about 33 litres sounds right.
+bit more than a mole of gas, and about 33 liters sounds right.
 
 ## Worked example three
 
@@ -113,7 +113,7 @@ n ÷ c = 0.25 ÷ 0.5 = 0.5 dm³.
 
 **Step four.** 0.5 dm³ is 500 cm³.
 
-**Step five, check.** Half a litre of a half-molar solution contains a
+**Step five, check.** Half a liter of a half-molar solution contains a
 quarter of a mole. Correct.
 
 ## Limiting reactants
@@ -155,7 +155,7 @@ carbonate?** CaCO₃ → CaO + CO₂. The ratio is 1:1. So 0.25 moles of CaO,
 and its molar mass is 56, so 14 grams.
 
 **A: what volume of carbon dioxide is that?** 0.25 moles × 24 L/mol = 6
-litres.
+liters.
 
 **A: why must you find the limiting reactant before calculating the
 product?** Because the product is set by whichever runs out first, and
@@ -166,6 +166,6 @@ make.
 
 Get to moles first, use the ratio from the balanced equation, then convert
 back to whatever you want. The molar volume of a gas at room temperature
-and pressure is about 24 litres per mole. And when the reactants are not
+and pressure is about 24 liters per mole. And when the reactants are not
 in the right ratio, the limiting reactant — the one giving the smaller
 amount of product — sets the yield.

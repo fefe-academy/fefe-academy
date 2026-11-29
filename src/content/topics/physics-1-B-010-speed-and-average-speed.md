@@ -10,8 +10,8 @@ duration: null
 exerciseSheet: "/exercises/episode-010-speed-and-average-speed.pdf"
 cover: "How fast something is moving, and the trap that catches almost everybody: your average speed is not the average of your speeds."
 ---
-You drive ten kilometres at sixty kilometres per hour. Then another ten
-kilometres, at thirty kilometres per hour. What is your average speed for
+You drive ten kilometers at sixty kilometers per hour. Then another ten
+kilometers, at thirty kilometers per hour. What is your average speed for
 the whole trip?
 
 Most people say forty-five. The honest answer is forty. And the reason
@@ -31,31 +31,31 @@ $$
 That is the whole formula. But the units matter, and they are not
 decoration.
 
-If the distance is in metres and the time is in seconds, the speed is in
-metres per second. If the distance is in kilometres and the time is in
-hours, the speed is in kilometres per hour. Write the units in as you go,
+If the distance is in meters and the time is in seconds, the speed is in
+meters per second. If the distance is in kilometers and the time is in
+hours, the speed is in kilometers per hour. Write the units in as you go,
 and they tell you whether your answer makes sense.
 
 ## A worked example
 
-A train travels 150 kilometres in 2 hours 30 minutes. Find its average
-speed in kilometres per hour, and then in metres per second.
+A train travels 150 kilometers in 2 hours 30 minutes. Find its average
+speed in kilometers per hour, and then in meters per second.
 
-*Step one, find the question:* average speed, in kilometres per hour, and
-in metres per second.
+*Step one, find the question:* average speed, in kilometers per hour, and
+in meters per second.
 
-*Step two, the givens:* distance, 150 kilometres; time, 2 hours 30
+*Step two, the givens:* distance, 150 kilometers; time, 2 hours 30
 minutes. And 2 hours 30 minutes is two and a half hours. That conversion
 is part of step two, not part of the arithmetic.
 
 *Step three, the formula:* $v = d/t$.
 
 *Step four, substitute:* 150 divided by two and a half is 60. So 60
-kilometres per hour.
+kilometers per hour.
 
-*Step five, the check:* 60 kilometres per hour is a perfectly normal
-speed for a train. And in metres per second it should be about 16.7,
-because 60 kilometres is 60 000 metres, and an hour is 3 600 seconds.
+*Step five, the check:* 60 kilometers per hour is a perfectly normal
+speed for a train. And in meters per second it should be about 16.7,
+because 60 kilometers is 60 000 meters, and an hour is 3 600 seconds.
 
 
 $$
@@ -64,21 +64,21 @@ $$
 
 
 That gives you a shortcut you will use for the rest of the course: to go
-from kilometres per hour to metres per second, divide by 3.6.
+from kilometers per hour to meters per second, divide by 3.6.
 
 ## The trap
 
-Ten kilometres at 60 kilometres per hour. Then ten kilometres at 30
-kilometres per hour. What is the average speed over the whole journey?
+Ten kilometers at 60 kilometers per hour. Then ten kilometers at 30
+kilometers per hour. What is the average speed over the whole journey?
 
 The tempting answer is 45. Half the distance at 60, half at 30, so the
 average must be 45.
 
-But it is not. The first ten kilometres at 60 took ten minutes. The second
-ten kilometres at 30 took twenty minutes. So you spent a third of the
+But it is not. The first ten kilometers at 60 took ten minutes. The second
+ten kilometers at 30 took twenty minutes. So you spent a third of the
 time at 60, and two thirds of the time at 30.
 
-Average speed is total distance over total time. Twenty kilometres, over
+Average speed is total distance over total time. Twenty kilometers, over
 half an hour.
 
 
@@ -95,14 +95,14 @@ each part by the time you spent on it.**
 
 ## What an average speed does not tell you
 
-Here is the same idea with a real example. A sprinter runs 100 metres in
+Here is the same idea with a real example. A sprinter runs 100 meters in
 9.6 seconds. Their average speed over the whole race is 100 divided by
-9.6, which is 10.4 metres per second.
+9.6, which is 10.4 meters per second.
 
 But their fastest moment is much quicker. The fastest a human has ever
-been recorded running is 44.72 kilometres per hour — about 12.4 metres
+been recorded running is 44.72 kilometers per hour — about 12.4 meters
 per second — and that was reached for a couple of strides in the middle
-of one race. The average for that same race was 37.6 kilometres per hour.
+of one race. The average for that same race was 37.6 kilometers per hour.
 
 So an average speed tells you almost nothing about the journey. It does
 not tell you how fast you were going at any particular moment, or whether
@@ -120,21 +120,21 @@ your slowest.
 
 ## Units
 
-Speed is measured in metres per second, or kilometres per hour. To go
-from kilometres per hour to metres per second, divide by 3.6. To go the
+Speed is measured in meters per second, or kilometers per hour. To go
+from kilometers per hour to meters per second, divide by 3.6. To go the
 other way, multiply by 3.6.
 
-Where does 3.6 come from? There are 1000 metres in a kilometre, and 3600
-seconds in an hour. So one kilometre per hour is 1000 metres over 3600
-seconds, which is a bit under a third of a metre per second. Multiply
+Where does 3.6 come from? There are 1000 meters in a kilometer, and 3600
+seconds in an hour. So one kilometer per hour is 1000 meters over 3600
+seconds, which is a bit under a third of a meter per second. Multiply
 that by 3.6 and you are back where you started.
 
-And remember the unit check. If the question asked for metres per second
-and your answer is in kilometres per hour, you have not finished yet.
+And remember the unit check. If the question asked for meters per second
+and your answer is in kilometers per hour, you have not finished yet.
 
 ## What to take away
 
 Speed is distance divided by time. Average speed is total distance over
 total time, and it weights every part of the journey by the time you
 spent on it — so it always sits between your slowest and your fastest.
-Units: metres per second, or kilometres per hour, and 3.6 between them.
+Units: meters per second, or kilometers per hour, and 3.6 between them.

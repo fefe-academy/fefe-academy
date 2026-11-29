@@ -80,7 +80,7 @@ size of that region. And the electron's charge acts like it is smeared out
 in space in a continuous distribution, proportional at any point to the
 squared magnitude of the electron's wave function.
 
-## Why the levels are quantised
+## Why the levels are quantized
 
 **And here is the payoff of doing this with waves.** An electron bound to
 a nucleus is a standing wave, like a vibrating string with fixed ends.
@@ -95,7 +95,7 @@ character rather than being imposed on it.** And it is why the hydrogen
 atom has a set of allowed energies rather than a continuum, and why the
 spectrum of hydrogen is a set of sharp lines rather than a smear.
 
-**And the levels are labelled by $n$, the principal quantum number, and
+**And the levels are labeled by $n$, the principal quantum number, and
 the number of electrons a subshell can hold is $2(2\ell + 1)$, giving 2,
 6, 10 and 14 for the s, p, d and f subshells.** And the number of
 electrons in a whole shell is $2n^2$.

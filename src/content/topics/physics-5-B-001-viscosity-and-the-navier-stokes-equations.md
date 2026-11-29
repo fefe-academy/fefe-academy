@@ -129,7 +129,7 @@ $$
 Q = \frac{6.28\times10^{-9}}{2.4\times10^{-3}} = 2.62\times10^{-6} \text{ m}^3/\text{s}
 $$
 
-And that is 2.62 microlitres per second, which for a 1 mm capillary is a
+And that is 2.62 microliters per second, which for a 1 mm capillary is a
 perfectly reasonable physiological flow.
 
 And the mean speed follows from $Q = \pi R^2 \bar{v}$, so

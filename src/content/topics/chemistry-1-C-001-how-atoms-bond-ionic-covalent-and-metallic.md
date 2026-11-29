@@ -11,7 +11,7 @@ cover: "Three ways atoms hold on to each other, and how to tell which one you ar
 ---
 Drop some sodium into water and it explodes. Drop some sodium chloride
 into water and it just dissolves. Same sodium, completely different
-behaviour — and the difference is how the atoms are bonded.
+behavior — and the difference is how the atoms are bonded.
 
 This lesson is about the three kinds of bonding.
 
@@ -22,7 +22,7 @@ The two ions attract.
 
 **Covalent bonding** — two atoms share electron pairs.
 
-**Metallic bonding** — a lattice of positive ions in a sea of delocalised
+**Metallic bonding** — a lattice of positive ions in a sea of delocalized
 electrons.
 
 And the way to tell them apart is to ask a simple question: **what
@@ -51,7 +51,7 @@ high melting point, and why it only dissolves in water if the water
 molecules can get in between the ions.
 
 **Which is why sodium metal is dangerous and sodium chloride is not.** The
-atoms in the metal are bonded to their neighbours by the metallic bond
+atoms in the metal are bonded to their neighbors by the metallic bond
 and there are no free sodium ions to react with water. Dissolve the
 chloride in water first and the ions are free, and then they react
 violently.
@@ -92,7 +92,7 @@ Metallic bonding happens between metal atoms.
 And this is the one that comes straight out of the electricity unit, and
 it is the easiest of the three to picture.
 
-**In a metal, the outer electrons are delocalised** — free to move
+**In a metal, the outer electrons are delocalized** — free to move
 throughout the material. The metal is a lattice of positive ions in a
 sea of these mobile electrons.
 
@@ -100,13 +100,13 @@ And the bond is the attraction between them.
 
 That picture explains a remarkable set of properties at once:
 
-**Metals conduct electricity**, because the delocalised electrons are free to move.
+**Metals conduct electricity**, because the delocalized electrons are free to move.
 
 **Metals conduct heat**, because the same mobile electrons carry thermal energy.
 
 **Metals are malleable**, because the layers of ions slide past each other when you hit them with a hammer, and the sea of electrons keeps holding everything together.
 
-**Metals are shiny**, because the delocalised electrons absorb and re-emit light very easily.
+**Metals are shiny**, because the delocalized electrons absorb and re-emit light very easily.
 
 And it explains why a metal bond is different in kind: there is no pairing, no partner atom. Every ion is surrounded by many others, and the bonding is spread throughout the structure.
 
@@ -116,15 +116,15 @@ And it explains why a metal bond is different in kind: there is no pairing, no p
 
 **A: oxygen, O₂.** Two non-metals sharing. Each oxygen has 6 outer electrons and needs 2 more, so the two share two pairs — a double bond.
 
-**A: why does copper wire work and a plastic one not?** Copper's delocalised electrons carry the current. Plastic has no free electrons at all.
+**A: why does copper wire work and a plastic one not?** Copper's delocalized electrons carry the current. Plastic has no free electrons at all.
 
-**A: why is a copper hammer able to flatten a sheet of metal without breaking it?** The layers of positive ions slide past each other, and the sea of delocalised electrons keeps them bonded whatever their arrangement.
+**A: why is a copper hammer able to flatten a sheet of metal without breaking it?** The layers of positive ions slide past each other, and the sea of delocalized electrons keeps them bonded whatever their arrangement.
 
 **A: why does a diamond not conduct?** Every electron is tied up in a covalent bond. There are none free.
 
 ## What to take away
 
 Ionic bonding is a transfer, covalent is a sharing, metallic is a sea of
-delocalised electrons. The properties of a substance follow from which
+delocalized electrons. The properties of a substance follow from which
 one it has — conductivity, melting point and malleability all fall out
 of the bonding.

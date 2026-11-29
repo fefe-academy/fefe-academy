@@ -31,7 +31,7 @@ uses somewhere between 2,000 and 5,000 kilowatt-hours a year.
 And here is the thing that makes the unit worth understanding: a
 kilowatt-hour is an **energy**, not a power. The kilowatt is the rate and
 the hour is how long you ran at it. It is exactly the same confusion as
-kilometres per hour versus kilometres.
+kilometers per hour versus kilometers.
 
 ## Where the energy comes from
 
@@ -101,13 +101,13 @@ radiator. Only about 20% to 30% pushes the car along, and then friction
 in the tyres and the drivetrain takes more.
 
 **A bus.** The same engine moves a lot more people. Per person per
-kilometre, a bus uses a fraction of what a car does.
+kilometer, a bus uses a fraction of what a car does.
 
 **A train** with electric motors is more efficient again, because the
 motors are efficient and because steel wheels on steel rails have very
 little rolling resistance compared with rubber on road.
 
-**A bicycle** requires about a tenth of the energy per kilometre of a
+**A bicycle** requires about a tenth of the energy per kilometer of a
 car. Which is why cycling is the most efficient form of transport
 there is, and why the food energy in your legs does more work per
 kilocalorie than anything else you can do with it.
@@ -119,7 +119,7 @@ small indeed.
 
 ## The efficiency ladder
 
-Here is the whole lesson in one list. Energy per person per kilometre,
+Here is the whole lesson in one list. Energy per person per kilometer,
 from most to least efficient:
 
 1. Walking
