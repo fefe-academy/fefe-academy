@@ -720,6 +720,30 @@
    "meaning": "the dipole moment of a bond, from the charge separated and the distance",
    "units": "C·m, D",
    "when": "to compare how polar two bonds are, and to predict whether dipoles cancel"
+  },
+  {
+   "topic": "chemistry-1-D-001-writing-and-reading-chemical-equations",
+   "symbol": "reactants → products",
+   "latex": "\\text{reactants} \\rightarrow \\text{products}",
+   "meaning": "the shape of a chemical equation, with states and conditions written in",
+   "units": "dimensionless",
+   "when": "for writing any equation, and for reading the states and the heat symbol"
+  },
+  {
+   "topic": "chemistry-1-D-002-mole-calculations-the-workhorse-of-chemistry",
+   "symbol": "Vm = 24 dm³/mol",
+   "latex": "V_m \\approx 24\\ \\text{dm}^3/\\text{mol}",
+   "meaning": "the molar volume of a gas at room temperature and pressure",
+   "units": "dm³/mol",
+   "when": "to convert a volume of gas into moles, and back"
+  },
+  {
+   "topic": "chemistry-1-D-002-mole-calculations-the-workhorse-of-chemistry",
+   "symbol": "V = n ÷ c",
+   "latex": "V = \\frac{n}{c}",
+   "meaning": "the volume of a solution needed, from the amount and the concentration",
+   "units": "dm³, mol, mol/dm³",
+   "when": "for any titration or solution calculation"
   }
  ]
 }
