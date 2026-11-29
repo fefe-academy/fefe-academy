@@ -7,6 +7,7 @@ order: 22
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-022-friction.pdf"
 cover: "The force people think of as the enemy, and that you could not walk, ride or stop without."
 ---
 Put a heavy box on the floor and push it. It does not move. Push harder —

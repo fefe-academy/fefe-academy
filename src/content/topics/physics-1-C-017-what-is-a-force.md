@@ -7,6 +7,7 @@ order: 17
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-017-what-is-a-force.pdf"
 cover: "The careful definition of a force, the three things it can do, and the two kinds there are."
 ---
 You push a door and it opens. You push it back and it closes. The door

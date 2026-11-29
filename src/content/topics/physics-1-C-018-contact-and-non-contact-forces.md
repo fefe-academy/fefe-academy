@@ -7,6 +7,7 @@ order: 18
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-018-contact-and-non-contact-forces.pdf"
 cover: "The one question that sorts every force into one of two kinds, and why a magnet can pull across a gap."
 ---
 Put a magnet on a table and slide a paperclip towards it. Keep going. And

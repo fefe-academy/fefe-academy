@@ -7,6 +7,7 @@ order: 23
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-023-air-resistance-drag.pdf"
 cover: "The force you cannot see, why a falling object eventually stops speeding up, and why almost every shape is a negotiation with the air."
 ---
 Drop a feather and a coin together, in the air. The coin lands first —

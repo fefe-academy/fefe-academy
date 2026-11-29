@@ -7,6 +7,7 @@ order: 4
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"
 cover: "The seven base units, the metric prefix ladder, and how to convert between them without a calculator."
 ---
 Two numbers. One thousand millimetres. And one metre. Which is longer?

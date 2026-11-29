@@ -7,6 +7,7 @@ order: 6
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-006-scientific-notation-writing-very-big-and-very-small-numbers.pdf"
 cover: "One way to write any number so that you can see how big it is, and check your answers against."
 ---
 Two numbers. Three hundred million. And a hundred trillion. Both of them

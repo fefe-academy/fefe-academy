@@ -7,6 +7,7 @@ order: 16
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-016-motion-in-real-life-cars-bikes-running-and-road-safety.pdf"
 cover: "Stopping distances, why they grow so quickly with speed, and what three good drivers do differently."
 ---
 Two markers on a road. The first is the moment something happens ahead of

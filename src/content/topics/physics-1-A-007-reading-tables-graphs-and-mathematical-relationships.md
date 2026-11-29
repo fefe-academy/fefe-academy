@@ -7,6 +7,7 @@ order: 7
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-007-reading-tables-graphs-and-mathematical-relationships.pdf"
 cover: "How to read a table, choose sensible axes, and get a rate off the gradient of a line."
 ---
 Here are some measurements of a walk. The time it took, and how far you

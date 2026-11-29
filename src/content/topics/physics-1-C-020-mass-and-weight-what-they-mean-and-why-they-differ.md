@@ -7,6 +7,7 @@ order: 20
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-020-mass-and-weight-what-they-mean-and-why-they-differ.pdf"
 cover: "Two words that everybody uses, that almost mean opposite things, and that change completely the moment you leave the Earth."
 ---
 Take a suitcase to the airport. You struggle with it. The check-in desk

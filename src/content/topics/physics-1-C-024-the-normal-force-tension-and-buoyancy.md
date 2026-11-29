@@ -7,6 +7,7 @@ order: 24
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-024-the-normal-force-tension-and-buoyancy.pdf"
 cover: "Three contact forces you meet every day and almost never think about, each doing something you would not expect."
 ---
 Stand on a bathroom scale and the scale pushes up on you. Put a book on a

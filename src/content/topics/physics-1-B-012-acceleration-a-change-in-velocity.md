@@ -7,6 +7,7 @@ order: 12
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-012-acceleration-a-change-in-velocity.pdf"
 cover: "What acceleration means, how to measure it, and why turning a corner counts as speeding up."
 ---
 A cyclist is going round a bend at a steady twenty kilometres per hour.

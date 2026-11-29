@@ -7,6 +7,7 @@ order: 5
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-005-measuring-instruments-precision-and-mistakes.pdf"
 cover: "Which instrument to use, the difference between accuracy and precision, and how to report a measurement honestly."
 ---
 Here is a target, and three sets of shots on it. One shooter put three

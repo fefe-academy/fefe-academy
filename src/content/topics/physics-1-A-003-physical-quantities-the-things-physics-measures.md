@@ -7,6 +7,7 @@ order: 3
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-003-physical-quantities-the-things-physics-measures.pdf"
 cover: "The quantities physics measures, what each one means, and the units that go with them."
 ---
 Here is a completely true fact about a pencil. The pencil is 15.

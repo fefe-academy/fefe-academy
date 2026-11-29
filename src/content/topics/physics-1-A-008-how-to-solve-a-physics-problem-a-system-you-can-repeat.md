@@ -7,6 +7,7 @@ order: 8
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-008-how-to-solve-a-physics-problem-a-system-you-can-repeat.pdf"
 cover: "A five-step method for every calculation in this course, how to rearrange a formula, and how to catch a wrong answer."
 ---
 Here is a physics problem. A car travels 120 kilometres in 2 hours. Find

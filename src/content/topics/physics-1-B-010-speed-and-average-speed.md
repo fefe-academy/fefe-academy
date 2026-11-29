@@ -7,6 +7,7 @@ order: 10
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-010-speed-and-average-speed.pdf"
 cover: "How fast something is moving, and the trap that catches almost everybody: your average speed is not the average of your speeds."
 ---
 You drive ten kilometres at sixty kilometres per hour. Then another ten

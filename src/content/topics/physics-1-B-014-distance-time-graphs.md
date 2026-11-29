@@ -7,6 +7,7 @@ order: 14
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-014-distance-time-graphs.pdf"
 cover: "How to draw a journey on a graph, and how to read a speed straight off the gradient of the line."
 ---
 A graph of a journey against time is not decoration. It is a measuring

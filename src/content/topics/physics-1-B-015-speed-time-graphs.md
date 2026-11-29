@@ -7,6 +7,7 @@ order: 15
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-015-speed-time-graphs.pdf"
 cover: "The same journey drawn a different way, where the gradient means acceleration and the area means distance."
 ---
 Here is a journey drawn a different way. Instead of distance against time,

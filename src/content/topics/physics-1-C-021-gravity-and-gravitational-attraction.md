@@ -7,6 +7,7 @@ order: 21
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-021-gravity-and-gravitational-attraction.pdf"
 cover: "The rule that governs every pull in the universe, why everything falls down, and how it was first measured."
 ---
 Put two heavy steel balls on a table, a few centimetres apart, and roll one

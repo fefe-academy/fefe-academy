@@ -7,7 +7,7 @@ order: 1
 status: "available"
 video: null
 duration: null
-exerciseSheet: "/exercises/episode-001-what-is-physics.pdf"
+exerciseSheet: "/exercises/episode-001-what-is-physics-and-why-should-you-care.pdf"
 cover: "What physics is, why it is worth your time, and what you are allowed to expect from the course."
 ---
 Physics is the science of how the universe behaves. It is not a list of

@@ -7,6 +7,7 @@ order: 11
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-011-uniform-motion-when-speed-stays-the-same.pdf"
 cover: "The special case where nothing changes, and why a constant speed is not quite the same thing as uniform motion."
 ---
 A car does fifty kilometres in the first hour. And fifty kilometres in the

@@ -7,6 +7,7 @@ order: 9
 status: "available"
 video: null
 duration: null
+exerciseSheet: "/exercises/episode-009-position-distance-and-displacement.pdf"
 cover: "Three words that sound like the same thing, and are not: where you are, how far you walked, and how far you ended up."
 ---
 Take three steps forward. Two steps back. One step forward. How far have
