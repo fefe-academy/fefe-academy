@@ -64,12 +64,7 @@ $$
 K_a K_b = K_w = 1.0\times10^{-14}
 $$
 
-
-**And this is the most useful single relationship in acid-base
-chemistry.** It means that the strength of a base is not an independent
-quantity at all, but is fixed the moment you know the strength of its
-conjugate acid. A base with a large Kb has a conjugate acid with a small
-Ka, and vice versa, and the pKas add to the pKw:
+**And this is the most useful single relationship in acid-base chemistry.** It means you only need one number for a conjugate acid-base pair, and it means a very weak acid has a very strong conjugate base.
 
 
 $$
@@ -144,13 +139,7 @@ $$
 x \approx \sqrt{K_b \times c} = \sqrt{1.76\times10^{-5} \times 0.100} = 1.33\times10^{-3}
 $$
 
-
-**And the comparison with the acid case is the one worth keeping.** A 0.100
-mol dm⁻³ solution of hydrochloric acid has a pH of 1.00, and a 0.100
-mol dm⁻³ solution of ammonia has a pH of 11.12. **Ammonia is the
-mirror image of the weak acid: it is a weak base in a solution that is
-still nearly neutral in the concentration sense, and it manages that
-because only about 1.3% of it reacts with water.**
+**And the comparison with the acid case is the one worth keeping.** A 0.100 mol dm⁻³ solution of a weak acid with Ka = 1.76 × 10⁻⁵ has a pH of 2.88, while a 0.100 mol dm⁻³ solution of the weak base ammonia with Kb = 1.76 × 10⁻⁵ has a pH of 11.12, and the two are mirror images because the products of water dissociation differ by exactly the factor of ten.
 
 ## What the pKa table is actually telling you
 
@@ -192,33 +181,11 @@ table**, and it is worth having it too:
 than ammonia**, because its conjugate acid has a much higher pKa, and
 therefore its Kb is much larger.
 
-**And what determines the pKa is structure, and the structure of the
-molecule is what you have to look at.** The pKa value of an acid
-dissociation constant is directly proportional to the standard Gibbs free
-energy change for the reaction. The value of the pKa changes with
-temperature and can be understood qualitatively based on Le Chatelier's
-principle: when the reaction is endothermic, Ka increases and pKa
-decreases with increasing temperature.
+**And what determines the pKa is structure, and the structure of the molecule is what determines its pKa,** so a table of pKa values is really a table of molecular structures.
 
-**And the rules that connect structure to pKa are worth knowing in outline,
-because they let you predict a pKa you have never looked up.** Linus
-Pauling proposed two rules: one for successive pKa of polyprotic acids,
-and one to estimate the pKa of oxyacids based on the number of O and −OH
-groups. And other structural factors that influence the magnitude of the
-acid dissociation constant include inductive effects, mesomeric effects,
-and hydrogen bonding.
+**And the rules that connect structure to pKa are worth knowing in outline, because they let you predict a pKa you have never looked up.** Linus Pauling proposed two rules: one for successive pKa of polyprotic acids, and one to estimate the pKa of oxyacids from the number of O and −OH groups. And other structural factors include inductive effects, mesomeric effects, and hydrogen bonding.
 
-**And there is a striking example of how oxidation state changes things,
-and it comes from the oxyacids of chlorine.** The effect is much larger
-than could be explained by the negative charge being shared among a larger
-number of oxygen atoms, which would lead to a difference in pKa of
-log10(1/4) = −0.6 between hypochlorous acid and perchloric acid. As the
-oxidation state of the central chlorine atom increases, more electron
-density is drawn from the oxygen atoms onto the chlorine, diminishing the
-partial negative charge of individual oxygen atoms, and the positive
-partial charge on the hydrogen increases with a higher oxidation state.
-This explains the observed increased acidity with an increasing oxidation
-state in the oxyacids of chlorine.
+**And there is a striking example of how oxidation state changes things, and it comes from the oxyacids of chlorine.** The effect is much larger than could be explained by the negative charge being shared among a larger number of oxygen atoms, which would lead to a difference in pKa of log10(1/4) = −0.6 between hypochlorous acid and perchloric acid. As the oxidation state of the central chlorine atom increases, more electron density is drawn from the oxygen atoms onto the chlorine, diminishing the partial negative charge of individual oxygen atoms, and the positive partial charge on the hydrogen increases. This explains the observed increased acidity with an increasing oxidation state.
 
 ## Polyprotic acids: three protons, three different answers
 
@@ -245,22 +212,9 @@ $$
 \text{pH} = -\log_{10}(0.02335) = 1.63
 $$
 
+**And the second dissociation contributes almost nothing to the hydrogen ion concentration,** because the second dissociation constant is nearly four thousand times smaller than the first, and the hydrogen ions already produced suppress it further. And the third is smaller still, at a pKa of 12.32, so it makes no measurable difference to the pH of a phosphoric acid solution at any ordinary concentration.
 
-**And the second dissociation contributes almost nothing to the hydrogen
-ion concentration**, because Ka2 = 10⁻⁷·²⁰ = 6.3×10⁻⁸, and once the
-first dissociation has produced 0.023 mol dm⁻³ of hydrogen ions, the
-second dissociation is suppressed by the common ion effect. **And the
-general rule for any polyprotic acid is that you can normally treat the
-dissociations one at a time, in order, ignoring the later ones when
-computing the earlier ones, and the rule works because each dissociation
-is suppressed by the hydrogen ions the previous one made.**
-
-**And the difference between the successive pKa values is what makes a
-polyprotic acid easy to titrate,** because it means there is a pH region
-where one proton is being removed and the others are not. **And the
-Henderson–Hasselbalch equation can be applied to a polybasic acid only if
-its consecutive pK values differ by at least 3.** Phosphoric acid is such
-an acid, with gaps of 5.05 and 5.15.
+**And the difference between the successive pKa values is what makes a polyprotic acid easy to titrate**, because there is a pH region where one proton is being removed and the others are not. **And the Henderson–Hasselbalch equation can be applied to a polybasic acid only if its consecutive pK values differ by at least 3.** Phosphoric acid is such an acid, with gaps of 5.05 and 5.15.
 
 ## Your turn
 

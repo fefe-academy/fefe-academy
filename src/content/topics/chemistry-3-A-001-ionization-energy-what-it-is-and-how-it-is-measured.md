@@ -46,27 +46,18 @@ $$
 1\ \text{eV} \equiv 96.485\ \text{kJ mol}^{-1}
 $$
 
-
-**And that conversion number is worth keeping, because published tables
-mix the two freely and you will have to move between them.** A value of
-13.6 eV for hydrogen is 1312 kJ/mol for the same event.
+**And that conversion number is worth keeping, because published tables mix the two freely.** A value of 13.6 eV for hydrogen is 1312 kJ/mol for the same event.
 
 ## The first one and the ones after it
 
-And a neutral atom is not the only thing you can ionize. Once you have
-taken one electron off, you are left with a positive ion, and you can take
-another off that.
+And a neutral atom is not the only thing you can ionize. Once you have taken one electron away, the ion that is left can lose another, at a higher price each time.
 
-**The nth ionization energy refers to the amount of energy required to
-remove the most loosely bound electron from the species having a positive
-charge of (n − 1).**
+**The nth ionization energy is the energy needed to remove the most loosely bound electron from the species carrying a charge of (n − 1).**
 
 So the first ionization energy is for X to X⁺, the second is for X⁺ to
 X²⁺, and the third is for X²⁺ to X³⁺.
 
-**And these numbers are not similar, and the way they differ is one of the
-most informative facts in the table.** Here are the first four ionization
-energies of sodium, magnesium and aluminum, in kJ/mol:
+**And these numbers are not similar, and the way they differ is one of the most informative things in the table.**
 
 | Element | 1st | 2nd | 3rd | 4th |
 |---|---|---|---|---|
@@ -74,9 +65,7 @@ energies of sodium, magnesium and aluminum, in kJ/mol:
 | Magnesium | 738 | 1450 | 7730 | — |
 | Aluminum | 577 | 1816 | 2881 | 11600 |
 
-**And look at magnesium.** The first two ionizations cost 738 and 1450
-kJ/mol, and then the third one costs 7730 kJ/mol, which is more than five
-times as much.
+**And look at magnesium.** The first two ionizations cost 738 and 1450 kJ/mol, and the third is 7730 kJ/mol, so the big jump comes after the two valence electrons are gone.
 
 **And the reason is the electron configuration.** Magnesium is [Ne]3s². Its
 two outermost electrons are both 3s electrons, reasonably far from the
@@ -99,29 +88,18 @@ minimal energy of light quanta (photons) or electrons accelerated to a
 known energy that will kick out the least bound atomic electrons. The
 measurement is performed in the gas phase on single atoms.**
 
-And "single atoms" means the sample is genuinely monatomic. Only noble
-gases occur as monatomic gases on their own, so for anything else the
-solid is heated and vaporized into free atoms first, and the gas is held
-in a previously evacuated tube with two parallel electrodes connected to a
-voltage source.
+And "single atoms" means the sample is genuinely monatomic, so for anything except a noble gas the solid is heated and vaporized into free atoms first, and the gas is held in an evacuated tube between two parallel electrodes.
 
 **And there are two ways to do it, and they fail in different ways.**
 
-**The first uses light.** The wavelength is swept down through the
-ultraviolet range, and at a certain wavelength the light quanta have
-enough energy to dislodge the least bound electrons. Those electrons are
-attracted to the positive electrode, the positive ions left behind drift
-to the negative one, and a current starts to flow. The ionization energy
-is the energy of the photons, $E_i = hf_i$, that caused the steep rise in
-current.
+**The first uses light.** The wavelength is swept down through the ultraviolet range, and at a certain wavelength the light quanta have enough energy to dislodge the least bound electrons. Those electrons are attracted to the positive electrode, the positive ions left behind drift to the negative one, and a current starts to flow. The ionization energy is the energy of the photons, $E_i = hf_i$, that caused the steep rise in current.
 
 **And the second uses electrons.** An electron gun inside a similar
 evacuated tube fires a beam whose energy is controlled by the
 acceleration voltage, and the beam energy that produces a sharp onset of
 current matches the ionization energy of the atoms.
 
-**And the second method is the more useful one for a chemist, because the
-energy knob is a voltage dial, and voltages are easy to calibrate.**
+**And the second method is the more useful one for a chemist, because the energy knob is a voltage dial, and voltages are easy to calibrate.**
 
 ## Worked calculation: the Bohr model gives you hydrogen
 
@@ -136,12 +114,7 @@ $$
 E_n = -13.6\,\frac{Z^2}{n^2}\ \text{eV}
 $$
 
-
-where $Z$ is the atomic number and $n$ is the principal quantum number.
-For hydrogen in the ground state, $Z = 1$ and $n = 1$, so the energy
-before ionization is −13.6 eV. After ionization the electron is at rest
-infinitely far from the proton, so its energy is zero, and the ionization
-energy is the difference:
+ where $Z$ is the atomic number and $n$ is the principal quantum number. For hydrogen in the ground state, $Z = 1$ and $n = 1$, so the energy before ionization is −13.6 eV. After ionization the electron is at rest infinitely far from the proton, so its energy is zero, and the ionization energy is the difference:
 
 
 $$
@@ -156,11 +129,7 @@ $$
 13.6\ \text{eV} \times 96.485\ \text{kJ mol}^{-1}\text{ per eV} = 1312\ \text{kJ mol}^{-1}
 $$
 
-
-**And you can check this against the table, because hydrogen is the one
-atom whose ionization energy you can look up in almost any handbook:**
-1312 kJ/mol, or 13.59844 eV, which agrees with the 13.6 the model gives
-to three significant figures.
+**And you can check this against the table, because hydrogen is the one atom whose ionization energy you can look up in almost any handbook:** 1312 kJ/mol, or 13.59844 eV, which agrees with the 13.6 the model gives to three significant figures.
 
 **And the model does more than hydrogen, because a hydrogen-like ion has
 one electron and a bigger nuclear charge.** Take $\mathrm{He}^+$, which is
@@ -171,11 +140,7 @@ $$
 E_1 = -13.6\,\frac{4}{1} = -54.4\ \text{eV}
 $$
 
-
-**And so the ionization energy of $\mathrm{He}^+$ is 54.4 eV, which is
-5249 kJ/mol.** And that is right, and it is the reason helium ions show up
-in the discharge tubes that make neon signs: they are extremely hard to
-ionize further.
+**And so the ionization energy of $\mathrm{He}^+$ is 54.4 eV, which is 5249 kJ/mol, more than four times the value for hydrogen.**
 
 ## What the trends are
 
@@ -186,21 +151,11 @@ ionization energy is worth a table is that the pattern is predictable.**
 period (that is, row).** And **it generally decreases from top to bottom
 in a given group (that is, column).**
 
-**And the reason for the first is the nuclear charge.** As you move across
-a period you add protons one at a time, and the electrons you add do not
-shield each other very effectively, so the valence electrons get held more
-and more tightly.
+**And the reason for the first is the nuclear charge.** As you move across a period the number of protons rises while the number of inner shells stays the same, so the outer electron feels a larger pull.
 
-**And the reason for the second is the number of shells.** Going down a
-group you add a whole inner shell of electrons with every step, and the
-outer electron is further away and more shielded, so it is easier to
-remove.
+**And the reason for the second is the number of shells.** Going down a group you add a whole inner shell of electrons with every step, and the outer electron is further away and more shielded, so it is easier to remove.
 
-**And the size of the effect is enormous.** Neon, at the top right of the
-second period, has an ionization energy of 2081 kJ/mol. Cesium, at the
-bottom left of the sixth period, has 376 kJ/mol. **That is a factor of
-about five and a half, and it is the reason one element sits inert and
-another reacts with water on contact.**
+**And the size of the effect is enormous.** Neon, at the top right of the second period, has an ionization energy of 2081 kJ/mol. Cesium, at the bottom left of the sixth period, has 376 kJ/mol. **That is a factor of about five and a half, and it is the reason one element sits inert and another reacts with water on contact.**
 
 ## Your turn
 

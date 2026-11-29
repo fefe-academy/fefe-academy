@@ -7,7 +7,7 @@ order: 3
 status: "available"
 video: null
 duration: null
-cover: "Pull your arms in while spinning and you speed up. The reason is a conserved quantity that most people never meet, and it is the same reason the Moon is drifting away."
+cover: "Pull your arms in while spinning and you speed up. A conserved quantity most people never meet, and the reason the Moon is drifting away."
 ---
 A spinning ice skater pulls her arms in and speeds up. A spinning
 wheel slows down when a brake is applied. A gyroscope in an aircraft

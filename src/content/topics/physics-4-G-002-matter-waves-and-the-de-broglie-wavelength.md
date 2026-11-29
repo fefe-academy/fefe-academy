@@ -198,11 +198,6 @@ does not?** The electron's de Broglie wavelength is comparable to the
 spacing of the atoms in the crystal, while the wavelength associated
 with a thrown ball is absurdly small by comparison.
 
-**A: de Broglie showed that the group velocity of the matter wave
-equals the particle's velocity. Why does that matter?** Because it
-identifies the wave as describing the particle's actual motion rather
-than some unrelated mathematical construct.
-
 ## What to take away
 
 Every particle has a de Broglie wavelength, $\lambda = h/p$, and the

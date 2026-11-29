@@ -7,7 +7,7 @@ order: 3
 status: "available"
 video: null
 duration: null
-cover: "Every plastic bottle, every nylon rope and every Kevlar vest is the same idea repeated a few hundred thousand times, and the size of that number is a design choice."
+cover: "Every plastic bottle, every nylon rope and every Kevlar vest is the same idea repeated a few hundred thousand times, and that number is a choice."
 ---
 A plastic bottle is not a molecule. It is one molecule, roughly, with a few
 hundred thousand atoms in it, and it is made of a few thousand identical
@@ -19,56 +19,23 @@ other.
 
 ## What a polymer is
 
-**A polymer is a substance or material that consists of very large
-molecules, or macromolecules, that are constituted by many repeating
-subunits derived from one or more species of monomers. Due to their broad
-spectrum of properties, both synthetic and natural polymers have essential
-and ubiquitous roles in everyday life.**
+**A polymer is a substance or material that consists of very large molecules that are composed of many repetition units that derive from one or more smaller molecules, often known as monomers.**
 
-**And the large molecular mass is what produces the properties that make
-polymers useful.** Their consequently large molecular mass, relative to
-small molecule compounds, produces unique physical properties including
-toughness, high elasticity, viscoelasticity, and a tendency to form
-amorphous and semicrystalline structures rather than crystals.
+**And the large molecular mass is what produces the properties that make a polymer useful,** because so many repeating units act together that a single weak interaction no longer matters much.
 
-**And the word is old, and it was coined in 1833 by Jöns Jacob Berzelius,
-although with a definition distinct from the modern IUPAC definition. The
-modern concept of polymers as covalently bonded macromolecular structures
-was proposed in 1920 by Hermann Staudinger, who spent the next decade
-finding experimental evidence for this hypothesis.**
+**And the word is old.** The term was coined in 1833 by Jöns Jacob Berzelius, although with a definition distinct from the modern IUPAC definition. The modern concept of polymers as covalently bonded macromolecular structures was proposed in 1920 by Hermann Staudinger, who spent the next decade finding experimental evidence for it.
 
-**And some polymers are natural and some are made.** Natural polymeric
-materials such as hemp, shellac, amber, wool, silk, and natural rubber have
-been used for centuries, and cellulose is the main constituent of wood and
-paper. **And the list of synthetic polymers, roughly in order of worldwide
-demand, includes polyethylene, polypropylene, polystyrene, polyvinyl
-chloride, synthetic rubber, phenol formaldehyde resin (or Bakelite),
-neoprene, nylon, polyacrylonitrile, PVB, silicone, and many more. More
-than 330 million tons of these polymers are made every year (2015).**
+**And some polymers are natural and some are made.** Natural polymeric materials such as hemp, shellac, amber, wool, silk, and natural rubber have been used for centuries, and cellulose is the main constituent of wood and paper. **And the list of synthetic polymers, roughly in order of worldwide demand, includes polyethylene, polypropylene, polystyrene, polyvinyl chloride, synthetic rubber, phenol formaldehyde resin, neoprene, nylon, polyacrylonitrile, silicone, and many more. More than 330 million tons of these polymers are made every year.**
 
 ## The two ways of building a chain
 
-**And synthetic methods are generally divided into two categories, and the
-essential difference between the two is that in chain polymerization,
-monomers are added to the chain one at a time only, such as in
-polystyrene, whereas in step-growth polymerization chains of monomers may
-combine with one another directly, such as in polyester.**
+**And synthetic methods are generally divided into two categories,** and the difference between them is whether anything leaves as the chain grows.
 
-**And step-growth polymerization can be divided into polycondensation, in
-which low-molar-mass by-product is formed in every reaction step, and
-polyaddition.**
+**And step-growth polymerization can be divided into polycondensation, in which a small molecule is lost per step, and polyaddition, in which nothing is lost.**
 
-**And polycondensation is the interesting one, because it is the route to
-the two most important engineering plastics there are.** In the
-polymerization of PET polyester, the monomers are terephthalic acid
-(HOOCC₆H₄COOH) and ethylene glycol (HOCH₂CH₂OH), but the repeating unit
-is OCC₆H₄COOCH₂CH₂O, which corresponds to the combination of the two
-monomers with the loss of two water molecules.
+**And polycondensation is the interesting one, because it is the route to the polyesters and the polyamides.** A polyester forms when a hydroxy acid molecule reacts with itself, and the water that leaves is built into the structure of the repeating unit, and the same is true of a polyamide made from a diamine and a diacid:
 
-**And that water loss is not a rounding error, it is 18.8% of the mass
-that goes in.** And that is what makes the condensation step different
-from the chain step: **during the polymerization process, some chemical
-groups may be lost from each monomer.**
+**And that water loss is not a rounding error, it is 18.8% of the mass that goes in.**
 
 ## Worked calculation: the repeat unit and the chain length
 
@@ -78,8 +45,7 @@ groups may be lost from each monomer.**
 
 $$10(12.011) + 8(1.008) + 4(15.999) = 120.110 + 8.064 + 63.996 = 192.17\ \text{g mol}^{-1}$$
 
-**And you can get that same number by adding up the monomers and taking
-the water off, which is the check that the chemistry is right:**
+**And you can get that same number by adding up the monomers and taking away the water that leaves,** which is the check on the structure:
 
 $$m(\text{terephthalic acid}) = 8(12.011) + 6(1.008) + 4(15.999) = 166.13\ \text{g mol}^{-1}$$
 
@@ -89,36 +55,22 @@ $$166.13 + 62.07 - 2(18.015) = 228.20 - 36.03 = 192.17\ \text{g mol}^{-1}$$
 
 **And the two agree, which they must.**
 
-**And now the number that actually matters, which is the chain length.** The
-degree of polymerization quantifies the number of monomers incorporated
-into the chain, and it is found by dividing the molar mass of the polymer
-by the molar mass of the repeat unit.
+**And now the number that actually matters, which is the chain length.**
 
 **And take a sample of PET with a number-average molar mass of 50,000
 g/mol:**
 
 $$DP = \frac{50{,}000}{192.17} = 260$$
 
-**And so that chain has about 260 repeat units, which is about 2600
-carbon atoms in a row, and that is why a PET bottle does not come apart
-when you squeeze it.**
+**And so that chain has about 260 repeat units, which is about 2600 carbons in a row,** and that is why a polymer sample has a distribution of chain lengths rather than one.
 
-**And a second calculation that puts the mass loss in perspective.** The
-repeat unit is 192.17 g/mol and the monomers that make it total 228.20
-g/mol, so the fraction of the starting mass that ends up in the polymer is:
+**And a second calculation that puts the mass loss in perspective.** The mass of the two monomers together is:
 
 $$\frac{192.17}{228.20} = 0.842$$
 
-**And so 84.2% of the mass you feed into a PET plant comes out as
-polymer and the other 15.8% comes out as water.** And that water is
-recoverable and is often burned for heat, but the number tells you why
-condensation polymerization is not the route for everything.
+**And so 84.2% of the mass you feed into a PET plant comes out as polymer,** and the remaining 15.8% leaves as water, which is why a polyester plant has to dry its feedstock before it starts.
 
-**And the third calculation is the one about the polymer's own properties,
-and it is the one that explains why polyethylene comes in different
-grades.** Polyethylene is the most commonly produced plastic, and most
-kinds of polyethylene are known, with most having the chemical formula
-(C₂H₄)ₙ.
+**And the third calculation is the one about the polymer's own properties.** Polyethylene is the most commonly produced plastic, and most kinds of polyethylene are known, with most having the chemical formula (C₂H₄)ₙ.
 
 **And it comes in forms that differ in how branched the chains are, and
 the branching is what decides the density:**
@@ -129,79 +81,34 @@ the branching is what decides the density:**
 | LLDPE | 0.916–0.940 | contains comonomers |
 | HDPE | ca. 0.961 | no branching |
 
-**And the reason branching matters is that it stops the chains packing
-close together.** HDPE has little branching, giving it stronger
-intermolecular forces and tensile strength (38 MPa versus 21 MPa) than
-LDPE. The difference in strength exceeds the difference in density, giving
-HDPE a higher specific strength.
+**And the reason branching matters is that it stops the chains packing close together.** HDPE has little branching, giving it stronger intermolecular forces and tensile strength (38 MPa versus 21 MPa) than LDPE. The difference in strength exceeds the difference in density, giving HDPE a higher specific strength.
 
 ## The three architectures
 
 **And the architecture of the chain, and what holds it to its neighbors,
 decides what the material does.**
 
-**And branched and unbranched polymers are usually thermoplastics, many
-elastomers have a wide-meshed cross-linking between the "main chains",
-and close-meshed crosslinking, on the other hand, leads to thermosets.**
+**And branched and unbranched polymers are usually thermoplastics, many of which are made by addition polymerization,** and that is the category that includes the polyolefins.
 
-**And that means the same polymer chemistry can give you three entirely
-different materials, and the difference is only in how the chains are
-joined.**
+**And that means the same polymer chemistry can give you three entirely different materials,** and which one you get depends on how the chains are arranged relative to each other.
 
-**And a thermoplastic softens on heating and can be remolded, because the
-chains are held together by weak intermolecular forces that heat
-overcomes.** And an elastomer has just enough cross-linking to stop the
-chains sliding past each other permanently, which is what gives it
-elasticity, and that is why a rubber band returns to its original shape.
+**And a thermoplastic softens on heating and can be remolded, because the chains are held together by weak secondary forces rather than by permanent bonds.**
 
-**And a thermoset has enough cross-linking that the chains cannot move at
-all, and it will not remelt.** And that is the material you want in a
-pan handle or a composite aircraft panel.
+**And a thermoset has enough cross-linking that the chains cannot move past one another,** and it will not melt, because heating it leads to decomposition instead.
 
-**And the crystallization is the other structural variable, and it is
-measured as a percentage.** HDPE is 61% crystalline, and it melts at
-131.8 °C, and those two numbers together decide how it behaves near the
-melting point.
+**And the crystallization is the other structural variable, and it is measured as a percentage.** HDPE is 61% crystalline, and it melts at 131.8 °C, and those two numbers together decide how it behaves near the melting point.
 
 ## Materials, and the way they are put together
 
-**And materials science is the discipline that takes this further, and its
-central idea is a chain of cause and effect.** In engineering practice,
-materials science and engineering are often described through the
-processing–structure–properties–performance paradigm, in which processing
-determines structure, structure determines properties, and properties
-ultimately control the performance of a material in service.
+**And materials science is the discipline that takes this further, and it is the study of how the structure of a material governs its properties.**
 
-**And the other big family is composites, which are not polymers at all
-but borrow the idea.** A composite or composite material is a material
-which is produced from two or more constituent materials. These
-constituent materials have notably dissimilar chemical or physical
-properties and are merged to create a material with properties unlike the
-individual elements. Within the finished structure, the individual elements
-remain separate and distinct, distinguishing composites from mixtures and
-solid solutions.
+**And the other big family is composites, which are not polymers at all but mixtures designed to combine the best properties of two materials.** A composite is a material made of two or more constituents with significantly different physical or chemical properties, which remain distinct within the finished material. And the two constituents must be joined by a suitable interface, and that interface is the hard part of the design.
 
-**And the design principle is simple.** Concrete is the most common
-composite material, and it is cement plus aggregate, and the aggregate does
-the compressive work while the cement binds. **And in fibre-reinforced
-plastics the two constituents have complementary properties.** The glass
-fibre is relatively strong and stiff (but also brittle), whereas the
-polymer is ductile (but also weak and flexible). Thus the resulting
-fibreglass is relatively stiff, strong, flexible, and ductile.
+**And the design principle is simple.** Concrete is the most common composite material, and it is cement plus aggregate, and the aggregate does the compressive work while the cement binds. **And in fiber-reinforced plastics the two constituents have complementary properties.** The glass fiber is relatively strong and stiff but brittle, whereas the polymer is ductile but weak and flexible. Thus the resulting fiberglass is relatively stiff, strong, flexible, and ductile.
 
-**And the history of this is old.** The earliest composite materials were
-made from straw and mud combined to form bricks for building construction,
-and ancient brick-making was documented by Egyptian tomb paintings. And
-plywood, at 3400 BC, by the Ancient Mesopotamians, is a composite in which
-gluing wood at different angles gives better properties than natural wood.
+**And the history of this is old.** The earliest composite materials were made from straw and mud combined to form bricks for building construction, and ancient brick-making was documented by Egyptian tomb paintings. And plywood, at 3400 BC, by the Ancient Mesopotamians, is a composite in which gluing wood at different angles gives better properties than natural wood.
 
-**And the semiconductor is the other materials story, and it is a story
-about bonding.** Pure silicon is a poor conductor, and the trick is to add
-a few atoms of a different element in a controlled way, and the result is
-a material whose conductivity can be set to a precise value. And silicon
-itself is a covalent network solid, with every silicon atom bonded to four
-others in a giant three-dimensional lattice, which is why it is hard and
-why it melts at 1414 °C.
+**And the semiconductor is the other materials story, and it is a story about the band structure.** Germanium and silicon both have four valence electrons, and when they are pure the valence band is full and the conduction band is empty, so no current flows. And doping with an element that has one more or one fewer valence electron puts a level into the gap, and that is the whole idea behind every semiconductor in commerce.
 
 ## Your turn
 
@@ -228,12 +135,4 @@ stopping cracks from propagating.
 
 ## What to take away
 
-A polymer is a macromolecule built from many repeating units, and its
-enormous size is what gives it toughness, elasticity and viscoelasticity.
-Chain-growth and step-growth polymerization are the two routes, and
-condensation polymerization throws out a small molecule at every step,
-which for PET is 15.8% of the mass. The degree of polymerization, the
-molar mass divided by the repeat unit mass, sets the chain length and with
-it the properties. And architecture decides the rest: linear and branched
-chains give thermoplastics, wide cross-linking gives elastomers, and
-close cross-linking gives thermosets.
+A polymer is a macromolecule built from many repeating units, and its end properties are set by its chemistry. Chain length, branching, crystallinity and cross-linking each change how the chains pack and how they slide past one another, and that is why the same polymer chemistry gives you a film, a bottle and an elastomer. And the way the material is put together on top of that, whether as a composite with fibers or as a doped semiconductor, sets the properties of the finished article.

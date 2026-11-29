@@ -72,7 +72,7 @@ $E = hc/\lambda$:
 
 
 $$
-E = \frac{6.62607015 \times 10^{-34} \times 2.998 \times 10^8}{100 \times 10^{-12}} = 1.987 \times 10^{-15} \text{ J} = 12.4 \text{ keV}
+E = \frac{6.62607015 \times 10^{-34} \times 2.998 \times 10^8}{100 \times 10^{-12}} = 1.9864 \times 10^{-15} \text{ J} = 12.398 \text{ keV}
 $$
 
 
@@ -80,7 +80,7 @@ And after:
 
 
 $$
-E' = \frac{6.62607015 \times 10^{-34} \times 2.998 \times 10^8}{102.426 \times 10^{-12}} = 1.940 \times 10^{-15} \text{ J} = 12.11 \text{ keV}
+E' = \frac{6.62607015 \times 10^{-34} \times 2.998 \times 10^8}{102.426 \times 10^{-12}} = 1.9395 \times 10^{-15} \text{ J} = 12.105 \text{ keV}
 $$
 
 
@@ -208,14 +208,6 @@ gained exactly that energy and momentum.
 **A: why does a proton scatter X-rays with a much smaller shift than
 an electron does?** The Compton wavelength scales as $1/m$, and a
 proton is 1836 times heavier than an electron.
-
-**A: what is the binding energy per nucleon of a helium-4 nucleus?**
-6.8 MeV, from a mass defect of 0.029279 u.
-
-**A: why does iron release more energy per nucleon when fissioned than
-uranium does?** Because iron is at the peak of the binding energy curve
-at 8.8 MeV per nucleon, while uranium is at about 7.6, so splitting
-uranium moves it further from the peak.
 
 **A: why does the electron interfere in a double slit even though it
 arrives one at a time?** Each electron is described by a wavefunction

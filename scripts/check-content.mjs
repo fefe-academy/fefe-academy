@@ -342,6 +342,52 @@ for (const file of files) {
 }
 
 
+/* --- the maths --------------------------------------------------------- */
+/* Every formula on a lesson page has to render. KaTeX is strict about
+   what it accepts, and a typo in a subscript shows up as raw text on
+   the page instead of an equation. So every piece of maths in every
+   lesson is run through KaTeX here, and a failure stops the build. */
+import katex from "katex";
+
+function renderOrFail(expression, where, display) {
+  try {
+    katex.renderToString(expression, {
+      displayMode: display,
+      throwOnError: true,
+      strict: "ignore",
+      trust: false,
+    });
+  } catch (error) {
+    fail(`${where}: the maths does not render - ${error.message.split("\n")[0]}`);
+  }
+}
+
+for (const file of files) {
+  const raw = readFileSync(join(TOPICS, file), "utf8");
+  const body = raw.replace(/^---[\s\S]*?---\n/, "");
+  // the display maths first, so the inline one is not confused by it
+  const blocks = [];
+  body.replace(/\$\$([\s\S]+?)\$\$/g, (_, expression) => {
+    blocks.push([expression, true]);
+    return "";
+  });
+  for (const [expression, display] of blocks) {
+    renderOrFail(expression.trim(), file, display);
+  }
+  // the inline maths
+  const inline = body.replace(/\$\$[\s\S]+?\$\$/g, "");
+  for (const match of inline.matchAll(/(?<!\$)\$([^\$\n]+)\$(?!\$)/g)) {
+    renderOrFail(match[1].trim(), file, false);
+  }
+}
+
+/* The formula data is rendered on the level pages and in the cheatsheet,
+   so it has to render too. */
+for (const formula of formulas) {
+  const where = `the formula "${formula.symbol}"`;
+  renderOrFail(formula.latex, where, true);
+}
+
 
 /* --- report ----------------------------------------------------------- */
 console.log(`topics: ${files.length}`);

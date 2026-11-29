@@ -7,7 +7,7 @@ order: 1
 status: "available"
 video: null
 duration: null
-cover: "A wave carries energy across a medium and leaves the medium where it found it. And because waves add rather than collide, almost everything follows from one rule."
+cover: "A wave carries energy across a medium and leaves the medium where it found it. And because waves add rather than collide, much follows from one rule."
 ---
 Drop a stone in a pond and the ripple spreads outward in a circle. And
 it spreads at a speed you can time with a stopwatch. And if you could

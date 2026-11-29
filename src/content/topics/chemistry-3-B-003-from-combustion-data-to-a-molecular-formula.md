@@ -32,30 +32,11 @@ Liebig studied the method while working with Gay-Lussac between 1822 and
 1824 and improved the method in the following years to a level that it
 could be used as standard procedure for organic analysis.**
 
-**And the apparatus is called a combustion train, and it is a sequence of
-traps that catch the products one at a time.** The train allows the
-determination of carbon and hydrogen in a succession of steps: combustion
-of the sample at high temperatures with Copper(II) oxide as the oxidizing
-agent, collection of the resulting gas in a hygroscopic agent (magnesium
-perchlorate or calcium chloride) to trap generated water, and collection
-of the remainder gas in a strong base (for instance potassium hydroxide)
-to trap generated carbon dioxide.
+**And the apparatus is called a combustion train, and it is a sequence of traps that catch the products one at a time.** The train allows the determination of carbon and hydrogen in a succession of steps: combustion of the sample at high temperatures with Copper(II) oxide as the oxidizing agent, collection of the resulting gas in a hygroscopic agent (magnesium perchlorate or calcium chloride) to trap generated water, and collection of the remainder gas in a strong base (for instance potassium hydroxide) to trap generated carbon dioxide.
 
-**And the reason the traps are in that order is that water comes off
-first and the carbon dioxide has to be dried before it is absorbed.** And
-the key sentence for the calculation is this: analytical determination of
-the amounts of water and carbon dioxide produced from a known amount of
-sample gives the empirical formula. For every hydrogen atom in the
-compound 1/2 equivalent of water is produced, and for every carbon atom
-in the compound 1 equivalent of carbon dioxide is produced.
+**And the reason the traps are in that order is that water comes off first and the carbon dioxide has to be dried before it is absorbed.** And the key sentence for the calculation is this: analytical determination of the amounts of water and carbon dioxide produced from a known amount of sample gives the empirical formula. For every hydrogen atom in the compound 1/2 equivalent of water is produced, and for every carbon atom 1 equivalent of carbon dioxide is produced.
 
-**And nowadays, modern instruments are sufficiently automated to be able
-to do these analyzes routinely. Samples required are also extremely small,
-0.5 mg of sample can be sufficient to give satisfactory CHN analysis.** The
-instrument calculates the percentages of elemental concentrations based on
-the Dumas method, using flash combustion of the sample to cause an
-instantaneous oxidation into simple compounds which are then detected with
-thermal conductivity detection or infrared spectroscopy.
+**And nowadays, modern instruments are sufficiently automated to run this determination routinely, and the samples required are extremely small: 0.5 mg of sample can be sufficient to give satisfactory CHN analysis.** The instrument calculates the percentages of elemental concentrations based on the Dumas method, using flash combustion of the sample to cause an instantaneous oxidation into simple compounds which are then detected with thermal conductivity detection or infrared spectroscopy.
 
 ## Worked calculation: the whole chain
 
@@ -175,22 +156,9 @@ both reduce to the empirical formula CH₂O.
 
 ## Purity, again, and the reason combustion analysis is trusted
 
-**And the method is trusted because the carbon and hydrogen are measured
-directly rather than inferred, and that makes it a good check on a
-sample's purity.** If you burn a compound and account for its carbon and
-hydrogen exactly and the oxygen falls out by difference, then any
-material left over that is neither carbon, hydrogen nor oxygen was
-already in the sample as an impurity, and you can measure how much.
+**And the method is trusted because the carbon and hydrogen are measured directly rather than inferred, and that makes it a good check on a sample's purity.** If you burn a compound and account for its carbon and hydrogen exactly and the oxygen falls out by difference, then any material left over that is neither carbon, hydrogen nor oxygen was already in the sample as an impurity, and you can measure how much.
 
-**And there is also a structural detail that combustion analysis settles
-on its own, which is the distinction between a molecular formula and a
-formula that describes a whole network.** And in the early days of
-chemistry, information regarding the composition of compounds came from
-elemental analysis, which gives information about the relative amounts of
-elements present in a compound, which can be written as percentages or
-mole ratios. However, chemists were not able to determine the exact
-amounts of these elements and were only able to know their ratios, hence
-the name empirical formula.
+**And there is also a structural detail that combustion analysis settles on its own, which is the distinction between a molecular formula and a formula that describes a whole network.** And in the early days of chemistry, information regarding the composition of compounds came from elemental analysis, which gives the relative amounts of elements present, written as percentages or mole ratios, and chemists were not able to determine the exact amounts of these elements and were only able to know their ratios, hence the name empirical formula.
 
 ## Your turn
 

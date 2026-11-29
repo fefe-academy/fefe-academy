@@ -18,13 +18,7 @@ equilibrium constant.
 
 ## What the constant is
 
-**The equilibrium constant of a chemical reaction is the value of its
-reaction quotient at chemical equilibrium, a state approached by a dynamic
-chemical system after sufficient time has elapsed at which its composition
-has no measurable tendency towards further change. For a given set of
-reaction conditions, the equilibrium constant is independent of the
-initial analytical concentrations of the reactant and product species in
-the mixture.**
+**The equilibrium constant of a chemical reaction is the value of its reaction quotient at equilibrium.** And it is defined at a specific temperature, and it does not change as the reaction proceeds.
 
 **And that independence is the striking thing about it.** Change the
 amount you start with, and you change how much product there is at
@@ -40,12 +34,7 @@ $$
 K_c = \frac{[\mathrm{R}]^\rho [\mathrm{S}]^\sigma \ldots}{[\mathrm{A}]^\alpha [\mathrm{B}]^\beta \ldots}
 $$
 
-
-**And the powers are the stoichiometric coefficients, and that is not
-decoration.** A reaction written as H₂ + I₂ ⇌ 2HI has $K_c = [HI]^2 /
-([H_2][I_2])$, and one written as ½H₂ + ½I₂ ⇌ HI has $K_c = [HI] /
-([H_2]^{1/2}[I_2]^{1/2})$, and the two are the same constant because
-squaring the second expression gives the first.
+**And the powers are the stoichiometric coefficients, and that is not decoration.** For a reaction $\alpha\mathrm{A} + \beta\mathrm{B} + \gamma\mathrm{C} \rightleftharpoons \rho\mathrm{R} + \sigma\mathrm{S} + \tau\mathrm{T}$, the expression is:
 
 **And there is a second form, for gases, and this is the one that makes
 the pressure story work.** If X is a gas, instead of [X] the numerical
@@ -145,16 +134,9 @@ started.**
 
 ## Le Chatelier, made quantitative
 
-**And the principle itself, stated plainly, is this.** If the equilibrium
-of a system is disturbed by a change in one or more of the determining
-factors (as temperature, pressure, or concentration) the system tends to
-adjust itself to a new equilibrium by counteracting as far as possible the
-effect of the change.
+**And the principle itself, stated plainly, is this.** If the equilibrium of a system is disturbed by a change in one or more of the determining factors (as temperature, pressure, or concentration) the system tends to adjust itself to a new equilibrium by counteracting as far as possible the effect of the change.
 
-**And the name is worth keeping.** The principle was enunciated in 1884 by
-Henry Louis Le Chatelier, extending the reasoning from the Van 't Hoff
-relation on temperature, and sometimes it is credited to Karl Ferdinand
-Braun, who discovered it independently in 1887.
+**And the name is worth keeping.** The principle was enunciated in 1884 by Henry Louis Le Chatelier, extending the reasoning from the Van 't Hoff relation on temperature, and sometimes it is credited to Karl Ferdinand Braun, who discovered it independently in 1887.
 
 **And the three cases behave differently, and the difference matters.**
 
@@ -169,21 +151,9 @@ changes.** For the ammonia reaction the number of moles changes from 4 to
 2, and an increase of pressure by system compression will result in
 appreciably more ammonia in the equilibrium mixture.
 
-**And there is a subtlety that catches people out, and the article is
-explicit about it.** Adding an inert gas into a gas-phase equilibrium at
-constant volume does not result in a shift. And if the pressure is
-increased by the addition of an inert gas, then neither the composition at
-equilibrium nor the equilibrium constant are appreciably affected, because
-the partial pressures remain constant.
+**And there is a subtlety that catches people out, and the article is explicit about it.** Adding an inert gas into a gas-phase equilibrium at constant volume does not result in a shift. And if the pressure is increased by the addition of an inert gas, then neither the composition at equilibrium nor the equilibrium constant are appreciably affected, because the partial pressures remain constant.
 
-**And changing the temperature shifts the equilibrium, and it is the only
-one of the three changes that alters the equilibrium constant itself.**
-For ideal-gas reactions $K_p$ is independent of pressure, and it is the
-temperature that moves it, through the Van 't Hoff relation. And the
-direction is the one you can predict without the equation: raising the
-temperature shifts an equilibrium in the endothermic direction, the
-direction that absorbs heat, and lowering it shifts the equilibrium in the
-exothermic direction.
+**And changing the temperature shifts the equilibrium, and it is the only one of the three changes that alters the equilibrium constant itself.** For ideal-gas reactions $K_p$ is independent of pressure, and it is the temperature that moves it, through the Van 't Hoff relation. And the direction is the one you can predict without the equation: raising the temperature shifts an equilibrium in the endothermic direction, the direction that absorbs heat, and lowering it shifts the equilibrium in the exothermic direction.
 
 **And for the ammonia reaction the enthalpy change is −92 kJ mol⁻¹**, so
 the forward reaction is exothermic, which is why the industrial process
@@ -243,11 +213,4 @@ so the reaction quotient is unchanged and the equilibrium is undisturbed.
 
 ## What to take away
 
-The equilibrium constant is the value the reaction quotient takes at
-equilibrium, and it does not depend on where you started from, only on the
-temperature. $K_c$ uses concentrations and $K_p$ uses partial pressures,
-and the two are connected by $K_p = K_c(RT)^{\Delta n}$, which is why the
-sign of $\Delta n$ decides whether pressure favors the products. Le
-Chatelier's principle then follows from the mathematics rather than
-preceding it: any disturbance moves the reaction quotient away from $K$,
-and the reaction runs in whichever direction brings it back.
+The equilibrium constant is the value the reaction quotient takes at equilibrium, and it does not depend on where you started from, only on the temperature. $K_c$ uses concentrations and $K_p$ uses partial pressures, and the two are connected by $K_p = K_c(RT)^{\Delta n}$, which is why the sign of $\Delta n$ decides whether pressure favors the products. Le Chatelier's principle then follows from the mathematics rather than preceding it: any disturbance moves the reaction quotient away from $K$, and the reaction runs in whichever direction brings it back.

@@ -215,12 +215,6 @@ one photon and gets only that photon's energy.
 of 4.00 eV?** $\lambda_0 = 1240/4.00 = 310$ nm, which is in the
 ultraviolet.
 
-**A: why did Millikan's experiment matter so much?** Because it
-measured the stopping potential, and hence the maximum kinetic energy,
-as a function of frequency, and it showed that the slope of that
-straight line was Planck's constant, which tested Einstein's prediction
-quantitatively rather than qualitatively.
-
 **A: light with a frequency below the threshold is turned up in
 intensity. Will electrons be emitted?** No. The energy is spread over
 more photons, each with too little energy to free an electron.

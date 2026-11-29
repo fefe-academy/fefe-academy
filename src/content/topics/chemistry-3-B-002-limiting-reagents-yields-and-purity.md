@@ -42,11 +42,7 @@ required, that reactant is in excess and the other one is limiting.
 form, and it is the one to use.** The limiting reactant is the one which
 can form the smallest amount of the product considered.
 
-**And the reason the second method is better is that the ratio between
-the reactant and the product is fixed by the equation, so the comparison
-does not depend on which reactant you happen to start from.** And this
-method can be extended to any number of reactants more easily than the
-first method.
+**And the reason the second method is better is that the ratio between the reactants is not the same as the ratio of their coefficients, so dividing masses by coefficients directly is a trap.**
 
 **And there is a shortcut version of the same idea.** The amount of
 product formed from each reagent X is proportional to the quantity
@@ -137,12 +133,7 @@ $$
 n(\mathrm{CO_2}) = 0.1000\ \text{mol} \quad\Rightarrow\quad m(\mathrm{CO_2}) = 0.1000 \times 44.01 = 4.40\ \text{g}
 $$
 
-
-**And the excess calcium carbonate is worth calculating, because it is
-often what a chemist actually wants to know.** The reaction consumed
-0.1000 mol of calcium carbonate, which is 0.1000 × 100.09 = 10.01 g, so
-the leftover chalk is 17.0 − 10.01 = 6.99 g of calcium carbonate, along
-with all the 3.0 g of impurity that never reacted at all.
+**And the excess calcium carbonate is worth calculating, because it is often what is left in the flask.**
 
 ## Percentage yield: where reality disagrees with the equation
 
@@ -150,12 +141,7 @@ with all the 3.0 g of impurity that never reacted at all.
 is the most the reaction can possibly give you. The actual yield is what
 you actually collect, and it is almost always smaller.**
 
-**And in chemistry, yield, also known as reaction yield or chemical yield,
-refers to the amount of product obtained in a chemical reaction. In
-chemical reaction engineering, yield, conversion and selectivity are terms
-used to describe ratios of how much of a reactant was consumed
-(conversion), how much desired product was formed (yield) in relation to
-the undesired product (selectivity).**
+**And in chemistry, yield, also known as reaction yield or chemical yield, refers to the amount of product obtained in a chemical reaction.** In chemical reaction engineering, yield, conversion and selectivity are terms used to describe how much of a reactant was consumed, how much desired product was formed, and how much went to undesired product instead.
 
 **And the percentage yield is a comparison between the actual yield and
 the theoretical yield, and it is defined as:**
@@ -174,40 +160,19 @@ $$
 \text{percentage yield} = \frac{3.00}{11.10} \times 100 = 27.0\%
 $$
 
+ **And that is a terrible yield, and the question worth asking is why.** And there are five standard reasons, and they are worth knowing because each one has a different fix.
 
-**And that is a terrible yield, and the question worth asking is why.**
-And there are five standard reasons, and they are worth knowing because
-each one has a different fix.
+**And the first is that the reaction did not go to completion.** Many reactions are incomplete and the reactants are not completely converted to products, and if a reverse reaction occurs, the final state contains both reactants and products in a state of chemical equilibrium.
 
-**And the first is that the reaction did not go to completion.** Many
-reactions are incomplete and the reactants are not completely converted to
-products, and if a reverse reaction occurs, the final state contains both
-reactants and products in a state of chemical equilibrium.
+**And the second is that two or more reactions occurred simultaneously, so that some reactant was converted to undesired side products.** That is what the selectivity figure measures.
 
-**And the second is that two or more reactions occurred simultaneously, so
-that some reactant was converted to undesired side products.** That is
-what the selectivity figure measures.
+**And the third is that losses occurred during the separation and purification of the desired product from the reaction mixture.** Purification steps always lower the yield, through losses incurred during the transfer of material between reaction vessels and purification apparatus or imperfect separation of the product from impurities.
 
-**And the third is that losses occurred during the separation and
-purification of the desired product from the reaction mixture.** Purification
-steps always lower the yield, through losses incurred during the transfer
-of material between reaction vessels and purification apparatus or
-imperfect separation of the product from impurities, which may necessitate
-the discarding of fractions deemed insufficiently pure.
+**And the fourth is that the starting material was impure.** And the fifth is that there was a mechanical loss, a spilled flask or a transfer down the sink.
 
-**And the fourth is that the starting material was impure.** And the
-fifth is that there was a mechanical loss, a spilled flask or a transfer
-down the sink.
+**And the grading of a yield is a matter of laboratory convention.** Yields close to 100% are called quantitative, yields above 90% are excellent, yields above 80% are very good, yields above 70% are good, yields above 50% are fair, and yields below 40% are called poor.
 
-**And the grading of a yield is a matter of laboratory convention.**
-Yields close to 100% are called quantitative, yields above 90% are called
-excellent, yields above 80% are very good, yields above 70% are good,
-yields above 50% are fair, and yields below 40% are called poor.
-
-**And the last thing to watch is that a yield can appear to be 100% or
-above when the products are impure, because the measured weight of the
-product will include the weight of any impurities.** Which is exactly why
-the purity figure in the first step of the calculation is not optional.
+**And the last thing to watch is that a yield can appear to be 100% or above when the products are impure, because the measured weight of the product will include the weight of any impurities.** Which is exactly why the purity figure in the first step of the calculation is not optional.
 
 ## Your turn
 
@@ -238,10 +203,4 @@ solvent or reagents were weighed in with it.
 
 ## What to take away
 
-The limiting reagent is the one that runs out first, and you find it by
-comparing how much product each reactant could form. Once you know it, the
-theoretical yield follows from the balanced equation, and the percentage
-yield is the actual yield divided by that. Yields fall short for five
-recognizable reasons, from incomplete conversion to loss during
-purification, and none of them is acceptable if you have forgotten to
-correct for the purity of your starting material.
+The limiting reagent is the one that runs out first, and you find it by comparing how much product each reactant could make. Percentage yield is the actual yield divided by the theoretical yield, and it falls short for five standard reasons, each of which has a different fix. And purity has to enter the calculation at the start, because 20.0 g of chalk is not 20.0 g of calcium carbonate.

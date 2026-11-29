@@ -26,26 +26,14 @@ $$
 \mathrm{X(g) + e^- \longrightarrow X^-(g) + energy}
 $$
 
-
-**And the sign convention here is the thing that catches everybody out, so
-it is worth being precise about it.** The definition says energy
-*released*, and for almost every atom the attachment really does release
-energy, so the positive values in tables are amounts of energy given out.
-The formal relation is:
+ **And the sign convention here is the thing that catches everybody out, so it is worth being precise about it.** The definition says energy *released*, and for almost every atom the attachment really does release energy, so the positive values in tables are amounts of energy given out. The formal relation is:
 
 
 $$
 E_{ea} = -\Delta E(\text{attach})
 $$
 
-
-**And so a table entry of +349 kJ/mol for chlorine means that 349 kJ/mol
-comes out when a chlorine atom takes an electron, and it does not mean
-that the attachment costs 349 kJ/mol.** A negative entry means the
-attachment genuinely costs energy. Those negatives are not rare: nitrogen
-is −7 kJ/mol, and the noble gases are all negative too, because their
-shells are already full and an added electron has nowhere to go except
-out.
+ **And so a table entry of +349 kJ/mol for chlorine means that 349 kJ/mol comes out when a chlorine atom takes an electron, and it does not mean that the attachment costs 349 kJ/mol.** A negative entry means the attachment genuinely costs energy, and those negatives are not rare: nitrogen is −7 kJ/mol, and the noble gases are all negative too, because their shells are already full.
 
 **And like ionization energy, this is a gas-phase property.** You cannot
 measure the electron affinity of an atom sitting in a crystal, because its
@@ -53,47 +41,21 @@ energy levels have been changed by contact with its neighbors.
 
 ## The trend, and the exceptions worth explaining
 
-**And across the table the pattern is strong: Eea generally increases
-across a period (row) in the periodic table prior to reaching group 18.**
-The halogens are the standouts. Chlorine releases 349 kJ/mol when it
-takes an electron, more than any other element measured, because the
-chloride ion it forms has a complete shell.
+**And across the table the pattern is strong: Eea generally increases across a period,** because a smaller atom with a higher nuclear charge pulls an incoming electron in more tightly and releases more energy when it arrives.
 
-**And then group 18 breaks it, completely.** A noble gas has a full outer
-shell already, so an added electron is destabilized and tends to be
-ejected again very quickly. Every noble gas has a negative electron
-affinity on the table.
+**And then group 18 breaks it, completely.** A noble gas has a full outer shell and no room for another electron, so attachment costs energy rather than releasing it.
 
-**And the exception that surprises people is that the trend does not run
-down the columns.** It is natural to expect electron affinity to fall as
-you go down a group, since the atoms get bigger. But for group 2 the
-values actually rise: calcium is 2 kJ/mol, strontium 5, barium 14.
+**And the exception that surprises people is that the trend does not run down the columns.** It is natural to expect electron affinity to fall as you go down a group, since the atoms get bigger. But for group 2 the values actually rise: calcium is 2 kJ/mol, strontium 5, barium 14.
 
-**And the reason is that these atoms are stubbornly keeping their full s
-subshell.** A group 2 atom has an s² configuration, and adding an
-electron means putting it into a higher-energy p orbital while leaving a
-half-filled s² shell behind, and the atom refuses to pay the price. The
-effect grows as the atom gets bigger, because the p orbital sits further
-out and there is less to lose by staying as it is.
+**And the reason is that these atoms are stubbornly keeping their full s subshell.** A group 2 atom has an s² configuration, and adding an electron means putting it into a higher-energy p orbital while leaving a half-filled s² shell behind. The effect grows as the atom gets bigger, because the p orbital sits further out and there is less to lose by staying as it is.
 
 ## Electronegativity: borrowing rather than taking
 
-**And electron affinity is a property of an isolated atom, but the
-chemistry that matters is almost always about two atoms sharing.**
-**Electronegativity, symbolized as χ, is the tendency for an atom of a
-given chemical element to attract shared electrons (or electron density)
-when forming a chemical bond.**
+**And electron affinity is a property of an isolated atom, but the chemistry that happens in a bond is about sharing.** Electronegativity is the word for that, and it describes how strongly an atom pulls on shared electrons.
 
-**And the term is old.** It was introduced by Jöns Jacob Berzelius in
-1811, though the concept was known before that and was studied by many
-chemists including Avogadro. And an accurate scale was not developed until
-1932, when Linus Pauling proposed an electronegativity scale that depends
-on bond energies.
+**And the term is old.** It was introduced by Jöns Jacob Berzelius in 1811, though the concept was known before that. And an accurate scale was not developed until 1932, when Linus Pauling proposed one that depends on bond energies.
 
-**And electronegativity cannot be measured directly.** It has to be
-calculated from other atomic or molecular properties, which is why there
-are several scales on the market, and why you must always say which one
-you are using.
+**And electronegativity cannot be measured directly.** It has to be calculated from other atomic or molecular properties, which is why there are several scales on the market, and why you must always say which one you are using.
 
 **And the most common one runs from 0.79 to 3.98, with hydrogen at 2.20.**
 Caesium sits at the bottom of that range and fluorine at the top, and
@@ -218,9 +180,7 @@ $$
 which is the reassuring part, because the two scales are built from
 completely different data.**
 
-**And it also shows the weakness of the absolute scale.** You can only
-compute a Mulliken electronegativity for an element whose electron affinity
-has been measured, and that is 72 elements rather than all of them.
+**And it also shows the weakness of the absolute scale.** You can only compute a Mulliken electronegativity for an element whose electron affinity has been measured, and that is 72 elements rather than all of them.
 
 ## Your turn
 
@@ -250,11 +210,4 @@ kJ/mol?** (800 + 200)/2 = 500 kJ/mol.
 
 ## What to take away
 
-Electron affinity measures how much energy an isolated gaseous atom
-releases when it takes an electron, and positive values mean energy comes
-out. Electronegativity measures how strongly an atom pulls on shared
-electrons in a bond, and the Pauling scale derives it from the extra
-strength of a heteronuclear bond. Both rise across a period, and both
-have exceptions at the noble gases, at nitrogen, and in group 2, and every
-one of those exceptions is a statement about full or half-filled
-subshells.
+Electron affinity measures how much energy an isolated gaseous atom releases when it takes an electron, and positive values mean energy comes out. Electronegativity measures how strongly an atom pulls on shared electrons in a bond, and the Pauling scale derives it from the extra strength of a heteronuclear bond. Both rise across a period, and both have exceptions at the noble gases, at nitrogen, and in group 2, and every one of those exceptions is a statement about full or half-filled subshells.
