@@ -4,11 +4,140 @@ level: 1
 subject: physics
 unit: "F"
 order: 49
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "How heat moves: conduction, convection and radiation, and when each one is doing the work."
+cover: "Three ways heat crosses a boundary, and the one that works even through a vacuum."
 ---
-How heat moves: conduction, convection and radiation, and when each one is doing the work.
+Heat is always on the move, from somewhere hotter to somewhere cooler.
+And it moves in three quite different ways, which is why a metal spoon,
+a radiator and the Sun all heat you differently.
 
-This lesson is being written. The line above is what it covers.
+## The three mechanisms
+
+### Conduction
+
+**Conduction** is the direct microscopic exchange of kinetic energy of
+particles — molecules, or lattice waves in a solid — through the boundary
+between two systems.
+
+In practice, conduction is the energy passing along a chain of
+neighbouring particles by collision. The hot end's particles are moving
+fast; they hit their neighbours hard; those neighbours move faster; and
+so on along the rod.
+
+**Metals conduct well** because they have free electrons — a sea of
+mobile electrons that carry energy along very quickly. That is why a
+metal spoon in a mug heats up in seconds while a wooden spoon barely
+changes.
+
+**Liquids and gases conduct poorly.** There are far fewer collisions per
+second across a gap, because the particles are far apart. Water
+conducts about four hundred times better than air, but nowhere near as
+well as a metal.
+
+### Convection
+
+**Convection** is when the bulk flow of a fluid carries its heat through
+the fluid. And all convective processes also move heat partly by
+diffusion.
+
+There are two kinds, and the difference matters.
+
+**Forced convection** is when something mechanical does the work: a
+pump, a fan, a car radiator. The fluid is forced to move.
+
+**Natural convection** is when the fluid moves itself, driven by
+**buoyancy**. Here is how it works. The fluid near the hot source warms
+up. Warm fluid expands, so it becomes less dense. Less dense fluid rises.
+
+And the cooler, denser fluid moves in to take its place — and that fluid
+warms up and rises too. You get a circulating loop.
+
+**This is how a radiator heats a room, and how a wood fire sends smoke
+up a chimney.** Convection is also why a heated room has warm air
+collecting near the ceiling.
+
+### Radiation
+
+**Thermal radiation** is the transfer of energy by photons, or
+electromagnetic waves. It travels through a vacuum, or any transparent
+medium — solid, liquid or gas.
+
+This is the one that works everywhere. The Sun's energy crosses 150
+million kilometres of empty space to warm your face, and it is all
+radiation.
+
+Radiation is also the only mechanism that works with no matter in between
+at all. Everything else needs something to pass the energy along.
+
+## Which one dominates
+
+And in practice they overlap, often in the same system at once.
+
+**A pan of water on a gas hob.** Conduction from the flame to the base
+of the pan. Convection in the water — the hot water rises and circulates.
+Radiation from the flame and from the side of the pan, warming your
+face.
+
+**A room heated by a radiator.** Convection carries the warm air up and
+round. Radiation warms anything in line of sight — which is why you can
+feel the heat from a radiator on your face even though the air in the
+room is not very warm at all.
+
+**A fire.** Radiation out of the flames, lighting the room. Convection
+up the chimney. Conduction into the hearth.
+
+**The Earth.** The Sun's energy arrives almost entirely by radiation.
+The atmosphere then moves it around by convection, and the ground
+passes it on by conduction.
+
+## The rule that governs the direction
+
+**Spontaneous heat transfer always occurs from a region of high
+temperature to a region of lower temperature**, as the second law of
+thermodynamics requires.
+
+And it continues until the two reach the same temperature, at which
+point they are in **thermal equilibrium** and no further heat flows.
+
+You can heat a cold spoon in a mug, and it will warm up — but it will
+never become warmer than the tea. And the tea will cool down until it
+matches the spoon. They meet in the middle.
+
+## Heat transfer is a path quantity
+
+One more piece of terminology worth having, because it explains why the
+amount of heat depends on *how* you did something.
+
+**Heat transfer is a process function** — a path function — as opposed
+to a function of state. The amount of heat transferred in a process that
+changes the state of a system depends on **how that process occurs**,
+not only on the difference between the initial and final states.
+
+So two different routes between the same two states transfer different
+amounts of heat. That is the same idea as the work being path-dependent,
+and it is why heat and work are treated differently from internal energy.
+
+## Your turn
+
+**A: a metal spoon in hot tea.** Conduction, mainly. The electrons carry
+the energy along the metal.
+
+**B: a room with a radiator and a cold window.** Both. Convection
+carries the warm air around the room; radiation passes straight through
+the air from the radiator to you, which is why you feel it on your face.
+
+**C: the Sun warming a satellite in orbit.** Radiation only. There is no
+matter to conduct or convect through.
+
+**D: why does a hot drink cool faster in a draught?** Convection is
+speeded up — the draught keeps replacing the warm air around the mug
+with cooler air from the room, so the heat has further to go.
+
+## What to take away
+
+Conduction passes energy along neighbouring particles. Convection carries
+it in a moving fluid, and the movement is often driven by buoyancy.
+Radiation carries it as photons, and is the only one that works through
+a vacuum. Heat always flows from hot to cold, until thermal equilibrium.

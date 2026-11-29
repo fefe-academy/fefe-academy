@@ -4,11 +4,143 @@ level: 1
 subject: physics
 unit: "F"
 order: 47
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "How temperature is measured, how the scales work, and why they are not saying the same thing."
+cover: "Why there are three scales, what the Kelvin is really for, and how a thermometer is made to be trusted."
 ---
-How temperature is measured, how the scales work, and why they are not saying the same thing.
+There are three temperature scales in ordinary use, and they do not agree.
+The same water is twenty degrees on one, sixty-eight on another, and
+293 on the third. None of them is wrong. They are counting the same
+thing differently.
 
-This lesson is being written. The line above is what it covers.
+## What a scale needs
+
+A temperature scale needs two things chosen: **the point chosen as
+zero degrees**, and **the size of one degree**.
+
+Everything else follows from those two choices. Which is why there is
+more than one scale — and why they are all measuring the same thing.
+
+## The Celsius scale
+
+**Celsius** is the one most of the world uses for everyday measurement.
+It is an empirical scale that developed historically: zero degrees is the
+freezing point of water, and one hundred degrees is the boiling point of
+water, both at atmospheric pressure at sea level.
+
+It was called **centigrade** because of the hundred-degree interval.
+
+And since the Kelvin was adopted as the SI base unit, Celsius has been
+redefined in terms of it. One degree Celsius is now exactly one kelvin in
+size, though the two scales differ numerically by an offset of 273.15.
+
+## The Fahrenheit scale
+
+**Fahrenheit** was made for a specific purpose, and it shows. Daniel
+Fahrenheit wanted a scale that did not produce absurdly small numbers
+for everyday temperatures in cold places, and one that could be built
+with the thermometers of the time.
+
+Zero is the temperature of a mixture of ice, water and ammonium chloride.
+The other fixed point is the temperature of the human body — which he
+took to be a constant, and set at 96 degrees. (It is closer to 98.6, but
+that is not the point.) 212 degrees is the boiling point of water.
+
+The scale is still used in the United States, and in weather forecasts
+and oven temperatures almost everywhere.
+
+## The Kelvin scale
+
+And **Kelvin** is the one that matters in physics.
+
+It is one of the seven base units in the International System of Units.
+And it has a very specific definition: **absolute zero is zero kelvin,
+and that is −273.15 degrees Celsius, or −459.67 degrees Fahrenheit.**
+
+Absolute zero is the lowest point on the thermodynamic scale. It can be
+approached very closely, but not actually reached — the third law of
+thermodynamics says so, and it is one of the few absolute statements in
+physics.
+
+## Why the Kelvin is the right one
+
+This is the part that matters, and it is not just tidiness.
+
+**Temperature is a measure of the average kinetic energy of the
+particles.** And kinetic energy is proportional to $T$ — to the absolute
+temperature. So the Kelvin scale is the one on which the energy is
+*directly* proportional to the number.
+
+On the Celsius scale, the relation is offset. Zero degrees Celsius is
+not the absence of particle motion — it is a specific temperature where
+the particles are still moving quite briskly. So the Celsius scale
+cannot be used directly in any formula about energy.
+
+This is the practical consequence: **if a formula involves energy and
+temperature, you must use kelvin.**
+
+And there is a second reason, which is subtler. Absolute zero is
+unreachable, and the whole scale is anchored to it. That gives the scale
+a physical meaning rather than an arbitrary one, and it is why the
+kelvin — not the Celsius or the Fahrenheit — is the base unit.
+
+## How a thermometer works
+
+The idea behind every thermometer is the same: find something that
+changes predictably with temperature, and use it.
+
+**Mercury and alcohol.** These liquids expand when heated. The
+expansion pushes the liquid up a narrow tube, and a scale behind the
+tube reads off the temperature.
+
+**Thermocouples.** Two different metals joined together. The small
+voltage across the junction depends on the temperature. Very accurate
+over a wide range, and used in industry.
+
+**Resistance thermometers.** A metal's electrical resistance changes
+with temperature. The platinum resistance thermometer is the standard
+for precision work.
+
+**Bimetal strips.** Two metals with different expansion rates bonded
+together. Heat bends the strip. That is the mechanism in an oven
+thermostat and in a thermostat on a radiator.
+
+**Infrared thermometers.** They measure the infrared radiation coming
+off a surface and work out the temperature from it. Instant, no contact,
+and they do not need to be attached to anything.
+
+## Calibrating a thermometer
+
+And the last piece: a thermometer is only as good as its calibration.
+
+A thermometer is calibrated against fixed points that can be reproduced
+exactly. The ice point — water melting into ice at standard pressure —
+and the steam point — water boiling into steam at standard pressure.
+
+The Celsius scale is defined against those two points. And the whole
+thing is checked afterwards against reference thermometers kept at
+national standards laboratories, because a thermometer that is a fraction
+of a degree out will drift.
+
+## Your turn
+
+**A: converting.** $K = °C + 273.15$. So twenty degrees Celsius is
+293.15 kelvin. And $°F = °C \times 9/5 + 32$, so twenty Celsius is
+sixty-eight Fahrenheit.
+
+**B: why must an engineer's formula use kelvin?** Because the energy of
+the particles is proportional to the absolute temperature, and the
+Celsius zero is not the zero of that energy.
+
+**C: an infrared thermometer pointed at a window.** It measures the
+radiation from the surface, not the air behind it. That is why it reads
+differently from a room thermometer in winter — it is measuring the cold
+glass.
+
+## What to take away
+
+A scale needs a zero and a degree size. Celsius puts zero at freezing
+water, Fahrenheit at a freezing mixture, and Kelvin at absolute zero —
+which cannot be reached. Use kelvin in any formula about energy, because
+that is the scale the particle energy is directly proportional to.

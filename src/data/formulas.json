@@ -448,6 +448,70 @@
    "meaning": "the energy used by a one-kilowatt appliance running for one hour",
    "units": "J, kWh",
    "when": "to read an electricity bill, and to convert between kilowatt-hours and joules"
+  },
+  {
+   "topic": "physics-1-F-046-heat-and-temperature-the-difference-that-confuses-everyone",
+   "symbol": "Q > 0 / Q < 0",
+   "latex": "Q > 0 \\quad \\text{or} \\quad Q < 0",
+   "meaning": "heat absorbed by a system is positive; heat released to the surroundings is negative",
+   "units": "J",
+   "when": "for keeping track of which way energy is moving"
+  },
+  {
+   "topic": "physics-1-F-047-how-we-measure-temperature",
+   "symbol": "K = °C + 273.15",
+   "latex": "K = ^\\circ\\text{C} + 273.15",
+   "meaning": "the kelvin is the Celsius temperature plus an offset of 273.15",
+   "units": "K, °C",
+   "when": "whenever a formula involves energy and temperature — it must be in kelvin"
+  },
+  {
+   "topic": "physics-1-F-048-thermal-energy-and-particle-motion",
+   "symbol": "Ek = (3/2)kB·T",
+   "latex": "E_k = \\frac{3}{2} k_B T",
+   "meaning": "the average kinetic energy of a molecule at absolute temperature T",
+   "units": "J, K",
+   "when": "for connecting temperature to the motion of the particles, and to the energy of a gas"
+  },
+  {
+   "topic": "physics-1-F-048-thermal-energy-and-particle-motion",
+   "symbol": "kB = 1.38×10⁻²³ J/K",
+   "latex": "k_B = 1.38 \\times 10^{-23}\\ \\text{J/K}",
+   "meaning": "the Boltzmann constant, the conversion between temperature and molecular energy",
+   "units": "J/K",
+   "when": "whenever you need the energy of individual particles"
+  },
+  {
+   "topic": "physics-1-F-050-expansion-and-contraction",
+   "symbol": "ΔL = αLΔT",
+   "latex": "\\Delta L = \\alpha L \\Delta T",
+   "meaning": "the change in length of a rod when its temperature changes",
+   "units": "m, K⁻¹, K",
+   "when": "for expansion gaps, bridges, railway tracks and anything else that has to accommodate heating"
+  },
+  {
+   "topic": "physics-1-F-050-expansion-and-contraction",
+   "symbol": "α (linear expansion)",
+   "latex": "\\alpha",
+   "meaning": "the fractional change in length per degree of temperature rise",
+   "units": "K⁻¹",
+   "when": "to compare how much different materials expand"
+  },
+  {
+   "topic": "physics-1-F-051-changes-of-state-and-the-energy-they-take",
+   "symbol": "Q = mcΔT",
+   "latex": "Q = m c \\Delta T",
+   "meaning": "the energy needed to change the temperature of a mass m by ΔT",
+   "units": "J, kg, J/kg·K, K",
+   "when": "for heating or cooling something without changing its state"
+  },
+  {
+   "topic": "physics-1-F-051-changes-of-state-and-the-energy-they-take",
+   "symbol": "Q = mL",
+   "latex": "Q = m L",
+   "meaning": "the energy needed to change the state of a mass m, at constant temperature",
+   "units": "J, kg, J/kg",
+   "when": "for melting, boiling, condensing and freezing"
   }
  ]
 }
