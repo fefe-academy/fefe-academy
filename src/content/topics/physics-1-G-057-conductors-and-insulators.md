@@ -4,11 +4,141 @@ level: 1
 subject: physics
 unit: "G"
 order: 57
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "Conductors and insulators, and why the difference is really about how many charges can move."
+cover: "Why metals conduct and plastics do not, what a semiconductor is for, and where the boundary actually sits."
 ---
-Conductors and insulators, and why the difference is really about how many charges can move.
+A copper wire carries current. A plastic sheath around it does not. Both
+are in the same cable, touching each other, and one carries current
+while the other refuses to.
 
-This lesson is being written. The line above is what it covers.
+This lesson is about what decides.
+
+## The rule
+
+It comes straight back to the atomic model from the first lesson of this
+unit.
+
+**A conductor has delocalised electrons** — outer electrons that are free
+to move through the material. **An insulator has none**; every electron
+is bound to its own atom.
+
+That is the whole rule. Everything else is detail.
+
+## Metals
+
+Metals conduct, and they conduct well.
+
+**Why.** In a metal, the outer electrons are delocalised. The atoms have
+lost them into a shared sea — which is why metals are actually a lattice
+of positive ions in a cloud of electrons, not atoms.
+
+When you connect a battery, the electric field pushes the free electrons
+along. And because they are in a shared cloud, they can move through the
+whole length of the metal.
+
+**Copper, silver and gold** are the best conductors. Copper is used for
+wiring because it is nearly as good as silver and a great deal cheaper.
+Aluminium is used for overhead power lines for the same reason: it is
+light, and the weight of the cable matters over long spans.
+
+And **why are metals good at carrying heat too?** The same free electrons
+carry thermal energy. That is why a metal spoon heats up and a wooden one
+does not, and why a metal pot spreads a flame around its base.
+
+## Insulators
+
+Insulators have no free electrons.
+
+**Rubber, plastic, glass, ceramics, dry wood, fabrics** — all insulators.
+
+And here is the interesting bit: **insulators are not just poor
+conductors, they are good at one specific thing.** They resist the
+movement of charge. That is exactly what you want from the sheath on a
+cable, from the plastic around a plug, and from the glass of a bulb.
+
+**Dry wood and damp wood are different.** Wood is an insulator because
+the electrons are bound to the molecules. But wood is porous, and water
+dissolves into it. And water — with dissolved salts — conducts. So damp
+wood conducts, and that is why the wooden handle of a hammer is a
+disaster rather than a safety feature.
+
+## Semiconductors
+
+And then there is the class that made the modern world.
+
+**A semiconductor conducts a little, and more importantly its
+conductivity can be controlled.**
+
+Pure silicon is a poor conductor. But add a tiny, carefully controlled
+amount of another material — **doping** it — and its conductivity changes
+enormously.
+
+That is the whole basis of the transistor. And the transistor is the basis
+of essentially every electronic device ever made.
+
+Why it works: in a pure semiconductor, the electrons are bound to their
+atoms and there are almost none free. Add an impurity with the right
+number of electrons and you create charge carriers that can move.
+
+**N-type** semiconductors have an extra free electron. **P-type** have
+a missing one — a "hole" that behaves like a positive charge carrier.
+
+And putting the two together makes the **p-n junction**, which is the
+heart of every diode, every transistor, and every integrated circuit.
+
+A diode is the simplest example of a non-ohmic component. It lets current
+flow one way and blocks it the other. That is not a limitation — that is
+what it is for.
+
+## Where the boundary sits
+
+And here is the practical part, because in real life "conductor" and
+"insulator" are not clean categories.
+
+**Liquids.** Pure water is a poor conductor. But ordinary water is not
+pure — it has dissolved salts and minerals in it. And salt water
+conducts well, because the salt separates into **ions** that are free to
+move.
+
+**That is why you never put electricity and water together.** And it is
+why the bathroom is the most dangerous room in the house: tap water is a
+good conductor, and your body is mostly water.
+
+**The human body** conducts. That is how an ECG reads your heartbeat, and
+how a defibrillator works — both send current through you, and both
+depend on you being conductive enough for the current to arrive.
+
+**Air** normally does not conduct. But when the field is strong enough,
+the molecules in the air ionise and it becomes a conductor — and that is
+a spark. And that is lightning. The same threshold is what a lightning
+rod is designed to reach deliberately, and bleed off.
+
+## Your turn
+
+**A: a rubber glove on a live wire.** Rubber has no free electrons, so
+the charge cannot move through it. The glove is an insulator, and it is
+keeping you from being the conductor.
+
+**B: a transistor in a radio.** It is a semiconductor with precisely
+controlled doping, so the current through it can be switched on and off
+by a small voltage. That switching is what represents the ones and zeros
+of digital information.
+
+**C: a heated metal wire.** Its resistance goes **up**, not down. The
+extra thermal energy makes the ions vibrate harder, and the moving
+electrons collide with them more often.
+
+**D: why does a plastic comb work on dry hair but not on wet hair?**
+Because on wet hair there is a thin layer of water, and the water
+conducts — so the charge leaks away into your head instead of staying on
+the comb.
+
+## What to take away
+
+Conductors have delocalised electrons and insulators have none.
+Semiconductors can be doped to control their conductivity, and that is
+what every transistor is. And in practice the boundary is not clean:
+water conducts because of its dissolved salts, and air conducts once the
+field is strong enough to ionise it.

@@ -512,6 +512,86 @@
    "meaning": "the energy needed to change the state of a mass m, at constant temperature",
    "units": "J, kg, J/kg",
    "when": "for melting, boiling, condensing and freezing"
+  },
+  {
+   "topic": "physics-1-G-053-electric-charge-positive-and-negative",
+   "symbol": "F = kq₁q₂/r²",
+   "latex": "F = k\\frac{q_1 q_2}{r^2}",
+   "meaning": "Coulomb's law: the force between two point charges",
+   "units": "N, C, m, N·m²/C²",
+   "when": "for the force between two charged objects, whether they attract or repel"
+  },
+  {
+   "topic": "physics-1-G-055-attraction-and-repulsion-between-charges",
+   "symbol": "F = qE",
+   "latex": "F = q E",
+   "meaning": "the force on a charge q in an electric field of strength E",
+   "units": "N, C, V/m",
+   "when": "when you know the field rather than the charge"
+  },
+  {
+   "topic": "physics-1-G-056-electric-current-voltage-and-resistance",
+   "symbol": "I = Q/t",
+   "latex": "I = \\frac{Q}{t}",
+   "meaning": "the current is the rate of flow of charge",
+   "units": "A, C, s",
+   "when": "the definition of current, and the form to use when you know the charge and the time"
+  },
+  {
+   "topic": "physics-1-G-056-electric-current-voltage-and-resistance",
+   "symbol": "R = V/I",
+   "latex": "R = \\frac{V}{I}",
+   "meaning": "the resistance of a component, from the voltage across it and the current through it",
+   "units": "Ω, V, A",
+   "when": "for finding the resistance of an unknown component"
+  },
+  {
+   "topic": "physics-1-G-059-series-and-parallel-circuits",
+   "symbol": "R(total) = R₁ + R₂",
+   "latex": "R_{\\text{total}} = R_1 + R_2",
+   "meaning": "the total resistance of resistors in series",
+   "units": "Ω",
+   "when": "when the components are in a single path"
+  },
+  {
+   "topic": "physics-1-G-059-series-and-parallel-circuits",
+   "symbol": "1/R(total) = 1/R₁ + 1/R₂",
+   "latex": "\\frac{1}{R_{\\text{total}}} = \\frac{1}{R_1} + \\frac{1}{R_2}",
+   "meaning": "the total resistance of resistors in parallel",
+   "units": "Ω",
+   "when": "when the components are across the same two points"
+  },
+  {
+   "topic": "physics-1-G-060-how-electricity-is-generated-and-delivered-to-your-home",
+   "symbol": "V₁/V₂ = N₁/N₂",
+   "latex": "\\frac{V_1}{V_2} = \\frac{N_1}{N_2}",
+   "meaning": "the voltage ratio of a transformer equals the ratio of its turns",
+   "units": "V",
+   "when": "for stepping voltage up for transmission, or down for distribution"
+  },
+  {
+   "topic": "physics-1-G-060-how-electricity-is-generated-and-delivered-to-your-home",
+   "symbol": "P = VI",
+   "latex": "P = VI",
+   "meaning": "the power of an electrical supply, or of a component",
+   "units": "W, V, A",
+   "when": "for the power of an appliance, and for transmission losses"
+  },
+  {
+   "topic": "physics-1-G-062-simple-circuit-calculations",
+   "symbol": "P = I²R",
+   "latex": "P = I^2 R",
+   "meaning": "the power dissipated in a resistor",
+   "units": "W, A, Ω",
+   "when": "when you know the current and the resistance"
+  },
+  {
+   "topic": "physics-1-G-062-simple-circuit-calculations",
+   "symbol": "P = V²/R",
+   "latex": "P = \\frac{V^2}{R}",
+   "meaning": "the power dissipated in a resistor, from the voltage across it",
+   "units": "W, V, Ω",
+   "when": "when you know the voltage and the resistance"
   }
  ]
 }

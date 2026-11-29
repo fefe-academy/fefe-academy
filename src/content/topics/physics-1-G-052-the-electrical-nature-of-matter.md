@@ -4,11 +4,127 @@ level: 1
 subject: physics
 unit: "G"
 order: 52
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "The electrical nature of matter: how a solid, a liquid and a gas hold their charges differently."
+cover: "How a piece of matter turned out to be mostly empty space with a tiny swarm of electrons in it."
 ---
-The electrical nature of matter: how a solid, a liquid and a gas hold their charges differently.
+A piece of graphite. A copper wire. The rubber on a tyre. The salt in
+water. These look nothing alike, and they have one thing in common: they
+are built from atoms, and atoms are mostly nothing.
 
-This lesson is being written. The line above is what it covers.
+This lesson is about what matter is made of electrically, and why that
+explains almost everything electricity does.
+
+## The whole story of electricity
+
+Electricity is the set of physical phenomena associated with the presence
+and motion of matter possessing an electric charge.
+
+And the history is extraordinary, because it took two thousand years and
+some of the strangest experiments in science.
+
+**Before 1600**, electricity was barely a curiosity. Ancient Egyptian
+texts from 2750 BCE described electric fish as "protectors of all other
+fish", and patients with gout were told to touch them for the cure. The
+Greeks knew that rubbed amber attracts feathers — Thales of Miletus made
+observations of static electricity around 600 BCE, though he concluded
+wrongly that it was a magnetic effect.
+
+**1600: William Gilbert.** He wrote *De Magnete*, and did the thing that
+started the field properly: he **distinguished the lodestone effect from
+static electricity**. Before him, magnetism and electricity were the same
+mysterious thing. He also coined the word *electricus* — "of amber" —
+which gave us "electric" and "electricity".
+
+**1752: Benjamin Franklin.** Sold his possessions to fund his research. In
+June of that year he is reputed to have flown a kite in a storm-threatened
+sky with a metal key on the end of a dampened string. Sparks jumped from
+the key to his hand.
+
+**That experiment settled a question that had been open for millennia:
+lightning is electrical.** And Franklin explained the Leyden jar — the
+device that made electricity storable — in terms of electricity consisting
+of both positive and negative charges.
+
+**1800: Alessandro Volta's battery.** Alternating layers of zinc and
+copper — the voltaic pile. For the first time there was a *reliable
+source* of electrical energy, rather than rubbing.
+
+**1827: Georg Ohm** analysed the electrical circuit mathematically.
+
+**And then Maxwell**, in 1861 and 1862, tied electricity, magnetism and
+light together.
+
+## What matter is actually made of
+
+Now the physics, and it is genuinely strange.
+
+An atom has a nucleus of protons and neutrons, with electrons around it.
+The nucleus is **about ten thousand times smaller in volume** than the
+whole atom. So if an atom were a stadium, the nucleus would be a pea at
+the centre, and the electrons would be somewhere out in the upper tiers.
+
+**Matter is overwhelmingly empty space.**
+
+And the electrons are not in fixed orbits. Quantum mechanics says they
+occupy orbitals — regions where you have a high probability of finding
+them. But the picture that works for this unit is simpler:
+
+**The outer electrons are not tightly bound.** They are delocalised —
+free to move through the material.
+
+And that is the whole of the electrical story of matter. **A conductor is
+a material with delocalised electrons. An insulator is a material whose
+electrons are stuck to their atoms.**
+
+## Charge
+
+And charge is the property that makes it all work.
+
+The presence of either a positive or negative electric charge produces an
+**electric field**. And the motion of electric charge carriers is an
+**electric current**, which produces a magnetic field in turn.
+
+So: charge makes a field, moving charge makes a current, and moving
+current makes a magnetic field. That chain is the whole subject, and
+we will follow it through the next ten lessons.
+
+## Why the electrons matter more than the nuclei
+
+Here is a subtlety that catches people out.
+
+In a metal, the **positively charged atomic nuclei are fixed in place**,
+and the **negatively charged electrons are the charge carriers**, free to
+move about in the metal.
+
+In a semiconductor, the carriers can be positive or negative, depending
+on the dopant used. In an electrolyte, the carriers are **ions** — atoms
+that have gained or lost electrons and so carry a net charge.
+
+And in a plasma — an ionised gas — they are ions *and* electrons.
+
+So the charge carriers are not always electrons. What they always are is
+**mobile charged particles**.
+
+## Your turn
+
+**A: why does a metal conduct and plastic not?** In the metal the outer
+electrons are delocalised and free to move, so an applied field can push
+them along. In the plastic every electron is bound to its own molecule,
+and there is nothing free to push.
+
+**B: why does salt water conduct?** Dissolving the salt separates the
+ions, and they are free to move — so the charge carriers are ions
+rather than electrons.
+
+**C: why was the battery such a big step?** Because before it, the only
+way to get electricity was to rub something, which gave tiny, static
+charges. The voltaic pile gave a continuous, usable current.
+
+## What to take away
+
+Matter is mostly empty space with a few mobile electrons in it, and
+whether those electrons are free decides whether a material conducts.
+Charge makes a field, moving charge makes a current, and that current
+makes a magnetic field.

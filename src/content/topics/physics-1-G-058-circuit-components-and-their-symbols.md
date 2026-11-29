@@ -4,11 +4,164 @@ level: 1
 subject: physics
 unit: "G"
 order: 58
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "The components of a circuit and their symbols, so any diagram can be read."
+cover: "The components every circuit is built from, what each one does, and the symbols that let a diagram say it in a square centimetre."
 ---
-The components of a circuit and their symbols, so any diagram can be read.
+Every circuit you will ever meet is built from a handful of components.
+A battery, some wires, a switch, a lamp or a resistor. Learn these and
+you can read almost any diagram.
 
-This lesson is being written. The line above is what it covers.
+## The symbols
+
+A circuit diagram is a drawing with rules, and the rules exist so that
+the diagram says the same thing in every country.
+
+**The cell** (one of these) is the symbol for a single cell or battery.
+The long line is the **positive** terminal and the short thick line is
+the **negative**. Each pair of long-and-short is one cell, so a battery
+is drawn as several pairs.
+
+**The switch** is a break in the line with a lever across it.
+
+**The lamp** is a circle with a cross through it. That cross is the
+filament.
+
+**The resistor** is a rectangle. A **variable resistor** has an arrow
+through it, and a **thermistor** has a small line across it that is the
+temperature sensor.
+
+**The cell switch and the fuse** complete the set you will meet most.
+
+And one rule that catches everyone: **a circuit diagram shows the
+components, not their shape.** A resistor is a rectangle whether it is a
+little carbon one the size of a grain of rice or a big ceramic one you
+can hold in your hand.
+
+## The components, and what each does
+
+### The battery or cell
+
+**Stores chemical energy and converts it into electrical energy.**
+
+The voltage between the terminals is the push. A single cell gives about
+1.5 volts; a car battery is twelve cells at about 2.1 volts each, giving
+12.6 volts.
+
+Inside, the chemistry separates charge: electrons are driven to one
+terminal and removed from the other. That separation creates the electric
+field that pushes the current round the circuit.
+
+### The resistor
+
+**Opposes the current and turns the energy into heat.**
+
+That is the whole job. A resistor is a deliberate energy heater, and
+that is why it gets hot. The heating is not a side effect — it is the
+purpose.
+
+And resistance depends on the material, the length, the cross-section
+and the temperature. Longer wire has more resistance, thicker wire less.
+Which is why a fuse is a very thin piece of wire: it has to heat up and
+melt before the wiring does.
+
+### The lamp
+
+**Converts electrical energy into light and heat.**
+
+The filament is a fine wire of tungsten in a sealed glass bulb. The
+current heats it until it glows. And it is the classic **non-ohmic**
+component: the filament's resistance rises sharply as it gets hotter, so
+the current does not rise in proportion to the voltage.
+
+That is also why a light bulb flickers when it is about to fail. The
+filament thins, the hot spot gets thinner still, and eventually it
+melts at that point.
+
+### The switch
+
+**Opens or closes the path.**
+
+Closing it completes the circuit and the current starts. Opening it
+breaks the path and the current stops — and because the current stops
+instantly while the magnetic field around the wire collapses, there is a
+large voltage spike across the switch as it opens. That is the spark you
+see in the dark, and the reason light switches are rated for the current
+they carry.
+
+### The fuse
+
+**Protects the wiring.**
+
+A thin piece of metal in series with the circuit. If the current gets too
+large, the fuse heats up and melts, breaking the circuit.
+
+And the important detail: **a fuse protects the wire, not the
+appliance.** A blown fuse means something drew too much current. It is a
+symptom, not a fix.
+
+### The LED
+
+**A diode that emits light when current flows forwards through it.**
+
+A diode lets current flow one way only, and an LED is a diode with a
+light-emitting semiconductor chip. It needs a **resistor in series** to
+limit the current — without one, the LED draws too much and destroys
+itself.
+
+And it is non-ohmic in a very particular way: a diode has a forward
+voltage, typically about 2 volts for a red LED, and once past it the
+current rises very steeply. That steepness is exactly why the series
+resistor is not optional.
+
+### The thermistor
+
+**A resistor whose resistance changes with temperature.**
+
+Two kinds. An **NTC** thermistor has a resistance that **falls** as the
+temperature rises. A **PTC** has one that **rises**.
+
+That makes them the sensing element in almost everything that has a
+temperature control: ovens, fridges, central heating, hair dryers, and
+the sensors in a modern car engine.
+
+## Why a circuit needs a complete path
+
+And one last thing, which is the reason the first thing you learn about
+circuits is the battery.
+
+**A current needs a complete path.** If there is a gap anywhere in the
+loop, no current flows at all. Ever.
+
+That is why a switch works: opening it makes the path incomplete.
+
+And it is why a circuit diagram is drawn as a **loop**. Every component
+has to be connected to the next, and the last one back to the first.
+
+## Your turn
+
+**A: a lamp on a 3-volt battery.** The lamp's resistance sets the
+current: $I = V / R$. A higher resistance means a dimmer lamp, because
+less power is dissipated.
+
+**B: a fuse rated at 13 amps in a car.** The wiring is rated to carry
+more than 13 amps, so under normal conditions the fuse stays intact. If
+something faults and the current climbs past 13, the fuse melts and
+breaks the circuit — protecting the wiring, which would otherwise
+overheat.
+
+**C: an LED connected straight across a battery with no resistor.** The
+current is limited only by the LED's own very low forward resistance, so
+it is far too much. The LED runs too hot and fails.
+
+**D: a thermistor in an oven.** As the oven heats, the NTC thermistor's
+resistance falls, and the control circuit uses that to switch the heating
+element off at the right temperature.
+
+## What to take away
+
+A circuit is a loop of components: a source, a path, and something to
+use the energy. Each component has one job — the battery pushes, the
+resistor resists and heats, the lamp converts to light, the switch opens
+the path, the fuse protects the wiring. And the symbols are universal.

@@ -4,11 +4,143 @@ level: 1
 subject: physics
 unit: "G"
 order: 54
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "Electrification and static electricity, and the charge that builds up without you noticing."
+cover: "How charging by friction, induction and conduction actually work, and why a rubber balloon keeps working."
 ---
-Electrification and static electricity, and the charge that builds up without you noticing.
+Rub a balloon on your jumper and it sticks to the wall. Rub a plastic
+comb on your hair and it lifts the strands. Take off a jumper and you
+sometimes get a small crackle and a shock.
 
-This lesson is being written. The line above is what it covers.
+All of it is the same physics, and there are only three ways to charge an
+object.
+
+## The three ways
+
+### By friction
+
+Rubbing transfers electrons between two objects. The one that **loses**
+electrons becomes **positively** charged; the one that **gains** them
+becomes **negatively** charged.
+
+And only electrons move. The nuclei stay in their atoms. That is why the
+rubbed balloon becomes negative rather than positive — the balloon's
+rubbing partner took electrons away from it.
+
+Which one gains and which loses depends on the materials. There's a
+**triboelectric series** — an ordering of materials by how readily they
+give up electrons. Rubber and fur are far apart on that list; the further
+apart two materials are on it, the bigger the charge you get.
+
+### By induction
+
+This is the elegant one, and it needs no contact at all.
+
+Bring a charged rod near a neutral object, without touching it. The rod's
+field **polarises** the neutral object — its charges shift slightly, the
+opposite ones towards the rod.
+
+Then, while the rod is still there, **ground** the object. That means
+letting charges escape to earth, usually by touching it. The repelled
+charges leave.
+
+Then remove the ground, and finally remove the rod. The object is now
+charged — and it was never touched by the rod.
+
+**Induction charges an object without touching it.**
+
+And the charge it ends up with is **opposite** to the rod's. Bring a
+negative rod near, and you leave a positive charge behind.
+
+### By conduction
+
+Touch the charged object directly. Charges move between them until they
+have the same charge. Then separate them, and both are charged.
+
+**Total charge is conserved.** If you touch a positively charged sphere
+to a negatively charged one, you do not destroy anything. You end up with
+two spheres carrying equal and opposite charges, whose total is zero —
+exactly what it was before.
+
+## Why the balloon keeps working
+
+Now, back to the balloon on the wall. The wall is neutral. The balloon is
+negative.
+
+The balloon polarises the wall's charges — the wall's negative charges
+shift a tiny distance towards the balloon.
+
+The nearer negative charges feel a stronger attraction than the further
+positive charges feel a repulsion, because Coulomb's force falls off
+with the square of the distance.
+
+**The net force is an attraction.** The wall is still neutral. It has not
+been charged at all.
+
+And this is why the balloon works again and again: it never gave anything
+up to the wall, so nothing was used up.
+
+## What you actually notice
+
+And here is the practical side, because the effects are more visible than
+the theory suggests.
+
+**The crackle and the shock.** When you pull off a jumper, the charge on
+it has built up and there is no path for it to escape. It escapes all at
+once, in a spark. The spark is a miniature lightning bolt, and the crackle
+is it heating the air.
+
+**The hair.** Each hair carries the same charge, and like charges repel.
+So they push each other apart and stand on end.
+
+**The stream from a tap.** A fast-moving stream of water is a stream of
+charged drops. They repel each other and spread apart, so the stream
+thins and breaks up.
+
+**Why aircraft have static wicks.** Water and ice crystals in the air
+become charged, and an aeroplane flying through that cloud accumulates
+charge. Static wicks on the trailing edges let it bleed off continuously,
+so it cannot build up enough to discharge through the aircraft.
+
+## The hazards
+
+And one thing worth knowing, because it is a genuine risk.
+
+**Flammable atmospheres.** In a fuel tanker, a static charge igniting
+vapour is a serious hazard. That is why tanker trucks have bonding
+cables — a thin copper wire connecting the tanker to the ground, so
+charge cannot build up as it moves.
+
+**Explosive environments.** In a hospital, operating theatres and
+anaesthetic areas are designed to avoid static discharge, because a
+spark in the presence of an explosive anaesthetic gas is lethal.
+
+**Anti-static clothing and mats.** In electronics manufacturing, static
+discharge can destroy a circuit. Grounding wrist straps and conductive
+mats give the charge a path away.
+
+## Your turn
+
+**A: a plastic comb, rubbed on dry hair, then held near small pieces of
+paper.** The comb is charged by friction, and it polarises the paper.
+The near opposite charges attract more strongly, and the paper lifts.
+
+**B: a charged rod brought near a metal sphere on an insulating stand,
+then grounded, then the rod removed.** The sphere is charged by
+induction, with a charge opposite to the rod's. It was never touched.
+
+**C: a balloon rubbed on a jumper and then held against a door.** The
+balloon is negative, the door is neutral, the door's charges polarise,
+and the near attractions win.
+
+**D: two charged spheres touched together and separated.** Charge is
+redistributed by conduction until both carry the same charge. The total
+is unchanged.
+
+## What to take away
+
+Three ways to charge: friction transfers electrons, induction polarises
+and grounds without touching, and conduction shares charge on contact.
+Charge is conserved throughout, and a charged object attracts a neutral
+one by polarising it.
