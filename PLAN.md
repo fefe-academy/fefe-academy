@@ -527,16 +527,36 @@ chemical bonding, reaction kinetics, acids and bases, salts and
 laboratory safety, plus Pauling's 1932 electronegativity scale and
 Berthollet's 1803 salt-lake observation.
 
-### 8.3 Level 2 (3º ESO) — to be drafted
+### 8.3 Level 2 (3º ESO) — physics **written, 11 lessons**; chemistry to be drafted
+
+The unit structure below is the one the site now uses. The lesson counts
+are what the teaching actually holds.
 
 | Physics | lessons | Chemistry | lessons |
 |---|---|---|---|
-| The sound: waves, pitch, loudness and how sound travels | 3 | The atomic model and the periodic table | 3 |
-| Light: how we see, the electromagnetic spectrum, reflection and refraction | 4 | Chemical bonds and the formulae that follow from them | 3 |
-| The nucleus and nuclear energy | 3 | The mole: counting atoms and calculating with masses | 4 |
-| Review: forces, motion and energy | 2 | Gases: the kinetic model, pressure, volume and temperature | 3 |
-| | | Reactions and their energy; acids, bases and salts | 4 |
-| | | Carbon chemistry: hydrocarbons and materials | 3 |
+| A · Sound: Waves You Can Hear | 3 | A · The Atomic Model and the Periodic Table | 3 |
+| B · Light and the Electromagnetic Spectrum | 2 | B · Chemical Bonds and the Formulae That Follow | 3 |
+| C · The Nucleus and Nuclear Energy | 3 | C · The Mole: Counting Atoms and Calculating With Masses | 4 |
+| D · Forces, Motion and Energy: A Second Look | 3 | D · Gases: The Kinetic Model, Pressure and Volume | 3 |
+| | | E · Reactions, Their Energy, and Their Speed | 4 |
+| | | F · Acids, Bases and Salts in More Detail | 4 |
+| | | G · Carbon Chemistry: Hydrocarbons and Materials | 3 |
+
+**The four physics units are written**, each lesson with real teaching
+prose from published sources: Wikipedia's articles on sound, the wave
+equation, decibels and hearing, the electromagnetic spectrum, reflection
+and refraction, radioactive decay, nuclear fission, nuclear fusion,
+Newton's laws, momentum, work and kinetic energy.
+
+**And the physics units are deliberately a second look rather than a
+repeat.** Level 1 introduced Newton's laws and energy; Level 2 revisits
+them to ask what they assume and where they stop working, and it adds
+the reason momentum is conserved — that the laws of physics do not
+depend on where you do the experiment.
+
+**The level names are public and English: Foundation, Core, Advanced,
+Specialised, Pathways.** The school year each level comes from is
+internal and lives here, not on the site.
 
 ### 8.4 Level 3 (4º ESO) — to be drafted
 
