@@ -1,0 +1,154 @@
+---
+title: "Nuclear Fusion: Joining the Light Atoms"
+level: 2
+subject: physics
+unit: "C"
+order: 3
+status: "available"
+video: null
+duration: null
+cover: "The Sun is running the same reaction that a hydrogen bomb runs. The difference is where it happens and how much of it there is."
+---
+Every second, the Sun converts about four million tonnes of its own mass
+into energy.
+
+It does it by fusing hydrogen into helium. And so does a hydrogen bomb.
+The difference is not the physics. The difference is where it happens,
+and how much of it there is.
+
+This lesson is about fusion.
+
+## What fusion is
+
+**Nuclear fusion is a reaction in which two or more atomic nuclei combine
+to form a larger nucleus. The difference in mass between the reactants
+and products is manifested as either the release or the absorption of
+energy. This difference in mass arises as a result of the difference in
+nuclear binding energy between the atomic nuclei before and after the
+fusion reaction.**
+
+**And notice the word "difference in mass".** Fusion converts a little
+mass into energy, using $E = mc^2$. **A kilogram of hydrogen fused into
+helium releases about 80 billion joules — a number that sounds wrong
+until you remember how much energy a kilogram of coal gives, which is
+about 30 million joules.** Two and a half million times less.
+
+**And it is not a chemical reaction, so the products are different
+elements.** Hydrogen becomes helium. The chemistry stops and the nuclear
+physics starts.
+
+## Where it happens naturally
+
+**Active stellar cores are powered by fusion. Nucleosynthesis via
+fusion, in the Big Bang and in stars, creates all elements lighter than
+nickel (atomic number 28).**
+
+**And that last clause is the reason to care about fusion at all.** Every
+element heavier than nickel — the iron in a bridge, the copper in a wire,
+the gold in a ring, the uranium in a reactor — was made by a process
+that does not release energy by fusion. **Those elements were made by
+capture and by fission, and they were made in the violent deaths of
+stars.**
+
+**And that is the whole reason the Sun is the right place to look. It is
+a fusion reactor, and it has been running for about 4.6 billion years.**
+
+## The curve, again
+
+**And the direction of the curve is what decides whether a fusion
+reaction helps or hurts.**
+
+**Typically, the nuclear fusion process that produces atomic nuclei
+lighter than nickel-62 is exothermic, due to the positive gradient of the
+nuclear binding energy curve. The most fusible nuclei are among the
+lightest, especially deuterium, tritium, and helium-3. The opposite
+process, nuclear fission, is most energetic for very heavy nuclei,
+especially the actinides.**
+
+**And the most fusible nuclei are among the lightest — which is the
+opposite of fission, where the most reactive nuclei are the heaviest.**
+
+**And this is why fusion is the cleaner of the two.** Fission of a heavy
+nucleus produces a wide spread of fragments including long-lived
+radioactive waste. **Fusion of light nuclei produces a small, predictable
+set of products — mostly helium, which is inert, plus a neutron and
+energy.**
+
+## The hard part
+
+**And here is why fusion power is not in your kitchen yet.**
+
+**Fusion typically occurs via thermonuclear fusion, an isotropic process
+requiring a triple product of very high temperature (in the
+kiloelectronvolt or hundred million Kelvin range), density, and
+confinement time.**
+
+**And that triple product is the entire engineering problem.** You need
+all three at once, and all three are hard.
+
+**The temperature is the famous one: a hundred million kelvin, hotter
+than the core of the Sun.** And the fuel has to be kept together while
+it is heated to that. **And the difficulty is that the hotter it gets,
+the faster it flies apart.**
+
+**On Earth, these conditions occur only in thermonuclear weapons and
+boosted fission weapons, and fusion power experiments.**
+
+**And the weapons point is not a rhetorical flourish — it is a genuine
+engineering fact.** A fission bomb is powerful enough to generate the
+temperature and density needed for fusion, and that is how a
+thermonuclear weapon works: a fission primary compresses a fusion fuel
+pellet.
+
+## How people are trying
+
+**Fusion power seeks to use fusion for energy development; tokamaks and
+stellarators are the dominant designs in magnetic confinement fusion
+research. Fusion devices can also be used as neutron sources and in
+superheavy element production.**
+
+**And the two designs differ in shape, not in principle.** A tokamak is a
+doughnut-shaped vacuum chamber with a magnetic field that holds the
+plasma in a ring. A stellarator twists the chamber into a shape that
+makes the field work without a large current through the plasma itself.
+
+**And the difficulty with both is the same. Hold a hundred million
+kelvin plasma together, keep it dense, and keep it there long enough for
+the fusion rate to matter, while the walls are being hammered by
+neutrons and the plasma keeps trying to escape.**
+
+**And the neutron damage is the part that is hardest to solve.** The
+first wall of a reactor takes a colossal radiation dose, and no current
+material survives that. **That is a materials problem as much as a
+plasma physics problem.**
+
+## Your turn
+
+**A: why does fusion release more energy per kilogram than burning
+coal?** Because it is a nuclear process governed by $E = mc^2$, not a
+chemical one. About 2.5 million times more.
+
+**A: why can fusion only make elements up to iron?** Because the binding
+energy per nucleon peaks near iron-62. Beyond that, fusing costs energy
+rather than releasing it.
+
+**A: why is fusion less messy than fission as a waste problem?** Because
+fusion of light nuclei has a small, predictable set of products —
+mostly inert helium — whereas fission produces a wide spread of
+fragments including long-lived radioactive isotopes.
+
+**A: why is a tokamak's magnetic field necessary?** To hold the plasma
+together against its own pressure at a temperature of a hundred million
+kelvin, without the chamber walls touching it.
+
+**A: what is the triple product?** Temperature, density and confinement
+time, multiplied together. All three have to be high at once.
+
+## What to take away
+
+Fusion joins light nuclei into heavier ones, releasing the difference in
+binding energy as mass converted to energy. It is the process that
+powers the stars and made every element up to iron. It is clean in its
+products, and hard in its engineering, because it needs a temperature, a
+density and a confinement time all high at once, and because the walls
+have to survive a neutron bombardment that nothing currently survives.

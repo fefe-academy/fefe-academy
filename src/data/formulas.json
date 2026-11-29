@@ -904,6 +904,30 @@
    "meaning": "Snell's law: the angles of incidence and refraction between two media",
    "units": "dimensionless, degrees",
    "when": "for every refraction calculation, and for total internal reflection"
+  },
+  {
+   "topic": "physics-2-C-001-radioactive-decay-when-a-nucleus-decides-to-change",
+   "symbol": "N(t) = N₀ · (½)ᵗ⁄T½",
+   "latex": "N(t) = N_0\\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}",
+   "meaning": "how much of a radioactive sample is left after a time",
+   "units": "nuclei, s",
+   "when": "for every decay calculation, and for dating using a known half-life"
+  },
+  {
+   "topic": "physics-2-C-002-nuclear-fission-splitting-the-heavy-atoms",
+   "symbol": "E = mc²",
+   "latex": "E = mc^2",
+   "meaning": "the mass defect of a nuclear reaction, converted to energy",
+   "units": "J, kg",
+   "when": "for the energy released by any nuclear reaction, and for the binding energy curve"
+  },
+  {
+   "topic": "physics-2-C-003-nuclear-fusion-joining-the-light-atoms",
+   "symbol": "E = mc²",
+   "latex": "E = mc^2",
+   "meaning": "the mass difference between reactants and products, released as energy",
+   "units": "J, kg",
+   "when": "for the energy released by a fusion reaction, and for the triple product calculation"
   }
  ]
 }
