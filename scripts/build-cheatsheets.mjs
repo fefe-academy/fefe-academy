@@ -21,7 +21,7 @@ import katex from "katex";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..");
-const OUT = join(ROOT, "public/cheatsheets");
+const OUT = process.env.FEFE_CHEATSHEET_OUT || join(ROOT, "public/cheatsheets");
 const WORK = join(ROOT, ".astro/cheatsheets");
 
 const formulas = JSON.parse(readFileSync(join(ROOT, "src/data/formulas.json"), "utf8")).formulas;
