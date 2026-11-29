@@ -94,22 +94,15 @@ into the form you did not want.
 
 ## Your turn
 
-**A: a car braking.** The kinetic energy becomes thermal energy in the
-brakes, and radiates away from there. The car slows down and the brakes
-get hot. Total unchanged.
+**A: state the law of energy transformations.** Energy can be transferred and transformed, but it can never be created or destroyed. And that is the whole content of it.
 
-**B: a dynamite stick exploding.** The chemical energy becomes kinetic
-energy of the fragments, heat, sound and light. Add them all up and you
-get exactly the decrease in the chemical energy.
+**A: follow a falling book all the way down. Where does its energy go?** It starts as gravitational potential energy, becomes kinetic energy on the way down, and then at the impact most of it ends up as thermal energy in the book, the air and the floor.
 
-**C: a swinging pendulum.** At the bottom it has maximum kinetic energy
-and minimum potential. At the top, the reverse. The total mechanical
-energy stays the same, minus a little that friction has turned into
-heat.
+**A: why is friction not the enemy?** Because the thermal energy it produces is still energy. And it has been transformed from something you wanted into something you did not, and that is a transformation and not a destruction.
 
-**D: an electric motor.** Electrical energy in, kinetic energy out, plus
-some thermal energy in the motor's windings — which is why motors get
-warm.
+**A: what does efficiency mean?** The fraction of the energy you put in that comes out in the form you wanted. And it is always less than one, because in any real process something goes to heat.
+
+**A: why is a fire's energy useful even though most of it ends up as heat?** Because the heat is the part you wanted in that case. And the point of efficiency is not that the other forms are wasted, it is that the form you asked for is a fraction of what you put in.
 
 ## What to take away
 

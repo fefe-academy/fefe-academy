@@ -113,19 +113,15 @@ different ways.
 
 ## Your turn
 
-**A: a wind turbine.** The wind's kinetic energy becomes the turbine's
-rotational kinetic energy, which drives a generator, which becomes
-electrical energy.
+**A: what are the two families of energy?** Kinetic and potential. And the kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.
 
-**B: a stretched bow.** Elastic potential energy in the bow. When the
-string is released, it becomes the arrow's kinetic energy, and the bow
-loses exactly that much potential energy.
+**A: name several forms of energy.** Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. And they are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.
 
-**C: a hot cup of tea cooling on a desk.** Thermal energy in the tea
-transfers to the air and the desk, and the total is unchanged.
+**A: what is the caveat about the labels?** That they are a convenience and not a deep truth. And the same physical process can be described in more than one way, and the labels tell you which description is being used rather than what is going on.
 
-**D: a mobile phone battery.** Chemical energy, converted to electrical
-energy as it discharges.
+**A: what was the deep trouble physics took two hundred years to sort out?** Whether heat is a substance or a process. And for most of the nineteenth century the caloric theory of heat was taken seriously, and the argument that settled it is the argument about conservation.
+
+**A: why does it matter whether the forms are interchangeable?** Because the conservation of energy only works if all the forms can be converted into one another. And a heat that could not be turned into work would break the whole scheme.
 
 ## What to take away
 

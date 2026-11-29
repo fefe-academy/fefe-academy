@@ -109,11 +109,9 @@ And the model gives a formula that ties temperature straight to energy.
 The average kinetic energy of a molecule is proportional to the absolute
 temperature:
 
-
-$$
+$
 E_k = \frac{3}{2} k_B T
-$$
-
+$
 
 where $k_B$ is the **Boltzmann constant**, $1.38 \times 10^{-23}$ J/K,
 and $T$ is the absolute temperature in kelvin.
@@ -128,22 +126,15 @@ and the answer is nonsense.
 
 ## Your turn
 
-**A: why does a metal spoon expand when it is put in hot tea?** The
-particles move faster, the forces between them weaken, and they take up
-more room. The metal itself does not grow.
+**A: what is the classical picture of the three states?** That a solid, a liquid and a gas are the same thing arranged differently. And the particles are the same particles; only the closeness and the freedom of movement change.
 
-**B: why does a gas expand more than a liquid when heated?** The
-particles in a gas are much further apart, so the intermolecular forces
-holding them are already very weak, and weakening them further allows a
-much bigger increase in the average separation.
+**A: what does heating actually do to the particles?** It raises the average kinetic energy of them, and so the average speed. And that is the honest description, and it is worth being precise about it because the common pictures of heating are not precise.
 
-**C: why does a sealed container of gas not get hotter forever?** The
-energy goes into the walls until the gas reaches thermal equilibrium
-with them.
+**A: what three things does a higher temperature change at once?** The average kinetic energy goes up, so the particles move faster. And the average separation goes up as well. And the pressure goes up too, if the volume is held fixed.
 
-**D: why does evaporation happen at room temperature?** Because some
-molecules are always moving much faster than the average, and those fast
-ones have enough energy to escape the surface.
+**A: why is temperature an average rather than a property of one particle?** Because no single particle has a temperature. And one particle might be moving far faster than average while its neighbor is barely moving, and temperature is a statement about the collection.
+
+**A: why does the temperature stop rising while a solid is melting?** Because the energy is going into breaking the bonds between particles rather than into kinetic energy. And that is what a latent heat is: energy absorbed with no change in temperature at all.
 
 ## What to take away
 

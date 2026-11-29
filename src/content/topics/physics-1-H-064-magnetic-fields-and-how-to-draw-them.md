@@ -120,20 +120,15 @@ electromagnet, and it is a very large difference.
 
 ## Your turn
 
-**A: two north poles facing each other.** The lines bow away, there is a
-neutral point in between, and the magnets repel.
+**A: what is a magnetic field?** The region around a magnet where another magnet feels a force. And it is defined by what would happen, in the same way that an electric field is.
 
-**B: a compass placed at the neutral point between two like poles.** It
-points nowhere. The field there is zero.
+**A: what do the field lines of a bar magnet look like?** They come out of the north pole and go into the south pole, and they never cross each other. And the number of lines is a convention, but the shape of them is not.
 
-**C: a current-carrying wire and a compass above it.** The compass
-needle turns to line up with the magnetic field around the wire, which
-circles it. Change the direction of the current and the compass reverses.
+**A: what happens when you bring two magnets together?** Four cases, and you can work them out without touching anything. And like poles repel, unlike poles attract, and the field in between bends accordingly.
 
-**D: an electromagnet compared with a plain solenoid.** The iron core
-concentrates the field, so it lifts far more. That is why scrap-yard
-cranes use electromagnets rather than permanent ones — and why they can
-switch the magnet off and drop the load.
+**A: what is the link back to electricity?** That a current-carrying wire has a magnetic field around it. And a coil of wire has one much stronger, and it looks exactly like the field of a bar magnet.
+
+**A: what three things make a magnetic field stronger?** More current, more turns of coil, and a better core material. And they are the three things you can change in an electromagnet, and that is what makes it adjustable.
 
 ## What to take away
 

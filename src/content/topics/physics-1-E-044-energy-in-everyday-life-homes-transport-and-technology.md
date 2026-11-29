@@ -137,25 +137,15 @@ friction, and less energy lost as heat.
 
 ## Your turn
 
-**A: your electric usage.** A 100-watt light bulb left on for five hours
-uses 100 × 5 = 500 watt-hours, or 0.5 kWh. At a typical rate, that is
-well under the price of a cup of coffee.
+**A: what is a kilowatt-hour?** A unit of energy, and not of power: a power of one kilowatt sustained for one hour. And it works out at about 3.6 million joules, which is why it is the unit on your electricity bill.
 
-**B: replacing five 60-watt bulbs with five 6-watt LEDs.** The light
-level stays about the same, and the power drops from 300 watts to 30.
-Over a year of five hours a day, that is the difference between about
-550 kilowatt-hours and about 110.
+**A: where does most of the energy in the world come from?** From burning something, historically. And almost all of it comes from a handful of fuels, and the energy in them is stored chemical energy that came originally from the Sun.
 
-**C: why is a heat pump more efficient than an electric heater?** Because
-it does not just turn electricity into heat — it also moves heat that was
-already in the air outside. The electricity drives the pump; the heat
-delivered is the pump's work plus the heat it collected.
+**A: why is the energy accounting in the home interesting?** Because different appliances are wildly different for the same job. And the same water can be heated on a gas hob or in an electric kettle, and the costs are not remotely comparable.
 
-**D: why does an electric car charged from a coal power station not save
-much?** Because the efficiency chain is long: coal to electricity, about
-40%; electricity to the car, about 80% from the plug to the wheels; and
-then the tyres and the road. It still beats a petrol car, but not by as
-much as you would hope.
+**A: why are the efficiency differences in transport so enormous?** Because a car turns most of its fuel into heat rather than motion. And a train, a bus or a bicycle do far better with the same energy, and that is why one lane of motorway carries so much more than one rail line of the same width.
+
+**A: what is the efficiency ladder?** The list in this lesson, from the most efficient at the top to the least at the bottom. And it is worth knowing the order, because it tells you where the biggest savings are.
 
 ## What to take away
 

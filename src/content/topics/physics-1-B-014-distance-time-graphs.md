@@ -91,13 +91,15 @@ Getting steeper means speeding up. Getting flatter means slowing down.
 
 ## Your turn
 
-A cyclist leaves a flat road, goes up a hill, and comes back down the
-other side. Describe the journey from the shape of the graph.
+**A: what does a straight line on a distance-time graph tell you?** That the object is in uniform motion: moving at a constant speed in a straight line. And the gradient of that line is the speed.
 
-The line starts steep — she is going quickly on the flat. Then it
-flattens, because she is going more slowly up the hill. Then it gets
-steep again on the way down. And if there is a short flat bit at the top,
-that is her having a drink.
+**A: what does a graph that curves upward and gets steeper tell you?** That the object is speeding up. And on a distance-time graph the curvature is the acceleration, and it is the shape of the curve rather than its steepness at one point that tells you this.
+
+**A: how do you read the speed off a distance-time graph?** From the gradient. And you take two points on the curve and divide the change in distance by the change in time, and you have to read the axes carefully to know which is which.
+
+**A: what does a flat section of the graph mean?** That the object is stationary. And the distance is not changing at all, which is a different thing from the object moving more slowly: the slope there is zero, not small.
+
+**A: in a journey of walking, stopping at a junction and carrying on, what do the flat parts of the graph show?** The stops. And the whole journey is the three pieces together: a straight line for the walking, a flat line for the waiting, and another straight line, possibly at a different gradient, for the rest.
 
 ## What to take away
 

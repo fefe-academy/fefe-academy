@@ -123,24 +123,15 @@ bigger weight, but it also has a bigger mass, and the two cancel.
 
 ## Your turn
 
-**A: the same force pushes a bicycle and a car.** The car has a much
-bigger mass, so a much smaller acceleration. That is why a car needs so
-much more force than a bicycle to get going.
+**A: state the law.** The net force on an object equals its mass multiplied by its acceleration. And that equation, F equals m a, is the whole law.
 
-**B: a jet engine produces a huge thrust, but the plane does not
-instantly reach its top speed.** At constant speed the drag has grown to
-match the thrust. The resultant force is zero, so the acceleration is
-zero.
+**A: what does the equation tell you when you rearrange it as a equals F over m?** That the acceleration is the force divided by the mass. And it is the form you use for almost every calculation, because it is the one with the unknown on its own.
 
-**C: an astronaut pushes a spacecraft, and it accelerates very little.**
-The spacecraft has an enormous mass. To get any appreciable acceleration
-you need an enormous force.
+**A: why does mass resist acceleration?** Because the bigger the mass is, the smaller the acceleration produced by the same force. And a heavy object is not harder to push because of its weight, but because of how much stuff there is to get moving.
 
-**D: a hailstone and a raindrop fall from the same height. Which lands
-harder?** Neither, in a vacuum. Same acceleration, so same speed at
-impact, so the same kinetic energy. A hailstone is more dangerous to
-people because there is a lot more of it and it can break the rules —
-but the physics of the fall is identical.
+**A: a car has a mass of 1,200 kilograms and the net force on it is 3,600 newtons. What is its acceleration?** 3 meters per second squared, because 3,600 divided by 1,200 is 3. And the units work out because newtons divided by kilograms is meters per second squared.
+
+**A: what assumption does the simple form of the equation make?** That the mass is constant. And for a rocket that assumption breaks, because a rocket loses mass as it burns fuel, and so the simple equation has to be replaced by the fuller form that allows the mass to change.
 
 ## What to take away
 

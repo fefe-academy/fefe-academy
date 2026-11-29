@@ -65,25 +65,23 @@ $$
 \sigma_c = \sigma_r \times \frac{dC}{dR} = 120 \times 1.3 = 156 \text{ years}
 $$
 
-And that is the **laboratory error propagated through the calibration**, and it is the number that should be quoted, and not the raw radiocarbon uncertainty.
+And that is the **laboratory error propagated through the calibration**, and it is the number that should be quoted, and not the raw radiocarbon uncertainty. And and the reason is worth stating, because it catches people out: a radiocarbon year is not a calendar year, and the two have drifted apart over the three thousand years the method reaches back.
 
-And now the second layer, which is the one most people forget. And if the sample came from a layer 1,000 meters above sea level, and the regional rate of change in the shoreline was 1.2 meters per year, then the time since the sample was deposited is uncertain by
+And now the second layer, which is the one most people forget, and it is the geological context of the sample. And if the sample came from a layer 1,000 meters above sea level, and the regional rate of change in the shoreline was 1.2 meters per year, then the time since the sample was deposited is uncertain by
 
 $$
 \sigma_t = \frac{\sigma_h}{v} = \frac{1 \text{ m}}{1.2 \text{ m/yr}} \approx 0.83 \text{ years}
 $$
 
-And in that case the shoreline uncertainty is negligible, and the date is dominated by the laboratory error.
+And in that case the shoreline contributes almost nothing, and the date is still dominated by the laboratory error.
 
-And now the third layer, which usually dominates.
-
-And the uncertainty in the age from that alone is 100 years, and the total uncertainty is then the quadrature sum of the independent sources:
+And now the third layer, which usually dominates, and it is the layer the sample came from. And that layer has a thickness, and the rate of sediment accumulation in the basin it lies in is only known to within a certain amount, and so the age of the layer is uncertain by 100 years on that account alone, and the total uncertainty is then the quadrature sum of the independent sources:
 
 $$
 \sigma_{\text{total}} = \sqrt{156^2 + 100^2} = \sqrt{24336 + 10000} = \sqrt{34336} \approx 185 \text{ years}
 $$
 
-And that is the number that should appear in the final report, and it is 185 years, not 120, and the difference is entirely due to the geological context of the sample.
+And that is the number that should appear in the final report, and it is 185 years and not 120. And the difference is not a small correction, and it comes from two places: the calibration, which on its own turns 120 into 156, and the uncertainty in the layer the sample came from.
 
 ## The limits of the record
 

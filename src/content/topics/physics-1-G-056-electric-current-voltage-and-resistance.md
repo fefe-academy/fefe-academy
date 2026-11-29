@@ -17,11 +17,9 @@ A circuit has three quantities in it: the current, the voltage across the batter
 
 It is **defined as the net rate at which electric charge flows through a surface**:
 
-
 $$
 I = \frac{Q}{t}
 $$
-
 
 The unit is the **ampere**, sometimes called an "amp", symbol A, and it is equivalent to **one coulomb per second**. The ampere is an SI base unit.
 
@@ -70,11 +68,9 @@ does, and it is why they get hot.
 
 And here is the law that ties the three together:
 
-
 $$
 V = IR
 $$
-
 
 The current flowing in a conductor is **directly proportional to the
 voltage** across it. Introducing the constant of proportionality, the
@@ -82,11 +78,9 @@ resistance $R$.
 
 Or, rearranged:
 
-
 $$
 I = \frac{V}{R} \qquad \text{and} \qquad R = \frac{V}{I}
 $$
-
 
 More precisely: **the $R$ in this relation is constant, independent of the
 current.** If the resistance is not constant, the previous equation cannot
@@ -146,21 +140,15 @@ filament does not reach its working temperature.
 
 ## Your turn
 
-**A: a resistor across a 9-volt battery draws 0.5 amps.** Its resistance
-is $9 / 0.5 = 18$ ohms.
+**A: what is an electric current?** A flow of charged particles, electrons or ions, through an electrical conductor or through space. And it is the movement of charge that counts, not the movement of the wire.
 
-**B: the same battery with a 3-ohm resistor instead.** The current is
-$9 / 3 = 3$ amps. Three times the current, and three times the power
-dissipated in the resistor.
+**A: what is the conventional direction of current, and why does it matter?** From positive to negative, and it is the opposite of the way the electrons actually move. And it is a convention, and it will confuse you if you meet it without being told.
 
-**C: why does a light bulb glow brighter as you turn the dimmer up?**
-The dimmer is a variable resistor in series. Lowering its resistance
-raises the current through the whole circuit, so the lamp gets more power
-and runs hotter and brighter.
+**A: what is voltage?** The work done to move an electric charge from one position to another within an electric field, typically measured in volts. And it is a difference, not an amount: between two points.
 
-**D: why is a filament bulb non-ohmic?** Because its filament gets hotter
-as the current rises, and a hot filament has a higher resistance. So the
-current does not rise in proportion to the voltage.
+**A: what is resistance?** How much a component opposes the flow of charge. And it is what turns a voltage into a current, and what stops a circuit from being a short circuit.
+
+**A: a lamp is connected to a 12-volt supply and takes a current of 2 amps. What is its resistance?** 6 ohms, because Ohm's law gives R equals V over I, and 12 divided by 2 is 6. And the lamp does not change its resistance as it warms up, which is the empirical part that makes it a law.
 
 ## What to take away
 

@@ -114,22 +114,15 @@ And "perfect" is not available.
 
 ## Your turn
 
-**A: a falling weight on a rope, turning a generator, lighting a lamp.**
-The gravitational potential energy becomes electrical energy, which
-becomes light and heat. The total is the same throughout.
+**A: state the law of conservation of energy.** The total energy of an isolated system remains constant. And energy can neither be created nor destroyed, only moved and transformed.
 
-**B: a perpetual motion machine with a magnet on a track.** Impossible.
-The magnets will demagnetise, the friction will take energy, and the
-total must not increase.
+**A: why is the law so useful?** Because it lets you skip the hard part. And you can work out the energy at one end of a process from what you know at the other end, without working out the details in between.
 
-**C: a chemical battery driving a motor.** The chemical energy drops by
-exactly the amount that appears as electrical energy, kinetic energy and
-heat.
+**A: how old is the idea?** Very. And the earliest thinkers had it in some form, long before anyone could state it as a law, and Leibniz believed it was conserved.
 
-**D: why does a rolling ball on a flat floor eventually stop?** Not
-because energy is destroyed, but because friction has transformed the
-kinetic energy into thermal energy, spread through trillions of atoms
-where it cannot be recovered.
+**A: what was the decisive argument?** The argument about heat, and the fact that heat could be turned into work and work into heat, and that no machine could produce work from nothing. And that is what made energy a conserved quantity rather than a useful idea.
+
+**A: what is the practical consequence of the law?** That no perpetual motion machine is possible, of either kind. And not a machine that keeps going forever, and not a machine that produces more energy than you put in.
 
 ## What to take away
 

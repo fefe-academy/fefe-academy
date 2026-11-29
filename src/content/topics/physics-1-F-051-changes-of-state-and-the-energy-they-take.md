@@ -85,11 +85,9 @@ Two numbers come out of this.
 **Specific heat capacity**, $c$, is the energy needed to raise the
 temperature of one kilogram by one degree:
 
-
 $$
 Q = mc\Delta T
 $$
-
 
 Water has a specific heat capacity of about 4200 J/kg·K. Which means
 that of all the common substances, **water changes its temperature least
@@ -136,22 +134,15 @@ the sensible heat of the food. Much more energy to remove.
 
 ## Your turn
 
-**A: adding more flame to a pan of boiling water.** The flame gets
-bigger but the water stays at 100 °C. The extra energy is vaporising
-water faster, not heating it.
+**A: what holds the states of matter together?** The arrangement of the particles and the attractions between them. And a solid holds its particles in fixed positions, a liquid lets them slide past each other, and a gas lets them fly apart.
 
-**B: a bottle of water in a freezer.** The water expands as it freezes,
-and if the bottle is full and sealed, the ice pushes out and breaks it.
-That is why water is left with space at the top.
+**A: what are the three changes of state, and what does each one take?** Melting, where a solid becomes a liquid and takes energy; boiling or evaporation, where a liquid becomes a gas and takes more energy; and condensation, where a gas becomes a liquid and gives energy back. And there is also sublimation, where a solid goes straight to a gas.
 
-**C: which cools a drink faster, ice or cold water?** The ice. Not
-because it is colder, but because it absorbs the latent heat of fusion
-as it melts — 334,000 joules per kilogram.
+**A: what does the heating curve show?** The temperature rising, then a plateau at the melting point while the energy goes into breaking the bonds rather than into kinetic energy, and then the temperature rising again as the liquid warms up.
 
-**D: why does a freezer have to run at all in winter?** Because heat
-leaks in all the time, from conduction through the walls, from warm air
-seeping in, and from the compressor. The thermostat keeps the inside
-cold enough that the leaking heat can be removed.
+**A: what are the two numbers that come out of this?** The specific heat capacity, which is the energy needed to raise the temperature of a kilogram by one degree, and the latent heat, which is the energy needed to change the state at a fixed temperature.
+
+**A: why is a burn from steam worse than one from boiling water?** Because the steam is at 100 degrees Celsius but it also has to condense into water before it can cool your skin, and it gives up its latent heat as it does. And that is a far bigger amount of energy than the water alone.
 
 ## What to take away
 

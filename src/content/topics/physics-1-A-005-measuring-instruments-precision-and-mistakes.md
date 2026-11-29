@@ -131,6 +131,18 @@ That range is your **uncertainty**. A measurement without an uncertainty
 is only half a result. It tells you what you measured, but not how much
 to trust it.
 
+## Your turn
+
+**A: what is the difference between accuracy and precision?** Accuracy is how close your measurement is to the true value, and precision is how close your repeated readings are to each other. And a badly adjusted ruler can be very precise and completely wrong, because it repeats the same mistake every time.
+
+**A: what are the two kinds of error?** Systematic error, which is a bias that pushes every reading the same way in the same direction, and random error, which is scatter that lands either side of the true value. And they behave completely differently when you repeat the measurement.
+
+**A: why does averaging several readings reduce random error but not systematic error?** Because the random scatter cancels out: the errors fall some above and some below the true value, so the average moves toward the truth. And a systematic bias is the same wrong answer every time, so averaging it just gives you the same wrong answer more confidently.
+
+**A: what would you use to measure the thickness of a sheet of paper, and why not a ruler?** A micrometer screw gauge, which reads to a hundredth of a millimetre. And a ruler cannot, because the paper is far thinner than the smallest division on the ruler, and what the ruler would show you is mostly its own error.
+
+**A: how should you report a measurement?** With the right number of significant figures, which means no more precision than the instrument really has. And the uncertainty tells you which digit is the uncertain one, and the digits before it are the ones you can trust.
+
 ## What to take away
 
 Match the instrument to the quantity, and know its least count. Accuracy

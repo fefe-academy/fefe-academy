@@ -111,26 +111,15 @@ either force on its own, but smaller than their sum of 7.
 
 ## Your turn
 
-Three diagrams to draw.
+**A: what is a free body diagram?** A drawing of one object, with an arrow for every force acting on it. And one object only: if you draw the whole scene, the forces on different objects get mixed up, and that is the classic mistake.
 
-**A: a book lying flat on a table.** Two arrows: weight down, normal
-force up. Same size, opposite directions. Balanced.
+**A: which forces usually go on the diagram?** The weight, always straight down. And the normal force, and friction if it is there, and any applied force like a push or a pull, and the thrust or drag if the object is moving through a fluid.
 
-**B: a ball rolling across a rough floor.** Weight down, normal force
-up, friction along the floor, opposite to the roll. The weight and the
-normal force balance; the friction is unbalanced and slows it down.
+**A: what is the rule about drawing vectors?** That they are drawn as arrows, with the length of the arrow showing the size of the force and the direction of the arrow showing the direction it acts in. And the same scale has to be used for every arrow on the same diagram.
 
-**C: a boat being towed by a rope pointing up and forwards.** Three
-arrows: weight down, buoyancy up, tension along the rope. The buoyancy
-is not quite equal to the weight, and the horizontal part of the tension
-is what pushes the boat along.
+**A: what are components for?** For splitting one force into two at right angles to each other, so that you can work along one axis at a time. And a force at an awkward angle, like the thrust of a car on a slope, becomes much easier once it is split.
 
-And one to work out: a trolley is pushed with ten newtons to the right
-and six newtons upwards. What is the size of the resultant force, and
-which way does it point?
-
-Split them: the horizontal part is ten newtons right, the vertical part
-is six newtons up. The size is $\sqrt{10^2 + 6^2} = \sqrt{136} \approx 11.7$ newtons. And the direction is up and to the right, at an angle of $\tan^{-1}(6/10) \approx 31°$ above the horizontal.
+**A: how do you add two forces that act in the same direction, and in opposite directions?** In the same direction you add the sizes. And in opposite directions you subtract the smaller from the larger, and what is left is the net force, with the direction of the bigger one.
 
 ## What to take away
 

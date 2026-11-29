@@ -94,19 +94,15 @@ pull of gravity, and gravity is different everywhere.
 
 ## Your turn
 
-A space probe has a mass of three hundred kilograms. On Mars its weight
-is about a third of its weight on the Earth, where the field strength is
-nine point eight newtons per kilogram. What is its weight on the Earth,
-and on Mars? And what happens to its mass?
+**A: what is mass?** The amount of stuff in an object. And it is a property of the object itself, and it does not change where you take it.
 
-On the Earth: $W = 300 \times 9.8 = 2\,940 \ \text{N}$.
+**A: what is weight?** A completely different thing: the gravitational force on that mass. And the formula is W equals m g, with the field strength measured in newtons per kilogram, and about 9.8 on the surface of the Earth.
 
-On Mars, about a third of that — so roughly nine hundred and eighty
-newtons.
+**A: what does your bathroom scale actually measure?** The force on the scale, which is your weight. And it shows it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.
 
-And its mass? Three hundred kilograms on the Earth, three hundred
-kilograms on Mars, three hundred kilograms everywhere else. Only the
-weight changes.
+**A: which of mass and weight changes when you travel to the Moon?** Weight, because the field strength out there is about a sixth of the Earth's, so the same mass weighs about a sixth as much. And mass stays exactly the same, because it is the same amount of stuff.
+
+**A: why do astronauts on the Moon weigh so little on a scale?** Because the scale is measuring the push on it, and with a weaker field there is less push. And the mass reading would be unchanged, and it is the mass that a spacecraft has to push and accelerate.
 
 ## What to take away
 

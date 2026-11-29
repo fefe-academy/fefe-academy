@@ -107,6 +107,18 @@ Distance and displacement are both lengths, so both are measured in
 meters, and both can be written in kilometers or centimeters. The unit is
 the same either way.
 
+## Your turn
+
+**A: what is the difference between distance and displacement?** Distance is the total length of the path you actually took, and displacement is the straight line from the start to the finish, with a direction attached. And one of them has no direction and the other cannot do without one.
+
+**A: you run one full lap of a 400 meter circular track. What are your distance and your displacement?** Your distance is 400 meters, and your displacement is zero, because you finished exactly where you started. And the same lap in a straight line of 400 meters would give you a distance of 400 and a displacement of 400.
+
+**A: why is displacement signed and distance not?** Because displacement has a direction, so it can be positive or negative depending on which way you have chosen to call positive. And distance is a length, and a length is never negative.
+
+**A: what units do you use for both?** Meters, or kilometers or centimeters, because both of them are lengths. And the unit does not tell you which one you have, because a displacement and a distance can be written in exactly the same units.
+
+**A: how do you write down a direction?** Two ways: as a distance with a direction attached to it, or as separate components along each axis. And the second way is the one that lets you add a displacement to another one, and you will want that as soon as you are doing anything in two dimensions.
+
 ## What to take away
 
 **Position:** where something is, relative to a reference point that you

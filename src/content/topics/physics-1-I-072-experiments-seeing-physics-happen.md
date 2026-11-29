@@ -148,19 +148,15 @@ you know which parts of the experiment matter.
 
 ## Your turn
 
-**A: testing whether the length of a pendulum affects its period.** Vary
-the length; keep the mass, the amplitude and the timing method the same.
-Time twenty swings rather than one, and divide — because a human
-reaction time on a single swing is a large fraction of the whole
-measurement.
+**A: what is the difference between an experiment and a demonstration?** That an experiment is set up to answer a question, and set up so that it could come out the other way. And a demonstration shows something that was never in doubt.
 
-**A: the result was not what you expected.** That is a result. Report
-the prediction, the measurement, and the discrepancy, and say what you
-would check next.
+**A: what is step one of the method?** A question, and not a topic. And does temperature affect the volume of a gas is a question, while gas volume is a topic, and you cannot test a topic.
 
-**A: why repeat an experiment five times rather than once?** Because the
-spread of the results tells you the uncertainty, and a single measurement
-tells you nothing about it.
+**A: what makes the four good experiments good?** That they change one thing, they measure it properly, and the result could have come out the other way. And that last one is the mark of a real experiment rather than a demonstration.
+
+**A: what most separates a good experiment from a flawed one?** Honest measurement. And that means recording what you actually saw, including the trials that did not work and the results that did not fit the idea you started with.
+
+**A: what is the evaluation for?** To show you understand the limits of your own work. And the errors, the uncontrolled variables and the range over which the result holds are all part of it, and leaving them out is how an experiment turns into a claim.
 
 ## What to take away
 

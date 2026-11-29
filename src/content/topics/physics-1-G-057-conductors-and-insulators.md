@@ -117,23 +117,15 @@ rod is designed to reach deliberately, and bleed off.
 
 ## Your turn
 
-**A: a rubber glove on a live wire.** Rubber has no free electrons, so
-the charge cannot move through it. The glove is an insulator, and it is
-keeping you from being the conductor.
+**A: where does the rule about conductors come from?** Straight back to the atomic model. And a metal has electrons that are not tied to any particular atom, so they can move right through the material, and that is the whole reason it conducts.
 
-**B: a transistor in a radio.** It is a semiconductor with precisely
-controlled doping, so the current through it can be switched on and off
-by a small voltage. That switching is what represents the ones and zeros
-of digital information.
+**A: why do metals conduct well?** Because they have free electrons that can move through the lattice. And there are an enormous number of them, so the same current can be carried by a very small drift speed.
 
-**C: a heated metal wire.** Its resistance goes **up**, not down. The
-extra thermal energy makes the ions vibrate harder, and the moving
-electrons collide with them more often.
+**A: why do insulators not conduct?** Because they have no free electrons. And all of theirs are tied up in chemical bonds, so there is nothing free to carry the charge across.
 
-**D: why does a plastic comb work on dry hair but not on wet hair?**
-Because on wet hair there is a thin layer of water, and the water
-conducts — so the charge leaks away into your head instead of staying on
-the comb.
+**A: what are semiconductors, and why did they change the world?** A class that conducts a little, and much more when you add impurities or heat them. And that switchability is what let a whole computer be built out of them.
+
+**A: where does the boundary between conductor and insulator really sit?** Not cleanly. And in real life a material can sit anywhere between the two, and what matters is how well it conducts, not which side of the line it is on.
 
 ## What to take away
 

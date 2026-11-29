@@ -102,21 +102,15 @@ together, and what holds the galaxies together.
 
 ## Your turn
 
-**A: the Earth and a satellite.** The satellite pulls the Earth with
-exactly the force the Earth pulls the satellite. But the satellite moves,
-and the Earth does not — because the Earth has vastly more mass, and the
-same force on vastly more mass means vastly less acceleration.
+**A: write the rule for gravitational attraction.** F equals G times m one times m two, divided by r squared. And the constant G is remarkably small, which is why this force is so hard to see in a laboratory.
 
-**B: two people standing on opposite sides of the Earth.** Each one pulls
-the other, and the pull is equal and opposite. The effect on either
-person is far too small to notice — which is why nobody feels the other
-person.
+**A: why does the Earth barely move when you jump?** Because the force on you and the force on the Earth are equal and opposite, exactly as the third law says. And the Earth has vastly more mass, so its acceleration is vastly smaller, and you are the one who moves.
 
-**C: why does a helium balloon float upwards?** The air around it is far
-more massive than the helium inside it. The balloon displaces a large
-mass of air, and the upward push of that air beats the downward pull of
-the helium. The helium's own gravitational pull on the air is
-irrelevant — the buoyant force is doing the work.
+**A: what is the point about the same law working in both directions?** That gravity is symmetric. And the pull of the Earth on a pebble and the pull of the pebble on the Earth are the same size, and neither of them is the real one.
+
+**A: how is gravity different from the contact forces?** In three ways: it acts without any contact, it is always attractive and never repulsive, and it is very much weaker than the contact forces at everyday sizes.
+
+**A: what is the number worth sitting with?** How weak the weakest gravitational force is. And between two small masses in a laboratory the attraction is so tiny that it takes extraordinary care to detect it at all.
 
 ## What to take away
 

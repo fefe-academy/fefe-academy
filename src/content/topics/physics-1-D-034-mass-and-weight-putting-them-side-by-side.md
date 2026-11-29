@@ -113,19 +113,15 @@ sixth of the work to do.
 
 ## Your turn
 
-**A: a kilogram of water on the Earth and on Jupiter.** Same mass, one
-kilogram, both times. The weight is about two and a half times greater
-on Jupiter, because the field strength there is about 2.5 times Earth's.
+**A: what is the difference between mass and weight?** Mass is the amount of matter in an object, and weight is the gravitational force acting on it. And one is a property of the object and the other is a property of where the object is.
 
-**B: a spring scale in an elevator.** It reads your weight, which is the
-normal force from the floor. When the elevator accelerates upwards, the
-scale reads more than your true weight. When it accelerates downwards,
-less. **A spring scale reads the normal force, not the gravitational
-force** — and those differ whenever there is an acceleration.
+**A: what units are they measured in?** Mass in kilograms, and weight in newtons. And the two are linked by the field strength, so on Earth a 70 kilogram person weighs about 686 newtons.
 
-**C: a spacecraft in deep space, far from everything.** Its mass is
-exactly what it was. Its weight is very nearly zero, because there is
-almost nothing nearby to pull on it.
+**A: what does your bathroom scale really measure?** The force on the scale, which is your weight. And it reports it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.
+
+**A: why are heavy and big not the same thing?** Because they are separate properties. And a steel ball and a beach ball of the same weight are not the same size at all, and the one that is heavier is not necessarily the bigger one.
+
+**A: why does the distinction matter?** Because weight is a force, and forces are what change motion. And mass, by contrast, appears in Newton's second law as the thing that resists being accelerated.
 
 ## What to take away
 

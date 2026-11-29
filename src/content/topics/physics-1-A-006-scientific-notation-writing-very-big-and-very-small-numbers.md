@@ -145,6 +145,18 @@ And the order of magnitude is $10^4$, because the coefficient sits between
 one and ten. A ten-thousand kilometer ball, which is about what you
 would expect.
 
+## Your turn
+
+**A: what is the rule for standard form?** Write the number as a times ten to the power n, with the a always at least one and less than ten. And that way the power of ten carries the scale of the number and the a carries the digits.
+
+**A: why is the order of magnitude more useful than the exact number?** Because it says which power of ten the quantity is nearest, and that is what you usually need to know. And it survives being wrong: an estimate that is a factor of two out is still the right order of magnitude.
+
+**A: how do you multiply two numbers that are in standard form?** Multiply the two mantissas and add the two powers of ten, and then put the answer back into standard form by moving the decimal point in the mantissa. And the exponents add because you are raising the ten to the combined power.
+
+**A: why is three times ten to the eight not the answer?** Because the eight is the exponent and not the value. And three times ten to the eight is 300,000,000, and the whole point of standard form is that the power of ten is written down separately so the number itself is never lost.
+
+**A: the Earth's diameter is about 12,700 kilometers. What is that in standard form, in meters?** About 1.27 times ten to the seven meters. And you get there by writing 12,700 kilometers as 1.27 times ten to the seven kilometers and then multiplying the kilometers by a thousand to get the meters.
+
 ## What to take away
 
 Standard form is $a \times 10^n$, with the $a$ between one and ten. You

@@ -144,6 +144,18 @@ Five meters per second is about eighteen kilometers per hour. That is a
 fast sprint, and a six-second thirty-meter sprint is a good one. So the
 answer feels right, and you got it from the shape of the data.
 
+## Your turn
+
+**A: what is the gradient of a graph?** The change in the quantity on the vertical axis per unit of the quantity on the horizontal one. And it is the slope of the line, and it is a rate, which means it tells you how fast something is changing rather than how big it is.
+
+**A: what does a straight line through the origin tell you?** That the two quantities are in direct proportion: one is a fixed multiple of the other however far along the line you go. And that is why the gradient of such a line is the constant of proportionality.
+
+**A: what does a curve that falls away like one over x tell you?** That the two quantities are in inverse proportion, and the test is that their product stays the same. And a graph of one against the other looks like a falling hyperbola rather than a straight line.
+
+**A: why does a steeper graph not necessarily mean a bigger quantity?** Because the steepness is the rate of change and not the value. And a steep rise from a low start can finish below a gentle one, and what the graph tells you at a point is the value there and the slope there, and those are two different things.
+
+**A: how do you find a gradient off a graph?** Take two points on the line and divide the change in the vertical quantity by the change in the horizontal one. And read the axes carefully first, because a graph with distance in seconds on the bottom and speed in meters per second on the side is a different kind of graph from the one you imagine.
+
 ## What to take away
 
 Always find the headings and the units in a table. Choose axes that make

@@ -114,6 +114,18 @@ it is not uniform motion.
 Uniform motion needs both. Constant speed and a constant direction. A
 steady, straight line.
 
+## Your turn
+
+**A: what does uniform motion require?** That the speed stays exactly the same AND the direction stays exactly the same, all the way through. And both halves matter, because changing direction at a steady speed is still an acceleration.
+
+**A: a train runs at a steady 80 kilometers per hour for two and a half hours. How far does it go?** 200 kilometers, because 80 times 2.5 is 200. And that multiplication is the whole of uniform motion, because the speed never changes and so you can multiply it by the time and be done.
+
+**A: what does a graph of uniform motion look like?** A straight line on a distance-time graph, because the distance goes up by the same amount every second, and a horizontal line on a speed-time graph, because the speed is not changing.
+
+**A: why is a constant speed not automatically uniform motion?** Because the direction might be changing. And a car going round a bend at a steady 60 kilometers per hour has a constant speed and is still accelerating, because its velocity is changing direction.
+
+**A: what is the trap in this lesson?** Assuming that constant speed means uniform motion. And the habit that comes with it is reading a distance-time graph as though a straight line were the only thing worth looking for, when a curve is telling you something about the journey too.
+
 ## What to take away
 
 Uniform motion: constant speed and constant direction. In uniform motion,

@@ -83,18 +83,15 @@ negotiation with the air.
 
 ## Your turn
 
-**A: a sky-diver switches from a small parachute to a big one.** Their
-speed drops, and then settles at a lower terminal velocity. The bigger
-parachute has much more area facing the flow, so the drag is bigger, and
-it balances the weight sooner — at a lower speed.
+**A: what is drag?** A force acting opposite to the direction of motion of an object moving through a fluid. And a fluid means a gas or a liquid, so the same force is what slows a falling stone and a swimmer.
 
-**B: a cyclist swaps a baggy jersey for a smooth one.** The drag drops,
-because the smooth jersey presents less area to the air, so for the same
-effort the cyclist goes faster.
+**A: what three things about the object make drag bigger?** Its size, its shape, and most of all its speed. And the size and the shape matter because they decide how much air has to be pushed aside, and the speed matters because there is more air to push aside the faster you go.
 
-**C: a bird folds its wings and dives.** Its terminal velocity rises.
-Folding the wings reduces the area facing the flow, so it takes a bigger
-speed for the drag to match the weight.
+**A: why does a parachute work?** Because it is very large and very light, so a huge amount of air has to be moved for very little mass, and the drag builds up quickly and balances the weight at a low speed. And a low speed is the whole point of a parachute.
+
+**A: why does drag get much bigger as you go faster?** Because the faster you go, the more air you have to push out of the way every second. And it grows faster than in proportion to the speed, which is why doubling your speed more than doubles the drag.
+
+**A: when do you want more drag, and when less?** More when you want to stop quickly or to fall slowly: a parachute, a parachute brake, a parachute on a dragster. And less when you want to go quickly: a streamlined car, a bicycle in a time trial, a swimmer's suit.
 
 ## What to take away
 

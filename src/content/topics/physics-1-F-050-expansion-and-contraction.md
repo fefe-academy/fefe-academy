@@ -53,11 +53,9 @@ coefficient.
 thermal expansion, usually written $\alpha$, is the fractional change in
 length per degree:
 
-
 $$
 \Delta L = \alpha L \Delta T
 $$
-
 
 **Area expansion** — the surface area increases. The coefficient is
 usually written $\beta$, and it is roughly twice $\alpha$ for most
@@ -124,20 +122,15 @@ mismatched, the reinforcement would crack the concrete.
 
 ## Your turn
 
-**A: a bottle of water left in a freezer.** The water expands as it
-freezes, and if the bottle is full and sealed, the ice pushes out and
-breaks it. That is why water is left with space at the top.
+**A: what is thermal expansion?** The tendency of matter to increase in size with increasing temperature. And it happens in three ways at once: in length, in area, and in volume.
 
-**B: a gap in a pavement slab.** The slab expands in hot weather. If the
-gap is too small, the slab buckles up in the middle.
+**A: why does it happen?** Because the particles move faster when you heat them, and on average they push each other slightly further apart. And so the whole thing gets bigger, and the gap grows more or less in proportion to the length.
 
-**C: why does a bimetal strip bend towards the brass?** Brass has a
-higher coefficient than steel, so it gets longer on the heated side. The
-strip curves towards the shorter metal.
+**A: what are the three coefficients?** The linear one, for length; the area one, for area; and the volumetric one, for volume. And each one has its own number, and they are related to each other.
 
-**D: a lake in a hard winter.** The surface freezes; the water below
-about 4 °C is denser and stays liquid; the deepest water stays near
-4 °C. The lake is liquid at the bottom and frozen at the top.
+**A: how do solids, liquids and gases compare?** Gases expand the most for the same temperature rise, and liquids more than solids. And the differences are large, which is why a liquid thermometer works at all and a solid one is awkward.
+
+**A: why do engineers care so much about it?** Because a small expansion per unit length over a long distance is a large total expansion. And bridges, railway lines and pavements all have gaps and joints in them for exactly this reason.
 
 ## What to take away
 

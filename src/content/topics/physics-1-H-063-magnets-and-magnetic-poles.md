@@ -122,21 +122,15 @@ never been before, and come back.
 
 ## Your turn
 
-**A: a bar magnet cut in half.** Two magnets, each with a north and a
-south pole. The single pole cannot be isolated.
+**A: what is magnetism, in the formal definition?** The class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other. And it is a field, and that is what makes it different from most forces you have met.
 
-**B: a fridge magnet.** Fridge magnets are made of a magnetised
-ferromagnetic material. They stick to the steel of the fridge door, which
-is ferromagnetic. They do not stick to the wooden cabinet, because wood
-is not.
+**A: what is ferromagnetism?** The type responsible for most of the effects of magnetism encountered in everyday life. And a ferromagnet is strongly attracted to a magnet and can be magnetised permanently, and that is why iron and nickel and cobalt behave the way they do.
 
-**C: a compass needle near a bar magnet.** The needle is itself a small
-magnet. Its north pole is pushed towards the bar magnet's south pole and
-repelled by its north pole, so it swings round to line up.
+**A: what is the rule about the poles?** Like poles repel and unlike poles attract. And that is what makes a magnetic field different from every other field, because you can never have just one pole on its own.
 
-**D: why is a compass useless near a car?** The steel body of the car is
-magnetised by the current in the alternator and the battery, and the
-field from that current overwhelms the Earth's faint field.
+**A: why is the history of magnetism the history of navigation?** Because a compass is how you found your way across the ocean. And the magnetic compass was the first instrument that let somebody who could not see the stars still know where north was.
+
+**A: what happens if you cut a bar magnet in half?** You get two smaller magnets, each with its own north and south pole. And you never end up with a magnet that is north at one end and nothing at the other, and that is exactly what makes a magnetic field different.
 
 ## What to take away
 

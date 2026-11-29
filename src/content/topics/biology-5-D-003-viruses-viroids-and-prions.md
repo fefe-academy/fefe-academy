@@ -75,9 +75,9 @@ And the genome size is the other calculation, and it shows how much information 
 
 And a human cell has 6.4 billion base pairs in its genome, and the HIV genome is 9,500 nucleotides long, and the viroid is about 350, and the prion has nothing at all.
 
-And so the ratio of the HIV genome to the human genome is 9,500 divided by 6.4 times 10 to the 9, which is about 1.5 times 10 to the 9.
+And so the ratio of the HIV genome to the human genome is 9,500 divided by 6.4 times 10 to the 9, which is about 1.5 times 10 to the minus 6.
 
-And so a single HIV particle carries about one and a half billionths of the genetic information of the cell it infects, and yet it takes that cell over completely, because what it carries is not a genome but instructions for a handful of proteins.
+And so a single HIV particle carries about one and a half millionths of the genetic information of the cell it infects, and yet it takes that cell over completely, because what it carries is not a genome but instructions for a handful of proteins.
 
 And if each converted molecule acts as a catalyst that converts a further k molecules, then the amplification factor per round is k, and Manfred Eigen showed that the conversion rate is accelerated by a factor of around 10 to the 15, and if the rate constant doubles the population every day, then to go from one misfolded molecule to a billion takes
 

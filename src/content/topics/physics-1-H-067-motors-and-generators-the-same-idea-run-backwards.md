@@ -132,23 +132,15 @@ cranes, and in roller coasters.
 
 ## Your turn
 
-**A: a bicycle dynamo.** A wheel turns a small generator, and the
-current lights the lamp. Turn faster and it is brighter — more flux
-change per second, more induced current.
+**A: what is a motor?** A machine that turns electrical energy into mechanical energy. And it works from the force between a current-carrying conductor and a magnetic field.
 
-**B: a car slowing down when you lift off the accelerator.** The
-traction motor becomes a generator. The induced current opposes the
-motion, and the energy goes back into the battery rather than being
-wasted as heat by the brakes.
+**A: what is a generator?** The same thing run backwards. And a coil turned in a magnetic field pushes charge along the wire, and that is where the electricity comes from.
 
-**C: an electric toothbrush.** A small motor drives the head. The
-battery is 3.7 volts, and the motor is geared down from thousands of
-revolutions per minute.
+**A: what is the practical difference between AC and DC here?** A DC motor uses a commutator to keep the turning force on the right side, and an AC generator produces alternating current naturally, without any commutator at all. And that is why big power stations use AC and small motors often use DC.
 
-**D: why does a wind turbine produce AC and a solar panel produce DC?**
-A wind turbine turns a generator, and a generator makes AC. A solar cell
-converts light directly into a steady current, which is DC. So a solar
-system needs an inverter to feed a grid that expects AC.
+**A: why is the answer to which is better not simple?** Because the efficiencies differ and so do the applications. And a motor is very efficient and a generator is very efficient, but they are efficient at opposite things, and the right choice depends entirely on what you are doing.
+
+**A: where do you meet each of them?** Electric motors in everything from a toothbrush head to a train, and generators in every power station and in the dynamo of a bicycle. And they are the same machine.
 
 ## What to take away
 

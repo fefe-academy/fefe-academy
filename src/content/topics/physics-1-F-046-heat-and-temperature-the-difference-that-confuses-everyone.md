@@ -109,22 +109,15 @@ forcing its way through a resistor.
 
 ## Your turn
 
-**A: a metal spoon in a hot mug.** Heat conducts from the hot liquid
-along the spoon, and the far end of the spoon warms up. The energy is in
-transit along the metal, and the spoon has thermal energy at both ends.
+**A: what is heat, exactly?** Energy in transfer between a body and its surroundings, other than through work or through the transfer of matter. And the phrase in transfer is doing all the work: heat is a process, not a thing you can have.
 
-**B: two mugs of tea, one at 80 degrees and one at 40.** The hotter one
-has more thermal energy *per molecule*, but the colder one may well hold
-more heat in total if there is more of it.
+**A: what is temperature?** A macroscopic state variable that reflects the average kinetic energy of the particles in a system. And it gives a quantitative measure of how hot something is, and it is a property of the collection and not of any one particle.
 
-**C: rubbing your hands together on a cold morning.** Friction. The
-work your muscles do generates heat, and it goes into both hands —
-which is why they both get warm.
+**A: what is the unit of heat?** The joule. And heat is energy being transferred, so it is measured in exactly the same unit as every other form of energy.
 
-**D: why does a body cool down in a room?** It loses heat, mostly by
-radiation and convection, until it reaches the same temperature as its
-surroundings. Then it stops. That is **thermal equilibrium**, and no
-further heat flows.
+**A: a metal spoon and a wooden spoon are both in a hot drink. Why does the metal one feel colder?** Because they are both at the same temperature, and the metal conducts heat away from your hand far faster, so it feels colder. And the wood barely conducts at all, so it feels almost like the drink itself.
+
+**A: what are the three ways heat can get into something?** Conduction, convection and radiation. And they are three different mechanisms rather than three names for one, and which one is doing the work depends entirely on the situation.
 
 ## What to take away
 

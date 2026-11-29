@@ -109,22 +109,15 @@ object for them to cancel on.
 
 ## Your turn
 
-**A: a swimmer pushes the water backwards.** The water pushes the
-swimmer forwards. Equal and opposite, on different objects.
+**A: state the law.** If two bodies exert forces on each other, those forces are equal in magnitude and opposite in direction. And the same size, the opposite direction, every time.
 
-**B: a rocket accelerates upwards.** It pushes hot gas downwards, and the
-gas pushes the rocket upwards. The gas leaves the rocket, so the two
-bodies are different — which is why a rocket works in space, where there
-is no air to push against.
+**A: what is the detail that resolves everything?** That the two forces act on different objects. And once you know that, the whole apparent contradiction disappears, because the forces were never competing in the first place.
 
-**C: you stand on a bathroom scale.** The scale pushes up on you, and you
-push down on the scale. Equal and opposite, on different objects. And the
-reading you care about is the weight on *you*, balanced by the normal
-force on *you*.
+**A: if action and reaction never cancel, how can you walk?** Because they act on different things. And your foot pushes the ground backwards and the ground pushes your foot forwards, and it is the push on your foot that moves you, and it is not canceled by anything.
 
-**D: two ice skaters push each other apart.** Equal and opposite forces,
-so their momenta change by equal and opposite amounts. The heavier one
-moves back less. That is conservation of momentum in action.
+**A: what is the trap in this lesson?** That action and reaction cancel out. And they cannot, because they act on different objects, and for them to cancel they would have to be acting on the same thing.
+
+**A: where else can you see the third law in plain sight?** In the recoil of a gun, and in a swimming pool, where the swimmer pushes the water backwards and the water pushes the swimmer forwards. And that is where the conservation of momentum comes from.
 
 ## What to take away
 

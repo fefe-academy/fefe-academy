@@ -125,17 +125,15 @@ people had been having for two thousand years.
 
 ## Your turn
 
-**A: a steel ball and a rubber ball, dropped in air.** The steel ball
-lands first. Not because gravity pulls it harder — it does, but its mass
-is bigger too, so the acceleration is the same. It lands first because
-it is more compact, so air resistance slows it less.
+**A: what was Aristotle's answer, and why was it wrong?** That a heavier body falls faster because it has more weight pulling it down. And it was wrong because the weight and the mass grow together, so the heavier object also has more mass to accelerate, and the two cancel.
 
-**B: two objects dropped from the same height in a laboratory vacuum
-tube.** They land together, whatever they are made of. The mass cancels.
+**A: what broke it?** Experiments, starting in the mid-sixteenth century. And they broke it by timing the fall of bodies of different weights carefully enough to see the difference that was supposed to be there.
 
-**C: a skydiver and a feather, in the Earth's atmosphere.** The skydiver
-falls far faster. The feather reaches a low terminal velocity almost
-immediately; the skydiver's terminal velocity is high.
+**A: what was Galileo's method, and why was it the modern one?** Careful measurement and a controlled comparison. And that is still how it is done: you change one thing, you keep everything else the same, and you measure.
+
+**A: what is the real reason objects fall at the same rate?** It comes straight from Newton's second law. And the acceleration is F over m, and the force is the weight, which is m g, so the mass cancels and what is left is g for every object.
+
+**A: why does the feather still fall slowly in a room on Earth?** Because the air has to be pushed aside, and for a feather the drag is comparable with its tiny weight. And on the Moon there is no air to speak of, and so the feather falls as fast as the ball.
 
 ## What to take away
 

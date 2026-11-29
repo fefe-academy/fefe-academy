@@ -99,22 +99,15 @@ or turn. Keeping something moving steadily needs no force at all.
 
 ## Your turn
 
-For each of these, say whether the forces are balanced or unbalanced, and
-what happens as a result.
+**A: what does it mean for the forces on an object to be balanced?** That they add up to zero. And then the object's velocity does not change: it stays where it is, or keeps moving at the same speed in the same direction.
 
-**A: a parachutist at constant speed as they fall.** Balanced. The
-weight down equals the drag up, so the speed does not change.
+**A: what happens when the forces are not balanced?** The object accelerates, in the direction of the net force. And that is the whole of Newton's first law in one sentence: a change of velocity needs a net force.
 
-**B: a parachutist just after opening the parachute.** Unbalanced. The
-drag suddenly becomes far larger than the weight, so the resultant force
-is upwards and they slow down sharply.
+**A: a book sits on a desk. Which forces act on it, and do they balance?** Its weight pulls down and the desk's normal force pushes up, and they balance, and that is why nothing happens. And take the desk away, as the next section does, and the book accelerates downward.
 
-**C: a book on a desk, and you push it gently but steadily.** Unbalanced.
-Your push is not canceled by friction, so the book slides.
+**A: what is the trap worth naming?** Thinking that a force is needed to keep something moving. And nothing pushes a hockey puck across the ice once it is going; it keeps moving because no unbalanced force acts on it.
 
-**D: a cyclist coasting down a hill with no pedalling.** Unbalanced. The
-component of the weight along the slope is bigger than the resistance, so
-the cyclist speeds up — even though nobody is pushing.
+**A: in a tug of war, what happens if one team pulls harder than the other?** The net force is not zero, so the rope accelerates towards the stronger team. And as soon as they stop pulling harder, the forces balance again and the rope is once more at rest.
 
 ## What to take away
 

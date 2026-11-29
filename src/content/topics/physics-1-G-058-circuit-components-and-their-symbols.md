@@ -141,23 +141,15 @@ has to be connected to the next, and the last one back to the first.
 
 ## Your turn
 
-**A: a lamp on a 3-volt battery.** The lamp's resistance sets the
-current: $I = V / R$. A higher resistance means a dimmer lamp, because
-less power is dissipated.
+**A: why do circuit symbols have rules at all?** So that a circuit diagram says the same thing in every country. And a symbol is a shared language, and the alternative would be drawing the actual components.
 
-**B: a fuse rated at 13 amps in a car.** The wiring is rated to carry
-more than 13 amps, so under normal conditions the fuse stays intact. If
-something faults and the current climbs past 13, the fuse melts and
-breaks the circuit — protecting the wiring, which would otherwise
-overheat.
+**A: what does a battery or cell do?** It stores chemical energy and converts it into electrical energy. And the voltage between its terminals is the push that drives the current round the circuit.
 
-**C: an LED connected straight across a battery with no resistor.** The
-current is limited only by the LED's own very low forward resistance, so
-it is far too much. The LED runs too hot and fails.
+**A: what does a resistor do?** It opposes the flow of charge. And so it turns the push from the battery into a controlled current, and it also is where the energy that is not wanted ends up as heat.
 
-**D: a thermistor in an oven.** As the oven heats, the NTC thermistor's
-resistance falls, and the control circuit uses that to switch the heating
-element off at the right temperature.
+**A: what does a switch do?** It opens or closes the path. And that is the whole of it, and it is why the switch is the component you reach for when you want to stop a circuit doing something.
+
+**A: why does a circuit need a complete path?** Because a current needs somewhere to go. And a current cannot flow round an open circuit at all, which is why the battery is the first thing you learn about.
 
 ## What to take away
 

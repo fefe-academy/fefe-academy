@@ -87,28 +87,15 @@ this to work? If yes, it is contact. If no, it is not.
 
 ## Your turn
 
-Six forces. Contact or non-contact?
+**A: what is the one question that sorts every force into one of two lists?** Whether the two objects have to be touching. And that is the whole test, and it is easy to apply once you know it.
 
-**A: a magnet lifting a nail off a table.** Non-contact — it is a
-magnetic force, and the magnet never touches the nail.
+**A: name three contact forces and three non-contact forces.** Contact: friction, the tension in a rope, the normal force, buoyancy, air resistance, and the grip between a tyre and the road. Non-contact: gravity, magnetism, and the electrostatic force.
 
-**B: a dog pulling on a lead.** Contact — the lead is pulling on the
-collar, and the collar is touching the lead.
+**A: why does a paperclip jump towards a magnet?** Because the magnet's field acts on it at a distance, with nothing touching. And that is a non-contact force, and the clip is not being pushed by anything you can see.
 
-**C: a boat floating in the sea.** Contact — buoyancy is the water pushing
-up on the hull.
+**A: which list does air resistance belong to?** The contact list, because the air has to touch the object for the drag to exist. And it is worth noticing that the air itself is made of molecules, so the force is really millions of little collisions rather than one big hand on the object.
 
-**D: the Moon pulling on the Earth's oceans.** Non-contact — that is
-gravity, and the Moon is about three hundred and eighty thousand
-kilometers away.
-
-**E: a charged balloon lifting your hair.** Non-contact — static
-electricity, across a gap of a centimeter or two.
-
-**F: a skateboard rolling along the road.** Contact — the road pushes up
-on the wheels and grips them.
-
-Three non-contact, three contact.
+**A: why is it worth sorting forces into two lists?** Because it tells you what to look for in a situation. And if you are working out whether something can push a thing, the first question is whether anything is in contact with it at all.
 
 ## What to take away
 

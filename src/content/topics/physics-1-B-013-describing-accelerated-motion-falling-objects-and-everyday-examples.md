@@ -91,12 +91,15 @@ the whole way round, even though the speedometer never moves.
 
 ## Your turn
 
-Here are four snapshots of a motorbike, taken at equal intervals of time.
-Describe the motion.
+**A: what are the three ways motion can change?** You can speed up, you can slow down, and you can change direction. And an acceleration is a change of velocity, so all three of them count.
 
-The gaps are: small, small, then a big one, then a bigger one. So the
-bike moved at a steady speed for a while, and then accelerated away. The
-acceleration started partway through the journey.
+**A: how do you read a set of snapshots taken at equal intervals of time?** You read the spacing between them, because the spacing is how far it went in a fixed time. And even spacing means constant speed, growing spacing means it is speeding up, and shrinking spacing means it is slowing down.
+
+**A: why does a feather and a ball land together on the Moon but not in a room?** Because on the Moon there is no air, so there is no air resistance to push against. And in a room the feather has a big surface and very little weight, so the drag on it is enormous compared with its weight, and it falls slowly.
+
+**A: what is terminal velocity?** The steady speed a falling object settles at, where the weight pulling it down is balanced by the air resistance pushing up. And from then on it stops accelerating, however long it falls.
+
+**A: why does a car pulling away from a junction end up cruising at a steady speed?** Because the engine's push and the resistance both act on it, and at some speed they balance. And then the net force is zero, so the acceleration is zero, and the car is simply moving.
 
 ## What to take away
 

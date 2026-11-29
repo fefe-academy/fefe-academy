@@ -109,18 +109,15 @@ So the charge carriers are not always electrons. What they always are is
 
 ## Your turn
 
-**A: why does a metal conduct and plastic not?** In the metal the outer
-electrons are delocalized and free to move, so an applied field can push
-them along. In the plastic every electron is bound to its own molecule,
-and there is nothing free to push.
+**A: what is electricity, in the formal definition?** The set of physical phenomena associated with the presence and motion of matter possessing an electric charge. And it is worth noticing that the definition is about charge, and not about wires.
 
-**B: why does salt water conduct?** Dissolving the salt separates the
-ions, and they are free to move — so the charge carriers are ions
-rather than electrons.
+**A: what is matter actually made of?** Atoms, which are very nearly empty space: a tiny dense nucleus with electrons around it, and almost all of the volume of the atom is nothing at all.
 
-**C: why was the battery such a big step?** Because before it, the only
-way to get electricity was to rub something, which gave tiny, static
-charges. The voltaic pile gave a continuous, usable current.
+**A: what is charge?** The property that makes it all work. And there is a positive kind and a negative kind, and every charged thing in the universe has one or the other.
+
+**A: why do the electrons matter more than the protons?** Because the electrons are the ones that move. And they can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.
+
+**A: where do the electrons come from when you rub a balloon against your jumper?** From one to the other. And the balloon ends up with an excess of electrons and the jumper with a deficit, and both are now charged.
 
 ## What to take away
 

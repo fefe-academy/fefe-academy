@@ -90,22 +90,15 @@ Same force. Same hand. Different material, different answer.
 
 ## Your turn
 
-For each of these, say whether the deformation is elastic or plastic, and
-explain why.
+**A: what is deformation?** A change of shape caused by a force. And it is the third job a force can do, after speeding something up and slowing it down, and it is the one that is easiest to forget.
 
-**A: a stretched bicycle tyre.** Elastic — a tyre is designed to go back
-to its shape, and it has to keep its shape at the right pressure, so it
-stores energy in its stretched rubber.
+**A: what does a spring do when you stretch it?** It stores energy in its shape. And it is elastic, which means it goes back to its original shape when you let go, and gives the energy back as it does.
 
-**B: a stretched spring inside a door closer.** Elastic — a door closer is
-built around a spring that must push the door shut every single time, so
-it has to return to the same shape.
+**A: where does the energy go when you stretch a spring?** Into the elastic energy stored in the stretched shape. And it comes back out when the spring returns, which is why a spring can throw a ball further than the hand that threw it.
 
-**C: a paperclip that has been bent and stays bent.** Plastic — once a
-paperclip has been bent, it stays bent.
+**A: what is the difference between the spoon and the rubber band?** The rubber band is elastic: stretch it and it goes back. And the spoon is plastic: bend it and it keeps its new shape. And so the spoon stores the energy and never gives it back, while the rubber band gives it all back.
 
-**D: a squeezed sponge that springs back.** Elastic — a sponge springs
-back when you let go, which is why sponges are useful for washing-up.
+**A: what does that tell you about where energy goes?** That energy is not used up when something is deformed. And it is stored, in one form or another, and the question is whether it comes back.
 
 ## What to take away
 

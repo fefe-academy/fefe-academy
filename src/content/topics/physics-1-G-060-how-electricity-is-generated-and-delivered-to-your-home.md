@@ -78,11 +78,9 @@ changing field induces a voltage in the secondary coil.
 
 And the voltage ratio is set by the ratio of the turns:
 
-
 $$
 \frac{V_1}{V_2} = \frac{N_1}{N_2}
 $$
-
 
 **Step up** — more turns on the secondary than the primary, so the
 secondary voltage is higher. This is what happens at the power station:
@@ -142,24 +140,15 @@ generators**, which is why it is so hard to change.
 
 ## Your turn
 
-**A: why is the mains voltage in North America half of that in
-Europe?** Historical, and the reasons are about the size of the
-generators available when the grids were built. North America settled on
-120 volts because of the early direct-current systems, and later doubled
-it to 240 to reduce the current for a given power.
+**A: what machine generates almost all the world's electricity?** The generator, and behind it a turbine. And it is the same machine every time: a coil turned in a magnetic field, or a magnet turned inside a coil.
 
-**B: why do electric fences work?** They use a very high voltage and a
-very short pulse. The high voltage means the fence works even when the
-grass is wet.
+**A: what is the problem with AC that shaped the whole system?** That it is hard to transform. And a transformer only works on alternating current, so the fact that AC is what the grid uses comes down to this one practical problem.
 
-**C: why do power stations have huge cooling towers?** Because two
-thirds of the energy from the fuel is wasted as heat. The towers cool the
-remaining steam so it can be condensed and fed back to the boiler.
+**A: what does a transformer do?** It steps the voltage up or down using changing magnetic fields, and it does it with no moving parts. And it is why the electricity arrives at your house at a safe voltage rather than at the voltage a power station produces.
 
-**D: what happens if a large generator suddenly stops?** The grid
-frequency dips slightly for a moment, every generator on the network
-feels it, and the control systems respond by increasing power elsewhere.
-That is why a blackout is not usually caused by one machine stopping.
+**A: what is the grid?** The largest machine ever built. And it is a network of generators, transformers and cables, and everything on it has to stay in step or the whole thing falls apart.
+
+**A: what are the numbers you meet in most of the world?** 230 volts and 50 hertz at the socket. And the frequency is the one number that has to be exactly right, because it is set by the speed of the turbines and not by a switch.
 
 ## What to take away
 

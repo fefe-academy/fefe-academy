@@ -131,22 +131,15 @@ reversed field applied too quickly, can reduce the magnetism of a magnet
 
 ## Your turn
 
-**A: a scrap-yard crane.** The electromagnet is switched on, the field
-holds the engine, and the crane lifts it. Switching off releases the
-load instantly. A permanent magnet could not do the second half.
+**A: what is an electromagnet?** A coil of wire around a soft iron core, carrying a current. And the current makes the core magnetic, and the core makes the field far stronger than the bare coil would.
 
-**B: a loudspeaker.** The current in the coil changes with the music.
-The coil is in a permanent magnet's field, so it moves, and it pushes
-the cone. The movement makes the sound.
+**A: why does the core matter so much?** Because soft iron is easily magnetised and just as easily demagnetised. And so the field is strong while the current flows and gone the moment it stops.
 
-**C: a microphone.** Sound moves the cone, which moves the coil in the
-magnet's field. By Faraday's law, the changing flux induces a voltage
-in the coil. The same mechanism as the speaker, run backwards.
+**A: why are electromagnets better than permanent magnets?** Because they switch on when you want them on and off when you want them off, and you can make them stronger by turning the current up. And a permanent magnet cannot do either.
 
-**D: an electric bell.**The current drives the coil, the armature is
-pulled against the striker, and the striker hits the gong. Then the
-contact breaks, the field collapses, the armature springs back, and the
-cycle repeats.
+**A: what is a relay?** An electrically operated switch. And a small current through its coil moves the contacts, so a tiny current can control a much larger one, and that is the idea that made electronics possible.
+
+**A: what are the practical points to be careful of?** That the coil heats up, because the current through it stays high. And relays are rated for much more than the control current, and they need a small voltage to work at all.
 
 ## What to take away
 

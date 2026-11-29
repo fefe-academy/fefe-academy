@@ -19,22 +19,18 @@ This lesson is the working one.
 
 Start here, and know these cold:
 
-
 $$
 V = IR \qquad I = \frac{V}{R} \qquad R = \frac{V}{I}
 $$
-
 
 **Always write down which quantity you want, and which two you have.**
 Then choose the form of Ohm's law that gives you what you want.
 
 And there are two more that you will need constantly:
 
-
 $$
 P = VI \qquad P = I^2 R \qquad P = \frac{V^2}{R}
 $$
-
 
 Power is measured in watts, and one watt is one joule per second. A
 watermark on an appliance tells you its power.
@@ -46,19 +42,15 @@ lost.
 
 **Series:** the current is the same everywhere, and the voltages add.
 
-
 $$
 R_{total} = R_1 + R_2 + R_3 + \cdots
 $$
 
-
 **Parallel:** the voltage is the same everywhere, and the currents add.
-
 
 $$
 \frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \cdots
 $$
-
 
 Those two are the whole of series and parallel. Everything else is
 arithmetic.
@@ -160,18 +152,15 @@ it is a 24-volt-ish lamp of about 21 watts.
 
 ## Your turn
 
-**A: a 9-volt battery across a 27-ohm resistor.** $I = 9/27 = 0.33$
-amps. Power: $P = VI = 9 \times 0.33 = 3$ watts.
+**A: what are the three equations?** V equals I R, I equals V over R, and R equals V over I. And they are the same equation rearranged, and you pick the one with the unknown on its own.
 
-**B: three 4-ohm resistors in series across 12 volts.** Total 12 ohms.
-Current 1 amp. Voltage across each 4 volts.
+**A: what are the rules about combinations?** In series the resistances add. And in parallel it is the reciprocals that add, and the total is always smaller than the smallest resistance in the group.
 
-**C: three 4-ohm resistors in parallel across 12 volts.** Total: $\frac{1}{R}
-= 3 \times \frac{1}{4}$, so $R = 1.33$ ohms. Current 9 amps. Voltage
-across each 12 volts.
+**A: what is the method?** Write down which quantity you want and which two you have, pick the equation that has the unknown on its own, substitute, and check the units. And doing it the same way every time is what stops you making random sign errors.
 
-**D: two 10-ohm resistors in parallel.** Total 5 ohms. If the supply is
-10 volts, the current is 2 amps, and each branch carries 1 amp.
+**A: a 12-volt battery is connected to a single 4-ohm resistor. What is the current?** 3 amps, because I equals V over R, and 12 divided by 4 is 3. And 3 amps through 4 ohms gives back 12 volts, so the answer checks.
+
+**A: a lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. And the resistances add to 18 ohms, and 24 divided by 18 is 1.333, and the lamp gets 12 volts and the resistor 6, which is 1.33 amps through both.
 
 ## What to take away
 

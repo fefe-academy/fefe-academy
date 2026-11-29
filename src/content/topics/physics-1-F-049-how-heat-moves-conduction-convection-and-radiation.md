@@ -121,19 +121,15 @@ and it is why heat and work are treated differently from internal energy.
 
 ## Your turn
 
-**A: a metal spoon in hot tea.** Conduction, mainly. The electrons carry
-the energy along the metal.
+**A: what are the three mechanisms by which heat moves?** Conduction, which is the direct microscopic exchange of kinetic energy between particles through the material; convection, which is the movement of the fluid itself carrying energy with it; and radiation, which is electromagnetic waves crossing any gap.
 
-**B: a room with a radiator and a cold window.** Both. Convection
-carries the warm air around the room; radiation passes straight through
-the air from the radiator to you, which is why you feel it on your face.
+**A: which mechanism dominates in a solid, in a liquid, and across a vacuum?** Conduction in a solid, convection in a liquid or a gas, and radiation across a vacuum. And in practice they overlap, often in the same system at once.
 
-**C: the Sun warming a satellite in orbit.** Radiation only. There is no
-matter to conduct or convect through.
+**A: which way does heat flow spontaneously?** Always from a region of high temperature to a region of lower temperature, as the second law of thermodynamics requires. And heat will not flow the other way on its own, ever.
 
-**D: why does a hot drink cool faster in a draught?** Convection is
-speeded up — the draught keeps replacing the warm air around the mug
-with cooler air from the room, so the heat has further to go.
+**A: why is heat called a path quantity?** Because the amount of heat transferred depends on how you did it, and not only on the initial and the final states. And that is different from energy, which is a state quantity.
+
+**A: which mechanism can cross a vacuum?** Radiation, and only radiation. And that is why a fire in a room can warm you through a closed window, and why the Sun can warm the Earth across 150 million kilometers of empty space.
 
 ## What to take away
 

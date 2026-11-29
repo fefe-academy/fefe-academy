@@ -56,11 +56,9 @@ that of a single charge. Which is a nice illustration of how much the
 
 The force between two charges is Coulomb's law:
 
-
 $$
 F = k\frac{q_1 q_2}{r^2}
 $$
-
 
 **Like charges** ($q_1 q_2$ positive): the force is repulsive, and the
 charges push apart.
@@ -117,20 +115,15 @@ instead of building up and discharging as a bolt.
 
 ## Your turn
 
-**A: two positive charges brought closer.** The repulsion grows as the
-inverse square. Halve the distance and the force quadruples.
+**A: what is an electric field?** The region around a charge where another charge would feel a force. And it is defined by what would happen, not by what is there.
 
-**B: a charged object placed at the neutral point between two like
-charges.** It feels no force at all, because the two fields cancel
-exactly there.
+**A: what does the field look like between two like charges?** It points away from both of them, and the field lines spread out and bend around the space in between. And between two unlike charges the lines run from one to the other instead.
 
-**C: a charged rod inside a hollow metal sphere.** The rod's field
-induces charges on the inner surface, and the field everywhere inside the
-sphere is zero. Nothing inside can detect the rod.
+**A: what does Coulomb's law say about like and unlike charges?** That like charges repel and unlike charges attract, and that in both cases the force falls off with the square of the distance between them.
 
-**D: why does an electron in a television tube move opposite to the
-field lines?** Because the electron's charge is negative, and a negative
-charge feels a force opposite to the field.
+**A: how do you get the force on a charge from the field?** Multiply the field strength by the charge. And that is the useful way to put it, because it lets you find the force from a field map without measuring the separation at all.
+
+**A: what is the field inside a conductor?** Zero, everywhere inside. And that is exactly why any excess charge on a metal ends up on its outside surface and not in the middle.
 
 ## What to take away
 

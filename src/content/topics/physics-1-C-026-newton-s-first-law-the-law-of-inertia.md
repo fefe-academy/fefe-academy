@@ -104,22 +104,15 @@ Earth is not going anywhere interesting.
 
 ## Your turn
 
-**A: a book on a desk.** Balanced forces, so the velocity never changes.
-The book is at rest and stays at rest. The first law says the resultant
-force is zero, which is exactly what we found.
+**A: state the law.** An object stays at rest, or in motion at constant speed in a straight line, unless acted upon by an unbalanced force. And read it again paying attention to the last four words, because that is where the whole law lives.
 
-**B: a puck sliding across frictionless ice.** No net force, so it keeps
-going at a constant speed in a straight line. The first law directly.
+**A: what is the part of it that is not intuitive?** That no force is needed to keep something moving. And a force is only ever needed to change something: to speed it up, slow it down, or turn it.
 
-**C: a passenger standing on a moving train, with the train moving at a
-steady speed.** No net force on the passenger, so their velocity does not
-change. They are at rest relative to the train, and stay at rest relative
-to the train — which is the deeper point about observers.
+**A: why do you stumble forward when a bus brakes suddenly?** Because your body keeps moving at the old speed. And the bus has stopped around you, but nothing has yet acted on your body to slow it down, so for a moment you and the bus are going at different speeds.
 
-**D: a car that has run out of fuel on a flat road.** Here the
-unbalanced force is friction and drag, so the car slows down. The first
-law says it would carry on at a steady speed if there were no
-unbalanced force, and there is one.
+**A: what does a puck on frictionless ice do?** It keeps moving in a straight line at constant speed, in principle forever. And that is the purest demonstration of the law there is, because with no friction there is no net force at all.
+
+**A: what is the deeper version of the law that changes what rest means?** The relativistic one. And there is no absolute rest anywhere: every observer has their own rest frame, and the law holds in each of them, and that is something Newton could not have known.
 
 ## What to take away
 

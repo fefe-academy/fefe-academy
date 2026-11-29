@@ -122,21 +122,15 @@ mats give the charge a path away.
 
 ## Your turn
 
-**A: a plastic comb, rubbed on dry hair, then held near small pieces of
-paper.** The comb is charged by friction, and it polarises the paper.
-The near opposite charges attract more strongly, and the paper lifts.
+**A: what are the three ways of electrifying an object?** By friction, which transfers electrons between two objects; by contact, where you touch it and the charge comes across; and by induction, where a nearby charge shifts the charges in a neutral object without touching it at all.
 
-**B: a charged rod brought near a metal sphere on an insulating stand,
-then grounded, then the rod removed.** The sphere is charged by
-induction, with a charge opposite to the rod's. It was never touched.
+**A: why does the balloon keep working on the wall after you have rubbed it?** Because the charge on the balloon polarizes the wall, so the wall's near side ends up opposite. And the attraction to that near side beats the repulsion from the far side, and the balloon sticks.
 
-**C: a balloon rubbed on a jumper and then held against a door.** The
-balloon is negative, the door is neutral, the door's charges polarise,
-and the near attractions win.
+**A: what do you actually notice in daily life?** The crackle of a jumper, the shock from a metal door handle, the way a nylon shirt clings to you, and the crackle of a comb through dry hair.
 
-**D: two charged spheres touched together and separated.** Charge is
-redistributed by conduction until both carry the same charge. The total
-is unchanged.
+**A: what are the hazards?** A spark of static electricity can ignite a flammable vapor. And that is why fuel pumps are earthed and why tankers have straps, and why you are told not to get out of a car at the pump.
+
+**A: why does the charge stay on the object rather than draining away?** Because the object is a poor conductor. And the charge has nowhere to go, so it sits on the surface until something comes along to take it.
 
 ## What to take away
 

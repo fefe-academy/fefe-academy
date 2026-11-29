@@ -87,23 +87,15 @@ back to this one.
 
 ## Your turn
 
-Four situations. For each, say whether the pull is stronger or weaker
-than before, and why.
+**A: what is Newton's rule for gravitational attraction?** The force between two masses is proportional to the product of the masses and inversely proportional to the square of the distance between them. And Newton worked it out in 1687, and it is startlingly simple for something so universal.
 
-**A: you double the mass of one of two balls.** Stronger — the pull goes
-with the product of the masses, so doubling one mass doubles the pull.
+**A: if everything attracts everything, why does everything fall down?** Because the Earth is so much more massive than the objects around it that its pull on them is by far the biggest of all the forces acting on them. And the pull of a brick on you is real, and it is utterly negligible next to the Earth's.
 
-**B: you triple the distance between them.** Weaker — the pull goes with
-one over the square of the distance, so tripling the distance makes it
-nine times weaker.
+**A: why was Newton's law so hard to test?** Because the force between ordinary masses is extremely small, and it took a hundred years before anybody managed to measure it at all. And Cavendish did it with a torsion balance, measuring the twist of a thin fibre under the attraction of a small weight.
 
-**C: you double both masses and triple the distance.** The mass part goes
-up by four, and the distance part goes down by nine, so the pull ends up
-smaller — four ninths of what it was.
+**A: what does the square of the distance in the law mean in practice?** That gravity falls off very fast with distance. And doubling the distance makes the force a quarter of what it was, which is why a spacecraft in low orbit feels gravity strongly and the same spacecraft near the Moon feels almost none.
 
-**D: you swap a small planet for one of ten times the mass but the same
-radius.** Stronger — ten times the mass at the same radius means ten
-times the pull, because the distance to the center has not changed.
+**A: what is the thought experiment this lesson leaves for later?** The one about what a scale would read inside a freely falling lift. And it is worth thinking about, because the answer is not the one most people expect.
 
 ## What to take away
 

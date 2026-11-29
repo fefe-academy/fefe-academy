@@ -107,6 +107,18 @@ times gravity, and gravity is about ten meters per second squared, so that
 is around sixty. And in a serious car crash the deceleration can be more
 than a hundred times gravity — over a thousand meters per second squared.
 
+## Your turn
+
+**A: what is acceleration?** How fast something's velocity is changing. And it is not the same as speed, because speed is how fast you are going and acceleration is how fast that is changing.
+
+**A: why is the unit of acceleration meters per second squared?** Because an acceleration is a change in velocity, and velocity is measured in meters per second, divided by the time it took to change. And a unit of meters per second per second, written meters per second squared, is what comes out of that.
+
+**A: a car goes from rest to 20 meters per second in 4 seconds. What is its acceleration?** 5 meters per second squared, because 20 divided by 4 is 5. And the units are meters per second divided by seconds, which is meters per second squared.
+
+**A: what are the three ways your motion can change?** You can speed up, you can slow down, and you can change direction. And all three of them are accelerations, and that is why a car going round a bend at a steady speed is still accelerating.
+
+**A: a family car goes from nought to a hundred kilometers per hour in about nine seconds. What is that acceleration?** About three meters per second squared. And a hundred kilometers per hour is about 27.8 meters per second, and 27.8 divided by 9 is a bit over 3.
+
 ## What to take away
 
 Acceleration is the change in velocity divided by the time taken, in

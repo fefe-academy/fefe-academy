@@ -117,18 +117,15 @@ the field of thermodynamics.
 
 ## Your turn
 
-**A: a book on a high shelf.** It has gravitational potential energy,
-because of where it is. It has capacity to do work — it can fall and
-drive something on the way down.
+**A: where does the word energy come from?** From the ancient Greek energeia, which meant activity or operation. And it was Leibniz who proposed it as a quantity, in the late 1600s, and who believed it was conserved.
 
-**B: a moving car.** It has kinetic energy. It can do work — it can
-push a barrier over, and the barrier will resist.
+**A: what is the SI unit of energy?** The joule, written J. And it is named after James Prescott Joule, who spent years of his life measuring heat and finding out how much work it could do.
 
-**C: a warm cup of tea.** It has thermal energy. It can do work by
-transferring heat.
+**A: what problem does energy solve?** That there are many different kinds of transfer going on at once, and physicists wanted a single thing they could measure them all with. And energy is that thing.
 
-**D: a stretched elastic band.** It has elastic potential energy. Snap
-it against a paper ball and it will do work on the ball.
+**A: what is the test for something having energy?** That it can do work. And if you can get energy out of it by pushing something else, then it had energy to give.
+
+**A: why is the bookkeeping so important?** Because it lets you follow a change through without tracking every mechanism. And you can ask where the energy went and get an answer that is worth something.
 
 ## What to take away
 

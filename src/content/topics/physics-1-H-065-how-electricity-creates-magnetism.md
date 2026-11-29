@@ -123,20 +123,15 @@ generator inside it, and every generator has a motor inside it.**
 
 ## Your turn
 
-**A: a compass on a bench near a wire with a current.** The needle turns
-to align with the circular field around the wire. That was Ørsted's
-observation, and it is the discovery that electricity and magnetism are
-related.
+**A: what did Ørsted discover in 1819?** That a current flowing in a wire deflects a compass needle. And the discovery was an accident, and it opened the whole subject of electromagnetism.
 
-**B: a magnet held still inside a coil.** No current is induced. It is
-the change that matters.
+**A: what is the right-hand grip rule?** Point your right thumb along the current, and your fingers curl in the direction of the magnetic field around the wire. And it is the way to get the direction right without guessing.
 
-**C: the same magnet moved quickly into the coil.** A larger induced
-current, and the coil's galvanometer flickers.
+**A: what did Faraday do in 1831?** The reverse experiment. And a changing magnetic field induces a current in a circuit, so that the field makes the current rather than the other way round.
 
-**D: two parallel wires carrying current the same way.** They attract.
-Their field lines between the wires run the same way, and the field
-between them is stronger than outside.
+**A: what do the two together give you?** Electromagnetism. And a current makes a magnetic field, and a changing magnetic field makes a current, and that pair of facts is the whole of the subject.
+
+**A: what is the practical payoff of the pair?** The generator. And turning a coil in a magnetic field makes electricity, and that is how nearly every watt in the world is made.
 
 ## What to take away
 

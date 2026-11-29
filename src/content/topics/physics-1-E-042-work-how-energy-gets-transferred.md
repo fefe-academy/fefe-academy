@@ -111,21 +111,15 @@ one newton acting through one meter.
 
 ## Your turn
 
-**A: pushing a car that does not move.** No work is done on the car. The
-displacement is zero. Your muscles have done work on your own muscles.
+**A: define work.** The energy transferred to or from an object via the application of force along a displacement. And in its simplest form, for a constant force in the same direction as the motion, it is the force times the distance.
 
-**B: a suitcase on a trolley, moved across a smooth floor.** The
-trolley rolls freely, so friction is small. The work done is small, and
-most of your effort goes into starting and stopping it.
+**A: why is pushing a wall not work?** Because the wall does not move. And there is no displacement, so there is no energy transferred, and you have done yourself a good deal of work and the wall none at all.
 
-**C: a weight falling onto a scale.** Gravity does positive work on the
-weight, and the scale's upward force does negative work. The net work is
-the change in kinetic energy — and once the weight has stopped, it is
-zero.
+**A: what does the sign of the work tell you?** Which way the energy is going. And a positive sign means energy has been transferred to the object, and a negative one means energy has been taken out of it, as with a spring being compressed.
 
-**D: a crane lifting a load vertically.** The cable's tension is
-upwards, the displacement is upwards. Positive work, equal to the
-increase in the load's gravitational potential energy.
+**A: what is the work done when the force and the displacement are at right angles?** Zero. And the work is the dot product of the two, so only the component of the force along the displacement does anything at all.
+
+**A: what is the unit of work?** The joule, the same unit as energy. And that is not a coincidence, because work is energy being transferred and the two are the same thing under two names.
 
 ## What to take away
 

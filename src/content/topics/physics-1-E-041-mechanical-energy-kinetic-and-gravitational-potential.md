@@ -136,24 +136,15 @@ not.
 
 ## Your turn
 
-**A: a ball thrown straight up.** It leaves your hand with kinetic
-energy. As it rises, that converts to potential energy. At the top its
-kinetic energy is zero. As it falls, it converts back. At the height it
-was thrown from, it has the same speed as it left — if you ignore air
-resistance.
+**A: what are the two energies in this lesson?** Kinetic energy, which is the energy of motion, and gravitational potential energy, which is the energy an object has because of where it is.
 
-**B: a roller coaster.** The cars start high and slow, go fastest at the
-bottom, and slow as they climb the other side. Total mechanical energy
-constant, minus a little to friction.
+**A: what does the kinetic energy equation tell you?** That the kinetic energy grows with the square of the speed. And so double the speed and you have four times the energy, and that is the same squaring you meet in the braking distance.
 
-**C: a sky diver.** The diver's kinetic energy increases all the way
-down. But their potential energy is falling too, and the total is
-constant — until air resistance starts to matter, and the two balance
-out at terminal velocity.
+**A: what happens to the energy of a swinging pendulum?** It trades back and forth. And the potential energy at the top becomes kinetic energy at the bottom, and back again, and the total stays the same all the way down and back up.
 
-**D: why is a heavy pendulum and a light pendulum released from the same
-height the same speed at the bottom?** Because the mass cancels out of
-the equation, exactly as it does for a falling object.
+**A: where does the idea break down?** Where there is friction or air resistance. And then some of the mechanical energy ends up as thermal energy, and the pendulum does not swing back to its original height.
+
+**A: why is the zero of potential energy arbitrary?** Because only the difference in potential energy ever matters. And you can choose any level as your zero and the arithmetic will come out the same.
 
 ## What to take away
 

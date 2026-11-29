@@ -132,6 +132,18 @@ took about five seconds, because you already know what a football pitch
 looks like. Your brain is a measuring instrument. Physics just teaches it
 to read carefully.
 
+## Your turn
+
+**A: why is "the pencil is 15" not a real fact about a pencil?** Because a number on its own says nothing at all. And the second version, the pencil is 15 centimeters long, is a real fact, and the number did not change. And what changed is that we said what kind of fifteen we meant.
+
+**A: what makes something a physical quantity?** Any property of something that you can measure: length, mass, time, temperature, how fast it is moving, how much charge it is carrying. And a physical quantity always has a value that is a number and a unit together.
+
+**A: how many base units are there, and why so few?** Seven. And they are few because physicists chose them so that every other quantity can be built out of them, rather than making you learn a hundred separate units and the conversions between them.
+
+**A: how do you check a number before you trust it?** Look at it. And check the magnitude against what you already know of the thing, and check the units, and check the order of magnitude. And a number whose magnitude is wildly out of line with what you know is telling you something went wrong, even if the arithmetic is perfect.
+
+**A: why does a quantity need a unit rather than a bare number?** Because the number only means something together with what it is measuring. And 15 what? 15 centimeters is a length you could put a ruler against, and 15 of something nobody has measured yet is not a fact at all.
+
 ## What to take away
 
 A physical quantity is a property of something you can measure. Its

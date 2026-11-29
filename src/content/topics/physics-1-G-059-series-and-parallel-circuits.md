@@ -114,19 +114,15 @@ not black out the whole building.
 
 ## Your turn
 
-**A: two 6-volt batteries in series.** Twelve volts, and the current is
-limited by whatever else is in the circuit.
+**A: what is the defining feature of components in series?** They are connected along a single electrical path, and the same electric current flows through every one of them. And that is what makes the rule about adding their resistances work.
 
-**B: the same two batteries in parallel.** Six volts, and twice the
-current capacity.
+**A: what is the defining feature of components in parallel?** They are joined across the same two points, so each one has the full voltage across it. And each branch carries its own current.
 
-**C: three resistors of 2 ohms each in series.** Total 6 ohms. In
-parallel: $\frac{1}{R} = 3 \times \frac{1}{2}$, so $R = 0.67$ ohms.
+**A: two 6-ohm resistors in series across a 12-volt battery. What is the total resistance and the current?** 12 ohms and 1 amp. And the resistances add, and 12 divided by 12 is 1.
 
-**D: a lamp in series with a switch.** Switch closed: the path is
-complete, current flows, the lamp lights. Switch open: the path is
-broken, and nothing lights. The lamp is in series, so it shares the
-current with everything else.
+**A: the same two 6-ohm resistors in parallel across 12 volts. What is the total resistance and the current?** 3 ohms and 4 amps. And the total resistance in parallel is always smaller than the smallest one, and 12 divided by 3 is 4.
+
+**A: what do the old-style Christmas lights teach you?** That a series string dies with a single failed bulb, because the current has one path and a gap in it stops everything. And that is why modern strings are wired in parallel.
 
 ## What to take away
 

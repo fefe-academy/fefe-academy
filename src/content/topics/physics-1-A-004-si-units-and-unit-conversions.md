@@ -132,6 +132,18 @@ twelve thousand. Convert first.
 wait. Eight million seconds is nearly a quarter of a year. Eight million
 tonnes is heavier than most ships. The unit decides what a number means.
 
+## Your turn
+
+**A: what are the seven base units?** The meter, the kilogram, the second, the ampere, the kelvin, the mole and the candela. And every other unit in the system is built out of those seven.
+
+**A: what does a prefix do to a unit?** It scales it by a power of ten. And kilo means a thousand, centi means a hundredth, milli means a thousandth, and the whole ladder runs from yocto up to yotta in steps of a thousand.
+
+**A: why does the kilogram carry a prefix when it is itself a base unit?** Because it is the one base unit whose name already contains a prefix. And that is why you never write a kilogram with a prefix in front of it, and why the kilogram is a bit of an exception to the pattern of the other six.
+
+**A: what is a conversion chain, and why do it that way?** Multiplying by the conversion factor one step at a time, so that the units cancel as you go. And a car doing 30 meters per second becomes 30 times 100 centimeters, which is 3000 centimeters per second, and every step was easy because every step was a simple multiplying or dividing.
+
+**A: what is wrong with the idea that a prefix changes how much of something there is?** It changes the unit, not the amount. And 5 kilometers and 5000 meters are the same distance written two ways, and if a prefix did change the amount then the number would have to change with it, and it does not.
+
 ## What to take away
 
 The seven base units and their symbols. Prefixes are powers of ten, and

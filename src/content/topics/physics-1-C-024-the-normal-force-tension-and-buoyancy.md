@@ -82,17 +82,15 @@ A submarine can do that on purpose.
 
 ## Your turn
 
-**A: a block of wood is held under water and then let go.** It rises,
-because wood is less dense than water, so the upthrust is bigger than the
-weight — and it floats with the upthrust matching the weight.
+**A: what is the normal force?** The push from a surface that stops an object moving through it. And it is called the normal force because it acts perpendicular, at right angles to the surface, whatever angle the surface is at.
 
-**B: a heavy steel ship floats. How?** Because of its shape. It is not
-less dense than water; it is full of air, so its average density is low
-enough for the upthrust to hold it up.
+**A: what is the strange rule about the normal force?** That it takes whatever value it needs to take to stop the object penetrating the surface. And it is not a fixed quantity, so you cannot know it until you know what else is acting on the object.
 
-**C: why does a rope go slack when you push it instead of pulling it?**
-Because tension is a pulling force only. Push on the rope and there is no
-tension to transmit the push, so it goes slack.
+**A: what is tension?** The stretching force in a rope or a cable, and it pulls along the length of the rope. And it is a strange rule too, because a rope can only pull and never push.
+
+**A: where does buoyancy come from?** From the pressure difference between below and above the object. And the pressure is greater the deeper you go, so the fluid pushes up on the bottom of the object harder than it pushes down on the top.
+
+**A: drop something into a fluid. When does it sink, float, or hang there?** It depends on the comparison. And if the weight is greater than the buoyant force it sinks, if the two are equal it floats, and if the buoyant force is greater it hangs there and you have to push it down.
 
 ## What to take away
 

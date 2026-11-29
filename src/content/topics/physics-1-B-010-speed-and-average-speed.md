@@ -23,9 +23,9 @@ Speed tells you how fast something is moving. And it tells you by dividing
 the distance travelled by the time it took.
 
 
-$$
+$
 v = \frac{d}{t}
-$$
+$
 
 
 That is the whole formula. But the units matter, and they are not
@@ -58,9 +58,9 @@ speed for a train. And in meters per second it should be about 16.7,
 because 60 kilometers is 60 000 meters, and an hour is 3 600 seconds.
 
 
-$$
+$
 v = \frac{60\,000 \ \text{m}}{3\,600 \ \text{s}} = 16.7 \ \text{m/s}
-$$
+$
 
 
 That gives you a shortcut you will use for the rest of the course: to go
@@ -82,9 +82,9 @@ Average speed is total distance over total time. Twenty kilometers, over
 half an hour.
 
 
-$$
+$
 v_{avg} = \frac{20 \ \text{km}}{0.5 \ \text{h}} = 40 \ \text{km/h}
-$$
+$
 
 
 So the answer is 40, not 45.
@@ -131,6 +131,18 @@ that by 3.6 and you are back where you started.
 
 And remember the unit check. If the question asked for meters per second
 and your answer is in kilometers per hour, you have not finished yet.
+
+## Your turn
+
+**A: what is average speed?** The total distance divided by the total time. And it is a single number that summarizes the whole journey, and that is exactly its strength and its weakness.
+
+**A: a train travels 150 kilometers in 2 hours 30 minutes. What is its average speed?** 60 kilometers per hour, because 2 hours 30 minutes is 2.5 hours, and 150 divided by 2.5 is 60. And putting the time into hours first is the step that makes it come out right.
+
+**A: what is the trap in this lesson?** That the speed on each part of the journey can be completely different, and the average hides it. And a car that does 10 kilometers at 60 kilometers per hour and then sits still for the same 10 kilometers has an average speed of 30 kilometers per hour, not 60.
+
+**A: what does an average speed not tell you?** The speed at any particular moment. And it does not tell you whether you were speeding up or slowing down, and it does not tell you whether there was a long wait, because a stopped hour counts the same as a fast hour.
+
+**A: what units do you measure speed in?** Meters per second, or kilometers per hour. And the units have to be written down, because the number on its own does not say whether you were doing 60 or 0.06, and those are very different speeds.
 
 ## What to take away
 

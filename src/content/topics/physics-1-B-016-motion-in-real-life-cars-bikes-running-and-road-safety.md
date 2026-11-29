@@ -125,20 +125,15 @@ suggestion.
 
 ## Your turn
 
-A car is traveling at fifty-four kilometers per hour, which is fifteen
-meters per second. It brakes at five meters per second squared, and the
-driver reacts in one second. What is the stopping distance?
+**A: thirty-six kilometers per hour is how many meters per second?** Ten meters per second, because 36 divided by 3.6 is 10. And the 3.6 is worth remembering, because it is the conversion that turns the speedometer reading into the units the physics wants.
 
-Thinking distance first: fifteen meters per second for one second, so
-fifteen meters. Then the braking: it takes fifteen divided by five, which
-is three seconds to stop. The area of that triangle is half of three times
-fifteen, which is twenty-two and a half meters.
+**A: what is the thinking distance?** The distance you travel between the moment you need to stop and the moment your foot actually reaches the brake. And it is entirely about your reaction time, and nothing to do with the brakes or the road.
 
+**A: why does the braking distance not grow in direct proportion to speed?** Because it grows with the square of the speed. And the reason is that the energy you have to shed is the kinetic energy, and that goes as the speed squared, and the brakes have to take all of it out.
 
-$$
-d_{stop} = 15 + 22.5 = 37.5 \ \text{m}
-$$
+**A: what happens to the total stopping distance when you double your speed?** It grows by more than double. And the thinking distance doubles, because it depends on speed, but the braking distance quadruples, because it depends on the square of the speed, and the braking part is usually the bigger of the two.
 
+**A: what should you actually do about it?** Leave a gap, and make the gap depend on your speed and on your reaction time. And the law sets a minimum, but a minimum written for a dry road and an alert driver is not a gap you want to rely on in the rain.
 
 ## What to take away
 

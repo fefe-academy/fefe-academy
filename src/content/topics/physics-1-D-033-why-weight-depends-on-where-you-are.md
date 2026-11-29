@@ -32,9 +32,9 @@ not.**
 ## The equation again, and what depends on what
 
 
-$$
+$
 g = \frac{GM}{r^2}
-$$
+$
 
 
 This is the acceleration due to gravity at a place. Three things in it:
@@ -104,22 +104,15 @@ weight follows from that, but the mass never changes.
 
 ## Your turn
 
-**A: a bathroom scale on the Moon.** It reads about a sixth of your Earth
-weight, because the scale is measuring the force of gravity on you and
-that force is one sixth as big. The scale is not broken.
+**A: why is weight not a property of you?** Because weight is the gravitational force on you, and that force depends on where you are standing. And the same mass gives a different weight on the Moon, on Mars, and on the top of a mountain.
 
-**B: your mass on Jupiter.** Sixty kilograms. Unchanged. Your weight
-would be about two and a half times what it is on the Earth.
+**A: what does the equation g equals G M over r squared tell you?** That the acceleration due to gravity at a place depends on the mass of the body and on the square of your distance from its center. And so a bigger planet pulls harder, and being further out weakens it.
 
-**C: a satellite in low Earth orbit.** It is falling towards the Earth at
-the same rate as everything around it, so it feels weightless. Its mass
-is enormous, and its weight is not zero — there is a gravitational field
-there — but it is in free fall, and everything around it is too.
+**A: what is your weight on the Moon compared with on Earth?** About a sixth of it. And the mass is exactly the same, because the mass is the amount of stuff and the weight is the force on that stuff.
 
-**D: why do astronauts in the station float around?** Because they and
-the station are in free fall together. The station's floor pushes up on
-them, but so does the Earth's gravity pull down, and the two balance
-almost exactly.
+**A: what is the trap worth naming?** Confusing one sixth gravity with one sixth mass. And they are completely different things: the weight goes down by a factor of six and the mass does not change by a single gram.
+
+**A: where on Earth would you weigh most, at the poles or at the equator?** At the poles, because the Earth is bulged at the equator and so you are standing closer to its center there. And the difference is small, but it is measurable.
 
 ## What to take away
 

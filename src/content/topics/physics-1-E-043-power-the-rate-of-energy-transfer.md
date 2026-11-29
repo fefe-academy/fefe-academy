@@ -167,20 +167,15 @@ the stairs.
 
 ## Your turn
 
-**A: the kettle.** 3000 watts for two minutes is 3000 × 120 = 360,000
-joules. About 86 kilocalories. Which is roughly a large meal, delivered
-in two minutes.
+**A: define power.** The amount of energy transferred or converted per unit time. And in the version you will use most, it is the energy divided by the time.
 
-**B: a car engine at 2000 revolutions per minute.** The power depends on
-the torque and the angular velocity. A bigger torque at the same speed
-gives more power, and so does a higher speed at the same torque.
+**A: what is the SI unit of power?** The watt, written W. And one watt is one joule every second, and the name comes from James Watt, who improved the steam engine.
 
-**C: two runners, same mass, same speed.** Same power output. They are
-doing the same work at the same rate.
+**A: what is the form of power that is most useful?** P equals F v, the power a force does while it pushes something along at a speed. And it is the form that tells you about an engine or a wheel at a glance.
 
-**D: a phone charging at 20 watts.** It gains 20 joules of stored energy
-every second. Over an hour, 72,000 joules — which is a fifth of the
-battery's capacity, and about three hours to fill it.
+**A: why do people care about power rather than energy?** Because energy tells you how much and power tells you how fast. And what matters for a bill, a charger or an engine is the rate, not the total.
+
+**A: what happens to the power if you double the force and halve the speed?** It stays the same. And that is exactly what P equals F v tells you, because the two changes cancel each other exactly.
 
 ## What to take away
 

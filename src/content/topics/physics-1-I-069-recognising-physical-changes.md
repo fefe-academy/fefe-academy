@@ -124,21 +124,15 @@ can be reversed at all.**
 
 ## Your turn
 
-**A: ice melting.** Physical. Same water, different form. Reversible by
-freezing.
+**A: what is a physical change?** A change affecting the form of a chemical substance but not its chemical composition. And that single phrase is the whole test: the substance is still the same substance.
 
-**B: iron rusting.** Chemical. New substances — iron oxide and the
-products of the reaction — and you cannot un-rust it.
+**A: what kinds of property change in a physical change?** Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. And what does not change is the identity of the substance and its chemical composition.
 
-**C: a sealed bottle of sparkling water opened.** Physical. The gas
-comes out of solution, and the carbon dioxide in the water is unchanged.
+**A: what is the simplest test for a physical change?** That the original substance can be recovered unchanged. And usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off.
 
-**D: paper burning.** Chemical. New substances — ash, carbon dioxide,
-water vapor — and the paper does not come back.
+**A: which specific cases count as physical changes?** Melting, boiling, sublimation, and the reverses of all three. And dissolving a solid in a liquid is another one, and crushing a crystal is another.
 
-**E: a diamond turning into graphite.** Physical by composition, because
-it is still pure carbon. But it takes an enormous amount of time, and
-that is why a diamond is effectively permanent.
+**A: why is the distinction worth a whole lesson?** Because a physical change leaves you with the same substance and a chemical change makes a new one. And you cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.
 
 ## What to take away
 

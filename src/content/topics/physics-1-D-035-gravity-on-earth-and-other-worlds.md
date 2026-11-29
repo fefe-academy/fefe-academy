@@ -21,9 +21,9 @@ about this lesson.
 Two things, and they pull in opposite directions.
 
 
-$$
+$
 g = \frac{GM}{r^2}
-$$
+$
 
 
 **The mass $M$** makes the pull stronger. More mass, more gravity.
@@ -40,9 +40,9 @@ And here is the neat part. Rewrite the equation with the planet's density
 $\rho$ instead of its mass, using $M = \frac{4}{3}\pi r^3 \rho$:
 
 
-$$
+$
 g = \frac{GM}{r^2} = \frac{4}{3}\pi G \rho r
-$$
+$
 
 
 Now look at what that says. **For planets made of similar material,
@@ -128,17 +128,15 @@ If it were made of hydrogen, like Saturn, it would have almost none.
 
 ## Your turn
 
-**A: you weigh 70 kilograms on the Earth. What do you weigh on Mars?**
-About 0.38 of it, so around 26.6 kilograms. The mass stays at 70.
+**A: what two things decide your weight on a planet?** The mass of the planet, which pulls harder the more mass there is, and your distance from its center, which weakens the pull the further out you are. And a big distant planet can easily beat a small nearby one.
 
-**B: which has stronger surface gravity, Earth or Mercury?** Mercury —
-by a factor of about 0.38, so slightly less than half. Mercury is much
-less massive and much smaller, and the size wins.
+**A: what does the density decide?** How strong the surface gravity is. And a dense planet packs a great deal of mass into a small radius, so its surface gravity is stronger than its size alone would suggest.
 
-**C: why is the Moon's gravity one sixth and not one twelfth?** The
-Moon's mass is about 1.2% of the Earth's, but its radius is 27%, and
-radius is squared in the denominator. 0.012 divided by 0.073 gives about
-one sixth.
+**A: why is Jupiter not the heaviest place to stand?** Because it is enormous, and enormous means the surface is very far from the mass inside. And its surface gravity is high but not as high as its mass would predict if it were denser.
+
+**A: what two other things does gravity depend on?** The rotation of the planet, which throws you outward a little, and your altitude above the surface. And both of them are small effects compared with the mass and the radius.
+
+**A: a planet the size of a marble or a planet the size of a football, made of the same material: which surface would weigh more?** The football, because at the same density the surface gravity grows with the size of the planet. And that is worth holding on to, because it is the opposite of what you might guess from the word marble.
 
 ## What to take away
 

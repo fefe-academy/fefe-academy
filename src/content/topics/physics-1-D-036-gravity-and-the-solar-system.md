@@ -151,18 +151,15 @@ That is Kepler's first law, falling out of Newton's third.
 
 ## Your turn
 
-**A: how was Neptune discovered?** By calculation. Adams and Le Verrier
-used Newton's law to predict where an unseen planet had to be, from the
-way it was disturbing Uranus. It was found there within a day.
+**A: what did Newton achieve that nobody before him had?** He made the heavens and the Earth one subject. And before him they were separate, with the sky governed by perfect celestial circles and the ground by ordinary falling bodies.
 
-**B: why does a ball thrown horizontally land no later than one dropped
-from the same height?** Because the horizontal velocity does not change
-the vertical fall. The vertical motion is independent.
+**A: what did Newton build his work on?** On Kepler's laws, which were empirical, and on Hooke's work on orbital motion. And it would be wrong to leave Hooke out of the story.
 
-**C: what would happen to the Moon if the Sun's gravity suddenly
-stopped?** It would fly off in a straight line at its current speed,
-carrying on into deep space. Which is exactly what an orbit is — a
-falling body that keeps missing.
+**A: what was the punchline of the proof that came later?** That the law of gravitation was not a separate fact but a consequence of a deeper theory. And the theory of the inverse square was shown to imply Kepler's laws exactly, with no special pleading.
+
+**A: what does gravity do in the solar system?** It holds the planets in orbit. And a planet's orbital speed is the resultant of gravity pulling it inward and its own inertia carrying it straight on.
+
+**A: why are the orbits ellipses and not circles?** Because gravity falls off with the square of the distance, so a planet is pulled hardest when it is closest. And a circle would need the pull to be constant, and it is not.
 
 ## What to take away
 

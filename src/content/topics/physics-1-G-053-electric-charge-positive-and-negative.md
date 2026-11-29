@@ -38,11 +38,9 @@ up a charge, the string carried it down, and the key delivered a spark.
 
 Coulomb's law gives the force between two charges:
 
-
-$$
+$
 F = k\frac{q_1 q_2}{r^2}
-$$
-
+$
 
 The constant $k$ is the **Coulomb constant**, about
 $8.99 \times 10^9$ N·m²/C².
@@ -114,20 +112,15 @@ makes a magnetic field.
 
 ## Your turn
 
-**A: two positively charged objects.** They repel. The force is given by
-Coulomb's law with both charges positive, so the force is positive —
-pushing apart.
+**A: how many kinds of electric charge are there?** Exactly two, and they are called positive and negative. And there is no third kind, and there is no such thing as a small amount of either.
 
-**B: a negative charge brought near a positive one.** They attract, and
-the force is negative.
+**A: what does Coulomb's law say, and what is k?** That the force between two charges is k times q one times q two divided by r squared. And the constant k, the Coulomb constant, is about 8.99 times ten to the nine newton meters squared per coulomb squared.
 
-**C: a charged balloon near a neutral wall.** The balloon polarises the
-wall's charges, the near opposite charges attract more strongly than the
-far like charges repel, and the balloon sticks.
+**A: what does it mean that charge is additive?** That you can add charges together and get the total. And two positive charges give a bigger positive charge, and a positive and a negative give the difference between them.
 
-**D: two identical metal spheres, one charged and one not, brought into
-contact.** The charges redistribute over both. Both end up with the same
-charge, and the total charge is unchanged — nothing was created.
+**A: why does a charged ruler pick up bits of paper if all the charges are the same sign?** Because the paper becomes polarized: the charges in it shift slightly so that the near side is opposite and the far side is the same. And the near side is much closer, so the attraction beats the repulsion.
+
+**A: what is an electric field?** The region around a charge where another charge would feel a force. And it is a real thing that exists whether or not anything is there to feel it.
 
 ## What to take away
 

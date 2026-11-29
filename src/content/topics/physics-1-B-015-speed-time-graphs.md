@@ -41,11 +41,9 @@ Here is a car accelerating from rest to twenty meters per second in four
 seconds. The line goes from zero up to twenty, over four seconds. The
 rise is twenty meters per second. The run is four seconds.
 
-
 $$
 a = \frac{20 \ \text{m/s}}{4 \ \text{s}} = 5 \ \text{m/s}^2
 $$
-
 
 That is the acceleration.
 
@@ -100,6 +98,18 @@ And look at that: the height of the speed–time graph is the steepness of
 the distance–time graph. The same journey, seen two ways. The steepness
 of one is the height of the other.
 
+## Your turn
+
+**A: what does the gradient of a speed-time graph give you?** The acceleration. And it is the same rise-over-run as before, except that now the quantity on the vertical axis is speed and the one along the bottom is time.
+
+**A: what does the area under a speed-time graph give you?** The distance traveled. And it is the surprising one, because an area under a graph is not the kind of thing you normally read off a graph, and it works because the height of the strip is the speed and its width is the time.
+
+**A: a car accelerates from rest at 5 meters per second squared for 4 seconds, then holds a steady 20 meters per second for 10 seconds. How far does it go?** 240 meters. And the first part is a triangle: half of 4 times 20, which is 40 meters. And the second part is a rectangle: 20 times 10, which is 200 meters. And 40 plus 200 is 240.
+
+**A: what does a horizontal line on a speed-time graph mean?** That the speed is constant, and so the acceleration is zero. And a line sloping downward means the object is slowing down, and the steepness of that slope is how fast it is slowing.
+
+**A: why is the area under the graph so useful?** Because it means you can get the distance from a graph of speed alone, with no measuring of the road at all. And that is how you find out how far a car went when all you have is its speedometer reading over time.
+
 ## What to take away
 
 The height is the speed. The gradient is the acceleration. The area
@@ -107,19 +117,3 @@ underneath is the distance travelled. Three different things, one
 picture. Flat means constant speed, sloping up means speeding up,
 sloping down means slowing down.
 
-## Your turn
-
-A lorry accelerates from rest for six seconds, then brakes to a stop over
-four seconds. Its top speed is twelve meters per second. What distance
-does it travel?
-
-*Step one, the shape:* a triangle going up over six seconds, then a
-triangle coming down over four.
-
-*Step two, the first area:* half of six times twelve, which is thirty-six
-meters.
-
-*Step three, the second:* half of four times twelve, which is
-twenty-four meters.
-
-Total: sixty meters.

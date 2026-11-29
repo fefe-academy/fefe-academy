@@ -91,22 +91,15 @@ start.
 
 ## Your turn
 
-Four situations. For each one, say which of the three effects of a force
-is happening, and whether the force is contact or non-contact.
+**A: what is the careful definition of a force?** An action that can cause an object to change its velocity, or to change its shape. And it is the word action that does the work, because a force is always something happening between two things.
 
-**A: an apple falling out of a tree.** The apple's speed changes, and the
-force is gravity, which is non-contact.
+**A: what are the three things a force can do to an object?** Speed it up, slow it down, and change its direction. And that list is the heart of the whole subject, because every question about motion comes down to which of the three is happening and how much.
 
-**B: a magnet lifting a paperclip off a table.** The paperclip's speed
-changes, and the magnet never touches it, so non-contact.
+**A: why does it not make sense to say that an object has a force inside it?** Because a force is an interaction, not a possession. And there is no such thing as a force on its own: whenever there is a force there is something else there as well, and the force belongs to the pair.
 
-**C: kicking a football.** The ball's speed, direction and shape all
-change, and the boot touches the ball, so contact.
+**A: how can one force do all three jobs at once?** A footballer kicking a ball does it: the kick speeds the ball up, spins it so that different parts of it travel in different directions, and squashes it for an instant before it springs back. And one action, three jobs.
 
-**D is the interesting one:** a book resting on a desk. The book is not
-speeding up, turning, or changing shape — but forces are acting on it.
-Gravity pulls it down and the desk pushes it up, and they exactly cancel.
-Forces that cancel are called **balanced forces**.
+**A: what does it mean that a force can change an object's shape?** That a force can deform something, and not only move it. And that is the link to the next lesson, where we find out what happens to the energy when you squash or stretch something.
 
 ## What to take away
 

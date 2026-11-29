@@ -83,23 +83,15 @@ is a tool, and the skill is knowing which way to turn it.
 
 ## Your turn
 
-Four situations. For each one, say whether you want more friction or less,
-and why.
+**A: what is friction, exactly?** A force that opposes the relative motion of two surfaces in contact. And the two words that matter are relative and surfaces: it needs something sliding against something else, not something moving on its own.
 
-**A: a ladder leaning against a wall on a wet tiled floor.** More. A
-ladder slips when the friction at its foot is too small to hold it, and a
-wet tiled floor has very little.
+**A: what does the size of friction depend on most?** On how hard the two surfaces are being pressed together. And the rougher the surfaces are, the more they catch each other, and the more force it takes to slide one past the other.
 
-**B: a skate on a ramp.** Less, if you want speed — but a skate also
-needs friction to grip the board, so you want a slippery surface on the
-ice and a grippy one on the ramp.
+**A: how do your shoes let you walk?** Your foot pushes the ground backwards, and the ground pushes your foot forwards. And that push is friction, and without it your foot would simply slide and you would go nowhere.
 
-**C: a ball bearing in a gearbox.** Less. Ball bearings and oil turn
-sliding friction into something much smaller.
+**A: what is friction's direction, always?** Opposite to the relative motion of the surfaces. And it is the relative motion that matters, because a conveyor belt can carry a box along with it while the belt and the box are, technically, at rest with respect to each other.
 
-**D: a car tyre on a wet road.** More. A wet road gives the tyre far less
-grip, so the tyre has to be designed to push the water out of the way —
-and a car on a wet road takes much longer to stop.
+**A: when would you want less friction?** A wardrobe door that squeaks and sticks, and a skier on ice, and a skate on a rink. And when you want more, it is the opposite: a boot on a slope, a brake pad, a tyre on a road.
 
 ## What to take away
 
