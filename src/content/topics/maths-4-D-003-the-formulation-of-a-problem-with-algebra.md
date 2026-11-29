@@ -99,7 +99,7 @@ And in biology the same translation turns "the population doubles every 3 hours"
 
 **A: what does it mean when the answer to a problem comes out negative?** That the setup is wrong, because a negative length or a negative time has no physical meaning, so you should go back to the translation.
 
-**A: a shop sells pens at $3 each and notebooks at $5 each, and 20 items cost $76. How many of each?** Let $p$ and $n$ be the numbers, and $p + n = 20$ and $3p + 5n = 76$, and subtracting three times the first from the second gives $2n = 16$, so $n = 8$ and $p = 12.
+**A: a shop sells pens at 3 dollars each and notebooks at 5 dollars each, and 20 items cost 76 dollars. How many of each?** Let $p$ and $n$ be the numbers, and $p + n = 20$ and $3p + 5n = 76$, and subtracting three times the first from the second gives $2n = 16$, so $n = 8$ and $p = 12.
 
 **A: what should you do first when a word problem seems impossible?** Read it twice and draw a picture, because the difficulty is almost always in the reading rather than in the mathematics.
 

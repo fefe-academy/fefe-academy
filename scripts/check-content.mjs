@@ -96,6 +96,23 @@ for (const file of files) {
   if (questions !== 5)
     fail(`${file}: it has ${questions} questions; every lesson asks exactly five`);
 
+  // A bold marker that falls inside an inline maths span is swallowed by
+  // the maths, and the bold text never renders. That is how a question
+  // can lose its label on the page while looking fine in the source.
+  for (const para of body.split(/\n\s*\n/)) {
+    if (para.includes("$$")) continue;
+    let inMath = false;
+    for (const m of para.matchAll(/\\\$|\$\$|\$|\*\*/g)) {
+      const t = m[0];
+      if (t === "\\$") continue;
+      if (t === "$" || t === "$$") { inMath = !inMath; continue; }
+      if (inMath) {
+        fail(`${file}: a bold marker sits inside an inline formula, so the bold text will not render`);
+        break;
+      }
+    }
+  }
+
   // The printable exercise sheet must actually exist, or the link on
   // the topic page is a dead end.
   if (fm.exerciseSheet) {
