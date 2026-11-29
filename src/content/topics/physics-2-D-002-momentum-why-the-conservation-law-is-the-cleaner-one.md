@@ -1,0 +1,158 @@
+---
+title: "Momentum: Why the Conservation Law Is the Cleaner One"
+level: 2
+subject: physics
+unit: "D"
+order: 2
+status: "available"
+video: null
+duration: null
+cover: "Momentum is conserved; acceleration is not. That is why collisions are solved with momentum and not with Newton's second law."
+---
+Here is a strange fact about mechanics.
+
+**A moving object's acceleration can change for all sorts of reasons. But
+its momentum, in a closed system, cannot.**
+
+This lesson is about momentum, and about why it is often the better way
+to think about a problem.
+
+## What momentum is
+
+**In Newtonian mechanics, momentum is the product of the mass and
+velocity of an object. It is a vector quantity, possessing a magnitude
+and a direction.**
+
+$$p = m v$$
+
+**And the name comes from the Latin *pellere*, "push, drive".**
+
+**And in the International System of Units (SI), the unit of measurement
+of momentum is the kilogram metre per second (kg·m/s), which is
+dimensionally equivalent to the newton-second.**
+
+**And the vector nature is worth being careful about.** A 2 kg object
+moving right at 10 m/s and the same object moving left at 10 m/s have
+the same momentum magnitude and opposite momentum. **And that single
+fact is what makes a collision calculation work.**
+
+## Why it is conserved
+
+**Newton's second law of motion states that the rate of change of a body's
+momentum is equal to the net force acting on it.**
+
+**So momentum is conserved exactly when the net force is zero.**
+
+**Momentum depends on the frame of reference, but in any inertial frame
+of reference, it is a conserved quantity, meaning that if a closed system
+is not affected by external forces, its total momentum does not change.**
+
+**And this is where momentum is easier than force.**
+
+**The second law is about rates of change, which means it is about what
+happens over a moment — and integrating it is messy. Momentum is a
+bookkeeping device that lets you skip the integration entirely.**
+
+**So in a collision, you do not follow what each car did in detail. You
+look at the system before and the system after, and require the totals to
+match.**
+
+## The deeper reason
+
+**And the reason momentum is conserved is not that Newton said so. It is
+symmetry.**
+
+**Momentum is also conserved in special relativity (with a modified
+formula) and, in a modified form, in electrodynamics, quantum mechanics,
+quantum field theory, and general relativity.**
+
+**And it is an expression of one of the fundamental symmetries of space
+and time: translational symmetry.**
+
+**And here is what that means. The laws of physics look the same wherever
+you do the experiment.** If you set up the same collision in a laboratory
+in Madrid and in one in Oslo, you get the same answer.
+
+**And that symmetry forces momentum conservation.** There is a theorem
+that connects the two: **Noether's theorem**, which says that every
+continuous symmetry of the laws of motion gives rise to a conserved
+quantity. **Translational symmetry gives linear momentum. Rotational
+symmetry gives angular momentum. Time-translation symmetry gives
+energy.**
+
+**And that is why the same three laws of physics hold everywhere and
+always, and why energy is conserved too.**
+
+## The distinction that matters
+
+**And there is a subtlety at this level that is worth knowing.**
+
+**Advanced formulations of classical mechanics, Lagrangian and
+Hamiltonian mechanics, allow one to choose coordinate systems that
+incorporate symmetries and constraints. In these systems the conserved
+quantity is generalized momentum, and in general this is different from
+the kinetic momentum defined above.**
+
+**And the distinction matters in systems with constraints.** A ball
+rolling down a track, or a pendulum, has a conserved quantity that
+combines the motion with the constraint. **And the concept of
+generalized momentum is carried over into quantum mechanics, where it
+becomes an operator on a wave function. The momentum and position
+operators are related by the Heisenberg uncertainty principle.**
+
+**Which is a nice closing of a circle: the momentum you met here as
+$m v$ becomes, at the smallest scale, an operator that cannot even be
+measured at the same time as position.**
+
+## A worked collision
+
+**Two identical carts, each 2 kg, roll towards each other. One moves
+right at 3 m/s and the other left at 1 m/s. They stick together. What
+speed do they move at?**
+
+**Step one, take right as positive and write the total momentum before.**
+
+$$p_{before} = (2)(+3) + (2)(-1) = 6 - 2 = 4 	ext{ kg·m/s}$$
+
+**Step two, the momentum is conserved and they stick together, so the
+combined mass is 4 kg.**
+
+$$p_{after} = (m_{total})(v) = 4v$$
+
+**Step three, set them equal.**
+
+$$4 = 4v \quad\Rightarrow\quad v = 1 	ext{ m/s}$$
+
+**And they move to the right at 1 m/s.**
+
+**And notice what did not happen: we never needed to know how long the
+collision took, or how strong the forces inside the carts were.** That is
+the payoff of momentum.
+
+## Your turn
+
+**A: a 2 kg object moves at 5 m/s. What is its momentum?** 10 kg·m/s.
+
+**A: the momentum of a system is conserved. What does that tell you
+about the net force?** That it is zero, by Newton's second law.
+
+**A: why is momentum conserved when the system is at rest?** The
+translational symmetry is just as exact when nothing is moving. The
+symmetry is about where the experiment is, not what is happening.
+
+**A: a ball bounces off a wall and reverses. Its momentum changes. Is
+momentum conserved?** For the ball alone, no. For ball plus wall plus
+Earth, yes.
+
+**A: why can momentum not be conserved in an inertial frame if there is
+a net force?** Because a net force is exactly a change of momentum, by
+the second law.
+
+## What to take away
+
+Momentum is mass times velocity, a vector, and it is conserved in any
+closed system with no external force. It is conserved because the laws
+of physics do not depend on where you are — the translational symmetry
+that Noether's theorem ties to it. And because it is a total before and
+after, it turns collisions into one equation instead of a difficult
+integration.

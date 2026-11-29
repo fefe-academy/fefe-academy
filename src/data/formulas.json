@@ -928,6 +928,46 @@
    "meaning": "the mass difference between reactants and products, released as energy",
    "units": "J, kg",
    "when": "for the energy released by a fusion reaction, and for the triple product calculation"
+  },
+  {
+   "topic": "physics-2-D-001-newtons-three-laws-seen-again",
+   "symbol": "a = F ÷ m",
+   "latex": "a = \\frac{F}{m}",
+   "meaning": "Newton's second law: the acceleration from a net force",
+   "units": "m/s², N, kg",
+   "when": "for any force-acceleration calculation, and as the bridge to momentum"
+  },
+  {
+   "topic": "physics-2-D-002-momentum-why-the-conservation-law-is-the-cleaner-one",
+   "symbol": "p = mv",
+   "latex": "p = mv",
+   "meaning": "the linear momentum of an object",
+   "units": "kg·m/s",
+   "when": "for any collision, and for the momentum form of Newton's second law"
+  },
+  {
+   "topic": "physics-2-D-002-momentum-why-the-conservation-law-is-the-cleaner-one",
+   "symbol": "F = dp/dt",
+   "latex": "F = \\frac{dp}{dt}",
+   "meaning": "the rate of change of momentum equals the net force",
+   "units": "N",
+   "when": "when momentum is changing, and as the reason momentum is conserved in a closed system"
+  },
+  {
+   "topic": "physics-2-D-003-work-and-energy-the-two-ways-of-saying-the-same-thing",
+   "symbol": "W = F s cos θ",
+   "latex": "W = \\vec{F}\\cdot\\vec{s} = Fs\\cos\\theta",
+   "meaning": "the work done by a force over a displacement",
+   "units": "J",
+   "when": "for any work calculation, and for the sign of the energy transfer"
+  },
+  {
+   "topic": "physics-2-D-003-work-and-energy-the-two-ways-of-saying-the-same-thing",
+   "symbol": "Eₖ = ½mv²",
+   "latex": "E_k = \\frac{1}{2}mv^2",
+   "meaning": "the kinetic energy of a moving object",
+   "units": "J",
+   "when": "for speed from energy, and for every collision where energy is the easier route"
   }
  ]
 }
