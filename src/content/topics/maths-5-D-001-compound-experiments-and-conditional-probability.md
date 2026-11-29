@@ -73,7 +73,7 @@ $$
 P(\text{both pass}) = P(\text{first passes}) \times P(\text{second passes} \mid \text{first passes}) = 0.95 \times 0.90 = 0.855
 $$
 
-And the second branch, where the first fails and the second somehow still works, contributes $0.05 \times 0.40 = 0.02$, and so the overall pass rate is $0.855 + 0.02 = 0.875$.
+And that $0.855$ is the answer to the question that was asked: a component has passed both machines when the first passed and the second passed. And the second branch, where the first fails and the second somehow still works, contributes $0.05 \times 0.40 = 0.02$ to a different and less useful question, which is whether the part is accepted by at least one machine, and that comes to $0.855 + 0.02 = 0.875$.
 
 And the point of the conditional probability here is that $0.90$ is not the second machine's pass rate, it is its pass rate *given that the first worked*, and the two are different numbers.
 

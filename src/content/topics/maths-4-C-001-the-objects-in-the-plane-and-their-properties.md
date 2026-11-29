@@ -39,7 +39,7 @@ And the theorems about circles are the most useful in the subject. And the **ang
 
 ### Worked calculation: angles in a circle
 
-And two chords of a circle meet inside it, and the angle between them is 70 degrees. And one of the arcs cut off by the angle is 100 degrees, so the other is $360 - 100 = 260$ degrees. And the angle between two chords equals half the sum of the two arcs they cut off, and so the other angle at the crossing is $\frac{260 - 100}{2} = 80$ degrees. And the four angles at the crossing are 70, 80, 70 and 80 degrees, and they add to 360, which is the check that the arithmetic is right.
+And two chords of a circle meet inside it, and the angle between them is 70 degrees. And the angle between two chords equals half the sum of the two arcs that the angle and its opposite angle cut off, so those two arcs have to add to $2 \times 70 = 140$ degrees. And one of them is 100 degrees, so the other is $140 - 100 = 40$ degrees, and the remaining two arcs make up the other $360 - 140 = 220$ degrees. And the other angle at the crossing is therefore half of 220, which is 110 degrees. And the four angles at the crossing are 70, 110, 70 and 110 degrees, and they add to 360, which is the check that the arithmetic is right.
 
 ## Angles in parallel lines
 

@@ -91,7 +91,7 @@ And a parabola also appears in the shape of a suspension cable, in a satellite d
 
 And the satellite dish is the clearest example. And a parabolic reflector is shaped so that every incoming parallel ray bounces off the curve and lands on the focus, and that is a property of the curve itself rather than of any particular dish, and it is why radio telescopes and headlights work at all.
 
-And the perceived loudness of a sound depends on the logarithm of the intensity, and the decibel is a tenth of that, so a sound ten times more intense reads only 10 decibels louder, and a sound a hundred times more intense reads 20 decibels louder.
+And there is a practical reason the parabola matters beyond the drawing. And a quadratic is the simplest way to write down a quantity that has a best value somewhere in the middle, and so the shape turns up wherever something has a minimum or a maximum worth finding.
 
 ## Your turn
 

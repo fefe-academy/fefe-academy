@@ -67,7 +67,7 @@ And a circular **cylinder** with its axis along the $z$-axis has the equation $x
 
 ### Worked calculation: the center of a sphere
 
-And the sphere is $x^2 + y^2 + z^2 - 6x + 8y + 2z + 27 = 0$. And completing the square three times gives $(x-3)^2 + (y+4)^2 + (z-1)^2 = 1$, so the center is $(3, -4, 1)$ and the radius is 1.
+And the sphere is $x^2 + y^2 + z^2 - 6x + 8y + 2z + 25 = 0$. And completing the square three times gives $(x-3)^2 + (y+4)^2 + (z+1)^2 = 1$, so the center is $(3, -4, -1)$ and the radius is 1. And the three squares have to add to a positive number, and if the constant were any larger the sphere would have no real points at all.
 
 ## The angle between a line and a plane
 

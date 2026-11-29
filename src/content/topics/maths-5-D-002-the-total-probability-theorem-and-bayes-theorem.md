@@ -93,7 +93,7 @@ And it is worth writing it out as the two steps it really is, because that is th
 And there is a form of the theorem that is used more in practice, and it comes from dividing the posterior odds by the prior odds:
 
 $$
-\frac{P(A \mid B)}{P(B \mid A)} = \frac{P(A)}{P(B)} \times \frac{P(B \mid A)}{P(A \mid B)}
+\frac{P(A \mid B)}{P(\neg A \mid B)} = \frac{P(A)}{P(\neg A)} \times \frac{P(B \mid A)}{P(B \mid \neg A)}
 $$
 
 And in the language of odds, that says **prior odds times the Bayes factor gives posterior odds**, and the Bayes factor is the ratio of the two likelihoods.

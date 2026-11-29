@@ -95,7 +95,7 @@ And in meteorology the joint distribution of temperature and humidity is what a 
 
 ## Your turn
 
-**A: two events have $P(A) = 0.6$, $P(B) = 0.5$ and $P(A \cap B) = 0.35$. Are they independent?** Yes, because $P(A)P(B) = 0.6 \times 0.5 = 0.30$, which is not 0.35, so they are not independent.
+**A: two events have $P(A) = 0.6$, $P(B) = 0.5$ and $P(A \cap B) = 0.35$. Are they independent?** No, because independence needs $P(A \cap B) = P(A)P(B)$, and $P(A)P(B) = 0.6 \times 0.5 = 0.30$, which is not 0.35.
 
 **A: in the table above, what is the probability that a student studies neither subject?** It is the bottom right cell, which is 0.25.
 
