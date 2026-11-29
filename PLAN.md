@@ -527,7 +527,7 @@ chemical bonding, reaction kinetics, acids and bases, salts and
 laboratory safety, plus Pauling's 1932 electronegativity scale and
 Berthollet's 1803 salt-lake observation.
 
-### 8.3 Level 2 (3º ESO) — physics **written, 11 lessons**; chemistry to be drafted
+### 8.3 Level 2 (3º ESO) — physics **written, 11 lessons**; chemistry **written, 4 lessons**
 
 The unit structure below is the one the site now uses. The lesson counts
 are what the teaching actually holds.
@@ -553,6 +553,12 @@ repeat.** Level 1 introduced Newton's laws and energy; Level 2 revisits
 them to ask what they assume and where they stop working, and it adds
 the reason momentum is conserved — that the laws of physics do not
 depend on where you do the experiment.
+
+**The chemistry side has started too.** Unit C, the mole, is written —
+including what changed in the 2019 SI revision, which turned the Avogadro
+constant from a measurement into an exact defining constant. Unit D, the
+gases, is written: the kinetic model, the mole's place in the gas law,
+and the three gas laws with the history of how they were found.
 
 **The level names are public and English: Foundation, Core, Advanced,
 Specialised, Pathways.** The school year each level comes from is

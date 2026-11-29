@@ -986,7 +986,7 @@
    "when": "for every gas calculation, and whenever two of the four quantities are known"
   },
   {
-   "topic": "chemistry-2-D-002-the-mole-counting-what-you-cannot-see",
+   "topic": "chemistry-2-C-001-the-mole-counting-what-you-cannot-see",
    "symbol": "Nₐ = 6.02214076 × 10²³ mol⁻¹",
    "latex": "N_A = 6.02214076\\times 10^{23}\\ \\text{mol}^{-1}",
    "meaning": "the Avogadro constant",
@@ -994,7 +994,7 @@
    "when": "for every conversion between moles and particles, and between particle mass and molar mass"
   },
   {
-   "topic": "chemistry-2-D-002-the-mole-counting-what-you-cannot-see",
+   "topic": "chemistry-2-C-001-the-mole-counting-what-you-cannot-see",
    "symbol": "n = N ÷ Nₐ",
    "latex": "n = \\frac{N}{N_A}",
    "meaning": "the amount of substance from the number of particles",
@@ -1002,7 +1002,7 @@
    "when": "for counting particles in a sample, and for the reverse conversion"
   },
   {
-   "topic": "chemistry-2-D-002-the-mole-counting-what-you-cannot-see",
+   "topic": "chemistry-2-C-001-the-mole-counting-what-you-cannot-see",
    "symbol": "M = m × Nₐ",
    "latex": "M(X) = m(X)\\cdot N_A",
    "meaning": "the molar mass of a substance from the mass of one particle",
@@ -1010,7 +1010,7 @@
    "when": "for converting a particle's mass into a molar mass, and for working with a molar mass table"
   },
   {
-   "topic": "chemistry-2-D-003-pressure-volume-and-temperature-the-gas-laws",
+   "topic": "chemistry-2-D-002-pressure-volume-and-temperature-the-gas-laws",
    "symbol": "P₁V₁ = P₂V₂",
    "latex": "P_1V_1 = P_2V_2",
    "meaning": "Boyle's law: pressure and volume at constant temperature",
@@ -1018,7 +1018,7 @@
    "when": "for a gas being compressed or expanded at constant temperature"
   },
   {
-   "topic": "chemistry-2-D-003-pressure-volume-and-temperature-the-gas-laws",
+   "topic": "chemistry-2-D-002-pressure-volume-and-temperature-the-gas-laws",
    "symbol": "V₁/T₁ = V₂/T₂",
    "latex": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}",
    "meaning": "Charles's law: volume and absolute temperature at constant pressure",
@@ -1026,7 +1026,7 @@
    "when": "for a gas heated or cooled at constant pressure, and for a balloon in a car"
   },
   {
-   "topic": "chemistry-2-D-003-pressure-volume-and-temperature-the-gas-laws",
+   "topic": "chemistry-2-D-002-pressure-volume-and-temperature-the-gas-laws",
    "symbol": "P = Σ pᵢ",
    "latex": "P = \\sum_i p_i",
    "meaning": "Dalton's law: the total pressure is the sum of the partial pressures",

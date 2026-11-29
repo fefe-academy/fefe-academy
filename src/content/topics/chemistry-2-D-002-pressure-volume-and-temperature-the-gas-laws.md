@@ -3,7 +3,7 @@ title: "Pressure, Volume and Temperature: The Gas Laws"
 level: 2
 subject: chemistry
 unit: "D"
-order: 3
+order: 2
 status: "available"
 video: null
 duration: null
