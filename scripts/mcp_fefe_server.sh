@@ -1,29 +1,43 @@
 #!/usr/bin/env bash
 # Run the official GitHub MCP server as the FEFE Academy account.
 #
-# The token lives in ~/.hermes/.env as FEFE_GITHUB_TOKEN and is never
-# printed. If it is not there, the server is not started and the reason
-# is stated instead, so a missing token cannot break the session.
+# The token lives in the token file written by scripts/github_oauth_token.py.
+# It holds an access token and a refresh token; the script refreshes the
+# access token before it expires, so the account is authorised once and
+# then never again. The token is never printed.
 #
-# The MCP server decides whose account the tools act as by the token it
-# is given. This entry therefore acts as fefe-academy, and creates,
-# reads and deletes repositories under that account — which is the whole
-# point of a separate entry from the grfone one.
+# The MCP server on its own keeps its OAuth token in memory only, which is
+# why it asks the owner to authorise a code every time it starts. This
+# wrapper gives it a token that survives.
+#
+# If the token file is missing or stale, the server is not started and the
+# reason is stated, so a missing token cannot break the session.
 set -u
 
-ENV_FILE="${HOME}/.hermes/.env"
+SITE="/home/grf/PycharmProjects/fefe-academy"
 IMAGE="ghcr.io/github/github-mcp-server:v1.12.2"
+TOKEN_FILE="${FEFE_TOKEN_FILE:-/tmp/fefe_token_fefe.json}"
 
-if [ ! -f "$ENV_FILE" ]; then
-  echo "the MCP server for fefe-academy did not start: ${ENV_FILE} is missing." >&2
+if [ ! -f "$TOKEN_FILE" ]; then
+  echo "the MCP server for fefe-academy did not start: no token file at ${TOKEN_FILE}." >&2
+  echo "Run: python3 ${SITE}/scripts/github_oauth_token.py fefe-academy ${TOKEN_FILE}" >&2
+  echo "and type the code it prints at https://github.com/login/device" >&2
   exit 1
 fi
 
-TOKEN="$(grep -E '^FEFE_GITHUB_TOKEN=' "$ENV_FILE" | head -1 | cut -d= -f2- | tr -d '"' | tr -d "'" | tr -d '[:space:]')"
+# Refresh the access token if it is about to expire. The script prints
+# nothing sensitive, and exits non-zero only when it cannot refresh.
+if ! python3 "$SITE/scripts/github_oauth_token.py" fefe-academy "$TOKEN_FILE" >/dev/null 2>&1; then
+  echo "the MCP server for fefe-academy did not start: the token could not be refreshed." >&2
+  echo "Run: python3 ${SITE}/scripts/github_oauth_token.py fefe-academy ${TOKEN_FILE}" >&2
+  echo "and authorise it again." >&2
+  exit 1
+fi
+
+TOKEN="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["access_token"])' "$TOKEN_FILE")"
 
 if [ -z "$TOKEN" ]; then
-  echo "the MCP server for fefe-academy did not start: FEFE_GITHUB_TOKEN is not set in ${ENV_FILE}." >&2
-  echo "The owner has to create a personal access token while signed in as fefe-academy and put it there." >&2
+  echo "the MCP server for fefe-academy did not start: the token file has no access token." >&2
   exit 1
 fi
 
@@ -33,4 +47,6 @@ fi
 # needs the owner to authorise a code in a browser.
 export GITHUB_PERSONAL_ACCESS_TOKEN="$TOKEN"
 
-exec docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN "$IMAGE"
+exec docker run -i --rm \
+  -e GITHUB_PERSONAL_ACCESS_TOKEN \
+  "$IMAGE"
