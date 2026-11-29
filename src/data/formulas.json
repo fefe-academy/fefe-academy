@@ -792,6 +792,38 @@
    "meaning": "the equilibrium constant: the ratio of products to reactants at equilibrium",
    "units": "varies with the powers",
    "when": "to work out the concentrations at equilibrium, and to compare the position for different reactions"
+  },
+  {
+   "topic": "chemistry-1-G-001-acids-what-they-are-and-what-they-do",
+   "symbol": "acid + base → salt + water",
+   "latex": "\\text{acid} + \\text{base} \\rightarrow \\text{salt} + \\text{water}",
+   "meaning": "the general form of a neutralisation reaction",
+   "units": "dimensionless",
+   "when": "for recognising a neutralisation, and for working out the products"
+  },
+  {
+   "topic": "chemistry-1-G-002-bases-and-neutralisation",
+   "symbol": "H⁺ + OH⁻ → H₂O",
+   "latex": "\\text{H}^+ (aq) + \\text{OH}^- (aq) \\rightarrow \\text{H}_2\\text{O} (l)",
+   "meaning": "the ionic equation of neutralisation, showing that only the ions react",
+   "units": "dimensionless",
+   "when": "for any neutralisation, and for titration calculations"
+  },
+  {
+   "topic": "chemistry-1-G-003-ph-the-scale-that-measures-acidity",
+   "symbol": "pH = −log₁₀[H⁺]",
+   "latex": "\\text{pH} = -\\log_{10}[\\text{H}^+]",
+   "meaning": "the pH of a solution from the hydrogen ion concentration",
+   "units": "mol/L",
+   "when": "to convert between a concentration and a pH, and to compare solutions"
+  },
+  {
+   "topic": "chemistry-1-G-003-ph-the-scale-that-measures-acidity",
+   "symbol": "[H⁺] = 10^(−pH)",
+   "latex": "[\\text{H}^+] = 10^{-\\text{pH}}",
+   "meaning": "the hydrogen ion concentration from the pH",
+   "units": "mol/L",
+   "when": "the reverse of the pH equation, and for checking a dilution"
   }
  ]
 }
