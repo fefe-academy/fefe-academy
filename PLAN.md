@@ -720,16 +720,26 @@ verified maps, checked against the official syllabus with sources
 recorded in the internal mapping file.
 **Time:** 3–4 days.
 
-### Phase 5 — the domain
-**Output:** the GitHub Actions workflow, the CNAME, the DNS record,
-`fefe.academy` serving the site.
-**Time:** half a day, plus the DNS propagation.
+### Phase 5 — the domain — **DONE 2026-11-29**
+**Output:** the GitHub Actions workflow, the CNAME, the DNS records,
+`fefe.academy` serving the site over HTTPS.
+
+**The owner changed the DNS in the Squarespace panel on 2026-11-29:**
+four A records at the apex pointing at the GitHub Pages servers, a
+CNAME for `www` pointing at `fefe-academy.github.io`, the four
+Squarespace A records and the Squarespace `www` CNAME removed, and the
+SPF, DMARC and DKIM records left alone. The nameservers did not change,
+so Squarespace still hosts the DNS.
+
+**GitHub issued the Let's Encrypt certificate for `fefe.academy` and
+`www.fefe.academy` within the hour, and HTTPS enforcement is on.** The
+site answers `https://fefe.academy/` with the real home page, and
+`www.fefe.academy` redirects to the apex.
 
 **The concrete steps are in `docs/DOMAIN.md`:** the deploy key to add
-to the repository, the two records to add in Squarespace
-(`CNAME @ → fefe-academy.github.io` and `CNAME www → …`), the six
-Squarespace records to delete, and the settings that have to be
-touched on both sides.
+to the repository, the exact records to add in Squarespace and the
+Squarespace records to delete, and the settings that have to be touched
+on both sides.
 
 ### Phase 6 — the continuing pipeline
 **Output:** a documented way to publish a lesson: write the topic file,
