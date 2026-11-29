@@ -3,7 +3,7 @@ title: "Exothermic and Endothermic Reactions in Detail"
 level: 1
 subject: chemistry
 unit: "E"
-order: 2
+order: 3
 status: "available"
 video: null
 duration: null

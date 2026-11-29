@@ -1,5 +1,5 @@
 ---
-title: "The Elements and the Periodic Table"
+title: "What an Element Is, and How Many There Are"
 level: 1
 subject: chemistry
 unit: "A"
@@ -90,26 +90,20 @@ discovered, and when they were found, the properties matched.
 **The periodic law was recognized as a fundamental discovery in the late
 19th century.**
 
-## The modern table
+## The table
 
-**A recognisably modern form of the table was reached in 1945 with Glenn
-T. Seaborg's discovery that the actinides were in fact f-block rather
-than d-block elements.**
+**And the arrangement of the table is not arbitrary.** A recognisably
+modern form of the table was reached in 1945 with Glenn T. Seaborg's
+discovery that the actinides were in fact f-block rather than d-block
+elements.
 
-And the table divides into **four roughly rectangular areas called
-blocks**, and the trends run in three directions:
+**The table divides into four roughly rectangular areas called blocks,
+and the trends run in three directions:** down a group, across a period,
+and along the diagonals.
 
-**Vertical trends** — down a group. **Metallic character increases going
-down a group.**
-
-**Horizontal trends** — across a period. **Nonmetallic character
-increases going from the bottom left of the periodic table to the top
-right.**
-
-**Diagonal trends** — which are the ones people find hardest to see and
-are the most interesting, because they are where the compromises are.
-The diagonal relationship between lithium and oxygen, or between beryllium
-and aluminium, is not a coincidence of layout.
+**What those trends are, and how to read them, is the whole of the next
+unit.** Here it is enough to say that the arrangement is not a filing
+system — it is a set of predictions laid out in a shape.
 
 ## Your turn
 
@@ -133,5 +127,5 @@ gain electrons rather than losing them.
 
 An element is defined by its proton count, and there are 118 of them.
 The table arranges them by atomic number, and the arrangement is
-predictive: elements in the same group behave alike, and the trends run
-from metallic at the bottom left to nonmetallic at the top right.
+predictive rather than decorative: elements in the same group behave
+alike. How to read that arrangement is the next unit.

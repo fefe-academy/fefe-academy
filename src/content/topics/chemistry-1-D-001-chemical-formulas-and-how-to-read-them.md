@@ -2,8 +2,8 @@
 title: "Chemical Formulas and How to Read Them"
 level: 1
 subject: chemistry
-unit: "A"
-order: 5
+unit: "D"
+order: 1
 status: "available"
 video: null
 duration: null

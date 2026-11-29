@@ -2,8 +2,8 @@
 title: "Reversible Reactions and Chemical Equilibrium"
 level: 1
 subject: chemistry
-unit: "E"
-order: 4
+unit: "F"
+order: 2
 status: "available"
 video: null
 duration: null

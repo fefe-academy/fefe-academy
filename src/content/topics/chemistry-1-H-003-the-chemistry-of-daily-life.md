@@ -1,9 +1,9 @@
 ---
-title: "States of Matter and the Chemistry of Daily Life"
+title: "The Chemistry of Daily Life"
 level: 1
 subject: chemistry
-unit: "A"
-order: 8
+unit: "H"
+order: 3
 status: "available"
 video: null
 duration: null
@@ -15,35 +15,28 @@ cabinet, and between them they cover most of what chemistry is about.
 This lesson is about everyday chemistry — what these things are, what
 they are made of, and what they do.
 
-## Water
+## Water and salt
 
 **Water is the most important substance on Earth, and the most unusual.**
-
 It is the only common substance that is a liquid at room temperature and
-a solid, a liquid and a gas within a few degrees of each other. Ice
-floats on water, which is almost unique — most substances are denser in
-their solid form than their liquid form, which is why ice sinks in
-most liquids but floats in water.
+a solid, a liquid and a gas within a few degrees of each other. **Ice
+floats on water, which is almost unique** — most substances are denser
+in their solid form than their liquid form.
 
-And that property is why **lakes freeze from the top down**, which is
-what keeps fish alive in a hard winter.
+**And that property is why lakes freeze from the top down**, which is
+what keeps fish alive in a hard winter. **The forces that explain it
+are in the previous lesson.**
 
-## Sodium chloride
-
-**The table salt.** A cubic crystal of sodium cations and chloride anions
-in a regular lattice.
-
-**It does not melt easily** — the ionic bonds are strong, and the melting
-point is 801 °C. It will glow orange before it gives way.
+**And sodium chloride is the table salt on your chips**: a cubic crystal
+of sodium cations and chloride anions in a regular lattice. **It does
+not melt easily** — the ionic bonds are strong, and the melting point is
+801 °C. It will glow orange before it gives way.
 
 **And it dissolves in water because the water molecules are polar.** The
-slightly negative oxygen end of each water molecule wraps around a sodium
-cation, and the slightly positive hydrogen end wraps around a chloride
-anion. The ions are pulled apart and surrounded, and they float free in
-the solution.
-
-**That is why salt dissolves in water and not in petrol.** Non-polar
-solvents cannot do that job.
+slightly negative oxygen end of each water molecule wraps around a
+sodium cation, and the slightly positive hydrogen end wraps around a
+chloride anion. **That is why salt dissolves in water and not in
+petrol**, which is non-polar and cannot do that job.
 
 ## Sodium bicarbonate
 

@@ -3,7 +3,7 @@ title: "Metallic Bonding and the Properties of Metals"
 level: 1
 subject: chemistry
 unit: "C"
-order: 3
+order: 4
 status: "available"
 video: null
 duration: null

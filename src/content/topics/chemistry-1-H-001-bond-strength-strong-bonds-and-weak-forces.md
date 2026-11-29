@@ -1,9 +1,9 @@
 ---
-title: "How Atoms Bond: Strength and Direction"
+title: "Bond Strength: Strong Bonds and Weak Forces"
 level: 1
 subject: chemistry
-unit: "B"
-order: 3
+unit: "H"
+order: 1
 status: "available"
 video: null
 duration: null
@@ -120,28 +120,30 @@ Which is exactly what Pauling did to build his electronegativity scale in
 what you would expect if the two atoms were identical, and that
 difference is a measure of how unevenly the electrons are shared.**
 
-## The rule that predicts the shapes
+## The shape of what you build
 
-And there is a rule that comes out of this, and it is one of the most
-useful things in chemistry.
+And there is a consequence of all this that sets up the next unit.
 
-**The octet rule** says that atoms tend to form bonds so that they end
-up with a full outer shell — eight electrons for most, two for hydrogen
+**Bonded nuclei maintain an optimal distance, and the angles between the
+bonds are set by the way the electron pairs around the central atom
+repel each other and spread out as far as they can.**
+
+**The octet rule says that atoms tend to form bonds so that they end up
+with a full outer shell** — eight electrons for most, two for hydrogen
 and helium.
 
-**And VSEPR theory** — Valence Shell Electron Pair Repulsion — takes
-that further. **The shape of a molecule is determined by the way the
-electron pairs around the central atom repel each other and spread out
-as far as they can.**
+**And VSEPR theory — Valence Shell Electron Pair Repulsion — takes that
+further.** Two pairs: linear. Three pairs: triangular. Four pairs:
+tetrahedral. Five pairs: trigonal bipyramidal. Six pairs: octahedral.
 
-Two pairs: linear. Three pairs: triangular. Four pairs: tetrahedral.
-Five pairs: trigonal bipyramidal. Six pairs: octahedral.
+**That is not a curiosity.** The shape of a molecule decides its
+properties — the shape of an enzyme's active site decides what it binds;
+the shape of a DNA base decides which base pairs with it; the shape of
+a water molecule makes it polar, which makes it the solvent that life
+depends on.
 
-And that is not a curiosity. **The shape of a molecule decides its
-properties** — the shape of an enzyme's active site decides what it
-binds; the shape of a DNA base decides which base pairs with it; the
-shape of a water molecule makes it polar, which makes it the solvent
-that life depends on.
+**And working out those shapes, with a method you can apply to any
+molecule, is the last lesson of the bonding unit.**
 
 ## Your turn
 
@@ -162,7 +164,8 @@ sheets slide apart — which is also why graphite is used as a lubricant.
 **A: what shape is a molecule with two bonding pairs and one lone pair,
 like water?** Bent. The three electron pairs spread out as far as they
 can — into a triangle — and the molecule has the shape of two of the
-corners. That is why water is polar and bent rather than straight.
+corners. That is why water is polar and bent rather than straight. The
+method for working it out is in the last lesson of the bonding unit.
 
 ## What to take away
 

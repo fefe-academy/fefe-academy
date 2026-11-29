@@ -642,7 +642,7 @@
    "when": "for the electrical input to a motor, and for transmission losses"
   },
   {
-   "topic": "chemistry-1-A-004-how-atoms-bond-ionic-covalent-and-metallic",
+   "topic": "chemistry-1-C-001-how-atoms-bond-ionic-covalent-and-metallic",
    "symbol": "Q(+1) + Q(−1) = 0",
    "latex": "Q_{+} + Q_{-} = 0",
    "meaning": "the charges on the ions in an ionic compound must add to zero",
@@ -650,7 +650,7 @@
    "when": "to work out the formula of an ionic compound from the charges"
   },
   {
-   "topic": "chemistry-1-A-005-chemical-formulas-and-how-to-read-them",
+   "topic": "chemistry-1-D-001-chemical-formulas-and-how-to-read-them",
    "symbol": "N = n × NA",
    "latex": "N = n N_A",
    "meaning": "the number of particles in a sample, from the amount of substance",
@@ -658,7 +658,7 @@
    "when": "to go from an amount in moles to a number of atoms, molecules or ions"
   },
   {
-   "topic": "chemistry-1-A-005-chemical-formulas-and-how-to-read-them",
+   "topic": "chemistry-1-D-001-chemical-formulas-and-how-to-read-them",
    "symbol": "n = m/M",
    "latex": "n = \\frac{m}{M}",
    "meaning": "the amount of substance, from the mass and the molar mass",
@@ -666,7 +666,7 @@
    "when": "to go from a mass in grams to an amount in moles"
   },
   {
-   "topic": "chemistry-1-A-006-chemical-reactions-and-the-law-of-conservation-of-mass",
+   "topic": "chemistry-1-E-001-chemical-reactions-and-the-law-of-conservation-of-mass",
    "symbol": "Σm(reactants) = Σm(products)",
    "latex": "\\sum m_{\\text{reactants}} = \\sum m_{\\text{products}}",
    "meaning": "the law of conservation of mass: the total mass does not change",
@@ -674,7 +674,7 @@
    "when": "to check that an equation is balanced, and in every mass calculation"
   },
   {
-   "topic": "chemistry-1-A-007-the-mole-counting-atoms-you-cannot-see",
+   "topic": "chemistry-1-D-003-the-mole-counting-atoms-you-cannot-see",
    "symbol": "1 mol = 6.02214076 × 10²³",
    "latex": "1\\ \\text{mol} = 6.02214076 \\times 10^{23}",
    "meaning": "the Avogadro number: how many particles are in one mole",
@@ -682,7 +682,7 @@
    "when": "every time you convert between an amount in moles and a number of particles"
   },
   {
-   "topic": "chemistry-1-A-007-the-mole-counting-atoms-you-cannot-see",
+   "topic": "chemistry-1-D-003-the-mole-counting-atoms-you-cannot-see",
    "symbol": "NA = 6.02214076 × 10²³ mol⁻¹",
    "latex": "N_A = 6.02214076 \\times 10^{23}\\ \\text{mol}^{-1}",
    "meaning": "the Avogadro constant, exact by definition since the 2019 SI revision",
@@ -698,7 +698,7 @@
    "when": "to predict whether a bond is ionic or covalent, and how polar it is"
   },
   {
-   "topic": "chemistry-1-B-003-how-atoms-bond-strength-and-direction",
+   "topic": "chemistry-1-H-001-bond-strength-strong-bonds-and-weak-forces",
    "symbol": "Δχ = |χ(A) − χ(B)|",
    "latex": "\\Delta\\chi = \\left|\\chi_A - \\chi_B\\right|",
    "meaning": "the electronegativity difference across a bond, which sets its polarity",
@@ -706,7 +706,7 @@
    "when": "for every bond: a small difference means covalent, a large one means ionic"
   },
   {
-   "topic": "chemistry-1-C-001-ionic-bonding-and-the-structure-of-salts",
+   "topic": "chemistry-1-C-002-ionic-bonding-and-the-structure-of-salts",
    "symbol": "U = (NA·M·z⁺·z⁻)/(4πε₀·r₀)",
    "latex": "U = \\frac{N_A M z^+ z^-}{4\\pi\\varepsilon_0 r_0}",
    "meaning": "the lattice energy of an ionic compound, from the Born-Landé equation",
@@ -714,7 +714,7 @@
    "when": "to compare how strongly an ionic lattice is held together, and so its melting point"
   },
   {
-   "topic": "chemistry-1-C-004-shapes-of-molecules-and-the-forces-between-them",
+   "topic": "chemistry-1-C-005-shapes-of-molecules-and-the-forces-between-them",
    "symbol": "μ = q × d",
    "latex": "\\mu = q d",
    "meaning": "the dipole moment of a bond, from the charge separated and the distance",
@@ -722,7 +722,7 @@
    "when": "to compare how polar two bonds are, and to predict whether dipoles cancel"
   },
   {
-   "topic": "chemistry-1-D-001-writing-and-reading-chemical-equations",
+   "topic": "chemistry-1-D-002-writing-and-reading-chemical-equations",
    "symbol": "reactants → products",
    "latex": "\\text{reactants} \\rightarrow \\text{products}",
    "meaning": "the shape of a chemical equation, with states and conditions written in",
@@ -730,7 +730,7 @@
    "when": "for writing any equation, and for reading the states and the heat symbol"
   },
   {
-   "topic": "chemistry-1-D-002-mole-calculations-the-workhorse-of-chemistry",
+   "topic": "chemistry-1-D-004-mole-calculations-the-workhorse-of-chemistry",
    "symbol": "Vm = 24 dm³/mol",
    "latex": "V_m \\approx 24\\ \\text{dm}^3/\\text{mol}",
    "meaning": "the molar volume of a gas at room temperature and pressure",
@@ -738,7 +738,7 @@
    "when": "to convert a volume of gas into moles, and back"
   },
   {
-   "topic": "chemistry-1-D-002-mole-calculations-the-workhorse-of-chemistry",
+   "topic": "chemistry-1-D-004-mole-calculations-the-workhorse-of-chemistry",
    "symbol": "V = n ÷ c",
    "latex": "V = \\frac{n}{c}",
    "meaning": "the volume of a solution needed, from the amount and the concentration",
@@ -746,7 +746,7 @@
    "when": "for any titration or solution calculation"
   },
   {
-   "topic": "chemistry-1-E-001-chemical-reactions-what-actually-happens",
+   "topic": "chemistry-1-E-002-chemical-reactions-what-actually-happens",
    "symbol": "ΔH = ΣE(bonds broken) − ΣE(bonds made)",
    "latex": "\\Delta H = \\sum E_{\\text{bonds broken}} - \\sum E_{\\text{bonds made}}",
    "meaning": "the enthalpy change of a reaction, from the bonds broken and the bonds made",
@@ -754,7 +754,7 @@
    "when": "to work out whether a reaction is exothermic or endothermic from bond energies"
   },
   {
-   "topic": "chemistry-1-E-002-exothermic-and-endothermic-reactions-in-detail",
+   "topic": "chemistry-1-E-003-exothermic-and-endothermic-reactions-in-detail",
    "symbol": "q = mcΔT",
    "latex": "q = m c \\Delta T",
    "meaning": "the heat transferred to a substance when its temperature changes",
@@ -762,7 +762,7 @@
    "when": "for every calorimeter calculation, and for any heating or cooling"
   },
   {
-   "topic": "chemistry-1-E-002-exothermic-and-endothermic-reactions-in-detail",
+   "topic": "chemistry-1-E-003-exothermic-and-endothermic-reactions-in-detail",
    "symbol": "ΔH = −q (exothermic)",
    "latex": "\\Delta H = -q \\quad (\\text{exothermic})",
    "meaning": "the enthalpy change of the reaction is the negative of the heat the surroundings gained",
@@ -770,7 +770,7 @@
    "when": "whenever a calorimeter gives you a temperature rise, so you can find the sign"
   },
   {
-   "topic": "chemistry-1-E-003-reaction-rates-what-makes-a-reaction-faster",
+   "topic": "chemistry-1-F-001-reaction-rates-what-makes-a-reaction-faster",
    "symbol": "k = A·e^(−Ea/RT)",
    "latex": "k = A e^{-E_a/(RT)}",
    "meaning": "the Arrhenius equation: the rate coefficient from the activation energy and the temperature",
@@ -778,7 +778,7 @@
    "when": "to compare how fast two reactions are, or how much a temperature change matters"
   },
   {
-   "topic": "chemistry-1-E-003-reaction-rates-what-makes-a-reaction-faster",
+   "topic": "chemistry-1-F-001-reaction-rates-what-makes-a-reaction-faster",
    "symbol": "rate = −(1/a)·d[A]/dt",
    "latex": "\\text{rate} = -\\frac{1}{a}\\frac{d[A]}{dt}",
    "meaning": "the reaction rate from the change in concentration of a reactant over time",
@@ -786,7 +786,7 @@
    "when": "whenever you measure a rate from concentration-time data"
   },
   {
-   "topic": "chemistry-1-E-004-reversible-reactions-and-chemical-equilibrium",
+   "topic": "chemistry-1-F-002-reversible-reactions-and-chemical-equilibrium",
    "symbol": "K = [C]^c[D]^d / [A]^a[B]^b",
    "latex": "K = \\frac{[C]^c [D]^d}{[A]^a [B]^b}",
    "meaning": "the equilibrium constant: the ratio of products to reactants at equilibrium",
@@ -832,6 +832,14 @@
    "meaning": "the molar mass of a compound, from the atomic masses of its elements",
    "units": "g/mol",
    "when": "for every mole calculation, and for the mass of one mole of a salt"
+  },
+  {
+   "topic": "chemistry-1-I-001-measuring-in-the-laboratory-getting-the-numbers-right",
+   "symbol": "M = m / V",
+   "latex": "M = \\frac{m}{V}",
+   "meaning": "the density of a sample, from its mass and its volume",
+   "units": "g/cm³, g, cm³",
+   "when": "for every density measurement, and to identify an unknown solid"
   }
  ]
 }

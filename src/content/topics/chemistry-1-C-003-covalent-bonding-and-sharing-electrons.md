@@ -3,7 +3,7 @@ title: "Covalent Bonding and Sharing Electrons"
 level: 1
 subject: chemistry
 unit: "C"
-order: 2
+order: 3
 status: "available"
 video: null
 duration: null

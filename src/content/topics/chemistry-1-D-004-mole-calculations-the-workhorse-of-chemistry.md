@@ -3,7 +3,7 @@ title: "Mole Calculations: The Workhorse of Chemistry"
 level: 1
 subject: chemistry
 unit: "D"
-order: 2
+order: 4
 status: "available"
 video: null
 duration: null

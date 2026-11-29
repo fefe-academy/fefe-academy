@@ -3,7 +3,7 @@ title: "Ionic Bonding and the Structure of Salts"
 level: 1
 subject: chemistry
 unit: "C"
-order: 1
+order: 2
 status: "available"
 video: null
 duration: null

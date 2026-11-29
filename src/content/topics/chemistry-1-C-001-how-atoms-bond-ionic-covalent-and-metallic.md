@@ -2,8 +2,8 @@
 title: "How Atoms Bond: Ionic, Covalent and Metallic"
 level: 1
 subject: chemistry
-unit: "A"
-order: 4
+unit: "C"
+order: 1
 status: "available"
 video: null
 duration: null
