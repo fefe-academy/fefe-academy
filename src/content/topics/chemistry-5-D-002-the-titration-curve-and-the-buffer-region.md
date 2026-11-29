@@ -39,7 +39,7 @@ $$
 
 **And the equivalence point arrives at 25.00 mL of titrant, because the molarities match and the reaction is one to one.** And four points are worth computing: the start, the half-equivalence point, a point in the buffer region, and the equivalence point.
 
-**And at the start, the pH is that of 0.100 mol/L acetic acid, which works out at 2.88 because the hydrogen ion concentration is close to the square root of $K_a$ times the acid concentration.**
+**And at the start, the pH is that of 0.100 mol/L acetic acid, which works out at 2.88. And the square-root shortcut gives 2.87, a shade lower, because the shortcut ignores the fact that the acid which dissociates is no longer there to dissociate.**
 
 **And at the half-equivalence point, 12.50 mL of titrant has been added, and exactly half of the acid has been converted into ethanoate.** And so $[A^-] = [HA]$, the logarithm is the logarithm of 1, and the pH is the $\text{p}K_a$ itself:
 

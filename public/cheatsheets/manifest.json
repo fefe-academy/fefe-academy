@@ -1,6 +1,6 @@
 {
  "generatedFrom": "src/data/formulas.json + the topic files",
- "formulas": 745,
+ "formulas": 749,
  "sheets": [
   "fefe-academy-level-1-foundation-formula-cheatsheet.pdf",
   "fefe-academy-level-2-core-formula-cheatsheet.pdf",
@@ -9,5 +9,5 @@
   "fefe-academy-level-5-pathways-formula-cheatsheet.pdf",
   "fefe-academy-complete-formula-cheatsheet.pdf"
  ],
- "inputHash": "1adf900e5e8c13885af4b815ce2076f3"
+ "inputHash": "639e1bb5894cf98a53789a08e3e23db1"
 }

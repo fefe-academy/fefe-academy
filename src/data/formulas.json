@@ -2762,7 +2762,7 @@
       "when": "for step-growth polymerizations such as PET and nylon, and for calculating the mass lost"
     },
     {
-      "topic": "chemistry-5-c-001-rate-laws-and-the-arrhenius-equation",
+      "topic": "chemistry-5-C-001-rate-laws-and-the-arrhenius-equation",
       "symbol": "v = k[A]ˣ[B]ʸ",
       "latex": "v = k[A]^x[B]^y",
       "meaning": "the rate law: the rate of a reaction as a power of the reactant concentrations",
@@ -2770,7 +2770,7 @@
       "when": "when you need the rate of a reaction at a known set of concentrations"
     },
     {
-      "topic": "chemistry-5-c-001-rate-laws-and-the-arrhenius-equation",
+      "topic": "chemistry-5-C-001-rate-laws-and-the-arrhenius-equation",
       "symbol": "ln[A]ₜ = ln[A]₀ − kt",
       "latex": "\\ln[A]_t = \\ln[A]_0 - kt",
       "meaning": "the integrated rate law for a first-order reaction",
@@ -2778,7 +2778,7 @@
       "when": "for the concentration of a reactant at a later time, and for the half-life of a first-order reaction"
     },
     {
-      "topic": "chemistry-5-c-001-rate-laws-and-the-arrhenius-equation",
+      "topic": "chemistry-5-C-001-rate-laws-and-the-arrhenius-equation",
       "symbol": "k = A e^(−Eₐ/RT)",
       "latex": "k = A e^{-E_a/RT}",
       "meaning": "the Arrhenius equation: the exponential dependence of a rate constant on temperature",
@@ -2786,7 +2786,7 @@
       "when": "when you need a rate constant at a temperature you have not measured, or an activation energy from two measurements"
     },
     {
-      "topic": "chemistry-5-c-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
+      "topic": "chemistry-5-C-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
       "symbol": "K_c = [R]ᵖ[S]ᵠ / [A]ᵅ[B]ᵝ",
       "latex": "K_c = \\frac{[R]^{\\rho}[S]^{\\sigma}}{[A]^{\\alpha}[B]^{\\beta}}",
       "meaning": "the equilibrium constant written in terms of concentrations, each raised to its stoichiometric coefficient",
@@ -2794,7 +2794,7 @@
       "when": "when you need the equilibrium composition of a mixture, or to see which way a reaction will run"
     },
     {
-      "topic": "chemistry-5-c-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
+      "topic": "chemistry-5-C-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
       "symbol": "ΔG° = −RT ln K",
       "latex": "\\Delta G^{\\circ} = -RT \\ln K",
       "meaning": "the standard Gibbs energy change of a reaction, and the equilibrium constant that goes with it",
@@ -2802,7 +2802,7 @@
       "when": "for computing an equilibrium constant from thermodynamic data, and a constant from a free energy"
     },
     {
-      "topic": "chemistry-5-c-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
+      "topic": "chemistry-5-C-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
       "symbol": "K_p = K_c(RT)^Δn",
       "latex": "K_p = K_c(RT)^{\\Delta n}",
       "meaning": "the relation between the pressure form and the concentration form of the equilibrium constant",
@@ -2810,7 +2810,7 @@
       "when": "for gas equilibria, and for seeing how a change of pressure moves the equilibrium"
     },
     {
-      "topic": "chemistry-5-c-003-the-haber-process-worked-end-to-end",
+      "topic": "chemistry-5-C-003-the-haber-process-worked-end-to-end",
       "symbol": "N₂ + 3H₂ ⇌ 2NH₃",
       "latex": "N_2 + 3H_2 \\rightleftharpoons 2NH_3",
       "meaning": "the ammonia synthesis, the reaction behind the Haber process",
@@ -2818,7 +2818,7 @@
       "when": "for the equilibrium of the ammonia synthesis loop, and for the mass balance of the plant"
     },
     {
-      "topic": "chemistry-5-c-003-the-haber-process-worked-end-to-end",
+      "topic": "chemistry-5-C-003-the-haber-process-worked-end-to-end",
       "symbol": "K_p = p(NH₃)² / p(N₂)p(H₂)³",
       "latex": "K_p = \\frac{p(NH_3)^2}{p(N_2)\\,p(H_2)^3}",
       "meaning": "the equilibrium constant of the ammonia synthesis, written in terms of partial pressures",
@@ -2826,7 +2826,7 @@
       "when": "for the ammonia synthesis, to check an outlet composition against the equilibrium"
     },
     {
-      "topic": "chemistry-5-c-003-the-haber-process-worked-end-to-end",
+      "topic": "chemistry-5-C-003-the-haber-process-worked-end-to-end",
       "symbol": "CH₄ + 2H₂O → CO₂ + 4H₂",
       "latex": "CH_4 + 2H_2O \\rightarrow CO_2 + 4H_2",
       "meaning": "steam reforming and shift conversion taken together, the usual source of the hydrogen for ammonia",
@@ -2834,7 +2834,7 @@
       "when": "for the hydrogen balance of an ammonia plant, and for the methane the plant consumes"
     },
     {
-      "topic": "chemistry-5-d-001-deriving-ka-and-the-ice-table",
+      "topic": "chemistry-5-D-001-deriving-ka-and-the-ice-table",
       "symbol": "K_a = [A⁻][H⁺]/[HA]",
       "latex": "K_a = \\frac{[A^-][H^+]}{[HA]}",
       "meaning": "the acid dissociation constant: the equilibrium constant of a proton transfer to water",
@@ -2842,7 +2842,7 @@
       "when": "for the pH of a weak acid, and for any calculation that uses a pKa"
     },
     {
-      "topic": "chemistry-5-d-001-deriving-ka-and-the-ice-table",
+      "topic": "chemistry-5-D-001-deriving-ka-and-the-ice-table",
       "symbol": "pK_a = −log₁₀ K_a",
       "latex": "\\mathrm{p}K_a = -\\log_{10} K_a",
       "meaning": "the acid dissociation constant written as a negative common logarithm, so that smaller means stronger",
@@ -2850,7 +2850,7 @@
       "when": "when you want the pH of a buffer, or the pH at the half-equivalence point of a titration"
     },
     {
-      "topic": "chemistry-5-d-001-deriving-ka-and-the-ice-table",
+      "topic": "chemistry-5-D-001-deriving-ka-and-the-ice-table",
       "symbol": "x = (−K_a + √(K_a² + 4K_aC₀))/2",
       "latex": "x = \\frac{-K_a + \\sqrt{K_a^2 + 4K_a C_0}}{2}",
       "meaning": "the exact hydrogen ion concentration of a weak acid, used when the small-x approximation fails",
@@ -2858,7 +2858,7 @@
       "when": "when more than about 5% of the acid dissociates"
     },
     {
-      "topic": "chemistry-5-d-002-the-titration-curve-and-the-buffer-region",
+      "topic": "chemistry-5-D-002-the-titration-curve-and-the-buffer-region",
       "symbol": "pH = pK_a + log₁₀([A⁻]/[HA])",
       "latex": "\\text{pH} = \\text{p}K_a + \\log_{10}\\left(\\frac{[A^-]}{[HA]}\\right)",
       "meaning": "the Henderson-Hasselbalch equation: the pH of a weak acid mixed with its salt",
@@ -2866,7 +2866,7 @@
       "when": "anywhere inside a buffer region, and at the half-equivalence point of a titration"
     },
     {
-      "topic": "chemistry-5-d-002-the-titration-curve-and-the-buffer-region",
+      "topic": "chemistry-5-D-002-the-titration-curve-and-the-buffer-region",
       "symbol": "K_b = K_w/K_a",
       "latex": "K_b = \\frac{K_w}{K_a}",
       "meaning": "the base dissociation constant of the conjugate base of an acid",
@@ -2874,7 +2874,7 @@
       "when": "for the pH at the equivalence point of a weak acid titrated with a strong base"
     },
     {
-      "topic": "chemistry-5-d-002-the-titration-curve-and-the-buffer-region",
+      "topic": "chemistry-5-D-002-the-titration-curve-and-the-buffer-region",
       "symbol": "β = Δn/ΔpH",
       "latex": "\\beta = \\frac{\\Delta n}{\\Delta \\text{pH}}",
       "meaning": "the buffer capacity: the amount of strong acid or base needed to move the pH by one unit",
@@ -2882,7 +2882,7 @@
       "when": "when you want to know how much acid or base a buffer can absorb"
     },
     {
-      "topic": "chemistry-5-d-003-solubility-equilibria-and-precipitation",
+      "topic": "chemistry-5-D-003-solubility-equilibria-and-precipitation",
       "symbol": "K_sp = [A]ᵖ[B]ᵠ",
       "latex": "K_{sp} = [A]^p[B]^q",
       "meaning": "the solubility product: the equilibrium constant for a solid salt dissolving into its ions",
@@ -2890,7 +2890,7 @@
       "when": "for the solubility of a salt, and for deciding whether a precipitate forms"
     },
     {
-      "topic": "chemistry-5-d-003-solubility-equilibria-and-precipitation",
+      "topic": "chemistry-5-D-003-solubility-equilibria-and-precipitation",
       "symbol": "s = √K_sp",
       "latex": "s = \\sqrt{K_{sp}}",
       "meaning": "the molar solubility of a salt that dissolves into one cation and one anion",
@@ -2898,7 +2898,7 @@
       "when": "for a 1:1 salt such as silver chloride, in pure water"
     },
     {
-      "topic": "chemistry-5-d-003-solubility-equilibria-and-precipitation",
+      "topic": "chemistry-5-D-003-solubility-equilibria-and-precipitation",
       "symbol": "K_sp = s(2s)² = 4s³",
       "latex": "K_{sp} = s(2s)^2 = 4s^3",
       "meaning": "the solubility product of a salt that gives two anions per formula unit, written in terms of the molar solubility",
@@ -2906,7 +2906,7 @@
       "when": "for a 1:2 salt such as barium iodate or calcium hydroxide"
     },
     {
-      "topic": "chemistry-5-e-001-oxidation-states-and-balancing-redox",
+      "topic": "chemistry-5-E-001-oxidation-states-and-balancing-redox",
       "symbol": "Σ oxidation states = charge on the species",
       "latex": "\\sum \\text{oxidation states} = \\text{charge on the species}",
       "meaning": "the rule that the oxidation states in a compound add up to the total charge",
@@ -2914,7 +2914,7 @@
       "when": "whenever you assign oxidation states, and when you balance a redox equation by oxidation number"
     },
     {
-      "topic": "chemistry-5-e-001-oxidation-states-and-balancing-redox",
+      "topic": "chemistry-5-E-001-oxidation-states-and-balancing-redox",
       "symbol": "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O",
       "latex": "MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O",
       "meaning": "a reduction half-reaction, with the electrons on the left",
@@ -2922,7 +2922,7 @@
       "when": "for building half-equations in acidic solution, the first step of balancing any redox reaction"
     },
     {
-      "topic": "chemistry-5-e-001-oxidation-states-and-balancing-redox",
+      "topic": "chemistry-5-E-001-oxidation-states-and-balancing-redox",
       "symbol": "Fe²⁺ → Fe³⁺ + e⁻",
       "latex": "Fe^{2+} \\rightarrow Fe^{3+} + e^-",
       "meaning": "an oxidation half-reaction, with the electrons on the right",
@@ -2930,7 +2930,7 @@
       "when": "for building half-equations, and for writing the anode reaction of a cell"
     },
     {
-      "topic": "chemistry-5-e-002-the-nernst-equation-and-the-galvanic-cell",
+      "topic": "chemistry-5-E-002-the-nernst-equation-and-the-galvanic-cell",
       "symbol": "E°cell = E°cathode − E°anode",
       "latex": "E^{\\circ}_{cell} = E^{\\circ}_{cathode} - E^{\\circ}_{anode}",
       "meaning": "the standard voltage of a cell, built from the two standard reduction potentials",
@@ -2938,7 +2938,7 @@
       "when": "when you know the two half-reactions and want the voltage of the cell"
     },
     {
-      "topic": "chemistry-5-e-002-the-nernst-equation-and-the-galvanic-cell",
+      "topic": "chemistry-5-E-002-the-nernst-equation-and-the-galvanic-cell",
       "symbol": "E = E° − (0.05916/n) log₁₀ Q",
       "latex": "E = E^{\\circ} - \\frac{0.05916}{n}\\log_{10} Q",
       "meaning": "the Nernst equation: the electrode or cell potential at any set of concentrations",
@@ -2946,7 +2946,7 @@
       "when": "when the concentrations are not standard, and for the pH dependence of a redox couple"
     },
     {
-      "topic": "chemistry-5-e-002-the-nernst-equation-and-the-galvanic-cell",
+      "topic": "chemistry-5-E-002-the-nernst-equation-and-the-galvanic-cell",
       "symbol": "ΔG° = −nFE°cell",
       "latex": "\\Delta G^{\\circ} = -nFE^{\\circ}_{cell}",
       "meaning": "the standard Gibbs energy of a cell reaction, from its voltage",
@@ -2954,7 +2954,7 @@
       "when": "for deciding whether a cell reaction is spontaneous, and for the equilibrium constant of the cell"
     },
     {
-      "topic": "chemistry-5-f-001-the-carbon-skeleton-and-functional-groups",
+      "topic": "chemistry-5-F-001-the-carbon-skeleton-and-functional-groups",
       "symbol": "DBE = (2C + 2 − H)/2",
       "latex": "\\mathrm{DBE} = \\frac{2C + 2 - H}{2}",
       "meaning": "the degrees of unsaturation of a hydrocarbon: how many rings and double bonds its formula allows",
@@ -2962,7 +2962,7 @@
       "when": "for checking a molecular formula and for working out how much unsaturation a structure must have"
     },
     {
-      "topic": "chemistry-5-f-001-the-carbon-skeleton-and-functional-groups",
+      "topic": "chemistry-5-F-001-the-carbon-skeleton-and-functional-groups",
       "symbol": "rate(SN2) = k[Sub][Nuc]",
       "latex": "\\mathrm{rate}_{\\mathrm{SN2}} = k[\\mathrm{Sub}][\\mathrm{Nuc}]",
       "meaning": "the rate law of a concerted nucleophilic substitution, which is first order in substrate and first order in nucleophile",
@@ -2970,7 +2970,7 @@
       "when": "for telling an SN2 reaction from an SN1 one by doubling the nucleophile and watching the rate"
     },
     {
-      "topic": "chemistry-5-f-001-the-carbon-skeleton-and-functional-groups",
+      "topic": "chemistry-5-F-001-the-carbon-skeleton-and-functional-groups",
       "symbol": "rate(SN1) = k[Sub]",
       "latex": "\\mathrm{rate}_{\\mathrm{SN1}} = k[\\mathrm{Sub}]",
       "meaning": "the rate law of a two-step nucleophilic substitution, which is first order in substrate only",
@@ -2978,7 +2978,7 @@
       "when": "for the same diagnosis: a rate that ignores the nucleophile is a rate that goes through a carbocation"
     },
     {
-      "topic": "chemistry-5-f-002-proteins-from-sequence-to-shape",
+      "topic": "chemistry-5-F-002-proteins-from-sequence-to-shape",
       "symbol": "M = Σ nᵢ Aᵢ",
       "latex": "M = \\sum_i n_i A_i",
       "meaning": "the molar mass of a molecule from its molecular formula: the count of each atom times its atomic weight",
@@ -2986,7 +2986,7 @@
       "when": "for the molar mass of a protein or any other large molecule, from its formula"
     },
     {
-      "topic": "chemistry-5-f-002-proteins-from-sequence-to-shape",
+      "topic": "chemistry-5-F-002-proteins-from-sequence-to-shape",
       "symbol": "residue mass = amino acid mass − 18.015",
       "latex": "m_{\\text{residue}} = m_{\\text{amino acid}} - 18.015",
       "meaning": "the mass left of an amino acid after it loses a water molecule to form a peptide bond",
@@ -2994,7 +2994,7 @@
       "when": "for computing the mass of a polypeptide from the masses of its amino acids"
     },
     {
-      "topic": "chemistry-5-f-003-dna-carbohydrates-and-lipids",
+      "topic": "chemistry-5-F-003-dna-carbohydrates-and-lipids",
       "symbol": "[H₃O⁺] = 10⁻ᵖᴴ",
       "latex": "[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}",
       "meaning": "the hydronium concentration from the pH",
@@ -3002,7 +3002,7 @@
       "when": "for the acidity of rain, of a buffer, or of anything else you measure with a pH meter"
     },
     {
-      "topic": "chemistry-5-f-003-dna-carbohydrates-and-lipids",
+      "topic": "chemistry-5-F-003-dna-carbohydrates-and-lipids",
       "symbol": "A + T = 2 base pairs; G + C = 3 base pairs",
       "latex": "\\mathrm{A{-}T}: 2\\ \\text{H bonds},\\qquad \\mathrm{G{-}C}: 3\\ \\text{H bonds}",
       "meaning": "the number of hydrogen bonds in each Watson-Crick base pair",
@@ -3010,7 +3010,7 @@
       "when": "for counting the bonds that hold a double helix together and for estimating its melting temperature"
     },
     {
-      "topic": "chemistry-5-f-003-dna-carbohydrates-and-lipids",
+      "topic": "chemistry-5-F-003-dna-carbohydrates-and-lipids",
       "symbol": "length of DNA = 0.34 nm per base pair",
       "latex": "L = N_{\\mathrm{bp}} \\times 0.34\\ \\mathrm{nm}",
       "meaning": "the length of a DNA molecule from its base pair count, at about ten base pairs per turn",
@@ -3018,7 +3018,7 @@
       "when": "for the length of a gene, a chromosome, or a whole genome"
     },
     {
-      "topic": "chemistry-5-g-001-transition-metals-and-their-complexes",
+      "topic": "chemistry-5-G-001-transition-metals-and-their-complexes",
       "symbol": "Δoct = 10Dq",
       "latex": "\\Delta_{\\text{oct}} = 10Dq",
       "meaning": "the crystal field splitting parameter: the energy gap between the t2g and the eg orbitals of an octahedral complex",
@@ -3026,7 +3026,7 @@
       "when": "for the color of a complex, since the gap sets the wavelength it absorbs"
     },
     {
-      "topic": "chemistry-5-g-001-transition-metals-and-their-complexes",
+      "topic": "chemistry-5-G-001-transition-metals-and-their-complexes",
       "symbol": "CFSE(low-spin d⁵) = 5 × (2/5)Δoct = 2Δoct",
       "latex": "\\mathrm{CFSE} = 5 \\times \\frac{2}{5}\\Delta_{\\text{oct}} = 2\\Delta_{\\text{oct}}",
       "meaning": "the crystal field stabilization energy of a low-spin d5 complex, with all five electrons in the lower set",
@@ -3034,7 +3034,7 @@
       "when": "for comparing a high-spin and a low-spin arrangement and predicting which is diamagnetic"
     },
     {
-      "topic": "chemistry-5-g-001-transition-metals-and-their-complexes",
+      "topic": "chemistry-5-G-001-transition-metals-and-their-complexes",
       "symbol": "CFSE(high-spin d⁵) = (3 × 2/5)Δoct − (2 × 3/5)Δoct = 0",
       "latex": "\\mathrm{CFSE} = \\left(3 \\times \\frac{2}{5}\\Delta_{\\text{oct}}\\right) - \\left(2 \\times \\frac{3}{5}\\Delta_{\\text{oct}}\\right) = 0",
       "meaning": "the crystal field stabilization energy of a high-spin d5 complex, where the stabilization and destabilization cancel",
@@ -3042,7 +3042,7 @@
       "when": "for the same comparison, and for showing why a weak-field ligand gives five unpaired electrons"
     },
     {
-      "topic": "chemistry-5-g-002-reading-molecules-with-instruments",
+      "topic": "chemistry-5-G-002-reading-molecules-with-instruments",
       "symbol": "A = −log₁₀T = εcl",
       "latex": "A = -\\log_{10}T = \\varepsilon c l",
       "meaning": "the Beer-Lambert law: the absorbance of a solution from its transmittance, molar absorptivity, concentration and path length",
@@ -3050,7 +3050,7 @@
       "when": "for turning a spectrophotometer reading into a concentration, and for measuring a protein or a DNA sample"
     },
     {
-      "topic": "chemistry-5-g-002-reading-molecules-with-instruments",
+      "topic": "chemistry-5-G-002-reading-molecules-with-instruments",
       "symbol": "m/z = m/z",
       "latex": "\\frac{m}{z} = \\frac{m}{z}",
       "meaning": "the mass-to-charge ratio that a mass spectrometer reports for an ion",
@@ -3058,7 +3058,7 @@
       "when": "for reading a mass spectrum and for recovering the neutral mass from a multiply charged ion"
     },
     {
-      "topic": "chemistry-5-g-002-reading-molecules-with-instruments",
+      "topic": "chemistry-5-G-002-reading-molecules-with-instruments",
       "symbol": "δ = (ν − ν_ref)/ν_spectrometer × 10⁶",
       "latex": "\\delta = \\frac{\\nu - \\nu_{\\text{ref}}}{\\nu_{\\text{spectrometer}}} \\times 10^{6}",
       "meaning": "the chemical shift of an NMR signal, in parts per million relative to the reference",
@@ -3066,7 +3066,7 @@
       "when": "for reading an NMR spectrum and for comparing two protons in different chemical environments"
     },
     {
-      "topic": "chemistry-5-g-003-the-chemistry-of-the-environment",
+      "topic": "chemistry-5-G-003-the-chemistry-of-the-environment",
       "symbol": "[H₃O⁺] = 10⁻ᵖᴴ",
       "latex": "[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}",
       "meaning": "the hydronium concentration from the pH, which is how the acidity of rain is quantified",
@@ -3074,7 +3074,7 @@
       "when": "for acid rain, and for the excess acid that has to be neutralized before carbonate stone stops dissolving"
     },
     {
-      "topic": "chemistry-5-g-003-the-chemistry-of-the-environment",
+      "topic": "chemistry-5-G-003-the-chemistry-of-the-environment",
       "symbol": "CaCO₃ + H₂SO₄ → CaSO₄ + CO₂ + H₂O",
       "latex": "\\mathrm{CaCO_3(s) + H_2SO_4(aq) \\rightleftharpoons CaSO_4(s) + CO_2(g) + H_2O(l)}",
       "meaning": "the reaction by which acid rain attacks limestone and marble, producing gypsum that flakes off",
@@ -3082,7 +3082,7 @@
       "when": "for the damage acid rain does to stone, and for the scrubber that neutralizes stack gases with limestone"
     },
     {
-      "topic": "chemistry-5-h-001-polymers-chains-that-repeat",
+      "topic": "chemistry-5-H-001-polymers-chains-that-repeat",
       "symbol": "DP = Mₙ / M(repeat unit)",
       "latex": "\\mathrm{DP} = \\frac{M_n}{M_{\\text{repeat}}}",
       "meaning": "the degree of polymerization: the number of repeat units in one polymer chain",
@@ -3090,7 +3090,7 @@
       "when": "for converting a measured molar mass into a chain length"
     },
     {
-      "topic": "chemistry-5-h-001-polymers-chains-that-repeat",
+      "topic": "chemistry-5-H-001-polymers-chains-that-repeat",
       "symbol": "monomers → (polymer) + small molecule",
       "latex": "\\text{monomers} \\longrightarrow (\\text{polymer}) + \\text{small molecule}",
       "meaning": "the general form of a condensation polymerization, in which a small molecule is lost per repeat unit",
@@ -3098,7 +3098,7 @@
       "when": "for step-growth polymerizations such as PET and nylon, and for calculating the mass lost"
     },
     {
-      "topic": "chemistry-5-h-001-polymers-chains-that-repeat",
+      "topic": "chemistry-5-H-001-polymers-chains-that-repeat",
       "symbol": "dispersity = M_w / Mₙ",
       "latex": "\\mathrm{dispersity} = \\frac{M_w}{M_n}",
       "meaning": "the dispersity of a polymer: the ratio of the weight-average to the number-average molecular weight",
@@ -3106,7 +3106,7 @@
       "when": "for describing how narrow a polymer's molecular weight distribution is"
     },
     {
-      "topic": "chemistry-5-h-002-ceramics-glass-metals-and-alloys",
+      "topic": "chemistry-5-H-002-ceramics-glass-metals-and-alloys",
       "symbol": "n = m / M",
       "latex": "n = \\frac{m}{M}",
       "meaning": "the number of moles in a sample, from its mass and the molar mass",
@@ -3114,7 +3114,7 @@
       "when": "for a steel with a specified carbon content, and for any composition given by mass percentage"
     },
     {
-      "topic": "chemistry-5-h-002-ceramics-glass-metals-and-alloys",
+      "topic": "chemistry-5-H-002-ceramics-glass-metals-and-alloys",
       "symbol": "ΔL = α L ΔT",
       "latex": "\\Delta L = \\alpha L \\Delta T",
       "meaning": "the change in length of a material when its temperature changes, from its coefficient of thermal expansion",
@@ -3122,7 +3122,7 @@
       "when": "for thermal shock in glass, and for any expansion or contraction calculation on a component"
     },
     {
-      "topic": "chemistry-5-h-002-ceramics-glass-metals-and-alloys",
+      "topic": "chemistry-5-H-002-ceramics-glass-metals-and-alloys",
       "symbol": "CaCO₃ → CaO + CO₂",
       "latex": "\\mathrm{CaCO_3 \\rightarrow CaO + CO_2}",
       "meaning": "the calcination of limestone, which makes lime and releases the carbon dioxide bound in the stone",
@@ -3130,7 +3130,7 @@
       "when": "for the chemistry of cement and lime, and for the carbon dioxide that making them releases"
     },
     {
-      "topic": "chemistry-5-h-003-from-the-laboratory-to-the-plant",
+      "topic": "chemistry-5-H-003-from-the-laboratory-to-the-plant",
       "symbol": "2SO₂ + O₂ ⇌ 2SO₃",
       "latex": "\\mathrm{2\\,SO_2(g) + O_2(g) \\rightleftharpoons 2\\,SO_3(g)}",
       "meaning": "the oxidation of sulfur dioxide to sulfur trioxide in the contact process",
@@ -3138,7 +3138,7 @@
       "when": "for the plant design of the contact process and for the heat duty of its reactor"
     },
     {
-      "topic": "chemistry-5-h-003-from-the-laboratory-to-the-plant",
+      "topic": "chemistry-5-H-003-from-the-laboratory-to-the-plant",
       "symbol": "Q = n ΔH",
       "latex": "Q = n \\Delta H",
       "meaning": "the heat released or absorbed by a reaction in a reactor, from the amount reacted and the enthalpy change",
@@ -3146,7 +3146,7 @@
       "when": "for sizing the heat exchanger of an exothermic reactor"
     },
     {
-      "topic": "chemistry-5-h-003-from-the-laboratory-to-the-plant",
+      "topic": "chemistry-5-H-003-from-the-laboratory-to-the-plant",
       "symbol": "Q̇ = ṁ cₚ ΔT",
       "latex": "\\dot{Q} = \\dot{m} c_p \\Delta T",
       "meaning": "the heat moved by a flowing fluid, from its mass flow rate, its specific heat capacity and its temperature change",
@@ -3154,7 +3154,7 @@
       "when": "for the coolant flow rate a reactor needs, and for any heat exchanger balance"
     },
     {
-      "topic": "chemistry-2-g-001-carbon-and-its-four-bonds",
+      "topic": "chemistry-2-G-001-carbon-and-its-four-bonds",
       "symbol": "CₙH₂ₙ₊₂",
       "latex": "C_nH_{2n+2}",
       "meaning": "the general formula of the saturated acyclic hydrocarbons",
@@ -3162,7 +3162,7 @@
       "when": "for writing the formula of any alkane, from the number of carbons"
     },
     {
-      "topic": "chemistry-2-g-001-carbon-and-its-four-bonds",
+      "topic": "chemistry-2-G-001-carbon-and-its-four-bonds",
       "symbol": "DBE = (2C + 2 - H)/2",
       "latex": "\\text{DBE} = \\frac{2C + 2 - H}{2}",
       "meaning": "the degrees of unsaturation: how many rings and pi bonds a formula allows",
@@ -3170,7 +3170,7 @@
       "when": "for reading a molecular formula and deciding how many double bonds or rings it can contain"
     },
     {
-      "topic": "chemistry-2-g-002-alkanes-alkenes-and-alkynes",
+      "topic": "chemistry-2-G-002-alkanes-alkenes-and-alkynes",
       "symbol": "ΔH = ΣE(broken) − ΣE(formed)",
       "latex": "\\Delta H = \\sum E_{\\text{broken}} - \\sum E_{\\text{formed}}",
       "meaning": "the enthalpy change of a reaction, calculated from the bond energies",
@@ -3178,7 +3178,7 @@
       "when": "for the heat released or absorbed by a reaction involving a change in the bonds"
     },
     {
-      "topic": "chemistry-2-g-003-functional-groups-and-giant-molecules",
+      "topic": "chemistry-2-G-003-functional-groups-and-giant-molecules",
       "symbol": "M = Σ nᵢMᵢ",
       "latex": "M = \\sum_i n_i M_i",
       "meaning": "the molar mass of a compound, from the counts of its atoms and their atomic masses",
@@ -3186,7 +3186,7 @@
       "when": "for every molar mass calculation on an organic compound"
     },
     {
-      "topic": "chemistry-4-f-003-stereoisomerism-and-the-reactions-of-acids-and-esters",
+      "topic": "chemistry-4-F-003-stereoisomerism-and-the-reactions-of-acids-and-esters",
       "symbol": "ee = [α]obs/[α]pure × 100%",
       "latex": "ee = \\frac{[\\alpha]_{\\text{obs}}}{[\\alpha]_{\\text{pure}}} \\times 100\\%",
       "meaning": "the enantiomeric excess: how much more of one enantiomer than the other a sample holds",
@@ -5960,6 +5960,38 @@
       "meaning": "the number of organ donors per million people in a country, which is how donation rates are compared",
       "units": "donors per million people",
       "when": "when comparing the donation rate of two countries"
+    },
+    {
+      "topic": "chemistry-5-J-002-mendeleev-arrhenius-and-the-braggs",
+      "symbol": "V_m = M / ρ",
+      "latex": "V_m = \\frac{M}{\\rho}",
+      "meaning": "the molar volume of an element, its molar mass divided by its density, and the quantity that varies most smoothly across a period",
+      "units": "cm³/mol",
+      "when": "when interpolating a missing element between two neighbours in the periodic table"
+    },
+    {
+      "topic": "chemistry-5-J-002-mendeleev-arrhenius-and-the-braggs",
+      "symbol": "nλ = 2d sin θ",
+      "latex": "n\\lambda = 2d\\sin\\theta",
+      "meaning": "Bragg's law: the condition for constructive interference of X-rays reflected from the planes of atoms in a crystal",
+      "units": "nm, pm, degrees",
+      "when": "when finding the spacing between the planes of atoms from a measured diffraction angle"
+    },
+    {
+      "topic": "chemistry-5-J-003-the-environmental-question-nitrogen-and-pollution",
+      "symbol": "w(N) = 14.007 / 17.031",
+      "latex": "w_{N} = \\frac{14.007}{17.031} = 0.822",
+      "meaning": "the fraction of the mass of ammonia that is nitrogen",
+      "units": "dimensionless",
+      "when": "when converting a mass of ammonia into the mass of nitrogen it carries"
+    },
+    {
+      "topic": "chemistry-5-J-003-the-environmental-question-nitrogen-and-pollution",
+      "symbol": "[H⁺] = 10^(−pH)",
+      "latex": "[\\text{H}^+] = 10^{-\\text{pH}}",
+      "meaning": "the hydrogen ion concentration of a solution from its pH",
+      "units": "mol/L",
+      "when": "when comparing the acidity of two solutions, such as two kinds of rain"
     }
   ]
 }
