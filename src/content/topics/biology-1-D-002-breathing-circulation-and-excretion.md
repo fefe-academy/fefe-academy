@@ -107,8 +107,6 @@ And that number is the point of the whole design, and it is also why the kidneys
 
 **A: what is the tidal volume and how much of it reaches the alveoli?** The tidal volume is about 500 mL, and about 350 mL of that reaches the alveoli, because roughly 150 mL fills the dead space of the conducting airways.
 
-**A: a person's heart rate is 60 beats a minute and their stroke volume is 80 mL. What is their cardiac output?** 4,800 mL a minute, which is 4.8 liters a minute.
-
 **A: how much blood does the heart pump in one hour at a resting output of 5 liters a minute?** 300 liters an hour.
 
 **A: why is the small volume of air left in the alveoli useful?** It buffers the composition of the alveolar air, so the oxygen and carbon dioxide levels there stay nearly constant from breath to breath.

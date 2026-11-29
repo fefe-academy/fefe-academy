@@ -200,14 +200,11 @@ that is worth writing out once:
 
 **A: why can the rate law not be deduced from the balanced equation?** Because the overall equation is a sum of elementary steps, and only for a single-step reaction does the rate law follow the stoichiometry.
 
-**A: the rate goes up eightfold when [A] doubles. What is the order in
-A?** 3, because $2^3 = 8$.
+**A: the rate goes up eightfold when [A] doubles. What is the order in A?** 3, because $2^3 = 8$.
 
-**A: in the phosgene example, what is the overall order of the
-reaction?** 2 + 0.5 = 2.5, and the units of k are dm⁴·⁵ mol⁻¹·⁵ s⁻¹.
+**A: in the phosgene example, what is the overall order of the reaction?** 2 + 0.5 = 2.5, and the units of k are dm⁴·⁵ mol⁻¹·⁵ s⁻¹.
 
-**A: a reaction is first order with a rate constant of 2.50×10⁻⁴ s⁻¹.
-What is its half-life?** 0.693/2.50×10⁻⁴ = 2772 s, which is 46.2 minutes.
+**A: a second-order reaction has a rate constant of $0.25\ \text{dm}^3\ \text{mol}^{-1}\ \text{s}^{-1}$ and starts at $0.10\ \text{mol dm}^{-3}$. What is its half-life, and what is different about it?** $t_{1/2} = 1/(k[A]_0) = 1/(0.25 \times 0.10) = 40$ s. And what is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all.
 
 **A: why is the half-life of a first-order reaction independent of the starting concentration while a zero-order reaction's is not?** For a zero-order reaction the rate is constant, so the time to consume half of a large amount is longer than of a small one.
 

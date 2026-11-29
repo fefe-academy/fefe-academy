@@ -105,8 +105,6 @@ And a coral reef has low resistance to a bleaching event, because it changes col
 
 **A: why does energy flow one way through an ecosystem?** Because every organism uses most of the energy it takes in for its own life processes, and the rest is released as heat, and heat radiates out of the system and does not return.
 
-**A: a grassland captures 20,000 kJ per m² per year. How much reaches the third trophic level?** 200 kJ, because the grasshopper takes 2,000 and the frog takes 200.
-
 **A: what would happen if the decomposers disappeared from an ecosystem?** The nutrients in dead material would be locked up and never returned to the soil, and the system would slowly run out of nitrogen and phosphorus.
 
 **A: how is nitrogen fixation different from photosynthesis?** Photosynthesis captures energy from sunlight to build sugars, while nitrogen fixation converts atmospheric nitrogen gas into a form that plants can use.

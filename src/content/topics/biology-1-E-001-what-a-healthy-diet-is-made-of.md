@@ -117,8 +117,6 @@ And **iodine** is needed to make thyroid hormones, and a shortage causes goiter,
 
 ## Your turn
 
-**A: what is the difference between a calorie and a Calorie?** A lowercase calorie is too small to be useful for food, and a capital-C Calorie, which is what a kilocalorie means, is the unit on food labels, and it is 4,184 joules.
-
 **A: a cereal gives 450 kJ per serving and you eat two servings. What percent of an 8,400 kJ day is that?** About 10.7 percent.
 
 **A: why are essential amino acids called essential?** Because the body cannot make them itself and they have to come from the diet.

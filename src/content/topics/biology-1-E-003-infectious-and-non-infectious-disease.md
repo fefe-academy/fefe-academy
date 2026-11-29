@@ -105,8 +105,6 @@ And **nutritional diseases** include the deficiencies, and scurvy and rickets an
 
 **A: why do antibiotics not work against a cold?** Because the common cold is caused by a virus, and antibiotics act on bacterial structures such as the cell wall that viruses do not have.
 
-**A: a disease has an R0 of 4. What is the herd immunity threshold?** $1 - 1/4 = 0.75$, so 75 percent of the population needs to be immune.
-
 **A: why is measles so much harder to control than influenza?** Because its R0 is around 12 to 18 against about 2 for influenza, so the vaccination coverage needed is far higher.
 
 **A: a vector-borne disease is spreading. Why does vaccinating the people not work?** Because the vector, a mosquito or tick, is what carries the pathogen between hosts, and the reservoir and the vector both need controlling.

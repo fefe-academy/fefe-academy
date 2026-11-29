@@ -98,8 +98,6 @@ And behind all of these tools sit the collections. And the great museums hold te
 
 **A: a key has seven pairs of choices. How many species can it distinguish?** $2^7 = 128$.
 
-**A: you need a key for 200 species. How many pairs of choices does it need at minimum?** Since $2^7 = 128$ and $2^8 = 256$, you need eight pairs.
-
 **A: why is a key built on leaf shape better than one built on flower color?** Leaf shape is usually visible for most of the year and does not fade, while flowers are seasonal and colors change.
 
 **A: how do you know a *Homo sapiens* and a *Homo neanderthalensis* are in the same genus?** Because they share the genus name *Homo*, which is the first part of the binomial.

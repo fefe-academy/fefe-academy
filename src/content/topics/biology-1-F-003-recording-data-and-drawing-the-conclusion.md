@@ -126,8 +126,6 @@ And that is longer and it is weaker and it is true, and it is also far more usef
 
 **A: what goes on the vertical axis of a graph?** The dependent variable, the one you measured as the outcome.
 
-**A: your hypothesis said the fertilizer would add 3 cm and you measured a difference of 0.4 cm with a range of 2 cm in each group. What is the honest conclusion?** That the experiment was inconclusive, because the difference is smaller than the variation within the groups, and a larger sample or a more sensitive measurement would be needed.
-
 **A: what is the difference between a bar chart and a scatter plot?** A bar chart compares categories, and a scatter plot shows the relationship between two measured variables, one point per subject.
 
 ## What to take away

@@ -115,8 +115,6 @@ And the mechanism of a heart attack is a blockage. And an atherosclerotic plaque
 
 **A: why is the pulmonary artery the only artery that carries deoxygenated blood?** Because it leaves the right ventricle and goes to the lungs, while every other artery carries blood away from the left side of the heart to the body.
 
-**A: how long would it take for your blood volume to circulate once at a resting output of 5 liters a minute?** Five liters divided by 5 liters a minute is about one minute, and that is the time for one complete circuit of the whole body.
-
 **A: why does a heart attack happen at a time of low exertion rather than high?** The plaque rupture is what triggers it, not the exertion, and exertion raises the heart rate and the pulse pressure, which can dislodge a fragile plaque.
 
 **A: what is the Windkessel effect?** The elastic recoil of the aorta, which converts the sharp systolic pulse into a smoother continuous flow through the arteries.

@@ -89,8 +89,6 @@ And **pre-registration** means committing to your hypotheses and your analysis p
 
 **A: why are rare-disease screening tests hard to interpret?** Because the base rate is so low, so the false positives from the healthy majority outnumber the true positives by a large factor.
 
-**A: what is a registration report?** A paper describing a study designed in advance to fail, published so that the result is informative either way, and it is a direct response to the replication crisis.
-
 **A: who does most of the labor in a research project?** The technicians, research assistants, PhD students and postdocs, whose names rarely appear on the published paper.
 
 ## What to take away

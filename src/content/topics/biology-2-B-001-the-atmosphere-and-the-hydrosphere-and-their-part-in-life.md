@@ -129,8 +129,6 @@ And that is about one ten-trillionth of the Earth's water. And so water is not a
 
 **A: how many tonnes of carbon dioxide are in the atmosphere?** About 3.3 trillion tonnes, using a total atmospheric mass of $5.15\times 10^{18}$ kg and 420 ppm.
 
-**A: a coastline loses 2 meters of beach each year. Why does that matter for the atmosphere?** Because beach sand is made of silicate rock, and weathering of that rock draws carbon dioxide out of the atmosphere, so removing it slows one of the natural ways carbon is removed.
-
 ## What to take away
 
 The atmosphere is 78 percent nitrogen and 21 percent oxygen, and both are products of life rather than accidents of chemistry. And about 3.3 trillion tonnes of carbon dioxide sit in it, roughly 50 percent more than before industrialization. And the hydrosphere holds 1.386 billion cubic kilometers of water, but only 0.0075 percent of that is fresh water in rivers and lakes. And the water cycle is driven by the sun and powered by evaporation and transpiration, which is why forests affect local rainfall.

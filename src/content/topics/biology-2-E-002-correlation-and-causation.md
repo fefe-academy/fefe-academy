@@ -114,8 +114,6 @@ And this is why the same test behaves differently in a high-risk group and a low
 
 **A: why is $r^2$ better to quote than $r$?** Because it is on a scale from 0 to 1 and it directly gives the fraction of the variation in one variable that the linear relationship accounts for.
 
-**A: what is the one thing a correlation must have before causation can even be considered?** Time order, with the cause coming before the effect.
-
 ## What to take away
 
 A correlation of $r$ measures how tightly two variables vary together linearly, and $r^2$ gives the fraction of the variation that the linear relationship accounts for. And a correlation can be produced by a confounder, by reversed causation, or by coincidence, and the base rate problem shows that even a very accurate test can tell you almost nothing when the condition is rare. And the checks are time order, dose-response, consistency and plausibility, and the only design that settles it is the randomized controlled trial.

@@ -119,8 +119,6 @@ And that is acidemia, and the pattern of a **low bicarbonate with a low carbon d
 
 **A: where does glycolysis happen, and does it need oxygen?** In the cytoplasm, and no, it does not, which is why it works in anaerobic organisms and in the human muscle during a sprint.
 
-**A: how much ATP does one glucose yield without oxygen?** 2 ATP, from glycolysis alone, against about 30 with oxygen.
-
 **A: a NADH yields 2.5 ATP and an FADH2 yields 1.5. Why the difference?** Because FADH2 donates its electrons further along the chain, past the first proton pump, so its electrons drive fewer protons across the membrane and make less ATP.
 
 **A: what is the maximum oxygen the blood can carry?** About 20 mL per 100 mL of blood, from 15 g/dL of hemoglobin at 1.34 mL O2 per gram.

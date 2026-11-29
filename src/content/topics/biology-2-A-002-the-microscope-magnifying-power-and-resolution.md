@@ -137,8 +137,6 @@ And **electron microscopy** has been pushed further with aberration-corrected le
 
 **A: a virus is 80 nm across. Can a light microscope resolve it?** No. The best light microscope resolves about 240 nm, so an 80 nm virus is below the limit.
 
-**A: how much better is a 100 kV electron microscope than a light microscope?** Its wavelength is about 140,000 times shorter, so its resolution is of the order of a couple of picometers against about 240 nanometers.
-
 ## What to take away
 
 Magnification enlarges the image and resolution decides whether the image contains information, and only the second one matters. And the Abbe limit of $0.61\lambda/NA$ caps a light microscope at about 240 nanometers, which is why ribosomes and viruses need something else. And the electron microscope changes the wavelength rather than the lens, and at 100 kV it resolves individual atoms. And the techniques that go further still work by breaking the assumptions behind the limit rather than the limit itself.

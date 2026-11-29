@@ -95,8 +95,6 @@ And the point of that arithmetic is that **a slow decline is not a slow problem*
 
 **A: a population of 60 individuals is growing more slowly than a population of 300 in the same area. What is happening?** The Allee effect is operating, because at low density individuals struggle to find mates and inbreeding becomes more likely.
 
-**A: a population of 1,000 falls by 8 percent a year. What size is it in 10 years?** $1000 \times (0.92)^{10} \approx 1000 \times 0.43 = 434$.
-
 **A: why can removing a predator make an ecosystem worse?** Because the prey population then grows unchecked and may overgraze its own food supply, as happened to kelp forests when sea otters were hunted out.
 
 ## What to take away

@@ -89,6 +89,13 @@ for (const file of files) {
       fail(`${file}: "${fm.video}" is not a YouTube video id`);
   }
 
+  // Every lesson asks the reader the same number of questions, so that
+  // a learner who does five on one page knows what to expect on the next.
+  const body = raw.replace(/^---[\s\S]*?---\n/, "");
+  const questions = (body.match(/^\*\*A: /gm) || []).length;
+  if (questions !== 5)
+    fail(`${file}: it has ${questions} questions; every lesson asks exactly five`);
+
   // The printable exercise sheet must actually exist, or the link on
   // the topic page is a dead end.
   if (fm.exerciseSheet) {

@@ -102,8 +102,6 @@ And the mechanism matters. And bacteria acquire resistance by **mutation**, and 
 
 **A: a disease has an R0 of 6. What is the herd immunity threshold?** $1 - 1/6 = 0.833$, so about 83 percent.
 
-**A: why does the population need more than 93 percent vaccination coverage for measles?** Because no vaccine is 100 percent effective, and the coverage needed is the threshold divided by the effectiveness, which for a 90 percent effective vaccine is over 100 percent.
-
 **A: why is a skin graft from a person's own leg not rejected?** Because it is an autograft, and the tissue carries the same identity markers, so the immune system recognizes it as self.
 
 **A: what is the difference between hyperacute and acute cellular rejection?** Hyperacute happens within minutes and is driven by pre-existing antibodies against blood group antigens, and acute cellular rejection happens over days to months and is driven by T cells reacting to the donor's HLA.

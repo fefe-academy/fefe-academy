@@ -87,8 +87,6 @@ And they make **renin**, which starts the renin-angiotensin-aldosterone system t
 
 **A: what is the daily volume of filtrate, and how many times is the blood filtered?** 180 liters a day, against about 5 liters of blood, so roughly 36 times.
 
-**A: a person produces 2 liters of urine a day. What fraction of the filtrate is reabsorbed?** $(180 - 2)/180 = 0.989$, so about 98.9 percent.
-
 **A: why does glucose appear in the urine of a person with diabetes?** Because the glucose concentration exceeds what the tubule transporters can reabsorb, so the excess stays in the filtrate and passes out.
 
 **A: what is the difference between excretion and egestion?** Excretion is removing metabolic waste from the blood, and egestion is removing undigested material from the gut.

@@ -111,8 +111,6 @@ And this is also why printers use large type for people with impaired vision, an
 
 **A: what is the difference between a neuron and a hormone?** A neuron carries an electrical impulse along a specific fiber, and a hormone is a chemical carried in the blood to whatever cells have receptors for it.
 
-**A: a myelinated axon is 10 micrometers in diameter. Roughly how fast does it conduct?** About 60 meters per second, using the rule of thumb of 5 to 6 times the diameter.
-
 **A: why do you not taste sweetness only at the tip of your tongue?** Because taste receptors of all five types are distributed over the whole tongue, and the tongue map is a myth.
 
 **A: what is transduction?** The conversion of a physical stimulus such as light, sound or pressure into an electrical signal that the nervous system can carry.

@@ -107,8 +107,6 @@ And the summary is worth keeping.
 
 **A: what happens to an animal cell placed in pure water, and why?** Water enters by osmosis and the cell swells and may burst, because it has a flexible membrane and no rigid wall to resist the pressure.
 
-**A: a plant cell's central vacuole occupies 85 percent of its volume. What percentage of the cell is cytoplasm?** 15 percent.
-
 **A: why do plants store starch while animals store glycogen?** Both are alpha-glucose polymers, but plants make branched starch and animals make glycogen, and the difference in branching and structure changes how quickly they can be broken down, and in any case humans cannot digest starch at all.
 
 **A: what is the advantage of a chloroplast having internal thylakoid membranes?** The folds multiply the surface area available for the electron transport chain and for ATP synthase, so a single chloroplast can carry out far more light reactions than a flat membrane of the same area would allow.

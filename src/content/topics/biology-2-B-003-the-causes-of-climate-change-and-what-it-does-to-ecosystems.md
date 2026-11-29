@@ -97,8 +97,6 @@ And **the Paris Agreement**, agreed in 2015, commits nations to keep warming wel
 
 **A: why does the ice-albedo feedback amplify warming?** Ice reflects most incoming sunlight while dark water absorbs most of it, so melting exposes more dark surface, which absorbs more heat, which melts more ice.
 
-**A: a country emits 2 gigatonnes of carbon dioxide a year. How many years does it take to use a 500 gigatonne budget at that rate?** 250 years, and at the current global rate of roughly 40 gigatonnes a year the whole budget lasts about 12 years.
-
 **A: what is the difference between a positive and a negative feedback in the climate system?** A positive feedback amplifies the initial change, like ice-albedo or water vapor, and a negative feedback damps it, like the carbon sink drawing down carbon dioxide.
 
 ## What to take away

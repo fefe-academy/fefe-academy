@@ -109,25 +109,15 @@ That is the whole reason the ratios are what they are.
 
 ## Your turn
 
-**A: how many atoms in 3H₂O?** Six hydrogen and three oxygen. Three
-molecules, each with two hydrogens.
+**A: how many atoms in 3H₂O?** Six hydrogen and three oxygen. Three molecules, each with two hydrogens.
 
-**A: how many atoms in 3(H₂O)₂?** Twelve hydrogen and six oxygen. The
-brackets group the whole thing, and the 2 multiplies everything inside.
+**A: the empirical formula of C₂H₄O₂?** CH₂O. Divide by the greatest common factor of 2.
 
-**A: the empirical formula of C₂H₄O₂?** CH₂O. Divide by the greatest
-common factor of 2.
+**A: why is the formula of sodium chloride NaCl and not Na₂Cl₂?** Because the formula gives the simplest ratio, and 1:1 is already the simplest.
 
-**A: why is the formula of sodium chloride NaCl and not Na₂Cl₂?** Because
-the formula gives the simplest ratio, and 1:1 is already the simplest.
+**A: why does aluminum oxide need the 2?** Al³⁺ and O²⁻. For the charges to cancel, you need two aluminum ions for every three oxide ions. So the formula is Al₂O₃.
 
-**A: why does aluminum oxide need the 2?** Al³⁺ and O²⁻. For the
-charges to cancel, you need two aluminum ions for every three oxide
-ions. So the formula is Al₂O₃.
-
-**A: why can an ionic compound not have a coefficient in its formula?**
-Because it has no molecules. The formula describes the lattice ratio, not
-a molecule count.
+**A: why can an ionic compound not have a coefficient in its formula?** Because it has no molecules. The formula describes the lattice ratio, not a molecule count.
 
 ## What to take away
 

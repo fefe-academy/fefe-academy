@@ -103,8 +103,6 @@ And the practical problem is that the services are free. And nobody pays for the
 
 **A: grass → grasshopper → frog → snake. Which organism is the secondary consumer?** The frog, because it eats the grasshopper, which is the primary consumer.
 
-**A: if a food chain has 10,000 kJ at the producer level, how much is at the third trophic level?** 100 kJ, because 10,000 becomes 1,000 and then 100.
-
 **A: why is the biomass pyramid sometimes inverted in the ocean?** Because phytoplankton have a low standing biomass despite a high turnover, since they are grazed as fast as they grow.
 
 **A: what is a keystone species?** A species whose influence on the ecosystem is disproportionately large relative to its abundance, such as the sea otter.

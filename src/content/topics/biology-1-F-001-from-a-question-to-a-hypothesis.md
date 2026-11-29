@@ -111,8 +111,6 @@ And a good experiment improves the estimate, and a good report says so.
 
 **A: why is the "because" clause the most valuable part of a hypothesis?** Because it links the prediction to a mechanism, and a mechanism makes the result transferable to conditions you did not test.
 
-**A: what makes a prediction stronger?** Giving a number and a direction rather than just saying something will change.
-
 ## What to take away
 
 Science starts from an observation you can measure, and a good question is one you could answer with an experiment you can design. And a hypothesis is a falsifiable proposed explanation with an if, a then and a because, and the because is what makes it transferable. And the null hypothesis gives the experiment a way to fail, and failing to reject it is not the same as proving it true.

@@ -89,8 +89,6 @@ And **body weight** is the one that gets the most attention and the least unders
 
 **A: why does the body mass index misclassify athletes?** Because it counts muscle mass as if it were fat, and muscle is denser, so a fit athlete with a high BMI is often carrying very little body fat.
 
-**A: how long does it take to lose 3 kg of fat at a daily deficit of 500 kJ?** Three times 7,700 is 23,100 kJ, and divided by 500 that is about 46 days.
-
 **A: why does soap remove germs from your hands?** Because soap molecules surround the fat membrane that many germs have and lift it off, and the friction of scrubbing helps too.
 
 **A: what is the recommended weekly amount of moderate exercise?** 150 minutes, which is about 30 minutes on five days.

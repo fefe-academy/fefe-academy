@@ -5992,6 +5992,14 @@
       "meaning": "the hydrogen ion concentration of a solution from its pH",
       "units": "mol/L",
       "when": "when comparing the acidity of two solutions, such as two kinds of rain"
+    },
+    {
+      "topic": "physics-1-I-070-reversible-and-irreversible-changes",
+      "symbol": "Q = mcΔT",
+      "latex": "Q = mc\\Delta T",
+      "meaning": "the heat needed to change the temperature of a mass of material by a given amount",
+      "units": "J",
+      "when": "when working out how much energy it takes to change a material's temperature, and so whether that energy can be given back"
     }
   ]
 }

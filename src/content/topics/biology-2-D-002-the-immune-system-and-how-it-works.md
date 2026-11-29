@@ -91,8 +91,6 @@ And **immunodeficiency** is when the system is not enough. And in HIV the virus 
 
 **A: how many different B cell specificities can the V(D)J system generate?** At least 10^11, from the combinatorial choice of segments plus junctional diversity, and that is enough to cover any pathogen that exists or will exist.
 
-**A: a naive B cell expands to 100,000 plasma cells. How many antibodies per second does that produce?** $100{,}000 \times 2{,}000 = 2\times 10^8$, about 200 million per second.
-
 **A: why does the secondary immune response produce mainly IgG rather than IgM?** Because the first response generated memory B cells, and on re-exposure those memory cells respond faster and have class-switched to IgG.
 
 **A: why does HIV cause death by infection rather than by the virus itself?** Because it destroys helper T cells, and without them the adaptive response cannot coordinate, so opportunistic infections get through.

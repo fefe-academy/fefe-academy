@@ -123,8 +123,6 @@ And the honest sentence sounds like this. And "Adding fertilizer increased mean 
 
 **A: heights in the control group are 14, 16, 15, 13, 17. What is the mean?** $75 / 5 = 15.0$ centimeters.
 
-**A: a study wants to detect a difference of 1 cm with a standard deviation of 2 cm. Using the rule of thumb, how many subjects per group?** $n = (2 \times 2 / 1)^2 = 16$ per group.
-
 **A: why should the person measuring plant height not know which plant was fertilized?** Because knowing changes how carefully and accurately they measure, and that bias would show up in the results as if it were a treatment effect.
 
 ## What to take away

@@ -105,8 +105,6 @@ And the whole thing is dynamic. And these fibers are constantly built and taken 
 
 **A: why does a red blood cell have no mitochondria?** Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin.
 
-**A: a cell has 2,000 mitochondria. If each mitochondrion makes 100 ATP per second, how much does the cell make per second?** 200,000 ATP per second.
-
 **A: what is the evidence that mitochondria descend from bacteria?** They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.
 
 **A: why are lysosomes kept at a low pH?** So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.

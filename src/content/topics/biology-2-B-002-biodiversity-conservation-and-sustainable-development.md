@@ -135,8 +135,6 @@ And so the carbon alone is worth **12 million dollars a year**, which is 80 time
 
 **A: a community has 5 species with 20 individuals each. What is Simpson's D?** The numerator is $5 \times 20 \times 19 = 1900$, the denominator is $100 \times 99 = 9900$, and $D = 0.192$.
 
-**A: why is a forest with 20 species in equal proportions more robust than one with 20 species where 19 have a single individual?** Because the rare species in the second forest can be lost by a single accident, and because the index of evenness captures the difference that a species count hides.
-
 **A: what defines a biodiversity hotspot?** A region with at least 1,500 endemic vascular plant species that has lost at least 70 percent of its original vegetation, and there are 36 of them.
 
 **A: the target is to protect 30 percent of the world's land by 2030. About what percent is protected now?** About 17 percent, so the gap is more than a doubling.

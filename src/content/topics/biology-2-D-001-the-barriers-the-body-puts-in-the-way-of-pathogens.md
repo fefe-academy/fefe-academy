@@ -63,8 +63,6 @@ And the failures are instructive. And a **catheter** bypasses the urinary flush 
 
 **A: why is a cut that reaches the living layer of the skin more dangerous than a graze?** A graze only removes dead cells, and a deep cut exposes living tissue and blood vessels, and it also lets resident skin bacteria into the interior.
 
-**A: how long does it take for the mucociliary escalator to clear the trachea?** About 12 minutes, at roughly 1 centimeter per minute over a 12 centimeter trachea.
-
 **A: what does lysozyme do?** It is an enzyme that breaks the peptidoglycan cell wall of bacteria, and it is found in tears, saliva and mucus.
 
 **A: why does a broad-spectrum antibiotic sometimes cause an overgrowth of *C. difficile*?** Because it kills the resident gut bacteria that were competing with it for space and nutrients.

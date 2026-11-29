@@ -90,15 +90,13 @@ And **randomize the order** as well as the assignment, and if you measure all th
 
 **A: you are testing whether a new fertilizer increases plant growth. Name one independent variable, one dependent variable and three controlled variables.** Independent: the fertilizer. Dependent: mean plant height after four weeks. Controlled: the plant species and age, the soil volume, and the watering schedule.
 
-**A: why do you need a negative control as well as a control group?** The negative control tells you whether any effect comes from the active ingredient rather than from the procedure, and without it you cannot rule out the procedure as the cause.
+**A: why does the order in which you run the trials matter?** Because if every trial of one treatment comes first and every trial of the other comes afterwards, then anything that drifts over the session, like the light or the temperature, is tangled up with the treatment, and the two can no longer be told apart. And randomising the order is what breaks that link.
 
 **A: what is a confound?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for the result that you failed to eliminate.
 
-**A: heights in the control group are 14, 16, 15, 13, 17 cm. What is the mean?** $75 / 5 = 15.0$ cm.
+**A: why is measuring the same plant twice not the same as repeating the experiment on a different plant?** Because the first measures the instrument and the second measures the plant, and it is the second that tells you whether the result will hold for the other plants.
 
 **A: a study wants to detect a difference of 1 cm with a standard deviation of 2 cm. How many subjects per group?** $n = (2 \times 2 / 1)^2 = 16$ per group.
-
-**A: why should the person measuring plant height not know which plant was fertilized?** Because knowing changes how carefully and accurately they measure, and that bias would show up in the results as if it were a treatment effect.
 
 ## What to take away
 

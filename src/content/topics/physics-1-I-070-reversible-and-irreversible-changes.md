@@ -1,5 +1,5 @@
 ---
-title: "Reversible and Irreversible Changes"
+title: "Reversible and Irreversible Physical Changes"
 level: 1
 subject: physics
 unit: "I"
@@ -7,146 +7,80 @@ order: 70
 status: "available"
 video: null
 duration: null
-cover: "Why some reactions run both ways at once, and what Le Chatelier's principle tells you about it."
+cover: "Some changes you can undo and some you cannot, and the difference is usually about where the material can go rather than about the material itself."
 ---
-Drop a piece of limestone into hydrochloric acid and it fizzes, and the
-fizzing stops. One direction.
+Drop an ice cube in a warm room. It melts, and the water spreads across the table and evaporates. You cannot get the ice cube back.
 
-Now put a sealed container of a gas over calcium chloride, and calcium
-chloride is formed — and if you leave it long enough, some of the water
-reacts back with the calcium chloride to make hydrochloric acid again.
+But put the same water in a freezer and it freezes again, and the substance is identical. Both are physical changes, and one of them went backwards while the other did not. That difference is worth understanding, because it decides whether a process is any use.
 
-Both directions, at once. That is what this lesson is about.
+## The test: can you get it back?
 
-## The distinction, carefully
+**A physical change is reversible when you can return the substance to its starting state using physical means alone.** The means are the important part. If undoing the change needs a new chemical reaction, then what you are undoing is not the same change.
 
-**A reversible reaction is one in which the conversion of reactants to
-products and the conversion of products to reactants occur
-simultaneously.**
+So a magnetised needle is reversible. Stroking it back the other way with the same magnet takes the magnetisation away, and the needle is a needle again.
 
-And a caution, because this is a term with two meanings: **this is
-distinct from a reversible process in thermodynamics**, where
-"reversible" means an idealised process that can be run backwards with no
-loss.
+And a steel needle is also reversible in a different way, because heat takes the magnetisation out of it. Iron loses its magnetism above about 770 °C, and when it cools below that it is unmagnetised again. Nothing about the iron changed; only its temperature did.
 
-In chemistry, "reversible" is about whether the products can react back.
+## Why some physical changes will not reverse
 
-And note carefully: **until 1803, chemical reactions were thought to
-always proceed in one direction.** Claude Louis Berthollet changed that,
-after observing the formation of sodium carbonate crystals at the edge of
-a salt lake in Egypt.
+**The usual reason is that something leaves.** A change that is going to reverse needs both of its states present at the same time, so if one of them escapes, there is nothing to go back to.
 
-**He reasoned that the excess of salt in the lake helped push the
-"reverse" reaction towards the formation of sodium carbonate.** He was
-right, and it is the first real insight into chemical equilibrium.
+Water is the clearest case. Freeze it and you get ice, and the ice and the liquid water can be there together, and that is why you can melt ice and refreeze it. But let the water evaporate and the molecules are spread through the air, and getting them back means collecting them from a volume of air, which is a different problem entirely.
 
-## The law of mass action
+Carbon dioxide is the interesting one. Dry ice does not melt at ordinary atmospheric pressure; it goes straight from solid to gas, which is called sublimation. That looks irreversible, and in an open room it is. But put carbon dioxide under enough pressure and it can be made liquid again. So the change of state is reversible in principle, and what defeated it was the pressure, not the chemistry.
 
-And in 1864, **Peter Waage and Cato Maximilian Guldberg** formulated
-their **law of mass action**, which quantified Berthollet's observation.
+## The everyday cases
 
-**The concentrations of reactants and products in an equilibrium mixture
-are determined by the analytical concentrations of the reagents and the
-equilibrium constant, K.**
+**Some physical changes are trivially reversible.** Salt dissolved in water comes back when the water evaporates, and the salt is still salt.
 
-And the magnitude of that constant depends on the free energy change for
-the reaction. **When the free energy change is large — more than about
-30 kJ per mole — the equilibrium constant is large, and the
-concentrations of the reactants at equilibrium are very small.**
+**Some are reversible but only with effort.** Mixing two powders is a physical change, and in principle you could pick them apart again, and in practice you cannot, because once the grains are mixed they are mixed. The material has not changed; it has only been rearranged, and rearranging it back is simply very hard.
 
-Which means: **such a reaction is sometimes considered to be an
-irreversible reaction, although small amounts of the reactants are still
-expected to be present in the reacting system.**
+**And some are not reversible at all.** A cake cannot be unbaked. The flour, the sugar and the eggs have been broken down and built into a new structure, and no amount of cooling or heating gives you the original mixture. That is a chemical change, and it is the reason a cake is not an example of a reversible physical change even though it is baked in an oven.
 
-That is the subtlety. "Irreversible" in practice almost always means
-"the reverse reaction is negligible", not "the reverse reaction is
-literally impossible".
+And a spring that you stretch past its limit stays stretched. Below the limit it is elastic and returns to where it started, and above it the metal has been pushed past what it can undo, and that is a permanent change in shape.
 
-## The genuinely irreversible ones
+## A worked calculation: why water's heat capacity matters
 
-And a truly irreversible reaction is usually achieved **when one of the
-products exits the reacting system.**
+**Water is unusually hard to heat and unusually hard to cool, and the number that says so is its specific heat capacity: 4186 joules per kilogram per kelvin.** And the reason it matters is that a body is mostly water.
 
-That is the trick. If a product is removed, the reverse reaction cannot
-happen, because the product is not there to react.
+And here is the arithmetic for a person of 70 kg. The energy needed to raise their body temperature by one kelvin is
 
-**A gas escapes.** Carbon dioxide bubbling out of a reaction is the
-classic example. That is exactly what makes the reaction go — the
-carbonate and acid reaction is driven by the carbon dioxide leaving.
+$$
+Q = mc\Delta T = 70 \times 4186 \times 1 = 293{,}020\ \text{J} \approx 293\ \text{kJ}
+$$
 
-**A solid precipitates out.** Insoluble compounds drop out of solution
-and are gone.
+**And an average adult eats about 8,000 kJ of food a day.** So a single kelvin of body temperature is worth about 3.7 percent of a day's entire energy intake. And the body holds its temperature within a degree or so of 37 °C against an environment that swings by tens of degrees, which it can only do because water resists both heating and cooling so much more than the materials around it do.
 
-**A product is a stable compound that does not react back.** Combustion
-is the obvious one. Wood plus oxygen gives carbon dioxide and water, and
-neither of those will spontaneously react back into wood.
+And here is the part that belongs in this lesson. **Every one of those joules came from chemical energy in food, and it was released as heat.** The body cannot take heat back into a stored chemical form. The energy is perfectly real and it is perfectly conserved, but the process of using it runs one way.
 
-## Le Chatelier's principle
+## Two meanings of the word
 
-And then, between 1884 and 1888, **Le Chatelier and Braun** generalised
-the idea to factors other than concentration.
+**And in physics the word reversible means something more exacting.** A reversible process in thermodynamics is an idealised one that can be run backwards with no loss of energy at all, so the second half undoes the first exactly. **Real processes are never quite like that**, because friction and resistance turn some of the energy into heat, and the heat does not go back into the work.
 
-**Le Chatelier's principle:** if a system at equilibrium is disturbed by
-a change in concentration, pressure or temperature, the position of the
-equilibrium shifts to counteract that change.
+So a physical change that you can undo in practice is not a reversible process in the thermodynamic sense. Melting ice can be undone, and the energy you put in as heat comes back out as heat. A thermodynamic reversible process would return the work as work, with nothing degraded.
 
-Which means you can control an equilibrium, and this is enormously
-useful in industry.
+## Why it is worth knowing
 
-**Adding more reactant** shifts the equilibrium towards the products.
-**Removing a product** shifts it towards the products too — which is
-exactly why removing the carbon dioxide drives an industrial reaction
-forward.
+**Because reversibility is what makes a process worth building.** A rechargeable battery stores energy and gives it back. A freezer takes heat out of a space and can put it somewhere else. A spring stores energy and returns it. And a satellite's solar panel would be far less useful if it could not be reset to face the Sun.
 
-**Raising the temperature** shifts it in the endothermic direction.
-**Lowering the pressure** shifts it towards the side with more gas
-molecules.
-
-And the Haber process — making ammonia from nitrogen and hydrogen — uses
-all of this: high pressure to favor the products, a catalyst to speed
-the reaction, and continuous removal of the ammonia to push the
-equilibrium further forward.
-
-## The physical side
-
-And physical changes have their own version of the same idea.
-
-**In general a physical change is reversible using physical means.** Salt
-dissolved in water comes back when the water evaporates.
-
-But some are not. And the reasons are usually practical rather than
-fundamental: mixing two powders is easy to undo, but once you have
-baked a cake you cannot get the flour back.
-
-And sublimation is the interesting case. Iodine and carbon dioxide go
-straight from solid to gas. Dry ice does not melt into liquid carbon
-dioxide at normal atmospheric pressure — it sublimates. And that is
-reversible: put carbon dioxide under high pressure and it becomes a
-liquid.
+And a change that cannot be undone has consequences that need managing rather than reversing. Water that has evaporated into the air is not coming back by any practical route. A melted ice cube in a warm room is a small loss of a small amount of water. The same change in a polar ice sheet is not small at all.
 
 ## Your turn
 
-**A: a reaction giving off carbon dioxide gas in an open beaker.** Genuinely
-irreversible in practice, because the gas escapes and cannot react back.
+**A: a needle is magnetised by stroking it with a magnet, and then demagnetised by stroking it back the other way. Is the change reversible?** Yes, and by physical means alone, and the needle is a needle again with no new substance involved.
 
-**A: the same reaction in a sealed flask.** Reversible. The carbon
-dioxide stays in the system, and the reverse reaction becomes possible.
+**A: dry ice at room pressure turns from solid to gas and cannot be turned back in an open room. Is that an irreversible physical change?** It is reversible in principle, because enough pressure makes liquid carbon dioxide again. And what defeats it in an open room is that the gas escapes, not that the chemistry forbids it.
 
-**A: dissolving salt and then evaporating the water.** Reversible. A
-physical change undone by a physical means.
+**A: a cake comes out of the oven and cannot be unbaked. Is that a physical change?** No, and that is the point of using it. And the flour, sugar and eggs have been broken down and built into a new structure, and no amount of cooling or heating gives the original mixture back.
 
-**A: burning a candle.** Irreversible. The wax and the oxygen become
-carbon dioxide and water, and neither will react back into a candle.
+**A: why does raising a 70 kg body by one kelvin need about 293 kJ?** Because $Q = mc\Delta T = 70 	imes 4186 	imes 1 = 293{,}020$ J, and water's specific heat capacity is 4186 J per kilogram per kelvin.
 
-**A: why does an industrial process remove the product continuously?**
-Because removing a product shifts the equilibrium towards the products,
-so more of the reactants convert. It is the same principle as breathing
-out carbon dioxide faster.
+**A: in the thermodynamic sense, what makes a process reversible?** That it can be run backwards with no loss of energy at all. And real processes fall short, because friction and resistance turn some of the energy into heat that cannot go back into the work.
 
 ## What to take away
 
-A reversible reaction runs both ways at once, and the equilibrium
-position is set by the equilibrium constant. "Irreversible" usually means
-the reverse is negligible, and it is usually achieved by letting a
-product escape. And Le Chatelier's principle tells you how to shift the
-equilibrium deliberately.
+A physical change is reversible when you can get the original substance back using physical means alone, and the usual reason a change will not reverse is that one of its states has left the system, so there is nothing for it to go back to.
+
+Water that has evaporated is the everyday case, and dry ice is the interesting one, because enough pressure would make the carbon dioxide liquid again. And in the stricter thermodynamic sense, a reversible process is one that runs backwards with no loss at all, which real processes never quite do.
+
+And it matters, because reversibility is exactly what makes a process useful: a battery that stores energy and gives it back, a freezer that moves heat, a spring that returns, and a satellite panel that can be turned back to face the Sun.
