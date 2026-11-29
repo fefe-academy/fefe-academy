@@ -146,7 +146,7 @@ generators**, which is why it is so hard to change.
 
 **A: what does a transformer do?** It steps the voltage up or down using changing magnetic fields, and it does it with no moving parts. And it is why the electricity arrives at your house at a safe voltage rather than at the voltage a power station produces.
 
-**A: what is the grid?** The largest machine ever built. And it is a network of generators, transformers and cables, and everything on it has to stay in step or the whole thing falls apart.
+**A: what is the grid, and what has to stay in step for it to work?** The largest machine ever built. And it is a network of generators, transformers and cables, and everything on it has to stay in step or the whole thing falls apart.
 
 **A: what are the numbers you meet in most of the world?** 230 volts and 50 hertz at the socket. And the frequency is the one number that has to be exactly right, because it is set by the speed of the turbines and not by a switch.
 

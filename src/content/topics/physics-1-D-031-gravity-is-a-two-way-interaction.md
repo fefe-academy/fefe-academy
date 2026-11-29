@@ -102,7 +102,7 @@ together, and what holds the galaxies together.
 
 ## Your turn
 
-**A: write the rule for gravitational attraction.** F equals G times m one times m two, divided by r squared. And the constant G is remarkably small, which is why this force is so hard to see in a laboratory.
+**A: write the rule for gravitational attraction, and what does each symbol stand for?** F equals G times m one times m two, divided by r squared. And the constant G is remarkably small, which is why this force is so hard to see in a laboratory.
 
 **A: why does the Earth barely move when you jump?** Because the force on you and the force on the Earth are equal and opposite, exactly as the third law says. And the Earth has vastly more mass, so its acceleration is vastly smaller, and you are the one who moves.
 

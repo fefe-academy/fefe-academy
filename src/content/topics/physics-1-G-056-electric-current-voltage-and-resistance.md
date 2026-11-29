@@ -144,9 +144,9 @@ filament does not reach its working temperature.
 
 **A: what is the conventional direction of current, and why does it matter?** From positive to negative, and it is the opposite of the way the electrons actually move. And it is a convention, and it will confuse you if you meet it without being told.
 
-**A: what is voltage?** The work done to move an electric charge from one position to another within an electric field, typically measured in volts. And it is a difference, not an amount: between two points.
+**A: what is voltage, and why is it a difference rather than an amount?** The work done to move an electric charge from one position to another within an electric field, typically measured in volts. And it is a difference, not an amount: between two points.
 
-**A: what is resistance?** How much a component opposes the flow of charge. And it is what turns a voltage into a current, and what stops a circuit from being a short circuit.
+**A: what is resistance, and what does it do to a voltage in a circuit?** How much a component opposes the flow of charge. And it is what turns a voltage into a current, and what stops a circuit from being a short circuit.
 
 **A: a lamp is connected to a 12-volt supply and takes a current of 2 amps. What is its resistance?** 6 ohms, because Ohm's law gives R equals V over I, and 12 divided by 2 is 6. And the lamp does not change its resistance as it warms up, which is the empirical part that makes it a law.
 

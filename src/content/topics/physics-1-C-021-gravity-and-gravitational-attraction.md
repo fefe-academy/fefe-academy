@@ -95,7 +95,7 @@ back to this one.
 
 **A: what does the square of the distance in the law mean in practice?** That gravity falls off very fast with distance. And doubling the distance makes the force a quarter of what it was, which is why a spacecraft in low orbit feels gravity strongly and the same spacecraft near the Moon feels almost none.
 
-**A: what is the thought experiment this lesson leaves for later?** The one about what a scale would read inside a freely falling lift. And it is worth thinking about, because the answer is not the one most people expect.
+**A: what would a scale read inside a freely falling lift, and why is the answer not the one most people expect?** The one about what a scale would read inside a freely falling lift. And it is worth thinking about, because the answer is not the one most people expect.
 
 ## What to take away
 

@@ -113,6 +113,13 @@ for (const file of files) {
     }
   }
 
+  // A prompt that says "this lesson" tells the reader nothing about what
+  // to think about, and a few of them started as placeholders.
+  for (const m of body.matchAll(/^\*\*A: ([^*]*)\*\*/gm)) {
+    if (/\bthis lesson\b/i.test(m[1]))
+      fail(`${file}: a question says "this lesson" instead of asking about the lesson`);
+  }
+
   // The printable exercise sheet must actually exist, or the link on
   // the topic page is a dead end.
   if (fm.exerciseSheet) {

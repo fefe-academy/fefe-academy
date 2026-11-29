@@ -94,9 +94,9 @@ pull of gravity, and gravity is different everywhere.
 
 ## Your turn
 
-**A: what is mass?** The amount of stuff in an object. And it is a property of the object itself, and it does not change where you take it.
+**A: what is mass, and what does it not depend on?** The amount of stuff in an object. And it is a property of the object itself, and it does not change where you take it.
 
-**A: what is weight?** A completely different thing: the gravitational force on that mass. And the formula is W equals m g, with the field strength measured in newtons per kilogram, and about 9.8 on the surface of the Earth.
+**A: what is weight, and how does it differ from the mass of the same object?** A completely different thing: the gravitational force on that mass. And the formula is W equals m g, with the field strength measured in newtons per kilogram, and about 9.8 on the surface of the Earth.
 
 **A: what does your bathroom scale actually measure?** The force on the scale, which is your weight. And it shows it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.
 

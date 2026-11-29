@@ -123,7 +123,7 @@ bigger weight, but it also has a bigger mass, and the two cancel.
 
 ## Your turn
 
-**A: state the law.** The net force on an object equals its mass multiplied by its acceleration. And that equation, F equals m a, is the whole law.
+**A: state Newton's second law, and what equation goes with it?** The net force on an object equals its mass multiplied by its acceleration. And that equation, F equals m a, is the whole law.
 
 **A: what does the equation tell you when you rearrange it as a equals F over m?** That the acceleration is the force divided by the mass. And it is the form you use for almost every calculation, because it is the one with the unknown on its own.
 

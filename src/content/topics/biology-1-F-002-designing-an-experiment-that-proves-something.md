@@ -119,7 +119,7 @@ And the honest sentence sounds like this. And "Adding fertilizer increased mean 
 
 **A: why do you need a negative control as well as a control group?** The negative control tells you whether any effect comes from the active ingredient rather than from the procedure, and without it you cannot rule out the procedure as the cause.
 
-**A: what is a confound?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for your result that you failed to eliminate.
+**A: what is a confound, and what does it do to your conclusion?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for your result that you failed to eliminate.
 
 **A: heights in the control group are 14, 16, 15, 13, 17. What is the mean?** $75 / 5 = 15.0$ centimeters.
 

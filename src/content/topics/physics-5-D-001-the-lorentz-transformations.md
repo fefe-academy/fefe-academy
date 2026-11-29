@@ -176,24 +176,15 @@ below $c$. And velocities do not simply add any more.
 
 ## Your turn
 
-**A: what is the Lorentz factor at 0.6c?** $\gamma = 1/\sqrt{1-0.36} =
-1/0.8 = 1.25$.
+**A: what is the Lorentz factor at 0.6c, and what does it do to a time interval measured in the moving frame?** $\gamma = 1/\sqrt{1-0.36} = 1/0.8 = 1.25$. And that one factor is what the time dilation and the length contraction are built from: a second on the moving clock is 1.25 s in the stationary frame, and the moving length is measured as 0.8 of its proper length.
 
-**A: how much longer does a muon live at 0.99c than at rest?**
-$\gamma = 1/\sqrt{1-0.9801} = 7.09$, so about seven times longer.
+**A: how much longer does a muon live at 0.99c than at rest?** $\gamma = 1/\sqrt{1-0.9801} = 7.09$, so about seven times longer.
 
-**A: why is length contraction not observed when you look at a moving
-train?** Because light takes time to arrive, and the visible appearance
-combines contraction with light travel time, and the result does not look
-contracted.
+**A: why is length contraction not observed when you look at a moving train?** Because light takes time to arrive, and the visible appearance combines contraction with light travel time, and the result does not look contracted.
 
-**A: two events are simultaneous in frame $F$. Are they simultaneous in
-$F'$?** Not in general. The $vx/c^2$ term means that if the events are at
-different positions, the second frame assigns them different times.
+**A: two events are simultaneous in frame $F$. Are they simultaneous in $F'$?** Not in general. The $vx/c^2$ term means that if the events are at different positions, the second frame assigns them different times.
 
-**A: what happens to the Lorentz factor as $v$ approaches $c$?** It
-diverges to infinity, which is why no massive object can reach the speed
-of light.
+**A: what happens to the Lorentz factor as $v$ approaches $c$?** It diverges to infinity, which is why no massive object can reach the speed of light.
 
 ## What to take away
 

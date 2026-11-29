@@ -109,13 +109,13 @@ object for them to cancel on.
 
 ## Your turn
 
-**A: state the law.** If two bodies exert forces on each other, those forces are equal in magnitude and opposite in direction. And the same size, the opposite direction, every time.
+**A: state Newton's third law, and what is always true of the pair of forces?** If two bodies exert forces on each other, those forces are equal in magnitude and opposite in direction. And the same size, the opposite direction, every time.
 
 **A: what is the detail that resolves everything?** That the two forces act on different objects. And once you know that, the whole apparent contradiction disappears, because the forces were never competing in the first place.
 
 **A: if action and reaction never cancel, how can you walk?** Because they act on different things. And your foot pushes the ground backwards and the ground pushes your foot forwards, and it is the push on your foot that moves you, and it is not canceled by anything.
 
-**A: what is the trap in this lesson?** That action and reaction cancel out. And they cannot, because they act on different objects, and for them to cancel they would have to be acting on the same thing.
+**A: why can an action and its reaction never cancel each other out?** That action and reaction cancel out. And they cannot, because they act on different objects, and for them to cancel they would have to be acting on the same thing.
 
 **A: where else can you see the third law in plain sight?** In the recoil of a gun, and in a swimming pool, where the swimmer pushes the water backwards and the water pushes the swimmer forwards. And that is where the conservation of momentum comes from.
 

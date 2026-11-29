@@ -136,7 +136,7 @@ not.
 
 ## Your turn
 
-**A: what are the two energies in this lesson?** Kinetic energy, which is the energy of motion, and gravitational potential energy, which is the energy an object has because of where it is.
+**A: what are the two kinds of energy a moving object can have, and what does each one depend on?** Kinetic energy, which is the energy of motion, and gravitational potential energy, which is the energy an object has because of where it is.
 
 **A: what does the kinetic energy equation tell you?** That the kinetic energy grows with the square of the speed. And so double the speed and you have four times the energy, and that is the same squaring you meet in the braking distance.
 

@@ -117,7 +117,7 @@ either force on its own, but smaller than their sum of 7.
 
 **A: what is the rule about drawing vectors?** That they are drawn as arrows, with the length of the arrow showing the size of the force and the direction of the arrow showing the direction it acts in. And the same scale has to be used for every arrow on the same diagram.
 
-**A: what are components for?** For splitting one force into two at right angles to each other, so that you can work along one axis at a time. And a force at an awkward angle, like the thrust of a car on a slope, becomes much easier once it is split.
+**A: what are force components for, and at what angle are they taken?** For splitting one force into two at right angles to each other, so that you can work along one axis at a time. And a force at an awkward angle, like the thrust of a car on a slope, becomes much easier once it is split.
 
 **A: how do you add two forces that act in the same direction, and in opposite directions?** In the same direction you add the sizes. And in opposite directions you subtract the smaller from the larger, and what is left is the net force, with the direction of the bigger one.
 

@@ -92,7 +92,7 @@ And **randomize the order** as well as the assignment, and if you measure all th
 
 **A: why does the order in which you run the trials matter?** Because if every trial of one treatment comes first and every trial of the other comes afterwards, then anything that drifts over the session, like the light or the temperature, is tangled up with the treatment, and the two can no longer be told apart. And randomising the order is what breaks that link.
 
-**A: what is a confound?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for the result that you failed to eliminate.
+**A: what is a confound, and why is it an alternative explanation for your result?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for the result that you failed to eliminate.
 
 **A: why is measuring the same plant twice not the same as repeating the experiment on a different plant?** Because the first measures the instrument and the second measures the plant, and it is the second that tells you whether the result will hold for the other plants.
 

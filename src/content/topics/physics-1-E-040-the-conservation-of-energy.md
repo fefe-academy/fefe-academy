@@ -114,7 +114,7 @@ And "perfect" is not available.
 
 ## Your turn
 
-**A: state the law of conservation of energy.** The total energy of an isolated system remains constant. And energy can neither be created nor destroyed, only moved and transformed.
+**A: state the law of conservation of energy, and what does it say the total energy of an isolated system does?** The total energy of an isolated system remains constant. And energy can neither be created nor destroyed, only moved and transformed.
 
 **A: why is the law so useful?** Because it lets you skip the hard part. And you can work out the energy at one end of a process from what you know at the other end, without working out the details in between.
 

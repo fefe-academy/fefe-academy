@@ -127,7 +127,7 @@ people had been having for two thousand years.
 
 **A: what was Aristotle's answer, and why was it wrong?** That a heavier body falls faster because it has more weight pulling it down. And it was wrong because the weight and the mass grow together, so the heavier object also has more mass to accelerate, and the two cancel.
 
-**A: what broke it?** Experiments, starting in the mid-sixteenth century. And they broke it by timing the fall of bodies of different weights carefully enough to see the difference that was supposed to be there.
+**A: what broke the idea that a heavier object falls faster, and when?** Experiments, starting in the mid-sixteenth century. And they broke it by timing the fall of bodies of different weights carefully enough to see the difference that was supposed to be there.
 
 **A: what was Galileo's method, and why was it the modern one?** Careful measurement and a controlled comparison. And that is still how it is done: you change one thing, you keep everything else the same, and you measure.
 

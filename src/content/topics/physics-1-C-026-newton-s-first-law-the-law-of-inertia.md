@@ -104,7 +104,7 @@ Earth is not going anywhere interesting.
 
 ## Your turn
 
-**A: state the law.** An object stays at rest, or in motion at constant speed in a straight line, unless acted upon by an unbalanced force. And read it again paying attention to the last four words, because that is where the whole law lives.
+**A: state Newton's first law, and which four words carry the whole law?** An object stays at rest, or in motion at constant speed in a straight line, unless acted upon by an unbalanced force. And read it again paying attention to the last four words, because that is where the whole law lives.
 
 **A: what is the part of it that is not intuitive?** That no force is needed to keep something moving. And a force is only ever needed to change something: to speed it up, slow it down, or turn it.
 

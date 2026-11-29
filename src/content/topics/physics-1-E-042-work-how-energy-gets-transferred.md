@@ -111,7 +111,7 @@ one newton acting through one meter.
 
 ## Your turn
 
-**A: define work.** The energy transferred to or from an object via the application of force along a displacement. And in its simplest form, for a constant force in the same direction as the motion, it is the force times the distance.
+**A: what is work, and what two things does it depend on?** The energy transferred to or from an object via the application of force along a displacement. And in its simplest form, for a constant force in the same direction as the motion, it is the force times the distance.
 
 **A: why is pushing a wall not work?** Because the wall does not move. And there is no displacement, so there is no energy transferred, and you have done yourself a good deal of work and the wall none at all.
 

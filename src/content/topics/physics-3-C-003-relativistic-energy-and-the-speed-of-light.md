@@ -182,23 +182,15 @@ velocity, and three times the energy.** The wall is not a technicality.
 
 ## Your turn
 
-**A: what is the total energy of an electron at rest?** $E = mc^2 = 9.11
-\times 10^{-31} \times 8.99 \times 10^{16} = 8.19 \times 10^{-14}$ J,
-which is 0.511 MeV.
+**A: what is the total energy of an electron at rest, and what is that energy called?** $E = mc^2 = 9.11 \times 10^{-31} \times 8.99 \times 10^{16} = 8.19 \times 10^{-14}$ J, which is 0.511 MeV. And that energy is called the rest energy, because it is what the particle carries when it is not moving at all.
 
-**A: what is the Lorentz factor at $0.99c$?** $1/\sqrt{1 - 0.9801} =
-1/\sqrt{0.0199} = 7.09$.
+**A: what is the Lorentz factor at $0.99c$?** $1/\sqrt{1 - 0.9801} = 1/\sqrt{0.0199} = 7.09$.
 
-**A: why does a photon have no rest mass but still carry momentum?**
-Because $E = pc$ holds for massless particles too, so its energy and
-momentum are locked together even though it has no rest energy.
+**A: why does a photon have no rest mass but still carry momentum?** Because $E = pc$ holds for massless particles too, so its energy and momentum are locked together even though it has no rest energy.
 
-**A: an object has a kinetic energy of $3mc^2$. What is its Lorentz
-factor?** $E = \gamma mc^2$ and $E = mc^2 + K = 4mc^2$, so $\gamma = 4$.
+**A: an object has a kinetic energy of $3mc^2$. What is its Lorentz factor?** $E = \gamma mc^2$ and $E = mc^2 + K = 4mc^2$, so $\gamma = 4$.
 
-**A: why does a rocket engine in deep space need so much fuel to reach
-high speed?** Because the energy required grows as $\gamma$, and
-$\gamma$ goes to infinity as the speed approaches $c$.
+**A: why does a rocket engine in deep space need so much fuel to reach high speed?** Because the energy required grows as $\gamma$, and $\gamma$ goes to infinity as the speed approaches $c$.
 
 ## What to take away
 

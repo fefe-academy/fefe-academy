@@ -109,9 +109,9 @@ forcing its way through a resistor.
 
 ## Your turn
 
-**A: what is heat, exactly?** Energy in transfer between a body and its surroundings, other than through work or through the transfer of matter. And the phrase in transfer is doing all the work: heat is a process, not a thing you can have.
+**A: what is heat, and how is it different from the energy a body carries?** Energy in transfer between a body and its surroundings, other than through work or through the transfer of matter. And the phrase in transfer is doing all the work: heat is a process, not a thing you can have.
 
-**A: what is temperature?** A macroscopic state variable that reflects the average kinetic energy of the particles in a system. And it gives a quantitative measure of how hot something is, and it is a property of the collection and not of any one particle.
+**A: what does temperature measure, in terms of the particles in a body?** A macroscopic state variable that reflects the average kinetic energy of the particles in a system. And it gives a quantitative measure of how hot something is, and it is a property of the collection and not of any one particle.
 
 **A: what is the unit of heat?** The joule. And heat is energy being transferred, so it is measured in exactly the same unit as every other form of energy.
 

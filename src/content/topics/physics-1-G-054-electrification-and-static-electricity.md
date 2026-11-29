@@ -128,7 +128,7 @@ mats give the charge a path away.
 
 **A: what do you actually notice in daily life?** The crackle of a jumper, the shock from a metal door handle, the way a nylon shirt clings to you, and the crackle of a comb through dry hair.
 
-**A: what are the hazards?** A spark of static electricity can ignite a flammable vapor. And that is why fuel pumps are earthed and why tankers have straps, and why you are told not to get out of a car at the pump.
+**A: what are the hazards of a static charge, and why are fuel pumps earthed?** A spark of static electricity can ignite a flammable vapor. And that is why fuel pumps are earthed and why tankers have straps, and why you are told not to get out of a car at the pump.
 
 **A: why does the charge stay on the object rather than draining away?** Because the object is a poor conductor. And the charge has nowhere to go, so it sits on the surface until something comes along to take it.
 

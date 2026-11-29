@@ -83,7 +83,7 @@ is a tool, and the skill is knowing which way to turn it.
 
 ## Your turn
 
-**A: what is friction, exactly?** A force that opposes the relative motion of two surfaces in contact. And the two words that matter are relative and surfaces: it needs something sliding against something else, not something moving on its own.
+**A: what is friction, and which two words in the definition matter most?** A force that opposes the relative motion of two surfaces in contact. And the two words that matter are relative and surfaces: it needs something sliding against something else, not something moving on its own.
 
 **A: what does the size of friction depend on most?** On how hard the two surfaces are being pressed together. And the rougher the surfaces are, the more they catch each other, and the more force it takes to slide one past the other.
 

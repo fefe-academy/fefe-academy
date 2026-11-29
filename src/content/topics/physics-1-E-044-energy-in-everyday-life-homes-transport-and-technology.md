@@ -137,7 +137,7 @@ friction, and less energy lost as heat.
 
 ## Your turn
 
-**A: what is a kilowatt-hour?** A unit of energy, and not of power: a power of one kilowatt sustained for one hour. And it works out at about 3.6 million joules, which is why it is the unit on your electricity bill.
+**A: what is a kilowatt-hour, and why is it a unit of energy rather than of power?** A unit of energy, and not of power: a power of one kilowatt sustained for one hour. And it works out at about 3.6 million joules, which is why it is the unit on your electricity bill.
 
 **A: where does most of the energy in the world come from?** From burning something, historically. And almost all of it comes from a handful of fuels, and the energy in them is stored chemical energy that came originally from the Sun.
 

@@ -156,7 +156,7 @@ it is a 24-volt-ish lamp of about 21 watts.
 
 **A: what are the rules about combinations?** In series the resistances add. And in parallel it is the reciprocals that add, and the total is always smaller than the smallest resistance in the group.
 
-**A: what is the method?** Write down which quantity you want and which two you have, pick the equation that has the unknown on its own, substitute, and check the units. And doing it the same way every time is what stops you making random sign errors.
+**A: what is the method for solving a simple circuit calculation?** Write down which quantity you want and which two you have, pick the equation that has the unknown on its own, substitute, and check the units. And doing it the same way every time is what stops you making random sign errors.
 
 **A: a 12-volt battery is connected to a single 4-ohm resistor. What is the current?** 3 amps, because I equals V over R, and 12 divided by 4 is 3. And 3 amps through 4 ohms gives back 12 volts, so the answer checks.
 

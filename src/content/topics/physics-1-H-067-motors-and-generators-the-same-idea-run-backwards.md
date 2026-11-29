@@ -132,9 +132,9 @@ cranes, and in roller coasters.
 
 ## Your turn
 
-**A: what is a motor?** A machine that turns electrical energy into mechanical energy. And it works from the force between a current-carrying conductor and a magnetic field.
+**A: what is a motor, and which way does the energy flow through it?** A machine that turns electrical energy into mechanical energy. And it works from the force between a current-carrying conductor and a magnetic field.
 
-**A: what is a generator?** The same thing run backwards. And a coil turned in a magnetic field pushes charge along the wire, and that is where the electricity comes from.
+**A: what is a generator, and what has to happen for it to work?** The same thing run backwards. And a coil turned in a magnetic field pushes charge along the wire, and that is where the electricity comes from.
 
 **A: what is the practical difference between AC and DC here?** A DC motor uses a commutator to keep the turning force on the right side, and an AC generator produces alternating current naturally, without any commutator at all. And that is why big power stations use AC and small motors often use DC.
 

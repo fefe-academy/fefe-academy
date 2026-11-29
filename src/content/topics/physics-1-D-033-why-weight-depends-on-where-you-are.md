@@ -110,7 +110,7 @@ weight follows from that, but the mass never changes.
 
 **A: what is your weight on the Moon compared with on Earth?** About a sixth of it. And the mass is exactly the same, because the mass is the amount of stuff and the weight is the force on that stuff.
 
-**A: what is the trap worth naming?** Confusing one sixth gravity with one sixth mass. And they are completely different things: the weight goes down by a factor of six and the mass does not change by a single gram.
+**A: if you move to a planet with one sixth the gravity, what happens to your weight and to your mass?** Confusing one sixth gravity with one sixth mass. And they are completely different things: the weight goes down by a factor of six and the mass does not change by a single gram.
 
 **A: where on Earth would you weigh most, at the poles or at the equator?** At the poles, because the Earth is bulged at the equator and so you are standing closer to its center there. And the difference is small, but it is measurable.
 

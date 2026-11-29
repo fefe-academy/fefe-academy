@@ -113,7 +113,7 @@ So the charge carriers are not always electrons. What they always are is
 
 **A: what is matter actually made of?** Atoms, which are very nearly empty space: a tiny dense nucleus with electrons around it, and almost all of the volume of the atom is nothing at all.
 
-**A: what is charge?** The property that makes it all work. And there is a positive kind and a negative kind, and every charged thing in the universe has one or the other.
+**A: what is charge, and what are the two kinds of it?** The property that makes it all work. And there is a positive kind and a negative kind, and every charged thing in the universe has one or the other.
 
 **A: why do the electrons matter more than the protons?** Because the electrons are the ones that move. And they can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.
 

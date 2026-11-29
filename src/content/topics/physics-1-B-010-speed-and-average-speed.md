@@ -134,11 +134,11 @@ and your answer is in kilometers per hour, you have not finished yet.
 
 ## Your turn
 
-**A: what is average speed?** The total distance divided by the total time. And it is a single number that summarizes the whole journey, and that is exactly its strength and its weakness.
+**A: how is average speed calculated, and what is its weakness as a single number?** The total distance divided by the total time. And it is a single number that summarizes the whole journey, and that is exactly its strength and its weakness.
 
 **A: a train travels 150 kilometers in 2 hours 30 minutes. What is its average speed?** 60 kilometers per hour, because 2 hours 30 minutes is 2.5 hours, and 150 divided by 2.5 is 60. And putting the time into hours first is the step that makes it come out right.
 
-**A: what is the trap in this lesson?** That the speed on each part of the journey can be completely different, and the average hides it. And a car that does 10 kilometers at 60 kilometers per hour and then sits still for the same 10 kilometers has an average speed of 30 kilometers per hour, not 60.
+**A: you drive ten kilometers at sixty kilometers per hour and then ten kilometers at thirty. What is your average speed for the whole trip, and why is it not forty-five?** That the speed on each part of the journey can be completely different, and the average hides it. And the first ten kilometers at sixty took ten minutes while the second ten at thirty took twenty, so two thirds of the time was spent at thirty. Twenty kilometers over half an hour is forty kilometers per hour, not forty-five.
 
 **A: what does an average speed not tell you?** The speed at any particular moment. And it does not tell you whether you were speeding up or slowing down, and it does not tell you whether there was a long wait, because a stopped hour counts the same as a fast hour.
 

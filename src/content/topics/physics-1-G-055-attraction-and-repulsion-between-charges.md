@@ -115,7 +115,7 @@ instead of building up and discharging as a bolt.
 
 ## Your turn
 
-**A: what is an electric field?** The region around a charge where another charge would feel a force. And it is defined by what would happen, not by what is there.
+**A: what is an electric field, and how is it defined?** The region around a charge where another charge would feel a force. And it is defined by what would happen, not by what is there.
 
 **A: what does the field look like between two like charges?** It points away from both of them, and the field lines spread out and bend around the space in between. And between two unlike charges the lines run from one to the other instead.
 

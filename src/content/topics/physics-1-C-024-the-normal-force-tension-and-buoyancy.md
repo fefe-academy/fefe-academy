@@ -86,7 +86,7 @@ A submarine can do that on purpose.
 
 **A: what is the strange rule about the normal force?** That it takes whatever value it needs to take to stop the object penetrating the surface. And it is not a fixed quantity, so you cannot know it until you know what else is acting on the object.
 
-**A: what is tension?** The stretching force in a rope or a cable, and it pulls along the length of the rope. And it is a strange rule too, because a rope can only pull and never push.
+**A: what is tension, and in which direction does it pull?** The stretching force in a rope or a cable, and it pulls along the length of the rope. And it is a strange rule too, because a rope can only pull and never push.
 
 **A: where does buoyancy come from?** From the pressure difference between below and above the object. And the pressure is greater the deeper you go, so the fluid pushes up on the bottom of the object harder than it pushes down on the top.
 

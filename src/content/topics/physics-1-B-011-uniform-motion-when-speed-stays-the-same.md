@@ -124,7 +124,7 @@ steady, straight line.
 
 **A: why is a constant speed not automatically uniform motion?** Because the direction might be changing. And a car going round a bend at a steady 60 kilometers per hour has a constant speed and is still accelerating, because its velocity is changing direction.
 
-**A: what is the trap in this lesson?** Assuming that constant speed means uniform motion. And the habit that comes with it is reading a distance-time graph as though a straight line were the only thing worth looking for, when a curve is telling you something about the journey too.
+**A: a car accelerates away from a junction, cruises, and then brakes to a stop at a light. Is that uniform motion, and what does its distance-time graph look like?** No, and that is the trap: assuming that constant speed means uniform motion. And uniform motion needs the speed and the direction to stay constant, and here the speed changes twice. And on the graph the line starts flat, bends upward as the car accelerates, straightens while it cruises, and flattens again as it brakes.
 
 ## What to take away
 

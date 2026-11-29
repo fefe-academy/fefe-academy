@@ -124,7 +124,7 @@ never been before, and come back.
 
 **A: what is magnetism, in the formal definition?** The class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other. And it is a field, and that is what makes it different from most forces you have met.
 
-**A: what is ferromagnetism?** The type responsible for most of the effects of magnetism encountered in everyday life. And a ferromagnet is strongly attracted to a magnet and can be magnetised permanently, and that is why iron and nickel and cobalt behave the way they do.
+**A: what is ferromagnetism, and which three metals behave this way?** The type responsible for most of the effects of magnetism encountered in everyday life. And a ferromagnet is strongly attracted to a magnet and can be magnetised permanently, and that is why iron and nickel and cobalt behave the way they do.
 
 **A: what is the rule about the poles?** Like poles repel and unlike poles attract. And that is what makes a magnetic field different from every other field, because you can never have just one pole on its own.
 

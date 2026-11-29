@@ -109,7 +109,7 @@ than a hundred times gravity — over a thousand meters per second squared.
 
 ## Your turn
 
-**A: what is acceleration?** How fast something's velocity is changing. And it is not the same as speed, because speed is how fast you are going and acceleration is how fast that is changing.
+**A: what does acceleration measure, and how is it different from speed?** How fast something's velocity is changing. And it is not the same as speed, because speed is how fast you are going and acceleration is how fast that is changing.
 
 **A: why is the unit of acceleration meters per second squared?** Because an acceleration is a change in velocity, and velocity is measured in meters per second, divided by the time it took to change. And a unit of meters per second per second, written meters per second squared, is what comes out of that.
 

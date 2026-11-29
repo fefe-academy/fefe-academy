@@ -115,7 +115,7 @@ different ways.
 
 **A: what are the two families of energy?** Kinetic and potential. And the kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.
 
-**A: name several forms of energy.** Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. And they are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.
+**A: which forms of energy are there, and what do they have in common?** Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. And they are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.
 
 **A: what is the caveat about the labels?** That they are a convenience and not a deep truth. And the same physical process can be described in more than one way, and the labels tell you which description is being used rather than what is going on.
 

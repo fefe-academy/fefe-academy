@@ -78,7 +78,7 @@ And the same magma that intrudes at depth and cools at roughly 0.01 degrees per 
 
 **A: why is a fine-grained rock more likely to be extrusive?** Because fine grains mean slow crystal growth, and crystals grow slowly when the rock loses heat quickly, which happens at the surface.
 
-**A: what is the difference between compaction and cementation?** Compaction squeezes pore space out under the weight of overlying rock, while cementation fills that pore space with precipitated minerals that bind the grains.
+**A: how do compaction and cementation differ in the way they turn loose sediment into rock?** Compaction squeezes pore space out under the weight of overlying rock, while cementation fills that pore space with precipitated minerals that bind the grains.
 
 **A: why can a rock in a hot region stay cool while a rock in a cold region is pressed hard?** Because temperature and pressure are set by different things: temperature by how much heat there is, and pressure by how much rock is stacked above.
 

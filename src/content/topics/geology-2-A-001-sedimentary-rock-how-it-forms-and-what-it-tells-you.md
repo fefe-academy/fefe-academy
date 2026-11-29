@@ -94,7 +94,7 @@ And the fossils carry the rest of the story. And they give you the age, because 
 
 **A: why does quartz survive as a clast while feldspar does not?** Quartz is hard and it is insoluble in weak acids, while feldspar is softer and reacts with the acidic water that weathers rock.
 
-**A: what is the difference between compaction and cementation?** Compaction squeezes pore space out under the weight of overburden, while cementation fills that pore space with precipitated minerals that bind the grains together.
+**A: compaction and cementation are two different processes that turn sediment into rock. What does each one do?** Compaction squeezes pore space out under the weight of overburden, while cementation fills that pore space with precipitated minerals that bind the grains together.
 
 **A: a quartz grain of 0.5 mm settles 30 cm in about 42 seconds. What is its settling velocity?** 0.71 cm/s, because 30 divided by 42 is 0.71.
 

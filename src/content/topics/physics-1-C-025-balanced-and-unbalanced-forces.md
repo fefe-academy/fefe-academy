@@ -105,7 +105,7 @@ or turn. Keeping something moving steadily needs no force at all.
 
 **A: a book sits on a desk. Which forces act on it, and do they balance?** Its weight pulls down and the desk's normal force pushes up, and they balance, and that is why nothing happens. And take the desk away, as the next section does, and the book accelerates downward.
 
-**A: what is the trap worth naming?** Thinking that a force is needed to keep something moving. And nothing pushes a hockey puck across the ice once it is going; it keeps moving because no unbalanced force acts on it.
+**A: why does a hockey puck keep sliding across the ice with nothing pushing it?** Thinking that a force is needed to keep something moving. And nothing pushes a hockey puck across the ice once it is going; it keeps moving because no unbalanced force acts on it.
 
 **A: in a tug of war, what happens if one team pulls harder than the other?** The net force is not zero, so the rope accelerates towards the stronger team. And as soon as they stop pulling harder, the forces balance again and the rope is once more at rest.
 

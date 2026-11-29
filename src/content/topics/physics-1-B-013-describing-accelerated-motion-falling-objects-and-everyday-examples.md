@@ -97,7 +97,7 @@ the whole way round, even though the speedometer never moves.
 
 **A: why does a feather and a ball land together on the Moon but not in a room?** Because on the Moon there is no air, so there is no air resistance to push against. And in a room the feather has a big surface and very little weight, so the drag on it is enormous compared with its weight, and it falls slowly.
 
-**A: what is terminal velocity?** The steady speed a falling object settles at, where the weight pulling it down is balanced by the air resistance pushing up. And from then on it stops accelerating, however long it falls.
+**A: what is terminal velocity, and what balances to produce it?** The steady speed a falling object settles at, where the weight pulling it down is balanced by the air resistance pushing up. And from then on it stops accelerating, however long it falls.
 
 **A: why does a car pulling away from a junction end up cruising at a steady speed?** Because the engine's push and the resistance both act on it, and at some speed they balance. And then the net force is zero, so the acceleration is zero, and the car is simply moving.
 

@@ -90,7 +90,7 @@ Same force. Same hand. Different material, different answer.
 
 ## Your turn
 
-**A: what is deformation?** A change of shape caused by a force. And it is the third job a force can do, after speeding something up and slowing it down, and it is the one that is easiest to forget.
+**A: what is deformation, and what are the other two jobs a force can do?** A change of shape caused by a force. And it is the third job a force can do, after speeding something up and slowing it down, and it is the one that is easiest to forget.
 
 **A: what does a spring do when you stretch it?** It stores energy in its shape. And it is elastic, which means it goes back to its original shape when you let go, and gives the energy back as it does.
 

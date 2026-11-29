@@ -131,13 +131,13 @@ reversed field applied too quickly, can reduce the magnetism of a magnet
 
 ## Your turn
 
-**A: what is an electromagnet?** A coil of wire around a soft iron core, carrying a current. And the current makes the core magnetic, and the core makes the field far stronger than the bare coil would.
+**A: what is an electromagnet, and what is it made of?** A coil of wire around a soft iron core, carrying a current. And the current makes the core magnetic, and the core makes the field far stronger than the bare coil would.
 
 **A: why does the core matter so much?** Because soft iron is easily magnetised and just as easily demagnetised. And so the field is strong while the current flows and gone the moment it stops.
 
 **A: why are electromagnets better than permanent magnets?** Because they switch on when you want them on and off when you want them off, and you can make them stronger by turning the current up. And a permanent magnet cannot do either.
 
-**A: what is a relay?** An electrically operated switch. And a small current through its coil moves the contacts, so a tiny current can control a much larger one, and that is the idea that made electronics possible.
+**A: what is a relay, and how does it let a small current control a large one?** An electrically operated switch. And a small current through its coil moves the contacts, so a tiny current can control a much larger one, and that is the idea that made electronics possible.
 
 **A: what are the practical points to be careful of?** That the coil heats up, because the current through it stays high. And relays are rated for much more than the control current, and they need a small voltage to work at all.
 

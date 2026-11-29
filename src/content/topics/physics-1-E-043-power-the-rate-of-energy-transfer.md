@@ -167,7 +167,7 @@ the stairs.
 
 ## Your turn
 
-**A: define power.** The amount of energy transferred or converted per unit time. And in the version you will use most, it is the energy divided by the time.
+**A: what is power, and how is it different from energy?** The amount of energy transferred or converted per unit time. And in the version you will use most, it is the energy divided by the time.
 
 **A: what is the SI unit of power?** The watt, written W. And one watt is one joule every second, and the name comes from James Watt, who improved the steam engine.
 

@@ -83,7 +83,7 @@ negotiation with the air.
 
 ## Your turn
 
-**A: what is drag?** A force acting opposite to the direction of motion of an object moving through a fluid. And a fluid means a gas or a liquid, so the same force is what slows a falling stone and a swimmer.
+**A: what is drag, and in which direction does it act?** A force acting opposite to the direction of motion of an object moving through a fluid. And a fluid means a gas or a liquid, so the same force is what slows a falling stone and a swimmer.
 
 **A: what three things about the object make drag bigger?** Its size, its shape, and most of all its speed. And the size and the shape matter because they decide how much air has to be pushed aside, and the speed matters because there is more air to push aside the faster you go.
 
