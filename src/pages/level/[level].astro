@@ -17,10 +17,14 @@ const all = await getCollection("topics");
 const topics = all
   .filter((t) => t.data.level === level.id)
   .sort((a, b) => a.data.order - b.data.order);
+// The key has to include the subject. Physics unit A and chemistry unit
+// A are different units, and keying on the letter alone put the
+// chemistry lessons inside the physics unit.
 const byUnit = new Map<string, typeof topics>();
 for (const t of topics) {
-  if (!byUnit.has(t.data.unit)) byUnit.set(t.data.unit, []);
-  byUnit.get(t.data.unit)!.push(t);
+  const key = `${t.data.subject}-${t.data.unit}`;
+  if (!byUnit.has(key)) byUnit.set(key, []);
+  byUnit.get(key)!.push(t);
 }
 const subjectsHere = [...new Set(units.map((u) => u.subject))];
 
@@ -82,16 +86,6 @@ const accentName =
       <p class="mt-2 max-w-2xl" style="color: var(--muted)">{level.assumes}</p>
     </section>
 
-    <!-- the formulas of the level, collected -->
-    <FormulaTable
-      formulas={levelFormulas}
-      heading="The formulas in this level"
-      intro="Every formula used in this level, in one table: the symbol, what it means, the units, and when to reach for it."
-    />
-
-    <!-- the animations of the level, collected -->
-    <AnimationBlock animations={levelAnimations} heading="The animations in this level" />
-
     <!-- the pathways: level 5 splits, and this is where you choose.
          Four tiles, one for each itinerary. The common core is not one
          of them: everybody takes it, so it is a step, not a choice. -->
@@ -131,7 +125,7 @@ const accentName =
             title={u.title}
             status={u.status}
             accent={accentName}
-            topics={(byUnit.get(u.letter) ?? []).map((t) => ({
+            topics={(byUnit.get(`${u.subject}-${u.letter}`) ?? []).map((t) => ({
               id: t.id,
               title: t.data.title,
               status: t.data.status,
@@ -143,5 +137,38 @@ const accentName =
         ))
       }
     </div>
+
+    <!-- The cheatsheet. It comes last on purpose: the lessons are what
+         a learner came for, and a wall of formulas at the top of the
+         page is a wall they scroll past without reading. Here it is a
+         reference they come back to, and the PDF is the same thing on
+         paper. -->
+    <section class="mt-12 border-t pt-8" style="border-color: var(--border)">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h2 class="text-xl sm:text-2xl">The formula cheatsheet</h2>
+          <p class="mt-2 max-w-2xl" style="color: var(--muted)">
+            Every formula used in this level, in one table: the symbol, what it
+            means, the units, and when you reach for it. Read it after the
+            lessons, not before.
+          </p>
+        </div>
+        <a
+          class="inline-flex min-h-[44px] items-center rounded-full border px-5 font-semibold"
+          style="border-color: var(--border); color: var(--text)"
+          href={`/cheatsheets/fefe-academy-level-${level.id}-${level.name.toLowerCase()}-formula-cheatsheet.pdf`}
+          download
+        >
+          Download the PDF
+        </a>
+      </div>
+      <div class="mt-5">
+        <FormulaTable
+          formulas={levelFormulas}
+          heading=""
+          intro=""
+        />
+      </div>
+    </section>
   </div>
 </Base>
