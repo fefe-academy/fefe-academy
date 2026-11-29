@@ -30,6 +30,7 @@ class MCP:
         )
         assert self.proc.stdin and self.proc.stdout  # pipes are set above
         self._id = 0
+        self._pending_id = 1
         self._elicit_values = {}
         self._send(
             {
@@ -83,10 +84,11 @@ class MCP:
                 "action": "accept",
                 "content": {first: self._elicit_values.get("__repo__", "")},
             }
+        self._pending_id = self._id + 2
         self._send(
             {
                 "jsonrpc": "2.0",
-                "id": self._id + 2,
+                "id": self._pending_id,
                 "method": "tools/call",
                 "params": {
                     "name": self._tool,
@@ -110,17 +112,18 @@ class MCP:
                 arguments["owner"], arguments["repo"]
             )
         self._id += 1
+        self._pending_id = self._id + 1
         self._send(
             {
                 "jsonrpc": "2.0",
-                "id": self._id + 1,
+                "id": self._pending_id,
                 "method": "tools/call",
                 "params": {"name": tool, "arguments": arguments},
             }
         )
         while True:
             msg = self._recv()
-            if msg.get("id") != self._id + 1:
+            if msg.get("id") != self._pending_id:
                 continue
             if "error" in msg:
                 raise RuntimeError(msg["error"].get("message", str(msg["error"])))

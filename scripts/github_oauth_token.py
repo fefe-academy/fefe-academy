@@ -129,8 +129,13 @@ def valid_access_token(path, owner):
     token = record.get("access_token")
     if not token:
         return None
+    # A token with no expiry never needs refreshing, and GitHub will not
+    # issue a refresh token for it, so there is nothing to do.
+    expires_at = record.get("expires_at")
+    if expires_at is None:
+        return token
     # A minute of margin, so the token cannot expire mid-call.
-    if record.get("expires_at", 0) - 60 > time.time():
+    if expires_at - 60 > time.time():
         return token
     refresh_token = record.get("refresh_token")
     if not refresh_token:
@@ -141,7 +146,9 @@ def valid_access_token(path, owner):
         return None
     if "access_token" not in fresh:
         return None
-    fresh["expires_at"] = time.time() + fresh.get("expires_in", 3600)
+    fresh["expires_at"] = (
+        time.time() + fresh["expires_in"] if fresh.get("expires_in") else None
+    )
     fresh["refresh_token"] = fresh.get("refresh_token", refresh_token)
     fresh["owner"] = owner
     save(path, fresh)
@@ -185,12 +192,20 @@ def main():
         except urllib.error.HTTPError:
             continue
         if "access_token" in result:
+            # GitHub only sends expires_in when the OAuth app has token
+            # expiry turned on, and it only sends a refresh token when
+            # there is something to refresh. This client sends neither, so
+            # the token does not expire. Record that honestly rather than
+            # inventing an expiry the token does not have.
+            expires_in = result.get("expires_in")
             record = {
                 "access_token": result["access_token"],
                 "refresh_token": result.get("refresh_token"),
-                "expires_at": time.time() + result.get("expires_in", 3600),
+                "expires_at": (
+                    time.time() + expires_in if expires_in else None
+                ),
                 "owner": owner,
-                "scopes": result.get("scope", SCOPES).split(),
+                "scopes": result.get("scope", SCOPES).split(","),
             }
             save(path, record)
             acting = identity(record["access_token"])
