@@ -624,17 +624,36 @@ missing unit, a malformed video id or a question without a solution.
 The search index is built with the site, so the search works with no
 server and no third-party script.
 
-### Phase 2 — the content model and the real Level 1 physics
+### Phase 2 — the content model and the real Level 1 physics — **DONE 2026-11-29**
 **Output:** the 72 Level 1 physics topics as real files, with the two
 produced episodes carrying their video embeds and their captions, the
 others as placeholders.
-**Time:** 2 days.
 
-### Phase 3 — the teaching layer
+**What was built:** all 72 topic files exist, with their level, subject,
+unit, order and status. The two produced episodes carry their theory,
+their formulas, their animations, their problems and their exercise
+sheets.
+
+### Phase 3 — the teaching layer — **DONE 2026-11-29**
 **Output:** the theory pages with formulas and animations, the problems
 with their solutions, the search, the formulas index, the exercise
 PDFs.
-**Time:** 2 days, plus the writing time for the first real topics.
+
+**What was built:** the formulas are structured data — symbol, what it
+means, the units, when to reach for it — so the same table collects into
+a topic page, a level page and the all-the-formulas index. Two
+animations are real, inlined SVG that take the page's colours. The
+problems live in their own collection so the blocks sit in the order
+the course sets out. The search index, the formulas index, the sitemap
+and the exercise sheets for Episodes 001 and 002 are all in place.
+
+**And the teaching itself:** the production repository still carries the
+narration for all twenty-four of the first episodes, and each one maps
+onto a course topic by title. Those lessons are now written out for the
+page — the spoken rhythm dropped, the worked examples and the reasoning
+kept. **Twenty-four of the seventy-two topics carry real teaching.** The
+remaining forty-eight are the ones no episode has ever reached, and they
+stay as honest placeholders.
 
 ### Phase 4 — the rest of the course map
 **Output:** Level 1 chemistry and Levels 2–5 physics and chemistry as
