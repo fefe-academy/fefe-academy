@@ -1,7 +1,7 @@
 # FEFE Academy
 
 The website for **Free Education For Everyone** — a five-level course
-in physics and chemistry, open to anyone.
+in science and mathematics, open to anyone.
 
 **The plan is [`PLAN.md`](PLAN.md).** The structure and the course map
 are settled; the content is filling in lesson by lesson.
@@ -10,7 +10,7 @@ are settled; the content is filling in lesson by lesson.
 
 | | |
 |---|---|
-| **The course** | Level 1 to Level 5, physics and chemistry, one topic page per lesson |
+| **The course** | Level 1 to Level 5, five subjects, one topic page per lesson |
 | **A topic page** | the video, the theory, the formulas, the animations, the problems and their solutions |
 | **The technology** | Astro, Tailwind, KaTeX, Pagefind — a static site on GitHub Pages |
 | **The domain** | `fefe.academy` |
@@ -23,9 +23,8 @@ records to replace in Squarespace so `fefe.academy` points here.
 
 ## The ground rules
 
-- **No school years, no curriculum, no syllabus, ever.** The site says
-  "Level 2". The internal mapping lives in the production repository
-  and is not published.
+- **The course is described in its own terms.** Five levels, five
+  subjects, units and lessons. That is the whole vocabulary.
 - **Everything is free and readable by anyone.** No accounts, no
   tracking, no third-party scripts except the search.
 - **Honest about what exists.** Every topic shows its state.

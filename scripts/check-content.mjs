@@ -14,7 +14,9 @@
  *   - a level has no subjects, or a subject has no units,
  *   - a formula or an animation points at a topic that does not exist,
  *   - a formula is missing a field, or an animation file is missing,
- *   - a problems file points at a topic that does not exist.
+ *   - a problems file points at a topic that does not exist,
+ *   - a public title, a data file or a page names a school year or a
+ *     national curriculum.
  *
  *   node scripts/check-content.mjs
  */
@@ -215,6 +217,64 @@ for (const [key, orders] of perUnit) {
     if (sorted[i] !== sorted[i - 1] + 1)
       fail(`unit ${key}: the lesson numbers jump from ${sorted[i - 1]} to ${sorted[i]}`);
   }
+}
+
+/* --- the public wording names nothing but the course ------------------- */
+/*
+ * The course is described in its own terms: five levels, five subjects,
+ * units and lessons. If a public title, a data file or a page starts
+ * naming school years or a national curriculum, the site stops reading
+ * as a free course for anyone and starts reading as a school programme.
+ *
+ * This is checked against everything that reaches the visitor, not just
+ * the topic titles: the data files feed the level and subject pages, and
+ * a phrase in a blurb is as visible as a phrase in a heading.
+ */
+const LEAK = [
+  [/\bESO\b/i, "a school year"],
+  [/\bBachillerato\b/i, "a school year"],
+  [/\bsyllabus\b/i, "a curriculum"],
+  [/\bcurricul(?:um|a)\b/i, "a curriculum"],
+  [/\bitinerarios?\b/i, "a curriculum term"],
+  [/\bSelectividad\b/i, "an exam name"],
+  [/\bLOMLOE\b/i, "a curriculum name"],
+  [/\bReal Decreto\b/i, "a curriculum name"],
+  [/\b\d{1,2}[ºo]\s*ESO\b/i, "a school year"],
+];
+
+function scanPublic(text, where) {
+  for (const [re, what] of LEAK) {
+    const m = text.match(re);
+    if (m) fail(`${where}: it mentions ${what} ("${m[0]}")`);
+  }
+}
+
+// the topic titles and covers
+for (const file of files) {
+  const raw = readFileSync(join(TOPICS, file), "utf8");
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n/);
+  if (!m) continue;
+  const title = (m[1].match(/^title:\s*"([^"]*)"/m) || [])[1] || "";
+  const cover = (m[1].match(/^cover:\s*"([^"]*)"/m) || [])[1] || "";
+  scanPublic(title, `${file}: the title`);
+  scanPublic(cover, `${file}: the cover`);
+}
+
+// the data files: they feed the level, subject and unit pages
+for (const file of ["levels.json", "subjects.json", "units.json"]) {
+  const path = join(ROOT, "src/data", file);
+  if (!existsSync(path)) continue;
+  const raw = readFileSync(path, "utf8");
+  // the $comment key is a note to whoever edits the file, not public text
+  const withoutComments = raw.replace(/"\$comment"\s*:\s*"[^"]*"/g, "");
+  scanPublic(withoutComments, `src/data/${file}`);
+}
+
+// the pages: the level and subject pages carry their own prose
+for (const file of ["level/[level].astro", "subject/[subject].astro", "path/[path].astro", "index.astro"]) {
+  const path = join(ROOT, "src/pages", file);
+  if (!existsSync(path)) continue;
+  scanPublic(readFileSync(path, "utf8"), `src/pages/${file}`);
 }
 
 /* --- report ----------------------------------------------------------- */

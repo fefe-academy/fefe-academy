@@ -1,5 +1,5 @@
 {
- "$comment": "The units of the course. Level 1 physics is the verified map (PHYSICS_COURSE_ROADMAP.md, checked 2026-11-22). Everything else is a draft, to be verified against the syllabus in the roadmapping phase; 'status' says which is which.",
+ "$comment": "The units of the course: five levels, and for each level the subjects and the units inside them. 'status' says which units carry written lessons and which are still to be written.",
  "units": [
   {
    "id": "physics-1-A",

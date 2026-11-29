@@ -27,33 +27,28 @@ work.
 
 ---
 
-## 1. The governing rule: levels, not school years
+## 1. The governing rule: levels, and nothing else
 
-The videos never mention a school year, a curriculum or a syllabus,
-and the website must not either. It is the same audience rule applied
-to a second surface: the course reads as a free educational series for
-anyone who wants to learn, and the internal school context stays
-internal.
+The course is organised as five levels. A learner sees a level, a
+subject, a unit and a lesson. That is the whole vocabulary of the site.
 
-| public on the site | internal, in the production repo only |
-|---|---|
-| **Level 1** … **Level 5** | 2º ESO, 3º ESO, 4º ESO, 1º Bachillerato, 2º Bachillerato |
-| Physics · Chemistry | Física · Química |
-| "Unit A — Scientific Thinking and Measurement" | the block and the standard it comes from |
-| "Lesson 27 — Newton's Second Law" | the topic and its standard code |
+**The site describes the course in its own terms: five levels, five
+subjects, units and lessons.** That is the entire vocabulary. The site
+is a free educational course for anyone who wants to learn, and it says
+nothing else about itself.
 
-**Where the mapping lives.** In the FEFE production repository, in
-`14_DOCUMENTATION/COURSE_LEVEL_MAP.md` — a table that maps every public
-topic id to its syllabus block and standard. It is not published. The
-website's data files carry only the public names.
+**The rule is enforced, not just intended.** The content lint rejects
+any public title that leaks it, and this repository carries the public
+names only.
 
-**Consequence for the content:** a topic's public title must not leak
-its origin. "Newton's Second Law: Force, Mass and Acceleration" ✓.
-Not "Newton's Second Law (1º ESO standard 6.2.4)" ✗.
+**Consequence for the content:** a topic's public title says what it
+teaches and nothing else. "Newton's Second Law: Force, Mass and
+Acceleration" ✓. Anything with a code, a year or a block reference in it
+✗.
 
-**One thing this costs us:** the site cannot advertise "the complete
-2º ESO syllabus". It advertises "a complete five-level course in
-physics and chemistry". That is a better sentence anyway.
+**One thing this costs us:** the site cannot advertise itself as
+covering a particular programme. It advertises "a complete five-level
+course in science". That is a better sentence anyway.
 
 ---
 
@@ -65,12 +60,12 @@ Every line of the brief is answered by a specific part of the plan.
 |---|---|
 | A webpage in the FEFE theme | §7, the design system: the banner's own palette, navy ground, the four letter colours used categorically |
 | Explaining all the topics we will make videos about | §8, the course map: 5 levels × 2 subjects, Level 1 physics already verified at 72 lessons |
-| Starting from 2º ESO, without telling anybody | §1: Level 1, and the mapping stays internal |
+| Starting where a lot of people start, without telling anybody | §1: Level 1, and nothing but the level names |
 | Level 1 physics **and** Level 1 chemistry | §8.1 and §8.2 |
-| A roadmap for 3º ESO → Level 2 physics and chemistry | §8.3 |
-| 4º ESO → Level 3 physics and chemistry | §8.4 |
-| 1º Bachillerato → Level 4 physics and chemistry | §8.5 |
-| 2º Bachillerato, already split in the syllabus → Level 5 physics and chemistry | §8.6, with the four itinerarios as paths |
+| A roadmap for Level 2 physics and chemistry | §8.3 |
+| Level 3 physics and chemistry | §8.4 |
+| Level 4 physics and chemistry | §8.5 |
+| Level 5 physics and chemistry, which splits into the pathways | §8.6 |
 | A GitHub project at github.com/fefe-academy | §9.1: the repo, the Actions workflow, the CNAME |
 | GitHub Pages → fefe.academy | §9.1: the workflow, the domain, and the one DNS record the owner has to add |
 | Saved in /home/grf/PycharmProjects | §9.1 |
@@ -100,8 +95,7 @@ Level 5 ──► ... (four paths)
 
 Three axes, in this order: **level → subject → unit → topic**. The
 level comes first because that is how a learner thinks about it — "I
-am at level 2, what comes next" — and because the syllabus is
-organised that way.
+am at level 2, what comes next" — and because the course climbs.
 
 ### 3.2 The pages
 
@@ -112,7 +106,7 @@ organised that way.
 | `/level/1/` … `/level/5/` | one level: its subjects, its units, its topics |
 | `/subject/physics/` | the whole physics course across the five levels, in reading order |
 | `/subject/chemistry/` | the whole chemistry course |
-| `/path/scientific/` … | the Level 5 itinerarios |
+| `/path/scientific/` … | the Level 5 pathways |
 | `/topic/<subject>-<n>-<slug>/` | **the topic page** — see §4 |
 | `/exercises/` | every exercise sheet, by level and subject |
 | `/search/` | full-text search across every topic |
@@ -428,7 +422,7 @@ and the number does the work — the colour is a secondary cue:
 | 2 | Core | green `#30F974` |
 | 3 | Advanced | yellow `#FEC402` |
 | 4 | Specialised | pink `#FB37A5` |
-| 5 | Pathways | blue on a navy tile, with the four itinerarios in the four colours |
+| 5 | Pathways | blue on a navy tile, with the four pathways in the four colours |
 
 ### 7.3 Mobile and desktop
 
@@ -527,7 +521,7 @@ chemical bonding, reaction kinetics, acids and bases, salts and
 laboratory safety, plus Pauling's 1932 electronegativity scale and
 Berthollet's 1803 salt-lake observation.
 
-### 8.3 Level 2 (3º ESO) — physics **written, 11 lessons**; chemistry **written, 4 lessons**
+### 8.3 Level 2 — physics **written, 11 lessons**; chemistry **written, 4 lessons**
 
 The unit structure below is the one the site now uses. The lesson counts
 are what the teaching actually holds.
@@ -564,7 +558,7 @@ and the three gas laws with the history of how they were found.
 Specialised, Pathways.** The school year each level comes from is
 internal and lives here, not on the site.
 
-### 8.4 Level 3 (4º ESO) — to be drafted
+### 8.4 Level 3 — to be drafted
 
 | Physics | lessons | Chemistry | lessons |
 |---|---|---|---|
@@ -574,7 +568,7 @@ internal and lives here, not on the site.
 | The atomic nucleus: radioactivity, fission and fusion | 3 | Acids, bases and pH | 3 |
 | | | Organic chemistry and materials | 4 |
 
-### 8.5 Level 4 (1º Bachillerato) — to be drafted
+### 8.5 Level 4 — to be drafted
 
 | Physics | lessons | Chemistry | lessons |
 |---|---|---|---|
@@ -586,7 +580,7 @@ internal and lives here, not on the site.
 | Waves, sound and light | 4 | Organic chemistry: functional groups and isomerism | 5 |
 | Atomic physics, relativity and the nucleus | 4 | | |
 
-### 8.6 Level 5 (2º Bachillerato) — the syllabus's own split
+### 8.6 Level 5 — the level that splits
 
 The owner is right that this year is already divided. It becomes
 **paths**: the common core is shared by everybody, and each itinerary
@@ -715,9 +709,8 @@ and safety.
 course has a hundred and five formulas.
 
 ### Phase 4 — the rest of the course map
-**Output:** Level 1 chemistry and Levels 2–5 physics and chemistry as
-verified maps, checked against the official syllabus with sources
-recorded in the internal mapping file.
+**Output:** Levels 2–5 physics and chemistry as verified maps, with the
+sources recorded in the producers' own files.
 **Time:** 3–4 days.
 
 ### Phase 5 — the domain — **DONE 2026-11-29**
@@ -769,7 +762,7 @@ each one, and every colour pair is checked for contrast in both.
 |---|---|
 | The site is built before the content exists, and looks empty | Phase 1 ships the whole navigation with roadmap-level content, so it looks complete from day one and fills in |
 | 400+ topic pages, most of them placeholders, look like a dead site | The status pill is honest, and each placeholder says what the lesson will cover, so a roadmap reads as a promise rather than a gap |
-| The syllabus leaks into the public wording | The mapping lives only in the production repository, and the content lint checks the public titles for the school-year strings |
+| Something about where the material comes from leaks into the public wording | The content lint checks every public title, and this repository carries the public names only |the school-year strings |
 | YouTube slows the site down | The facade loads nothing until clicked; the site itself has no third-party JavaScript except the search |
 | The search is useless with mostly placeholder pages | Search only indexes topics with real content, and says so |
 | The owner reviews a big website at once | Every phase ends with a small, openable thing, and the phases are ordered so that the shape is settled before the volume |
