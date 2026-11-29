@@ -368,6 +368,54 @@
    "meaning": "the direction of a resultant force, measured from one of the axes",
    "units": "degrees",
    "when": "when you need to say which way the resultant points, not just how big it is"
+  },
+  {
+   "topic": "physics-1-d-031-gravity-is-a-two-way-interaction",
+   "symbol": "F = Gm₁m₂/r²",
+   "latex": "F = G\\frac{m_1 m_2}{r^2}",
+   "meaning": "the gravitational force between two masses, separated by a distance r",
+   "units": "N, m³/kg·s²",
+   "when": "whenever two masses attract each other — and the force is equal and opposite on each of them"
+  },
+  {
+   "topic": "physics-1-d-032-why-do-objects-fall",
+   "symbol": "g = GM/r²",
+   "latex": "g = \\frac{GM}{r^2} \\approx 9.8\\ \\text{m/s}^2",
+   "meaning": "the acceleration due to gravity at the surface of a body of mass M and radius r",
+   "units": "m/s²",
+   "when": "to work out how fast a falling object accelerates"
+  },
+  {
+   "topic": "physics-1-d-034-mass-and-weight-putting-them-side-by-side",
+   "symbol": "W = mg",
+   "latex": "W = mg",
+   "meaning": "the weight of an object is its mass multiplied by the field strength",
+   "units": "N, kg, m/s²",
+   "when": "to turn a mass in kilograms into a weight in newtons"
+  },
+  {
+   "topic": "physics-1-d-035-gravity-on-earth-and-other-worlds",
+   "symbol": "g = (4/3)πGρr",
+   "latex": "g = \\frac{4}{3}\\pi G \\rho r",
+   "meaning": "surface gravity written in terms of a planet's density ρ and radius r",
+   "units": "m/s²",
+   "when": "to compare the surface gravity of planets of different size and density"
+  },
+  {
+   "topic": "physics-1-d-036-gravity-and-the-solar-system",
+   "symbol": "T² ∝ r³",
+   "latex": "T^2 \\propto r^3",
+   "meaning": "Kepler's third law: the square of an orbital period is proportional to the cube of the orbital radius",
+   "units": "s, m",
+   "when": "whenever you need the orbital period of a planet or satellite from its distance"
+  },
+  {
+   "topic": "physics-1-d-036-gravity-and-the-solar-system",
+   "symbol": "a = v²/r",
+   "latex": "a = \\frac{v^2}{r}",
+   "meaning": "the centripetal acceleration of something moving in a circle at speed v and radius r",
+   "units": "m/s²",
+   "when": "to work out the acceleration in an orbit, or the force needed to keep something circling"
   }
  ]
 }

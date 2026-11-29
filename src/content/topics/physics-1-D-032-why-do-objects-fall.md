@@ -4,11 +4,130 @@ level: 1
 subject: physics
 unit: "D"
 order: 32
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "Why objects fall: the history of the idea, and the part of it that was wrong for two thousand years."
+cover: "The heaviest thing and the lightest thing fall at the same speed, and it took the world two thousand years to be sure."
 ---
-Why objects fall: the history of the idea, and the part of it that was wrong for two thousand years.
+Drop a hammer and a feather. The hammer lands first. Every time. It is
+one of the most reliable facts in ordinary experience.
 
-This lesson is being written. The line above is what it covers.
+And in a vacuum, with no air to blame, they land together. Every time.
+Which is stranger, and much harder to believe.
+
+## The wrong answer that held for two thousand years
+
+Aristotle got this wrong, and so did everybody after him for a very long
+time. The Aristotelian answer was that heavier things fall faster because
+heavier things *want* to fall — the Earth is the natural place for
+everything, and heavy things have more of a claim on it.
+
+It is completely intuitive. It is also wrong.
+
+## The evidence that broke it
+
+The mid-sixteenth century is when the experiments start. Domingo de Soto
+wrote in 1551 that bodies in free fall accelerate uniformly. Giambattista
+Benedetti published papers arguing that objects made of the same material
+fall at the same rate regardless of mass.
+
+And then there is the Delft tower.
+
+In 1586 the Flemish physicist Simon Stevin dropped two cannonballs of
+different sizes and weights from the tower in Delft. They hit the ground
+at the same time. The same time.
+
+It was a beautiful experiment, because the cannonballs were heavy enough
+that the effect of air resistance could not be mistaken for the effect of
+mass. Stevin was removing the confound, three hundred years before
+anybody had the word for it.
+
+## Galileo finished the job
+
+Galileo took the argument further, and his method was the modern one. He
+did not drop objects — he rolled them down a gentle slope.
+
+A slope slows the fall down enough to watch, and — this is the clever
+part — it slows *everything* down by the same factor. A steeper slope
+speeds everything up equally. So the slope is a way of running the
+experiment in slow motion without changing what it shows.
+
+And what it showed was that balls rolling down the slope covered their
+distances in proportion to the square of the time, regardless of their
+mass.
+
+Galileo had something else too: a telescope, and a ramp, and a water
+bowl, and a way of timing the fall of a ball by listening for the moment
+it hit the water. His careful measurements of balls rolling down
+inclines established firmly that gravitational acceleration is the same
+for all objects.
+
+## The real reason
+
+Now the physics, and it comes straight from Newton's second law.
+
+The Earth's pull on a falling body of mass $m$ is:
+
+$$F = \frac{GMm}{r^2}$$
+
+And Newton's second law says that force equals mass times acceleration:
+
+$$F = ma$$
+
+Set them equal, and the mass $m$ appears on both sides. Cancel it, and
+what is left depends only on $G$, $M$ and $r$ — nothing about the
+falling object at all.
+
+$$g = \frac{GM}{r^2} \approx 9.8 \ \text{m/s}^2$$
+
+**The mass cancels.** That is the whole reason.
+
+And it means something remarkable: a feather and a football, in a
+vacuum, accelerate at exactly the same rate, land at exactly the same
+time, and hit at exactly the same speed.
+
+## But the feather still falls slowly in air
+
+In air, the feather does fall slowly. And the reason is not that it is
+less affected by gravity.
+
+In air, the feather has two forces on it: gravity pulling down, and air
+resistance pushing up. The feather is large and light, so the resistance
+is a large fraction of its weight. It reaches its terminal velocity
+quickly, and a low one.
+
+The ball is heavy and compact, so the resistance is a tiny fraction of
+its weight. It keeps accelerating almost as if it were in a vacuum.
+
+**The difference is entirely the air.** Remove the air and the difference
+vanishes.
+
+## The video you can watch
+
+On the Moon there is no air to speak of, so this is easy to see. Apollo
+15's commander David Scott dropped a hammer and a falcon feather side by
+side on the lunar surface. They hit the ground at the same moment.
+
+And the video is worth finding, because it settles an argument that
+people had been having for two thousand years.
+
+## Your turn
+
+**A: a steel ball and a rubber ball, dropped in air.** The steel ball
+lands first. Not because gravity pulls it harder — it does, but its mass
+is bigger too, so the acceleration is the same. It lands first because
+it is more compact, so air resistance slows it less.
+
+**B: two objects dropped from the same height in a laboratory vacuum
+tube.** They land together, whatever they are made of. The mass cancels.
+
+**C: a skydiver and a feather, in the Earth's atmosphere.** The skydiver
+falls far faster. The feather reaches a low terminal velocity almost
+immediately; the skydiver's terminal velocity is high.
+
+## What to take away
+
+Heavy things do not fall faster. The mass cancels out of the equation, and
+everything falls at the same rate — about $9.8$ m/s². Aristotle was wrong
+for two thousand years, and Stevin's cannonballs and Galileo's inclined
+plane were what showed it.
