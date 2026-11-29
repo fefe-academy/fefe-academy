@@ -52,7 +52,7 @@ const animations = animationsFor(topic.id);
   currentLevel={d.level}
   trail={[
     { href: "/levels", label: "Levels" },
-    { href: `/level/${d.level}`, label: `Level ${d.level}` },
+    { href: `/level/${d.level}`, label: `Level ${d.level} · ${level.name}` },
     { href: `/subject/${d.subject}`, label: subject.name },
     { href: `/level/${d.level}`, label: `Unit ${d.unit}` },
   ]}
@@ -62,7 +62,8 @@ const animations = animationsFor(topic.id);
       <div>
         <div class="flex flex-wrap items-center gap-3">
           <span class="text-xs font-black tracking-widest" style="color: var(--faint)">
-            LEVEL {d.level} · UNIT {d.unit} · LESSON {lessonNumber} OF {lessonTotal}
+            LEVEL {d.level} · {level.name.toUpperCase()} · UNIT {d.unit} · LESSON{" "}
+            {lessonNumber} OF {lessonTotal}
           </span>
           <StatusPill status={d.status} />
         </div>
@@ -71,7 +72,7 @@ const animations = animationsFor(topic.id);
 
         <!-- the video, first -->
         <div class="mt-7">
-          <VideoBlock video={d.video} title={d.title} level={d.level} unit={d.unit} />
+          <VideoBlock video={d.video} title={d.title} level={d.level} levelName={level.name} unit={d.unit} />
         </div>
 
         <!-- the theory -->

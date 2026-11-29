@@ -1,0 +1,164 @@
+---
+title: "The Mole: Counting What You Cannot See"
+level: 2
+subject: chemistry
+unit: "D"
+order: 2
+status: "available"
+video: null
+duration: null
+cover: "A dozen eggs. A mole is 602,214,076,000,000,000,000,000 of anything at all, and that is not a joke."
+---
+A baker measures flour by the dozen. A chemist measures atoms by the
+mole, and one mole is about six hundred and twenty-two thousand
+million million million of them.
+
+This lesson is about the unit that makes chemistry possible.
+
+## The definition
+
+**In chemistry, the Avogadro constant, commonly denoted $N_A$, is a
+conversion constant or ratio between an amount of substance and the
+number of particles that it contains. The particles in question are any
+designated elementary entity, such as molecules, atoms, ions, or ion
+pairs. It is an SI defining constant with the exact value
+$6.02214076 \times 10^{23}$ mol⁻¹.**
+
+**And that is an exact number now, which is a relatively recent thing.**
+**The numerical value of this constant when expressed in terms of the
+mole is known as the Avogadro number, commonly denoted $N_0$.**
+
+**And it was not always exact. The Avogadro number is an exact number
+equal to the number of constituent particles in one mole of any substance
+(by definition of the mole), historically derived from the experimental
+determination of the number of atoms in 12 grams of carbon-12 (¹²C)
+before the 2019 revision of the SI, i.e. the gram-to-dalton ratio, g/Da.**
+
+**So before 2019, the mole was defined as the number of atoms in exactly
+12 grams of carbon-12, and $N_A$ had to be measured. After the 2019
+revision, the mole is defined by the exact value of $N_A$, and the
+kilogram is defined in terms of it. The number of atoms in 12 grams of
+carbon-12 is now a measured quantity rather than a definition.**
+
+**And both the constant and the number are named after the Italian
+physicist and chemist Amedeo Avogadro.**
+
+## What it is for
+
+**And the constant is used as a proportionality factor to define the
+amount of substance $n(X)$, in a sample of a substance X, in terms of the
+number of elementary entities $N(X)$ in that sample:**
+
+$$n(X) = \frac{N(X)}{N_A}$$
+
+**And it also converts a single particle's mass into a molar mass.**
+**The Avogadro constant $N_A$ is also the factor that converts the
+average mass $m(X)$ of one particle of a substance to its molar mass
+$M(X)$. That is, $M(X) = m(X) \cdot N_A$.**
+
+**And that is the equation that makes a chemistry calculation work.** You
+cannot weigh an atom. But you can weigh a mole of atoms, and the ratio
+between the two is $N_A$.
+
+## Worked example
+
+**Here is the calculation that shows why.**
+
+**A sample of a substance contains 1.204 × 10²³ molecules. How many moles
+is that?**
+
+**Step one, write the relation:**
+
+$$n = \frac{N}{N_A}$$
+
+**Step two, put the numbers in:**
+
+$$n = \frac{1.204 \times 10^{23}}{6.022 \times 10^{23}} = 0.200 \text{ mol}$$
+
+**And that is clean, because the numbers are chosen to cancel.** A
+chemist doing this with a real sample would measure the mass and use the
+molar mass.
+
+## A second worked example
+
+**A 4.00 g sample of a substance has a molar mass of 40.0 g/mol. How many
+molecules does it contain?**
+
+**Step one, find the moles.**
+
+$$n = \frac{m}{M} = \frac{4.00}{40.0} = 0.100 \text{ mol}$$
+
+**Step two, convert to molecules.**
+
+$$N = n N_A = 0.100 \times 6.022 \times 10^{23} = 6.022 	imes 10^{22}$$
+
+**And that is the whole conversion, in two steps.** Mass to moles to
+count. And the reason it works is that $M$ and $N_A$ are related by that
+one equation.
+
+## The mole in the gas law
+
+**And the mole is not only a way of counting. It is what makes the ideal
+gas law work.**
+
+$$PV = nRT$$
+
+**The $n$ in there is the number of moles, and $R$ is the gas constant,
+8.314 J mol⁻¹ K⁻¹.**
+
+**And here is a beautiful consequence that falls straight out of
+Avogadro's insight: equal volumes of gases, at the same temperature and
+pressure, contain equal numbers of molecules.**
+
+**This is Avogadro's hypothesis, and it is why the ideal gas law has $n$
+in it at all rather than $N$.** If you have a mole of oxygen and a mole
+of carbon dioxide in the same volume, at the same temperature and
+pressure, they occupy the same space — even though a carbon dioxide
+molecule is bigger and heavier than an oxygen molecule.
+
+**And the reason is the kinetic model.** **The particles are much smaller
+than their average distance apart**, so the size of the particle
+essentially does not matter; only the number of them does.
+
+## The scale
+
+**And one more thing, because the number deserves to be felt rather than
+just read.**
+
+**One mole of water is 18 grams, and it is about 18 millilitres — a
+tablespoonful.** **And it contains about 1.7 × 10²² molecules. If you
+counted them at, say, one per second, it would take roughly five
+thousand million years.**
+
+**And the reason that number is worth sitting with: the molecules in a
+tablespoon of water are not a special substance. Every cubic centimetre of
+ordinary air around you contains about 10²² molecules.** The number is
+just what a mole is.
+
+## Your turn
+
+**A: how many molecules are in 2.50 mol of a substance?** 2.50 ×
+6.022 × 10²³ = 1.51 × 10²⁴.
+
+**A: a sample has 9.03 × 10²³ molecules. How many moles?** 9.03/6.022 =
+1.50 mol.
+
+**A: one atom has a mass of 27.0 u. What is the molar mass of the
+substance?** About 27.0 g/mol, because the mole is 6.022 × 10²³ atoms.
+
+**A: why does the ideal gas law have $n$ and not $N$?** Because $n$ is
+what you can measure in the laboratory — a mass, divided by a molar
+mass — and $N$ is what the model uses.
+
+**A: why do a mole of oxygen and a mole of carbon dioxide occupy the
+same volume at the same temperature and pressure?** Avogadro's
+hypothesis, which follows from the particles being negligible in size
+compared with the space between them.
+
+## What to take away
+
+The mole is the chemist's dozen, and $N_A = 6.02214076 \times 10^{23}$
+mol⁻¹ is the conversion factor that makes it work. It was an exact
+definition only from 2019; before that it was a measurement. Two
+relations do the work: $n = N/N_A$ counts particles, and $M = m N_A$
+converts a particle's mass into a molar mass.

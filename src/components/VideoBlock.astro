@@ -3,12 +3,14 @@ interface Props {
   video?: string | null;
   title: string;
   level?: number;
+  /** the public name of the level: Foundation, Core, Advanced... */
+  levelName?: string;
   unit?: string;
   /** the accent rail colour for the placeholder */
   accent?: "blue" | "green" | "yellow" | "pink";
 }
 
-const { video = null, title, level, unit, accent = "blue" } = Astro.props;
+const { video = null, title, level, levelName, unit, accent = "blue" } = Astro.props;
 const rail = `var(--${accent === "green" ? "green" : accent === "yellow" ? "yellow" : accent === "pink" ? "pink" : "blue"})`;
 ---
 
@@ -34,7 +36,7 @@ const rail = `var(--${accent === "green" ? "green" : accent === "yellow" ? "yell
     <div class="videoblock">
       <div class="placeholder">
         <span class="tag">
-          {level ? `Level ${level}` : ""}
+          {level ? `Level ${level}${levelName ? ` · ${levelName}` : ""}` : ""}
           {unit ? ` · Unit ${unit}` : ""} · the video is being made
         </span>
         <span class="name">{title}</span>
