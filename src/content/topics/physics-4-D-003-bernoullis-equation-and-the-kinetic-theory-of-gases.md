@@ -102,7 +102,7 @@ $$
 
 
 **And the pressure has dropped by 7500 Pa, which is about 7.5 kPa.**
-And a drop of 7.5 kPa in pressure is enough to lift water 0.77 m
+And a drop of 7.5 kPa in pressure is enough to lift water 0.76 m
 up a tube, because $h = \Delta P / (\rho g) = 7500 / (1000 \times 9.81)
 = 0.76$ m.
 

@@ -1,671 +1,671 @@
 {
- "$comment": "The units of the course: five levels, and for each level the subjects and the units inside them. 'status' says which units carry written lessons and which are still to be written.",
- "units": [
-  {
-   "id": "physics-1-A",
-   "level": 1,
-   "subject": "physics",
-   "letter": "A",
-   "title": "Scientific Thinking and Measurement",
-   "order": 1,
-   "status": "verified"
-  },
-  {
-   "id": "physics-1-B",
-   "level": 1,
-   "subject": "physics",
-   "letter": "B",
-   "title": "Motion",
-   "order": 2,
-   "status": "verified"
-  },
-  {
-   "id": "physics-1-C",
-   "level": 1,
-   "subject": "physics",
-   "letter": "C",
-   "title": "Forces and Interactions",
-   "order": 3,
-   "status": "verified"
-  },
-  {
-   "id": "physics-1-D",
-   "level": 1,
-   "subject": "physics",
-   "letter": "D",
-   "title": "Gravity",
-   "order": 4,
-   "status": "verified"
-  },
-  {
-   "id": "physics-1-E",
-   "level": 1,
-   "subject": "physics",
-   "letter": "E",
-   "title": "Energy",
-   "order": 5,
-   "status": "verified"
-  },
-  {
-   "id": "physics-1-F",
-   "level": 1,
-   "subject": "physics",
-   "letter": "F",
-   "title": "Heat and Temperature",
-   "order": 6,
-   "status": "verified"
-  },
-  {
-   "id": "physics-1-G",
-   "level": 1,
-   "subject": "physics",
-   "letter": "G",
-   "title": "Electricity",
-   "order": 7,
-   "status": "verified"
-  },
-  {
-   "id": "physics-1-H",
-   "level": 1,
-   "subject": "physics",
-   "letter": "H",
-   "title": "Magnetism and Electromagnetism",
-   "order": 8,
-   "status": "verified"
-  },
-  {
-   "id": "physics-1-I",
-   "level": 1,
-   "subject": "physics",
-   "letter": "I",
-   "title": "Physical Changes and Materials",
-   "order": 9,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-A",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "A",
-   "title": "What Matter Is Made Of: The Atom and the Elements",
-   "order": 1,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-B",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "B",
-   "title": "The Periodic Table: Reading the Patterns",
-   "order": 2,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-C",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "C",
-   "title": "How Atoms Bond: Ionic, Covalent and Metallic",
-   "order": 3,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-D",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "D",
-   "title": "Chemical Formulas, Equations and the Mole",
-   "order": 4,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-E",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "E",
-   "title": "Chemical Reactions and Their Energy",
-   "order": 5,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-F",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "F",
-   "title": "Reaction Rates and Chemical Equilibrium",
-   "order": 6,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-G",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "G",
-   "title": "Acids, Bases and Salts",
-   "order": 7,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-H",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "H",
-   "title": "Bond Strength, States of Matter and Daily Life",
-   "order": 8,
-   "status": "verified"
-  },
-  {
-   "id": "chemistry-1-I",
-   "level": 1,
-   "subject": "chemistry",
-   "letter": "I",
-   "title": "Laboratory Techniques and Safety",
-   "order": 9,
-   "status": "verified"
-  },
-  {
-   "id": "physics-2-A",
-   "level": 2,
-   "subject": "physics",
-   "letter": "A",
-   "title": "Sound: Waves You Can Hear",
-   "order": 1,
-   "status": "draft"
-  },
-  {
-   "id": "physics-2-B",
-   "level": 2,
-   "subject": "physics",
-   "letter": "B",
-   "title": "Light and the Electromagnetic Spectrum",
-   "order": 2,
-   "status": "draft"
-  },
-  {
-   "id": "physics-2-C",
-   "level": 2,
-   "subject": "physics",
-   "letter": "C",
-   "title": "The Nucleus and Nuclear Energy",
-   "order": 3,
-   "status": "draft"
-  },
-  {
-   "id": "physics-2-D",
-   "level": 2,
-   "subject": "physics",
-   "letter": "D",
-   "title": "Forces, Motion and Energy: A Second Look",
-   "order": 4,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-2-A",
-   "level": 2,
-   "subject": "chemistry",
-   "letter": "A",
-   "title": "The Atomic Model and the Periodic Table",
-   "order": 1,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-2-B",
-   "level": 2,
-   "subject": "chemistry",
-   "letter": "B",
-   "title": "Chemical Bonds and the Formulae That Follow",
-   "order": 2,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-2-C",
-   "level": 2,
-   "subject": "chemistry",
-   "letter": "C",
-   "title": "The Mole: Counting Atoms and Calculating With Masses",
-   "order": 3,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-2-D",
-   "level": 2,
-   "subject": "chemistry",
-   "letter": "D",
-   "title": "Gases: The Kinetic Model, Pressure and Volume",
-   "order": 4,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-2-E",
-   "level": 2,
-   "subject": "chemistry",
-   "letter": "E",
-   "title": "Reactions, Their Energy, and Their Speed",
-   "order": 5,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-2-F",
-   "level": 2,
-   "subject": "chemistry",
-   "letter": "F",
-   "title": "Acids, Bases and Salts in More Detail",
-   "order": 6,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-2-G",
-   "level": 2,
-   "subject": "chemistry",
-   "letter": "G",
-   "title": "Carbon Chemistry: Hydrocarbons and Materials",
-   "order": 7,
-   "status": "draft"
-  },
-  {
-   "id": "physics-3-A",
-   "level": 3,
-   "subject": "physics",
-   "letter": "A",
-   "title": "Waves and Sound in Depth",
-   "order": 1,
-   "status": "draft"
-  },
-  {
-   "id": "physics-3-B",
-   "level": 3,
-   "subject": "physics",
-   "letter": "B",
-   "title": "Optics: Lenses, Mirrors and Images",
-   "order": 2,
-   "status": "draft"
-  },
-  {
-   "id": "physics-3-C",
-   "level": 3,
-   "subject": "physics",
-   "letter": "C",
-   "title": "Relativity: Time, Mass and Energy",
-   "order": 3,
-   "status": "draft"
-  },
-  {
-   "id": "physics-3-D",
-   "level": 3,
-   "subject": "physics",
-   "letter": "D",
-   "title": "The Nucleus: Radioactivity, Fission and Fusion",
-   "order": 4,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-3-A",
-   "level": 3,
-   "subject": "chemistry",
-   "letter": "A",
-   "title": "The Atomic Model and the Periodic Trends",
-   "order": 1,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-3-B",
-   "level": 3,
-   "subject": "chemistry",
-   "letter": "B",
-   "title": "Chemical Bonding and the Mole in Stoichiometry",
-   "order": 2,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-3-C",
-   "level": 3,
-   "subject": "chemistry",
-   "letter": "C",
-   "title": "Reaction Kinetics and Chemical Equilibrium",
-   "order": 3,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-3-D",
-   "level": 3,
-   "subject": "chemistry",
-   "letter": "D",
-   "title": "Acids, Bases and pH",
-   "order": 4,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-3-E",
-   "level": 3,
-   "subject": "chemistry",
-   "letter": "E",
-   "title": "Organic Chemistry and Materials",
-   "order": 5,
-   "status": "draft"
-  },
-  {
-   "id": "physics-4-A",
-   "level": 4,
-   "subject": "physics",
-   "letter": "A",
-   "title": "Mechanics: Kinematics and Dynamics",
-   "order": 1,
-   "status": "draft"
-  },
-  {
-   "id": "physics-4-B",
-   "level": 4,
-   "subject": "physics",
-   "letter": "B",
-   "title": "Universal Gravitation and the Motion of the Sky",
-   "order": 2,
-   "status": "draft"
-  },
-  {
-   "id": "physics-4-C",
-   "level": 4,
-   "subject": "physics",
-   "letter": "C",
-   "title": "Work, Energy, Momentum and Collisions",
-   "order": 3,
-   "status": "draft"
-  },
-  {
-   "id": "physics-4-D",
-   "level": 4,
-   "subject": "physics",
-   "letter": "D",
-   "title": "Fluids and the Kinetic Theory of Gases",
-   "order": 4,
-   "status": "draft"
-  },
-  {
-   "id": "physics-4-E",
-   "level": 4,
-   "subject": "physics",
-   "letter": "E",
-   "title": "Thermodynamics",
-   "order": 5,
-   "status": "draft"
-  },
-  {
-   "id": "physics-4-F",
-   "level": 4,
-   "subject": "physics",
-   "letter": "F",
-   "title": "Waves, Sound and Light",
-   "order": 6,
-   "status": "draft"
-  },
-  {
-   "id": "physics-4-G",
-   "level": 4,
-   "subject": "physics",
-   "letter": "G",
-   "title": "Atomic Physics, Relativity and the Nucleus",
-   "order": 7,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-4-A",
-   "level": 4,
-   "subject": "chemistry",
-   "letter": "A",
-   "title": "The Quantum Model and the Periodic Trends",
-   "order": 1,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-4-B",
-   "level": 4,
-   "subject": "chemistry",
-   "letter": "B",
-   "title": "Chemical Bond, the Mole and Stoichiometry",
-   "order": 2,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-4-C",
-   "level": 4,
-   "subject": "chemistry",
-   "letter": "C",
-   "title": "Reaction Rates and Equilibrium",
-   "order": 3,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-4-D",
-   "level": 4,
-   "subject": "chemistry",
-   "letter": "D",
-   "title": "Acid-Base Equilibrium, Weak Acids and Buffers",
-   "order": 4,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-4-E",
-   "level": 4,
-   "subject": "chemistry",
-   "letter": "E",
-   "title": "Electrochemistry: Redox, Batteries and Electrolysis",
-   "order": 5,
-   "status": "draft"
-  },
-  {
-   "id": "chemistry-4-F",
-   "level": 4,
-   "subject": "chemistry",
-   "letter": "F",
-   "title": "Organic Chemistry: Functional Groups and Isomerism",
-   "order": 6,
-   "status": "draft"
-  },
-  {
-   "id": "physics-5-A",
-   "level": 5,
-   "subject": "physics",
-   "letter": "A",
-   "title": "Mechanics and Gravitation",
-   "order": 1,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "physics-5-B",
-   "level": 5,
-   "subject": "physics",
-   "letter": "B",
-   "title": "Fluid Mechanics and Thermodynamics",
-   "order": 2,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "physics-5-C",
-   "level": 5,
-   "subject": "physics",
-   "letter": "C",
-   "title": "Waves, Sound and Light",
-   "order": 3,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "physics-5-D",
-   "level": 5,
-   "subject": "physics",
-   "letter": "D",
-   "title": "Relativity and Nuclear Physics",
-   "order": 4,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "physics-5-E",
-   "level": 5,
-   "subject": "physics",
-   "letter": "E",
-   "title": "General Physics II: The Spectrum, Quantum Physics and the Nucleus",
-   "order": 5,
-   "status": "draft",
-   "path": "sciences"
-  },
-  {
-   "id": "physics-5-F",
-   "level": 5,
-   "subject": "physics",
-   "letter": "F",
-   "title": "Applied Physics: Solids, Fluids, Heat and Electronics",
-   "order": 6,
-   "status": "draft",
-   "path": "technology"
-  },
-  {
-   "id": "physics-5-G",
-   "level": 5,
-   "subject": "physics",
-   "letter": "G",
-   "title": "The Physics of Energy and Its Uses",
-   "order": 7,
-   "status": "draft",
-   "path": "economics"
-  },
-  {
-   "id": "physics-5-H",
-   "level": 5,
-   "subject": "physics",
-   "letter": "H",
-   "title": "The Big Questions and the Environment",
-   "order": 8,
-   "status": "draft",
-   "path": "humanities"
-  },
-  {
-   "id": "chemistry-5-A",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "A",
-   "title": "The Atomic Model, Bonding and the Periodic Trends",
-   "order": 1,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "chemistry-5-B",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "B",
-   "title": "Stoichiometry and the Mole",
-   "order": 2,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "chemistry-5-C",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "C",
-   "title": "Kinetics and Equilibrium",
-   "order": 3,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "chemistry-5-D",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "D",
-   "title": "Acid-Base Equilibria",
-   "order": 4,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "chemistry-5-E",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "E",
-   "title": "Redox and Electrochemistry",
-   "order": 5,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "chemistry-5-F",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "F",
-   "title": "Organic Chemistry: From the Basics to the Molecules of Life",
-   "order": 6,
-   "status": "draft",
-   "path": "core"
-  },
-  {
-   "id": "chemistry-5-G",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "G",
-   "title": "General Chemistry II: Coordination, the Environment and Instrumental Techniques",
-   "order": 7,
-   "status": "draft",
-   "path": "sciences"
-  },
-  {
-   "id": "chemistry-5-H",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "H",
-   "title": "Materials, Polymers and Chemical Engineering",
-   "order": 8,
-   "status": "draft",
-   "path": "technology"
-  },
-  {
-   "id": "chemistry-5-I",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "I",
-   "title": "The Chemistry of Plastics, Food, Medicine and the Environment",
-   "order": 9,
-   "status": "draft",
-   "path": "economics"
-  },
-  {
-   "id": "chemistry-5-J",
-   "level": 5,
-   "subject": "chemistry",
-   "letter": "J",
-   "title": "The History of Chemistry and the Environmental Question",
-   "order": 10,
-   "status": "draft",
-   "path": "humanities"
-  }
- ],
- "paths": [
-  {
-   "id": "core",
-   "name": "The common core",
-   "blurb": "Shared by every pathway: the physics and the chemistry everybody takes."
-  },
-  {
-   "id": "sciences",
-   "name": "Sciences",
-   "blurb": "For the sciences itinerary: deeper into the quantum picture, the nucleus and the analytical techniques."
-  },
-  {
-   "id": "technology",
-   "name": "Technology",
-   "blurb": "For the technology itinerary: the same laws applied to solids, fluids, heat and circuits."
-  },
-  {
-   "id": "economics",
-   "name": "Economics",
-   "blurb": "For the economics itinerary: energy, materials and the chemistry behind what you buy and what you eat."
-  },
-  {
-   "id": "humanities",
-   "name": "Humanities",
-   "blurb": "For the humanities itinerary: how the ideas arrived, and what they mean for the world we live in."
-  }
- ]
+  "$comment": "The units of the course: five levels, and for each level the subjects and the units inside them. 'status' says which units carry written lessons and which are still to be written.",
+  "units": [
+    {
+      "id": "physics-1-A",
+      "level": 1,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Scientific Thinking and Measurement",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-B",
+      "level": 1,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Motion",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-C",
+      "level": 1,
+      "subject": "physics",
+      "letter": "C",
+      "title": "Forces and Interactions",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-D",
+      "level": 1,
+      "subject": "physics",
+      "letter": "D",
+      "title": "Gravity",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-E",
+      "level": 1,
+      "subject": "physics",
+      "letter": "E",
+      "title": "Energy",
+      "order": 5,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-F",
+      "level": 1,
+      "subject": "physics",
+      "letter": "F",
+      "title": "Heat and Temperature",
+      "order": 6,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-G",
+      "level": 1,
+      "subject": "physics",
+      "letter": "G",
+      "title": "Electricity",
+      "order": 7,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-H",
+      "level": 1,
+      "subject": "physics",
+      "letter": "H",
+      "title": "Magnetism and Electromagnetism",
+      "order": 8,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-I",
+      "level": 1,
+      "subject": "physics",
+      "letter": "I",
+      "title": "Physical Changes and Materials",
+      "order": 9,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-A",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "A",
+      "title": "What Matter Is Made Of: The Atom and the Elements",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-B",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "B",
+      "title": "The Periodic Table: Reading the Patterns",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-C",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "C",
+      "title": "How Atoms Bond: Ionic, Covalent and Metallic",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-D",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "D",
+      "title": "Chemical Formulas, Equations and the Mole",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-E",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "E",
+      "title": "Chemical Reactions and Their Energy",
+      "order": 5,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-F",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "F",
+      "title": "Reaction Rates and Chemical Equilibrium",
+      "order": 6,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-G",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "G",
+      "title": "Acids, Bases and Salts",
+      "order": 7,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-H",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "H",
+      "title": "Bond Strength, States of Matter and Daily Life",
+      "order": 8,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-1-I",
+      "level": 1,
+      "subject": "chemistry",
+      "letter": "I",
+      "title": "Laboratory Techniques and Safety",
+      "order": 9,
+      "status": "verified"
+    },
+    {
+      "id": "physics-2-A",
+      "level": 2,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Sound: Waves You Can Hear",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "physics-2-B",
+      "level": 2,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Light and the Electromagnetic Spectrum",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "physics-2-C",
+      "level": 2,
+      "subject": "physics",
+      "letter": "C",
+      "title": "The Nucleus and Nuclear Energy",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "physics-2-D",
+      "level": 2,
+      "subject": "physics",
+      "letter": "D",
+      "title": "Forces, Motion and Energy: A Second Look",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-2-A",
+      "level": 2,
+      "subject": "chemistry",
+      "letter": "A",
+      "title": "The Atomic Model and the Periodic Table",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "chemistry-2-B",
+      "level": 2,
+      "subject": "chemistry",
+      "letter": "B",
+      "title": "Chemical Bonds and the Formulae That Follow",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-2-C",
+      "level": 2,
+      "subject": "chemistry",
+      "letter": "C",
+      "title": "The Mole: Counting Atoms and Calculating With Masses",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "chemistry-2-D",
+      "level": 2,
+      "subject": "chemistry",
+      "letter": "D",
+      "title": "Gases: The Kinetic Model, Pressure and Volume",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "chemistry-2-E",
+      "level": 2,
+      "subject": "chemistry",
+      "letter": "E",
+      "title": "Reactions, Their Energy, and Their Speed",
+      "order": 5,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-2-F",
+      "level": 2,
+      "subject": "chemistry",
+      "letter": "F",
+      "title": "Acids, Bases and Salts in More Detail",
+      "order": 6,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-2-G",
+      "level": 2,
+      "subject": "chemistry",
+      "letter": "G",
+      "title": "Carbon Chemistry: Hydrocarbons and Materials",
+      "order": 7,
+      "status": "draft"
+    },
+    {
+      "id": "physics-3-A",
+      "level": 3,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Waves and Sound in Depth",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "physics-3-B",
+      "level": 3,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Optics: Lenses, Mirrors and Images",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "physics-3-C",
+      "level": 3,
+      "subject": "physics",
+      "letter": "C",
+      "title": "Relativity: Time, Mass and Energy",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "physics-3-D",
+      "level": 3,
+      "subject": "physics",
+      "letter": "D",
+      "title": "The Nucleus: Radioactivity, Fission and Fusion",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-3-A",
+      "level": 3,
+      "subject": "chemistry",
+      "letter": "A",
+      "title": "The Atomic Model and the Periodic Trends",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-3-B",
+      "level": 3,
+      "subject": "chemistry",
+      "letter": "B",
+      "title": "Chemical Bonding and the Mole in Stoichiometry",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-3-C",
+      "level": 3,
+      "subject": "chemistry",
+      "letter": "C",
+      "title": "Reaction Kinetics and Chemical Equilibrium",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-3-D",
+      "level": 3,
+      "subject": "chemistry",
+      "letter": "D",
+      "title": "Acids, Bases and pH",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-3-E",
+      "level": 3,
+      "subject": "chemistry",
+      "letter": "E",
+      "title": "Organic Chemistry and Materials",
+      "order": 5,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-A",
+      "level": 4,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Mechanics: Kinematics and Dynamics",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-B",
+      "level": 4,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Universal Gravitation and the Motion of the Sky",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-C",
+      "level": 4,
+      "subject": "physics",
+      "letter": "C",
+      "title": "Work, Energy, Momentum and Collisions",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-D",
+      "level": 4,
+      "subject": "physics",
+      "letter": "D",
+      "title": "Fluids and the Kinetic Theory of Gases",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-E",
+      "level": 4,
+      "subject": "physics",
+      "letter": "E",
+      "title": "Thermodynamics",
+      "order": 5,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-F",
+      "level": 4,
+      "subject": "physics",
+      "letter": "F",
+      "title": "Waves, Sound and Light",
+      "order": 6,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-G",
+      "level": 4,
+      "subject": "physics",
+      "letter": "G",
+      "title": "Atomic Physics, Relativity and the Nucleus",
+      "order": 7,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-4-A",
+      "level": 4,
+      "subject": "chemistry",
+      "letter": "A",
+      "title": "The Quantum Model and the Periodic Trends",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-4-B",
+      "level": 4,
+      "subject": "chemistry",
+      "letter": "B",
+      "title": "Chemical Bond, the Mole and Stoichiometry",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-4-C",
+      "level": 4,
+      "subject": "chemistry",
+      "letter": "C",
+      "title": "Reaction Rates and Equilibrium",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-4-D",
+      "level": 4,
+      "subject": "chemistry",
+      "letter": "D",
+      "title": "Acid-Base Equilibrium, Weak Acids and Buffers",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-4-E",
+      "level": 4,
+      "subject": "chemistry",
+      "letter": "E",
+      "title": "Electrochemistry: Redox, Batteries and Electrolysis",
+      "order": 5,
+      "status": "verified"
+    },
+    {
+      "id": "chemistry-4-F",
+      "level": 4,
+      "subject": "chemistry",
+      "letter": "F",
+      "title": "Organic Chemistry: Functional Groups and Isomerism",
+      "order": 6,
+      "status": "draft"
+    },
+    {
+      "id": "physics-5-A",
+      "level": 5,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Mechanics and Gravitation",
+      "order": 1,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "physics-5-B",
+      "level": 5,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Fluid Mechanics and Thermodynamics",
+      "order": 2,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "physics-5-C",
+      "level": 5,
+      "subject": "physics",
+      "letter": "C",
+      "title": "Waves, Sound and Light",
+      "order": 3,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "physics-5-D",
+      "level": 5,
+      "subject": "physics",
+      "letter": "D",
+      "title": "Relativity and Nuclear Physics",
+      "order": 4,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "physics-5-E",
+      "level": 5,
+      "subject": "physics",
+      "letter": "E",
+      "title": "General Physics II: The Spectrum, Quantum Physics and the Nucleus",
+      "order": 5,
+      "status": "verified",
+      "path": "sciences"
+    },
+    {
+      "id": "physics-5-F",
+      "level": 5,
+      "subject": "physics",
+      "letter": "F",
+      "title": "Applied Physics: Solids, Fluids, Heat and Electronics",
+      "order": 6,
+      "status": "verified",
+      "path": "technology"
+    },
+    {
+      "id": "physics-5-G",
+      "level": 5,
+      "subject": "physics",
+      "letter": "G",
+      "title": "The Physics of Energy and Its Uses",
+      "order": 7,
+      "status": "verified",
+      "path": "economics"
+    },
+    {
+      "id": "physics-5-H",
+      "level": 5,
+      "subject": "physics",
+      "letter": "H",
+      "title": "The Big Questions and the Environment",
+      "order": 8,
+      "status": "verified",
+      "path": "humanities"
+    },
+    {
+      "id": "chemistry-5-A",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "A",
+      "title": "The Atomic Model, Bonding and the Periodic Trends",
+      "order": 1,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "chemistry-5-B",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "B",
+      "title": "Stoichiometry and the Mole",
+      "order": 2,
+      "status": "draft",
+      "path": "core"
+    },
+    {
+      "id": "chemistry-5-C",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "C",
+      "title": "Kinetics and Equilibrium",
+      "order": 3,
+      "status": "draft",
+      "path": "core"
+    },
+    {
+      "id": "chemistry-5-D",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "D",
+      "title": "Acid-Base Equilibria",
+      "order": 4,
+      "status": "draft",
+      "path": "core"
+    },
+    {
+      "id": "chemistry-5-E",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "E",
+      "title": "Redox and Electrochemistry",
+      "order": 5,
+      "status": "draft",
+      "path": "core"
+    },
+    {
+      "id": "chemistry-5-F",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "F",
+      "title": "Organic Chemistry: From the Basics to the Molecules of Life",
+      "order": 6,
+      "status": "draft",
+      "path": "core"
+    },
+    {
+      "id": "chemistry-5-G",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "G",
+      "title": "General Chemistry II: Coordination, the Environment and Instrumental Techniques",
+      "order": 7,
+      "status": "draft",
+      "path": "sciences"
+    },
+    {
+      "id": "chemistry-5-H",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "H",
+      "title": "Materials, Polymers and Chemical Engineering",
+      "order": 8,
+      "status": "draft",
+      "path": "technology"
+    },
+    {
+      "id": "chemistry-5-I",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "I",
+      "title": "The Chemistry of Plastics, Food, Medicine and the Environment",
+      "order": 9,
+      "status": "draft",
+      "path": "economics"
+    },
+    {
+      "id": "chemistry-5-J",
+      "level": 5,
+      "subject": "chemistry",
+      "letter": "J",
+      "title": "The History of Chemistry and the Environmental Question",
+      "order": 10,
+      "status": "draft",
+      "path": "humanities"
+    }
+  ],
+  "paths": [
+    {
+      "id": "core",
+      "name": "The common core",
+      "blurb": "Shared by every pathway: the physics and the chemistry everybody takes."
+    },
+    {
+      "id": "sciences",
+      "name": "Sciences",
+      "blurb": "For the sciences itinerary: deeper into the quantum picture, the nucleus and the analytical techniques."
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "blurb": "For the technology itinerary: the same laws applied to solids, fluids, heat and circuits."
+    },
+    {
+      "id": "economics",
+      "name": "Economics",
+      "blurb": "For the economics itinerary: energy, materials and the chemistry behind what you buy and what you eat."
+    },
+    {
+      "id": "humanities",
+      "name": "Humanities",
+      "blurb": "For the humanities itinerary: how the ideas arrived, and what they mean for the world we live in."
+    }
+  ]
 }

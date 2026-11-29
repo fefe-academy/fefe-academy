@@ -89,7 +89,7 @@ conserved, so the difference goes into the electron:
 
 
 $$
-K_e = E - E' = 12.40 - 12.11 = 0.29 \text{ keV} = 294 \text{ eV}
+K_e = E - E' = 12.398 - 12.105 = 0.294 \text{ keV} = 294 \text{ eV}
 $$
 
 
