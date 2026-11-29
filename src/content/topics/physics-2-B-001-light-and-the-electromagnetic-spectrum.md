@@ -122,7 +122,11 @@ the one that came later.
 **Each band of the spectrum is made of photons, and a photon's energy
 depends on its frequency:**
 
-$$E = hf$$
+
+$$
+E = hf
+$$
+
 
 **And this is what makes the spectrum a spectrum.** The frequency sets
 the wavelength, the wavelength sets the energy, and the energy sets what

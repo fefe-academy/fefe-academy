@@ -76,7 +76,11 @@ and sum them up. The total force on the container is the total rate of
 momentum transfer, and by Newton's second law, force on area is
 pressure.**
 
-$$P = \frac{1}{3}\frac{N}{V} m \overline{u^2}$$
+
+$$
+P = \frac{1}{3}\frac{N}{V} m \overline{u^2}
+$$
+
 
 **And read that carefully, because every part of it means something:**
 
@@ -86,7 +90,11 @@ $$P = \frac{1}{3}\frac{N}{V} m \overline{u^2}$$
 
 **And the mean square speed is what temperature is.** So:
 
-$$P = \frac{1}{3}\frac{N}{V} m \overline{u^2}$$
+
+$$
+P = \frac{1}{3}\frac{N}{V} m \overline{u^2}
+$$
+
 
 **And this is the whole bridge between the microscopic and the
 macroscopic in one line.**
@@ -117,7 +125,11 @@ heat away per molecule.**
 
 **And from the model, the ideal gas law falls out.**
 
-$$PV = nRT$$
+
+$$
+PV = nRT
+$$
+
 
 **where $n$ is the number of moles, $R$ is the gas constant, and $T$ is
 the absolute temperature in kelvin.**

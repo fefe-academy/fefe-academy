@@ -40,7 +40,11 @@ its own. **It is a property of the object and where it happens to be.**
 
 ## The formula
 
-$$W = mg$$
+
+$$
+W = mg
+$$
+
 
 Field strength is measured in newtons per kilogram, and on the surface of
 the Earth it is about nine point eight newtons per kilogram.

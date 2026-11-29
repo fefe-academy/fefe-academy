@@ -41,7 +41,11 @@ Here is a car accelerating from rest to twenty metres per second in four
 seconds. The line goes from zero up to twenty, over four seconds. The
 rise is twenty metres per second. The run is four seconds.
 
-$$a = \frac{20 \ \text{m/s}}{4 \ \text{s}} = 5 \ \text{m/s}^2$$
+
+$$
+a = \frac{20 \ \text{m/s}}{4 \ \text{s}} = 5 \ \text{m/s}^2
+$$
+
 
 That is the acceleration.
 

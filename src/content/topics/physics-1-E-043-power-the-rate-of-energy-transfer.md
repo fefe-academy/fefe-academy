@@ -19,7 +19,11 @@ did it twice as fast, and that difference has a name.
 
 **Power is the amount of energy transferred or converted per unit time.**
 
-$$P = \frac{dE}{dt}$$
+
+$$
+P = \frac{dE}{dt}
+$$
+
 
 And in the version you will use most, $P = \frac{E}{t}$.
 
@@ -42,7 +46,11 @@ keeping them alive and warm rather than into light.
 
 ## The form that matters
 
-$$P = Fv$$
+
+$$
+P = Fv
+$$
+
 
 Here is the useful one. The power of a force doing work on a body moving
 at velocity $v$ is the force multiplied by the velocity.
@@ -51,7 +59,11 @@ This comes out of the definition. If a constant force acts through a
 distance, the work is $W = F \cdot x$, and the power is the rate of
 change of that work:
 
-$$P = \frac{dW}{dt} = \frac{d(F \cdot x)}{dt} = F \cdot \frac{dx}{dt} = Fv$$
+
+$$
+P = \frac{dW}{dt} = \frac{d(F \cdot x)}{dt} = F \cdot \frac{dx}{dt} = Fv
+$$
+
 
 And it has a very clear reading: **power is how hard you are pushing
 times how fast you are going.**
@@ -61,14 +73,22 @@ times how fast you are going.**
 A lorry accelerates a load. Its engine applies a driving force of 2000
 newtons, and the lorry moves at 20 metres per second.
 
-$$P = Fv = 2000 \times 20 = 40\,000 \ \text{W}$$
+
+$$
+P = Fv = 2000 \times 20 = 40\,000 \ \text{W}
+$$
+
 
 So 40 kilowatts. The energy is being transferred at 40,000 joules every
 second.
 
 Now change one thing. Same force, double the speed:
 
-$$P = 2000 \times 40 = 80\,000 \ \text{W}$$
+
+$$
+P = 2000 \times 40 = 80\,000 \ \text{W}
+$$
+
 
 Double the speed, double the power — at the same force. That is why
 racing cars have such large engines: they need a lot of force *and* they
@@ -79,20 +99,36 @@ are going very fast, and the power is the product.
 Power shows up in several equivalent forms, and each is useful in a
 different place.
 
-$$P = \frac{E}{t}$$
+
+$$
+P = \frac{E}{t}
+$$
+
 
 Energy over time. The definition.
 
-$$P = Fv$$
+
+$$
+P = Fv
+$$
+
 
 Force times velocity. Useful for machines in motion.
 
-$$P = VI$$
+
+$$
+P = VI
+$$
+
 
 Voltage times current. Useful for electric circuits — and this is the
 form you will meet in the electricity unit.
 
-$$P = \tau\omega$$
+
+$$
+P = \tau\omega
+$$
+
 
 Torque times angular velocity. The output power of a motor is the
 product of the torque it generates and the angular velocity of its output

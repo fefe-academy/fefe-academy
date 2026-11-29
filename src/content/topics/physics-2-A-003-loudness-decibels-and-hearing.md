@@ -43,7 +43,11 @@ can do arithmetic on.** That is what the decibel is for.
 
 **The intensity level of a sound, measured in decibels, is:**
 
-$$\beta = 10 \log_{10}\left(\frac{I}{I_0}\right)$$
+
+$$
+\beta = 10 \log_{10}\left(\frac{I}{I_0}\right)
+$$
+
 
 where $I_0 = 10^{-12}$ W/m².
 

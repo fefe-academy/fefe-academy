@@ -21,7 +21,11 @@ This lesson is about writing equations properly.
 reactants on the left, the products on the right, and an arrow between
 them.
 
-$$\text{reactants} \rightarrow \text{products}$$
+
+$$
+\text{reactants} \rightarrow \text{products}
+$$
+
 
 **And the arrow has a meaning.** A plain arrow means a reaction that goes
 one way. **A reversible arrow**, with a half arrow pointing each way,
@@ -32,7 +36,11 @@ means the reaction can go both ways and reaches an equilibrium.
 
 So the heating of calcium carbonate:
 
-$$\text{CaCO}_3(s) \xrightarrow{\Delta} \text{CaO}(s) + \text{CO}_2(g)$$
+
+$$
+\text{CaCO}_3(s) \xrightarrow{\Delta} \text{CaO}(s) + \text{CO}_2(g)
+$$
+
 
 ## Why it must balance
 
@@ -88,7 +96,11 @@ balanced.
 hydrogens are four and four. Now the oxygens on the right are one plus
 two = three, so put a 2 before O₂.
 
-$$\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$$
+
+$$
+\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}
+$$
+
 
 **Step four, check.** Carbon 1 and 1. Hydrogen 4 and 4. Oxygen 2 and 3.
 
@@ -98,7 +110,11 @@ Wait — oxygen is 2 on the left and 3 on the right. Still not right.
 the right are 1 (from CO₂) + 2 (from H₂O) = 3. So the left needs 3
 oxygen atoms, which is 3/2 O₂. So multiply everything by 2:
 
-$$2\text{CH}_4 + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 4\text{H}_2\text{O}$$
+
+$$
+2\text{CH}_4 + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 4\text{H}_2\text{O}
+$$
+
 
 **Now check.** Carbon 2 and 2. Hydrogen 8 and 8. Oxygen 6 and 2+4=6.
 **Balanced.**
@@ -118,7 +134,11 @@ before H₂O — but then the hydrogens are 2 and 4.
 **The fix is to go back and put a 2 before H₂**, then the oxygens need a
 2 before O₂:
 
-$$2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$$
+
+$$
+2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}
+$$
+
 
 **This is the one that teaches the method.** You cannot fix a mismatch on
 one side by only touching that side. You have to work back.

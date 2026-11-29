@@ -17,7 +17,11 @@ A circuit has three quantities in it: the current, the voltage across the batter
 
 It is **defined as the net rate at which electric charge flows through a surface**:
 
-$$I = \frac{Q}{t}$$
+
+$$
+I = \frac{Q}{t}
+$$
+
 
 The unit is the **ampere**, sometimes called an "amp", symbol A, and it is equivalent to **one coulomb per second**. The ampere is an SI base unit.
 
@@ -66,7 +70,11 @@ does, and it is why they get hot.
 
 And here is the law that ties the three together:
 
-$$V = IR$$
+
+$$
+V = IR
+$$
+
 
 The current flowing in a conductor is **directly proportional to the
 voltage** across it. Introducing the constant of proportionality, the
@@ -74,7 +82,11 @@ resistance $R$.
 
 Or, rearranged:
 
-$$I = \frac{V}{R} \qquad \text{and} \qquad R = \frac{V}{I}$$
+
+$$
+I = \frac{V}{R} \qquad \text{and} \qquad R = \frac{V}{I}
+$$
+
 
 More precisely: **the $R$ in this relation is constant, independent of the
 current.** If the resistance is not constant, the previous equation cannot

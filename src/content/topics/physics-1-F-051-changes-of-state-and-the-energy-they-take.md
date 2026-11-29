@@ -85,7 +85,11 @@ Two numbers come out of this.
 **Specific heat capacity**, $c$, is the energy needed to raise the
 temperature of one kilogram by one degree:
 
-$$Q = mc\Delta T$$
+
+$$
+Q = mc\Delta T
+$$
+
 
 Water has a specific heat capacity of about 4200 J/kg·K. Which means
 that of all the common substances, **water changes its temperature least

@@ -78,7 +78,11 @@ changing field induces a voltage in the secondary coil.
 
 And the voltage ratio is set by the ratio of the turns:
 
-$$\frac{V_1}{V_2} = \frac{N_1}{N_2}$$
+
+$$
+\frac{V_1}{V_2} = \frac{N_1}{N_2}
+$$
+
 
 **Step up** — more turns on the secondary than the primary, so the
 secondary voltage is higher. This is what happens at the power station:

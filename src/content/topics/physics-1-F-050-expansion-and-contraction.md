@@ -53,7 +53,11 @@ coefficient.
 thermal expansion, usually written $\alpha$, is the fractional change in
 length per degree:
 
-$$\Delta L = \alpha L \Delta T$$
+
+$$
+\Delta L = \alpha L \Delta T
+$$
+
 
 **Area expansion** — the surface area increases. The coefficient is
 usually written $\beta$, and it is roughly twice $\alpha$ for most

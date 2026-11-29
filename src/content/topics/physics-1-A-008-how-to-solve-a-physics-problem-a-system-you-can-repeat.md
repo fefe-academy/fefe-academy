@@ -56,7 +56,11 @@ unit, metres per second. So two conversions are coming.
 *Step four.* Substitute, and convert as you go. 120 kilometres is 120 000
 metres. 2 hours is 7 200 seconds.
 
-$$v = \frac{120\,000 \ \text{m}}{7\,200 \ \text{s}} = 16.7 \ \text{m/s}$$
+
+$$
+v = \frac{120\,000 \ \text{m}}{7\,200 \ \text{s}} = 16.7 \ \text{m/s}
+$$
+
 
 *Step five.* Check. Metres per second is what we asked for. And 16.7
 metres per second is about 60 kilometres per hour, which is a sensible
@@ -77,7 +81,11 @@ distance is on the bottom, so you cannot just use it as it is.
 
 So multiply both sides by $t$:
 
-$$v \times t = d$$
+
+$$
+v \times t = d
+$$
+
 
 which gives you $d = v \times t$. That is the whole trick: whatever you
 want to find, move it to one side on its own, and move everything else to

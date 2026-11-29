@@ -1064,6 +1064,934 @@
    "meaning": "the tendency of an atom to attract a shared pair of electrons",
    "units": "dimensionless",
    "when": "for predicting how polar a bond is, and therefore whether it is ionic or covalent"
+  },
+  {
+   "topic": "physics-3-A-001-wave-speed-in-strings-and-the-wave-equation",
+   "symbol": "v = √(T/μ)",
+   "latex": "v = \\sqrt{\\frac{T}{\\mu}}",
+   "meaning": "the speed of a transverse wave on a string, from its tension and its mass per unit length",
+   "units": "m/s, N, kg/m",
+   "when": "for any wave on a stretched string, and for the pitch of a string instrument"
+  },
+  {
+   "topic": "physics-3-A-001-wave-speed-in-strings-and-the-wave-equation",
+   "symbol": "v = √(B/ρ₀)",
+   "latex": "v = \\sqrt{\\frac{B}{\\rho_0}}",
+   "meaning": "the speed of sound in a fluid, from its bulk modulus and its density",
+   "units": "m/s, Pa, kg/m³",
+   "when": "for the speed of sound in air, water or any other fluid"
+  },
+  {
+   "topic": "physics-3-A-001-wave-speed-in-strings-and-the-wave-equation",
+   "symbol": "f₁ = 1/(2L) · √(T/μ)",
+   "latex": "f_1 = \\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}",
+   "meaning": "the fundamental frequency of a string fixed at both ends",
+   "units": "Hz, m, N, kg/m",
+   "when": "for the pitch of a string instrument, and for any standing wave on a string"
+  },
+  {
+   "topic": "physics-3-A-002-superposition-interference-and-diffraction",
+   "symbol": "d sin θₙ = nλ",
+   "latex": "d\\sin\\theta_n = n\\lambda",
+   "meaning": "the condition for a bright fringe: the path difference is a whole number of wavelengths",
+   "units": "m, degrees, m",
+   "when": "for every double-slit and diffraction-grating calculation"
+  },
+  {
+   "topic": "physics-3-A-002-superposition-interference-and-diffraction",
+   "symbol": "Δθ = λ/d",
+   "latex": "\\Delta\\theta = \\frac{\\lambda}{d}",
+   "meaning": "the angular spacing between adjacent bright fringes",
+   "units": "rad, m, m",
+   "when": "for the fringe spacing of a double slit, and for the separation of diffraction orders"
+  },
+  {
+   "topic": "physics-3-A-003-resonance-harmonics-and-how-instruments-make-sound",
+   "symbol": "fₙ = n f₁",
+   "latex": "f_n = n f_1",
+   "meaning": "the frequency of the nth harmonic of a vibrating string or air column",
+   "units": "Hz",
+   "when": "for the harmonic series of a string, an open pipe or a closed pipe"
+  },
+  {
+   "topic": "physics-3-A-003-resonance-harmonics-and-how-instruments-make-sound",
+   "symbol": "Q = 2π Eₘₐₓ/ΔE",
+   "latex": "Q = 2\\pi\\frac{E_{\\max}}{\\Delta E}",
+   "meaning": "the quality factor of a resonator: the energy stored against the energy lost each cycle",
+   "units": "dimensionless",
+   "when": "for how sharp a resonance is, and for the bandwidth of a resonator"
+  },
+  {
+   "topic": "physics-3-B-001-lenses-and-the-lens-equation",
+   "symbol": "1/f = 1/dₒ + 1/dᵢ",
+   "latex": "\\frac{1}{f} = \\frac{1}{d_o} + \\frac{1}{d_i}",
+   "meaning": "the Gaussian thin-lens equation, from the object distance and the image distance",
+   "units": "m",
+   "when": "for every image position and magnification worked out with a lens"
+  },
+  {
+   "topic": "physics-3-B-001-lenses-and-the-lens-equation",
+   "symbol": "M = −dᵢ/dₒ",
+   "latex": "M = -\\frac{d_i}{d_o}",
+   "meaning": "the magnification of a thin lens; the minus sign records the inversion of a real image",
+   "units": "dimensionless",
+   "when": "for the size and orientation of the image a lens forms"
+  },
+  {
+   "topic": "physics-3-B-001-lenses-and-the-lens-equation",
+   "symbol": "1/f = (n−1)(1/R₁ − 1/R₂)",
+   "latex": "\\frac{1}{f} = (n-1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)",
+   "meaning": "the lensmaker's equation for a thin lens in air",
+   "units": "m, dimensionless, m",
+   "when": "for the focal length of a lens from its shape and the index of its glass"
+  },
+  {
+   "topic": "physics-3-B-002-mirrors-and-the-mirror-equation",
+   "symbol": "1/f = 1/dₒ + 1/dᵢ",
+   "latex": "\\frac{1}{f} = \\frac{1}{d_o} + \\frac{1}{d_i}",
+   "meaning": "the Gaussian mirror equation, from the object distance and the image distance",
+   "units": "m",
+   "when": "for every image position worked out with a curved mirror"
+  },
+  {
+   "topic": "physics-3-B-002-mirrors-and-the-mirror-equation",
+   "symbol": "M = −dᵢ/dₒ",
+   "latex": "M = -\\frac{d_i}{d_o}",
+   "meaning": "the magnification of a curved mirror",
+   "units": "dimensionless",
+   "when": "for the size and orientation of the image a mirror forms"
+  },
+  {
+   "topic": "physics-3-B-002-mirrors-and-the-mirror-equation",
+   "symbol": "f = R/2",
+   "latex": "f = \\frac{R}{2}",
+   "meaning": "the focal length of a spherical mirror, from its radius of curvature",
+   "units": "m",
+   "when": "when you know the curvature of a mirror but not its focal length"
+  },
+  {
+   "topic": "physics-3-B-003-total-internal-reflection-fibres-and-the-resolution-limit",
+   "symbol": "sin θ꜀ = n₂/n₁",
+   "latex": "\\sin\\theta_c = \\frac{n_2}{n_1}",
+   "meaning": "the critical angle, from the refractive indices of the two media",
+   "units": "degrees, dimensionless",
+   "when": "for total internal reflection, and for the acceptance cone of an optical fibre"
+  },
+  {
+   "topic": "physics-3-B-003-total-internal-reflection-fibres-and-the-resolution-limit",
+   "symbol": "θ ≈ 1.22 λ/D",
+   "latex": "\\theta \\approx 1.22\\frac{\\lambda}{D}",
+   "meaning": "the Rayleigh criterion: the angular resolution of a diffraction-limited instrument",
+   "units": "rad, m, m",
+   "when": "for how sharply any telescope, camera or microscope can resolve"
+  },
+  {
+   "topic": "physics-3-C-001-the-two-postulates-and-the-experiments-that-tested-them",
+   "symbol": "c = 299 792 458 m/s",
+   "latex": "c = 299\\,792\\,458\\ \\text{m/s}",
+   "meaning": "the speed of light in vacuum, exact by the definition of the metre",
+   "units": "m/s",
+   "when": "in every relativistic calculation, and as the reference for the second postulate"
+  },
+  {
+   "topic": "physics-3-C-002-time-dilation-and-length-contraction",
+   "symbol": "γ = 1/√(1 − v²/c²)",
+   "latex": "\\gamma = \\frac{1}{\\sqrt{1-\\frac{v^2}{c^2}}}",
+   "meaning": "the Lorentz factor: how much time dilates and length contracts at a given speed",
+   "units": "dimensionless, m/s",
+   "when": "for every time dilation and length contraction calculation"
+  },
+  {
+   "topic": "physics-3-C-002-time-dilation-and-length-contraction",
+   "symbol": "Δt = γ Δτ",
+   "latex": "\\Delta t = \\gamma\\,\\Delta\\tau",
+   "meaning": "time dilation: the coordinate time for a moving clock, in terms of the proper time",
+   "units": "s",
+   "when": "for the lifetime of a fast particle and for any moving clock"
+  },
+  {
+   "topic": "physics-3-C-002-time-dilation-and-length-contraction",
+   "symbol": "L = L₀/γ",
+   "latex": "L = \\frac{L_0}{\\gamma}",
+   "meaning": "length contraction: the length of a moving object, in terms of its proper length",
+   "units": "m",
+   "when": "for the length of a moving rod, spacecraft or any other body"
+  },
+  {
+   "topic": "physics-3-C-003-relativistic-energy-and-the-speed-of-light",
+   "symbol": "E = γmc²",
+   "latex": "E = \\gamma mc^2",
+   "meaning": "the total relativistic energy of a moving body",
+   "units": "J, kg, m/s",
+   "when": "for the energy of a fast particle, and for anything that converts mass into energy"
+  },
+  {
+   "topic": "physics-3-C-003-relativistic-energy-and-the-speed-of-light",
+   "symbol": "p = γmv",
+   "latex": "p = \\gamma mv",
+   "meaning": "the relativistic momentum of a moving body",
+   "units": "kg·m/s",
+   "when": "for the momentum of a fast particle, and for a relativistic collision"
+  },
+  {
+   "topic": "physics-3-C-003-relativistic-energy-and-the-speed-of-light",
+   "symbol": "E² = (pc)² + (mc²)²",
+   "latex": "E^2 = (pc)^2 + (mc^2)^2",
+   "meaning": "the relativistic energy-momentum relation, which also gives E = pc for a photon",
+   "units": "J, kg·m/s, m/s",
+   "when": "for the energy of a photon, and for any relativistic energy or momentum question"
+  },
+  {
+   "topic": "physics-3-D-001-nuclear-decay-in-detail-alpha-beta-and-gamma",
+   "symbol": "ᴬ_Z X → ᴬ⁻⁴_Z₋₂ Y + ⁴₂He",
+   "latex": "{}^{A}_{Z}X \\longrightarrow {}^{A-4}_{Z-2}Y + {}^{4}_{2}\\mathrm{He}",
+   "meaning": "the alpha decay equation: the mass number falls by 4 and the atomic number by 2",
+   "units": "dimensionless",
+   "when": "for writing and balancing any alpha decay, and for the decay chains"
+  },
+  {
+   "topic": "physics-3-D-001-nuclear-decay-in-detail-alpha-beta-and-gamma",
+   "symbol": "n → p + e⁻ + ν̄ₑ",
+   "latex": "n \\longrightarrow p + e^- + \\bar{\\nu}_e",
+   "meaning": "the beta-minus decay equation, mediated by the weak force",
+   "units": "dimensionless",
+   "when": "for any beta-minus decay, and for the neutron inside a reactor"
+  },
+  {
+   "topic": "physics-3-D-001-nuclear-decay-in-detail-alpha-beta-and-gamma",
+   "symbol": "p → n + e⁺ + νₑ",
+   "latex": "p \\longrightarrow n + e^+ + \\nu_e",
+   "meaning": "the beta-plus (positron) decay equation",
+   "units": "dimensionless",
+   "when": "for any positron emission, and for electron capture in the mirror case"
+  },
+  {
+   "topic": "physics-3-D-002-activity-half-lives-and-radiocarbon-dating",
+   "symbol": "N = N₀ e^(−λt)",
+   "latex": "N(t) = N_0 e^{-\\lambda t}",
+   "meaning": "the exponential decay law: how much of a sample is left after a time",
+   "units": "nuclei, s",
+   "when": "for every decay calculation, and for dating with a known half-life"
+  },
+  {
+   "topic": "physics-3-D-002-activity-half-lives-and-radiocarbon-dating",
+   "symbol": "A = λN",
+   "latex": "A = \\lambda N",
+   "meaning": "the activity of a sample: the decay constant times the number of nuclei",
+   "units": "Bq",
+   "when": "for the activity of a radioactive sample, measured in becquerels"
+  },
+  {
+   "topic": "physics-3-D-002-activity-half-lives-and-radiocarbon-dating",
+   "symbol": "t₁/₂ = ln 2/λ",
+   "latex": "t_{1/2} = \\frac{\\ln 2}{\\lambda}",
+   "meaning": "the half-life, from the decay constant",
+   "units": "s",
+   "when": "when you know one of the two and need the other"
+  },
+  {
+   "topic": "physics-3-D-003-binding-energy-and-the-curve-of-nuclear-stability",
+   "symbol": "E_b = Δm c²",
+   "latex": "E_b = \\Delta m\\,c^2",
+   "meaning": "the nuclear binding energy, from the mass defect of the nucleus",
+   "units": "J, kg, m/s",
+   "when": "for the binding energy of any nucleus, and for the energy of any nuclear reaction"
+  },
+  {
+   "topic": "physics-3-D-003-binding-energy-and-the-curve-of-nuclear-stability",
+   "symbol": "E_b/A",
+   "latex": "\\frac{E_b}{A}",
+   "meaning": "the binding energy per nucleon, the number the curve of nuclear stability plots",
+   "units": "MeV per nucleon",
+   "when": "for comparing nuclei, and for deciding whether fusion or fission releases energy"
+  },
+  {
+   "topic": "chemistry-2-B-001-lattice-energy-and-the-born-haber-cycle",
+   "symbol": "ΔH(f) = ΔH(sub) + IE + ½D + EA + ΔH(latt)",
+   "latex": "\\Delta H_f = \\Delta H_{\\text{sub}} + IE + \\tfrac{1}{2}D + EA + \\Delta H_{\\text{latt}}",
+   "meaning": "the Born-Haber cycle: the enthalpy of formation is the sum of every step around the loop",
+   "units": "kJ/mol",
+   "when": "for finding the lattice enthalpy of an ionic compound, which cannot be measured directly"
+  },
+  {
+   "topic": "chemistry-2-B-001-lattice-energy-and-the-born-haber-cycle",
+   "symbol": "ΔH(latt) = −(N_A M z⁺ z⁻ e²)/(4πε₀ r₀) (1 − 1/n)",
+   "latex": "\\Delta H_{\\text{latt}} = -\\frac{N_A M z^+ z^- e^2}{4\\pi\\varepsilon_0 r_0}\\left(1 - \\frac{1}{n}\\right)",
+   "meaning": "the Born-Landé equation: the lattice enthalpy from the ion charges, the lattice type and the distance between neighbours",
+   "units": "J/mol, dimensionless, C, m",
+   "when": "for estimating a lattice enthalpy before you have measured any of the individual steps"
+  },
+  {
+   "topic": "chemistry-2-B-002-shared-pairs-and-lone-pairs",
+   "symbol": "SN = (V + M + A − C)/2",
+   "latex": "\\text{SN} = \\frac{V + M + A - C}{2}",
+   "meaning": "the steric number of a central atom, from its valence electrons and the atoms bonded to it",
+   "units": "dimensionless",
+   "when": "for working out the shape of a molecule from its Lewis structure"
+  },
+  {
+   "topic": "chemistry-2-B-002-shared-pairs-and-lone-pairs",
+   "symbol": "average bond order = (2 + 1 + 1)/3 = 4/3",
+   "latex": "\\text{average bond order} = \\frac{2 + 1 + 1}{3} = \\frac{4}{3}",
+   "meaning": "the average bond order of a resonance hybrid, found by averaging the structures",
+   "units": "dimensionless",
+   "when": "for a molecule that one Lewis structure cannot describe, such as the nitrate ion"
+  },
+  {
+   "topic": "chemistry-2-B-003-metallic-bonding-and-the-sea-of-electrons",
+   "symbol": "R = ρ L / A",
+   "latex": "R = \\rho\\frac{L}{A}",
+   "meaning": "the resistance of a metal conductor, from its resistivity, length and cross-section",
+   "units": "Ω, Ω·m, m, m²",
+   "when": "for designing a heating element or a power cable out of a metal"
+  },
+  {
+   "topic": "chemistry-2-B-003-metallic-bonding-and-the-sea-of-electrons",
+   "symbol": "ρ(T) = ρ₀[1 + α(T − T₀)]",
+   "latex": "\\rho(T) = \\rho_0\\left[1 + \\alpha(T - T_0)\\right]",
+   "meaning": "how the resistivity of a metal changes as its temperature changes",
+   "units": "Ω·m, K⁻¹, K",
+   "when": "for the resistance of a hot wire, and for choosing an alloy with a low temperature coefficient"
+  },
+  {
+   "topic": "chemistry-2-E-001-enthalpy-of-reaction-and-hesss-law",
+   "symbol": "ΔH°rxn = Σ ν ΔH°f(products) − Σ ν ΔH°f(reactants)",
+   "latex": "\\Delta H^\\circ_{\\text{rxn}} = \\sum \\nu \\Delta H_f^\\circ(\\text{products}) - \\sum \\nu \\Delta H_f^\\circ(\\text{reactants})",
+   "meaning": "the enthalpy of a reaction from the standard enthalpies of formation of the substances involved",
+   "units": "kJ/mol",
+   "when": "for any reaction whose enthalpies of formation you can look up"
+  },
+  {
+   "topic": "chemistry-2-E-001-enthalpy-of-reaction-and-hesss-law",
+   "symbol": "H = U + pV",
+   "latex": "H = U + pV",
+   "meaning": "enthalpy as internal energy plus the pressure-volume term",
+   "units": "J, J, Pa·m³",
+   "when": "for moving between a heat measured at constant pressure and one measured at constant volume"
+  },
+  {
+   "topic": "chemistry-2-E-002-the-energy-profile-and-activation-energy",
+   "symbol": "ΔH = Ea(forward) − Ea(reverse)",
+   "latex": "\\Delta H = E_{a,\\text{forward}} - E_{a,\\text{reverse}}",
+   "meaning": "the enthalpy change of a reaction is the difference between its forward and reverse activation energies",
+   "units": "kJ/mol",
+   "when": "for reading an energy profile, and for seeing why a catalyst cannot move the equilibrium"
+  },
+  {
+   "topic": "chemistry-2-E-002-the-energy-profile-and-activation-energy",
+   "symbol": "k = A e^(−Eₐ/RT)",
+   "latex": "k = A e^{-E_a/(RT)}",
+   "meaning": "the Arrhenius equation: the rate constant from the activation energy and the temperature",
+   "units": "varies with order, J/mol, J/(mol·K), K",
+   "when": "for how fast a reaction runs at a temperature, and for what a catalyst does"
+  },
+  {
+   "topic": "chemistry-2-E-003-the-rate-equation-and-the-order-of-reaction",
+   "symbol": "rate = k[A]ˣ[B]ʸ",
+   "latex": "\\text{rate} = k[A]^x[B]^y",
+   "meaning": "the rate equation of a reaction, with the partial orders of reaction as the exponents",
+   "units": "mol dm⁻³ s⁻¹, varies with the order",
+   "when": "for predicting how a change of concentration changes the rate"
+  },
+  {
+   "topic": "chemistry-2-E-003-the-rate-equation-and-the-order-of-reaction",
+   "symbol": "t₁/₂ = ln 2 / k",
+   "latex": "t_{1/2} = \\frac{\\ln 2}{k}",
+   "meaning": "the half-life of a first-order reaction, which does not depend on the starting concentration",
+   "units": "s, s⁻¹",
+   "when": "for a first-order reaction, and for any decay curve that flattens as it goes"
+  },
+  {
+   "topic": "chemistry-2-F-001-strong-and-weak-acids-and-the-ph-calculation",
+   "symbol": "Ka = [H⁺][A⁻]/[HA]",
+   "latex": "K_a = \\frac{[\\text{H}^+][\\text{A}^-]}{[\\text{HA}]}",
+   "meaning": "the acid dissociation constant: how far an acid dissociates in water",
+   "units": "mol dm⁻³",
+   "when": "for comparing the strengths of acids, and for the pH of a weak acid"
+  },
+  {
+   "topic": "chemistry-2-F-001-strong-and-weak-acids-and-the-ph-calculation",
+   "symbol": "[H⁺] ≈ √(Ka · c)",
+   "latex": "[\\text{H}^+] \\approx \\sqrt{K_a c}",
+   "meaning": "the hydrogen ion concentration of a weak acid, when little of the acid dissociates",
+   "units": "mol dm⁻³",
+   "when": "for a weak acid, as a shortcut around the quadratic"
+  },
+  {
+   "topic": "chemistry-2-F-002-neutralization-and-titration-step-by-step",
+   "symbol": "n = c × V",
+   "latex": "n = c \\times V",
+   "meaning": "the moles of solute in a volume of solution",
+   "units": "mol, mol dm⁻³, dm³",
+   "when": "for the first and last steps of every titration calculation"
+  },
+  {
+   "topic": "chemistry-2-F-002-neutralization-and-titration-step-by-step",
+   "symbol": "H⁺ + OH⁻ → H₂O",
+   "latex": "\\text{H}^+ + \\text{OH}^- \\rightarrow \\text{H}_2\\text{O}",
+   "meaning": "the ionic equation of neutralization, the only reaction that matters in solution",
+   "units": "dimensionless",
+   "when": "for the stoichiometry of any acid and base titration"
+  },
+  {
+   "topic": "chemistry-2-F-003-solubility-and-the-preparation-of-salts",
+   "symbol": "Ksp = [A]ᵖ[B]ᵠ",
+   "latex": "K_{sp} = [A]^p[B]^q",
+   "meaning": "the solubility product of a salt that dissolves only slightly",
+   "units": "varies with p + q",
+   "when": "for the molar solubility of a sparingly soluble salt, and for the common ion effect"
+  },
+  {
+   "topic": "chemistry-2-F-003-solubility-and-the-preparation-of-salts",
+   "symbol": "s = √Ksp (for a 1:1 salt)",
+   "latex": "s = \\sqrt{K_{sp}}",
+   "meaning": "the molar solubility of a salt that gives one cation and one anion",
+   "units": "mol dm⁻³",
+   "when": "for a sparingly soluble salt of the 1:1 type, such as silver chloride"
+  },
+  {
+   "topic": "physics-5-A-001-the-spring-mass-oscillator",
+   "symbol": "F = -kx",
+   "latex": "F = -kx",
+   "meaning": "Hooke's law: the restoring force of a spring, always opposite to the displacement",
+   "units": "N, N/m, m",
+   "when": "for any mass on a spring, and for anything that obeys Hooke's law"
+  },
+  {
+   "topic": "physics-5-A-001-the-spring-mass-oscillator",
+   "symbol": "T = 2π√(m/k)",
+   "latex": "T = 2\\pi\\sqrt{\\frac{m}{k}}",
+   "meaning": "the period of a mass on a spring, independent of the amplitude",
+   "units": "s, kg, N/m",
+   "when": "whenever you need the time period of an oscillator, and to compare spring and pendulum clocks"
+  },
+  {
+   "topic": "physics-5-A-001-the-spring-mass-oscillator",
+   "symbol": "ω = √(k/m)",
+   "latex": "\\omega = \\sqrt{\\frac{k}{m}}",
+   "meaning": "the angular frequency of a mass on a spring",
+   "units": "rad/s, N/m, kg",
+   "when": "for the frequency of an oscillation and for the resonance of a driven oscillator"
+  },
+  {
+   "topic": "physics-5-A-001-the-spring-mass-oscillator",
+   "symbol": "E = ½kA²",
+   "latex": "E = \\tfrac{1}{2}kA^2",
+   "meaning": "the total energy of a simple harmonic oscillator, set by the amplitude",
+   "units": "J, N/m, m",
+   "when": "for the energy of an oscillator at any point in its motion"
+  },
+  {
+   "topic": "physics-5-A-002-the-pendulum-and-the-damping-of-oscillations",
+   "symbol": "T = 2π√(L/g)",
+   "latex": "T = 2\\pi\\sqrt{\\frac{L}{g}}",
+   "meaning": "the period of a simple pendulum at small angles",
+   "units": "s, m, m/s²",
+   "when": "for pendulum clocks, for seismometers, and for measuring g from a known length"
+  },
+  {
+   "topic": "physics-5-A-002-the-pendulum-and-the-damping-of-oscillations",
+   "symbol": "ζ = c/c_crit",
+   "latex": "\\zeta = \\frac{c}{c_{crit}}",
+   "meaning": "the damping ratio: the actual damping coefficient against the critical one",
+   "units": "dimensionless",
+   "when": "to decide whether an oscillator rings, settles fastest, or creeps back without oscillating"
+  },
+  {
+   "topic": "physics-5-A-002-the-pendulum-and-the-damping-of-oscillations",
+   "symbol": "c_crit = 2√(km)",
+   "latex": "c_{crit} = 2\\sqrt{km}",
+   "meaning": "the critical damping coefficient of a mass on a spring",
+   "units": "N·s/m, kg, N/m",
+   "when": "when you are designing a system that should return to equilibrium in the shortest time"
+  },
+  {
+   "topic": "physics-5-A-002-the-pendulum-and-the-damping-of-oscillations",
+   "symbol": "Q = 1/(2ζ)",
+   "latex": "Q = \\frac{1}{2\\zeta}",
+   "meaning": "the quality factor of a damped oscillator",
+   "units": "dimensionless",
+   "when": "for the sharpness of a resonance and for how slowly an oscillation dies away"
+  },
+  {
+   "topic": "physics-5-A-003-the-moment-of-inertia-and-precession",
+   "symbol": "I = Σ mᵢrᵢ²",
+   "latex": "I = \\sum_i m_i r_i^2",
+   "meaning": "the moment of inertia of a body about an axis: the sum of mass times squared distance",
+   "units": "kg·m², kg, m",
+   "when": "for the rotation of any extended body, and to compare how hard two shapes are to spin"
+  },
+  {
+   "topic": "physics-5-A-003-the-moment-of-inertia-and-precession",
+   "symbol": "I = I_cm + Md²",
+   "latex": "I = I_{cm} + Md^2",
+   "meaning": "the parallel axis theorem, for shifting the rotation axis sideways",
+   "units": "kg·m², kg, m",
+   "when": "when you know the moment of inertia about the center of mass and want it about another axis"
+  },
+  {
+   "topic": "physics-5-A-003-the-moment-of-inertia-and-precession",
+   "symbol": "L = Iω",
+   "latex": "L = I\\omega",
+   "meaning": "the angular momentum of a rigid body rotating about a fixed axis",
+   "units": "kg·m²/s, kg·m², rad/s",
+   "when": "for conservation of angular momentum, and for the spin-up of a skater pulling in her arms"
+  },
+  {
+   "topic": "physics-5-A-003-the-moment-of-inertia-and-precession",
+   "symbol": "Ω = τ/(Iω)",
+   "latex": "\\Omega = \\frac{\\tau}{I\\omega}",
+   "meaning": "the precession rate of a fast-spinning gyroscope under a torque",
+   "units": "rad/s, N·m, kg·m², rad/s",
+   "when": "for gyroscopes, for the precession of a spinning top, and for the precession of the equinoxes"
+  },
+  {
+   "topic": "physics-5-B-001-viscosity-and-the-navier-stokes-equations",
+   "symbol": "τ = μ ∂v/∂y",
+   "latex": "\\tau = \\mu \\frac{\\partial v}{\\partial y}",
+   "meaning": "Newton's law of viscosity: shear stress from the velocity gradient across a fluid",
+   "units": "Pa, Pa·s, m/s, m",
+   "when": "for the shear force between layers of a fluid, and for every viscous flow calculation"
+  },
+  {
+   "topic": "physics-5-B-001-viscosity-and-the-navier-stokes-equations",
+   "symbol": "Q = πR⁴Δp/(8μL)",
+   "latex": "Q = \\frac{\\pi R^4 \\Delta p}{8 \\mu L}",
+   "meaning": "the Hagen-Poiseuille flow rate for laminar flow in a pipe",
+   "units": "m³/s, m, Pa, Pa·s, m",
+   "when": "for the flow through a pipe or capillary, and for intravenous delivery lines"
+  },
+  {
+   "topic": "physics-5-B-002-turbulence-and-the-reynolds-number",
+   "symbol": "Re = ρuL/μ",
+   "latex": "Re = \\frac{\\rho u L}{\\mu}",
+   "meaning": "the Reynolds number: the ratio of inertial forces to viscous forces in a fluid",
+   "units": "dimensionless, kg/m³, m/s, m, Pa·s",
+   "when": "to predict whether a flow is laminar or turbulent, and to scale model experiments"
+  },
+  {
+   "topic": "physics-5-B-002-turbulence-and-the-reynolds-number",
+   "symbol": "Re = uL/ν",
+   "latex": "Re = \\frac{uL}{\\nu}",
+   "meaning": "the Reynolds number written with the kinematic viscosity",
+   "units": "dimensionless, m/s, m, m²/s",
+   "when": "when the kinematic viscosity is the viscosity you have to hand"
+  },
+  {
+   "topic": "physics-5-B-003-real-gases-and-the-van-der-waals-equation",
+   "symbol": "(p + a/v²)(v - b) = RT",
+   "latex": "\\left(p + \\frac{a}{v^2}\\right)(v - b) = RT",
+   "meaning": "the van der Waals equation of state for a real gas",
+   "units": "Pa, Pa·m⁶/mol², m³/mol, J/(mol·K), K",
+   "when": "for the behavior of real gases at high pressure or low temperature, and for finding the critical point"
+  },
+  {
+   "topic": "physics-5-B-003-real-gases-and-the-van-der-waals-equation",
+   "symbol": "T_c = 8a/(27Rb)",
+   "latex": "T_c = \\frac{8a}{27Rb}",
+   "meaning": "the critical temperature of a van der Waals gas",
+   "units": "K, Pa·m⁶/mol², J/(mol·K), m³/mol",
+   "when": "to find the temperature above which a gas cannot be liquefied by pressure alone"
+  },
+  {
+   "topic": "physics-5-B-003-real-gases-and-the-van-der-waals-equation",
+   "symbol": "Z = pv/(RT)",
+   "latex": "Z = \\frac{pv}{RT}",
+   "meaning": "the compressibility factor: how far a real gas is from the ideal gas law",
+   "units": "dimensionless",
+   "when": "to measure the deviation of a real gas from ideal behavior"
+  },
+  {
+   "topic": "physics-5-B-003-real-gases-and-the-van-der-waals-equation",
+   "symbol": "η = 1 - T_C/T_H",
+   "latex": "\\eta = 1 - \\frac{T_C}{T_H}",
+   "meaning": "the Carnot efficiency: the ceiling on any heat engine between two temperatures",
+   "units": "dimensionless, K",
+   "when": "for the maximum possible efficiency of a heat engine, a steam plant or a power station"
+  },
+  {
+   "topic": "physics-5-C-001-wave-packets-and-dispersion",
+   "symbol": "v_p = ω/k",
+   "latex": "v_p = \\frac{\\omega}{k}",
+   "meaning": "the phase velocity of a wave: the speed of an individual crest",
+   "units": "m/s, rad/s, rad/m",
+   "when": "for a single harmonic wave, and for the crests inside a wave packet"
+  },
+  {
+   "topic": "physics-5-C-001-wave-packets-and-dispersion",
+   "symbol": "v_g = ∂ω/∂k",
+   "latex": "v_g = \\frac{\\partial \\omega}{\\partial k}",
+   "meaning": "the group velocity: the speed of the envelope of a wave packet",
+   "units": "m/s, rad/s, rad/m",
+   "when": "for how fast a pulse travels, and for how a pulse spreads out in a dispersive medium"
+  },
+  {
+   "topic": "physics-5-C-001-wave-packets-and-dispersion",
+   "symbol": "v_g = c/n - λ₀ ∂n/∂λ₀",
+   "latex": "v_g = \\frac{c}{n} - \\lambda_0 \\frac{\\partial n}{\\partial \\lambda_0}",
+   "meaning": "the group velocity of light in a dispersive medium, from the refractive index",
+   "units": "m/s, m",
+   "when": "for pulse spreading in optical fibers and for the zero-dispersion wavelength"
+  },
+  {
+   "topic": "physics-5-C-002-the-fourier-transform-in-plain-terms",
+   "symbol": "f̂(ξ) = ∫ f(x)e^(-2πiξx) dx",
+   "latex": "\\hat{f}(\\xi) = \\int_{-\\infty}^{\\infty} f(x) e^{-2\\pi i \\xi x} dx",
+   "meaning": "the Fourier transform: the frequency content of a signal",
+   "units": "dimensionless, m, m⁻¹",
+   "when": "for taking any signal apart into its frequencies, and for solving convolution and differential equations"
+  },
+  {
+   "topic": "physics-5-C-002-the-fourier-transform-in-plain-terms",
+   "symbol": "∫|f|² dx = ∫|f̂|² dξ",
+   "latex": "\\int_{-\\infty}^{\\infty} |f(x)|^2 dx = \\int_{-\\infty}^{\\infty} |\\hat{f}(\\xi)|^2 d\\xi",
+   "meaning": "the Plancherel theorem: the transform preserves the energy of the signal",
+   "units": "dimensionless",
+   "when": "for checking an analysis and for the conservation of energy in the frequency domain"
+  },
+  {
+   "topic": "physics-5-C-003-wave-particle-duality-and-the-double-slit",
+   "symbol": "d sinθ = nλ",
+   "latex": "d\\sin\\theta_n = n\\lambda",
+   "meaning": "the condition for an interference maximum in the double slit",
+   "units": "m, m, m",
+   "when": "for the positions of the bright fringes in the two-slit experiment"
+  },
+  {
+   "topic": "physics-5-C-003-wave-particle-duality-and-the-double-slit",
+   "symbol": "w = zλ/d",
+   "latex": "w = \\frac{z\\lambda}{d}",
+   "meaning": "the fringe spacing of a double-slit interference pattern",
+   "units": "m, m, m, m",
+   "when": "for how far apart the bright bands appear on a screen, and for the width of a diffraction pattern"
+  },
+  {
+   "topic": "physics-5-C-003-wave-particle-duality-and-the-double-slit",
+   "symbol": "λ = h/p",
+   "latex": "\\lambda = \\frac{h}{p}",
+   "meaning": "the de Broglie wavelength of a particle",
+   "units": "m, J·s, kg·m/s",
+   "when": "for the wave behavior of electrons and of matter, and for electron diffraction"
+  },
+  {
+   "topic": "physics-5-D-001-the-lorentz-transformations",
+   "symbol": "x' = γ(x - vt)",
+   "latex": "x' = \\gamma(x - vt)",
+   "meaning": "the Lorentz transformation of the space coordinate between inertial frames",
+   "units": "m, m, m/s, s",
+   "when": "for transforming an event's position between frames moving at constant velocity"
+  },
+  {
+   "topic": "physics-5-D-001-the-lorentz-transformations",
+   "symbol": "t' = γ(t - vx/c²)",
+   "latex": "t' = \\gamma\\left(t - \\frac{vx}{c^2}\\right)",
+   "meaning": "the Lorentz transformation of the time coordinate, showing the relativity of simultaneity",
+   "units": "s, s, m/s, m, m/s",
+   "when": "for time dilation, for the relativity of simultaneity, and for any frame-to-frame time comparison"
+  },
+  {
+   "topic": "physics-5-D-001-the-lorentz-transformations",
+   "symbol": "γ = 1/√(1 - v²/c²)",
+   "latex": "\\gamma = \\frac{1}{\\sqrt{1 - v^2/c^2}}",
+   "meaning": "the Lorentz factor",
+   "units": "dimensionless, m/s, m/s",
+   "when": "in every relativistic calculation of momentum, energy, time dilation or length contraction"
+  },
+  {
+   "topic": "physics-5-D-001-the-lorentz-transformations",
+   "symbol": "Δt' = γΔt",
+   "latex": "\\Delta t' = \\gamma \\Delta t",
+   "meaning": "time dilation: the interval measured by an observer seeing the clock moving",
+   "units": "s",
+   "when": "for the lifetime of a fast particle, and for the correction a satellite navigation system needs"
+  },
+  {
+   "topic": "physics-5-D-001-the-lorentz-transformations",
+   "symbol": "u' = (u - v)/(1 - uv/c²)",
+   "latex": "u' = \\frac{u - v}{1 - uv/c^2}",
+   "meaning": "the relativistic transformation of velocities",
+   "units": "m/s, m/s, m/s",
+   "when": "for adding velocities at relativistic speed, and for showing that light stays at c"
+  },
+  {
+   "topic": "physics-5-D-002-relativistic-momentum-and-energy",
+   "symbol": "p = γm₀v",
+   "latex": "\\mathbf{p} = \\gamma m_0 \\mathbf{v}",
+   "meaning": "the relativistic momentum of a particle",
+   "units": "kg·m/s, kg, m/s",
+   "when": "for the momentum of a fast particle and for the relativistic form of Newton's second law"
+  },
+  {
+   "topic": "physics-5-D-002-relativistic-momentum-and-energy",
+   "symbol": "E = γm₀c²",
+   "latex": "E = \\gamma m_0 c^2",
+   "meaning": "the total relativistic energy of a particle",
+   "units": "J, kg, m/s",
+   "when": "for the total energy and the kinetic energy of a fast particle, and for the energy of a photon"
+  },
+  {
+   "topic": "physics-5-D-002-relativistic-momentum-and-energy",
+   "symbol": "E² = p²c² + m₀²c⁴",
+   "latex": "E^2 = p^2c^2 + m_0^2 c^4",
+   "meaning": "the invariant energy-momentum relation, valid for every observer and every particle",
+   "units": "J², kg·m/s, m/s",
+   "when": "when you have an energy or a momentum and want the other, or the rest mass"
+  },
+  {
+   "topic": "physics-5-D-002-relativistic-momentum-and-energy",
+   "symbol": "E = mc²",
+   "latex": "E = mc^2",
+   "meaning": "the mass-energy equivalence, and the rest energy of a mass",
+   "units": "J, kg, m/s",
+   "when": "for the energy in a mass defect, and for the energy released in any nuclear reaction"
+  },
+  {
+   "topic": "physics-5-D-003-nuclear-binding-energy-and-the-nuclear-engine",
+   "symbol": "B = Δmc²",
+   "latex": "B = \\Delta m c^2",
+   "meaning": "the nuclear binding energy from the mass defect",
+   "units": "J, kg, m/s",
+   "when": "for the energy released when a nucleus is formed, split or fused"
+  },
+  {
+   "topic": "physics-5-D-003-nuclear-binding-energy-and-the-nuclear-engine",
+   "symbol": "E_n = -13.6 eV/n²",
+   "latex": "E_n = -\\frac{13.6\\ \\text{eV}}{n^2}",
+   "meaning": "the energy of a level in a one-electron atom",
+   "units": "eV",
+   "when": "for the energy difference between two atomic levels and the photon it emits"
+  },
+  {
+   "topic": "physics-5-D-003-nuclear-binding-energy-and-the-nuclear-engine",
+   "symbol": "1/λ = R(1/n_f² - 1/n_i²)",
+   "latex": "\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right)",
+   "meaning": "the Rydberg formula for the spectrum of hydrogen",
+   "units": "m⁻¹, m",
+   "when": "for the wavelength of a spectral line of hydrogen, and for identifying the element in a spectrum"
+  },
+  {
+   "topic": "physics-5-E-001-atomic-spectra-and-the-bohr-model",
+   "symbol": "E = hf = hc/λ",
+   "latex": "E = h\\nu = \\frac{hc}{\\lambda}",
+   "meaning": "the energy of a photon, from its frequency or its wavelength",
+   "units": "J, J·s, Hz, m",
+   "when": "for the energy of any photon, and for the energy of a spectral line"
+  },
+  {
+   "topic": "physics-5-E-001-atomic-spectra-and-the-bohr-model",
+   "symbol": "mₑvr = nℏ",
+   "latex": "m_e v r = n\\hbar",
+   "meaning": "the Bohr quantization of orbital angular momentum",
+   "units": "kg·m/s, J·s",
+   "when": "for the allowed orbit radii and the energy levels of a one-electron atom"
+  },
+  {
+   "topic": "physics-5-E-001-atomic-spectra-and-the-bohr-model",
+   "symbol": "E_n = -13.6 eV/n²",
+   "latex": "E_n = -\\frac{13.6\\ \\text{eV}}{n^2}",
+   "meaning": "the energy of a level in a one-electron atom",
+   "units": "eV",
+   "when": "for the energy difference between two atomic levels and the photon it emits"
+  },
+  {
+   "topic": "physics-5-E-001-atomic-spectra-and-the-bohr-model",
+   "symbol": "1/λ = R(1/n_f² - 1/n_i²)",
+   "latex": "\\frac{1}{\\lambda} = R\\left(\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right)",
+   "meaning": "the Rydberg formula for the spectrum of hydrogen",
+   "units": "m⁻¹, m",
+   "when": "for the wavelength of a spectral line of hydrogen, and for identifying the element in a spectrum"
+  },
+  {
+   "topic": "physics-5-E-002-quantum-numbers-and-orbitals",
+   "symbol": "L² = ℏ²ℓ(ℓ+1)",
+   "latex": "L^2 = \\hbar^2 \\ell(\\ell+1)",
+   "meaning": "the magnitude of the orbital angular momentum from the azimuthal quantum number",
+   "units": "J²·s², J·s",
+   "when": "for the size of the angular momentum in an orbital, and for naming the subshell"
+  },
+  {
+   "topic": "physics-5-E-002-quantum-numbers-and-orbitals",
+   "symbol": "L_z = m_ℓℏ",
+   "latex": "L_z = m_\\ell \\hbar",
+   "meaning": "the projection of the orbital angular momentum on a chosen axis",
+   "units": "J·s",
+   "when": "for the orientation of an orbital within a subshell"
+  },
+  {
+   "topic": "physics-5-E-002-quantum-numbers-and-orbitals",
+   "symbol": "2n² = max electrons in a shell",
+   "latex": "2n^2",
+   "meaning": "the maximum number of electrons in a shell with principal quantum number n",
+   "units": "dimensionless",
+   "when": "for counting how many electrons a shell can hold"
+  },
+  {
+   "topic": "physics-5-E-003-the-quantum-harmonic-oscillator",
+   "symbol": "E_n = ℏω(n + ½)",
+   "latex": "E_n = \\hbar\\omega\\left(n + \\tfrac{1}{2}\\right)",
+   "meaning": "the energy levels of the quantum harmonic oscillator",
+   "units": "J, J·s, rad/s",
+   "when": "for the spectrum of a molecular vibration, of a crystal lattice, and of any bound system near equilibrium"
+  },
+  {
+   "topic": "physics-5-E-003-the-quantum-harmonic-oscillator",
+   "symbol": "E₀ = ½ℏω",
+   "latex": "E_0 = \\tfrac{1}{2}\\hbar\\omega",
+   "meaning": "the zero-point energy: the least energy a quantum oscillator can have",
+   "units": "J, J·s, rad/s",
+   "when": "for the residual energy of a bound system at absolute zero, and for the spread of the ground state"
+  },
+  {
+   "topic": "physics-5-F-001-crystals-band-structure-and-semiconductors",
+   "symbol": "n_i² = N_C N_V e^(-E_g/kT)",
+   "latex": "n_i^2 = N_C N_V e^{-E_g/kT}",
+   "meaning": "the number of thermally generated electron-hole pairs in an intrinsic semiconductor",
+   "units": "cm⁻⁶, cm⁻³, eV, eV, K",
+   "when": "for the carrier concentration in pure silicon and germanium at a given temperature"
+  },
+  {
+   "topic": "physics-5-F-001-crystals-band-structure-and-semiconductors",
+   "symbol": "E = E_g for a photon",
+   "latex": "E = E_g",
+   "meaning": "the photon energy needed to excite a carrier across a semiconductor band gap",
+   "units": "eV",
+   "when": "for the wavelength of light a semiconductor absorbs, and for the threshold of a solar cell"
+  },
+  {
+   "topic": "physics-5-F-002-the-hall-effect-and-superconductivity",
+   "symbol": "R_H = 1/(nq)",
+   "latex": "R_H = \\frac{1}{nq}",
+   "meaning": "the Hall coefficient for a conductor with one kind of charge carrier",
+   "units": "m³/C, m⁻³, C",
+   "when": "for the carrier density in a metal or a semiconductor, and for the sign of the carriers"
+  },
+  {
+   "topic": "physics-5-F-002-the-hall-effect-and-superconductivity",
+   "symbol": "V_H = R_H I B/t",
+   "latex": "V_H = \\frac{R_H I B}{t}",
+   "meaning": "the Hall voltage across a sample in a magnetic field",
+   "units": "V, m³/C, A, T, m",
+   "when": "for measuring the carrier density and the carrier type in a sample"
+  },
+  {
+   "topic": "physics-5-F-003-diodes-transistors-and-integrated-circuits",
+   "symbol": "I = I_S(e^(qV/nkT) - 1)",
+   "latex": "I = I_S\\left(e^{qV/nkT} - 1\\right)",
+   "meaning": "the current-voltage relation of a semiconductor diode",
+   "units": "A, A, C, V, J/K, K",
+   "when": "for the forward drop of a diode and for the current through it at a given bias"
+  },
+  {
+   "topic": "physics-5-G-001-how-power-stations-work",
+   "symbol": "η = W/Q_H",
+   "latex": "\\eta = \\frac{W}{Q_H}",
+   "meaning": "the efficiency of a heat engine: useful work out over heat taken in",
+   "units": "dimensionless",
+   "when": "for the efficiency of a power station, an engine or a turbine"
+  },
+  {
+   "topic": "physics-5-G-001-how-power-stations-work",
+   "symbol": "η_C = 1 - T_C/T_H",
+   "latex": "\\eta_C = 1 - \\frac{T_C}{T_H}",
+   "meaning": "the Carnot efficiency: the ceiling on any heat engine between two temperatures",
+   "units": "dimensionless, K",
+   "when": "for the maximum possible efficiency of a steam plant or a gas turbine"
+  },
+  {
+   "topic": "physics-5-G-002-the-carnot-limit-and-engine-efficiency",
+   "symbol": "η_C = 1 - T_C/T_H",
+   "latex": "\\eta_C = 1 - \\frac{T_C}{T_H}",
+   "meaning": "the Carnot efficiency: the ceiling on any heat engine between two temperatures",
+   "units": "dimensionless, K",
+   "when": "for the maximum possible efficiency of a heat engine, and for the fraction of heat that must be dumped"
+  },
+  {
+   "topic": "physics-5-G-002-the-carnot-limit-and-engine-efficiency",
+   "symbol": "COP = Q/W",
+   "latex": "COP = \\frac{Q}{W}",
+   "meaning": "the coefficient of performance of a heat pump or a refrigerator",
+   "units": "dimensionless",
+   "when": "for how much heat a heat pump delivers per unit of electricity consumed"
+  },
+  {
+   "topic": "physics-5-G-002-the-carnot-limit-and-engine-efficiency",
+   "symbol": "COP_Carnot = T_C/(T_H - T_C)",
+   "latex": "COP_{Carnot} = \\frac{T_C}{T_H - T_C}",
+   "meaning": "the best possible coefficient of performance of a heat pump",
+   "units": "dimensionless, K",
+   "when": "for the limit on a heat pump working between a cold outdoor air and a warm room"
+  },
+  {
+   "topic": "physics-5-G-003-the-energy-transition-and-its-physics",
+   "symbol": "P_loss = I²R",
+   "latex": "P_{loss} = I^2 R",
+   "meaning": "the power lost in a current-carrying conductor",
+   "units": "W, A, Ω",
+   "when": "for the losses in a transmission line and in any connecting wire"
+  },
+  {
+   "topic": "physics-5-G-003-the-energy-transition-and-its-physics",
+   "symbol": "P_loss = P²R/V²",
+   "latex": "P_{loss} = \\frac{P^2 R}{V^2}",
+   "meaning": "the transmission loss, showing why high voltage is used to send power a long way",
+   "units": "W, W, Ω, V",
+   "when": "for deciding the transmission voltage of a line and the cost of delivering electricity"
+  },
+  {
+   "topic": "physics-5-H-001-the-scale-of-the-cosmos",
+   "symbol": "P = Δm c²",
+   "latex": "P = \\Delta m c^2",
+   "meaning": "the power released by a mass being converted to energy",
+   "units": "W, kg, m/s",
+   "when": "for the luminosity of the Sun and of any star fusing hydrogen into helium"
+  },
+  {
+   "topic": "physics-5-H-001-the-scale-of-the-cosmos",
+   "symbol": "E = hf",
+   "latex": "E = h\\nu",
+   "meaning": "the energy of a photon",
+   "units": "J, J·s, Hz",
+   "when": "for the energy of starlight and for any calculation on the spectrum of a star"
+  },
+  {
+   "topic": "physics-5-H-002-the-hertzsprung-russell-diagram",
+   "symbol": "μ = m - M = 5 log₁₀(d/d₀)",
+   "latex": "\\mu = m - M = 5\\log_{10}\\left(\\frac{d}{d_0}\\right)",
+   "meaning": "the distance modulus: the difference between apparent and absolute magnitude",
+   "units": "mag, pc",
+   "when": "for the distance to a star cluster from main sequence fitting, and for the distance to any star"
+  },
+  {
+   "topic": "physics-5-H-002-the-hertzsprung-russell-diagram",
+   "symbol": "L = 4πR²σT⁴",
+   "latex": "L = 4\\pi R^2 \\sigma T^4",
+   "meaning": "the Stefan-Boltzmann law: the luminosity of a spherical body",
+   "units": "W, m, W/m²/K⁴, K",
+   "when": "for the luminosity of a star from its radius and temperature, and for the brightness of any radiating surface"
+  },
+  {
+   "topic": "physics-5-H-003-the-physics-of-the-climate-and-the-greenhouse-effect",
+   "symbol": "T_eq = ((1-A)MSI/σ)^(1/4)",
+   "latex": "T_{eq} = \\left(\\frac{(1-A)MSI}{\\sigma}\\right)^{1/4}",
+   "meaning": "the radiative equilibrium temperature of a planet",
+   "units": "K, W/m², W/m²/K⁴",
+   "when": "for the temperature of a planet with no atmosphere, and for the balance between sunlight and thermal radiation"
+  },
+  {
+   "topic": "physics-5-H-003-the-physics-of-the-climate-and-the-greenhouse-effect",
+   "symbol": "ΔT_GHE = (SLR/σ)^(1/4) - (OLR/σ)^(1/4)",
+   "latex": "\\Delta T_{GHE} = \\left(\\frac{SLR}{\\sigma}\\right)^{1/4} - \\left(\\frac{OLR}{\\sigma}\\right)^{1/4}",
+   "meaning": "the greenhouse effect expressed as a temperature difference between the surface and the top of the atmosphere",
+   "units": "K, W/m², W/m²/K⁴",
+   "when": "for the size of the greenhouse effect, in kelvin, for Earth or for any planet with an atmosphere"
+  },
+  {
+   "topic": "physics-5-H-003-the-physics-of-the-climate-and-the-greenhouse-effect",
+   "symbol": "g̃ = 1 - OLR/SLR",
+   "latex": "\\tilde{g} = 1 - \\frac{OLR}{SLR}",
+   "meaning": "the normalized greenhouse effect: the fraction of surface longwave radiation that does not reach space",
+   "units": "dimensionless, W/m²",
+   "when": "for the fraction of the surface radiation the atmosphere holds back"
   }
  ]
 }

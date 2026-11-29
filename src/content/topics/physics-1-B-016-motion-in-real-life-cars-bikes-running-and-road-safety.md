@@ -134,7 +134,11 @@ fifteen metres. Then the braking: it takes fifteen divided by five, which
 is three seconds to stop. The area of that triangle is half of three times
 fifteen, which is twenty-two and a half metres.
 
-$$d_{stop} = 15 + 22.5 = 37.5 \ \text{m}$$
+
+$$
+d_{stop} = 15 + 22.5 = 37.5 \ \text{m}
+$$
+
 
 ## What to take away
 

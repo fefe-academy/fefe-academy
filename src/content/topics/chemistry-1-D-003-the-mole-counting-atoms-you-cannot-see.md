@@ -41,7 +41,11 @@ sextillion, or 602 billion multiplied by one trillion.
 and **the numerical value of the Avogadro constant** (symbol N_A) has
 units of mol⁻¹.
 
-$$\text{1 mol} = N_0 = N_A = 6.02214076 \times 10^{23}$$
+
+$$
+\text{1 mol} = N_0 = N_A = 6.02214076 \times 10^{23}
+$$
+
 
 **The Avogadro constant is an SI defining constant with the exact value
 6.02214076 × 10²³ mol⁻¹.** Exact, because the mole is now defined in
@@ -95,13 +99,21 @@ There are two equations you will use constantly.
 
 **The amount of substance:**
 
-$$n = \frac{N}{N_A}$$
+
+$$
+n = \frac{N}{N_A}
+$$
+
 
 The number of particles divided by the Avogadro constant gives you moles.
 
 **And the mass:**
 
-$$n = \frac{m}{M}$$
+
+$$
+n = \frac{m}{M}
+$$
+
 
 The mass divided by the molar mass gives you moles. The molar mass $M$ is
 in grams per mole, and for most elements it is numerically equal to the

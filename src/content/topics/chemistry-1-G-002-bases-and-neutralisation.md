@@ -60,12 +60,20 @@ salt separates into its component ions.**
 
 **The general equation:**
 
-$$\text{acid} + \text{base} \rightarrow \text{salt} + \text{water}$$
+
+$$
+\text{acid} + \text{base} \rightarrow \text{salt} + \text{water}
+$$
+
 
 **And the ionic version, which is the one that shows what is really
 happening:**
 
-$$\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)$$
+
+$$
+\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)
+$$
+
 
 **Only the H⁺ and the OH⁻ matter.** Everything else — the sodium, the
 chloride, the nitrate — is a spectator ion that sits in the solution

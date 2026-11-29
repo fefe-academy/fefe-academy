@@ -21,7 +21,11 @@ This lesson is about pH, and about why the scale runs the way it does.
 **pH is a logarithmic scale used to specify the acidity or basicity of
 aqueous solutions.**
 
-$$\text{pH} = -\log_{10}[\text{H}^+]$$
+
+$$
+\text{pH} = -\log_{10}[\text{H}^+]
+$$
+
 
 **Acidic solutions, with higher concentrations of hydrogen cations, are
 measured to have lower pH values** than basic or alkaline solutions.

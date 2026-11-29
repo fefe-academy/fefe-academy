@@ -54,7 +54,11 @@ from one point to another up the side. Then divide the rise by the run.
 Let's do one. This line goes from the origin up to thirty metres at six
 seconds. The run is six seconds and the rise is thirty metres.
 
-$$\text{gradient} = \frac{30 \ \text{m}}{6 \ \text{s}} = 5 \ \text{m/s}$$
+
+$$
+\text{gradient} = \frac{30 \ \text{m}}{6 \ \text{s}} = 5 \ \text{m/s}
+$$
+
 
 And one refinement, because it is worth knowing. The gradient of a
 **chord** — the straight line between two points on the graph — is the

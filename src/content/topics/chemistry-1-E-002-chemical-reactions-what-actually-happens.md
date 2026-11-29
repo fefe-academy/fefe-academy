@@ -50,7 +50,11 @@ state, and the difference comes out as heat.
 
 So the energy change of a reaction is a simple balance:
 
-$$E_{reaction} = \sum E_{bonds\ broken} - \sum E_{bonds\ made}$$
+
+$$
+E_{reaction} = \sum E_{bonds\ broken} - \sum E_{bonds\ made}
+$$
+
 
 **And whether that number is positive or negative decides the two kinds of
 reaction.**
@@ -68,12 +72,20 @@ and the surplus leaves as heat.**
 you write the equation. The usual convention for an exothermic reaction
 is:
 
-$$\text{reactants} \rightarrow \text{products} + \text{heat}$$
+
+$$
+\text{reactants} \rightarrow \text{products} + \text{heat}
+$$
+
 
 **Others may require heat to enable the reaction to occur, which are
 called endothermic reactions.** And these are written the other way:
 
-$$\text{reactants} + \text{heat} \rightarrow \text{products}$$
+
+$$
+\text{reactants} + \text{heat} \rightarrow \text{products}
+$$
+
 
 **And the sign convention is the same idea:** in an exothermic reaction
 the enthalpy change ΔH is negative, because the system loses energy. In

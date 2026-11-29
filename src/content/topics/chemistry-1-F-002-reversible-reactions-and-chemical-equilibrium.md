@@ -127,7 +127,11 @@ And this is where the principle earns its keep.
 
 **The Haber process** makes ammonia from nitrogen and hydrogen:
 
-$$\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3$$
+
+$$
+\text{N}_2 + 3\text{H}_2 \rightleftharpoons 2\text{NH}_3
+$$
+
 
 And every condition in the industrial plant is Le Chatelier's principle
 put to work.

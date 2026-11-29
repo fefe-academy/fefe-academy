@@ -40,7 +40,11 @@ your speed changes by that many metres per second.
 
 It has the same shape as the last two we have met.
 
-$$a = \frac{\Delta v}{\Delta t}$$
+
+$$
+a = \frac{\Delta v}{\Delta t}
+$$
+
 
 Same shape as speed, but with a change in velocity on top instead of a
 distance.
@@ -73,7 +77,11 @@ second, and it slows down to 10 metres per second over 8 seconds.
 The change in velocity is 10 minus 30, which is minus 20 metres per
 second. And the time is 8 seconds.
 
-$$a = \frac{-20}{8} = -2.5 \ \text{m/s}^2$$
+
+$$
+a = \frac{-20}{8} = -2.5 \ \text{m/s}^2
+$$
+
 
 The minus sign is not a mistake. It tells you the velocity is going down.
 The magnitude, the size of the change, is 2.5 metres per second squared

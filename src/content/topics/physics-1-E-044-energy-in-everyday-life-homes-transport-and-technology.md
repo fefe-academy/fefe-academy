@@ -19,7 +19,11 @@ used, and what it costs in emissions.
 First, the unit. A **kilowatt-hour** is the energy used by a one-kilowatt
 appliance running for one hour.
 
-$$1 \ \text{kWh} = 1000 \ \text{W} \times 3600 \ \text{s} = 3.6 \times 10^6 \ \text{J}$$
+
+$$
+1 \ \text{kWh} = 1000 \ \text{W} \times 3600 \ \text{s} = 3.6 \times 10^6 \ \text{J}
+$$
+
 
 That is 3.6 million joules. A typical household in a temperate country
 uses somewhere between 2,000 and 5,000 kilowatt-hours a year.

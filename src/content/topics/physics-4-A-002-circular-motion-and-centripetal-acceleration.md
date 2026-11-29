@@ -1,0 +1,217 @@
+---
+title: "Circular Motion and Centripetal Acceleration"
+level: 4
+subject: physics
+unit: "A"
+order: 2
+status: "available"
+video: null
+duration: null
+cover: "Constant speed is not constant velocity. That single fact is why a stone on a string, a car on a roundabout and a space station are all accelerating."
+---
+A stone on a string, a car going round a roundabout, and a satellite
+overhead are all doing the same thing: moving at a steady speed around
+a circle.
+
+And that last word is the problem. The speed is constant, but the
+velocity is not, because velocity is a vector and a direction that keeps
+changing is a changing velocity. And a changing velocity means an
+acceleration.
+
+## Constant speed is not constant velocity
+
+**In uniform circular motion the speed is constant but the velocity
+changes direction continuously, so the object is accelerating toward
+the center of the circle at every instant.**
+
+And the acceleration points inward, along the radius, and it is called
+the centripetal acceleration. And the force that produces it is called
+the centripetal force.
+
+**And here is the trap worth naming: there is no new kind of force
+called "centripetal force".** It is a name for the net force on the
+object, whatever happens to supply it. A string pulling on a stone
+supplies it. Friction between the tyres and the road supplies it for a
+car. Gravity supplies it for a satellite. The inward component of the
+normal reaction supplies it on a banked road. And that is the whole
+list.
+
+## The inward acceleration
+
+And the size of the acceleration follows from a single piece of
+reasoning. If the object travels around a circle of radius $r$ at
+speed $v$, then in a time $\Delta t$ it has moved along a chord of
+length $v \Delta t$, and the chord cuts inside the circle by roughly
+$v^2 \Delta t^2 / (2r)$. That inward shortfall is the acceleration.
+
+
+$$
+a_c = \frac{v^2}{r}
+$$
+
+
+And the same thing can be written using the angular velocity
+$\omega = 2\pi f = 2\pi / T$, which is the rate at which the angle
+sweeps round:
+
+
+$$
+a_c = \omega^2 r
+$$
+
+
+And Newton's second law then gives the force needed:
+
+
+$$
+F_c = \frac{m v^2}{r}
+$$
+
+
+## A worked example: the roundabout
+
+And now some numbers. A 1200 kg car goes round a roundabout of radius
+40 m at a steady 15 m/s.
+
+**Step one, the inward acceleration.**
+
+
+$$
+a_c = \frac{v^2}{r} = \frac{(15 \text{ m/s})^2}{40 \text{ m}} = \frac{225 \text{ m}^2/\text{s}^2}{40 \text{ m}} = 5.6 \text{ m/s}^2
+$$
+
+
+And that is worth converting into something familiar. It is:
+
+
+$$
+\frac{5.6 \text{ m/s}^2}{9.81 \text{ m/s}^2} = 0.57 \, g
+$$
+
+
+**And so the tyres must supply a sideways force equal to 0.57 of the
+car's weight.** The maximum sideways friction force is $\mu N$, and
+the normal force on a flat road is just the weight, $N = mg$. So:
+
+
+$$
+\mu \geq \frac{a_c}{g} = 0.57
+$$
+
+
+And that is why you slow down for a roundabout, and why a rally car on
+a gravel hairpin loses so much speed. It is not the corner that is
+dangerous. It is the speed.
+
+**Step two, the force itself.**
+
+
+$$
+F = m a_c = 1200 \text{ kg} \times 5.6 \text{ m/s}^2 = 6750 \text{ N}
+$$
+
+
+## A second worked example: the space station
+
+And now a case where the inward force is supplied by something you
+cannot see. The International Space Station orbits 400 km above the
+Earth, so the radius of its circular path is $6.771 \times 10^6$ m, and
+it goes round once every 92.5 minutes, which is 5550 s.
+
+**Step one, the orbital speed.**
+
+
+$$
+v = \frac{2\pi r}{T} = \frac{2\pi \times 6.771 \times 10^6 \text{ m}}{5550 \text{ s}} = 7666 \text{ m/s}
+$$
+
+
+**Step two, the inward acceleration.**
+
+
+$$
+a_c = \frac{v^2}{r} = \frac{(7666 \text{ m/s})^2}{6.771 \times 10^6 \text{ m}} = 8.68 \text{ m/s}^2
+$$
+
+
+**And now compare that with the gravitational acceleration at that
+altitude.**
+
+
+$$
+\frac{GM}{r^2} = \frac{3.986 \times 10^{14} \text{ m}^3/\text{s}^2}{(6.771 \times 10^6 \text{ m})^2} = 8.69 \text{ m/s}^2
+$$
+
+
+**And they are the same to three significant figures.** And that is not
+a coincidence, and it is not an accident of rounding. The station is
+falling, continuously, around the Earth. Gravity is supplying the
+centripetal force, and the station never hits the ground only because
+it keeps missing sideways. And that is exactly why the astronauts
+inside float, and why a falling elevator on Earth would feel the same
+way if it fell long enough.
+
+## Where the inward force comes from
+
+And on a flat road the inward force has to come from friction, and
+friction has a limit. On a banked road the geometry does the work
+instead. If the road is banked at an angle $\phi$, then the inward
+component of the normal reaction alone can supply the centripetal
+force, with no friction at all.
+
+**And the condition for that is:**
+
+
+$$
+\tan\phi = \frac{v^2}{rg}
+$$
+
+
+And here is a real number. A motorway curve of radius 200 m is banked
+at 15 degrees. The design speed for which no sideways friction is
+needed is:
+
+
+$$
+v = \sqrt{rg\tan\phi} = \sqrt{200 \text{ m} \times 9.81 \text{ m/s}^2 \times \tan 15^\circ} = \sqrt{525.6 \text{ m}^2/\text{s}^2} = 22.9 \text{ m/s}
+$$
+
+
+And 22.9 m/s is 82.5 km/h, which is a sensible design speed for a
+curve like that. Drive it faster than that and the tyres have to make
+up the difference.
+
+## Your turn
+
+**A: a speedometer shows a steady 60 km/h all the way round a bend. Is
+the car accelerating?** Yes. Its speed is constant but its direction is
+not, so its velocity is changing and the acceleration is $v^2/r$
+toward the center of the circle.
+
+**A: what is the inward acceleration of a body on a circle of radius
+10 m moving at 5 m/s?** $v^2/r = 25/10 = 2.5$ m/s².
+
+**A: a cyclist leans into a corner. What supplies the centripetal
+force?** The sideways component of the force the road exerts on the
+tyres, which is friction. And that is why the lean has to match the
+speed.
+
+**A: the space station is 400 km up and feels weightless. If gravity
+there is 8.69 m/s², why is there no weight?** Because the station is in
+free fall. Gravity is what supplies its centripetal acceleration, so
+everything inside falls at exactly the same rate as the walls.
+
+**A: does the centripetal force do work on the object?** No. It is
+always perpendicular to the instantaneous velocity, and a force
+perpendicular to the motion changes the direction of the velocity but
+never its size.
+
+## What to take away
+
+A body moving round a circle at constant speed is accelerating
+continuously, inward, at $v^2/r$, and the inward net force is called
+the centripetal force. There is nothing mysterious about it: it is
+whatever force happens to point inward, and it does no work, because
+it never changes the speed. And the International Space Station is the
+cleanest demonstration of all, because gravity there supplies almost
+exactly the acceleration the geometry requires.

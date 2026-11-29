@@ -49,7 +49,11 @@ physicist and chemist Amedeo Avogadro.**
 amount of substance $n(X)$, in a sample of a substance X, in terms of the
 number of elementary entities $N(X)$ in that sample:**
 
-$$n(X) = \frac{N(X)}{N_A}$$
+
+$$
+n(X) = \frac{N(X)}{N_A}
+$$
+
 
 **And it also converts a single particle's mass into a molar mass.**
 **The Avogadro constant $N_A$ is also the factor that converts the
@@ -69,11 +73,19 @@ is that?**
 
 **Step one, write the relation:**
 
-$$n = \frac{N}{N_A}$$
+
+$$
+n = \frac{N}{N_A}
+$$
+
 
 **Step two, put the numbers in:**
 
-$$n = \frac{1.204 \times 10^{23}}{6.022 \times 10^{23}} = 0.200 \text{ mol}$$
+
+$$
+n = \frac{1.204 \times 10^{23}}{6.022 \times 10^{23}} = 0.200 \text{ mol}
+$$
+
 
 **And that is clean, because the numbers are chosen to cancel.** A
 chemist doing this with a real sample would measure the mass and use the
@@ -86,11 +98,19 @@ molecules does it contain?**
 
 **Step one, find the moles.**
 
-$$n = \frac{m}{M} = \frac{4.00}{40.0} = 0.100 \text{ mol}$$
+
+$$
+n = \frac{m}{M} = \frac{4.00}{40.0} = 0.100 \text{ mol}
+$$
+
 
 **Step two, convert to molecules.**
 
-$$N = n N_A = 0.100 \times 6.022 \times 10^{23} = 6.022 	imes 10^{22}$$
+
+$$
+N = n N_A = 0.100 \times 6.022 \times 10^{23} = 6.022 	imes 10^{22}
+$$
+
 
 **And that is the whole conversion, in two steps.** Mass to moles to
 count. And the reason it works is that $M$ and $N_A$ are related by that
@@ -101,7 +121,11 @@ one equation.
 **And the mole is not only a way of counting. It is what makes the ideal
 gas law work.**
 
-$$PV = nRT$$
+
+$$
+PV = nRT
+$$
+
 
 **The $n$ in there is the number of moles, and $R$ is the gas constant,
 8.314 J mol⁻¹ K⁻¹.**

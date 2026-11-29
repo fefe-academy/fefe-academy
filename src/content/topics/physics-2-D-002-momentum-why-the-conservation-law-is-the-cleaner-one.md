@@ -23,7 +23,11 @@ to think about a problem.
 velocity of an object. It is a vector quantity, possessing a magnitude
 and a direction.**
 
-$$p = m v$$
+
+$$
+p = m v
+$$
+
 
 **And the name comes from the Latin *pellere*, "push, drive".**
 
@@ -112,16 +116,28 @@ speed do they move at?**
 
 **Step one, take right as positive and write the total momentum before.**
 
-$$p_{before} = (2)(+3) + (2)(-1) = 6 - 2 = 4 	ext{ kg·m/s}$$
+
+$$
+p_{before} = (2)(+3) + (2)(-1) = 6 - 2 = 4 	ext{ kg·m/s}
+$$
+
 
 **Step two, the momentum is conserved and they stick together, so the
 combined mass is 4 kg.**
 
-$$p_{after} = (m_{total})(v) = 4v$$
+
+$$
+p_{after} = (m_{total})(v) = 4v
+$$
+
 
 **Step three, set them equal.**
 
-$$4 = 4v \quad\Rightarrow\quad v = 1 	ext{ m/s}$$
+
+$$
+4 = 4v \quad\Rightarrow\quad v = 1 	ext{ m/s}
+$$
+
 
 **And they move to the right at 1 m/s.**
 

@@ -59,7 +59,11 @@ answer, look at the sign and you already know its size.
 
 Let's multiply two of them.
 
-$$3 \times 10^6 \;\times\; 2 \times 10^3$$
+
+$$
+3 \times 10^6 \;\times\; 2 \times 10^3
+$$
+
 
 You multiply the numbers: three times two is six. You multiply the
 powers of ten: ten to the six times ten to the three is ten to the nine.
@@ -72,7 +76,11 @@ could do it that way. But you would never do it that way.
 
 Division works the same way, except you subtract the powers.
 
-$$\frac{6 \times 10^9}{2 \times 10^3} = 3 \times 10^6$$
+
+$$
+\frac{6 \times 10^9}{2 \times 10^3} = 3 \times 10^6
+$$
+
 
 ## The scale of the world
 

@@ -62,7 +62,11 @@ Let's read it off this graph. Take two points on the line: zero seconds
 and zero metres, and ten seconds and thirty metres. The rise is thirty
 metres. The run is ten seconds.
 
-$$\text{gradient} = \frac{\Delta y}{\Delta x} = \frac{30 \ \text{m}}{10 \ \text{s}} = 3 \ \text{m/s}$$
+
+$$
+\text{gradient} = \frac{\Delta y}{\Delta x} = \frac{30 \ \text{m}}{10 \ \text{s}} = 3 \ \text{m/s}
+$$
+
 
 And here is the important bit. **A gradient only means something if you
 say what the axes are.** Distance per time is a speed. Distance per
@@ -95,7 +99,11 @@ hour it takes one hour. At twenty-five, it takes four hours. Double the
 speed, and the time halves. And speed times time is always the same: a
 hundred.
 
-$$\text{speed} \times \text{time} = 100 \ \text{km}$$
+
+$$
+\text{speed} \times \text{time} = 100 \ \text{km}
+$$
+
 
 On a graph, inverse proportion is a curve, not a straight line. It comes
 down steeply, then flattens off.
@@ -126,7 +134,11 @@ The points fall on a straight line through the origin, so this is direct
 proportion. Rise over run: from the origin to six seconds and thirty
 metres. The rise is thirty metres, the run is six seconds.
 
-$$\text{speed} = \frac{30 \ \text{m}}{6 \ \text{s}} = 5 \ \text{m/s}$$
+
+$$
+\text{speed} = \frac{30 \ \text{m}}{6 \ \text{s}} = 5 \ \text{m/s}
+$$
+
 
 Five metres per second is about eighteen kilometres per hour. That is a
 fast sprint, and a six-second thirty-metre sprint is a good one. So the

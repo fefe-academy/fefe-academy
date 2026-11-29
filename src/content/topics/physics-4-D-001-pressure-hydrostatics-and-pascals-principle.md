@@ -1,0 +1,193 @@
+---
+title: "Pressure, Hydrostatics and Pascal's Principle"
+level: 4
+subject: physics
+unit: "D"
+order: 1
+status: "available"
+video: null
+duration: null
+cover: "Pressure is not a property of a material. It is what the surrounding material does to a surface, and it grows by ρg for every metre you go down."
+---
+Stand in a swimming pool 2 m down and feel the pressure on your ears.
+Fill a bucket, put it under a tap, and cover it with a board. And then
+watch the water stay in the bucket when the tap is running.
+
+Those are the same phenomenon. And the reason water can stay in a
+bucked that is open at the top is that the atmosphere is pressing down
+on it with a force far larger than its weight.
+
+## Pressure
+
+**Pressure is the force acting on a unit area, measured in pascals,
+where one pascal is one newton per square metre.**
+
+
+$$
+P = \frac{F}{A}
+$$
+
+
+And the crucial point about pressure is that it is not a property of the
+material. Steel is not "under more pressure" than wood as a material.
+Pressure is something the surrounding material does to a surface, and
+the same steel experiences wildly different pressures in different
+places.
+
+And pressure acts in every direction at once, not just along the
+direction of the force. **And a pressure acting on a closed surface
+produces a net force of zero**, because the pushes from all sides
+cancel. And that is why a submerged object is not crushed by the
+water pressing in on it: the pressure increases with depth, but it
+increases on all sides at once.
+
+**And the other key property is that pressure in a fluid at rest
+increases with depth, at a rate set by the density:**
+
+
+$$
+\frac{\Delta P}{\Delta h} = \rho g
+$$
+
+
+And that is the whole hydrostatics. And integrating it from the
+surface gives the gauge pressure at depth $h$:
+
+
+$$
+P_{gauge} = \rho g h
+$$
+
+
+And the absolute pressure adds the atmospheric pressure on top:
+
+
+$$
+P_{absolute} = P_{atm} + \rho g h
+$$
+
+
+**And a worked example.** The average density of seawater is about
+1025 kg/m³, and the pressure at the bottom of the Mariana Trench, at a
+depth of about 10,900 m, is:
+
+
+$$
+P = 101325 + 1025 \times 9.81 \times 10900 = 110 \text{ MPa}
+$$
+
+
+And that is about 1,090 atmospheres, or roughly the pressure of a
+diesel engine's cylinder at full load, and it explains why the
+submarine hulls that go there are designed as spheres, because a
+sphere has no corners to concentrate the stress.
+
+## Pascal's principle
+
+**Pascal's law, also called the principle of transmission of
+fluid-pressure, states that a pressure change applied at any point of a
+confined incompressible fluid is transmitted undiminished throughout
+the fluid.**
+
+And this is the basis of every hydraulic machine, and it is why a
+hydraulic press can lift a car.
+
+**And the worked example.** A hydraulic lift has a small piston of
+area 2.0 cm² and a large piston of area 400 cm². And you push down on
+the small piston with a force of 300 N.
+
+**Step one, convert the areas to square metres.**
+
+
+$$
+A_{small} = 2.0 \text{ cm}^2 = 2.0 \times 10^{-4} \text{ m}^2
+$$
+
+
+
+$$
+A_{large} = 400 \text{ cm}^2 = 4.0 \times 10^{-2} \text{ m}^2
+$$
+
+
+**Step two, find the pressure in the fluid.**
+
+
+$$
+P = \frac{F}{A} = \frac{300 \text{ N}}{2.0 \times 10^{-4} \text{ m}^2} = 1.5 \times 10^6 \text{ Pa}
+$$
+
+
+**Step three, find the force on the large piston.**
+
+
+$$
+F_{large} = P \times A_{large} = 1.5 \times 10^6 \text{ Pa} \times 4.0 \times 10^{-2} \text{ m}^2 = 6.0 \times 10^4 \text{ N}
+$$
+
+
+**And 60,000 N, which is the weight of about 6 tonnes.** And the
+distance moved by the large piston is 200 times less than the
+distance moved by the small one, because the volumes must match. And
+that is the trade: force multiplied, distance divided.
+
+And this is exactly how a workshop car jack works, and how hydraulic
+brakes work, and how the wing flaps of a modern airliner are moved.
+
+**And the important qualification to Pascal's law is that it holds for
+an incompressible fluid.** And water and oil are very nearly
+incompressible, so they transmit pressure almost perfectly. And gases
+are compressible, which is why pneumatic systems behave differently and
+why you cannot build a working pneumatic press on the same principle.
+
+## The shape of a fluid at rest
+
+And because the pressure in a fluid at rest depends only on depth and
+not on the shape of the container, all the containers in the world
+communicate at the same depth.
+
+**And the classic demonstration is the famous Magdeburg hemispheres.**
+Sixteen horses could not pull two hemispheres apart, because the
+atmospheric pressure holding them together was about 100,000 N per
+square metre of contact area. And when the air was pumped out from
+inside, they came apart easily. And Otto von Guericke performed that
+demonstration in 1654, in front of the Holy Roman Emperor, and the
+Emperor is supposed to have been unimpressed.
+
+And the other thing that follows from the pressure rule is that a
+fluid cannot sustain a shear stress. **A fluid at rest cannot hold a
+shape.** And that single fact is the difference between a liquid and a
+solid, and it is why liquids flow and solids do not.
+
+## Your turn
+
+**A: what is the pressure 30 m below the surface of the sea?**
+$P = 101325 + 1025 \times 9.81 \times 30 = 403,000$ Pa, about 4 atm.
+
+**A: a hydraulic press has piston areas of 5 cm² and 500 cm². What
+force is needed on the small piston to lift 10,000 N on the large
+one?** The ratio is 100, so the force is $10,000/100 = 100$ N.
+
+**A: why does a diver feel pressure on their ears at depth?** Because
+the water pressure outside the eardrum exceeds the air pressure inside
+it, and the eardrum has to push against that difference.
+
+**A: a 5 cm cube of steel, density 7850 kg/m³, sits on the sea floor.
+What is the pressure on it from the water above?** The pressure at that
+depth is the same everywhere, so it does not matter that the block is
+there: at 100 m depth it is $101325 + 1025 \times 9.81 \times 100 =
+1.11$ MPa.
+
+**A: why does a diving bell work at all?** Because the air inside it is
+kept at a pressure higher than the surrounding water, and the bell's
+open bottom traps that air against the water.
+
+## What to take away
+
+Pressure is force per unit area, and in a fluid at rest it increases
+with depth at a rate of $\rho g$, and the pressure acts equally in all
+directions. And Pascal's law says that a pressure change applied
+anywhere in a confined incompressible fluid is transmitted everywhere
+undiminished, which is what makes hydraulic lifts, jacks and brakes
+work. And the trade they make is always the same: force multiplied,
+distance divided.

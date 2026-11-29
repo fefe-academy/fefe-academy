@@ -33,7 +33,11 @@ Double the distance and the pull drops to a quarter of what it was.
 So the pull grows with the product of the two masses, and it falls with
 the square of the distance between them. That is the whole law.
 
-$$F = G\frac{m_1 m_2}{r^2}$$
+
+$$
+F = G\frac{m_1 m_2}{r^2}
+$$
+
 
 ## Why everything falls down
 

@@ -21,7 +21,11 @@ this unit together.
 **The net force on an object is equal to its mass multiplied by its
 acceleration.**
 
-$$\vec{F} = m\vec{a}$$
+
+$$
+\vec{F} = m\vec{a}
+$$
+
 
 That is the whole law. The net force, the mass, the acceleration. And the
 arrows matter, because force is a vector and acceleration is a vector —
@@ -63,7 +67,11 @@ The simple form has an assumption in it: that the mass is constant. When
 the mass changes — a rocket losing fuel as it burns, a raindrop joining
 a puddle — the momentum version is the correct one.
 
-$$F = \frac{dp}{dt}$$
+
+$$
+F = \frac{dp}{dt}
+$$
+
 
 Where momentum is the mass multiplied by the velocity. It is worth knowing
 that this is the form Newton actually wrote, and that the simpler
@@ -93,13 +101,21 @@ an hour. That feels about right for a car with that much power.
 And here is where the second law connects to the last lesson. From
 Newton's law of universal gravitation:
 
-$$F = \frac{GMm}{r^2}$$
+
+$$
+F = \frac{GMm}{r^2}
+$$
+
 
 Set that equal to $ma$, and the mass $m$ cancels from both sides. What is
 left depends only on $G$, $M$ and $r$ — none of which have anything to do
 with the falling object.
 
-$$g = \frac{GM}{r^2} \approx 9.8 \ \text{m/s}^2$$
+
+$$
+g = \frac{GM}{r^2} \approx 9.8 \ \text{m/s}^2
+$$
+
 
 **That is why everything falls at the same rate.** A feather and a
 football, in a vacuum, accelerate identically. The heavier object has a

@@ -30,7 +30,11 @@ reactant, stir, and record the highest temperature reached.
 **The calculation:** the heat given out goes into the water, and also
 partly into the cup and partly into the air. So:
 
-$$q = mc\Delta T$$
+
+$$
+q = mc\Delta T
+$$
+
 
 where $q$ is the heat gained by the water, $m$ is its mass, $c$ is its
 specific heat capacity (4200 J/kg·K), and $\Delta T$ is the temperature
@@ -71,13 +75,21 @@ of sodium hydroxide is added. The mass of the solution used is 50 g.**
 **Step two, the heat gained by the water.** The mass of water is 50 cm³
 = 50 g = 0.050 kg.
 
-$$q = mc\Delta T = 0.050 \times 4200 \times 17.6 = 3696 \text{ J}$$
+
+$$
+q = mc\Delta T = 0.050 \times 4200 \times 17.6 = 3696 \text{ J}
+$$
+
 
 **That is 3.7 kJ gained by the water.**
 
 **Step three, the reaction.** The reaction gave out that heat, so:
 
-$$\Delta H = -3.7 \ \text{kJ for the reaction as run}$$
+
+$$
+\Delta H = -3.7 \ \text{kJ for the reaction as run}
+$$
+
 
 **And if we then divide by the moles of sodium hydroxide used**, we get
 the molar enthalpy change, in kJ/mol.
@@ -91,7 +103,11 @@ And there is a second way to get the same number, and it is worth
 knowing because it works for any reaction rather than only the ones you
 can do in a beaker.
 
-$$E_{reaction} = \sum E_{bonds\ broken} - \sum E_{bonds\ made}$$
+
+$$
+E_{reaction} = \sum E_{bonds\ broken} - \sum E_{bonds\ made}
+$$
+
 
 **And you look up the average bond energies in a data table.**
 

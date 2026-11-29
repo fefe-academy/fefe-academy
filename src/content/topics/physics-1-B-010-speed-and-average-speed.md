@@ -22,7 +22,11 @@ why is the whole point of this lesson.
 Speed tells you how fast something is moving. And it tells you by dividing
 the distance travelled by the time it took.
 
-$$v = \frac{d}{t}$$
+
+$$
+v = \frac{d}{t}
+$$
+
 
 That is the whole formula. But the units matter, and they are not
 decoration.
@@ -53,7 +57,11 @@ kilometres per hour.
 speed for a train. And in metres per second it should be about 16.7,
 because 60 kilometres is 60 000 metres, and an hour is 3 600 seconds.
 
-$$v = \frac{60\,000 \ \text{m}}{3\,600 \ \text{s}} = 16.7 \ \text{m/s}$$
+
+$$
+v = \frac{60\,000 \ \text{m}}{3\,600 \ \text{s}} = 16.7 \ \text{m/s}
+$$
+
 
 That gives you a shortcut you will use for the rest of the course: to go
 from kilometres per hour to metres per second, divide by 3.6.
@@ -73,7 +81,11 @@ time at 60, and two thirds of the time at 30.
 Average speed is total distance over total time. Twenty kilometres, over
 half an hour.
 
-$$v_{avg} = \frac{20 \ \text{km}}{0.5 \ \text{h}} = 40 \ \text{km/h}$$
+
+$$
+v_{avg} = \frac{20 \ \text{km}}{0.5 \ \text{h}} = 40 \ \text{km/h}
+$$
+
 
 So the answer is 40, not 45.
 

@@ -46,7 +46,11 @@ the dot product of the two vectors, where the result is a scalar. When
 the force F is constant and the angle θ between the force and the
 displacement s is also constant, then the work done is given by:**
 
-$$W = \vec{F} \cdot \vec{s} = F s \cos\theta$$
+
+$$
+W = \vec{F} \cdot \vec{s} = F s \cos\theta
+$$
+
 
 **And the cos θ is the whole reason for the sign rule.** Push at 90° and
 you do no work at all, however hard you push.
@@ -64,7 +68,11 @@ rest.**
 **That sentence is the whole relationship. Kinetic energy is the work
 done on the object, stored.**
 
-$$E_k = \frac{1}{2} m v^2$$
+
+$$
+E_k = \frac{1}{2} m v^2
+$$
+
 
 **And the adjective has a long pedigree. The adjective kinetic has its
 roots in the Greek word *κίνησις* kinesis, meaning "motion". The

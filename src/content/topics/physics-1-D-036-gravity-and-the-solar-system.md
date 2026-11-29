@@ -26,7 +26,11 @@ above it.
 
 Newton's Principia, published in 1687, put them in the same equation.
 
-$$F = G\frac{m_1 m_2}{r^2}$$
+
+$$
+F = G\frac{m_1 m_2}{r^2}
+$$
+
 
 And the most startling consequence, which Newton checked himself: **the
 gravity of the Earth on the Moon is the same law as the gravity of the

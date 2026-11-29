@@ -109,7 +109,11 @@ And the model gives a formula that ties temperature straight to energy.
 The average kinetic energy of a molecule is proportional to the absolute
 temperature:
 
-$$E_k = \frac{3}{2} k_B T$$
+
+$$
+E_k = \frac{3}{2} k_B T
+$$
+
 
 where $k_B$ is the **Boltzmann constant**, $1.38 \times 10^{-23}$ J/K,
 and $T$ is the absolute temperature in kelvin.

@@ -46,7 +46,11 @@ And it is a good example of a compound doing double duty. As a solid it
 is a mild base — it makes a weakly alkaline solution. And when it is
 heated, it decomposes:
 
-$$2\text{NaHCO}_3 \rightarrow \text{Na}_2\text{CO}_3 + \text{CO}_2 + \text{H}_2\text{O}$$
+
+$$
+2\text{NaHCO}_3 \rightarrow \text{Na}_2\text{CO}_3 + \text{CO}_2 + \text{H}_2\text{O}
+$$
+
 
 **The carbon dioxide is what makes a cake rise.** The gas gets trapped in
 the batter, and the batter sets around it.
@@ -60,7 +64,11 @@ is what makes it safe to have in a kitchen.
 
 And when it meets sodium bicarbonate:
 
-$$\text{CH}_3\text{COOH} + \text{NaHCO}_3 \rightarrow \text{CH}_3\text{COONa} + \text{H}_2\text{O} + \text{CO}_2$$
+
+$$
+\text{CH}_3\text{COOH} + \text{NaHCO}_3 \rightarrow \text{CH}_3\text{COONa} + \text{H}_2\text{O} + \text{CO}_2
+$$
+
 
 **The fizz is carbon dioxide again.** That reaction is the classic
 demonstration of an acid reacting with a carbonate, and it is the reason

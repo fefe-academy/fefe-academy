@@ -20,7 +20,11 @@ that ties them together.
 
 **Kinetic energy** is the energy of motion.
 
-$$E_k = \frac{1}{2}mv^2$$
+
+$$
+E_k = \frac{1}{2}mv^2
+$$
+
 
 An object's kinetic energy is the work needed to accelerate it from rest
 to its current speed. And the same amount of work is done by the object
@@ -29,7 +33,11 @@ when it decelerates from that speed back to rest.
 **Gravitational potential energy** is the energy stored because of
 height.
 
-$$E_p = mgh$$
+
+$$
+E_p = mgh
+$$
+
 
 Here $h$ is the height above some chosen reference point, $g$ is the
 field strength, and $m$ is the mass.
@@ -38,7 +46,11 @@ field strength, and $m$ is the mass.
 
 And here is the thing that makes it more than two formulas.
 
-$$E_k + E_p = \text{constant}$$
+
+$$
+E_k + E_p = \text{constant}
+$$
+
 
 **The total mechanical energy of an object is the same at every point of
 its journey**, as long as no energy has been lost to friction.
@@ -77,7 +89,11 @@ Total $\frac{1}{2}mv^2$.
 
 Since the total is the same:
 
-$$\frac{1}{2}mv^2 = mgh$$
+
+$$
+\frac{1}{2}mv^2 = mgh
+$$
+
 
 The mass cancels. And $v = \sqrt{2gh}$.
 

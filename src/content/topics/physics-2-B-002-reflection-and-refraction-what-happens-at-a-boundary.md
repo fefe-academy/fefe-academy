@@ -122,12 +122,20 @@ $\theta_1$ and angle of refraction $\theta_2$ is equal to the ratio of
 phase velocities $v_1/v_2$ in the two media, or equivalently, to the
 refractive indices $n_2/n_1$ of the two media:**
 
-$$n_1 \sin\theta_1 = n_2 \sin\theta_2$$
+
+$$
+n_1 \sin\theta_1 = n_2 \sin\theta_2
+$$
+
 
 **And the refractive index is the ratio of the speed of light in vacuum
 to its speed in the medium:**
 
-$$n = \frac{c}{v}$$
+
+$$
+n = \frac{c}{v}
+$$
+
 
 **So for air, $n \approx 1.00$, for water $n \approx 1.33$, and for
 glass $n \approx 1.5$.**
@@ -142,15 +150,27 @@ $\theta_1 = 30°$.
 
 **Step two, rearrange Snell's law:**
 
-$$\sin\theta_2 = \frac{n_1 \sin\theta_1}{n_2}$$
+
+$$
+\sin\theta_2 = \frac{n_1 \sin\theta_1}{n_2}
+$$
+
 
 **Step three, put the numbers in:**
 
-$$\sin\theta_2 = \frac{1.00 \times \sin 30°}{1.33} = \frac{0.50}{1.33} = 0.376$$
+
+$$
+\sin\theta_2 = \frac{1.00 \times \sin 30°}{1.33} = \frac{0.50}{1.33} = 0.376
+$$
+
 
 **Step four, the inverse sine:**
 
-$$\theta_2 = \sin^{-1}(0.376) = 22.1°$$
+
+$$
+\theta_2 = \sin^{-1}(0.376) = 22.1°
+$$
+
 
 **And check it.** The ray has gone from air into water, which is slower,
 so it must bend towards the normal — and 22° is less than 30°. Correct.

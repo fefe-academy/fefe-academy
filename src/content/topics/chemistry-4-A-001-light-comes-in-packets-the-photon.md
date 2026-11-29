@@ -1,0 +1,206 @@
+---
+title: "Light Comes in Packets: The Photon and the Photoelectric Effect"
+level: 4
+subject: chemistry
+unit: "A"
+order: 1
+status: "available"
+video: null
+duration: null
+cover: "A dim lamp and a bright lamp make the same electrons leave a metal at the same speed. Only the color changes the answer."
+---
+Everything in the chemistry you do with light rests on one strange fact:
+light arrives in packets, and a packet either has enough energy to do the
+job or it has none at all.
+
+That fact is what the photoelectric effect proved, and it is where the
+quantum model begins.
+
+## The problem with classical light
+
+**A classical wave carries energy smoothly and continuously.** Any amount
+of energy can be delivered to any receiver, spread over any time, if you
+wait long enough. A wave theory of light makes a definite prediction for
+the photoelectric effect, and that prediction is wrong.
+
+**The photoelectric effect is the emission of electrons from a material
+caused by electromagnetic radiation such as ultraviolet light. Electrons
+emitted in this manner are called photoelectrons.** And the experiments
+that reveal it are simple: a clean metal surface in an evacuated tube, a
+light source, a collector electrode, and a variable voltage between them.
+
+**And the results disagree with classical electromagnetism, which predicts
+that continuous light waves transfer energy to electrons, which would then
+be emitted when they accumulate enough energy.** A classical account
+predicts three things that do not happen.
+
+- **Dim light should still work, given long enough.** Classical theory says
+  a weak beam eventually builds up enough energy in an electron. It does
+  not.
+- **Brighter light should make the electrons faster.** It does not. It
+  makes more of them.
+- **There should be a threshold only in total energy delivered.** There is
+  a threshold, and it depends on the frequency of the light and on
+  nothing else.
+
+**And the last point is the killer. Electrons are dislodged only when the
+light exceeds a certain frequency — regardless of the light's intensity or
+duration of exposure.** A low-frequency beam at a high intensity does not
+build up the energy required to produce photoelectrons, as would be the
+case if light's energy accumulated over time from a continuous wave.
+
+## Planck's quanta
+
+**And the story starts in 1900, with a problem that had nothing to do with
+chemistry.** Max Planck was trying to explain the radiation from a hot
+object, the so-called black body, and the classical prediction failed
+badly at short wavelengths. Planck's fix was radical: the energy stored
+within a material object should be regarded as composed of an integer
+number of discrete, equal-sized parts. And the size of one of those
+elements turned out to be proportional to the frequency of the radiation.
+The constant $h$ is called the Planck constant, and it has the exact value
+$6.62607015 \times 10^{-34}$ J·s when expressed in SI units.
+
+**And then Albert Einstein took the idea one step further, in 1905.** He
+proposed that light itself is made of discrete units of energy, rather
+than waves that spread their energy continuously through space. In 1926
+Gilbert N. Lewis gave these packets their name: photons.
+
+**And the photon energy is proportional to frequency**, which is the whole
+content of the idea in one line:
+
+
+$$
+E = h\nu = \frac{hc}{\lambda}
+$$
+
+
+## Einstein's explanation
+
+**And Einstein applied the photon idea to the photoelectric effect, and
+the results fell out exactly.** If light is a stream of photons, and each
+photon carries energy $h\nu$, then an electron absorbs one photon — all of
+it or none of it — and if that energy exceeds the binding that holds the
+electron in the metal, the electron is ejected.
+
+**And the kinetic energy of the fastest photoelectrons comes out as a
+straight subtraction:**
+
+
+$$
+K_{max} = h\nu - W
+$$
+
+
+**And $W$ is the work function of the surface, the minimum energy required
+to remove an electron from the material.** It is sometimes denoted $\Phi$.
+And the subtraction is the whole story of the effect, because it says the
+energy of the outgoing electron is set by the energy of the incoming
+photon and by nothing else.
+
+**And if the work function is written as $W = h\nu_0$, the formula becomes
+$K_{max} = h(\nu - \nu_0)$, where $\nu_0$ is the threshold frequency for
+the given material.** Kinetic energy is positive, and $\nu > \nu_0$ is
+required for the photoelectric effect to occur at all. And above that
+frequency, the maximum kinetic energy of the photoelectrons and the
+stopping voltage both rise linearly with frequency.
+
+**And the intensity of the light is a completely separate question.** It
+controls how many photons arrive per second, and so it controls how many
+electrons leave. It does not change how fast they are going.
+
+**And the experiment that measures this is short.** A negative voltage on
+the collector prevents all but the highest-energy electrons from reaching
+it. When no current is observed, the retarding voltage has stopped the
+most energetic photoelectrons, of kinetic energy $K_{max}$. And since the
+work done by the retarding potential in stopping an electron of charge $e$
+is $eV_0$:
+
+
+$$
+eV_0 = K_{max} = h\nu - W
+$$
+
+
+**And the units are worth pausing on.** The energy of one photon is
+utterly tiny, so chemists measure it per mole, using $1\ \text{eV} =
+96.485$ kJ/mol.
+
+## Worked calculation
+
+**And here is a real number to work with.** Sodium street lamps emit
+light dominated by a single yellow line at 589 nm, and that line is
+measured in countless chemistry laboratories.
+
+**Question: what is the energy of one mole of photons at 589 nm, and would
+they eject photoelectrons from a metal whose work function is 2.00 eV?**
+
+**Step one, the energy of one photon.** Use $E = hc/\lambda$ with
+$h = 6.626 \times 10^{-34}$ J·s, $c = 2.998 \times 10^8$ m/s and
+$\lambda = 589 \times 10^{-9}$ m:
+
+
+$$
+E = \frac{(6.626 \times 10^{-34})(2.998 \times 10^8)}{589 \times 10^{-9}} = 3.37 \times 10^{-19}\ \text{J per photon}
+$$
+
+
+**Step two, the same energy per mole.** Multiply by the Avogadro constant
+$6.022 \times 10^{23}$:
+
+
+$$
+E = (3.37 \times 10^{-19})(6.022 \times 10^{23}) = 203\ \text{kJ mol}^{-1}
+$$
+
+
+**Step three, compare with the work function.** The work function of 2.00 eV
+is $(2.00)(96.485) = 193$ kJ/mol. And 203 kJ/mol is larger than
+193 kJ/mol, so **the photons do carry enough energy to eject electrons**.
+
+**Step four, the maximum kinetic energy.**
+
+
+$$
+K_{max} = 203 - 193 = 10.0\ \text{kJ mol}^{-1}
+$$
+
+
+**And in electronvolts that is $203/96.485 = 2.10$ eV, so $K_{max} = 2.10 - 2.00 = 0.10$ eV.**
+And the stopping potential would be $V_0 = K_{max}/e = 0.10$ V.
+
+**And notice what the answer does and does not depend on.** Turn the lamp
+up to twice the brightness and nothing in that answer changes: same
+maximum kinetic energy, twice as many electrons per second.
+
+## Your turn
+
+**A: why does a dim light of high frequency eject electrons when a bright
+light of low frequency does not?** The frequency sets the energy of each
+photon, and only a photon above the threshold frequency carries enough to
+free an electron. Brightness only adds photons of the same insufficient
+energy.
+
+**A: what is the work function of a metal?** The minimum energy required to
+remove an electron from the surface of the material, written $W$ or
+$\Phi$.
+
+**A: a photoelectric experiment uses light of 400 nm on a metal with a work
+function of 2.00 eV. Will electrons be emitted?** A 400 nm photon carries
+$1240/400 = 3.10$ eV, which exceeds 2.00 eV, so yes.
+
+**A: what happens to the stopping potential if you double the frequency of
+the light?** It rises linearly, because $V_0 = h(\nu - \nu_0)/e$.
+
+**A: why does the photoelectric effect rule out a purely classical
+description of light?** Classical theory says energy accumulates
+continuously, so a weak beam given long enough should work. It does not.
+
+## What to take away
+
+Light is delivered as photons, each carrying energy $h\nu$, and an
+electron absorbs one photon whole or not at all. The photoelectric effect
+shows this because the energy of the ejected electrons depends on the
+frequency of the light and not on its brightness: brightness sets how many
+electrons leave, and frequency sets how fast they are going. Every
+atom-level idea that follows is built on that.

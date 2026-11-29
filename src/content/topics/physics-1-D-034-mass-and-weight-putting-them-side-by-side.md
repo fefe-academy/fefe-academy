@@ -51,7 +51,11 @@ it.
 Weight is the gravitational force acting on an object. It is measured in
 newtons, and it is calculated with:
 
-$$W = mg$$
+
+$$
+W = mg
+$$
+
 
 where $m$ is the mass in kilograms and $g$ is the field strength in
 newtons per kilogram. On the Earth, $g$ is about 9.8.

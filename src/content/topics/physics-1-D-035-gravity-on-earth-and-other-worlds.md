@@ -20,7 +20,11 @@ about this lesson.
 
 Two things, and they pull in opposite directions.
 
-$$g = \frac{GM}{r^2}$$
+
+$$
+g = \frac{GM}{r^2}
+$$
+
 
 **The mass $M$** makes the pull stronger. More mass, more gravity.
 
@@ -35,7 +39,11 @@ radius pulls weaker. Which wins depends on the ratio.
 And here is the neat part. Rewrite the equation with the planet's density
 $\rho$ instead of its mass, using $M = \frac{4}{3}\pi r^3 \rho$:
 
-$$g = \frac{GM}{r^2} = \frac{4}{3}\pi G \rho r$$
+
+$$
+g = \frac{GM}{r^2} = \frac{4}{3}\pi G \rho r
+$$
+
 
 Now look at what that says. **For planets made of similar material,
 bigger planets have stronger surface gravity.** Because the mass grows as

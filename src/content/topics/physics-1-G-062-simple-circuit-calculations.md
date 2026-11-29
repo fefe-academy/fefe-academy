@@ -19,14 +19,22 @@ This lesson is the working one.
 
 Start here, and know these cold:
 
-$$V = IR \qquad I = \frac{V}{R} \qquad R = \frac{V}{I}$$
+
+$$
+V = IR \qquad I = \frac{V}{R} \qquad R = \frac{V}{I}
+$$
+
 
 **Always write down which quantity you want, and which two you have.**
 Then choose the form of Ohm's law that gives you what you want.
 
 And there are two more that you will need constantly:
 
-$$P = VI \qquad P = I^2 R \qquad P = \frac{V^2}{R}$$
+
+$$
+P = VI \qquad P = I^2 R \qquad P = \frac{V^2}{R}
+$$
+
 
 Power is measured in watts, and one watt is one joule per second. A
 watermark on an appliance tells you its power.
@@ -38,11 +46,19 @@ lost.
 
 **Series:** the current is the same everywhere, and the voltages add.
 
-$$R_{total} = R_1 + R_2 + R_3 + \cdots$$
+
+$$
+R_{total} = R_1 + R_2 + R_3 + \cdots
+$$
+
 
 **Parallel:** the voltage is the same everywhere, and the currents add.
 
-$$\frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \cdots$$
+
+$$
+\frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \cdots
+$$
+
 
 Those two are the whole of series and parallel. Everything else is
 arithmetic.

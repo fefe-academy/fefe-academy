@@ -1,0 +1,241 @@
+---
+title: "The Equilibrium Constant and Le Chatelier"
+level: 4
+subject: chemistry
+unit: "C"
+order: 3
+status: "available"
+video: null
+duration: null
+cover: "An equilibrium constant is a number that does not depend on how much you put in. That makes it the most useful quantity in equilibrium chemistry."
+---
+When a reaction reaches equilibrium, nothing about the mixture looks
+finished. The concentrations are still there, and the reaction is still
+running.
+
+What has stopped is the net change. And the number that describes where
+the reaction has stopped is the equilibrium constant.
+
+## What the constant is
+
+**And the equilibrium constant of a chemical reaction is the value of its
+reaction quotient at chemical equilibrium, a state approached by a dynamic
+chemical system after sufficient time has elapsed at which its composition
+has no measurable tendency towards further change.**
+
+**And for a given set of reaction conditions, the equilibrium constant is
+independent of the initial analytical concentrations of the reactant and
+product species in the mixture.** That is the crucial property, and it is
+what makes the constant worth tabulating. You can look it up and predict
+the composition of any mixture you like.
+
+**And the definition for a general reaction** $\alpha A + \beta B +
+\cdots \rightleftharpoons \rho R + \sigma S + \cdots$ is:
+
+
+$$
+K_c = \frac{[R]^\rho[S]^\sigma\cdots}{[A]^\alpha[B]^\beta\cdots}
+$$
+
+
+**And reaction parameters like temperature, solvent, and ionic strength may
+all affect the value of the equilibrium constant.** So $K_c$ is fixed for
+a given temperature, and it changes with temperature.
+
+**And there is a second way to write it that connects the equilibrium to
+the kinetics.** An equilibrium constant is related to the forward and
+backward rate constants, $k_f$ and $k_r$, of the elementary reactions
+involved in reaching equilibrium:
+
+
+$$
+K_c = \frac{k_f}{k_r}
+$$
+
+
+**And that is a lovely piece of chemistry, because it says the equilibrium
+position is decided by how fast the forward reaction is compared with how
+fast the backward one is.** A catalyst speeds up both, so it changes the
+rate of reaching equilibrium and not the equilibrium itself.
+
+**And the constant is also tied to the free energy of the reaction:**
+
+
+$$
+\Delta G^{\ominus} = -RT\ln K
+$$
+
+
+**And this expression implies that $K$ must be a pure number and cannot
+have a dimension, since logarithms can only be taken of pure numbers.**
+
+## Worked calculation
+
+**And here is a real equilibrium.** For the reaction of hydrogen and iodine
+to form hydrogen iodide:
+
+
+$$
+H_2(g) + I_2(g) \rightleftharpoons 2HI(g)
+$$
+
+
+**And the equilibrium constant at a particular temperature is
+$K_c = 50$.** And here is the mixture that was set up: 1.00 dm³ of
+container, with 0.100 mol dm⁻³ of hydrogen, 0.100 mol dm⁻³ of iodine and
+no hydrogen iodide at all.
+
+**And the first thing to notice is that the initial concentrations do not
+appear in $K_c$ at all, and that is the point.** The constant tells you
+where the reaction will stop.
+
+**Step one, set up the table.** Let $x$ be the concentration of hydrogen
+that reacts. Then:
+
+| | $H_2$ | $I_2$ | $HI$ |
+|---|---|---|---|
+| initial / mol dm⁻³ | 0.100 | 0.100 | 0 |
+| change / mol dm⁻³ | $-x$ | $-x$ | $+2x$ |
+| equilibrium / mol dm⁻³ | $0.100 - x$ | $0.100 - x$ | $2x$ |
+
+**And note the $+2x$.** The coefficient of HI in the equation is 2, so
+every mole of hydrogen consumed produces two moles of hydrogen iodide.
+
+**Step two, write the expression.**
+
+
+$$
+K_c = \frac{[HI]^2}{[H_2][I_2]} = \frac{(2x)^2}{(0.100 - x)(0.100 - x)} = 50
+$$
+
+
+**Step three, solve.** Take the square root of both sides:
+
+
+$$
+\frac{2x}{0.100 - x} = \sqrt{50} = 7.071
+$$
+
+
+
+$$
+2x = 7.071(0.100 - x) = 0.7071 - 7.071x
+$$
+
+
+
+$$
+9.071x = 0.7071
+$$
+
+
+
+$$
+x = 0.07795\ \text{mol dm}^{-3}
+$$
+
+
+**Step four, the equilibrium concentrations.**
+
+
+$$
+[H_2] = [I_2] = 0.100 - 0.07795 = 0.0221\ \text{mol dm}^{-3}
+$$
+
+
+$$
+[HI] = 2(0.07795) = 0.1559\ \text{mol dm}^{-3}
+$$
+
+
+**And the check is instant: put the numbers back into the expression.**
+$(0.1559)^2 = 0.02431$ and $(0.0221)(0.0221) = 0.000488$, and
+$0.02431/0.000488 = 49.8$, which is 50 within rounding.
+
+**And a second check is that you should have ended up with most of the
+product.** Starting from no hydrogen iodide at all, you finish with
+0.156 mol dm⁻³ of it. **And that is what a large $K_c$ means: the
+equilibrium lies over towards the products.** A $K_c$ of 50 is a reaction
+that goes most of the way.
+
+## Le Chatelier, quantitatively
+
+**And Le Chatelier's principle says that if the equilibrium of a system is
+disturbed by a change in one or more of the determining conditions, the
+equilibrium shifts in the direction that tends to counteract the change.**
+
+**And the useful way to use it is not to argue in words but to calculate
+the reaction quotient and compare.** The reaction quotient $Q$ has the
+same form as $K_c$ but is calculated from whatever concentrations you have
+right now.
+
+- **If $Q < K_c$, the reaction goes forwards.**
+- **If $Q > K_c$, the reaction goes backwards.**
+- **If $Q = K_c$, the system is at equilibrium.**
+
+**And here is that applied to the same reaction.** Suppose at equilibrium
+you add more hydrogen, raising its concentration to 0.200 mol dm⁻³ while
+the other two stay as they were.
+
+
+$$
+Q = \frac{(0.1559)^2}{(0.200)(0.0221)} = \frac{0.02431}{0.00442} = 5.5
+$$
+
+
+**And $Q = 5.5$ is much less than $K_c = 50$, so the reaction goes
+forwards, consuming the extra hydrogen.** And you can go further and
+solve for the new equilibrium:
+
+
+$$
+50 = \frac{(0.1559 + 2y)^2}{(0.200 - y)(0.0221 - y)}
+$$
+
+
+**And that quadratic gives $y = 0.0180$ mol dm⁻³, so the new equilibrium
+has $[H_2] = 0.182$, $[I_2] = 0.0041$ and $[HI] = 0.192$ mol dm⁻³.** And
+the extra iodine has been almost entirely consumed.
+
+**And the other levers work the same way.** Raising the pressure of a
+reaction with fewer gas molecules on the right shifts it right, because
+$Q$ falls when every concentration is multiplied by the same factor and
+there are more concentrations in the denominator. Lowering the temperature
+favours the exothermic direction, and the van 't Hoff equation shows why:
+for an exothermic reaction, when temperature increases $K$ decreases, in
+accordance with Le Chatelier's principle.
+
+**And one warning about the word "disturbance".** The principle applies to
+changes in conditions, not to changes in concentration alone. Adding a
+product to a sealed system at constant volume is not the same thing as
+compressing it.
+
+## Your turn
+
+**A: a reaction has $K_c = 4.0 \times 10^{-3}$. Is the equilibrium
+favoured by reactants or products?** Reactants, because $K_c$ is much less
+than 1.
+
+**A: what does a value of $Q$ of 0.2 mean when $K_c$ is 4.0?** The system
+is not at equilibrium and the reaction will go forwards, because $Q$ is
+much smaller than $K_c$.
+
+**A: why does a catalyst not change the equilibrium position?** Because it
+speeds up the forward and the backward reaction by the same factor, and
+$K_c = k_f/k_r$ is unchanged.
+
+**A: for $2SO_2 + O_2 \rightleftharpoons 2SO_3$, what happens to the
+equilibrium if the pressure is doubled?** It shifts towards the products,
+because there are three moles of gas on the left and two on the right.
+
+**A: an equilibrium mixture at 500 K has $K_c = 20$. What is $K_c$ at 600
+K if the reaction is exothermic?** Smaller than 20, because for an
+exothermic reaction raising the temperature decreases $K$.
+
+## What to take away
+
+The equilibrium constant is fixed by the temperature and tells you where a
+mixture will settle, whatever you started with. $K_c = k_f/k_r$ connects
+the equilibrium to the kinetics, and the reaction quotient $Q$ turns
+Le Chatelier's principle into arithmetic: compare $Q$ with $K_c$, and the
+sign of the difference tells you which way the reaction will go.

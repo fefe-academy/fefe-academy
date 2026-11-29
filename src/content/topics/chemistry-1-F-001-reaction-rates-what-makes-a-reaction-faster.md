@@ -91,7 +91,11 @@ activation energy necessary for breaking bonds between atoms.**
 
 And there is a formula for it.
 
-$$k = A e^{-E_a/(RT)}$$
+
+$$
+k = A e^{-E_a/(RT)}
+$$
+
 
 where $k$ is the reaction rate coefficient, $A$ is the pre-exponential
 factor, $E_a$ is the activation energy, $R$ is the universal gas constant,

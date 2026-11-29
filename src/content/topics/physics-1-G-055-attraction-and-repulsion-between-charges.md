@@ -56,7 +56,11 @@ that of a single charge. Which is a nice illustration of how much the
 
 The force between two charges is Coulomb's law:
 
-$$F = k\frac{q_1 q_2}{r^2}$$
+
+$$
+F = k\frac{q_1 q_2}{r^2}
+$$
+
 
 **Like charges** ($q_1 q_2$ positive): the force is repulsive, and the
 charges push apart.

@@ -24,7 +24,11 @@ of force along a displacement.**
 In its simplest form, for a constant force aligned with the direction of
 motion, work equals the force multiplied by the distance travelled.
 
-$$W = F s \cos\theta$$
+
+$$
+W = F s \cos\theta
+$$
+
 
 where $\theta$ is the angle between the force and the displacement.
 

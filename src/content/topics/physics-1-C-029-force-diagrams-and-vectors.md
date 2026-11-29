@@ -100,7 +100,11 @@ and work the size out with Pythagoras.
 
 Two forces of three and four newtons, at right angles to each other:
 
-$$F = \sqrt{3^2 + 4^2} = \sqrt{25} = 5 \ \text{N}$$
+
+$$
+F = \sqrt{3^2 + 4^2} = \sqrt{25} = 5 \ \text{N}
+$$
+
 
 The classic three-four-five. And note that 5 newtons is bigger than
 either force on its own, but smaller than their sum of 7.

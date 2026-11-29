@@ -38,7 +38,11 @@ up a charge, the string carried it down, and the key delivered a spark.
 
 Coulomb's law gives the force between two charges:
 
-$$F = k\frac{q_1 q_2}{r^2}$$
+
+$$
+F = k\frac{q_1 q_2}{r^2}
+$$
+
 
 The constant $k$ is the **Coulomb constant**, about
 $8.99 \times 10^9$ N·m²/C².

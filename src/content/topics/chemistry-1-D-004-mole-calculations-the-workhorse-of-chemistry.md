@@ -18,11 +18,19 @@ Get that routine right and most of the course becomes arithmetic.
 
 **They are the only two you need for almost everything.**
 
-$$n = \frac{m}{M}$$
+
+$$
+n = \frac{m}{M}
+$$
+
 
 The amount of substance, from the mass and the molar mass.
 
-$$n = \frac{V}{V_m}$$
+
+$$
+n = \frac{V}{V_m}
+$$
+
 
 The amount of substance, from the volume and the molar volume.
 

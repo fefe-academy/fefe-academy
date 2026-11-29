@@ -31,7 +31,11 @@ not.**
 
 ## The equation again, and what depends on what
 
-$$g = \frac{GM}{r^2}$$
+
+$$
+g = \frac{GM}{r^2}
+$$
+
 
 This is the acceleration due to gravity at a place. Three things in it:
 the gravitational constant $G$, the mass $M$ of the body you are standing

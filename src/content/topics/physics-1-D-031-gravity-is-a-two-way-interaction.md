@@ -19,7 +19,11 @@ kind of force from the ones in the last unit.
 
 ## The rule
 
-$$F = G\frac{m_1 m_2}{r^2}$$
+
+$$
+F = G\frac{m_1 m_2}{r^2}
+$$
+
 
 Gravity is an attraction between any two masses. Every mass in the
 universe attracts every other mass in the universe.

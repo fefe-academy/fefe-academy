@@ -34,7 +34,11 @@ laws, each holding one of them constant:**
 
 **And combining them gives the ideal gas law:**
 
-$$PV = nRT$$
+
+$$
+PV = nRT
+$$
+
 
 **And the word "absolute" in "absolute temperature" is not decoration.**
 **Every one of these laws needs the temperature on a scale with a true
@@ -51,7 +55,11 @@ experiment. And he published the results in 1662.**
 
 **Boyle's law:**
 
-$$P_1 V_1 = P_2 V_2$$
+
+$$
+P_1 V_1 = P_2 V_2
+$$
+
 
 **And the everyday version is the syringe.** **Pull the plunger of a
 syringe with the tip closed and the pressure inside drops, so the
@@ -79,7 +87,11 @@ temperature-dependent gas laws.**
 
 **Charles's law:**
 
-$$\frac{V_1}{T_1} = \frac{V_2}{T_2}$$
+
+$$
+\frac{V_1}{T_1} = \frac{V_2}{T_2}
+$$
+
 
 **And $T$ is in kelvin, always.** **The ratio $V/T$ is only constant on an
 absolute scale**, which is why Charles's law as usually stated has
@@ -98,7 +110,11 @@ measurement into a counting.**
 **Avogadro's law:** at constant temperature and pressure, the volume of
 a gas is proportional to the number of moles.
 
-$$V \propto n$$
+
+$$
+V \propto n
+$$
+
 
 **And this is the law that lets the ideal gas law have $n$ in it. Equal
 volumes of gases at the same temperature and pressure contain equal

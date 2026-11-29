@@ -53,7 +53,11 @@ cannot change.
 
 Methane burns in oxygen. The equation is:
 
-$$\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$$
+
+$$
+\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}
+$$
+
 
 Now count the atoms on each side.
 

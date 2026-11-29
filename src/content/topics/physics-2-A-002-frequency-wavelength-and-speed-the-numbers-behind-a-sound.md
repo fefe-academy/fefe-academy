@@ -30,7 +30,11 @@ compression to the next, or from one crest to the next.
 
 **And the relationship between them is the wave equation:**
 
-$$v = f\lambda$$
+
+$$
+v = f\lambda
+$$
+
 
 where $v$ is the speed, $f$ the frequency and $\lambda$ the
 wavelength.
@@ -69,11 +73,19 @@ speed of sound is 343 m/s. What is the wavelength?**
 
 **Step two, rearrange the wave equation for the wavelength:**
 
-$$\lambda = \frac{v}{f}$$
+
+$$
+\lambda = \frac{v}{f}
+$$
+
 
 **Step three, put the numbers in.**
 
-$$\lambda = \frac{343}{440} = 0.78 \text{ m}$$
+
+$$
+\lambda = \frac{343}{440} = 0.78 \text{ m}
+$$
+
 
 **So the compressions are 78 centimetres apart.**
 

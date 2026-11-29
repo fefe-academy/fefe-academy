@@ -1,0 +1,108 @@
+---
+title: "Ionization Energy and Electronegativity, Explained"
+level: 5
+subject: chemistry
+unit: "A"
+order: 2
+status: "available"
+video: null
+duration: null
+cover: "Nitrogen has a higher ionization energy than oxygen, and boron a lower one than beryllium. Both surprises are the electron configuration talking."
+---
+Every periodic table has trends printed on it: atomic radius shrinks across a period, ionization energy rises, electronegativity climbs to the upper right. The tables are right, and they are also incomplete, because the trends have exceptions, and the exceptions are the interesting part.
+
+The exceptions are not noise. They are the electron configurations showing through.
+
+## What ionization energy measures
+
+**And ionization energy is the minimum energy required to remove the most loosely bound electron(s) of an isolated gaseous atom, positive ion, or molecule.** And it is the quantity that decides whether an element will form a cation, and how much energy it costs to do it.
+
+**And the general trend is simple: moving left to right within a period, or upward within a group, the first ionization energy generally increases.** And the reason is the one from the previous lesson: across a period the nuclear charge rises while the shielding barely moves, so the effective charge on the valence electron roughly doubles, while down a group the shielding stays roughly constant and the radius grows.
+
+**And hydrogen is the case that proves the mechanism, because hydrogen has no shielding at all.** And its ionization energy is very high at 13.59844 eV, compared to the alkali metals, because its single electron is close to the nucleus and there are no other electrons to get in the way. And for scale, one electronvolt per molecule is 96.485 kJ/mol.
+
+## The two exceptions
+
+**And the first exception is that the value decreases from beryllium, at 9.3 eV or 900 kJ/mol, to boron, at 8.3 eV.** And the explanation is one line of configuration.
+
+**And beryllium is 1s² 2s², and boron is 1s² 2s² 2p¹.** And the 2s electrons in beryllium are a filled subshell, tightly held, and the electron you remove is one of a pair in the same orbital, while boron's outermost electron is alone in a 2p orbital, which is higher in energy than the 2s.
+
+**And the second exception is the famous one: nitrogen has an ionization energy of 14.5 eV, and oxygen has a lower one at 13.6 eV.** And this one is about electron pairing rather than about subshells.
+
+**And nitrogen is 1s² 2s² 2p³, with three electrons spread singly across the three 2p orbitals according to Hund's rule, one in each, all with parallel spins.** And oxygen is 1s² 2s² 2p⁴, and its fourth 2p electron has to go into an orbital that already holds one, so it must pair up.
+
+**And a paired electron repels its partner more than an unpaired one does.** And that extra repulsion makes the paired electron easier to remove, so oxygen's ionization energy is lower than nitrogen's even though oxygen has one more proton pulling everything in. And the same dip appears one row down, between phosphorus at 10.48 eV and sulfur at 10.36 eV, for exactly the same reason.
+
+**And the general rule: ionization energy dips whenever the outgoing electron starts a new subshell, or is the first one of a pair to be removed.**
+
+## Electronegativity, and what it actually is
+
+**And electronegativity is a different question altogether.** And it asks: in a bond between two different atoms, which one pulls the shared electrons toward itself?
+
+**And the most commonly used method is that originally proposed by Linus Pauling, and it gives a dimensionless quantity on a relative scale running from 0.79 for caesium, the least electronegative element, to 3.98 for fluorine, the most, with hydrogen at 2.20.**
+
+**And Pauling built the scale out of bond dissociation energies, and the method is worth understanding because it turns electronegativity into a measured quantity rather than a defined one.** And the starting point is that a bond between two identical atoms has a dissociation energy, and a bond between two different atoms should have roughly the geometric mean of the two homonuclear bond energies:
+
+
+$$
+E_d(AB) = \sqrt{E_d(AA)\,E_d(BB)} + 1.3(\chi_A - \chi_B)^2\ \text{eV}
+$$
+
+
+**And the extra term is the ionic contribution, the energy gained when the bond is polarized, and it depends on how different the two atoms are.** And the square root of that excess energy is approximately additive, which is what makes it possible to assign a number to each atom separately:
+
+
+$$
+|\chi_A - \chi_B| = (\text{eV})^{-1/2}\sqrt{E_d(AB) - \frac{E_d(AA) + E_d(BB)}{2}}
+$$
+
+
+## Worked calculation
+
+**And here are real bond energies.** The H–H bond in hydrogen has a dissociation energy of 436 kJ/mol, the Cl–Cl bond in chlorine has 243 kJ/mol, and H–Cl has 431 kJ/mol. It is convenient to work in electronvolts, and 1 eV per molecule is 96.485 kJ/mol.
+
+
+$$
+E_d(HH) = \frac{436}{96.485} = 4.518\ \text{eV} \qquad E_d(ClCl) = \frac{243}{96.485} = 2.518\ \text{eV}
+$$
+
+
+
+$$
+E_d(HCl) = \frac{431}{96.485} = 4.467\ \text{eV}
+$$
+
+
+**And the geometric mean of the two homonuclear bonds is 3.373 eV, so the excess energy and the electronegativity difference come out of that:**
+
+
+$$
+\Delta E = 4.467 - 3.373 = 1.094\ \text{eV} \qquad |\chi_H - \chi_{Cl}| = \sqrt{\frac{1.094}{1.3}} = 0.917
+$$
+
+
+**And the tables give $\chi_H = 2.20$ and $\chi_{Cl} = 3.16$, a difference of 0.96.** And the calculation lands within 0.05 of the tabulated value, and a difference of 0.92 is large enough that the H–Cl bond is strongly polar.
+
+## The trends and their exceptions
+
+**And the periodic trend in electronegativity is the one most people picture.** And it rises to the upper right, from caesium at 0.79 to fluorine at 3.98, and it falls down each group.
+
+**And there are exceptions, and they are the same exceptions in disguise.** And fluorine has a lower electron affinity than chlorine, despite being more electronegative, because fluorine is small and the incoming electron has to fit into a crowded 2p shell that already holds five electrons. And the same reasoning explains why oxygen has a lower electron affinity than sulfur.
+
+**And so the full picture is this.** And ionization energy and electronegativity are different questions about different electrons: the first asks how hard it is to remove the valence electron from an isolated atom, and the second how hard it is to hold a shared pair in a bond to a different atom. And both are dominated by the balance between effective nuclear charge and radius, which is why the two trends run in the same direction across a period.
+
+## Your turn
+
+**A: why is oxygen's first ionization energy lower than nitrogen's?** Oxygen's fourth 2p electron has to pair up with another electron in the same orbital, and the repulsion between the pair makes it easier to remove.
+
+**A: which has the larger electronegativity, and why?** Fluorine, at 3.98 against chlorine's 3.16, because it is smaller, so it pulls the shared electron pair closer to its own nucleus.
+
+**A: in the Pauling method, what does the excess bond energy measure?** The ionic contribution to the bond, the energy gained from polarizing the shared pair toward the more electronegative atom.
+
+**A: an element has a first ionization energy of 8.3 eV and the element before it in the period has 9.3 eV.** What has happened? The outgoing electron has started a new subshell, which is higher in energy than the filled subshell before it.
+
+**A: why does hydrogen have such a high ionization energy?** It has no inner electrons at all, so its single electron feels the full nuclear charge of 1 with nothing shielding it.
+
+## What to take away
+
+Ionization energy and electronegativity are different questions about the valence electrons, and the periodic trends in both come from the balance between effective nuclear charge and radius. The exceptions are not noise: they mark the places where the electron configuration changes what the trend would otherwise predict. And Pauling's electronegativity scale turns that into arithmetic, by comparing a measured heteronuclear bond energy against the geometric mean of the two homonuclear ones.

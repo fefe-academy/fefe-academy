@@ -68,17 +68,29 @@ Now the physics, and it comes straight from Newton's second law.
 
 The Earth's pull on a falling body of mass $m$ is:
 
-$$F = \frac{GMm}{r^2}$$
+
+$$
+F = \frac{GMm}{r^2}
+$$
+
 
 And Newton's second law says that force equals mass times acceleration:
 
-$$F = ma$$
+
+$$
+F = ma
+$$
+
 
 Set them equal, and the mass $m$ appears on both sides. Cancel it, and
 what is left depends only on $G$, $M$ and $r$ — nothing about the
 falling object at all.
 
-$$g = \frac{GM}{r^2} \approx 9.8 \ \text{m/s}^2$$
+
+$$
+g = \frac{GM}{r^2} \approx 9.8 \ \text{m/s}^2
+$$
+
 
 **The mass cancels.** That is the whole reason.
 
