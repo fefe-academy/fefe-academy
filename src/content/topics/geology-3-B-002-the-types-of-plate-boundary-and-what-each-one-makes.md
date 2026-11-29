@@ -45,7 +45,7 @@ And the subduction process itself is dramatic. And the slab descends at an angle
 
 And at a **transform boundary** the plates slide past each other horizontally, and neither is created nor destroyed.
 
-And the **San Andreas Fault** in California is the classic example, and it is the boundary between the Pacific plate and the North American plate, and it is a right-lateral strike-slip fault.
+And the **San Andreas Fault** in California is the classic example, and it is the boundary between the Pacific plate and the North American plate, and it is a right-lateral strike-slip fault. And the Pacific plate moves northwest relative to North America at about 5 centimeters per year, and Los Angeles is on the Pacific plate while San Francisco is on the North American one, and they are on course to collide in about 30 million years.
 
 And other transform boundaries run along the Aleutian Islands, through the Gulf of California, along the Dead Sea Transform and across the Alpine Fault in New Zealand.
 

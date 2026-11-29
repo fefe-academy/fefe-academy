@@ -21,7 +21,7 @@ And a species can be bred back, and a building can be reconstructed, and a paint
 
 And that has a direct consequence for how it is valued.
 
-And the currency is the **replacement cost**, and it is the standard argument in the literature.
+And the currency is the **replacement cost**, and it is the standard argument in the literature. And it goes like this: if the site were destroyed, how much would it cost to replace the information it holds?
 
 ## The system of protection
 

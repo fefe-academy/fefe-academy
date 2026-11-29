@@ -23,7 +23,7 @@ And now compare that with the density of the rocks you can pick up, which is abo
 
 And the surface rocks cannot possibly be the whole Earth, because the whole Earth is twice as dense as the rock on top of it.
 
-And the Earth is not a uniform ball, because if it were, a mountain of rock would sit on top of it and the local gravity would read high, and if it were a shell of rock over nothing, the gravity would read low.
+And the Earth is not a uniform ball: if it were, a mountain of rock would sit on top of it and the local gravity would read high, and if it were a shell of rock over nothing, the gravity would read low.
 
 ## The evidence that did the work: earthquake waves
 
@@ -51,7 +51,7 @@ And the reason is that the S waves have had to pass through the outer core, and 
 
 And so the S-wave shadow zone runs from 103 to 143 degrees, and from 143 degrees outward the S waves reappear, because the rays have gone around the core rather than through it.
 
-And that single gap, the absence of an expected signal, told the world that the outer core is liquid.
+And that single gap, the absence of an expected signal, told the world that the outer core is liquid, and it did not need a single sample from 2,900 kilometers down.
 
 And the P waves tell a complementary story.
 
@@ -63,9 +63,9 @@ And once the geometry is known, the velocities give the density, because the sei
 
 And the velocity of the P wave in the upper mantle is about 8 kilometers per second, and in the lower mantle about 13.5, and in the liquid outer core about 10, and in the solid inner core about 11.
 
-And the pattern is a rise through the mantle, a drop at the core-mantle boundary, and a slow rise through the core.
+And the pattern is a rise through the mantle, a drop at the core-mantle boundary, and a slow rise through the core: the drop is the liquid outer core and the slow rise is the solid inner core.
 
-And this is why the picture is so robust.
+And this is why the picture is robust.
 
 ## Worked calculation: locating an earthquake from the S-P interval
 
@@ -89,10 +89,6 @@ And the epicenter is 180 kilometers from that station.
 
 And with three stations you can do better, and the method is the same as any triangulation.
 
-And suppose three stations, at 180, 240 and 300 kilometers from the epicenter, all give a P-wave arrival time that is 30 seconds later than the origin time.
-
-And each station gives a distance, and the three distances define three circles, and the epicenter is at the point common to all three.
-
 And the depth is then obtained by the standard method, because the distance from the station to the hypocenter is greater than the distance from the station to the epicenter, and the difference between the squares of the two gives the depth.
 
 And if the hypocentral distance is 400 kilometers and the epicentral distance is 180 kilometers, then
@@ -109,9 +105,7 @@ And the seismic waves are not the only evidence, and the other lines confirm the
 
 And **meteorites** are samples of the Earth-like bodies that formed at the same time and in the same part of the solar system, and they are the only actual samples of the deep planetary materials we have, and they are rich in iron and nickel, which is what the core is made of.
 
-And **density measurements** on rocks brought up from depth, and the pressure and temperature conditions of metamorphism, show that the mantle is peridotitic.
-
-And **the magnetic field** is generated in the outer core, which is only possible in a liquid conducting metal, and the field is tilted about 11 degrees from the rotation axis, and that tilt is evidence that the inner core is spinning slightly faster than the rest of the Earth, by 0.1 to 0.5 degrees per year.
+And **density measurements** on rocks brought up from depth show that the mantle is peridotitic, and **the magnetic field** is generated in the outer core, which is only possible in a liquid conducting metal, and the field is tilted about 11 degrees from the rotation axis, and that tilt is evidence that the inner core is spinning slightly faster than the rest of the Earth, by 0.1 to 0.5 degrees per year.
 
 And **the free oscillations** of the whole Earth, which ring for hours after a great earthquake, are the final check, and they depend on the entire internal structure at once.
 

@@ -53,7 +53,7 @@ And then you find a fossil, and you look up its age range in the standard charts
 
 And that is the entire method, and it is how the geological column was built, one overlapping sequence at a time, across two centuries.
 
-And William Smith, the "Father of English geology", recognized the significance of the strata and the importance of fossil markers for correlating them, and he made the first geological map of England.
+And William Smith, the "Father of English geology", recognized the significance of the strata and the importance of fossil markers for correlating them, and he made the first geological map of England. And Georges Cuvier and Alexandre Brongniart applied the same reasoning around Paris, and Giovanni Arduino had already divided the crust into four successive orders in 1759: Primary, Secondary, Tertiary and Quaternary.
 
 ## Worked calculation: working out the order of events
 

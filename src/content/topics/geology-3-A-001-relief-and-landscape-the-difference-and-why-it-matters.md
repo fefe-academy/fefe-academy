@@ -89,7 +89,7 @@ And the final point is that landscape carries information that relief cannot.
 
 And a plateau at 1,000 meters with 50 meters of relief is a different thing from a mountain at 1,000 meters with 50 meters of relief, and the difference is in the material, the structure and the history: one is a remnant of an old erosion surface and the other is a young fold.
 
-And the four things that make up a landscape description are: the **relief**, the **materials** at the surface, the **structure** of the rock beneath, and the **processes** acting on it.
+And the four things that make up a landscape description are: the **relief**, the **materials** at the surface, the **structure** of the rock beneath, and the **processes** acting on it. And the geomorphologist's task is to say how the first three were produced by the fourth, and to explain why the same set of processes gives different landscapes in different places.
 
 And the usual reason is the lithology and the structure: a weak rock and a strong rock, under the same climate and the same rainfall, make completely different landscapes. And that is why the geology has to come before the geomorphology in almost every real study.
 

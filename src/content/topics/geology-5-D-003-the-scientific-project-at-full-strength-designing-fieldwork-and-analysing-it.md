@@ -39,7 +39,7 @@ And the **analysis plan** says what the data will be compared against, and what 
 
 And the fieldwork itself is a routine, and the routine is the point.
 
-And every observation is recorded at the moment it is made, with the location, the time, the observer, the conditions and a reference to the photograph or the sample. And every sample is labeled in the field and cross-referenced to the notebook.
+And every observation is recorded at the moment it is made, with the location, the time, the observer, the conditions and a reference to the photograph or the sample. And every sample is labeled in the field and cross-referenced to the notebook. And every day ends with a check that the day's records are complete, because a gap filled in from memory a week later is a guess.
 
 And the safety rules are not optional, and they are not a formality either. And the ground is the hazard, and the rules about not working alone, about not going onto unstable ground, and about the weather are what make the fieldwork produce data rather than an accident.
 
@@ -97,7 +97,7 @@ And the structure is standard. And the **abstract** states the question, the met
 
 And the **conclusion** states what was found, and it is the only place a claim should appear that has not already been supported by the results.
 
-And the errors that recur are worth naming. And **over-generalization** from a local study to a regional or global claim. And **causal overreach**, asserting a mechanism that the data are consistent with but do not demonstrate.
+And the errors that recur are worth naming. And **over-generalization** from a local study to a regional or global claim. And **causal overreach**, asserting a mechanism that the data are consistent with but do not demonstrate. And **confusing absence of evidence with evidence of absence.** And **burying the uncertainty** in a footnote instead of the results.
 
 And one more, and it is the most damaging. And **not reporting the null result**, which is the result that the hypothesis was wrong, and which is the one that makes the other results credible.
 

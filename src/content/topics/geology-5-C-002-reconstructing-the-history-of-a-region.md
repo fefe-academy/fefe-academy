@@ -27,7 +27,7 @@ And then the **stratigraphic column**, a standard diagram showing the units in o
 
 And the second job is the geometry.
 
-And the **map pattern** is examined first, because the pattern of the outcrops is the most reliable evidence of the structure there is.
+And the **map pattern** is examined first, because the pattern of the outcrops is the most reliable evidence of the structure there is. And a sequence that repeats across a belt of parallel ridges and valleys is a fold, and a sequence that widens in one direction is a fault, and a sequence that has a consistent strike and dip over a wide area is a homocline.
 
 And then the **cross-sections** are constructed, and the structures are projected into them, and the three-dimensional geometry is assembled.
 
@@ -37,7 +37,7 @@ And the key is the **structural depth**, or the level at which the units become 
 
 And only now do the absolute dates come in, and their role is to constrain.
 
-And there are three things the dates can do. And they can **anchor** the sequence, by dating a volcanic unit at a specific level and so fixing the age of everything below it. And they can **tie** the sequence to the global time scale, by matching the fossils or the magnetic polarity to a global chart.
+And there are three things the dates can do. And they can **anchor** the sequence, by dating a volcanic unit at a specific level and so fixing the age of everything below it.
 
 And they can **test** the structural interpretation, because a structure that requires 50 million years of deformation between two dated units when the rocks are only 10 million years old is wrong.
 
@@ -51,7 +51,7 @@ And the question is: **what process produced this?** And the answer has to be co
 
 And the competing hypotheses for a particular belt of metamorphic rock might be: a collision between two continents, a hot spot passing, or a large intrusion.
 
-And there are two errors to avoid. And the first is **uniqueness**, and the mistake of believing that one interpretation has been found when the evidence does not discriminate between two. And the second is **causal overreach**, and the mistake of asserting a mechanism that is consistent but not actually supported.
+And there are two errors to avoid. And the first is **uniqueness**, and the mistake of believing that one interpretation has been found when the evidence does not discriminate between two.
 
 ## Worked calculation: the construction of a balanced section
 
@@ -99,7 +99,7 @@ And take a bed 30 meters thick, dipping at 20 degrees, on a slope of 10 degrees.
 
 And take the same bed where the slope is 35 degrees and the bed dips at 20 degrees, so the angle between them is 15 degrees, and $W = 30/0.259 = 116$ meters.
 
-And that is the practical trap.
+And that is the practical trap. And the same bed outcrops at 173 meters on one slope and 116 on another, and if you assumed the outcrop width was constant you would get the thickness wrong by 50 percent, and that is exactly the error that a geological map is designed to avoid, because the map shows the outcrop width changing.
 
 ## Your turn
 

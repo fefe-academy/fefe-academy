@@ -21,7 +21,7 @@ And **trace fossils** record behavior rather than body, and they include tracks,
 
 And **geochemical signatures** are the second big kind. And the oxygen isotope ratio in carbonates responds to the ratio of light to heavy oxygen in the oceans, which is affected by the amount of organic carbon buried, and so it is a proxy for the productivity and burial rate of life.
 
-And **molecular evidence** is the third, and it is the newest.
+And **molecular evidence** is the third, and it is the newest. And the sequence of genes in living organisms carries a record of common ancestry, and the molecular clock, calibrated against the fossil record, has turned out to agree remarkably well with the radiometric dates for the divergence of major groups.
 
 And the fourth kind is **the rock itself**, because organisms have made and changed the sediment: shell beds, reefs, coal, chalk and the organic-rich shales that are the source rock for petroleum.
 
@@ -75,7 +75,7 @@ And now the interesting comparison: what if the Permian event had been 90 percen
 
 And now the comparison that puts the whole subject in scale.
 
-And the Permian extinction and its recovery took about 10 million years. And the Phanerozoic as a whole is 538.8 million years. And so the Permian event and its recovery occupy about $10/538.8 = 1.9$ percent of the Phanerozoic.
+And the Permian extinction and its recovery took about 10 million years. And the Phanerozoic as a whole is 538.8 million years.
 
 And human history, at 300,000 years, is $3 \times 10^5 / 5.388 \times 10^8 = 0.056$ percent of the Phanerozoic.
 

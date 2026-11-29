@@ -67,7 +67,7 @@ $$
 
 And that is the **laboratory error propagated through the calibration**, and it is the number that should be quoted, and not the raw radiocarbon uncertainty.
 
-And now the second layer, which is the one most people forget.
+And now the second layer, which is the one most people forget. And if the sample came from a layer 1,000 meters above sea level, and the regional rate of change in the shoreline was 1.2 meters per year, then the time since the sample was deposited is uncertain by
 
 $$
 \sigma_t = \frac{\sigma_h}{v} = \frac{1 \text{ m}}{1.2 \text{ m/yr}} \approx 0.83 \text{ years}

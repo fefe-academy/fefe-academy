@@ -17,7 +17,7 @@ And the models are the cycle of erosion, the slope replacement model and the pro
 
 And the **cycle of erosion** was proposed by William Morris Davis in the 1890s, and it is the first real attempt.
 
-And the idea is that a region passes through a **youthful stage**, where the rivers are cutting down faster than the land is being uplifted, and the drainage is dendritic and the valleys are V-shaped and the relief is at a maximum.
+And the idea is that a region passes through a **youthful stage**, where the rivers are cutting down faster than the land is being uplifted, and the drainage is dendritic and the valleys are V-shaped and the relief is at a maximum. And then a **mature stage**, where the valleys widen and the divides are rounded and the relief decreases, and the drainage is integrated.
 
 And Davis tied the cycle to the concept of **gradation**, the tendency of rivers to develop profiles of equilibrium, and he called the process **downwearing**.
 
@@ -29,7 +29,7 @@ And the **slope replacement model** was proposed by E. H. L. Schwartz, and it tr
 
 And the mechanism is **parallel retreat**: as a slope is lowered, it does not flatten out but maintains its angle, and it retreats back into the hill at a constant rate, and eventually the hill becomes a rounded dome and then vanishes.
 
-And the model's contribution is the recognition that **slope angle is inherited from the rock**, and that different rock types produce different slope angles, which is why lithology controls the shape of the landscape so directly.
+And the model's contribution is the recognition that **slope angle is inherited from the rock**, and that different rock types produce different slope angles, which is why lithology controls the shape of the landscape so directly. And the great example is the **Appalachian Ridge and Valley province**, where the ridge-and-valley pattern is the differential erosion of folded alternating sandstone and shale.
 
 And its problem is that it ignores the transport of material and the role of the streams in doing the work, and it treats the slope as the only unit of erosion.
 
@@ -85,7 +85,7 @@ And take a hillslope 500 meters long with a velocity of 0.01 meters per second, 
 
 And the transport time is $500/0.01 = 50,000$ seconds, which is about 14 hours, and the response time is of the order of the transport time, because that is how long it takes the signal of a change in erosion to travel across the system.
 
-And a steep mountain basin has a transport time of hours, and so it responds to a tectonic or climatic change within years. And a lowland river basin has a transport time of months to years, and so it responds over years to decades. And that difference in response time is why mountain erosion rates and sediment fluxes can change abruptly while lowland ones lag.
+And a steep mountain basin has a transport time of hours, and so it responds to a tectonic or climatic change within years. And a lowland river basin has a transport time of months to years, and so it responds over years to decades.
 
 ## Your turn
 

@@ -5360,6 +5360,542 @@
    "meaning": "the objective function of a linear program, the quantity being maximized",
    "units": "currency",
    "when": "when you write down the profit or cost you are trying to optimize"
+  },
+  {
+   "topic": "geology-1-A-001-what-a-mineral-is-and-what-a-rock-is",
+   "symbol": "ρ = m / V",
+   "latex": "\\rho = \\frac{m}{V}",
+   "meaning": "the density of a sample, from its mass and its volume",
+   "units": "g/cm³, with m in g and V in cm³",
+   "when": "whenever you measure a mineral or a rock sample and want to compare it with a reference"
+  },
+  {
+   "topic": "geology-1-A-001-what-a-mineral-is-and-what-a-rock-is",
+   "symbol": "SG = ρ / ρwater",
+   "latex": "SG = \\frac{\\rho_{\\text{mineral}}}{\\rho_{\\text{water}}}",
+   "meaning": "the specific gravity of a mineral, its density divided by the density of water",
+   "units": "dimensionless",
+   "when": "for identifying an unknown mineral from a weighed and measured sample"
+  },
+  {
+   "topic": "geology-1-A-002-the-three-families-of-rock",
+   "symbol": "t ∝ d²",
+   "latex": "t \\propto d^2",
+   "meaning": "the cooling time of an igneous body, which scales with the square of its thickness",
+   "units": "yr, with d in m",
+   "when": "when estimating how long a dike, sill or batholith took to crystallize"
+  },
+  {
+   "topic": "geology-1-A-003-identifying-rocks-and-minerals-around-you",
+   "symbol": "SG = w / wloss",
+   "latex": "SG = \\frac{w_{\\text{air}}}{w_{\\text{air}} - w_{\\text{water}}}",
+   "meaning": "the specific gravity from two weighings, the weight in air and the loss of weight in water",
+   "units": "dimensionless",
+   "when": "for identifying a mineral in the field with a balance and a beaker of water"
+  },
+  {
+   "topic": "geology-1-B-001-the-basic-structure-of-the-earth",
+   "symbol": "ρ = M / V",
+   "latex": "\\rho = \\frac{M}{\\frac{4}{3}\\pi r^3}",
+   "meaning": "the mean density of the Earth, from its mass and its radius",
+   "units": "kg/m³, with M in kg and r in m",
+   "when": "for showing that the Earth has to be layered by density"
+  },
+  {
+   "topic": "geology-1-B-001-the-basic-structure-of-the-earth",
+   "symbol": "g = GM / r²",
+   "latex": "g = \\frac{GM}{r^2}",
+   "meaning": "the gravitational acceleration at the surface of a sphere of mass M and radius r",
+   "units": "m/s², with G in N·m²/kg²",
+   "when": "when comparing the gravity at the surface of the Earth with that of another body"
+  },
+  {
+   "topic": "geology-1-B-002-the-earth-in-the-solar-system",
+   "symbol": "v = 2πr / T",
+   "latex": "v = \\frac{2\\pi r}{T}",
+   "meaning": "the orbital speed of a body going round a circle of radius r with period T",
+   "units": "m/s, with r in m and T in s",
+   "when": "for finding the speed the Earth carries you around the Sun at"
+  },
+  {
+   "topic": "geology-1-C-001-asking-a-question-about-the-ground",
+   "symbol": "n = (zσ / E)²",
+   "latex": "n = \\left(\\frac{z\\sigma}{E}\\right)^2",
+   "meaning": "the number of samples needed for an estimate of the mean to a given precision",
+   "units": "dimensionless, with E in the units of the measurement",
+   "when": "when planning how many measurements a field survey has to make"
+  },
+  {
+   "topic": "geology-1-C-002-fieldwork-and-the-samples-that-come-back",
+   "symbol": "grade = metal / ore × 100%",
+   "latex": "\\text{grade} = \\frac{\\text{metal}}{\\text{ore}} \\times 100\\%",
+   "meaning": "the proportion of the valuable metal in an ore, by mass",
+   "units": "%",
+   "when": "for stating how rich a sample or a deposit is"
+  },
+  {
+   "topic": "geology-1-C-003-mapping-what-you-find",
+   "symbol": "slope = rise / run",
+   "latex": "\\text{slope} = \\frac{\\text{rise}}{\\text{run}}",
+   "meaning": "the gradient of a slope, from the height difference over the horizontal distance",
+   "units": "dimensionless, or m per km",
+   "when": "for reading the steepness of the ground off a contour map"
+  },
+  {
+   "topic": "geology-2-A-001-sedimentary-rock-how-it-forms-and-what-it-tells-you",
+   "symbol": "vd = 0.5 + 0.6 log₁₀(D/d)",
+   "latex": "v_d = 0.5 + 0.6\\log_{10}\\left(\\frac{D}{d}\\right)",
+   "meaning": "the settling velocity of a grain in water, from its diameter and the diameter of an equal-density sphere",
+   "units": "cm/s, with D in mm",
+   "when": "for working out how long a grain takes to settle and so how the sediment is sorted"
+  },
+  {
+   "topic": "geology-2-A-001-sedimentary-rock-how-it-forms-and-what-it-tells-you",
+   "symbol": "φ = Vvoid / Vtotal",
+   "latex": "\\phi = \\frac{V_{\\text{void}}}{V_{\\text{total}}}",
+   "meaning": "the porosity of a rock, the fraction of its volume that is open space",
+   "units": "dimensionless",
+   "when": "for estimating how much water a sedimentary rock can hold and how well it flows"
+  },
+  {
+   "topic": "geology-2-A-002-igneous-rock-how-it-forms-and-what-it-tells-you",
+   "symbol": "t ∝ d²",
+   "latex": "t \\propto d^2",
+   "meaning": "the cooling time of an igneous body, which scales with the square of its thickness",
+   "units": "yr, with d in m",
+   "when": "for reading the grain size of an igneous rock as a record of its cooling rate"
+  },
+  {
+   "topic": "geology-2-A-003-metamorphic-rock-and-the-rock-cycle",
+   "symbol": "P = ρgh",
+   "latex": "P = \\rho g h",
+   "meaning": "the pressure at the base of a column of rock of thickness h and density ρ",
+   "units": "Pa, with ρ in kg/m³ and h in m",
+   "when": "for estimating the depth at which a metamorphic rock formed"
+  },
+  {
+   "topic": "geology-2-B-001-how-a-landscape-is-shaped",
+   "symbol": "Q = A × v",
+   "latex": "Q = A \\times v",
+   "meaning": "the discharge of a stream, from the area of its channel and the mean velocity",
+   "units": "m³/s, with A in m² and v in m/s",
+   "when": "for comparing the flow of a river at different stages and for sediment budgets"
+  },
+  {
+   "topic": "geology-2-B-002-the-uses-of-minerals-and-rocks-and-where-they-come-from",
+   "symbol": "contained metal = tonnage × grade",
+   "latex": "\\text{contained metal} = \\text{tonnage} \\times \\text{grade}",
+   "meaning": "the amount of metal in a deposit, from the tonnage of ore and the grade",
+   "units": "t, with the grade in kg/t",
+   "when": "for turning a resource estimate into an expected revenue"
+  },
+  {
+   "topic": "geology-2-B-003-reading-a-landscape-like-a-geologist",
+   "symbol": "gradient = fall / distance",
+   "latex": "\\text{gradient} = \\frac{\\text{fall}}{\\text{distance}}",
+   "meaning": "the gradient of a river or a slope, the fall over the distance it happens",
+   "units": "m/km, or dimensionless as a ratio",
+   "when": "for judging what a river can carry and where a valley is steep"
+  },
+  {
+   "topic": "geology-3-A-001-relief-and-landscape-the-difference-and-why-it-matters",
+   "symbol": "relief = hmax − hmin",
+   "latex": "\\text{relief} = h_{\\max} - h_{\\min}",
+   "meaning": "the vertical range of an area, from its highest point to its lowest",
+   "units": "m",
+   "when": "for comparing the energy available to erosion in two landscapes"
+  },
+  {
+   "topic": "geology-3-A-001-relief-and-landscape-the-difference-and-why-it-matters",
+   "symbol": "E = gh",
+   "latex": "E = g h",
+   "meaning": "the gravitational energy available per unit mass on a slope of height difference h",
+   "units": "J/kg, with h in m",
+   "when": "for judging how much work the slope can do on the material that moves over it"
+  },
+  {
+   "topic": "geology-3-A-002-the-internal-processes-that-build-relief",
+   "symbol": "hc = ρc / (ρm − ρc) × hm",
+   "latex": "h_c = \\frac{\\rho_c}{\\rho_m - \\rho_c}\\,h_m",
+   "meaning": "the depth of the crustal root beneath a mountain, in the Airy isostatic model",
+   "units": "m, with the densities in kg/m³",
+   "when": "for estimating how much rock has to be thickened to support a mountain range"
+  },
+  {
+   "topic": "geology-3-A-003-the-external-processes-that-wear-it-down",
+   "symbol": "M = A × d × ρ",
+   "latex": "M = A \\times d \\times \\rho",
+   "meaning": "the mass of soil in an area to a given depth, from its area, depth and bulk density",
+   "units": "kg, with A in m², d in m and ρ in kg/m³",
+   "when": "for working out how much sediment a catchment delivers and how fast a soil is lost"
+  },
+  {
+   "topic": "geology-3-B-001-the-evidence-for-the-movement-of-the-plates",
+   "symbol": "v = d / t",
+   "latex": "v = \\frac{d}{t}",
+   "meaning": "the rate of seafloor spreading, from the width of the magnetic tape and its age",
+   "units": "m/yr, with d in m and t in yr",
+   "when": "for turning the pattern of magnetic stripes on the sea floor into a plate speed"
+  },
+  {
+   "topic": "geology-3-B-002-the-types-of-plate-boundary-and-what-each-one-makes",
+   "symbol": "d = L sin θ",
+   "latex": "d = L \\sin\\theta",
+   "meaning": "the depth of a subducting slab beneath the overriding plate, from the horizontal distance and the dip",
+   "units": "km, with L in km",
+   "when": "for locating the mantle wedge in which subduction-related melting happens"
+  },
+  {
+   "topic": "geology-3-B-003-the-global-effects-earthquakes-volcanoes-and-mountain-belts",
+   "symbol": "log₁₀N = a − bM",
+   "latex": "\\log_{10} N = a - bM",
+   "meaning": "the Gutenberg-Richter relation between the number of earthquakes and their magnitude",
+   "units": "dimensionless, with N the count of earthquakes",
+   "when": "for estimating how many large earthquakes a region should produce"
+  },
+  {
+   "topic": "geology-3-B-003-the-global-effects-earthquakes-volcanoes-and-mountain-belts",
+   "symbol": "Mw = ⅔(log₁₀M₀ − 9.1)",
+   "latex": "M_w = \\frac{2}{3}\\left(\\log_{10} M_0 - 9.1\\right)",
+   "meaning": "the moment magnitude of an earthquake, from the seismic moment",
+   "units": "dimensionless, with M₀ in N·m",
+   "when": "for sizing an earthquake from the rupture area, the slip and the rigidity of the rock"
+  },
+  {
+   "topic": "geology-3-C-001-how-the-internal-and-the-external-processes-differ",
+   "symbol": "P = 1 / T",
+   "latex": "P = \\frac{1}{T}",
+   "meaning": "the annual probability of an event with a recurrence interval of T years",
+   "units": "per year, with T in years",
+   "when": "for working out the return period of a flood or the annual risk of an earthquake"
+  },
+  {
+   "topic": "geology-3-C-002-the-natural-hazards-and-the-risks-they-carry",
+   "symbol": "R = H × E × V",
+   "latex": "R = H \\times E \\times V",
+   "meaning": "the risk from a hazard, from its probability, the exposure and the vulnerability",
+   "units": "dimensionless, with E in people or in value",
+   "when": "for comparing the risk from the same hazard in two places with different vulnerability"
+  },
+  {
+   "topic": "geology-3-C-003-preventing-the-damage-and-mapping-the-risk",
+   "symbol": "P(exceedance) = 1 / T",
+   "latex": "P(\\text{exceedance}) = \\frac{1}{T}",
+   "meaning": "the annual exceedance probability of a flood, from its return period",
+   "units": "per year, with T in years",
+   "when": "for reading a flood map and setting the design flood for a building"
+  },
+  {
+   "topic": "geology-3-D-001-geological-cross-sections-and-how-to-read-them",
+   "symbol": "tan δapp = tan δtrue × sin β",
+   "latex": "\\tan(\\delta_{\\text{app}}) = \\tan(\\delta_{\\text{true}}) \\times \\sin(\\beta)",
+   "meaning": "the apparent dip of a bed on a section, from the true dip and the angle of the section",
+   "units": "degrees",
+   "when": "for reading the true dip of a bed off a geological cross-section"
+  },
+  {
+   "topic": "geology-3-D-001-geological-cross-sections-and-how-to-read-them",
+   "symbol": "W = t / sin β",
+   "latex": "W = \\frac{t}{\\sin(\\beta)}",
+   "meaning": "the width of the outcrop band of a bed on a slope, from its thickness and the angle between the bed and the slope",
+   "units": "m, with t in m",
+   "when": "for measuring the thickness of a bed from its outcrop width on a map"
+  },
+  {
+   "topic": "geology-3-D-002-the-principles-actualism-horizontality-and-superposition",
+   "symbol": "rate = thickness / time",
+   "latex": "\\text{rate} = \\frac{\\text{thickness}}{\\text{time}}",
+   "meaning": "the average rate of sediment accumulation over a section",
+   "units": "m/yr",
+   "when": "for checking a relative sequence against an absolute age"
+  },
+  {
+   "topic": "geology-3-D-003-how-the-age-of-a-rock-is-worked-out",
+   "symbol": "N = N₀ e^(−λt)",
+   "latex": "N = N_0 e^{-\\lambda t}",
+   "meaning": "the number of parent atoms remaining after a time, from the decay law",
+   "units": "atoms, with λ in yr⁻¹ and t in yr",
+   "when": "for every radiometric age calculation"
+  },
+  {
+   "topic": "geology-3-D-003-how-the-age-of-a-rock-is-worked-out",
+   "symbol": "λ = ln 2 / T½",
+   "latex": "\\lambda = \\frac{\\ln 2}{T_{1/2}}",
+   "meaning": "the decay constant of a radioactive isotope, from its half-life",
+   "units": "yr⁻¹, with T½ in yr",
+   "when": "for turning a half-life into the constant that the age equation needs"
+  },
+  {
+   "topic": "geology-3-D-003-how-the-age-of-a-rock-is-worked-out",
+   "symbol": "t = 1/λ ln(N₀/N)",
+   "latex": "t = \\frac{1}{\\lambda}\\ln\\left(\\frac{N_0}{N}\\right)",
+   "meaning": "the age of a sample, from the ratio of the original parent to the parent remaining",
+   "units": "yr",
+   "when": "for working out the age of a rock from the parent and daughter measured in it"
+  },
+  {
+   "topic": "geology-4-A-001-the-atmosphere-its-structure-its-dynamics-and-its-functions",
+   "symbol": "p = p₀ exp(−Mgh/RT)",
+   "latex": "p = p_0 \\exp\\left(-\\frac{Mgh}{RT}\\right)",
+   "meaning": "the pressure of the air at a height, from the barometric law",
+   "units": "Pa, with M in kg/mol and T in K",
+   "when": "for finding the pressure at the altitude of a mountain or an aircraft cabin"
+  },
+  {
+   "topic": "geology-4-A-001-the-atmosphere-its-structure-its-dynamics-and-its-functions",
+   "symbol": "H = RT / Mg",
+   "latex": "H = \\frac{RT}{Mg}",
+   "meaning": "the scale height of an atmosphere, the height at which the pressure falls by a factor of e",
+   "units": "m",
+   "when": "for comparing the atmospheres of the Earth and of Mars"
+  },
+  {
+   "topic": "geology-4-A-002-the-hydrosphere-its-structure-its-dynamics-and-its-functions",
+   "symbol": "τ = V / Q",
+   "latex": "\\tau = \\frac{V}{Q}",
+   "meaning": "the residence time of water in a reservoir, from its volume and the throughput",
+   "units": "yr, with V in km³ and Q in km³/yr",
+   "when": "for comparing the 9 days of atmospheric water with the 30,000 years of the ocean"
+  },
+  {
+   "topic": "geology-4-A-003-the-geosphere-its-structure-its-composition-and-its-dynamics",
+   "symbol": "Q = A × q",
+   "latex": "Q = A \\times q",
+   "meaning": "the total heat flow from a body, from its surface area and the mean heat flux",
+   "units": "W, with A in m² and q in W/m²",
+   "when": "for finding the total heat leaving the Earth and the flux through the plates"
+  },
+  {
+   "topic": "geology-4-B-001-geological-time-its-scale-and-how-it-is-measured",
+   "symbol": "1 Ma = 10⁶ years",
+   "latex": "1\\ \\text{Ma} = 10^{6}\\ \\text{years}",
+   "meaning": "the conversion from mega-annum, millions of years before the present",
+   "units": "yr",
+   "when": "whenever a date in the record has to be compared with a duration"
+  },
+  {
+   "topic": "geology-4-B-002-the-main-events-in-the-history-of-the-earth",
+   "symbol": "ratio = t₁ / t₂",
+   "latex": "\\text{ratio} = \\frac{t_1}{t_2}",
+   "meaning": "the comparison of the lengths of two intervals of geological time",
+   "units": "dimensionless",
+   "when": "for comparing the pace of the Proterozoic with the pace of the Phanerozoic"
+  },
+  {
+   "topic": "geology-4-B-003-the-history-of-life-the-big-changes-and-the-evidence-for-them",
+   "symbol": "recovery rate = species / time",
+   "latex": "\\text{recovery rate} = \\frac{\\text{species}}{\\text{time}}",
+   "meaning": "the rate at which biodiversity recovers after a mass extinction",
+   "units": "species per Myr",
+   "when": "for comparing the recovery from two different mass extinctions"
+  },
+  {
+   "topic": "geology-4-C-001-classifying-and-identifying-rocks-by-origin-and-composition",
+   "symbol": "QAPF = quartz + alkali feldspar + plagioclase + mafic",
+   "latex": "\\text{QAPF} = \\text{quartz} + \\text{alkali feldspar} + \\text{plagioclase} + \\text{ferromagnesian}",
+   "meaning": "the composition of an igneous rock, plotted on the QAPF diagram",
+   "units": "%",
+   "when": "for naming a rock from the proportions of its four mineral groups"
+  },
+  {
+   "topic": "geology-4-C-001-classifying-and-identifying-rocks-by-origin-and-composition",
+   "symbol": "colour index = mafic %",
+   "latex": "\\text{colour index} = \\text{percentage of ferromagnesian minerals}",
+   "meaning": "the proportion of dark minerals in a rock, which measures how mafic it is",
+   "units": "%",
+   "when": "for reading the composition of an igneous rock from its color"
+  },
+  {
+   "topic": "geology-4-C-002-the-chemical-and-structural-classification-of-minerals",
+   "symbol": "ρ = ZM / (NA Vcell)",
+   "latex": "\\rho = \\frac{Z \\times M}{N_A \\times V_{\\text{cell}}}",
+   "meaning": "the density of a mineral crystal, from the mass in the unit cell and the cell volume",
+   "units": "g/cm³, with M in g/mol and Vcell in cm³",
+   "when": "for identifying an unknown mineral from its cell dimensions and formula"
+  },
+  {
+   "topic": "geology-4-C-003-mining-and-the-responsibility-that-comes-with-it",
+   "symbol": "stripping ratio = waste / ore",
+   "latex": "\\text{stripping ratio} = \\frac{\\text{waste}}{\\text{ore}}",
+   "meaning": "the volume of waste that has to be moved for every unit of ore recovered",
+   "units": "dimensionless",
+   "when": "for judging whether a deposit is worth mining at all"
+  },
+  {
+   "topic": "geology-4-C-003-mining-and-the-responsibility-that-comes-with-it",
+   "symbol": "recovery = saleable / contained",
+   "latex": "\\text{recovery} = \\frac{\\text{saleable metal}}{\\text{contained metal}}",
+   "meaning": "the fraction of the metal in the ore that the plant actually recovers",
+   "units": "%",
+   "when": "for turning the contained metal in a deposit into the product that is sold"
+  },
+  {
+   "topic": "geology-4-D-001-how-soil-forms",
+   "symbol": "M = A × d × ρ",
+   "latex": "M = A \\times d \\times \\rho",
+   "meaning": "the mass of soil in an area to a given depth, from its area, depth and bulk density",
+   "units": "kg, with A in m², d in m and ρ in kg/m³",
+   "when": "for working out how much soil and how much carbon an acre or a hectare holds"
+  },
+  {
+   "topic": "geology-4-D-001-how-soil-forms",
+   "symbol": "S = f(cl, r, o, p, t)",
+   "latex": "S = f(cl, r, o, p, t)",
+   "meaning": "the nature of a soil as a function of climate, relief, organisms, parent material and time",
+   "units": "dimensionless",
+   "when": "for reasoning about why two soils differ on the same rock"
+  },
+  {
+   "topic": "geology-4-D-002-soil-diversity-and-why-it-matters",
+   "symbol": "plant-available water = A × d × w",
+   "latex": "\\text{plant-available water} = A \\times d \\times w",
+   "meaning": "the volume of water a soil can hold and still give up to plants",
+   "units": "m³, with A in m², d in m and w the volume fraction",
+   "when": "for comparing the drought resilience of two soils"
+  },
+  {
+   "topic": "geology-4-D-003-the-geological-heritage-and-its-conservation",
+   "symbol": "teaching value = students × years × value per visit",
+   "latex": "\\text{teaching value} = \\text{students} \\times \\text{years} \\times \\text{value per visit}",
+   "meaning": "the educational value of a site over the period it will be used",
+   "units": "monetary units",
+   "when": "for making the case for protecting a site against the value of extracting it"
+  },
+  {
+   "topic": "geology-5-A-001-the-structure-and-the-dynamics-of-the-geosphere",
+   "symbol": "V = 4/3 π r³",
+   "latex": "V = \\frac{4}{3}\\pi r^3",
+   "meaning": "the volume of a sphere of radius r",
+   "units": "m³, with r in m",
+   "when": "for every density and heat-flow calculation on the interior of the Earth"
+  },
+  {
+   "topic": "geology-5-A-002-the-internal-processes-the-relief-and-plate-tectonics",
+   "symbol": "net rate = uplift − erosion",
+   "latex": "\\text{net rate} = \\text{uplift} - \\text{erosion}",
+   "meaning": "the rate at which the height of a mountain range is actually changing",
+   "units": "mm/yr",
+   "when": "for deciding whether a range is growing or being taken down"
+  },
+  {
+   "topic": "geology-5-A-003-the-types-of-boundary-the-relief-they-make-and-the-activity-at-them",
+   "symbol": "vslip = vconv cos θ",
+   "latex": "v_{\\text{slip}} = v_{\\text{conv}} \\cos\\theta",
+   "meaning": "the slip rate on a thrust fault, from the convergence rate and the dip of the fault",
+   "units": "cm/yr, with the dip in degrees",
+   "when": "for sizing the earthquakes a subduction zone can produce"
+  },
+  {
+   "topic": "geology-5-A-003-the-types-of-boundary-the-relief-they-make-and-the-activity-at-them",
+   "symbol": "M₀ = μAΔ",
+   "latex": "M_0 = \\mu A \\Delta",
+   "meaning": "the seismic moment of an earthquake, from the rigidity, the rupture area and the slip",
+   "units": "N·m, with A in m² and Δ in m",
+   "when": "for calculating the moment magnitude of a great earthquake"
+  },
+  {
+   "topic": "geology-5-B-001-the-agents-that-wear-the-land-down-and-what-they-leave-behind",
+   "symbol": "vd = 0.5 + 0.6 log₁₀(D/d)",
+   "latex": "v_d = 0.5 + 0.6\\log_{10}\\left(\\frac{D}{d}\\right)",
+   "meaning": "the settling velocity of a grain in water, from its diameter and the diameter of an equal-density sphere",
+   "units": "cm/s, with D in mm",
+   "when": "for working out how the sediment in a river or a beach is sorted"
+  },
+  {
+   "topic": "geology-5-B-002-the-main-forms-of-landscape-modeling",
+   "symbol": "E = K A^m S^n",
+   "latex": "E = K A^m S^n",
+   "meaning": "the erosion rate of a drainage basin, from its area and its gradient",
+   "units": "mm per kyr, with A in km² and S dimensionless",
+   "when": "for predicting how a landscape responds to a change in uplift or climate"
+  },
+  {
+   "topic": "geology-5-B-003-the-formation-of-soil-and-the-diversity-of-soils",
+   "symbol": "formation time = depth / rate",
+   "latex": "\\text{formation time} = \\frac{\\text{depth}}{\\text{rate}}",
+   "meaning": "how long it takes to make a given depth of soil at a given formation rate",
+   "units": "yr, with the depth in mm and the rate in mm/yr",
+   "when": "for comparing the time a soil takes to form with the time a land has been farmed"
+  },
+  {
+   "topic": "geology-5-C-001-the-methods-and-principles-of-the-geological-record",
+   "symbol": "σc = σr × dC/dR",
+   "latex": "\\sigma_c = \\sigma_r \\times \\frac{dC}{dR}",
+   "meaning": "the calendar-year uncertainty of a radiocarbon date, propagated through the calibration curve",
+   "units": "yr, with σr in radiocarbon years",
+   "when": "for quoting the real uncertainty of a radiocarbon age"
+  },
+  {
+   "topic": "geology-5-C-001-the-methods-and-principles-of-the-geological-record",
+   "symbol": "σtotal = √(σ₁² + σ₂²)",
+   "latex": "\\sigma_{\\text{total}} = \\sqrt{\\sigma_1^2 + \\sigma_2^2}",
+   "meaning": "the combined uncertainty of independent sources, added in quadrature",
+   "units": "yr, or the units of whatever is being measured",
+   "when": "for combining the laboratory error with the geological context error of a date"
+  },
+  {
+   "topic": "geology-5-C-002-reconstructing-the-history-of-a-region",
+   "symbol": "t = W sin β",
+   "latex": "t = W \\sin\\beta",
+   "meaning": "the true thickness of a bed from the width of its outcrop on a slope",
+   "units": "m, with W in m",
+   "when": "for checking the geometry of a bed against the map"
+  },
+  {
+   "topic": "geology-5-C-003-the-main-taxonomic-groups-and-the-case-for-conservation",
+   "symbol": "S = cA^z",
+   "latex": "S = cA^z",
+   "meaning": "the number of species in an area, from its size and the species-area exponent",
+   "units": "species, with A in km²",
+   "when": "for working out what a larger protected area would gain"
+  },
+  {
+   "topic": "geology-5-C-003-the-main-taxonomic-groups-and-the-case-for-conservation",
+   "symbol": "extinction debt = species lost × delay",
+   "latex": "\\text{extinction debt} = \\text{species committed} \\times \\text{delay}",
+   "meaning": "the number of species still committed to extinction by a habitat that has already been lost",
+   "units": "species",
+   "when": "for planning how long a restoration has to run before the species return"
+  },
+  {
+   "topic": "geology-5-D-001-the-conservation-of-geological-heritage",
+   "symbol": "replacement cost = survey + facility",
+   "latex": "\\text{replacement cost} = \\text{survey cost} + \\text{facility cost}",
+   "meaning": "what it would cost to replace the information a site holds",
+   "units": "monetary units",
+   "when": "for making the case for a site against the value of extracting it"
+  },
+  {
+   "topic": "geology-5-D-002-the-methods-of-studying-the-earth-directly-and-indirectly",
+   "symbol": "d = (tS − tP)(vP − vS)",
+   "latex": "d = (t_S - t_P)(v_P - v_S)",
+   "meaning": "the distance to an earthquake, from the interval between the P and S arrivals and the difference in their speeds",
+   "units": "km, with the times in s and the speeds in km/s",
+   "when": "for locating an earthquake from a single station"
+  },
+  {
+   "topic": "geology-5-D-002-the-methods-of-studying-the-earth-directly-and-indirectly",
+   "symbol": "xi = 2z √((v2 − v1)/(v2 + v1))",
+   "latex": "x_i = 2z \\sqrt{\\frac{v_2 - v_1}{v_2 + v_1}}",
+   "meaning": "the critical distance in a seismic refraction survey, beyond which the refracted ray arrives first",
+   "units": "m, with z the depth and the velocities in m/s",
+   "when": "for interpreting the travel-time plot of a refraction survey"
+  },
+  {
+   "topic": "geology-5-D-003-the-scientific-project-at-full-strength-designing-fieldwork-and-analysing-it",
+   "symbol": "n = (zσ / E)²",
+   "latex": "n = \\left(\\frac{z\\sigma}{E}\\right)^2",
+   "meaning": "the number of observations needed for an estimate of the mean to a given precision",
+   "units": "dimensionless, with E in the units of the measurement",
+   "when": "for designing a survey so that the result has the precision it needs"
+  },
+  {
+   "topic": "geology-5-D-003-the-scientific-project-at-full-strength-designing-fieldwork-and-analysing-it",
+   "symbol": "SE = σ / √n",
+   "latex": "SE = \\frac{\\sigma}{\\sqrt{n}}",
+   "meaning": "the standard error of the mean, from the standard deviation and the number of observations",
+   "units": "the units of the measurement",
+   "when": "for building the confidence interval on an estimate"
   }
  ]
 }

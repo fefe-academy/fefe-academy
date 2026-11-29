@@ -41,7 +41,7 @@ And the activity divides into three kinds: earthquakes, volcanoes and deformatio
 
 And **earthquakes** occur at all three boundary types, and the difference is the mechanism. And at a divergent boundary the earthquakes are **normal** faults, small, and shallow. And at a transform boundary they are **strike-slip**, and they can be large, because a transform fault is a single large fault with no length limit imposed by the lithosphere.
 
-And the **volcanoes** are the sharpest discriminator.
+And the **volcanoes** are the sharpest discriminator. And **basaltic** volcanism happens at divergent boundaries, and **arc** volcanism happens at convergent boundaries, and the composition difference is not in the source but in the process, because the fluids released from the subducting slab lower the melting point of the mantle wedge and so a larger fraction of it melts.
 
 And **deformation** differs too. And divergent boundaries extend, convergent boundaries shorten, and transform boundaries neither, and the shortening at convergent boundaries is what thickens the crust and builds the orogen.
 

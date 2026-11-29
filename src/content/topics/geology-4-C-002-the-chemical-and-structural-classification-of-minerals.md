@@ -57,7 +57,7 @@ And the crystal system is not a piece of trivia.
 
 And the **International Mineralogical Association** is the recognized authority for defining and naming mineral species, and it requires that a substance be naturally occurring, inorganic, solid, have a definite chemical composition, and have an ordered internal structure.
 
-And the naming convention has three parts.
+And the naming convention has three parts. And the **chemical name** comes from the composition, and the **mineral name** is the traditional one, and the **variety name** describes a particular appearance or habit, so amethyst is a variety of quartz and hematite is a species with its own varieties.
 
 ## Worked calculation: the density of a mineral from its cell
 

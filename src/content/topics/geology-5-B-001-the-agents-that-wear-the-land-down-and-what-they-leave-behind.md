@@ -83,7 +83,7 @@ And the volume of water is $7.2 \times 3600 \times 6 = 155,520$ cubic meters.
 
 And the mass of sediment is $155,520 \times 2 = 311,040$ kilograms, which is about 311 tonnes.
 
-And now the same flood in a different catchment.
+And now the same flood in a different catchment. And if the sediment concentration were 10 kilograms per cubic meter because the catchment is steeper and more eroded, the load would be $155,520 \times 10 = 1,555,200$ kilograms, or 1,555 tonnes.
 
 And so a fivefold difference in the sediment concentration, which comes from the catchment, produces a fivefold difference in the load, and that is the sediment behind a single storm.
 

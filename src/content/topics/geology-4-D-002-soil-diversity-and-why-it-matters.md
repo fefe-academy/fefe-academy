@@ -45,7 +45,7 @@ And the reasons to care are practical, ecological and financial.
 
 And **agriculture** is the practical one. And a soil's texture, drainage, depth and base saturation decide what can be grown, and the texture in particular decides how the soil behaves when it is wet and when it is dry.
 
-And the **texture triangle** is the tool for this.
+And the **texture triangle** is the tool for this. And sand, silt and clay are plotted as percentages and the soil is named from the region it falls in, and the three properties that follow from the texture are the water-holding capacity, the drainage and the workability.
 
 And **biodiversity** is the ecological one. And soil is the largest habitat on Earth by volume, and it holds the bacteria, fungi, nematodes, insects and worms that most of the decomposition and nutrient cycling depends on.
 

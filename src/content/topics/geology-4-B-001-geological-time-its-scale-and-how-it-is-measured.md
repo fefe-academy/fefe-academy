@@ -51,7 +51,7 @@ And **radiometric dating** gives absolute ages, and it is the anchor, and it wor
 
 And **relative dating** gives the order, using the principles of superposition and cross-cutting, and then the fossils tie the order to the absolute scale.
 
-And **astronomical and cyclostratigraphic methods** give the third kind of constraint.
+And **astronomical and cyclostratigraphic methods** give the third kind of constraint. And the orbital cycles of the Earth are known with great precision from the rock record, and the sedimentary cycles they produce can be counted, and those counts have been used to calibrate the radiometric scale over the last 600 million years.
 
 And the practical workflow is standard. And you date the volcanic rock above and below a sedimentary layer, and you date the layer indirectly, and the layer is bracketed between the two.
 

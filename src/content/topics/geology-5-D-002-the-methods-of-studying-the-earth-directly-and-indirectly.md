@@ -11,7 +11,7 @@ cover: "Some things you can touch and some you can only infer, and the geologist
 ---
 There are two kinds of geological investigation, and the difference between them runs through everything.
 
-And a **direct** method samples the material and measures it. And an **indirect** method infers the material from a physical signal that the material produces. And the choice between them is a choice about what you can afford and what you need.
+And a **direct** method samples the material and measures it. And an **indirect** method infers the material from a physical signal that the material produces.
 
 ## The direct methods
 
@@ -29,7 +29,7 @@ And **trenching and excavation** is the fourth, and it is the method of last res
 
 And the indirect methods are the ones that make modern exploration possible, and they all work by measuring a field.
 
-And **seismic refraction and reflection** uses the fact that the velocity of a seismic wave depends on the elastic properties of the rock.
+And **seismic refraction and reflection** uses the fact that the velocity of a seismic wave depends on the elastic properties of the rock. And a seismic survey sends an artificial source into the ground, records the arrival times of the returning waves, and inverts them for a model of the subsurface.
 
 And **gravity survey** uses the fact that the density of the rock changes the local gravitational field, and the anomalies that result are called **Bouguer anomalies**, and they are the classic exploration tool for the salt domes that trap oil and gas, because a body of salt is much less dense than the sediments around it.
 
@@ -47,7 +47,7 @@ And the **direct** methods give the highest confidence, because you are measurin
 
 And the **indirect** methods give coverage at low cost, and they are non-invasive, and their weakness is that they are **non-unique**.
 
-And the resolution and the depth are linked.
+And the resolution and the depth are linked. And the shallow methods, the auger, the soil survey and the trench, give the highest resolution and reach only tens of meters, and the deep methods, the seismic and the drilling, give the lowest resolution and reach kilometers.
 
 ## Worked calculation: the seismic velocity and the depth to a reflector
 
@@ -71,7 +71,7 @@ And where $z$ is the depth to the interface and $v_1$ is the velocity of the upp
 
 And to find $z$, you need the two-way time, and the travel time in the upper layer alone is $30/600 = 0.05$ seconds, so the two-way time through the upper layer is 0.10 seconds.
 
-And the total measured time of 0.1 seconds... hmm, that gives a depth of zero, which tells us the arrangement is wrong. Let us take a total measured time of 0.08 seconds, which is less than the two-way time through the weathered layer alone, which cannot be.
+And the total measured time of 0.1 seconds... hmm, that gives a depth of zero, which tells us the arrangement is wrong.
 
 And the proper treatment: the travel time $t$ for a ray refracting along the interface is
 

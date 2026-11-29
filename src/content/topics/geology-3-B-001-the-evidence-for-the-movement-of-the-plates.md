@@ -41,13 +41,13 @@ And then in 1963 the second great discovery was made, and it came from the sea f
 
 And **seafloor spreading** was proposed by Harry Hess, and it says that new oceanic crust is created at mid-ocean ridges and pushed away from them on both sides.
 
-And the evidence is the **magnetic striping** on the ocean floor. And when a magma cools at a ridge, the magnetic minerals in it line up with the Earth's magnetic field at that moment and lock in a record of the field's direction and intensity.
+And the evidence is the **magnetic striping** on the ocean floor. And when a magma cools at a ridge, the magnetic minerals in it line up with the Earth's magnetic field at that moment and lock in a record of the field's direction and intensity. And then the next batch of magma does the same, and the two batches sit side by side with different magnetic records.
 
 And so the sea floor becomes a tape recorder, and the tape is symmetrical about the ridge, and the pattern on one side is the mirror image of the pattern on the other.
 
 And reading the tape gives the spreading rate directly, and it also gives the reversal chronology, because the pattern of reversals is the same everywhere.
 
-And the third piece of evidence is the age of the ocean floor. And the crust is youngest at the ridge and gets older outward, reaching a maximum age of about 180 million years before it is subducted and recycled, while the continental crust has rocks up to 4 billion years old.
+And the third piece of evidence is the age of the ocean floor. And the crust is youngest at the ridge and gets older outward, reaching a maximum age of about 180 million years before it is subducted and recycled, while the continental crust has rocks up to 4 billion years old. And the conclusion follows: oceanic crust is short-lived and continental crust is not.
 
 ## The GPS measurements
 

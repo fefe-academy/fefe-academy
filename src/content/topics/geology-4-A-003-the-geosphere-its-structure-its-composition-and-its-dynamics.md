@@ -71,7 +71,7 @@ $$
 
 And that is 44 terawatts, and it is the number that powers the whole system.
 
-And now the geothermal gradient, which is what a geologist actually measures underground.
+And now the geothermal gradient, which is what a geologist actually measures underground. And the heat flows through the crust at roughly 80 milliwatts per square meter, and the average conductivity of granite is about 3 watts per meter per kelvin, and so the gradient is $q/k = 0.08/3 = 0.027$ kelvin per meter, which is 27 kelvin per kilometer.
 
 And that is a comfortable estimate to check a real one against. And in a normal continental area the gradient is 25 to 30 degrees Celsius per kilometer, and in an area of high heat flow, like the Yellowstone caldera or a young volcanic province, it can be 100 or more, and that is how geothermal prospectors find the hot rocks.
 

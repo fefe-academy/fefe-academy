@@ -93,7 +93,7 @@ And the second is **to leave the site safe**. And that means landform stability,
 
 And the third is **to rehabilitate**.
 
-And the fourth is **to leave the information**.
+And the fourth is **to leave the information**. And the geological model that the mine built is often the most detailed record anyone has of that ground, and it should be preserved in a public archive rather than in a company filing cabinet.
 
 And there is a fifth obligation, which is increasingly recognized: mining has a **net effect on the people who live near it**, and the effects include noise, dust, changed water quality, changed landform, and in the case of large operations the resettlement of entire communities.
 

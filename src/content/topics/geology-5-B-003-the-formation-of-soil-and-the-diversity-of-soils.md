@@ -19,7 +19,7 @@ And the rates are small. And soil forms at about 0.025 to 0.05 millimeters per y
 
 And that number is the reason for three very different attitudes toward land.
 
-And the first is that soil is effectively **non-renewable** on any timescale that a human institution can plan for.
+And the first is that soil is effectively **non-renewable** on any timescale that a human institution can plan for. And if you lose the top 20 centimeters of a soil, and it forms at 3 millimeters a year, it takes about 70 years to replace it, and in practice it does not, because the soil that forms is not the same soil, and the ecosystem that made it is gone.
 
 And the second is that the rate is **strongly controlled**, and therefore the rate is something that can be changed, and the changes are large.
 
@@ -29,7 +29,7 @@ And the third is that the rate is the denominator in every soil-related calculat
 
 And there are five controls, and they act at very different scales.
 
-And **climate** is the dominant control on the overall rate, because it sets the temperature, which sets the rate of chemical reaction, and the rainfall, which sets the supply of water to the weathering front.
+And **climate** is the dominant control on the overall rate, because it sets the temperature, which sets the rate of chemical reaction, and the rainfall, which sets the supply of water to the weathering front. And a warm, wet soil forms soil about ten times faster than a cold or dry one, which is why tropical soils are meters thick and polar soils are centimeters thick.
 
 And **time** is the second control, and it is the one that is often misread. And a soil profile needs enough time to differentiate into horizons, and the time needed is not linear.
 
@@ -43,7 +43,7 @@ And the **parent material** is the fifth, and it sets the starting chemistry and
 
 And the diversity of soils is the diversity of these five factors combined, and it is systematic.
 
-And the world-scale pattern follows the climate bands. And the **podzols** of the cold, wet, acid-rain forest zone have a thick bleached E horizon over a dense illuvial horizon of iron and aluminum. And the **mollisols** of the grasslands have a very thick, dark, base-rich A horizon, and they are among the most fertile soils on Earth.
+And the world-scale pattern follows the climate bands. And the **podzols** of the cold, wet, acid-rain forest zone have a thick bleached E horizon over a dense illuvial horizon of iron and aluminum.
 
 And the **oxisols** of the tropics are the most weathered soils there are, and they are deep and easy to work, and they are poor, because the leaching has taken everything except iron and aluminum oxides, and the phosphorus is locked up in the iron oxides in forms that plants cannot take.
 

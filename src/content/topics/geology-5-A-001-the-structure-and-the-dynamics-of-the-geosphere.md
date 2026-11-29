@@ -79,7 +79,7 @@ And now the contrast, and this is the number that makes the argument.
 
 And the heat flow through an old, thick, cold plate in the interior of a plate is about 50 milliwatts per square meter, and through a young, thin plate at a ridge it is about 200 milliwatts per square meter, and through a hot volcanic province it can be several hundred.
 
-And the oceanic crust covers about $3.61 \times 10^{14}$ square meters.
+And the oceanic crust covers about $3.61 \times 10^{14}$ square meters. And if the mean oceanic heat flow were about 100 milliwatts per square meter, that would be $3.61 \times 10^{14} \times 0.1 = 3.6 \times 10^{13}$ watts, which is most of the total.
 
 And so the conclusion is forced. And most of the Earth's heat leaves through the ocean floor, and it leaves through the places where the mantle is coming to the surface, and the plates are the cooling system of the whole planet.
 

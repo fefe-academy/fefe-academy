@@ -39,7 +39,7 @@ And the **World Heritage Convention** covers sites of outstanding universal valu
 
 And at the national level, most countries have some form of geological heritage legislation, and in Europe the state of geoconservation legislation in 37 countries was described by specialists and published in *Geoheritage in Europe and its conservation* in 2012 by ProGEO, which has since become the International Association for the Conservation of the Geological Heritage.
 
-And at the regional and local level the instruments are more varied.
+And at the regional and local level the instruments are more varied. And over 3,000 sites across Britain were identified and many are now designated as sites of special scientific interest, and many thousands more geosites are given protection at a lower level than that.
 
 And **geoparks** are the tool that has grown fastest, because they couple the protection of the geology with the development of the local economy, through tourism, education and local enterprise.
 
@@ -67,7 +67,7 @@ And here is the calculation that makes the case, and it is the standard argument
 
 And suppose a cliff exposure shows a complete sequence of rocks that is 40 meters high, and it is the only such exposure in the region.
 
-And the value of the exposure as a teaching and research site can be estimated from the number of people who would use it.
+And the value of the exposure as a teaching and research site can be estimated from the number of people who would use it. And suppose a university geology course of 200 students visits it once a year, for 30 years, and the visit is worth 60 dollars per student in teaching value.
 
 And the direct value is $200 \times 30 \times 60 = 360,000$ dollars over 30 years.
 

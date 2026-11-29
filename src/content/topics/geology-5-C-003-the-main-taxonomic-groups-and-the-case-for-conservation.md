@@ -19,7 +19,7 @@ And **taxonomy** is the science of naming, defining and classifying groups of or
 
 And that system is called the **Linnaean system**, after Carl Linnaeus, and it was transformed in the twentieth century from a fixed scheme into a system intended to reflect evolutionary relationships, both among living organisms and among extinct ones.
 
-And in modern practice the ranks are used with a clear logic. And the **domain** separates the three great groups: Bacteria, Archaea and Eukarya. And the **kingdom** groups them further. And the **phylum**, or division in botany, gathers body plans.
+And in modern practice the ranks are used with a clear logic. And the **domain** separates the three great groups: Bacteria, Archaea and Eukarya.
 
 And the **species** is the real unit of conservation, and the definition that matters is the **biological species concept**: a group of actually or potentially interbreeding natural populations that are reproductively isolated from other such groups.
 
@@ -29,7 +29,7 @@ And that definition has real limits, and the limits are where the conservation a
 
 And the number is the one that makes the case.
 
-And the estimates are large and uncertain, and they vary by group. And about 220,000 vascular plants have been estimated. And the insects are the great unknown: somewhere between 10 and 30 million, of which only about 0.9 million have been described.
+And the estimates are large and uncertain, and they vary by group. And about 220,000 vascular plants have been estimated.
 
 And for fungi the estimates run from 1.5 to 3 million, against about 75,000 described by 2001, and the bacteria are somewhere between 5 and 10 million.
 
@@ -55,9 +55,9 @@ And the **rock record** is the archive of the previous five mass extinctions, an
 
 And **the physical habitat** is what a conservation plan actually operates on.
 
-And **soils** are the pivot.
+And **soils** are the pivot. And the organisms that most of the decomposition and nutrient cycling depends on live in the soil, and a third of the world's agricultural land is already degraded, and the soil is the part of the biosphere that regenerates most slowly.
 
-And **freshwater** is the second pivot.
+And **freshwater** is the second pivot. And only 0.3 percent of the Earth's water is in rivers, lakes and reservoirs, and rivers are the habitat of a large fraction of the species, and a river is a geological system with a channel, a gradient and a sediment load.
 
 ## Worked calculation: the species-area relationship
 
