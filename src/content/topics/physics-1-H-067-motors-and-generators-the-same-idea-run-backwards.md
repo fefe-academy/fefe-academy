@@ -9,6 +9,151 @@ video: null
 duration: null
 cover: "Motors and generators: the same idea, run backwards."
 ---
-Motors and generators: the same idea, run backwards.
+Turn a coil in a magnetic field and you get electricity. Push current
+through a coil in a magnetic field and it turns. Those are not two
+machines. It is one machine, used in opposite directions.
 
-This lesson is being written. The line above is what it covers.
+This lesson is about both, and about what happens when you change your
+mind halfway through.
+
+## The motor
+
+And a motor is the more immediately useful of the two.
+
+**A current-carrying conductor in a magnetic field experiences a force.**
+That force is called the **motor effect**, and it is what makes every
+electric motor turn.
+
+The force is at right angles to both the current and the field. And
+**Fleming's left-hand rule** gives the direction: point the first finger
+along the field, the second along the current, and the thumb gives the
+direction of the force.
+
+So a single wire in a field gets pushed sideways. Put it in a coil, and
+the two sides of the coil get pushed in opposite directions — which
+produces a **turning force** rather than a sideways one.
+
+That is a motor. And in a real one, the **coil is the armature**, turning
+between the poles of a permanent magnet or an electromagnet.
+
+## The generator
+
+And the generator is the same thing run backwards.
+
+**A coil turning in a magnetic field has a changing magnetic flux through
+it, and by Faraday's law that induces a current.**
+
+Turn it faster and the induced current is bigger. That is a generator,
+and it is how essentially all the world's electricity is made.
+
+And here is the symmetry that ties it together:
+
+**Every motor has a generator inside it, and every generator has a motor
+inside it.**
+
+Turn the shaft of a motor by hand and it becomes a generator — that is
+exactly how regenerative braking works in a car and in a lift. The
+motor, driven backwards, generates a current that opposes the motion and
+slows the vehicle down, putting the energy back into the battery.
+
+And the reason the two are interchangeable is deeper than convenience.
+**The motor effect and electromagnetic induction are two sides of the
+same law.**
+
+- A current in a field produces a force.
+- A force moving a conductor produces a current.
+
+Neither is more fundamental. They are the same relationship between
+charge, motion and field, read in opposite directions.
+
+## AC and DC
+
+And here is the practical difference that decides which you use where.
+
+**A generator produces alternating current.** The coil passes the
+magnet, the flux reverses, and the current reverses with it. This is
+true of every generator, whether it is a bicycle dynamo or a
+three-gigawatt turbine.
+
+**A motor runs on DC just as happily.** Current in a coil in a field
+produces a turning force that is the same way round every time.
+
+So a generator makes AC and a motor wants DC — and the bridge between
+them is either:
+
+**A commutator**, in an old DC generator. It physically reverses the
+connection every half turn, so the output is DC. You can see these in
+old bicycle dynamos and in the simple generators used in school
+laboratories.
+
+**Rectifiers**, in everything modern. They turn AC into DC with
+electronics, which is why you can now use a generator's output directly
+in electronics.
+
+And **inverters** do the reverse, turning DC into AC. Every modern
+electric car and every solar inverter has one.
+
+## The efficiency question
+
+And there is one number worth knowing, because it explains why the
+answer to "which is better" is not simple.
+
+**Electric motors are typically 90% efficient.** A good modern motor
+converts nine tenths of the electrical energy into mechanical energy, and
+the remaining tenth becomes heat in the windings and bearings.
+
+**Generators are also typically 90% efficient**, with the losses in the
+windings, the bearings and the iron core.
+
+So neither has the advantage on efficiency. What decides it is the
+application.
+
+**A generator is better where the motion already exists.** A bicycle
+dynamo, a wind turbine, a hydroelectric turbine — all of them have
+something turning already, so making electricity from it costs almost
+nothing.
+
+**A motor is better where you need the motion.** And because an electric
+motor is so efficient, that is a large part of why electrifying transport
+helps: an electric car is far more efficient than a combustion one,
+because the combustion engine throws away most of its energy as heat.
+
+## The applications
+
+**Electric motors:** in everything from a toothbrush head to a train.
+In a car, for the traction motors, the windows, the wipers, the seats,
+the fans.
+
+**Generators:** in every power station, in bicycle dynamos, in
+wind turbines, in the alternator of every car, and in a hand crank.
+
+**Both together:** regenerative braking, in cars, in lifts, in
+cranes, and in roller coasters.
+
+## Your turn
+
+**A: a bicycle dynamo.** A wheel turns a small generator, and the
+current lights the lamp. Turn faster and it is brighter — more flux
+change per second, more induced current.
+
+**B: a car slowing down when you lift off the accelerator.** The
+traction motor becomes a generator. The induced current opposes the
+motion, and the energy goes back into the battery rather than being
+wasted as heat by the brakes.
+
+**C: an electric toothbrush.** A small motor drives the head. The
+battery is 3.7 volts, and the motor is geared down from thousands of
+revolutions per minute.
+
+**D: why does a wind turbine produce AC and a solar panel produce DC?**
+A wind turbine turns a generator, and a generator makes AC. A solar cell
+converts light directly into a steady current, which is DC. So a solar
+system needs an inverter to feed a grid that expects AC.
+
+## What to take away
+
+A current in a field produces a force, and a changing field produces a
+current — the same law, read both ways. So a motor and a generator are
+one machine used in opposite directions, and each contains the other.
+Generators make AC, motors take DC, and the bridge between them is a
+commutator, a rectifier or an inverter.

@@ -592,6 +592,54 @@
    "meaning": "the power dissipated in a resistor, from the voltage across it",
    "units": "W, V, Ω",
    "when": "when you know the voltage and the resistance"
+  },
+  {
+   "topic": "physics-1-H-064-magnetic-fields-and-how-to-draw-them",
+   "symbol": "B = F/(IL)",
+   "latex": "B = \\frac{F}{I L}",
+   "meaning": "the magnetic field strength from the force on a current-carrying wire of length L",
+   "units": "T, N, A, m",
+   "when": "for the force on a wire in a field, and for comparing fields"
+  },
+  {
+   "topic": "physics-1-H-064-magnetic-fields-and-how-to-draw-them",
+   "symbol": "F = BIL",
+   "latex": "F = B I L",
+   "meaning": "the force on a current-carrying conductor in a magnetic field",
+   "units": "N, T, A, m",
+   "when": "the motor effect — the force that turns an electric motor"
+  },
+  {
+   "topic": "physics-1-H-065-how-electricity-creates-magnetism",
+   "symbol": "F = BIL",
+   "latex": "F = B I L",
+   "meaning": "the force on a current-carrying conductor in a magnetic field",
+   "units": "N, T, A, m",
+   "when": "the motor effect, and for the force between two parallel wires"
+  },
+  {
+   "topic": "physics-1-H-065-how-electricity-creates-magnetism",
+   "symbol": "ε = −dΦ/dt",
+   "latex": "\\varepsilon = -\\frac{d\\Phi}{dt}",
+   "meaning": "the induced electromotive force, from the rate of change of magnetic flux",
+   "units": "V, Wb, s",
+   "when": "for induction — a generator, a transformer, or a coil with a magnet moving in it"
+  },
+  {
+   "topic": "physics-1-H-065-how-electricity-creates-magnetism",
+   "symbol": "Φ = BA cos θ",
+   "latex": "\\Phi = B A \\cos\\theta",
+   "meaning": "the magnetic flux through an area A at an angle to the field",
+   "units": "Wb, T, m²",
+   "when": "when you need the flux through a coil to work out the induced current"
+  },
+  {
+   "topic": "physics-1-H-067-motors-and-generators-the-same-idea-run-backwards",
+   "symbol": "P = VI",
+   "latex": "P = V I",
+   "meaning": "the power of an electrical supply, or of a component",
+   "units": "W, V, A",
+   "when": "for the electrical input to a motor, and for transmission losses"
   }
  ]
 }

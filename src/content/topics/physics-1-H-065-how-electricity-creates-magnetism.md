@@ -4,11 +4,144 @@ level: 1
 subject: physics
 unit: "H"
 order: 65
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "How an electric current creates a magnetic field, and why that turned out to matter enormously."
+cover: "Oersted and Faraday, the two experiments that joined electricity and magnetism for good."
 ---
-How an electric current creates a magnetic field, and why that turned out to matter enormously.
+In 1820, Hans Christian Ørsted was doing something utterly routine:
+lecturing to a class. He noticed that a compass needle on the bench
+twitched every time he switched a current on.
 
-This lesson is being written. The line above is what it covers.
+He stopped the lecture and investigated. And he had found that **an
+electric current produces a magnetic field**.
+
+This lesson is about the two experiments that joined electricity and
+magnetism for good.
+
+## The first: Ørsted, 1819–1820
+
+**The discovery.** The current was flowing in a wire, and the compass
+needle moved. Not because the wire was magnetised — but because the
+current made a field.
+
+And the recognition of electromagnetism, the unity of electric and
+magnetic phenomena, is due to **Ørsted and André-Marie Ampère in
+1819–1820**.
+
+Ampère went further and did the mathematics. He worked out the force
+between two current-carrying wires, and he gave us the symbol $I$ for
+current — the French *intensité du courant* — in formulating his force
+law of 1820. The notation travelled from France to Britain, where it
+became standard.
+
+## The rules
+
+**The right-hand grip rule.** Point your right thumb along the current.
+Your curled fingers show the direction of the magnetic field.
+
+And a second rule, which is Ampère's:
+
+**Two wires carrying current in the same direction attract each other.
+Wires carrying current in opposite directions repel.**
+
+That is worth checking against the field lines. Two wires with current the
+same way: their field lines circle each wire in the same sense, and
+between the wires they run the same way, so the field is strong there and
+the wires pull together. Opposite currents: the field lines between them
+run in opposite senses and cancel.
+
+This is the principle behind **the electric motor** — the forces between
+the current in the coils and the current in the field windings are what
+produce the turning.
+
+## The second: Faraday, 1831
+
+And then Michael Faraday did the reverse experiment.
+
+**Faraday's discovery was electromagnetic induction**: a changing magnetic
+field produces an induced current in a circuit.
+
+And this is the more powerful of the two ideas, because **Faraday's law
+lets you generate electricity from motion**, and that is every generator
+ever built.
+
+Faraday also did something else remarkable. While he was investigating
+the effect, he found that the induced current was proportional to the
+**rate of change** of magnetic flux through the circuit.
+
+- Move a magnet into a coil slowly, and a small current flows.
+- Move it in quickly, and a large current flows.
+- Hold it still, and **no current flows at all.**
+
+**It is the change that matters, not the field.** That is a genuinely
+counter-intuitive idea, and it is the whole of induction.
+
+## The two together
+
+So now you have the two halves.
+
+**A current makes a magnetic field** (Ørsted, Ampère).
+
+**A changing magnetic field makes a current** (Faraday).
+
+And that is not a coincidence — it is one idea seen from two sides. The
+magnetic field is produced by moving charge, and a changing magnetic
+field is itself produced by moving charge. The two are aspects of the
+same thing.
+
+**Electromagnetism is an interaction that occurs between particles with
+electric charge via electromagnetic fields.** It is one of the four
+fundamental forces, and it is the **second strongest** of them, with
+unlimited range.
+
+And it is the **dominant force in the interactions of atoms and
+molecules.** The electrostatic attraction between atomic nuclei and their
+electrons holds atoms together. Electric forces allow different atoms to
+combine into molecules.
+
+**Which means that without electromagnetism there would be no chemistry,
+no materials, and no you.**
+
+## The generator
+
+And now the practical payoff, which is a machine you already know.
+
+A coil turns in a magnetic field. The magnetic flux through the coil
+changes as it turns, and by Faraday's law that changing flux induces a
+current.
+
+**Turn it faster and the current is bigger.** Turn it more slowly and
+the current is smaller.
+
+That is a generator, and it is the mirror image of a motor. In a motor,
+current in a magnetic field produces a turning force. In a generator, a
+turning force produces current.
+
+And that is the second great symmetry in electricity: **every motor has a
+generator inside it, and every generator has a motor inside it.**
+
+## Your turn
+
+**A: a compass on a bench near a wire with a current.** The needle turns
+to align with the circular field around the wire. That was Ørsted's
+observation, and it is the discovery that electricity and magnetism are
+related.
+
+**B: a magnet held still inside a coil.** No current is induced. It is
+the change that matters.
+
+**C: the same magnet moved quickly into the coil.** A larger induced
+current, and the coil's galvanometer flickers.
+
+**D: two parallel wires carrying current the same way.** They attract.
+Their field lines between the wires run the same way, and the field
+between them is stronger than outside.
+
+## What to take away
+
+A current makes a magnetic field, and the right-hand grip rule gives its
+direction. A changing magnetic field makes an induced current, and it is
+the change that counts, not the field. Together they make the generator
+and the motor, and they make the strongest of the four fundamental
+forces.

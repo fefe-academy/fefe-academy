@@ -660,10 +660,15 @@ on gravity and on Kepler's laws, the energy unit from the articles on
 energy, work, power and conservation, and the heat unit from the articles
 on heat, temperature, heat transfer and thermal expansion.
 
-**Fifty-one of the seventy-two topics carry real teaching.** The
-remaining twenty-one are the units that no episode and no source has
-reached yet — electricity, magnetism, and the materials unit — and they
-stay as honest placeholders.
+**All seventy-two topics carry real teaching.** The last three units —
+electricity, magnetism, and materials — were written from the same
+published sources: the articles on electricity, on current and Ohm's
+law, on series and parallel circuits, on magnetism, on electromagnetism,
+and on physical and chemical change.
+
+The course now has eighty formulas, twenty-two exercise sheets, two
+animations, and the whole of Level 1 physics from "what is physics" to
+"experiments: seeing physics happen".
 
 ### Phase 4 — the rest of the course map
 **Output:** Level 1 chemistry and Levels 2–5 physics and chemistry as
