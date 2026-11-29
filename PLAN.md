@@ -502,22 +502,30 @@ no lesson covers energy in an electromagnetic or chemical form until
 045, and Unit I is only four lessons and sits far from where its
 content belongs. Both are roadmap edits, not site work.
 
-### 8.2 Level 1 · Chemistry — to be drafted
+### 8.2 Level 1 · Chemistry — **written, 28 lessons**
 
-The draft unit structure (12–14 lessons), to be checked against the
-official block in Phase 4:
+The unit structure below is the one the site now uses. The lesson counts
+grew as the teaching was written, and the unit titles were changed to
+say what each unit actually holds rather than what it was planned to
+hold.
 
 | unit | title | lessons |
 |---|---|---|
-| A | What Matter Is Made Of: The Atom and the Elements | 3–4 |
-| B | The Periodic Table: Reading the Patterns | 2–3 |
-| C | How Atoms Bond: Ionic, Covalent and Metallic | 3–4 |
-| D | Chemical Formulas and How to Read Them | 2–3 |
-| E | Chemical Reactions and the Law of Conservation of Mass | 3–4 |
-| F | Reaction Rates: What Makes a Reaction Faster | 2 |
-| G | Acids, Bases and Salts | 3–4 |
-| H | Changes of State and the Chemistry of Daily Life | 2–3 |
+| A | What Matter Is Made Of: The Atom and the Elements | 3 |
+| B | The Periodic Table: Reading the Patterns | 2 |
+| C | How Atoms Bond: Ionic, Covalent and Metallic | 5 |
+| D | Chemical Formulas, Equations and the Mole | 4 |
+| E | Chemical Reactions and Their Energy | 3 |
+| F | Reaction Rates and Chemical Equilibrium | 2 |
+| G | Acids, Bases and Salts | 4 |
+| H | Bond Strength, States of Matter and Daily Life | 3 |
 | I | Laboratory Techniques and Safety | 2 |
+
+**Every lesson in all nine units carries real teaching prose**, written
+from published sources: Wikipedia's articles on the periodic table,
+chemical bonding, reaction kinetics, acids and bases, salts and
+laboratory safety, plus Pauling's 1932 electronegativity scale and
+Berthollet's 1803 salt-lake observation.
 
 ### 8.3 Level 2 (3º ESO) — to be drafted
 
@@ -670,14 +678,15 @@ The course now has eighty-six formulas, twenty-two exercise sheets, two
 animations, and the whole of Level 1 physics from "what is physics" to
 "experiments: seeing physics happen".
 
-**Level 1 chemistry has started too**, with four units complete: the
-atom and the elements, the periodic table, the three kinds of bonding,
-and chemical equations with the mole calculations. The law of conservation
-of mass, the mole, and the chemistry of everyday life are in there as
-well.
+**Level 1 chemistry is complete too**, with all nine units written:
+the atom and the elements, the periodic table, the three kinds of
+bonding and molecular shapes, formulas, equations and the mole, chemical
+reactions and their energy, rates and equilibrium, acids, bases and
+salts, bond strength and the states of matter, and laboratory technique
+and safety.
 
-**Ninety of the site's lessons now carry real teaching**, and the
-course has ninety-three formulas.
+**A hundred of the site's lessons now carry real teaching**, and the
+course has a hundred and five formulas.
 
 ### Phase 4 — the rest of the course map
 **Output:** Level 1 chemistry and Levels 2–5 physics and chemistry as
