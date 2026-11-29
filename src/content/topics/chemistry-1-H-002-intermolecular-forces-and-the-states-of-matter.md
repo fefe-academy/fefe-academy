@@ -147,6 +147,8 @@ pressure the solid turns straight to gas, because the point where the
 intermolecular forces are overcome is below the pressure needed for the
 liquid to exist. The triple point of carbon dioxide is at 5.1 atmospheres.
 
+**A: why does a long molecule have a higher boiling point than a short one of the same kind?** The longer molecule has more surface to make contact with its neighbors, so there is more of the weak force to overcome before the molecules can pull apart. That costs more energy, so the boiling point is higher.
+
 ## What to take away
 
 The state of a substance is decided by the forces between its particles,

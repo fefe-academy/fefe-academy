@@ -108,6 +108,8 @@ approximation that works because chemical energies are small.**
 
 **A: why did the mass of burning wood decrease before Lavoisier sealed the apparatus?** Because the products — carbon dioxide and water vapor — escaped into the air. The mass was conserved; the system was not closed.
 
+**A: if a reaction seems to lose mass, what has usually gone wrong?** Something was open. A gas escaped and left the system, or a liquid was spilled on the bench. Weigh everything inside a closed container and the law holds exactly.
+
 ## What to take away
 
 A reaction rearranges atoms; it does not create or destroy them. So the

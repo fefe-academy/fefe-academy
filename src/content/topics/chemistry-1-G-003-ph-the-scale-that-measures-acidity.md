@@ -164,6 +164,8 @@ itself with a layer of mucus and bicarbonate.
 **A: why is neutral at 50 °C not pH 7?** Because the value of $K_w$ changes
 with temperature, so the neutral point moves. At 50 °C it is about 6.7.
 
+**A: what happens to the pH when the number of hydrogen ions goes up by ten?** The pH goes down by exactly one. And that is the whole point of the logarithmic scale: a change of one unit on the pH scale is a tenfold change in how acidic the solution is.
+
 ## What to take away
 
 pH is a logarithmic scale of hydrogen ion concentration, and it runs

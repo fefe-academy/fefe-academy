@@ -145,6 +145,8 @@ enormously.
 
 **A: why is it safer to jump clear of a fallen live wire than to run?** Because running keeps you in contact, and the alternating current makes your muscles clamp onto the conductor. Jumping clears the contact in a fraction of a second.
 
+**A: why is water so much more dangerous around electricity than you might expect?** Pure water barely conducts at all. But ordinary water dissolves salts and metals into ions, and it is the ions that carry the current, so a wet hand or a wet floor becomes a good conductor.
+
 ## What to take away
 
 It is the current that does the harm, not the voltage — and the current

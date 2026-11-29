@@ -144,6 +144,8 @@ one, done by a living thing.
 sodium hypochlorite produces chlorine gas, which is poisonous. The
 reaction is the reverse of one you already know.
 
+**A: why does bicarbonate of soda help a burn?** The heat and the water you put on the burn set the reaction going, and the carbon dioxide that comes off cools the skin and keeps the air away from it. The reaction is doing the work, not the powder.
+
 ## What to take away
 
 Everyday chemistry is the same chemistry: ions and polar molecules, acids

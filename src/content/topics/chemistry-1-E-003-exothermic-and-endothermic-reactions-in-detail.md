@@ -170,6 +170,8 @@ temperature rise.
 what is attached to the atoms, so there is no single value for a C–H
 bond — only an average over many different molecules.
 
+**A: how does the sign of the enthalpy change tell you what kind of reaction you have?** A negative enthalpy change means energy goes out of the reaction, so it is exothermic. A positive one means energy goes in, so it is endothermic. The sign is the whole story.
+
 ## What to take away
 
 The calorimeter measures the temperature rise of a known mass of water,

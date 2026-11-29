@@ -162,6 +162,8 @@ product?** Because the product is set by whichever runs out first, and
 using both amounts gives more product than the reaction can actually
 make.
 
+**A: what is a limiting reactant?** It is the reactant that is used up first, and so it alone decides how much product can form. Whatever is left over at the end is the other reactant, in excess.
+
 ## What to take away
 
 Get to moles first, use the ratio from the balanced equation, then convert

@@ -160,6 +160,8 @@ insulator?** It sits on the staircase. Its four outer electrons are
 shared in a lattice, and it conducts when you warm it enough to free
 some of them — which is exactly how every chip works.
 
+**A: why do the elements in a group behave so much alike?** They all have the same number of electrons in their outer shell, and it is those outer electrons that do the reacting. Lithium and sodium both have one, so they both give it away.
+
 ## What to take away
 
 A group is a family because the members have the same number of outer

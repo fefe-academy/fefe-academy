@@ -127,6 +127,8 @@ a macroscopic object needs speeds near light.
 exhaust, and the exhaust pushes back. Newton's third law needs no
 surrounding medium.
 
+**A: what happens to the second law for an object drifting in deep space with nothing pushing it?** It keeps going in a straight line at constant speed. That is what inertia means, and the second law only describes what happens when a force does act.
+
 ## What to take away
 
 Newton's three laws connect force to motion and they work for almost

@@ -155,6 +155,8 @@ have not reached it yet.
 endpoint is, so that the careful titrations can be done around it and
 without overshooting.
 
+**A: what is the difference between neutralisation and a neutral solution?** Neutralisation is a reaction in which an acid and a base cancel each other out. A neutral solution is one whose pH happens to be exactly seven, and arriving there by mixing is a different thing altogether.
+
 ## What to take away
 
 A base is a proton acceptor in the Brønsted–Lowry sense, and a

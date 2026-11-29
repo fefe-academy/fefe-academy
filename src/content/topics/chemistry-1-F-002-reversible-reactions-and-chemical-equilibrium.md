@@ -171,6 +171,8 @@ backwards?** Because the equilibrium shifts to counteract the change, and
 the exothermic direction is the one that releases heat, so adding heat
 pushes it the other way.
 
+**A: at equilibrium, have the two reactions stopped?** No. They are still going, in both directions, at exactly equal rates. The amounts stop changing because the two rates cancel, but neither reaction has stopped.
+
 ## What to take away
 
 A reversible reaction runs both ways at once, and equilibrium means the

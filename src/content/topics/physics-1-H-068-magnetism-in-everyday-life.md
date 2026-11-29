@@ -141,6 +141,8 @@ the glass is not a conductor.
 card's coil, which powers the chip, and the chip's own field is what the
 reader detects.
 
+**A: why does a fridge magnet stick to the fridge and not to a wooden cupboard?** The fridge door is steel, and the magnet's field holds on to the iron in it. Wood has almost no iron in it for the field to hold on to, so there is nothing to stick to.
+
 ## What to take away
 
 The Earth's field comes from a current in the liquid iron core, and it

@@ -197,6 +197,8 @@ also varies correspondingly. This is called dispersion and allows
 certain prisms and raindrops in rainbows to divide white light into its
 constituent spectral colors.**
 
+**A: why does a stick look bent when it is half in the water?** The light coming from the submerged part of the stick is refracted at the surface on its way to your eye, so it reaches you from a direction that does not match the straight line. Your brain places the stick along that line, and it looks bent.
+
 ## What to take away
 
 At a boundary, some of the wave reflects and some refracts. Reflection

@@ -194,6 +194,8 @@ corrosion and rusting are.
 formula balance — the atoms balance. It is just the wrong product, and
 no amount of balancing will fix that.
 
+**A: what do the state symbols (s), (l), (g) and (aq) tell you?** Which state the substance is in during that reaction. And (aq) tells you it is dissolved in water, which is the one that changes what the reaction can be.
+
 ## What to take away
 
 An equation is a recipe, and it must balance because mass is conserved.

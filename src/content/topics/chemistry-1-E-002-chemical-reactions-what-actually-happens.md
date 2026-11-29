@@ -184,6 +184,8 @@ Photosynthesis is endothermic — it takes energy in from the Sun.
 the activation energy for both directions equally. It makes the reaction
 faster in both directions; it does not change where it settles.
 
+**A: why does breaking bonds take energy rather than give it out?** Because the attraction between two atoms has to be overcome, and that takes energy. Making bonds gives energy back, and the difference between the two is what a reaction releases or takes in.
+
 ## What to take away
 
 A reaction breaks bonds and makes others, and the energy balance between

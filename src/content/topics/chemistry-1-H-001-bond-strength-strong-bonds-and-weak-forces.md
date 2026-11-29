@@ -167,6 +167,8 @@ can — into a triangle — and the molecule has the shape of two of the
 corners. That is why water is polar and bent rather than straight. The
 method for working it out is in the last lesson of the bonding unit.
 
+**A: why does a double bond take more energy to break than a single one?** It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. So pulling all of them apart takes proportionally more energy.
+
 ## What to take away
 
 Strong bonds build molecules; weak bonds decide what the everyday world

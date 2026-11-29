@@ -144,6 +144,8 @@ large charges, so a very strong lattice.
 been pulled out of the lattice by the water molecules and are free to
 move.
 
+**A: why is sodium chloride written as a formula unit rather than as a molecule?** A salt is a continuous lattice with no separate molecules in it at all. The smallest piece you can name is one sodium ion sitting next to one chloride ion, and that is what the formula NaCl says.
+
 ## What to take away
 
 Ionic bonding is a transfer of electrons, and the result is a lattice of

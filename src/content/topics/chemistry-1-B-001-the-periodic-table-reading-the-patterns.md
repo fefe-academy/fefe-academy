@@ -160,6 +160,8 @@ a large atomic radius, so the outer electron is far from the nucleus and
 weakly held, and a low electronegativity, so it gives the electron away
 readily.
 
+**A: why does the atomic radius shrink as you go across a period from left to right?** The protons keep increasing across the period, so the nuclear charge grows, and the extra electrons all go into the same shell. The stronger pull on the same shell pulls the atoms in tighter, and each one gets smaller.
+
 ## What to take away
 
 The table is a map, not a list. The trends in atomic radius, ionization

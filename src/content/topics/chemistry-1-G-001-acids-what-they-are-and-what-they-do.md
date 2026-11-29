@@ -171,6 +171,8 @@ needed, and the cells are protected by a layer of mucus and bicarbonate.
 weak — it only partly ionizes, so it is a gentler acid, and it is not
 corrosive in the same way.
 
+**A: what is the difference between a strong acid and a weak one?** Not how concentrated it is, but how completely it ionizes in water. A strong acid splits essentially every molecule into ions, and a weak one splits only a small fraction, so a weak acid needs more of it to do the same work.
+
 ## What to take away
 
 An acid is a proton donor in the Brønsted–Lowry sense, which is the most

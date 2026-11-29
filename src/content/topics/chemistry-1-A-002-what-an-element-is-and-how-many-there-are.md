@@ -123,6 +123,8 @@ predicted their existence.
 those elements have high atomic numbers and few outer electrons, so they
 gain electrons rather than losing them.
 
+**A: what would happen to the table if you arranged the elements by atomic mass instead of atomic number?** The table would fall apart. Argon weighs 40 and potassium weighs 39, so by mass the noble gas would come first and the two would sit in the wrong order. Atomic number is the ordering that works.
+
 ## What to take away
 
 An element is defined by its proton count, and there are 118 of them.

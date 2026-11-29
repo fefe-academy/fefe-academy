@@ -171,6 +171,8 @@ molecules and the catalyst.
 active site has a specific shape that fits the substrate, and the
 alternative route it provides only works for that fit.
 
+**A: how does a catalyst speed up a reaction without being used up itself?** It offers a different route with a lower activation energy. And it is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.
+
 ## What to take away
 
 Rates are measured from concentration changes over time. Temperature,
