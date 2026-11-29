@@ -651,8 +651,18 @@ and the exercise sheets for Episodes 001 and 002 are all in place.
 narration for all twenty-four of the first episodes, and each one maps
 onto a course topic by title. Those lessons are now written out for the
 page — the spoken rhythm dropped, the worked examples and the reasoning
-kept. **Twenty-four of the seventy-two topics carry real teaching.** The
-remaining forty-eight are the ones no episode has ever reached, and they
+kept.
+
+Past episode 024 there is no narration to adapt, so those lessons are
+written from published sources instead: the three laws of motion from
+Wikipedia's article on Newton's laws, the gravity unit from the articles
+on gravity and on Kepler's laws, the energy unit from the articles on
+energy, work, power and conservation, and the heat unit from the articles
+on heat, temperature, heat transfer and thermal expansion.
+
+**Fifty-one of the seventy-two topics carry real teaching.** The
+remaining twenty-one are the units that no episode and no source has
+reached yet — electricity, magnetism, and the materials unit — and they
 stay as honest placeholders.
 
 ### Phase 4 — the rest of the course map
