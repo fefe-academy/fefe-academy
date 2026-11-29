@@ -670,10 +670,14 @@ The course now has eighty-six formulas, twenty-two exercise sheets, two
 animations, and the whole of Level 1 physics from "what is physics" to
 "experiments: seeing physics happen".
 
-**Level 1 chemistry has started too**, with its first unit complete:
-eight lessons on the atom, the elements and the periodic table, isotopes
-ions and isomers, the three kinds of bonding, chemical formulas, the law
-of conservation of mass, the mole, and the chemistry of everyday life.
+**Level 1 chemistry has started too**, with four units complete: the
+atom and the elements, the periodic table, the three kinds of bonding,
+and chemical equations with the mole calculations. The law of conservation
+of mass, the mole, and the chemistry of everyday life are in there as
+well.
+
+**Ninety of the site's lessons now carry real teaching**, and the
+course has ninety-three formulas.
 
 ### Phase 4 — the rest of the course map
 **Output:** Level 1 chemistry and Levels 2–5 physics and chemistry as
