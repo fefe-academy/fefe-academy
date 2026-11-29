@@ -1,5 +1,5 @@
 {
-  "$comment": "The five levels of the course. Public names only: the school year each one comes from is internal and lives in the production repository, not here.",
+  "$comment": "The five levels of the course: Foundation, Core, Advanced, Specialised and Pathways. These are the names the course uses everywhere it appears.",
   "levels": [
     {
       "id": 1,

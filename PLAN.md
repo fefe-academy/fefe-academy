@@ -555,8 +555,8 @@ gases, is written: the kinetic model, the mole's place in the gas law,
 and the three gas laws with the history of how they were found.
 
 **The level names are public and English: Foundation, Core, Advanced,
-Specialised, Pathways.** The school year each level comes from is
-internal and lives here, not on the site.
+Specialised, Pathways.** They are the names the course uses everywhere,
+on the pages and in the data.
 
 ### 8.4 Level 3 — to be drafted
 

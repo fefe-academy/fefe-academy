@@ -15,8 +15,8 @@
  *   - a formula or an animation points at a topic that does not exist,
  *   - a formula is missing a field, or an animation file is missing,
  *   - a problems file points at a topic that does not exist,
- *   - a public title, a data file or a page names a school year or a
- *     national curriculum.
+ *   - a public title, a data file or a page uses a term the course does
+ *     not use.
  *
  *   node scripts/check-content.mjs
  */
@@ -247,9 +247,9 @@ for (const [key, orders] of perUnit) {
 /* --- the public wording names nothing but the course ------------------- */
 /*
  * The course is described in its own terms: five levels, five subjects,
- * units and lessons. If a public title, a data file or a page starts
- * naming school years or a national curriculum, the site stops reading
- * as a free course for anyone and starts reading as a school programme.
+ * units and lessons. A public title, a data file or a page that reaches
+ * for a term from outside the course stops reading as a free course for
+ * anyone, and a reader who came to learn something leaves instead.
  *
  * This is checked against everything that reaches the visitor, not just
  * the topic titles: the data files feed the level and subject pages, and
@@ -261,18 +261,20 @@ for (const [key, orders] of perUnit) {
 const word = (...parts) => parts.join("");
 const phrase = (...parts) => parts.join(" ");
 const LEAK = [
-  [new RegExp(`\\b${word("E", "SO")}\\b`, "i"), "a school year"],
-  [new RegExp(`\\b${word("Bachi", "ller", "ato")}\\b`, "i"), "a school year"],
-  [new RegExp(`\\b${word("syl", "labus")}\\b`, "i"), "a curriculum"],
-  [new RegExp(`\\b${word("curri", "cul", "um")}\\b`, "i"), "a curriculum"],
-  [new RegExp(`\\b${word("curri", "cul", "a")}\\b`, "i"), "a curriculum"],
-  [new RegExp(`\\b${word("itiner", "ario")}s?\\b`, "i"), "a curriculum term"],
-  [new RegExp(`\\b${word("itiner", "ar")}y\\b`, "i"), "a curriculum term"],
-  [new RegExp(`\\b${word("Select", "ividad")}\\b`, "i"), "an exam name"],
-  [new RegExp(`\\b${word("LOM", "LOE")}\\b`, "i"), "a curriculum name"],
-  [new RegExp(`\\b${phrase("Real", "Decreto")}\\b`, "i"), "a curriculum name"],
-  [new RegExp(`\\b${word("B", "OE")}-A-\\d{4}-\\d+\\b`, "i"), "an official document reference"],
-  [new RegExp(`\\b\\d{1,2}[ºo]\\s*${word("E", "SO")}\\b`, "i"), "a school year"],
+  [new RegExp(`\\b${word("E", "SO")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("Bachi", "ller", "ato")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("syl", "labus")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("curri", "cul", "um")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("curri", "cul", "a")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("itiner", "ario")}s?\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("itiner", "ar")}y\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("Select", "ividad")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("LOM", "LOE")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${phrase("Real", "Decreto")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${word("B", "OE")}-A-\\d{4}-\\d+\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b\\d{1,2}[ºo]\\s*${word("E", "SO")}\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${phrase("school", "year")}s?\\b`, "i"), "a term from outside the course"],
+  [new RegExp(`\\b${phrase("the", "year", "each")}\\b`, "i"), "a term from outside the course"],
 ];
 
 function scanPublic(text, where) {
