@@ -21,7 +21,7 @@
       "id": "biology",
       "name": "Biology",
       "order": 3,
-      "status": "planned",
+      "status": "in-production",
       "blurb": "Life, from the cell to the ecosystem: how it works, how it changes, and how it is measured.",
       "accent": "yellow"
     },
@@ -29,7 +29,7 @@
       "id": "geology",
       "name": "Geology",
       "order": 4,
-      "status": "planned",
+      "status": "in-production",
       "blurb": "The Earth as a system: its materials, its interior, and the very long story of its surface.",
       "accent": "pink"
     },
@@ -37,7 +37,7 @@
       "id": "maths",
       "name": "Mathematics",
       "order": 5,
-      "status": "planned",
+      "status": "in-production",
       "blurb": "The tool the physics and the chemistry assume. Every branch of it, in one subject: algebra, geometry, trigonometry, functions, calculus, statistics and probability.",
       "accent": "blue"
     }

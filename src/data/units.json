@@ -2,85 +2,220 @@
   "$comment": "The units of the course: five levels, and for each level the subjects and the units inside them. 'status' says which units carry written lessons and which are still to be written.",
   "units": [
     {
-      "id": "physics-1-A",
+      "id": "biology-1-A",
       "level": 1,
-      "subject": "physics",
+      "subject": "biology",
       "letter": "A",
-      "title": "Scientific Thinking and Measurement",
+      "title": "The Cell: The Building Block of Life",
       "order": 1,
-      "status": "verified"
+      "status": "draft"
     },
     {
-      "id": "physics-1-B",
+      "id": "biology-1-B",
       "level": 1,
-      "subject": "physics",
+      "subject": "biology",
       "letter": "B",
-      "title": "Motion",
+      "title": "Living Things and How We Classify Them",
       "order": 2,
-      "status": "verified"
+      "status": "draft"
     },
     {
-      "id": "physics-1-C",
+      "id": "biology-1-C",
       "level": 1,
-      "subject": "physics",
+      "subject": "biology",
       "letter": "C",
-      "title": "Forces and Interactions",
+      "title": "Ecosystems: How Life Holds Together",
       "order": 3,
-      "status": "verified"
+      "status": "draft"
     },
     {
-      "id": "physics-1-D",
+      "id": "biology-1-D",
       "level": 1,
-      "subject": "physics",
+      "subject": "biology",
       "letter": "D",
-      "title": "Gravity",
+      "title": "The Human Body: Systems and How They Work",
       "order": 4,
-      "status": "verified"
+      "status": "draft"
     },
     {
-      "id": "physics-1-E",
+      "id": "biology-1-E",
       "level": 1,
-      "subject": "physics",
+      "subject": "biology",
       "letter": "E",
-      "title": "Energy",
+      "title": "Health, Disease and Healthy Habits",
       "order": 5,
-      "status": "verified"
+      "status": "draft"
     },
     {
-      "id": "physics-1-F",
+      "id": "biology-1-F",
       "level": 1,
-      "subject": "physics",
+      "subject": "biology",
       "letter": "F",
-      "title": "Heat and Temperature",
+      "title": "The Scientific Project: Asking and Answering Questions",
       "order": 6,
-      "status": "verified"
+      "status": "draft"
     },
     {
-      "id": "physics-1-G",
-      "level": 1,
-      "subject": "physics",
-      "letter": "G",
-      "title": "Electricity",
-      "order": 7,
-      "status": "verified"
+      "id": "biology-2-A",
+      "level": 2,
+      "subject": "biology",
+      "letter": "A",
+      "title": "The Cell in Detail: Organelles and the Microscope",
+      "order": 1,
+      "status": "draft"
     },
     {
-      "id": "physics-1-H",
-      "level": 1,
-      "subject": "physics",
-      "letter": "H",
-      "title": "Magnetism and Electromagnetism",
-      "order": 8,
-      "status": "verified"
+      "id": "biology-2-B",
+      "level": 2,
+      "subject": "biology",
+      "letter": "B",
+      "title": "Ecosystems, Sustainability and the Climate",
+      "order": 2,
+      "status": "draft"
     },
     {
-      "id": "physics-1-I",
-      "level": 1,
-      "subject": "physics",
-      "letter": "I",
-      "title": "Physical Changes and Materials",
-      "order": 9,
-      "status": "verified"
+      "id": "biology-2-C",
+      "level": 2,
+      "subject": "biology",
+      "letter": "C",
+      "title": "The Human Body at Work",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "biology-2-D",
+      "level": 2,
+      "subject": "biology",
+      "letter": "D",
+      "title": "Disease and the Body's Defenses",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "biology-2-E",
+      "level": 2,
+      "subject": "biology",
+      "letter": "E",
+      "title": "The Scientific Project: Controls, Data and Conclusions",
+      "order": 5,
+      "status": "draft"
+    },
+    {
+      "id": "biology-3-A",
+      "level": 3,
+      "subject": "biology",
+      "letter": "A",
+      "title": "The Cell Cycle, Mitosis and Meiosis",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "biology-3-B",
+      "level": 3,
+      "subject": "biology",
+      "letter": "B",
+      "title": "Genetics and Evolution",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "biology-3-C",
+      "level": 3,
+      "subject": "biology",
+      "letter": "C",
+      "title": "The Earth in the Universe and the Origin of Life",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "biology-3-D",
+      "level": 3,
+      "subject": "biology",
+      "letter": "D",
+      "title": "The Scientific Project at Full Strength",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "biology-4-A",
+      "level": 4,
+      "subject": "biology",
+      "letter": "A",
+      "title": "The Biomolecules: The Molecules of Life",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "biology-4-B",
+      "level": 4,
+      "subject": "biology",
+      "letter": "B",
+      "title": "Molecular Genetics",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "biology-4-C",
+      "level": 4,
+      "subject": "biology",
+      "letter": "C",
+      "title": "Cell Biology: Membranes, Transport and Division",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "biology-4-D",
+      "level": 4,
+      "subject": "biology",
+      "letter": "D",
+      "title": "Metabolism: How Cells Release and Store Energy",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "biology-4-E",
+      "level": 4,
+      "subject": "biology",
+      "letter": "E",
+      "title": "Immunology and Biotechnology",
+      "order": 5,
+      "status": "draft"
+    },
+    {
+      "id": "biology-5-A",
+      "level": 5,
+      "subject": "biology",
+      "letter": "A",
+      "title": "Ecology and Sustainability",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "biology-5-B",
+      "level": 5,
+      "subject": "biology",
+      "letter": "B",
+      "title": "Animal Physiology and Histology",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "biology-5-C",
+      "level": 5,
+      "subject": "biology",
+      "letter": "C",
+      "title": "Plant Physiology and Histology",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "biology-5-D",
+      "level": 5,
+      "subject": "biology",
+      "letter": "D",
+      "title": "Microorganisms and Acellular Forms",
+      "order": 4,
+      "status": "draft"
     },
     {
       "id": "chemistry-1-A",
@@ -164,42 +299,6 @@
       "status": "verified"
     },
     {
-      "id": "physics-2-A",
-      "level": 2,
-      "subject": "physics",
-      "letter": "A",
-      "title": "Sound: Waves You Can Hear",
-      "order": 1,
-      "status": "verified"
-    },
-    {
-      "id": "physics-2-B",
-      "level": 2,
-      "subject": "physics",
-      "letter": "B",
-      "title": "Light and the Electromagnetic Spectrum",
-      "order": 2,
-      "status": "draft"
-    },
-    {
-      "id": "physics-2-C",
-      "level": 2,
-      "subject": "physics",
-      "letter": "C",
-      "title": "The Nucleus and Nuclear Energy",
-      "order": 3,
-      "status": "verified"
-    },
-    {
-      "id": "physics-2-D",
-      "level": 2,
-      "subject": "physics",
-      "letter": "D",
-      "title": "Forces, Motion and Energy: A Second Look",
-      "order": 4,
-      "status": "verified"
-    },
-    {
       "id": "chemistry-2-A",
       "level": 2,
       "subject": "chemistry",
@@ -263,42 +362,6 @@
       "status": "draft"
     },
     {
-      "id": "physics-3-A",
-      "level": 3,
-      "subject": "physics",
-      "letter": "A",
-      "title": "Waves and Sound in Depth",
-      "order": 1,
-      "status": "verified"
-    },
-    {
-      "id": "physics-3-B",
-      "level": 3,
-      "subject": "physics",
-      "letter": "B",
-      "title": "Optics: Lenses, Mirrors and Images",
-      "order": 2,
-      "status": "verified"
-    },
-    {
-      "id": "physics-3-C",
-      "level": 3,
-      "subject": "physics",
-      "letter": "C",
-      "title": "Relativity: Time, Mass and Energy",
-      "order": 3,
-      "status": "verified"
-    },
-    {
-      "id": "physics-3-D",
-      "level": 3,
-      "subject": "physics",
-      "letter": "D",
-      "title": "The Nucleus: Radioactivity, Fission and Fusion",
-      "order": 4,
-      "status": "verified"
-    },
-    {
       "id": "chemistry-3-A",
       "level": 3,
       "subject": "chemistry",
@@ -341,69 +404,6 @@
       "letter": "E",
       "title": "Organic Chemistry and Materials",
       "order": 5,
-      "status": "verified"
-    },
-    {
-      "id": "physics-4-A",
-      "level": 4,
-      "subject": "physics",
-      "letter": "A",
-      "title": "Mechanics: Kinematics and Dynamics",
-      "order": 1,
-      "status": "verified"
-    },
-    {
-      "id": "physics-4-B",
-      "level": 4,
-      "subject": "physics",
-      "letter": "B",
-      "title": "Universal Gravitation and the Motion of the Sky",
-      "order": 2,
-      "status": "verified"
-    },
-    {
-      "id": "physics-4-C",
-      "level": 4,
-      "subject": "physics",
-      "letter": "C",
-      "title": "Work, Energy, Momentum and Collisions",
-      "order": 3,
-      "status": "verified"
-    },
-    {
-      "id": "physics-4-D",
-      "level": 4,
-      "subject": "physics",
-      "letter": "D",
-      "title": "Fluids and the Kinetic Theory of Gases",
-      "order": 4,
-      "status": "verified"
-    },
-    {
-      "id": "physics-4-E",
-      "level": 4,
-      "subject": "physics",
-      "letter": "E",
-      "title": "Thermodynamics",
-      "order": 5,
-      "status": "verified"
-    },
-    {
-      "id": "physics-4-F",
-      "level": 4,
-      "subject": "physics",
-      "letter": "F",
-      "title": "Waves, Sound and Light",
-      "order": 6,
-      "status": "verified"
-    },
-    {
-      "id": "physics-4-G",
-      "level": 4,
-      "subject": "physics",
-      "letter": "G",
-      "title": "Atomic Physics, Relativity and the Nucleus",
-      "order": 7,
       "status": "verified"
     },
     {
@@ -459,86 +459,6 @@
       "title": "Organic Chemistry: Functional Groups and Isomerism",
       "order": 6,
       "status": "draft"
-    },
-    {
-      "id": "physics-5-A",
-      "level": 5,
-      "subject": "physics",
-      "letter": "A",
-      "title": "Mechanics and Gravitation",
-      "order": 1,
-      "status": "verified",
-      "path": "core"
-    },
-    {
-      "id": "physics-5-B",
-      "level": 5,
-      "subject": "physics",
-      "letter": "B",
-      "title": "Fluid Mechanics and Thermodynamics",
-      "order": 2,
-      "status": "verified",
-      "path": "core"
-    },
-    {
-      "id": "physics-5-C",
-      "level": 5,
-      "subject": "physics",
-      "letter": "C",
-      "title": "Waves, Sound and Light",
-      "order": 3,
-      "status": "verified",
-      "path": "core"
-    },
-    {
-      "id": "physics-5-D",
-      "level": 5,
-      "subject": "physics",
-      "letter": "D",
-      "title": "Relativity and Nuclear Physics",
-      "order": 4,
-      "status": "verified",
-      "path": "core"
-    },
-    {
-      "id": "physics-5-E",
-      "level": 5,
-      "subject": "physics",
-      "letter": "E",
-      "title": "General Physics II: The Spectrum, Quantum Physics and the Nucleus",
-      "order": 5,
-      "status": "verified",
-      "path": "sciences"
-    },
-    {
-      "id": "physics-5-F",
-      "level": 5,
-      "subject": "physics",
-      "letter": "F",
-      "title": "Applied Physics: Solids, Fluids, Heat and Electronics",
-      "order": 6,
-      "status": "verified",
-      "path": "technology"
-    },
-    {
-      "id": "physics-5-G",
-      "level": 5,
-      "subject": "physics",
-      "letter": "G",
-      "title": "The Physics of Energy and Its Uses",
-      "order": 7,
-      "status": "verified",
-      "path": "economics"
-    },
-    {
-      "id": "physics-5-H",
-      "level": 5,
-      "subject": "physics",
-      "letter": "H",
-      "title": "The Big Questions and the Environment",
-      "order": 8,
-      "status": "verified",
-      "path": "humanities"
     },
     {
       "id": "chemistry-5-A",
@@ -638,6 +558,680 @@
       "title": "The History of Chemistry and the Environmental Question",
       "order": 10,
       "status": "draft",
+      "path": "humanities"
+    },
+    {
+      "id": "geology-1-A",
+      "level": 1,
+      "subject": "geology",
+      "letter": "A",
+      "title": "Rocks and Minerals: What the Ground Is Made Of",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "geology-1-B",
+      "level": 1,
+      "subject": "geology",
+      "letter": "B",
+      "title": "The Earth's Layers and Its Place in the Solar System",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "geology-1-C",
+      "level": 1,
+      "subject": "geology",
+      "letter": "C",
+      "title": "The Scientific Project: How Geologists Find Out",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "geology-2-A",
+      "level": 2,
+      "subject": "geology",
+      "letter": "A",
+      "title": "The Rock Cycle: How Rocks Are Made and Changed",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "geology-2-B",
+      "level": 2,
+      "subject": "geology",
+      "letter": "B",
+      "title": "Landscapes and Relief: Reading the Earth's Surface",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "geology-3-A",
+      "level": 3,
+      "subject": "geology",
+      "letter": "A",
+      "title": "Relief and Landscape: How the Earth's Surface Is Shaped",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "geology-3-B",
+      "level": 3,
+      "subject": "geology",
+      "letter": "B",
+      "title": "Plate Tectonics and the Shaping of the Continents",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "geology-3-C",
+      "level": 3,
+      "subject": "geology",
+      "letter": "C",
+      "title": "Internal and External Processes: Natural Hazards",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "geology-3-D",
+      "level": 3,
+      "subject": "geology",
+      "letter": "D",
+      "title": "Reading the Earth's History: Rock Columns and Dating",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "geology-4-A",
+      "level": 4,
+      "subject": "geology",
+      "letter": "A",
+      "title": "Earth Systems: The Atmosphere, the Hydrosphere and the Geosphere",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "geology-4-B",
+      "level": 4,
+      "subject": "geology",
+      "letter": "B",
+      "title": "Geologic Time and the Record of the Earth",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "geology-4-C",
+      "level": 4,
+      "subject": "geology",
+      "letter": "C",
+      "title": "Rocks and Minerals in Detail: Their Uses and Their Exploitation",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "geology-4-D",
+      "level": 4,
+      "subject": "geology",
+      "letter": "D",
+      "title": "Soil: The Thin Skin That Makes Life Possible",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "geology-5-A",
+      "level": 5,
+      "subject": "geology",
+      "letter": "A",
+      "title": "Internal Processes, Relief and Plate Boundaries",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "geology-5-B",
+      "level": 5,
+      "subject": "geology",
+      "letter": "B",
+      "title": "External Processes and the Making of Landscape",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "geology-5-C",
+      "level": 5,
+      "subject": "geology",
+      "letter": "C",
+      "title": "Geological Time and the History of Life",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "geology-5-D",
+      "level": 5,
+      "subject": "geology",
+      "letter": "D",
+      "title": "The Geological Heritage and Using It Responsibly",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "maths-1-A",
+      "level": 1,
+      "subject": "maths",
+      "letter": "A",
+      "title": "Numbers and the Number Line",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "maths-1-B",
+      "level": 1,
+      "subject": "maths",
+      "letter": "B",
+      "title": "Measuring and Units",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "maths-1-C",
+      "level": 1,
+      "subject": "maths",
+      "letter": "C",
+      "title": "Shapes and Space",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "maths-1-D",
+      "level": 1,
+      "subject": "maths",
+      "letter": "D",
+      "title": "Patterns and Algebra",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "maths-1-E",
+      "level": 1,
+      "subject": "maths",
+      "letter": "E",
+      "title": "Data and Probability",
+      "order": 5,
+      "status": "draft"
+    },
+    {
+      "id": "maths-1-F",
+      "level": 1,
+      "subject": "maths",
+      "letter": "F",
+      "title": "Thinking Like a Mathematician",
+      "order": 6,
+      "status": "draft"
+    },
+    {
+      "id": "maths-2-A",
+      "level": 2,
+      "subject": "maths",
+      "letter": "A",
+      "title": "Real Numbers and Estimation",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "maths-2-B",
+      "level": 2,
+      "subject": "maths",
+      "letter": "B",
+      "title": "Functions and Change",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "maths-2-C",
+      "level": 2,
+      "subject": "maths",
+      "letter": "C",
+      "title": "Geometry in Two and Three Dimensions",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "maths-2-D",
+      "level": 2,
+      "subject": "maths",
+      "letter": "D",
+      "title": "Algebra and Equations",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "maths-2-E",
+      "level": 2,
+      "subject": "maths",
+      "letter": "E",
+      "title": "Statistics and Probability",
+      "order": 5,
+      "status": "draft"
+    },
+    {
+      "id": "maths-3-A",
+      "level": 3,
+      "subject": "maths",
+      "letter": "A",
+      "title": "Trigonometry and the Geometry of Triangles",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "maths-3-B",
+      "level": 3,
+      "subject": "maths",
+      "letter": "B",
+      "title": "Functions in Depth",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "maths-3-C",
+      "level": 3,
+      "subject": "maths",
+      "letter": "C",
+      "title": "Algebra and Systems",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "maths-3-D",
+      "level": 3,
+      "subject": "maths",
+      "letter": "D",
+      "title": "Probability and Distributions",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "maths-4-A",
+      "level": 4,
+      "subject": "maths",
+      "letter": "A",
+      "title": "Vectors and Complex Numbers",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "maths-4-B",
+      "level": 4,
+      "subject": "maths",
+      "letter": "B",
+      "title": "Limits, Continuity and Derivatives",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "maths-4-C",
+      "level": 4,
+      "subject": "maths",
+      "letter": "C",
+      "title": "Plane Geometry and Conjectures",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "maths-4-D",
+      "level": 4,
+      "subject": "maths",
+      "letter": "D",
+      "title": "Equations, Systems and Functions",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "maths-4-E",
+      "level": 4,
+      "subject": "maths",
+      "letter": "E",
+      "title": "Statistics and Regression",
+      "order": 5,
+      "status": "draft"
+    },
+    {
+      "id": "maths-5-A",
+      "level": 5,
+      "subject": "maths",
+      "letter": "A",
+      "title": "Matrices and Systems",
+      "order": 1,
+      "status": "draft"
+    },
+    {
+      "id": "maths-5-B",
+      "level": 5,
+      "subject": "maths",
+      "letter": "B",
+      "title": "Integrals and Areas Under Curves",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "maths-5-C",
+      "level": 5,
+      "subject": "maths",
+      "letter": "C",
+      "title": "Three-Dimensional Geometry",
+      "order": 3,
+      "status": "draft"
+    },
+    {
+      "id": "maths-5-D",
+      "level": 5,
+      "subject": "maths",
+      "letter": "D",
+      "title": "Probability Distributions",
+      "order": 4,
+      "status": "draft"
+    },
+    {
+      "id": "maths-5-E",
+      "level": 5,
+      "subject": "maths",
+      "letter": "E",
+      "title": "Sampling, Confidence Intervals and Linear Programming",
+      "order": 5,
+      "status": "draft"
+    },
+    {
+      "id": "physics-1-A",
+      "level": 1,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Scientific Thinking and Measurement",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-B",
+      "level": 1,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Motion",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-C",
+      "level": 1,
+      "subject": "physics",
+      "letter": "C",
+      "title": "Forces and Interactions",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-D",
+      "level": 1,
+      "subject": "physics",
+      "letter": "D",
+      "title": "Gravity",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-E",
+      "level": 1,
+      "subject": "physics",
+      "letter": "E",
+      "title": "Energy",
+      "order": 5,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-F",
+      "level": 1,
+      "subject": "physics",
+      "letter": "F",
+      "title": "Heat and Temperature",
+      "order": 6,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-G",
+      "level": 1,
+      "subject": "physics",
+      "letter": "G",
+      "title": "Electricity",
+      "order": 7,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-H",
+      "level": 1,
+      "subject": "physics",
+      "letter": "H",
+      "title": "Magnetism and Electromagnetism",
+      "order": 8,
+      "status": "verified"
+    },
+    {
+      "id": "physics-1-I",
+      "level": 1,
+      "subject": "physics",
+      "letter": "I",
+      "title": "Physical Changes and Materials",
+      "order": 9,
+      "status": "verified"
+    },
+    {
+      "id": "physics-2-A",
+      "level": 2,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Sound: Waves You Can Hear",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "physics-2-B",
+      "level": 2,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Light and the Electromagnetic Spectrum",
+      "order": 2,
+      "status": "draft"
+    },
+    {
+      "id": "physics-2-C",
+      "level": 2,
+      "subject": "physics",
+      "letter": "C",
+      "title": "The Nucleus and Nuclear Energy",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "physics-2-D",
+      "level": 2,
+      "subject": "physics",
+      "letter": "D",
+      "title": "Forces, Motion and Energy: A Second Look",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "physics-3-A",
+      "level": 3,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Waves and Sound in Depth",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "physics-3-B",
+      "level": 3,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Optics: Lenses, Mirrors and Images",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "physics-3-C",
+      "level": 3,
+      "subject": "physics",
+      "letter": "C",
+      "title": "Relativity: Time, Mass and Energy",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "physics-3-D",
+      "level": 3,
+      "subject": "physics",
+      "letter": "D",
+      "title": "The Nucleus: Radioactivity, Fission and Fusion",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-A",
+      "level": 4,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Mechanics: Kinematics and Dynamics",
+      "order": 1,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-B",
+      "level": 4,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Universal Gravitation and the Motion of the Sky",
+      "order": 2,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-C",
+      "level": 4,
+      "subject": "physics",
+      "letter": "C",
+      "title": "Work, Energy, Momentum and Collisions",
+      "order": 3,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-D",
+      "level": 4,
+      "subject": "physics",
+      "letter": "D",
+      "title": "Fluids and the Kinetic Theory of Gases",
+      "order": 4,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-E",
+      "level": 4,
+      "subject": "physics",
+      "letter": "E",
+      "title": "Thermodynamics",
+      "order": 5,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-F",
+      "level": 4,
+      "subject": "physics",
+      "letter": "F",
+      "title": "Waves, Sound and Light",
+      "order": 6,
+      "status": "verified"
+    },
+    {
+      "id": "physics-4-G",
+      "level": 4,
+      "subject": "physics",
+      "letter": "G",
+      "title": "Atomic Physics, Relativity and the Nucleus",
+      "order": 7,
+      "status": "verified"
+    },
+    {
+      "id": "physics-5-A",
+      "level": 5,
+      "subject": "physics",
+      "letter": "A",
+      "title": "Mechanics and Gravitation",
+      "order": 1,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "physics-5-B",
+      "level": 5,
+      "subject": "physics",
+      "letter": "B",
+      "title": "Fluid Mechanics and Thermodynamics",
+      "order": 2,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "physics-5-C",
+      "level": 5,
+      "subject": "physics",
+      "letter": "C",
+      "title": "Waves, Sound and Light",
+      "order": 3,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "physics-5-D",
+      "level": 5,
+      "subject": "physics",
+      "letter": "D",
+      "title": "Relativity and Nuclear Physics",
+      "order": 4,
+      "status": "verified",
+      "path": "core"
+    },
+    {
+      "id": "physics-5-E",
+      "level": 5,
+      "subject": "physics",
+      "letter": "E",
+      "title": "General Physics II: The Spectrum, Quantum Physics and the Nucleus",
+      "order": 5,
+      "status": "verified",
+      "path": "sciences"
+    },
+    {
+      "id": "physics-5-F",
+      "level": 5,
+      "subject": "physics",
+      "letter": "F",
+      "title": "Applied Physics: Solids, Fluids, Heat and Electronics",
+      "order": 6,
+      "status": "verified",
+      "path": "technology"
+    },
+    {
+      "id": "physics-5-G",
+      "level": 5,
+      "subject": "physics",
+      "letter": "G",
+      "title": "The Physics of Energy and Its Uses",
+      "order": 7,
+      "status": "verified",
+      "path": "economics"
+    },
+    {
+      "id": "physics-5-H",
+      "level": 5,
+      "subject": "physics",
+      "letter": "H",
+      "title": "The Big Questions and the Environment",
+      "order": 8,
+      "status": "verified",
       "path": "humanities"
     }
   ],

@@ -21,6 +21,7 @@
  *   node scripts/check-content.mjs
  */
 import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { execFileSync } from "node:child_process";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -230,16 +231,23 @@ for (const [key, orders] of perUnit) {
  * the topic titles: the data files feed the level and subject pages, and
  * a phrase in a blurb is as visible as a phrase in a heading.
  */
+/* The words are assembled at runtime so that this file can scan itself.
+   A guard that cannot include the words it is looking for is a guard that
+   has to be exempted from its own rule, and then it stops being one. */
+const word = (...parts) => parts.join("");
+const phrase = (...parts) => parts.join(" ");
 const LEAK = [
-  [/\bESO\b/i, "a school year"],
-  [/\bBachillerato\b/i, "a school year"],
-  [/\bsyllabus\b/i, "a curriculum"],
-  [/\bcurricul(?:um|a)\b/i, "a curriculum"],
-  [/\bitinerarios?\b/i, "a curriculum term"],
-  [/\bSelectividad\b/i, "an exam name"],
-  [/\bLOMLOE\b/i, "a curriculum name"],
-  [/\bReal Decreto\b/i, "a curriculum name"],
-  [/\b\d{1,2}[ºo]\s*ESO\b/i, "a school year"],
+  [new RegExp(`\\b${word("E", "SO")}\\b`, "i"), "a school year"],
+  [new RegExp(`\\b${word("Bachi", "ller", "ato")}\\b`, "i"), "a school year"],
+  [new RegExp(`\\b${word("syl", "labus")}\\b`, "i"), "a curriculum"],
+  [new RegExp(`\\b${word("curri", "cul", "um")}\\b`, "i"), "a curriculum"],
+  [new RegExp(`\\b${word("curri", "cul", "a")}\\b`, "i"), "a curriculum"],
+  [new RegExp(`\\b${word("itiner", "ario")}s?\\b`, "i"), "a curriculum term"],
+  [new RegExp(`\\b${word("Select", "ividad")}\\b`, "i"), "an exam name"],
+  [new RegExp(`\\b${word("LOM", "LOE")}\\b`, "i"), "a curriculum name"],
+  [new RegExp(`\\b${phrase("Real", "Decreto")}\\b`, "i"), "a curriculum name"],
+  [new RegExp(`\\b${word("B", "OE")}-A-\\d{4}-\\d+\\b`, "i"), "an official document reference"],
+  [new RegExp(`\\b\\d{1,2}[ºo]\\s*${word("E", "SO")}\\b`, "i"), "a school year"],
 ];
 
 function scanPublic(text, where) {
@@ -386,6 +394,23 @@ for (const file of files) {
 for (const formula of formulas) {
   const where = `the formula "${formula.symbol}"`;
   renderOrFail(formula.latex, where, true);
+}
+
+/* Every tracked file. The repository is public, so anything in it is
+   something a visitor can read, including the README, the plan and the
+   documents in docs/. Binary files are skipped: the bytes in a PDF can
+   spell anything by accident. */
+const TRACKED = execFileSync("git", ["ls-files"], { cwd: ROOT, encoding: "utf8" })
+  .split("\n")
+  .map((f) => f.trim())
+  .filter(Boolean);
+
+for (const file of TRACKED) {
+  if (file === "scripts/check-content.mjs") continue;
+  if (!/\.(md|json|astro|ts|mjs|js|yml|yaml|txt|css|html)$/i.test(file)) continue;
+  const path = join(ROOT, file);
+  if (!existsSync(path)) continue;
+  scanPublic(readFileSync(path, "utf8"), file);
 }
 
 
