@@ -880,6 +880,30 @@
    "meaning": "the threshold of hearing, the intensity that is just detectable",
    "units": "W/m²",
    "when": "as the reference in the decibel equation, and when converting a level back to an intensity"
+  },
+  {
+   "topic": "physics-2-B-001-light-and-the-electromagnetic-spectrum",
+   "symbol": "E = hf",
+   "latex": "E = hf",
+   "meaning": "the energy of a photon, from the frequency of the wave",
+   "units": "J, Hz, J·s",
+   "when": "for any question about what a given radiation can do to matter"
+  },
+  {
+   "topic": "physics-2-B-002-reflection-and-refraction-what-happens-at-a-boundary",
+   "symbol": "n = c ÷ v",
+   "latex": "n = \\frac{c}{v}",
+   "meaning": "the refractive index of a medium",
+   "units": "dimensionless",
+   "when": "when you need the refractive index of a material, or to convert between speed and index"
+  },
+  {
+   "topic": "physics-2-B-002-reflection-and-refraction-what-happens-at-a-boundary",
+   "symbol": "n₁ sin θ₁ = n₂ sin θ₂",
+   "latex": "n_1\\sin\\theta_1 = n_2\\sin\\theta_2",
+   "meaning": "Snell's law: the angles of incidence and refraction between two media",
+   "units": "dimensionless, degrees",
+   "when": "for every refraction calculation, and for total internal reflection"
   }
  ]
 }
