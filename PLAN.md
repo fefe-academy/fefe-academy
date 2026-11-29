@@ -666,9 +666,14 @@ published sources: the articles on electricity, on current and Ohm's
 law, on series and parallel circuits, on magnetism, on electromagnetism,
 and on physical and chemical change.
 
-The course now has eighty formulas, twenty-two exercise sheets, two
+The course now has eighty-six formulas, twenty-two exercise sheets, two
 animations, and the whole of Level 1 physics from "what is physics" to
 "experiments: seeing physics happen".
+
+**Level 1 chemistry has started too**, with its first unit complete:
+eight lessons on the atom, the elements and the periodic table, isotopes
+ions and isomers, the three kinds of bonding, chemical formulas, the law
+of conservation of mass, the mole, and the chemistry of everyday life.
 
 ### Phase 4 — the rest of the course map
 **Output:** Level 1 chemistry and Levels 2–5 physics and chemistry as
