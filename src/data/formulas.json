@@ -744,6 +744,54 @@
    "meaning": "the volume of a solution needed, from the amount and the concentration",
    "units": "dm³, mol, mol/dm³",
    "when": "for any titration or solution calculation"
+  },
+  {
+   "topic": "chemistry-1-E-001-chemical-reactions-what-actually-happens",
+   "symbol": "ΔH = ΣE(bonds broken) − ΣE(bonds made)",
+   "latex": "\\Delta H = \\sum E_{\\text{bonds broken}} - \\sum E_{\\text{bonds made}}",
+   "meaning": "the enthalpy change of a reaction, from the bonds broken and the bonds made",
+   "units": "kJ/mol",
+   "when": "to work out whether a reaction is exothermic or endothermic from bond energies"
+  },
+  {
+   "topic": "chemistry-1-E-002-exothermic-and-endothermic-reactions-in-detail",
+   "symbol": "q = mcΔT",
+   "latex": "q = m c \\Delta T",
+   "meaning": "the heat transferred to a substance when its temperature changes",
+   "units": "J, kg, J/kg·K, K",
+   "when": "for every calorimeter calculation, and for any heating or cooling"
+  },
+  {
+   "topic": "chemistry-1-E-002-exothermic-and-endothermic-reactions-in-detail",
+   "symbol": "ΔH = −q (exothermic)",
+   "latex": "\\Delta H = -q \\quad (\\text{exothermic})",
+   "meaning": "the enthalpy change of the reaction is the negative of the heat the surroundings gained",
+   "units": "J, kJ/mol",
+   "when": "whenever a calorimeter gives you a temperature rise, so you can find the sign"
+  },
+  {
+   "topic": "chemistry-1-E-003-reaction-rates-what-makes-a-reaction-faster",
+   "symbol": "k = A·e^(−Ea/RT)",
+   "latex": "k = A e^{-E_a/(RT)}",
+   "meaning": "the Arrhenius equation: the rate coefficient from the activation energy and the temperature",
+   "units": "varies, J/mol, J/mol/K, K",
+   "when": "to compare how fast two reactions are, or how much a temperature change matters"
+  },
+  {
+   "topic": "chemistry-1-E-003-reaction-rates-what-makes-a-reaction-faster",
+   "symbol": "rate = −(1/a)·d[A]/dt",
+   "latex": "\\text{rate} = -\\frac{1}{a}\\frac{d[A]}{dt}",
+   "meaning": "the reaction rate from the change in concentration of a reactant over time",
+   "units": "mol/(L·s)",
+   "when": "whenever you measure a rate from concentration-time data"
+  },
+  {
+   "topic": "chemistry-1-E-004-reversible-reactions-and-chemical-equilibrium",
+   "symbol": "K = [C]^c[D]^d / [A]^a[B]^b",
+   "latex": "K = \\frac{[C]^c [D]^d}{[A]^a [B]^b}",
+   "meaning": "the equilibrium constant: the ratio of products to reactants at equilibrium",
+   "units": "varies with the powers",
+   "when": "to work out the concentrations at equilibrium, and to compare the position for different reactions"
   }
  ]
 }
