@@ -17,8 +17,6 @@ A reaction that has been running for an hour has not stopped. It runs forward an
 
 **And the equilibrium constant is the value of the reaction quotient when the two rates match, and it depends only on the temperature, not on how much you started with.** And that is what makes equilibrium useful: once you have measured $K$, you can find the composition of any mixture without running the reaction.
 
-**And $K$ is not a measure of how much product there is.** And a large $K$ means mostly product, a small $K$ means mostly reactant, and $K = 1$ means equal amounts.
-
 ## The equilibrium constant in three forms
 
 **And the expression depends on how you choose to measure the amounts.** And for a general reaction
@@ -45,7 +43,7 @@ $$
 
 ## Working out an equilibrium composition
 
-**And here is the ordinary problem: what is in the flask when the reaction has finished.** And the reaction is $A + B \rightleftharpoons C + D$ with $K_c = 16.0$, and you start with 0.500 mol/L of $A$ and 0.500 mol/L of $B$ and nothing of $C$ or $D$.
+**And here is the ordinary problem: what is in the flask when the reaction has finished.** And the reaction is $A + B \rightleftharpoons C + D$ with $K_c = 16.0$, starting with 0.500 mol/L each of $A$ and $B$ and nothing of $C$ or $D$.
 
 **And the method is to let $x$ be the concentration of $C$ that forms, and to write the same $x$ against everything the stoichiometry connects.**
 
@@ -62,7 +60,6 @@ $$
 **And taking the square root gives $x/(0.500 - x) = 4$, so $x = 2.00 - 4x$, so $x = 0.400$ mol/L.** And the check is easy: $0.400^2/(0.100 \times 0.100) = 16.0$.
 
 **And so the mixture holds 0.100 mol/L each of $A$ and $B$, and 0.400 mol/L each of $C$ and $D$.**
-
 
 ## The constant and the free energy
 
@@ -114,17 +111,17 @@ $$
 
 **And expanding and collecting gives $15y^2 - 12y + 0.80 = 0$, and the physical root is $y = 0.0734$ mol/L.** And so a disturbance of 0.500 mol/L produces a response of 0.0734 mol/L, and the response is opposite in sign to the disturbance.
 
-**And three qualifications matter.** And a catalyst speeds up both directions equally and leaves $K$ and the composition where they were. And an inert gas added at constant volume does not shift the equilibrium, because no partial pressure changes. And a change of temperature is the one disturbance that changes $K$ itself.
+**And three qualifications matter.** And a catalyst speeds up both directions equally and leaves $K$ and the composition where they were. And an inert gas added at constant volume does not shift the equilibrium at all. And a change of temperature is the one disturbance that changes $K$ itself.
 
 **And a change of volume does shift the position, and the rule is about the number of moles of gas.** And the side with fewer moles of gas is favored when the pressure is raised, and there is no effect when the number of moles is the same on each side of the equation.
 
 ## Your turn
 
-**A: what is the difference between the equilibrium constant and the equilibrium composition?** The constant is fixed by the temperature, and the composition is the set of concentrations that satisfy it. The composition depends on what you put in the flask; the constant does not.
+**A: what is the difference between the equilibrium constant and the equilibrium composition?** The constant is fixed by the temperature, and the composition is the set of concentrations that satisfy it. The composition depends on what you put in the flask.
 
 **A: a reaction has $K_c = 250$ for $A \rightleftharpoons 2B$, and $B$ starts at 0.100 mol/L with no $A$. What is $[B]$ at equilibrium?** Let $x$ be the concentration of $A$ formed, so $[A] = x$ and $[B] = 0.100 - 2x$. Then $250 = (0.100 - 2x)^2/x$, giving $x = 0.0363$ mol/L, so $[B] = 0.0274$ mol/L.
 
-**A: why is $K$ dimensionless when $K_c$ appears to have units?** Because the thermodynamic constant is built from activities, which are pure numbers. The concentration quotient has an apparent dimension because each concentration is divided by its standard value of 1 mol/L.
+**A: why is $K$ dimensionless when $K_c$ appears to have units?** Because the thermodynamic constant is built from activities, which are pure numbers. The concentration quotient has an apparent dimension because each concentration is divided by its standard value.
 
 **A: an exothermic reaction has $\Delta H^{\circ} = -80.0$ kJ/mol and $K = 5.0 \times 10^{4}$ at 298 K. Is $K$ larger or smaller at 500 K?** Smaller, because an exothermic reaction is less favored as it gets hotter: $\ln K_2 = 10.82 - 6.78 = 4.04$, so $K_2 = 5.7 \times 10^{1}$.
 
@@ -132,4 +129,4 @@ $$
 
 ## What to take away
 
-The equilibrium constant is the single number that says where a reversible reaction settles at a given temperature, and everything else follows from it: the composition, the effect of adding a reagent, the effect of squeezing the vessel. Le Chatelier's principle is the qualitative shadow of that arithmetic.
+The equilibrium constant is the single number that says where a reversible reaction settles at a given temperature, and everything else follows from it: the composition, the effect of adding a reagent, the effect of squeezing the vessel. Le Chatelier's principle is the qualitative shadow of the same arithmetic.

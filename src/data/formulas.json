@@ -2760,6 +2760,198 @@
    "meaning": "the general form of a condensation polymerization, in which a small molecule is lost per repeat unit",
    "units": "mol",
    "when": "for step-growth polymerizations such as PET and nylon, and for calculating the mass lost"
+  },
+  {
+   "topic": "chemistry-5-c-001-rate-laws-and-the-arrhenius-equation",
+   "symbol": "v = k[A]ˣ[B]ʸ",
+   "latex": "v = k[A]^x[B]^y",
+   "meaning": "the rate law: the rate of a reaction as a power of the reactant concentrations",
+   "units": "mol L⁻¹ s⁻¹ for the rate; the units of k depend on the order",
+   "when": "when you need the rate of a reaction at a known set of concentrations"
+  },
+  {
+   "topic": "chemistry-5-c-001-rate-laws-and-the-arrhenius-equation",
+   "symbol": "ln[A]ₜ = ln[A]₀ − kt",
+   "latex": "\\ln[A]_t = \\ln[A]_0 - kt",
+   "meaning": "the integrated rate law for a first-order reaction",
+   "units": "s⁻¹ for k",
+   "when": "for the concentration of a reactant at a later time, and for the half-life of a first-order reaction"
+  },
+  {
+   "topic": "chemistry-5-c-001-rate-laws-and-the-arrhenius-equation",
+   "symbol": "k = A e^(−Eₐ/RT)",
+   "latex": "k = A e^{-E_a/RT}",
+   "meaning": "the Arrhenius equation: the exponential dependence of a rate constant on temperature",
+   "units": "k and A in the units of the reaction, Eₐ in J/mol, R in J/(mol·K), T in K",
+   "when": "when you need a rate constant at a temperature you have not measured, or an activation energy from two measurements"
+  },
+  {
+   "topic": "chemistry-5-c-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
+   "symbol": "K_c = [R]ᵖ[S]ᵠ / [A]ᵅ[B]ᵝ",
+   "latex": "K_c = \\frac{[R]^{\\rho}[S]^{\\sigma}}{[A]^{\\alpha}[B]^{\\beta}}",
+   "meaning": "the equilibrium constant written in terms of concentrations, each raised to its stoichiometric coefficient",
+   "units": "mol/L raised to the change in the number of moles of gas",
+   "when": "when you need the equilibrium composition of a mixture, or to see which way a reaction will run"
+  },
+  {
+   "topic": "chemistry-5-c-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
+   "symbol": "ΔG° = −RT ln K",
+   "latex": "\\Delta G^{\\circ} = -RT \\ln K",
+   "meaning": "the standard Gibbs energy change of a reaction, and the equilibrium constant that goes with it",
+   "units": "J/mol, R in J/(mol·K), T in K",
+   "when": "for computing an equilibrium constant from thermodynamic data, and a constant from a free energy"
+  },
+  {
+   "topic": "chemistry-5-c-002-equilibrium-constants-and-the-shift-of-an-equilibrium",
+   "symbol": "K_p = K_c(RT)^Δn",
+   "latex": "K_p = K_c(RT)^{\\Delta n}",
+   "meaning": "the relation between the pressure form and the concentration form of the equilibrium constant",
+   "units": "R in L·bar/(mol·K) with the pressures in bar",
+   "when": "for gas equilibria, and for seeing how a change of pressure moves the equilibrium"
+  },
+  {
+   "topic": "chemistry-5-c-003-the-haber-process-worked-end-to-end",
+   "symbol": "N₂ + 3H₂ ⇌ 2NH₃",
+   "latex": "N_2 + 3H_2 \\rightleftharpoons 2NH_3",
+   "meaning": "the ammonia synthesis, the reaction behind the Haber process",
+   "units": "mol, bar, K",
+   "when": "for the equilibrium of the ammonia synthesis loop, and for the mass balance of the plant"
+  },
+  {
+   "topic": "chemistry-5-c-003-the-haber-process-worked-end-to-end",
+   "symbol": "K_p = p(NH₃)² / p(N₂)p(H₂)³",
+   "latex": "K_p = \\frac{p(NH_3)^2}{p(N_2)\\,p(H_2)^3}",
+   "meaning": "the equilibrium constant of the ammonia synthesis, written in terms of partial pressures",
+   "units": "bar⁻²",
+   "when": "for the ammonia synthesis, to check an outlet composition against the equilibrium"
+  },
+  {
+   "topic": "chemistry-5-c-003-the-haber-process-worked-end-to-end",
+   "symbol": "CH₄ + 2H₂O → CO₂ + 4H₂",
+   "latex": "CH_4 + 2H_2O \\rightarrow CO_2 + 4H_2",
+   "meaning": "steam reforming and shift conversion taken together, the usual source of the hydrogen for ammonia",
+   "units": "mol, g",
+   "when": "for the hydrogen balance of an ammonia plant, and for the methane the plant consumes"
+  },
+  {
+   "topic": "chemistry-5-d-001-deriving-ka-and-the-ice-table",
+   "symbol": "K_a = [A⁻][H⁺]/[HA]",
+   "latex": "K_a = \\frac{[A^-][H^+]}{[HA]}",
+   "meaning": "the acid dissociation constant: the equilibrium constant of a proton transfer to water",
+   "units": "mol/L, or dimensionless when it is built from activities",
+   "when": "for the pH of a weak acid, and for any calculation that uses a pKa"
+  },
+  {
+   "topic": "chemistry-5-d-001-deriving-ka-and-the-ice-table",
+   "symbol": "pK_a = −log₁₀ K_a",
+   "latex": "\\mathrm{p}K_a = -\\log_{10} K_a",
+   "meaning": "the acid dissociation constant written as a negative common logarithm, so that smaller means stronger",
+   "units": "dimensionless",
+   "when": "when you want the pH of a buffer, or the pH at the half-equivalence point of a titration"
+  },
+  {
+   "topic": "chemistry-5-d-001-deriving-ka-and-the-ice-table",
+   "symbol": "x = (−K_a + √(K_a² + 4K_aC₀))/2",
+   "latex": "x = \\frac{-K_a + \\sqrt{K_a^2 + 4K_a C_0}}{2}",
+   "meaning": "the exact hydrogen ion concentration of a weak acid, used when the small-x approximation fails",
+   "units": "mol/L",
+   "when": "when more than about 5% of the acid dissociates"
+  },
+  {
+   "topic": "chemistry-5-d-002-the-titration-curve-and-the-buffer-region",
+   "symbol": "pH = pK_a + log₁₀([A⁻]/[HA])",
+   "latex": "\\text{pH} = \\text{p}K_a + \\log_{10}\\left(\\frac{[A^-]}{[HA]}\\right)",
+   "meaning": "the Henderson-Hasselbalch equation: the pH of a weak acid mixed with its salt",
+   "units": "dimensionless",
+   "when": "anywhere inside a buffer region, and at the half-equivalence point of a titration"
+  },
+  {
+   "topic": "chemistry-5-d-002-the-titration-curve-and-the-buffer-region",
+   "symbol": "K_b = K_w/K_a",
+   "latex": "K_b = \\frac{K_w}{K_a}",
+   "meaning": "the base dissociation constant of the conjugate base of an acid",
+   "units": "mol/L",
+   "when": "for the pH at the equivalence point of a weak acid titrated with a strong base"
+  },
+  {
+   "topic": "chemistry-5-d-002-the-titration-curve-and-the-buffer-region",
+   "symbol": "β = Δn/ΔpH",
+   "latex": "\\beta = \\frac{\\Delta n}{\\Delta \\text{pH}}",
+   "meaning": "the buffer capacity: the amount of strong acid or base needed to move the pH by one unit",
+   "units": "mol per unit of pH",
+   "when": "when you want to know how much acid or base a buffer can absorb"
+  },
+  {
+   "topic": "chemistry-5-d-003-solubility-equilibria-and-precipitation",
+   "symbol": "K_sp = [A]ᵖ[B]ᵠ",
+   "latex": "K_{sp} = [A]^p[B]^q",
+   "meaning": "the solubility product: the equilibrium constant for a solid salt dissolving into its ions",
+   "units": "mol/L raised to the power p + q",
+   "when": "for the solubility of a salt, and for deciding whether a precipitate forms"
+  },
+  {
+   "topic": "chemistry-5-d-003-solubility-equilibria-and-precipitation",
+   "symbol": "s = √K_sp",
+   "latex": "s = \\sqrt{K_{sp}}",
+   "meaning": "the molar solubility of a salt that dissolves into one cation and one anion",
+   "units": "mol/L",
+   "when": "for a 1:1 salt such as silver chloride, in pure water"
+  },
+  {
+   "topic": "chemistry-5-d-003-solubility-equilibria-and-precipitation",
+   "symbol": "K_sp = s(2s)² = 4s³",
+   "latex": "K_{sp} = s(2s)^2 = 4s^3",
+   "meaning": "the solubility product of a salt that gives two anions per formula unit, written in terms of the molar solubility",
+   "units": "mol/L",
+   "when": "for a 1:2 salt such as barium iodate or calcium hydroxide"
+  },
+  {
+   "topic": "chemistry-5-e-001-oxidation-states-and-balancing-redox",
+   "symbol": "Σ oxidation states = charge on the species",
+   "latex": "\\sum \\text{oxidation states} = \\text{charge on the species}",
+   "meaning": "the rule that the oxidation states in a compound add up to the total charge",
+   "units": "dimensionless",
+   "when": "whenever you assign oxidation states, and when you balance a redox equation by oxidation number"
+  },
+  {
+   "topic": "chemistry-5-e-001-oxidation-states-and-balancing-redox",
+   "symbol": "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O",
+   "latex": "MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O",
+   "meaning": "a reduction half-reaction, with the electrons on the left",
+   "units": "mol, mol/L",
+   "when": "for building half-equations in acidic solution, the first step of balancing any redox reaction"
+  },
+  {
+   "topic": "chemistry-5-e-001-oxidation-states-and-balancing-redox",
+   "symbol": "Fe²⁺ → Fe³⁺ + e⁻",
+   "latex": "Fe^{2+} \\rightarrow Fe^{3+} + e^-",
+   "meaning": "an oxidation half-reaction, with the electrons on the right",
+   "units": "mol, mol/L",
+   "when": "for building half-equations, and for writing the anode reaction of a cell"
+  },
+  {
+   "topic": "chemistry-5-e-002-the-nernst-equation-and-the-galvanic-cell",
+   "symbol": "E°cell = E°cathode − E°anode",
+   "latex": "E^{\\circ}_{cell} = E^{\\circ}_{cathode} - E^{\\circ}_{anode}",
+   "meaning": "the standard voltage of a cell, built from the two standard reduction potentials",
+   "units": "V",
+   "when": "when you know the two half-reactions and want the voltage of the cell"
+  },
+  {
+   "topic": "chemistry-5-e-002-the-nernst-equation-and-the-galvanic-cell",
+   "symbol": "E = E° − (0.05916/n) log₁₀ Q",
+   "latex": "E = E^{\\circ} - \\frac{0.05916}{n}\\log_{10} Q",
+   "meaning": "the Nernst equation: the electrode or cell potential at any set of concentrations",
+   "units": "V, with n the number of electrons transferred",
+   "when": "when the concentrations are not standard, and for the pH dependence of a redox couple"
+  },
+  {
+   "topic": "chemistry-5-e-002-the-nernst-equation-and-the-galvanic-cell",
+   "symbol": "ΔG° = −nFE°cell",
+   "latex": "\\Delta G^{\\circ} = -nFE^{\\circ}_{cell}",
+   "meaning": "the standard Gibbs energy of a cell reaction, from its voltage",
+   "units": "J/mol, with F = 96485 C/mol",
+   "when": "for deciding whether a cell reaction is spontaneous, and for the equilibrium constant of the cell"
   }
  ]
 }
