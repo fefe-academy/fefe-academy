@@ -1032,6 +1032,38 @@
    "meaning": "Dalton's law: the total pressure is the sum of the partial pressures",
    "units": "Pa",
    "when": "for a mixture of gases, and for finding one gas's partial pressure from a percentage"
+  },
+  {
+   "topic": "chemistry-2-A-001-the-atomic-model-from-billiard-balls-to-orbitals",
+   "symbol": "n, ℓ, mℓ, ms",
+   "latex": "(n,\\ \\ell,\\ m_\\ell,\\ m_s)",
+   "meaning": "the four quantum numbers that specify an electron's state",
+   "units": "dimensionless",
+   "when": "for writing an electron configuration, and for any question about how many electrons a shell or subshell holds"
+  },
+  {
+   "topic": "chemistry-2-A-001-the-atomic-model-from-billiard-balls-to-orbitals",
+   "symbol": "electrons in a subshell = 2(2ℓ + 1)",
+   "latex": "N_{\\text{subshell}} = 2(2\\ell + 1)",
+   "meaning": "how many electrons fit in one subshell",
+   "units": "electrons",
+   "when": "for counting how many electrons an s, p, d or f subshell holds"
+  },
+  {
+   "topic": "chemistry-2-A-001-the-atomic-model-from-billiard-balls-to-orbitals",
+   "symbol": "electrons in a shell = 2n²",
+   "latex": "N_{\\text{shell}} = 2n^2",
+   "meaning": "how many electrons fit in one shell",
+   "units": "electrons",
+   "when": "for counting how many electrons a shell holds, and for the periodic table's group sizes"
+  },
+  {
+   "topic": "chemistry-2-A-002-the-periodic-table-reading-the-patterns",
+   "symbol": "electronegativity",
+   "latex": "\\chi",
+   "meaning": "the tendency of an atom to attract a shared pair of electrons",
+   "units": "dimensionless",
+   "when": "for predicting how polar a bond is, and therefore whether it is ionic or covalent"
   }
  ]
 }
