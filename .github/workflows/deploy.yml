@@ -52,6 +52,21 @@ jobs:
       - name: Check the content
         run: node scripts/check-content.mjs
 
+      # The formula cheatsheets are PDFs built from the same data the
+      # pages use. They are committed to the repository, so the deploy
+      # needs no PDF toolchain. This step makes sure they are still in
+      # step with the formulas: if a formula changed and the PDF was not
+      # rebuilt, the build fails and says so.
+      - name: Check the formula cheatsheets are up to date
+        run: |
+          node scripts/build-cheatsheets.mjs
+          if ! git diff --quiet -- public/cheatsheets; then
+            echo "The formula cheatsheets are out of date with src/data/formulas.json."
+            echo "Run 'npm run cheatsheets' and commit the result."
+            git --no-pager diff --stat -- public/cheatsheets
+            exit 1
+          fi
+
       - name: Build
         run: npm run build
 

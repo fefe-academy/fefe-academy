@@ -13,7 +13,8 @@
     "postbuild": "pagefind --site dist",
     "check": "node scripts/check-content.mjs",
     "topics": "node scripts/build-topics.mjs",
-    "prebuild": "node scripts/check-content.mjs"
+    "prebuild": "node scripts/check-content.mjs",
+    "cheatsheets": "node scripts/build-cheatsheets.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.10",
