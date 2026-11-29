@@ -840,6 +840,46 @@
    "meaning": "the density of a sample, from its mass and its volume",
    "units": "g/cm³, g, cm³",
    "when": "for every density measurement, and to identify an unknown solid"
+  },
+  {
+   "topic": "physics-2-A-001-sound-a-wave-that-carries-energy-through-a-material",
+   "symbol": "v = 343 m/s (in air at 20 °C)",
+   "latex": "v \\approx 343\\ \\text{m/s}\\quad(\\text{air, } 20^\\circ\\text{C})",
+   "meaning": "the speed of sound in air at room temperature",
+   "units": "m/s",
+   "when": "for any time-of-flight calculation with sound, and for every wavelength calculation"
+  },
+  {
+   "topic": "physics-2-A-002-frequency-wavelength-and-speed-the-numbers-behind-a-sound",
+   "symbol": "v = fλ",
+   "latex": "v = f\\lambda",
+   "meaning": "the wave equation: speed, frequency and wavelength",
+   "units": "m/s, Hz, m",
+   "when": "for every sound wave calculation, and for waves in general"
+  },
+  {
+   "topic": "physics-2-A-002-frequency-wavelength-and-speed-the-numbers-behind-a-sound",
+   "symbol": "λ = v ÷ f",
+   "latex": "\\lambda = \\frac{v}{f}",
+   "meaning": "the wavelength of a wave from its speed and frequency",
+   "units": "m",
+   "when": "when you know the frequency and want the wavelength, or the other way round"
+  },
+  {
+   "topic": "physics-2-A-003-loudness-decibels-and-hearing",
+   "symbol": "β = 10 log₁₀(I/I₀)",
+   "latex": "\\beta = 10\\log_{10}\\left(\\frac{I}{I_0}\\right)",
+   "meaning": "the intensity level of a sound, in decibels",
+   "units": "dB, W/m²",
+   "when": "for any loudness calculation, and for comparing two sounds"
+  },
+  {
+   "topic": "physics-2-A-003-loudness-decibels-and-hearing",
+   "symbol": "I₀ = 10⁻¹² W/m²",
+   "latex": "I_0 = 10^{-12}\\ \\text{W/m}^2",
+   "meaning": "the threshold of hearing, the intensity that is just detectable",
+   "units": "W/m²",
+   "when": "as the reference in the decibel equation, and when converting a level back to an intensity"
   }
  ]
 }
