@@ -4,11 +4,99 @@ level: 1
 subject: physics
 unit: "B"
 order: 14
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "Distance-time graphs: what the slope means, and how to read one without misreading it."
+cover: "How to draw a journey on a graph, and how to read a speed straight off the gradient of the line."
 ---
-Distance-time graphs: what the slope means, and how to read one without misreading it.
+A graph of a journey against time is not decoration. It is a measuring
+instrument. Take a ruler, lay it along the line, and the steepness of that
+line tells you the speed. That is what this lesson is about.
 
-This lesson is being written. The line above is what it covers.
+## Drawing one
+
+Two axes. Time across the bottom, distance up the side. And the rule for
+drawing one is simple: every so often, ask where the person is, and plot
+that.
+
+Say you walk at a steady five metres per second. Every second you are
+five metres further on. So the points march up in a straight line: five
+metres at one second, ten at two, fifteen at three.
+
+Join those points with a smooth line, and you have the graph of the whole
+journey. And because the speed was constant, the line is straight.
+
+## The three shapes
+
+A graph like that tells you three things at a glance.
+
+**A flat line** means the distance is not changing. The person is not
+moving. They are standing still — at a junction, or at a traffic light.
+
+**A straight line that slopes up** means the distance is growing by the
+same amount every second. That is uniform motion.
+
+**A curve** means the line is getting steeper, or flatter. And that means
+the speed is changing.
+
+And of course, a steeper line means a faster journey. That single fact is
+the key to the whole of this lesson.
+
+## Reading the speed off
+
+You take the gradient. The gradient of a straight line is the rise over
+the run.
+
+Take the run from one point to another along the bottom, and the rise
+from one point to another up the side. Then divide the rise by the run.
+
+Let's do one. This line goes from the origin up to thirty metres at six
+seconds. The run is six seconds and the rise is thirty metres.
+
+$$\text{gradient} = \frac{30 \ \text{m}}{6 \ \text{s}} = 5 \ \text{m/s}$$
+
+And one refinement, because it is worth knowing. The gradient of a
+**chord** — the straight line between two points on the graph — is the
+average speed over that stretch of journey. The gradient of a **tangent**,
+touching the curve at a single point, is the speed at that exact moment.
+
+## A real journey
+
+You leave home, walk at a steady pace, stop at a junction, and then carry
+on.
+
+The graph climbs in a straight line, then goes flat while you wait, and
+then climbs again. The same steepness on both climbing parts, because the
+speed was the same on both.
+
+And look at the flat section. Its gradient is zero. Zero gradient, zero
+speed — you are not moving, and the graph says so exactly.
+
+Now compare that with a journey that speeds up. Here the line starts
+shallow and gets steeper and steeper. It is curving upward. The gradient
+is increasing, so the speed is increasing. That is an accelerating
+journey.
+
+So here is the whole thing in one sentence: **the gradient of a
+distance–time graph is the speed, and the shape of the line tells you
+what the speed is doing.**
+
+Flat means not moving. A straight sloping line means constant speed.
+Getting steeper means speeding up. Getting flatter means slowing down.
+
+## Your turn
+
+A cyclist leaves a flat road, goes up a hill, and comes back down the
+other side. Describe the journey from the shape of the graph.
+
+The line starts steep — she is going quickly on the flat. Then it
+flattens, because she is going more slowly up the hill. Then it gets
+steep again on the way down. And if there is a short flat bit at the top,
+that is her having a drink.
+
+## What to take away
+
+A distance–time graph: time across the bottom, distance up the side. The
+gradient is the speed. Flat means not moving. A straight sloping line
+means constant speed. A curve means the speed is changing, and steeper
+means faster. And the gradient of a straight line is rise over run.

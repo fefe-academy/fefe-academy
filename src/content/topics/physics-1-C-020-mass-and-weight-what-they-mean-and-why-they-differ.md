@@ -4,11 +4,106 @@ level: 1
 subject: physics
 unit: "C"
 order: 20
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "Mass and weight: what they mean, what they measure, and why they are not the same thing."
+cover: "Two words that everybody uses, that almost mean opposite things, and that change completely the moment you leave the Earth."
 ---
-Mass and weight: what they mean, what they measure, and why they are not the same thing.
+Take a suitcase to the airport. You struggle with it. The check-in desk
+says twenty-three kilograms. But that is not what you are feeling. You are
+feeling something else — and it is measured in newtons, not kilograms.
 
-This lesson is being written. The line above is what it covers.
+## Mass
+
+Mass is the amount of stuff in an object. It is measured in kilograms. And
+here is the important part: **it does not change. Ever.**
+
+Squeeze a sponge and there is still the same amount of sponge. Warm it,
+cool it, carry it to the Moon — still the same mass. Nothing has been
+added and nothing has been taken away.
+
+Mass is a property of the object itself. It goes with the object
+everywhere.
+
+## Weight
+
+Weight is a different thing entirely. Weight is **the force of gravity
+acting on an object** — and it is measured in newtons.
+
+And a force is something that can change motion, or change shape. So
+weight is a force, pulling your suitcase down towards the centre of the
+Earth.
+
+And here is the key difference. Weight is not a property of the object on
+its own. **It is a property of the object and where it happens to be.**
+
+## The formula
+
+$$W = mg$$
+
+Field strength is measured in newtons per kilogram, and on the surface of
+the Earth it is about nine point eight newtons per kilogram.
+
+So let's do one. A person with a mass of sixty kilograms. Their weight on
+Earth is sixty times nine point eight, which is five hundred and
+eighty-eight newtons.
+
+Now take them to the Moon. The Moon's gravity is about one sixth of
+Earth's, so their weight there is five hundred and eighty-eight divided
+by six — about ninety-eight newtons.
+
+Six times lighter to lift. But their mass? Still sixty kilograms. Exactly
+the same. The person has not lost an ounce of themselves.
+
+## What your bathroom scale measures
+
+Here is where it gets confusing. Your bathroom scale — the one that says
+seventy-two point five. What is it actually measuring?
+
+It measures mass. But how? A spring inside is being squashed by your
+weight, and the scale uses a fixed number — nine point eight — to turn
+that into kilograms. **So a scale that reads kilograms is secretly
+measuring newtons.**
+
+And that is why a bathroom scale is only trustworthy on the Earth. Take it
+to the Moon and the spring underneath would be pushed six times less hard,
+so it would read about a sixth of your mass. The scale would not be
+broken — it would just be measuring a different force.
+
+And that is also why heavy and big get confused. A foam armchair is
+enormous and weighs almost nothing. A steel ball is tiny and heavy. Mass
+is not size. Weight is not size either.
+
+## The two side by side, and travelling
+
+**Mass:** constant. Wherever you go and whatever you do — sixty kilograms.
+It is the amount of stuff.
+
+**Weight:** it depends where you are. On the Earth, five hundred and
+eighty-eight newtons. On the Moon, about ninety-eight. On a space
+station, almost nothing at all, because you and the station are falling
+together.
+
+Same person. Same mass. Different weight — because weight includes the
+pull of gravity, and gravity is different everywhere.
+
+## Your turn
+
+A space probe has a mass of three hundred kilograms. On Mars its weight
+is about a third of its weight on the Earth, where the field strength is
+nine point eight newtons per kilogram. What is its weight on the Earth,
+and on Mars? And what happens to its mass?
+
+On the Earth: $W = 300 \times 9.8 = 2\,940 \ \text{N}$.
+
+On Mars, about a third of that — so roughly nine hundred and eighty
+newtons.
+
+And its mass? Three hundred kilograms on the Earth, three hundred
+kilograms on Mars, three hundred kilograms everywhere else. Only the
+weight changes.
+
+## What to take away
+
+Mass in kilograms never changes. Weight in newtons changes with the
+place. And weight equals mass times field strength.

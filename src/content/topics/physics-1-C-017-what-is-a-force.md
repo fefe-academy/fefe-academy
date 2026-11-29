@@ -4,11 +4,113 @@ level: 1
 subject: physics
 unit: "C"
 order: 17
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "What a force is, what it is not, and how to see one at work."
+cover: "The careful definition of a force, the three things it can do, and the two kinds there are."
 ---
-What a force is, what it is not, and how to see one at work.
+You push a door and it opens. You push it back and it closes. The door
+itself has not changed — it was already a door. What changed was its
+motion. Something did that. Something made it move.
 
-This lesson is being written. The line above is what it covers.
+This is where Unit C begins. Forces. A force is anything that can change
+how something moves, or change its shape — and once you see that, you
+start seeing forces everywhere.
+
+## The careful definition
+
+In physics, a force is an action that can cause an object to change its
+**velocity**, or to change its **shape**.
+
+In everyday language, a force is a push or a pull. That is all. But the
+careful definition buys us something important: it tells us what to look
+for.
+
+Forces are measured in **newtons**, written N. One newton is the force
+that accelerates a one-kilogram mass at one metre per second squared. The
+unit is named after Isaac Newton, who worked out the rules forces obey.
+
+## The three things a force can do
+
+A force can do three things to an object, and this is the heart of the
+whole unit.
+
+**It can change how fast the object is moving.** Push a shopping trolley
+and it speeds up. Hit the brakes and it slows down.
+
+**It can change which way the object is moving.** Hit a ball off-centre
+and it veers off in a new direction, even though it might be just as
+fast.
+
+**And it can change the object's shape without changing its motion at
+all.** Squeeze a sponge and it flattens — it has not gone anywhere, but
+the force has done something to it.
+
+## A force does not belong to an object
+
+Now the part that trips people up. A force does not belong to an object.
+It happens to one.
+
+Every force has a source and a target. Your hand pushes the wall: the
+force acts on the wall, and it comes from your hand. And the wall pushes
+back on your hand.
+
+Because forces come in pairs like that, this idea has a name. We call them
+action and reaction, and Newton's third law is entirely about them.
+
+So when someone asks what force is acting on this object, the honest
+answer names the source. Gravity. Friction. The floor. A magnet. A rope.
+
+## The two kinds of force
+
+Forces come in two kinds, and the difference between them is the simplest
+thing in all of physics.
+
+**Contact forces** need something to push against. Friction, the pull of a
+rope, the push up from the floor, buoyancy — all of those need the two
+objects to touch.
+
+**Non-contact forces** do not need any touching at all. Gravity pulls
+without touching. A magnet drags a paperclip across a table. A charged
+ruler lifts your hair.
+
+## One force doing all three jobs
+
+A footballer kicks a ball. The boot is in contact with the ball, so this
+is a contact force.
+
+The ball's **speed** changes — from nothing at all to twenty metres per
+second. Its **direction** changes, because the kick was off-centre. And
+its **shape** changes too: the ball squashes flat on impact and springs
+back out.
+
+One force, three effects. Every kick, every catch, every punch does the
+same three things at once. That is why forces are the right place to
+start.
+
+## Your turn
+
+Four situations. For each one, say which of the three effects of a force
+is happening, and whether the force is contact or non-contact.
+
+**A: an apple falling out of a tree.** The apple's speed changes, and the
+force is gravity, which is non-contact.
+
+**B: a magnet lifting a paperclip off a table.** The paperclip's speed
+changes, and the magnet never touches it, so non-contact.
+
+**C: kicking a football.** The ball's speed, direction and shape all
+change, and the boot touches the ball, so contact.
+
+**D is the interesting one:** a book resting on a desk. The book is not
+speeding up, turning, or changing shape — but forces are acting on it.
+Gravity pulls it down and the desk pushes it up, and they exactly cancel.
+Forces that cancel are called **balanced forces**.
+
+## What to take away
+
+A force is a push or a pull, measured in newtons, that changes velocity
+or shape. It always acts on an object and always comes from somewhere
+else. It can change speed, direction, or shape. And it comes in two
+kinds: contact, which needs something to touch, and non-contact, which
+does not.
