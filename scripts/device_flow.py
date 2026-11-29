@@ -5,10 +5,16 @@ Issues a device code, writes it to a state file, and polls for the token. When
 a code expires it issues a fresh one and records it, so the code in the state
 file is always one the owner can still use.
 
-    python3 scripts/device_flow.py <state_file> <token_file>
+    python3 scripts/device_flow.py <state_file> <token_file> [refresh_flag]
 
 The state file holds the current user_code; the token file holds the token
 (mode 600). Neither secret is ever printed.
+
+The owner can ask for a fresh code at any moment without waiting for the
+old one to expire: touch the refresh flag (the optional third argument)
+and the flow issues a new code and records it. That matters because the
+codes are short-lived and the owner may only see the message after the
+one they were given has gone.
 """
 import json
 import os
@@ -110,11 +116,25 @@ def write_token(path, token):
 
 def main():
     state_path, token_path = sys.argv[1], sys.argv[2]
+    refresh_flag = sys.argv[3] if len(sys.argv) > 3 else None
     device = issue()
     write_state(state_path, device)
     print("a device code is ready: %s" % device["user_code"], flush=True)
 
     while True:
+        # The owner can ask for a new code at any time. This is the only
+        # way they can act on a message they read late: the code they were
+        # given has usually expired by then.
+        if refresh_flag and os.path.exists(refresh_flag):
+            try:
+                os.remove(refresh_flag)
+            except OSError:
+                pass
+            device = issue()
+            write_state(state_path, device)
+            print("a fresh code is ready: %s" % device["user_code"], flush=True)
+            continue
+
         result = poll(device["device_code"], interval_of(device))
         if result.get("access_token"):
             write_token(token_path, result)
