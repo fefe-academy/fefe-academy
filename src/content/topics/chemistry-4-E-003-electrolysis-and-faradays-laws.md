@@ -213,8 +213,13 @@ weights?** Because the charge is shared between the ions, and the valency
 decides how many electrons each ion needs.
 
 **A: an aqueous solution of copper sulfate is electrolyzed with platinum
-electrodes. Which electrode dissolves?** The anode, because the copper
-deposited on the cathode comes from the anode going into solution.
+electrodes. Which electrode dissolves?** Neither one, and this is the
+point of the question. Platinum is inert, so it does not take part in the
+reaction. The copper that appears on the cathode comes from the copper
+ions already in the solution, and at the anode it is the water that is
+broken down, giving oxygen gas and hydrogen ions. If the anode were made
+of copper instead, then the copper would dissolve and no oxygen would be
+produced.
 
 **A: what voltage does electrolysis need at least?** The decomposition
 potential, the voltage needed to make the non-spontaneous reaction run.

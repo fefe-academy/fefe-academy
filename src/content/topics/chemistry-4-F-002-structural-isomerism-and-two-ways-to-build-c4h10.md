@@ -67,8 +67,11 @@ neopentane, which is 2,2-dimethylpropane.
 **And the physical properties differ, and this is the point.** n-Butane
 and isobutane are both highly flammable, colorless, easily liquefied gases
 that quickly vaporize at room temperature and pressure, but the branched
-one has a higher boiling point because its more compact shape gives a
-larger surface area for the dispersion forces to act over. **And in every
+one has a lower boiling point, and the reason is the shape of the
+molecule. A branched molecule is compact and nearly spherical, so it has
+less surface for the dispersion forces to act over, and less energy is
+needed to pull the molecules apart. n-Butane boils at about -0.5 °C and
+isobutane at about -11.8 °C. **And in every
 chemical reaction they behave differently**, because the two molecules do
 not offer the same bonds to break.
 
@@ -129,40 +132,47 @@ consistent**, so there is no ring and no double bond.
 multiple bonds, the oxygen can be in an alcohol group, in an ether group,
 or in a ring.
 
-**And the ring case is a separate family**, because a cyclic compound with
-one oxygen is a cyclic ether or a cyclic alcohol, and it has two fewer
-hydrogens.
+**And the ring case is ruled out before you start**, because the formula
+already says so. A ring or a double bond costs two hydrogens, and
+$C_5H_{12}O$ has exactly the hydrogens a saturated, unbranched molecule
+needs. So there is no ring here, and no double bond either, which leaves
+two families: alcohols and ethers.
 
 **Step three, count the alcohols.** The five-carbon skeletons are the three
 pentane skeletons. On n-pentane there are three positions for the hydroxyl:
-pentan-1-ol, pentan-2-ol and pentan-3-ol. On 2-methylbutane there are two
-distinct positions: 2-methylbutan-1-ol and 3-methylbutan-2-ol. And on
+pentan-1-ol, pentan-2-ol and pentan-3-ol.
+
+**And on 2-methylbutane there are four, not two**, because the branched
+skeleton has four inequivalent positions: 2-methylbutan-1-ol,
+3-methylbutan-1-ol, 2-methylbutan-2-ol and 3-methylbutan-2-ol. And on
 2,2-dimethylpropane there is only one, because all the methyl groups are
 equivalent: 2,2-dimethylpropan-1-ol.
 
-**And that is 3 + 2 + 1 = 6 alcohols.**
+**And that is 3 + 4 + 1 = 8 alcohols.**
 
 **Step four, count the ethers.** An ether is $R-O-R'$, and the two groups
 must be different for the molecule to be counted once, so you divide the
 carbons into two unequal parts. With 5 carbons: 1 and 4, and 2 and 3.
 
-**And for 1 and 4:** methyl butyl ether, which has two skeletons for the
-butyl group, so methyl n-butyl ether and methyl sec-butyl ether, which is
-methyl 2-methylpropyl ether. **And for 2 and 3:** ethyl propyl ether, which
-has two skeletons for the propyl group, so ethyl n-propyl ether and ethyl
+**And for 1 and 4:** methyl butyl ether, and the butyl group has four
+skeletons, not two. So there are four methyl ethers: methyl n-butyl ether,
+methyl sec-butyl ether (methyl butan-2-yl ether), methyl isobutyl ether
+(methyl 2-methylpropyl ether) and methyl tert-butyl ether (methyl
+2,2-dimethylpropyl ether). **And for 2 and 3:** ethyl propyl ether, and
+the propyl group has two skeletons, so ethyl n-propyl ether and ethyl
 isopropyl ether.
 
-**And that is 4 ethers.**
+**And that is 4 + 2 = 6 ethers.**
 
-**Step five, add them up.** 6 alcohols plus 4 ethers is 10 structural
-isomers of $C_5H_{12}O$ with an acyclic structure.
+**Step five, add them up.** 8 alcohols plus 6 ethers is 14 structural
+isomers of $C_5H_{12}O$.
 
 **And the check on that count is the same logic you would use to spot a
 duplicate.** For the ethers, methyl n-butyl ether and methyl sec-butyl
-ether are different because the butyl group has two skeletons, while methyl
-butyl ether written without the prefix would be ambiguous, because "butyl"
-covers n-butyl, sec-butyl, isobutyl and tert-butyl. **And that is exactly
-why the IUPAC names carry those prefixes.**
+ether are different because the butyl group has four skeletons, while
+methyl butyl ether written without the prefix would be ambiguous, because
+"butyl" covers n-butyl, sec-butyl, isobutyl and tert-butyl. **And that is
+exactly why the IUPAC names carry those prefixes.**
 
 ## Your turn
 
@@ -170,9 +180,10 @@ why the IUPAC names carry those prefixes.**
 for the butyl group, and on each, the bromine can go on any of the
 distinct carbons. Count the distinct positions on each skeleton.
 
-**A: are 1-propanol and methoxyethane functional isomers?** No. One is an
-alcohol and the other is an ether, so they are, and the pair propanal and
-acetone is the standard example of functional isomers.
+**A: are 1-propanol and methoxyethane functional isomers?** Yes. One is an
+alcohol and the other is an ether, so the functional group is different
+and they are functional isomers even though they share a formula. The pair
+propanal and acetone is the standard example of the same thing.
 
 **A: why does neopentane have only one monobrominated product?** All
 twelve hydrogens are equivalent, because the molecule has the symmetry of
