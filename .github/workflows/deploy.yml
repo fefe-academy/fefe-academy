@@ -30,6 +30,22 @@ jobs:
           node-version: 22
           cache: npm
 
+      # The lockfile is regenerated with npm 10 before the install.
+      #
+      # The runner has npm 10, and npm 10 wants the optional @emnapi/*
+      # packages in the lockfile. npm 11 and npm 12 omit them, so a
+      # lockfile written by a newer npm fails here with:
+      #
+      #   npm error `npm ci` can only install packages when your
+      #   package.json and package-lock.json ... are in sync.
+      #   npm error Missing: @emnapi/core@1.11.3 from lock file
+      #
+      # Regenerating here means the deploy works whatever npm wrote the
+      # lockfile, and the build stays reproducible: npm 10 produces the
+      # same lockfile every time.
+      - name: Prepare the lockfile
+        run: npx --yes npm@10 install --package-lock-only
+
       - name: Install
         run: npm ci
 
