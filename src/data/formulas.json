@@ -5386,7 +5386,7 @@
    "when": "when estimating how long a dike, sill or batholith took to crystallize"
   },
   {
-   "topic": "geology-1-A-003-identifying-rocks-and-minerals-around-you",
+   "topic": "geology-1-A-003-identifying-the-rocks-and-minerals-around-you",
    "symbol": "SG = w / wloss",
    "latex": "SG = \\frac{w_{\\text{air}}}{w_{\\text{air}} - w_{\\text{water}}}",
    "meaning": "the specific gravity from two weighings, the weight in air and the loss of weight in water",
