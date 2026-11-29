@@ -89,6 +89,9 @@ html {
   color: var(--text);
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  /* The header is sticky, so an anchor target has to clear it or the
+     heading it names ends up hidden underneath. */
+  scroll-padding-top: 8.5rem;
 }
 
 body {

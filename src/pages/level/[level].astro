@@ -55,7 +55,7 @@ const accentName =
     <nav class="mt-6 flex flex-wrap gap-2" aria-label="Subjects in this level">
       {
         subjectsHere.map((s) => (
-          <a class="levelpill" href={`/subject/${s}?level=${level.id}`}>
+          <a class="levelpill" href={`/subject/${s}#level-${level.id}`}>
             <span style="text-transform: capitalize">{s}</span>
           </a>
         ))

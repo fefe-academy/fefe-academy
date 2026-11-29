@@ -37,7 +37,7 @@ for (const t of topics) {
         const lu = allUnits.filter((u) => u.level === l.id);
         if (lu.length === 0) return null;
         return (
-          <div class="mt-10">
+          <div class="mt-10" id={`level-${l.id}`}>
             <p class="text-xs font-black tracking-widest" style="color: var(--faint)">
               LEVEL {l.id} · {l.name}
             </p>
