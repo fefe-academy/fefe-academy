@@ -640,6 +640,54 @@
    "meaning": "the power of an electrical supply, or of a component",
    "units": "W, V, A",
    "when": "for the electrical input to a motor, and for transmission losses"
+  },
+  {
+   "topic": "chemistry-1-A-004-how-atoms-bond-ionic-covalent-and-metallic",
+   "symbol": "Q(+1) + Q(−1) = 0",
+   "latex": "Q_{+} + Q_{-} = 0",
+   "meaning": "the charges on the ions in an ionic compound must add to zero",
+   "units": "C, e",
+   "when": "to work out the formula of an ionic compound from the charges"
+  },
+  {
+   "topic": "chemistry-1-A-005-chemical-formulas-and-how-to-read-them",
+   "symbol": "N = n × NA",
+   "latex": "N = n N_A",
+   "meaning": "the number of particles in a sample, from the amount of substance",
+   "units": "particles, mol, mol⁻¹",
+   "when": "to go from an amount in moles to a number of atoms, molecules or ions"
+  },
+  {
+   "topic": "chemistry-1-A-005-chemical-formulas-and-how-to-read-them",
+   "symbol": "n = m/M",
+   "latex": "n = \\frac{m}{M}",
+   "meaning": "the amount of substance, from the mass and the molar mass",
+   "units": "mol, g, g/mol",
+   "when": "to go from a mass in grams to an amount in moles"
+  },
+  {
+   "topic": "chemistry-1-A-006-chemical-reactions-and-the-law-of-conservation-of-mass",
+   "symbol": "Σm(reactants) = Σm(products)",
+   "latex": "\\sum m_{\\text{reactants}} = \\sum m_{\\text{products}}",
+   "meaning": "the law of conservation of mass: the total mass does not change",
+   "units": "g",
+   "when": "to check that an equation is balanced, and in every mass calculation"
+  },
+  {
+   "topic": "chemistry-1-A-007-the-mole-counting-atoms-you-cannot-see",
+   "symbol": "1 mol = 6.02214076 × 10²³",
+   "latex": "1\\ \\text{mol} = 6.02214076 \\times 10^{23}",
+   "meaning": "the Avogadro number: how many particles are in one mole",
+   "units": "particles per mol",
+   "when": "every time you convert between an amount in moles and a number of particles"
+  },
+  {
+   "topic": "chemistry-1-A-007-the-mole-counting-atoms-you-cannot-see",
+   "symbol": "NA = 6.02214076 × 10²³ mol⁻¹",
+   "latex": "N_A = 6.02214076 \\times 10^{23}\\ \\text{mol}^{-1}",
+   "meaning": "the Avogadro constant, exact by definition since the 2019 SI revision",
+   "units": "mol⁻¹",
+   "when": "in any calculation that converts between mass, moles and particle number"
   }
  ]
 }
