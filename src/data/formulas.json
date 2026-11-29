@@ -824,6 +824,14 @@
    "meaning": "the hydrogen ion concentration from the pH",
    "units": "mol/L",
    "when": "the reverse of the pH equation, and for checking a dilution"
+  },
+  {
+   "topic": "chemistry-1-G-004-salts-the-products-of-neutralisation",
+   "symbol": "M = Σ(atomic masses)",
+   "latex": "M = \\sum (\\text{atomic masses})",
+   "meaning": "the molar mass of a compound, from the atomic masses of its elements",
+   "units": "g/mol",
+   "when": "for every mole calculation, and for the mass of one mole of a salt"
   }
  ]
 }
