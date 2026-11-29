@@ -384,7 +384,7 @@ for (const file of files) {
   }
   // the inline maths
   const inline = body.replace(/\$\$[\s\S]+?\$\$/g, "");
-  for (const match of inline.matchAll(/(?<!\$)\$([^\$\n]+)\$(?!\$)/g)) {
+  for (const match of inline.matchAll(/(?<![\\$])\$([^\$\n]+)\$(?![\\$])/g)) {
     renderOrFail(match[1].trim(), file, false);
   }
 }
@@ -411,6 +411,45 @@ for (const file of TRACKED) {
   const path = join(ROOT, file);
   if (!existsSync(path)) continue;
   scanPublic(readFileSync(path, "utf8"), file);
+}
+
+/* --- the invisible characters ------------------------------------------- */
+/* A control character in a lesson is almost always a string escape that
+   went wrong in the writing script: "\f" written in a normal Python
+   string is a form feed, not the backslash of a fraction, and "\a" is a
+   bell. They render as nothing at all, so the equation quietly loses
+   its front. They are caught here. */
+const CONTROL = /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/;
+for (const file of files) {
+  const raw = readFileSync(join(TOPICS, file), "utf8");
+  const m = raw.match(CONTROL);
+  if (m) {
+    const at = raw.indexOf(m[0]);
+    fail(
+      `${file}: it has a control character (code ${m[0].charCodeAt(0)}) at offset ${at}, ` +
+        `just before "${raw.slice(Math.max(0, at - 40), at + 20).replace(/\s+/g, " ")}". ` +
+        `This is almost always a backslash that was written as a string escape and became a control code.`,
+    );
+  }
+}
+
+/* --- the length of the lessons ----------------------------------------- */
+/* The band is a guide, not a rule: a short lesson that teaches one thing
+   well is better than a long one that pads. The distribution is reported
+   so a drift is visible, but it does not stop the build. */
+{
+  const lengths = files.map((file) => {
+    const raw = readFileSync(join(TOPICS, file), "utf8");
+    return raw.replace(/^---[\s\S]*?---\n/, "").trim().length;
+  });
+  const sorted = [...lengths].sort((a, b) => a - b);
+  const over = lengths.filter((n) => n > 8200).length;
+  const under = lengths.filter((n) => n < 5500).length;
+  console.log(
+    `the length of the lessons: the median ${sorted[Math.floor(sorted.length / 2)]}, ` +
+      `the shortest ${sorted[0]}, the longest ${sorted[sorted.length - 1]} ` +
+      `| ${over} over 8,200 and ${under} under 5,500`,
+  );
 }
 
 

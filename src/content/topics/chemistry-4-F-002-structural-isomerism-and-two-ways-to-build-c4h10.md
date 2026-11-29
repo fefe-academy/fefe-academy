@@ -75,13 +75,13 @@ isobutane at about -11.8 °C. **And in every
 chemical reaction they behave differently**, because the two molecules do
 not offer the same bonds to break.
 
-**And for the same reason, isobutane chlorinates differently.** n-Butane,
-like all hydrocarbons, undergoes free radical chlorination providing both
-1-chloro- and 2-chlorobutanes, and the relative rates of the chlorinations
-are partially explained by the differing bond dissociation energies of the
-two kinds of C–H bond. **And a tertiary hydrogen, the one on the carbon
-bonded to three other carbons, is easier to break than a primary one**,
-because the radical that results is more stable.
+**And the difference shows up in a reaction.** When a hydrocarbon is
+treated with chlorine or bromine in bright light, one hydrogen is replaced
+by the halogen. And which hydrogen is replaced depends on the molecule.
+n-Butane has two kinds of hydrogen, and so it gives two products; isobutane
+has two as well, but in different proportions, because the hydrogen on the
+carbon bonded to three other carbons is easier to break than one on a
+carbon bonded to only one.
 
 ## Position and functional isomerism
 
@@ -128,15 +128,9 @@ oxygen and no rings or double bonds follows the formula $C_nH_{2n+2}O$,
 so the hydrogen count is $2(5) + 2 = 12$. **And $C_5H_{12}O$ is
 consistent**, so there is no ring and no double bond.
 
-**Step two, split by the functional group.** With one oxygen and no
-multiple bonds, the oxygen can be in an alcohol group, in an ether group,
-or in a ring.
-
-**And the ring case is ruled out before you start**, because the formula
-already says so. A ring or a double bond costs two hydrogens, and
-$C_5H_{12}O$ has exactly the hydrogens a saturated, unbranched molecule
-needs. So there is no ring here, and no double bond either, which leaves
-two families: alcohols and ethers.
+**Step two, split by the functional group.** With no ring and no double
+bond, the oxygen can only be in an alcohol group or in an ether group, so
+there are two families to count.
 
 **Step three, count the alcohols.** The five-carbon skeletons are the three
 pentane skeletons. On n-pentane there are three positions for the hydroxyl:
@@ -192,6 +186,9 @@ a tetrahedron with identical groups at its corners.
 **A: why do two structural isomers have different infrared spectra?**
 Their functional groups vibrate differently, and the infrared spectrum is
 largely determined by those vibration modes.
+
+**A: how many structural isomers does $C_4H_{10}$ have, and what are they
+called?** Two, and they are n-butane and isobutane, or 2-methylpropane.
 
 ## What to take away
 

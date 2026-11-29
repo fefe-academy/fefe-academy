@@ -2730,7 +2730,7 @@
    "when": "for every question of the form will this precipitate, before you mix anything"
   },
   {
-   "topic": "chemistry-3-E-001-functional-groups-and-their-reactions",
+   "topic": "chemistry-3-E-001-how-functional-groups-react",
    "symbol": "CnH2n+2 + (n+1)O₂ → (n+1)H₂O + nCO₂",
    "latex": "\\mathrm{C_nH_{2n+2}} + (n+1)\\mathrm{O_2} \\rightarrow (n+1)\\mathrm{H_2O} + n\\mathrm{CO_2}",
    "meaning": "the complete combustion of an alkane",
@@ -2952,6 +2952,2414 @@
    "meaning": "the standard Gibbs energy of a cell reaction, from its voltage",
    "units": "J/mol, with F = 96485 C/mol",
    "when": "for deciding whether a cell reaction is spontaneous, and for the equilibrium constant of the cell"
+  },
+  {
+   "topic": "chemistry-5-f-001-the-carbon-skeleton-and-functional-groups",
+   "symbol": "DBE = (2C + 2 − H)/2",
+   "latex": "\\mathrm{DBE} = \\frac{2C + 2 - H}{2}",
+   "meaning": "the degrees of unsaturation of a hydrocarbon: how many rings and double bonds its formula allows",
+   "units": "dimensionless",
+   "when": "for checking a molecular formula and for working out how much unsaturation a structure must have"
+  },
+  {
+   "topic": "chemistry-5-f-001-the-carbon-skeleton-and-functional-groups",
+   "symbol": "rate(SN2) = k[Sub][Nuc]",
+   "latex": "\\mathrm{rate}_{\\mathrm{SN2}} = k[\\mathrm{Sub}][\\mathrm{Nuc}]",
+   "meaning": "the rate law of a concerted nucleophilic substitution, which is first order in substrate and first order in nucleophile",
+   "units": "mol dm⁻³ s⁻¹, with k in dm³ mol⁻¹ s⁻¹",
+   "when": "for telling an SN2 reaction from an SN1 one by doubling the nucleophile and watching the rate"
+  },
+  {
+   "topic": "chemistry-5-f-001-the-carbon-skeleton-and-functional-groups",
+   "symbol": "rate(SN1) = k[Sub]",
+   "latex": "\\mathrm{rate}_{\\mathrm{SN1}} = k[\\mathrm{Sub}]",
+   "meaning": "the rate law of a two-step nucleophilic substitution, which is first order in substrate only",
+   "units": "mol dm⁻³ s⁻¹, with k in s⁻¹",
+   "when": "for the same diagnosis: a rate that ignores the nucleophile is a rate that goes through a carbocation"
+  },
+  {
+   "topic": "chemistry-5-f-002-proteins-from-sequence-to-shape",
+   "symbol": "M = Σ nᵢ Aᵢ",
+   "latex": "M = \\sum_i n_i A_i",
+   "meaning": "the molar mass of a molecule from its molecular formula: the count of each atom times its atomic weight",
+   "units": "g/mol, with the atomic weights in g/mol",
+   "when": "for the molar mass of a protein or any other large molecule, from its formula"
+  },
+  {
+   "topic": "chemistry-5-f-002-proteins-from-sequence-to-shape",
+   "symbol": "residue mass = amino acid mass − 18.015",
+   "latex": "m_{\\text{residue}} = m_{\\text{amino acid}} - 18.015",
+   "meaning": "the mass left of an amino acid after it loses a water molecule to form a peptide bond",
+   "units": "g/mol, with the water in g/mol",
+   "when": "for computing the mass of a polypeptide from the masses of its amino acids"
+  },
+  {
+   "topic": "chemistry-5-f-003-dna-carbohydrates-and-lipids",
+   "symbol": "[H₃O⁺] = 10⁻ᵖᴴ",
+   "latex": "[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}",
+   "meaning": "the hydronium concentration from the pH",
+   "units": "mol dm⁻³",
+   "when": "for the acidity of rain, of a buffer, or of anything else you measure with a pH meter"
+  },
+  {
+   "topic": "chemistry-5-f-003-dna-carbohydrates-and-lipids",
+   "symbol": "A + T = 2 base pairs; G + C = 3 base pairs",
+   "latex": "\\mathrm{A{-}T}: 2\\ \\text{H bonds},\\qquad \\mathrm{G{-}C}: 3\\ \\text{H bonds}",
+   "meaning": "the number of hydrogen bonds in each Watson-Crick base pair",
+   "units": "dimensionless",
+   "when": "for counting the bonds that hold a double helix together and for estimating its melting temperature"
+  },
+  {
+   "topic": "chemistry-5-f-003-dna-carbohydrates-and-lipids",
+   "symbol": "length of DNA = 0.34 nm per base pair",
+   "latex": "L = N_{\\mathrm{bp}} \\times 0.34\\ \\mathrm{nm}",
+   "meaning": "the length of a DNA molecule from its base pair count, at about ten base pairs per turn",
+   "units": "nm, with N in base pairs",
+   "when": "for the length of a gene, a chromosome, or a whole genome"
+  },
+  {
+   "topic": "chemistry-5-g-001-transition-metals-and-their-complexes",
+   "symbol": "Δoct = 10Dq",
+   "latex": "\\Delta_{\\text{oct}} = 10Dq",
+   "meaning": "the crystal field splitting parameter: the energy gap between the t2g and the eg orbitals of an octahedral complex",
+   "units": "cm⁻¹ or kJ/mol",
+   "when": "for the color of a complex, since the gap sets the wavelength it absorbs"
+  },
+  {
+   "topic": "chemistry-5-g-001-transition-metals-and-their-complexes",
+   "symbol": "CFSE(low-spin d⁵) = 5 × (2/5)Δoct = 2Δoct",
+   "latex": "\\mathrm{CFSE} = 5 \\times \\frac{2}{5}\\Delta_{\\text{oct}} = 2\\Delta_{\\text{oct}}",
+   "meaning": "the crystal field stabilization energy of a low-spin d5 complex, with all five electrons in the lower set",
+   "units": "in units of Δoct",
+   "when": "for comparing a high-spin and a low-spin arrangement and predicting which is diamagnetic"
+  },
+  {
+   "topic": "chemistry-5-g-001-transition-metals-and-their-complexes",
+   "symbol": "CFSE(high-spin d⁵) = (3 × 2/5)Δoct − (2 × 3/5)Δoct = 0",
+   "latex": "\\mathrm{CFSE} = \\left(3 \\times \\frac{2}{5}\\Delta_{\\text{oct}}\\right) - \\left(2 \\times \\frac{3}{5}\\Delta_{\\text{oct}}\\right) = 0",
+   "meaning": "the crystal field stabilization energy of a high-spin d5 complex, where the stabilization and destabilization cancel",
+   "units": "in units of Δoct",
+   "when": "for the same comparison, and for showing why a weak-field ligand gives five unpaired electrons"
+  },
+  {
+   "topic": "chemistry-5-g-002-reading-molecules-with-instruments",
+   "symbol": "A = −log₁₀T = εcl",
+   "latex": "A = -\\log_{10}T = \\varepsilon c l",
+   "meaning": "the Beer-Lambert law: the absorbance of a solution from its transmittance, molar absorptivity, concentration and path length",
+   "units": "dimensionless, with ε in L mol⁻¹ cm⁻¹, c in mol L⁻¹ and l in cm",
+   "when": "for turning a spectrophotometer reading into a concentration, and for measuring a protein or a DNA sample"
+  },
+  {
+   "topic": "chemistry-5-g-002-reading-molecules-with-instruments",
+   "symbol": "m/z = m/z",
+   "latex": "\\frac{m}{z} = \\frac{m}{z}",
+   "meaning": "the mass-to-charge ratio that a mass spectrometer reports for an ion",
+   "units": "dimensionless",
+   "when": "for reading a mass spectrum and for recovering the neutral mass from a multiply charged ion"
+  },
+  {
+   "topic": "chemistry-5-g-002-reading-molecules-with-instruments",
+   "symbol": "δ = (ν − ν_ref)/ν_spectrometer × 10⁶",
+   "latex": "\\delta = \\frac{\\nu - \\nu_{\\text{ref}}}{\\nu_{\\text{spectrometer}}} \\times 10^{6}",
+   "meaning": "the chemical shift of an NMR signal, in parts per million relative to the reference",
+   "units": "ppm",
+   "when": "for reading an NMR spectrum and for comparing two protons in different chemical environments"
+  },
+  {
+   "topic": "chemistry-5-g-003-the-chemistry-of-the-environment",
+   "symbol": "[H₃O⁺] = 10⁻ᵖᴴ",
+   "latex": "[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}}",
+   "meaning": "the hydronium concentration from the pH, which is how the acidity of rain is quantified",
+   "units": "mol dm⁻³",
+   "when": "for acid rain, and for the excess acid that has to be neutralized before carbonate stone stops dissolving"
+  },
+  {
+   "topic": "chemistry-5-g-003-the-chemistry-of-the-environment",
+   "symbol": "CaCO₃ + H₂SO₄ → CaSO₄ + CO₂ + H₂O",
+   "latex": "\\mathrm{CaCO_3(s) + H_2SO_4(aq) \\rightleftharpoons CaSO_4(s) + CO_2(g) + H_2O(l)}",
+   "meaning": "the reaction by which acid rain attacks limestone and marble, producing gypsum that flakes off",
+   "units": "mol",
+   "when": "for the damage acid rain does to stone, and for the scrubber that neutralizes stack gases with limestone"
+  },
+  {
+   "topic": "chemistry-5-h-001-polymers-chains-that-repeat",
+   "symbol": "DP = Mₙ / M(repeat unit)",
+   "latex": "\\mathrm{DP} = \\frac{M_n}{M_{\\text{repeat}}}",
+   "meaning": "the degree of polymerization: the number of repeat units in one polymer chain",
+   "units": "dimensionless, with the molar masses in g/mol",
+   "when": "for converting a measured molar mass into a chain length"
+  },
+  {
+   "topic": "chemistry-5-h-001-polymers-chains-that-repeat",
+   "symbol": "monomers → (polymer) + small molecule",
+   "latex": "\\text{monomers} \\longrightarrow (\\text{polymer}) + \\text{small molecule}",
+   "meaning": "the general form of a condensation polymerization, in which a small molecule is lost per repeat unit",
+   "units": "mol",
+   "when": "for step-growth polymerizations such as PET and nylon, and for calculating the mass lost"
+  },
+  {
+   "topic": "chemistry-5-h-001-polymers-chains-that-repeat",
+   "symbol": "dispersity = M_w / Mₙ",
+   "latex": "\\mathrm{dispersity} = \\frac{M_w}{M_n}",
+   "meaning": "the dispersity of a polymer: the ratio of the weight-average to the number-average molecular weight",
+   "units": "dimensionless",
+   "when": "for describing how narrow a polymer's molecular weight distribution is"
+  },
+  {
+   "topic": "chemistry-5-h-002-ceramics-glass-metals-and-alloys",
+   "symbol": "n = m / M",
+   "latex": "n = \\frac{m}{M}",
+   "meaning": "the number of moles in a sample, from its mass and the molar mass",
+   "units": "mol, with m in g and M in g/mol",
+   "when": "for a steel with a specified carbon content, and for any composition given by mass percentage"
+  },
+  {
+   "topic": "chemistry-5-h-002-ceramics-glass-metals-and-alloys",
+   "symbol": "ΔL = α L ΔT",
+   "latex": "\\Delta L = \\alpha L \\Delta T",
+   "meaning": "the change in length of a material when its temperature changes, from its coefficient of thermal expansion",
+   "units": "m, with α in K⁻¹",
+   "when": "for thermal shock in glass, and for any expansion or contraction calculation on a component"
+  },
+  {
+   "topic": "chemistry-5-h-002-ceramics-glass-metals-and-alloys",
+   "symbol": "CaCO₃ → CaO + CO₂",
+   "latex": "\\mathrm{CaCO_3 \\rightarrow CaO + CO_2}",
+   "meaning": "the calcination of limestone, which makes lime and releases the carbon dioxide bound in the stone",
+   "units": "mol",
+   "when": "for the chemistry of cement and lime, and for the carbon dioxide that making them releases"
+  },
+  {
+   "topic": "chemistry-5-h-003-from-the-laboratory-to-the-plant",
+   "symbol": "2SO₂ + O₂ ⇌ 2SO₃",
+   "latex": "\\mathrm{2\\,SO_2(g) + O_2(g) \\rightleftharpoons 2\\,SO_3(g)}",
+   "meaning": "the oxidation of sulfur dioxide to sulfur trioxide in the contact process",
+   "units": "mol",
+   "when": "for the plant design of the contact process and for the heat duty of its reactor"
+  },
+  {
+   "topic": "chemistry-5-h-003-from-the-laboratory-to-the-plant",
+   "symbol": "Q = n ΔH",
+   "latex": "Q = n \\Delta H",
+   "meaning": "the heat released or absorbed by a reaction in a reactor, from the amount reacted and the enthalpy change",
+   "units": "kJ, with n in mol and ΔH in kJ/mol",
+   "when": "for sizing the heat exchanger of an exothermic reactor"
+  },
+  {
+   "topic": "chemistry-5-h-003-from-the-laboratory-to-the-plant",
+   "symbol": "Q̇ = ṁ cₚ ΔT",
+   "latex": "\\dot{Q} = \\dot{m} c_p \\Delta T",
+   "meaning": "the heat moved by a flowing fluid, from its mass flow rate, its specific heat capacity and its temperature change",
+   "units": "kJ s⁻¹, with ṁ in kg s⁻¹ and cₚ in kJ kg⁻¹ K⁻¹",
+   "when": "for the coolant flow rate a reactor needs, and for any heat exchanger balance"
+  },
+  {
+   "topic": "chemistry-2-g-001-carbon-and-its-four-bonds",
+   "symbol": "CₙH₂ₙ₊₂",
+   "latex": "C_nH_{2n+2}",
+   "meaning": "the general formula of the saturated acyclic hydrocarbons",
+   "units": "dimensionless",
+   "when": "for writing the formula of any alkane, from the number of carbons"
+  },
+  {
+   "topic": "chemistry-2-g-001-carbon-and-its-four-bonds",
+   "symbol": "DBE = (2C + 2 - H)/2",
+   "latex": "\\text{DBE} = \\frac{2C + 2 - H}{2}",
+   "meaning": "the degrees of unsaturation: how many rings and pi bonds a formula allows",
+   "units": "rings and pi bonds",
+   "when": "for reading a molecular formula and deciding how many double bonds or rings it can contain"
+  },
+  {
+   "topic": "chemistry-2-g-002-alkanes-alkenes-and-alkynes",
+   "symbol": "ΔH = ΣE(broken) − ΣE(formed)",
+   "latex": "\\Delta H = \\sum E_{\\text{broken}} - \\sum E_{\\text{formed}}",
+   "meaning": "the enthalpy change of a reaction, calculated from the bond energies",
+   "units": "kJ/mol",
+   "when": "for the heat released or absorbed by a reaction involving a change in the bonds"
+  },
+  {
+   "topic": "chemistry-2-g-003-functional-groups-and-giant-molecules",
+   "symbol": "M = Σ nᵢMᵢ",
+   "latex": "M = \\sum_i n_i M_i",
+   "meaning": "the molar mass of a compound, from the counts of its atoms and their atomic masses",
+   "units": "g/mol",
+   "when": "for every molar mass calculation on an organic compound"
+  },
+  {
+   "topic": "chemistry-4-f-003-stereoisomerism-and-the-reactions-of-acids-and-esters",
+   "symbol": "ee = [α]obs/[α]pure × 100%",
+   "latex": "ee = \\frac{[\\alpha]_{\\text{obs}}}{[\\alpha]_{\\text{pure}}} \\times 100\\%",
+   "meaning": "the enantiomeric excess: how much more of one enantiomer than the other a sample holds",
+   "units": "%",
+   "when": "for finding out how pure a chiral sample is, and how much of each enantiomer it contains"
+  },
+  {
+   "topic": "maths-1-A-001-counting-and-the-natural-numbers",
+   "symbol": "N = Σ dₖ₁⁰ᵏ",
+   "latex": "N = \\sum_{k=0}^{n} d_k 10^k",
+   "meaning": "a number written as the sum of its digits times their place values",
+   "units": "dimensionless",
+   "when": "when you want to see what each digit of a numeral is really worth"
+  },
+  {
+   "topic": "maths-1-A-001-counting-and-the-natural-numbers",
+   "symbol": "n = p₁^{a₁} · p₂^{a₂} ⋯",
+   "latex": "n = p_1^{a_1} p_2^{a_2} \\cdots",
+   "meaning": "the prime factorization of a number, the product of its prime factors with their powers",
+   "units": "dimensionless",
+   "when": "when you want the building blocks of a number, and the fact that there is only one way to do it"
+  },
+  {
+   "topic": "maths-1-A-002-integers-fractions-and-decimals-on-the-number-line",
+   "symbol": "x − y = x + (−y)",
+   "latex": "x - y = x + (-y)",
+   "meaning": "subtracting a number is the same as adding its opposite",
+   "units": "dimensionless",
+   "when": "when you rewrite a subtraction as an addition so you can move along the number line"
+  },
+  {
+   "topic": "maths-1-A-002-integers-fractions-and-decimals-on-the-number-line",
+   "symbol": "a/b = ac/bc",
+   "latex": "\\frac{a}{b} = \\frac{ac}{bc}",
+   "meaning": "equivalent fractions, made by multiplying or dividing the numerator and the denominator by the same number",
+   "units": "dimensionless",
+   "when": "when you want a fraction in a form that is easier to work with"
+  },
+  {
+   "topic": "maths-1-A-003-large-and-small-numbers-scientific-notation-and-estimation",
+   "symbol": "N = m × 10ⁿ",
+   "latex": "N = m \\times 10^n",
+   "meaning": "a number written in scientific notation, with m between 1 and 10",
+   "units": "dimensionless",
+   "when": "when a number is too large or too small to write out in full"
+  },
+  {
+   "topic": "maths-1-A-003-large-and-small-numbers-scientific-notation-and-estimation",
+   "symbol": "(a × 10ᵐ)(b × 10ⁿ) = ab × 10^{m+n}",
+   "latex": "(a \\times 10^m)(b \\times 10^n) = ab \\times 10^{m+n}",
+   "meaning": "the rule for multiplying two numbers written in scientific notation",
+   "units": "dimensionless",
+   "when": "when you multiply or divide large or small numbers"
+  },
+  {
+   "topic": "maths-1-A-003-large-and-small-numbers-scientific-notation-and-estimation",
+   "symbol": "10ⁿ ≤ x < 10ⁿ⁺¹",
+   "latex": "10^n \\le x < 10^{n+1}",
+   "meaning": "the range of numbers whose order of magnitude is ten to the n",
+   "units": "dimensionless",
+   "when": "when you want to place a number on a scale of powers of ten"
+  },
+  {
+   "topic": "maths-1-B-001-the-attributes-you-can-measure",
+   "symbol": "ρ = m/V",
+   "latex": "\\rho = \\frac{m}{V}",
+   "meaning": "the density of a material, its mass divided by its volume",
+   "units": "kg/m³",
+   "when": "when you want to know how much matter is packed into a given space"
+  },
+  {
+   "topic": "maths-1-B-001-the-attributes-you-can-measure",
+   "symbol": "1 N = 1 kg·m/s²",
+   "latex": "1\\,\\mathrm{N} = 1\\,\\mathrm{kg}\\cdot\\mathrm{m/s^2}",
+   "meaning": "the newton, the derived unit of force, written in terms of the base units",
+   "units": "N",
+   "when": "when you want to check the units of a force calculation against the base quantities"
+  },
+  {
+   "topic": "maths-1-B-001-the-attributes-you-can-measure",
+   "symbol": "δq = ½ d",
+   "latex": "\\delta q = \\frac{1}{2}d",
+   "meaning": "the uncertainty of a reading, about half of the smallest division on the scale",
+   "units": "the same as the measured quantity",
+   "when": "when you record a measurement and want to state honestly how much you trust it"
+  },
+  {
+   "topic": "maths-1-B-002-choosing-the-right-unit-and-the-right-operation",
+   "symbol": "1 km = 10³ m",
+   "latex": "1\\,\\mathrm{km} = 10^3\\,\\mathrm{m}",
+   "meaning": "the metric prefix kilo, meaning one thousand",
+   "units": "m",
+   "when": "when you convert between the units of the metric system"
+  },
+  {
+   "topic": "maths-1-B-002-choosing-the-right-unit-and-the-right-operation",
+   "symbol": "1 mm = 10⁻³ m",
+   "latex": "1\\,\\mathrm{mm} = 10^{-3}\\,\\mathrm{m}",
+   "meaning": "the metric prefix milli, meaning one thousandth",
+   "units": "m",
+   "when": "when you need a unit small enough for the thing you are measuring"
+  },
+  {
+   "topic": "maths-1-B-002-choosing-the-right-unit-and-the-right-operation",
+   "symbol": "C = r × t",
+   "latex": "C = r \\times t",
+   "meaning": "the total cost of a service, the rate multiplied by the time",
+   "units": "the currency of the rate",
+   "when": "when the words of the problem give you a rate and a time and you need the total"
+  },
+  {
+   "topic": "maths-1-B-003-length-area-and-volume",
+   "symbol": "A = l × w",
+   "latex": "A = l \\times w",
+   "meaning": "the area of a rectangle, its length multiplied by its width",
+   "units": "m²",
+   "when": "when you want the area of a rectangular surface"
+  },
+  {
+   "topic": "maths-1-B-003-length-area-and-volume",
+   "symbol": "A = πr²",
+   "latex": "A = \\pi r^2",
+   "meaning": "the area of a circle or a disk, pi times the radius squared",
+   "units": "m²",
+   "when": "when you want the area of a round surface, or the base area of a cylinder"
+  },
+  {
+   "topic": "maths-1-B-003-length-area-and-volume",
+   "symbol": "V = πr²h",
+   "latex": "V = \\pi r^2 h",
+   "meaning": "the volume of a cylinder, the area of its circular base times its height",
+   "units": "m³",
+   "when": "when you want the volume of a cylindrical tank or a pipe"
+  },
+  {
+   "topic": "maths-1-C-001-the-plane-shapes-and-how-to-tell-them-apart",
+   "symbol": "A + B + C = 180°",
+   "latex": "A + B + C = 180^\\circ",
+   "meaning": "the sum of the three interior angles of a triangle",
+   "units": "degrees",
+   "when": "whenever you need the third angle of a triangle from the other two"
+  },
+  {
+   "topic": "maths-1-C-001-the-plane-shapes-and-how-to-tell-them-apart",
+   "symbol": "A + B + C + D = 360°",
+   "latex": "A + B + C + D = 360^\\circ",
+   "meaning": "the sum of the four interior angles of a quadrilateral",
+   "units": "degrees",
+   "when": "whenever you need a missing angle of a quadrilateral"
+  },
+  {
+   "topic": "maths-1-C-001-the-plane-shapes-and-how-to-tell-them-apart",
+   "symbol": "C = 2πr = πd",
+   "latex": "C = 2\\pi r = \\pi d",
+   "meaning": "the circumference of a circle, pi times the diameter",
+   "units": "m",
+   "when": "when you want the distance all the way around a circle"
+  },
+  {
+   "topic": "maths-1-C-002-congruence-similarity-and-the-pythagorean-theorem",
+   "symbol": "a² + b² = c²",
+   "latex": "a^2 + b^2 = c^2",
+   "meaning": "the Pythagorean theorem, the square of the hypotenuse equals the sum of the squares of the other two sides",
+   "units": "m²",
+   "when": "whenever you have a right triangle and want one of its lengths"
+  },
+  {
+   "topic": "maths-1-C-002-congruence-similarity-and-the-pythagorean-theorem",
+   "symbol": "c = √(a² + b²)",
+   "latex": "c = \\sqrt{a^2 + b^2}",
+   "meaning": "the hypotenuse of a right triangle, from the two legs",
+   "units": "m",
+   "when": "when you know the two shorter sides of a right triangle and want the longest"
+  },
+  {
+   "topic": "maths-1-C-002-congruence-similarity-and-the-pythagorean-theorem",
+   "symbol": "a/a′ = b/b′ = c/c′",
+   "latex": "\\frac{a}{a'} = \\frac{b}{b'} = \\frac{c}{c'}",
+   "meaning": "the proportional sides of two similar triangles",
+   "units": "dimensionless",
+   "when": "when you use one triangle to work out a missing length in a similar one"
+  },
+  {
+   "topic": "maths-1-C-003-where-things-are-coordinates-and-maps",
+   "symbol": "d = √((x₂−x₁)² + (y₂−y₁)²)",
+   "latex": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}",
+   "meaning": "the distance between two points on a coordinate grid",
+   "units": "units of the grid",
+   "when": "whenever you want the distance between two positions you have written as coordinates"
+  },
+  {
+   "topic": "maths-1-C-003-where-things-are-coordinates-and-maps",
+   "symbol": "M = ((x₁+x₂)/2, (y₁+y₂)/2)",
+   "latex": "M = \\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)",
+   "meaning": "the midpoint of a segment, found by averaging each coordinate",
+   "units": "units of the grid",
+   "when": "when you want the point halfway between two others"
+  },
+  {
+   "topic": "maths-1-C-003-where-things-are-coordinates-and-maps",
+   "symbol": "d(real) = d(map) × s",
+   "latex": "d_{\\text{real}} = d_{\\text{map}} \\times s",
+   "meaning": "the real distance behind a map distance, the scale factor times the map distance",
+   "units": "the real distance unit",
+   "when": "when you turn a distance measured on a map into a distance on the ground"
+  },
+  {
+   "topic": "maths-1-D-001-patterns-and-the-rule-that-makes-them",
+   "symbol": "aₙ = a₁ + (n−1)d",
+   "latex": "a_n = a_1 + (n-1)d",
+   "meaning": "the nth term of an arithmetic sequence, from the first term and the common difference",
+   "units": "the unit of the sequence",
+   "when": "when you want a term of an arithmetic sequence without listing the ones before it"
+  },
+  {
+   "topic": "maths-1-D-001-patterns-and-the-rule-that-makes-them",
+   "symbol": "aₙ = a₁ rⁿ⁻¹",
+   "latex": "a_n = a_1 r^{n-1}",
+   "meaning": "the nth term of a geometric sequence, from the first term and the common ratio",
+   "units": "the unit of the sequence",
+   "when": "when you want a term of a geometric sequence without listing the ones before it"
+  },
+  {
+   "topic": "maths-1-D-001-patterns-and-the-rule-that-makes-them",
+   "symbol": "aₙ = aₙ₋₁ + aₙ₋₂",
+   "latex": "a_n = a_{n-1} + a_{n-2}",
+   "meaning": "the rule of the Fibonacci sequence, each term the sum of the two before it",
+   "units": "the unit of the sequence",
+   "when": "when you want to keep a sequence going without recomputing it from the start"
+  },
+  {
+   "topic": "maths-1-D-002-letters-that-stand-for-numbers-the-first-algebra",
+   "symbol": "a(b + c) = ab + ac",
+   "latex": "a(b + c) = ab + ac",
+   "meaning": "the distributive law, multiplying a sum by a number",
+   "units": "the unit of the expression",
+   "when": "whenever you need to remove a bracket from an expression"
+  },
+  {
+   "topic": "maths-1-D-002-letters-that-stand-for-numbers-the-first-algebra",
+   "symbol": "ax + bx = (a+b)x",
+   "latex": "ax + bx = (a+b)x",
+   "meaning": "combining like terms by adding their coefficients",
+   "units": "the unit of the expression",
+   "when": "when you simplify an expression that has several terms with the same variable part"
+  },
+  {
+   "topic": "maths-1-D-002-letters-that-stand-for-numbers-the-first-algebra",
+   "symbol": "(a+b)² = a² + 2ab + b²",
+   "latex": "(a+b)^2 = a^2 + 2ab + b^2",
+   "meaning": "the square of a sum, an identity that holds for every value of a and b",
+   "units": "the square of the unit of the expression",
+   "when": "when you expand a squared bracket, and as the first step in solving a quadratic"
+  },
+  {
+   "topic": "maths-1-D-003-equations-and-how-to-solve-them",
+   "symbol": "ax + b = c ⟹ x = (c−b)/a",
+   "latex": "ax + b = c \\Rightarrow x = \\frac{c-b}{a}",
+   "meaning": "the solution of a linear equation in one variable",
+   "units": "the unit of x",
+   "when": "when you want the value of a variable from an equation of the first degree"
+  },
+  {
+   "topic": "maths-1-D-003-equations-and-how-to-solve-them",
+   "symbol": "a = b ⟹ a + c = b + c",
+   "latex": "a = b \\Rightarrow a + c = b + c",
+   "meaning": "the balance rule, that whatever you do to one side of an equation you must do to the other",
+   "units": "dimensionless",
+   "when": "whenever you rearrange an equation and want to be sure the step was legitimate"
+  },
+  {
+   "topic": "maths-1-D-003-equations-and-how-to-solve-them",
+   "symbol": "2x + 3 = 2x + 5 ⟹ 3 = 5",
+   "latex": "2x + 3 = 2x + 5 \\Rightarrow 3 = 5",
+   "meaning": "how an equation with no solution gives a false statement once you simplify it",
+   "units": "dimensionless",
+   "when": "when you want to show that an equation can never be satisfied"
+  },
+  {
+   "topic": "maths-1-E-001-collecting-and-organizing-data",
+   "symbol": "f = nᵢ/n",
+   "latex": "f = \\frac{n_i}{n}",
+   "meaning": "the relative frequency of a value, its count divided by the total count",
+   "units": "dimensionless",
+   "when": "when you want the share of a group rather than the raw count, especially for groups of different sizes"
+  },
+  {
+   "topic": "maths-1-E-001-collecting-and-organizing-data",
+   "symbol": "x̄ = Σ xᵢfᵢ / n",
+   "latex": "\\bar{x} = \\frac{\\sum x_i f_i}{n}",
+   "meaning": "the mean of a grouped data set, from the class values and their frequencies",
+   "units": "the unit of the data",
+   "when": "when you have a frequency table and want the average of the original observations"
+  },
+  {
+   "topic": "maths-1-E-001-collecting-and-organizing-data",
+   "symbol": "10 ≤ x < 20",
+   "latex": "10 \\le x < 20",
+   "meaning": "a class interval, written so that no observation falls in two classes at once",
+   "units": "the unit of the data",
+   "when": "when you group a long list of values into intervals for a histogram"
+  },
+  {
+   "topic": "maths-1-E-002-reading-tables-and-charts-and-the-average",
+   "symbol": "x̄ = (x₁ + x₂ + ⋯ + xₙ)/n",
+   "latex": "\\bar{x} = \\frac{x_1 + x_2 + \\cdots + x_n}{n}",
+   "meaning": "the arithmetic mean, the total of the values divided by the number of values",
+   "units": "the unit of the data",
+   "when": "when you want the single number that describes the middle of a set of measurements"
+  },
+  {
+   "topic": "maths-1-E-002-reading-tables-and-charts-and-the-average",
+   "symbol": "x̄ = (n₁x̄₁ + n₂x̄₂)/(n₁+n₂)",
+   "latex": "\\bar{x} = \\frac{n_1\\bar{x}_1 + n_2\\bar{x}_2}{n_1+n_2}",
+   "meaning": "the mean of two groups combined, weighted by how many are in each",
+   "units": "the unit of the data",
+   "when": "when you have two group averages and their sizes, and want the overall average"
+  },
+  {
+   "topic": "maths-1-E-002-reading-tables-and-charts-and-the-average",
+   "symbol": "median = ½(x_{n/2} + x_{n/2+1})",
+   "latex": "\\text{median} = \\frac{1}{2}\\left(x_{n/2} + x_{n/2+1}\\right)",
+   "meaning": "the median of an even number of values, the mean of the two middle ones",
+   "units": "the unit of the data",
+   "when": "when you want a summary of a set that one very large value would distort"
+  },
+  {
+   "topic": "maths-1-E-003-what-probability-means",
+   "symbol": "P(A) = |A|/|S|",
+   "latex": "P(A) = \\frac{|A|}{|S|}",
+   "meaning": "the probability of an event, its outcomes divided by all the outcomes in the sample space",
+   "units": "dimensionless",
+   "when": "when all the outcomes are equally likely and you can count them"
+  },
+  {
+   "topic": "maths-1-E-003-what-probability-means",
+   "symbol": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+   "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
+   "meaning": "the addition rule, the probability of at least one of two events happening",
+   "units": "dimensionless",
+   "when": "when you want this or that, and the two events can both happen"
+  },
+  {
+   "topic": "maths-1-E-003-what-probability-means",
+   "symbol": "P(Aᶜ) = 1 − P(A)",
+   "latex": "P(A^c) = 1 - P(A)",
+   "meaning": "the complement rule, the probability of an event not happening",
+   "units": "dimensionless",
+   "when": "when it is easier to work out what you want to avoid than what you want"
+  },
+  {
+   "topic": "maths-1-F-001-asking-a-question-the-mathematics-can-answer",
+   "symbol": "x = x̄ ± δx",
+   "latex": "x = \\bar{x} \\pm \\delta x",
+   "meaning": "a measured value written together with its uncertainty",
+   "units": "the unit of the measurement",
+   "when": "when you report a measurement and want to state how much you trust it"
+  },
+  {
+   "topic": "maths-1-F-001-asking-a-question-the-mathematics-can-answer",
+   "symbol": "r = Δq/Δt",
+   "latex": "r = \\frac{\\Delta q}{\\Delta t}",
+   "meaning": "the rate at which a measured quantity changes, the change in the quantity divided by the change in the time",
+   "units": "the unit of the quantity per unit time",
+   "when": "when you want to compare change between two measurements taken at different times"
+  },
+  {
+   "topic": "maths-1-F-002-a-model-when-to-use-one-and-when-not-to",
+   "symbol": "L′ = kL, A′ = k²A, V′ = k³V",
+   "latex": "L' = kL,\\quad A' = k^2 A,\\quad V' = k^3 V",
+   "meaning": "how lengths, areas and volumes change when a model is scaled by a factor k",
+   "units": "m, m², m³",
+   "when": "when you build a scale model and want to work out its size or its material cost"
+  },
+  {
+   "topic": "maths-1-F-002-a-model-when-to-use-one-and-when-not-to",
+   "symbol": "s = ½gt²",
+   "latex": "s = \\frac{1}{2}gt^2",
+   "meaning": "the distance an object falls from rest under constant gravity in a given time",
+   "units": "m",
+   "when": "when you want to estimate how long something takes to fall, and the assumptions of the model hold"
+  },
+  {
+   "topic": "maths-1-F-003-the-habits-that-make-a-problem-solvable",
+   "symbol": "P = 2(l + w)",
+   "latex": "P = 2(l + w)",
+   "meaning": "the perimeter of a rectangle, twice the length plus twice the width",
+   "units": "m",
+   "when": "when you know the perimeter of a rectangle and need to work out a side"
+  },
+  {
+   "topic": "maths-1-F-003-the-habits-that-make-a-problem-solvable",
+   "symbol": "C = V₃₄ ÷ (³/⁴)",
+   "latex": "C = \\frac{V_{3/4}}{\\tfrac{3}{4}}",
+   "meaning": "the full capacity of a container, from the volume it holds when three quarters full",
+   "units": "the unit of the volume",
+   "when": "when you know what fraction full a container is and what it holds at that level"
+  },
+  {
+   "topic": "maths-2-A-001-irrational-numbers-and-why-they-exist",
+   "symbol": "√2 ≈ 1.41421",
+   "latex": "\\sqrt{2} \\approx 1.41421",
+   "meaning": "the square root of 2, which is irrational",
+   "units": "dimensionless",
+   "when": "when you need a decimal for a square root that has no exact fraction form"
+  },
+  {
+   "topic": "maths-2-A-001-irrational-numbers-and-why-they-exist",
+   "symbol": "p² = 2q² ⟹ p = 2k",
+   "latex": "p^2 = 2q^2 \\Rightarrow p = 2k",
+   "meaning": "the step in the proof that the square root of 2 is irrational, where an even square forces an even base",
+   "units": "dimensionless",
+   "when": "when you work through the classical proof that no fraction equals the square root of 2"
+  },
+  {
+   "topic": "maths-2-A-001-irrational-numbers-and-why-they-exist",
+   "symbol": "0.333… = 1/3",
+   "latex": "0.\\overline{3} = \\frac{1}{3}",
+   "meaning": "a repeating decimal equals the fraction it stands for",
+   "units": "dimensionless",
+   "when": "when you want to convert a repeating decimal into an exact fraction"
+  },
+  {
+   "topic": "maths-2-A-002-the-real-numbers-as-one-system",
+   "symbol": "aₙ → √5",
+   "latex": "a_n \\to \\sqrt{5}",
+   "meaning": "a sequence of rational numbers converging to an irrational limit, which is why the rationals are not complete",
+   "units": "dimensionless",
+   "when": "when you want to show why the rational numbers alone are not enough"
+  },
+  {
+   "topic": "maths-2-A-002-the-real-numbers-as-one-system",
+   "symbol": "a < b ⟹ ∃c: a < c < b",
+   "latex": "a < b \\Rightarrow \\exists c : a < c < b",
+   "meaning": "the density of the rational numbers, that another rational always lies between two rationals",
+   "units": "dimensionless",
+   "when": "when you need to know that you can always find a number between two given numbers"
+  },
+  {
+   "topic": "maths-2-A-002-the-real-numbers-as-one-system",
+   "symbol": "(√2/2)(√2/√2) = √2/2",
+   "latex": "\\frac{\\sqrt{2}}{2} \\times \\frac{\\sqrt{2}}{\\sqrt{2}} = \\frac{\\sqrt{2}}{2}",
+   "meaning": "rationalizing a denominator, by multiplying the top and the bottom by the same irrational factor",
+   "units": "dimensionless",
+   "when": "when you want to simplify a fraction that has an irrational number in the denominator"
+  },
+  {
+   "topic": "maths-2-A-003-estimation-and-the-error-in-it",
+   "symbol": "δ(rel) = Δq/q",
+   "latex": "\\delta_{\\text{rel}} = \\frac{\\Delta q}{q}",
+   "meaning": "the relative error of a measurement, the absolute error as a fraction of the measured value",
+   "units": "dimensionless",
+   "when": "when you want to compare the quality of two measurements of different sizes"
+  },
+  {
+   "topic": "maths-2-A-003-estimation-and-the-error-in-it",
+   "symbol": "Δ(a + b) = Δa + Δb",
+   "latex": "\\Delta(a + b) = \\Delta a + \\Delta b",
+   "meaning": "how the absolute error behaves when two measurements are added",
+   "units": "the unit of the sum",
+   "when": "when you combine measurements and want to know how trustworthy the total is"
+  },
+  {
+   "topic": "maths-2-A-003-estimation-and-the-error-in-it",
+   "symbol": "ΔA/A ≈ Δx/x + Δy/y",
+   "latex": "\\frac{\\Delta A}{A} \\approx \\frac{\\Delta x}{x} + \\frac{\\Delta y}{y}",
+   "meaning": "how the relative error behaves when two measurements are multiplied",
+   "units": "dimensionless",
+   "when": "when you multiply or divide measurements and want to know how the uncertainty grows"
+  },
+  {
+   "topic": "maths-2-B-001-what-a-function-is",
+   "symbol": "f: A → B",
+   "latex": "f : A \\to B",
+   "meaning": "a function from one set to another, with the domain A and the range inside B",
+   "units": "dimensionless",
+   "when": "when you want to state a function's domain and range formally"
+  },
+  {
+   "topic": "maths-2-B-001-what-a-function-is",
+   "symbol": "(f ∘ g)(x) = f(g(x))",
+   "latex": "(f \\circ g)(x) = f(g(x))",
+   "meaning": "the composition of two functions, applying g first and then f",
+   "units": "the unit of the outer function",
+   "when": "when one function's output is another function's input"
+  },
+  {
+   "topic": "maths-2-B-001-what-a-function-is",
+   "symbol": "y = f(x)",
+   "latex": "y = f(x)",
+   "meaning": "the equation of a function, giving the output for each input",
+   "units": "the unit of the output",
+   "when": "when you write a function as a rule instead of a table or a graph"
+  },
+  {
+   "topic": "maths-2-B-002-the-graph-of-a-function-and-reading-it",
+   "symbol": "m = (y₂ − y₁)/(x₂ − x₁)",
+   "latex": "m = \\frac{y_2 - y_1}{x_2 - x_1}",
+   "meaning": "the gradient of a straight line, the change in y for each unit of change in x",
+   "units": "the unit of y per unit of x",
+   "when": "when you want to know how fast a quantity climbs with another"
+  },
+  {
+   "topic": "maths-2-B-002-the-graph-of-a-function-and-reading-it",
+   "symbol": "y = mx + c",
+   "latex": "y = mx + c",
+   "meaning": "the equation of a straight line in gradient-intercept form",
+   "units": "the unit of y",
+   "when": "when you want to write down a straight line from its gradient and its intercept"
+  },
+  {
+   "topic": "maths-2-B-002-the-graph-of-a-function-and-reading-it",
+   "symbol": "x(v) = −b/2a",
+   "latex": "x_v = -\\frac{b}{2a}",
+   "meaning": "the x coordinate of the vertex, or turning point, of a quadratic graph",
+   "units": "the unit of x",
+   "when": "when you want the lowest or highest point of a parabola"
+  },
+  {
+   "topic": "maths-2-B-003-growth-and-decay-functions-in-the-real-world",
+   "symbol": "f(x) = abˣ",
+   "latex": "f(x) = ab^x",
+   "meaning": "an exponential function, a starting value multiplied by a growth factor raised to the power",
+   "units": "the unit of the output",
+   "when": "when something grows or decays by the same proportion at every step"
+  },
+  {
+   "topic": "maths-2-B-003-growth-and-decay-functions-in-the-real-world",
+   "symbol": "A = P(1 + r/n)ⁿᵗ",
+   "latex": "A = P\\left(1 + \\frac{r}{n}\\right)^{nt}",
+   "meaning": "the amount after t years under compound interest",
+   "units": "the currency of the principal",
+   "when": "when money is left to compound at a fixed rate"
+  },
+  {
+   "topic": "maths-2-B-003-growth-and-decay-functions-in-the-real-world",
+   "symbol": "N(t) = N₀(½)^{t/T₁₂}",
+   "latex": "N(t) = N_0\\left(\\frac{1}{2}\\right)^{t/T_{1/2}}",
+   "meaning": "the amount left after a time when the half-life is T and the starting amount is N zero",
+   "units": "the unit of the amount",
+   "when": "when a quantity halves at a regular interval, such as a radioactive sample or a drug in the blood"
+  },
+  {
+   "topic": "maths-2-C-001-the-solids-and-their-properties",
+   "symbol": "F + V = E + 2",
+   "latex": "F + V = E + 2",
+   "meaning": "Euler's formula, relating the faces, vertices and edges of a polyhedron",
+   "units": "dimensionless",
+   "when": "when you want to find a missing count of faces, edges or vertices of a solid"
+  },
+  {
+   "topic": "maths-2-C-001-the-solids-and-their-properties",
+   "symbol": "V = πr²h",
+   "latex": "V = \\pi r^2 h",
+   "meaning": "the volume of a cylinder, the area of its circular base times its height",
+   "units": "m³",
+   "when": "when you want the volume of a cylindrical tank or a pipe"
+  },
+  {
+   "topic": "maths-2-C-001-the-solids-and-their-properties",
+   "symbol": "V = ⅓πr³",
+   "latex": "V = \\frac{1}{3}\\pi r^3",
+   "meaning": "the volume of a sphere, four thirds of pi times the radius cubed",
+   "units": "m³",
+   "when": "when you want the volume of a ball, or the amount of liquid in a spherical tank"
+  },
+  {
+   "topic": "maths-2-C-002-the-transformations-translation-rotation-reflection",
+   "symbol": "P′ = P + (a, b)",
+   "latex": "P' = P + (a, b)",
+   "meaning": "the image of a point under a translation by the vector a and b",
+   "units": "the unit of the coordinates",
+   "when": "when you slide a shape and want to know where a point ends up"
+  },
+  {
+   "topic": "maths-2-C-002-the-transformations-translation-rotation-reflection",
+   "symbol": "(x, y) → (−y, x)",
+   "latex": "(x, y) \\mapsto (-y, x)",
+   "meaning": "the rule for a rotation of 90 degrees anticlockwise about the origin",
+   "units": "the unit of the coordinates",
+   "when": "when you turn a shape a quarter turn and want to place its points"
+  },
+  {
+   "topic": "maths-2-C-002-the-transformations-translation-rotation-reflection",
+   "symbol": "(x, y) → (x, −y)",
+   "latex": "(x, y) \\mapsto (x, -y)",
+   "meaning": "the rule for a reflection in the x-axis",
+   "units": "the unit of the coordinates",
+   "when": "when you flip a shape in a mirror line and want to place its points"
+  },
+  {
+   "topic": "maths-2-C-003-the-coordinates-of-a-solid-and-how-to-describe-it",
+   "symbol": "d = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+   "latex": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}",
+   "meaning": "the distance between two points in three dimensions",
+   "units": "units of the coordinates",
+   "when": "whenever you want the distance between two positions written as coordinate triples"
+  },
+  {
+   "topic": "maths-2-C-003-the-coordinates-of-a-solid-and-how-to-describe-it",
+   "symbol": "V = Bh",
+   "latex": "V = Bh",
+   "meaning": "the volume of a prism, the area of its base times its height",
+   "units": "m³",
+   "when": "when you want the volume of any prism, including a cylinder and a triangular prism"
+  },
+  {
+   "topic": "maths-2-C-003-the-coordinates-of-a-solid-and-how-to-describe-it",
+   "symbol": "cos θ = (u·v)/(|u||v|)",
+   "latex": "\\cos\\theta = \\frac{\\mathbf{u}\\cdot\\mathbf{v}}{|\\mathbf{u}||\\mathbf{v}|}",
+   "meaning": "the cosine of the angle between two lines, from their direction vectors",
+   "units": "dimensionless",
+   "when": "when you want the angle between two lines in space"
+  },
+  {
+   "topic": "maths-2-D-001-the-language-of-algebra-variables-and-expressions",
+   "symbol": "a(b + c) = ab + ac",
+   "latex": "a(b + c) = ab + ac",
+   "meaning": "the distributive law, multiplying a sum by a number",
+   "units": "the unit of the expression",
+   "when": "whenever you need to remove a bracket from an expression"
+  },
+  {
+   "topic": "maths-2-D-001-the-language-of-algebra-variables-and-expressions",
+   "symbol": "ax + bx = (a+b)x",
+   "latex": "ax + bx = (a+b)x",
+   "meaning": "combining like terms by adding their coefficients",
+   "units": "the unit of the expression",
+   "when": "when you simplify an expression that has several terms with the same variable part"
+  },
+  {
+   "topic": "maths-2-D-001-the-language-of-algebra-variables-and-expressions",
+   "symbol": "(a+b)² = a² + 2ab + b²",
+   "latex": "(a+b)^2 = a^2 + 2ab + b^2",
+   "meaning": "the square of a sum, an identity that holds for every value of a and b",
+   "units": "the square of the unit of the expression",
+   "when": "when you expand a squared bracket, and as the first step in solving a quadratic"
+  },
+  {
+   "topic": "maths-2-D-002-equations-of-the-first-and-second-degree",
+   "symbol": "x = (−b ± √(b²−4ac))/2a",
+   "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+   "meaning": "the quadratic formula, the solutions of a second-degree equation",
+   "units": "the unit of x",
+   "when": "whenever you need to solve a quadratic and factoring does not work"
+  },
+  {
+   "topic": "maths-2-D-002-equations-of-the-first-and-second-degree",
+   "symbol": "Δ = b² − 4ac",
+   "latex": "\\Delta = b^2 - 4ac",
+   "meaning": "the discriminant of a quadratic, the expression under the square root in the quadratic formula",
+   "units": "the square of the unit of x",
+   "when": "when you want to know how many real solutions a quadratic has before you solve it"
+  },
+  {
+   "topic": "maths-2-D-002-equations-of-the-first-and-second-degree",
+   "symbol": "x² + bx + c = (x + b/2)² − b²/4 + c",
+   "latex": "x^2 + bx + c = \\left(x + \\frac{b}{2}\\right)^2 - \\frac{b^2}{4} + c",
+   "meaning": "completing the square, rewriting a quadratic as one square plus a constant",
+   "units": "the square of the unit of x",
+   "when": "when you want to solve a quadratic by taking a square root, and where the quadratic formula comes from"
+  },
+  {
+   "topic": "maths-2-D-003-systems-of-equations-and-how-to-solve-them",
+   "symbol": "ax + by = c",
+   "latex": "ax + by = c",
+   "meaning": "the general form of a linear equation in two unknowns",
+   "units": "dimensionless",
+   "when": "when you write down a straight line as an equation for a system"
+  },
+  {
+   "topic": "maths-2-D-003-systems-of-equations-and-how-to-solve-them",
+   "symbol": "x = (c − by)/a",
+   "latex": "x = \\frac{c - by}{a}",
+   "meaning": "a linear equation solved for x, which is what the substitution method needs",
+   "units": "the unit of x",
+   "when": "when you put one equation of a system into the other"
+  },
+  {
+   "topic": "maths-2-D-003-systems-of-equations-and-how-to-solve-them",
+   "symbol": "y = (−a/b)x + c/b",
+   "latex": "y = -\\frac{a}{b}x + \\frac{c}{b}",
+   "meaning": "the slope-intercept form of a line, solved for y",
+   "units": "the unit of y",
+   "when": "when you graph a line, or compare the gradients of the two lines of a system"
+  },
+  {
+   "topic": "maths-2-E-001-the-spread-of-the-data-dispersion-and-the-range",
+   "symbol": "σ² = (1/N)Σ(xᵢ − μ)²",
+   "latex": "\\sigma^2 = \\frac{1}{N}\\sum_{i=1}^{N}(x_i - \\mu)^2",
+   "meaning": "the population variance, the average squared deviation of the values from their mean",
+   "units": "the square of the unit of the data",
+   "when": "when you want a measure of spread that uses every value of a data set"
+  },
+  {
+   "topic": "maths-2-E-001-the-spread-of-the-data-dispersion-and-the-range",
+   "symbol": "σ = √σ²",
+   "latex": "\\sigma = \\sqrt{\\sigma^2}",
+   "meaning": "the standard deviation, the square root of the variance, in the same units as the data",
+   "units": "the unit of the data",
+   "when": "when you want to say how far a typical value sits from the mean"
+  },
+  {
+   "topic": "maths-2-E-001-the-spread-of-the-data-dispersion-and-the-range",
+   "symbol": "s² = (1/(N−1))Σ(xᵢ − x̄)²",
+   "latex": "s^2 = \\frac{1}{N-1}\\sum_{i=1}^{N}(x_i - \\bar{x})^2",
+   "meaning": "the sample variance, the unbiased estimate of the population variance from a sample",
+   "units": "the square of the unit of the data",
+   "when": "when your measurements are a sample drawn from a larger population"
+  },
+  {
+   "topic": "maths-2-E-002-the-probability-of-a-compound-event",
+   "symbol": "P(A ∩ B) = P(A) × P(B | A)",
+   "latex": "P(A \\cap B) = P(A) \\times P(B \\mid A)",
+   "meaning": "the multiplication rule, the probability that two events both happen",
+   "units": "dimensionless",
+   "when": "when you want this and that, and the first event changes the odds of the second"
+  },
+  {
+   "topic": "maths-2-E-002-the-probability-of-a-compound-event",
+   "symbol": "P(X = k) = C(n,k)pᵏ(1−p)ⁿ⁻ᵏ",
+   "latex": "P(X = k) = \\binom{n}{k}p^k(1-p)^{n-k}",
+   "meaning": "the probability of exactly k successes in n independent trials, with success probability p",
+   "units": "dimensionless",
+   "when": "when you repeat the same trial a fixed number of times and want the chance of a given count"
+  },
+  {
+   "topic": "maths-2-E-002-the-probability-of-a-compound-event",
+   "symbol": "C(n,k) = n!/(k!(n−k)!)",
+   "latex": "\\binom{n}{k} = \\frac{n!}{k!(n-k)!}",
+   "meaning": "the binomial coefficient, the number of ways of choosing k items from n without order",
+   "units": "dimensionless",
+   "when": "when you need to count the arrangements that the binomial formula multiplies together"
+  },
+  {
+   "topic": "maths-2-E-003-the-charts-that-show-two-variables-at-once",
+   "symbol": "r = Σ(xᵢ−x̄)(yᵢ−ȳ) / √(Σ(xᵢ−x̄)² Σ(yᵢ−ȳ)²)",
+   "latex": "r = \\frac{\\sum (x_i - \\bar{x})(y_i - \\bar{y})}{\\sqrt{\\sum (x_i - \\bar{x})^2 \\sum (y_i - \\bar{y})^2}}",
+   "meaning": "the Pearson correlation coefficient, from minus one to plus one",
+   "units": "dimensionless",
+   "when": "when you want a single number for the strength and direction of a linear relationship"
+  },
+  {
+   "topic": "maths-2-E-003-the-charts-that-show-two-variables-at-once",
+   "symbol": "y = a + bx",
+   "latex": "y = a + bx",
+   "meaning": "the equation of the line of best fit through a scatter plot",
+   "units": "the unit of y",
+   "when": "when you want to summarize a relationship and predict values from it"
+  },
+  {
+   "topic": "maths-2-E-003-the-charts-that-show-two-variables-at-once",
+   "symbol": "b = Σ(xᵢ−x̄)(yᵢ−ȳ) / Σ(xᵢ−x̄)²",
+   "latex": "b = \\frac{\\sum (x_i - \\bar{x})(y_i - \\bar{y})}{\\sum (x_i - \\bar{x})^2}",
+   "meaning": "the slope of the least squares line of best fit",
+   "units": "the unit of y per unit of x",
+   "when": "when you want to know how much one variable changes per unit of the other"
+  },
+  {
+   "topic": "biology-3-A-001-the-phases-of-the-cell-cycle-and-how-it-is-regulated",
+   "symbol": "N = N0 x 2^n",
+   "latex": "N = N_0 \\times 2^n",
+   "meaning": "the number of cells after n doublings of a population that started at N0 cells",
+   "units": "cells",
+   "when": "when a culture or a tumor population is growing by repeated cell division"
+  },
+  {
+   "topic": "biology-3-A-001-the-phases-of-the-cell-cycle-and-how-it-is-regulated",
+   "symbol": "fraction of the cell cycle",
+   "latex": "\\text{fraction of cycle} = \\frac{t}{T}",
+   "meaning": "the fraction of the whole cell cycle spent in a phase of duration t in a cycle of length T",
+   "units": "dimensionless",
+   "when": "when you want to compare how long a cell spends in interphase and in the M phase"
+  },
+  {
+   "topic": "biology-3-A-002-mitosis-the-stages-seen-under-the-microscope",
+   "symbol": "real length = image length / magnification",
+   "latex": "\\text{real length} = \\frac{\\text{image length}}{\\text{magnification}}",
+   "meaning": "the true size of a structure from the size it appears at on a micrograph or print",
+   "units": "the unit of the image length, usually micrometers",
+   "when": "whenever you measure something on a photomicrograph and need its real size"
+  },
+  {
+   "topic": "biology-3-A-002-mitosis-the-stages-seen-under-the-microscope",
+   "symbol": "mitotic index = dividing cells / total cells x 100",
+   "latex": "\\text{mitotic index} = \\frac{\\text{dividing cells}}{\\text{total cells}} \\times 100",
+   "meaning": "the percentage of cells in a tissue caught in division at one moment",
+   "units": "%",
+   "when": "when you want to measure how fast a tissue such as a root tip is growing"
+  },
+  {
+   "topic": "biology-3-A-003-meiosis-why-a-body-cell-makes-four-gametes",
+   "symbol": "2^n",
+   "latex": "2^n",
+   "meaning": "the number of different chromosome combinations a gamete can carry, from n pairs of chromosomes assorting independently",
+   "units": "dimensionless",
+   "when": "when you calculate the number of genetically distinct gametes a parent can produce"
+  },
+  {
+   "topic": "biology-3-A-003-meiosis-why-a-body-cell-makes-four-gametes",
+   "symbol": "2^23 = 8,388,608",
+   "latex": "2^{23} = 8{,}388{,}608",
+   "meaning": "the number of possible chromosome combinations in a human gamete from independent assortment alone",
+   "units": "dimensionless",
+   "when": "when you want to see why no two children of the same parents are identical"
+  },
+  {
+   "topic": "biology-3-B-001-the-structure-of-dna-and-rna-and-how-they-work",
+   "symbol": "%G = %C",
+   "latex": "\\%\\text{G} = \\%\\text{C}",
+   "meaning": "the equality of guanine and cytosine in double-stranded DNA, from Chargaff's rules",
+   "units": "%",
+   "when": "when you know one base percentage of a DNA sample and need the others"
+  },
+  {
+   "topic": "biology-3-B-001-the-structure-of-dna-and-rna-and-how-they-work",
+   "symbol": "length of DNA = base pairs x 0.34 nm",
+   "latex": "\\text{length} = N \\times 0.34 \\text{ nm}",
+   "meaning": "the length of a stretch of double-stranded DNA from the number of base pairs",
+   "units": "nanometers, or any length unit",
+   "when": "when you want to know how long a chromosome or a genome is when unwound"
+  },
+  {
+   "topic": "biology-3-B-002-phenotype-genotype-and-the-inheritance-of-traits",
+   "symbol": "p + q = 1",
+   "latex": "p + q = 1",
+   "meaning": "the two allele frequencies in a population sum to one",
+   "units": "dimensionless",
+   "when": "when you are given the frequency of one allele and need the other"
+  },
+  {
+   "topic": "biology-3-B-002-phenotype-genotype-and-the-inheritance-of-traits",
+   "symbol": "p2 + 2pq + q2 = 1",
+   "latex": "p^2 + 2pq + q^2 = 1",
+   "meaning": "the Hardy-Weinberg equation, giving the expected frequencies of the two homozygotes and the heterozygote",
+   "units": "dimensionless",
+   "when": "when you are testing whether a population is in genetic equilibrium"
+  },
+  {
+   "topic": "biology-3-B-003-mutations-cancer-and-evolution",
+   "symbol": "mutations per generation = genome size x mutation rate",
+   "latex": "\\text{mutations} = 3.2 \\times 10^9 \\times 10^{-8}",
+   "meaning": "the expected number of new mutations in a human genome in one generation",
+   "units": "mutations per generation",
+   "when": "when you want to put the human mutation rate into a whole-genome budget"
+  },
+  {
+   "topic": "biology-3-B-003-mutations-cancer-and-evolution",
+   "symbol": "change in allele frequency = p x q x s",
+   "latex": "\\Delta p = p \\times q \\times s",
+   "meaning": "the change in the frequency of an allele in one generation under selection, where s is its selective advantage",
+   "units": "dimensionless per generation",
+   "when": "when you want to estimate how fast a favored allele will spread in a large population"
+  },
+  {
+   "topic": "biology-3-C-001-the-origin-of-the-universe-and-of-the-solar-system",
+   "symbol": "age of the universe = 1 / H0",
+   "latex": "t \\approx \\frac{1}{H_0}",
+   "meaning": "a rough age for the universe from the Hubble constant",
+   "units": "seconds, when H0 is in inverse seconds",
+   "when": "when you want a back-of-the-envelope age for the universe from the expansion rate"
+  },
+  {
+   "topic": "biology-3-C-001-the-origin-of-the-universe-and-of-the-solar-system",
+   "symbol": "recombination at 380,000 years",
+   "latex": "t_{\\text{recombination}} = 3.8 \\times 10^5 \\text{ years}",
+   "meaning": "the time after the beginning at which the universe cooled enough for neutral atoms to form",
+   "units": "years",
+   "when": "when you want to know when the cosmic microwave background was released"
+  },
+  {
+   "topic": "biology-3-C-002-the-components-of-the-solar-system",
+   "symbol": "T2 = a3",
+   "latex": "T^2 = a^3",
+   "meaning": "Kepler's third law, linking the orbital period to the size of the orbit in years and astronomical units",
+   "units": "years and astronomical units",
+   "when": "when you want the period of an orbit from its radius, or the radius from its period"
+  },
+  {
+   "topic": "biology-3-C-002-the-components-of-the-solar-system",
+   "symbol": "mass fraction of the Sun",
+   "latex": "\\text{fraction} = \\frac{M_{\\text{Sun}}}{M_{\\text{total}}} = 0.9986",
+   "meaning": "the share of the solar system's mass that sits in the Sun",
+   "units": "dimensionless",
+   "when": "when you want to see how completely the Sun dominates the system"
+  },
+  {
+   "topic": "biology-3-C-003-the-origin-of-life-on-earth-and-the-search-for-it-elsewhere",
+   "symbol": "age from half-lives: t = n x t1/2",
+   "latex": "t = n \\times t_{1/2}",
+   "meaning": "the age of a sample from the number of half-lives that have passed and the half-life of the isotope",
+   "units": "the same time unit as the half-life",
+   "when": "when you date a rock or a fossil from the radioactive isotope it contains"
+  },
+  {
+   "topic": "biology-3-C-003-the-origin-of-life-on-earth-and-the-search-for-it-elsewhere",
+   "symbol": "carbon-14 half-life",
+   "latex": "t_{1/2} = 5{,}730 \\text{ years}",
+   "meaning": "the time for half the carbon-14 in a sample to decay",
+   "units": "years",
+   "when": "when you date organic material of the last few tens of thousands of years"
+  },
+  {
+   "topic": "biology-3-D-001-designing-with-controls-the-positive-and-the-negative",
+   "symbol": "effect = treatment mean - control mean",
+   "latex": "\\text{effect} = \\bar{x}_{\\text{treatment}} - \\bar{x}_{\\text{control}}",
+   "meaning": "the measured difference between a treatment group and its control",
+   "units": "the unit of the measurement",
+   "when": "when you report the size of the effect a treatment had, not just its significance"
+  },
+  {
+   "topic": "biology-3-D-001-designing-with-controls-the-positive-and-the-negative",
+   "symbol": "percentage change against control",
+   "latex": "\\%\\text{ change} = \\frac{x - c}{c} \\times 100",
+   "meaning": "the change in a measurement relative to the control value, as a percentage",
+   "units": "%",
+   "when": "when you want to express the effect of a treatment in terms of the untreated value"
+  },
+  {
+   "topic": "biology-3-D-002-analyzing-results-and-reaching-a-conclusion",
+   "symbol": "standard error of the mean = s / sqrt(n)",
+   "latex": "\\text{SEM} = \\frac{s}{\\sqrt{n}}",
+   "meaning": "the uncertainty in the mean of n measurements, given their standard deviation s",
+   "units": "the unit of the measurement",
+   "when": "when you want to state how precisely you know a mean"
+  },
+  {
+   "topic": "biology-3-D-002-analyzing-results-and-reaching-a-conclusion",
+   "symbol": "probability of at least one false positive",
+   "latex": "P = 1 - (1 - \\alpha)^n",
+   "meaning": "the chance of getting at least one spurious significant result when n independent tests are run at level alpha",
+   "units": "dimensionless",
+   "when": "when you have run many analyses of the same data and want to know the false positive risk"
+  },
+  {
+   "topic": "biology-3-D-003-how-science-is-done-the-collective-historical-work",
+   "symbol": "false positive risk = 1 - 0.95^n",
+   "latex": "P = 1 - 0.95^n",
+   "meaning": "the probability that at least one of n independent analyses at the 5% level gives a spurious significant result",
+   "units": "dimensionless",
+   "when": "when you want to show why a study with many comparisons is hard to interpret"
+  },
+  {
+   "topic": "biology-3-D-003-how-science-is-done-the-collective-historical-work",
+   "symbol": "statistical power = 1 - beta",
+   "latex": "\\text{power} = 1 - \\beta",
+   "meaning": "the probability of detecting a real effect when there is one, where beta is the false negative rate",
+   "units": "dimensionless",
+   "when": "when you want to judge whether a study was large enough to find the effect it looked for"
+  },
+  {
+   "topic": "biology-4-A-001-water-mineral-salts-and-the-organic-biomolecules",
+   "symbol": "E = m c dT",
+   "latex": "E = mc\\Delta T",
+   "meaning": "the heat energy needed to raise the temperature of a mass of a substance",
+   "units": "joules",
+   "when": "when you calculate how much energy a body of water takes to warm up, such as a lake"
+  },
+  {
+   "topic": "biology-4-A-001-water-mineral-salts-and-the-organic-biomolecules",
+   "symbol": "water potential",
+   "latex": "\\Psi = \\Psi_s + \\Psi_p",
+   "meaning": "the total water potential of a cell or a solution, from its solute and pressure components",
+   "units": "pascals or megapascals",
+   "when": "when you want to predict which way water will move between two compartments"
+  },
+  {
+   "topic": "biology-4-A-002-the-carbohydrates-sugars-their-forms-and-their-bonds",
+   "symbol": "stereoisomers = 2^n",
+   "latex": "\\text{stereoisomers} = 2^n",
+   "meaning": "the number of stereoisomers of a monosaccharide with n chiral carbons",
+   "units": "dimensionless",
+   "when": "when you are asked how many isomers a sugar can have"
+  },
+  {
+   "topic": "biology-4-A-002-the-carbohydrates-sugars-their-forms-and-their-bonds",
+   "symbol": "energy from carbohydrate",
+   "latex": "E = m \\times 3.9 \\text{ kcal/g}",
+   "meaning": "the food energy in a mass of carbohydrate or starch",
+   "units": "kilocalories, or kilojoules",
+   "when": "when you work out the energy content of a meal or of a daily diet"
+  },
+  {
+   "topic": "biology-4-A-003-the-lipids-and-the-proteins",
+   "symbol": "mass of a polypeptide chain",
+   "latex": "M = 110n - 18(n-1)",
+   "meaning": "the molecular mass in grams per mole of a chain of n amino acids, allowing for the water lost at each peptide bond",
+   "units": "g/mol",
+   "when": "when you estimate the size of a protein from its number of residues"
+  },
+  {
+   "topic": "biology-4-A-003-the-lipids-and-the-proteins",
+   "symbol": "fat against carbohydrate",
+   "latex": "\\frac{9}{3.9} = 2.31",
+   "meaning": "the ratio of the energy per gram of fat to the energy per gram of carbohydrate",
+   "units": "dimensionless",
+   "when": "when you compare the energy density of the two classes of nutrient"
+  },
+  {
+   "topic": "biology-4-B-001-the-replication-of-dna",
+   "symbol": "errors per division = N x 10^-9",
+   "latex": "6.37 \\times 10^9 \\times 10^{-9} = 6.4",
+   "meaning": "the expected number of replication errors left in a diploid human genome after proofreading and mismatch repair",
+   "units": "errors per cell division",
+   "when": "when you put the replication fidelity of one error in a billion into a whole-genome budget"
+  },
+  {
+   "topic": "biology-4-B-001-the-replication-of-dna",
+   "symbol": "telomere loss per division",
+   "latex": "\\Delta L = 50 \\text{ to } 200 \\text{ bp}",
+   "meaning": "the amount of telomere sequence lost from each chromosome end at each cell division",
+   "units": "base pairs",
+   "when": "when you are working out why somatic cells senesce after a fixed number of divisions"
+  },
+  {
+   "topic": "biology-4-B-002-the-expression-of-a-gene-step-by-step",
+   "symbol": "amino acids = coding bases / 3 - 1",
+   "latex": "n_{\\text{aa}} = \\frac{n_{\\text{bases}}}{3} - 1",
+   "meaning": "the length of a protein from the length of its coding sequence, allowing for the stop codon",
+   "units": "amino acids",
+   "when": "when you are asked how long the protein of a gene of a given length will be"
+  },
+  {
+   "topic": "biology-4-B-002-the-expression-of-a-gene-step-by-step",
+   "symbol": "molecular mass of a protein",
+   "latex": "M \\approx 110 \\times n_{\\text{aa}}",
+   "meaning": "the approximate molecular mass of a protein from its number of amino acids",
+   "units": "daltons or g/mol",
+   "when": "when you estimate the size of an enzyme from the length of its gene"
+  },
+  {
+   "topic": "biology-4-B-003-the-regulation-of-genes-and-the-genomes",
+   "symbol": "base pairs per gene",
+   "latex": "\\frac{3.1 \\times 10^9}{20{,}000} = 155{,}000",
+   "meaning": "the average number of base pairs per protein-coding gene in the human genome",
+   "units": "base pairs",
+   "when": "when you want to put the gene density of a genome into perspective"
+  },
+  {
+   "topic": "biology-4-B-003-the-regulation-of-genes-and-the-genomes",
+   "symbol": "regulatory mutations per generation",
+   "latex": "10^7 \\times 10^{-8} = 0.1",
+   "meaning": "the expected number of regulatory sites to acquire a mutation in each generation",
+   "units": "mutations per generation",
+   "when": "when you want to estimate the timescale on which regulatory evolution can work"
+  },
+  {
+   "topic": "biology-4-C-001-the-plasma-membrane-and-the-osmosis",
+   "symbol": "percentage change in mass",
+   "latex": "\\%\\text{ change} = \\frac{m_2 - m_1}{m_1} \\times 100",
+   "meaning": "the percentage change in mass of a tissue between two weighings, which shows which way water moved",
+   "units": "%",
+   "when": "when you measure the water potential of a tissue by its change of mass in a solution"
+  },
+  {
+   "topic": "biology-4-C-001-the-plasma-membrane-and-the-osmosis",
+   "symbol": "water potential",
+   "latex": "\\Psi = \\Psi_s + \\Psi_p",
+   "meaning": "the total water potential of a solution or a cell",
+   "units": "megapascals",
+   "when": "when you want to predict the direction of osmosis between two compartments"
+  },
+  {
+   "topic": "biology-4-C-002-the-ways-a-cell-moves-substances-across-the-membrane",
+   "symbol": "sodium-potassium pump stoichiometry",
+   "latex": "3\\ \\text{Na}^+ : 2\\ \\text{K}^+ : 1\\ \\text{ATP}",
+   "meaning": "the ratio of ions moved per ATP hydrolyzed by the sodium-potassium pump",
+   "units": "dimensionless",
+   "when": "when you calculate the ion gradients a cell can maintain from a given ATP budget"
+  },
+  {
+   "topic": "biology-4-C-002-the-ways-a-cell-moves-substances-across-the-membrane",
+   "symbol": "ions moved per second",
+   "latex": "3 \\times 10^3 \\text{ ions/s}",
+   "meaning": "the number of sodium ions a cell expels per second at 1,000 ATP molecules per second",
+   "units": "ions per second",
+   "when": "when you size the transport work of a cell from its ATP turnover"
+  },
+  {
+   "topic": "biology-4-C-003-the-cell-cycle-mitosis-and-meiosis-in-depth",
+   "symbol": "DNA content through the cycle",
+   "latex": "2C \\rightarrow 4C \\rightarrow 2C",
+   "meaning": "the DNA content of a diploid cell before replication, after replication, and after division",
+   "units": "relative DNA content, where C is the haploid genome",
+   "when": "when you are asked how much DNA a cell holds at each stage of the cycle"
+  },
+  {
+   "topic": "biology-4-C-003-the-cell-cycle-mitosis-and-meiosis-in-depth",
+   "symbol": "n chromosomes and 2C after meiosis I",
+   "latex": "n, 2C",
+   "meaning": "the chromosome and DNA content of a cell after the first meiotic division",
+   "units": "dimensionless",
+   "when": "when you tabulate the chromosome and DNA counts through meiosis"
+  },
+  {
+   "topic": "biology-4-D-001-metabolism-anabolism-and-catabolism",
+   "symbol": "daily energy requirement",
+   "latex": "E = 2000 \\times 4.184 = 8{,}368 \\text{ kJ}",
+   "meaning": "the daily energy requirement of an adult converted from food kilocalories to kilojoules",
+   "units": "kilojoules per day",
+   "when": "when you set up an energy budget for a body or for a diet"
+  },
+  {
+   "topic": "biology-4-D-001-metabolism-anabolism-and-catabolism",
+   "symbol": "ATP turnover",
+   "latex": "\\frac{60{,}000 \\text{ g}}{507 \\text{ g/mol}} = 118 \\text{ mol/day}",
+   "meaning": "the number of moles of ATP a 70 kilogram adult turns over in a day",
+   "units": "moles per day",
+   "when": "when you compare the ATP budget of an organ with the energy intake of the body"
+  },
+  {
+   "topic": "biology-4-D-002-respiration-the-glycolysis-the-fermentation-and-the-rest",
+   "symbol": "ATP yield per glucose",
+   "latex": "10 \\times 2.5 + 2 \\times 1.5 + 4 = 32",
+   "meaning": "the total ATP from one glucose, from the NADH and FADH2 made and the ATP made directly",
+   "units": "ATP per glucose",
+   "when": "when you compare the yield of the aerobic route with fermentation"
+  },
+  {
+   "topic": "biology-4-D-002-respiration-the-glycolysis-the-fermentation-and-the-rest",
+   "symbol": "fermentation yield",
+   "latex": "2 \\text{ ATP per glucose}",
+   "meaning": "the net ATP obtained from one glucose when no oxygen is available",
+   "units": "ATP per glucose",
+   "when": "when you want the anaerobic yield for comparison with the aerobic one"
+  },
+  {
+   "topic": "biology-4-D-003-the-yields-compared-and-the-routes-of-anabolism",
+   "symbol": "efficiency of respiration",
+   "latex": "\\frac{32 \\times 30.5}{2870} = 34\\%",
+   "meaning": "the fraction of the energy released by burning glucose that the cell captures in ATP",
+   "units": "%",
+   "when": "when you want to compare how much of the available energy a pathway actually keeps"
+  },
+  {
+   "topic": "biology-4-D-003-the-yields-compared-and-the-routes-of-anabolism",
+   "symbol": "cost of gluconeogenesis",
+   "latex": "6 \\times 30.5 = 183 \\text{ kJ}",
+   "meaning": "the high-energy bonds spent to rebuild one glucose molecule from two pyruvate",
+   "units": "kilojoules per mole of glucose",
+   "when": "when you compare the cost of storing carbohydrate against burning it"
+  },
+  {
+   "topic": "biology-4-E-001-immunity-the-barriers-the-innate-and-the-specific",
+   "symbol": "lymphocyte pool",
+   "latex": "2 \\times 10^{12}",
+   "meaning": "the number of lymphocytes in a human body, 20 to 40% of the white blood cells",
+   "units": "cells",
+   "when": "when you put the size of the adaptive immune system on a scale"
+  },
+  {
+   "topic": "biology-4-E-001-immunity-the-barriers-the-innate-and-the-specific",
+   "symbol": "probability of a matching receptor",
+   "latex": "P \\approx \\frac{n_{\\text{receptors}}}{n_{\\text{possible}}}",
+   "meaning": "the chance that some lymphocyte in the pool has a receptor matching a given foreign peptide",
+   "units": "dimensionless",
+   "when": "when you want to judge whether a repertoire of receptors is large enough to meet any pathogen"
+  },
+  {
+   "topic": "biology-4-E-002-humoral-and-cellular-immunity-and-the-artificial-kinds",
+   "symbol": "herd immunity threshold",
+   "latex": "f > \\frac{1}{R_0}",
+   "meaning": "the fraction of the population that must be immune for transmission to die out",
+   "units": "dimensionless",
+   "when": "when you are planning a vaccination campaign against an infectious disease"
+  },
+  {
+   "topic": "biology-4-E-002-humoral-and-cellular-immunity-and-the-artificial-kinds",
+   "symbol": "effective reproduction number",
+   "latex": "R_e = R_0 \\times (1 - f)",
+   "meaning": "the reproduction number after a fraction f of the population has been made immune",
+   "units": "dimensionless",
+   "when": "when you are tracking whether an outbreak is growing or shrinking"
+  },
+  {
+   "topic": "biology-4-E-003-genetic-engineering-pcr-restriction-enzymes-cloning-and-crispr",
+   "symbol": "PCR amplification",
+   "latex": "N = N_0 \\times 2^n",
+   "meaning": "the number of copies of a target sequence after n cycles of the polymerase chain reaction",
+   "units": "copies of the target",
+   "when": "when you work out how many copies of a sequence a PCR run produces"
+  },
+  {
+   "topic": "biology-4-E-003-genetic-engineering-pcr-restriction-enzymes-cloning-and-crispr",
+   "symbol": "efficiency-corrected yield",
+   "latex": "(1 + 0.95)^n",
+   "meaning": "the number of copies after n cycles of a reaction that is 95% efficient at each cycle",
+   "units": "copies of the target",
+   "when": "when you want the real yield of a PCR rather than the theoretical maximum"
+  },
+  {
+   "topic": "biology-5-A-001-the-dynamics-of-an-ecosystem-energy-and-the-cycles-of-matter",
+   "symbol": "ten percent law",
+   "latex": "E_{n+1} = 0.10 \\times E_n",
+   "meaning": "the energy available at one trophic level from the level below it",
+   "units": "joules per unit area per year",
+   "when": "when you build an energy pyramid for an ecosystem"
+  },
+  {
+   "topic": "biology-5-A-001-the-dynamics-of-an-ecosystem-energy-and-the-cycles-of-matter",
+   "symbol": "human share of primary production",
+   "latex": "\\frac{24.5 \\times 10^{18}}{4.1 \\times 10^{21}} = 0.006",
+   "meaning": "the fraction of global net primary production that human energy use represents",
+   "units": "dimensionless",
+   "when": "when you want to put human energy use in the context of the total available"
+  },
+  {
+   "topic": "biology-5-A-002-the-climate-change-and-the-carbon-cycle",
+   "symbol": "carbon in the atmosphere",
+   "latex": "M = 5.15 \\times 10^{18} \\times 0.00042 \\times \\frac{12}{44}",
+   "meaning": "the mass of carbon held in the atmosphere as carbon dioxide",
+   "units": "kilograms",
+   "when": "when you convert an atmospheric concentration in parts per million into a mass of carbon"
+  },
+  {
+   "topic": "biology-5-A-002-the-climate-change-and-the-carbon-cycle",
+   "symbol": "sink absorption fraction",
+   "latex": "\\frac{40 - 5}{40} = 0.875",
+   "meaning": "the share of human carbon emissions currently taken up by the land and ocean sinks",
+   "units": "dimensionless",
+   "when": "when you assess the buffer between emissions and atmospheric concentration"
+  },
+  {
+   "topic": "biology-5-A-003-the-loss-of-biodiversity-and-the-problem-of-waste",
+   "symbol": "plastic per capita",
+   "latex": "\\frac{368 \\times 10^6}{7.8 \\times 10^9} = 47 \\text{ kg}",
+   "meaning": "the plastic production per person per year for a given production and population",
+   "units": "kilograms per person per year",
+   "when": "when you compare waste generation between countries or over time"
+  },
+  {
+   "topic": "biology-5-A-003-the-loss-of-biodiversity-and-the-problem-of-waste",
+   "symbol": "oxygen removed from a dead zone",
+   "latex": "\\Delta O = V \\times \\Delta c",
+   "meaning": "the mass of dissolved oxygen removed from a body of water when the concentration falls",
+   "units": "grams",
+   "when": "when you estimate the cost of an algal bloom in dissolved oxygen"
+  },
+  {
+   "topic": "biology-5-B-001-the-tissues-and-the-organs",
+   "symbol": "surface area to volume of a tube",
+   "latex": "\\frac{SA}{V} = \\frac{2}{r}",
+   "meaning": "the surface area of a cylinder divided by its volume, for a tube of radius r",
+   "units": "inverse length",
+   "when": "when you want to see why a folded tube absorbs so much faster than a plain one"
+  },
+  {
+   "topic": "biology-5-B-001-the-tissues-and-the-organs",
+   "symbol": "diffusion flux",
+   "latex": "J \\propto \\frac{1}{d^2}",
+   "meaning": "how the rate of diffusion through a layer varies with the square of the distance to cross",
+   "units": "proportionality only",
+   "when": "when you want to know why an epithelium must be thin to be fed by diffusion"
+  },
+  {
+   "topic": "biology-5-B-002-coordination-the-nervous-system-and-the-endocrine-system",
+   "symbol": "Nernst equation",
+   "latex": "E = \\frac{RT}{zF} \\ln \\frac{[\\text{ion}]_o}{[\\text{ion}]_i}",
+   "meaning": "the equilibrium potential for an ion from its concentrations on either side of a membrane",
+   "units": "volts",
+   "when": "when you want to calculate the resting or reversal potential of a membrane"
+  },
+  {
+   "topic": "biology-5-B-002-coordination-the-nervous-system-and-the-endocrine-system",
+   "symbol": "RT/F at body temperature",
+   "latex": "\\frac{RT}{F} = 0.0267 \\text{ V}",
+   "meaning": "the constant factor in the Nernst equation at 310 kelvin, which multiplies the log term",
+   "units": "volts",
+   "when": "when you do a quick Nernst calculation for potassium or sodium"
+  },
+  {
+   "topic": "biology-5-B-003-reproduction-in-the-animal-body",
+   "symbol": "expected cycles to conception",
+   "latex": "E = \\frac{1}{p}",
+   "meaning": "the expected number of menstrual cycles needed to conceive at a per-cycle probability p",
+   "units": "cycles",
+   "when": "when you turn a per-cycle conception rate into a waiting time"
+  },
+  {
+   "topic": "biology-5-B-003-reproduction-in-the-animal-body",
+   "symbol": "standard deviation of the wait",
+   "latex": "\\sigma = \\frac{\\sqrt{1-p}}{p}",
+   "meaning": "the spread in the number of cycles taken to conceive at a per-cycle probability p",
+   "units": "cycles",
+   "when": "when you want to say how much the waiting time varies between couples"
+  },
+  {
+   "topic": "biology-5-C-001-the-tissues-of-a-plant-and-how-a-plant-is-built",
+   "symbol": "transpiration ratio",
+   "latex": "\\text{TR} = \\frac{\\text{mass of water transpired}}{\\text{mass of dry matter}}",
+   "meaning": "the kilograms of water a crop uses for each kilogram of dry matter it produces",
+   "units": "dimensionless",
+   "when": "when you work out the irrigation a crop needs"
+  },
+  {
+   "topic": "biology-5-C-001-the-tissues-of-a-plant-and-how-a-plant-is-built",
+   "symbol": "energy of transpiration",
+   "latex": "E = m \\times 2260 \\text{ kJ/kg}",
+   "meaning": "the energy carried off by evaporating a given mass of water from a plant",
+   "units": "kilojoules",
+   "when": "when you calculate the cooling a tree or a crop gets from transpiration"
+  },
+  {
+   "topic": "biology-5-C-002-photosynthesis-and-the-transport-of-sap",
+   "symbol": "photosynthesis equation",
+   "latex": "6\\ \\text{CO}_2 + 6\\ \\text{H}_2\\text{O} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\ \\text{O}_2",
+   "meaning": "the overall balanced reaction of photosynthesis, with light as the energy source",
+   "units": "moles",
+   "when": "when you want the whole reaction on one line to check the balance of carbon and oxygen"
+  },
+  {
+   "topic": "biology-5-C-002-photosynthesis-and-the-transport-of-sap",
+   "symbol": "Calvin cycle stoichiometry",
+   "latex": "3\\ \\text{CO}_2 + 6\\ \\text{NADPH} + 9\\ \\text{ATP} \\rightarrow \\text{G3P}",
+   "meaning": "the cost in ATP and NADPH of fixing three carbon dioxide molecules into one triose phosphate",
+   "units": "moles of ATP and NADPH per triose phosphate",
+   "when": "when you calculate the energy cost of carbon fixation"
+  },
+  {
+   "topic": "biology-5-C-003-the-responses-of-a-plant-to-its-surroundings",
+   "symbol": "water use efficiency",
+   "latex": "\\text{WUE} = \\frac{\\text{CO}_2 \\text{ fixed}}{\\text{water lost}}",
+   "meaning": "the grams of carbon dioxide a leaf fixes for each gram of water it loses",
+   "units": "grams per gram",
+   "when": "when you compare how well a crop manages its water, and when you plan irrigation"
+  },
+  {
+   "topic": "biology-5-C-003-the-responses-of-a-plant-to-its-surroundings",
+   "symbol": "transpiration from a leaf",
+   "latex": "E = A \\times r \\times t",
+   "meaning": "the mass of water lost by a leaf from its area, its transpiration rate and the time",
+   "units": "grams",
+   "when": "when you size the water use of a leaf or a canopy"
+  },
+  {
+   "topic": "biology-5-D-001-bacteria-and-archaea-and-how-they-differ",
+   "symbol": "population after n doublings",
+   "latex": "N = N_0 \\times 2^n",
+   "meaning": "the size of a bacterial population after n divisions",
+   "units": "cells",
+   "when": "when you calculate how fast a bacterial culture or an infection grows"
+  },
+  {
+   "topic": "biology-5-D-001-bacteria-and-archaea-and-how-they-differ",
+   "symbol": "generation time from a growth curve",
+   "latex": "g = \\frac{1}{\\mu} = \\frac{t}{\\ln(N_2/N_1)}",
+   "meaning": "the doubling time of a culture from the log of the growth ratio over the time interval",
+   "units": "minutes",
+   "when": "when you measure the generation time of an organism from a growth curve"
+  },
+  {
+   "topic": "biology-5-D-002-cultivating-a-microorganism-and-the-problem-of-antibiotic-resistance",
+   "symbol": "plate count",
+   "latex": "N = \\frac{\\text{colonies} \\times \\text{dilution factor}}{\\text{volume plated}}",
+   "meaning": "the number of cells per milliliter in the original sample, from the colonies counted on a plate",
+   "units": "cells per milliliter",
+   "when": "when you count a bacterial culture by the plate count method"
+  },
+  {
+   "topic": "biology-5-D-002-cultivating-a-microorganism-and-the-problem-of-antibiotic-resistance",
+   "symbol": "minimum inhibitory concentration",
+   "latex": "\\text{MIC} = \\text{lowest concentration with no visible growth}",
+   "meaning": "the lowest concentration of an antibiotic that stops visible growth of a bacterium",
+   "units": "milligrams per liter",
+   "when": "when you measure how sensitive a bacterium is to an antibiotic"
+  },
+  {
+   "topic": "biology-5-D-003-viruses-viroids-and-prions",
+   "symbol": "volume ratio",
+   "latex": "\\left(\\frac{d_1}{d_2}\\right)^3",
+   "meaning": "the ratio of the volumes of two organisms from the ratio of their diameters",
+   "units": "dimensionless",
+   "when": "when you compare the sizes of a virus, a bacterium and a cell"
+  },
+  {
+   "topic": "biology-5-D-003-viruses-viroids-and-prions",
+   "symbol": "prion amplification",
+   "latex": "N = N_0 \\times k^n",
+   "meaning": "the number of misfolded prion molecules after n rounds of templated conversion",
+   "units": "molecules",
+   "when": "when you work out how quickly a prion disease can amplify its abnormal protein"
+  },
+  {
+   "topic": "maths-3-A-001-the-sine-the-cosine-and-the-tangent",
+   "symbol": "sin θ = opposite / hypotenuse",
+   "latex": "\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}",
+   "meaning": "the sine of an angle, the opposite side of a right triangle divided by the hypotenuse",
+   "units": "dimensionless",
+   "when": "when you know a right triangle and want the ratio of a side to the hypotenuse"
+  },
+  {
+   "topic": "maths-3-A-001-the-sine-the-cosine-and-the-tangent",
+   "symbol": "sin²θ + cos²θ = 1",
+   "latex": "\\sin^2\\theta + \\cos^2\\theta = 1",
+   "meaning": "the identity that links the sine and the cosine of any angle",
+   "units": "dimensionless",
+   "when": "when you know one of the two ratios and want the other without touching the calculator"
+  },
+  {
+   "topic": "maths-3-A-001-the-sine-the-cosine-and-the-tangent",
+   "symbol": "θ (rad) = θ (deg) × π/180",
+   "latex": "\\theta_{\\text{rad}} = \\theta_{\\text{deg}} \\times \\frac{\\pi}{180}",
+   "meaning": "the conversion from degrees to radians",
+   "units": "dimensionless",
+   "when": "when a calculator or a computer expects radians and you have degrees"
+  },
+  {
+   "topic": "maths-3-A-002-the-right-triangle-and-the-ratios-that-come-from-it",
+   "symbol": "tan θ = opposite / adjacent",
+   "latex": "\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}}",
+   "meaning": "the tangent of an angle, the opposite side divided by the adjacent side",
+   "units": "dimensionless",
+   "when": "when you know the two legs of a right triangle and want the angle between them"
+  },
+  {
+   "topic": "maths-3-A-002-the-right-triangle-and-the-ratios-that-come-from-it",
+   "symbol": "a² + b² = c²",
+   "latex": "a^2 + b^2 = c^2",
+   "meaning": "the Pythagorean theorem, the square of the hypotenuse equals the sum of the squares of the legs",
+   "units": "m², m², m²",
+   "when": "for a right triangle when you know two sides and want the third"
+  },
+  {
+   "topic": "maths-3-A-003-the-general-triangle-the-sine-rule-and-the-cosine-rule",
+   "symbol": "a / sin A = b / sin B = c / sin C = 2R",
+   "latex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R",
+   "meaning": "the sine rule, each side divided by the sine of its opposite angle is the same number",
+   "units": "m, m, m, m",
+   "when": "when you know two angles and one side of a triangle and want the other sides"
+  },
+  {
+   "topic": "maths-3-A-003-the-general-triangle-the-sine-rule-and-the-cosine-rule",
+   "symbol": "c² = a² + b² − 2ab cos C",
+   "latex": "c^2 = a^2 + b^2 - 2ab\\cos C",
+   "meaning": "the cosine rule, the third side from two sides and the angle between them",
+   "units": "m²",
+   "when": "when you know two sides and the included angle, or all three sides, of a triangle"
+  },
+  {
+   "topic": "maths-3-A-003-the-general-triangle-the-sine-rule-and-the-cosine-rule",
+   "symbol": "A = ½ ab sin C",
+   "latex": "A = \\frac{1}{2}ab\\sin C",
+   "meaning": "the area of a triangle from two sides and the angle between them",
+   "units": "m²",
+   "when": "when you know two sides of a triangle and the included angle"
+  },
+  {
+   "topic": "maths-3-B-001-the-straight-line-and-the-slope",
+   "symbol": "y = mx + c",
+   "latex": "y = mx + c",
+   "meaning": "the equation of a straight line in gradient-intercept form",
+   "units": "m, m, m",
+   "when": "when you know the gradient of a line and one point on it"
+  },
+  {
+   "topic": "maths-3-B-001-the-straight-line-and-the-slope",
+   "symbol": "m = (y₂ − y₁) / (x₂ − x₁)",
+   "latex": "m = \\frac{y_2 - y_1}{x_2 - x_1}",
+   "meaning": "the gradient of a line through two points, the rise over the run",
+   "units": "dimensionless",
+   "when": "when you have two points on a straight line and want its slope"
+  },
+  {
+   "topic": "maths-3-B-001-the-straight-line-and-the-slope",
+   "symbol": "d = √((x₂ − x₁)² + (y₂ − y₁)²)",
+   "latex": "d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}",
+   "meaning": "the distance between two points, from the Pythagorean theorem",
+   "units": "m",
+   "when": "when you want the distance between two points in the plane"
+  },
+  {
+   "topic": "maths-3-B-002-the-quadratic-and-its-parabola",
+   "symbol": "f(x) = a(x − h)² + k",
+   "latex": "f(x) = a(x - h)^2 + k",
+   "meaning": "the vertex form of a quadratic, which shows the turning point directly",
+   "units": "m, m, m",
+   "when": "when you want to read the vertex and the axis of symmetry of a parabola"
+  },
+  {
+   "topic": "maths-3-B-002-the-quadratic-and-its-parabola",
+   "symbol": "Δ = b² − 4ac",
+   "latex": "\\Delta = b^2 - 4ac",
+   "meaning": "the discriminant of a quadratic, which decides how many real roots it has",
+   "units": "m²",
+   "when": "when you want to know how many times the parabola crosses the horizontal axis"
+  },
+  {
+   "topic": "maths-3-B-002-the-quadratic-and-its-parabola",
+   "symbol": "x = −b/2a",
+   "latex": "x = -\\frac{b}{2a}",
+   "meaning": "the horizontal position of the axis of symmetry of a parabola",
+   "units": "m",
+   "when": "when you have a quadratic in standard form and want its axis of symmetry"
+  },
+  {
+   "topic": "maths-3-B-003-the-exponential-and-the-logarithm",
+   "symbol": "y = abˣ",
+   "latex": "y = ab^x",
+   "meaning": "an exponential function, a starting value times a fixed factor raised to the power",
+   "units": "varies",
+   "when": "for growth and decay where the rate of change is proportional to the value"
+  },
+  {
+   "topic": "maths-3-B-003-the-exponential-and-the-logarithm",
+   "symbol": "log_b(xy) = log_b x + log_b y",
+   "latex": "\\log_b(xy) = \\log_b x + \\log_b y",
+   "meaning": "the product law, the logarithm of a product is the sum of the logarithms",
+   "units": "dimensionless",
+   "when": "when you need to turn a multiplication into an addition, or to simplify a logarithm"
+  },
+  {
+   "topic": "maths-3-B-003-the-exponential-and-the-logarithm",
+   "symbol": "log_b(xⁿ) = n log_b x",
+   "latex": "\\log_b(x^n) = n\\log_b x",
+   "meaning": "the power law for logarithms",
+   "units": "dimensionless",
+   "when": "when you need to bring an exponent out of a logarithm"
+  },
+  {
+   "topic": "maths-3-C-001-polynomials-and-their-factorization",
+   "symbol": "(a + b)ⁿ = Σ C(n,k) aⁿ⁻ᵏ bᵏ",
+   "latex": "(a + b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k",
+   "meaning": "the binomial theorem, the expansion of a power of a sum",
+   "units": "varies",
+   "when": "when you need to expand a power of a sum or count combinations"
+  },
+  {
+   "topic": "maths-3-C-001-polynomials-and-their-factorization",
+   "symbol": "P(x) = (x − a)Q(x) + P(a)",
+   "latex": "P(x) = (x - a)Q(x) + P(a)",
+   "meaning": "the remainder theorem, the remainder when dividing by (x − a) is the value at a",
+   "units": "varies",
+   "when": "when you want to test whether a number is a root without solving the equation"
+  },
+  {
+   "topic": "maths-3-C-002-the-quadratic-equation",
+   "symbol": "x = (−b ± √(b² − 4ac)) / 2a",
+   "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+   "meaning": "the quadratic formula, the solution of any quadratic equation",
+   "units": "m",
+   "when": "when you need the roots of a quadratic and factoring is not convenient"
+  },
+  {
+   "topic": "maths-3-C-002-the-quadratic-equation",
+   "symbol": "r₁ + r₂ = −b/a",
+   "latex": "r_1 + r_2 = -\\frac{b}{a}",
+   "meaning": "Vieta's formula for the sum of the two roots of a quadratic",
+   "units": "m",
+   "when": "when you want to check a pair of roots or find one of them"
+  },
+  {
+   "topic": "maths-3-C-002-the-quadratic-equation",
+   "symbol": "r₁ r₂ = c/a",
+   "latex": "r_1 r_2 = \\frac{c}{a}",
+   "meaning": "Vieta's formula for the product of the two roots of a quadratic",
+   "units": "m²",
+   "when": "when you want to check a pair of roots or find one of them"
+  },
+  {
+   "topic": "maths-3-C-003-simultaneous-equations-and-the-graph-of-the-solution",
+   "symbol": "y = mx + c",
+   "latex": "y = mx + c",
+   "meaning": "the equation of a straight line, used to find where two lines cross",
+   "units": "m, m, m",
+   "when": "when you want the point where two lines meet"
+  },
+  {
+   "topic": "maths-3-C-003-simultaneous-equations-and-the-graph-of-the-solution",
+   "symbol": "ax + by = c",
+   "latex": "ax + by = c",
+   "meaning": "the general equation of a straight line",
+   "units": "varies",
+   "when": "when you want to write a line in a form with no fractions and read off its intercepts"
+  },
+  {
+   "topic": "maths-3-D-001-the-sample-space-and-the-events",
+   "symbol": "P(A) = |A| / |Ω|",
+   "latex": "P(A) = \\frac{|A|}{|\\Omega|}",
+   "meaning": "the probability of an event, its share of the equally likely outcomes",
+   "units": "dimensionless",
+   "when": "when the outcomes in the sample space are equally likely"
+  },
+  {
+   "topic": "maths-3-D-001-the-sample-space-and-the-events",
+   "symbol": "P(Aᶜ) = 1 − P(A)",
+   "latex": "P(A^c) = 1 - P(A)",
+   "meaning": "the complement rule, the probability that an event does not happen",
+   "units": "dimensionless",
+   "when": "when it is easier to work out the probability of everything else"
+  },
+  {
+   "topic": "maths-3-D-002-the-addition-and-the-multiplication-rules",
+   "symbol": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+   "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
+   "meaning": "the addition rule, with the overlap subtracted once",
+   "units": "dimensionless",
+   "when": "when you want the probability of at least one of two events happening"
+  },
+  {
+   "topic": "maths-3-D-002-the-addition-and-the-multiplication-rules",
+   "symbol": "P(A ∩ B) = P(B) P(A | B)",
+   "latex": "P(A \\cap B) = P(B)P(A \\mid B)",
+   "meaning": "the multiplication rule, the probability of both events happening",
+   "units": "dimensionless",
+   "when": "when you want the probability that two events happen together or in sequence"
+  },
+  {
+   "topic": "maths-3-D-002-the-addition-and-the-multiplication-rules",
+   "symbol": "P(A | B) = P(A ∩ B) / P(B)",
+   "latex": "P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}",
+   "meaning": "the conditional probability of A given that B has happened",
+   "units": "dimensionless",
+   "when": "when you know one event has happened and want the chance of another"
+  },
+  {
+   "topic": "maths-3-D-003-the-binomial-distribution-and-the-normal-approximation",
+   "symbol": "P(X = k) = C(n,k) pᵏ (1 − p)ⁿ⁻ᵏ",
+   "latex": "P(X = k) = \\binom{n}{k}p^k(1-p)^{n-k}",
+   "meaning": "the probability of exactly k successes in n independent trials",
+   "units": "dimensionless",
+   "when": "when you have a fixed number of yes-or-no trials and want the number of successes"
+  },
+  {
+   "topic": "maths-3-D-003-the-binomial-distribution-and-the-normal-approximation",
+   "symbol": "E(X) = np",
+   "latex": "E(X) = np",
+   "meaning": "the expected number of successes in n trials with success probability p",
+   "units": "count",
+   "when": "when you want the average outcome of many repetitions of an experiment"
+  },
+  {
+   "topic": "maths-3-D-003-the-binomial-distribution-and-the-normal-approximation",
+   "symbol": "σ = √(np(1 − p))",
+   "latex": "\\sigma = \\sqrt{np(1-p)}",
+   "meaning": "the standard deviation of the number of successes in n trials",
+   "units": "count",
+   "when": "when you want the spread of the number of successes around its mean"
+  },
+  {
+   "topic": "maths-4-A-001-vectors-the-sum-the-product-and-the-geometry",
+   "symbol": "a · b = a₁b₁ + a₂b₂ + a₃b₃",
+   "latex": "\\mathbf{a} \\cdot \\mathbf{b} = a_1b_1 + a_2b_2 + a_3b_3",
+   "meaning": "the dot product, the sum of the products of corresponding components",
+   "units": "varies",
+   "when": "when you want the angle between two vectors or want to test whether they are perpendicular"
+  },
+  {
+   "topic": "maths-4-A-001-vectors-the-sum-the-product-and-the-geometry",
+   "symbol": "a · b = |a||b| cos θ",
+   "latex": "\\mathbf{a} \\cdot \\mathbf{b} = |\\mathbf{a}||\\mathbf{b}|\\cos\\theta",
+   "meaning": "the dot product as the product of the magnitudes times the cosine of the angle",
+   "units": "varies",
+   "when": "when you want the angle between two vectors from their components"
+  },
+  {
+   "topic": "maths-4-A-001-vectors-the-sum-the-product-and-the-geometry",
+   "symbol": "|a × b| = |a||b| sin θ",
+   "latex": "|\\mathbf{a} \\times \\mathbf{b}| = |\\mathbf{a}||\\mathbf{b}|\\sin\\theta",
+   "meaning": "the magnitude of the cross product, the area of the parallelogram the vectors span",
+   "units": "varies",
+   "when": "when you want the area of a parallelogram or a triangle from two sides"
+  },
+  {
+   "topic": "maths-4-A-002-the-coordinates-of-a-vector-and-the-components",
+   "symbol": "|v| = √(v₁² + v₂² + v₃²)",
+   "latex": "|\\mathbf{v}| = \\sqrt{v_1^2 + v_2^2 + v_3^2}",
+   "meaning": "the magnitude of a vector from its components",
+   "units": "m",
+   "when": "when you want the length of a vector given in components"
+  },
+  {
+   "topic": "maths-4-A-002-the-coordinates-of-a-vector-and-the-components",
+   "symbol": "v̂ = v / |v|",
+   "latex": "\\hat{\\mathbf{v}} = \\frac{\\mathbf{v}}{|\\mathbf{v}|}",
+   "meaning": "the unit vector in the direction of a vector",
+   "units": "dimensionless",
+   "when": "when you want the direction of a vector, or to project another vector onto it"
+  },
+  {
+   "topic": "maths-4-A-002-the-coordinates-of-a-vector-and-the-components",
+   "symbol": "vₓ = r cos θ, v_y = r sin θ",
+   "latex": "v_x = r\\cos\\theta, \\qquad v_y = r\\sin\\theta",
+   "meaning": "resolving a vector into its horizontal and vertical components",
+   "units": "m, m",
+   "when": "when you know the size and direction of a vector and want its components"
+  },
+  {
+   "topic": "maths-4-A-003-the-complex-numbers-and-where-they-come-from",
+   "symbol": "|z| = √(a² + b²)",
+   "latex": "|z| = \\sqrt{a^2 + b^2}",
+   "meaning": "the modulus of a complex number, its distance from the origin",
+   "units": "dimensionless",
+   "when": "when you want the size of a complex number from its real and imaginary parts"
+  },
+  {
+   "topic": "maths-4-A-003-the-complex-numbers-and-where-they-come-from",
+   "symbol": "e^(iθ) = cos θ + i sin θ",
+   "latex": "e^{i\\theta} = \\cos\\theta + i\\sin\\theta",
+   "meaning": "Euler's formula, the link between the exponential function and the trigonometric ones",
+   "units": "dimensionless",
+   "when": "when you want to write an oscillation in exponential form or multiply complex numbers by adding angles"
+  },
+  {
+   "topic": "maths-4-A-003-the-complex-numbers-and-where-they-come-from",
+   "symbol": "z = r(cos θ + i sin θ)",
+   "latex": "z = r(\\cos\\theta + i\\sin\\theta)",
+   "meaning": "the polar form of a complex number",
+   "units": "dimensionless",
+   "when": "when you want to multiply or divide complex numbers, because the angles simply add and subtract"
+  },
+  {
+   "topic": "maths-4-B-001-limits-what-they-mean-and-how-to-find-them",
+   "symbol": "lim (x→a) f(x) = L",
+   "latex": "\\lim_{x \\to a} f(x) = L",
+   "meaning": "the limit of a function as the input approaches a point",
+   "units": "varies",
+   "when": "when you need the value a function approaches near a point where it is undefined"
+  },
+  {
+   "topic": "maths-4-B-001-limits-what-they-mean-and-how-to-find-them",
+   "symbol": "lim (x→∞) f(x) = L",
+   "latex": "\\lim_{x \\to \\infty} f(x) = L",
+   "meaning": "the limit of a function as the input grows without bound",
+   "units": "varies",
+   "when": "for the long-run behavior of a function, such as its horizontal asymptote"
+  },
+  {
+   "topic": "maths-4-B-002-the-continuity-of-a-function",
+   "symbol": "lim (x→a) f(x) = f(a)",
+   "latex": "\\lim_{x \\to a} f(x) = f(a)",
+   "meaning": "the condition for a function to be continuous at a point",
+   "units": "varies",
+   "when": "when you want to check whether a function has a hole or a jump at a point"
+  },
+  {
+   "topic": "maths-4-B-003-the-derivative-and-the-rate-of-change",
+   "symbol": "f'(a) = lim (h→0) [f(a+h) − f(a)] / h",
+   "latex": "f'(a) = \\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}",
+   "meaning": "the derivative at a point, the limit of the difference quotient",
+   "units": "varies",
+   "when": "when you want the instantaneous rate of change of a function at a point"
+  },
+  {
+   "topic": "maths-4-B-003-the-derivative-and-the-rate-of-change",
+   "symbol": "d/dx (xⁿ) = n xⁿ⁻¹",
+   "latex": "\\frac{d}{dx}(x^n) = nx^{n-1}",
+   "meaning": "the power rule for differentiation",
+   "units": "varies",
+   "when": "when you want the derivative of any power of x"
+  },
+  {
+   "topic": "maths-4-B-003-the-derivative-and-the-rate-of-change",
+   "symbol": "d/dx f(g(x)) = f'(g(x)) g'(x)",
+   "latex": "\\frac{d}{dx} f(g(x)) = f'(g(x)) \\cdot g'(x)",
+   "meaning": "the chain rule for differentiation",
+   "units": "varies",
+   "when": "when you are differentiating a function of a function"
+  },
+  {
+   "topic": "maths-4-C-001-the-objects-in-the-plane-and-their-properties",
+   "symbol": "angle sum of a triangle = 180°",
+   "latex": "\\text{angles of a triangle} = 180^\\circ",
+   "meaning": "the interior angles of any triangle add up to 180 degrees",
+   "units": "degrees",
+   "when": "whenever you need an unknown angle in a triangle from the other two"
+  },
+  {
+   "topic": "maths-4-C-001-the-objects-in-the-plane-and-their-properties",
+   "symbol": "interior angle of an n-gon = (n−2) × 180° / n",
+   "latex": "\\text{interior angle} = \\frac{(n-2) \\times 180^\\circ}{n}",
+   "meaning": "the interior angle of a regular polygon with n sides",
+   "units": "degrees",
+   "when": "when you need an angle of a regular polygon"
+  },
+  {
+   "topic": "maths-4-C-002-the-coordinate-geometry-of-the-plane",
+   "symbol": "d = √((x₂−x₁)² + (y₂−y₁)²)",
+   "latex": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}",
+   "meaning": "the distance between two points in the plane",
+   "units": "m",
+   "when": "when you want the distance between two coordinate points"
+  },
+  {
+   "topic": "maths-4-C-002-the-coordinate-geometry-of-the-plane",
+   "symbol": "(x − h)² + (y − k)² = r²",
+   "latex": "(x-h)^2 + (y-k)^2 = r^2",
+   "meaning": "the equation of a circle with center (h, k) and radius r",
+   "units": "m²",
+   "when": "when you want the equation of a circle, or the center and radius of one"
+  },
+  {
+   "topic": "maths-4-C-002-the-coordinate-geometry-of-the-plane",
+   "symbol": "d = |Ax₀ + By₀ + C| / √(A² + B²)",
+   "latex": "d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}",
+   "meaning": "the distance from a point to a line",
+   "units": "m",
+   "when": "when you want the perpendicular distance from a point to a straight line"
+  },
+  {
+   "topic": "maths-4-C-003-conjectures-and-proving-them",
+   "symbol": "1 + 2 + ⋯ + n = n(n+1)/2",
+   "latex": "1 + 2 + \\cdots + n = \\frac{n(n+1)}{2}",
+   "meaning": "the sum of the first n whole numbers",
+   "units": "count",
+   "when": "as the base case of an induction proof, and in many counting problems"
+  },
+  {
+   "topic": "maths-4-D-001-the-classes-of-function-and-their-graphs",
+   "symbol": "f(x) = a(x − h)² + k",
+   "latex": "f(x) = a(x-h)^2 + k",
+   "meaning": "the vertex form of a quadratic, which shows where the graph turns",
+   "units": "m, m, m",
+   "when": "when you want to locate the vertex and the axis of symmetry of a parabola"
+  },
+  {
+   "topic": "maths-4-D-001-the-classes-of-function-and-their-graphs",
+   "symbol": "f(x) = a log_b x + c",
+   "latex": "f(x) = a\\log_b x + c",
+   "meaning": "a logarithmic function, the inverse of an exponential",
+   "units": "varies",
+   "when": "when you want to describe a quantity that grows fast at first and then slowly"
+  },
+  {
+   "topic": "maths-4-D-002-the-non-linear-equations-and-the-inequalities",
+   "symbol": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+   "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
+   "meaning": "the addition rule for events, with the overlap subtracted once",
+   "units": "dimensionless",
+   "when": "when you want the probability of at least one of two events happening"
+  },
+  {
+   "topic": "maths-4-D-002-the-non-linear-equations-and-the-inequalities",
+   "symbol": "ax + by ≤ c",
+   "latex": "ax + by \\le c",
+   "meaning": "a linear inequality in two variables, which describes a region of the plane",
+   "units": "varies",
+   "when": "when you want to describe a set of points that satisfy a limit"
+  },
+  {
+   "topic": "maths-4-D-003-the-formulation-of-a-problem-with-algebra",
+   "symbol": "P = Σ (price × quantity)",
+   "latex": "P = \\sum (p_i q_i)",
+   "meaning": "the profit or revenue of a set of activities, added over the activities",
+   "units": "currency",
+   "when": "when a word problem involves several different items each with its own price and count"
+  },
+  {
+   "topic": "maths-4-E-001-two-variables-at-once-the-joint-distribution",
+   "symbol": "P(A ∩ B) = P(A) P(B)",
+   "latex": "P(A \\cap B) = P(A)P(B)",
+   "meaning": "the multiplication rule for independent events",
+   "units": "dimensionless",
+   "when": "when you want the probability of two events that do not affect each other"
+  },
+  {
+   "topic": "maths-4-E-001-two-variables-at-once-the-joint-distribution",
+   "symbol": "cov(X, Y) = (1/n) Σ (xᵢ − x̄)(yᵢ − ȳ)",
+   "latex": "\\text{cov}(X,Y) = \\frac{1}{n}\\sum_{i=1}^{n}(x_i - \\bar{x})(y_i - \\bar{y})",
+   "meaning": "the covariance of two variables, the average product of their deviations",
+   "units": "varies",
+   "when": "when you want a first measure of how two measurements vary together"
+  },
+  {
+   "topic": "maths-4-E-002-the-regression-line-and-the-coefficient-of-correlation",
+   "symbol": "r = cov(X, Y) / (sₓ s_y)",
+   "latex": "r = \\frac{\\text{cov}(X,Y)}{s_x s_y}",
+   "meaning": "the Pearson correlation coefficient, the strength and direction of a linear relationship",
+   "units": "dimensionless",
+   "when": "when you want to say how tightly two measurements move together"
+  },
+  {
+   "topic": "maths-4-E-002-the-regression-line-and-the-coefficient-of-correlation",
+   "symbol": "b = r (s_y / s_x),  a = ȳ − b x̄",
+   "latex": "b = r\\frac{s_y}{s_x}, \\qquad a = \\bar{y} - b\\bar{x}",
+   "meaning": "the slope and intercept of the least squares regression line",
+   "units": "varies, varies",
+   "when": "when you want the line that best predicts one measurement from another"
+  },
+  {
+   "topic": "maths-4-E-002-the-regression-line-and-the-coefficient-of-correlation",
+   "symbol": "ŷ = a + b x",
+   "latex": "\\hat{y} = a + bx",
+   "meaning": "the equation of the least squares regression line",
+   "units": "varies",
+   "when": "when you want to predict the value of one variable from the value of another"
+  },
+  {
+   "topic": "maths-4-E-003-the-probability-of-a-compound-event",
+   "symbol": "P(at least one) = 1 − P(none)",
+   "latex": "P(\\text{at least one}) = 1 - P(\\text{none})",
+   "meaning": "the complement rule applied to a compound event",
+   "units": "dimensionless",
+   "when": "when it is easier to work out the probability that nothing happens than that something does"
+  },
+  {
+   "topic": "maths-4-E-003-the-probability-of-a-compound-event",
+   "symbol": "P(A ∩ B ∩ C) = P(A) P(B|A) P(C|A∩B)",
+   "latex": "P(A \\cap B \\cap C) = P(A)P(B \\mid A)P(C \\mid A \\cap B)",
+   "meaning": "the chain rule for a compound experiment with three stages",
+   "units": "dimensionless",
+   "when": "when a multi-stage experiment has stages that depend on each other"
+  },
+  {
+   "topic": "maths-5-A-001-matrices-what-they-are-and-what-they-do",
+   "symbol": "AB = (row i of A) · (column j of B)",
+   "latex": "(AB)_{ij} = \\sum_{k} a_{ik}b_{kj}",
+   "meaning": "the rule for multiplying two matrices, a dot product of a row with a column",
+   "units": "varies",
+   "when": "whenever you need to multiply matrices together"
+  },
+  {
+   "topic": "maths-5-A-001-matrices-what-they-are-and-what-they-do",
+   "symbol": "R = [[cos θ, −sin θ], [sin θ, cos θ]]",
+   "latex": "R = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}",
+   "meaning": "the matrix of a rotation through an angle θ in the plane",
+   "units": "dimensionless",
+   "when": "when you want to rotate points or vectors with a single matrix"
+  },
+  {
+   "topic": "maths-5-A-002-solving-a-system-with-a-matrix",
+   "symbol": "A x = b",
+   "latex": "A\\mathbf{x} = \\mathbf{b}",
+   "meaning": "a system of linear equations written as one matrix equation",
+   "units": "varies",
+   "when": "when you want to solve a system of equations by matrix methods"
+  },
+  {
+   "topic": "maths-5-A-002-solving-a-system-with-a-matrix",
+   "symbol": "x = A⁻¹ b",
+   "latex": "\\mathbf{x} = A^{-1}\\mathbf{b}",
+   "meaning": "the solution of a matrix equation when the inverse exists",
+   "units": "varies",
+   "when": "when you have the inverse of the coefficient matrix and want the unknowns directly"
+  },
+  {
+   "topic": "maths-5-A-003-the-determinant-and-what-it-decides",
+   "symbol": "det [[a, b], [c, d]] = ad − bc",
+   "latex": "\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc",
+   "meaning": "the determinant of a two by two matrix",
+   "units": "varies",
+   "when": "when you need to know whether a matrix is invertible, or what it does to areas"
+  },
+  {
+   "topic": "maths-5-A-003-the-determinant-and-what-it-decides",
+   "symbol": "x = det(A₁) / det(A)",
+   "latex": "x = \\frac{\\det A_1}{\\det A}",
+   "meaning": "Cramer's rule for one unknown of a linear system",
+   "units": "varies",
+   "when": "when you want the solution of a small system using determinants alone"
+  },
+  {
+   "topic": "maths-5-B-001-the-integral-and-the-area-under-a-curve",
+   "symbol": "∫ f(x) dx = F(x) + C",
+   "latex": "\\int f(x)\\,dx = F(x) + C",
+   "meaning": "the indefinite integral, the family of antiderivatives of a function",
+   "units": "varies",
+   "when": "when you want a function whose derivative is the one you are given"
+  },
+  {
+   "topic": "maths-5-B-001-the-integral-and-the-area-under-a-curve",
+   "symbol": "∫ₐᵇ f(x) dx",
+   "latex": "\\int_a^b f(x)\\,dx",
+   "meaning": "the definite integral, the signed area under a curve over an interval",
+   "units": "varies",
+   "when": "when you want the total accumulated by a rate over an interval"
+  },
+  {
+   "topic": "maths-5-B-001-the-integral-and-the-area-under-a-curve",
+   "symbol": "∫ xⁿ dx = xⁿ⁺¹/(n+1) + C",
+   "latex": "\\int x^n\\,dx = \\frac{x^{n+1}}{n+1} + C",
+   "meaning": "the power rule for integration",
+   "units": "varies",
+   "when": "when you want the antiderivative of any power of x"
+  },
+  {
+   "topic": "maths-5-B-002-the-techniques-for-finding-a-primitive",
+   "symbol": "∫ u dv = uv − ∫ v du",
+   "latex": "\\int u\\,dv = uv - \\int v\\,du",
+   "meaning": "integration by parts, the reverse of the product rule",
+   "units": "varies",
+   "when": "when substitution will not work and one factor is easy to differentiate"
+  },
+  {
+   "topic": "maths-5-B-002-the-techniques-for-finding-a-primitive",
+   "symbol": "∫ f(g(x)) g′(x) dx = F(g(x)) + C",
+   "latex": "\\int f(g(x))g'(x)\\,dx = F(g(x)) + C",
+   "meaning": "the substitution rule, the reverse of the chain rule",
+   "units": "varies",
+   "when": "when the integrand contains a function whose derivative appears as a factor"
+  },
+  {
+   "topic": "maths-5-B-003-the-derivative-and-the-integral-and-each-others-opposites",
+   "symbol": "∫ₐᵇ f(x) dx = F(b) − F(a)",
+   "latex": "\\int_a^b f(x)\\,dx = F(b) - F(a)",
+   "meaning": "the second fundamental theorem of calculus, the integral from an antiderivative",
+   "units": "varies",
+   "when": "when you know an antiderivative and want the value of a definite integral"
+  },
+  {
+   "topic": "maths-5-B-003-the-derivative-and-the-integral-and-each-others-opposites",
+   "symbol": "d/dx ∫ₐˣ f(t) dt = f(x)",
+   "latex": "\\frac{d}{dx}\\int_a^x f(t)\\,dt = f(x)",
+   "meaning": "the first fundamental theorem of calculus, the derivative of an accumulated area",
+   "units": "varies",
+   "when": "when you want the rate at which an accumulated quantity is growing"
+  },
+  {
+   "topic": "maths-5-B-003-the-derivative-and-the-integral-and-each-others-opposites",
+   "symbol": "∫ᵇₐ v dt = s(b) − s(a)",
+   "latex": "\\int_a^b v(t)\\,dt = s(b) - s(a)",
+   "meaning": "the net change theorem, the integral of a velocity is the displacement",
+   "units": "m",
+   "when": "when you know the velocity of an object and want how far it moved"
+  },
+  {
+   "topic": "maths-5-C-001-the-objects-in-space-and-their-properties",
+   "symbol": "V = (1/3) π r² h",
+   "latex": "V = \\frac{1}{3}\\pi r^2 h",
+   "meaning": "the volume of a cone, a third of the cylinder of the same base and height",
+   "units": "m³",
+   "when": "for the volume of a cone"
+  },
+  {
+   "topic": "maths-5-C-001-the-objects-in-space-and-their-properties",
+   "symbol": "V = (4/3) π r³",
+   "latex": "V = \\frac{4}{3}\\pi r^3",
+   "meaning": "the volume of a sphere",
+   "units": "m³",
+   "when": "for the volume of a sphere"
+  },
+  {
+   "topic": "maths-5-C-001-the-objects-in-space-and-their-properties",
+   "symbol": "V − E + F = 2",
+   "latex": "V - E + F = 2",
+   "meaning": "Euler's formula for a convex polyhedron, relating its vertices, edges and faces",
+   "units": "dimensionless",
+   "when": "when you want to find the number of faces or vertices of a polyhedron"
+  },
+  {
+   "topic": "maths-5-C-002-the-coordinate-geometry-of-space",
+   "symbol": "d = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+   "latex": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}",
+   "meaning": "the distance between two points in three dimensions",
+   "units": "m",
+   "when": "when you want the distance between two points in space"
+  },
+  {
+   "topic": "maths-5-C-002-the-coordinate-geometry-of-space",
+   "symbol": "Ax + By + Cz + D = 0",
+   "latex": "Ax + By + Cz + D = 0",
+   "meaning": "the general equation of a plane in three dimensions",
+   "units": "varies",
+   "when": "when you want the equation of a plane, or the normal to it"
+  },
+  {
+   "topic": "maths-5-C-002-the-coordinate-geometry-of-space",
+   "symbol": "(x − h)² + (y − k)² + (z − l)² = r²",
+   "latex": "(x-h)^2 + (y-k)^2 + (z-l)^2 = r^2",
+   "meaning": "the equation of a sphere with center (h, k, l) and radius r",
+   "units": "m²",
+   "when": "when you want the equation of a sphere, or the center and radius of one"
+  },
+  {
+   "topic": "maths-5-C-003-the-vectors-that-move-an-object-in-space",
+   "symbol": "r = a + t d",
+   "latex": "\\mathbf{r} = \\mathbf{a} + t\\mathbf{d}",
+   "meaning": "the vector equation of a line in space, and also of a particle moving along it",
+   "units": "m, m, m",
+   "when": "when you want the position at any point along a line, or of a moving object"
+  },
+  {
+   "topic": "maths-5-C-003-the-vectors-that-move-an-object-in-space",
+   "symbol": "a × b = (a_yb_z − a_zb_y, a_zb_x − a_xb_z, a_xb_y − a_yb_x)",
+   "latex": "\\mathbf{a} \\times \\mathbf{b} = (a_yb_z - a_zb_y,\\; a_zb_x - a_xb_z,\\; a_xb_y - a_yb_x)",
+   "meaning": "the cross product of two vectors in three dimensions",
+   "units": "varies",
+   "when": "when you want a vector perpendicular to two others, or the area they span"
+  },
+  {
+   "topic": "maths-5-D-001-compound-experiments-and-conditional-probability",
+   "symbol": "P(A | B) = P(A ∩ B) / P(B)",
+   "latex": "P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}",
+   "meaning": "the conditional probability of A given that B has happened",
+   "units": "dimensionless",
+   "when": "when you know one event has happened and want the chance of another"
+  },
+  {
+   "topic": "maths-5-D-002-the-total-probability-theorem-and-bayes-theorem",
+   "symbol": "P(A) = Σ P(A | Bᵢ) P(Bᵢ)",
+   "latex": "P(A) = \\sum_i P(A \\mid B_i)P(B_i)",
+   "meaning": "the law of total probability, the weighted average over a set of cases",
+   "units": "dimensionless",
+   "when": "when you need the probability of an event from the probabilities in each case"
+  },
+  {
+   "topic": "maths-5-D-002-the-total-probability-theorem-and-bayes-theorem",
+   "symbol": "P(A | B) = P(B | A) P(A) / P(B)",
+   "latex": "P(A \\mid B) = \\frac{P(B \\mid A)P(A)}{P(B)}",
+   "meaning": "Bayes' theorem, reversing a conditional probability using the evidence",
+   "units": "dimensionless",
+   "when": "when you have the evidence and want the probability of the cause"
+  },
+  {
+   "topic": "maths-5-D-003-the-binomial-and-the-normal-distributions",
+   "symbol": "f(x) = 1/(σ√(2π)) exp(−(x−μ)²/(2σ²))",
+   "latex": "f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\left(-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right)",
+   "meaning": "the probability density of the normal distribution",
+   "units": "per unit",
+   "when": "when you want the density of a continuous quantity clustered around a mean"
+  },
+  {
+   "topic": "maths-5-D-003-the-binomial-and-the-normal-distributions",
+   "symbol": "z = (x − μ)/σ",
+   "latex": "z = \\frac{x - \\mu}{\\sigma}",
+   "meaning": "the standardized value of a normally distributed measurement",
+   "units": "dimensionless",
+   "when": "when you want to use the standard normal table for any normal distribution"
+  },
+  {
+   "topic": "maths-5-E-001-the-sampling-and-how-to-choose-a-representative-sample",
+   "symbol": "SE(x̄) = s/√n",
+   "latex": "\\text{SE}(\\bar{x}) = \\frac{s}{\\sqrt{n}}",
+   "meaning": "the standard error of the sample mean",
+   "units": "varies",
+   "when": "when you want to know how precisely a sample estimates the population mean"
+  },
+  {
+   "topic": "maths-5-E-001-the-sampling-and-how-to-choose-a-representative-sample",
+   "symbol": "n = (z s / E)²",
+   "latex": "n = \\left(\\frac{zs}{E}\\right)^2",
+   "meaning": "the sample size needed for a given margin of error and confidence level",
+   "units": "count",
+   "when": "when you are planning how many measurements to take"
+  },
+  {
+   "topic": "maths-5-E-002-the-confidence-interval-and-what-it-really-means",
+   "symbol": "x̄ ± z (s/√n)",
+   "latex": "\\bar{x} \\pm z\\frac{s}{\\sqrt{n}}",
+   "meaning": "the confidence interval for a population mean",
+   "units": "varies",
+   "when": "when you want to report an estimate together with its uncertainty"
+  },
+  {
+   "topic": "maths-5-E-002-the-confidence-interval-and-what-it-really-means",
+   "symbol": "z = 1.96 for 95% confidence",
+   "latex": "z = 1.96 \\text{ for 95\\% confidence}",
+   "meaning": "the standard normal multiplier for a 95% confidence interval",
+   "units": "dimensionless",
+   "when": "when you want the margin of error for a 95% confidence interval"
+  },
+  {
+   "topic": "maths-5-E-002-the-confidence-interval-and-what-it-really-means",
+   "symbol": "p̂ ± z √(p̂(1−p̂)/n)",
+   "latex": "\\hat{p} \\pm z\\sqrt{\\frac{\\hat{p}(1-\\hat{p})}{n}}",
+   "meaning": "the confidence interval for a population proportion",
+   "units": "dimensionless",
+   "when": "when you want an interval for the proportion of a population with a property"
+  },
+  {
+   "topic": "maths-5-E-003-linear-programming-modeling-and-solving-with-the-tools",
+   "symbol": "maximize cᵀx subject to Ax ≤ b, x ≥ 0",
+   "latex": "\\text{maximize } \\mathbf{c}^T\\mathbf{x} \\text{ subject to } A\\mathbf{x} \\le \\mathbf{b},\\; \\mathbf{x} \\ge 0",
+   "meaning": "the standard form of a linear program",
+   "units": "varies",
+   "when": "when you want to optimize a quantity subject to linear limits"
+  },
+  {
+   "topic": "maths-5-E-003-linear-programming-modeling-and-solving-with-the-tools",
+   "symbol": "P = p₁x₁ + p₂x₂ + ⋯",
+   "latex": "P = p_1x_1 + p_2x_2 + \\cdots",
+   "meaning": "the objective function of a linear program, the quantity being maximized",
+   "units": "currency",
+   "when": "when you write down the profit or cost you are trying to optimize"
   }
  ]
 }

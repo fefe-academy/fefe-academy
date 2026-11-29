@@ -12,19 +12,19 @@ cover: "Saturated means the carbon already holds every hydrogen it can. Everythi
 Three families, one element, and a single difference between them: how many
 bonds the carbons have left over.
 
-And that difference decides what a molecule will do, whether it adds things
-to itself or swaps them for something else.
+And that difference decides what a molecule will do, whether it adds things to
+itself or swaps them for something else.
 
 ## What saturated means
 
 **And a saturated compound is a chemical compound that resists addition
 reactions, such as hydrogenation, oxidative addition, and the binding of a
-Lewis base.** And the word comes from the Latin saturare, "to fill", because
-a saturated molecule is filled up with hydrogen. And the general formula of
-the saturated, acyclic hydrocarbons is CₙH₂ₙ₊₂, and every ring in the
-skeleton takes two of those hydrogens away.
+Lewis base.** The word comes from the Latin saturare, "to fill", because a
+saturated molecule is filled up with hydrogen. And the general formula of the
+saturated, acyclic hydrocarbons is CₙH₂ₙ₊₂, and every ring in the skeleton
+takes two of those hydrogens away.
 
-And unsaturated compounds are the opposite: they attract reduction
+**And unsaturated compounds are the opposite:** they attract reduction
 reactions, they carry fewer hydrogens, and they have somewhere for new atoms
 to go.
 
@@ -39,38 +39,37 @@ called acetylenes.
 
 ## The extra bond
 
-And a carbon–carbon double bond is one sigma bond and one pi bond, and a
-triple bond is one sigma bond and two pi bonds. And the sigma bond is the
-strong one, sitting between the two nuclei, and the pi bond is the weaker
-one, sitting above and below the line of the nuclei and made from sideways
-overlap of p orbitals. And that difference in strength is why a double bond
-breaks before a single bond, and why the pi bond is where the chemistry
-happens.
+**And a carbon–carbon double bond is one sigma bond and one pi bond, and a
+triple bond is one sigma bond and two pi bonds.** The sigma bond is the
+strong one, sitting between the two nuclei, and the pi bond is the weaker one,
+sitting above and below the line of the nuclei and made from sideways overlap
+of p orbitals. And that difference in strength is why a double bond breaks
+before a single bond, and why the pi bond is where the chemistry happens.
 
-And the numbers are specific. And the C=C bond in ethene is 611 kJ/mol
+**And the numbers are specific.** The C=C bond in ethene is 611 kJ/mol
 against 347 kJ/mol for a C–C single bond, and the C≡C bond in ethyne is
 839 kJ/mol, which is 369 kJ/mol of sigma bond and 268 and 202 kJ/mol from the
 two pi bonds. And the pi bond in the double bond is worth 65 kcal/mol, or
 272 kJ/mol, which is why a double bond is so much more reactive than a single
 one.
 
-And that weak pi bond has a second consequence: it locks the geometry. And
-rotation around a double bond would have to break the sideways overlap of the
+**And that weak pi bond has a second consequence: it locks the geometry.**
+Rotation around a double bond would have to break the sideways overlap of the
 p orbitals that make it, and so the groups on each carbon stay on the side
 they were put. And two methyl groups on the same side of the double bond is
 cis-but-2-ene, and on opposite sides is trans-but-2-ene, and the two are
-different substances with different properties that interconvert so slowly
-that they can be handled separately at room temperature.
+different substances that interconvert so slowly that they can be handled
+separately at room temperature.
 
 ## What each family does
 
-And an alkane has no room for addition, so it swaps instead. And methane and
-chlorine under ultraviolet light give chloromethane and hydrogen chloride,
-and further substitution keeps going until the hydrogens run out. And alkanes
-also burn, and burning is the other thing they do well, and it is what makes
-them the most-used fuels on Earth.
+**And an alkane has no room for addition, so it swaps instead.** Methane and
+chlorine under ultraviolet light give chloromethane and hydrogen chloride, and
+further substitution keeps going until the hydrogens run out. And alkanes also
+burn, and burning is the other thing they do well, and it is what makes them
+the most-used fuels on Earth.
 
-And an alkene adds. And ethene takes hydrogen across the double bond with a
+**And an alkene adds.** Ethene takes hydrogen across the double bond with a
 palladium or platinum catalyst and becomes ethane, and it takes bromine with
 no catalyst at all and becomes 1,2-dibromoethane, and it takes water in the
 presence of an acid and becomes ethanol. And the bromine reaction is the
@@ -80,48 +79,48 @@ bromine number. And strong oxidizing agents cut the double bond apart, with
 ozone and with hot acidified potassium permanganate, and the products say
 where the double bond was.
 
-And ethene is the organic compound made in the largest quantity in the
-world, and it comes from cracking longer hydrocarbons at high temperature over
-a zeolite catalyst.
+**And ethene is the organic compound made in the largest quantity in the
+world**, and it comes from cracking longer hydrocarbons at high temperature
+over a zeolite catalyst.
 
-And an alkyne adds twice over, and it has the sharpest flame of the common
-gases. And acetylene burns in oxygen at over 3,600 K, releasing 11.8 kJ/g,
-which is why the oxyacetylene torch cuts steel. And acetylene is still made
-from calcium carbide and water — CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ — a
-reaction discovered by Friedrich Wöhler in 1862 and put to commercial use by
-Thomas Willson in 1892, and about 20% of the acetylene made today goes to
-industrial gas for welding. And a terminal alkyne is also much more acidic
-than its neighbors, with a pKa near 25 against about 40 for an alkene and
-about 50 for an alkane, because the negative charge sits in an orbital with
-more s-character, held closer to the nucleus.
+**And an alkyne adds twice over, and it has the sharpest flame of the common
+gases.** Acetylene burns in oxygen at over 3,600 K, releasing 11.8 kJ/g, which
+is why the oxyacetylene torch cuts steel. And acetylene is still made from
+calcium carbide and water — CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ — a reaction
+discovered by Friedrich Wöhler in 1862 and put to commercial use by Thomas
+Willson in 1892, and about 20% of the acetylene made today goes to industrial
+gas for welding.
+
+**And a terminal alkyne is also much more acidic than its neighbors**, with a
+pKa near 25 against about 40 for an alkene and about 50 for an alkane,
+because the negative charge sits in an orbital with more s-character, held
+closer to the nucleus.
 
 ## Worked calculation: the heat of hydrogenating ethene
 
-And the energy in a reaction can be calculated from the bonds, which is the
-same idea as Hess's law.
-
-And ethene plus hydrogen gives ethane:
+**And the energy in a reaction can be calculated from the bonds**, which is
+the same idea as Hess's law. Ethene plus hydrogen gives ethane:
 
 $$
 \mathrm{C_2H_4 + H_2 \rightarrow C_2H_6}
 $$
 
-And the bonds broken are one C=C at 611 kJ/mol and one H–H at 436 kJ/mol,
+**And the bonds broken are one C=C at 611 kJ/mol and one H–H at 436 kJ/mol**,
 and the bonds formed are one C–C at 347 kJ/mol and two C–H at an average
-414 kJ/mol each.
+414 kJ/mol each:
 
 $$
 \Delta H = (611 + 436) - (347 + 2 \times 414) = 1047 - 1175 = -128\ \text{kJ mol}^{-1}
 $$
 
-And the negative sign means the reaction gives out 128 kJ/mol, and the
+**And the negative sign means the reaction gives out 128 kJ/mol**, and the
 arithmetic says why: the bonds broken total 1047 kJ/mol and the bonds made
 total 1175 kJ/mol, so making the stronger bonds pays for breaking the weaker
 ones.
 
-And the same calculation for ethyne, which is the same story with one more
-pi bond to break. And the bonds broken are one C≡C at 839 and two H–H at 436
-each, and the bonds formed are one C–C at 347 and four C–H at 414 each.
+**And the same calculation for ethyne is the same story with one more pi bond
+to break.** The bonds broken are one C≡C at 839 and two H–H at 436 each, and
+the bonds formed are one C–C at 347 and four C–H at 414 each:
 
 $$
 \Delta H = (839 + 2 \times 436) - (347 + 4 \times 414) = 1711 - 2003 = -292\ \text{kJ mol}^{-1}

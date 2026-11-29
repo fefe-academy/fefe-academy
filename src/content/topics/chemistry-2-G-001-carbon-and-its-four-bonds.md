@@ -11,10 +11,11 @@ cover: "One element builds more molecules than all the others put together, and 
 ---
 More than a hundred million carbon compounds have been described and indexed,
 and about two hundred million appear in the published chemical literature.
-And carbon is the only one of them that builds the machinery of life.
 
-And the reason is not how common carbon is, because silicon is nearly as
-abundant in the rocks around us and it builds nothing like the same list.
+And carbon is the only one of them that builds the machinery of life. And the
+reason is not how common carbon is, because silicon is nearly as abundant in
+the rocks around us and it builds nothing like the same list.
+
 And the reason is a number on the periodic table.
 
 ## Four bonds and what they allow
@@ -24,78 +25,78 @@ shell**, with the configuration 1s²2s²2p². And because four valence electrons
 sit in that shell, carbon can either lose all four or share all four, and it
 shares.
 
-And carbon shares all four, which is why the resulting bonds are so strong
-and so equal to one another. And a carbon atom is tetrahedral, with its four
+**And carbon shares all four, which is why the resulting bonds are so strong
+and so equal to one another.** A carbon atom is tetrahedral, with its four
 bonds pointing 109.5° apart, and the carbon–carbon distance in a single bond
-is 1.53 Å. And a carbon that has already made three single bonds and still
-holds one spare can reach for a double bond instead, pulling the two carbons
-to 1.33 Å, and a triple bond pulls them to 118 pm. And the covalent radius of
-carbon shrinks as the bond order rises: 77.2 pm for a single bond, 66.7 pm
-for a double, and 60.3 pm for a triple.
+is 1.53 Å. A carbon that has already made three single bonds and still holds
+one spare can reach for a double bond instead, pulling the two carbons to
+1.33 Å, and a triple bond pulls them to 118 pm.
+
+**And the covalent radius of carbon shrinks as the bond order rises:** 77.2 pm
+for a single bond, 66.7 pm for a double, and 60.3 pm for a triple.
 
 ## Catenation: carbon bonding to itself
 
-**And catenation is the ability of an atom to bond to itself in chains.**
-And carbon does it better than any other element, because a carbon–carbon
-bond is strong enough (347 kJ/mol for a single bond) to hold a chain of
-thousands of them together, and because the carbon atom is small enough that
-the bonds do not strain.
+**And catenation is the ability of an atom to bond to itself in chains.** And
+carbon does it better than any other element, because a carbon–carbon bond is
+strong enough to hold a chain of thousands of them together, and because the
+carbon atom is small enough that the bonds do not strain.
 
-And the consequence is a skeleton. And the skeleton comes in shapes: a
-straight chain, a branched chain, or a ring, and the number of ways to
-arrange the same atoms grows fast.
+**And the consequence is a skeleton.** The skeleton comes in shapes: a
+straight chain, a branched chain, or a ring, and the number of ways to arrange
+the same atoms grows fast. For the alkanes the count runs one isomer at one
+carbon, one at two, one at three, two at four (n-butane and isobutane), three
+at five, five at six, nine at seven, eighteen at eight, seventy-five at ten,
+and three hundred and fifty-five at twelve.
 
-And for the alkanes the count runs like this: one isomer at one carbon, one
-at two, one at three, two at four (n-butane and isobutane), three at five,
-five at six, nine at seven, eighteen at eight, seventy-five at ten, and three
-hundred and fifty-five at twelve.
-
-And that count is why "C₈H₁₈" is useless as a name for a molecule, and why
-a fuel is nearly always a mixture.
+**And that count is why "C₈H₁₈" is useless as a name for a molecule**, and
+why a fuel is nearly always a mixture.
 
 ## Branches and boiling points
 
-And the shape of the skeleton decides how the molecules fit past each other,
-and that decides the boiling point. And n-butane and isobutane have the same
-formula and the same bonds, but n-butane is a straight stick and isobutane
-is a compact blob, and the straight one has more surface area in contact with
-its neighbors. And n-butane boils at 0 °C while isobutane boils at −12 °C.
+**And the shape of the skeleton decides how the molecules fit past each
+other, and that decides the boiling point.** n-Butane and isobutane have the
+same formula and the same bonds, but n-butane is a straight stick and
+isobutane is a compact blob, and the straight one has more surface area in
+contact with its neighbors. And n-butane boils at 0 °C while isobutane boils
+at −12 °C.
 
-And the carbon skeleton is the longest continuous chain of carbon atoms in the
-molecule, and everything else is a branch hanging off it.
+**And the rule of thumb for the whole series is regular:** the boiling point
+rises by 20 to 30 °C for every carbon added to the chain. Methane through
+butane are gases, pentane through heptadecane are liquids, and everything
+from octadecane upward is a waxy solid.
 
 ## Rings
 
-And a chain can close on itself into a ring, and the cycloalkanes are the
-saturated hydrocarbons with one ring. And a ring costs exactly two hydrogens,
+**And a chain can close on itself into a ring, and the cycloalkanes are the
+saturated hydrocarbons with one ring.** A ring costs exactly two hydrogens,
 because the two carbons that close the loop spend a bond on each other
-instead of on a hydrogen. And cyclohexane is C₆H₁₂ where hexane is C₆H₁₄,
-and cyclopentane is C₅H₁₀ where pentane is C₅H₁₂. And the small rings are
-strained: cyclopropane and cyclobutane are the strained ones, and
-cyclopentane and cyclohexane are the comfortable ones. And rings bring
-strain to multiple bonds too, and benzyne, with a triple bond inside a
-six-membered ring, cannot be isolated at all.
+instead of on a hydrogen. And cyclohexane is C₆H₁₂ where hexane is C₆H₁₄, and
+cyclopentane is C₅H₁₀ where pentane is C₅H₁₂.
+
+**And the small rings are strained:** cyclopropane and cyclobutane are
+strained ones, and cyclopentane and cyclohexane are the comfortable ones.
+And rings bring strain to multiple bonds too, and benzyne, with a triple bond
+inside a six-membered ring, cannot be isolated at all.
 
 ## Worked calculation: what a formula tells you
 
-And a molecular formula carries more information than it looks like, and
-there is a way to read it.
-
-**And the first thing is the molar mass.** For C₆H₁₄:
+**And a molecular formula carries more information than it looks like, and
+there is a way to read it.** The first thing is the molar mass. For C₆H₁₄:
 
 $$
 M = 6(12.011) + 14(1.008) = 72.066 + 14.112 = 86.178\ \text{g mol}^{-1}
 $$
 
-**And the second thing is how many hydrogens a saturated chain needs.** And
-each carbon makes four bonds, so n carbons have 4n bond ends. And the n − 1
-carbon–carbon bonds use up 2(n − 1) of them, which leaves
-4n − 2(n − 1) = 2n + 2 ends for hydrogens. And that is where the formula
-CₙH₂ₙ₊₂ comes from.
+**And the second thing is how many hydrogens a saturated chain needs.** Each
+carbon makes four bonds, so n carbons have 4n bond ends, and the n − 1
+carbon–carbon bonds use up 2(n − 1) of them, which leaves 4n − 2(n − 1) =
+2n + 2 ends for hydrogens. And that is where the formula CₙH₂ₙ₊₂ comes
+from.
 
-**And the third thing is how far short of that the molecule falls.** And every
+**And the third thing is how far short of that the molecule falls.** Every
 ring and every double bond removes two hydrogens, and every triple bond
-removes four. And so:
+removes four:
 
 $$
 \text{degrees of unsaturation} = \frac{2C + 2 - H}{2}
@@ -104,15 +105,15 @@ $$
 And C₆H₁₄ gives (2 × 6 + 2 − 14)/2 = 0, which is a saturated molecule with
 no rings and no double bonds. And C₆H₁₂ gives (12 + 2 − 12)/2 = 1, so there
 is one ring or one double bond, and the formula alone cannot tell you which.
-And C₆H₆ gives (12 + 2 − 6)/2 = 4, which is one ring and three double bonds.
+And C₆H₆ gives (12 + 2 − 6)/2 = 4, which is a ring and three π bonds.
 
-And that is exactly the point: the formula counts, it does not describe. And
-C₆H₁₂ could be cyclohexane, or hexene, or methylcyclopentane, and they behave
-differently.
+**And that is exactly the point: the formula counts, it does not describe.**
+And C₆H₁₂ could be cyclohexane, or hexene, or methylcyclopentane, and they
+behave differently.
 
-And the masses agree. And cyclohexane, C₆H₁₂, has a molar mass of
-6(12.011) + 12(1.008) = 84.162 g/mol, which is exactly 2.016 g/mol less
-than hexane — the mass of two hydrogen atoms.
+**And the masses agree.** Cyclohexane, C₆H₁₂, has a molar mass of 6(12.011) +
+12(1.008) = 84.162 g/mol, which is exactly 2.016 g/mol less than hexane —
+the mass of two hydrogen atoms.
 
 ## Your turn
 
@@ -137,6 +138,6 @@ ring each spend a bond on the ring instead of on a hydrogen.
 Carbon has four valence electrons and makes four bonds, and that single fact
 is what lets it build chains, branches and rings of almost any size. And the
 number of hydrogens in a saturated chain follows from counting bond ends, so
-the formula CₙH₂ₙ₊₂ is not a rule to memorize but a consequence to derive.
-And each ring or π bond takes two hydrogens away, which is why a formula
-counts the shape of a molecule without ever describing it.
+the formula CₙH₂ₙ₊₂ is a consequence to derive rather than a rule to
+memorize. And each ring or π bond takes two hydrogens away, which is why a
+formula counts the shape of a molecule without ever describing it.
