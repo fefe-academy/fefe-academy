@@ -1,7 +1,7 @@
 ---
 import "katex/dist/katex.min.css";
 import "../styles/global.css";
-import { LEVELS } from "../lib/course";
+import { LEVELS, SUBJECTS } from "../lib/course";
 
 interface Props {
   title: string;
@@ -158,8 +158,8 @@ const {
             <div>
               <p class="font-semibold mb-2" style="color: var(--text)">Subjects</p>
               <ul class="space-y-1.5" style="color: var(--muted)">
-                {["physics", "chemistry", "biology", "geology", "maths"].map((s) => (
-                  <li><a href={`/subject/${s}`}>{s[0].toUpperCase() + s.slice(1)}</a></li>
+                {SUBJECTS.map((s) => (
+                  <li><a href={`/subject/${s.id}/`}>{s.name}</a></li>
                 ))}
               </ul>
             </div>

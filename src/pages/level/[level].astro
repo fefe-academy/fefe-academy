@@ -4,7 +4,7 @@ import UnitBlock from "../../components/UnitBlock.astro";
 import VideoBlock from "../../components/VideoBlock.astro";
 import FormulaTable from "../../components/FormulaTable.astro";
 import AnimationBlock from "../../components/AnimationBlock.astro";
-import { LEVELS, levelById, unitsFor, accentOf, FORMULAS, ANIMATIONS, PATHS } from "../../lib/course";
+import { LEVELS, levelById, unitsFor, accentOf, FORMULAS, ANIMATIONS, PATHS, SUBJECTS } from "../../lib/course";
 import { getCollection } from "astro:content";
 
 export function getStaticPaths() {
@@ -26,7 +26,11 @@ for (const t of topics) {
   if (!byUnit.has(key)) byUnit.set(key, []);
   byUnit.get(key)!.push(t);
 }
-const subjectsHere = [...new Set(units.map((u) => u.subject))];
+// The subject tabs carry the names from the data, not the ids: the id
+// for mathematics is "maths", and a reader should never see that.
+const subjectsHere = [...new Set(units.map((u) => u.subject))].map(
+  (id) => SUBJECTS.find((s) => s.id === id)!,
+);
 
 // The formulas and the animations of this level, collected. The plan
 // says a level page carries the same blocks as a topic page, one level
@@ -59,8 +63,8 @@ const accentName =
     <nav class="mt-6 flex flex-wrap gap-2" aria-label="Subjects in this level">
       {
         subjectsHere.map((s) => (
-          <a class="levelpill" href={`/subject/${s}#level-${level.id}`}>
-            <span style="text-transform: capitalize">{s}</span>
+          <a class="levelpill" href={`/subject/${s.id}/#level-${level.id}`}>
+            <span>{s.name}</span>
           </a>
         ))
       }
