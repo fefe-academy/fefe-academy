@@ -29,7 +29,7 @@ And **trenching and excavation** is the fourth, and it is the method of last res
 
 And the indirect methods are the ones that make modern exploration possible, and they all work by measuring a field.
 
-And **seismic refraction and reflection** uses the fact that the velocity of a seismic wave depends on the elastic properties of the rock. And a seismic survey sends an artificial source into the ground, records the arrival times of the returning waves, and inverts them for a model of the subsurface.
+And **seismic refraction and reflection** uses the fact that the velocity of a seismic wave depends on the elastic properties of the rock.
 
 And **gravity survey** uses the fact that the density of the rock changes the local gravitational field, and the anomalies that result are called **Bouguer anomalies**, and they are the classic exploration tool for the salt domes that trap oil and gas, because a body of salt is much less dense than the sediments around it.
 
@@ -57,35 +57,37 @@ And here is the calculation that underlies every seismic survey.
 
 And take a two-layer case: a layer of weathered material 30 meters thick with a seismic velocity of 600 meters per second, over bedrock with a velocity of 3,000 meters per second.
 
-And a source and a geophone are separated by 100 meters, and the first arrival time is measured at 0.1 seconds.
+And a source and a geophone are separated by 200 meters, and the first arrival time is measured at 0.22 seconds.
 
-And the **apparent velocity** is the horizontal distance divided by the travel time, which is $100/0.1 = 1,000$ meters per second.
-
-And the **intercept time** method then gives the depth to the bedrock. And the relationship is
-
-$$
-t_i = \frac{2z}{v_1}
-$$
-
-And where $z$ is the depth to the interface and $v_1$ is the velocity of the upper layer.
-
-And to find $z$, you need the two-way time, and the travel time in the upper layer alone is $30/600 = 0.05$ seconds, so the two-way time through the upper layer is 0.10 seconds.
-
-And the total measured time of 0.1 seconds... hmm, that gives a depth of zero, which tells us the arrangement is wrong.
-
-And the proper treatment: the travel time $t$ for a ray refracting along the interface is
+And the ray that arrives first is the one that travels along the top of the bedrock, because once it has been refracted down into the faster rock it stays there and comes back up, and so it beats the direct ray. And the **travel time** for such a ray is
 
 $$
 t = \frac{x}{v_1} + \frac{2z\sqrt{v_2^2 - v_1^2}}{v_1 v_2}
 $$
 
-And the critical distance $x_i$ at which the refracted ray first appears is $x_i = 2z\sqrt{\frac{v_2 - v_1}{v_2 + v_1}}$, and with $z = 30$, $v_1 = 600$ and $v_2 = 3000$:
+And where $x$ is the source-to-geophone distance, $z$ is the depth to the interface, $v_1$ is the velocity of the upper layer and $v_2$ is the velocity of the lower one.
+
+And the **intercept time** $t_i$, which is the time the curve would give at zero distance, is the part of the travel time that does not depend on $x$:
 
 $$
-x_i = 60\sqrt{\frac{2400}{3600}} = 60\sqrt{0.667} = 60 \times 0.816 = 49 \text{ m}
+t_i = \frac{2z\sqrt{v_2^2 - v_1^2}}{v_1 v_2}
 $$
 
-And so the refracted ray appears at a distance of about 49 meters, and the intercept time $t_i = 2z/v_1 = 60/600 = 0.1$ seconds.
+And the critical distance $x_i$ at which the refracted ray first arrives is the distance at which it overtakes the direct ray, and it is
+
+$$
+x_i = 2z\sqrt{\frac{v_2 - v_1}{v_2 + v_1}}
+$$
+
+And now the numbers. And with $z = 30$ meters, $v_1 = 600$ and $v_2 = 3000$ meters per second:
+
+$$
+x_i = 60\sqrt{\frac{2400}{3600}} = 60\times 0.816 = 49 \text{ m}
+$$
+
+And so the refracted ray first appears at about 49 meters, and beyond that distance it is the first arrival, and the travel-time curve bends over at that point, and that bend is what the surveyor reads.
+
+And the depth comes from the slope of the refracted branch, which is $1/v_2 = 1/3000$ seconds per meter, and the intercept time is then read off the straight line at zero distance.
 
 ### Worked calculation: the magnetic anomaly of a buried body
 

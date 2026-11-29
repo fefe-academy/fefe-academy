@@ -87,7 +87,7 @@ const accentName =
     </section>
 
     <!-- the pathways: level 5 splits, and this is where you choose.
-         Four tiles, one for each itinerary. The common core is not one
+         Four tiles, one for each direction. The common core is not one
          of them: everybody takes it, so it is a step, not a choice. -->
     {
       level.id === 5 && (
@@ -110,7 +110,7 @@ const accentName =
           <a href="/path/core" class="tile mt-3">
             <p class="font-semibold">The common core</p>
             <p class="mt-1 text-sm" style="color: var(--muted)">
-              The physics and the chemistry everybody takes, before the itineraries begin.
+              {PATHS.find((p) => p.id === "core")?.blurb}
             </p>
           </a>
         </section>

@@ -77,7 +77,6 @@ And so the highest point on Earth is about 19.8 kilometers above the deepest poi
 
 And the practical version of all this is that a map of the whole Earth drawn to fit on a sheet of paper is a very flat map. And the vertical scale on most maps is exaggerated, because if the mountains were drawn at true scale they would be invisible next to the width of a continent. And that is a habit worth keeping in mind whenever you read a cross-section.
 
-And the practical version of all this is that a map of the whole Earth drawn to fit on a sheet of paper is a very flat map. And the vertical scale on most maps is exaggerated, because if you drew the mountains at true scale they would be invisible next to the width of a continent. And that is a habit worth keeping in mind whenever you read a cross-section.
 
 ## Your turn
 
@@ -85,7 +84,7 @@ And the practical version of all this is that a map of the whole Earth drawn to 
 
 **A: why can liquid water not exist stably on the surface of Mars today?** Because the atmospheric pressure there is below the triple point of water, so liquid water boils away or freezes instead.
 
-**A: calculate the Earth's orbital speed if its distance were 1.5 astronomical units and its period were 400 days.** The circumference would be $2\pi \times 2.244 \times 10^{11} \approx 1.41 \times 10^{12}$ meters, and the period would be $3.456 \times 10^7$ seconds, giving about 40,800 meters per second.
+**A: calculate the Earth's orbital speed if its distance were 1.5 astronomical units and its period were 400 days?** The circumference would be $2\pi \times 2.244 \times 10^{11} \approx 1.41 \times 10^{12}$ meters, and the period would be $3.456 \times 10^7$ seconds, giving about 40,800 meters per second.
 
 **A: why is the Earth an ellipsoid rather than a sphere?** Because it is rotating, and the centrifugal effect at the equator pushes the equatorial radius outward by 43 kilometers relative to the polar one.
 

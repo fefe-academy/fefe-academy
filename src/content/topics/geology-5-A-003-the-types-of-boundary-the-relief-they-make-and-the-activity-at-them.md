@@ -99,7 +99,7 @@ And that is a great earthquake, and it is the kind of event that makes mountain 
 
 **A: why is the transform boundary the one that produces the largest earthquakes on a single fault?** Because a transform fault has no length limit imposed by the lithosphere, unlike a normal fault in the thin oceanic crust or a subduction zone limited by the slab.
 
-**A: calculate the depth of the slab beneath the volcanic arc where the arc is 300 kilometers from the trench and the dip is 45 degrees.** $300 \times \sin 45 = 300 \times 0.707 = 212$ kilometers.
+**A: calculate the depth of the slab beneath the volcanic arc where the arc is 300 kilometers from the trench and the dip is 45 degrees?** $300 \times \sin 45 = 300 \times 0.707 = 212$ kilometers.
 
 **A: why is the arc magma more silica-rich than the ridge magma?** Because the fluids released from the subducting slab lower the melting point of the mantle wedge, so a larger fraction of it melts, and partial melting enriches the melt in silica.
 

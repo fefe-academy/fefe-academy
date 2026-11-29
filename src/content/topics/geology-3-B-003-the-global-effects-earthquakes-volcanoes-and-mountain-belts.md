@@ -29,7 +29,7 @@ And because $b$ is about 1, one step up in magnitude means about ten times as ma
 
 And this is why the statistics are so lopsided: there are thousands of small earthquakes, hundreds of moderate ones and a handful of great ones, and the great ones do almost all of the damage.
 
-And about 90 percent of earthquakes happen at plate boundaries, and the remaining 10 percent are on intraplate faults, cracks inside a plate that nothing at the surface points to. And those intraplate events are what have caused some of the deadliest earthquakes in history, because nobody was expecting them.
+And most earthquakes are not at plate boundaries at all. And about 90 percent of them are on the boundaries, and the remaining 10 percent are on intraplate faults, and those intraplate events are what have caused some of the deadliest earthquakes in history, because nobody was expecting them.
 
 ## Volcanoes
 

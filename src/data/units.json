@@ -8,7 +8,7 @@
       "letter": "A",
       "title": "The Cell: The Building Block of Life",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-1-B",
@@ -17,7 +17,7 @@
       "letter": "B",
       "title": "Living Things and How We Classify Them",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-1-C",
@@ -26,7 +26,7 @@
       "letter": "C",
       "title": "Ecosystems: How Life Holds Together",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-1-D",
@@ -35,7 +35,7 @@
       "letter": "D",
       "title": "The Human Body: Systems and How They Work",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-1-E",
@@ -44,7 +44,7 @@
       "letter": "E",
       "title": "Health, Disease and Healthy Habits",
       "order": 5,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-1-F",
@@ -53,7 +53,7 @@
       "letter": "F",
       "title": "The Scientific Project: Asking and Answering Questions",
       "order": 6,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-2-A",
@@ -62,7 +62,7 @@
       "letter": "A",
       "title": "The Cell in Detail: Organelles and the Microscope",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-2-B",
@@ -71,7 +71,7 @@
       "letter": "B",
       "title": "Ecosystems, Sustainability and the Climate",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-2-C",
@@ -80,7 +80,7 @@
       "letter": "C",
       "title": "The Human Body at Work",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-2-D",
@@ -89,7 +89,7 @@
       "letter": "D",
       "title": "Disease and the Body's Defenses",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-2-E",
@@ -98,7 +98,7 @@
       "letter": "E",
       "title": "The Scientific Project: Controls, Data and Conclusions",
       "order": 5,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-3-A",
@@ -107,7 +107,7 @@
       "letter": "A",
       "title": "The Cell Cycle, Mitosis and Meiosis",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-3-B",
@@ -116,7 +116,7 @@
       "letter": "B",
       "title": "Genetics and Evolution",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-3-C",
@@ -125,7 +125,7 @@
       "letter": "C",
       "title": "The Earth in the Universe and the Origin of Life",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-3-D",
@@ -134,7 +134,7 @@
       "letter": "D",
       "title": "The Scientific Project at Full Strength",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-4-A",
@@ -143,7 +143,7 @@
       "letter": "A",
       "title": "The Biomolecules: The Molecules of Life",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-4-B",
@@ -152,7 +152,7 @@
       "letter": "B",
       "title": "Molecular Genetics",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-4-C",
@@ -161,7 +161,7 @@
       "letter": "C",
       "title": "Cell Biology: Membranes, Transport and Division",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-4-D",
@@ -170,7 +170,7 @@
       "letter": "D",
       "title": "Metabolism: How Cells Release and Store Energy",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-4-E",
@@ -179,7 +179,7 @@
       "letter": "E",
       "title": "Immunology and Biotechnology",
       "order": 5,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "biology-5-A",
@@ -188,7 +188,8 @@
       "letter": "A",
       "title": "Ecology and Sustainability",
       "order": 1,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "biology-5-B",
@@ -197,7 +198,8 @@
       "letter": "B",
       "title": "Animal Physiology and Histology",
       "order": 2,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "biology-5-C",
@@ -206,7 +208,8 @@
       "letter": "C",
       "title": "Plant Physiology and Histology",
       "order": 3,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "biology-5-D",
@@ -215,7 +218,8 @@
       "letter": "D",
       "title": "Microorganisms and Acellular Forms",
       "order": 4,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "chemistry-1-A",
@@ -359,7 +363,7 @@
       "letter": "G",
       "title": "Carbon Chemistry: Hydrocarbons and Materials",
       "order": 7,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "chemistry-3-A",
@@ -458,7 +462,7 @@
       "letter": "F",
       "title": "Organic Chemistry: Functional Groups and Isomerism",
       "order": 6,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "chemistry-5-A",
@@ -477,7 +481,7 @@
       "letter": "B",
       "title": "Stoichiometry and the Mole",
       "order": 2,
-      "status": "draft",
+      "status": "verified",
       "path": "core"
     },
     {
@@ -487,7 +491,7 @@
       "letter": "C",
       "title": "Kinetics and Equilibrium",
       "order": 3,
-      "status": "draft",
+      "status": "verified",
       "path": "core"
     },
     {
@@ -497,7 +501,7 @@
       "letter": "D",
       "title": "Acid-Base Equilibria",
       "order": 4,
-      "status": "draft",
+      "status": "verified",
       "path": "core"
     },
     {
@@ -507,7 +511,7 @@
       "letter": "E",
       "title": "Redox and Electrochemistry",
       "order": 5,
-      "status": "draft",
+      "status": "verified",
       "path": "core"
     },
     {
@@ -517,7 +521,7 @@
       "letter": "F",
       "title": "Organic Chemistry: From the Basics to the Molecules of Life",
       "order": 6,
-      "status": "draft",
+      "status": "verified",
       "path": "core"
     },
     {
@@ -527,7 +531,7 @@
       "letter": "G",
       "title": "General Chemistry II: Coordination, the Environment and Instrumental Techniques",
       "order": 7,
-      "status": "draft",
+      "status": "verified",
       "path": "sciences"
     },
     {
@@ -537,7 +541,7 @@
       "letter": "H",
       "title": "Materials, Polymers and Chemical Engineering",
       "order": 8,
-      "status": "draft",
+      "status": "verified",
       "path": "technology"
     },
     {
@@ -547,7 +551,7 @@
       "letter": "I",
       "title": "The Chemistry of Plastics, Food, Medicine and the Environment",
       "order": 9,
-      "status": "draft",
+      "status": "verified",
       "path": "economics"
     },
     {
@@ -567,7 +571,7 @@
       "letter": "A",
       "title": "Rocks and Minerals: What the Ground Is Made Of",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-1-B",
@@ -576,7 +580,7 @@
       "letter": "B",
       "title": "The Earth's Layers and Its Place in the Solar System",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-1-C",
@@ -585,7 +589,7 @@
       "letter": "C",
       "title": "The Scientific Project: How Geologists Find Out",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-2-A",
@@ -594,7 +598,7 @@
       "letter": "A",
       "title": "The Rock Cycle: How Rocks Are Made and Changed",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-2-B",
@@ -603,7 +607,7 @@
       "letter": "B",
       "title": "Landscapes and Relief: Reading the Earth's Surface",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-3-A",
@@ -612,7 +616,7 @@
       "letter": "A",
       "title": "Relief and Landscape: How the Earth's Surface Is Shaped",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-3-B",
@@ -621,7 +625,7 @@
       "letter": "B",
       "title": "Plate Tectonics and the Shaping of the Continents",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-3-C",
@@ -630,7 +634,7 @@
       "letter": "C",
       "title": "Internal and External Processes: Natural Hazards",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-3-D",
@@ -639,7 +643,7 @@
       "letter": "D",
       "title": "Reading the Earth's History: Rock Columns and Dating",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-4-A",
@@ -648,7 +652,7 @@
       "letter": "A",
       "title": "Earth Systems: The Atmosphere, the Hydrosphere and the Geosphere",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-4-B",
@@ -657,7 +661,7 @@
       "letter": "B",
       "title": "Geologic Time and the Record of the Earth",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-4-C",
@@ -666,7 +670,7 @@
       "letter": "C",
       "title": "Rocks and Minerals in Detail: Their Uses and Their Exploitation",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-4-D",
@@ -675,7 +679,7 @@
       "letter": "D",
       "title": "Soil: The Thin Skin That Makes Life Possible",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "geology-5-A",
@@ -684,7 +688,8 @@
       "letter": "A",
       "title": "Internal Processes, Relief and Plate Boundaries",
       "order": 1,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "geology-5-B",
@@ -693,7 +698,8 @@
       "letter": "B",
       "title": "External Processes and the Making of Landscape",
       "order": 2,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "geology-5-C",
@@ -702,7 +708,8 @@
       "letter": "C",
       "title": "Geological Time and the History of Life",
       "order": 3,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "geology-5-D",
@@ -711,7 +718,8 @@
       "letter": "D",
       "title": "The Geological Heritage and Using It Responsibly",
       "order": 4,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "maths-1-A",
@@ -720,7 +728,7 @@
       "letter": "A",
       "title": "Numbers and the Number Line",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-1-B",
@@ -729,7 +737,7 @@
       "letter": "B",
       "title": "Measuring and Units",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-1-C",
@@ -738,7 +746,7 @@
       "letter": "C",
       "title": "Shapes and Space",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-1-D",
@@ -747,7 +755,7 @@
       "letter": "D",
       "title": "Patterns and Algebra",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-1-E",
@@ -756,7 +764,7 @@
       "letter": "E",
       "title": "Data and Probability",
       "order": 5,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-1-F",
@@ -765,7 +773,7 @@
       "letter": "F",
       "title": "Thinking Like a Mathematician",
       "order": 6,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-2-A",
@@ -774,7 +782,7 @@
       "letter": "A",
       "title": "Real Numbers and Estimation",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-2-B",
@@ -783,7 +791,7 @@
       "letter": "B",
       "title": "Functions and Change",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-2-C",
@@ -792,7 +800,7 @@
       "letter": "C",
       "title": "Geometry in Two and Three Dimensions",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-2-D",
@@ -801,7 +809,7 @@
       "letter": "D",
       "title": "Algebra and Equations",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-2-E",
@@ -810,7 +818,7 @@
       "letter": "E",
       "title": "Statistics and Probability",
       "order": 5,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-3-A",
@@ -819,7 +827,7 @@
       "letter": "A",
       "title": "Trigonometry and the Geometry of Triangles",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-3-B",
@@ -828,7 +836,7 @@
       "letter": "B",
       "title": "Functions in Depth",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-3-C",
@@ -837,7 +845,7 @@
       "letter": "C",
       "title": "Algebra and Systems",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-3-D",
@@ -846,7 +854,7 @@
       "letter": "D",
       "title": "Probability and Distributions",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-4-A",
@@ -855,7 +863,7 @@
       "letter": "A",
       "title": "Vectors and Complex Numbers",
       "order": 1,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-4-B",
@@ -864,7 +872,7 @@
       "letter": "B",
       "title": "Limits, Continuity and Derivatives",
       "order": 2,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-4-C",
@@ -873,7 +881,7 @@
       "letter": "C",
       "title": "Plane Geometry and Conjectures",
       "order": 3,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-4-D",
@@ -882,7 +890,7 @@
       "letter": "D",
       "title": "Equations, Systems and Functions",
       "order": 4,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-4-E",
@@ -891,7 +899,7 @@
       "letter": "E",
       "title": "Statistics and Regression",
       "order": 5,
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "maths-5-A",
@@ -900,7 +908,8 @@
       "letter": "A",
       "title": "Matrices and Systems",
       "order": 1,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "maths-5-B",
@@ -909,7 +918,8 @@
       "letter": "B",
       "title": "Integrals and Areas Under Curves",
       "order": 2,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "maths-5-C",
@@ -918,7 +928,8 @@
       "letter": "C",
       "title": "Three-Dimensional Geometry",
       "order": 3,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "maths-5-D",
@@ -927,7 +938,8 @@
       "letter": "D",
       "title": "Probability Distributions",
       "order": 4,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "maths-5-E",
@@ -936,7 +948,8 @@
       "letter": "E",
       "title": "Sampling, Confidence Intervals and Linear Programming",
       "order": 5,
-      "status": "draft"
+      "status": "verified",
+      "path": "core"
     },
     {
       "id": "physics-1-A",
@@ -1239,27 +1252,27 @@
     {
       "id": "core",
       "name": "The common core",
-      "blurb": "Shared by every pathway: the physics and the chemistry everybody takes."
+      "blurb": "Shared by every pathway: the advanced science everybody takes, whichever direction they specialise in."
     },
     {
       "id": "sciences",
       "name": "Sciences",
-      "blurb": "For the sciences itinerary: deeper into the quantum picture, the nucleus and the analytical techniques."
+      "blurb": "For those heading for the sciences: deeper into the quantum picture, the nucleus and the analytical techniques."
     },
     {
       "id": "technology",
       "name": "Technology",
-      "blurb": "For the technology itinerary: the same laws applied to solids, fluids, heat and circuits."
+      "blurb": "For those heading for technology: the same laws applied to solids, fluids, heat and circuits."
     },
     {
       "id": "economics",
       "name": "Economics",
-      "blurb": "For the economics itinerary: energy, materials and the chemistry behind what you buy and what you eat."
+      "blurb": "For those heading for economics: energy, materials and the chemistry behind what you buy and what you eat."
     },
     {
       "id": "humanities",
       "name": "Humanities",
-      "blurb": "For the humanities itinerary: how the ideas arrived, and what they mean for the world we live in."
+      "blurb": "For those heading for the humanities: how the ideas arrived, and what they mean for the world we live in."
     }
   ]
 }

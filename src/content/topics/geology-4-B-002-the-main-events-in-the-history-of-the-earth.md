@@ -93,7 +93,7 @@ And the most recent major change, the Great Oxidation of the carbon cycle by hum
 
 **A: why are banded iron formations such good iron ore?** Because the iron precipitated out of the anoxic ocean as oxides when oxygen first entered it, and it did so at enormous scale.
 
-**A: calculate the ratio of the Proterozoic to human history.** $1.9612 \times 10^9 / 3 \times 10^5$, which is about 6,500 times.
+**A: calculate the ratio of the Proterozoic to human history?** $1.9612 \times 10^9 / 3 \times 10^5$, which is about 6,500 times.
 
 **A: what ended the Mesozoic, and how long did it take to recover?** The Cretaceous-Paleogene extinction, driven by a large asteroid impact, after which the ecosystem took roughly 10 million years to recover.
 

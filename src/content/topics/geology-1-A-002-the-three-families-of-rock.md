@@ -9,7 +9,7 @@ video: null
 duration: null
 cover: "Every rock in the world belongs to one of three families, and each family records a different chapter of the Earth's story."
 ---
-There are thousands of rock names in the geological literature, and every one of them is a member of one of three families. And the family is not an aesthetic judgment. It is a record of how the rock came to be, and once you can read that record, the rock tells you about the temperature, the pressure and the water that were around when it formed.
+There are thousands of rock names in the geological literature, and every one of them is a member of one of three families. And the family is not an aesthetic judgment. And it is a record of how the rock came to be, and once you can read that record, the rock tells you about the temperature, the pressure and the water that were around when it formed.
 
 ## The three families
 
@@ -82,7 +82,7 @@ And the same magma that intrudes at depth and cools at roughly 0.01 degrees per 
 
 **A: why can a rock in a hot region stay cool while a rock in a cold region is pressed hard?** Because temperature and pressure are set by different things: temperature by how much heat there is, and pressure by how much rock is stacked above.
 
-**A: name the intrusive body that is a sheet running parallel to the layering, and the one that cuts across it.** The first is a sill and the second is a dike.
+**A: name the intrusive body that is a sheet running parallel to the layering, and the one that cuts across it?** The first is a sill and the second is a dike.
 
 ## What to take away
 

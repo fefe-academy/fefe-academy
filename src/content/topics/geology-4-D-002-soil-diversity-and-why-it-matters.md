@@ -93,7 +93,7 @@ And that is the number to compare with the erosion rate against, and any land wh
 
 **A: what is the main limitation of oxisols?** They are deeply weathered and highly leached, so they are poor in phosphorus and in the base cations, and the phosphorus is locked up in iron and aluminum oxides.
 
-**A: calculate the plant-available water in a hectare to a depth of 0.3 meters of soil with 25 percent available water capacity.** $10000 \times 0.3 \times 0.25 = 750$ cubic meters.
+**A: calculate the plant-available water in a hectare to a depth of 0.3 meters of soil with 25 percent available water capacity?** $10000 \times 0.3 \times 0.25 = 750$ cubic meters.
 
 **A: at a soil formation rate of 0.04 millimeters per year, how long does it take to make 4 centimeters of soil?** 40 millimeters divided by 0.04 millimeters per year, which is 1,000 years.
 

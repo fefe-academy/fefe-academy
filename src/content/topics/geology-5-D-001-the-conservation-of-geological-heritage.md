@@ -109,7 +109,7 @@ And so the arithmetic is: spend 24,000 dollars now to record a site that will be
 
 **A: a 40-meter cliff of soft rock erodes at 2 meters per year. How long does it last, and what is the documentation cost worth?** 20 years, and about 24,000 dollars for a survey of 2 square kilometers is well spent because the alternative is nothing.
 
-**A: name the four values used to assess a geological site.** Scientific, educational, aesthetic and economic.
+**A: name the four values used to assess a geological site?** Scientific, educational, aesthetic and economic.
 
 ## What to take away
 

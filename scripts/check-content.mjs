@@ -243,6 +243,7 @@ const LEAK = [
   [new RegExp(`\\b${word("curri", "cul", "um")}\\b`, "i"), "a curriculum"],
   [new RegExp(`\\b${word("curri", "cul", "a")}\\b`, "i"), "a curriculum"],
   [new RegExp(`\\b${word("itiner", "ario")}s?\\b`, "i"), "a curriculum term"],
+  [new RegExp(`\\b${word("itiner", "ar")}y\\b`, "i"), "a curriculum term"],
   [new RegExp(`\\b${word("Select", "ividad")}\\b`, "i"), "an exam name"],
   [new RegExp(`\\b${word("LOM", "LOE")}\\b`, "i"), "a curriculum name"],
   [new RegExp(`\\b${phrase("Real", "Decreto")}\\b`, "i"), "a curriculum name"],

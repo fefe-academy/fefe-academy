@@ -113,7 +113,7 @@ And that is the point of the check. And a density that comes out at 7.8 tells yo
 
 **A: what mineral is the example of the monoclinic system, and what is the example of the cubic system?** Gypsum is monoclinic and halite is cubic.
 
-**A: calculate the density of a cubic mineral with a cell edge of 5.0 angstroms, a molar mass of 60 and four formula units.** The cell volume is $1.25 \times 10^{-22}$ cubic centimeters, and the density is $240/(6.022 \times 10^{23} \times 1.25 \times 10^{-22}) = 240/75.3 \approx 3.2$ grams per cubic centimeter.
+**A: calculate the density of a cubic mineral with a cell edge of 5.0 angstroms, a molar mass of 60 and four formula units?** The cell volume is $1.25 \times 10^{-22}$ cubic centimeters, and the density is $240/(6.022 \times 10^{23} \times 1.25 \times 10^{-22}) = 240/75.3 \approx 3.2$ grams per cubic centimeter.
 
 **A: why does a mineral's crystal system matter practically?** Because it determines the cleavage, since cleavage happens along planes in the lattice, and it controls the symmetry of the optical and physical properties.
 

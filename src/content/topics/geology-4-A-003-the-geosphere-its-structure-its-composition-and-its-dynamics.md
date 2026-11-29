@@ -91,7 +91,7 @@ And the real figure is a little over twice that, because the oldest ocean floor 
 
 **A: how does the geosphere differ from the lithosphere?** The geosphere is the whole solid Earth, while the lithosphere is only the rigid outer shell of crust and uppermost mantle.
 
-**A: calculate the total heat flow from the Earth.** The surface area is $5.10 \times 10^{14}$ square meters, and at 0.087 watts per square meter that gives about $4.4 \times 10^{13}$ watts.
+**A: calculate the total heat flow from the Earth?** The surface area is $5.10 \times 10^{14}$ square meters, and at 0.087 watts per square meter that gives about $4.4 \times 10^{13}$ watts.
 
 **A: what geothermal gradient do you expect in normal continental crust, and how is it calculated?** About 25 to 30 degrees Celsius per kilometer, from the heat flux divided by the thermal conductivity of the rock.
 

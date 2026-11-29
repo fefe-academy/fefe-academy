@@ -583,7 +583,7 @@ internal and lives here, not on the site.
 ### 8.6 Level 5 — the level that splits
 
 The owner is right that this year is already divided. It becomes
-**paths**: the common core is shared by everybody, and each itinerary
+**paths**: the common core is shared by everybody, and each direction
 adds its own topics.
 
 **The common core**

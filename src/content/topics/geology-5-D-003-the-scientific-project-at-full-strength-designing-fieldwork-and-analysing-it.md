@@ -107,9 +107,9 @@ And one more, and it is the most damaging. And **not reporting the null result**
 
 **A: why is the analysis plan written before the fieldwork?** Because it specifies in advance what would count as a result and what would count as a null, which is what stops the analysis from being shaped by the answer.
 
-**A: calculate the sample size needed to estimate a mean to within 3 units when the standard deviation is 12 units and the confidence is 95 percent.** $n = (1.96 \times 12/3)^2 = (7.84)^2 = 61.5$, so 62.
+**A: calculate the sample size needed to estimate a mean to within 3 units when the standard deviation is 12 units and the confidence is 95 percent?** $n = (1.96 \times 12/3)^2 = (7.84)^2 = 61.5$, so 62.
 
-**A: calculate the standard error of the mean for a standard deviation of 12 and a sample of 62.** $SE = 12/\sqrt{62} = 12/7.874 = 1.52$ units.
+**A: calculate the standard error of the mean for a standard deviation of 12 and a sample of 62?** $SE = 12/\sqrt{62} = 12/7.874 = 1.52$ units.
 
 **A: why is reporting a null result important?** Because it is the result that the hypothesis was wrong, and it is what makes the positive results credible, and suppressing it is what destroys trust in the whole report.
 

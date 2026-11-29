@@ -83,7 +83,7 @@ And so the ratio between the two is about 34 to 1: the Permian extinction and re
 
 ## Your turn
 
-**A: name the four kinds of evidence for the history of life.** Fossils, including trace fossils; geochemical signatures such as carbon and oxygen isotope ratios; molecular evidence, including the molecular clock; and the rock itself, through shell beds, reefs, coal and source rocks.
+**A: name the four kinds of evidence for the history of life?** Fossils, including trace fossils; geochemical signatures such as carbon and oxygen isotope ratios; molecular evidence, including the molecular clock; and the rock itself, through shell beds, reefs, coal and source rocks.
 
 **A: why did the Great Oxidation Event cause the Huronian glaciations?** Because oxygen destroyed the methane that had been warming the Earth, and methane is a powerful greenhouse gas, so removing it cooled the planet.
 

@@ -13,7 +13,7 @@
       "id": 2,
       "name": "Core",
       "tagline": "The ideas that everything else is built on",
-      "blurb": "The middle of the course, and the deepest it goes on the fundamentals: sound and light, the atom and the mole, forces and energy, and the chemistry of the substances around you.",
+      "blurb": "The middle of the course, and the deepest it goes on the fundamentals: sound and light, the atom and the mole, forces and energy, the cell and the rock, and the mathematics every other subject assumes.",
       "accent": "green",
       "assumes": "You can measure, calculate with units, and solve a problem step by step."
     },
@@ -21,15 +21,15 @@
       "id": 3,
       "name": "Advanced",
       "tagline": "When the simple models start to break",
-      "blurb": "Optics and waves, relativity, the nucleus, equilibrium and pH, and organic chemistry. This is where the picture gets more accurate and more interesting, and where the calculations get longer.",
+      "blurb": "Optics and waves, relativity, the nucleus, equilibrium and pH, organic chemistry, genetics and evolution, and the mathematics of functions and trigonometry. This is where the picture gets more accurate and more interesting, and where the calculations get longer.",
       "accent": "yellow",
       "assumes": "You are comfortable with the core ideas of motion, force and energy, and with algebra."
     },
     {
       "id": 4,
       "name": "Specialised",
-      "tagline": "The full secondary course, in depth",
-      "blurb": "The most demanding material in the course: mechanics and gravitation, fluid mechanics and thermodynamics, quantum ideas, chemical equilibrium, electrochemistry and the chemistry of carbon.",
+      "tagline": "The full course, in depth",
+      "blurb": "The most demanding material in the course: mechanics and gravitation, fluid mechanics and thermodynamics, quantum ideas, chemical equilibrium, electrochemistry, the chemistry of carbon, molecular biology, and the calculus that the sciences are written in.",
       "accent": "pink",
       "assumes": "You can work with the equations of the core levels without needing them explained again."
     },
@@ -37,7 +37,7 @@
       "id": 5,
       "name": "Pathways",
       "tagline": "A common core, then your own direction",
-      "blurb": "The final level splits. Everyone takes the common core of science, and then you choose one of four pathways and go deeper into it.",
+      "blurb": "The final level splits. Everyone takes the common core of the sciences, and then you choose one of four directions and go deeper into it.",
       "accent": "blue",
       "assumes": "You have finished the levels below, and you know which direction you want to take."
     }

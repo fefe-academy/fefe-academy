@@ -81,7 +81,7 @@ And the real mountains of the world, which is to say the Andes, the Himalaya, th
 
 **A: what is the difference between a collisional and a non-collisional orogen?** A collisional one forms where two continents meet, and a non-collisional one where an oceanic plate is subducted beneath a continent.
 
-**A: calculate the root depth beneath a 4,000-meter mountain with the same densities as before.** The ratio is still 4.5, so the root is $4.5 \times 4000 = 18,000$ meters, or 18 kilometers.
+**A: calculate the root depth beneath a 4,000-meter mountain with the same densities as before?** The ratio is still 4.5, so the root is $4.5 \times 4000 = 18,000$ meters, or 18 kilometers.
 
 **A: how does a chain of seamounts tell you the direction of plate motion?** The volcanoes get progressively older along the chain, so the youngest is over the current hotspot and the direction from old to young is the direction of motion.
 

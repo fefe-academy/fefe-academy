@@ -89,7 +89,7 @@ And a steep mountain basin has a transport time of hours, and so it responds to 
 
 ## Your turn
 
-**A: name the three stages of Davis's cycle of erosion.** Youthful, mature and old, with relief rising, then narrowing the divides, then declining toward a peneplain.
+**A: name the three stages of Davis's cycle of erosion?** Youthful, mature and old, with relief rising, then narrowing the divides, then declining toward a peneplain.
 
 **A: what does the slope replacement model add that the cycle of erosion lacks?** The idea that slope angle is inherited from the rock, so lithology directly controls the shape of the landscape.
 

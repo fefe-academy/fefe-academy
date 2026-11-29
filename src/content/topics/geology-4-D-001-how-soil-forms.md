@@ -107,7 +107,7 @@ And that is the scale on which soil carbon is discussed, and it is the reason th
 
 **A: why is a B horizon often red or yellow?** Because iron oxides have been illuviated into it from above, and the iron colors the horizon red or yellow.
 
-**A: calculate the mass of soil in a hectare to a depth of 0.5 meters at a bulk density of 1.4 megagrams per cubic meter.** $10000 \times 0.5 \times 1.4 = 7000$ tonnes.
+**A: calculate the mass of soil in a hectare to a depth of 0.5 meters at a bulk density of 1.4 megagrams per cubic meter?** $10000 \times 0.5 \times 1.4 = 7000$ tonnes.
 
 **A: what is the difference between humification and mineralization?** Humification converts organic matter into stable humus, while mineralization releases nutrients from organic matter into forms that plants can absorb.
 

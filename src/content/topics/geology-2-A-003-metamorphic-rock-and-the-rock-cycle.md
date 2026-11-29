@@ -89,7 +89,7 @@ And the whole circulation is powered by the heat coming out of the Earth, which 
 
 **A: which index minerals would you expect in a high-grade rock, and how do you know the order?** Garnet, staurolite and kyanite, because the standard sequence runs chlorite, biotite, garnet, staurolite, kyanite, and each appears at a higher temperature than the last.
 
-**A: calculate the pressure at 20 kilometers in rock of density 2,700 kilograms per cubic meter.** $2700 \times 9.81 \times 20000 \approx 5.3 \times 10^8$ Pa, or 530 megapascals.
+**A: calculate the pressure at 20 kilometers in rock of density 2,700 kilograms per cubic meter?** $2700 \times 9.81 \times 20000 \approx 5.3 \times 10^8$ Pa, or 530 megapascals.
 
 **A: why is marble usually free of fossils?** Because the recrystallization that makes marble destroys the original shells and skeletal remains and replaces them with interlocking calcite crystals.
 

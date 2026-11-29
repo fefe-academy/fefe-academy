@@ -111,7 +111,7 @@ And that is the practical trap. And the same bed outcrops at 173 meters on one s
 
 **A: a bed of true thickness 40 meters has an outcrop width of 200 meters on a slope. What is the true thickness if the angle between the bed and the slope is 12 degrees?** $t = W \sin\beta = 200 \times 0.208 = 41.6$ meters.
 
-**A: name the two errors in the final interpretive step.** Uniqueness, the mistake of believing one interpretation has been found when the evidence does not discriminate, and causal overreach, the mistake of asserting a mechanism that is consistent but not actually supported.
+**A: name the two errors in the final interpretive step?** Uniqueness, the mistake of believing one interpretation has been found when the evidence does not discriminate, and causal overreach, the mistake of asserting a mechanism that is consistent but not actually supported.
 
 ## What to take away
 
