@@ -4,11 +4,111 @@ level: 1
 subject: physics
 unit: "B"
 order: 9
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "Position, distance and displacement, and why they are three different things."
+cover: "Three words that sound like the same thing, and are not: where you are, how far you walked, and how far you ended up."
 ---
-Position, distance and displacement, and why they are three different things.
+Take three steps forward. Two steps back. One step forward. How far have
+you travelled? And how far are you from where you started?
 
-This lesson is being written. The line above is what it covers.
+Those are two different questions, and they have two different answers.
+The gap between them is one of the most useful ideas in all of physics.
+
+## Position
+
+Position means where something is. But where only means something relative
+to something else. If I say "the library", that does not tell you much.
+"The library is four hundred metres east of the school" does.
+
+So position has two parts: how far, and which way. You measure it from a
+reference point, usually called the **origin**. That reference point is
+the whole reason a map works.
+
+And here is the part people find strange. **You choose that reference
+point.** There is no special spot on the ground. Physicists pick whatever
+makes the numbers easiest, and then they say out loud which point they
+picked.
+
+## Distance
+
+Distance is simpler. It is the total length of the path you actually
+travelled. All of it. Every step, every detour, every wrong turn.
+
+Look at our three steps. Three forward is three metres. Two back is two
+more. One forward is one more. Total distance travelled: six metres.
+
+And notice what a distance is not. It is just a number. Six metres. No
+direction. Six metres in any direction is still six metres. In physics we
+call that a **scalar quantity**.
+
+## Displacement
+
+Displacement is the other question. Not how much ground you covered. How
+far are you now from where you started, and which way?
+
+So you draw a straight line, from where you started to where you ended up.
+That line is the displacement. For our three steps, you ended up two steps
+forward of where you started, so the displacement is two metres, forwards.
+
+So we have two quantities, and one of them has a direction and one does
+not. A displacement has a size and a direction. We call that a **vector
+quantity**. Two metres forwards is a complete answer. Two metres on its
+own is not.
+
+## A worked example
+
+Every square on this grid is one metre. You start at the origin. You go
+three squares right, two squares up, one square right, and two squares
+down.
+
+**Distance first.** Add up every square you travelled: three, plus two,
+plus one, plus two. Eight metres of ground covered.
+
+**Displacement next.** Where did you finish? Four squares to the right of
+where you started, at the same height. Four metres, to the right.
+
+Four metres of displacement. Eight metres of distance. Same walk, two
+different answers, and both of them are correct. The trick is always
+asking which question you are answering.
+
+## Where the difference is dramatic
+
+You run one full lap of a circular running track, four hundred metres
+around.
+
+Distance: four hundred metres. Displacement: zero. Because you finished
+exactly where you started. A displacement of zero means there is no
+direction to point, because you did not actually go anywhere.
+
+And that is why your phone's step counter and its map can disagree. The
+step counter adds up all the ground you covered. The map draws one
+straight line from your start to your finish. Different questions,
+different answers, and both of them right.
+
+## Writing down a direction
+
+Two ways. Along a straight line, left or right, often written as plus and
+minus. Or out in the world: north, south, east, west.
+
+Say you walk five metres in the positive direction, then three metres in
+the negative direction. Your displacement is five minus three, which is
+two metres in the positive direction.
+
+But your distance is five plus three. Eight metres.
+
+**Add for distance, subtract for displacement.** That is the whole rule on
+a straight line.
+
+## Units
+
+Distance and displacement are both lengths, so both are measured in
+metres, and both can be written in kilometres or centimetres. The unit is
+the same either way.
+
+## What to take away
+
+**Position:** where something is, relative to a reference point that you
+choose. **Distance:** the total length of the path, a number with no
+direction. **Displacement:** the straight line from start to finish, with
+a direction. Add for distance, subtract for displacement.

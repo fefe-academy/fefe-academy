@@ -4,11 +4,136 @@ level: 1
 subject: physics
 unit: "A"
 order: 7
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "Reading a table, reading a graph, and recognising the mathematical relationship that joins them."
+cover: "How to read a table, choose sensible axes, and get a rate off the gradient of a line."
 ---
-Reading a table, reading a graph, and recognising the mathematical relationship that joins them.
+Here are some measurements of a walk. The time it took, and how far you
+got. Now watch. As each number moves into position, this table turns
+into a picture. And the picture tells you something the table on its own
+never could.
 
-This lesson is being written. The line above is what it covers.
+That is the whole trick. A graph is not decoration. It is the table,
+rearranged so that a pattern you could not see becomes impossible to miss.
+
+## Reading a table
+
+A table is information arranged in rows and columns. And before you use
+one, you have to find two things: what each column measures, and what
+unit it is in.
+
+Look at the headings. Time, seconds. Distance, metres. Those headings
+are the key to the table. Without them the numbers are just numbers.
+
+And the units have to be there. Ten and a half what? Ten and a half
+seconds is a completely different walk from ten and a half metres.
+
+And here is the classic trap. A table measured in metres, and a formula
+that wants centimetres. Mix those up and your answer is wrong by a factor
+of a hundred. Convert before you calculate, not after.
+
+## Plotting it
+
+Two axes, one for each quantity. The horizontal axis is usually the thing
+you measured as you went along — time. The vertical axis is what you
+measured.
+
+And the scales have to suit the data. If your times run from zero to ten
+seconds, do not draw the axis from zero to ten thousand. Make the data
+fill the graph, so you can actually see it.
+
+Plot each point. One point for each measurement. Then draw the best-fit
+line: the straight line that runs closest to all of them, because your
+measurements always have a bit of wobble in them.
+
+And notice where the line starts. At zero seconds, the distance is zero.
+This line goes through the origin, and that turns out to mean something
+very specific.
+
+## The gradient
+
+The steepness of that line is a **rate**. It is called the gradient, and
+it is the rise over the run: the change in $y$ divided by the change in
+$x$.
+
+Let's read it off this graph. Take two points on the line: zero seconds
+and zero metres, and ten seconds and thirty metres. The rise is thirty
+metres. The run is ten seconds.
+
+$$\text{gradient} = \frac{\Delta y}{\Delta x} = \frac{30 \ \text{m}}{10 \ \text{s}} = 3 \ \text{m/s}$$
+
+And here is the important bit. **A gradient only means something if you
+say what the axes are.** Distance per time is a speed. Distance per
+distance is nothing at all. Always say what your gradient is.
+
+## Direct proportion
+
+Now the pattern that straight line made. When distance is directly
+proportional to time, the graph is a straight line through the origin. We
+write it as $y$ is directly proportional to $x$, and it means that
+$y/x$ is the same for every single point.
+
+Twice the time, twice the distance. Three times the time, three times the
+distance. That is direct proportion, and the speed is the constant that
+links them.
+
+And that gives you a test you can run on any data set. Calculate $y/x$
+for a couple of points. If the answers come out the same, it is directly
+proportional. If they do not, it is not.
+
+## Inverse proportion
+
+The other kind you will meet is **inverse proportion**. Two quantities are
+inversely proportional when their product stays the same — when $y$ is
+proportional to $1/x$.
+
+Here is one from real life. You have to cover a hundred kilometres. At
+fifty kilometres an hour it takes two hours. At a hundred kilometres an
+hour it takes one hour. At twenty-five, it takes four hours. Double the
+speed, and the time halves. And speed times time is always the same: a
+hundred.
+
+$$\text{speed} \times \text{time} = 100 \ \text{km}$$
+
+On a graph, inverse proportion is a curve, not a straight line. It comes
+down steeply, then flattens off.
+
+And you can spot it from the table as well. Double one column and the
+other one halves. But the product of the two columns never changes.
+
+## Three mistakes to catch
+
+**That a steeper graph always means a bigger quantity.** It does not. The
+gradient depends on the axes you chose. Plot centimetres instead of metres
+and the same journey looks ten times steeper.
+
+**Joining the dots.** The dots are measurements, and measurements wobble.
+You want the best-fit line, not a zig-zag through every single point.
+
+**Reading the gradient off the wrong two points.** Use two points on the
+line itself, well apart. Take the very top and the very bottom of a
+curve and you will get a number that means nothing.
+
+## Worked example
+
+A sprinter. At two seconds she has run ten metres. At four seconds,
+twenty metres. At six seconds, thirty metres. Plot it, and find the
+speed.
+
+The points fall on a straight line through the origin, so this is direct
+proportion. Rise over run: from the origin to six seconds and thirty
+metres. The rise is thirty metres, the run is six seconds.
+
+$$\text{speed} = \frac{30 \ \text{m}}{6 \ \text{s}} = 5 \ \text{m/s}$$
+
+Five metres per second is about eighteen kilometres per hour. That is a
+fast sprint, and a six-second thirty-metre sprint is a good one. So the
+answer feels right, and you got it from the shape of the data.
+
+## What to take away
+
+Always find the headings and the units in a table. Choose axes that make
+your data fill the graph. The gradient is rise over run, and it only
+means something when you say what the axes are. And a straight line
+through the origin is direct proportion; a curve is inverse proportion.

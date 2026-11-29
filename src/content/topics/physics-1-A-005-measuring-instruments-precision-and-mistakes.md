@@ -4,11 +4,135 @@ level: 1
 subject: physics
 unit: "A"
 order: 5
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "The instruments you measure with, what precision really means, and how mistakes enter a result."
+cover: "Which instrument to use, the difference between accuracy and precision, and how to report a measurement honestly."
 ---
-The instruments you measure with, what precision really means, and how mistakes enter a result.
+Here is a target, and three sets of shots on it. One shooter put three
+shots in a tight little cluster, but off to one side. One shooter spread
+their shots out, but scattered them right around the bullseye. And one
+shooter put shots all over the place.
 
-This lesson is being written. The line above is what it covers.
+Which shooter is the best?
+
+It depends what you mean by best. And that turns out to be one of the
+most useful ideas in the whole of measurement.
+
+## Which instrument for what
+
+Length, you measure with a ruler. Mass, with a balance. Time, with a
+stopwatch. Temperature, with a thermometer.
+
+And every instrument has a smallest step it can show. That is called its
+**least count**. A metre rule has millimetre divisions, so its least
+count is one millimetre. A micrometer screw gauge goes down to a
+hundredth of a millimetre.
+
+So the comparison is simple. Smaller least count, more precise
+instrument.
+
+## Accuracy and precision
+
+**Accuracy** is how close your measurement is to the true value.
+**Precision** is how close your measurements are to each other.
+
+So look at the target again. The tight cluster on the left is precise,
+but it is not accurate. The scattered shots around the middle are
+accurate on average, but they are not precise. And the group all over the
+place is neither — the worst of both worlds.
+
+Here is the useful part. Precision tells you how much to trust the
+repeatability. Accuracy tells you whether the instrument itself is right.
+A measurement needs both.
+
+And you can have one without the other. An instrument can be beautifully
+precise and completely wrong, because it has been knocked out of
+calibration. Every reading it gives is consistently wrong in the same
+direction.
+
+## The two kinds of error
+
+Errors come in two kinds, and they behave in completely different ways.
+
+The first is **random error**. The reading jumps about a little each
+time. Maybe the object is not quite still. Maybe you are not quite sure
+where the edge is. If you measured the same thing ten times, you would
+get ten numbers scattered around the right one.
+
+And here is the good news about random error: it shrinks when you
+average. Take ten readings instead of one, add them up, divide by ten,
+and the wobble cancels out. **The fix for random error is repeat, and
+average.**
+
+That is why a careful physicist never reports a single reading. They
+report the average, and they say how much the readings varied.
+
+The second kind is nastier, because averaging does nothing about it.
+
+Here is a balance that has been knocked. It reads two grams heavy every
+single time. Every object you weigh on it gives a number two grams too
+big. Measure it a hundred times, average it, and you still get the same
+wrong answer.
+
+So the fix for systematic error is completely different. You have to find
+it and correct it. You check the instrument against a known standard and
+adjust it, or you work out the correction and apply it yourself.
+
+So remember this pair. **Random error: repeat and average. Systematic
+error: calibrate and correct.** Get that the wrong way round and you will
+average your mistake and call it a result.
+
+## Two reading habits
+
+Both of them trip people up.
+
+First, **read at eye level**. Look at a measuring cylinder from above and
+the liquid surface appears higher than it really is. From the side, it is
+true. This mistake has a name: parallax.
+
+And for a liquid, read the bottom of the meniscus, that little curve
+where the liquid climbs up the glass. At eye level, the centre of that
+curve is your reading.
+
+Second habit: **report one more digit than you are sure of**. If your
+ruler has millimetre marks, the millimetres are certain, but you can
+usually estimate the next one. That is not cheating. That is a better
+estimate.
+
+That last habit has a name: **significant figures**. They are the digits
+you can actually trust.
+
+With a millimetre ruler, a reading of one hundred and fourteen
+millimetres has three significant figures. The one, the one and the four
+are all certain.
+
+And a measurement must never claim more precision than the instrument
+has. If you write one hundred and fourteen point three two millimetres,
+from a millimetre ruler, you have not measured better. You have made up
+two digits.
+
+So the honest way to write it is one hundred and fourteen millimetres, or
+eleven point four centimetres, and to say which instrument you used.
+
+## Reporting a measurement
+
+Let's put it together. You measure a pencil with a millimetre ruler and
+you get one hundred and seventy-eight millimetres. What is the honest way
+to report that?
+
+One hundred and seventy-eight millimetres. And because the least count is
+one millimetre, the reading could be up to half a millimetre either way.
+So really it is somewhere between one hundred and seventy-seven and a
+half, and one hundred and seventy-eight and a half.
+
+That range is your **uncertainty**. A measurement without an uncertainty
+is only half a result. It tells you what you measured, but not how much
+to trust it.
+
+## What to take away
+
+Match the instrument to the quantity, and know its least count. Accuracy
+is closeness to the truth; precision is closeness to each other. Random
+errors shrink when you average. Systematic errors need calibrating. And
+report only the digits your instrument can support, with an uncertainty.

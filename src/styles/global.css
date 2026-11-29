@@ -401,6 +401,40 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.92em;
 }
 
+/* A table in the prose: the same shape as the formula table, so a
+   lesson with a table of base units looks like the rest of the site
+   rather than like a spreadsheet that fell in. */
+.prose-fefe table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  margin: 1.2rem 0;
+}
+.prose-fefe thead th {
+  text-align: left;
+  padding: 0.55rem 0.8rem 0.55rem 0;
+  border-bottom: 2px solid var(--border);
+  color: var(--faint);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.prose-fefe tbody td {
+  padding: 0.7rem 0.8rem 0.7rem 0;
+  border-bottom: 1px solid var(--border-soft);
+  vertical-align: top;
+}
+.prose-fefe tbody tr:last-child td {
+  border-bottom: 0;
+}
+.prose-fefe tbody td:first-child {
+  font-weight: 600;
+  white-space: nowrap;
+  padding-right: 1.2rem;
+}
+
 .prose-fefe details {
   border: 1px solid var(--border);
   border-radius: var(--radius);

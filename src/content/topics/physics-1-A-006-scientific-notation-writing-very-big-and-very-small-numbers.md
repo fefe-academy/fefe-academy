@@ -4,11 +4,142 @@ level: 1
 subject: physics
 unit: "A"
 order: 6
-status: "planned"
+status: "available"
 video: null
 duration: null
-cover: "Writing very large and very small numbers in scientific notation, and using it in a calculation."
+cover: "One way to write any number so that you can see how big it is, and check your answers against."
 ---
-Writing very large and very small numbers in scientific notation, and using it in a calculation.
+Two numbers. Three hundred million. And a hundred trillion. Both of them
+matter in physics. Now try writing them without counting the zeroes.
 
-This lesson is being written. The line above is what it covers.
+Three hundred million is three times ten to the eight. A hundred trillion
+is one times ten to the fourteen. Two short pieces of writing, and now
+you can see exactly how big each one is.
+
+That is **standard form**, and it is the single most useful habit in
+working with physics numbers. Every time you write a big or a small
+number this way, you can see how big it is at a glance.
+
+## The rule
+
+You write the number as $a \times 10^n$, where the $a$ is always at
+least one and less than ten. So four thousand five hundred becomes four
+point five times ten to the three. The $n$ just tells you where the
+decimal point goes.
+
+Why insist that the $a$ sits between one and ten? So there is only one
+way to write it. Four thousand five hundred could be forty-five times one
+hundred, or four point five times one thousand. The rule picks one, so two
+people writing the same number always write the same thing.
+
+And the $n$ can be negative. Zero point zero five is five times ten to
+the minus one. Minus one means divide by ten, so five times ten to the
+minus one is just five over ten. That is all a negative power means.
+
+## Getting into standard form
+
+Move the decimal point until there is exactly one digit in front of it,
+and count how many places you moved.
+
+The distance to the Moon is three hundred and eighty-four thousand four
+hundred kilometres. Move the point five places to the left, and you get
+three point eight four four times ten to the five.
+
+Now the other way. Here is a number: zero point zero zero zero zero zero
+zero zero zero zero one. Move the point ten places to the right and you
+get one. Ten places right, so ten to the minus ten. One times ten to the
+minus ten metres.
+
+And here is the check you can do in your head. A positive exponent means
+a big number. A negative exponent means a small one. Before you write the
+answer, look at the sign and you already know its size.
+
+## Multiplying and dividing
+
+Let's multiply two of them.
+
+$$3 \times 10^6 \;\times\; 2 \times 10^3$$
+
+You multiply the numbers: three times two is six. You multiply the
+powers of ten: ten to the six times ten to the three is ten to the nine.
+So the answer is six times ten to the nine.
+
+And here is the trick that makes this quick. **Never write the full
+number out.** Three times ten to the six is three million, and two times
+ten to the three is two thousand, and their product is six billion. You
+could do it that way. But you would never do it that way.
+
+Division works the same way, except you subtract the powers.
+
+$$\frac{6 \times 10^9}{2 \times 10^3} = 3 \times 10^6$$
+
+## The scale of the world
+
+Here are some real physics numbers, in standard form, so you can see the
+scale of the world.
+
+| the quantity | the value |
+|---|---|
+| the speed of light | $3 \times 10^8 \ \text{m/s}$ |
+| the width of an atom | $1 \times 10^{-10} \ \text{m}$ |
+| the distance to the Moon | $3.844 \times 10^5 \ \text{km}$ |
+| the speed of sound in air | $3.43 \times 10^2 \ \text{m/s}$ |
+
+The speed of light is three hundred million metres every second, which is
+about seven and a half times around the Earth. In one second.
+
+The width of an atom is a hundred billion times smaller than a metre. And
+the speed of light is three times ten to the eighteen times bigger than
+that. The gap between those two numbers is one of the biggest in all of
+physics.
+
+The speed of sound in air, on a warm day, is about three hundred and
+forty metres every second, which is why you see the flash of a distant
+explosion before you hear it.
+
+## The order of magnitude
+
+One more tool, and it is the one you will use most: the **order of
+magnitude**. Two numbers are within an order of magnitude of each other
+if one is between one and ten times the other.
+
+So seven thousand and seventy thousand are within an order of magnitude
+of each other. Seven thousand and seven hundred thousand are not. That is
+two orders of magnitude apart.
+
+And this is how you check an answer. If a question asks for the speed of
+sound in air, and your answer comes out as three point four times ten to
+the eight metres per second, then you have mixed it up with the speed of
+light. The order of magnitude caught it before anyone else did.
+
+## Three mistakes to catch
+
+**Thinking the power is the number.** In three times ten to the eight,
+the eight is not the answer. It is the power, and the power is what
+decides how big.
+
+**Forgetting that the exponent can be negative.** Five times ten to the
+minus three is not bigger than five. It is five thousandths of it, which
+is smaller than a grain of rice.
+
+**Dropping the coefficient.** Ten to the five is a hundred thousand. But
+three times ten to the five is three hundred thousand. The coefficient is
+not optional.
+
+## Worked example
+
+The Earth's diameter is about twelve thousand seven hundred kilometres.
+Write it in standard form, and give its order of magnitude.
+
+Move the point four places to the left: $1.27 \times 10^4 \ \text{km}$.
+And the order of magnitude is $10^4$, because the coefficient sits between
+one and ten. A ten-thousand kilometre ball, which is about what you
+would expect.
+
+## What to take away
+
+Standard form is $a \times 10^n$, with the $a$ between one and ten. You
+get into it by moving the decimal point and counting the places. To
+multiply, multiply the numbers and add the powers; to divide, subtract
+them. And the order of magnitude tells you whether your answer is the
+right size.
