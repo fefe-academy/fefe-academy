@@ -5944,6 +5944,22 @@
       "meaning": "the density of a gas is its molar mass divided by the molar volume",
       "units": "kg/m³",
       "when": "when you want to know how heavy a gas is for a given volume, or whether a gas will float"
+    },
+    {
+      "topic": "biology-3-B-004-extracting-dna-from-a-eukaryotic-cell",
+      "symbol": "A₂₆₀ / A₂₈₀ ≈ 1.8",
+      "latex": "\\frac{A_{260}}{A_{280}} \\approx 1.8",
+      "meaning": "the absorbance ratio at 260 and 280 nanometres for clean DNA; a lower value means protein is still mixed in",
+      "units": "dimensionless",
+      "when": "when checking how pure an extract of DNA is"
+    },
+    {
+      "topic": "biology-2-D-004-transplants-and-the-gift-of-an-organ",
+      "symbol": "donor rate = donors / population × 10⁶",
+      "latex": "\\text{donor rate} = \\frac{\\text{donors}}{\\text{population}} \\times 10^{6}",
+      "meaning": "the number of organ donors per million people in a country, which is how donation rates are compared",
+      "units": "donors per million people",
+      "when": "when comparing the donation rate of two countries"
     }
   ]
 }

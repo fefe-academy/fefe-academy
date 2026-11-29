@@ -45,7 +45,30 @@ const BRITISH = new Map(Object.entries({
   titre: "titer", dioptres: "diopters", microlitres: "microliters",
   marvellous: "marvelous", woollen: "woolen", speciality: "specialty",
   cheque: "check", cosy: "cozy", jewellery: "jewelry",
+  organisation: "organization", organisations: "organizations",
 }));
+
+/* Some names are spelled in British English on purpose, because that is
+ * the organisation's own name and not our word to change. The guard must
+ * leave them alone, and the fixer must not rewrite them either. */
+const PROTECTED = [
+  "United Nations Environment Programme",
+  "World Organisation for Animal Health",
+];
+
+function protect(text) {
+  const held = [];
+  let out = text;
+  for (const phrase of PROTECTED) {
+    while (out.includes(phrase)) {
+      const i = out.indexOf(phrase);
+      const token = `\u0000HELD${held.length}\u0000`;
+      held.push(phrase);
+      out = out.slice(0, i) + token + out.slice(i + phrase.length);
+    }
+  }
+  return { out, held };
+}
 
 function americanise(word) {
   const lower = word.toLowerCase();
@@ -72,20 +95,25 @@ for (const file of readdirSync(TOPICS).filter((f) => f.endsWith(".md"))) {
   const path = join(TOPICS, file);
   const raw = readFileSync(path, "utf8");
   const body = raw.replace(/^---[\s\S]*?---\n/, "");
+  const { out: heldBody, held } = protect(body);
   let hits = 0;
-  const fixedBody = body.replace(/[A-Za-z]+/g, (word) => {
+  const fixedBody = heldBody.replace(/[A-Za-z]+/g, (word) => {
     const fixed = americanise(word);
     if (!fixed || fixed === word) return word;
     hits++;
     return fixed;
   });
+  const restored = held.reduce(
+    (text, phrase, i) => text.replaceAll(`\u0000HELD${i}\u0000`, phrase),
+    fixedBody,
+  );
   if (!hits) continue;
   files++;
   changed += hits;
   if (check) {
     console.log(`${file}: ${hits}`);
   } else {
-    writeFileSync(path, raw.replace(body, fixedBody));
+    writeFileSync(path, raw.replace(body, restored));
   }
 }
 console.log(

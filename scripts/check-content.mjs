@@ -317,7 +317,15 @@ const BRITISH = new Map(Object.entries({
   titre: "titer", dioptres: "diopters", microlitres: "microliters",
   marvellous: "marvelous", woollen: "woolen", speciality: "specialty",
   cheque: "check", cosy: "cozy", jewellery: "jewelry",
+  organisation: "organization", organisations: "organizations",
 }));
+
+/* Some names are spelled in British English on purpose, because that is
+ * the organisation's own name and not our word to change. */
+const PROTECTED = [
+  "United Nations Environment Programme",
+  "World Organisation for Animal Health",
+];
 
 function americanise(word) {
   const lower = word.toLowerCase();
@@ -340,8 +348,17 @@ function americanise(word) {
 for (const file of files) {
   const raw = readFileSync(join(TOPICS, file), "utf8");
   const body = raw.replace(/^---[\s\S]*?---\n/, "");
+  let held = body;
+  const phrases = [];
+  for (const phrase of PROTECTED) {
+    while (held.includes(phrase)) {
+      const i = held.indexOf(phrase);
+      held = held.slice(0, i) + `\u0000HELD${phrases.length}\u0000` + held.slice(i + phrase.length);
+      phrases.push(phrase);
+    }
+  }
   const seen = new Set();
-  for (const word of body.match(/[A-Za-z]+/g) ?? []) {
+  for (const word of held.match(/[A-Za-z]+/g) ?? []) {
     const fixed = americanise(word);
     if (fixed && fixed !== word && !seen.has(fixed)) {
       seen.add(fixed);

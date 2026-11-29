@@ -53,7 +53,7 @@ And NASA defines life as a self-sustaining chemical system capable of Darwinian 
 
 ## The search elsewhere
 
-And the search for life elsewhere has changed character completely, and it is now an astronomical question rather than a chemical one.
+And the field that does this is called **astrobiology**, and it sits deliberately between two others. It is biology, because the question is about living things. It is astronomy, because the evidence has to come from very far away. And the search for life elsewhere has changed character completely, and it is now an astronomical question rather than a chemical one.
 
 And the first confirmed detection of an exoplanet was in 1992, around a pulsar, and the first around a main-sequence star was in 1995, and as of late 2026 there are more than 6,400 confirmed exoplanets.
 
