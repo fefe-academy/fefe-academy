@@ -27,9 +27,12 @@ const subjectsHere = [...new Set(units.map((u) => u.subject))];
 // The formulas and the animations of this level, collected. The plan
 // says a level page carries the same blocks as a topic page, one level
 // up: the video, the theory, the formulas, the animations, the units.
-const topicIds = new Set(topics.map((t) => t.id));
-const levelFormulas = FORMULAS.filter((f) => topicIds.has(f.topic));
-const levelAnimations = ANIMATIONS.filter((a) => topicIds.has(a.topic));
+//
+// The ids are compared in lowercase: Astro lowercases the collection
+// ids, while the data files carry the plan's mixed-case file names.
+const topicIds = new Set(topics.map((t) => t.id.toLowerCase()));
+const levelFormulas = FORMULAS.filter((f) => topicIds.has(f.topic.toLowerCase()));
+const levelAnimations = ANIMATIONS.filter((a) => topicIds.has(a.topic.toLowerCase()));
 const accent = accentOf(level.accent);
 const accentName =
   level.accent === "green" || level.accent === "yellow" || level.accent === "pink"

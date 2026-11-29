@@ -19,11 +19,20 @@ export const unitsFor = (level: number, subject?: string) =>
   );
 export const unitById = (id: string) => UNITS.find((u) => u.id === id)!;
 
-/** The formulas of one topic. */
-export const formulasFor = (topic: string) => FORMULAS.filter((f) => f.topic === topic);
+/**
+ * The formulas of one topic.
+ *
+ * The comparison is case-insensitive on purpose. Astro lowercases the
+ * collection ids, while the data files use the topic file names from the
+ * plan, which are mixed case (`physics-1-E-041-...`). Comparing exactly
+ * would silently empty the block on every topic page.
+ */
+export const formulasFor = (topic: string) =>
+  FORMULAS.filter((f) => f.topic.toLowerCase() === topic.toLowerCase());
 
-/** The animations of one topic. */
-export const animationsFor = (topic: string) => ANIMATIONS.filter((a) => a.topic === topic);
+/** The animations of one topic. Same case-insensitive comparison. */
+export const animationsFor = (topic: string) =>
+  ANIMATIONS.filter((a) => a.topic.toLowerCase() === topic.toLowerCase());
 
 /**
  * The reading order of the whole course.

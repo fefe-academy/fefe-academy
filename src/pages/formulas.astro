@@ -13,12 +13,15 @@ import { getCollection } from "astro:content";
  * "what is the formula I need at this level?"
  */
 const all = await getCollection("topics");
+// Astro lowercases the collection ids; the formulas file uses the file
+// names from the plan, which are mixed case. Compare on the lowercase
+// form of both, or the whole table comes out empty.
 const titleOf = new Map(all.map((t) => [t.id, t.data.title]));
-const levelOf = new Map(all.map((t) => [t.id, t.data.level]));
+const levelOf = new Map(all.map((t) => [t.id.toLowerCase(), t.data.level]));
 
 const byLevel = LEVELS.map((l) => ({
   level: l,
-  formulas: FORMULAS.filter((f) => levelOf.get(f.topic) === l.id),
+  formulas: FORMULAS.filter((f) => levelOf.get(f.topic.toLowerCase()) === l.id),
 })).filter((g) => g.formulas.length > 0);
 
 const total = FORMULAS.length;
