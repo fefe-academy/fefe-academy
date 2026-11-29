@@ -89,17 +89,19 @@ const accentName =
     <!-- the animations of the level, collected -->
     <AnimationBlock animations={levelAnimations} heading="The animations in this level" />
 
-    <!-- the pathways: level 5 splits, and this is where you choose -->
+    <!-- the pathways: level 5 splits, and this is where you choose.
+         Four tiles, one for each itinerary. The common core is not one
+         of them: everybody takes it, so it is a step, not a choice. -->
     {
       level.id === 5 && (
         <section class="mt-10">
           <h2 class="text-xl sm:text-2xl">The pathways</h2>
           <p class="mt-2 max-w-2xl" style="color: var(--muted)">
-            Everyone takes the common core. Then you choose one of the four itinerarios, and it
-            shapes the second half of the course.
+            Everyone takes <a href="/path/core">the common core</a> first. Then you choose one
+            of the four itinerarios, and it shapes the second half of the course.
           </p>
           <div class="mt-4 grid gap-3 sm:grid-cols-2">
-            {PATHS.map((p) => (
+            {PATHS.filter((p) => p.id !== "core").map((p) => (
               <a href={`/path/${p.id}`} class="tile">
                 <p class="font-semibold">{p.name}</p>
                 <p class="mt-1 text-sm" style="color: var(--muted)">
@@ -108,6 +110,12 @@ const accentName =
               </a>
             ))}
           </div>
+          <a href="/path/core" class="tile mt-3">
+            <p class="font-semibold">The common core</p>
+            <p class="mt-1 text-sm" style="color: var(--muted)">
+              The physics and the chemistry everybody takes, before the itineraries begin.
+            </p>
+          </a>
         </section>
       )
     }

@@ -1,0 +1,10 @@
+---
+import Base from "../../layouts/Base.astro";
+
+/**
+ * The plan names this itinerary `/path/scientific/`, while the course
+ * map calls it "sciences". Both URLs work: this one points at the
+ * same page, so a link written from the plan is not a dead end.
+ */
+return Astro.redirect("/path/sciences/", 301);
+---

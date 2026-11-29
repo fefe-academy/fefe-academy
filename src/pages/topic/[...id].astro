@@ -5,7 +5,7 @@ import VideoBlock from "../../components/VideoBlock.astro";
 import StatusPill from "../../components/StatusPill.astro";
 import FormulaTable from "../../components/FormulaTable.astro";
 import AnimationBlock from "../../components/AnimationBlock.astro";
-import { levelById, subjectById, unitById, formulasFor, animationsFor } from "../../lib/course";
+import { levelById, subjectById, unitById, formulasFor, animationsFor, readingOrder, PATHS } from "../../lib/course";
 import { getCollection } from "astro:content";
 
 export async function getStaticPaths() {
@@ -19,6 +19,9 @@ const d = topic.data;
 const level = levelById(d.level);
 const subject = subjectById(d.subject);
 const unit = unitById(`${d.subject}-${d.level}-${d.unit}`);
+// A topic belongs to one path or to the common core. The plan says the
+// topic page says which, so the level page reads as a menu.
+const path = unit?.path ? PATHS.find((x) => x.id === unit.path) : null;
 
 const all = await getCollection("topics");
 const siblings = all
@@ -27,6 +30,13 @@ const siblings = all
 const idx = siblings.findIndex((t) => t.id === topic.id);
 const prev = idx > 0 ? siblings[idx - 1] : null;
 const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : null;
+
+// Where this lesson sits in the reading order of the whole course.
+// The plan asks for it in this form: "Unit C · Lesson 27 of 72", so a
+// learner who lands here from the search knows exactly where they are.
+const course = readingOrder(all);
+const lessonNumber = course.findIndex((t) => t.id === topic.id) + 1;
+const lessonTotal = course.length;
 
 // the problems live in their own collection, named after the topic
 const problemFiles = await getCollection("problems");
@@ -52,7 +62,7 @@ const animations = animationsFor(topic.id);
       <div>
         <div class="flex flex-wrap items-center gap-3">
           <span class="text-xs font-black tracking-widest" style="color: var(--faint)">
-            LEVEL {d.level} · UNIT {d.unit} · LESSON {d.order}
+            LEVEL {d.level} · UNIT {d.unit} · LESSON {lessonNumber} OF {lessonTotal}
           </span>
           <StatusPill status={d.status} />
         </div>
@@ -157,8 +167,18 @@ const animations = animationsFor(topic.id);
             </div>
             <div class="flex justify-between gap-3">
               <dt style="color: var(--faint)">Position</dt>
-              <dd class="font-semibold">Lesson {d.order}</dd>
+              <dd class="font-semibold">
+                Lesson {lessonNumber} of {lessonTotal}
+              </dd>
             </div>
+            {path && (
+              <div class="flex justify-between gap-3">
+                <dt style="color: var(--faint)">Pathway</dt>
+                <dd class="font-semibold text-right">
+                  <a href={`/path/${path.id}`}>{path.name}</a>
+                </dd>
+              </div>
+            )}
             {d.duration && (
               <div class="flex justify-between gap-3">
                 <dt style="color: var(--faint)">Length</dt>

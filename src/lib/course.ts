@@ -25,6 +25,29 @@ export const formulasFor = (topic: string) => FORMULAS.filter((f) => f.topic ===
 /** The animations of one topic. */
 export const animationsFor = (topic: string) => ANIMATIONS.filter((a) => a.topic === topic);
 
+/**
+ * The reading order of the whole course.
+ *
+ * Level, then subject, then unit, then lesson: the order a learner
+ * works through. The topic page uses it to say where a lesson sits —
+ * "Lesson 27 of 72" — so somebody who lands on a topic from the
+ * search knows exactly where they are.
+ */
+export const readingOrder = (
+  topics: { data: { level: number; subject: string; unit: string; order: number } }[],
+) => {
+  const subjectRank = new Map(SUBJECTS.map((s) => [s.id, s.order ?? 0]));
+  const unitRank = new Map(UNITS.map((u) => [`${u.subject}-${u.level}-${u.letter}`, u.order]));
+  return [...topics].sort(
+    (a, b) =>
+      a.data.level - b.data.level ||
+      (subjectRank.get(a.data.subject) ?? 0) - (subjectRank.get(b.data.subject) ?? 0) ||
+      (unitRank.get(`${a.data.subject}-${a.data.level}-${a.data.unit}`) ?? 0) -
+        (unitRank.get(`${b.data.subject}-${b.data.level}-${b.data.unit}`) ?? 0) ||
+      a.data.order - b.data.order,
+  );
+};
+
 
 /** The accent colour token for a level or a subject. */
 export const accentOf = (name?: string | null) => {
