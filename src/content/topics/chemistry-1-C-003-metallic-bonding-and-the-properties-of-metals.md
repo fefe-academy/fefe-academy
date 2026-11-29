@@ -1,0 +1,152 @@
+---
+title: "Metallic Bonding and the Properties of Metals"
+level: 1
+subject: chemistry
+unit: "C"
+order: 3
+status: "available"
+video: null
+duration: null
+cover: "Why a metal conducts, why it bends instead of breaking, and why some metals are brittle."
+---
+Push a copper wire and it moves. Push a copper spoon and it snaps.
+
+Same element. Same bonds. The difference is what the metal is made of
+and how it is put together.
+
+This lesson is about metallic bonding.
+
+## The picture
+
+**In a metal, the outer electrons are delocalised** — free to move
+throughout the material.
+
+**The metal is a lattice of positive ions in a sea of these mobile
+electrons.**
+
+And **the bond is the attraction between them.**
+
+That is the whole model, and it is the model that comes straight out of
+the electricity unit. Every metal atom contributes its outer electrons
+to a shared pool, and the result is a structure held together
+everywhere rather than in specific pairs.
+
+**And there is no partner atom.** Every ion is surrounded by many
+others, and the bonding is spread throughout the structure. That is what
+makes a metallic bond different in kind from an ionic or a covalent one.
+
+## Why metals conduct
+
+**The delocalised electrons are free to move**, so an applied electric
+field pushes them along, and that is a current.
+
+And the heat version: **the same mobile electrons carry thermal energy**,
+which is why a metal spoon heats up and a wooden one does not.
+
+And this is also why a metal is a good conductor of heat even in the
+absence of electricity. It is the same electrons doing both jobs.
+
+## Why metals bend
+
+**Metals are malleable**, because the layers of positive ions slide past
+each other when you hit them with a hammer.
+
+**And the sea of electrons keeps holding everything together** — every
+ion is still surrounded by electrons and by its neighbours, whatever
+their arrangement. So the metal deforms without breaking.
+
+**And that is the difference from an ionic solid.** Move a layer of
+sodium chloride and you bring like charges together. The lattice
+shatters, which is why salt is brittle.
+
+**Metals are also ductile**, which is the same property in another
+direction: they can be drawn into a wire.
+
+## Why metals are shiny
+
+**Metals are shiny because the delocalised electrons absorb and re-emit
+light very easily.** A layer of free electrons absorbs incoming photons
+and re-emits them at the surface — which is what "reflective" means at
+the atomic level.
+
+And this is also why metals look different when they are rough. A smooth
+surface reflects the light in one direction, so you see a clear image.
+A rough surface scatters it in every direction, and it looks dull.
+
+**And why gold and copper look different from silver.** The colour comes
+from which wavelengths the free electrons absorb. Gold's electrons absorb
+blue and green and reflect the rest, so gold looks yellow. Copper's
+absorb blue, so copper looks red.
+
+## The transition metals
+
+And then there is a group with its own character.
+
+**The d-block metals — iron, copper, zinc, and the rest — have their d
+orbitals filling in**, and that is what gives them their distinctive
+properties.
+
+**Their oxidation states vary.** Iron forms Fe²⁺ and Fe³⁺. Copper forms
+Cu⁺ and Cu²⁺. And the reason is the d electrons: there are five d
+orbitals, and they fill one at a time, so different numbers of d
+electrons are available to lose.
+
+**Their compounds are often coloured.** And again the reason is the d
+electrons. A d electron can absorb a photon and jump to a higher d
+orbital, and that absorption is in the visible range — so the compound
+looks coloured.
+
+**They form coloured compounds** because the energy gap between the d
+orbitals falls in the visible range.
+
+**And they are hard and have high melting points.** The d electrons
+contribute to the bonding in more than one direction, which is what is
+called metallic bonding of higher order.
+
+## Why some metals are brittle
+
+And here is a case that shows the model has limits.
+
+**Some metals are brittle at room temperature**, and the reason is that
+their crystal structure allows a layer shift to bring like charges
+together.
+
+**Bismuth is the classic example.** It is a metal, it conducts, it
+shines — and it is brittle, because its crystal structure is such that
+sliding a layer brings similar charges into alignment.
+
+**And this is why alloys are made the way they are.** Adding atoms of a
+different size to a metal — carbon into iron to make steel, zinc into
+copper to make brass — **distorts the lattice so that layers cannot slide
+past each other easily.** The alloy is harder and stronger than the pure
+metal, because the layers can no longer move.
+
+## Your turn
+
+**A: why is a copper wire drawn into a thin wire rather than hammered?**
+Both work, because copper is ductile as well as malleable. Drawing leaves
+the metal stronger, because the layers are stretched rather than disturbed.
+
+**A: why does a diamond not conduct, though it is made of carbon?** Every
+carbon electron in diamond is tied up in a covalent bond. There are none
+free to move.
+
+**A: why is steel harder than iron?** The carbon atoms are a different
+size from the iron atoms, so they distort the lattice and stop the
+layers sliding.
+
+**A: why does a metal feel cold to the touch?** The free electrons carry
+heat away from your skin very quickly.
+
+**A: why is copper used for wire and not aluminium?** Copper conducts
+better. Aluminium is used where the weight matters, because it is much
+lighter for the same conductivity.
+
+## What to take away
+
+Metallic bonding is a sea of delocalised electrons holding a lattice of
+positive ions, and it explains conductivity, malleability, ductility and
+shine all at once. The transition metals get their variable oxidation
+states and their coloured compounds from their d electrons. And brittleness
+comes from a lattice that lets like charges meet — which is why alloys
+work by stopping the layers from sliding.

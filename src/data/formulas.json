@@ -704,6 +704,22 @@
    "meaning": "the electronegativity difference across a bond, which sets its polarity",
    "units": "dimensionless",
    "when": "for every bond: a small difference means covalent, a large one means ionic"
+  },
+  {
+   "topic": "chemistry-1-C-001-ionic-bonding-and-the-structure-of-salts",
+   "symbol": "U = (NA·M·z⁺·z⁻)/(4πε₀·r₀)",
+   "latex": "U = \\frac{N_A M z^+ z^-}{4\\pi\\varepsilon_0 r_0}",
+   "meaning": "the lattice energy of an ionic compound, from the Born-Landé equation",
+   "units": "kJ/mol",
+   "when": "to compare how strongly an ionic lattice is held together, and so its melting point"
+  },
+  {
+   "topic": "chemistry-1-C-004-shapes-of-molecules-and-the-forces-between-them",
+   "symbol": "μ = q × d",
+   "latex": "\\mu = q d",
+   "meaning": "the dipole moment of a bond, from the charge separated and the distance",
+   "units": "C·m, D",
+   "when": "to compare how polar two bonds are, and to predict whether dipoles cancel"
   }
  ]
 }
