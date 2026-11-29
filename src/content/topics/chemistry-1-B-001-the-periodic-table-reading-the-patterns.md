@@ -1,0 +1,168 @@
+---
+title: "The Periodic Table: Reading the Patterns"
+level: 1
+subject: chemistry
+unit: "B"
+order: 1
+status: "available"
+video: null
+duration: null
+cover: "The table is not a list. It is a map of the elements, and it tells you things you have not been told."
+---
+Pick an element you have never heard of. Look at where it sits in the
+periodic table, and you can predict roughly what it will do: how it will
+bond, whether it will conduct, what its compounds will look like.
+
+That is the whole point of the table, and it works because of how it is
+arranged.
+
+## The arrangement
+
+**The periodic table is an ordered arrangement of the chemical elements
+into rows ("periods") and columns ("groups").**
+
+**Elements in the same group tend to show similar chemical
+characteristics.**
+
+And the law it depicts: **when the elements are arranged in order of their
+atomic numbers, an approximate recurrence of their properties is
+evident.**
+
+Note the word "approximate". The pattern is real but not perfect, and the
+exceptions are where the interesting chemistry is.
+
+## Three directions
+
+**Vertical, down a group.** The elements in a group have the same number
+of outer electrons, and that is why they behave alike.
+
+**Metallic character increases going down a group.** Lithium is a
+different sort of metal from caesium.
+
+**Horizontal, across a period.** **Nonmetallic character increases going
+from the bottom left of the periodic table to the top right.**
+
+**Diagonal.** These are the hardest to see and the most interesting,
+because they are where the compromises are. The diagonal relationship
+between lithium and oxygen, or between beryllium and aluminium, is not a
+coincidence of layout.
+
+## The three trends that explain almost everything
+
+And here is the part worth learning properly, because three trends
+between them explain the bonding of nearly every compound you will meet.
+
+**Atomic radius.** It **decreases across a period** and **increases down
+a group**.
+
+Across a period: the nuclear charge rises while the shielding stays
+roughly the same, so the nucleus pulls the outer electrons in tighter.
+Down a group: each step down adds a whole new shell, so the outer
+electrons are further out and further from the nucleus.
+
+**Ionisation energy.** The energy needed to remove an electron from an
+outer atom. It **increases across a period** and **decreases down a
+group** — the mirror image of the atomic radius, and for the same
+reason.
+
+**Electronegativity.** The tendency of an atom to attract shared
+electrons. It **increases across a period** and **decreases down a
+group**, again following the radius.
+
+## Electronegativity in detail
+
+**Electronegativity, symbolized as χ, is the tendency for an atom of a
+given chemical element to attract shared electrons (or electron density)
+when forming a chemical bond.**
+
+And it is determined by **both the nuclear charge and the distance at
+which the valence electrons reside from the charged nucleus.** The more
+protons an atom has, the more pull it has on the electrons; the more
+electrons it has, the further out the valence electrons are, so they feel
+less of the positive charge — both because of the increased distance and
+because the core electrons shield them.
+
+**Electronegativity serves as a simple way to quantitatively estimate the
+bond energy, and the sign and magnitude of a bond's chemical polarity,
+which characterizes a bond along the continuous scale from covalent to
+ionic bonding.**
+
+**The loosely defined term electropositivity is the opposite of
+electronegativity: it characterizes an element's tendency to donate
+valence electrons.**
+
+### The scale
+
+**The term was introduced by Jöns Jacob Berzelius in 1811**, though the
+concept was known before that.
+
+**An accurate scale was not developed until 1932, when Linus Pauling
+proposed an electronegativity scale that depends on bond energies.**
+
+**Electronegativity cannot be directly measured and must be calculated
+from other atomic or molecular properties.** Several methods have been
+proposed, and although the numbers differ a little between methods, **all
+methods show the same periodic trends.**
+
+**The most commonly used method is Pauling's**, which gives a
+dimensionless quantity on a relative scale running from **0.79 to 3.98,
+with hydrogen at 2.20.**
+
+And when other methods are used, it is conventional to quote the results
+on a scale covering the same range — **electronegativity in Pauling
+units.**
+
+Here are the values you will use most:
+
+| Element | χ |
+|---|---|
+| Fluorine | 3.98 |
+| Oxygen | 3.44 |
+| Chlorine | 3.16 |
+| Nitrogen | 3.04 |
+| Carbon | 2.55 |
+| Hydrogen | 2.20 |
+| Phosphorus | 2.19 |
+| Sulfur | 2.58 |
+| Sodium | 0.93 |
+| Potassium | 0.82 |
+| Caesium | 0.79 |
+
+## What the trends tell you
+
+And now the payoff, which is that the table predicts the bonding.
+
+**A bond between two elements with a small electronegativity difference is
+covalent** — the electrons are shared more or less evenly.
+
+**A bond between two elements with a large difference is ionic** — the
+electrons are transferred.
+
+**And the difference between the two electronegativities, plotted against
+the bond energy, is the basis of Pauling's scale.** That is where the
+numbers came from in the first place.
+
+## Your turn
+
+**A: which is more electronegative, sodium or chlorine?** Chlorine, by a
+long way — 3.16 against 0.93. Which is why sodium chloride is ionic.
+
+**A: which bond is more polar, C–O or C–C?** C–O. The difference in
+electronegativity is 3.44 − 2.55 = 0.89 for C–O, and zero for C–C.
+
+**A: why is fluorine the most electronegative element?** It is at the top
+right of the table: few protons pulling, but the outer electrons are
+very close to the nucleus because there is only one shell, so they feel
+the pull strongly.
+
+**A: why is caesium the most reactive metal?** It is at the bottom left:
+a large atomic radius, so the outer electron is far from the nucleus and
+weakly held, and a low electronegativity, so it gives the electron away
+readily.
+
+## What to take away
+
+The table is a map, not a list. The trends in atomic radius, ionisation
+energy and electronegativity all run the same way, and between them they
+tell you which elements will bond ionically, which will bond covalently,
+and how reactive each will be.

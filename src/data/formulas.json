@@ -688,6 +688,22 @@
    "meaning": "the Avogadro constant, exact by definition since the 2019 SI revision",
    "units": "mol⁻¹",
    "when": "in any calculation that converts between mass, moles and particle number"
+  },
+  {
+   "topic": "chemistry-1-B-001-the-periodic-table-reading-the-patterns",
+   "symbol": "χ (Pauling scale)",
+   "latex": "\\chi",
+   "meaning": "electronegativity: the tendency of an atom to attract shared electrons when bonding",
+   "units": "dimensionless, 0.79 to 3.98",
+   "when": "to predict whether a bond is ionic or covalent, and how polar it is"
+  },
+  {
+   "topic": "chemistry-1-B-003-how-atoms-bond-strength-and-direction",
+   "symbol": "Δχ = |χ(A) − χ(B)|",
+   "latex": "\\Delta\\chi = \\left|\\chi_A - \\chi_B\\right|",
+   "meaning": "the electronegativity difference across a bond, which sets its polarity",
+   "units": "dimensionless",
+   "when": "for every bond: a small difference means covalent, a large one means ionic"
   }
  ]
 }
