@@ -139,9 +139,9 @@ not.**
 And the reason is simple. **A longitudinal wave, like sound, has
 molecules oscillating back and forth along the direction the wave
 travels, so there is no sideways direction to be perpendicular to, and
-so longitudinal waves cannot be polarized.** And a transverse wave, like
-light, has oscillations in a plane perpendicular to its direction, and
-there are many such planes to choose from.
+so longitudinal waves cannot be polarized.** And a transverse wave has
+oscillations in a plane perpendicular to its direction, and there are
+many such planes to choose from.
 
 And the tool for producing and analyzing polarization is a polarizer,
 and the law that governs it is Malus's law.
@@ -191,7 +191,7 @@ $$
 two axes are at 90 degrees, the transmitted intensity is zero, and
 those polarizers are said to be crossed. And that is the principle
 behind every pair of sunglasses you own, and behind the polarizing
-filters on almost every camera lens.
+filters on camera lenses.
 
 In practice no polarizer is perfect. **Polaroid-type polarizers
 transmit about 38% of unpolarized light and have an extinction ratio
@@ -211,9 +211,9 @@ roads and water.
 $\Delta y = 600 \times 10^{-9} \times 1.5 / 0.15 \times 10^{-3} = 6.0$ mm.
 
 **A: why does the wavelength of light not change when it passes into
-glass?** Because the frequency is set by the source, and the number of
-wave crests per second cannot change at a boundary. The speed changes
-and the wavelength changes with it.
+glass?** The frequency is set by the source, and the number of wave
+crests per second cannot change at a boundary. The speed changes and
+the wavelength changes with it.
 
 **A: polarized light of intensity $I_0$ hits a polarizer at 45
 degrees. How much gets through?** $I_0 \cos^2 45^\circ = 0.50 I_0$.

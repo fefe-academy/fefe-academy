@@ -197,7 +197,7 @@ $11186 / 1.414 = 7910$ m/s.
 **A: why does a heavy object fall faster on the Moon than on the
 Earth, given that both are governed by the same law?** Because the
 escape velocity from the Moon is much lower, and everything about
-falling speed on a world scales with the same $GM/r$ combination.
+falling speed scales with the same $GM/r$ combination.
 
 **A: why is the tidal pull from the Moon stronger than the tidal pull
 from the Sun?** Because tides fall off as the inverse cube of the
@@ -208,8 +208,8 @@ stronger.
 **A: a satellite made of loose rubble orbits at 1.5 times its Roche
 limit. Why is it in more danger than a solid satellite of the same
 size at the same distance?** Because the Roche limit depends on
-density, and a rubble pile has a much lower density than a solid
-body, so its own gravity is weaker relative to the tide.
+density, and a rubble pile has a much lower density, so its own gravity
+is weaker relative to the tide.
 
 ## What to take away
 

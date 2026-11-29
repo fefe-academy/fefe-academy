@@ -105,7 +105,7 @@ And that is the whole reason electron microscopes work. A light
 microscope is limited by the wavelength of visible light, about 500 nm,
 so it cannot resolve anything smaller than a few hundred nanometres. An
 electron microscope uses electrons with a much shorter wavelength, and
-at 20,000 V that is 8.7 pm, at the scale of atomic nuclei.
+at 20,000 V that is 8.7 pm, at the scale of nuclei.
 
 And the numbers run in the right direction. **A thermal neutron in a
 reactor has a de Broglie wavelength of about 180 pm**, which matches
@@ -167,9 +167,9 @@ electron is not split. It goes through both, in the sense that it is
 described by a wavefunction that passes through both slits.
 
 And this is why the double-slit experiment is the sharpest test in all
-of physics. And the reason it unsettles people who have been told it is
-"just" interference is that they have been taught that a particle is a
-thing with a definite path.
+of physics. And it unsettles people who have been told it is "just"
+interference, because they have been taught that a particle is a thing
+with a definite path.
 
 ## Your turn
 
@@ -180,9 +180,9 @@ pm.
 
 **A: why is a heavier particle at the same momentum harder to
 resolve?** Its de Broglie wavelength is $h/p$, and at the same momentum
-that is the same for both. The practical difference is that heavier
-particles at the same energy have a longer wavelength, since
-$p = \sqrt{2mK}$ grows with the square root of the mass.
+that is the same for both. Heavier particles at the same energy have a
+longer wavelength, since $p = \sqrt{2mK}$ grows with the square root
+of the mass.
 
 **A: why can an electron microscope see atoms?** Because the
 de Broglie wavelength of a fast electron is far shorter than an atom.

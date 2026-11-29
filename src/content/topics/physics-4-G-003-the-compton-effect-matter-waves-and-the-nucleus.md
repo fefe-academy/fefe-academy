@@ -48,7 +48,6 @@ $$
 \lambda_C = \frac{h}{m_e c} = 2.426 \times 10^{-12} \text{ m}
 $$
 
-
 And the shift has two elegant features. **It is zero for forward
 scattering**, where $\theta = 0$, which is exactly right. **And it is
 largest for backscattering**, at $\theta = 180$ degrees, where the
@@ -141,8 +140,8 @@ nucleus to be understood quantitatively.
 **And here is the connection.** And the binding energy of a nucleus is
 the energy needed to pull its nucleons apart, and it comes from the
 mass defect. And a nucleus has less mass than its separate protons and
-neutrons, and that difference, converted by Einstein's $E = mc^2$, is
-the binding energy.
+neutrons, and that difference, converted by $E = mc^2$, is the binding
+energy.
 
 **And a worked example.** And a helium-4 nucleus has a mass of
 $4.002603$ u, and a free proton has a mass of $1.007276$ u and a free
@@ -186,7 +185,7 @@ is a wave.
 **And in 1974** the same experiment was run with electrons, by a group
 led by Tonomura, steering single electrons one at a time through a pair
 of electrostatic "lenses" that acted as the slits. And the screen
-registered a dot at a time, and the dots built up into an interference
+registered a dot at a time, and the dots built up into a fringe
 pattern.
 
 **And in 1991 Carnal and Mlynek did it with helium atoms**, and in
@@ -219,8 +218,8 @@ at 8.8 MeV per nucleon, while uranium is at about 7.6, so splitting
 uranium moves it further from the peak.
 
 **A: why does the electron interfere in a double slit even though it
-arrives one at a time?** Because each electron is described by a
-wavefunction that passes through both slits.
+arrives one at a time?** Each electron is described by a wavefunction
+that passes through both slits.
 
 ## What to take away
 

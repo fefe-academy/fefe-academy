@@ -17,33 +17,25 @@ The range runs from about 1 kJ/mol to about 1000 kJ/mol, and the ranking matters
 
 **And the Van der Waals forces are usually described as a combination of the London dispersion forces between instantaneously induced dipoles, Debye forces between permanent dipoles and induced dipoles, and the Keesom force between permanent dipoles whose orientations are dynamically averaged over time.**
 
-**And all three come from the same underlying fact: the electron distribution in a molecule is not perfectly symmetric, and it fluctuates.** And the fluctuation creates a temporary dipole, and that dipole polarizes the neighbor, and the attraction between the two holds the substance together. And for a single atom there are no permanent dipoles, so only the London force acts, and its strength is proportional to the polarizability of the molecule, which grows with the number of electrons and the area they cover. And larger molecules have stronger dispersion forces and higher boiling points.
+**And all three come from the same underlying fact: the electron distribution in a molecule is not perfectly symmetric, and it fluctuates.** And the fluctuation creates a temporary dipole, and that dipole polarizes the neighbor, and the attraction between the two holds the substance together. And for a single atom there are no permanent dipoles, so only the London force acts. And larger molecules have stronger dispersion forces and higher boiling points.
 
 ## Hydrogen bonds
 
 **And a hydrogen bond is the next step up, and it has a name because it is unusual.** And the donor is usually a hydrogen attached to nitrogen, oxygen or fluorine, and the acceptor is a lone pair on a second electronegative atom.
 
-**And its strength varies considerably with geometry, environment and the donor-acceptor pair, typically ranging from 4.2 to 167.4 kJ/mol, or 1 to 40 kcal/mol.** And that places hydrogen bonds stronger than van der Waals interactions but generally weaker than covalent or ionic bonds. And here are measured values, in the gas phase:
+**And its strength varies considerably with geometry, environment and the donor-acceptor pair, typically ranging from 4.2 to 167.4 kJ/mol, or 1 to 40 kcal/mol.** And that places them above van der Waals forces but below covalent and ionic bonds. And here are measured values, in the gas phase:
 
+$$F-H\cdots F^- \quad 161.5\ \text{kJ/mol} \qquad O-H\cdots N \quad 29\ \text{kJ/mol}$$
 
-$$
-F-H\cdots F^- \quad 161.5\ \text{kJ/mol} \qquad O-H\cdots N \quad 29\ \text{kJ/mol}
-$$
+$$O-H\cdots O \quad 21\ \text{kJ/mol} \qquad N-H\cdots N \quad 13\ \text{kJ/mol} \qquad N-H\cdots O \quad 8\ \text{kJ/mol}$$
 
-
-
-$$
-O-H\cdots O \quad 21\ \text{kJ/mol} \qquad N-H\cdots N \quad 13\ \text{kJ/mol} \qquad N-H\cdots O \quad 8\ \text{kJ/mol}
-$$
-
-
-**And those numbers explain a great deal of ordinary chemistry.** And the O–H···O value of 21 kJ/mol is why water boils at 100 °C when its hydrogen sulfide analogue boils at −60 °C. And the fluorine bifluoride ion at 161.5 kJ/mol is the strongest known, because fluorine is small enough for the charge to sit close by.
+**And those numbers explain a great deal of ordinary chemistry.** And the O–H···O value of 21 kJ/mol is why water boils at 100 °C when its hydrogen sulfide analogue boils at −60 °C. And the fluorine bifluoride ion at 161.5 kJ/mol is the strongest known, because fluorine is small enough for the charge to sit close.
 
 ## Covalent bonds
 
-**And a covalent bond is a chemical bond that involves the sharing of electrons to form electron pairs between atoms.** And the sharing lets each atom attain the equivalent of a full valence shell, a stable electronic configuration.
+**And a covalent bond is a chemical bond that involves the sharing of electrons to form electron pairs between atoms.**
 
-**And the idea of shared electron pairs is only a qualitative picture.** And Walter Heitler and Fritz London are credited with the first successful quantum mechanical explanation of a chemical bond, for molecular hydrogen, in 1927.
+**And the idea of shared electron pairs is only a qualitative picture.** And the sharing lets each atom reach the equivalent of a full valence shell. And Walter Heitler and Fritz London are credited with the first successful quantum mechanical explanation of a chemical bond, for molecular hydrogen, in 1927.
 
 **And orbital overlap comes in two kinds, and the distinction is the most useful thing here.** And sigma bonds are the strongest covalent bonds, due to head-on overlapping of orbitals on two different atoms, and a single bond is usually a σ bond. And pi bonds are weaker, due to lateral overlap between p or d orbitals. And a double bond is one σ and one π, and a triple bond is one σ and two π.
 
@@ -53,27 +45,19 @@ $$
 
 **And an ionic bond is the strongest of the four, and it is a structure rather than a bond between two molecules.** And the defining number is the lattice energy, the energy change on forming one mole of a crystalline compound from infinitely separated gaseous constituents at 0 K.
 
-**And sodium chloride has a lattice energy of −786 kJ/mol.** And that sign convention means released, and some textbooks define it the other way round, giving +786 kJ/mol for the same compound. And both are used, so always check which one a table is using.
+**And sodium chloride has a lattice energy of −786 kJ/mol.** And that sign convention means released, and some textbooks define it the other way round, giving +786 kJ/mol for the same compound.
 
-**And the size of the lattice energy is connected to solubility, hardness and volatility.** And since it cannot be measured directly, it is usually deduced via the Born–Haber cycle, which applies Hess's law to compare the enthalpy of formation of the compound from the elements with the enthalpy needed to make gaseous ions from them. And the model keys on the charge numbers $z^+$ and $z^-$, the ion distance $r_0$, and a Born exponent $n$.
+**And the size of the lattice energy is connected to solubility, hardness and volatility.** And since it cannot be measured directly, it is usually deduced via the Born–Haber cycle, which applies Hess's law to compare the enthalpy of formation of the compound from the elements with the enthalpy needed to make gaseous ions from them.
 
-**And the charge numbers dominate, and barium oxide shows it.** And barium oxide has the same NaCl structure and therefore the same Madelung constant, has a bond radius of 275 picometers against sodium chloride's 283, and a lattice energy of −3054 kJ/mol against sodium chloride's −786. And the bond radii are similar but the charge numbers are not, with BaO at (+2, −2) and NaCl at (+1, −1), and the Born–Landé equation of 1918 predicts that difference in charge numbers explains the gap.
+**And the charge numbers dominate, and barium oxide shows it.** And barium oxide has the same NaCl structure and therefore the same Madelung constant, has a bond radius of 275 picometers against sodium chloride's 283, and a lattice energy of −3054 kJ/mol against sodium chloride's −786. And the bond radii are similar but the charge numbers are not, with BaO at (+2, −2) and NaCl at (+1, −1), so the Born–Landé equation of 1918 predicts a lattice energy four times larger.
 
 **And you can test that prediction with a single multiplication.** And the charge product for sodium chloride is $(+1)(-1) = -1$, and for barium oxide it is $(+2)(-2) = -4$, so the ratio of charge products is
 
-
-$$
-\frac{-4}{-1} = 4
-$$
-
+$$\frac{-4}{-1} = 4$$
 
 **And if the lattice energy scaled with that product alone, barium oxide would come out at**
 
-
-$$
-4 \times 786\ \text{kJ/mol} = 3144\ \text{kJ/mol}
-$$
-
+$$4 \times 786\ \text{kJ/mol} = 3144\ \text{kJ/mol}$$
 
 **And the measured value is 3054 kJ/mol, 2.9% below the prediction, and the shortfall comes from the repulsive term in the Born–Landé equation, which grows with the shorter Ba–O distance.**
 
@@ -103,12 +87,12 @@ $$
 
 **A: how many σ and π bonds are in a triple bond?** One σ and two π.
 
-**A: what does the Born–Landé equation say dominates the lattice energy?** The product of the charge numbers and the inverse of the interionic distance, plus a repulsive term.
+**A: what does the Born–Landé equation say dominates the lattice energy?** The product of the charge numbers and the inverse of the interionic distance.
 
 **A: barium oxide has twice the charge numbers of sodium chloride and a similar radius.** How much larger should its lattice energy be? About four times, since the charge product enters quadratically. Measured: −3054 and −786.
 
-**A: why are metals good conductors of heat as well as electricity?** The same mobile conduction electrons carry the heat, which is why the Wiedemann–Franz law ties them together.
+**A: why are metals good conductors of heat as well as electricity?** The same conduction electrons carry the heat, which is why the Wiedemann–Franz law ties them together.
 
 ## What to take away
 
-Four distinct physics hold atoms together, and they differ by three orders of magnitude in strength: van der Waals forces, hydrogen bonds, covalent bonds and ionic lattices. Knowing which one is doing the work tells you the melting point, hardness and solubility, because those are set by the weakest interaction that has to be overcome. And the covalent bond has the most internal structure: a single, double and triple bond are one σ bond with zero, one or two π bonds.
+Four distinct physics hold atoms together, and they differ by three orders of magnitude in strength: van der Waals forces, hydrogen bonds, covalent bonds and ionic lattices. Knowing which one is doing the work tells you the melting point, hardness and solubility, because those are set by the weakest interaction that must be overcome. And the covalent bond has the most internal structure: a single, double and triple bond are one σ bond with zero, one or two π bonds.

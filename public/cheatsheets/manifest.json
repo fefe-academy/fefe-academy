@@ -1,10 +1,13 @@
 {
  "generatedFrom": "src/data/formulas.json + the topic files",
- "formulas": 133,
+ "formulas": 314,
  "sheets": [
   "fefe-academy-level-1-foundation-formula-cheatsheet.pdf",
   "fefe-academy-level-2-core-formula-cheatsheet.pdf",
+  "fefe-academy-level-3-advanced-formula-cheatsheet.pdf",
+  "fefe-academy-level-4-specialised-formula-cheatsheet.pdf",
+  "fefe-academy-level-5-pathways-formula-cheatsheet.pdf",
   "fefe-academy-complete-formula-cheatsheet.pdf"
  ],
- "inputHash": "fed42b57ff803f4ccae135fab3c9a494"
+ "inputHash": "835b486fe5edbe30e3f7b7ded6e172e0"
 }

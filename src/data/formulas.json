@@ -1992,6 +1992,526 @@
    "meaning": "the normalized greenhouse effect: the fraction of surface longwave radiation that does not reach space",
    "units": "dimensionless, W/m²",
    "when": "for the fraction of the surface radiation the atmosphere holds back"
+  },
+  {
+   "topic": "chemistry-4-A-001-light-comes-in-packets-the-photon",
+   "symbol": "E = hν = hc/λ",
+   "latex": "E = h\\nu = \\frac{hc}{\\lambda}",
+   "meaning": "the energy of one photon of light, which depends only on how fast the light waves arrive",
+   "units": "J, eV",
+   "when": "whenever you are working with the energy of light itself"
+  },
+  {
+   "topic": "chemistry-4-A-001-light-comes-in-packets-the-photon",
+   "symbol": "K_max = hν − W",
+   "latex": "K_{max} = h\\nu - W",
+   "meaning": "the kinetic energy of the fastest photoelectron leaving a metal surface",
+   "units": "J, eV",
+   "when": "when you are working out what happens when light hits a metal"
+  },
+  {
+   "topic": "chemistry-4-A-002-matter-has-waves-and-the-schrodinger-equation",
+   "symbol": "λ = h/p",
+   "latex": "\\lambda = \\frac{h}{p}",
+   "meaning": "the de Broglie wavelength of a particle, the wavelength its momentum gives it",
+   "units": "m",
+   "when": "whenever matter is treated as a wave rather than as a corpuscle"
+  },
+  {
+   "topic": "chemistry-4-A-002-matter-has-waves-and-the-schrodinger-equation",
+   "symbol": "E_n = −13.6/n² eV",
+   "latex": "E_n = -\\frac{13.6}{n^2}\\ \\text{eV}",
+   "meaning": "the energy of the nth energy level of the hydrogen atom, measured against the ionization limit",
+   "units": "eV",
+   "when": "for the energies of the electron levels of a hydrogen-like atom"
+  },
+  {
+   "topic": "chemistry-4-A-003-the-madelung-rule-and-why-4s-fills-first",
+   "symbol": "Z_eff = Z − S",
+   "latex": "Z_{eff} = Z - S",
+   "meaning": "the effective nuclear charge: the nuclear charge minus the shielding done by the inner electrons",
+   "units": "dimensionless",
+   "when": "when you are explaining the periodic trends in terms of what the outer electron feels"
+  },
+  {
+   "topic": "chemistry-4-B-001-balancing-redox-equations-by-half-reactions",
+   "symbol": "Ox + ne⁻ → Red",
+   "latex": "\\text{Ox} + n e^- \\rightarrow \\text{Red}",
+   "meaning": "the reduction half-equation, with the electrons written on the reactant side",
+   "units": "electrons",
+   "when": "for splitting a redox reaction into its two halves"
+  },
+  {
+   "topic": "chemistry-4-B-002-the-limiting-reagent-and-percentage-yield",
+   "symbol": "% yield = (actual ÷ theoretical) × 100",
+   "latex": "\\%\\,\\text{yield} = \\frac{\\text{actual}}{\\text{theoretical}} \\times 100",
+   "meaning": "the percentage yield: how much of the possible product you actually got",
+   "units": "percent",
+   "when": "when a reaction gives less product than the stoichiometry predicts"
+  },
+  {
+   "topic": "chemistry-4-B-003-atom-economy-and-gas-volumes",
+   "symbol": "atom economy = (M(desired) ÷ M(reactants)) × 100",
+   "latex": "\\text{atom economy} = \\frac{M(\\text{desired product})}{M(\\text{reactants})} \\times 100\\%",
+   "meaning": "the fraction of the reactant mass that ends up in the product you want",
+   "units": "percent",
+   "when": "for judging a synthesis by how much of the mass it wastes"
+  },
+  {
+   "topic": "chemistry-4-B-003-atom-economy-and-gas-volumes",
+   "symbol": "V_m = V/n = RT/P",
+   "latex": "V_m = \\frac{V}{n} = \\frac{RT}{P}",
+   "meaning": "the molar volume: the volume one mole of gas occupies at a given temperature and pressure",
+   "units": "dm³/mol, L/mol",
+   "when": "for the volume of a gas from its temperature and pressure"
+  },
+  {
+   "topic": "chemistry-4-C-001-finding-the-order-of-a-reaction",
+   "symbol": "v = k[A]^x[B]^y",
+   "latex": "v_0 = k[A]^x[B]^y",
+   "meaning": "the rate equation for a reaction, with the orders of the reactants found from experiment",
+   "units": "mol/L/s",
+   "when": "when you need to predict how fast a reaction runs at a different concentration"
+  },
+  {
+   "topic": "chemistry-4-C-002-the-arrhenius-equation-and-how-catalysts-work",
+   "symbol": "k = A exp(−E_a/RT)",
+   "latex": "k = A\\exp\\left(-\\frac{E_a}{RT}\\right)",
+   "meaning": "the Arrhenius equation: how the rate constant depends on temperature and on the activation energy",
+   "units": "dimensionless, K, J/mol",
+   "when": "when you need the rate constant at a temperature other than the one you measured"
+  },
+  {
+   "topic": "chemistry-4-C-002-the-arrhenius-equation-and-how-catalysts-work",
+   "symbol": "ln k = ln A − (E_a/R)(1/T)",
+   "latex": "\\ln k = \\ln A - \\frac{E_a}{R}\\frac{1}{T}",
+   "meaning": "the linear form of the Arrhenius equation, which is what you plot to find the activation energy",
+   "units": "dimensionless",
+   "when": "for getting the activation energy from a table of rate constants"
+  },
+  {
+   "topic": "chemistry-4-C-003-the-equilibrium-constant-and-le-chatelier",
+   "symbol": "K_c = [R]^ρ… / [A]^α[B]^β…",
+   "latex": "K_c = \\frac{[R]^\\rho[S]^\\sigma\\cdots}{[A]^\\alpha[B]^\\beta\\cdots}",
+   "meaning": "the equilibrium constant: the product concentrations raised to their stoichiometric powers, over the reactants'",
+   "units": "dimensionless",
+   "when": "for the position of an equilibrium at a given temperature"
+  },
+  {
+   "topic": "chemistry-4-C-003-the-equilibrium-constant-and-le-chatelier",
+   "symbol": "ΔG° = −RT ln K",
+   "latex": "\\Delta G^{\\ominus} = -RT\\ln K",
+   "meaning": "the standard Gibbs energy change of a reaction, from the equilibrium constant",
+   "units": "J/mol",
+   "when": "for connecting the equilibrium constant to the free energy of a reaction"
+  },
+  {
+   "topic": "chemistry-4-D-001-weak-acids-and-the-acid-dissociation-constant",
+   "symbol": "K_a = [A⁻][H⁺]/[HA]",
+   "latex": "K_a = \\frac{[A^-][H^+]}{[HA]}",
+   "meaning": "the acid dissociation constant: how far a weak acid dissociates in water",
+   "units": "mol/L, dimensionless",
+   "when": "for the strength of a weak acid and for the pH of its solution"
+  },
+  {
+   "topic": "chemistry-4-D-001-weak-acids-and-the-acid-dissociation-constant",
+   "symbol": "pK_a = −log K_a",
+   "latex": "pK_a = -\\log_{10}K_a",
+   "meaning": "the acid dissociation constant on the logarithmic scale, the way pH works",
+   "units": "dimensionless",
+   "when": "for comparing acids without writing tiny numbers"
+  },
+  {
+   "topic": "chemistry-4-D-002-the-henderson-hasselbalch-equation",
+   "symbol": "pH = pK_a + log([A⁻]/[HA])",
+   "latex": "\\text{pH} = \\text{p}K_a + \\log\\left(\\frac{[A^-]}{[HA]}\\right)",
+   "meaning": "the Henderson-Hasselbalch equation: the pH of a buffer from the ratio of its two forms",
+   "units": "dimensionless",
+   "when": "for the pH of a buffer, and for how much acid or base it can absorb"
+  },
+  {
+   "topic": "chemistry-4-D-003-buffer-capacity-and-how-a-buffer-holds-its-pH",
+   "symbol": "β = Δn/(V ΔpH)",
+   "latex": "\\beta = \\frac{\\Delta n}{V\\,\\Delta\\text{pH}}",
+   "meaning": "the buffer capacity: the moles of strong acid or base per litre needed to move the pH by one",
+   "units": "mol/L per pH",
+   "when": "for comparing how much acid a buffer can soak up"
+  },
+  {
+   "topic": "chemistry-4-E-001-oxidation-states-and-half-equations",
+   "symbol": "Σ oxidation states = charge",
+   "latex": "\\sum(\\text{oxidation states}) = \\text{charge of the species}",
+   "meaning": "the rule that the oxidation states of the atoms in a species add up to the charge on the species",
+   "units": "dimensionless",
+   "when": "for working out the oxidation state of one atom in a compound or ion"
+  },
+  {
+   "topic": "chemistry-4-E-002-galvanic-cells-and-how-a-battery-works",
+   "symbol": "E°cell = E°cathode − E°anode",
+   "latex": "E^{\\ominus}_{cell} = E^{\\ominus}_{\\text{cathode}} - E^{\\ominus}_{\\text{anode}}",
+   "meaning": "the standard cell potential of a galvanic cell, from the two electrode potentials",
+   "units": "V",
+   "when": "for the voltage a battery produces from its two half-cells"
+  },
+  {
+   "topic": "chemistry-4-E-002-galvanic-cells-and-how-a-battery-works",
+   "symbol": "ΔG = −nFE",
+   "latex": "\\Delta G = -nFE_{cell}",
+   "meaning": "the free energy change of an electrochemical cell, linked to its voltage",
+   "units": "J/mol",
+   "when": "for connecting the voltage of a cell to the energy of the reaction"
+  },
+  {
+   "topic": "chemistry-4-E-003-electrolysis-and-faradays-laws",
+   "symbol": "F = 96485 C/mol",
+   "latex": "F = 96485\\ \\text{C mol}^{-1}",
+   "meaning": "the Faraday constant: the charge carried by one mole of electrons",
+   "units": "C/mol",
+   "when": "whenever you count electrons in an electrolysis"
+  },
+  {
+   "topic": "chemistry-4-E-003-electrolysis-and-faradays-laws",
+   "symbol": "m = (It/F)(M/v)",
+   "latex": "m = \\frac{It}{F}\\frac{M}{v}",
+   "meaning": "the mass of substance deposited by a current for a time, from Faraday's first law",
+   "units": "g",
+   "when": "for how much metal an electroplating bath will plate out"
+  },
+  {
+   "topic": "chemistry-4-F-001-functional-groups-and-their-reactions",
+   "symbol": "RCO₂H + R′OH ⇌ RCO₂R′ + H₂O",
+   "latex": "RCO_2H + R'OH \\rightleftharpoons RCO_2R' + H_2O",
+   "meaning": "the esterification reaction: a carboxylic acid and an alcohol giving an ester and water",
+   "units": "dimensionless",
+   "when": "for making an ester from an acid and an alcohol"
+  },
+  {
+   "topic": "chemistry-4-F-002-structural-isomerism-and-two-ways-to-build-c4h10",
+   "symbol": "CₙH₂ₙ₊₂",
+   "latex": "C_nH_{2n+2}",
+   "meaning": "the general formula of the alkanes, the saturated hydrocarbons",
+   "units": "dimensionless",
+   "when": "for the number of hydrogen atoms in any alkane"
+  },
+  {
+   "topic": "physics-4-A-001-motion-in-two-dimensions-and-projectile-motion",
+   "symbol": "v_x = v₀ cos θ",
+   "latex": "v_x = v_0 \\cos\\theta",
+   "meaning": "the horizontal component of the launch velocity, which never changes in flight",
+   "units": "m/s",
+   "when": "for the horizontal motion of a projectile"
+  },
+  {
+   "topic": "physics-4-A-001-motion-in-two-dimensions-and-projectile-motion",
+   "symbol": "y = x tan θ − gx²/(2v₀²cos²θ)",
+   "latex": "y = x \\tan\\theta - \\frac{g x^2}{2 v_0^2 \\cos^2\\theta}",
+   "meaning": "the height of a projectile above its launch point at a horizontal distance x",
+   "units": "m",
+   "when": "for the trajectory of a thrown or fired projectile"
+  },
+  {
+   "topic": "physics-4-A-002-circular-motion-and-centripetal-acceleration",
+   "symbol": "a_c = v²/r = ω²r",
+   "latex": "a_c = \\frac{v^2}{r} = \\omega^2 r",
+   "meaning": "the centripetal acceleration: the acceleration that keeps something moving in a circle",
+   "units": "m/s²",
+   "when": "for anything moving in a circle at constant speed"
+  },
+  {
+   "topic": "physics-4-A-002-circular-motion-and-centripetal-acceleration",
+   "symbol": "F_c = mv²/r",
+   "latex": "F_c = \\frac{m v^2}{r}",
+   "meaning": "the centripetal force needed to hold a mass on a circular path",
+   "units": "N",
+   "when": "for the tension in a string or the grip a car tyre needs"
+  },
+  {
+   "topic": "physics-4-A-003-acceleration-as-a-vector-and-relative-motion",
+   "symbol": "a⃗ = d**v**/dt",
+   "latex": "\\vec{a} = \\frac{d\\vec{v}}{dt}",
+   "meaning": "acceleration as the rate of change of the velocity vector, not just its speed",
+   "units": "m/s²",
+   "when": "whenever the direction of motion is changing as well as the speed"
+  },
+  {
+   "topic": "physics-4-A-003-acceleration-as-a-vector-and-relative-motion",
+   "symbol": "a_n = v²/r",
+   "latex": "a_n = \\frac{v^2}{r}",
+   "meaning": "the normal component of acceleration, the part that turns the velocity around",
+   "units": "m/s²",
+   "when": "for splitting an acceleration into its tangential and normal parts"
+  },
+  {
+   "topic": "physics-4-B-001-newtons-law-of-universal-gravitation",
+   "symbol": "F = Gm₁m₂/r²",
+   "latex": "F = \\frac{G m_1 m_2}{r^2}",
+   "meaning": "the gravitational force between two masses",
+   "units": "N",
+   "when": "for the attraction between any two objects with mass"
+  },
+  {
+   "topic": "physics-4-B-001-newtons-law-of-universal-gravitation",
+   "symbol": "U = −GMm/r",
+   "latex": "U = -\\frac{GMm}{r}",
+   "meaning": "the gravitational potential energy of a mass at a distance from a much larger one",
+   "units": "J",
+   "when": "for the energy of a mass in a gravitational field"
+  },
+  {
+   "topic": "physics-4-B-002-keplers-laws-and-the-orbits-of-planets",
+   "symbol": "T² ∝ a³",
+   "latex": "T^2 \\propto a^3",
+   "meaning": "Kepler's third law: the square of the orbital period goes as the cube of the semi-major axis",
+   "units": "dimensionless",
+   "when": "for how an orbit's period depends on its size"
+  },
+  {
+   "topic": "physics-4-B-002-keplers-laws-and-the-orbits-of-planets",
+   "symbol": "dA/dt = L/2m",
+   "latex": "\\frac{dA}{dt} = \\frac{1}{2} r^2 \\dot{\\theta} = \\frac{L}{2m}",
+   "meaning": "Kepler's second law: the areal velocity of a planet is constant, so it sweeps out equal areas in equal times",
+   "units": "m²/s",
+   "when": "for why a planet moves fastest at perihelion and slowest at aphelion"
+  },
+  {
+   "topic": "physics-4-B-003-escape-velocity-tides-and-the-roche-limit",
+   "symbol": "v_esc = √(2GM/r)",
+   "latex": "v_{esc} = \\sqrt{\\frac{2GM}{r}}",
+   "meaning": "the escape velocity from a body: the speed at which nothing can come back",
+   "units": "m/s",
+   "when": "for whether a launch is possible at all"
+  },
+  {
+   "topic": "physics-4-B-003-escape-velocity-tides-and-the-roche-limit",
+   "symbol": "F_tidal ∝ D/r³",
+   "latex": "F_{tidal} \\propto \\frac{D}{r^3}",
+   "meaning": "how the tidal force grows with the size of the body and falls as the cube of the distance",
+   "units": "N",
+   "when": "for the size of the tides on a world"
+  },
+  {
+   "topic": "physics-4-C-001-elastic-and-inelastic-collisions-and-restitution",
+   "symbol": "e = |v_b − v_a| / |u_a − u_b|",
+   "latex": "e = \\frac{|v_b - v_a|}{|u_a - u_b|}",
+   "meaning": "the coefficient of restitution: the ratio of the speeds after a collision to the speeds before it",
+   "units": "dimensionless",
+   "when": "for telling an elastic collision from an inelastic one"
+  },
+  {
+   "topic": "physics-4-C-001-elastic-and-inelastic-collisions-and-restitution",
+   "symbol": "e = √(h/H)",
+   "latex": "e = \\sqrt{\\frac{h}{H}}",
+   "meaning": "the coefficient of restitution found from the heights a ball bounces to",
+   "units": "dimensionless",
+   "when": "for measuring how bouncy a ball is"
+  },
+  {
+   "topic": "physics-4-C-002-the-center-of-mass-and-conservation-in-systems",
+   "symbol": "R⃗ = Σmᵢr⃗ᵢ / Σmᵢ",
+   "latex": "\\vec{R} = \\frac{\\sum_i m_i \\vec{r}_i}{\\sum_i m_i}",
+   "meaning": "the position of the center of mass of a system of particles",
+   "units": "m",
+   "when": "for finding where a system's motion is balanced"
+  },
+  {
+   "topic": "physics-4-C-003-angular-momentum-and-its-conservation",
+   "symbol": "L⃗ = Iω⃗ = r⃗ × mv⃗",
+   "latex": "\\vec{L} = I \\vec{\\omega} = \\vec{r} \\times m\\vec{v}",
+   "meaning": "the angular momentum of a body, in either the rigid-body or the particle form",
+   "units": "kg m²/s",
+   "when": "for the rotation of a rigid body and for a particle moving off a line"
+  },
+  {
+   "topic": "physics-4-C-003-angular-momentum-and-its-conservation",
+   "symbol": "I₁ω₁ = I₂ω₂",
+   "latex": "I_1 \\omega_1 = I_2 \\omega_2",
+   "meaning": "the conservation of angular momentum when no external torque acts",
+   "units": "kg m²/s",
+   "when": "for a spinning skater pulling in her arms, or a falling cat righting itself"
+  },
+  {
+   "topic": "physics-4-D-001-pressure-hydrostatics-and-pascals-principle",
+   "symbol": "P = F/A",
+   "latex": "P = \\frac{F}{A}",
+   "meaning": "the pressure a force exerts over an area",
+   "units": "Pa",
+   "when": "for pressure in a fluid or on a surface"
+  },
+  {
+   "topic": "physics-4-D-001-pressure-hydrostatics-and-pascals-principle",
+   "symbol": "ΔP/Δh = ρg",
+   "latex": "\\frac{\\Delta P}{\\Delta h} = \\rho g",
+   "meaning": "the pressure change per unit depth in a fluid",
+   "units": "Pa/m",
+   "when": "for the pressure at depth, and for floating"
+  },
+  {
+   "topic": "physics-4-D-002-archimedes-principle-buoyancy-and-surface-tension",
+   "symbol": "F_b = ρ_fluid V_displaced g",
+   "latex": "F_b = \\rho_{fluid} \\, V_{displaced} \\, g",
+   "meaning": "the buoyant force: the weight of the fluid displaced",
+   "units": "N",
+   "when": "for whether an object floats, and for how hard it presses down"
+  },
+  {
+   "topic": "physics-4-D-002-archimedes-principle-buoyancy-and-surface-tension",
+   "symbol": "floats if ρ_body < ρ_fluid",
+   "latex": "\\text{It floats if} \\quad \\rho_{body} < \\rho_{fluid}",
+   "meaning": "the condition for an object to float rather than sink",
+   "units": "dimensionless",
+   "when": "for deciding if something will float"
+  },
+  {
+   "topic": "physics-4-D-003-bernoullis-equation-and-the-kinetic-theory-of-gases",
+   "symbol": "P + ½ρv² + ρgh = constant",
+   "latex": "P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant}",
+   "meaning": "Bernoulli's equation: pressure, kinetic energy per unit volume and potential energy per unit volume all add to a constant",
+   "units": "Pa",
+   "when": "for a flowing fluid, from a water jet to a wing"
+  },
+  {
+   "topic": "physics-4-D-003-bernoullis-equation-and-the-kinetic-theory-of-gases",
+   "symbol": "A₁v₁ = A₂v₂",
+   "latex": "A_1 v_1 = A_2 v_2",
+   "meaning": "the continuity equation: the flow rate is the same everywhere in an incompressible fluid",
+   "units": "m³/s",
+   "when": "for how fast the fluid moves through a narrow part of a pipe"
+  },
+  {
+   "topic": "physics-4-E-001-the-zeroth-and-first-laws-of-thermodynamics",
+   "symbol": "ΔU = Q − W",
+   "latex": "\\Delta U = Q - W",
+   "meaning": "the first law: the change in internal energy is the heat added minus the work done by the system",
+   "units": "J",
+   "when": "for any process where heat and work change the energy of a system"
+  },
+  {
+   "topic": "physics-4-E-001-the-zeroth-and-first-laws-of-thermodynamics",
+   "symbol": "U = (f/2)nRT",
+   "latex": "U = \\frac{f}{2} nRT",
+   "meaning": "the internal energy of an ideal gas, with f the number of degrees of freedom of the molecule",
+   "units": "J",
+   "when": "for the energy stored in a gas from its temperature"
+  },
+  {
+   "topic": "physics-4-E-002-the-second-law-and-entropy",
+   "symbol": "dS = δQ_rev/T",
+   "latex": "dS = \\frac{\\delta Q_{rev}}{T}",
+   "meaning": "the entropy change of a reversible process: the heat transferred divided by the temperature",
+   "units": "J/K",
+   "when": "for the entropy change of heating, cooling or a phase change"
+  },
+  {
+   "topic": "physics-4-E-002-the-second-law-and-entropy",
+   "symbol": "ΔS_total ≥ 0",
+   "latex": "\\Delta S_{total} \\geq 0",
+   "meaning": "the second law: the total entropy of the universe never decreases",
+   "units": "J/K",
+   "when": "for deciding whether a process can happen on its own"
+  },
+  {
+   "topic": "physics-4-E-003-the-carnot-cycle-and-heat-engine-efficiency",
+   "symbol": "η = W/Q_H = 1 − Q_C/Q_H",
+   "latex": "\\eta = \\frac{W}{Q_H} = \\frac{Q_H - Q_C}{Q_H}",
+   "meaning": "the efficiency of a heat engine: the work it produces over the heat it takes in",
+   "units": "dimensionless",
+   "when": "for how much work you get from the fuel"
+  },
+  {
+   "topic": "physics-4-E-003-the-carnot-cycle-and-heat-engine-efficiency",
+   "symbol": "η_Carnot = 1 − T_C/T_H",
+   "latex": "\\eta_{Carnot} = 1 - \\frac{T_C}{T_H}",
+   "meaning": "the Carnot efficiency: the best efficiency any engine between two temperatures could reach",
+   "units": "dimensionless",
+   "when": "for the ceiling on the efficiency of a real engine"
+  },
+  {
+   "topic": "physics-4-F-001-the-wave-equation-and-the-superposition-principle",
+   "symbol": "∂²u/∂t² = v²∇²u",
+   "latex": "\\frac{\\partial^2 u}{\\partial t^2} = v^2 \\nabla^2 u",
+   "meaning": "the wave equation: how a disturbance spreads through a medium",
+   "units": "dimensionless",
+   "when": "for how a wave travels and what shapes it can take"
+  },
+  {
+   "topic": "physics-4-F-001-the-wave-equation-and-the-superposition-principle",
+   "symbol": "v = fλ = ω/k",
+   "latex": "v = f\\lambda = \\frac{\\omega}{k}",
+   "meaning": "the wave relation: speed, frequency and wavelength, in either the ordinary or the angular form",
+   "units": "m/s",
+   "when": "for connecting the speed, frequency and wavelength of any wave"
+  },
+  {
+   "topic": "physics-4-F-002-interference-diffraction-and-polarization",
+   "symbol": "Δy = λL/d",
+   "latex": "\\Delta y = \\frac{\\lambda L}{d}",
+   "meaning": "the fringe spacing on a screen, from the wavelength, the distance and the slit separation",
+   "units": "m",
+   "when": "for the pattern of a double slit or a diffraction grating"
+  },
+  {
+   "topic": "physics-4-F-002-interference-diffraction-and-polarization",
+   "symbol": "d sin θ = nλ",
+   "latex": "d \\sin\\theta = n\\lambda",
+   "meaning": "the grating equation: the condition for a diffraction maximum",
+   "units": "dimensionless",
+   "when": "for the angles of the bright lines of a spectrum"
+  },
+  {
+   "topic": "physics-4-F-003-the-doppler-effect",
+   "symbol": "Δf = 2v_s f/c",
+   "latex": "\\Delta f = \\frac{2 v_s f}{c}",
+   "meaning": "the Doppler shift for light, where the speed is a tiny fraction of the speed of light",
+   "units": "Hz",
+   "when": "for the redshift or blueshift of a distant object"
+  },
+  {
+   "topic": "physics-4-F-003-the-doppler-effect",
+   "symbol": "f′ = (v ± v_o)/(v ∓ v_s) f",
+   "latex": "f' = \\frac{v \\pm v_o}{v \\mp v_s} f",
+   "meaning": "the Doppler formula for sound, with the observer and source velocities signed separately",
+   "units": "Hz",
+   "when": "for the pitch of a siren or the sound of a moving train"
+  },
+  {
+   "topic": "physics-4-G-001-the-photoelectric-effect-and-einsteins-explanation",
+   "symbol": "E = hν",
+   "latex": "E = h\\nu",
+   "meaning": "the energy of a photon: Planck's constant times the frequency of the light",
+   "units": "J",
+   "when": "for the energy of a single photon"
+  },
+  {
+   "topic": "physics-4-G-001-the-photoelectric-effect-and-einsteins-explanation",
+   "symbol": "K_max = hν − Φ",
+   "latex": "K_{max} = h\\nu - \\Phi",
+   "meaning": "the photoelectric equation: the kinetic energy of the fastest electron minus the work function",
+   "units": "J, eV",
+   "when": "for what happens when light of a given frequency hits a metal"
+  },
+  {
+   "topic": "physics-4-G-002-matter-waves-and-the-de-broglie-wavelength",
+   "symbol": "λ = h/p",
+   "latex": "\\lambda = \\frac{h}{p}",
+   "meaning": "the de Broglie wavelength of a particle",
+   "units": "m",
+   "when": "for the wavelength of an electron or any other particle"
+  },
+  {
+   "topic": "physics-4-G-003-the-compton-effect-matter-waves-and-the-nucleus",
+   "symbol": "Δλ = (h/m_e c)(1 − cos θ)",
+   "latex": "\\Delta\\lambda = \\lambda' - \\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)",
+   "meaning": "the Compton shift: how far X-rays change wavelength when they scatter",
+   "units": "m",
+   "when": "for the wavelength shift of scattered X-rays"
+  },
+  {
+   "topic": "physics-4-G-003-the-compton-effect-matter-waves-and-the-nucleus",
+   "symbol": "λ_C = h/(m_e c) = 2.426 pm",
+   "latex": "\\lambda_C = \\frac{h}{m_e c} = 2.426 \\times 10^{-12} \\text{ m}",
+   "meaning": "the Compton wavelength of the electron, the constant that sets the scale of the shift",
+   "units": "m",
+   "when": "for putting a Compton shift on a scale"
   }
  ]
 }
