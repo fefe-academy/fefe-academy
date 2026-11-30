@@ -6000,6 +6000,326 @@
       "meaning": "the heat needed to change the temperature of a mass of material by a given amount",
       "units": "J",
       "when": "when working out how much energy it takes to change a material's temperature, and so whether that energy can be given back"
+    },
+    {
+      "topic": "physics-1-B-012-acceleration-a-change-in-velocity",
+      "symbol": "a = (v − u)/t",
+      "latex": "a = \\frac{v - u}{t}",
+      "meaning": "the change in velocity divided by the time it took",
+      "units": "m/s²",
+      "when": "for finding how quickly something speeds up or slows down"
+    },
+    {
+      "topic": "physics-1-B-014-distance-time-graphs",
+      "symbol": "v = Δs/Δt",
+      "latex": "v = \\frac{\\Delta s}{\\Delta t}",
+      "meaning": "the speed, read as the gradient of a distance-time graph",
+      "units": "m/s",
+      "when": "for finding the speed of a journey from the steepness of its graph"
+    },
+    {
+      "topic": "physics-1-B-015-speed-time-graphs",
+      "symbol": "a = Δv/Δt",
+      "latex": "a = \\frac{\\Delta v}{\\Delta t}",
+      "meaning": "the acceleration, read as the gradient of a speed-time graph",
+      "units": "m/s²",
+      "when": "for finding how quickly a vehicle is speeding up or slowing down"
+    },
+    {
+      "topic": "physics-1-C-018-contact-and-non-contact-forces",
+      "symbol": "W = mg",
+      "latex": "W = mg",
+      "meaning": "the weight of a mass, which is the gravitational force on it",
+      "units": "N",
+      "when": "for finding how hard the ground pushes back on something"
+    },
+    {
+      "topic": "physics-1-C-018-contact-and-non-contact-forces",
+      "symbol": "F = GMm/r²",
+      "latex": "F = \\frac{GMm}{r^2}",
+      "meaning": "the gravitational force between two masses a distance apart",
+      "units": "N",
+      "when": "for finding how hard two masses pull on each other"
+    },
+    {
+      "topic": "physics-1-C-019-force-motion-and-deformation",
+      "symbol": "F = kx",
+      "latex": "F = kx",
+      "meaning": "the force needed to stretch a spring by a given amount",
+      "units": "N",
+      "when": "for finding the force on a stretched spring or elastic band"
+    },
+    {
+      "topic": "physics-1-C-019-force-motion-and-deformation",
+      "symbol": "stress = F/A",
+      "latex": "\\text{stress} = \\frac{F}{A}",
+      "meaning": "the force per unit area on a material",
+      "units": "Pa",
+      "when": "for comparing how hard two materials are being worked"
+    },
+    {
+      "topic": "physics-1-C-019-force-motion-and-deformation",
+      "symbol": "strain = ΔL/L",
+      "latex": "\\text{strain} = \\frac{\\Delta L}{L}",
+      "meaning": "the fractional change in length of a material",
+      "units": "dimensionless",
+      "when": "for measuring how much a material has stretched or squashed"
+    },
+    {
+      "topic": "physics-1-C-021-gravity-and-gravitational-attraction",
+      "symbol": "F = GMm/r²",
+      "latex": "F = \\frac{GMm}{r^2}",
+      "meaning": "the gravitational force between two masses a distance apart",
+      "units": "N",
+      "when": "for finding how hard two masses pull on each other"
+    },
+    {
+      "topic": "physics-1-C-022-friction",
+      "symbol": "F ≤ μN",
+      "latex": "F_{\\text{friction}} \\leq \\mu N",
+      "meaning": "the largest friction force before the surfaces begin to slide",
+      "units": "N",
+      "when": "for finding the force needed to start something sliding"
+    },
+    {
+      "topic": "physics-1-C-023-air-resistance-drag",
+      "symbol": "F = ½ρC_dAv²",
+      "latex": "F = \\tfrac{1}{2}\\rho C_d A v^2",
+      "meaning": "the drag force on a body moving through a fluid",
+      "units": "N",
+      "when": "for finding the air resistance on something moving through air"
+    },
+    {
+      "topic": "physics-1-C-024-the-normal-force-tension-and-buoyancy",
+      "symbol": "F_B = ρVg",
+      "latex": "F_B = \\rho V g",
+      "meaning": "the upthrust on an object that displaces a volume of fluid",
+      "units": "N",
+      "when": "for finding whether something floats or sinks"
+    },
+    {
+      "topic": "physics-1-C-025-balanced-and-unbalanced-forces",
+      "symbol": "F_resultant = F₁ ± F₂",
+      "latex": "F_{\\text{resultant}} = F_1 \\pm F_2",
+      "meaning": "the single force that has the same effect as two forces",
+      "units": "N",
+      "when": "for finding the net force when forces act in the same or opposite directions"
+    },
+    {
+      "topic": "physics-1-C-026-newton-s-first-law-the-law-of-inertia",
+      "symbol": "F = ma",
+      "latex": "F = ma",
+      "meaning": "the force needed to give a mass an acceleration",
+      "units": "N",
+      "when": "for relating a force to the mass it acts on and the acceleration it produces"
+    },
+    {
+      "topic": "physics-1-C-028-newton-s-third-law-every-action-has-a-reaction",
+      "symbol": "F_AB = −F_BA",
+      "latex": "F_{AB} = -F_{BA}",
+      "meaning": "the reaction force, equal and opposite to the action",
+      "units": "N",
+      "when": "for finding the force that two objects exert on each other"
+    },
+    {
+      "topic": "physics-1-C-030-forces-in-sport-transport-and-everyday-life",
+      "symbol": "F = ma",
+      "latex": "F = ma",
+      "meaning": "the force needed to give a mass an acceleration",
+      "units": "N",
+      "when": "for relating a force to the mass it acts on and the acceleration it produces"
+    },
+    {
+      "topic": "physics-1-D-031-gravity-is-a-two-way-interaction",
+      "symbol": "F = GMm/r²",
+      "latex": "F = \\frac{GMm}{r^2}",
+      "meaning": "the gravitational force between two masses a distance apart",
+      "units": "N",
+      "when": "for finding how hard two masses pull on each other"
+    },
+    {
+      "topic": "physics-1-D-032-why-do-objects-fall",
+      "symbol": "v² = u² + 2as",
+      "latex": "v^2 = u^2 + 2as",
+      "meaning": "the speed after moving under a steady acceleration",
+      "units": "m/s",
+      "when": "for finding the speed of something that has fallen or accelerated"
+    },
+    {
+      "topic": "physics-1-E-041-mechanical-energy-kinetic-and-gravitational-potential",
+      "symbol": "E_k = ½mv²",
+      "latex": "E_k = \\tfrac{1}{2}mv^2",
+      "meaning": "the energy a moving object has because it is moving",
+      "units": "J",
+      "when": "for finding the energy of something that is moving"
+    },
+    {
+      "topic": "physics-1-E-042-work-how-energy-gets-transferred",
+      "symbol": "W = Fs cos θ",
+      "latex": "W = F s\\cos\\theta",
+      "meaning": "the energy transferred by a force over a distance",
+      "units": "J",
+      "when": "for finding the work done by a push or a pull"
+    },
+    {
+      "topic": "physics-1-F-046-heat-and-temperature-the-difference-that-confuses-everyone",
+      "symbol": "Q = mcΔT",
+      "latex": "Q = mc\\Delta T",
+      "meaning": "the energy needed to change the temperature of a material",
+      "units": "J",
+      "when": "for finding how much energy it takes to heat or cool something"
+    },
+    {
+      "topic": "physics-1-G-053-electric-charge-positive-and-negative",
+      "symbol": "Q = It",
+      "latex": "Q = It",
+      "meaning": "the charge carried by a current over a time",
+      "units": "C",
+      "when": "for finding how much charge has passed through a circuit"
+    },
+    {
+      "topic": "physics-1-G-055-attraction-and-repulsion-between-charges",
+      "symbol": "F = kq₁q₂/r²",
+      "latex": "F = k\\frac{q_1 q_2}{r^2}",
+      "meaning": "the force between two point charges",
+      "units": "N",
+      "when": "for finding how hard two charges pull on each other"
+    },
+    {
+      "topic": "physics-1-G-059-series-and-parallel-circuits",
+      "symbol": "R_series = R₁ + R₂",
+      "latex": "R_{\\text{series}} = R_1 + R_2",
+      "meaning": "the total resistance of resistors in series",
+      "units": "Ω",
+      "when": "for finding the resistance of a series circuit"
+    },
+    {
+      "topic": "physics-1-G-059-series-and-parallel-circuits",
+      "symbol": "1/R_par = 1/R₁ + 1/R₂",
+      "latex": "\\frac{1}{R_{\\text{parallel}}} = \\frac{1}{R_1} + \\frac{1}{R_2}",
+      "meaning": "the rule for the total resistance of resistors in parallel",
+      "units": "Ω",
+      "when": "for finding the resistance of a parallel circuit"
+    },
+    {
+      "topic": "physics-1-H-064-magnetic-fields-and-how-to-draw-them",
+      "symbol": "F = BIL",
+      "latex": "F = BIL",
+      "meaning": "the force on a current-carrying wire in a magnetic field",
+      "units": "N",
+      "when": "for finding the push on a wire that carries current across a field"
+    },
+    {
+      "topic": "physics-2-C-001-radioactive-decay-when-a-nucleus-decides-to-change",
+      "symbol": "N = N₀e^(−λt)",
+      "latex": "N = N_0 e^{-\\lambda t}",
+      "meaning": "the number of nuclei left after a time",
+      "units": "dimensionless",
+      "when": "for finding how much of a radioactive sample is left"
+    },
+    {
+      "topic": "physics-2-C-001-radioactive-decay-when-a-nucleus-decides-to-change",
+      "symbol": "A = λN",
+      "latex": "A = \\lambda N",
+      "meaning": "the number of decays per second in a sample",
+      "units": "Bq",
+      "when": "for finding the activity of a radioactive sample"
+    },
+    {
+      "topic": "physics-2-C-001-radioactive-decay-when-a-nucleus-decides-to-change",
+      "symbol": "t₁/₂ = ln2/λ",
+      "latex": "t_{1/2} = \\frac{\\ln 2}{\\lambda}",
+      "meaning": "the time for half the nuclei in a sample to decay",
+      "units": "s",
+      "when": "for finding the half-life of a radioactive isotope"
+    },
+    {
+      "topic": "chemistry-1-A-001-what-matter-is-made-of-the-atom",
+      "symbol": "A_r = mass of atom ÷ ¹⁄₁₂ mass of C-12",
+      "latex": "A_r = \\frac{\\text{mass of one atom}}{\\tfrac{1}{12}\\text{ of the mass of a carbon-12 atom}}",
+      "meaning": "the relative mass of an atom compared with one twelfth of a carbon-12 atom",
+      "units": "dimensionless",
+      "when": "for comparing the masses of atoms without writing very small numbers"
+    },
+    {
+      "topic": "chemistry-1-A-002-what-an-element-is-and-how-many-there-are",
+      "symbol": "Z = number of protons",
+      "latex": "Z = \\text{number of protons}",
+      "meaning": "the atomic number, which identifies the element",
+      "units": "dimensionless",
+      "when": "for identifying an element from the make-up of an atom"
+    },
+    {
+      "topic": "chemistry-1-A-003-isotopes-ions-and-isomers",
+      "symbol": "A = Z + N",
+      "latex": "A = Z + N",
+      "meaning": "the mass number of a nucleus, protons plus neutrons",
+      "units": "dimensionless",
+      "when": "for finding how many neutrons a nucleus has"
+    },
+    {
+      "topic": "chemistry-1-C-001-how-atoms-bond-ionic-covalent-and-metallic",
+      "symbol": "ΔEN = |EN₁ − EN₂|",
+      "latex": "\\Delta EN = |EN_1 - EN_2|",
+      "meaning": "the difference in electronegativity between two bonded atoms",
+      "units": "dimensionless",
+      "when": "for deciding whether a bond is ionic, polar covalent or covalent"
+    },
+    {
+      "topic": "chemistry-1-C-005-shapes-of-molecules-and-the-forces-between-them",
+      "symbol": "bond angle = 360°/n",
+      "latex": "\\text{bond angle} = \\frac{360°}{n}",
+      "meaning": "the angle between bonds, from the number of electron pairs around the atom",
+      "units": "degrees",
+      "when": "for working out the shape of a molecule and its bond angles"
+    },
+    {
+      "topic": "chemistry-1-D-003-the-mole-counting-atoms-you-cannot-see",
+      "symbol": "N = nN_A",
+      "latex": "N = n \\times N_A",
+      "meaning": "the number of particles in an amount of substance",
+      "units": "dimensionless",
+      "when": "for counting the atoms or molecules in a known amount of a substance"
+    },
+    {
+      "topic": "chemistry-1-D-003-the-mole-counting-atoms-you-cannot-see",
+      "symbol": "N_A = 6.022 × 10²³ mol⁻¹",
+      "latex": "N_A = 6.022 \\times 10^{23}\\ \\text{mol}^{-1}",
+      "meaning": "the number of particles in one mole of a substance",
+      "units": "mol⁻¹",
+      "when": "for converting between an amount in moles and a number of particles"
+    },
+    {
+      "topic": "chemistry-1-D-004-mole-calculations-the-workhorse-of-chemistry",
+      "symbol": "n = m/M",
+      "latex": "n = \\frac{m}{M}",
+      "meaning": "the amount of substance in a given mass",
+      "units": "mol",
+      "when": "for turning the mass of a substance into moles"
+    },
+    {
+      "topic": "chemistry-1-D-004-mole-calculations-the-workhorse-of-chemistry",
+      "symbol": "n = cV",
+      "latex": "n = cV",
+      "meaning": "the amount of substance in a given volume of solution",
+      "units": "mol",
+      "when": "for turning the volume of a solution into moles"
+    },
+    {
+      "topic": "chemistry-1-D-004-mole-calculations-the-workhorse-of-chemistry",
+      "symbol": "c = n/V",
+      "latex": "c = \\frac{n}{V}",
+      "meaning": "the concentration of a solution",
+      "units": "mol/dm³",
+      "when": "for finding how concentrated a solution is"
+    },
+    {
+      "topic": "physics-1-B-013-describing-accelerated-motion-falling-objects-and-everyday-examples",
+      "symbol": "s = ut + ½at²",
+      "latex": "s = ut + \\tfrac{1}{2}at^2",
+      "meaning": "the distance travelled while accelerating from a starting velocity",
+      "units": "m",
+      "when": "for finding how far something travels as it speeds up or slows down"
     }
   ]
 }

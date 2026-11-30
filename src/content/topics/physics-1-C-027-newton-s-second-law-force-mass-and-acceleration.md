@@ -9,16 +9,16 @@ video: null
 duration: null
 cover: "The equation that ties every force lesson together, and why the same push does very different things to different masses."
 ---
-Push a heavy wardrobe and it barely moves. Push a shopping trolley with
-the same effort and it flies across the floor. The force you applied was
-the same. What changed was the mass.
+And push a heavy wardrobe and it barely moves. And push a shopping
+trolley with the same effort and it flies across the floor. And the force
+you applied was the same. And what changed was the mass.
 
-This is the second law, and it is the equation that ties everything in
-this unit together.
+And this is the second law, and it is the equation that ties every force
+lesson together.
 
 ## The law
 
-**The net force on an object is equal to its mass multiplied by its
+And **the net force on an object is equal to its mass multiplied by its
 acceleration.**
 
 
@@ -27,45 +27,47 @@ $$
 $$
 
 
-That is the whole law. The net force, the mass, the acceleration. And the
-arrows matter, because force is a vector and acceleration is a vector —
-the net force points in the same direction as the acceleration.
+And that is the whole law. And the net force, the mass, the acceleration.
+And the arrows matter, because force is a vector and acceleration is a
+vector, and the net force points in the same direction as the
+acceleration.
+
+And the words are chosen carefully. And the net force is the sum of all
+the pushes on the object, and not just one of them, and the mass is the
+amount of stuff there is, and the acceleration is how fast the velocity
+is changing.
 
 ## Reading the equation
 
-The equation says three different things depending on which piece you
+And the equation says three different things depending on which piece you
 look at.
 
-**Force = mass × acceleration.** This is the most familiar form: find
-the acceleration, multiply by the mass, and you have the force needed.
+**Force = mass × acceleration.** And this is the most familiar form:
+find the acceleration, multiply by the mass, and you have the force
+needed.
 
-**Force ÷ mass = acceleration.** This is the form you use when you know
-the force and want to know how the object will respond.
+**Force ÷ mass = acceleration.** And this is the form you use when you
+know the force and want to know how the object will respond.
 
-**Force ÷ acceleration = mass.** This is the form that lets you weigh
+**Force ÷ acceleration = mass.** And this is the form that lets you weigh
 something by shaking it.
 
-## The two things it tells you
+And the second of those three is the one that comes up most often in
+calculations, so it is worth writing out on its own:
 
-**Mass resists acceleration.** Acceleration equals force divided by mass,
-so the bigger the mass, the smaller the acceleration from the same force.
-That is the wardrobe and the trolley. The wardrobe has twenty times the
-mass, so it has a twentieth of the acceleration.
+$$
+a = \frac{F}{m}
+$$
 
-**And force is not the same as motion.** Here is the mistake that costs
-the most marks in every physics course ever written. If the net force is
-zero, then the acceleration is zero — whatever the object is doing.
+And the units take care of themselves. And a newton is a kilogram times a
+meter per second squared, so newtons divided by kilograms leaves meters
+per second squared.
 
-An aircraft cruising at nine hundred kilometers an hour has a net force of
-exactly zero. The engines push forward, and the wings push back just as
-hard. Balanced, so the acceleration is zero, so it goes on at the same
-speed.
+### The equation in full
 
-## The equation in full
-
-The simple form has an assumption in it: that the mass is constant. When
-the mass changes — a rocket losing fuel as it burns, a raindrop joining
-a puddle — the momentum version is the correct one.
+And the simple form has an assumption in it: that the mass is constant.
+And when the mass changes — a rocket losing fuel as it burns, a raindrop
+joining a puddle — the momentum version is the correct one.
 
 
 $$
@@ -73,32 +75,92 @@ F = \frac{dp}{dt}
 $$
 
 
-Where momentum is the mass multiplied by the velocity. It is worth knowing
-that this is the form Newton actually wrote, and that the simpler
-$F = ma$ falls out of it when the mass does not change.
+And where momentum is the mass multiplied by the velocity. And it is
+worth knowing that this is the form Newton actually wrote, and that the
+simpler $F = ma$ falls out of it when the mass does not change.
+
+## The two things it tells you
+
+And **mass resists acceleration.** And acceleration equals force divided
+by mass, so the bigger the mass, the smaller the acceleration from the
+same force. And that is the wardrobe and the trolley. And the wardrobe
+has twenty times the mass, so it has a twentieth of the acceleration.
+
+And **force is not the same as motion.** And here is the mistake that
+costs the most marks in every physics course ever written. And if the
+net force is zero, then the acceleration is zero, whatever the object is
+doing.
+
+And an aircraft cruising at nine hundred kilometers an hour has a net
+force of exactly zero. And the engines push forward, and the wings push
+back just as hard. And balanced, so the acceleration is zero, so it goes
+on at the same speed.
+
+## Force is not what keeps things moving
+
+And here is the part that trips people up most often. And a puck gliding
+across frictionless ice needs no force to keep going. And it does not
+slow down, and it does not speed up, and nothing needs to be pushing it.
+
+And a force changes the velocity, and that is all it does: it speeds a
+thing up, it slows it down, or it bends its path. And the confusion is
+natural, because the word "force" is used for both the push and the
+push's effect, and the push itself is not what maintains the motion.
+
+And so a good test of any situation is to ask what the velocity is
+doing. And if the velocity is changing, there is a net force, and if it
+is not changing, the net force is zero, whatever the object looks like
+it is doing.
 
 ## A worked example
 
-A car has a mass of twelve hundred kilograms. The resultant force on it
-is three thousand six hundred newtons.
+### Worked example
 
-*Step one, the givens:* mass twelve hundred kilograms, force three
-thousand six hundred newtons.
+And a net force of twenty newtons acts on a mass of five kilograms. And
+what is its acceleration? And what would the acceleration be if the same
+force acted on a mass of ten kilograms?
 
-*Step two, the formula:* $a = F / m$.
+*Step one, find the question:* the acceleration in each case, in meters
+per second squared.
 
-*Step three, substitute:* $3600 / 1200 = 3$.
+*Step two, the givens:* the force is twenty newtons, and the masses are
+five kilograms and ten kilograms.
 
-*Step four, the answer:* three meters per second squared.
+*Step three, the formula:* $a = F/m$.
+
+*Step four, substitute:* with the five kilogram mass, twenty divided by
+five is four, so the acceleration is four meters per second squared. And
+with the ten kilogram mass, twenty divided by ten is two, so the
+acceleration is two meters per second squared.
+
+*Step five, the check:* doubling the mass halves the acceleration, and
+that is the whole content of the second law in one line.
+
+### And the same law on a car
+
+And a car has a mass of twelve hundred kilograms, and the resultant force
+on it is three thousand six hundred newtons.
+
+*Step one, find the question:* the acceleration, in meters per second
+squared.
+
+*Step two, the givens:* the mass is twelve hundred kilograms, and the
+resultant force is three thousand six hundred newtons.
+
+*Step three, the formula:* $a = F/m$.
+
+*Step four, substitute:* three thousand six hundred divided by twelve
+hundred is three.
 
 *Step five, the check:* for every second that goes by, the car's speed
-changes by three meters per second. If it starts at rest, after ten
-seconds it is doing thirty meters per second — about a hundred kilometers
-an hour. That feels about right for a car with that much power.
+changes by three meters per second. And if it starts at rest, after ten
+seconds it is doing thirty meters per second, which is about a hundred
+kilometers an hour. And that feels about right for a car with that much
+power.
 
 ## Mass, weight, and the difference
 
-And here is where the second law connects to the last lesson. From
+And here is where the second law connects to the idea of weight. And from
 Newton's law of universal gravitation:
 
 
@@ -107,9 +169,9 @@ F = \frac{GMm}{r^2}
 $$
 
 
-Set that equal to $ma$, and the mass $m$ cancels from both sides. What is
-left depends only on $G$, $M$ and $r$ — none of which have anything to do
-with the falling object.
+And set that equal to $ma$, and the mass $m$ cancels from both sides.
+And what is left depends only on $G$, $M$ and $r$, and none of those
+have anything to do with the falling object.
 
 
 $$
@@ -117,9 +179,9 @@ g = \frac{GM}{r^2} \approx 9.8 \ \text{m/s}^2
 $$
 
 
-**That is why everything falls at the same rate.** A feather and a
-football, in a vacuum, accelerate identically. The heavier object has a
-bigger weight, but it also has a bigger mass, and the two cancel.
+And **that is why everything falls at the same rate.** And a feather and a
+football, in a vacuum, accelerate identically. And the heavier object has
+a bigger weight, but it also has a bigger mass, and the two cancel.
 
 ## Your turn
 

@@ -9,93 +9,143 @@ video: null
 duration: null
 cover: "Why a book on a table does not move, and what has to change for anything to start moving."
 ---
-A book lies on a desk. Gravity is pulling it down with a force of about
-six newtons. The desk is pushing it up with a force of about six newtons.
-And the book sits there, perfectly still, for as long as you like.
+And a book lies on a desk. And gravity is pulling it down with a force of
+about six newtons. And the desk is pushing it up with a force of about six
+newtons. And the book sits there, perfectly still, for as long as you like.
 
-Two forces. Both of them real. And yet the book does not move at all. This
-lesson is about why — and about the one thing that has to change for
-anything to start moving.
+And two forces. And both of them real. And yet the book does not move at
+all. And the subject here is why — and about the one thing that has to
+change for anything to start moving.
 
 ## Balanced forces
 
-Forces act on an object, and they add up. The total of all the forces
-acting on an object is called the **resultant force**, and it is the
+And forces act on an object, and they add up. And the total of all the
+forces acting on an object is called the **resultant force**, and it is the
 resultant force — not the individual forces — that decides how the object
 moves.
 
-When the resultant force is zero, the forces are **balanced**, and the
-object does not change its velocity. Not "does not move" — does not change
-its velocity. It could be sitting still, or it could be cruising along at
-a steady speed in a straight line.
+And when the resultant force is zero, the forces are **balanced**, and the
+object does not change its velocity. And not "does not move" — does not
+change its velocity. And it could be sitting still, or it could be cruising
+along at a steady speed in a straight line.
 
-So a book on a desk is in **equilibrium**. A ship steaming across the
-ocean at a constant speed is in equilibrium too, even though it is moving
-quickly.
+And so a book on a desk is in **equilibrium**. And a ship steaming across
+the ocean at a constant speed is in equilibrium too, even though it is
+moving quickly.
 
-And a book on a desk in equilibrium is a **stable** equilibrium. Push it a
-little to one side and let go, and it falls back. Move it a bit further
-and it topples over and stays there — that is an **unstable**
-equilibrium, and the difference between the two is just how far you have
-to push.
+And a book on a desk in equilibrium is a **stable** equilibrium. And push it
+a little to one side and let go, and it falls back. And move it a bit
+further and it topples over and stays there — that is an **unstable**
+equilibrium, and the difference between the two is just how far you have to
+push.
+
+$$
+F_{resultant} = F_1 \pm F_2, \qquad \sum F = ma
+$$
+
+And the sign is the whole of it. And a plus sign when the two forces push
+the same way, and a minus sign when they push against each other. And the
+second half of that line is Newton's second law, and it says what the
+resultant force actually does: it accelerates the object.
 
 ## Unbalanced forces
 
-Now remove the desk. The book falls, because now the only force is
+And now remove the desk, and the book falls, because the only force left is
 gravity pulling it down.
 
-That is the whole rule. **Balanced forces give no change in motion.
-Unbalanced forces give a change in motion** — an acceleration.
+And that is the whole rule. And **balanced forces give no change in motion,
+and unbalanced forces give a change in motion** — an acceleration.
 
 And the direction of the acceleration is the direction of the resultant
-force. Always. Not the direction of the biggest force, and not the
-direction you would guess. The direction of the *sum*.
+force. And always. And not the direction of the biggest force, and not the
+direction you would guess. And the direction of the *sum*.
+
+### Worked example
+
+And two people push a trolley of mass 60 kg. And one pushes with 30 N and
+the other with 18 N, both in the same direction. And what is the resultant
+force, and what is the trolley's acceleration? And what happens if the
+second person pushes the other way?
+
+*Step one, find the question:* the resultant force and the acceleration, and
+then the result if the forces oppose.
+
+*Step two, the givens:* the forces are 30 N and 18 N, and the mass is
+60 kg.
+
+*Step three, the formula:* forces in the same direction add, and then
+$a = F/m$.
+
+*Step four, substitute:* the resultant is $30 + 18 = 48$ N, so
+$a = 48/60 = 0.8$ m/s². And if the second person turns around, the
+resultant is $30 - 18 = 12$ N, in the direction of the first person, and
+the acceleration is $12/60 = 0.2$ m/s².
+
+*Step five, the check:* the resultant fell by a factor of four, and the
+acceleration fell by a factor of four too, because the mass never changed
+at any point.
 
 ## A tug of war
 
-Two teams pulling on a rope. If both pull equally hard, the resultant
-force is zero and nothing happens. The rope goes nowhere.
+And two teams pulling on a rope. And if both pull equally hard, the
+resultant force is zero and nothing happens. And the rope goes nowhere.
 
-But now one team pulls slightly harder. The resultant force points
+And but now one team pulls slightly harder. And the resultant force points
 towards the stronger team, and the whole thing accelerates that way.
 
-This is worth sitting with, because it explains a great deal about the
-world. Whenever something moves, look for the unbalanced force that
+And this is worth sitting with, because it explains a great deal about the
+world. And whenever something moves, look for the unbalanced force that
 caused it.
 
 ## The everyday examples
 
-**A book on a desk.** Weight down, normal force up, balanced, nothing
-happens.
+And **a book on a desk.** And weight down, normal force up, balanced,
+nothing happens.
 
-**A book sliding across a desk.** Weight down, normal force up, and
-friction opposing the slide. The friction is unbalanced, so it slows
+And **a book sliding across a desk.** And weight down, normal force up, and
+friction opposing the slide. And the friction is unbalanced, so it slows
 down — and it slows down because of the friction, not in spite of it.
 
-**A kicked football.** The boot pushes it, so it speeds up. Then the
-boot stops touching it, and friction from the grass and the air slow it
-down. Different forces, different parts of the story.
+And **a kicked football.** And the boot pushes it, so it speeds up. And then
+the boot stops touching it, and friction from the grass and the air slow it
+down. And different forces, different parts of the story.
 
-**A car at a steady speed on a level road.** The engine pushes forward,
-and drag and resistance push back. Balanced, so the car keeps going at a
-steady speed.
+And **a car at a steady speed on a level road.** And the engine pushes
+forward, and drag and resistance push back. And balanced, so the car keeps
+going at a steady speed.
 
-**A car accelerating.** The engine now pushes harder than the resistance
-does, so the resultant force is forward, and the car speeds up. It is
-not the engine alone that accelerates the car. It is the engine minus
-everything fighting it.
+And **a car accelerating.** And the engine now pushes harder than the
+resistance does, so the resultant force is forward, and the car speeds up.
+And it is not the engine alone that accelerates the car. And it is the
+engine minus everything fighting it.
 
 ## The trap worth naming
 
-Here is the mistake that catches everybody: **thinking a force is needed
-to keep something moving.**
+And here is the mistake that catches everybody: **thinking a force is
+needed to keep something moving.**
 
-Nothing pushes a hockey puck across the ice once it is going. If the ice
-were perfectly frictionless, the puck would go on forever, at the same
-speed, in the same direction. The first law says exactly that.
+And nothing pushes a hockey puck across the ice once it is going. And if
+the ice were perfectly frictionless, the puck would go on forever, at the
+same speed, in the same direction. And the first law says exactly that.
 
-What you need is a force to **change** the motion. Speed up, slow down,
-or turn. Keeping something moving steadily needs no force at all.
+And what you need is a force to **change** the motion. And speed up, slow
+down, or turn. And keeping something moving steadily needs no force at all.
+
+## Balanced does not mean still
+
+And a skater moving across the ice at a steady 5 m/s has a balanced force
+situation, because there is no net force acting.
+
+And that is the whole difference between balanced and stationary: balanced
+means the velocity is not changing, and stationary is just one of the ways a
+velocity can stop changing.
+
+And so the words are easy to confuse. And a hockey puck coasting across
+frictionless ice is in equilibrium, and it is not still at all, and it never
+will be.
+
+And the practical test is simple. And ask whether the velocity is changing,
+not whether the object is at rest.
 
 ## Your turn
 
@@ -114,4 +164,6 @@ or turn. Keeping something moving steadily needs no force at all.
 Forces add together, and the resultant force decides the motion.
 Balanced forces mean no change in velocity. Unbalanced forces mean
 acceleration, in the direction of the resultant. And nothing needs to
-push something that is already moving steadily.
+push something that is already moving steadily. And the rule for the sum is
+$F_{resultant} = F_1 \pm F_2$, with $\sum F = ma$ saying what the sum
+does next.

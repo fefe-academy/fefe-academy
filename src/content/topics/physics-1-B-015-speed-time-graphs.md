@@ -10,93 +10,148 @@ duration: null
 exerciseSheet: "/exercises/episode-015-speed-time-graphs.pdf"
 cover: "The same journey drawn a different way, where the gradient means acceleration and the area means distance."
 ---
-Here is a journey drawn a different way. Instead of distance against time,
-it is speed against time. On this graph, the height of the line is the
-speed at that moment. And the area underneath the line is the distance.
+And here is a journey drawn a different way. And instead of distance
+against time, it is speed against time. And on this graph, the height of
+the line is the speed at that moment. And the area underneath the line is
+the distance.
 
-That sounds strange. It is not.
+And that sounds strange. And it is not.
 
 ## Reading the shape
 
-Two axes again. Time across the bottom, speed up the side. And the shape
-tells you what is happening, instantly.
+And two axes again. And time across the bottom, speed up the side. And the
+shape tells you what is happening, instantly.
 
-**A flat line up high** means the speed is constant, and constant at a
-high value. A steady thirty meters per second for the whole journey.
+And **a flat line up high** means the speed is constant, and constant at a
+high value. And a steady thirty meters per second for the whole journey.
 
-**A line sloping upwards** means the speed is increasing, and the slope
-is the acceleration.
+And **a line sloping upwards** means the speed is increasing, and the
+slope is the acceleration.
 
-**A line sloping downwards** means the speed is decreasing. The graph is
-showing you the deceleration.
+And **a line sloping downwards** means the speed is decreasing. And the
+graph is showing you the deceleration.
 
-So on this graph the height is the speed, and the slope is the
-acceleration. Two different things, read off the same picture.
+And so on this graph the height is the speed, and the slope is the
+acceleration. And two different things, read off the same picture.
 
 ## The gradient
 
-Same idea as before: rise over run.
+And the same idea as the distance–time graph: rise over run.
 
-Here is a car accelerating from rest to twenty meters per second in four
-seconds. The line goes from zero up to twenty, over four seconds. The
-rise is twenty meters per second. The run is four seconds.
+And here is a car accelerating from rest to twenty meters per second in
+four seconds. And the line goes from zero up to twenty, over four
+seconds. And the rise is twenty meters per second. And the run is four
+seconds.
 
 $$
 a = \frac{20 \ \text{m/s}}{4 \ \text{s}} = 5 \ \text{m/s}^2
 $$
 
-That is the acceleration.
+And that is the acceleration. And in general the acceleration is the
+change in speed divided by the time it took to change:
 
-And a downward slope gives a negative number. This train slows from
-thirty meters per second to ten over eight seconds. The gradient is minus
-twenty over eight, which is minus two and a half meters per second
-squared. The negative sign says it is slowing down.
+$$
+a = \frac{\Delta v}{\Delta t}
+$$
+
+And a downward slope gives a negative number. And this train slows from
+thirty meters per second to ten over eight seconds. And the gradient is
+minus twenty over eight, which is minus two and a half meters per second
+squared. And the negative sign says it is slowing down.
 
 ## The area under the line
 
-Now the surprising part. **The area under the speed–time graph is the
-distance travelled.**
+And now the surprising part. And **the area under the speed–time graph is
+the distance travelled.**
 
-Here is why it works. Imagine the journey is one second long and you are
-doing ten meters per second. The distance is ten meters. On the graph that
-is a rectangle one second wide and ten high — and the area of that
-rectangle is ten. Same number.
+And here is why it works. And imagine the journey is one second long and
+you are doing ten meters per second. And the distance is ten meters. And
+on the graph that is a rectangle one second wide and ten high — and the
+area of that rectangle is ten. And the same number.
 
-So the area under the line gives you the distance, as long as your axes
-are in seconds and meters per second.
+And so the area under the line gives you the distance, as long as your
+axes are in seconds and meters per second.
+
+$$
+d = \text{area under the graph}
+$$
 
 And when the speed is changing, the area is a triangle or a trapezium
-instead of a rectangle. The area of a triangle is half the base times the
-height.
+instead of a rectangle. And the area of a triangle is half the base times
+the height.
+
+### Worked example
+
+A car accelerates uniformly from rest to 20 meters per second in 10
+seconds, and then travels at a steady 20 meters per second for another 30
+seconds. How far does it travel in total?
+
+*Step one, find the question:* the total distance, in meters.
+
+*Step two, the givens:* the speed reaches 20 meters per second after 10
+seconds and stays there for 30 seconds more.
+
+*Step three, the formula:* the distance is the area under the speed–time
+graph.
+
+*Step four, substitute:* the first 10 seconds is a triangle, with a
+height of 20 m/s and a base of 10 s, so the area is $\tfrac{1}{2} \times
+10 \times 20 = 100$ m. And the next 30 seconds is a rectangle, with a
+height of 20 m/s and a base of 30 s, so the area is $30 \times 20 = 600$
+m. And the total is $100 + 600 = 700$ m.
+
+*Step five, the check:* the average speed over the whole 40 seconds is
+$700/40 = 17.5$ m/s, and that sits sensibly between 0 and 20 m/s.
 
 ## A full journey
 
-A car accelerates from rest at five meters per second squared for four
-seconds, then holds a steady twenty meters per second for ten seconds.
+And a car accelerates from rest at five meters per second squared for
+four seconds, then holds a steady twenty meters per second for ten
+seconds.
 
-**First part.** The line goes up to twenty meters per second over four
-seconds. The area under it is a triangle: half of four times twenty,
-which is forty meters.
+And the **first part**: the line goes up to twenty meters per second over
+four seconds. And the area under it is a triangle: half of four times
+twenty, which is forty meters.
 
-**Second part.** A rectangle, ten seconds wide and twenty high. Its area
-is two hundred meters.
+And the **second part**: a rectangle, ten seconds wide and twenty high.
+And its area is two hundred meters.
 
-Total distance: two hundred and forty meters. And the gradient of the
-first part is twenty divided by four, which is five meters per second
-squared — the acceleration, exactly as we said.
+And the total distance is two hundred and forty meters. And the gradient
+of the first part is twenty divided by four, which is five meters per
+second squared — the acceleration, exactly as the line says.
 
 ## The same journey, two ways
 
-Now the lovely part. The same journey, drawn as a distance–time graph
-instead.
+And now the lovely part. And the same journey, drawn as a distance–time
+graph instead.
 
-On the distance–time graph, the first part is a curve — because the speed
-is changing. The second part is a straight line — because the speed is
-steady.
+And on the distance–time graph, the first part is a curve — because the
+speed is changing. And the second part is a straight line — because the
+speed is steady.
 
 And look at that: the height of the speed–time graph is the steepness of
-the distance–time graph. The same journey, seen two ways. The steepness
-of one is the height of the other.
+the distance–time graph. And the same journey, seen two ways. And the
+steepness of one is the height of the other.
+
+## Reading a journey off the graph
+
+And you can read a whole journey off a speed–time graph, and that is
+worth doing carefully, because the graph tells you the story in order.
+
+And a horizontal line means the speed is constant, and the height of that
+line is the speed: a line at 20 meters per second is a car doing 20
+meters per second, whatever the time axis says.
+
+And a line sloping up is the vehicle speeding up, and the steeper the
+slope the greater the acceleration. And a line sloping down is slowing
+down, and the steepness of that slope is how fast it is slowing.
+
+And a line that touches the bottom axis is a vehicle at rest, because
+the speed there is zero.
+
+And so a journey that starts at rest and ends at rest has a graph that
+starts on the bottom axis and finishes on it, with the area in between
+being everything the vehicle covered.
 
 ## Your turn
 
@@ -117,3 +172,5 @@ underneath is the distance travelled. Three different things, one
 picture. Flat means constant speed, sloping up means speeding up,
 sloping down means slowing down.
 
+And the same journey drawn as a distance–time graph turns the height of
+the speed–time graph into the steepness of the other one.

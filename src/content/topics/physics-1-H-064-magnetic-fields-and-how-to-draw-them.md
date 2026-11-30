@@ -9,114 +9,165 @@ video: null
 duration: null
 cover: "The shape of a magnetic field, the rules for drawing it, and why the lines close."
 ---
-Put a bar magnet under a sheet of paper, sprinkle iron filings on top,
-and tap the paper gently. The filings line up in curves, and those curves
-are the shape of the field.
+And put a bar magnet under a sheet of paper, sprinkle iron filings on top,
+and tap the paper gently. And the filings line up in curves, and those
+curves are the shape of the field.
 
-This lesson is about the field itself, and how to draw it.
+And the field itself is the subject here, and how to draw it.
 
 ## The field lines
 
-A magnetic field is the region around a magnet where another magnet feels
-a force. And you can draw it.
+And a magnetic field is the region around a magnet where another magnet
+feels a force. And you can draw it.
 
-**The field lines of a bar magnet run from the north pole to the south
-pole, outside the magnet, and from south back to north inside it.**
+And **the field lines of a bar magnet run from the north pole to the
+south pole, outside the magnet, and from south back to north inside it**.
 
-The rules are simple and worth knowing cold, because they let you draw
-the field of any arrangement of magnets.
+And the rules are simple and worth knowing cold, because they let you
+draw the field of any arrangement of magnets.
 
-**Field lines never cross.** If two lines crossed, the field would have
-two different directions at that point, which is impossible.
+And **field lines never cross**. And if two lines crossed, the field
+would have two directions there, which is impossible.
 
-**Field lines never start or end.** They form closed loops. The lines
-leaving the north pole enter the south pole, and then continue inside the
+And **field lines never start or end**. And they form closed loops: the
+lines leaving the north pole enter the south pole, and go on inside the
 magnet.
 
-**The density of lines shows the strength of the field.** Where the lines
-are close together, the field is strong. Where they are spread out, it is
-weak.
+And **the density of lines shows the strength of the field**. And where
+the lines are close together the field is strong, and where they are
+spread out it is weak.
 
-**The direction of the line is the direction a north pole would move.**
-
-That last one is worth unpacking, because it is how you work out whether
-two magnets attract or repel without touching them.
+And **the direction of the line is the direction a north pole would
+move**. And that last one is worth unpacking, because it is how you
+work out whether two magnets attract or repel without touching.
 
 ## The field of a bar magnet
 
 And here is the picture that starts everything.
 
-Outside the magnet, the field lines curve out of the north pole, round,
-and into the south pole. They bow out, and they **never meet in the
-middle**.
+And outside the magnet, the field lines curve out of the north pole,
+round, and into the south pole. And they bow out, and **never meet in
+the middle**.
 
-Between the two poles, the field lines run almost straight from north to
-south.
+And between the two poles, the field lines run almost straight from
+north to south.
 
-**And here is the important detail: the lines never meet.** There is a
-point in the exact middle where the field is zero — the **neutral
-point**. If you put a small compass there, it points nowhere in
-particular, because there is no field to point along.
+And here is the important detail: **the lines never meet**. And there is
+a point in the exact middle where the field is zero, and it is called
+the **neutral point**. And a small compass there points nowhere, because
+there is no field to point along.
 
 ## Two magnets, four cases
 
 And now you can work out the interaction without touching anything.
 
-**Two north poles facing each other.** The field lines from each bend
-away from each other, and there is a neutral point in the middle. The
-field between them is weak and badly defined. **They repel.**
+And **two north poles facing each other** means the field lines from each
+bend away from each other, with a neutral point in the middle, and the
+field between them is weak. And **they repel**.
 
-**Two south poles facing each other.** Exactly the same picture. **They
-repel.**
+And **two south poles facing each other** is the same picture. And **they
+repel**.
 
-**A north pole facing a south pole.** The field lines run straight from
-one to the other, and the field between them is strong. **They attract.**
+And **a north pole facing a south pole** means the field lines run
+straight from one to the other, and the field between them is strong.
+And **they attract**.
 
-**And the same two magnets, one turned round.** The pattern flips, and
-so does the interaction.
+And the same two magnets with one turned round flips the pattern, and
+the interaction with it.
 
-This is a much better way to think about the interaction than trying to
-memorize the rule. **Look at the field lines.** If they join up between
-the magnets, they attract. If they bow away, they repel.
+And this is a much better way to think about the interaction than
+memorizing the rule. And **look at the field lines**. And if they join
+up between the magnets they attract, and if they bow away they repel.
 
-## The field around a current
+## The right-hand rule
 
-And here is the link back to the last unit, and it is the most important
-idea in this lesson.
+And here is the link back to electricity, and it is the most important
+idea here.
 
-**An electric current produces a magnetic field.**
+And **an electric current produces a magnetic field**.
 
 And there is a rule for the direction, and it is the **right-hand grip
-rule**:
+rule**: point your right thumb along the current, and your curled
+fingers show the direction of the field.
 
-**Point your right thumb along the current. Your curled fingers show the
-direction of the magnetic field.**
+And the same hand gives you the direction of a force. And you point
+your **first finger** along the field, your **second finger** along the
+current, and your **thumb** gives the direction of the force. And that
+is the motor rule.
 
-For a straight wire, the field lines are circles around the wire.
+And the rule gives the direction and not the size. And for the size
+there is a formula, and it is the one a motor obeys:
 
-For a **coil** — which is what a solenoid is — the circles stack up
+$$
+F = BIL
+$$
+
+And $F$ is the force on the wire, $B$ is the strength of the field, $I$
+is the current, and $L$ is the length of wire in the field — and those
+three are what you change.
+
+### Worked example
+
+And a wire carrying a current of 2.0 A lies in a magnetic field of
+strength 0.50 T, and the part of the wire inside the field is 0.30 m
+long. What force acts on it?
+
+*Step one, find the question:* the force on the wire, in newtons.
+
+*Step two, the givens:* the current is 2.0 A, the field strength is
+0.50 T, and the length of wire in the field is 0.30 m.
+
+*Step three, the formula:* $F = BIL$.
+
+*Step four, substitute:* $F = 0.50 \times 2.0 \times 0.30 = 0.30$ N.
+And in words: half a tesla on two amps of current over thirty
+centimeters of wire gives a push of three tenths of a newton.
+
+*Step five, the check:* 0.30 N is a small push, which is right for one
+wire, and a motor puts many wires into a coil to get a useful force.
+
+## The field around a straight current
+
+And the shape of the field around a straight wire is worth drawing,
+because it explains a lot.
+
+And for a straight wire, the field lines are circles around the wire, and
+**the field is strongest right at the wire and weakens as you move away
+from it**. And the circles sit close together near the wire and further
+apart further out, and the spacing shows the strength, as the spacing
+round a bar magnet does.
+
+And that is why a wire and a magnet push each other around without
+touching: the two fields act on each other.
+
+And it is also why two wires carrying currents in the same direction
+attract: each wire sits in the field of the other, and the force on it
+points toward the other. And opposite currents push apart.
+
+And for a **coil** — which is what a solenoid is — the circles stack up
 alongside each other, and inside the coil they all point the same way.
-So the coil produces a field like a bar magnet, with a north pole at one
-end and a south pole at the other.
+And so the coil makes a field like a bar magnet, with a north pole at
+one end and a south pole at the other.
 
-**That is why a solenoid can pick things up, and why an electromagnet
-works.**
+And that is why a solenoid can pick things up, and why an electromagnet
+works.
 
 ## The strength of the field
 
 And three things make a magnetic field stronger.
 
-**More current.** Doubling the current doubles the strength of the field
-around a wire. Not quite linearly — it goes as the square of the current
-for the force on a given object — but more current is more field.
+And **more current**. And doubling the current doubles the strength of
+the field around a wire. Not quite linearly — it goes as the square of
+the current for the force on a given object — but more current is more
+field.
 
-**More turns.** A coil with ten times the turns produces ten times the
-field, for the same current.
+And **more turns**. And a coil with ten times the turns makes ten times
+the field, for the same current.
 
-**A core.** Putting an iron core through the coil concentrates the field
-enormously. The iron's domains line up with the field, and it adds its
-own contribution. That is the difference between a solenoid and an
-electromagnet, and it is a very large difference.
+And **a core**. And putting an iron core through the coil concentrates
+the field enormously. And the iron's domains line up with the field, and
+it adds its own contribution. And that is the difference between a
+solenoid and an electromagnet.
 
 ## Your turn
 
