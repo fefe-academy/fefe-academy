@@ -14,8 +14,8 @@ And it moves a little. And if you could watch closely enough, you would
 see that the ball pulls the Earth towards it by exactly the same amount.
 
 And that sounds like a small detail. And it is not. And this is about
-gravity being a two-way interaction, and why that makes it a completely
-different kind of force from the contact forces.
+gravity being a two-way interaction, and why that makes it a different
+kind of force from the contact forces.
 
 ## The rule
 
@@ -26,7 +26,7 @@ $$
 
 
 And gravity is an attraction between any two masses. And every mass in
-the universe attracts every other mass in it.
+the universe attracts every other one.
 
 And the "two-way" part is not optional. And **the force that mass A
 exerts on mass B is exactly equal to the force that mass B exerts on

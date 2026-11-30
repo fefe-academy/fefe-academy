@@ -120,6 +120,11 @@ for (const file of files) {
       fail(`${file}: a question says "this lesson" instead of asking about the lesson`);
   }
 
+  // A lesson has to be a lesson. This is the house floor: under 5,500
+  // characters a lesson is too thin to teach from.
+  if (body.trim().length < 5500)
+    fail(`${file}: the lesson is too thin to teach from`);
+
   // The printable exercise sheet must actually exist, or the link on
   // the topic page is a dead end.
   if (fm.exerciseSheet) {

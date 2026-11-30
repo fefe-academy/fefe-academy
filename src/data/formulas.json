@@ -506,14 +506,6 @@
       "when": "for heating or cooling something without changing its state"
     },
     {
-      "topic": "physics-1-F-051-changes-of-state-and-the-energy-they-take",
-      "symbol": "Q = mL",
-      "latex": "Q = m L",
-      "meaning": "the energy needed to change the state of a mass m, at constant temperature",
-      "units": "J, kg, J/kg",
-      "when": "for melting, boiling, condensing and freezing"
-    },
-    {
       "topic": "physics-1-G-053-electric-charge-positive-and-negative",
       "symbol": "F = kq₁q₂/r²",
       "latex": "F = k\\frac{q_1 q_2}{r^2}",
@@ -608,14 +600,6 @@
       "meaning": "the force on a current-carrying conductor in a magnetic field",
       "units": "N, T, A, m",
       "when": "the motor effect — the force that turns an electric motor"
-    },
-    {
-      "topic": "physics-1-H-065-how-electricity-creates-magnetism",
-      "symbol": "F = BIL",
-      "latex": "F = B I L",
-      "meaning": "the force on a current-carrying conductor in a magnetic field",
-      "units": "N, T, A, m",
-      "when": "the motor effect, and for the force between two parallel wires"
     },
     {
       "topic": "physics-1-H-065-how-electricity-creates-magnetism",
@@ -6154,14 +6138,6 @@
       "when": "for finding the energy of something that is moving"
     },
     {
-      "topic": "physics-1-E-042-work-how-energy-gets-transferred",
-      "symbol": "W = Fs cos θ",
-      "latex": "W = F s\\cos\\theta",
-      "meaning": "the energy transferred by a force over a distance",
-      "units": "J",
-      "when": "for finding the work done by a push or a pull"
-    },
-    {
       "topic": "physics-1-F-046-heat-and-temperature-the-difference-that-confuses-everyone",
       "symbol": "Q = mcΔT",
       "latex": "Q = mc\\Delta T",
@@ -6200,14 +6176,6 @@
       "meaning": "the rule for the total resistance of resistors in parallel",
       "units": "Ω",
       "when": "for finding the resistance of a parallel circuit"
-    },
-    {
-      "topic": "physics-1-H-064-magnetic-fields-and-how-to-draw-them",
-      "symbol": "F = BIL",
-      "latex": "F = BIL",
-      "meaning": "the force on a current-carrying wire in a magnetic field",
-      "units": "N",
-      "when": "for finding the push on a wire that carries current across a field"
     },
     {
       "topic": "physics-2-C-001-radioactive-decay-when-a-nucleus-decides-to-change",
@@ -6320,6 +6288,30 @@
       "meaning": "the distance travelled while accelerating from a starting velocity",
       "units": "m",
       "when": "for finding how far something travels as it speeds up or slows down"
+    },
+    {
+      "topic": "physics-1-D-032-why-do-objects-fall",
+      "symbol": "g = 9.81 m/s²",
+      "latex": "g = 9.81\\ \\text{m/s}^2",
+      "meaning": "the acceleration due to gravity on the Earth's surface",
+      "units": "m/s²",
+      "when": "when you need the standard value of g for a fall calculation"
+    },
+    {
+      "topic": "physics-1-D-033-why-weight-depends-on-where-you-are",
+      "symbol": "W = mg",
+      "latex": "W = mg",
+      "meaning": "the weight of a mass in a field of strength g",
+      "units": "N",
+      "when": "for turning a mass in kilograms into a weight in newtons"
+    },
+    {
+      "topic": "physics-1-E-039-energy-transformations",
+      "symbol": "efficiency = useful output / energy input",
+      "latex": "\\text{efficiency} = \\frac{\\text{useful output}}{\\text{energy input}} \\times 100\\%",
+      "meaning": "the share of the energy put in that comes out in the form you wanted",
+      "units": "percent",
+      "when": "for comparing how well two machines turn their input energy into what you want"
     }
   ]
 }
