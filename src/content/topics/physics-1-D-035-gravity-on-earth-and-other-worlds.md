@@ -11,19 +11,19 @@ cover: "What decides how much you weigh on a planet, and why the biggest ones ar
 ---
 Ask someone which planet you would weigh most on, and they will usually
 say Jupiter, because Jupiter is the biggest. Then they might say Saturn,
-because Saturn is even bigger.
+because Saturn is nearly as big.
 
-They are both wrong, and the reason why is the most interesting thing
-about this lesson.
+And the second answer is wrong, and the reason why is the most interesting
+thing about this lesson.
 
 ## What decides your weight on a planet
 
 Two things, and they pull in opposite directions.
 
 
-$
+$$
 g = \frac{GM}{r^2}
-$
+$$
 
 
 **The mass $M$** makes the pull stronger. More mass, more gravity.
@@ -40,9 +40,9 @@ And here is the neat part. Rewrite the equation with the planet's density
 $\rho$ instead of its mass, using $M = \frac{4}{3}\pi r^3 \rho$:
 
 
-$
+$$
 g = \frac{GM}{r^2} = \frac{4}{3}\pi G \rho r
-$
+$$
 
 
 Now look at what that says. **For planets made of similar material,
@@ -51,25 +51,26 @@ $r^3$ and the distance as $r^2$, and the extra power of $r$ wins.
 
 But — and this is the catch — **only for planets of similar density.**
 
-## So why is Jupiter not the heaviest?
+## Why Saturn is not the heaviest
 
 Jupiter is enormous. Its radius is eleven times the Earth's, and its mass
 is about three hundred times. So:
 
-$g = 4.19 \times 10^{-11} \times 6.0 \times 10^{24} / (6.4 \times 10^6)^2$
+$g = 6.67 \times 10^{-11} \times 6.0 \times 10^{24} / (6.4 \times 10^6)^2$
 $= 9.8$ m/s² on Earth.
 
 For Jupiter, $M$ is about 318 times Earth's and $r$ is about 11 times.
 So $g$ is 318 divided by 121 — about 2.6 times the Earth's. **Jupiter's
 surface gravity is about 2.5 times ours.**
 
-Saturn is even bigger — 12 times the radius — but it is made of gas, and
-it is very light for its size. Its mass is about 95 times Earth's, so its
-gravity is 95 divided by 142, which is **less than the Earth's.**
+Saturn is nearly as big — about nine and a half times the radius — but it
+is made of gas, and it is very light for its size. Its mass is about 95
+times Earth's, so its gravity is 95 divided by 90.25, which is **barely
+more than the Earth's.**
 
-That is the answer to the puzzle. **Saturn is bigger than Jupiter and you
-weigh less on it.** Because Saturn's density is far lower, and the
-density is what matters.
+That is the answer to the puzzle. **Saturn is nearly as big as Jupiter and
+you weigh barely more on it than you do here.** Because Saturn's density
+is far lower, and the density is what matters.
 
 ## The table
 
@@ -79,14 +80,14 @@ density is what matters.
 | Venus | 0.95 | 0.815 | 0.90 |
 | Earth | 1 | 1 | 1 |
 | Mars | 0.53 | 0.107 | 0.38 |
-| Jupiter | 11.2 | 318 | 2.53 |
-| Saturn | 9.5 | 95 | 1.07 |
-| Neptune | 4.0 | 17 | 1.19 |
+| Jupiter | 11.2 | 318 | 2.54 |
+| Saturn | 9.5 | 95 | 1.05 |
+| Neptune | 3.9 | 17 | 1.12 |
 | The Moon | 0.27 | 0.012 | 0.16 |
 
 Two things to notice. **Mercury and Mars both come out at about 0.38** —
 they are small and dense, so their gravity is weak. And **Saturn comes
-out at about 1.07**, barely more than the Earth, despite being nearly ten
+out at about 1.05**, barely more than the Earth, despite being nearly ten
 times bigger.
 
 ## The Moon and the Earth
@@ -126,13 +127,58 @@ If it were made of hydrogen, like Saturn, it would have almost none.
 
 **Density and radius together decide. Size alone decides nothing.**
 
+## The ratio that does the work
+
+And the ratio of the two gravities follows from the ratio of the masses
+and the ratio of the radii.
+
+$$
+g_p = g_E \frac{M_p/M_E}{(r_p/r_E)^2}
+$$
+
+And $g_p$ is the field strength on the planet, and $g_E$ is the field
+strength on the Earth. And the masses and the radii are both written as
+multiples of the Earth's, so the constant $G$ drops out of the calculation
+entirely, which is why the table can be done in your head.
+
+### Worked calculation
+
+And a 65 kg astronaut stands on the surface of Mars.
+
+*Step one, find the question:* the astronaut's weight on Mars, in newtons.
+
+*Step two, the givens:* the mass is 65 kg, Mars has 0.107 of the Earth's
+mass and 0.53 of the Earth's radius, and the Earth's field strength is
+9.81 m/s².
+
+*Step three, the equation:* the ratio above gives the field strength on
+Mars, and then $W = mg$.
+
+*Step four, the arithmetic:* $0.107/0.53^2 = 0.107/0.2809 = 0.381$, so
+$g = 0.381 \times 9.81 = 3.74$ m/s², and $W = 65 \times 3.74 = 243$ N.
+
+*Step five, the check:* on Earth the same astronaut weighs 638 N, and 243
+divided by 638 is 0.38, which is the figure in the table. And the mass is
+the same in both places, so the weights have to stand in the same ratio as
+the two gravities, and they do.
+
+## The mistake people make with the radius
+
+And $r$ is measured from the center of the planet, and the diameter is
+twice the radius, so a calculation that puts the diameter into the
+equation comes out four times too small, because the radius is squared.
+And Jupiter is 142,984 km across, so its radius is 71,492 km, and the
+equation takes the radius. And with the radius in, $g$ on Jupiter is
+24.8 m/s², and with the diameter in it is 6.2 m/s², which is four times
+smaller.
+
 ## Your turn
 
 **A: what two things decide your weight on a planet?** The mass of the planet, which pulls harder the more mass there is, and your distance from its center, which weakens the pull the further out you are. And a big distant planet can easily beat a small nearby one.
 
 **A: what does the density decide?** How strong the surface gravity is. And a dense planet packs a great deal of mass into a small radius, so its surface gravity is stronger than its size alone would suggest.
 
-**A: why is Jupiter not the heaviest place to stand?** Because it is enormous, and enormous means the surface is very far from the mass inside. And its surface gravity is high but not as high as its mass would predict if it were denser.
+**A: why is Jupiter's gravity so much lower than its mass would suggest?** Because it is enormous, and enormous means the surface is very far from the mass inside. And its surface gravity is high but not as high as its mass would predict if it were denser.
 
 **A: what two other things does gravity depend on?** The rotation of the planet, which throws you outward a little, and your altitude above the surface. And both of them are small effects compared with the mass and the radius.
 

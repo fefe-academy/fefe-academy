@@ -152,6 +152,40 @@ effect of using a rotating coordinate system. And this is why
 Coriolis force deflects the wind in a rotating storm, and why it
 deflects a falling object to the right in the northern hemisphere.
 
+## The relative velocity, written down
+
+And the sentence about frames becomes an equation when you write the two velocities side by side:
+
+$$
+\vec{v}_{A/B} = \vec{v}_A - \vec{v}_B
+$$
+
+And the accelerations subtract the same way, and the second observer's velocity is constant, so its derivative is zero:
+
+$$
+\vec{a}_{A/B} = \vec{a}_A - \vec{a}_B
+$$
+
+### Worked example
+
+And a van pulls out beside a train.
+
+*Step one, find the question:* And the question is the velocity of the van as the train's driver sees it, and the acceleration the driver measures.
+
+*Step two, the givens:* And the train runs at a constant 20 m/s, and the van starts from rest and accelerates at 1.5 m/s², and ten seconds go by.
+
+*Step three, the equation:* And $\vec{v}_{A/B} = \vec{v}_A - \vec{v}_B$, with the van as $A$ and the train as $B$.
+
+*Step four, the arithmetic:* And the van reaches $1.5 \times 10 = 15$ m/s, so the relative velocity is $15 - 20 = -5$ m/s. And the relative acceleration is $1.5 - 0 = 1.5$ m/s².
+
+*Step five, the check:* And the van started 20 m/s behind and gained 15 m/s, so 5 m/s behind is right, and the minus sign says that. And the driver measures the same 1.5 m/s² as the van's driver.
+
+## What the split cannot tell you
+
+And the tangential and normal pieces describe the path, and say nothing about what is pushing. And a car round a bend at a steady speed has a normal acceleration of $v^2/r$ whatever the engine does, because the road's geometry fixes it.
+
+And the formula cannot tell you what a passenger feels, because a passenger feels the force.
+
 ## Your turn
 
 **A: a speedometer reads a constant 60 km/h on a straight road. Is the

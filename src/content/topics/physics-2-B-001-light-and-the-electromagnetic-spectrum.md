@@ -30,9 +30,7 @@ X-rays, and gamma rays.**
 characteristics, such as how they are produced, how they interact with
 matter, and their practical applications.**
 
-## The bands, from the bottom
-
-And it is worth going through them, because the order carries the physics.
+And it is worth going through the bands, because the order carries the physics.
 
 **Radio waves, at the low-frequency end of the spectrum, have the lowest
 photon energy and the longest wavelengths — thousands of kilometers, or
@@ -73,7 +71,7 @@ light is not.** A visible photon cannot damage a cell's chemistry
 directly. An X-ray photon can, and a gamma ray can ionize atoms
 through several centimeters of tissue.
 
-## The history
+## The history, and the science it made
 
 And the story of how we found this out is one of the better pieces of
 scientific history.
@@ -90,8 +88,6 @@ of light.**
 **And that is the connection worth making.** Newton's prism showed that
 white light is a mixture. Young's interference showed that light behaves
 as a wave. **Both are true, and the second did not undo the first.**
-
-## Spectroscopy
 
 And there is a whole science built on this.
 
@@ -138,6 +134,34 @@ passes through a wall. A visible photon is absorbed by a pigment and
 reflected. An X-ray passes through flesh and is stopped by bone.
 
 **Same wave. Same physics. Different frequency, different consequences.**
+
+## Putting a number on a radio wave
+
+And frequency and wavelength are tied together by the speed of light:
+
+$$
+\lambda = \frac{c}{f}
+$$
+
+And a high frequency means a short wavelength, which orders the bands.
+
+### Worked example
+
+And the station from the opening, at 88 MHz.
+
+*Step one, find the question:* And the question is its wavelength, and the energy of one photon.
+
+*Step two, the givens:* And $f$ is 88 MHz, $c$ is $3.0 \times 10^8$ m/s, and $h$ is $6.626 \times 10^{-34}$ J·s.
+
+*Step three, the equation:* And $\lambda = c/f$, and $E = hf$.
+
+*Step four, the arithmetic:* And $\lambda = 3.0 \times 10^8 / 88 \times 10^6 = 3.41$ m, and $E = 5.83 \times 10^{-26}$ J.
+
+*Step five, the check:* And a quarter of 3.41 m is 0.85 m, the length of a car aerial. And that energy is 37 million times smaller than the 13.6 eV that strips an electron off hydrogen.
+
+## What the photon energy cannot tell you
+
+And $E = hf$ tells you what one photon can do, and nothing about how many there are, which is why a dim X-ray source is dangerous and a bright radio transmitter is not.
 
 ## Your turn
 

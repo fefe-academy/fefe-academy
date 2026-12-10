@@ -107,7 +107,7 @@ dangerous. It is the speed.
 
 
 $$
-F = m a_c = 1200 \text{ kg} \times 5.6 \text{ m/s}^2 = 6750 \text{ N}
+F = m a_c = 1200 \text{ kg} \times 5.625 \text{ m/s}^2 = 6750 \text{ N}
 $$
 
 
@@ -122,7 +122,7 @@ it goes round once every 92.5 minutes, which is 5550 s.
 
 
 $$
-v = \frac{2\pi r}{T} = \frac{2\pi \times 6.771 \times 10^6 \text{ m}}{5550 \text{ s}} = 7666 \text{ m/s}
+v = \frac{2\pi r}{T} = \frac{2\pi \times 6.771 \times 10^6 \text{ m}}{5550 \text{ s}} = 7665 \text{ m/s}
 $$
 
 
@@ -130,7 +130,7 @@ $$
 
 
 $$
-a_c = \frac{v^2}{r} = \frac{(7666 \text{ m/s})^2}{6.771 \times 10^6 \text{ m}} = 8.68 \text{ m/s}^2
+a_c = \frac{v^2}{r} = \frac{(7665 \text{ m/s})^2}{6.771 \times 10^6 \text{ m}} = 8.68 \text{ m/s}^2
 $$
 
 
@@ -180,6 +180,40 @@ $$
 And 22.9 m/s is 82.5 km/h, which is a sensible design speed for a
 curve like that. Drive it faster than that and the tyres have to make
 up the difference.
+
+## The fastest speed a flat bend allows
+
+And the friction limit turns the same equation into a speed limit:
+
+$$
+v_{\max} = \sqrt{\mu g r}
+$$
+
+### Worked calculation
+
+And a car park bend has a radius of 30 m, and wet tarmac gives
+$\mu = 0.70$.
+
+*Step one, find the question:* the fastest speed that holds the line, in
+meters per second.
+
+*Step two, the givens:* $\mu = 0.70$, $g = 9.81$ m/s², and $r = 30$ m.
+
+*Step three, the equation:* $v_{\max} = \sqrt{\mu g r}$.
+
+*Step four, the arithmetic:* $v_{\max} = \sqrt{0.70 \times 9.81 \times 30} = \sqrt{206.0} = 14.4$ m/s,
+which is 51.7 km/h.
+
+*Step five, the check:* at 10 m/s the inward acceleration is 3.3 m/s²,
+inside the 6.9 m/s² the tyres can supply, and at 15 m/s it is 7.5 m/s²,
+outside it.
+
+## What the equation cannot tell you
+
+And the acceleration $v^2/r$ has no mass in it, so a loaded truck and a
+small car need the same grip at the same speed. And it does not promise
+the tyres can supply the force, and that is the whole reason a bend has a
+speed limit.
 
 ## Your turn
 

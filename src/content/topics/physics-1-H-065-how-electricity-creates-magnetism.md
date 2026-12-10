@@ -121,6 +121,58 @@ turning force produces current.
 And that is the second great symmetry in electricity: **every motor has a
 generator inside it, and every generator has a motor inside it.**
 
+## The law behind the generator
+
+And Faraday's discovery has an equation:
+
+$$
+\mathcal{E} = -N\frac{\Delta\Phi}{\Delta t}
+$$
+
+And the flux through one turn is the field times the area it encloses,
+$\Phi = BA$, when the field is square-on to the coil. And the minus sign
+is Lenz's law.
+
+And a coil of 200 turns, each of area 0.0100 m², sits in a field of
+0.500 T.
+
+*Step one, find the question:* the voltage induced in the coil, in volts.
+
+*Step two, the givens:* 200 turns, 0.500 T, 0.0100 m², and the field is
+switched off in 0.050 s.
+
+*Step three, the equation:* $\mathcal{E} = -N\Delta\Phi/\Delta t$, with
+$\Delta\Phi = BA$.
+
+*Step four, the arithmetic:* the flux per turn is
+$0.500 \times 0.0100 = 5.00 \times 10^{-3}$ Wb, so
+$\mathcal{E} = 200 \times 5.00 \times 10^{-3} / 0.050 = 20$ V.
+
+*Step five, the check:* the same coil with the field switched off in
+0.025 s gives 40 V, so the answer doubles when the time halves.
+
+## What the minus sign is doing
+
+And that minus sign is the part people skip, and it is the whole of
+Lenz's law. And the induced current flows in whichever direction opposes
+the change in flux that produced it, so pushing a magnet into a coil
+makes the coil push back.
+
+And that is why a generator resists the hand that turns it. And the
+mechanical work you put in at the crank is what the electrical energy
+comes out as.
+
+## What the equation cannot tell you
+
+And the equation gives a voltage and nothing else. And the current
+depends on the resistance of the circuit, so the same 20 V drives a
+large current through a thick wire and a small one through a thin one.
+
+And it says nothing about which way the current points in a drawing,
+because that needs the right-hand rule. And a coil turned in a field
+gives an alternating voltage, and the equation gives its size while the
+rule gives its direction.
+
 ## Your turn
 
 **A: what did Ørsted discover in 1819?** That a current flowing in a wire deflects a compass needle. And the discovery was an accident, and it opened the whole subject of electromagnetism.

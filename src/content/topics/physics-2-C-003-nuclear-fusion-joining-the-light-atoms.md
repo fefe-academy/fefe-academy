@@ -29,9 +29,9 @@ fusion reaction.**
 
 **And notice the word "difference in mass".** Fusion converts a little
 mass into energy, using $E = mc^2$. **A kilogram of hydrogen fused into
-helium releases about 80 billion joules — a number that sounds wrong
+helium releases about 640 trillion joules — a number that sounds wrong
 until you remember how much energy a kilogram of coal gives, which is
-about 30 million joules.** Two and a half million times less.
+about 30 million joules.** About 21 million times less.
 
 **And it is not a chemical reaction, so the products are different
 elements.** Hydrogen becomes helium. The chemistry stops and the nuclear
@@ -122,11 +122,47 @@ first wall of a reactor takes a colossal radiation dose, and no current
 material survives that. **That is a materials problem as much as a
 plasma physics problem.**
 
+## One reaction, measured
+
+And the energy of a single reaction follows from the mass that goes
+missing:
+
+$$
+E = \Delta m c^2
+$$
+
+### Worked calculation
+
+And one deuterium nucleus meets one tritium nucleus.
+
+*Step one, find the question:* the energy released, in megaelectronvolts.
+
+*Step two, the givens:* deuterium is 2.014102 u, tritium is 3.016049 u,
+helium-4 is 4.002603 u, the neutron is 1.008665 u, and one atomic mass
+unit is worth 931.5 MeV.
+
+*Step three, the equation:* $\Delta m = (m_D + m_T) - (m_{He} + m_n)$, and
+then $E = \Delta m \times 931.5$.
+
+*Step four, the arithmetic:* $\Delta m = 5.030151 - 5.011268 = 0.018883$
+u, and $E = 17.6$ MeV.
+
+*Step five, the check:* the alpha particle takes 3.5 MeV and the neutron
+takes 14.1 MeV, and 3.5 + 14.1 = 17.6 MeV.
+
+## Why the neutron is the problem
+
+And 14.1 MeV out of 17.6 MeV is 80% of the energy, and it goes into the
+neutron. And a neutron carries no charge, so the field that holds the
+plasma cannot hold it, and it leaves and hits the first wall. And that is
+where the energy has to be collected, which is why the wall is the hard
+part.
+
 ## Your turn
 
 **A: why does fusion release more energy per kilogram than burning
 coal?** Because it is a nuclear process governed by $E = mc^2$, not a
-chemical one. About 2.5 million times more.
+chemical one. About 21 million times more.
 
 **A: why can fusion only make elements up to iron?** Because the binding
 energy per nucleon peaks near iron-62. Beyond that, fusing costs energy

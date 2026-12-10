@@ -34,24 +34,27 @@ speed changes or the direction changes, it is not uniform motion any more.
 And the physics is nicely simple. In uniform motion, distance equals speed
 multiplied by time. No tricks, no squares, no minus signs.
 
+$$
+s = vt
+$$
+
 ## A worked example
 
 A train runs at a steady 80 kilometers per hour for two and a half hours.
 How far does it go?
 
-*Step one, find the question:* the distance travelled.
+*Step one, find the question:* the distance travelled, in kilometers.
 
-*Step two, the givens:* speed, 80 kilometers per hour; time, two and a
-half hours.
+*Step two, the givens:* the speed is 80 kilometers per hour, and the
+time is two and a half hours.
 
-*Step three, the formula:* in uniform motion, distance equals speed
-multiplied by time.
+*Step three, the equation:* $s = vt$.
 
-*Step four, substitute:* $s = 80 \times 2.5 = 200$. So 200 kilometers.
+*Step four, the arithmetic:* $s = 80 \times 2.5 = 200$ kilometers.
 
-*Step five, the check:* at 80 kilometers per hour you would cover 40
-kilometers in half an hour, 80 in an hour, and 200 in two and a half. It
-fits.
+*Step five, the check:* 80 kilometers per hour is 22.2 meters per second,
+and two and a half hours is 9,000 seconds, so 22.2 times 9,000 is 199,800
+meters, which rounds to the same 200 kilometers.
 
 And you can turn it round as well. Distance divided by time gives you the
 speed, and time equals distance divided by speed. Three forms of the same
@@ -113,6 +116,31 @@ it is not uniform motion.
 
 Uniform motion needs both. Constant speed and a constant direction. A
 steady, straight line.
+
+## What the equation cannot tell you
+
+And the multiplication gives you a number and nothing else, because it
+has no direction in it and no shape. And it returns the same 200
+kilometers for a train that ran straight down the line and for one that
+went round a loop and came back. And an outward journey and the return
+trip have a distance of twice the track and a displacement of zero, and
+the equation cannot tell the two apart.
+
+## Where the units bite
+
+And the units are where this goes wrong in practice, because the equation
+will multiply anything by anything. And 80 kilometers per hour is 22.2
+meters per second, since 80,000 meters divided by 3,600 seconds is 22.2.
+And a car covering 100 kilometers per hour for 45 minutes goes 75
+kilometers, and that only works because 45 minutes is 0.75 of an hour.
+
+## The same equation on a beam of light
+
+And uniform motion reaches further than trains and cars. And the Sun is
+$1.496 \times 10^{11}$ meters away and light travels at
+$2.998 \times 10^8$ meters per second, so the sunlight reaching your face
+left the Sun 499 seconds ago, which is about 8.3 minutes. And the
+numbers are enormous, and the division is the same one the train used.
 
 ## Your turn
 

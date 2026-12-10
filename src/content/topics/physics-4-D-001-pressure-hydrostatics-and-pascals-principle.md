@@ -77,9 +77,9 @@ P = 101325 + 1025 \times 9.81 \times 10900 = 110 \text{ MPa}
 $$
 
 
-And that is about 1,090 atmospheres, or roughly the pressure of a
-diesel engine's cylinder at full load, and it explains why the
-submarine hulls that go there are designed as spheres, because a
+And that is about 1,083 atmospheres, or more than five times the peak
+pressure inside a diesel engine's cylinder at full load, and it explains
+why the submarine hulls that go there are designed as spheres, because a
 sphere has no corners to concentrate the stress.
 
 ## Pascal's principle
@@ -158,6 +158,36 @@ And the other thing that follows from the pressure rule is that a
 fluid cannot sustain a shear stress. **A fluid at rest cannot hold a
 shape.** And that single fact is the difference between a liquid and a
 solid, and it is why liquids flow and solids do not.
+
+## The trade the machine makes
+
+And the force is multiplied because the distance is divided:
+
+$$
+A_{small} d_{small} = A_{large} d_{large}
+$$
+
+And that is just the volume of oil staying the same, and it is why a lift gives nothing for free.
+
+### Worked example
+
+And the same lift, raising the car 0.30 m.
+
+*Step one, find the question:* And the question is how far you push the small piston to raise the car 0.30 m.
+
+*Step two, the givens:* And the small piston is 2.0 cm², the large one is 400 cm², the push is 300 N, and the car rises 0.30 m.
+
+*Step three, the equation:* And $d_{small} = (A_{large}/A_{small}) \times d_{large}$.
+
+*Step four, the arithmetic:* And the area ratio is $400 / 2.0 = 200$, so $d_{small} = 200 \times 0.30 = 60$ m.
+
+*Step five, the check:* And the work in is $300 \times 60 = 18,000$ J and the work out is $60,000 \times 0.30 = 18,000$ J, so the two agree.
+
+## What the pressure rule cannot tell you
+
+And $\rho g h$ gives the pressure at a depth and nothing about the container's shape, which is why an eardrum and a hull at the same depth feel the same pressure and very different forces.
+
+And the rule assumes the fluid is at rest, so moving water needs another argument.
 
 ## Your turn
 

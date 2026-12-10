@@ -9,9 +9,10 @@ video: null
 duration: null
 cover: "Electrical safety, and the responsible use of the power you have been given."
 ---
-Two hundred and thirty volts will not normally kill you. The same voltage
-from a laboratory supply might. The difference is not the voltage. It is
-the current, and where it goes.
+Two hundred and thirty volts from the mains is enough to kill you. The
+same voltage from a laboratory supply usually is not, because a bench
+supply limits the current it will give. And the voltage matters because
+it pushes the current, and the current does the damage.
 
 This lesson is about electrical safety, and about using electricity
 responsibly.
@@ -66,13 +67,10 @@ fatal if it passes through the heart.
 
 And here is the alarming part: **the current through the body depends on
 the resistance.** If your skin is wet, a 230-volt supply can push well
-over 50 milliamps through you. And a high-voltage transmission line
-cannot kill you at all — because its voltage is so high that the tiny
-current it can push through your body is below the dangerous threshold.
-**The high voltage does not make it more dangerous; it makes it safer.**
-
-That is not a contradiction once you see that it is the current that
-matters.
+over 50 milliamps through you. And a high-voltage transmission line is more
+dangerous than the mains, because the same wet skin lets a far higher
+voltage push a far larger current through you. **And the higher the voltage,
+the larger the current it can push.**
 
 ## The safety rules
 
@@ -128,6 +126,43 @@ it uses, and no more.
 **The efficiency ranking, for the same job:** a heat pump for heating
 water, then a gas boiler, then an electric resistive heater. Because the
 heat pump adds the heat it collects to the work it does.
+
+## The current through a body
+
+And the current through a body is set by the voltage and the resistance
+of the path:
+
+$$
+I = \frac{V}{R}
+$$
+
+And someone touches a 230 V live wire with a wet hand, and the resistance of
+the path through the body is 500 ohms.
+
+*Step one, find the question:* the current through the body, in milliamps.
+
+*Step two, the givens:* 230 V and 500 ohms.
+
+*Step three, the equation:* $I = V / R$.
+
+*Step four, the arithmetic:* $I = 230 / 500 = 0.46$ A, which is 460 mA.
+
+*Step five, the check:* the threshold of danger is about 50 mA, and 460 mA
+is about nine times that, while the same 230 V through 10,000 ohms of dry
+skin gives 23 mA, a twentieth of it.
+
+## What the number cannot tell you
+
+And the size of the current is only half the story, because the path matters
+as much as the size. And 460 mA across a fingertip is a burn, while the same
+current across the chest stops the heart, and the equation cannot see the
+difference.
+
+## The mistake people make with a fuse
+
+And a fuse is rated for the wiring, and it will not save you. And 0.46 A is
+far below the 13 A a household fuse carries, so the fuse stays cold while
+the current does its damage, and that is what an RCD is for.
 
 ## Your turn
 

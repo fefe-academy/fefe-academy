@@ -72,6 +72,28 @@ particles.** And kinetic energy is proportional to $T$ — to the absolute
 temperature. So the Kelvin scale is the one on which the energy is
 *directly* proportional to the number.
 
+And the proportionality is exact, and it has a formula:
+
+$$
+\bar{E}_k = \frac{3}{2}k_BT
+$$
+
+And $k_B$ is the Boltzmann constant, $1.381 \times 10^{-23}$ J/K.
+
+*Step one, find the question:* the average kinetic energy of one molecule
+at 25 °C, in joules.
+
+*Step two, the givens:* $T = 298.15$ K and $k_B = 1.381 \times 10^{-23}$ J/K.
+
+*Step three, the equation:* $\bar{E}_k = \tfrac{3}{2}k_BT$.
+
+*Step four, the arithmetic:*
+$1.5 \times 1.381 \times 10^{-23} \times 298.15 = 6.17 \times 10^{-21}$ J.
+
+*Step five, the check:* the same sum with 25 in place of 298.15 gives
+$5.18 \times 10^{-22}$ J, about twelve times too small, and that is the
+mistake the kelvin exists to prevent.
+
 On the Celsius scale, the relation is offset. Zero degrees Celsius is
 not the absence of particle motion — it is a specific temperature where
 the particles are still moving quite briskly. So the Celsius scale
@@ -122,6 +144,18 @@ The Celsius scale is defined against those two points. And the whole
 thing is checked afterwards against reference thermometers kept at
 national standards laboratories, because a thermometer that is a fraction
 of a degree out will drift.
+
+## What the average cannot tell you
+
+And that number is an average, and no single molecule has it. And some
+molecules move much faster than the average and some much slower, and
+every collision passes energy between them.
+
+## The mistake people make
+
+And it is putting a Celsius number into a formula that wants kelvin. And
+a gas law or an energy sum goes wrong the same way, and at room
+temperature the error is a factor of about twelve.
 
 ## Your turn
 

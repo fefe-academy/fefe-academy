@@ -16,7 +16,7 @@ and how it is put together.
 
 This lesson is about metallic bonding.
 
-## The picture
+## The picture, and why metals conduct
 
 **In a metal, the outer electrons are delocalized** — free to move
 throughout the material.
@@ -35,8 +35,6 @@ everywhere rather than in specific pairs.
 others, and the bonding is spread throughout the structure. That is what
 makes a metallic bond different in kind from an ionic or a covalent one.
 
-## Why metals conduct
-
 **The delocalized electrons are free to move**, so an applied electric
 field pushes them along, and that is a current.
 
@@ -46,7 +44,7 @@ which is why a metal spoon heats up and a wooden one does not.
 And this is also why a metal is a good conductor of heat even in the
 absence of electricity. It is the same electrons doing both jobs.
 
-## Why metals bend
+## Why metals bend, and why some are brittle
 
 **Metals are malleable**, because the layers of positive ions slide past
 each other when you hit them with a hammer.
@@ -61,6 +59,22 @@ shatters, which is why salt is brittle.
 
 **Metals are also ductile**, which is the same property in another
 direction: they can be drawn into a wire.
+
+And here is a case that shows the model has limits.
+
+**Some metals are brittle at room temperature**, and the reason is that
+their crystal structure allows a layer shift to bring like charges
+together.
+
+**Bismuth is the classic example.** It is a metal, it conducts, it
+shines — and it is brittle, because its crystal structure is such that
+sliding a layer brings similar charges into alignment.
+
+**And this is why alloys are made the way they are.** Adding atoms of a
+different size to a metal — carbon into iron to make steel, zinc into
+copper to make brass — **distorts the lattice so that layers cannot slide
+past each other easily.** The alloy is harder and stronger than the pure
+metal, because the layers can no longer move.
 
 ## Why metals are shiny
 
@@ -103,23 +117,45 @@ orbitals falls in the visible range.
 contribute to the bonding in more than one direction, which is what is
 called metallic bonding of higher order.
 
-## Why some metals are brittle
+## How many electrons are in the sea
 
-And here is a case that shows the model has limits.
+And every metal atom puts its outer electrons into the shared pool, and the
+size of that pool can be counted:
 
-**Some metals are brittle at room temperature**, and the reason is that
-their crystal structure allows a layer shift to bring like charges
-together.
+$$
+N = \frac{m}{M} N_A
+$$
 
-**Bismuth is the classic example.** It is a metal, it conducts, it
-shines — and it is brittle, because its crystal structure is such that
-sliding a layer brings similar charges into alignment.
+And $m$ is the mass of the sample, $M$ is its molar mass, and $N_A$ is the
+Avogadro constant, $6.022 \times 10^{23}$ per mole.
 
-**And this is why alloys are made the way they are.** Adding atoms of a
-different size to a metal — carbon into iron to make steel, zinc into
-copper to make brass — **distorts the lattice so that layers cannot slide
-past each other easily.** The alloy is harder and stronger than the pure
-metal, because the layers can no longer move.
+And a coil of copper wire has a mass of 5.00 g, and every copper atom puts
+one outer electron into the sea.
+
+*Step one, find the question:* how many delocalized electrons are in the
+coil.
+
+*Step two, the givens:* 5.00 g of copper, a molar mass of 63.55 g/mol, and
+one delocalized electron per atom.
+
+*Step three, the equation:* $N = \frac{m}{M} N_A$.
+
+*Step four, the arithmetic:* $\frac{5.00}{63.55} = 0.0787$ mol, and
+$0.0787 \times 6.022 \times 10^{23} = 4.74 \times 10^{22}$ electrons.
+
+*Step five, the check:* 5.00 g is about a thirteenth of a mole, so the
+answer has to land near a thirteenth of the Avogadro constant, and
+$4.74 \times 10^{22}$ does.
+
+## What the model cannot tell you
+
+And the count of electrons does not tell you how hard the metal is. And
+sodium puts one electron into the sea and can be cut with a knife, while
+magnesium puts two in and is far harder, so the charge on the ion and its
+size matter as much as the number of electrons.
+
+And the count says nothing about color either, because the color comes from
+which wavelengths those free electrons absorb and re-emit.
 
 ## Your turn
 

@@ -96,6 +96,61 @@ was a fluid and work was a force times a distance, and there was no
 reason to think they were the same thing. After it, they were two names
 for one quantity.
 
+## The mechanical equivalent of heat
+
+And Joule's result is an equation, and it is the moment two subjects
+became one. And the energy a falling weight starts with is its
+gravitational potential energy, $E_p = mgh$, and the heat a flask of
+water takes in is $mc\Delta T$. And Joule's claim is that those two
+numbers are the same:
+
+$$
+m_1 g h = m_2 c \Delta T
+$$
+
+### Worked calculation
+
+And a 5.0 kg weight falls 2.0 m, turning a paddle in 200 g of water.
+
+*Step one, find the question:* the temperature rise of the water, in
+degrees Celsius.
+
+*Step two, the givens:* the falling mass is 5.0 kg, the fall is 2.0 m,
+the field strength is 9.81 m/s², the water is 200 g, and water needs
+4.184 J to warm one gram by one degree Celsius.
+
+*Step three, the equation:* $m_1 g h = m_2 c \Delta T$, rearranged for
+the rise.
+
+*Step four, the arithmetic:* $5.0 \times 9.81 \times 2.0 = 98.1$ J, and
+$200 \times 4.184 = 836.8$ J for each degree, so
+$\Delta T = 98.1/836.8 = 0.117\ ^\circ\text{C}$.
+
+*Step five, the check:* 98 J over 200 g is under half a joule per gram,
+and a gram of water needs 4.184 J for a whole degree, so the rise has to
+land near a tenth of a degree. And it does, which is why Joule's weights
+had to fall again and again before a thermometer moved.
+
+## One unit for all of it
+
+And the forms can be traded because they are all counted in the same
+unit, the joule:
+
+$$
+1\ \text{J} = 1\ \text{N}\cdot\text{m} = 1\ \text{kg}\,\text{m}^2/\text{s}^2
+$$
+
+And a slice of bread at 80 Calories is about 335,000 J of chemical
+energy. And a kilowatt-hour on an electricity bill is 3.6 million J.
+And a phone battery at 2,000 mAh and 3.7 V holds 26,640 J.
+
+## Where the accounting seems to go wrong
+
+And a ball dropped on a hard floor bounces lower every time, and the
+tempting conclusion is that energy has been used up. And the books still
+balance, because each bounce turns a share of the kinetic energy into
+heat in the ball and the floor, and into sound in the air.
+
 ## The forms are really the same thing
 
 The reason this matters is that the conservation of energy only works if

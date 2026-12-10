@@ -38,7 +38,7 @@ sodium cation, and the slightly positive hydrogen end wraps around a
 chloride anion. **That is why salt dissolves in water and not in
 petrol**, which is non-polar and cannot do that job.
 
-## Sodium bicarbonate
+## Baking soda and vinegar
 
 **Baking soda.** NaHCO₃.
 
@@ -54,8 +54,6 @@ $$
 
 **The carbon dioxide is what makes a cake rise.** The gas gets trapped in
 the batter, and the batter sets around it.
-
-## Acetic acid
 
 **Vinegar.** A solution of ethanoic acid, CH₃COOH, in water.
 
@@ -74,7 +72,7 @@ $$
 demonstration of an acid reacting with a carbonate, and it is the reason
 the bicarbonate volcano works.
 
-## Soap
+## Soap and bleach
 
 **Soap is a molecule with two ends that do opposite things.**
 
@@ -93,8 +91,6 @@ contains dissolved calcium and magnesium ions. They react with the soap
 to form an insoluble scum instead of useful micelles — which is the
 scum ring in a kettle, and the reason people use washing soda or a
 biodegradable detergent.
-
-## Bleach
 
 **Sodium hypochlorite, NaOCl.** A solution of it is bleach.
 
@@ -124,6 +120,52 @@ give different sugars and different colors.
 **And neither is a chemical change in the sense of conservation of mass
 failing** — both are perfectly ordinary chemical reactions with atoms
 rearranged and nothing lost.
+
+## How much gas a spoonful makes
+
+And the reaction equations tell you what comes out, and the moles tell
+you how much. And a mole is a count, and for a solid the count is the
+mass divided by the molar mass:
+
+$$
+n = \frac{m}{M}
+$$
+
+And $n$ is the amount in moles, and $m$ is the mass in grams. And $M$ is
+the molar mass in grams per mole, which for sodium bicarbonate is 84.0.
+And one mole of any gas at room temperature fills about 24 liters.
+
+### Worked calculation
+
+And a cook tips 5.0 g of baking soda into a bowl and pours vinegar over
+it.
+
+*Step one, find the question:* the volume of carbon dioxide that comes
+off, in liters.
+
+*Step two, the givens:* the mass is 5.0 g, the molar mass of sodium
+bicarbonate is 84.0 g/mol, and one mole of gas fills 24 L.
+
+*Step three, the equation:* $n = m/M$, and then the volume is $n$
+multiplied by 24.
+
+*Step four, the arithmetic:* $n = 5.0/84.0 = 0.0595$ mol, and
+$0.0595 \times 24 = 1.43$ L.
+
+*Step five, the check:* the carbon dioxide that comes off weighs
+$0.0595 \times 44.0 = 2.62$ g, and 2.62 g is about half of the 5.0 g of
+powder, which is what the ratio of the two molar masses, 44.0 over 84.0,
+predicts.
+
+## Why the oven and the bowl do not match
+
+And the two equations in this lesson give different amounts of gas from
+the same spoonful, because the oven reaction makes one molecule of carbon
+dioxide for every two of bicarbonate, and the vinegar reaction makes one
+for every one. And so 5.0 g of baking soda in an oven gives
+$0.0595/2 = 0.0298$ mol of carbon dioxide, which is 0.71 L, while the same
+5.0 g in a bowl of vinegar gives 1.43 L. And the oven figure is exactly
+half, which is the ratio of the coefficients in the two equations.
 
 ## Your turn
 

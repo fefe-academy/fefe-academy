@@ -6312,6 +6312,542 @@
       "meaning": "the share of the energy put in that comes out in the form you wanted",
       "units": "percent",
       "when": "for comparing how well two machines turn their input energy into what you want"
+    },
+    {
+      "topic": "chemistry-1-C-002-ionic-bonding-and-the-structure-of-salts",
+      "symbol": "F = kq₁q₂/r²",
+      "latex": "F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r^2}",
+      "meaning": "the force between two charges",
+      "units": "N, C, m",
+      "when": "when you want to know how strongly two ions attract or repel"
+    },
+    {
+      "topic": "physics-1-H-065-how-electricity-creates-magnetism",
+      "symbol": "ε = −NΔΦ/Δt",
+      "latex": "\\mathcal{E} = -N\\frac{\\Delta\\Phi}{\\Delta t}",
+      "meaning": "the voltage induced in a coil of N turns by a changing magnetic flux",
+      "units": "V, Wb, s",
+      "when": "when a magnet moves in a coil, or a coil turns in a field"
+    },
+    {
+      "topic": "physics-1-B-011-uniform-motion-when-speed-stays-the-same",
+      "symbol": "s = vt",
+      "latex": "s = vt",
+      "meaning": "the distance travelled at a constant speed",
+      "units": "m, m/s, s",
+      "when": "when the speed never changes, so you can multiply it by the time"
+    },
+    {
+      "topic": "physics-1-F-049-how-heat-moves-conduction-convection-and-radiation",
+      "symbol": "Q/t = kAΔT/d",
+      "latex": "\\frac{Q}{t} = \\frac{kA\\,\\Delta T}{d}",
+      "meaning": "the rate of heat conduction through a slab",
+      "units": "W, W/(m·K), m², K, m",
+      "when": "when heat is crossing a wall, a pane or a rod"
+    },
+    {
+      "topic": "chemistry-5-B-002-gas-volumes-and-the-concentration-units",
+      "symbol": "Vₘ = M/ρ",
+      "latex": "V_m = \\frac{M}{\\rho}",
+      "meaning": "the volume one mole occupies, from its molar mass and its density",
+      "units": "cm³/mol, g/mol, g/cm³",
+      "when": "when the substance is a liquid or a solid and the molar volume of a gas does not apply"
+    },
+    {
+      "topic": "physics-4-A-001-motion-in-two-dimensions-and-projectile-motion",
+      "symbol": "v = √(vₓ² + vᵧ²)",
+      "latex": "v = \\sqrt{v_x^2 + v_y^2}",
+      "meaning": "the speed, from the horizontal and vertical components",
+      "units": "m/s",
+      "when": "when you have resolved a velocity into two parts and want the size of the whole"
+    },
+    {
+      "topic": "physics-1-F-047-how-we-measure-temperature",
+      "symbol": "Ēₖ = 3/2·k_B·T",
+      "latex": "\\bar{E}_k = \\frac{3}{2}k_BT",
+      "meaning": "the average kinetic energy of one molecule of an ideal gas",
+      "units": "J, J/K, K",
+      "when": "whenever energy and temperature meet, and the temperature must be in kelvin"
+    },
+    {
+      "topic": "chemistry-1-H-002-intermolecular-forces-and-the-states-of-matter",
+      "symbol": "Q = nΔH_vap",
+      "latex": "Q = n\\,\\Delta H_{\\text{vap}}",
+      "meaning": "the energy needed to turn a liquid into a gas",
+      "units": "kJ, mol, kJ/mol",
+      "when": "when you want to know what it costs to break the forces between the molecules"
+    },
+    {
+      "topic": "physics-1-E-040-the-conservation-of-energy",
+      "symbol": "mgh₁ = mgh₂ + E_lost",
+      "latex": "m g h_{\\text{before}} = m g h_{\\text{after}} + E_{\\text{lost}}",
+      "meaning": "the gravitational energy before a drop equals the energy after, plus what was lost to heat and sound",
+      "units": "kg, m, m/s², J",
+      "when": "when an object falls, bounces or swings and you want to know what the motion cost"
+    },
+    {
+      "topic": "physics-2-D-003-work-and-energy-the-two-ways-of-saying-the-same-thing",
+      "symbol": "W_net = ΔEₖ",
+      "latex": "W_{\\text{net}} = \\Delta E_k = \\frac{1}{2} m v^2 - \\frac{1}{2} m u^2",
+      "meaning": "the net work done on an object equals the change in its kinetic energy",
+      "units": "J, kg, m/s",
+      "when": "when you want the final speed from the forces and the distance, without using time"
+    },
+    {
+      "topic": "physics-1-G-054-electrification-and-static-electricity",
+      "symbol": "F = kq₁q₂/r²",
+      "latex": "F = k \\frac{|q_1 q_2|}{r^2}",
+      "meaning": "the electrostatic force between two point charges",
+      "units": "N, C, m",
+      "when": "when two charged objects are close enough for their charges to push or pull on each other"
+    },
+    {
+      "topic": "physics-2-A-003-loudness-decibels-and-hearing",
+      "symbol": "I = I₀ × 10^(β/10)",
+      "latex": "I = I_0 \\times 10^{\\beta / 10}",
+      "meaning": "the intensity of a sound, from its level in decibels",
+      "units": "W/m², dB",
+      "when": "when you have a decibel reading and need the watts per square meter behind it"
+    },
+    {
+      "topic": "physics-4-B-001-newtons-law-of-universal-gravitation",
+      "symbol": "F₂/F₁ = (r₁/r₂)²",
+      "latex": "\\frac{F_2}{F_1} = \\left(\\frac{r_1}{r_2}\\right)^2",
+      "meaning": "how the gravitational force changes when the distance changes",
+      "units": "none, m",
+      "when": "when you are comparing the pull at two different distances and do not need the constant"
+    },
+    {
+      "topic": "chemistry-1-B-001-the-periodic-table-reading-the-patterns",
+      "symbol": "Δχ = χ_A − χ_B",
+      "latex": "\\Delta\\chi = \\chi_A - \\chi_B",
+      "meaning": "the electronegativity difference across a bond, which decides how polar it is",
+      "units": "Pauling units",
+      "when": "when you want to know whether a bond is covalent, polar covalent or ionic"
+    },
+    {
+      "topic": "chemistry-1-G-002-bases-and-neutralisation",
+      "symbol": "c_aV_a = c_bV_b",
+      "latex": "c_a V_a = c_b V_b",
+      "meaning": "at the endpoint of a titration, the acid and the base have reacted in equal amounts",
+      "units": "mol/dm³, cm³",
+      "when": "when you have the endpoint volume and want the unknown concentration"
+    },
+    {
+      "topic": "physics-1-B-016-motion-in-real-life-cars-bikes-running-and-road-safety",
+      "symbol": "d = vt_r + v²/2a",
+      "latex": "d = v t_r + \\frac{v^2}{2a}",
+      "meaning": "the stopping distance is the thinking distance plus the braking distance",
+      "units": "m, m/s, s, m/s²",
+      "when": "when you want to know how much road a driver needs at a given speed"
+    },
+    {
+      "topic": "physics-1-E-038-the-forms-of-energy",
+      "symbol": "E_p = mgh",
+      "latex": "E_p = mgh",
+      "meaning": "the gravitational potential energy of a mass at a height above a chosen zero",
+      "units": "J, kg, m/s², m",
+      "when": "when something is lifted or falls and you want the energy stored by its height"
+    },
+    {
+      "topic": "physics-1-E-038-the-forms-of-energy",
+      "symbol": "mgh = mcΔT",
+      "latex": "m_1 g h = m_2 c \\Delta T",
+      "meaning": "the mechanical equivalent of heat: the work done by a falling weight equals the heat taken in by the water",
+      "units": "J, kg, m/s², m, J/(g·°C), °C",
+      "when": "when mechanical work is turned into heat and you want the temperature rise"
+    },
+    {
+      "topic": "physics-1-E-038-the-forms-of-energy",
+      "symbol": "1 J = 1 N·m",
+      "latex": "1\\ \\text{J} = 1\\ \\text{N}\\cdot\\text{m} = 1\\ \\text{kg}\\,\\text{m}^2/\\text{s}^2",
+      "meaning": "the joule, the unit every form of energy is counted in",
+      "units": "J, N·m, kg·m²/s²",
+      "when": "when you need to compare energies measured in different forms"
+    },
+    {
+      "topic": "physics-1-I-071-how-temperature-and-forces-change-materials",
+      "symbol": "ε = ΔL/L",
+      "latex": "\\varepsilon = \\frac{\\Delta L}{L}",
+      "meaning": "strain: the extension of a material divided by its original length",
+      "units": "m, m",
+      "when": "when you want to know how far a material has deformed, whatever the size of the sample"
+    },
+    {
+      "topic": "physics-1-I-071-how-temperature-and-forces-change-materials",
+      "symbol": "E = σ/ε",
+      "latex": "E = \\frac{\\sigma}{\\varepsilon}",
+      "meaning": "Young's modulus: the stiffness of a material, the ratio of stress to strain",
+      "units": "Pa",
+      "when": "when you want to compare how stiff two materials are, below the elastic limit"
+    },
+    {
+      "topic": "physics-1-I-071-how-temperature-and-forces-change-materials",
+      "symbol": "p = F/A",
+      "latex": "p = \\frac{F}{A}",
+      "meaning": "pressure: the force on a surface divided by the area it acts on",
+      "units": "Pa, N, m²",
+      "when": "when a press or a fluid pushes on a surface"
+    },
+    {
+      "topic": "physics-1-F-050-expansion-and-contraction",
+      "symbol": "ΔA = βAΔT",
+      "latex": "\\Delta A = \\beta A \\Delta T",
+      "meaning": "the change in area of a solid when its temperature changes",
+      "units": "m², K⁻¹, K",
+      "when": "when a plate or a sheet is heated and you want how much its surface grows"
+    },
+    {
+      "topic": "physics-1-F-050-expansion-and-contraction",
+      "symbol": "ΔV = γVΔT",
+      "latex": "\\Delta V = \\gamma V \\Delta T",
+      "meaning": "the change in volume of a substance when its temperature changes",
+      "units": "m³, K⁻¹, K",
+      "when": "when a liquid in a tank or a gas in a cylinder is heated"
+    },
+    {
+      "topic": "physics-2-A-002-frequency-wavelength-and-speed-the-numbers-behind-a-sound",
+      "symbol": "f = v/2L",
+      "latex": "f = \\frac{v}{2L}",
+      "meaning": "the fundamental frequency of a pipe open at both ends",
+      "units": "Hz, m/s, m",
+      "when": "when you want the note an open pipe of a known length plays"
+    },
+    {
+      "topic": "physics-2-A-002-frequency-wavelength-and-speed-the-numbers-behind-a-sound",
+      "symbol": "f = v/4L",
+      "latex": "f = \\frac{v}{4L}",
+      "meaning": "the fundamental frequency of a pipe closed at one end",
+      "units": "Hz, m/s, m",
+      "when": "when you want the note a stopped pipe of a known length plays"
+    },
+    {
+      "topic": "physics-1-B-010-speed-and-average-speed",
+      "symbol": "v_avg = d_total/t_total",
+      "latex": "v_{\\text{avg}} = \\frac{d_{\\text{total}}}{t_{\\text{total}}}",
+      "meaning": "average speed: the total distance divided by the total time",
+      "units": "m, s or km, h",
+      "when": "when a journey has several parts at different speeds, or includes a stop"
+    },
+    {
+      "topic": "chemistry-1-D-002-writing-and-reading-chemical-equations",
+      "symbol": "n = m/M",
+      "latex": "n = \\frac{m}{M}",
+      "meaning": "the amount of substance from its mass and its molar mass",
+      "units": "mol, g, g/mol",
+      "when": "when a balanced equation has to be read in grams"
+    },
+    {
+      "topic": "physics-5-H-001-the-scale-of-the-cosmos",
+      "symbol": "E = mc²",
+      "latex": "E = mc^2",
+      "meaning": "the energy equivalent of a mass",
+      "units": "J, kg, m/s",
+      "when": "when a mass is converted into energy, as in the core of a star"
+    },
+    {
+      "topic": "physics-5-H-001-the-scale-of-the-cosmos",
+      "symbol": "v = H₀d",
+      "latex": "v = H_0 d",
+      "meaning": "Hubble's law: the recession speed of a galaxy is proportional to its distance",
+      "units": "km/s, km/s/Mpc, Mpc",
+      "when": "when you want the speed of a distant galaxy from its distance"
+    },
+    {
+      "topic": "physics-4-A-002-circular-motion-and-centripetal-acceleration",
+      "symbol": "v_max = √(μgr)",
+      "latex": "v_{\\max} = \\sqrt{\\mu g r}",
+      "meaning": "the fastest speed a car can take a flat bend of a given radius, limited by friction",
+      "units": "m/s, m/s², m",
+      "when": "when you want the speed limit set by the grip of the tyres on a flat road"
+    },
+    {
+      "topic": "physics-1-B-009-position-distance-and-displacement",
+      "symbol": "s = √(Δx² + Δy²)",
+      "latex": "s = \\sqrt{(\\Delta x)^2 + (\\Delta y)^2}",
+      "meaning": "the size of a displacement, from its components along each axis",
+      "units": "m",
+      "when": "when a journey turns a corner and you want the straight line from start to finish"
+    },
+    {
+      "topic": "chemistry-1-C-004-metallic-bonding-and-the-properties-of-metals",
+      "symbol": "N = (m/M)N_A",
+      "latex": "N = \\frac{m}{M} N_A",
+      "meaning": "the number of particles in a sample of known mass, and so the size of the delocalized electron pool",
+      "units": "g, g/mol, mol⁻¹",
+      "when": "when you want to count the free electrons in a piece of metal"
+    },
+    {
+      "topic": "chemistry-2-G-003-functional-groups-and-giant-molecules",
+      "symbol": "M(repeat) = M(acid) + M(diol) − 2M(water)",
+      "latex": "M_{\\text{repeat}} = M_{\\text{acid}} + M_{\\text{diol}} - 2 M_{\\text{water}}",
+      "meaning": "the molar mass of a condensation polymer's repeat unit, after the water that leaves at each link",
+      "units": "g/mol",
+      "when": "for a polyester or a polyamide, where mass is lost at every step"
+    },
+    {
+      "topic": "physics-1-G-058-circuit-components-and-their-symbols",
+      "symbol": "R = ρL/A",
+      "latex": "R = \\rho\\frac{L}{A}",
+      "meaning": "the resistance of a wire, from its resistivity, its length and its cross-section",
+      "units": "Ω, Ω·m, m, m²",
+      "when": "when you are choosing wire for a flex, a fuse or a heating element"
+    },
+    {
+      "topic": "physics-1-G-056-electric-current-voltage-and-resistance",
+      "symbol": "E = QV",
+      "latex": "E = QV",
+      "meaning": "the energy a supply gives to a charge, from the voltage and the charge moved",
+      "units": "J, C, V",
+      "when": "when you want the energy a battery delivers rather than the current it drives"
+    },
+    {
+      "topic": "physics-1-G-061-electrical-safety-and-responsible-energy-use",
+      "symbol": "I = V/R",
+      "latex": "I = \\frac{V}{R}",
+      "meaning": "the current a voltage pushes through a resistance, including the resistance of a body",
+      "units": "A, V, Ω",
+      "when": "when you want to know whether a contact is dangerous rather than just uncomfortable"
+    },
+    {
+      "topic": "physics-1-D-035-gravity-on-earth-and-other-worlds",
+      "symbol": "g_p = g_E (M_p/M_E)/(r_p/r_E)²",
+      "latex": "g_p = g_E \\frac{M_p/M_E}{(r_p/r_E)^2}",
+      "meaning": "the field strength on a planet written as a ratio to Earth's, so the constant G cancels",
+      "units": "m/s², dimensionless",
+      "when": "when you compare surface gravity between worlds using Earth-relative masses and radii"
+    },
+    {
+      "topic": "chemistry-1-H-003-the-chemistry-of-daily-life",
+      "symbol": "n = m/M",
+      "latex": "n = \\frac{m}{M}",
+      "meaning": "the amount of a substance in moles is its mass divided by its molar mass",
+      "units": "mol, g, g/mol",
+      "when": "when a reaction equation tells you what comes out and you need to know how much"
+    },
+    {
+      "topic": "physics-1-I-069-recognising-physical-changes",
+      "symbol": "ρ = m/V",
+      "latex": "\\rho = \\frac{m}{V}",
+      "meaning": "density: the mass packed into each cubic meter, and the property that moves when a physical change moves the volume",
+      "units": "kg/m³, kg, m³",
+      "when": "when you want a number for how much a change of state altered a substance"
+    },
+    {
+      "topic": "physics-5-A-001-the-spring-mass-oscillator",
+      "symbol": "x₀ = mg/k",
+      "latex": "x_0 = \\frac{mg}{k}",
+      "meaning": "the static stretch of a vertical spring: the weight divided by the spring constant",
+      "units": "m, kg, N/m",
+      "when": "when a spring hangs vertically and you need the rest position the oscillation happens around"
+    },
+    {
+      "topic": "physics-5-A-001-the-spring-mass-oscillator",
+      "symbol": "v = ω√(A² − x²)",
+      "latex": "v = \\omega\\sqrt{A^2 - x^2}",
+      "meaning": "the speed of an oscillator at any displacement from equilibrium",
+      "units": "m/s, rad/s, m",
+      "when": "when you want the kinetic energy at a point in the swing rather than at the extremes"
+    },
+    {
+      "topic": "physics-2-C-003-nuclear-fusion-joining-the-light-atoms",
+      "symbol": "E = Δmc²",
+      "latex": "E = \\Delta m c^2",
+      "meaning": "the energy released by a fusion reaction, from the mass that goes missing between reactants and products",
+      "units": "J, kg",
+      "when": "when you have the masses of the nuclei before and after and want the energy per reaction"
+    },
+    {
+      "topic": "physics-1-G-057-conductors-and-insulators",
+      "symbol": "R = ρL/A",
+      "latex": "R = \\frac{\\rho L}{A}",
+      "meaning": "the resistance of a length of material is its resistivity times its length over its cross-section",
+      "units": "Ω, Ω·m, m, m²",
+      "when": "when you want a number for how well a material conducts"
+    },
+    {
+      "topic": "physics-1-G-057-conductors-and-insulators",
+      "symbol": "v = I/(nAq)",
+      "latex": "v = \\frac{I}{nAq}",
+      "meaning": "the drift speed of the free electrons carrying a current",
+      "units": "m/s, A, m⁻³, m², C",
+      "when": "when you want to know how fast the charge carriers actually move"
+    },
+    {
+      "topic": "physics-1-A-008-how-to-solve-a-physics-problem-a-system-you-can-repeat",
+      "symbol": "a = (v − u)/t",
+      "latex": "a = \\frac{v - u}{t}",
+      "meaning": "the acceleration is the change in speed divided by the time it took",
+      "units": "m/s², m/s, s",
+      "when": "when the speed itself is changing"
+    },
+    {
+      "topic": "chemistry-1-E-003-exothermic-and-endothermic-reactions-in-detail",
+      "symbol": "ΔH = −q/n",
+      "latex": "\\Delta H = -\\frac{q}{n}",
+      "meaning": "the molar enthalpy change is the heat the solution gained divided by the amount of reactant",
+      "units": "J/mol, J, mol",
+      "when": "when a calorimeter has given you the heat and you need the figure per mole"
+    },
+    {
+      "topic": "physics-1-H-067-motors-and-generators-the-same-idea-run-backwards",
+      "symbol": "F = BIL",
+      "latex": "F = BIL",
+      "meaning": "the force on a current-carrying wire in a magnetic field",
+      "units": "N, T, A, m",
+      "when": "when a wire carrying a current sits at right angles to a magnetic field"
+    },
+    {
+      "topic": "physics-5-A-003-the-moment-of-inertia-and-precession",
+      "symbol": "I₁ω₁ = I₂ω₂",
+      "latex": "I_1\\omega_1 = I_2\\omega_2",
+      "meaning": "angular momentum is conserved, so a smaller moment of inertia means a faster spin",
+      "units": "kg·m², rad/s",
+      "when": "when a body changes shape while spinning and no external torque acts"
+    },
+    {
+      "topic": "chemistry-1-G-003-ph-the-scale-that-measures-acidity",
+      "symbol": "Kw = [H⁺][OH⁻]",
+      "latex": "K_w = [\\text{H}^+][\\text{OH}^-] = 1.0 \\times 10^{-14}",
+      "meaning": "the product of the two ion concentrations in water at 25 °C",
+      "units": "mol²/L²",
+      "when": "when you need the hydroxide concentration, or the neutral point at a given temperature"
+    },
+    {
+      "topic": "physics-1-G-052-the-electrical-nature-of-matter",
+      "symbol": "q = ne",
+      "latex": "q = n e",
+      "meaning": "the charge on an object is the number of electrons that moved times the charge on one electron",
+      "units": "C, 1, C",
+      "when": "when you know how many electrons were transferred and want the charge in coulombs"
+    },
+    {
+      "topic": "chemistry-2-C-001-the-mole-counting-what-you-cannot-see",
+      "symbol": "V_m = RT/P",
+      "latex": "V_m = \\frac{RT}{P}",
+      "meaning": "the volume one mole of any ideal gas occupies at a given temperature and pressure",
+      "units": "L or m³, J mol⁻¹ K⁻¹, K, Pa",
+      "when": "when you need the molar volume of a gas, and 24.5 L at 298 K and one atmosphere"
+    },
+    {
+      "topic": "chemistry-1-C-003-covalent-bonding-and-sharing-electrons",
+      "symbol": "μ = qd",
+      "latex": "\\mu = q d",
+      "meaning": "the dipole moment of a bond is the charge at each end times the distance between the ends",
+      "units": "C·m (or debye), C, m",
+      "when": "when you know the measured dipole moment and the bond length and want the partial charge"
+    },
+    {
+      "topic": "physics-1-H-066-electromagnets-and-their-uses",
+      "symbol": "B = μ₀nI",
+      "latex": "B = \\mu_0 n I",
+      "meaning": "the field inside a long coil is the turns per meter times the current times the permeability of free space",
+      "units": "T, T·A⁻¹, m⁻¹, A",
+      "when": "when you know how tightly a coil is wound and how much current it carries"
+    },
+    {
+      "topic": "physics-1-H-068-magnetism-in-everyday-life",
+      "symbol": "E = N ΔΦ/Δt",
+      "latex": "\\mathcal{E} = N \\frac{\\Delta \\Phi}{\\Delta t}",
+      "meaning": "the voltage induced in a coil is the number of turns times the rate of change of flux through each turn",
+      "units": "V, 1, Wb, s",
+      "when": "when a magnetic field through a coil is changing and you want the induced voltage"
+    },
+    {
+      "topic": "chemistry-5-B-003-atom-economy-and-percentage-yield",
+      "symbol": "η = atom economy × yield",
+      "latex": "\\eta = \\frac{\\text{atom economy}}{100} \\times \\frac{\\text{percentage yield}}{100}",
+      "meaning": "the fraction of the reactant mass that actually ends up in the desired product",
+      "units": "%",
+      "when": "when you want to combine a reaction's atom economy with the yield of a particular run"
+    },
+    {
+      "topic": "physics-1-E-037-what-is-energy",
+      "symbol": "E_p = mgh",
+      "latex": "E_p = mgh",
+      "meaning": "the gravitational potential energy of a body of mass m raised through a height h",
+      "units": "J, kg, m/s², m",
+      "when": "when something has been lifted and you want the energy stored in its position"
+    },
+    {
+      "topic": "physics-1-E-037-what-is-energy",
+      "symbol": "E_k = ½mv²",
+      "latex": "E_k = \\tfrac{1}{2}mv^2",
+      "meaning": "the kinetic energy of a body of mass m moving at speed v",
+      "units": "J, kg, m/s",
+      "when": "when something is moving and you want the energy stored in its motion"
+    },
+    {
+      "topic": "physics-1-F-048-thermal-energy-and-particle-motion",
+      "symbol": "E_k = (3/2)k_BT",
+      "latex": "E_k = \\tfrac{3}{2}k_B T",
+      "meaning": "the average translational kinetic energy of one molecule at absolute temperature T",
+      "units": "J, J/K, K",
+      "when": "when you want the energy of a single molecule from the temperature"
+    },
+    {
+      "topic": "physics-1-F-048-thermal-energy-and-particle-motion",
+      "symbol": "v_rms = √(3k_BT/m)",
+      "latex": "v_{rms} = \\sqrt{\\frac{3 k_B T}{m}}",
+      "meaning": "the root-mean-square speed of a molecule of mass m at absolute temperature T",
+      "units": "m/s, J/K, K, kg",
+      "when": "when you want to know how fast the particles of a gas are actually moving"
+    },
+    {
+      "topic": "physics-4-A-003-acceleration-as-a-vector-and-relative-motion",
+      "symbol": "v_A/B = v_A − v_B",
+      "latex": "\\vec{v}_{A/B} = \\vec{v}_A - \\vec{v}_B",
+      "meaning": "the velocity of A measured in the frame of B",
+      "units": "m/s",
+      "when": "when two observers move relative to each other and you need one observer's view"
+    },
+    {
+      "topic": "physics-4-A-003-acceleration-as-a-vector-and-relative-motion",
+      "symbol": "a_A/B = a_A − a_B",
+      "latex": "\\vec{a}_{A/B} = \\vec{a}_A - \\vec{a}_B",
+      "meaning": "the acceleration of A measured in the frame of B",
+      "units": "m/s²",
+      "when": "when you need to know whether two observers agree about an acceleration"
+    },
+    {
+      "topic": "physics-2-D-001-newtons-three-laws-seen-again",
+      "symbol": "F_net = ma",
+      "latex": "\\vec{F}_{net} = m\\vec{a}",
+      "meaning": "the net force on a body equals its mass times its acceleration",
+      "units": "N, kg, m/s²",
+      "when": "whenever you want to connect the forces on a body to the way it moves"
+    },
+    {
+      "topic": "physics-2-D-001-newtons-three-laws-seen-again",
+      "symbol": "λ = h/mv",
+      "latex": "\\lambda = \\frac{h}{mv}",
+      "meaning": "the de Broglie wavelength of a body of mass m moving at speed v",
+      "units": "m, J·s, kg, m/s",
+      "when": "when you want to know whether an object is small enough to behave like a wave"
+    },
+    {
+      "topic": "physics-4-D-001-pressure-hydrostatics-and-pascals-principle",
+      "symbol": "A₁d₁ = A₂d₂",
+      "latex": "A_{small} d_{small} = A_{large} d_{large}",
+      "meaning": "the volume of fluid pushed in equals the volume pushed out, so force is multiplied and distance divided",
+      "units": "m², m",
+      "when": "when a hydraulic machine multiplies a force and you want to know the distance it costs"
+    },
+    {
+      "topic": "chemistry-2-A-002-the-periodic-table-reading-the-patterns",
+      "symbol": "Δχ = |χ_A − χ_B|",
+      "latex": "\\Delta \\chi = |\\chi_A - \\chi_B|",
+      "meaning": "the difference in electronegativity between two bonded atoms",
+      "units": "dimensionless (Pauling scale)",
+      "when": "when you want to predict whether a bond is covalent, polar covalent or ionic"
+    },
+    {
+      "topic": "physics-2-B-001-light-and-the-electromagnetic-spectrum",
+      "symbol": "λ = c/f",
+      "latex": "\\lambda = \\frac{c}{f}",
+      "meaning": "the wavelength of an electromagnetic wave of frequency f",
+      "units": "m, m/s, Hz",
+      "when": "when you know a frequency and want the wavelength, or the other way round"
     }
   ]
 }

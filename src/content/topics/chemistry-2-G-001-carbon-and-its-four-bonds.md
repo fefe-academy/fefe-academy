@@ -52,6 +52,16 @@ and three hundred and fifty-five at twelve.
 **And that count is why "C₈H₁₈" is useless as a name for a molecule**, and
 why a fuel is nearly always a mixture.
 
+## Why silicon does not do this
+
+And silicon has the same four valence electrons and nearly the same
+abundance in the rocks, and it still builds nothing like the same list.
+And the reason is the size of the atom. And the covalent radius of
+silicon is 117.6 pm against 77.2 pm for carbon. And the Si–Si bond
+averages about 226 kJ/mol where the C–C bond averages 356, so the link
+holding a silicon chain together carries only about 63% of the energy,
+and that is why silicon builds chains of Si–O into rock instead.
+
 ## Branches and boiling points
 
 **And the shape of the skeleton decides how the molecules fit past each
@@ -114,6 +124,35 @@ behave differently.
 **And the masses agree.** Cyclohexane, C₆H₁₂, has a molar mass of 6(12.011) +
 12(1.008) = 84.162 g/mol, which is exactly 2.016 g/mol less than hexane —
 the mass of two hydrogen atoms.
+
+## A formula you can smell
+
+And every molecule that falls short of the saturated chain has rings or π
+bonds to account for:
+
+$$
+\text{C}_n\text{H}_{2n+2}
+$$
+
+### Worked calculation
+
+And the molecule that gives an orange peel its smell is limonene, C₁₀H₁₆.
+
+*Step one, find the question:* how many rings and π bonds limonene has,
+and what its molar mass is.
+
+*Step two, the givens:* the formula is C₁₀H₁₆, carbon is 12.011 g/mol, and
+hydrogen is 1.008 g/mol.
+
+*Step three, the equation:* $M = 10(12.011) + 16(1.008)$, and
+$\text{degrees of unsaturation} = (2C + 2 - H)/2$.
+
+*Step four, the arithmetic:* $M = 120.110 + 16.128 = 136.238$ g/mol, and
+$(20 + 2 - 16)/2 = 3$.
+
+*Step five, the check:* decane, C₁₀H₂₂, comes out at 142.286 g/mol, and the
+difference is 6.048 g/mol, which is exactly six hydrogens at 1.008 g/mol
+each. And six hydrogens is three pairs, so the three degrees are real.
 
 ## Your turn
 

@@ -127,6 +127,59 @@ point of 2852 °C while sodium chloride melts at 801 °C.
 And it also depends on the size of the ions: smaller ions get closer
 together, and closer charges attract more strongly.
 
+## The force between two ions
+
+And the attraction has an equation:
+
+$$
+F = \frac{1}{4\pi\varepsilon_0}\frac{q_1 q_2}{r^2}
+$$
+
+And the charges sit on top while the distance sits on the bottom,
+squared, which is why the size of an ion matters as much as its charge.
+
+And in the sodium chloride lattice a sodium ion and its chloride
+neighbor are 282 pm apart.
+
+*Step one, find the question:* the force between those two ions, in
+newtons.
+
+*Step two, the givens:* each ion carries $1.602 \times 10^{-19}$ C, the
+separation is $2.82 \times 10^{-10}$ m, and
+$1/(4\pi\varepsilon_0) = 8.99 \times 10^9$ N m²/C².
+
+*Step three, the equation:* $F = \frac{1}{4\pi\varepsilon_0}\frac{q_1 q_2}{r^2}$.
+
+*Step four, the arithmetic:*
+$F = 2.31 \times 10^{-28} / 7.95 \times 10^{-20} = 2.90 \times 10^{-9}$ N.
+
+*Step five, the check:* magnesium oxide, with charges of two at 210 pm,
+gives $2.09 \times 10^{-8}$ N, which is 7.2 times the sodium chloride
+force, and that is what four times the charge and the square of
+$282/210$ predicts.
+
+## What the equation cannot tell you
+
+And the force between one pair of ions is a different quantity from the
+lattice energy, and the two scale differently. And the energy of a whole
+lattice goes as the charge product over the distance rather than over
+the distance squared, because the sum runs over every ion in the array.
+
+And one magnesium oxide pair pulls 7.2 times harder than one sodium
+chloride pair, while the lattice energy of magnesium oxide is only 4.8
+times that of sodium chloride.
+
+## Why the salt dissolves anyway
+
+And a lattice energy of 787 kJ/mol sounds like a reason for salt never
+to dissolve, and it dissolves in water all the same. And an ion leaving
+the lattice is surrounded by polar water molecules, negative ends towards
+a cation and positive ends towards an anion, and that releases energy.
+
+And a salt dissolves when that solvation energy is bigger than the
+lattice energy it has to pay, and a non-polar solvent has nothing to pay
+it with.
+
 ## Your turn
 
 **A: why is sodium chloride brittle but sodium metal is malleable?** In

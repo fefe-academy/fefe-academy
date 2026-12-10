@@ -139,6 +139,46 @@ That is why a switch works: opening it makes the path incomplete.
 And it is why a circuit diagram is drawn as a **loop**. Every component
 has to be connected to the next, and the last one back to the first.
 
+## What the resistance of a wire depends on
+
+And the resistance of a length of wire can be written down:
+
+$$
+R = \rho \frac{L}{A}
+$$
+
+And $\rho$ is the resistivity of the material in ohm meters, and $L$ and
+$A$ are the length and the cross-sectional area.
+
+And the flex on a lamp is 2.0 m of copper with a cross-section of 1.0 mm²,
+and copper has a resistivity of $1.7 \times 10^{-8}$ ohm meters.
+
+*Step one, find the question:* the resistance of the flex, in ohms.
+
+*Step two, the givens:* $\rho = 1.7 \times 10^{-8}$ ohm m, $L = 2.0$ m, and
+$A = 1.0\ \text{mm}^2 = 1.0 \times 10^{-6}\ \text{m}^2$.
+
+*Step three, the equation:* $R = \rho L / A$.
+
+*Step four, the arithmetic:*
+$R = \frac{1.7 \times 10^{-8} \times 2.0}{1.0 \times 10^{-6}} = 0.034$ ohm.
+
+*Step five, the check:* a 12 V lamp taking 2 A has 6 ohms, so the wire has to
+come out far smaller, and 0.034 ohm is about 180 times smaller, which is why
+the flex stays cool and the lamp does the heating.
+
+## What the formula leaves out
+
+And there is no temperature in that equation, and yet the resistance of a
+metal rises as it gets hotter. And the formula holds at one temperature only,
+which is why a filament lamp is non-ohmic.
+
+## What the symbols cannot tell you
+
+And a symbol names a component and says nothing about its value. And a
+rectangle is every resistor from a fraction of an ohm to several million
+ohms, and the value has to be written beside it.
+
 ## Your turn
 
 **A: why do circuit symbols have rules at all?** So that a circuit diagram says the same thing in every country. And a symbol is a shared language, and the alternative would be drawing the actual components.

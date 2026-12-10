@@ -115,6 +115,57 @@ the molecules in the air ionize and it becomes a conductor — and that is
 a spark. And that is lightning. The same threshold is what a lightning
 rod is designed to reach deliberately, and bleed off.
 
+## The number that replaces the two categories
+
+And the boundary is not a line, and the useful thing is a number for how well
+a material conducts.
+
+$$
+R = \frac{\rho L}{A}
+$$
+
+And $\rho$ is the resistivity in ohm-meters, with $L$ the length in meters
+and $A$ the cross-section in square meters. And copper is about
+$1.7 \times 10^{-8}$ ohm-meters and glass about $10^{12}$, which is roughly
+twenty orders of magnitude apart, and that gap is why the two categories feel
+like a line.
+
+*Step one, find the question:* the resistance of a length of copper cable, in
+ohms.
+
+*Step two, the givens:* the cable is 50 m long, its cross-section is 2.5 mm²,
+which is $2.5 \times 10^{-6}$ m², and the resistivity of copper is
+$1.7 \times 10^{-8}$ ohm-meters.
+
+*Step three, the equation:* $R = \rho L / A$.
+
+*Step four, the arithmetic:* $R = \frac{1.7 \times 10^{-8} \times 50}{2.5 \times 10^{-6}} = 0.34$ ohms.
+
+*Step five, the check:* a cable that long and that thin should cost a few
+tenths of an ohm, and at 10 amps it drops $10 \times 0.34 = 3.4$ volts, which
+is the loss that decides how thick a cable has to be.
+
+## How fast the electrons actually move
+
+And the drift speed is the number that surprises people, and it comes from
+counting the electrons.
+
+$$
+v = \frac{I}{nAq}
+$$
+
+And $n$ is the number of free electrons per cubic meter, which for copper is
+about $8.5 \times 10^{28}$. And a current of 5.0 amps in a wire of
+cross-section 1.5 mm² gives
+
+$$
+v = \frac{5.0}{8.5 \times 10^{28} \times 1.5 \times 10^{-6} \times 1.6 \times 10^{-19}} = 2.45 \times 10^{-4} \ \text{m/s}
+$$
+
+And that is about a quarter of a millimeter per second, so an electron needs
+about 68 minutes to travel a meter. And a lamp still lights at once, because
+the field reaches the whole wire.
+
 ## Your turn
 
 **A: where does the rule about conductors come from?** Straight back to the atomic model. And a metal has electrons that are not tied to any particular atom, so they can move right through the material, and that is the whole reason it conducts.

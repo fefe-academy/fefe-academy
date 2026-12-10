@@ -19,7 +19,7 @@ This is the application lesson for the whole of Unit B. We take speed,
 acceleration and reaction time and put them on a real road, where the
 numbers actually matter.
 
-## The two halves
+## The two halves, and the thinking distance
 
 You are driving along the road at thirty-six kilometers per hour, which is
 ten meters per second. Something happens ahead of you. You see it — and
@@ -36,8 +36,6 @@ the car down.
 
 Add the two together and you get the stopping distance. And here is the
 important part: the two parts do not grow in the same way at all.
-
-## The thinking distance
 
 This one is easy. It is your speed multiplied by your **reaction time** —
 the seconds between seeing something and doing something about it.
@@ -61,7 +59,7 @@ And reaction time is personal. Fatigue, distraction, a bad night — all of
 them lengthen it. Which is why the thinking distance is the part you
 control, and the part most people get wrong.
 
-## The braking distance
+## The braking distance, and the two halves together
 
 And here is the surprise: it does not grow in direct proportion to speed.
 **It grows much, much faster.**
@@ -79,8 +77,6 @@ stop — twice as long. And the triangle is twice as tall as well. So the
 area is four times bigger: half of four times twenty, which is forty
 meters.
 
-## Putting the halves together
-
 Double the speed. The thinking distance doubles, from ten meters to
 twenty. The braking distance quadruples, from ten meters to forty.
 
@@ -92,6 +88,38 @@ Road engineers know this, and they have a word for it. The **stopping
 sight distance** is the stretch of clear road a driver needs to be able to
 see, so that they can stop within what they can see. That is how speed
 limits get set.
+
+## The stopping distance in one equation
+
+And the two halves can be written as one equation, and it shows at a
+glance which part grows fastest:
+
+$$
+d = v t_r + \frac{v^2}{2a}
+$$
+
+And a car is doing 20 m/s, its driver takes 1.5 s to react, and the brakes
+give 5 m/s².
+
+*Step one, find the question:* the total stopping distance, in meters.
+
+*Step two, the givens:* the speed is 20 m/s, the reaction time is 1.5 s,
+and the deceleration is 5 m/s².
+
+*Step three, the equation:* $d = v t_r + v^2/(2a)$.
+
+*Step four, the arithmetic:* and $20 \times 1.5 = 30$ m of thinking, and
+$400 / 10 = 40$ m of braking. And $30 + 40 = 70$ m.
+
+*Step five, the check:* and the official 0.67 s gives 13.4 m of thinking
+and 53.4 m in total, so a realistic reaction time adds 16.6 m.
+
+## What the equation cannot tell you
+
+And the equation assumes a constant deceleration and a driver who is
+already looking at the road. And it knows nothing about the surface. And
+at 2.5 m/s² on a wet road the braking distance doubles to 80 m, and the
+total goes from 70 m to 110 m.
 
 ## The same physics on a bike
 

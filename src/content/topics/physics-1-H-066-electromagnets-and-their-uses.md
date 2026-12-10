@@ -32,7 +32,7 @@ up with the field and add their own contribution. The result is far
 stronger than the bare coil.
 
 And the word that matters here is **soft**. Soft iron is *soft* magnetic:
-it magnetises easily and it **loses its magnetism as soon as the current
+it magnetizes easily and it **loses its magnetism as soon as the current
 stops**. That is exactly what you want in an electromagnet — the magnet
 must disappear when you switch off.
 
@@ -100,7 +100,7 @@ And the relay deserves its own moment, because it is the idea that made
 electronics possible.
 
 **A relay is an electrically operated switch.** A small current through
-its coil magnetises an armature. The armature moves and closes a
+its coil magnetizes an armature. The armature moves and closes a
 completely separate contact — one that can be on a different circuit, at
 a different voltage, carrying a much larger current.
 
@@ -113,6 +113,38 @@ does the work.
 **And relay after relay is how a computer works.** Each one is a single
 bit. A processor is millions of transistors and relays, switching each
 other on and off, and that is arithmetic.
+
+## How strong the field is
+
+And the field of a coil can be worked out, and it depends on the current
+and on how tightly the turns are packed:
+
+
+$$
+B = \mu_0 n I
+$$
+
+
+And $n$ is the turns per meter, and $\mu_0$ is $1.26 \times 10^{-6}$ T·A⁻¹.
+And that is the field of the bare coil, and the core multiplies it.
+
+*Step one, find the question:* the field inside a relay coil of 400 turns on a 0.20 m core at 2.0 A.
+
+*Step two, the givens:* $N = 400$, $L = 0.20$ m, $I = 2.0$ A, and $\mu_0 = 1.26 \times 10^{-6}$ T·A⁻¹.
+
+*Step three, the equation:* $n = N / L$, then $B = \mu_0 n I$.
+
+*Step four, the arithmetic:* $n = 400 / 0.20 = 2000$ per meter, and $B = (1.26 \times 10^{-6})(2000)(2.0) = 5.0 \times 10^{-3}$ T.
+
+*Step five, the check:* the Earth's field is about $5 \times 10^{-5}$ T, so this coil is a hundred times stronger, and at 4.0 A it gives 0.010 T, exactly double.
+
+## Where the formula stops working
+
+And the equation says the field grows without limit as the current grows,
+and the iron core is the reason it does not. And once every domain in the
+core is lined up, more current adds almost nothing to the field. And the
+extra current turns into heat instead, so a big electromagnet is limited by
+its cooling.
 
 ## The things to be careful of
 
@@ -133,7 +165,7 @@ reversed field applied too quickly, can reduce the magnetism of a magnet
 
 **A: what is an electromagnet, and what is it made of?** A coil of wire around a soft iron core, carrying a current. And the current makes the core magnetic, and the core makes the field far stronger than the bare coil would.
 
-**A: why does the core matter so much?** Because soft iron is easily magnetised and just as easily demagnetised. And so the field is strong while the current flows and gone the moment it stops.
+**A: why does the core matter so much?** Because soft iron is easily magnetized and just as easily demagnetised. And so the field is strong while the current flows and gone the moment it stops.
 
 **A: why are electromagnets better than permanent magnets?** Because they switch on when you want them on and off when you want them off, and you can make them stronger by turning the current up. And a permanent magnet cannot do either.
 

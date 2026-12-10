@@ -14,7 +14,7 @@ description has not changed in three hundred years.
 
 This lesson is about bases and the reaction that cancels an acid.
 
-## Three definitions again
+## The definitions, and the properties
 
 **In chemistry, there are three definitions in common use of the word
 "base": Arrhenius bases, Brønsted bases, and Lewis bases.** And **all
@@ -34,8 +34,6 @@ OH⁻ ions quantitatively.
 image of the acid definition.
 
 **Lewis: a base is an electron pair donor.**
-
-## The properties
 
 And what a base does that you can feel and see.
 
@@ -106,7 +104,47 @@ indicator.
 
 **And the quality point: you repeat the titration until you get two consistent results within about 0.1 cm³ of each other.** Two consistent results is the minimum; three is better. And **you do the first rough titration to find the approximate endpoint, and then you do the careful ones** — doing four careful titrations from the start wastes a lot of solution.
 
-## The types of neutralisation
+## The titration calculation
+
+**And the calculation has an equation, which is what the method was
+building towards:**
+
+
+$$
+c_a V_a = c_b V_b
+$$
+
+
+**And that is for a one-to-one reaction.** And sulfuric acid is
+two-to-one, so its side is halved.
+
+**And a flask holds 25.0 cm³ of hydrochloric acid, and 22.5 cm³ of
+0.100 mol/dm³ sodium hydroxide reaches the endpoint.**
+
+*Step one, find the question:* the concentration of the acid.
+
+*Step two, the givens:* the acid is 25.0 cm³, the base is 22.5 cm³ at
+0.100 mol/dm³, one-to-one.
+
+*Step three, the equation:* $c_a = c_b V_b / V_a$.
+
+*Step four, the arithmetic:* and $0.100 \times 22.5 / 25.0 = 0.0900$
+mol/dm³.
+
+*Step five, the check:* and the base volume was 90% of the acid volume, so
+the acid must be 90% as concentrated.
+
+## What the titration cannot tell you
+
+**And a titration tells you how much acid there was and nothing else.** And
+it says nothing about which acid it was, because every strong acid gives
+the same endpoint at the same moles.
+
+**And the mistake people make is reading the burette to the top of the
+meniscus.** And a 0.1 cm³ error on 22.5 cm³ is 0.4%, and on 5 cm³ it is
+2%.
+
+## The types of neutralisation, and the strength question
 
 And there are three, with different products.
 
@@ -121,8 +159,6 @@ titration reaction.
 
 **Acid + carbonate → salt + water + carbon dioxide.** And this one has
 the fizz.
-
-## Strength and concentration again
 
 **And the same distinction as for acids applies to bases.**
 

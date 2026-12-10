@@ -67,6 +67,45 @@ $w = \frac{10.0\ \text{g}}{100.0\ \text{g}} = 0.100 = 10.0\%$
 
 **And 10.0% is 100,000 parts per million, because a part per million is one part in a million.** And in dilute aqueous work it is common to assume the density of water is 1.00 g/mL, so 1 kg of water is 1 L of water, and 1 ppm corresponds to 1 mg/L while 1 ppb corresponds to 1 µg/L. And that last assumption is the one that makes parts per million so convenient in water analysis and so dangerous anywhere else.
 
+## The volume of a mole that is not a gas
+
+And the molar volume has a second form, and it works for liquids and
+solids as well:
+
+$$
+V_m = \frac{M}{\rho}
+$$
+
+And $M$ is the molar mass and $\rho$ the density, so the volume a mole
+occupies is the mass of that mole divided by how tightly the mass is
+packed.
+
+And one mole of liquid water has a mass of 18.015 g and a density of
+0.9982 g/cm³.
+
+*Step one, find the question:* the volume of one mole of liquid water, in
+cubic centimeters.
+
+*Step two, the givens:* the molar mass is 18.015 g/mol and the density is
+0.9982 g/cm³.
+
+*Step three, the equation:* $V_m = M/\rho$.
+
+*Step four, the arithmetic:* $V_m = 18.015/0.9982 = 18.05$ cm³/mol.
+
+*Step five, the check:* the same mole as a gas at standard conditions
+takes 22,414 cm³, which is 1,242 times as much room, and a liquid whose
+molecules touch should take far less space than a gas whose molecules fly
+apart.
+
+## What the number cannot tell you
+
+And 22.414 dm³/mol is the ideal gas value, and an ideal gas is a
+fiction. And real molecules have size and attract one another, so a real
+gas at the same temperature and pressure takes up a slightly different
+volume. And a molar volume written without its conditions attached is not
+a quantity at all.
+
 ## Your turn
 
 **A: what is the molarity of a solution made by dissolving 5.85 g of sodium chloride in enough water to make 100.0 mL of solution?** $5.85/58.443 = 0.1001$ mol, so $c = 0.1001/0.1000 = 1.001$ mol/L.

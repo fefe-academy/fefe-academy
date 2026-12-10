@@ -103,6 +103,50 @@ become charged, and an aeroplane flying through that cloud accumulates
 charge. Static wicks on the trailing edges let it bleed off continuously,
 so it cannot build up enough to discharge through the aircraft.
 
+## How strong the pull is
+
+And the law behind every one of those effects is Coulomb's law, and it
+is worth writing down because it decides whether the balloon sticks:
+
+$$
+F = k \frac{|q_1 q_2|}{r^2}
+$$
+
+And $k$ is $8.99 \times 10^9$ N·m²/C², and $r$ is the distance between
+the two charges. And two balloons, each carrying 0.5 μC, hang 10 cm apart.
+
+*Step one, find the question:* the force pushing the two balloons apart,
+in newtons.
+
+*Step two, the givens:* each charge is $0.5 \times 10^{-6}$ C, and the
+separation is 0.10 m.
+
+*Step three, the equation:* $F = k q^2 / r^2$.
+
+*Step four, the arithmetic:* and $F = 8.99 \times 10^9 \times 2.5 \times
+10^{-13} / 0.01 = 0.225$ N.
+
+*Step five, the check:* and a party balloon weighs about 1.5 g, which is
+0.0147 N, so this force is about 15 times the balloon's own weight. And
+that is the right order of magnitude for an effect visible across a room.
+
+And the inverse square is what makes the effect so sensitive to
+distance. And at 5 cm the same charges push with 0.90 N, four times as
+hard.
+
+## What the law cannot tell you
+
+And Coulomb's law gives you the force and nothing else. And it says
+nothing about whether the charges stay on the balloon, which depends on
+how well the rubber insulates and on the humidity. And it says nothing
+about the wall, because the wall is neutral and the attraction works
+through polarization rather than through a net charge.
+
+And the mistake people make is forgetting that the balloon is not a point
+charge. And the law assumes two small charges far apart, and at 10 cm the
+balloon is a few centimeters across, so the real force is a little
+different. And it is close enough to be useful anyway.
+
 ## The hazards
 
 And one thing worth knowing, because it is a genuine risk.

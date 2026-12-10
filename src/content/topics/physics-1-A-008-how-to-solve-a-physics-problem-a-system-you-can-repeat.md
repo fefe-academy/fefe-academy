@@ -125,6 +125,45 @@ answer is 12 or 12 000. Convert first.
 asked for, something has gone wrong. The units are not decoration. They
 are the quickest check you have got.
 
+## A formula with two speeds in it
+
+And the speed formula has a sibling, and it is the one to reach for when the
+speed itself is changing.
+
+$$
+a = \frac{v - u}{t}
+$$
+
+And the numerator is the change in speed from $u$ to $v$, and the denominator
+is the time $t$ it took. And the units come out as meters per second divided
+by seconds, which is the unit of acceleration that caught the wrong answer
+earlier.
+
+## The five steps on a second question
+
+And a car is traveling at 10 meters per second, and 8 seconds later it is
+traveling at 30 meters per second.
+
+*Step one, find the question:* the acceleration, in meters per second squared.
+
+*Step two, the givens:* the starting speed is 10 m/s, the final speed is
+30 m/s, and the time is 8 s.
+
+*Step three, the equation:* $a = (v - u)/t$.
+
+*Step four, the arithmetic:* $a = (30 - 10)/8 = 20/8 = 2.5$ m/s².
+
+*Step five, the check:* 100 km/h is 27.8 m/s, and a car that keeps
+accelerating at 2.5 m/s² reaches it from rest in 11.1 s, which is a normal
+figure for a family car. And the units came out in meters per second squared,
+which is what the question asked for.
+
+## What the method cannot do for you
+
+And the five steps will not rescue a wrong model, because every formula
+carries its assumptions with it. And this one assumes the acceleration stays
+the same for the whole time, and a real car never quite manages that.
+
 ## Your turn
 
 **A: what is the first step of the five?** Work out what is being asked, and not what is being given. And those are different, because a problem usually hands you more than you need, and the extra numbers are there to be discarded on purpose.

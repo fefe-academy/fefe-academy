@@ -120,7 +120,7 @@ route gives a good estimate, not a precise figure.
 per cent.** The experimental method measures what actually happened in
 your cup; the bond-energy method adds up averages.
 
-## The calorimeter
+## The calorimeter, and where the energy goes
 
 And in the laboratory, the same idea with better insulation.
 
@@ -137,8 +137,6 @@ water giving the energy released per gram. **That is how the energy
 content of a fuel is measured**, and it is what the octane rating on a
 petrol pump ultimately comes from.
 
-## Where the energy goes
-
 And the last piece: the heat released does not all end up in the water.
 
 **Some goes into the cup.** Some escapes to the air. Some goes into
@@ -149,6 +147,44 @@ somewhere.
 
 **That is what an enthalpy change is: the energy difference between the
 products and the reactants.**
+
+## The number the experiment is after
+
+And the cup gives the heat, and one more division turns it into the figure
+that belongs in a table.
+
+$$
+\Delta H = -\frac{q}{n}
+$$
+
+And $q$ is the heat the solution gained, in joules, and $n$ is the amount of
+reactant that took part, in moles.
+
+### A worked calculation
+
+And 50.0 cm³ of 1.00 mol/L hydrochloric acid is mixed with 50.0 cm³ of
+1.00 mol/L sodium hydroxide, and the temperature rises from 18.0 °C to
+24.8 °C.
+
+*Step one, find the question:* the molar enthalpy change, in kJ/mol.
+
+*Step two, the givens:* the mixture is about 100 g, which is 0.100 kg, its
+specific heat capacity is 4200 J/kg·K, the rise is 6.8 K, and the amount of
+water formed is 0.0500 mol.
+
+*Step three, the equation:* $q = mc\Delta T$, and then $\Delta H = -q/n$.
+
+*Step four, the arithmetic:* $q = 0.100 \times 4200 \times 6.8 = 2856$ J, and
+$\Delta H = -2856/0.0500 = -57\,120$ J/mol, which is about −57 kJ/mol.
+
+*Step five, the check:* the accepted figure for a strong acid and a strong
+base is about 57 kJ/mol, and the sign is negative because the cup got hotter.
+
+### Why a school result is usually a little short
+
+And a polystyrene cup loses heat to the air and to itself, so the measured
+rise is smaller than the reaction would really give, and a smaller $q$
+divided by the same moles gives an enthalpy change too small in size.
 
 ## Your turn
 

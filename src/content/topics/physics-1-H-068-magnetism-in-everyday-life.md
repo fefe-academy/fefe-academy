@@ -20,7 +20,7 @@ of this turns up in ordinary life.
 First, the biggest magnet of all — and it is not a magnet in the
 ordinary sense at all.
 
-**The Earth is not permanently magnetised like a bar magnet.** It behaves
+**The Earth is not permanently magnetized like a bar magnet.** It behaves
 more like a giant solenoid, and the source is inside it: the outer core
 is liquid iron, and its movement — convection, driven by the heat from
 the core — generates a current. **And a current makes a magnetic field.**
@@ -42,7 +42,7 @@ place and over time.
 And a compass is a tiny magnet, and it works because of everything in the
 last two lessons.
 
-**A magnetic compass consists of a magnetised needle pivoted on a
+**A magnetic compass consists of a magnetized needle pivoted on a
 frictionless bearing.** The needle is a small magnet with its own north
 and south poles. The Earth's field exerts a torque on it, and it turns
 to align.
@@ -61,7 +61,7 @@ So the north-seeking pole of the compass is attracted to it.
 
 ## The fridge magnet
 
-**A fridge magnet is a piece of magnetised material with a pattern of
+**A fridge magnet is a piece of magnetized material with a pattern of
 north and south poles printed on it.** That is why it can hold a piece
 of paper in the middle of the door rather than only at the edge — the
 alternating poles grip the steel across a wide area.
@@ -82,11 +82,11 @@ sitting in the gap. The current in the coil changes with the music, and
 the coil moves. The coil pushes the cone, and the cone moves the air.
 **And a microphone is the same thing backwards.**
 
-**The hard drive.** The data is written as magnetised patterns on a
+**The hard drive.** The data is written as magnetized patterns on a
 spinning platter, and read back by a head that does the same job as the
 read head of a tape deck.
 
-**The magnetic strip on a bank card.** Three tracks of magnetised
+**The magnetic strip on a bank card.** Three tracks of magnetized
 particles encoding your account details.
 
 **The induction hob.** A coil under the glass carries a rapidly changing
@@ -107,6 +107,35 @@ are facing. It is the same instrument as a ship's compass.
 reader's field induces a current in it. That current powers the chip,
 and the chip's response is picked up as a change in the field.
 
+## The law behind all of it
+
+And every one of those devices runs on the same equation, and it says that
+the voltage induced in a coil is the number of turns times how fast the
+flux through each turn is changing:
+
+
+$$
+\mathcal{E} = N \frac{\Delta \Phi}{\Delta t}
+$$
+
+
+*Step one, find the question:* the voltage induced in a card's coil as the reader's field switches on.
+
+*Step two, the givens:* 100 turns, a flux change of $2.0 \times 10^{-4}$ Wb per turn, and 0.010 s to do it in.
+
+*Step three, the equation:* $\mathcal{E} = N \Delta \Phi / \Delta t$.
+
+*Step four, the arithmetic:* $\mathcal{E} = (100)(2.0 \times 10^{-4}) / 0.010 = 2.0$ V.
+
+*Step five, the check:* a card's chip runs on a couple of volts, so 2.0 V is the right order, and the same change over 0.020 s gives 1.0 V, because the equation depends on the rate.
+
+## What the law cannot tell you
+
+And the equation gives a voltage and not a current, and the current depends
+on the resistance of the coil it is driving. And it says nothing about
+direction, which is Lenz's law: the induced current opposes the change that
+made it. And that opposition is why the train brake works.
+
 ## The compass and the camera
 
 And one last one, which is a nice illustration of the physics.
@@ -126,7 +155,7 @@ attached at all.
 ## Your turn
 
 **A: a compass near a car.** The car's alternator and battery create a
-field, and the steel body is magnetised by it. The local field overwhelms
+field, and the steel body is magnetized by it. The local field overwhelms
 the Earth's, and the compass points at the car rather than at north.
 
 **A: a mobile phone's compass.** A magnetometer measures the Earth's
@@ -146,7 +175,7 @@ reader detects.
 ## What to take away
 
 The Earth's field comes from a current in the liquid iron core, and it
-tilts and reverses. A compass works because of the torque on a magnetised
+tilts and reverses. A compass works because of the torque on a magnetized
 needle, and it points at a magnetic south pole that is called north.
 And the everyday applications — induction hobs, card readers, speakers,
 train brakes — are all the same two ideas: a current makes a field, and

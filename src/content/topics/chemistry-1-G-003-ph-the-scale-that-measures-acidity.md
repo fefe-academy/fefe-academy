@@ -148,6 +148,42 @@ it is used for strong acid to weak acid titrations.
 the color change to fall inside the steep part of the pH curve at the
 equivalence point.
 
+## The concentration behind the number
+
+And the pH equation rearranges into the form you use when the pH is given.
+
+$$
+[\text{H}^+] = 10^{-\text{pH}}
+$$
+
+*Step one, find the question:* the hydrogen ion concentration in stomach
+acid.
+
+*Step two, the givens:* the pH of stomach acid is about 1.5.
+
+*Step three, the equation:* $[\text{H}^+] = 10^{-\text{pH}}$.
+
+*Step four, the arithmetic:* $[\text{H}^+] = 10^{-1.5} = 0.0316$ mol/L, about
+0.032 mol/L.
+
+*Step five, the check:* pH 1.5 sits halfway between pH 1, which is 0.1 mol/L,
+and pH 2, which is 0.01 mol/L, so the answer should be the geometric mean of
+the two, and $\sqrt{0.1 \times 0.01} = 0.0316$.
+
+## The water that is always there
+
+And every aqueous solution has both ions in it, because water itself splits a
+little.
+
+$$
+K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14}
+$$
+
+And that value belongs to 25 °C, and in pure water the two concentrations are
+equal, so each is $1.0 \times 10^{-7}$ mol/L and the pH is 7. And the product
+holds when acid goes in, so the hydroxide concentration falls as the
+hydrogen concentration rises.
+
 ## Your turn
 
 **A: a solution has a pH of 3. What is the hydrogen ion

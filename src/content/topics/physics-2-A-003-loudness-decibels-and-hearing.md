@@ -91,6 +91,42 @@ rises with age, and it rises faster in people who have had more noise
 exposure.** Which is why the same club is unbearably loud to a
 seventeen-year-old and merely loud to their parents.
 
+## Turning the scale back into watts
+
+**And the equation can be turned around, because a level in decibels is
+only useful if you can get back to the intensity:**
+
+
+$$
+I = I_0 \times 10^{\beta / 10}
+$$
+
+
+**And a concrete drill measured at 102 dB makes the point.**
+
+*Step one, find the question:* the intensity of that drill, in watts per
+square meter.
+
+*Step two, the givens:* $\beta = 102$ dB, and $I_0 = 10^{-12}$ W/m².
+
+*Step three, the equation:* $I = I_0 \times 10^{\beta/10}$.
+
+*Step four, the arithmetic:* and $10^{10.2} = 1.58 \times 10^{10}$. And
+$I = 10^{-12} \times 1.58 \times 10^{10} = 0.0158$ W/m².
+
+*Step five, the check:* and 100 dB would be exactly 0.01 W/m² and 110 dB
+exactly 0.1 W/m², so 102 dB has to land just above 0.01, and 0.0158 does.
+And 85 dB is 0.00032 W/m², so this drill is about 50 times more intense
+than the level at which damage begins.
+
+## What the decibel cannot tell you
+
+**And a level in decibels says nothing about how long you stood in it.**
+And that is the whole reason the exposure limits are written as times and
+not as levels. And 17 dB above the 85 dB limit is about 50 times the
+energy arriving per second, so a working day that is safe at 85 dB has to
+shrink by that same factor at 102 dB.
+
 ## The loudness level
 
 And there is a second, different scale, for a reason.

@@ -11,7 +11,7 @@ cover: "The change that alters a substance without altering what it is, and the 
 ---
 Ice melts. A piece of paper tears. A magnet picks up a nail. Iron rusts.
 
-Four changes, and only one of them is a physical change. This lesson is
+Four changes, and only one of them is a chemical change. This lesson is
 about telling them apart, and about why the distinction matters.
 
 ## The definition
@@ -121,6 +121,50 @@ and oxygen, you need an electrolysis, which is a chemical change.
 
 **And in industry and in life, the distinction decides whether a process
 can be reversed at all.**
+
+## Putting a number on the change
+
+And the checklist above includes density, and density is the one property
+on it you can put a number on.
+
+$$
+\rho = \frac{m}{V}
+$$
+
+And $\rho$ is the density in kilograms per cubic meter, and $m$ is the
+mass in kilograms. And $V$ is the volume in cubic meters. And in a
+physical change the mass stays where it was and the volume moves, so the
+density moves with it.
+
+### Worked calculation
+
+And a 1.00 kg block of ice sits in a glass and melts.
+
+*Step one, find the question:* the volume of the ice, the volume of the
+water it turns into, and how much more room the ice took up.
+
+*Step two, the givens:* the mass is 1.00 kg, ice is 917 kg/m³, and water
+is 1000 kg/m³.
+
+*Step three, the equation:* $V = m/\rho$, which is the same equation
+turned around.
+
+*Step four, the arithmetic:* the ice is $1.00/917 = 0.0010905$ m³, or
+1090.5 cm³, and the water is $1.00/1000 = 0.001000$ m³, or 1000 cm³, and
+the difference is 90.5 cm³.
+
+*Step five, the check:* the ice should come out a little under a tenth
+bigger than the water, and 90.5 cm³ out of 1000 cm³ is 9.0%, and water
+expands by about a tenth when it freezes.
+
+## What the number cannot tell you
+
+And a change in density on its own does not tell you which kind of change
+it was. And rust is a third less dense than the iron it came from, and
+that is a chemical change, because iron oxide is a different substance
+from iron. And 1.00 kg of graphite takes up 441 cm³ while 1.00 kg of
+diamond takes up 284 cm³, and that is a physical difference, because both
+are pure carbon and only the arrangement has moved.
 
 ## Your turn
 

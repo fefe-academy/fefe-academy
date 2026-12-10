@@ -89,12 +89,12 @@ water.
 **Count the hydrogens.** Four on the left, two on the right. **Not
 balanced.**
 
-**Count the oxygens.** Two on the left, one plus one on the right. Not
-balanced.
+**Count the oxygens.** Two on the left, and two plus one makes three on
+the right. Not balanced.
 
 **Step three, change the coefficients.** Put a 2 before H₂O, so the
-hydrogens are four and four. Now the oxygens on the right are one plus
-two = three, so put a 2 before O₂.
+hydrogens are four and four. That leaves the oxygens at 4 on the right,
+so put a 2 before O₂ and the left has 4 as well.
 
 
 $$
@@ -102,24 +102,13 @@ $$
 $$
 
 
-**Step four, check.** Carbon 1 and 1. Hydrogen 4 and 4. Oxygen 2 and 3.
-
-Wait — oxygen is 2 on the left and 3 on the right. Still not right.
-
-**Step five.** Hmm. Let me redo this properly. With 2H₂O the oxygens on
-the right are 1 (from CO₂) + 2 (from H₂O) = 3. So the left needs 3
-oxygen atoms, which is 3/2 O₂. So multiply everything by 2:
-
-
-$$
-2\text{CH}_4 + 3\text{O}_2 \rightarrow 2\text{CO}_2 + 4\text{H}_2\text{O}
-$$
-
-
-**Now check.** Carbon 2 and 2. Hydrogen 8 and 8. Oxygen 6 and 2+4=6.
+**Step four, check.** Carbon 1 and 1. Hydrogen 4 and 4. Oxygen 4 and 4.
 **Balanced.**
 
-**And step six:** the coefficients 2, 3, 2, 4 have no common factor. Done.
+**Step five, check the charges.** Every substance here is neutral, so
+there is nothing left to balance.
+
+**And step six:** the coefficients 1, 2, 1, 2 have no common factor. Done.
 
 ## Worked example two
 
@@ -181,6 +170,46 @@ reduction, which always happen together.** The reaction in worked example
 three is a redox reaction — sodium is oxidised and hydrogen is reduced.
 They are called **redox** reactions, and they are what combustion,
 corrosion and rusting are.
+
+## What the coefficients are worth in grams
+
+And a balanced equation is also a recipe in amounts, and the amount of a
+substance is its mass divided by its molar mass:
+
+$$
+n = \frac{m}{M}
+$$
+
+### Worked calculation
+
+And 16 g of methane burns completely in oxygen, and the molar masses are
+16 g/mol for CH₄, 32 g/mol for O₂, 44 g/mol for CO₂ and 18 g/mol for
+H₂O.
+
+*Step one, find the question:* how many grams of oxygen are needed, and
+what the products weigh.
+
+*Step two, the givens:* 16 g of CH₄, and the molar masses 16, 32, 44 and
+18 g/mol.
+
+*Step three, the equation:* $n = m/M$, with the coefficients of
+CH₄ + 2O₂ → CO₂ + 2H₂O giving the mole ratios.
+
+*Step four, the arithmetic:* $n = 16/16 = 1$ mol of CH₄, so 2 mol of O₂
+is $2 \times 32 = 64$ g, 1 mol of CO₂ is 44 g, and 2 mol of H₂O is
+$2 \times 18 = 36$ g.
+
+*Step five, the check:* 16 g of methane plus 64 g of oxygen is 80 g going
+in, and 44 g plus 36 g is 80 g coming out. And that is the conservation
+of mass, counted in grams.
+
+## What a balanced equation cannot tell you
+
+And the equation fixes the proportions and says nothing about speed. And
+it does not say whether the reaction happens at all at room temperature,
+and it does not say how far it goes before it stops. And a real flask
+rarely hands back every gram the arithmetic promises, because some of the
+product stays behind on the glass.
 
 ## Your turn
 

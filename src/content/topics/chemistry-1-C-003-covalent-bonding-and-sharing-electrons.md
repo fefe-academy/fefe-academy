@@ -130,6 +130,36 @@ shapes are different, and so are the boiling points: ammonia boils at
 chemistry: **trigonal planar**, with the carbon, the oxygen and the two
 hydrogens all in one plane, 120° apart.
 
+## The size of a polar bond
+
+And a polar bond is a dipole, and a dipole has a size. And the size is the
+dipole moment, and it is the charge at one end multiplied by the distance
+between the ends:
+
+
+$$
+\mu = q d
+$$
+
+
+*Step one, find the question:* how much charge sits at each end of the bond in hydrogen chloride.
+
+*Step two, the givens:* the measured dipole moment is 1.08 debye, and one debye is $3.336 \times 10^{-30}$ C·m, so $\mu = 3.60 \times 10^{-30}$ C·m, and the bond is $1.27 \times 10^{-10}$ m long.
+
+*Step three, the equation:* $q = \frac{\mu}{d}$.
+
+*Step four, the arithmetic:* $q = \frac{3.60 \times 10^{-30}}{1.27 \times 10^{-10}} = 2.84 \times 10^{-20}$ C, which is $0.177$ of an electron's charge.
+
+*Step five, the check:* moving a whole electron across that bond would give 6.1 debye, and the measured 1.08 debye is a little over a sixth of that, which is the partial charge a polar covalent bond should carry.
+
+## What the number cannot tell you
+
+And a bond dipole says how polar that one bond is, and a molecule's dipole
+says whether the whole molecule is polar. And a molecule with polar bonds
+and a symmetric shape has a dipole moment of zero, because the bond dipoles
+cancel exactly. And the shape has to be worked out before the number means
+anything, and carbon dioxide is the case that shows it.
+
 ## Your turn
 
 **A: why is carbon dioxide non-polar while water is polar?** CO₂ is

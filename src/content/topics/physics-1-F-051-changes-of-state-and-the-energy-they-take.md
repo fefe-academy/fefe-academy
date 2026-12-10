@@ -119,7 +119,7 @@ gives up its latent heat of vaporisation as well. Water at 100 °C gives
 up far less. The steam does much more damage.
 
 **Why sweating works.** Sweat evaporating from your skin absorbs
-334,000 joules per kilogram — the latent heat of vaporisation. That is
+2,260,000 joules per kilogram — the latent heat of vaporisation. That is
 how your body cools itself, and it is why you are much more comfortable
 in dry heat than in humid heat. In humid air the sweat cannot evaporate
 as fast, so it just runs off.
@@ -129,8 +129,47 @@ heat of fusion. A kilogram of ice at 0 °C absorbs 334,000 joules on the
 way to becoming water at 0 °C, and it does it without warming up at all.
 
 **Why a freezer is colder than a fridge.** The freezer has to remove
-the latent heat of vaporisation as well as the latent heat of fusion and
-the sensible heat of the food. Much more energy to remove.
+the latent heat of fusion as well as the sensible heat of the food,
+because the water in the food has to be frozen, and that takes energy
+out with no change in temperature. Much more energy to remove.
+
+## The energy a change of state takes
+
+And the amount is set by the mass and by the latent heat:
+
+$$
+Q = mL
+$$
+
+And a cool box holds a 0.50 kg block of ice at 0 °C, and it melts completely.
+
+*Step one, find the question:* the energy the ice takes in while it melts,
+in joules.
+
+*Step two, the givens:* the mass is 0.50 kg, and the latent heat of fusion
+of water is 334,000 J/kg.
+
+*Step three, the equation:* $Q = mL$.
+
+*Step four, the arithmetic:* $Q = 0.50 \times 334000 = 167000$ J.
+
+*Step five, the check:* warming the same 0.50 kg of water by one degree
+takes 2,100 J, so melting the ice has to cost far more than a degree of
+warming, and 167,000 J would have warmed it by about 80 degrees instead.
+
+## What the number cannot tell you
+
+And the energy says nothing about the time. And a kettle and a candle can
+deliver the same 167,000 J, and one of them does it in minutes while the
+other takes all day, because the rate is set by the power and the energy
+only says how much.
+
+## The mistake people make with the two latent heats
+
+And the two numbers are easy to swap, and they are far apart. And melting a
+kilogram of ice takes 334,000 J while boiling a kilogram of water takes
+2,260,000 J, about seven times as much, and a calculation that picks the
+wrong one is wrong by that factor.
 
 ## Your turn
 

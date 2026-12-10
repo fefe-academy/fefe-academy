@@ -106,6 +106,55 @@ its temperature.** Heat it and the limit drops. Which is why a
 manufacturer can shape a hot plastic by pressing it, and why the same
 plastic is brittle when cold.
 
+## The numbers behind stress and strain
+
+And stress is force over area, and strain is extension over original
+length, and their ratio is Young's modulus:
+
+$$
+\sigma = \frac{F}{A}, \qquad \varepsilon = \frac{\Delta L}{L}, \qquad E = \frac{\sigma}{\varepsilon}
+$$
+
+### Worked calculation
+
+And a steel tie rod 2.0 m long with a 1.0 cm² cross-section carries
+20,000 N, and steel's Young's modulus is 200 GPa.
+
+*Step one, find the question:* how far the rod stretches, in millimeters.
+
+*Step two, the givens:* the length is 2.0 m, the area is $1.0 \times 10^{-4}$ m²,
+the load is 20,000 N, and $E = 2.0 \times 10^{11}$ Pa.
+
+*Step three, the equation:* $\sigma = F/A$, then $\varepsilon = \sigma/E$,
+then $\Delta L = \varepsilon L$.
+
+*Step four, the arithmetic:* $\sigma = 20000/10^{-4} = 2.0 \times 10^{8}$ Pa,
+so $\varepsilon = 2.0 \times 10^{8}/2.0 \times 10^{11} = 10^{-3}$, and
+$\Delta L = 10^{-3} \times 2.0 = 0.0020$ m, which is 2.0 mm.
+
+*Step five, the check:* one part in a thousand of two meters is a couple
+of millimeters, and doubling the load doubles the stretch to 4.0 mm,
+which is the straight-line behavior below the elastic limit.
+
+## What the modulus cannot tell you
+
+And a big Young's modulus means stiff, and it says nothing about hardness
+or about how much punishment the material takes before it snaps. And the
+straight line only holds below the elastic limit, and past it the strain
+runs away while the stress barely rises. And heat moves that limit, which
+is why the same steel is soft hot and brittle cold.
+
+## The pressure that makes a diamond
+
+And the pressure in the diamond story is force over area:
+
+$$
+p = \frac{F}{A}
+$$
+
+And 10 GPa on a 1 cm² anvil face is $10^{10} \times 10^{-4} = 10^{6}$ N,
+about 102,000 tonnes-force on one square centimeter.
+
 ## What does not change
 
 And it is worth being clear about what all of this leaves alone.

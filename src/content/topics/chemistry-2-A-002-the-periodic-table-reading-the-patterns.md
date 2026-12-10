@@ -44,7 +44,7 @@ because it has fewer protons. Iodine follows tellurium in the modern
 table and precedes it by mass. The modern arrangement is the correct
 one, and it is the one that makes the chemistry work.
 
-## What a column tells you
+## What a column tells you, and what a row tells you
 
 **And a column — a group — tells you how many electrons an atom has in
 its outer shell.**
@@ -72,8 +72,6 @@ chemistry does not follow from the outer electron count alone. That is
 also why they are the most useful elements — they can lose different
 numbers of electrons in different conditions, which is exactly what
 catalysis needs.
-
-## What a row tells you
 
 **And a row — a period — tells you how many shells are in use.**
 
@@ -131,6 +129,34 @@ the same protons are spread over more electrons, so the cloud expands.
 differently, even though they are the same group.** The ion sizes are
 different, so the lattices are different, and their properties differ
 with them.
+
+## The difference that predicts the bond
+
+And the practical rule is a subtraction:
+
+$$
+\Delta \chi = |\chi_A - \chi_B|
+$$
+
+And below about 0.4 the bond is covalent, and above about 1.7 it is ionic.
+
+### Worked example
+
+And sodium chloride against hydrogen chloride.
+
+*Step one, find the question:* And the question is the electronegativity difference for each pair.
+
+*Step two, the givens:* And sodium is 0.93, chlorine is 3.16, and hydrogen is 2.20.
+
+*Step three, the equation:* And $\Delta \chi = |\chi_A - \chi_B|$.
+
+*Step four, the arithmetic:* And Na–Cl gives $3.16 - 0.93 = 2.23$, and H–Cl gives $3.16 - 2.20 = 0.96$.
+
+*Step five, the check:* And 2.23 sits above 1.7 and 0.96 sits between the thresholds, so one bond is ionic and the other is polar covalent, which is what the table predicts for a metal and a nonmetal.
+
+## What the number cannot tell you
+
+And the difference says nothing about bond strength, and nothing about how the substance will dissolve or conduct. And it is a rule of thumb with a wide gray band in the middle, which is why two atoms near 1.7 can go either way.
 
 ## Your turn
 

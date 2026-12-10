@@ -119,6 +119,49 @@ So two different routes between the same two states transfer different
 amounts of heat. That is the same idea as the work being path-dependent,
 and it is why heat and work are treated differently from internal energy.
 
+## How fast the heat flows
+
+And conduction has an equation, and it is a rate:
+
+$$
+\frac{Q}{t} = \frac{kA\,\Delta T}{d}
+$$
+
+And $k$ is the thermal conductivity of the material, $A$ the area the
+heat crosses, $\Delta T$ the temperature difference across it and $d$ its
+thickness. And a brick wall 10 m² in area and 0.20 m thick, with 20 K
+between its two sides, has $k = 0.6$ W/(m·K).
+
+*Step one, find the question:* the rate of heat flow through the wall, in
+watts.
+
+*Step two, the givens:* $k = 0.6$ W/(m·K), $A = 10$ m², $\Delta T = 20$ K
+and $d = 0.20$ m.
+
+*Step three, the equation:* $Q/t = kA\Delta T/d$.
+
+*Step four, the arithmetic:*
+$Q/t = 0.6 \times 10 \times 20 / 0.20 = 600$ W.
+
+*Step five, the check:* doubling the thickness to 0.40 m gives 300 W,
+which is exactly half, and a thicker wall leaking less heat is what the
+equation is for.
+
+## What the equation cannot tell you
+
+And that equation is conduction only, and it has nothing to say about a
+flame heating your face across a gap. And radiation follows its own law,
+where the power goes as the fourth power of the temperature, so a surface
+at twice the absolute temperature radiates sixteen times as much.
+
+## Where it shows up in daily life
+
+And this is the whole of insulation. And a vacuum flask removes the air
+between two walls, which kills conduction and convection at once, and
+the silvered surfaces cut the radiation as well. And double glazing puts
+a still layer of air between two panes, and air conducts poorly, so the
+heat must cross a material that does not want to pass it on.
+
 ## Your turn
 
 **A: what are the three mechanisms by which heat moves?** Conduction, which is the direct microscopic exchange of kinetic energy between particles through the material; convection, which is the movement of the fluid itself carrying energy with it; and radiation, which is electromagnetic waves crossing any gap.

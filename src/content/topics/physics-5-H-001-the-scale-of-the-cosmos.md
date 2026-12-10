@@ -72,15 +72,26 @@ And the Sun converts hydrogen into helium through the proton-proton chain,
 and it fuses four free protons into a single alpha particle, releasing
 around 0.7% of the fused mass as energy.
 
-And the Sun releases energy at the mass-energy conversion rate of 4.26
-billion kg per second, which requires 600 billion kg of hydrogen, for a
-power of
-
 $$
-P = 4.26\times10^{9} \times (2.998\times10^8)^2 = 3.83\times10^{26} \text{ W}
+E = mc^2
 $$
 
-And that is 384.6 yottawatts, or 9.192×10¹⁰ megatons of TNT per second.
+*Step one, find the question:* the power of the Sun, in watts.
+
+*Step two, the givens:* the mass converted into energy is 4.26 billion kg
+every second, and the speed of light is $2.998 \times 10^{8}$ m/s.
+
+*Step three, the equation:* $E = mc^2$, and a mass converted every second
+gives a power, $P = \dot{m}c^2$.
+
+*Step four, the arithmetic:* $P = 4.26 \times 10^{9} \times (2.998 \times 10^{8})^2 = 3.83 \times 10^{26}$ W.
+
+*Step five, the check:* sunlight at the Earth is 1361 W for every square
+meter, and a sphere of radius 1 AU has an area of $2.81 \times 10^{23}$ m²,
+and $1361 \times 2.81 \times 10^{23} = 3.83 \times 10^{26}$ W. And the two
+routes agree to three figures.
+
+And that is about 383 yottawatts, or 9.15×10¹⁰ megatons of TNT per second.
 And the reason the number is so large is the size of the core, and not the
 power density, since the theoretical power density at the very center is
 only about 276.5 watts per cubic meter.
@@ -92,7 +103,7 @@ that makes every other star in the galaxy shine.
 ## The Milky Way
 
 And the Milky Way is a barred spiral galaxy, and the Sun orbits its
-center at about 220 million light-years per year, with a period of about
+center at about 220 kilometers per second, with a period of about
 230 million years, called a galactic year.
 
 And the galaxy contains a central supermassive black hole, and the stars
@@ -117,6 +128,26 @@ And this is why the cosmological constant and dark energy are so hard to
 measure. And the expansion rate appears to be accelerating, and regions
 distant from observers are expanding away faster than the speed of light,
 at rates estimated by Hubble's law.
+
+## The expansion has an equation too
+
+And the redshift of a distant galaxy is a speed, and the speed is the
+distance times a constant:
+
+$$
+v = H_0 d
+$$
+
+And at $H_0 = 70$ km/s for every megaparsec, a galaxy 100 Mpc away
+recedes at 7000 km/s, which is 2.3% of the speed of light. And that is
+the same arithmetic the whole way out.
+
+## The power density is the surprise
+
+And a person at rest gives off about 100 W from a volume of roughly
+0.07 m³, which is about 1,400 W for every cubic meter. And the center of
+the Sun manages 276.5 W for every cubic meter. And so the Sun outshines
+a person because its core is enormous, not because it burns harder.
 
 ## Your turn
 

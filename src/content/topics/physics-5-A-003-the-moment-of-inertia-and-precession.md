@@ -149,7 +149,15 @@ slowly.
 And a gyroscope wheel has a moment of inertia of 0.010 kg·m² about its spin
 axis and is spinning at 300 rad/s, and a torque of 0.060 N·m acts on it.
 
-And its angular momentum is
+*Step one, find the question:* the time for one circuit of the axis.
+
+*Step two, the givens:* the wheel's moment of inertia, spin and torque, as
+stated above.
+
+*Step three, the equation:* $L = I\omega$, then $\Omega = \tau/L$, then
+$T = 2\pi/\Omega$.
+
+*Step four, the arithmetic:* and its angular momentum is
 
 $$
 L = I\omega = 0.010 \times 300 = 3.0 \text{ kg·m}^2/\text{s}
@@ -167,6 +175,10 @@ $$
 T = \frac{2\pi}{\Omega} = \frac{6.283}{0.020} = 314 \text{ s} \approx 5.2 \text{ min}
 $$
 
+*Step five, the check:* spin the same wheel twice as fast and the angular
+momentum doubles, so the same torque precesses it at half the rate, and one
+circuit takes 628 s, about 10.5 minutes.
+
 And there is a second kind of precession, which needs no external torque at
 all. And when a body is not symmetric about its rotation axis, the angular
 momentum stays fixed in space while the axis of rotation turns underneath
@@ -175,6 +187,26 @@ the zodiac is the precession of the equinoxes.
 
 And a top that is not spinning fast enough will nutate as well as precess,
 meaning the axis nods up and down as it circles.
+
+## The skater's equation
+
+And conservation is easier to use with both states on one line.
+
+$$
+I_1\omega_1 = I_2\omega_2
+$$
+
+And the subscripts are the moment of inertia and the spin rate before and
+after the change. And the equation says nothing about how long the change
+takes, and it only holds while no external torque acts.
+
+## Why the axis circles
+
+And the torque from gravity acts at right angles to the angular momentum,
+because the weight pulls down at a point displaced along the axis. And a
+torque at right angles to $L$ turns $L$ without changing its size, so the
+axis sweeps round rather than dropping, and a wheel that is not spinning
+simply falls.
 
 ## Your turn
 

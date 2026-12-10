@@ -150,6 +150,54 @@ across the lamp.**
 And the power in the lamp: $P = VI = 16 \times 1.33 = 21.3$ watts. So
 it is a 24-volt-ish lamp of about 21 watts.
 
+## The energy the circuit uses
+
+And the power equations give a rate, and one more equation turns that rate
+into a total.
+
+$$
+E = Pt
+$$
+
+And $E$ is the energy in joules, with $P$ in watts and $t$ in seconds. And
+the unit on an electricity bill is the kilowatt-hour, which is a kilowatt
+held for an hour, and one kilowatt-hour is 3.6 million joules.
+
+*Step one, find the question:* the energy the lamp from worked example four
+uses in two hours, in joules and in kilowatt-hours.
+
+*Step two, the givens:* the lamp takes 21.3 W, and two hours is 7 200 s.
+
+*Step three, the equation:* $E = Pt$.
+
+*Step four, the arithmetic:* $E = 21.3 \times 7200 = 153\,360$ J, which is
+about 153 kJ. And 21.3 W is 0.0213 kW, so the same energy is
+$0.0213 \times 2 = 0.0426$ kWh, about 0.043 kWh.
+
+*Step five, the check:* 0.0426 kWh times 3.6 million joules is 153 360 J,
+which is the figure the first route gave, so the two answers agree.
+
+## What the equations cannot tell you
+
+And every number on this page belongs to an ideal component, and a real one
+has a tolerance and a temperature. And the resistance of a metal rises as it
+heats, so a lit filament is a bigger resistor than the same filament cold,
+and that is why a lamp takes its largest current in the first instant.
+
+And the supply has the same weakness, because a battery is never exactly
+12 volts, and what it delivers falls as it discharges and as the current
+drawn from it rises.
+
+## The mistakes that come up most often
+
+And the two combination rules get swapped, which is easy to do because the
+two sentences sound alike. And in parallel the voltage is the same across
+every branch and the currents add, and the total resistance comes out smaller
+than the smallest branch in the group.
+
+And the other mistake is using the total current inside a single branch,
+which carries only its own share of the total.
+
 ## Your turn
 
 **A: what are the three equations?** V equals I R, I equals V over R, and R equals V over I. And they are the same equation rearranged, and you pick the one with the unknown on its own.
@@ -160,7 +208,7 @@ it is a 24-volt-ish lamp of about 21 watts.
 
 **A: a 12-volt battery is connected to a single 4-ohm resistor. What is the current?** 3 amps, because I equals V over R, and 12 divided by 4 is 3. And 3 amps through 4 ohms gives back 12 volts, so the answer checks.
 
-**A: a lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. And the resistances add to 18 ohms, and 24 divided by 18 is 1.333, and the lamp gets 12 volts and the resistor 6, which is 1.33 amps through both.
+**A: a lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. And the resistances add to 18 ohms, and 24 divided by 18 is 1.333, and the lamp gets 16 volts and the resistor 8, and the same 1.33 amps runs through both.
 
 ## What to take away
 

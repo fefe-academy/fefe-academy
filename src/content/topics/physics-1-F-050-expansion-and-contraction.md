@@ -64,6 +64,10 @@ materials.
 **Volume expansion** — the volume increases. The coefficient is usually
 written $\gamma$, and it is roughly three times $\alpha$.
 
+$$
+\Delta A = \beta A \Delta T, \qquad \Delta V = \gamma V \Delta T
+$$
+
 The SI unit of thermal expansion is the **inverse kelvin**, K⁻¹.
 
 ## Solids, liquids, gases
@@ -94,6 +98,43 @@ temperature during a long freeze.
 **A body of water maintains this temperature at its lower depths during
 extended periods of sub-zero weather.** Lakes do not freeze solid all the
 way through, and that is the reason.
+
+## A worked calculation: a bridge deck in summer
+
+And a steel bridge deck is 100 m long on a 10 °C morning, and the
+coefficient of linear expansion of steel is $12 \times 10^{-6}$ K⁻¹.
+
+*Step one, find the question:* how much longer the deck is at 40 °C.
+
+*Step two, the givens:* the length is 100 m, the coefficient is
+$12 \times 10^{-6}$ K⁻¹, and the temperature rises by 30 °C, which is a
+rise of 30 K.
+
+*Step three, the equation:* $\Delta L = \alpha L \Delta T$.
+
+*Step four, the arithmetic:* $\Delta L = 12 \times 10^{-6} \times 100 \times 30 = 0.036$ m,
+which is 3.6 cm.
+
+*Step five, the check:* 3.6 cm on a 100 m deck is one part in 2,778, and
+a real expansion joint is a few centimeters wide. And doubling the
+temperature rise to 60 K would double the expansion to 7.2 cm.
+
+## What the equation cannot tell you
+
+And the equation uses one coefficient for the whole range, and the
+coefficient itself climbs as the metal gets hotter, so a very large
+temperature change comes out slightly low. And it says nothing about a
+bar that is not free to grow. And a steel bar clamped at both ends that
+wants to lengthen by 3.6 cm and cannot builds a stress of
+$E \alpha \Delta T = 72$ MPa instead, and that is what cracks a pavement
+slab in July.
+
+## The hole gets bigger too
+
+And the mistake that catches people is the hole. And a plate with a hole
+cut in it expands exactly as if the hole were filled with more of the
+same metal, because the hole is part of the plate's shape. And that is
+why a heated ring can clear a ball it would not clear when cold.
 
 ## Why engineers care
 

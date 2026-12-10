@@ -106,16 +106,62 @@ gram of ethene going in, and 1.00 kg of polyethylene is made from 1.00 kg of
 ethene:
 
 $$
-n = \frac{1000\ \text{g}}{28.05\ \text{g mol}^{-1}} = 35.6\ \text{mol}
+n = \frac{1000\ \text{g}}{28.05\ \text{g mol}^{-1}} = 35.65\ \text{mol}
 $$
 
 $$
-N = 35.6 \times 6.022 \times 10^{23} = 2.15 \times 10^{25}\ \text{molecules}
+N = 35.65 \times 6.022 \times 10^{23} = 2.15 \times 10^{25}\ \text{molecules}
 $$
 
 **And in condensation polymerization the chain comes out lighter than the
 monomers that made it**, because water leaves at every step, and that
 difference is the number to keep in mind when reading a polymer's mass.
+
+**And the loss is one line of arithmetic:**
+
+$$
+M_{\text{repeat}} = M_{\text{acid}} + M_{\text{diol}} - 2 M_{\text{water}}
+$$
+
+And PET is built from one terephthalic acid and one ethylene glycol, and two
+molecules of water leave at every link.
+
+*Step one, find the question:* the molar mass of the PET repeat unit.
+
+*Step two, the givens:* terephthalic acid at 166.13 g/mol, ethylene glycol
+at 62.07 g/mol, and water at 18.015 g/mol.
+
+*Step three, the equation:*
+$M_{\text{repeat}} = M_{\text{acid}} + M_{\text{diol}} - 2 M_{\text{water}}$.
+
+*Step four, the arithmetic:* $166.13 + 62.07 - 2(18.015) = 192.17$ g/mol.
+
+*Step five, the check:* the repeat unit is C₁₀H₈O₄, and adding its atoms
+directly gives $10(12.011) + 8(1.008) + 4(15.999) = 192.17$ g/mol, so the
+two routes agree.
+
+## What the molar mass cannot tell you
+
+And the molar mass predicts nothing about behavior, because the arrangement
+decides that. And ethanol and dimethyl ether are both C₂H₆O at 46.07 g/mol,
+and one is a liquid that mixes with water while the other is a gas at room
+temperature.
+
+And a short alcohol and a long one carry the same hydroxyl group, and the
+long one boils far higher and dissolves far less, because the chain grows
+while the group stays the same size.
+
+## How many repeat units are in a chain
+
+And the molar mass of a chain divided by the molar mass of its repeat unit
+is the number of units in it:
+
+$$
+\text{repeat units} = \frac{M_{\text{chain}}}{M_{\text{repeat}}}
+$$
+
+And a PET chain of 100,000 g/mol holds about 520 repeat units, and a chain
+twice as heavy holds twice as many.
 
 ## Your turn
 

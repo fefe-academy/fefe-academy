@@ -89,9 +89,39 @@ $
 
 So the answer is 40, not 45.
 
+$$
+v_{\text{avg}} = \frac{d_{\text{total}}}{t_{\text{total}}} = \frac{v_1 t_1 + v_2 t_2}{t_1 + t_2}
+$$
+
 And here is why. The slow part took longer, so it counts for more of the
 journey. **Average speed does not average your speeds evenly. It weights
 each part by the time you spent on it.**
+
+## The trap in five steps
+
+*Step one, find the question:* the average speed over the whole journey,
+in kilometers per hour.
+
+*Step two, the givens:* 10 km at 60 km/h, and 10 km at 30 km/h.
+
+*Step three, the equation:* $v_{\text{avg}} = d_{\text{total}}/t_{\text{total}}$.
+
+*Step four, the arithmetic:* the first leg takes $10/60 = 0.167$ h and
+the second takes $10/30 = 0.333$ h, so the total time is 0.500 h and
+$v_{\text{avg}} = 20/0.500 = 40$ km/h.
+
+*Step five, the check:* the answer has to come out below the plain
+average of 45, because the slow leg took twice as long. And the time
+weighting says the same thing, since a third of the time at 60 and two
+thirds at 30 gives $60/3 + 2 \times 30/3 = 40$ km/h.
+
+## What a stop does to the number
+
+And a stop is part of the journey. And a van covers 180 km at 80 km/h,
+which takes 2.25 h, and then waits 45 minutes at a depot, which is
+0.75 h. And the trip computer reports $180/3.00 = 60$ km/h for a drive
+that was never slower than 80 while it was moving. And that is the same
+arithmetic again, with the second leg running at zero.
 
 ## What an average speed does not tell you
 

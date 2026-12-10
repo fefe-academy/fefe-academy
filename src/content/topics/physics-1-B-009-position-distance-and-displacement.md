@@ -107,6 +107,53 @@ Distance and displacement are both lengths, so both are measured in
 meters, and both can be written in kilometers or centimeters. The unit is
 the same either way.
 
+## Adding a displacement in two dimensions
+
+And a displacement on a grid has two parts, one along each axis, and the
+size of it comes out of Pythagoras:
+
+$$
+s = \sqrt{(\Delta x)^2 + (\Delta y)^2}
+$$
+
+And a hiker leaves the trailhead, walks 300 meters east to the stream, and
+then 400 meters north to the hut.
+
+*Step one, find the question:* the distance walked and the size of the
+displacement, in meters.
+
+*Step two, the givens:* 300 m east, then 400 m north, and no other movement.
+
+*Step three, the equation:* the distance is the sum of the two legs, and the
+displacement is $s = \sqrt{(\Delta x)^2 + (\Delta y)^2}$.
+
+*Step four, the arithmetic:* the distance is $300 + 400 = 700$ m, and the
+displacement is $\sqrt{300^2 + 400^2} = \sqrt{250000} = 500$ m, pointing
+about 53 degrees north of east.
+
+*Step five, the check:* the displacement has to come out shorter than the
+700 m walked and longer than the 400 m of the longer leg, and 500 m is both,
+which is where a straight line across the corner of the walk has to land.
+
+## What the formula cannot tell you
+
+And the square root hands back a size and nothing else. And two walks of
+500 m, one to the north-east and one to the south-west, give the same number
+and end in different places.
+
+And the path is missing from the equation as well, so a hiker who dawdles and
+a hiker who runs the same two legs finish with exactly the same displacement.
+
+## The mistake people make with the components
+
+And the commonest slip is adding the two legs together and calling that the
+displacement, which works on a straight line and fails the moment the walk
+turns a corner.
+
+And the second slip is dropping the signs, because 400 meters north and
+400 meters south cancel to nothing at all, and the equation only knows that
+if the signs survive.
+
 ## Your turn
 
 **A: what is the difference between distance and displacement?** Distance is the total length of the path you actually took, and displacement is the straight line from the start to the finish, with a direction attached. And one of them has no direction and the other cannot do without one.

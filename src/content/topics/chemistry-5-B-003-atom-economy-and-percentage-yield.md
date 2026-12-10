@@ -67,6 +67,33 @@ $$\text{percentage yield} = \frac{19.0\ \text{g}}{22.95\ \text{g}} \times 100\% 
 
 **And so a fair yield on a reaction with an atom economy of 83% is a perfectly respectable afternoon, and it is a different statement from the equation.** And the two numbers together describe a process completely: the atom economy says how much of the reactant mass could ever have become product, and the percentage yield says how much of that possible amount was actually recovered.
 
+## The two numbers together
+
+And the two numbers multiply, because the yield acts on what the atom
+economy leaves:
+
+
+$$
+\eta = \frac{\text{atom economy}}{100} \times \frac{\text{percentage yield}}{100}
+$$
+
+
+*Step one, find the question:* the fraction of the reactant mass that ends up as aspirin.
+
+*Step two, the givens:* 10.0 g of salicylic acid (138.1 g/mol), surplus acetic anhydride (102.1 g/mol), aspirin (180.2 g/mol), 11.8 g isolated.
+
+*Step three, the equation:* atom economy is product molar mass over reactant molar masses, and yield is isolated over theoretical.
+
+*Step four, the arithmetic:* $180.2 / 240.2 = 75.0\%$, and 10.0 g of acid is 0.0724 mol, so the theoretical mass is 13.04 g, the yield is $11.8 / 13.04 = 90.5\%$, and $0.750 \times 0.905 = 67.9\%$.
+
+*Step five, the check:* 67.9% of the 17.4 g of reactant that went in is 11.8 g, and that is what came out.
+
+## What the two numbers cannot tell you
+
+And neither number says anything about the energy the reaction needs. And a
+perfect atom economy can still be a poor process if it needs a platinum
+catalyst.
+
 ## Your turn
 
 **A: what is the atom economy of the reaction $2H_2 + O_2 \rightarrow 2H_2O$?** The molar mass of water is 18.015 g/mol and the reactants total 2(2.016) + 31.999 = 36.031 g/mol, so the atom economy is $36.031/36.031 \times 100\% = 100\%$.

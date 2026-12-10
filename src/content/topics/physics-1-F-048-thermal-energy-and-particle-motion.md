@@ -39,7 +39,7 @@ And in all three, the particles are moving. That motion is what we call
 **Temperature is a measure of the average kinetic energy of the
 particles.** The faster they move, the higher the temperature.
 
-## What heating actually does
+## What heating actually does, and the three things it changes
 
 Here is the detail that makes the model work, and it is worth being
 precise about it.
@@ -56,8 +56,6 @@ between them weaken, and the substance expands.**
 
 The molecules do not get bigger. They are further apart.
 
-## The three things temperature changes
-
 So a higher temperature changes three things at once:
 
 **The average kinetic energy goes up.** The particles move faster.
@@ -72,7 +70,7 @@ That third one is why a hot object feels different from a cold one, and
 why a cold object melts ice faster than lukewarm water does — the
 larger temperature difference means a faster transfer.
 
-## Why temperature is an average
+## Why temperature is an average, and why it stops rising
 
 And here is a point that catches people. **Temperature is an average.**
 
@@ -85,8 +83,6 @@ particle is moving fast. It means the average is high. And there are
 always some particles moving fast enough to escape — which is exactly
 why a liquid evaporates at any temperature at all, and why the
 evaporation gets faster as the liquid gets hotter.
-
-## Why the temperature stops rising
 
 And now the puzzle that ties back to the last lesson.
 
@@ -106,23 +102,47 @@ last lesson, seen from the particle side.
 
 And the model gives a formula that ties temperature straight to energy.
 
-The average kinetic energy of a molecule is proportional to the absolute
-temperature:
+The average kinetic energy of a molecule is proportional to the absolute temperature:
 
-$
+$$
 E_k = \frac{3}{2} k_B T
-$
+$$
 
-where $k_B$ is the **Boltzmann constant**, $1.38 \times 10^{-23}$ J/K,
-and $T$ is the absolute temperature in kelvin.
+where $k_B$ is the **Boltzmann constant**, $1.38 \times 10^{-23}$ J/K, and $T$ is the absolute temperature in kelvin.
 
-That factor of three halves is because a molecule can move in three
-dimensions — one for each direction — and each contributes half of
-$k_B T$ to the average energy.
+That factor of three halves is because a molecule can move in three dimensions — one for each direction — and each contributes half of $k_B T$ to the average energy.
 
-And notice: **it must be kelvin.** The formula is directly proportional
-to $T$, so it only makes sense with the absolute scale. Plug in Celsius
-and the answer is nonsense.
+And notice: **it must be kelvin.** The formula is directly proportional to $T$, so it only makes sense with the absolute scale. Plug in Celsius and the answer is nonsense.
+
+## How fast the particles actually move
+
+And the same formula gives a speed, because a molecule of mass $m$ must move at a particular speed to have that energy:
+
+$$
+v_{rms} = \sqrt{\frac{3 k_B T}{m}}
+$$
+
+And $v_{rms}$ is the root-mean-square speed, and $m$ is the mass of one molecule in kilograms.
+
+### Worked example
+
+And a nitrogen molecule in a room at 20 °C.
+
+*Step one, find the question:* And the question is the energy of one nitrogen molecule, and its speed.
+
+*Step two, the givens:* And the temperature is 293 K, the Boltzmann constant is $1.38 \times 10^{-23}$ J/K, and one nitrogen molecule has a mass of $4.65 \times 10^{-26}$ kg.
+
+*Step three, the equation:* And $E_k = \frac{3}{2}k_BT$, and then $v_{rms} = \sqrt{3k_BT/m}$.
+
+*Step four, the arithmetic:* And $E_k = 1.5 \times 1.38 \times 10^{-23} \times 293 = 6.07 \times 10^{-21}$ J. And $v_{rms} = \sqrt{3 \times 1.38 \times 10^{-23} \times 293 / 4.65 \times 10^{-26}} = 511$ m/s, to the nearest meter per second.
+
+*Step five, the check:* And putting 511 m/s back into the kinetic energy gives $\frac{1}{2} \times 4.65 \times 10^{-26} \times 511^2 = 6.07 \times 10^{-21}$ J, the same energy the first formula produced. And 511 m/s is about 1,840 km/h, which is one and a half times the speed of sound.
+
+## What the model cannot tell you
+
+And the formula gives an average, and says nothing about any one molecule, which is why a liquid can evaporate below its boiling point. And it says nothing about the forces between the particles, so it cannot tell you whether the substance is a solid, a liquid or a gas.
+
+And the mistake people make is to plug a Celsius number into it. And 20 °C is 293 K, and using 20 makes the answer about fifteen times too small.
 
 ## Your turn
 

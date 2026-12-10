@@ -51,12 +51,12 @@ the wavelength.
 at 440 Hz in air and one at 880 Hz in air both produce waves traveling at
 343 m/s. The second one just has shorter wavelengths.
 
-**Which means you can change the pitch of a sound by changing the
-medium without changing the source.** **That is what happens in a
-helium-filled balloon.** Your voice does not change pitch — the vocal
-cords vibrate at the same frequency. But the sound waves in the helium
-have a shorter wavelength, because helium carries sound faster. **And a
-shorter wavelength at the same frequency is a higher pitch.**
+**And the medium can change how a sound is heard without changing the
+source at all.** **That is what happens in a helium-filled balloon.**
+Your vocal cords vibrate at the same frequency, so the note you make is
+the same note. But helium carries sound faster, so the resonances of your
+throat and mouth move up, and the voice that comes out sounds thin and
+high.
 
 **This is also why the pitch of a violin string changes when you press
 it down.** Pressing a string shortens the part that is vibrating. The
@@ -145,6 +145,50 @@ the reed and the mouthpiece contribute too**, so the pitch sits slightly
 sharp of the pure air-column calculation. In the other direction, a
 violin's pitch depends on the string, not the air inside the body at
 all — the body is a resonator that amplifies it.
+
+## The length of a pipe sets its note
+
+And those rules are equations. And a pipe open at both ends holds half a
+wavelength, and one closed at one end holds a quarter:
+
+$$
+f = \frac{v}{2L}, \qquad f = \frac{v}{4L}
+$$
+
+### Worked calculation
+
+And a stopped organ pipe is 0.60 m long, and sound travels at 343 m/s in
+air.
+
+*Step one, find the question:* the frequency of the note, in hertz.
+
+*Step two, the givens:* the pipe is 0.60 m long and closed at one end,
+and sound travels at 343 m/s in air.
+
+*Step three, the equation:* $f = v/(4L)$.
+
+*Step four, the arithmetic:* $f = 343/(4 \times 0.60) = 343/2.40 = 142.9$ Hz,
+about 143 Hz.
+
+*Step five, the check:* the same pipe open at both ends gives
+343/1.20 = 286 Hz, exactly twice as high, and a stopped pipe always
+sounds an octave below the open pipe of the same length.
+
+## Where the wave equation turns up
+
+And a ship's depth sounder sends a 20 kHz pulse down through seawater at
+1500 m/s, and the echo returns 0.080 s later, so the seabed is
+$1500 \times 0.080/2 = 60$ m down. And a medical ultrasound probe works at
+3 MHz in tissue, where sound travels at 1540 m/s, which gives a
+wavelength of $1540/(3 \times 10^{6}) = 0.51$ mm.
+
+## What the equation cannot tell you
+
+And the wave equation ties frequency, wavelength and speed together, and
+it says nothing about loudness. And a shout and a whisper at the same
+pitch have the same wavelength and a different amplitude. And amplitude
+is a separate measurement, and it is what your ear uses to judge
+distance.
 
 ## Your turn
 

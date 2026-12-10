@@ -86,6 +86,40 @@ field with no sources — a genuine monopole — would require the equations
 to be rewritten.** Electricity has its charges; magnetism has none. Its
 field lines are loops.
 
+## How quickly the pull falls away
+
+And the force between two poles follows an inverse-square law:
+
+$$
+F \propto \frac{1}{r^2}
+$$
+
+And $F$ is the force in newtons and $r$ is the distance between the poles,
+so doubling the distance divides the force by four.
+
+### Worked calculation
+
+And two bar magnets have their north poles 2.0 cm apart and repel with
+0.40 N.
+
+*Step one, find the question:* the force when the poles are 4.0 cm apart.
+
+*Step two, the givens:* 0.40 N at 2.0 cm, and the new distance is 4.0 cm.
+
+*Step three, the equation:* $F_2 = F_1 (r_1/r_2)^2$.
+
+*Step four, the arithmetic:* $F_2 = 0.40 \times (2.0/4.0)^2 = 0.10$ N.
+
+*Step five, the check:* the distance doubled, so the force should fall to
+a quarter, and 0.10 N is a quarter of 0.40 N.
+
+## What the formula cannot tell you
+
+And the inverse square is written for two isolated poles, and there is no
+such thing as an isolated pole. And a real bar magnet has its south pole a
+few centimeters behind its north pole, so the two poles partly cancel and
+the force falls off faster than the square.
+
 ## The history
 
 And the history of magnetism is the history of navigation.
@@ -94,8 +128,9 @@ And the history of magnetism is the history of navigation.
 pieces of magnetite — could attract iron. The word *magnet* comes from
 the Greek *magnētis lithos*, "the Magnesian stone, lodestone".
 
-**Aristotle**, 625–545 BCE, is credited with the first thing that could
-be called a scientific discussion of magnetism.
+**Thales of Miletus**, c. 624–546 BCE, is the earliest known Greek to have
+examined magnetism, and **Aristotle**, 384–322 BCE, preserved what he
+taught.
 
 **Ancient India.** The *Sushruta Samhita* describes using magnetite to
 remove arrows embedded in a body.

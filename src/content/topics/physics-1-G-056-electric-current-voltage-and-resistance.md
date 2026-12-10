@@ -138,6 +138,40 @@ match.** A 240-volt lamp on a 120-volt supply gets half the voltage, half
 the current, and about a quarter of the power. It glows dimly and its
 filament does not reach its working temperature.
 
+## The energy a battery gives
+
+And the energy given to each coulomb can be written down:
+
+$$
+E = QV
+$$
+
+And a 6.0 V lantern battery drives 0.50 A through a lamp for 4.0 minutes.
+
+*Step one, find the question:* the energy the battery gives the lamp, in
+joules.
+
+*Step two, the givens:* 6.0 V, 0.50 A, and 4.0 minutes, which is 240 s.
+
+*Step three, the equation:* $Q = It$ and $E = QV$.
+
+*Step four, the arithmetic:* $Q = 0.50 \times 240 = 120$ C, and
+$E = 120 \times 6.0 = 720$ J.
+
+*Step five, the check:* the power is $6.0 \times 0.50 = 3.0$ W, and 3.0 W
+for 240 s is 720 J, so the two routes agree.
+
+## The mistake people make with the volt
+
+And a volt is a ratio, and it is easy to read it as an amount of charge. And
+a battery holds chemical energy, and the volts tell you how many joules each
+coulomb is given on the way round.
+
+## What the equations cannot tell you
+
+And none of these equations says how fast the energy arrives, because that is
+the power. And the same 720 J delivered in half the time is twice the power.
+
 ## Your turn
 
 **A: what is an electric current?** A flow of charged particles, electrons or ions, through an electrical conductor or through space. And it is the movement of charge that counts, not the movement of the wire.
@@ -148,7 +182,7 @@ filament does not reach its working temperature.
 
 **A: what is resistance, and what does it do to a voltage in a circuit?** How much a component opposes the flow of charge. And it is what turns a voltage into a current, and what stops a circuit from being a short circuit.
 
-**A: a lamp is connected to a 12-volt supply and takes a current of 2 amps. What is its resistance?** 6 ohms, because Ohm's law gives R equals V over I, and 12 divided by 2 is 6. And the lamp does not change its resistance as it warms up, which is the empirical part that makes it a law.
+**A: a lamp is connected to a 12-volt supply and takes a current of 2 amps. What is its resistance?** 6 ohms, because Ohm's law gives R equals V over I, and 12 divided by 2 is 6. And a real filament lamp's resistance rises as it warms up, which is why the lamp is non-ohmic and the law is an empirical relation rather than a definition.
 
 ## What to take away
 

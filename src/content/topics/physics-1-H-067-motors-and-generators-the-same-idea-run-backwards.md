@@ -130,6 +130,40 @@ wind turbines, in the alternator of every car, and in a hand crank.
 **Both together:** regenerative braking, in cars, in lifts, in
 cranes, and in roller coasters.
 
+## How hard the wire is pushed
+
+And the motor effect has a size, and it is worth writing down.
+
+$$
+F = BIL
+$$
+
+And $B$ is the field in tesla, with $I$ the current in amps and $L$ the
+length of wire inside the field.
+
+*Step one, find the question:* the force on one side of a motor coil, in
+newtons.
+
+*Step two, the givens:* the field is 0.30 T, the current is 2.0 A, and the
+wire in the field is 0.15 m long.
+
+*Step three, the equation:* $F = BIL$.
+
+*Step four, the arithmetic:* $F = 0.30 \times 2.0 \times 0.15 = 0.090$ N.
+
+*Step five, the check:* 0.090 N is the weight of about 9 grams, which is
+about a coin, and that is the right size for one wire in a small motor. And
+tesla times amps times meters is newtons.
+
+## The current that fights back
+
+And a running motor is also a generator, and the voltage it makes points
+against the supply. And a 12-volt motor with a 2.0-ohm winding would take
+$12/2.0 = 6.0$ A with its shaft held still, and once it spins fast enough to
+make 9.0 V back it takes $(12 - 9.0)/2.0 = 1.5$ A. And that is why a motor
+takes its largest current at the moment it starts, and why a stalled motor
+gets hot.
+
 ## Your turn
 
 **A: what is a motor, and which way does the energy flow through it?** A machine that turns electrical energy into mechanical energy. And it works from the force between a current-carrying conductor and a magnetic field.

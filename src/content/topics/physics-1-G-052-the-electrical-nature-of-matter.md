@@ -51,7 +51,7 @@ of both positive and negative charges.
 copper — the voltaic pile. For the first time there was a *reliable
 source* of electrical energy, rather than rubbing.
 
-**1827: Georg Ohm** analysed the electrical circuit mathematically.
+**1827: Georg Ohm** analyzed the electrical circuit mathematically.
 
 **And then Maxwell**, in 1861 and 1862, tied electricity, magnetism and
 light together.
@@ -61,7 +61,7 @@ light together.
 Now the physics, and it is genuinely strange.
 
 An atom has a nucleus of protons and neutrons, with electrons around it.
-The nucleus is **about ten thousand times smaller in volume** than the
+The nucleus is **about a hundred thousand times smaller across** than the
 whole atom. So if an atom were a stadium, the nucleus would be a pea at
 the center, and the electrons would be somewhere out in the upper tiers.
 
@@ -102,10 +102,51 @@ In a semiconductor, the carriers can be positive or negative, depending
 on the dopant used. In an electrolyte, the carriers are **ions** — atoms
 that have gained or lost electrons and so carry a net charge.
 
-And in a plasma — an ionised gas — they are ions *and* electrons.
+And in a plasma — an ionized gas — they are ions *and* electrons.
 
 So the charge carriers are not always electrons. What they always are is
 **mobile charged particles**.
+
+## Counting the charge
+
+And every charged object carries a whole number of electron charges, because
+charge comes in packets and there is no half packet anywhere.
+
+
+$$
+q = n e
+$$
+
+
+And $q$ is the charge in coulombs, and $n$ is the number of electrons that
+moved. And the constant $e$ is the charge on one electron, which is
+$-1.602 \times 10^{-19}$ C, and the minus sign is there because an electron
+is negative.
+
+And here is a calculation that turns a count of electrons into a number a
+meter could read. And a balloon rubbed on a woolen jumper picks up
+$2.5 \times 10^{11}$ electrons, and the question is how much charge that is.
+
+*Step one, find the question:* the charge on the balloon, in coulombs.
+
+*Step two, the givens:* the balloon holds $2.5 \times 10^{11}$ extra electrons, and one electron carries $-1.602 \times 10^{-19}$ C.
+
+*Step three, the equation:* $q = n e$.
+
+*Step four, the arithmetic:* $q = (2.5 \times 10^{11})(-1.602 \times 10^{-19}) = -4.0 \times 10^{-8}$ C, which is 40 nanocoulombs, and the minus sign says the balloon is negatively charged.
+
+*Step five, the check:* dividing back gives $-4.0 \times 10^{-8} / -1.602 \times 10^{-19} = 2.5 \times 10^{11}$ electrons, and 40 nanocoulombs sits inside the range a rubbed balloon really carries, which runs from about one nanocoulomb to about a hundred.
+
+## What the counting cannot tell you
+
+And the equation hands you a number of electrons, and the same 40
+nanocoulombs sits on a copper sphere and on a rubber balloon without the
+equation being able to say which one you meant, because a coulomb is a
+coulomb whatever it is sitting on.
+
+And nothing in it says how long the charge will last. And a balloon in damp
+air keeps its charge for minutes while a charged metal sphere leaks it away
+far sooner, and the count on the meter is the same in both cases.
 
 ## Your turn
 

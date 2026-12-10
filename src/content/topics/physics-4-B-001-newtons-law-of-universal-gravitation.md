@@ -148,6 +148,43 @@ difference in the pull across the Earth. And that difference falls off
 much faster than the pull itself, and it is the subject of a later
 lesson on escape velocity and tidal forces.
 
+## The inverse square in one line
+
+And the scaling law has a compact form, and it is the one that makes the
+worked questions easy:
+
+$$
+\frac{F_2}{F_1} = \left(\frac{r_1}{r_2}\right)^2
+$$
+
+And a 70 kg person weighs 687 N at sea level, and the summit of Everest is
+8,849 m higher.
+
+*Step one, find the question:* the weight at the summit, in newtons.
+
+*Step two, the givens:* the weight at sea level is 687 N, the radius of
+the Earth is $6.371 \times 10^6$ m, and the summit is at
+$6.3798 \times 10^6$ m from the center.
+
+*Step three, the equation:* $F_2 = F_1 \left(r_1/r_2\right)^2$.
+
+*Step four, the arithmetic:* and $6.371/6.3798 = 0.99862$. And
+$0.99862^2 = 0.99724$. And $687 \times 0.99724 = 685.1$ N.
+
+*Step five, the check:* and the radius grew by 0.138%, so the force should
+fall by about twice that, and 687 N down to 685.1 N is a fall of 0.276%.
+And the highest mountain on Earth changes your weight by under 2 N.
+
+## What the law cannot tell you
+
+And the law tells you how hard two masses pull and nothing else. And it
+says nothing about why mass attracts mass, and nothing about how fast the
+pull travels.
+
+And the mistake people make is measuring $r$ from the surface instead of
+from the center. And a satellite 400 km up is 6,771 km from the center,
+and that difference is the whole calculation.
+
 ## Your turn
 
 **A: the distance between two masses is doubled. By what factor does

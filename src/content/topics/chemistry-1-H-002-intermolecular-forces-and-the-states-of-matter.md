@@ -91,6 +91,25 @@ particles can move past each other.
 
 So a higher boiling point means stronger intermolecular forces.
 
+And the energy that overcomes them has a formula:
+
+$$
+Q = n\,\Delta H_{\text{vap}}
+$$
+
+*Step one, find the question:* the energy needed to turn 1.00 mol of
+water into steam at 100 °C, in kilojoules.
+
+*Step two, the givens:* $n = 1.00$ mol and
+$\Delta H_{\text{vap}} = 40.7$ kJ/mol.
+
+*Step three, the equation:* $Q = n\,\Delta H_{\text{vap}}$.
+
+*Step four, the arithmetic:* $Q = 1.00 \times 40.7 = 40.7$ kJ.
+
+*Step five, the check:* heating the same 18.0 g from 25 °C to 100 °C
+takes 5.65 kJ, so boiling it away costs about seven times as much.
+
 Here is the series, and every step of it is explained by the forces:
 
 - **Methane, CH₄** — only London forces, and a small molecule. Boils at −161 °C.
@@ -126,6 +145,19 @@ non-polar molecule only has London forces, and a polar one has more than
 that. Water is bent, so it has hydrogen bonds, so it boils at 100 °C.
 Carbon dioxide is linear, so it has only dispersion forces, so it
 sublimes at −78 °C — which is the dry ice effect.
+
+## What the enthalpy cannot tell you
+
+And a large enthalpy of vaporization says the forces are strong, and it
+does not fix the boiling point on its own. And the outside pressure
+decides where the liquid gives up, which is why water boils lower on a
+mountain.
+
+## Where it shows up in daily life
+
+And this is why steam burns worse than boiling water, and why a runner
+cools down by sweating. And the 40.7 kJ per mole is paid when the sweat
+evaporates, and it comes out of the skin.
 
 ## Your turn
 

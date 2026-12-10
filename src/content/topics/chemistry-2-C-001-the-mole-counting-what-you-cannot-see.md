@@ -15,7 +15,7 @@ million million million of them.
 
 This lesson is about the unit that makes chemistry possible.
 
-## The definition
+## The definition, and what it is for
 
 **In chemistry, the Avogadro constant, commonly denoted $N_A$, is a
 conversion constant or ratio between an amount of substance and the
@@ -43,8 +43,6 @@ carbon-12 is now a measured quantity rather than a definition.**
 **And both the constant and the number are named after the Italian
 physicist and chemist Amedeo Avogadro.**
 
-## What it is for
-
 **And the constant is used as a proportionality factor to define the
 amount of substance $n(X)$, in a sample of a substance X, in terms of the
 number of elementary entities $N(X)$ in that sample:**
@@ -64,7 +62,7 @@ $M(X)$. That is, $M(X) = m(X) \cdot N_A$.**
 cannot weigh an atom. But you can weigh a mole of atoms, and the ratio
 between the two is $N_A$.
 
-## Worked example
+## Two conversions, worked
 
 **Here is the calculation that shows why.**
 
@@ -91,8 +89,6 @@ $$
 chemist doing this with a real sample would measure the mass and use the
 molar mass.
 
-## A second worked example
-
 **A 4.00 g sample of a substance has a molar mass of 40.0 g/mol. How many
 molecules does it contain?**
 
@@ -115,6 +111,40 @@ $$
 **And that is the whole conversion, in two steps.** Mass to moles to
 count. And the reason it works is that $M$ and $N_A$ are related by that
 one equation.
+
+## The molar volume
+
+And the gas law turns Avogadro's hypothesis into a number. And one mole of
+any gas, at a given temperature and pressure, fills the same volume, and
+that volume is
+
+
+$$
+V_m = \frac{RT}{P}
+$$
+
+
+*Step one, find the question:* the number of moles in a 2.00 L flask of carbon dioxide at 298 K and 101,325 Pa.
+
+*Step two, the givens:* $V = 2.00 \times 10^{-3}$ m³, $T = 298$ K, $P = 101,325$ Pa, and $R = 8.314$ J mol⁻¹ K⁻¹.
+
+*Step three, the equation:* $n = \frac{PV}{RT}$.
+
+*Step four, the arithmetic:* $n = \frac{(101325)(2.00 \times 10^{-3})}{(8.314)(298)} = 0.0818$ mol, and the molecules are $0.0818 \times 6.022 \times 10^{23} = 4.93 \times 10^{22}$.
+
+*Step five, the check:* one mole of gas at 298 K and one atmosphere fills 24.5 L, so a 2.00 L flask holds about a twelfth of a mole, and 0.0818 mol is a twelfth of a mole to within a few percent.
+
+## What the mole cannot tell you
+
+And the mole counts particles, and it says nothing else. And it cannot tell
+you the mass, because a mole of lead and a mole of water hold the same
+number of particles and weigh 207 grams and 18 grams. And it cannot tell you
+the volume either, because a mole of gas at room temperature fills about 24
+liters while a mole of water fills 18 milliliters.
+
+And it cannot tell you how the particles are joined. And one mole of
+hydrogen atoms and one mole of hydrogen molecules are different amounts of
+the same element, and only the formula tells you which one you have.
 
 ## The mole in the gas law
 
@@ -149,14 +179,13 @@ essentially does not matter; only the number of them does.
 **And one more thing, because the number deserves to be felt rather than
 just read.**
 
-**One mole of water is 18 grams, and it is about 18 millilitres — a
-tablespoonful.** **And it contains about 1.7 × 10²² molecules. If you
-counted them at, say, one per second, it would take roughly five
-thousand million years.**
+**One mole of water is 18 grams, and it is about 18 milliliters — a
+tablespoonful.** **And it contains 6.022 × 10²³ molecules. And if you
+counted them at, say, one per second, it would take about 1.9 × 10¹⁶ years.**
 
 **And the reason that number is worth sitting with: the molecules in a
 tablespoon of water are not a special substance. Every cubic centimeter of
-ordinary air around you contains about 10²² molecules.** The number is
+ordinary air around you contains about 2.5 × 10¹⁹ molecules.** The number is
 just what a mole is.
 
 ## Your turn

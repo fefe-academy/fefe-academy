@@ -142,6 +142,42 @@ electrons are transferred.
 the bond energy, is the basis of Pauling's scale.** That is where the
 numbers came from in the first place.
 
+## The difference, and what it decides
+
+And the difference in electronegativity is what the scale is built on:
+
+$$
+\Delta\chi = \chi_A - \chi_B
+$$
+
+And a chemist has sodium sulfide and carbon monoxide on the bench, and
+wants to know which bond is the more ionic.
+
+*Step one, find the question:* the electronegativity difference for the
+Na–S bond and the C–O bond.
+
+*Step two, the givens:* sulfur is 2.58, sodium is 0.93, oxygen is 3.44
+and carbon is 2.55.
+
+*Step three, the equation:* $\Delta\chi = \chi_A - \chi_B$.
+
+*Step four, the arithmetic:* and for Na–S, $2.58 - 0.93 = 1.65$. And for
+C–O, $3.44 - 2.55 = 0.89$.
+
+*Step five, the check:* and 1.65 is about 1.85 times 0.89, so the Na–S
+bond is the more ionic. And the largest difference on the table is 3.19,
+for caesium fluoride, so 1.65 sits mid-scale.
+
+## What the number cannot tell you
+
+And the difference is a rough guide and nothing more. And it says nothing
+about the bond energy, and nothing about how the compound behaves in
+water.
+
+And the mistake people make is treating the difference as a switch. And
+1.7 is often quoted as the ionic threshold, and Na–S at 1.65 sits just
+under it, and yet sodium sulfide conducts when melted.
+
 ## Your turn
 
 **A: which is more electronegative, sodium or chlorine?** Chlorine, by a

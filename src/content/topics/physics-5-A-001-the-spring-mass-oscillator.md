@@ -43,7 +43,14 @@ spring and it pulls back.
 And a mass on a spring also feels gravity, which pulls it down by a
 constant amount. And a constant force simply shifts the equilibrium
 position without changing the period, which is why a vertical spring and a
-horizontal one oscillate at the same rate.
+horizontal one oscillate at the same rate. And the size of that shift is
+the weight divided by the spring constant:
+
+$$
+x_0 = \frac{mg}{k}
+$$
+
+And for a 0.50 kg mass on a 200 N/m spring it comes out at 2.45 cm.
 
 ## Getting the period
 
@@ -77,23 +84,21 @@ twice as far and it takes exactly the same time to come back.
 
 And a 0.50 kg mass hangs from a spring with a spring constant of 200 N/m.
 
-And the angular frequency is
+*Step one, find the question:* the period of the oscillation, in seconds,
+and the frequency in hertz.
 
-$$
-\omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{200}{0.50}} = \sqrt{400} = 20 \text{ rad/s}
-$$
+*Step two, the givens:* the mass is 0.50 kg and the spring constant is
+200 N/m.
 
-And the period is
+*Step three, the equation:* $\omega = \sqrt{k/m}$, then $T = 2\pi/\omega$,
+then $f = 1/T$.
 
-$$
-T = \frac{2\pi}{\omega} = \frac{2\pi}{20} = 0.314 \text{ s}
-$$
+*Step four, the arithmetic:* $\omega = \sqrt{200/0.50} = \sqrt{400} =
+20$ rad/s, and $T = 2\pi/20 = 0.314$ s, and $f = 1/0.314 = 3.18$ Hz.
 
-And the frequency is the reciprocal of the period, so
-
-$$
-f = \frac{1}{T} = \frac{1}{0.314} = 3.18 \text{ Hz}
-$$
+*Step five, the check:* the frequency and the period have to multiply to
+one, and $3.18 \times 0.314 = 1.00$. And the formula wants a mass, and the
+weight of 0.50 kg is 4.91 N, and putting 4.91 in its place gives 0.98 s.
 
 And this is why a spring is a poor clock and a good sensor. And it is why
 the bathroom scale is a spring, and it works because $k$ is known
@@ -145,6 +150,26 @@ $$
 
 And it also follows that $v_{max} = \omega A = 20 \times 0.10 = 2.0$ m/s,
 which is the same number arrived at in a different way.
+
+## The energy at any point
+
+And the two energies can be worked out anywhere in the swing, and they
+always add back to 1.0 J. And at 0.06 m from equilibrium the speed is
+
+$$
+v = \omega\sqrt{A^2 - x^2} = 20\sqrt{0.10^2 - 0.06^2} = 1.6 \text{ m/s}
+$$
+
+And the kinetic energy there is $\frac{1}{2}(0.50)(1.6)^2 = 0.64$ J, and
+the elastic energy is $\frac{1}{2}(200)(0.06)^2 = 0.36$ J, and the two add
+to 1.00 J.
+
+## What the formula cannot tell you
+
+And the equation of motion has no friction in it, and a real spring does,
+so a real oscillator loses amplitude and stops. And the frequency hardly
+changes while it dies away, which is why a struck tuning fork stays on the
+same note as it fades.
 
 ## Resonance: pushing at the right frequency
 

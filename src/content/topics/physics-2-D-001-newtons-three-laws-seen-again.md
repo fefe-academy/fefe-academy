@@ -78,7 +78,7 @@ different mass and a different clock rate from one standing still.
 **Second: the very small.** Quantum mechanics is needed when the
 de Broglie wavelength of an object becomes comparable with its size.
 **For an electron that happens at ordinary speeds. For a tennis ball it
-would need the ball to be moving faster than light**, which is why you
+would need a speed of about 1.7 × 10⁻³¹ m/s**, which is why you
 will never see a tennis ball diffract.
 
 **Third: gravity.** Newton's law of gravitation works beautifully for
@@ -107,6 +107,40 @@ foundations.** Energy turned out to be a better organising idea than
 force, and much of modern physics is written in terms of what is
 conserved rather than what is pushed.
 
+## The second law, and the wavelength that breaks it
+
+And the second law is one line, and every calculation in this unit comes back to it:
+
+$$
+\vec{F}_{net} = m\vec{a}
+$$
+
+And the quantum limit has an equation of its own, and a body behaves like a wave when that wavelength is comparable with its size:
+
+$$
+\lambda = \frac{h}{mv}
+$$
+
+### Worked example
+
+And an electron and a tennis ball, at ordinary speeds.
+
+*Step one, find the question:* And the question is the de Broglie wavelength of each, against its size.
+
+*Step two, the givens:* And the electron is $9.11 \times 10^{-31}$ kg at $1.0 \times 10^6$ m/s, the ball is 0.058 kg at 30 m/s, and $h$ is $6.626 \times 10^{-34}$ J·s.
+
+*Step three, the equation:* And $\lambda = h/(mv)$ for both.
+
+*Step four, the arithmetic:* And the electron gives $7.3 \times 10^{-10}$ m, and the ball gives $3.8 \times 10^{-34}$ m.
+
+*Step five, the check:* And an atom is about $10^{-10}$ m across, so the electron's wavelength is a few atomic diameters. And the ball is 0.067 m across, $1.8 \times 10^{32}$ times its wavelength, so it never diffracts.
+
+## What the laws leave out
+
+And the equations tell you how a body responds, and nothing about what the force is made of, so $ma$ is the same for a hand as for a magnet.
+
+And the third law is the one people misuse most, because its two forces act on different bodies and never cancel.
+
 ## Your turn
 
 **A: why is the first law not circular?** Because it claims there exist
@@ -120,8 +154,8 @@ measurable at that speed.
 
 **A: why do we not see a tennis ball diffract?** Because its de Broglie
 wavelength is far smaller than its size. Diffraction becomes visible
-only when the wavelength is comparable with the object's size, which for
-a macroscopic object needs speeds near light.
+only when the wavelength is comparable with the object's size, which a
+ball would reach only at about 1.7 × 10⁻³¹ m/s.
 
 **A: does a rocket work in deep space?** Yes. It pushes on its own
 exhaust, and the exhaust pushes back. Newton's third law needs no

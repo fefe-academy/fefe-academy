@@ -96,6 +96,54 @@ done against friction equals the final kinetic energy. Solve for $v$.**
 **And the reason this is easier is that you do not need to know how long
 anything took, or what the forces were at each instant.**
 
+## The work-energy theorem
+
+**And the relationship between the two is worth writing down, because it
+is the equation that makes the energy route the short one.**
+
+
+$$
+W_{\text{net}} = \Delta E_k = \frac{1}{2} m v^2 - \frac{1}{2} m u^2
+$$
+
+
+**And the net work is the work done by every force added up, with the
+signs attached.** And a push along the motion adds to it. And friction
+takes away from it.
+
+**And the trolley makes it concrete.** And a 12 kg trolley is pushed with
+30 N over 4 m, starting from rest, on a smooth floor. And the question is
+how fast it is going at the end.
+
+*Step one, find the question:* the speed after 4 m, in meters per second.
+
+*Step two, the givens:* the mass is 12 kg, the force is 30 N, the
+distance is 4 m, and the starting speed is zero.
+
+*Step three, the equation:* $W_{\text{net}} = \frac{1}{2}mv^2$, so
+$v = \sqrt{2W/m}$.
+
+*Step four, the arithmetic:* and $W = 30 \times 4 = 120$ J. And
+$2 \times 120 / 12 = 20$. And $\sqrt{20} = 4.47$ m/s.
+
+*Step five, the check:* and 4.47 m/s is 16 km/h, a brisk walking pace
+for a pushed trolley. And over 8 m the work would be 240 J and the speed
+6.32 m/s, which is 1.41 times as fast rather than twice. And 1.41 is
+$\sqrt{2}$.
+
+## What the theorem leaves out
+
+**And the theorem is a shortcut with a price, and the price is worth
+knowing.** And it gives you the speed and nothing else, because time
+never appears in it. And it cannot tell you the acceleration along the
+way either.
+
+**And the mistake people make is using the force you apply instead of the
+net force.** And with 10 N of friction on that trolley, the net force is
+20 N and the work is 80 J, which gives 3.65 m/s rather than 4.47 m/s. And
+the wrong number is about 22% too high, which is a big error to get from
+a small amount of friction.
+
 ## The history
 
 **And the formula was not Newton's, and that is worth knowing.**

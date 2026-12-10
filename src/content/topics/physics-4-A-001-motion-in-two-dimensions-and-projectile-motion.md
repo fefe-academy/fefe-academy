@@ -183,6 +183,39 @@ in air, the drag force is almost always quadratic in the speed, which
 is why a good footballer aims to keep the ball moving fast and low for
 as long as possible.
 
+## The speed at any moment
+
+And the two components are separate, and the speed is the two of them
+put back together:
+
+$$
+v = \sqrt{v_x^2 + v_y^2}
+$$
+
+And this is the same kick, 2.0 s after the ball leaves the foot.
+
+*Step one, find the question:* the speed of the ball at that moment, in
+meters per second.
+
+*Step two, the givens:* $v_x = 15.3$ m/s, $v_y = 12.9 - 9.81 \times 2.0$
+m/s, and $g = 9.81$ m/s².
+
+*Step three, the equation:* $v = \sqrt{v_x^2 + v_y^2}$.
+
+*Step four, the arithmetic:* $v_y = -6.72$ m/s, so
+$v = \sqrt{15.3^2 + 6.72^2} = 16.7$ m/s.
+
+*Step five, the check:* the ball is 6.18 m above the ground at that
+moment, so it has to be slower than the 20 m/s it left with, and 16.7 is.
+
+## The mistake people make with the two motions
+
+And the launch speed is not the horizontal speed, and treating it as one
+gives a range the ball never reaches. And the vertical speed passes
+through zero at the top and turns negative on the way down, while the
+horizontal speed never changes at all. And a ball at the top of its arc
+is still moving sideways at the full 15.3 m/s.
+
 ## Your turn
 
 **A: a ball is rolled off a 1.0 m high table at 12 m/s horizontally.

@@ -45,6 +45,16 @@ fact is what makes a collision calculation work.**
 **Newton's second law of motion states that the rate of change of a body's
 momentum is equal to the net force acting on it.**
 
+
+$$
+F = \frac{dp}{dt}
+$$
+
+
+**And that is the second law in the form it was written in, and the units
+take care of themselves, because momentum in kilogram meters per second
+divided by time in seconds leaves newtons.**
+
 **So momentum is conserved exactly when the net force is zero.**
 
 **Momentum depends on the frame of reference, but in any inertial frame
@@ -144,6 +154,33 @@ $$
 **And notice what did not happen: we never needed to know how long the
 collision took, or how strong the forces inside the carts were.** That is
 the payoff of momentum.
+
+## A worked recoil
+
+And the same bookkeeping settles a recoil, and it starts from a total of
+zero.
+
+And a 70 kg student stands on a 150 kg boat, and both are at rest. And the
+student jumps off horizontally at 3.0 m/s, and the boat moves the other
+way at a speed that momentum fixes.
+
+*Step one, find the question:* the velocity of the boat after the jump, in meters per second, taking the direction of the jump as positive.
+
+*Step two, the givens:* the student is 70 kg and leaves at 3.0 m/s, the boat is 150 kg, and the total momentum before the jump is zero because nothing was moving.
+
+*Step three, the equation:* momentum is conserved, so $p_{\text{before}} = p_{\text{after}}$, and that is $0 = (70)(3.0) + (150)v$.
+
+*Step four, the arithmetic:* $210 + 150v = 0$, so $150v = -210$, and $v = -1.4$ m/s.
+
+*Step five, the check:* the boat is a little more than twice the mass of the student, so it should move at a little under half the speed, and 1.4 m/s against 3.0 m/s is exactly that ratio. And that is a walking pace, which is a plausible drift for a boat.
+
+## What the law cannot tell you
+
+And the conservation law fixes the total, and it says nothing about how that
+total was shared out. And it cannot tell you how much energy was lost, and
+two carts that stick together keep every bit of their momentum and lose most
+of their kinetic energy. And a separate energy calculation is the only way
+to find that loss.
 
 ## Your turn
 

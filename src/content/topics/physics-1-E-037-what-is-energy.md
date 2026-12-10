@@ -16,7 +16,7 @@ The energy you put in when you lifted it. But that answer only works if
 you know what energy is. And "energy" is one of those words that everybody
 uses and almost nobody defines.
 
-## The definition
+## The definition, and the unit
 
 The word comes from the ancient Greek *energeia*, which meant activity or
 operation. Aristotle used it, in the fourth century BC, and meant
@@ -34,17 +34,15 @@ And the property that makes energy so useful in physics: **energy is
 conserved.** The total energy of an isolated system stays constant. It
 can change form — and it always does — but the total never changes.
 
-## The unit
-
 The SI unit is the **joule**, written J. One joule is one newton acting
 through one meter, so it is the same unit as work.
 
 It is a small unit. One joule is enough to lift a small apple about a
-meter off the ground. A human being uses roughly a thousand joules every
-second just to stay alive and upright. A lit light bulb uses about sixty
-watts, which means sixty joules of energy every second.
+meter off the ground. A human being at rest uses roughly a hundred joules
+every second just to stay alive and upright. A lit light bulb uses about
+sixty watts, which means sixty joules of energy every second.
 
-## Why physicists wanted a single word
+## Why physicists wanted a single word, and what it does
 
 Here is the problem energy solves. Before it, physics had a list of
 separate things: motion, heat, light, electricity, chemical power. They
@@ -58,8 +56,6 @@ forms.
 
 That is the point of the word. **It does not say what the energy is
 doing. It says what it can do.**
-
-## A thing with energy can do work
 
 That is the test. Energy is the capacity to do work, and work is a force
 moving something through a distance.
@@ -87,6 +83,44 @@ after. If they do not match, you have made a mistake somewhere.
 And it works even when the problem is too hard to solve directly. If you
 cannot work out the details of a collision, you can still work out the
 energies before and after, and that constrains the answer enormously.
+
+## The two forms a lifted book has
+
+And the energy it has because of where it is:
+
+$$
+E_p = m g h
+$$
+
+And the energy it has because of how fast it is moving:
+
+$$
+E_k = \frac{1}{2} m v^2
+$$
+
+And $m$ is the mass in kilograms and $h$ is the height in meters. And $g$ is the field strength, about 9.8 N/kg, and $v$ is the speed. And that half is the half Leibniz got wrong, and both come out in joules, which is why you can set one equal to the other.
+
+### Worked example
+
+And a 1.5 kg book goes onto a shelf 1.2 m up, and then it falls off.
+
+*Step one, find the question:* And the question is the energy the book has on the shelf, and its speed at the floor.
+
+*Step two, the givens:* And the mass is 1.5 kg, the height is 1.2 m, and the field strength is 9.8 m/s².
+
+*Step three, the equation:* And $E_p = mgh$ on the shelf, and on the way down it becomes kinetic energy, so $\frac{1}{2}mv^2 = mgh$.
+
+*Step four, the arithmetic:* And $E_p = 1.5 \times 9.8 \times 1.2 = 17.64$ J, about 17.6 J. And the mass cancels out of the second equation, leaving $v = \sqrt{2gh} = \sqrt{23.52} = 4.85$ m/s.
+
+*Step five, the check:* And putting 4.85 m/s back in gives $\frac{1}{2} \times 1.5 \times 4.85^2 = 17.6$ J, the same 17.6 J the book had on the shelf. And 4.85 m/s is about 17 km/h, which is what a meter of falling gives you.
+
+## What the number cannot tell you
+
+And a joule tells you how much, and nothing about how fast the transfer happens. And the 17.6 J in that book is about 0.29 s of a 60 W bulb's output, and the two feel nothing alike.
+
+And the formula cannot tell you whether the energy comes back out either. And a lifted book gives every joule back as it falls, while a cup of tea gives most of its energy to the room.
+
+And the mistake people make is to expect a heavier book to fall faster. And the mass cancels out of the speed calculation, which is why a 1.5 kg book and a 15 kg box land together.
 
 ## The history, briefly
 
