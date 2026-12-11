@@ -16,9 +16,10 @@ const rail = `var(--${accent === "green" ? "green" : accent === "yellow" ? "yell
 
 {
   video ? (
-    <div class="videoblock" data-video={video}>
+    <div class="videoblock" data-video={video} data-title={title}>
       <img
-        src={`https://i.ytimg.com/vi/${video}/hqdefault.jpg`}
+        src={`https://i.ytimg.com/vi/${video}/maxresdefault.jpg`}
+        data-fallback={`https://i.ytimg.com/vi/${video}/hqdefault.jpg`}
         alt=""
         loading="lazy"
         width="1280"
@@ -54,6 +55,13 @@ const rail = `var(--${accent === "green" ? "green" : accent === "yellow" ? "yell
   // loaded until the visitor asks for it. No third-party script runs
   // on a page load.
   (function () {
+    // Not every video has a 1280x720 poster; fall back to the 480x360 one.
+    document.querySelectorAll(".videoblock img[data-fallback]").forEach(function (img) {
+      img.addEventListener("error", function () {
+        var fb = img.getAttribute("data-fallback");
+        if (fb && img.src !== fb) img.src = fb;
+      });
+    });
     function wire(block) {
       var btn = block.querySelector(".play");
       if (!btn) return;

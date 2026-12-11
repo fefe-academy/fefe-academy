@@ -5,8 +5,8 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-video: null
-duration: null
+video: "JfDMJDBiueE"
+duration: "4 min 38 s"
 exerciseSheet: "/exercises/episode-001-what-is-physics-and-why-should-you-care.pdf"
 cover: "What physics is, why it is worth your time, and what you are allowed to expect from the course."
 ---
