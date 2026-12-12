@@ -5,8 +5,8 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-video: null
-duration: null
+video: "UVxnPRpMgt0"
+duration: "3 min 48 s"
 exerciseSheet: "/exercises/episode-002-how-scientists-think-observations-questions-and-experiments.pdf"
 cover: "How scientists actually think: what you observed, what you concluded, and how to tell the two apart."
 ---
