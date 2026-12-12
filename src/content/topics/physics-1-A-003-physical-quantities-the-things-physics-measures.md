@@ -5,8 +5,8 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-video: null
-duration: null
+video: "rXnxpz_Mxak"
+duration: "4 min 53 s"
 exerciseSheet: "/exercises/episode-003-physical-quantities-the-things-physics-measures.pdf"
 cover: "The quantities physics measures, what each one means, and the units that go with them."
 ---
