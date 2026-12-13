@@ -5,8 +5,8 @@ subject: physics
 unit: "A"
 order: 4
 status: "available"
-video: null
-duration: null
+video: "oUbOs8MpBkk"
+duration: "4 min 29 s"
 exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"
 cover: "The seven base units, the metric prefix ladder, and how to convert between them without a calculator."
 ---
