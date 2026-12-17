@@ -1501,3 +1501,37 @@ adds a new service, an OAuth provider, or a paid feature.
   (needs shapes); streak is the profile's.
 * **Verified:** node tests for a quiet week, an active week, week boundary.
 
+### 15.3 Shipped, 2026-12-17
+
+All eight points are live at https://fefe.academy. Migration `0004` is
+applied; `quiz_keys` holds 135 rows; badges total 28.
+
+* **Unit quiz** — on the last available lesson of every unit (135 pages),
+  five questions drawn from that unit's own `## Your turn` answers, four
+  options each. The page carries the question and the four options only;
+  the key lives in the sealed `quiz_keys` table and `submit_quiz()` marks
+  the paper. Passing pays 20 XP plus the 15-XP `quiz-passed` badge, once.
+  `npm run quizzes` regenerates `src/data/quizzes.json` and
+  `supabase/seed/quiz_keys.sql` (then re-seed the table).
+* **Streak freezes** — earned on every seventh day running (two held at
+  most), spent automatically to bridge one missed day. `complete_lesson()`
+  returns `freeze_used` and `freeze_earned`; the lesson page says which.
+* **Daily goal ring** and **weekly recap** — on `/account/`.
+* **Continue** — always the next unread lesson in the reading order, on
+  the account page and on every subject page. `src/lib/progress.js`
+  reproduces `readingOrder()` exactly; `npm test` checks all 454 lessons
+  and every prefix of the order.
+* **Found a mistake** — on every lesson page; signed out it asks for a
+  login. Confirming a report pays the `proofreader` badge (+25 XP).
+* **Mastery spine** — five level rows per subject, with the learner's
+  own count in each.
+* **Badge shelf by subject** — with the learner's own progress in each
+  subject.
+* **Content lint** — now also scans `account.astro` and every quiz
+  question and option for leaked terms.
+
+Two defects found and fixed during the browser pass: the quiz radios
+rendered as solid light discs on the navy card (no `color-scheme` on the
+root, native controls painted light; the radios are now drawn by the page
+and the root declares `color-scheme`), and the freeze note guessed from
+`streak % 7` instead of reading a server flag.
