@@ -979,7 +979,7 @@ project is on. The numbers below are from Supabase's own docs (read
 
 | limit | value | what it means for us |
 |---|---|---|
-| database size | 500 MB per project | one signed-in learner's whole footprint is a few hundred bytes plus one row per finished lesson — thousands of learners fit in a few MB. The database is 11 MB today. |
+| database size | 500 MB per project | one finished lesson is one row, ~100 bytes with its index. A learner who finishes all 458 lessons is ~46 KB — about 11,000 such learners fit in the 500 MB. The database is 11 MB today. |
 | API requests | unlimited | reading a profile and writing progress costs nothing against the plan. |
 | bandwidth (egress) | 5 GB / month | a profile read is under a kilobyte; the site's pages are served by GitHub Pages, not Supabase, so only the account calls count against this. |
 | monthly active users | 50,000 | far more than the course will see. |
@@ -1141,10 +1141,10 @@ for a lesson the learner has not read; the button simply sits at the end.
   upgrading to Pro ($25/month) to remove pausing and get backups, and
   that is not wanted yet: the keep-alive and the dump make the free tier
   safe enough for the size this course is at.
-- **What happens at a quota:** the database at 500 MB is ~5 million lesson
-  rows (a row is ~60 bytes plus index); this course has 458 lessons and
-  the plan's ceiling of 50,000 MAU. Reaching any of these is a success
-  problem, not a design problem.
+- **What happens at a quota:** the database at 500 MB is about 5 million
+  lesson rows (~100 bytes each with the index, estimated); this course has 458
+  lessons and the plan's ceiling is 50,000 MAU. Reaching any of these is a
+  success problem, not a design problem.
 
 ### 14.9 In what order it ships
 
