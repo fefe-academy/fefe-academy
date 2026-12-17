@@ -1535,3 +1535,43 @@ rendered as solid light discs on the navy card (no `color-scheme` on the
 root, native controls painted light; the radios are now drawn by the page
 and the root declares `color-scheme`), and the freeze note guessed from
 `streak % 7` instead of reading a server flag.
+
+### 15.4 Security review, 2026-12-17
+
+Audited against the live project (grants, RLS policies, function ACLs,
+auth config, transport headers) and by attacking it with the publishable
+key as anon and as a throwaway signed-in learner.
+
+**Held**: every table has RLS on; anon is refused on every table and
+every function (401); `quiz_keys` has no grant and no policy at all;
+`award_badge`, `confirm_report` and `handle_new_user` are executable by
+neither anon nor authenticated; all SECURITY DEFINER functions pin
+`search_path`; `authenticated` can only `SELECT` its own rows and
+`UPDATE` exactly one column (`profiles.display_name`) — a mixed payload
+with `xp` is refused outright, and a filtered PATCH against another
+user's row matched zero rows (the 204 is PATCH semantics, not a write).
+`complete_lesson` pays once (second call `already_completed`, 0 XP);
+`submit_quiz` refuses a fake unit, wrong array length and out-of-range
+answers. Transport: TLS 1.3 on both domains, http and www redirect 301 to
+https, and the shipped bundle contains only the publishable key (no
+JWT, no secret). No third-party scripts, no analytics, no cookies; DOM
+writes are `textContent`.
+
+**Fixed**: `submit_quiz` returned the answer key even on a FAILED
+attempt, so two calls (junk, then the key) got anyone the 35 XP.
+Migration `0005_quiz_marks.sql` returns `marks` (a boolean per question)
+and no key on a failure; a pass still returns the key. The page marks
+the wrong pick pink and no longer says the answer is in green unless a
+key came back. Live: failed attempt → `marks` only; pass → key + 35 XP.
+
+**Fixed**: `password_min_length` was 6 while the form demands 8; set to
+8 through the Management API and re-checked (a 6-char signup now 422s).
+
+**Accepted, with the reason**: leaked-password protection (HIBP) is a
+Pro feature (402 `entitlement_required`); signup reveals that an email
+already has an account (`user_already_exists`) — that is the standard
+Supabase behaviour and needs a custom SMTP to change; there is no CSP
+or frame/security header because GitHub Pages does not let a repo set
+response headers. The quiz can still be brute-forced in four submissions
+(try all-0..all-3 and read the marks) — the answer to every question is
+printed in the lesson anyway, and XP is private with no leaderboard.
