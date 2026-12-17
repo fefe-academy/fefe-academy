@@ -1575,3 +1575,65 @@ or frame/security header because GitHub Pages does not let a repo set
 response headers. The quiz can still be brute-forced in four submissions
 (try all-0..all-3 and read the marks) — the answer to every question is
 printed in the lesson anyway, and XP is private with no leaderboard.
+
+### 15.5 If a paid plan is ever bought — what it would change
+
+Notes only; nothing here is a decision. Prices and included quotas read
+from `supabase.com/pricing.md` and docs.github.com on 2026-12-17 —
+re-read them before acting.
+
+**Supabase Pro, from $25/month** (includes a $10 credit for one Micro
+instance) buys the exact things the Free design was built to work around:
+
+| | Free | Pro |
+|---|---|---|
+| pausing | after 1 week idle | never |
+| backups | none | daily, kept 7 days |
+| leaked-password protection (HIBP) | not included (402) | included |
+| single session per user | not included | included |
+| session timeouts | not included | included |
+| auth audit log | 24 hours | 7 days |
+| database | 500 MB | 8 GB, then $0.125/GB |
+| egress | 5 GB | 250 GB, then $0.09/GB |
+| MAU | 50,000 | 100,000, then $0.00325/MAU |
+
+Not worth buying: PITR ($100/mo — daily backups cover it and the lesson
+text is in git), phone MFA ($75/mo), Team ($599/mo, SOC2/SSO).
+
+On upgrade: re-run the security audit, set `password_hibp_enabled`,
+`sessions_single_per_user`, `sessions_timebox`,
+`sessions_inactivity_timeout`; disable the keep-alive timer (keep the
+weekly dump — the Supabase backup lives in the same account); restore a
+backup once to prove it works; read the 7-day logs for a month.
+
+**What the paid tier would unlock for gamification**
+
+- **A server clock — `pg_cron`** (available, 1.6.4, not installed).
+  Today the streak freeze and the weekly recap are retroactive because a
+  job inside a Free project can die with the pause. On Pro: midnight job
+  to close the day, spend a freeze, reset the ring; Sunday recap; a
+  leaderboard snapshot. The job runs as the owner, so its function stays
+  SECURITY DEFINER and grants to nobody; every job must be idempotent on
+  a date key.
+- **A live leaderboard** — Realtime goes 200 → 500 connections. The
+  ranking RLS and function cost nothing; the real work is moderating
+  `display_name`.
+- **Verifiable certificates** — a row (random id, learner, course,
+  date) readable by id through RLS; storage 1 → 100 GB if PDFs are kept.
+- **Auth audit logs (7 days), session timeouts, single session** — only
+  meaningful once something (a certificate) is tied to the account.
+
+**What no plan fixes**: the quiz is still invertible in four submissions
+(the marks are a boolean per question, and the answers are printed in
+the lesson); signup still tells an existing email from a new one
+(`user_already_exists`); and GitHub Pages cannot set CSP, HSTS or
+X-Frame-Options — no GitHub plan changes that, it needs a CDN in front
+(Cloudflare's free tier allows `_headers`) or another host.
+
+**GitHub paid**: the repo is public, so Actions minutes, secret
+scanning with push protection, CodeQL and protected branches are already
+free and on — do not pay expecting any of them to switch on. Pages
+limits are the same on every plan (1 GB site, soft 100 GB/month, 10-min
+deploy). Pages on a private repo needs GitHub Pro or Team, and the
+published site stays public. The paid add-ons (Secret Protection,
+Code Security) target organization-scale leaks, not a one-person repo.
