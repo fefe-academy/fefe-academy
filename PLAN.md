@@ -1,9 +1,11 @@
 # FEFE ACADEMY — the site, and the course map
 
-**Status: plan. Nothing is built yet.**
-Owner: `fefe-academy` (GitHub user, not an org) · target domain `fefe.academy`
+**Status: live.** The site is at `fefe.academy`: 458 lessons across
+five subjects and five levels. The order is **subject → level → lesson**
+(see §3 and §13 — changed by the owner on 2026-12-13).
+Owner: `fefe-academy` (GitHub user, not an org) · domain `fefe.academy`
 Project home: `/home/grf/PycharmProjects/fefe-academy`
-Written: 2026-11-26
+Written: 2026-11-26 · last revised 2026-12-13
 
 ---
 
