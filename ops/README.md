@@ -6,8 +6,8 @@ keeps no automatic backups. These two scripts cover both.
 
 | script | when | what |
 |---|---|---|
-| `keepalive.py` | daily, 07:40 | one `select count(*) from public.profiles` so the project never goes a week without a query; logs `keepalive ok: 200, profiles=N` |
-| `dump_db.py` | weekly, Sunday 08:10 | `pg_dump --data-only` of the six public tables to `/home/grf/backups/fefe-academy/`, newest 8 kept, directory `700`, files `600` |
+| `keepalive.py` | 09:40, 15:40, 21:40 daily | one `select count(*) from public.profiles` so the project never goes a week without a query; logs `keepalive ok: 200, profiles=N` |
+| `dump_db.py` | Sundays, 10:10 | `pg_dump --data-only` of the six public tables to `/home/grf/backups/fefe-academy/`, newest 8 kept, directory `700`, files `600` |
 
 Both run as **systemd user timers** on this machine:
 
@@ -19,7 +19,9 @@ Both run as **systemd user timers** on this machine:
     journalctl --user -u fefe-academy-keepalive.service -n 20
 
 `Persistent=true` on both timers, so a missed run catches up after a
-reboot. The machine lingers (`loginctl show-user grf | grep Linger` →
+reboot. The keep-alive runs three times a day because Supabase's own
+docs say "a few user requests to the database each day" is typically
+what keeps a Free project awake. The machine lingers (`loginctl show-user grf | grep Linger` →
 `Linger=yes`), so the timers fire without a login session.
 
 ## Why these connect to the pooler

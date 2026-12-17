@@ -2,9 +2,11 @@
 """Keep the Supabase Free project awake.
 
 Supabase pauses a Free project that shows too little database activity
-over a 7-day window. A few user queries a day prevent that. This runs
-once a day and makes one tiny query, so the project never goes a week
-without a request.
+over a 7-day window. Supabase's docs say "a few user requests to the
+database each day" is typically enough to prevent that. This runs three
+times a day from a systemd user timer (09:40, 15:40, 21:40) and makes
+one tiny query each time, so the project never goes a week without a
+request.
 
 Why a direct database query: the site's browser client uses the
 publishable key, and after the badge migration the `anon` role can read

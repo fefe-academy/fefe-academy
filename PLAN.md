@@ -1137,10 +1137,14 @@ for a lesson the learner has not read; the button simply sits at the end.
 
 ### 14.8 Operations, on a free plan
 
-- **The daily keep-alive:** one scheduled request a day against the project
-  (a plain count on `profiles`), so the free project never goes a week
-  without activity and never pauses. A cron job on the machine that runs the
-  site tooling does it, logging the answer `200`.
+- **The keep-alive:** three small requests a day (09:40, 15:40, 21:40 on
+  the machine that runs the site tooling) - a `select count(*)` on
+  `profiles` through the pooler, logged. Supabase's docs say "a few user
+  requests to the database each day" is what keeps a Free project from
+  pausing. It needs that machine switched on: there is no free cloud
+  scheduler that satisfies the check (pg_cron runs inside the database
+  and is not documented as counting; a GitHub Actions pinger would need
+  a service_role key because `anon` has no SELECT after 0002).
 - **A backup before there are learners:** a weekly `supabase db dump` of the
   three tables to a file outside the repository. On Free there are no
   automatic backups; the repo holds the schema, not the data.
@@ -1175,10 +1179,11 @@ fast-forwarded to `main` and deployed (`b61209e`):
    sign-up and one lesson marked done (+60 XP, First step badge).
 7. **Pushed to `main`** and watched the deploy succeed.
 
-The daily keep-alive and the weekly dump (§14.8) are in `ops/`, on
-systemd user timers (`fefe-academy-keepalive.timer`,
-`fefe-academy-dump.timer`). Note the keep-alive is a `psql` query, not a
-REST count: after 0002, `anon` reads nothing, so REST answers 401.
+The keep-alive and the weekly dump (§14.8) are in `ops/`, on systemd
+user timers (`fefe-academy-keepalive.timer`, `fefe-academy-dump.timer`),
+three times a day and Sundays 10:10 respectively. Note the keep-alive is
+a `psql` query, not a REST count: after 0002, `anon` reads nothing, so
+REST answers 401.
 
 ### 14.10 What is deliberately not in this phase
 
