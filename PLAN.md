@@ -127,7 +127,8 @@ lesson after "Sound 1" becomes "Light 1" instead of "Sound 2".
 | `/subject/physics/level/2/` | **every lesson of that subject at that level**, grouped by unit | 3 |
 | `/levels/` | the whole catalogue as a subject × level table: every subject against every level | map |
 | `/level/1/` … `/level/5/` | "which subject?" — the subjects that run at this level, each leading to its own lesson list | legacy |
-| `/path/scientific/` … | the Level 5 pathways, subject by subject | Level 5 |
+| `/subject/physics/level/5/sciences/` | one subject's Level 5 pathway: the lessons after the core | Level 5 |
+| `/path/sciences/` | "which subject?" for a pathway — kept so old links resolve | legacy |
 | `/topic/<subject>-<n>-<slug>/` | **the topic page** — see §4 | lesson |
 | `/exercises/` | every exercise sheet, by level and subject | reference |
 | `/search/` | full-text search across every topic | reference |
@@ -146,19 +147,27 @@ reader into the physics lessons.
 ### 3.3 Navigation: no dead ends
 
 - The **subject switcher** is in the header on every page, always
-  visible. Five items plus "All subjects", and the current subject is
-  marked. It replaced the level switcher on 2026-12-13, with the new
-  order: the header is where the reader is, not where the course is.
-- The **level tabs** sit under the subject on the subject page, so the
-  reader picks a level there and never has to come back to the header.
-- **The topic page carries its own position**: "Physics · Level 1 ·
-  Foundation · Unit A · Lesson 4 of 72", with previous and next at the
-  foot. The count is *inside the level* (72 lessons of Physics at
-  Level 1), and the breadcrumb reads Home → Physics → Level 1 →
-  Unit A, which is the new order end to end.
-- **The unit blocks list every topic in their unit**, with the video
-  thumbnail, the title, the status and the length. One screen, one
-  decision.
+  visible. Five items, and the current subject is marked. It replaced
+  the level switcher on 2026-12-13, with the new order: the header is
+  where the reader is, not where the course is.
+- **One choice per step, and each choice offered once.** The reader
+  chooses a subject on `/`, a level on the subject page, a lesson on
+  the level page. Nothing repeats a choice already made: the level page
+  carries no level tabs and no row of the other subjects, because the
+  header already has the subject and the breadcrumb already has the
+  level. Four button rows on a page that needs one list is what the
+  owner rejected on 2026-12-13.
+- **The breadcrumb is the way up, and it is a trail, not buttons.** Its
+  last item is the current page, shown as text rather than a link.
+- **Level 5 is the one exception, because it really does split.** After
+  the core units the page offers the four pathways — that choice has
+  not been made yet, so it is offered there and nowhere else. Each
+  pathway opens `/subject/<subject>/level/5/<path>/`: one subject, one
+  level, one pathway, then the lessons.
+- **Reference pages do not re-offer the menu.** The footer is reference
+  links only; it used to repeat the subject switcher and a list of the
+  levels at the bottom of every page, which is the same choice a second
+  time.
 - **Previous and next walk the subject**, not the level or the unit:
   the last lesson of a unit leads into the next unit, and the last
   lesson of a level leads into the next level of the same subject.
@@ -873,6 +882,37 @@ end of a level leads into the next level of the same subject.
 not redirect, because a link to `/level/2/` never said which subject the
 reader wanted and guessing would send a chemistry reader to the physics
 lessons. It shows the five subjects instead.
+
+### One choice per step (owner, 2026-12-13, same day)
+
+After the re-order the owner asked for a second pass: *"it is important
+not to put all the header buttons again and also not to put again all
+the subject buttons there. The student has already selected the subject
+and the level, he just need to choose the lesson."*
+
+What that removed:
+
+- the **level tabs** at the top of a subject's level page;
+- the **row of the other subjects** under them on the same page;
+- the **bottom "All of Physics levels"** link;
+- the **"All of Physics · Level 1"** button in the topic sidebar (the
+  breadcrumb already carries it);
+- the **hero buttons** on the home page ("Start with Physics", "Choose
+  a subject") — the five subject tiles are that choice;
+- the **subject pill row** on `/formulas/` (it repeated the header);
+- the **footer's Subjects and Levels columns** — every page ended with a
+  second copy of the course menu;
+- the **pathway switcher** on the old `/path/<path>/` pages.
+
+What it added, because the choice had genuinely not been made: on a
+Level 5 subject page, after the core units, the **four pathway tiles**
+and a page per pathway, `/subject/<subject>/level/5/<path>/`. Level 5
+is the only level that splits, so it is the only page that offers a
+second choice. The old `/path/<path>/` URLs became "which subject?"
+choosers, like `/level/N/`.
+
+The breadcrumb's last item is the current page and is rendered as text,
+not a link to itself.
 
 ### The next phase: accounts, progress, XP
 

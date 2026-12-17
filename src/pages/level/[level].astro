@@ -81,24 +81,6 @@ const formulaCount = FORMULAS.filter((f) => topicIds.has(f.topic.toLowerCase()))
     </div>
 
     {
-      level.id === 5 && (
-        <p class="mt-8 max-w-2xl text-sm" style="color: var(--faint)">
-          Level 5 also splits into pathways. <a href="/path/core">See the pathways</a>.
-        </p>
-      )
-    }
-
-    <nav class="mt-10 flex flex-wrap gap-3 border-t pt-6" style="border-color: var(--border)">
-      <a href="/levels" class="levelpill">The whole course</a>
-      {LEVELS.filter((l) => l.id !== level.id).map((l) => (
-        <a href={`/level/${l.id}/`} class="levelpill">
-          <span class="n">{l.id}</span>
-          <span>{l.name}</span>
-        </a>
-      ))}
-    </nav>
-
-    {
       formulaCount > 0 && (
         <p class="mt-4 text-sm" style="color: var(--faint)">
           {formulaCount} formulas are used at this level —{" "}

@@ -1,7 +1,7 @@
 ---
 import Base from "../../../../layouts/Base.astro";
 import UnitBlock from "../../../../components/UnitBlock.astro";
-import { SUBJECTS, subjectById, unitsFor, LEVELS, levelById, accentOf } from "../../../../lib/course";
+import { SUBJECTS, subjectById, unitsFor, LEVELS, levelById, PATHS } from "../../../../lib/course";
 import { getCollection } from "astro:content";
 
 export function getStaticPaths() {
@@ -26,6 +26,26 @@ const topics = all
  */
 const units = unitsFor(level.id, subject.id);
 
+/*
+ * Level 5 is the one level that splits, and the pathway is the one
+ * choice still open at this level. So the page offers exactly that:
+ * the common core (what everybody takes), then the four directions.
+ * Levels 1-4 have no units outside the core and nothing extra is
+ * shown.
+ */
+const isSplit = level.id === 5 && units.some((u) => u.path && u.path !== "core");
+const coreUnits = isSplit ? units.filter((u) => !u.path || u.path === "core") : units;
+const pathwayUnits = isSplit ? units.filter((u) => u.path && u.path !== "core") : [];
+const pathwaysHere = PATHS.filter(
+  (p) => p.id !== "core" && pathwayUnits.some((u) => u.path === p.id),
+);
+const countIn = (list: typeof units) =>
+  list.reduce(
+    (n, u) => n + (topics.filter((t) => t.data.unit === u.letter).length ?? 0),
+    0,
+  );
+const coreLessons = countIn(coreUnits);
+
 // The grouping key includes the subject: Physics unit A and Chemistry
 // unit A are different units, and keying on the letter alone files
 // another subject's lessons under the wrong heading.
@@ -36,12 +56,20 @@ for (const t of topics) {
   byUnit.get(key)!.push(t);
 }
 
-// The levels that exist for this subject, for the switcher.
-const levelsHere = LEVELS.filter((l) => unitsFor(l.id, subject.id).length > 0);
-
-// The other subjects at this same level, so a learner can change subject
-// without going back up to the home page.
-const subjectsHere = SUBJECTS.filter((s) => unitsFor(level.id, s.id).length > 0);
+/*
+ * NOTHING ELSE ON THIS PAGE IS A CHOICE.
+ *
+ * The reader has already picked the subject (step 1) and the level
+ * (step 2). The only decision left is which lesson to open, so the page
+ * offers the lessons and nothing that repeats a choice already made:
+ * no level tabs, no row of the other subjects, no second subject
+ * switcher. Those live in the header (the subject switcher) and on the
+ * subject page (the level cards), and repeating them here gave the
+ * reader four navigation rows on a page that needs one list.
+ *
+ * The breadcrumb is the way back up, and it is a trail rather than a
+ * button.
+ */
 ---
 
 <Base
@@ -62,45 +90,26 @@ const subjectsHere = SUBJECTS.filter((s) => unitsFor(level.id, s.id).length > 0)
     <p class="mt-2 font-semibold" style="color: var(--muted)">{level.tagline}</p>
     <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{level.blurb}</p>
 
-    <!-- the level switcher for this subject -->
-    <nav class="mt-6 flex flex-wrap gap-2" aria-label={`Levels of ${subject.name}`}>
-      {
-        levelsHere.map((l) => (
-          <a
-            class="levelpill"
-            href={`/subject/${subject.id}/level/${l.id}/`}
-            aria-current={l.id === level.id ? "page" : undefined}
-          >
-            <span class="n">{l.id}</span>
-            <span>{l.name}</span>
-          </a>
-        ))
-      }
-    </nav>
-
-    <!-- the other subjects at this level -->
-    <nav class="mt-3 flex flex-wrap gap-2" aria-label="Other subjects at this level">
-      {
-        subjectsHere
-          .filter((s) => s.id !== subject.id)
-          .map((s) => (
-            <a class="levelpill" href={`/subject/${s.id}/level/${level.id}/`}>
-              <span class="n" style={`color: ${accentOf(s.accent as "blue" | "green" | "yellow" | "pink")}`}>•</span>
-              <span>{s.name}</span>
-            </a>
-          ))
-      }
-    </nav>
-
     <p class="mt-6 text-sm" style="color: var(--faint)">
-      {units.length} {units.length === 1 ? "unit" : "units"} · {topics.length}{" "}
-      {topics.length === 1 ? "lesson" : "lessons"}
+      {
+        isSplit
+          ? `${coreUnits.length} core units · ${coreLessons} lessons, then one pathway`
+          : `${units.length} ${units.length === 1 ? "unit" : "units"} · ${topics.length} ${topics.length === 1 ? "lesson" : "lessons"}`
+      }
     </p>
+
+    {
+      isSplit && (
+        <p class="mt-6 text-xs font-black uppercase tracking-widest" style="color: var(--faint)">
+          The common core
+        </p>
+      )
+    }
 
     <!-- the lessons, grouped by unit -->
     <div class="mt-4">
       {
-        units.map((u) => (
+        coreUnits.map((u) => (
           <UnitBlock
             letter={u.letter}
             title={u.title}
@@ -121,6 +130,40 @@ const subjectsHere = SUBJECTS.filter((s) => unitsFor(level.id, s.id).length > 0)
     </div>
 
     {
+      isSplit && pathwaysHere.length > 0 && (
+        <section class="mt-14 border-t pt-8" style="border-color: var(--border)">
+          <p class="text-xs font-black uppercase tracking-widest" style="color: var(--faint)">
+            Then choose one pathway
+          </p>
+          <h2 class="mt-2 text-2xl">Four directions, one choice</h2>
+          <p class="mt-2 max-w-2xl" style="color: var(--muted)">
+            The core is the same for everyone. After it you pick one of these and go deeper
+            into it.
+          </p>
+          <div class="mt-5 grid gap-3 sm:grid-cols-2">
+            {pathwaysHere.map((pw) => (
+              <a href={`/subject/${subject.id}/level/5/${pw.id}/`} class="tile">
+                <p class="text-lg font-bold">{pw.name}</p>
+                <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">
+                  {pw.blurb}
+                </p>
+                <p class="mt-3 text-xs" style="color: var(--faint)">
+                  {pathwayUnits.filter((u) => u.path === pw.id).length}{" "}
+                  {pathwayUnits.filter((u) => u.path === pw.id).length === 1 ? "unit" : "units"}{" "}
+                  ·{" "}
+                  {countIn(pathwayUnits.filter((u) => u.path === pw.id))}{" "}
+                  {countIn(pathwayUnits.filter((u) => u.path === pw.id)) === 1
+                    ? "lesson"
+                    : "lessons"}
+                </p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    {
       units.length === 0 && (
         <p class="mt-8 text-sm" style="color: var(--faint)">
           The units for {subject.name} at this level are being mapped. They appear here as
@@ -129,11 +172,5 @@ const subjectsHere = SUBJECTS.filter((s) => unitsFor(level.id, s.id).length > 0)
       )
     }
 
-    <!-- back to the subject page, which is where the level choice lives;
-         the level tabs are already at the top of this page, so they are
-         not repeated here -->
-    <nav class="mt-12 border-t pt-6" style="border-color: var(--border)">
-      <a href={`/subject/${subject.id}/`} class="levelpill">← All of {subject.name}</a>
-    </nav>
   </div>
 </Base>

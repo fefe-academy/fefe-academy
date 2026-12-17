@@ -42,23 +42,11 @@ const levelsIn = (id: string) => LEVELS.filter((l) => unitsFor(l.id, id).length 
         there: the video, the theory, the formulas, the animations and the problems with their
         solutions.
       </p>
-      <div class="mt-8 flex flex-wrap gap-3">
-        <a
-          href="/subject/physics/"
-          class="inline-flex min-h-[44px] items-center rounded-full px-6 font-semibold"
-          style="background: var(--blue); color: #fff"
-        >
-          Start with Physics
-        </a>
-        <a
-          href="#subjects"
-          class="inline-flex min-h-[44px] items-center rounded-full border px-6 font-semibold"
-          style="border-color: var(--border); color: var(--text)"
-        >
-          Choose a subject
-        </a>
-      </div>
-      <p class="mt-6 text-sm" style="color: var(--faint)">
+      <!-- no buttons in the hero: the five subject tiles below are the
+           one choice this page makes, and a "start with physics" button
+           beside them is a sixth subject button that says the same
+           thing. -->
+      <p class="mt-8 text-sm" style="color: var(--faint)">
         {published.length} of {totalTopics} lessons are published. The rest are mapped and
         on their way.
       </p>

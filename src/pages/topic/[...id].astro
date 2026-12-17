@@ -184,7 +184,15 @@ const animations = animationsFor(topic.id);
               <div class="flex justify-between gap-3">
                 <dt style="color: var(--faint)">Pathway</dt>
                 <dd class="font-semibold text-right">
-                  <a href={`/path/${path.id}`}>{path.name}</a>
+                  <a
+                    href={
+                      path.id === "core"
+                        ? `/subject/${d.subject}/level/5/`
+                        : `/subject/${d.subject}/level/5/${path.id}/`
+                    }
+                  >
+                    {path.name}
+                  </a>
                 </dd>
               </div>
             )}
@@ -207,13 +215,6 @@ const animations = animationsFor(topic.id);
               </div>
             )}
           </dl>
-          <a
-            href={`/subject/${d.subject}/level/${d.level}/`}
-            class="mt-5 inline-flex min-h-[44px] items-center rounded-full border px-4 font-semibold"
-            style="border-color: var(--border)"
-          >
-            All of {subject.name} · Level {d.level}
-          </a>
         </div>
       </aside>
     </div>

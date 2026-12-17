@@ -1,7 +1,7 @@
 ---
 import "katex/dist/katex.min.css";
 import "../styles/global.css";
-import { LEVELS, SUBJECTS, accentOf } from "../lib/course";
+import { SUBJECTS, accentOf } from "../lib/course";
 
 interface Props {
   title: string;
@@ -129,7 +129,11 @@ const {
               {trail.map((t, i) => (
                 <li class="flex items-center gap-1">
                   {i > 0 && <span aria-hidden="true">/</span>}
-                  <a href={t.href} style="color: var(--muted)">{t.label}</a>
+                  {t.href === Astro.url.pathname ? (
+                    <span aria-current="page" style="color: var(--text)">{t.label}</span>
+                  ) : (
+                    <a href={t.href} style="color: var(--muted)">{t.label}</a>
+                  )}
                 </li>
               ))}
             </ol>
@@ -151,36 +155,25 @@ const {
               in five subjects and five levels, free for anyone who wants to learn it.
             </p>
           </div>
-          <div class="flex flex-wrap gap-x-10 gap-y-4 text-sm">
-            <!-- Subjects first: the course is organized by subject now,
-                 and the footer follows the page order rather than the
-                 old level-first one. -->
-            <div>
-              <p class="font-semibold mb-2" style="color: var(--text)">Subjects</p>
-              <ul class="space-y-1.5" style="color: var(--muted)">
-                {SUBJECTS.map((s) => (
-                  <li><a href={`/subject/${s.id}/`}>{s.name}</a></li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <p class="font-semibold mb-2" style="color: var(--text)">Levels</p>
-              <ul class="space-y-1.5" style="color: var(--muted)">
-                {LEVELS.map((l) => (
-                  <li><a href={`/level/${l.id}/`}>{l.name}</a></li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <p class="font-semibold mb-2" style="color: var(--text)">More</p>
-              <ul class="space-y-1.5" style="color: var(--muted)">
-                <li><a href="/levels/">The whole course</a></li>
-                <li><a href="/formulas">All the formulas</a></li>
-                <li><a href="/exercises">Exercise sheets</a></li>
-                <li><a href="/search">Search</a></li>
-                <li><a href="/about">About FEFE</a></li>
-              </ul>
-            </div>
+          <!--
+            Reference links only.
+            The footer used to repeat the subject switcher and a list of
+            the levels. Both are the same choices the header and the
+            subject page already offer, so on a lesson or a level page
+            the reader met the whole course menu a second time at the
+            bottom. A choice is offered at one step and one step only,
+            so the footer carries nothing that is a choice: just the
+            reference pages.
+          -->
+          <div class="text-sm">
+            <p class="font-semibold mb-2" style="color: var(--text)">More</p>
+            <ul class="space-y-1.5" style="color: var(--muted)">
+              <li><a href="/levels/">The whole course</a></li>
+              <li><a href="/formulas">All the formulas</a></li>
+              <li><a href="/exercises">Exercise sheets</a></li>
+              <li><a href="/search">Search</a></li>
+              <li><a href="/about">About FEFE</a></li>
+            </ul>
           </div>
         </div>
         <p class="mt-10 text-xs" style="color: var(--faint)">

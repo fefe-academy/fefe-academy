@@ -53,16 +53,6 @@ const total = FORMULAS.length;
       {total} {total === 1 ? "formula" : "formulas"} so far. The course is still being written.
     </p>
 
-    <nav class="mt-6 flex flex-wrap gap-2" aria-label="Subjects">
-      {
-        groups.map((g) => (
-          <a href={`#formulas-${g.subject.id}`} class="levelpill">
-            {g.subject.name}
-          </a>
-        ))
-      }
-    </nav>
-
     {
       groups.map((g) => (
         <section id={`formulas-${g.subject.id}`} class="mt-12">
