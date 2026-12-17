@@ -35,7 +35,7 @@
 </div>
 
 <script>
-  import { getSupabase, getProfile } from "../lib/supabase.js";
+  import { getSupabase, getProfileRecord } from "../lib/supabase.js";
 
   const signinEl = document.getElementById("account-signin");
   const chipEl = document.getElementById("account-chip");
@@ -60,15 +60,20 @@
     if (!sb) return showSignedOut();
     const { data } = await sb.auth.getSession();
     if (!data?.session?.user) return showSignedOut();
-    const profile = await getProfile();
-    showSignedIn(profile, data.session.user.email ?? null);
+    const rec = await getProfileRecord();
+    // profile row truly missing: the account was deleted under a live
+    // session. Show the signed-out pill, not a phantom "0 XP" chip.
+    if (rec.gone || (rec.ok && !rec.profile)) return showSignedOut();
+    showSignedIn(rec.profile, data.session.user.email ?? null);
   }
 
   const sb = getSupabase();
   if (sb) {
     refresh();
     // Keep the chip correct when the learner signs in or out in another tab.
-    sb.auth.onAuthStateChange(() => refresh());
+    // Deferred: supabase-js runs this callback while holding its auth lock,
+    // so another auth call inside it (getSession) would wait forever.
+    sb.auth.onAuthStateChange(() => setTimeout(refresh, 0));
     // a lesson page just awarded XP - re-read the total
     window.addEventListener("fefe:xp-changed", () => refresh());
   }

@@ -39,6 +39,7 @@ const { slug, title } = Astro.props;
     </button>
 
     <p class="text-sm" style="color: var(--faint)" id="lp-status" role="status"></p>
+    <ul id="lp-badges" class="mt-3 space-y-2" hidden></ul>
   </div>
 </section>
 
@@ -49,6 +50,7 @@ const { slug, title } = Astro.props;
   const btn = document.getElementById("lp-button") as HTMLButtonElement | null;
   const status = document.getElementById("lp-status");
   const intro = document.getElementById("lp-intro");
+  const badgeList = document.getElementById("lp-badges");
   if (!root || !btn || !status) throw new Error("lesson progress markup missing");
 
   const slug = root.dataset.lessonSlug ?? "";
@@ -64,12 +66,38 @@ const { slug, title } = Astro.props;
           : "var(--faint)";
   }
 
-  function showDone(xp: number | null) {
+  function showDone(xp: number | null, total: number | null = null, badges: any[] = []) {
     if (!btn || !intro) return;
     btn.hidden = true;
     btn.disabled = true;
     intro.textContent = "You have finished this lesson.";
-    say(xp === null ? "Completed." : `Completed — ${xp} XP earned.`, "ok");
+    const head =
+      xp === null
+        ? "Completed."
+        : `+${xp} XP` + (total !== null ? ` · ${total} XP in total.` : " earned.");
+    say(head, "ok");
+
+    // any badge just earned, with its bonus
+    if (badgeList) {
+      badgeList.innerHTML = "";
+      for (const b of badges ?? []) {
+        const li = document.createElement("li");
+        li.style.cssText =
+          "display:flex;gap:.6rem;align-items:center;padding:.5rem .75rem;border-radius:var(--radius);" +
+          "border:1px solid var(--green);background:color-mix(in srgb, var(--green) 12%, transparent)";
+        const star = document.createElement("span");
+        star.textContent = "\u2726";
+        star.style.cssText = "color:var(--green);font-weight:800";
+        li.appendChild(star);
+        const text = document.createElement("span");
+        text.textContent =
+          b.name + (b.xp_bonus > 0 ? ` — +${b.xp_bonus} XP` : "");
+        text.style.cssText = "font-weight:600;color:var(--text)";
+        li.appendChild(text);
+        badgeList.appendChild(li);
+      }
+      badgeList.hidden = badgeList.children.length === 0;
+    }
   }
 
   const sb = getSupabase();
@@ -107,7 +135,7 @@ const { slug, title } = Astro.props;
           return;
         }
 
-        showDone(res.xp_awarded ?? 0);
+        showDone(res.xp_awarded ?? 0, res.total_xp ?? null, res.badges ?? []);
         // Let the header chip pick up the new total.
         window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
       });

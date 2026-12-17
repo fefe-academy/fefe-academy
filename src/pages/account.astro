@@ -100,16 +100,25 @@ import Base from "../layouts/Base.astro";
         <p class="text-sm" style="color: var(--muted)">Signed in as</p>
         <p class="text-xl font-bold mb-4" id="who" style="color: var(--text)"></p>
 
-        <div class="grid grid-cols-2 gap-4 mb-6">
+        <div class="grid grid-cols-2 gap-4 mb-6 sm:grid-cols-4">
+          <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
+            <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Level</p>
+            <p class="text-2xl font-bold" id="level" style="color: var(--blue)">1</p>
+          </div>
           <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
             <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Experience</p>
             <p class="text-2xl font-bold" id="xp" style="color: var(--green)">0</p>
+          </div>
+          <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
+            <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Streak</p>
+            <p class="text-2xl font-bold" id="streak" style="color: var(--yellow)">0</p>
           </div>
           <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
             <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Lessons done</p>
             <p class="text-2xl font-bold" id="done-count" style="color: var(--text)">0</p>
           </div>
         </div>
+        <p class="text-sm mb-6" id="level-note" style="color: var(--faint)"></p>
 
         <form id="name-form" class="flex gap-2 items-end">
           <div class="flex-1">
@@ -130,6 +139,12 @@ import Base from "../layouts/Base.astro";
       </div>
 
       <div class="rounded-xl p-6" style="background: var(--card); border: 1px solid var(--border)">
+        <h2 class="font-bold mb-1" style="color: var(--text)">Badges</h2>
+        <p class="text-sm mb-4" id="badge-count" style="color: var(--faint)"></p>
+        <ul id="badge-list" class="grid grid-cols-1 gap-3 sm:grid-cols-2"></ul>
+      </div>
+
+      <div class="rounded-xl p-6" style="background: var(--card); border: 1px solid var(--border)">
         <h2 class="font-bold mb-3" style="color: var(--text)">Your lessons</h2>
         <ul id="done-list" class="space-y-1 text-sm" style="color: var(--muted)"></ul>
       </div>
@@ -141,7 +156,16 @@ import Base from "../layouts/Base.astro";
   </div>
 
   <script>
-    import { getSupabase, getProfile, getCompletedSlugs, updateDisplayName } from "../lib/supabase.js";
+    import {
+      getSupabase,
+      getProfileRecord,
+      getCompletedSlugs,
+      updateDisplayName,
+      getBadgeCatalog,
+      getEarnedBadges,
+      getLessonTitles,
+    } from "../lib/supabase.js";
+    import { levelFor, xpToNextLevel } from "../lib/xp.js";
 
     const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T | null;
 
@@ -155,8 +179,13 @@ import Base from "../layouts/Base.astro";
     const pwHint = $("pw-hint");
     const who = $("who");
     const xp = $("xp");
+    const levelEl = $("level");
+    const streak = $("streak");
+    const levelNote = $("level-note");
     const doneCount = $("done-count");
     const doneList = $("done-list");
+    const badgeCount = $("badge-count");
+    const badgeList = $("badge-list");
     const nameForm = $<HTMLFormElement>("name-form");
     const nameInput = $<HTMLInputElement>("display-name");
     const nameStatus = $("name-status");
@@ -187,18 +216,96 @@ import Base from "../layouts/Base.astro";
       say(status, "");
     }
 
+    // Earned is green (the positive state); unearned is the quiet border.
+    // Colour carries meaning here, it is not cycled for decoration.
+    function badgeCard(b: any, earnedAt: string | null) {
+      const li = document.createElement("li");
+      const accent = earnedAt ? "var(--green)" : "var(--border)";
+      li.style.cssText =
+        "display:flex;gap:.85rem;align-items:flex-start;padding:1rem;border-radius:var(--radius);border:1px solid " +
+        accent +
+        ";background:var(--bg);opacity:" + (earnedAt ? "1" : "0.55");
+
+      const initial = document.createElement("span");
+      initial.textContent = "✦";
+      initial.style.cssText =
+        "flex:none;width:2.2rem;height:2.2rem;border-radius:999px;display:flex;align-items:center;" +
+        "justify-content:center;font-weight:800;font-size:1rem;border:1px solid " + accent + ";" +
+        (earnedAt
+          ? "background:color-mix(in srgb, " + accent + " 18%, transparent);color:" + accent
+          : "color:var(--faint)");
+      li.appendChild(initial);
+
+      const box = document.createElement("div");
+      const name = document.createElement("p");
+      name.textContent = b.name;
+      name.style.cssText = "font-weight:700;color:" + (earnedAt ? "var(--text)" : "var(--muted)");
+      box.appendChild(name);
+      const desc = document.createElement("p");
+      desc.textContent = b.description;
+      desc.style.cssText = "font-size:.85rem;color:var(--muted)";
+      box.appendChild(desc);
+      if (earnedAt) {
+        const when = document.createElement("p");
+        when.textContent = "Earned " + new Date(earnedAt).toLocaleDateString();
+        when.style.cssText = "font-size:.75rem;color:var(--faint);margin-top:.2rem";
+        box.appendChild(when);
+      } else if (b.xp_bonus > 0) {
+        const bonus = document.createElement("p");
+        bonus.textContent = "+" + b.xp_bonus + " XP when earned";
+        bonus.style.cssText = "font-size:.75rem;color:var(--faint);margin-top:.2rem";
+        box.appendChild(bonus);
+      }
+      li.appendChild(box);
+      return li;
+    }
+
     async function showDashboard() {
-      const profile = await getProfile();
+      say(status, "");
+      const rec = await getProfileRecord();
+      // A session can outlive its account: a profile row that is truly
+      // missing means the account is gone, so drop the stale session
+      // instead of rendering a dashboard of zeroes. A FAILED lookup
+      // (offline, a hiccup) is not the same thing and must not sign
+      // anybody out.
+      if (rec.gone || (rec.ok && !rec.profile)) {
+        await sb!.auth.signOut();
+        showForm();
+        window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
+        say(status, "That account no longer exists. Create one, or sign in with another.", "warn");
+        return;
+      }
+      const profile = rec.profile;
       const slugs = await getCompletedSlugs();
+      const catalog = await getBadgeCatalog();
+      const earned = await getEarnedBadges();
       if (outSec) outSec.hidden = true;
       if (inSec) inSec.hidden = false;
 
       const { data } = await sb!.auth.getSession();
       const email = data?.session?.user?.email ?? "";
+      const points = profile?.xp ?? 0;
+      const lvl = levelFor(points);
       if (who) who.textContent = profile?.display_name || email;
-      if (xp) xp.textContent = String(profile?.xp ?? 0);
+      if (xp) xp.textContent = String(points);
+      if (levelEl) levelEl.textContent = String(lvl);
+      if (streak) streak.textContent = String(profile?.streak_days ?? 0);
+      if (levelNote)
+        levelNote.textContent =
+          "Level " + lvl + " — " + xpToNextLevel(points) + " more XP to level " + (lvl + 1) + ".";
       if (doneCount) doneCount.textContent = String(slugs.size);
       if (nameInput) nameInput.value = profile?.display_name ?? "";
+
+      if (badgeList) {
+        badgeList.innerHTML = "";
+        catalog.forEach((b: any) =>
+          badgeList.appendChild(badgeCard(b, earned.get(b.id) ?? null)),
+        );
+      }
+      if (badgeCount)
+        badgeCount.textContent =
+          earned.size + " of " + catalog.length + " earned" +
+          (catalog.length ? "." : " No badges are loaded right now.");
 
       if (doneList) {
         doneList.innerHTML = "";
@@ -207,11 +314,12 @@ import Base from "../layouts/Base.astro";
           li.textContent = "No lessons finished yet. Pick one and mark it done.";
           doneList.appendChild(li);
         } else {
+          const titles = await getLessonTitles(slugs);
           for (const slug of [...slugs].sort()) {
             const li = document.createElement("li");
             const a = document.createElement("a");
             a.href = `/topic/${slug}/`;
-            a.textContent = slug.replace(/-/g, " ");
+            a.textContent = titles.get(slug)?.title ?? slug.replace(/-/g, " ");
             li.appendChild(a);
             doneList.appendChild(li);
           }
@@ -222,6 +330,8 @@ import Base from "../layouts/Base.astro";
     function showForm() {
       if (inSec) inSec.hidden = true;
       if (outSec) outSec.hidden = false;
+      say(status, "");
+      if (submit) submit.disabled = false;
     }
 
     if (!sb) {
@@ -236,6 +346,29 @@ import Base from "../layouts/Base.astro";
 
       tabIn?.addEventListener("click", () => setMode("signin"));
       tabUp?.addEventListener("click", () => setMode("signup"));
+
+      // Supabase returns server strings like "Invalid login credentials" or
+      // "User already registered". Say it in the page's own words; fall back
+      // to the raw message so an unexpected failure is still diagnosable.
+      function authMessage(err: { message?: string; status?: number }): string {
+        const m = (err?.message ?? "").toLowerCase();
+        if (m.includes("invalid login credentials")) {
+          return "That email and password do not match. Check them and try again.";
+        }
+        if (m.includes("already registered") || m.includes("already exists")) {
+          return "That email already has an account. Sign in instead.";
+        }
+        if (m.includes("password") && (m.includes("characters") || m.includes("length"))) {
+          return "Use a password of at least 8 characters.";
+        }
+        if (m.includes("rate limit") || m.includes("too many")) {
+          return "Too many attempts just now. Wait a minute and try again.";
+        }
+        if (m.includes("email") && m.includes("invalid")) {
+          return "That does not look like an email address.";
+        }
+        return err?.message || "Something went wrong. Please try again.";
+      }
 
       form?.addEventListener("submit", async (ev) => {
         ev.preventDefault();
@@ -260,7 +393,7 @@ import Base from "../layouts/Base.astro";
         if (submit) submit.disabled = false;
 
         if (res.error) {
-          say(status, res.error.message, "warn");
+          say(status, authMessage(res.error), "warn");
           return;
         }
 
@@ -277,12 +410,20 @@ import Base from "../layouts/Base.astro";
         ev.preventDefault();
         const res = await updateDisplayName(nameInput?.value ?? "");
         say(nameStatus, res.ok ? "Saved." : `Could not save: ${res.reason}`, res.ok ? "ok" : "warn");
-        if (res.ok) window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
+        if (res.ok) {
+          window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
+          // the "Signed in as" line above the form must follow the new name
+          const rec2 = await getProfileRecord();
+          const { data } = await sb!.auth.getSession();
+          if (who) who.textContent = rec2.profile?.display_name || data?.session?.user?.email || "";
+        }
       });
 
       signout?.addEventListener("click", async () => {
         await sb!.auth.signOut();
         showForm();
+        // the header chip lives in a different island - tell it to re-read
+        window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
       });
     }
   </script>

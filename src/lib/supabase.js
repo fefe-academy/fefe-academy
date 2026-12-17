@@ -46,33 +46,73 @@ export function getSupabase() {
 
 /** The signed-in learner, or null. Never throws. */
 export async function getUser() {
+  const r = await getUserRecord();
+  return r.user;
+}
+
+/**
+ * The signed-in learner, plus whether the auth server says the account
+ * no longer exists.
+ *
+ * A session in localStorage can outlive the account it belongs to. The
+ * auth endpoint then answers 403 `user_not_found` ("User from sub claim
+ * in JWT does not exist"). That is NOT the same as being offline — the
+ * caller should sign the ghost session out, while a failed lookup must
+ * leave the learner alone.
+ */
+export async function getUserRecord() {
   const sb = getSupabase();
-  if (!sb) return null;
+  if (!sb) return { user: null, gone: false };
   try {
     const { data, error } = await sb.auth.getUser();
-    if (error) return null;
-    return data?.user ?? null;
+    if (error) {
+      const code = String(error.code ?? "");
+      const msg = String(error.message ?? "").toLowerCase();
+      const status = Number(error.status ?? 0);
+      const gone =
+        code === "user_not_found" ||
+        status === 403 ||
+        msg.includes("does not exist");
+      return { user: null, gone };
+    }
+    return { user: data?.user ?? null, gone: false };
   } catch {
-    return null;
+    return { user: null, gone: false };
   }
 }
 
 /** The learner's own profile row, or null. Never throws. */
 export async function getProfile() {
+  const r = await getProfileRecord();
+  return r.profile;
+}
+
+/**
+ * The profile row, and whether it is *actually missing*.
+ *
+ * `ok: false` means the query failed (offline, RLS hiccup) — the caller
+ * must not treat that as "no account". `ok: true, profile: null` means
+ * the account exists but has no profile row. `gone: true` means the
+ * auth server itself reports the account is gone (a session that
+ * outlived its user) — sign it out.
+ */
+export async function getProfileRecord() {
   const sb = getSupabase();
-  if (!sb) return null;
-  const user = await getUser();
-  if (!user) return null;
+  if (!sb) return { ok: false, profile: null, gone: false };
+  const who = await getUserRecord();
+  // The auth server says this account no longer exists: a ghost session.
+  if (who.gone) return { ok: true, profile: null, gone: true };
+  if (!who.user) return { ok: false, profile: null, gone: false };
   try {
     const { data, error } = await sb
       .from("profiles")
       .select("id, display_name, xp, streak_days, created_at")
-      .eq("id", user.id)
+      .eq("id", who.user.id)
       .maybeSingle();
-    if (error) return null;
-    return data ?? null;
+    if (error) return { ok: false, profile: null, gone: false };
+    return { ok: true, profile: data ?? null, gone: false };
   } catch {
-    return null;
+    return { ok: false, profile: null, gone: false };
   }
 }
 
@@ -128,5 +168,52 @@ export async function updateDisplayName(name) {
     return { ok: true };
   } catch (err) {
     return { ok: false, reason: String(err) };
+  }
+}
+
+/** The badge catalog: every badge there is, in display order. Never throws. */
+export async function getBadgeCatalog() {
+  const sb = getSupabase();
+  if (!sb) return [];
+  try {
+    const { data, error } = await sb
+      .from("badges")
+      .select("id, name, description, xp_bonus, sort")
+      .order("sort", { ascending: true });
+    if (error || !data) return [];
+    return data;
+  } catch {
+    return [];
+  }
+}
+
+/** The badge ids this learner has earned, with the date earned. Never throws. */
+export async function getEarnedBadges() {
+  const sb = getSupabase();
+  if (!sb) return new Map();
+  try {
+    const { data, error } = await sb.from("user_badges").select("badge_id, earned_at");
+    if (error || !data) return new Map();
+    return new Map(data.map((r) => [r.badge_id, r.earned_at]));
+  } catch {
+    return new Map();
+  }
+}
+
+/** Titles for a set of lesson slugs, from the lessons catalog. Never throws. */
+export async function getLessonTitles(slugs) {
+  const sb = getSupabase();
+  const out = new Map();
+  if (!sb || !slugs?.size) return out;
+  try {
+    const { data, error } = await sb
+      .from("lessons")
+      .select("slug, title, subject, level")
+      .in("slug", [...slugs]);
+    if (error || !data) return out;
+    for (const r of data) out.set(r.slug, r);
+    return out;
+  } catch {
+    return out;
   }
 }
