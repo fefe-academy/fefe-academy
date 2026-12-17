@@ -1082,29 +1082,54 @@ in `xp_events`, which is how a total can be explained and a mistake found.
 ### 14.5 The badges
 
 The badges are picked for a reason, not for a graphic: each one is a
-*first time* or a *whole thing finished*. The first batch, all computable
-from the data the site already has:
+*first time*, a *whole thing finished* or a *habit kept*. They come in
+five families, and the account page groups the shelf by that family:
 
-| badge | earned when |
-|---|---|
-| First step | your first finished lesson |
-| One whole unit | every lesson in any unit finished |
-| One whole level | every lesson in a subject's level finished |
-| Seven days running | a lesson finished on 7 different days in a row |
-| Thirty days running | the same, 30 days |
-| The first hundred | 100 lessons finished |
-| Both sides | finished lessons in two different subjects |
+| family | badge | earned when |
+|---|---|---|
+| First steps | First step | your first finished lesson |
+| | Two in a day | two lessons finished on the same day |
+| Staying with it | Three in a row | lessons finished on 3 days running |
+| | Seven days running | the same, 7 days |
+| | Two weeks running | the same, 14 days |
+| | Thirty days running | the same, 30 days |
+| | A hundred days running | the same, 100 days |
+| | Welcome back | back to the lessons after a month away |
+| How far you have got | Ten lessons | 10 lessons finished |
+| | Fifty lessons | 50 |
+| | The first hundred | 100 |
+| | Two hundred | 200 |
+| Wider and wider | Both sides | finished lessons in two different subjects |
+| | All five subjects | a lesson in every one of the five |
+| Mastery | One whole unit | every lesson in any unit finished |
+| | Five units | every lesson in five units finished |
+| | Fifteen units | every lesson in fifteen units finished |
+| | One whole level | every lesson in a subject's level finished |
+| | Three levels | every lesson in three subject-levels finished |
+| | Ten levels | every lesson in ten subject-levels finished |
+| | All of biology / chemistry / geology / maths / physics | every lesson in that subject finished |
+| | The whole course | every lesson in the course finished |
+
+Each badge pays its own `xp_bonus` once (see `award_badge()`), and the
+check is served from `complete_lesson()` reading the learner's own rows;
+nothing is awarded from the browser. A badge that is due is awarded once,
+however many times the condition stays true.
 
 A badge does not need an icon made by hand: the badge is drawn with the
 channel's own four colours and its letter in the wordmark style, so every
 badge reads as this channel and not as a generic medal.
+
+The account page also shows the nearest unearned badge, counted down in
+lessons (`2 more lessons to finish a unit`) or in days for the streak
+ladder (`3 more days in a row`) — the arithmetic lives in
+`src/lib/badges.js`, from the learner's own finished lessons.
 
 ### 14.6 The account page, step by step
 
 `/account/` — one page, three states. Server-rendered HTML for all of
 them, so nothing is blank before JavaScript runs:
 
-1. **signed out** — email, password, two tabs: *Sign in* and *Create an
+1. **signed out** — email, password, two tabs: *Log in* and *Create an
    account*; a line saying in words: every lesson is free, the account only
    keeps your progress.
 2. **signed in** — the dashboard: display name and the email; the XP total
@@ -1123,7 +1148,7 @@ from the end-of-lesson control.
 At the true end of the lesson — after the problems and the exercise sheet,
 the last thing before previous/next — one block:
 
-- **signed out:** a line and a link: "Finished this lesson? Sign in to keep
+- **signed out:** a line and a link: "Finished this lesson? Log in to keep
   it and earn experience." Nothing is hidden, nothing nags on each scroll.
 - **signed in:** a single button, *Mark this lesson done*. Pressed, it calls
   `complete_lesson()` and shows what actually happened: "+50 XP", the new
