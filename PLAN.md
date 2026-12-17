@@ -916,7 +916,7 @@ not a link to itself.
 
 ### The next phase: accounts, progress, XP
 
-Not switched on. Built and tested already:
+**The plan for it is §14.** Not switched on. Built and tested already:
 
 - Supabase project, PostgreSQL 17, three tables (`profiles`,
   `xp_events`, `lesson_progress`) with row-level security on each, four
@@ -934,6 +934,241 @@ Not switched on. Built and tested already:
   in the shipped site imports them: a visitor sees no sign of accounts.
 
 It starts when the owner approves the new layout. The first step then is
-to merge `accounts-wip` and test the sign-up flow in a browser end to
-end; the schema and the row-level security are already applied to the
-live Supabase project.
+to carry the files of `accounts-wip` across by hand — the branch predates
+the subject-first re-order, so it is read from, not merged — and test the
+sign-up flow in a browser end to end; the schema and the row-level
+security are already applied to the live Supabase project. The full plan,
+the free-tier limits it is designed around and the order of work are in
+§14.
+
+
+---
+
+## 14. The account layer: sign in, progress, XP, badges — the plan
+
+*Written 2026-12-17. This section is the plan the owner asked for before any
+account UI goes on the live site. Nothing here is switched on yet.*
+
+### 14.1 What the visitor gets, and what stays open
+
+**The course stays free and open without an account.** Every lesson, every
+formula, every exercise sheet, the search and the whole course map are
+readable with no sign-in. Nothing is gated, hidden, blurred or counted. A
+visitor who never makes an account loses nothing the course already gives.
+
+**An account adds the learner's own layer on top:**
+
+| what it is | what it does |
+|---|---|
+| progress | every lesson you finish is remembered on every device you sign in from |
+| experience | each finished lesson pays experience points; your level follows from the total |
+| badges | one badge per real achievement — a whole unit, a whole level, a streak, a first lesson |
+| streak | the count of days in a row you finished at least one lesson |
+| the dashboard | one page that shows all of the above and the lessons you have finished |
+
+**The account page is called "Your progress".** The sign-in control sits in
+the header beside the theme button, as it did in the parked branch. It is
+the only new button the site gains; the header's subject switcher stays
+exactly as it is.
+
+### 14.2 The free-tier facts that shape the design
+
+The whole design is drawn around the Supabase Free plan, which is what the
+project is on. The numbers below are from Supabase's own docs (read
+2026-12-17); they are limits to design inside, not limits to test.
+
+| limit | value | what it means for us |
+|---|---|---|
+| database size | 500 MB per project | one signed-in learner's whole footprint is a few hundred bytes plus one row per finished lesson — thousands of learners fit in a few MB. The database is 11 MB today. |
+| API requests | unlimited | reading a profile and writing progress costs nothing against the plan. |
+| bandwidth (egress) | 5 GB / month | a profile read is under a kilobyte; the site's pages are served by GitHub Pages, not Supabase, so only the account calls count against this. |
+| monthly active users | 50,000 | far more than the course will see. |
+| file storage | 1 GB | unused; we store no files. |
+| project pausing | a Free project with too little database activity for a week is paused | **the one real operational risk.** Supabase's own rule of thumb is that a few user requests a day over the week keep it awake; a project with no users at all for a week pauses and must be resumed from the dashboard (data is kept, resumable for a year). **Mitigation:** a scheduled task hits one harmless read each day (a `HEAD`/count on `profiles`), and the owner gets the warning email a week before any pause. |
+| backups | none on Free | the schema is already in the repo as a migration; before any real number of learners, add a free daily `db dump` to a private store (see 14.8). |
+| built-in email | **2 messages per hour, and only to the project's team addresses** | **the second real constraint.** Nobody outside the team can receive a confirmation email from the built-in provider, at any volume. So either (a) **turn confirmation off** — sign-up returns a session at once, no email is sent at all — or (b) plug in a custom SMTP provider (free tier: Resend 3,000/month, 100/day). |
+
+**The consequence for the sign-up design is the important part.** Because
+the built-in email provider cannot reach a stranger, the default is
+**email + password with confirmation off**: `signUp()` returns a session in
+the same call, the learner is signed in immediately, and no email quota is
+used. That is the only flow that works for arbitrary addresses on the
+built-in provider. When the owner wants confirmation ("click the link to
+prove it is really you"), the path is a Resend account, its SMTP
+credentials in the Supabase dashboard — free, 100 emails a day — and then
+turn confirmation on. The code does not change; `signUp()` already checks
+`res.data.session` and shows the "check your email" message when there is
+no session.
+
+**Rate limits that matter:** `/auth/v1/signup` and the sign-in endpoint
+allow 30 requests per 5 minutes per IP address. That is generous for one
+person and a hard wall for a bot; no extra work is needed at our size.
+
+**No anonymous sign-ins.** They create `auth.users` rows that pile up and
+must be cleaned by hand, and the site does not need them: a visitor with no
+account simply reads, tracked in nothing.
+
+### 14.3 What is already built and waiting
+
+On the `accounts-wip` branch, unmerged:
+
+- the Supabase schema, applied to project `jgxpqudfgbjetmcywebu` and live
+  on the database already: `profiles`, `lesson_progress`, `xp_events`, row
+  level security on all three, `complete_lesson()`, and the
+  `on_auth_user_created` trigger that creates a profile at sign-up;
+- the browser client `src/lib/supabase.js` (publishable key only), the
+  header `AccountMenu`, the lesson-end `LessonProgress` button and the
+  `/account/` page.
+
+**The merge is the first step, not the work**: `accounts-wip` was cut
+before the subject-first re-order, so merging it would put back the old
+level-first navigation. The branch is a source to read from, not a branch to
+merge as is. Every surface it touches (Base.astro header and footer, the
+topic page's breadcrumb and sidebar) has changed since, so the account files
+are carried across by hand into the current tree, one at a time, each
+re-checked against the live navigation. The migration file comes across
+unchanged.
+
+### 14.4 The database change this phase needs
+
+The parked schema gives XP and a streak *column*, but nothing yet awards a
+badge, and nothing yet makes a badge mean something beyond "you have the
+number". New migration `0002_badges.sql`:
+
+- **`badges`** — the catalogue, written by us: `id` (text, e.g.
+  `first-lesson`), `name`, `description`, `xp_bonus` (default 0).
+- **`user_badges`** — one row per learner per badge: `user_id`, `badge_id`,
+  `earned_at`; primary key `(user_id, badge_id)`. A badge is earned once.
+- **The awards are computed by the server**, inside `complete_lesson()`,
+  from the learner's own rows: the first lesson; the first lesson in a
+  level; a whole unit (every lesson of the unit has a `lesson_progress`
+  row); a whole level; a 7-day streak; a 30-day streak. The fewer tables
+  the browser can write, the fewer ways there are to cheat: badges are
+  never written from the client, exactly as XP is not.
+- **XP for a badge is paid in `xp_events`** with `reason = 'badge:<id>'`
+  and `topic_slug = '<badge id>'` — that keeps the existing
+  `unique (user_id, topic_slug, reason)` constraint making a badge payout
+  idempotent, because the badge id is then in both key columns.
+- The same revoke-then-grant pattern as `0001`: `revoke insert, update,
+  delete … from anon, authenticated` on the two new tables, then
+  `grant select` only. The browser reads its badges; the function writes
+  them.
+
+**`badges` is a table, not a build-time constant, so a badge can be added
+later without a deploy.** Its seed rows are in the migration, a plain
+`insert … on conflict do nothing`.
+
+**XP numbers (a first proposal, cheap to change in one place):**
+
+| event | XP |
+|---|---|
+| a lesson finished the first time | 50 |
+| a whole unit | +25 bonus |
+| a whole level | +150 bonus |
+| first lesson | +10 bonus ("First step") |
+| 7 days in a row | +50 bonus |
+| 30 days in a row | +200 bonus |
+
+The XP total lives in `profiles.xp` and every point of it traces to a row
+in `xp_events`, which is how a total can be explained and a mistake found.
+
+### 14.5 The badges
+
+The badges are picked for a reason, not for a graphic: each one is a
+*first time* or a *whole thing finished*. The first batch, all computable
+from the data the site already has:
+
+| badge | earned when |
+|---|---|
+| First step | your first finished lesson |
+| One whole unit | every lesson in any unit finished |
+| One whole level | every lesson in a subject's level finished |
+| Seven days running | a lesson finished on 7 different days in a row |
+| Thirty days running | the same, 30 days |
+| The first hundred | 100 lessons finished |
+| Both sides | finished lessons in two different subjects |
+
+A badge does not need an icon made by hand: the badge is drawn with the
+channel's own four colours and its letter in the wordmark style, so every
+badge reads as this channel and not as a generic medal.
+
+### 14.6 The account page, step by step
+
+`/account/` — one page, three states. Server-rendered HTML for all of
+them, so nothing is blank before JavaScript runs:
+
+1. **signed out** — email, password, two tabs: *Sign in* and *Create an
+   account*; a line saying in words: every lesson is free, the account only
+   keeps your progress.
+2. **signed in** — the dashboard: display name and the email; the XP total
+   and the XP level; the streak; the badges with the ones not yet earned
+   shown greyed with their condition ("finish every lesson in a unit"); the
+   lessons finished.
+3. **error** — the same page with one honest sentence; never a spinner that
+   never stops.
+
+**One new page only.** `/account/` is not linked from the footer (the footer
+is reference only, §3.3); it is linked from the header sign-in button and
+from the end-of-lesson control.
+
+### 14.7 What changes on the lesson page
+
+At the true end of the lesson — after the problems and the exercise sheet,
+the last thing before previous/next — one block:
+
+- **signed out:** a line and a link: "Finished this lesson? Sign in to keep
+  it and earn experience." Nothing is hidden, nothing nags on each scroll.
+- **signed in:** a single button, *Mark this lesson done*. Pressed, it calls
+  `complete_lesson()` and shows what actually happened: "+50 XP", the new
+  total, and any badge just earned. Pressed a second time it says "already
+  done" and pays nothing.
+- **never on a `planned` lesson.** The four lessons whose status is
+  `planned` have no button: there is nothing to finish yet.
+
+The lesson page can read whether a lesson is finished *and* not pay out
+for a lesson the learner has not read; the button simply sits at the end.
+
+### 14.8 Operations, on a free plan
+
+- **The daily keep-alive:** one scheduled request a day against the project
+  (a plain count on `profiles`), so the free project never goes a week
+  without activity and never pauses. A cron job on the machine that runs the
+  site tooling does it, logging the answer `200`.
+- **A backup before there are learners:** a weekly `supabase db dump` of the
+  three tables to a file outside the repository. On Free there are no
+  automatic backups; the repo holds the schema, not the data.
+- **Costs:** none on the Free plan. The one call that costs money is
+  upgrading to Pro ($25/month) to remove pausing and get backups, and
+  that is not wanted yet: the keep-alive and the dump make the free tier
+  safe enough for the size this course is at.
+- **What happens at a quota:** the database at 500 MB is ~5 million lesson
+  rows (a row is ~60 bytes plus index); this course has 458 lessons and
+  the plan's ceiling of 50,000 MAU. Reaching any of these is a success
+  problem, not a design problem.
+
+### 14.9 In what order it ships
+
+1. **Carry the account files across by hand** from `accounts-wip` onto the
+   current tree (the four files plus the two wiring points), not a merge.
+2. **`0002_badges.sql`**, applied through the Management API; verified by
+   querying the tables and the function.
+3. **Verify the lock again** on the new tables (the same eight attacks).
+4. **The `/account/` page**, text first: sign in, sign up, dashboard,
+   sign out.
+5. **The lesson-end control** and the header chip.
+6. **Test end to end in a browser**, with a real sign-up and one lesson
+   marked done.
+7. Only then **push to `main`**, when the owner says this plan is right.
+
+### 14.10 What is deliberately not in this phase
+
+- **No public profiles, no leaderboards, no social anything.** A learner's
+  data is theirs alone: no one else can read their row, and the point of
+  the course is the learning, not a ranking.
+- **No downloadable certificate.** It is a promise of a certificate that
+  needs a signature and a policy nobody has agreed to yet.
+- **No anonymous sign-ins, no OAuth providers (Google, GitHub…).** Email
+  and password first; adding a provider is a later, separate decision.
+- **No email confirmations unless the owner asks for them**, and then
+  through Resend's free SMTP — because the built-in email cannot reach
+  anyone but the team.
