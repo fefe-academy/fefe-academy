@@ -1,0 +1,75 @@
+---
+/**
+ * The account control in the header.
+ *
+ * It is rendered as a plain "Sign in" link in the HTML, so the page works
+ * with JavaScript switched off and nothing is hidden from the search
+ * index. Once the script loads it swaps in the learner's name and XP if
+ * they are signed in.
+ */
+---
+
+<div id="account-slot" class="flex items-center">
+  <a href="/account/" class="levelpill" id="account-signin" style="justify-content: center">
+    Sign in
+  </a>
+
+  <a
+    href="/account/"
+    class="levelpill"
+    id="account-chip"
+    style="justify-content: center; gap: 0.5rem"
+    hidden
+  >
+    <span
+      id="account-name"
+      class="max-w-[9rem] truncate"
+      style="font-weight: 600"></span>
+    <span
+      id="account-xp"
+      class="rounded px-1.5 py-0.5 text-xs font-semibold"
+      style="background: color-mix(in srgb, var(--green) 14%, transparent); color: var(--green)"
+      title="Experience points"
+    ></span>
+  </a>
+</div>
+
+<script>
+  import { getSupabase, getProfile } from "../lib/supabase.js";
+
+  const signinEl = document.getElementById("account-signin");
+  const chipEl = document.getElementById("account-chip");
+  const nameEl = document.getElementById("account-name");
+  const xpEl = document.getElementById("account-xp");
+
+  function showSignedIn(profile: { display_name: string | null; xp: number } | null, email: string | null) {
+    const label = profile?.display_name || (email ? email.split("@")[0] : "Account");
+    if (nameEl) nameEl.textContent = label;
+    if (xpEl) xpEl.textContent = `${profile?.xp ?? 0} XP`;
+    if (chipEl) chipEl.hidden = false;
+    if (signinEl) signinEl.hidden = true;
+  }
+
+  function showSignedOut() {
+    if (chipEl) chipEl.hidden = true;
+    if (signinEl) signinEl.hidden = false;
+  }
+
+  async function refresh() {
+    const sb = getSupabase();
+    if (!sb) return showSignedOut();
+    const { data } = await sb.auth.getSession();
+    if (!data?.session?.user) return showSignedOut();
+    const profile = await getProfile();
+    showSignedIn(profile, data.session.user.email ?? null);
+  }
+
+  const sb = getSupabase();
+  if (sb) {
+    refresh();
+    // Keep the chip correct when the learner signs in or out in another tab.
+    sb.auth.onAuthStateChange(() => refresh());
+    // a lesson page just awarded XP - re-read the total
+    window.addEventListener("fefe:xp-changed", () => refresh());
+  }
+</script>

@@ -159,6 +159,11 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .levelbar::-webkit-scrollbar { display: none; }
 
+/* The `hidden` attribute must win over .levelpill's own display. A
+   stylesheet rule for display beats the attribute's user-agent display:none,
+   so without this the "hidden until signed in" controls were all visible. */
+[hidden] { display: none !important; }
+
 .levelpill {
   display: inline-flex;
   align-items: baseline;

@@ -1,0 +1,289 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base
+  title="Your progress"
+  description="Sign in to FEFE Academy to keep your progress and earn experience. Every lesson stays free to read without an account."
+>
+  <div class="mx-auto max-w-2xl px-4 py-12">
+    <h1 class="text-3xl font-bold mb-2" style="color: var(--text)">Your progress</h1>
+    <p class="mb-8" style="color: var(--muted)">
+      Every lesson is free and always will be. An account only adds one thing: your progress
+      follows you from one device to another, and you collect experience as you go.
+    </p>
+
+    <!-- ───────────── signed out: the form ───────────── -->
+    <section id="signed-out" class="space-y-6">
+      <div
+        class="rounded-xl p-6 space-y-4"
+        style="background: var(--card); border: 1px solid var(--border)"
+      >
+        <div class="flex gap-2" role="tablist">
+          <button
+            type="button"
+            id="tab-signin"
+            role="tab"
+            aria-selected="true"
+            class="levelpill flex-1 justify-center"
+            style="cursor: pointer"
+          >
+            Sign in
+          </button>
+          <button
+            type="button"
+            id="tab-signup"
+            role="tab"
+            aria-selected="false"
+            class="levelpill flex-1 justify-center"
+            style="cursor: pointer"
+          >
+            Create an account
+          </button>
+        </div>
+
+        <form id="auth-form" class="space-y-4" novalidate>
+          <div>
+            <label for="email" class="block text-sm font-semibold mb-1" style="color: var(--text)">
+              Email
+            </label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              class="w-full rounded-lg px-3 py-2"
+              style="background: var(--bg); border: 1px solid var(--border); color: var(--text)"
+            />
+          </div>
+
+          <div>
+            <label for="password" class="block text-sm font-semibold mb-1" style="color: var(--text)">
+              Password
+            </label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              minlength="8"
+              class="w-full rounded-lg px-3 py-2"
+              style="background: var(--bg); border: 1px solid var(--border); color: var(--text)"
+            />
+            <p class="text-xs mt-1" style="color: var(--faint)" id="pw-hint">
+              At least 8 characters.
+            </p>
+          </div>
+
+          <button
+            type="submit"
+            id="submit"
+            class="levelpill w-full justify-center"
+            style="cursor: pointer; font-weight: 600"
+          >
+            Sign in
+          </button>
+        </form>
+
+        <p id="auth-status" class="text-sm" role="status" style="color: var(--faint)"></p>
+      </div>
+    </section>
+
+    <!-- ───────────── signed in: the dashboard ───────────── -->
+    <section id="signed-in" hidden class="space-y-6">
+      <div
+        class="rounded-xl p-6"
+        style="background: var(--card); border: 1px solid var(--border)"
+      >
+        <p class="text-sm" style="color: var(--muted)">Signed in as</p>
+        <p class="text-xl font-bold mb-4" id="who" style="color: var(--text)"></p>
+
+        <div class="grid grid-cols-2 gap-4 mb-6">
+          <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
+            <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Experience</p>
+            <p class="text-2xl font-bold" id="xp" style="color: var(--green)">0</p>
+          </div>
+          <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
+            <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Lessons done</p>
+            <p class="text-2xl font-bold" id="done-count" style="color: var(--text)">0</p>
+          </div>
+        </div>
+
+        <form id="name-form" class="flex gap-2 items-end">
+          <div class="flex-1">
+            <label for="display-name" class="block text-sm font-semibold mb-1" style="color: var(--text)">
+              Display name
+            </label>
+            <input
+              id="display-name"
+              type="text"
+              maxlength="60"
+              class="w-full rounded-lg px-3 py-2"
+              style="background: var(--bg); border: 1px solid var(--border); color: var(--text)"
+            />
+          </div>
+          <button type="submit" class="levelpill justify-center" style="cursor: pointer">Save</button>
+        </form>
+        <p id="name-status" class="text-sm mt-2" role="status" style="color: var(--faint)"></p>
+      </div>
+
+      <div class="rounded-xl p-6" style="background: var(--card); border: 1px solid var(--border)">
+        <h2 class="font-bold mb-3" style="color: var(--text)">Your lessons</h2>
+        <ul id="done-list" class="space-y-1 text-sm" style="color: var(--muted)"></ul>
+      </div>
+
+      <button type="button" id="signout" class="levelpill justify-center" style="cursor: pointer">
+        Sign out
+      </button>
+    </section>
+  </div>
+
+  <script>
+    import { getSupabase, getProfile, getCompletedSlugs, updateDisplayName } from "../lib/supabase.js";
+
+    const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T | null;
+
+    const outSec = $("signed-out");
+    const inSec = $("signed-in");
+    const status = $("auth-status");
+    const form = $<HTMLFormElement>("auth-form");
+    const submit = $<HTMLButtonElement>("submit");
+    const tabIn = $<HTMLButtonElement>("tab-signin");
+    const tabUp = $<HTMLButtonElement>("tab-signup");
+    const pwHint = $("pw-hint");
+    const who = $("who");
+    const xp = $("xp");
+    const doneCount = $("done-count");
+    const doneList = $("done-list");
+    const nameForm = $<HTMLFormElement>("name-form");
+    const nameInput = $<HTMLInputElement>("display-name");
+    const nameStatus = $("name-status");
+    const signout = $<HTMLButtonElement>("signout");
+
+    let mode: "signin" | "signup" = "signin";
+    let sb = getSupabase();
+
+    function say(el: HTMLElement | null, text: string, tone: "ok" | "warn" | "plain" = "plain") {
+      if (!el) return;
+      el.textContent = text;
+      el.style.color =
+        tone === "ok"
+          ? "var(--green)"
+          : tone === "warn"
+            ? "var(--pink)"
+            : "var(--faint)";
+    }
+
+    function setMode(next: "signin" | "signup") {
+      mode = next;
+      if (tabIn) tabIn.setAttribute("aria-selected", String(next === "signin"));
+      if (tabUp) tabUp.setAttribute("aria-selected", String(next === "signup"));
+      if (submit) submit.textContent = next === "signin" ? "Sign in" : "Create account";
+      const pw = $<HTMLInputElement>("password");
+      if (pw) pw.autocomplete = next === "signin" ? "current-password" : "new-password";
+      if (pwHint) pwHint.hidden = next === "signin";
+      say(status, "");
+    }
+
+    async function showDashboard() {
+      const profile = await getProfile();
+      const slugs = await getCompletedSlugs();
+      if (outSec) outSec.hidden = true;
+      if (inSec) inSec.hidden = false;
+
+      const { data } = await sb!.auth.getSession();
+      const email = data?.session?.user?.email ?? "";
+      if (who) who.textContent = profile?.display_name || email;
+      if (xp) xp.textContent = String(profile?.xp ?? 0);
+      if (doneCount) doneCount.textContent = String(slugs.size);
+      if (nameInput) nameInput.value = profile?.display_name ?? "";
+
+      if (doneList) {
+        doneList.innerHTML = "";
+        if (slugs.size === 0) {
+          const li = document.createElement("li");
+          li.textContent = "No lessons finished yet. Pick one and mark it done.";
+          doneList.appendChild(li);
+        } else {
+          for (const slug of [...slugs].sort()) {
+            const li = document.createElement("li");
+            const a = document.createElement("a");
+            a.href = `/topic/${slug}/`;
+            a.textContent = slug.replace(/-/g, " ");
+            li.appendChild(a);
+            doneList.appendChild(li);
+          }
+        }
+      }
+    }
+
+    function showForm() {
+      if (inSec) inSec.hidden = true;
+      if (outSec) outSec.hidden = false;
+    }
+
+    if (!sb) {
+      say(status, "Accounts are temporarily unavailable. Every lesson is still free to read.", "warn");
+      if (submit) submit.disabled = true;
+    } else {
+      (async () => {
+        const { data } = await sb!.auth.getSession();
+        if (data?.session?.user) await showDashboard();
+        else showForm();
+      })();
+
+      tabIn?.addEventListener("click", () => setMode("signin"));
+      tabUp?.addEventListener("click", () => setMode("signup"));
+
+      form?.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const email = $<HTMLInputElement>("email")?.value.trim() ?? "";
+        const password = $<HTMLInputElement>("password")?.value ?? "";
+        if (!email || password.length < 8) {
+          say(status, "Enter an email and a password of at least 8 characters.", "warn");
+          return;
+        }
+        if (submit) submit.disabled = true;
+        say(status, mode === "signin" ? "Signing in…" : "Creating your account…");
+
+        const res =
+          mode === "signin"
+            ? await sb!.auth.signInWithPassword({ email, password })
+            : await sb!.auth.signUp({
+                email,
+                password,
+                options: { emailRedirectTo: `${location.origin}/account/` },
+              });
+
+        if (submit) submit.disabled = false;
+
+        if (res.error) {
+          say(status, res.error.message, "warn");
+          return;
+        }
+
+        if (mode === "signup" && !res.data.session) {
+          say(status, "Check your email for the confirmation link, then sign in.", "ok");
+          setMode("signin");
+          return;
+        }
+
+        await showDashboard();
+      });
+
+      nameForm?.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const res = await updateDisplayName(nameInput?.value ?? "");
+        say(nameStatus, res.ok ? "Saved." : `Could not save: ${res.reason}`, res.ok ? "ok" : "warn");
+        if (res.ok) window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
+      });
+
+      signout?.addEventListener("click", async () => {
+        await sb!.auth.signOut();
+        showForm();
+      });
+    }
+  </script>
+</Base>

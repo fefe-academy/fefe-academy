@@ -2,6 +2,7 @@
 import "katex/dist/katex.min.css";
 import "../styles/global.css";
 import { SUBJECTS, accentOf } from "../lib/course";
+import AccountMenu from "../components/AccountMenu.astro";
 
 interface Props {
   title: string;
@@ -82,6 +83,7 @@ const {
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
                 stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
             </a>
+            <AccountMenu />
             <button
               type="button"
               class="themetoggle"
@@ -177,8 +179,8 @@ const {
           </div>
         </div>
         <p class="mt-10 text-xs" style="color: var(--faint)">
-          Every lesson is free. Everything here can be read without an account, and nothing is
-          tracked.
+          Every lesson is free and can be read without an account. If you choose to sign in,
+          your progress and experience are stored so they follow you between devices.
         </p>
       </div>
     </footer>

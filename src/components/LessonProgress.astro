@@ -1,0 +1,116 @@
+---
+/**
+ * The "Mark this lesson done" control on a lesson page.
+ *
+ * A signed-out visitor sees a link to the account page and can still read
+ * the whole lesson: nothing here gates the content. A signed-in learner
+ * sees the button, and once it is pressed the state comes back from
+ * complete_lesson() on the server, so the XP shown is what was actually
+ * awarded rather than what the browser hopes for.
+ */
+interface Props {
+  slug: string;
+  title: string;
+}
+const { slug, title } = Astro.props;
+---
+
+<section
+  class="mx-auto max-w-3xl px-4 my-10"
+  data-lesson-slug={slug}
+  id="lesson-progress"
+>
+  <div
+    class="rounded-xl p-5"
+    style="background: var(--card); border: 1px solid var(--border)"
+  >
+    <p class="text-sm mb-3" style="color: var(--muted)" id="lp-intro">
+      Finished this lesson? Sign in to keep your progress and earn experience.
+    </p>
+
+    <button
+      type="button"
+      id="lp-button"
+      class="levelpill"
+      style="justify-content: center; cursor: pointer"
+      hidden
+    >
+      Mark this lesson done
+    </button>
+
+    <p class="text-sm" style="color: var(--faint)" id="lp-status" role="status"></p>
+  </div>
+</section>
+
+<script>
+  import { getSupabase, getCompletedSlugs, completeLesson } from "../lib/supabase.js";
+
+  const root = document.getElementById("lesson-progress");
+  const btn = document.getElementById("lp-button") as HTMLButtonElement | null;
+  const status = document.getElementById("lp-status");
+  const intro = document.getElementById("lp-intro");
+  if (!root || !btn || !status) throw new Error("lesson progress markup missing");
+
+  const slug = root.dataset.lessonSlug ?? "";
+
+  function say(text: string, tone: "ok" | "warn" | "plain" = "plain") {
+    if (!status) return;
+    status.textContent = text;
+    status.style.color =
+      tone === "ok"
+        ? "var(--green)"
+        : tone === "warn"
+          ? "var(--pink)"
+          : "var(--faint)";
+  }
+
+  function showDone(xp: number | null) {
+    if (!btn || !intro) return;
+    btn.hidden = true;
+    btn.disabled = true;
+    intro.textContent = "You have finished this lesson.";
+    say(xp === null ? "Completed." : `Completed — ${xp} XP earned.`, "ok");
+  }
+
+  const sb = getSupabase();
+  if (!sb) {
+    say("Accounts are temporarily unavailable. The lesson is still free to read.");
+  } else {
+    (async () => {
+      const { data } = await sb.auth.getSession();
+      if (!data?.session?.user) return; // leave the sign-in prompt showing
+
+      const done = await getCompletedSlugs();
+      if (done.has(slug)) return showDone(null);
+
+      if (intro) intro.textContent = "Finished this lesson?";
+      btn.hidden = false;
+
+      btn.addEventListener("click", async () => {
+        btn.disabled = true;
+        say("Saving…");
+        const res = await completeLesson(slug);
+
+        if (!res.ok) {
+          btn.disabled = false;
+          say(
+            res.reason === "unavailable"
+              ? "Accounts are temporarily unavailable."
+              : "Could not save that. Please try again.",
+            "warn",
+          );
+          return;
+        }
+
+        if (res.already_completed) {
+          showDone(null);
+          return;
+        }
+
+        showDone(res.xp_awarded ?? 0);
+        // Let the header chip pick up the new total.
+        window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
+      });
+    })();
+  }
+</script>
