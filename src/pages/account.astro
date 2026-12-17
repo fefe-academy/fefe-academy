@@ -4,7 +4,7 @@ import Base from "../layouts/Base.astro";
 
 <Base
   title="Your progress"
-  description="Sign in to FEFE Academy to keep your progress and earn experience. Every lesson stays free to read without an account."
+  description="Log in to FEFE Academy to keep your progress and earn experience. Every lesson stays free to read without an account."
 >
   <div class="mx-auto max-w-2xl px-4 py-12">
     <h1 class="text-3xl font-bold mb-2" style="color: var(--text)">Your progress</h1>
@@ -28,7 +28,7 @@ import Base from "../layouts/Base.astro";
             class="levelpill flex-1 justify-center"
             style="cursor: pointer"
           >
-            Sign in
+            Log in
           </button>
           <button
             type="button"
@@ -83,7 +83,7 @@ import Base from "../layouts/Base.astro";
             class="levelpill w-full justify-center"
             style="cursor: pointer; font-weight: 600"
           >
-            Sign in
+            Log in
           </button>
         </form>
 
@@ -97,7 +97,7 @@ import Base from "../layouts/Base.astro";
         class="rounded-xl p-6"
         style="background: var(--card); border: 1px solid var(--border)"
       >
-        <p class="text-sm" style="color: var(--muted)">Signed in as</p>
+        <p class="text-sm" style="color: var(--muted)">Logged in as</p>
         <p class="text-xl font-bold mb-4" id="who" style="color: var(--text)"></p>
 
         <div class="grid grid-cols-2 gap-4 mb-6 sm:grid-cols-4">
@@ -150,7 +150,7 @@ import Base from "../layouts/Base.astro";
       </div>
 
       <button type="button" id="signout" class="levelpill justify-center" style="cursor: pointer">
-        Sign out
+        Log out
       </button>
     </section>
   </div>
@@ -209,7 +209,7 @@ import Base from "../layouts/Base.astro";
       mode = next;
       if (tabIn) tabIn.setAttribute("aria-selected", String(next === "signin"));
       if (tabUp) tabUp.setAttribute("aria-selected", String(next === "signup"));
-      if (submit) submit.textContent = next === "signin" ? "Sign in" : "Create account";
+      if (submit) submit.textContent = next === "signin" ? "Log in" : "Create account";
       const pw = $<HTMLInputElement>("password");
       if (pw) pw.autocomplete = next === "signin" ? "current-password" : "new-password";
       if (pwHint) pwHint.hidden = next === "signin";
@@ -272,7 +272,7 @@ import Base from "../layouts/Base.astro";
         await sb!.auth.signOut();
         showForm();
         window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
-        say(status, "That account no longer exists. Create one, or sign in with another.", "warn");
+        say(status, "That account no longer exists. Create one, or log in with another.", "warn");
         return;
       }
       const profile = rec.profile;
@@ -356,7 +356,7 @@ import Base from "../layouts/Base.astro";
           return "That email and password do not match. Check them and try again.";
         }
         if (m.includes("already registered") || m.includes("already exists")) {
-          return "That email already has an account. Sign in instead.";
+          return "That email already has an account. Log in instead.";
         }
         if (m.includes("password") && (m.includes("characters") || m.includes("length"))) {
           return "Use a password of at least 8 characters.";
@@ -379,7 +379,7 @@ import Base from "../layouts/Base.astro";
           return;
         }
         if (submit) submit.disabled = true;
-        say(status, mode === "signin" ? "Signing in…" : "Creating your account…");
+        say(status, mode === "signin" ? "Logging in…" : "Creating your account…");
 
         const res =
           mode === "signin"
@@ -398,7 +398,7 @@ import Base from "../layouts/Base.astro";
         }
 
         if (mode === "signup" && !res.data.session) {
-          say(status, "Check your email for the confirmation link, then sign in.", "ok");
+          say(status, "Check your email for the confirmation link, then log in.", "ok");
           setMode("signin");
           return;
         }
@@ -412,7 +412,7 @@ import Base from "../layouts/Base.astro";
         say(nameStatus, res.ok ? "Saved." : `Could not save: ${res.reason}`, res.ok ? "ok" : "warn");
         if (res.ok) {
           window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
-          // the "Signed in as" line above the form must follow the new name
+          // the "Logged in as" line above the form must follow the new name
           const rec2 = await getProfileRecord();
           const { data } = await sb!.auth.getSession();
           if (who) who.textContent = rec2.profile?.display_name || data?.session?.user?.email || "";
