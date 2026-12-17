@@ -136,7 +136,15 @@ const animations = animationsFor(topic.id);
         <!-- the end of the lesson: mark it done and collect the XP.
              Nothing to finish on a lesson that is only planned, so the
              control is not rendered there at all. -->
-        {d.status !== "planned" && <LessonProgress slug={topic.id} title={d.title} />}
+        {
+          d.status !== "planned" && (
+            <LessonProgress
+              slug={topic.id}
+              title={d.title}
+              next={next ? { id: next.id, title: next.data.title } : null}
+            />
+          )
+        }
         <!-- where it sits, and what comes next -->
         <nav class="mt-12 grid gap-3 border-t pt-6 sm:grid-cols-2" style="border-color: var(--border)">
           {

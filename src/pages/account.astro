@@ -118,7 +118,19 @@ import Base from "../layouts/Base.astro";
             <p class="text-2xl font-bold" id="done-count" style="color: var(--text)">0</p>
           </div>
         </div>
-        <p class="text-sm mb-6" id="level-note" style="color: var(--faint)"></p>
+        <p class="text-sm mb-2" id="level-note" style="color: var(--faint)"></p>
+
+        <div
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+          aria-label="Progress to the next level"
+          id="level-bar"
+          style="height: 0.5rem; border-radius: 999px; overflow: hidden; background: var(--bg); border: 1px solid var(--border); margin-bottom: 1.5rem"
+        >
+          <div id="level-bar-fill" style="height: 100%; width: 0%; background: var(--blue)"></div>
+        </div>
 
         <form id="name-form" class="flex gap-2 items-end">
           <div class="flex-1">
@@ -140,8 +152,9 @@ import Base from "../layouts/Base.astro";
 
       <div class="rounded-xl p-6" style="background: var(--card); border: 1px solid var(--border)">
         <h2 class="font-bold mb-1" style="color: var(--text)">Badges</h2>
-        <p class="text-sm mb-4" id="badge-count" style="color: var(--faint)"></p>
-        <ul id="badge-list" class="grid grid-cols-1 gap-3 sm:grid-cols-2"></ul>
+        <p class="text-sm" id="badge-count" style="color: var(--faint)"></p>
+        <p class="text-sm mb-4" id="badge-next" style="color: var(--muted)"></p>
+        <div id="badge-list" class="space-y-6"></div>
       </div>
 
       <div class="rounded-xl p-6" style="background: var(--card); border: 1px solid var(--border)">
@@ -164,8 +177,10 @@ import Base from "../layouts/Base.astro";
       getBadgeCatalog,
       getEarnedBadges,
       getLessonTitles,
+      getLessonShapes,
     } from "../lib/supabase.js";
-    import { levelFor, xpToNextLevel } from "../lib/xp.js";
+    import { levelFor, xpForLevel, xpToNextLevel } from "../lib/xp.js";
+    import { nextBadge } from "../lib/badges.js";
 
     const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T | null;
 
@@ -182,10 +197,13 @@ import Base from "../layouts/Base.astro";
     const levelEl = $("level");
     const streak = $("streak");
     const levelNote = $("level-note");
+    const levelBar = $("level-bar");
+    const levelBarFill = $("level-bar-fill");
     const doneCount = $("done-count");
     const doneList = $("done-list");
     const badgeCount = $("badge-count");
     const badgeList = $("badge-list");
+    const badgeNext = $("badge-next");
     const nameForm = $<HTMLFormElement>("name-form");
     const nameInput = $<HTMLInputElement>("display-name");
     const nameStatus = $("name-status");
@@ -293,14 +311,61 @@ import Base from "../layouts/Base.astro";
       if (levelNote)
         levelNote.textContent =
           "Level " + lvl + " — " + xpToNextLevel(points) + " more XP to level " + (lvl + 1) + ".";
+      if (levelBar) {
+        // how far through the current level the learner is: 0 at the
+        // level floor, 100 at the next level's threshold
+        const floor = xpForLevel(lvl);
+        const ceil = xpForLevel(lvl + 1);
+        const pct = ceil > floor ? Math.max(0, Math.min(100, ((points - floor) / (ceil - floor)) * 100)) : 100;
+        levelBar.setAttribute("aria-valuenow", String(Math.round(pct)));
+        if (levelBarFill) levelBarFill.style.width = pct.toFixed(1) + "%";
+      }
       if (doneCount) doneCount.textContent = String(slugs.size);
       if (nameInput) nameInput.value = profile?.display_name ?? "";
 
+      if (badgeNext) {
+        const shapes = await getLessonShapes();
+        const near = nextBadge(shapes, slugs, profile?.streak_days ?? 0, earned);
+        if (!catalog.length) badgeNext.textContent = "";
+        else if (!near) badgeNext.textContent = "Every badge earned. All " + catalog.length + " of them.";
+        else {
+          const b = catalog.find((x: any) => x.id === near.id);
+          badgeNext.textContent = b ? "Next badge: " + b.name + " — " + near.note : "";
+        }
+      }
       if (badgeList) {
         badgeList.innerHTML = "";
-        catalog.forEach((b: any) =>
-          badgeList.appendChild(badgeCard(b, earned.get(b.id) ?? null)),
-        );
+        // 26 badges in one list is a wall. Show them in their families,
+        // each with the count the learner has from it.
+        const family = [
+          ["start", "First steps"],
+          ["streak", "Staying with it"],
+          ["progress", "How far you have got"],
+          ["explore", "Wider and wider"],
+          ["mastery", "Mastery"],
+        ] as const;
+        for (const [key, title] of family) {
+          const group = catalog.filter((b: any) => (b.category ?? "progress") === key);
+          if (!group.length) continue;
+          const got = group.filter((b: any) => earned.has(b.id)).length;
+
+          const h = document.createElement("h3");
+          h.className = "text-sm font-bold mb-1";
+          h.style.cssText = "color: var(--text)";
+          h.textContent = title;
+          badgeList.appendChild(h);
+
+          const count = document.createElement("p");
+          count.className = "text-xs mb-2";
+          count.style.cssText = "color: var(--faint)";
+          count.textContent = got + " of " + group.length;
+          badgeList.appendChild(count);
+
+          const ul = document.createElement("ul");
+          ul.className = "grid grid-cols-1 gap-3 sm:grid-cols-2";
+          group.forEach((b: any) => ul.appendChild(badgeCard(b, earned.get(b.id) ?? null)));
+          badgeList.appendChild(ul);
+        }
       }
       if (badgeCount)
         badgeCount.textContent =
