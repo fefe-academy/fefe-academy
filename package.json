@@ -14,7 +14,8 @@
     "check": "node scripts/check-content.mjs",
     "topics": "node scripts/build-topics.mjs",
     "prebuild": "node scripts/check-content.mjs",
-    "cheatsheets": "node scripts/build-cheatsheets.mjs"
+    "cheatsheets": "node scripts/build-cheatsheets.mjs",
+    "catalog": "node scripts/build-lesson-catalog.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.10",
