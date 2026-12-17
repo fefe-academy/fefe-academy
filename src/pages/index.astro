@@ -6,11 +6,21 @@ import { getCollection } from "astro:content";
 const topics = await getCollection("topics");
 const published = topics.filter((t) => t.data.status === "available");
 const totalTopics = topics.length;
+
+/**
+ * The course is three steps: a subject, then a level, then the lessons.
+ * The home page is step one, so it is the five subjects and nothing in
+ * front of them.
+ */
+const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+const lessonsIn = (id: string) => topics.filter((t) => t.data.subject === id).length;
+const unitsIn = (id: string) => LEVELS.reduce((n, l) => n + unitsFor(l.id, id).length, 0);
+const levelsIn = (id: string) => LEVELS.filter((l) => unitsFor(l.id, id).length > 0).length;
 ---
 
 <Base
-  title="Free science, in five levels"
-  description="A complete, free course in science. Five levels, hundreds of lessons, each with the video, the theory, the formulas and the problems."
+  title="Free science, in five subjects"
+  description="A complete, free course in science. Pick a subject, pick a level, and every lesson is there: the video, the theory, the formulas, the animations and the problems."
 >
   <!-- the hero -->
   <section class="relative overflow-hidden">
@@ -28,24 +38,24 @@ const totalTopics = topics.length;
         <span style="color: var(--blue)">Free</span>, from the beginning.
       </h1>
       <p class="mt-6 max-w-2xl text-lg leading-relaxed" style="color: var(--muted)">
-        Five levels, from what physics even is to the quantum model and the chemistry of carbon.
-        Every lesson has the video, the theory, the formulas, the animations and the problems
-        with their solutions.
+        Five subjects, five levels each. Choose a subject, then a level, and every lesson is
+        there: the video, the theory, the formulas, the animations and the problems with their
+        solutions.
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a
-          href="/level/1"
+          href="/subject/physics/"
           class="inline-flex min-h-[44px] items-center rounded-full px-6 font-semibold"
           style="background: var(--blue); color: #fff"
         >
-          Start at Level 1
+          Start with Physics
         </a>
         <a
-          href="/levels"
+          href="#subjects"
           class="inline-flex min-h-[44px] items-center rounded-full border px-6 font-semibold"
           style="border-color: var(--border); color: var(--text)"
         >
-          See every level
+          Choose a subject
         </a>
       </div>
       <p class="mt-6 text-sm" style="color: var(--faint)">
@@ -55,55 +65,20 @@ const totalTopics = topics.length;
     </div>
   </section>
 
-  <!-- the five levels -->
-  <section class="mx-auto max-w-6xl px-4 pt-8">
-    <h2 class="text-2xl sm:text-3xl">The five levels</h2>
+  <!-- step one: the subject -->
+  <section id="subjects" class="mx-auto max-w-6xl px-4 pt-8">
+    <h2 class="text-2xl sm:text-3xl">Choose a subject</h2>
     <p class="mt-2 max-w-2xl" style="color: var(--muted)">
-      The course climbs in order. You can start anywhere, but each level assumes the one before it.
+      Every subject runs through the same five levels. Pick the one you want to learn, then
+      the level you are at.
     </p>
     <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {
-        LEVELS.map((l) => (
-          <a href={`/level/${l.id}`} class="tile">
-            <span
-              class="accent-rail"
-              style={`background: ${accentOf(l.accent)}`}
-            />
-            <div class="flex items-baseline gap-2">
-              <span class="text-xs font-black tabular-nums" style="color: var(--faint)">
-                LEVEL {l.id}
-              </span>
-            </div>
-            <p class="mt-1 text-lg font-bold">{l.name}</p>
-            <p class="mt-1 text-sm leading-relaxed" style="color: var(--muted)">
-              {l.tagline}
-            </p>
-            <p class="mt-3 text-xs" style="color: var(--faint)">
-              {unitsFor(l.id).length} units ·{" "}
-              {unitsFor(l.id)
-                .map((u) => u.subject)
-                .filter((v, i, a) => a.indexOf(v) === i).length} subjects
-            </p>
-          </a>
-        ))
-      }
-    </div>
-  </section>
-
-  <!-- the subjects -->
-  <section class="mx-auto max-w-6xl px-4 pt-16">
-    <h2 class="text-2xl sm:text-3xl">The subjects</h2>
-    <p class="mt-2 max-w-2xl" style="color: var(--muted)">
-      Physics and chemistry are running now. Biology, geology and mathematics are on their way,
-      and they slot into the same levels.
-    </p>
-    <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {
-        SUBJECTS.map((s) => (
-          <a href={`/subject/${s.id}`} class="tile">
+        subjects.map((s) => (
+          <a href={`/subject/${s.id}/`} class="tile">
             <span class="accent-rail" style={`background: ${accentOf(s.accent)}`} />
             <div class="flex items-center justify-between gap-3">
-              <p class="font-bold">{s.name}</p>
+              <p class="text-lg font-bold">{s.name}</p>
               <span
                 class={`pill ${s.status === "available" ? "available" : s.status === "in-production" ? "in-production" : "planned"}`}
               >
@@ -114,8 +89,34 @@ const totalTopics = topics.length;
                     : "planned"}
               </span>
             </div>
-            <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">{s.blurb}</p>
+            <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">
+              {s.blurb}
+            </p>
+            <p class="mt-3 text-xs" style="color: var(--faint)">
+              {levelsIn(s.id)} levels · {unitsIn(s.id)} units · {lessonsIn(s.id)} lessons
+            </p>
           </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- how the course is organised: the three steps, explained, with no
+       shortcut past the first one -->
+  <section class="mx-auto max-w-6xl px-4 pt-16">
+    <h2 class="text-2xl sm:text-3xl">How the course is organised</h2>
+    <div class="mt-6 grid gap-4 sm:grid-cols-3">
+      {
+        [
+          ["1", "Choose a subject", "The five subjects are above. Every one of them runs from the beginning to the end of the course."],
+          ["2", "Choose the level", "Inside a subject there are five levels. Each one assumes the one before it."],
+          ["3", "Read the lessons", "A level lists every lesson for that subject and that level, in order, grouped by unit."],
+        ].map(([n, h, p]) => (
+          <div class="card p-5">
+            <span class="text-sm font-black tabular-nums" style="color: var(--blue)">{n}</span>
+            <p class="mt-1 text-lg font-bold">{h}</p>
+            <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">{p}</p>
+          </div>
         ))
       }
     </div>

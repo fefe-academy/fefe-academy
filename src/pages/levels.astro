@@ -1,48 +1,85 @@
 ---
 import Base from "../layouts/Base.astro";
-import { LEVELS, unitsFor, accentOf } from "../lib/course";
+import { LEVELS, SUBJECTS, unitsFor, accentOf } from "../lib/course";
 import { getCollection } from "astro:content";
 
 const topics = await getCollection("topics");
-const countFor = (level: number) => topics.filter((t) => t.data.level === level).length;
+const countIn = (subject: string, level: number) =>
+  topics.filter((t) => t.data.subject === subject && t.data.level === level).length;
+
+/*
+ * The whole catalogue on one screen: every subject against every level,
+ * and each cell is a link to that subject's level page. It is the map a
+ * learner uses to see that the course is complete — five subjects by
+ * five levels — and to jump straight to the cell they are in.
+ */
+const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
 ---
+
 <Base
-  title="Every level"
-  description="The five levels of the FEFE Academy course in science, from the foundation to the pathways."
+  title="Every subject and level"
+  description="The whole FEFE Academy course on one page: five subjects, five levels each, and the lessons behind every cell."
 >
   <div class="mx-auto max-w-6xl px-4 pt-12">
-    <h1 class="text-3xl sm:text-4xl">Every level</h1>
+    <h1 class="text-3xl sm:text-4xl">The whole course</h1>
     <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">
-      The whole course, in order. Each level assumes the one before it, and each one has its own
-      subjects, its own units and its own lessons.
+      Five subjects, each running through the same five levels. Choose a subject and a level and
+      the lessons are listed in order.
     </p>
 
-    <div class="mt-10 space-y-6">
-      {
-        LEVELS.map((l) => (
-          <a href={`/level/${l.id}`} class="card block p-6 transition-transform hover:-translate-y-0.5">
-            <div class="flex flex-wrap items-start justify-between gap-4">
-              <div class="max-w-2xl">
-                <span class="text-xs font-black tracking-widest" style="color: var(--faint)">
-                  LEVEL {l.id}
-                </span>
-                <h2 class="mt-1 text-2xl">{l.name}</h2>
-                <p class="mt-1 font-semibold" style="color: var(--muted)">{l.tagline}</p>
-                <p class="mt-3 text-sm leading-relaxed" style="color: var(--faint)">{l.blurb}</p>
-              </div>
-              <div class="text-right">
-                <span
-                  class="block h-1 w-24 rounded-full"
-                  style={`background: ${accentOf(l.accent)}`}
-                />
-                <p class="mt-3 text-sm" style="color: var(--muted)">
-                  {unitsFor(l.id).length} units · {countFor(l.id)} lessons
-                </p>
-              </div>
-            </div>
-          </a>
-        ))
-      }
+    <div class="mt-10 overflow-x-auto">
+      <table class="w-full min-w-[44rem] border-separate border-spacing-2 text-sm">
+        <thead>
+          <tr>
+            <th scope="col" class="p-2 text-left font-bold" style="color: var(--faint)">Subject</th>
+            {
+              LEVELS.map((l) => (
+                <th scope="col" class="p-2 text-left">
+                  <span class="block text-xs font-black" style="color: var(--faint)">LEVEL {l.id}</span>
+                  <span class="block font-bold" style="color: var(--text)">{l.name}</span>
+                </th>
+              ))
+            }
+          </tr>
+        </thead>
+        <tbody>
+          {
+            subjects.map((s) => (
+              <tr>
+                <th scope="row" class="p-2 text-left">
+                  <a href={`/subject/${s.id}/`} class="font-bold">
+                    {s.name}
+                  </a>
+                </th>
+                {LEVELS.map((l) => {
+                  const n = countIn(s.id, l.id);
+                  return (
+                    <td class="p-0">
+                      <a
+                        href={`/subject/${s.id}/level/${l.id}/`}
+                        class="tile block p-2"
+                        style={`border-left: 3px solid ${accentOf(s.accent)}`}
+                      >
+                        <span class="block text-xs" style="color: var(--muted)">
+                          {unitsFor(l.id, s.id).length} units
+                        </span>
+                        <span class="block text-xs" style="color: var(--faint)">
+                          {n} {n === 1 ? "lesson" : "lessons"}
+                        </span>
+                      </a>
+                    </td>
+                  );
+                })}
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
     </div>
+
+    <p class="mt-6 text-sm" style="color: var(--faint)">
+      {topics.length} lessons across
+      {LEVELS.reduce((n, l) => n + unitsFor(l.id).length, 0)} units.
+    </p>
   </div>
 </Base>

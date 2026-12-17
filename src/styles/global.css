@@ -145,9 +145,10 @@ a:hover { text-decoration-thickness: 2px; }
 :root[data-theme="light"] .wordmark .f4 { color: #b01c72; }
 
 /* ------------------------------------------------------------------
-   The level switcher: the only global navigation. It scrolls sideways
-   on a phone rather than collapsing behind a menu, because the level
-   is the primary way a visitor moves around the course.
+   The navigation bar: the subject switcher in the header, and the level
+   tabs on a subject page. It scrolls sideways on a phone rather than
+   collapsing behind a menu, because the subject is the primary way a
+   visitor moves around the course.
    ------------------------------------------------------------------ */
 .levelbar {
   display: flex;

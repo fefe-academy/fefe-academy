@@ -1,178 +1,110 @@
 ---
 import Base from "../../layouts/Base.astro";
-import UnitBlock from "../../components/UnitBlock.astro";
-import VideoBlock from "../../components/VideoBlock.astro";
-import FormulaTable from "../../components/FormulaTable.astro";
-import AnimationBlock from "../../components/AnimationBlock.astro";
-import { LEVELS, levelById, unitsFor, accentOf, FORMULAS, ANIMATIONS, PATHS, SUBJECTS } from "../../lib/course";
+import { LEVELS, levelById, unitsFor, accentOf, SUBJECTS, FORMULAS } from "../../lib/course";
 import { getCollection } from "astro:content";
 
+/**
+ * `/level/N/` used to list one level across every subject. The course
+ * is now subject first, so this page is the choice: the subjects that
+ * run at this level, each leading to its own list of lessons.
+ *
+ * It stays a page and is not a redirect because a link to `/level/2/`
+ * does not say which subject the reader wanted, and guessing would drop
+ * a chemistry reader into the physics lessons.
+ */
 export function getStaticPaths() {
   return LEVELS.map((l) => ({ params: { level: String(l.id) } }));
 }
 
 const level = levelById(Number(Astro.params.level));
-const units = unitsFor(level.id);
 const all = await getCollection("topics");
-const topics = all
-  .filter((t) => t.data.level === level.id)
-  .sort((a, b) => a.data.order - b.data.order);
-// The key has to include the subject. Physics unit A and chemistry unit
-// A are different units, and keying on the letter alone put the
-// chemistry lessons inside the physics unit.
-const byUnit = new Map<string, typeof topics>();
-for (const t of topics) {
-  const key = `${t.data.subject}-${t.data.unit}`;
-  if (!byUnit.has(key)) byUnit.set(key, []);
-  byUnit.get(key)!.push(t);
-}
-// The subject tabs carry the names from the data, not the ids: the id
-// for mathematics is "maths", and a reader should never see that.
-const subjectsHere = [...new Set(units.map((u) => u.subject))].map(
-  (id) => SUBJECTS.find((s) => s.id === id)!,
-);
 
-// The formulas and the animations of this level, collected. The plan
-// says a level page carries the same blocks as a topic page, one level
-// up: the video, the theory, the formulas, the animations, the units.
-//
-// The ids are compared in lowercase: Astro lowercases the collection
-// ids, while the data files carry the plan's mixed-case file names.
-const topicIds = new Set(topics.map((t) => t.id.toLowerCase()));
-const levelFormulas = FORMULAS.filter((f) => topicIds.has(f.topic.toLowerCase()));
-const levelAnimations = ANIMATIONS.filter((a) => topicIds.has(a.topic.toLowerCase()));
-const accent = accentOf(level.accent);
+const subjectsHere = [...SUBJECTS]
+  .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
+  .map((s) => {
+    const units = unitsFor(level.id, s.id);
+    const lessons = all.filter((t) => t.data.subject === s.id && t.data.level === level.id);
+    return { subject: s, units, lessons };
+  })
+  .filter((x) => x.units.length > 0);
+
 const accentName =
   level.accent === "green" || level.accent === "yellow" || level.accent === "pink"
     ? level.accent
     : "blue";
+
+// How many formulas this level holds, for the reference link.
+const topicIds = new Set(all.filter((t) => t.data.level === level.id).map((t) => t.id.toLowerCase()));
+const formulaCount = FORMULAS.filter((f) => topicIds.has(f.topic.toLowerCase())).length;
 ---
+
 <Base
   title={`Level ${level.id} · ${level.name}`}
-  description={level.blurb}
-  currentLevel={level.id}
-  trail={[{ href: "/levels", label: "Levels" }, { href: `/level/${level.id}`, label: `Level ${level.id}` }]}
+  description={`Level ${level.id}, ${level.name}: choose a subject to see its lessons.`}
+  trail={[
+    { href: "/", label: "Home" },
+    { href: "/levels", label: "Every level" },
+    { href: `/level/${level.id}/`, label: `Level ${level.id} · ${level.name}` },
+  ]}
 >
   <div class="mx-auto max-w-6xl px-4 pt-10">
     <p class="text-sm font-black tracking-widest" style="color: var(--faint)">LEVEL {level.id}</p>
     <h1 class="mt-2 text-3xl sm:text-5xl">{level.name}</h1>
-    <p class="mt-2 font-semibold" style={`color: ${accent}`}>{level.tagline}</p>
+    <p class="mt-2 font-semibold" style={`color: ${accentOf(accentName)}`}>{level.tagline}</p>
     <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{level.blurb}</p>
+    <p class="mt-4 max-w-2xl" style="color: var(--faint)">
+      <strong style="color: var(--muted)">What this level assumes:</strong> {level.assumes}
+    </p>
 
-    <!-- the subject tabs: they persist as you go deeper -->
-    <nav class="mt-6 flex flex-wrap gap-2" aria-label="Subjects in this level">
+    <h2 class="mt-10 text-2xl">Pick a subject</h2>
+    <p class="mt-2 max-w-2xl" style="color: var(--muted)">
+      Each subject has its own lessons at this level. Choose one and they are listed in order,
+      grouped by unit.
+    </p>
+
+    <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
       {
-        subjectsHere.map((s) => (
-          <a class="levelpill" href={`/subject/${s.id}/#level-${level.id}`}>
-            <span>{s.name}</span>
+        subjectsHere.map(({ subject: s, units, lessons }) => (
+          <a href={`/subject/${s.id}/level/${level.id}/`} class="tile">
+            <span class="accent-rail" style={`background: ${accentOf(s.accent)}`} />
+            <p class="text-lg font-bold">{s.name}</p>
+            <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">
+              {s.blurb}
+            </p>
+            <p class="mt-3 text-xs" style="color: var(--faint)">
+              {units.length} {units.length === 1 ? "unit" : "units"} · {lessons.length}{" "}
+              {lessons.length === 1 ? "lesson" : "lessons"}
+            </p>
           </a>
         ))
       }
-    </nav>
-
-    <!-- The level's video. It is constrained to a card, not the full
-         width: the topic page's video is the main event and deserves
-         the whole column, but this one is a placeholder for a video
-         that does not exist yet, and a wall of empty space would say
-         "missing" rather than "coming". -->
-    <div class="mt-8 max-w-xl">
-      <VideoBlock
-        video={null}
-        title={`Level ${level.id}: ${level.name}`}
-        level={level.id}
-        accent={accentName}
-      />
     </div>
 
-    <!-- what this level assumes you already know -->
-    <section class="mt-8">
-      <h2 class="text-xl sm:text-2xl">What this level assumes</h2>
-      <p class="mt-2 max-w-2xl" style="color: var(--muted)">{level.assumes}</p>
-    </section>
-
-    <!-- the pathways: level 5 splits, and this is where you choose.
-         Four tiles, one for each direction. The common core is not one
-         of them: everybody takes it, so it is a step, not a choice. -->
     {
       level.id === 5 && (
-        <section class="mt-10">
-          <h2 class="text-xl sm:text-2xl">The pathways</h2>
-          <p class="mt-2 max-w-2xl" style="color: var(--muted)">
-            Everyone takes <a href="/path/core">the common core</a> first. Then you choose one
-            of the four pathways, and it shapes the second half of the course.
-          </p>
-          <div class="mt-4 grid gap-3 sm:grid-cols-2">
-            {PATHS.filter((p) => p.id !== "core").map((p) => (
-              <a href={`/path/${p.id}`} class="tile">
-                <p class="font-semibold">{p.name}</p>
-                <p class="mt-1 text-sm" style="color: var(--muted)">
-                  {p.blurb}
-                </p>
-              </a>
-            ))}
-          </div>
-          <a href="/path/core" class="tile mt-3">
-            <p class="font-semibold">The common core</p>
-            <p class="mt-1 text-sm" style="color: var(--muted)">
-              {PATHS.find((p) => p.id === "core")?.blurb}
-            </p>
-          </a>
-        </section>
+        <p class="mt-8 max-w-2xl text-sm" style="color: var(--faint)">
+          Level 5 also splits into pathways. <a href="/path/core">See the pathways</a>.
+        </p>
       )
     }
 
-    <div class="mt-4">
-      {
-        units.map((u) => (
-          <UnitBlock
-            letter={u.letter}
-            title={u.title}
-            status={u.status}
-            accent={accentName}
-            topics={(byUnit.get(`${u.subject}-${u.letter}`) ?? []).map((t) => ({
-              id: t.id,
-              title: t.data.title,
-              status: t.data.status,
-              order: t.data.order,
-              cover: t.data.cover,
-              duration: t.data.duration,
-            }))}
-          />
-        ))
-      }
-    </div>
-
-    <!-- The cheatsheet. It comes last on purpose: the lessons are what
-         a learner came for, and a wall of formulas at the top of the
-         page is a wall they scroll past without reading. Here it is a
-         reference they come back to, and the PDF is the same thing on
-         paper. -->
-    <section class="mt-12 border-t pt-8" style="border-color: var(--border)">
-      <div class="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <h2 class="text-xl sm:text-2xl">The formula cheatsheet</h2>
-          <p class="mt-2 max-w-2xl" style="color: var(--muted)">
-            Every formula used in this level, in one table: the symbol, what it
-            means, the units, and when you reach for it. Read it after the
-            lessons, not before.
-          </p>
-        </div>
-        <a
-          class="inline-flex min-h-[44px] items-center rounded-full border px-5 font-semibold"
-          style="border-color: var(--border); color: var(--text)"
-          href={`/cheatsheets/fefe-academy-level-${level.id}-${level.name.toLowerCase()}-formula-cheatsheet.pdf`}
-          download
-        >
-          Download the PDF
+    <nav class="mt-10 flex flex-wrap gap-3 border-t pt-6" style="border-color: var(--border)">
+      <a href="/levels" class="levelpill">The whole course</a>
+      {LEVELS.filter((l) => l.id !== level.id).map((l) => (
+        <a href={`/level/${l.id}/`} class="levelpill">
+          <span class="n">{l.id}</span>
+          <span>{l.name}</span>
         </a>
-      </div>
-      <div class="mt-5">
-        <FormulaTable
-          formulas={levelFormulas}
-          heading=""
-          intro=""
-        />
-      </div>
-    </section>
+      ))}
+    </nav>
+
+    {
+      formulaCount > 0 && (
+        <p class="mt-4 text-sm" style="color: var(--faint)">
+          {formulaCount} formulas are used at this level —{" "}
+          <a href="/formulas">see them all</a>.
+        </p>
+      )
+    }
   </div>
 </Base>

@@ -84,48 +84,83 @@ Every line of the brief is answered by a specific part of the plan.
 ### 3.1 The shape
 
 ```
-Level 1 ──► Physics ──► Unit A ──► Lesson ──► the video, the theory,
-          └► Chemistry      B            │        the formulas, the
-                            C            │        animations, the
-Level 2 ──► ...                        problems and their solutions
-Level 3 ──► ...
-Level 4 ──► ...
-Level 5 ──► ... (four paths)
+Physics ──► Level ──► Unit ──► Lesson ──► the video, the theory,
+Chemistry     1        A            │       the formulas, the
+Mathematics   2        B            │       animations, the
+Biology       3        C            │       problems and their solutions
+Geology       4                     │
+              5 ──► (four paths)
 ```
 
-Three axes, in this order: **level → subject → unit → topic**. The
-level comes first because that is how a learner thinks about it — "I
-am at level 2, what comes next" — and because the course climbs.
+Three axes, in this order: **subject → level → unit → topic**.
+
+**This order was changed by the owner on 2026-12-13.** The first
+version of this plan put the level first — "I am at level 2, what comes
+next". The owner rejected that: a reader arrives wanting a *subject*,
+not a level number, and starting from a level forces them to scroll
+past four other subjects to find theirs. So the site now opens on the
+five subjects, the subject page opens on its five levels, and the
+subject-plus-level page lists every lesson for that subject at that
+level.
+
+The change is not cosmetic. It is one function, `readingOrder()` in
+`src/lib/course.ts`, which is the single source of the reading order
+for lesson numbering, previous/next, and every "lesson N of M" on the
+site. Changing the order there changes it everywhere, which is why the
+order is expressed in exactly one place.
+
+`order` restarts inside each unit from Level 2 on (Unit A is 1–8, Unit B
+is 9–16, Unit C is 17–30 in Physics Level 1, but Level 2 onwards each
+unit starts again at 1). Anything that walks lessons must therefore
+sort on the **tuple** — subject, level, unit, order — and never on
+`order` alone: sorting on `order` alone interleaves the units, and the
+lesson after "Sound 1" becomes "Light 1" instead of "Sound 2".
 
 ### 3.2 The pages
 
-| route | what it is |
-|---|---|
-| `/` | the hero, the promise, the five levels, the subjects, "start here" |
-| `/levels/` | every level, every subject, every unit, every topic, with counts |
-| `/level/1/` … `/level/5/` | one level: its subjects, its units, its topics |
-| `/subject/physics/` | the whole physics course across the five levels, in reading order |
-| `/subject/chemistry/` | the whole chemistry course |
-| `/path/scientific/` … | the Level 5 pathways |
-| `/topic/<subject>-<n>-<slug>/` | **the topic page** — see §4 |
-| `/exercises/` | every exercise sheet, by level and subject |
-| `/search/` | full-text search across every topic |
-| `/about/` | what FEFE is, who makes it, how to support it |
+| route | what it is | step |
+|---|---|---|
+| `/` | **the five subjects** — physics, chemistry, mathematics, biology, geology — with lesson, unit and level counts | 1 |
+| `/subject/physics/` | **the levels of that subject**, each a card leading to its lessons | 2 |
+| `/subject/physics/level/2/` | **every lesson of that subject at that level**, grouped by unit | 3 |
+| `/levels/` | the whole catalogue as a subject × level table: every subject against every level | map |
+| `/level/1/` … `/level/5/` | "which subject?" — the subjects that run at this level, each leading to its own lesson list | legacy |
+| `/path/scientific/` … | the Level 5 pathways, subject by subject | Level 5 |
+| `/topic/<subject>-<n>-<slug>/` | **the topic page** — see §4 | lesson |
+| `/exercises/` | every exercise sheet, by level and subject | reference |
+| `/search/` | full-text search across every topic | reference |
+| `/about/` | what FEFE is, who makes it, how to support it | reference |
+
+The three steps are the order, and each screen makes exactly one
+decision: which subject, then which level, then which lesson.
+
+`/level/N/` and `/subject/<name>/` already existed under the old order
+and still resolve — they were rewritten rather than deleted, because a
+link somewhere on the internet does not know the order changed. A level
+page does not redirect to a subject: a link to `/level/2/` never said
+which subject the reader wanted, and guessing would drop a chemistry
+reader into the physics lessons.
 
 ### 3.3 Navigation: no dead ends
 
-- The **level switcher** is in the header on every page, always visible,
-  and it is the only global navigation. Five items, labelled with the
-  level number and its name.
-- The **subject tabs** sit under the level, and they persist as you
-  go deeper, so switching between physics and chemistry never loses
-  your place.
-- **The topic page carries its own position**: "Unit C · Lesson 27 of
-  72", with previous and next at the foot. A learner who lands on a
-  topic from search knows exactly where they are and what comes next.
-- **The unit pages list every topic in their unit**, with the video
+- The **subject switcher** is in the header on every page, always
+  visible. Five items plus "All subjects", and the current subject is
+  marked. It replaced the level switcher on 2026-12-13, with the new
+  order: the header is where the reader is, not where the course is.
+- The **level tabs** sit under the subject on the subject page, so the
+  reader picks a level there and never has to come back to the header.
+- **The topic page carries its own position**: "Physics · Level 1 ·
+  Foundation · Unit A · Lesson 4 of 72", with previous and next at the
+  foot. The count is *inside the level* (72 lessons of Physics at
+  Level 1), and the breadcrumb reads Home → Physics → Level 1 →
+  Unit A, which is the new order end to end.
+- **The unit blocks list every topic in their unit**, with the video
   thumbnail, the title, the status and the length. One screen, one
   decision.
+- **Previous and next walk the subject**, not the level or the unit:
+  the last lesson of a unit leads into the next unit, and the last
+  lesson of a level leads into the next level of the same subject.
+  They never jump to another subject.
 
 ### 3.3b The level page is a topic page too
 
@@ -294,10 +329,12 @@ fefe-academy/
 │   │                              Animation, UnitList, LevelSwitcher…
 │   ├── layouts/
 │   └── pages/
-│       ├── index.astro
-│       ├── levels.astro
-│       ├── level/[level].astro
-│       ├── subject/[subject].astro
+│       ├── index.astro              ← step 1: the five subjects
+│       ├── levels.astro             ← the subject × level map
+│       ├── level/[level].astro      ← "which subject?" at this level
+│       ├── subject/[subject]/index.astro        ← step 2: the levels
+│       ├── subject/[subject]/level/[level].astro ← step 3: the lessons
+│       ├── path/[path].astro
 │       ├── topic/[...slug].astro
 │       └── search.astro
 ├── public/
@@ -429,11 +466,11 @@ and the number does the work — the colour is a secondary cue:
 Mobile-first, one breakpoint at 768 px, because the only layouts that
 matter are the list and the topic page.
 
-- The header is a single row: the wordmark, the level switcher as a
+- The header is a single row: the wordmark, the subject switcher as a
   horizontal scroller, and a search icon.
-- On a phone the level switcher scrolls sideways rather than collapsing
-  into a hamburger: the level is the primary navigation and must never
-  be two taps away.
+- On a phone the subject switcher scrolls sideways rather than
+  collapsing into a hamburger: the subject is the primary navigation and
+  must never be two taps away.
 - Topic cards are a single column; the video is always full width and
   16:9.
 - The formula table becomes a stacked list on a phone, one row per
@@ -778,6 +815,83 @@ each one, and every colour pair is checked for contrast in both.
   master files stay on disk in the production repository, untouched.
 - **The exercises as a full learning platform.** The site hosts the
   problems and their solutions; it is not a course-management system.
-- **Accounts, logins, progress tracking.** Everything is readable by
-  anyone, with no data collected.
+- **Accounts, logins, progress tracking — for now.** Everything is
+  readable by anyone, with no data collected. Sign-in with saved
+  progress and experience points is the next phase and starts only when
+  the owner says the subject-first layout is right: the database schema,
+  the row-level security and the browser client are built and on the
+  `accounts-wip` branch, and nothing is switched on in the interface.
+  See §13.
 - **Translations.** English, one language, for now.
+
+---
+
+## 13. The order changed on 2026-12-13: subject first
+
+The owner's words: *"I need the topics to be organized by subject, not
+by level. The main page must have the options to go to physics,
+chemistry, maths, biology or geology, and inside that the student can
+pick up the level and inside the level it should list all the lessons.
+That is the three order we need."*
+
+So the site is three steps deep, and each step is one decision:
+
+1. **`/`** — the five subjects. Physics, Chemistry, Mathematics, Biology,
+   Geology. Not a level anywhere on the page.
+2. **`/subject/<subject>/`** — that subject's five levels, as cards.
+3. **`/subject/<subject>/level/<n>/`** — every lesson of that subject at
+   that level, grouped by unit, in reading order.
+
+### What changed in the code
+
+| file | change |
+|---|---|
+| `src/lib/course.ts` | `readingOrder()` sorts subject → level → unit → order (was level → subject → unit → order). It is the only place the order is expressed, so every lesson number, every previous/next and every count moved with it. |
+| `src/layouts/Base.astro` | the header shows the **subjects** (`SubjectNav`), not the levels; the prop is `currentSubject`, not `currentLevel`. |
+| `src/pages/index.astro` | the home page is the five subjects with counts, not the five levels. |
+| `src/pages/subject/[subject]/index.astro` | the subject hub: the five level cards. Replaces `subject/[subject].astro`, which listed all 5 levels of that subject in one long page. |
+| `src/pages/subject/[subject]/level/[level].astro` | the lesson list for one subject at one level, grouped by unit. This page did not exist before. |
+| `src/pages/topic/[...id].astro` | the breadcrumb is Home → Subject → Level → Unit; the "lesson N of M" counts inside the level; the sidebar link goes to the subject's level page. |
+| `src/pages/level/[level].astro` | kept as "which subject?" rather than deleted, so old links resolve. |
+| `src/pages/levels.astro` | the whole catalogue as a subject × level table. |
+| `src/pages/path/[path].astro` | fixed a bug found during this change: units were keyed by letter alone, so every subject's Unit A shared one bucket and the page rendered 249 duplicate lesson links. The key is now `subject-letter`. |
+
+### A bug the re-order exposed
+
+From Level 2 on, the `order` field restarts inside every unit. The old
+previous/next code sorted a level's lessons on `order`, which
+interleaved the units — the lesson after "Sound 1" was "Light 1", not
+"Sound 2". Previous and next now walk the subject chain built by
+`readingOrder()`, so the end of a unit leads into the next unit and the
+end of a level leads into the next level of the same subject.
+
+### Old URLs still work
+
+`/level/1/` … `/level/5/` and `/levels/` still exist. A level page does
+not redirect, because a link to `/level/2/` never said which subject the
+reader wanted and guessing would send a chemistry reader to the physics
+lessons. It shows the five subjects instead.
+
+### The next phase: accounts, progress, XP
+
+Not switched on. Built and tested already:
+
+- Supabase project, PostgreSQL 17, three tables (`profiles`,
+  `xp_events`, `lesson_progress`) with row-level security on each, four
+  policies, two functions and one trigger.
+- The privilege model was tested with eight attacks (write own XP, forge
+  an XP event, write own streak, forge progress, delete own profile,
+  delete progress, insert a profile, update someone else's) and all eight
+  are refused. The load-bearing part: Supabase grants `ALL` on new
+  public tables to `authenticated` by default, so the migration revokes
+  the broad grants **before** granting only the columns a learner is
+  allowed to change.
+- The browser client (`src/lib/supabase.js`), the account menu, the
+  "Mark this lesson done" button, the `/account/` page and the migration
+  SQL are committed on the `accounts-wip` branch, not on `main`. Nothing
+  in the shipped site imports them: a visitor sees no sign of accounts.
+
+It starts when the owner approves the new layout. The first step then is
+to merge `accounts-wip` and test the sign-up flow in a browser end to
+end; the schema and the row-level security are already applied to the
+live Supabase project.

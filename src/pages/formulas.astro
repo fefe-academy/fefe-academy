@@ -1,28 +1,37 @@
 ---
 import Base from "../layouts/Base.astro";
 import FormulaTable from "../components/FormulaTable.astro";
-import { FORMULAS, LEVELS, levelById } from "../lib/course";
+import { FORMULAS, LEVELS, SUBJECTS, unitsFor, accentOf } from "../lib/course";
 import { getCollection } from "astro:content";
 
 /**
  * Every formula in the course, in one place.
  *
- * The plan calls this "a page I expect to be genuinely popular", and it
- * costs almost nothing once the formula table is data rather than prose.
- * It is grouped by level, because that is how a learner comes back to it:
- * "what is the formula I need at this level?"
+ * Grouped the way the rest of the site is now ordered: subject, then
+ * level. A reader comes here knowing the subject — "physics, level 1,
+ * what do I need?" — and the two-level heading takes them there.
  */
 const all = await getCollection("topics");
+
 // Astro lowercases the collection ids; the formulas file uses the file
 // names from the plan, which are mixed case. Compare on the lowercase
 // form of both, or the whole table comes out empty.
-const titleOf = new Map(all.map((t) => [t.id, t.data.title]));
-const levelOf = new Map(all.map((t) => [t.id.toLowerCase(), t.data.level]));
+const topicById = new Map(all.map((t) => [t.id.toLowerCase(), t.data]));
 
-const byLevel = LEVELS.map((l) => ({
-  level: l,
-  formulas: FORMULAS.filter((f) => levelOf.get(f.topic.toLowerCase()) === l.id),
-})).filter((g) => g.formulas.length > 0);
+const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+
+const groups = subjects
+  .map((s) => ({
+    subject: s,
+    levels: LEVELS.map((l) => ({
+      level: l,
+      formulas: FORMULAS.filter((f) => {
+        const t = topicById.get(f.topic.toLowerCase());
+        return t?.subject === s.id && t.level === l.id;
+      }),
+    })).filter((g) => g.formulas.length > 0),
+  }))
+  .filter((g) => g.levels.length > 0);
 
 const total = FORMULAS.length;
 ---
@@ -44,18 +53,44 @@ const total = FORMULAS.length;
       {total} {total === 1 ? "formula" : "formulas"} so far. The course is still being written.
     </p>
 
+    <nav class="mt-6 flex flex-wrap gap-2" aria-label="Subjects">
+      {
+        groups.map((g) => (
+          <a href={`#formulas-${g.subject.id}`} class="levelpill">
+            {g.subject.name}
+          </a>
+        ))
+      }
+    </nav>
+
     {
-      byLevel.map((g) => (
-        <section class="mt-12">
+      groups.map((g) => (
+        <section id={`formulas-${g.subject.id}`} class="mt-12">
           <div class="flex flex-wrap items-baseline gap-3">
-            <h2 class="text-xl sm:text-2xl">
-              <a href={`/level/${g.level.id}`}>Level {g.level.id} · {g.level.name}</a>
+            <span class="h-1.5 w-8 rounded-full" style={`background: ${accentOf(g.subject.accent)}`} />
+            <h2 class="text-2xl sm:text-3xl">
+              <a href={`/subject/${g.subject.id}/`}>{g.subject.name}</a>
             </h2>
             <span class="text-xs" style="color: var(--faint)">
-              {g.formulas.length} {g.formulas.length === 1 ? "formula" : "formulas"}
+              {g.levels.reduce((n, l) => n + l.formulas.length, 0)} formulas
             </span>
           </div>
-          <FormulaTable formulas={g.formulas} heading="" />
+
+          {g.levels.map((lg) => (
+            <section class="mt-8">
+              <div class="flex flex-wrap items-baseline gap-3">
+                <h3 class="text-lg sm:text-xl">
+                  <a href={`/subject/${g.subject.id}/level/${lg.level.id}/`}>
+                    Level {lg.level.id} · {lg.level.name}
+                  </a>
+                </h3>
+                <span class="text-xs" style="color: var(--faint)">
+                  {lg.formulas.length} {lg.formulas.length === 1 ? "formula" : "formulas"}
+                </span>
+              </div>
+              <FormulaTable formulas={lg.formulas} heading="" />
+            </section>
+          ))}
         </section>
       ))
     }

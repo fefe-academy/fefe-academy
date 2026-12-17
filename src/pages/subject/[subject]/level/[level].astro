@@ -1,0 +1,139 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import UnitBlock from "../../../../components/UnitBlock.astro";
+import { SUBJECTS, subjectById, unitsFor, LEVELS, levelById, accentOf } from "../../../../lib/course";
+import { getCollection } from "astro:content";
+
+export function getStaticPaths() {
+  return SUBJECTS.flatMap((s) =>
+    LEVELS.map((l) => ({ params: { subject: s.id, level: String(l.id) } })),
+  );
+}
+
+const subject = subjectById(Astro.params.subject);
+const level = levelById(Number(Astro.params.level));
+const accent = subject.accent as "blue" | "green" | "yellow" | "pink";
+
+const all = await getCollection("topics");
+const topics = all
+  .filter((t) => t.data.subject === subject.id && t.data.level === level.id)
+  .sort((a, b) => a.data.order - b.data.order);
+
+/*
+ * Step three of three: every lesson of this subject at this level,
+ * in order, grouped by the unit it belongs to. This is the page the
+ * course is for — one screen with the whole term's work on it.
+ */
+const units = unitsFor(level.id, subject.id);
+
+// The grouping key includes the subject: Physics unit A and Chemistry
+// unit A are different units, and keying on the letter alone files
+// another subject's lessons under the wrong heading.
+const byUnit = new Map<string, typeof topics>();
+for (const t of topics) {
+  const key = `${t.data.subject}-${t.data.unit}`;
+  if (!byUnit.has(key)) byUnit.set(key, []);
+  byUnit.get(key)!.push(t);
+}
+
+// The levels that exist for this subject, for the switcher.
+const levelsHere = LEVELS.filter((l) => unitsFor(l.id, subject.id).length > 0);
+
+// The other subjects at this same level, so a learner can change subject
+// without going back up to the home page.
+const subjectsHere = SUBJECTS.filter((s) => unitsFor(level.id, s.id).length > 0);
+---
+
+<Base
+  title={`${subject.name} · Level ${level.id}: ${level.name}`}
+  description={`${subject.name} at Level ${level.id}, ${level.name}: every lesson in order, grouped by unit.`}
+  currentSubject={subject.id}
+  trail={[
+    { href: "/", label: "Home" },
+    { href: `/subject/${subject.id}/`, label: subject.name },
+    { href: `/subject/${subject.id}/level/${level.id}/`, label: `Level ${level.id} · ${level.name}` },
+  ]}
+>
+  <div class="mx-auto max-w-6xl px-4 pt-10">
+    <p class="text-xs font-black uppercase tracking-widest" style="color: var(--faint)">
+      {subject.name} · Level {level.id}
+    </p>
+    <h1 class="mt-2 text-3xl sm:text-5xl">{level.name}</h1>
+    <p class="mt-2 font-semibold" style="color: var(--muted)">{level.tagline}</p>
+    <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{level.blurb}</p>
+
+    <!-- the level switcher for this subject -->
+    <nav class="mt-6 flex flex-wrap gap-2" aria-label={`Levels of ${subject.name}`}>
+      {
+        levelsHere.map((l) => (
+          <a
+            class="levelpill"
+            href={`/subject/${subject.id}/level/${l.id}/`}
+            aria-current={l.id === level.id ? "page" : undefined}
+          >
+            <span class="n">{l.id}</span>
+            <span>{l.name}</span>
+          </a>
+        ))
+      }
+    </nav>
+
+    <!-- the other subjects at this level -->
+    <nav class="mt-3 flex flex-wrap gap-2" aria-label="Other subjects at this level">
+      {
+        subjectsHere
+          .filter((s) => s.id !== subject.id)
+          .map((s) => (
+            <a class="levelpill" href={`/subject/${s.id}/level/${level.id}/`}>
+              <span class="n" style={`color: ${accentOf(s.accent as "blue" | "green" | "yellow" | "pink")}`}>•</span>
+              <span>{s.name}</span>
+            </a>
+          ))
+      }
+    </nav>
+
+    <p class="mt-6 text-sm" style="color: var(--faint)">
+      {units.length} {units.length === 1 ? "unit" : "units"} · {topics.length}{" "}
+      {topics.length === 1 ? "lesson" : "lessons"}
+    </p>
+
+    <!-- the lessons, grouped by unit -->
+    <div class="mt-4">
+      {
+        units.map((u) => (
+          <UnitBlock
+            letter={u.letter}
+            title={u.title}
+            status={u.status}
+            accent={accent}
+            anchor={`unit-${u.letter}`}
+            topics={(byUnit.get(`${u.subject}-${u.letter}`) ?? []).map((t) => ({
+              id: t.id,
+              title: t.data.title,
+              status: t.data.status,
+              order: t.data.order,
+              cover: t.data.cover,
+              duration: t.data.duration,
+            }))}
+          />
+        ))
+      }
+    </div>
+
+    {
+      units.length === 0 && (
+        <p class="mt-8 text-sm" style="color: var(--faint)">
+          The units for {subject.name} at this level are being mapped. They appear here as
+          soon as they exist.
+        </p>
+      )
+    }
+
+    <!-- back to the subject page, which is where the level choice lives;
+         the level tabs are already at the top of this page, so they are
+         not repeated here -->
+    <nav class="mt-12 border-t pt-6" style="border-color: var(--border)">
+      <a href={`/subject/${subject.id}/`} class="levelpill">← All of {subject.name}</a>
+    </nav>
+  </div>
+</Base>

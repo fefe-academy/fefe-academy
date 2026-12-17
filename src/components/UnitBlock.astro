@@ -7,11 +7,13 @@ interface Props {
   status?: string;
   topics: { id: string; title: string; status: string; order: number; cover?: string; duration?: string | null }[];
   accent?: "blue" | "green" | "yellow" | "pink";
+  /** an HTML id for the section, so a link can land on this unit */
+  anchor?: string;
 }
-const { letter, title, status, topics, accent = "blue" } = Astro.props;
+const { letter, title, status, topics, accent = "blue", anchor } = Astro.props;
 const rail = `var(--${accent === "green" ? "green" : accent === "yellow" ? "yellow" : accent === "pink" ? "pink" : "blue"})`;
 ---
-<section class="mt-10">
+<section class="mt-10" id={anchor}>
   <div class="flex flex-wrap items-baseline gap-3">
     <span
       class="text-xs font-black uppercase tracking-widest"

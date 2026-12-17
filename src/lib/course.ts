@@ -37,10 +37,16 @@ export const animationsFor = (topic: string) =>
 /**
  * The reading order of the whole course.
  *
- * Level, then subject, then unit, then lesson: the order a learner
- * works through. The topic page uses it to say where a lesson sits —
- * "Lesson 27 of 72" — so somebody who lands on a topic from the
- * search knows exactly where they are.
+ * Subject, then level, then unit, then lesson: the order a learner
+ * works through. The subject comes first because that is the choice a
+ * learner makes before anything else. The topic page uses the order to
+ * say where a lesson sits — "Lesson 27 of 72" — so somebody who lands
+ * on a topic from the search knows exactly where they are.
+ *
+ * The unit's own order is the tie-breaker for the lesson number,
+ * because from Level 2 on the `order` field restarts in every unit: a
+ * sort on `order` alone interleaves the units, and "Sound 1" is
+ * followed by "Light 1" instead of "Sound 2".
  */
 export const readingOrder = (
   topics: { data: { level: number; subject: string; unit: string; order: number } }[],
@@ -49,13 +55,25 @@ export const readingOrder = (
   const unitRank = new Map(UNITS.map((u) => [`${u.subject}-${u.level}-${u.letter}`, u.order]));
   return [...topics].sort(
     (a, b) =>
-      a.data.level - b.data.level ||
       (subjectRank.get(a.data.subject) ?? 0) - (subjectRank.get(b.data.subject) ?? 0) ||
+      a.data.level - b.data.level ||
       (unitRank.get(`${a.data.subject}-${a.data.level}-${a.data.unit}`) ?? 0) -
         (unitRank.get(`${b.data.subject}-${b.data.level}-${b.data.unit}`) ?? 0) ||
       a.data.order - b.data.order,
   );
 };
+
+/**
+ * One subject's lessons, in reading order, with the position of each.
+ *
+ * The subject page lists the levels; the level page lists the lessons
+ * of that subject at that level; and the topic page says where it sits
+ * in its own subject — "Lesson 27 of 141".
+ */
+export const subjectOrder = (
+  topics: { data: { level: number; subject: string; unit: string; order: number } }[],
+  subject: string,
+) => readingOrder(topics.filter((t) => t.data.subject === subject));
 
 
 /** The accent colour token for a level or a subject. */

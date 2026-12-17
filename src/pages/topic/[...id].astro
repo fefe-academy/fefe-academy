@@ -24,19 +24,27 @@ const unit = unitById(`${d.subject}-${d.level}-${d.unit}`);
 const path = unit?.path ? PATHS.find((x) => x.id === unit.path) : null;
 
 const all = await getCollection("topics");
-const siblings = all
-  .filter((t) => t.data.level === d.level && t.data.subject === d.subject)
-  .sort((a, b) => a.data.order - b.data.order);
-const idx = siblings.findIndex((t) => t.id === topic.id);
-const prev = idx > 0 ? siblings[idx - 1] : null;
-const next = idx >= 0 && idx < siblings.length - 1 ? siblings[idx + 1] : null;
 
-// Where this lesson sits in the reading order of the whole course.
-// The plan asks for it in this form: "Unit C · Lesson 27 of 72", so a
-// learner who lands here from the search knows exactly where they are.
-const course = readingOrder(all);
-const lessonNumber = course.findIndex((t) => t.id === topic.id) + 1;
-const lessonTotal = course.length;
+// The reading order of the whole subject: subject, then level, then
+// unit, then lesson. Previous and next walk this chain, so the end of
+// one unit leads into the next unit and the end of a level leads into
+// the next level of the same subject.
+//
+// It has to be this order and not a sort on `order` alone: from Level 2
+// on the `order` field restarts in every unit, so sorting on it
+// interleaves the units — the lesson after "Sound 1" would be "Light 1"
+// rather than "Sound 2".
+const subjectChain = readingOrder(all.filter((t) => t.data.subject === d.subject));
+const idx = subjectChain.findIndex((t) => t.id === topic.id);
+const prev = idx > 0 ? subjectChain[idx - 1] : null;
+const next = idx >= 0 && idx < subjectChain.length - 1 ? subjectChain[idx + 1] : null;
+
+// Where this lesson sits in its subject at this level: "Lesson 4 of 72".
+// The chain above crosses levels, so the number is counted inside the
+// level the reader is actually in.
+const inLevel = subjectChain.filter((t) => t.data.level === d.level);
+const lessonNumber = inLevel.findIndex((t) => t.id === topic.id) + 1;
+const lessonTotal = inLevel.length;
 
 // the problems live in their own collection, named after the topic
 const problemFiles = await getCollection("problems");
@@ -49,12 +57,12 @@ const animations = animationsFor(topic.id);
 <Base
   title={d.title}
   description={d.cover ?? `${d.title} — a lesson in the FEFE Academy course.`}
-  currentLevel={d.level}
+  currentSubject={d.subject}
   trail={[
-    { href: "/levels", label: "Levels" },
-    { href: `/level/${d.level}`, label: `Level ${d.level} · ${level.name}` },
-    { href: `/subject/${d.subject}`, label: subject.name },
-    { href: `/level/${d.level}`, label: `Unit ${d.unit}` },
+    { href: "/", label: "Home" },
+    { href: `/subject/${d.subject}/`, label: subject.name },
+    { href: `/subject/${d.subject}/level/${d.level}/`, label: `Level ${d.level} · ${level.name}` },
+    { href: `/subject/${d.subject}/level/${d.level}/#unit-${d.unit}`, label: `Unit ${d.unit}` },
   ]}
 >
   <div class="mx-auto max-w-6xl px-4 pt-8">
@@ -62,8 +70,8 @@ const animations = animationsFor(topic.id);
       <div>
         <div class="flex flex-wrap items-center gap-3">
           <span class="text-xs font-black tracking-widest" style="color: var(--faint)">
-            LEVEL {d.level} · {level.name.toUpperCase()} · UNIT {d.unit} · LESSON{" "}
-            {lessonNumber} OF {lessonTotal}
+            {subject.name.toUpperCase()} · LEVEL {d.level} · {level.name.toUpperCase()} · UNIT{" "}
+            {d.unit} · LESSON {lessonNumber} OF {lessonTotal}
           </span>
           <StatusPill status={d.status} />
         </div>
@@ -200,11 +208,11 @@ const animations = animationsFor(topic.id);
             )}
           </dl>
           <a
-            href={`/level/${d.level}`}
+            href={`/subject/${d.subject}/level/${d.level}/`}
             class="mt-5 inline-flex min-h-[44px] items-center rounded-full border px-4 font-semibold"
             style="border-color: var(--border)"
           >
-            All of Level {d.level}
+            All of {subject.name} · Level {d.level}
           </a>
         </div>
       </aside>

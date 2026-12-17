@@ -1,21 +1,21 @@
 ---
 import "katex/dist/katex.min.css";
 import "../styles/global.css";
-import { LEVELS, SUBJECTS } from "../lib/course";
+import { LEVELS, SUBJECTS, accentOf } from "../lib/course";
 
 interface Props {
   title: string;
   description?: string;
-  /** the level the visitor is currently in, for the switcher */
-  currentLevel?: number;
+  /** the subject the visitor is currently in, for the switcher */
+  currentSubject?: string;
   /** the breadcrumb trail above the title */
   trail?: { href: string; label: string }[];
 }
 
 const {
   title,
-  description = "A free course in science, in five levels.",
-  currentLevel,
+  description = "A free course in science: five subjects, five levels, every lesson written out.",
+  currentSubject,
   trail = [],
 } = Astro.props;
 ---
@@ -98,17 +98,22 @@ const {
           </div>
         </div>
 
-        <!-- The level switcher: the only global navigation. -->
-        <nav class="levelbar pb-3" aria-label="Course levels">
+        <!--
+          The subject switcher: the only global navigation. A subject is
+          the first choice a learner makes, so it is the row that is
+          always on screen; the level comes next, on the subject's own
+          page. It scrolls sideways on a phone rather than collapsing.
+        -->
+        <nav class="levelbar pb-3" aria-label="Subjects">
           {
-            LEVELS.map((l) => (
+            SUBJECTS.map((s) => (
               <a
-                href={`/level/${l.id}`}
+                href={`/subject/${s.id}/`}
                 class="levelpill"
-                aria-current={currentLevel === l.id ? "page" : undefined}
+                aria-current={currentSubject === s.id ? "page" : undefined}
               >
-                <span class="n">{l.id}</span>
-                <span>{l.name}</span>
+                <span class="n" style={`color: ${accentOf(s.accent)}`}>•</span>
+                <span>{s.name}</span>
               </a>
             ))
           }
@@ -143,18 +148,13 @@ const {
             </div>
             <p class="text-sm leading-relaxed" style="color: var(--muted)">
               Free Education For Everyone. A complete course in science,
-              in five levels, free for anyone who wants to learn it.
+              in five subjects and five levels, free for anyone who wants to learn it.
             </p>
           </div>
           <div class="flex flex-wrap gap-x-10 gap-y-4 text-sm">
-            <div>
-              <p class="font-semibold mb-2" style="color: var(--text)">The course</p>
-              <ul class="space-y-1.5" style="color: var(--muted)">
-                {LEVELS.map((l) => (
-                  <li><a href={`/level/${l.id}`}>{l.name}</a></li>
-                ))}
-              </ul>
-            </div>
+            <!-- Subjects first: the course is organized by subject now,
+                 and the footer follows the page order rather than the
+                 old level-first one. -->
             <div>
               <p class="font-semibold mb-2" style="color: var(--text)">Subjects</p>
               <ul class="space-y-1.5" style="color: var(--muted)">
@@ -164,9 +164,17 @@ const {
               </ul>
             </div>
             <div>
+              <p class="font-semibold mb-2" style="color: var(--text)">Levels</p>
+              <ul class="space-y-1.5" style="color: var(--muted)">
+                {LEVELS.map((l) => (
+                  <li><a href={`/level/${l.id}/`}>{l.name}</a></li>
+                ))}
+              </ul>
+            </div>
+            <div>
               <p class="font-semibold mb-2" style="color: var(--text)">More</p>
               <ul class="space-y-1.5" style="color: var(--muted)">
-                <li><a href="/levels">Every level</a></li>
+                <li><a href="/levels/">The whole course</a></li>
                 <li><a href="/formulas">All the formulas</a></li>
                 <li><a href="/exercises">Exercise sheets</a></li>
                 <li><a href="/search">Search</a></li>

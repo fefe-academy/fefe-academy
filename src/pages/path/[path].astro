@@ -1,15 +1,16 @@
 ---
 import Base from "../../layouts/Base.astro";
 import UnitBlock from "../../components/UnitBlock.astro";
-import { PATHS, UNITS } from "../../lib/course";
+import { PATHS, UNITS, SUBJECTS, accentOf } from "../../lib/course";
 import { getCollection } from "astro:content";
 
 /**
  * One pathway through Level 5.
  *
  * Level 5 splits: everybody takes the common core, and then everyone
- * chooses one of the four pathways. This page is that choice, with
- * the units it holds.
+ * chooses one of the four pathways. This page is that choice, listed
+ * subject by subject, because a learner arrives already knowing which
+ * subject they are here for.
  */
 export function getStaticPaths() {
   return PATHS.map((p) => ({ params: { path: p.id }, props: { path: p } }));
@@ -22,21 +23,35 @@ const topics = all.filter((t) => t.data.level === 5);
 const units = UNITS.filter((u) => u.level === 5 && u.path === path.id).sort(
   (a, b) => a.order - b.order,
 );
+
+/*
+ * The grouping key is subject + letter, and it has to be: Physics unit A
+ * and Chemistry unit A are two different units whose letters happen to
+ * be the same, so a map keyed on the letter alone puts both subjects'
+ * lessons under one heading and renders every lesson as many times as
+ * there are units at that letter.
+ */
 const byUnit = new Map<string, typeof topics>();
 for (const t of topics) {
-  if (!byUnit.has(t.data.unit)) byUnit.set(t.data.unit, []);
-  byUnit.get(t.data.unit)!.push(t);
+  const key = `${t.data.subject}-${t.data.unit}`;
+  if (!byUnit.has(key)) byUnit.set(key, []);
+  byUnit.get(key)!.push(t);
 }
+
+const subjectsHere = [...SUBJECTS]
+  .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
+  .map((s) => ({ subject: s, units: units.filter((u) => u.subject === s.id) }))
+  .filter((x) => x.units.length > 0);
 ---
 
 <Base
   title={`Level 5 · ${path.name}`}
   description={path.blurb}
-  currentLevel={5}
   trail={[
-    { href: "/levels", label: "Levels" },
-    { href: "/level/5", label: "Level 5" },
-    { href: `/path/${path.id}`, label: path.name },
+    { href: "/", label: "Home" },
+    { href: "/levels", label: "Every level" },
+    { href: "/level/5/", label: "Level 5" },
+    { href: `/path/${path.id}/`, label: path.name },
   ]}
 >
   <div class="mx-auto max-w-6xl px-4 pt-10">
@@ -51,25 +66,44 @@ for (const t of topics) {
       comes after it.
     </p>
 
-    <div class="mt-4">
-      {
-        units.map((u) => (
-          <UnitBlock
-            letter={u.letter}
-            title={u.title}
-            status={u.status}
-            accent="pink"
-            topics={(byUnit.get(u.letter) ?? []).map((t) => ({
-              id: t.id,
-              title: t.data.title,
-              status: t.data.status,
-              order: t.data.order,
-              cover: t.data.cover,
-              duration: t.data.duration,
-            }))}
-          />
-        ))
-      }
-    </div>
+    {
+      subjectsHere.map(({ subject: s, units: su }) => (
+        <section class="mt-12">
+          <div class="flex items-center gap-3">
+            <span class="h-1.5 w-8 rounded-full" style={`background: ${accentOf(s.accent)}`}></span>
+            <h2 class="text-2xl">{s.name}</h2>
+          </div>
+          <p class="mt-1 text-sm" style="color: var(--faint)">
+            {su.length} {su.length === 1 ? "unit" : "units"} ·{" "}
+            <a href={`/subject/${s.id}/level/5/`}>all of {s.name} at Level 5</a>
+          </p>
+          {su.map((u) => (
+            <UnitBlock
+              letter={u.letter}
+              title={u.title}
+              status={u.status}
+              accent={s.accent}
+              anchor={`unit-${u.subject}-${u.letter}`}
+              topics={(byUnit.get(`${u.subject}-${u.letter}`) ?? []).map((t) => ({
+                id: t.id,
+                title: t.data.title,
+                status: t.data.status,
+                order: t.data.order,
+                cover: t.data.cover,
+                duration: t.data.duration,
+              }))}
+            />
+          ))}
+        </section>
+      ))
+    }
+
+    <nav class="mt-12 flex flex-wrap gap-3 border-t pt-6" style="border-color: var(--border)">
+      <a href="/level/5/" class="levelpill">Level 5 · Pathways</a>
+      <a href="/path/core/" class="levelpill">The common core</a>
+      {PATHS.filter((p) => p.id !== "core" && p.id !== path.id).map((p) => (
+        <a href={`/path/${p.id}/`} class="levelpill">{p.name}</a>
+      ))}
+    </nav>
   </div>
 </Base>

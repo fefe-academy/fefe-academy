@@ -318,7 +318,14 @@ for (const file of ["levels.json", "subjects.json", "units.json"]) {
 }
 
 // the pages: the level and subject pages carry their own prose
-for (const file of ["level/[level].astro", "subject/[subject].astro", "path/[path].astro", "index.astro"]) {
+for (const file of [
+  "level/[level].astro",
+  "levels.astro",
+  "subject/[subject]/index.astro",
+  "subject/[subject]/level/[level].astro",
+  "path/[path].astro",
+  "index.astro",
+]) {
   const path = join(ROOT, "src/pages", file);
   if (!existsSync(path)) continue;
   scanPublic(readFileSync(path, "utf8"), `src/pages/${file}`);

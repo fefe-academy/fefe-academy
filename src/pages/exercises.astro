@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { readingOrder, subjectById, levelById, accentOf } from "../lib/course";
 import { getCollection } from "astro:content";
 
 /**
@@ -8,12 +9,22 @@ import { getCollection } from "astro:content";
  * Each published lesson has a printable sheet: the questions with room
  * to work, and the answer key at the back. The problems are also on the
  * lesson page, with a worked solution under each one.
+ *
+ * The list is in reading order — subject, then level — and each row
+ * says which subject it belongs to, because two subjects both start
+ * with "Lesson 1" and a row that only said "Lesson 1 · Level 1" left
+ * the reader guessing which lesson that was.
  */
-const topics = (await getCollection("topics"))
-  .filter((t) => t.data.status === "available")
-  .sort((a, b) => a.data.order - b.data.order);
+const topics = readingOrder((await getCollection("topics")).filter((t) => t.data.status === "available"));
 const withSheet = topics.filter((t) => t.data.exerciseSheet);
+
+// The lesson's number inside its own subject and level.
+const numberInLevel = (t: (typeof topics)[number]) => {
+  const inLevel = topics.filter((x) => x.data.subject === t.data.subject && x.data.level === t.data.level);
+  return inLevel.findIndex((x) => x.id === t.id) + 1;
+};
 ---
+
 <Base
   title="Exercise sheets"
   description="The exercise sheets that go with the FEFE Academy lessons."
@@ -26,31 +37,36 @@ const withSheet = topics.filter((t) => t.data.exerciseSheet);
     </p>
     <div class="mt-8 space-y-3">
       {
-        topics.map((t) => (
-          <div class="tile">
-            <div class="flex flex-wrap items-start justify-between gap-3">
-              <div>
-                <a href={`/topic/${t.id}`} class="font-semibold">
-                  {t.data.title}
-                </a>
-                <p class="mt-1 text-sm" style="color: var(--muted)">
-                  Lesson {t.data.order} · Level {t.data.level} · Unit {t.data.unit}
-                </p>
+        topics.map((t) => {
+          const s = subjectById(t.data.subject);
+          const l = levelById(t.data.level);
+          return (
+            <div class="tile">
+              <span class="accent-rail" style={`background: ${accentOf(s.accent)}`} />
+              <div class="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                  <a href={`/topic/${t.id}`} class="font-semibold">
+                    {t.data.title}
+                  </a>
+                  <p class="mt-1 text-sm" style="color: var(--muted)">
+                    {s.name} · Level {l.id} · Lesson {numberInLevel(t)} of {topics.filter((x) => x.data.subject === t.data.subject && x.data.level === t.data.level).length}
+                  </p>
+                </div>
+                {t.data.exerciseSheet && (
+                  <a
+                    href={t.data.exerciseSheet}
+                    class="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-semibold"
+                    style="border-color: var(--border)"
+                    download
+                  >
+                    <span aria-hidden="true">↓</span>
+                    PDF
+                  </a>
+                )}
               </div>
-              {t.data.exerciseSheet && (
-                <a
-                  href={t.data.exerciseSheet}
-                  class="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-semibold"
-                  style="border-color: var(--border)"
-                  download
-                >
-                  <span aria-hidden="true">↓</span>
-                  PDF
-                </a>
-              )}
             </div>
-          </div>
-        ))
+          );
+        })
       }
       {topics.length === 0 && (
         <p class="text-sm" style="color: var(--faint)">No sheets yet.</p>
