@@ -1222,3 +1222,282 @@ REST answers 401.
 - **No email confirmations unless the owner asks for them**, and then
   through Resend's free SMTP — because the built-in email cannot reach
   anyone but the team.
+
+
+---
+
+## 15. The second gamification phase
+
+Approved 2026-12-17, after §14 shipped: "carry out all ideas", with two
+amendments. Item 6 (the next-lesson recommendation) must always point at
+**the next lesson in the reading order** — never somewhere else in the course.
+And the old §14.10 bans on leaderboards, certificates and OAuth are lifted:
+"the only restriction is that everything must be done with the supabase free
+tier we have".
+
+### 15.1 How the eight fit together
+
+These are not eight features bolted on. They share two things: one new idea
+about what a learner's *day* is, and one new piece of server state.
+
+**The daily goal ring and the weekly recap both read the same fact:** how many
+lessons were finished today, and how many in the last seven days. That fact
+is already derivable from `lesson_progress.completed_at`; the ring reads it
+live for today, the recap reads it at week's end. Neither needs a new table
+for the count itself — but the recap needs to know *when* a week ended and
+that it was already delivered, which is one new table.
+
+**The subject mastery track is a re-slice of a counter the server already
+computes.** `complete_lesson()` already counts completed units and
+completed subject-levels across the whole course. This phase adds a
+per-subject breakdown of the same query and a five-level spine on the subject
+page. No new function.
+
+**The quiz and the "found a mistake" badge are the two things that touch
+content.** The quiz turns each unit's existing `## Your turn` blocks into a
+marking surface. The error report is a one-click form that records a
+learner's claim on a lesson, which needs a new table and a new function. The
+quiz also needs server state: which units a learner has passed.
+
+**The streak freeze is the only other piece of server state.** It is a count
+of freezes held, a count spent this month, and a date to spend one on. That
+is one table or three columns — but the decision that matters is *when the
+spend happens*: on the day a streak would otherwise break, which the server
+must decide at the moment the next lesson is finished (or at midnight — no
+cron). The server can only see a gap when the learner comes back, so the
+freeze is applied retrospectively: a gap of two days where one freeze was
+available is bridged.
+
+**So the shared new state is three things:** the daily-goal/recap counts
+(derived, plus a small delivery log), the quiz results, and the freeze
+balance. Everything else is a read or a presentation change.
+
+**The order of work** follows degree of coupling:
+
+1. **The daily goal ring** — new UI over counts that already exist; the
+   smallest and the most habit-forming. Sets the "day" concept that the
+   recap will reuse.
+2. **The subject mastery track** — pure UI over counts the server already
+   returns; widens an existing function's return rather than adding one.
+3. **The unit quizzes (with XP)** — the largest piece: a build-time quiz
+   generator, a new table, a new function, a new UI. Also the one that can
+   be wrong in a way that matters (marking), so it gets the most tests.
+4. **The "found a mistake" link and badge** — a small new table and
+   function; the badge is the only new row in the badge catalogue.
+5. **The streak freeze** — new balance state and one extra branch in the
+   streak logic of `complete_lesson()`.
+6. **The next-lesson recommendation** — the constraint the owner gave. It is
+   **not** a new `next` field: `readingOrder()` in `src/lib/course.ts` is
+   already the one source of the course order and the lesson page already
+   passes `next` from it (§14.6). What this item adds is a **prominent
+   "Continue" card at the top of `/account/`** and on the subject page,
+   both driven by the same `readingOrder()` chain — so the recommendation
+   is always the next lesson in reading order, not a hand-curated guess.
+7. **The rarity/collection view** — a second presentation of the badge shelf,
+   grouped by subject, filling five slots per subject. Pure UI.
+8. **The weekly recap line** — reads the counts from item 1, writes a
+   delivery row so it shows once. Depends on items 1 and 6 existing.
+
+### 15.2 Plan for each point
+
+Each point below states what it changes, where it lives, what the server does
+and how it is verified. All eight are inside the free tier: the new tables
+are rows-per-learner and small (a quiz attempt is one row per unit passed; a
+freeze is one row per spend; a report is one row per report). Nothing here
+adds a new service, an OAuth provider, or a paid feature.
+
+#### 1. The daily goal ring
+
+* **What:** a ring on `/account/` that fills to 100 % when the learner has
+  finished at least one lesson today; label "1 lesson a day".
+* **Where:** `src/pages/account.astro` (drawn next to the streak tile, no
+  new page); a pure helper `lessonsToday(completedRows, todayISO)` in
+  `src/lib/progress.js`. Reads `lesson_progress.completed_at`, which is
+  already `select`-granted to `authenticated` (§14.4). **No new query on
+  the server** beyond selecting `completed_at` alongside `topic_slug` in
+  `getCompletedSlugs()` (rename that call or add `getCompleted()` returning
+  `{slug, completed_at}` rows).
+* **Definition of "today":** the *learner's* local date computed from
+  `new Date()` and passed as an ISO date — the streak uses the server day
+  (`current_date`), so a learner west of UTC can briefly disagree with the
+  streak tile. Record the decision in code: the ring is a nudge, the streak
+  is the record.
+* **Edge cases:** signed out → ring absent; zero lessons ever → ring empty
+  with "0 of 1"; `completed_at` missing → count 0; two lessons → full ring,
+  label "2 today" rather than a second fill.
+* **Verified:** node test of the helper (empty, one today, one yesterday,
+  boundary midnight); browser check on a probe account.
+
+#### 2. Streak freeze / repair
+
+* **What:** a learner earns one freeze for every 7 consecutive days (cap 2
+  held); if they miss a day, one freeze is consumed automatically to bridge
+  the gap so the streak survives. "Repair" is the same rule, one day back
+  only.
+* **Where:** migration `0004_gamification.sql`: two columns on `profiles`
+  (`freezes_held smallint not null default 0 check (freezes_held between 0
+  and 2)`, `freezes_spent date[]` — or a `streak_freezes` table; see
+  below). The streak branch in `complete_lesson()` gains: when
+  `v_gap = 2` and `freezes_held > 0`, decrement, set
+  `streak_days = v_streak + 1`, and do not reset. Award a freeze when
+  `v_streak % 7 = 0` and `freezes_held < 2`.
+* **Design decision (recorded):** a column `freezes_held` plus a
+  `freeze_events` row in `xp_events` with `amount` = 0 is not allowed
+  (`amount > 0`), so the ledger for freezes goes in its own table
+  `streak_freezes(user_id, spent_on date, created_at)` with a unique
+  `(user_id, spent_on)`. Keeps the "every point is traceable" rule
+  untouched — a freeze has no points.
+* **Security:** columns on `profiles` must NOT become writable: the
+  existing `grant update (display_name)` is column-level and `revoke
+  insert/update/delete` already stands, so adding columns is safe. Re-run
+  the column privilege check after the migration.
+* **Edge cases:** gap 1 → normal streak; gap 2 with 0 freezes → streak
+  resets (unchanged); gap 3 with 1 freeze → resets (a freeze bridges one
+  missed day, not a week); a second lesson the same day → no re-spend.
+* **Verified:** rolled-back transaction tests for gap 1/2/3 with and
+  without freezes, plus the cap.
+
+#### 3. Subject mastery track
+
+* **What:** on each subject page, a five-step spine "Level 1 … Level 5"
+  with the learner's own completion per level (e.g. 3 of 12 lessons) and a
+  tick for a finished level.
+* **Where:** `src/pages/subject/[subject]/index.astro` (a client script like
+  the one on the account page) + a new query `getSubjectProgress()` that
+  selects `slug` from `lesson_progress` joined client-side to
+  `getLessonShapes()` (already fetched). No server change: `share` of a
+  level is `done/total` from the shapes.
+* **Data source:** `getLessonShapes()` (slug → subject, level, unit) already
+  exists from §14.5. The track is therefore a pure client computation; it
+  works signed-out as an empty spine ("log in to see your track").
+* **Note:** the "5 gold slots per subject" rarity view (point 7) is a
+  different slice of the same data — see below, they share the shapes
+  fetch.
+* **Verified:** browser check on the subject page signed out and in.
+
+#### 4. Badge for helping the course
+
+* **What:** a small "Found a mistake on this page?" link at the foot of
+  every lesson; the report goes into a table; the badge `proofreader` is
+  awarded when an admin marks a report confirmed.
+* **Where:** migration `0004_gamification.sql`:
+  - table `error_reports(id, user_id uuid references auth.users, topic_slug
+    text, note text, created_at, status text default 'new' check
+    (status in ('new','confirmed','dismissed')))`
+  - `report_mistake(p_slug text, p_note text)` — `security definer`,
+    inserts with `auth.uid()`, rate-limited by a unique `(user_id,
+    topic_slug)` so one learner can't spam a lesson.
+  - `confirm_report(p_report_id bigint)` — **service-only**, not granted to
+    `authenticated`; run by the owner through the SQL editor or a
+    `service_role` call. It sets `status='confirmed'` and calls
+    `award_badge(user_id, 'proofreader')`.
+  - badge row: `proofreader` — "Found a mistake", category `explore`,
+    +25 XP.
+  - RLS: read your own reports (`user_id = auth.uid()`), no update/delete.
+    Grants: `revoke all` then `grant select` to authenticated, `grant
+    execute` on `report_mistake` only.
+* **The link** lives in the topic layout next to the exercise sheet; a small
+  inline form posts through `reportMistake()` in `supabase.js`. Signed-out
+  readers see the link but it asks them to log in first (no anonymous
+  writes).
+* **Verified:** transaction test: a signed-in probe inserts a report, a
+  second insert on the same slug is refused; `confirm_report` is refused to
+  `authenticated`.
+
+#### 5. Unit quizzes with XP
+
+* **What:** a five-question check at the end of every unit, multiple choice,
+  +20 XP for a clean pass (all five). Built at *build time* from the unit's
+  existing `## Your turn` questions — no new authoring by hand.
+* **Where:**
+  - `scripts/build-quiz.mjs`: reads each topic's `## Your turn` block. The
+    `**A: <question>**` form is an open question with a prose answer; a
+    multiple-choice quiz cannot be derived honestly from prose answers
+    without bookkeeping. So the script builds **a fix-list of units that
+    have no authored quiz**, and a new content collection `quiz` holds the
+    authored multiple-choice questions in frontmatter. The first release
+    ships the quiz only for units whose question bank exists; every other
+    unit has no quiz block. (More below on why not auto-generate.)
+  - `src/content/problems/` — the existing problems collection already
+    holds `### question` + `<details><summary>Solution</summary>` blocks.
+    Quizzes use the same idea but with a `quiz` collection:
+    `src/content/quizzes/<unit-id>.md` frontmatter `{unit, subject, level}`
+    and a body of `### …` + options.
+  - table `quiz_attempts(id, user_id, unit_id text, correct int, taken_at
+    timestamptz)` with `unique(user_id, unit_id)`;
+  - `submit_quiz(p_unit text, p_correct int, p_total int)` security-definer
+    function: only pays if `p_correct = p_total` and no row exists, awards
+    20 XP and a `quiz-passed` badge for the first clean pass; RLS select
+    own; execute granted to authenticated.
+  - `quiz-passed` badge: "Clean sweep", category `mastery`, +15 XP.
+* **Why not auto-generate the multiple choice:** the answers are prose and
+  the distractors would have to be invented; a wrong distractor is a wrong
+  lesson. The honest build is authored questions, one unit at a time, with
+  a script that tells us which units are still missing one.
+* **Scope for this phase:** ship the mechanics + quizzes for a first batch
+  of units (the ones the owner can review), show the quiz block only where a
+  quiz file exists. Report the count of units with a quiz.
+* **Verified:** node test on the script (finds all 135 units, lists missing),
+  transaction test of `submit_quiz` (pass pays once, second pass pays 0,
+  fail pays 0), browser run of one quiz.
+
+#### 6. Recommended next lesson — always the next in reading order
+
+* **What the owner asked for, and the constraining decision:** the
+  recommendation may never point somewhere other than the next lesson in the
+  course. So there is **no `next` field to curate** — that was the original
+  idea and the owner rejected it. The recommendation is `readingOrder()`'s
+  next element after the learner's furthest point; the same chain the
+  lesson page already uses (§14.6).
+* **Where:**
+  - `src/lib/progress.js` — `nextLesson(all, doneSet)` returns the first
+    available lesson in `readingOrder()` whose slug is not in `doneSet`,
+    plus its position (`… of 454`).
+  - `/account/`: a "Continue" card at the top of the dashboard, above the
+    tiles: lesson title, "Level 2 · Unit A", "Next: …" and the link.
+  - a subject page: the same card restricted to that subject, or "You have
+    finished this subject — continue with <next subject>".
+  - the lesson page's existing `#lp-next` stays as it is (it already obeys
+    the rule); it is now also emitted when the lesson was already complete
+    and the page loads.
+* **Why it is always the next lesson:** `readingOrder()` is the one source of
+  order (subject → level → unit order → order) and every caller uses it;
+  there is no second ordering to drift. A learner who has finished nothing
+  gets lesson 1. A learner who has finished everything gets "You have
+  finished all 454 lessons".
+* **Verified:** node tests for 0 done, 1 done, a gap, a finished subject
+  (moves to next subject), all done; browser check on the account page.
+
+#### 7. Rarity / collection view
+
+* **What:** a second view of the badge shelf grouped **by subject** — five
+  slots per subject (biology, chemistry, geology, maths, physics), each
+  filling in when its `subject-<id>` badge is earned, plus a count per
+  subject. A learner sees "Physics 18 of 67 badges".
+* **Where:** `src/pages/account.astro` — a toggle beside the family shelf,
+  reading `getBadgeCatalog()` (now includes `category`) and the earned map.
+  The badge names already carry the subject (`subject-physics`, etc.).
+  Purely presentational; no schema change. If the per-subject badge count
+  needs a `subject` column on `badges`, add `subject text` nullable in
+  `0004` and backfill for the five `subject-*` rows.
+* **Verified:** browser check that the toggle renders and counts agree with
+  the family shelf total.
+
+#### 8. The weekly recap line
+
+* **What:** one sentence at the top of `/account/`: "This week: 4 lessons ·
+  1 unit finished · a 5-day streak."
+* **Where:** a helper `weeklyRecap(rows, shapes, todayISO)` in
+  `src/lib/progress.js` (pure, from the same `lesson_progress` rows the
+  ring reads) + a small table `recap_log(user_id, week_start date, shown_at
+  timestamptz, unique(user_id, week_start))` and a `mark_recap_shown()`
+  function? **No:** a "shown" log buys nothing — a sentence that changes as
+  the week goes on is fine to show every visit. Decision: the recap is
+  computed from the rows each visit (Monday = week start, seven days), so
+  **no new table**. If the owner later wants "shown once on Monday", a
+  `localStorage` flag covers it without a table.
+* **Words:** only show when there is something to say (week lessons > 0);
+  "1 unit finished" counts units whose last lesson was finished this week
+  (needs shapes); streak is the profile's.
+* **Verified:** node tests for a quiet week, an active week, week boundary.
+

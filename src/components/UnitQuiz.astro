@@ -1,0 +1,218 @@
+---
+/**
+ * The unit quiz — five questions on the unit the last lesson belongs to,
+ * shown at the end of a unit's final lesson.
+ *
+ * The questions are the unit's own `## Your turn` questions, turned into
+ * four options each (see scripts/build-quizzes.mjs). The ANSWER KEY IS
+ * NOT ON THIS PAGE: the browser sends the five chosen option numbers to
+ * submit_quiz(), and the server marks the paper from quiz_keys and pays
+ * the 20 XP once. So the reward cannot be claimed by editing the page.
+ */
+import { renderMath } from "../lib/mathtext.js";
+
+interface QuizQuestion {
+  q: string;
+  options: string[];
+  from: string;
+}
+interface Props {
+  unit: string;
+  /** the unit's title, to name the quiz */
+  unitTitle?: string;
+  questions: QuizQuestion[];
+  /** this learner has already passed it (resolved in the browser) */
+}
+const { unit, unitTitle, questions } = Astro.props;
+---
+
+<section
+  class="card mt-10 p-6"
+  id="unit-quiz"
+  data-unit={unit}
+>
+  <p class="text-xs font-black uppercase tracking-widest" style="color: var(--faint)">
+    Unit quiz · {unit}
+  </p>
+  <h2 class="mt-1 text-xl sm:text-2xl">
+    {unitTitle ? `${unitTitle}: five questions` : "Five questions"}
+  </h2>
+  <p class="mt-2 max-w-2xl text-sm" style="color: var(--muted)">
+    One question for each part of the unit, drawn from the lessons you have just read. Get all
+    five right and it is worth 20 XP — once.
+  </p>
+
+  <p class="mt-4 text-sm font-semibold" style="color: var(--green)" id="quiz-passed-note" hidden>
+    ✦ You have already passed this quiz.
+  </p>
+
+  <ol class="mt-5 space-y-5" id="quiz-questions">
+    {questions.map((item, qi) => (
+      <li class="quiz-q" data-q={qi}>
+        <p class="font-semibold" set:html={renderMath(item.q)} />
+        <div class="mt-2 space-y-2">
+          {item.options.map((opt, oi) => (
+            <label
+              class="quiz-opt flex cursor-pointer items-start gap-3 rounded-lg p-3"
+              style="background: var(--bg); border: 1px solid var(--border)"
+            >
+              <input
+                type="radio"
+                name={`quiz-${qi}`}
+                value={oi}
+                class="mt-1"
+                style="accent-color: var(--blue)"
+              />
+              <span class="text-sm leading-relaxed" set:html={renderMath(opt)} />
+            </label>
+          ))}
+        </div>
+        <p class="quiz-feedback mt-2 text-sm" aria-live="polite"></p>
+      </li>
+    ))}
+  </ol>
+
+  <div class="mt-5">
+    <button type="button" id="quiz-submit" class="levelpill" style="cursor: pointer">
+      Check my answers
+    </button>
+    <p class="mt-2 text-sm" id="quiz-status" role="status" style="color: var(--faint)"></p>
+    <ul id="quiz-badges" class="mt-3 space-y-2" hidden></ul>
+  </div>
+</section>
+
+<script>
+  import { getSupabase, submitQuiz, getQuizPasses } from "../lib/supabase.js";
+
+  const root = document.getElementById("unit-quiz");
+  if (root) {
+    const unit = root.dataset.unit!;
+    let signedIn = false;
+    let passed = false;
+    const btn = document.getElementById("quiz-submit") as HTMLButtonElement | null;
+    const status = document.getElementById("quiz-status");
+    const badgeList = document.getElementById("quiz-badges");
+
+    function say(text: string, tone: "ok" | "warn" | "plain" = "plain") {
+      if (!status) return;
+      status.textContent = text;
+      status.style.color =
+        tone === "ok" ? "var(--green)" : tone === "warn" ? "var(--pink)" : "var(--faint)";
+    }
+
+    function markQuestion(qi: number, correct: boolean, key: number, chosen: number) {
+      const li = root!.querySelector(`.quiz-q[data-q="${qi}"]`) as HTMLElement | null;
+      if (!li) return;
+      const opts = li.querySelectorAll(".quiz-opt");
+      opts.forEach((o, i) => {
+        const el = o as HTMLElement;
+        el.style.borderColor =
+          i === key ? "var(--green)" : i === chosen && !correct ? "var(--pink)" : "var(--border)";
+        el.style.opacity = i === key || i === chosen ? "1" : "0.65";
+      });
+      const fb = li.querySelector(".quiz-feedback") as HTMLElement | null;
+      if (fb) {
+        fb.textContent = correct ? "Correct." : "Not quite — the answer is marked in green.";
+        fb.style.color = correct ? "var(--green)" : "var(--pink)";
+      }
+    }
+
+    async function start() {
+      const sb = getSupabase();
+      let user = null;
+      if (sb) {
+        try {
+          const { data } = await sb.auth.getSession();
+          user = data?.session?.user ?? null;
+        } catch {
+          user = null;
+        }
+      }
+      signedIn = !!user;
+      if (signedIn) {
+        try {
+          const passes = await getQuizPasses();
+          passed = passes.has(unit);
+        } catch {
+          passed = false;
+        }
+      }
+      const note = document.getElementById("quiz-passed-note");
+      if (passed && note) note.hidden = false;
+
+      if (!signedIn) {
+        if (btn) {
+          btn.textContent = "Log in to check your answers";
+          btn.addEventListener("click", () => {
+            location.href = "/account/";
+          });
+        }
+        say("The quiz is marked on the server, so it needs an account. Every lesson stays free.");
+        return;
+      }
+      if (passed) say("Already passed. You can still see how it goes.", "ok");
+      wire();
+    }
+
+    function wire() {
+      if (!btn) return;
+      btn.addEventListener("click", async () => {
+        const answers: number[] = [];
+        for (let i = 0; i < 5; i++) {
+          const picked = root.querySelector(`input[name="quiz-${i}"]:checked`) as HTMLInputElement | null;
+          if (!picked) {
+            say(`Answer all five questions first — question ${i + 1} is blank.`, "warn");
+            return;
+          }
+          answers.push(Number(picked.value));
+        }
+
+        btn.disabled = true;
+        say("Marking…");
+        const res: any = await submitQuiz(unit, answers);
+
+        if (!res.ok) {
+          btn.disabled = false;
+          say(
+            res.reason === "unavailable"
+              ? "Accounts are temporarily unavailable. Try again in a moment."
+              : "Could not send your answers. Please try again.",
+            "warn",
+          );
+          return;
+        }
+
+        // The server returns the key after marking, so the page can show
+        // which one of the four was right.
+        const key: number[] = Array.isArray(res.key) ? res.key : [];
+        answers.forEach((a, i) => markQuestion(i, a === key[i], key[i] ?? -1, a));
+
+        if (res.passed) {
+          btn.textContent = "Passed";
+          const head =
+            res.xp_awarded > 0
+              ? `All five right. +${res.xp_awarded} XP` + (res.total_xp ? ` · ${res.total_xp} in total.` : ".")
+              : "All five right. You had already been paid for this one.";
+          say(head, "ok");
+          if (badgeList) {
+            badgeList.innerHTML = "";
+            for (const b of res.badges ?? []) {
+              const li = document.createElement("li");
+              li.textContent = `✦ ${b.name}${b.xp_bonus > 0 ? ` — +${b.xp_bonus} XP` : ""}`;
+              li.style.cssText = "color: var(--green); font-weight: 600";
+              badgeList.appendChild(li);
+            }
+            badgeList.hidden = badgeList.children.length === 0;
+          }
+          if (res.xp_awarded > 0) window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
+        } else {
+          btn.disabled = false;
+          btn.textContent = "Try again";
+          say(`${res.correct} of 5. All five are needed for the XP — try the ones marked again.`, "warn");
+        }
+      });
+    }
+
+    start();
+  }
+</script>

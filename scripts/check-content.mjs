@@ -307,6 +307,18 @@ for (const file of files) {
   scanPublic(cover, `${file}: the cover`);
 }
 
+// the quizzes: the question and its four options are read on the lesson page
+const quizPath = join(ROOT, "src/data/quizzes.json");
+if (existsSync(quizPath)) {
+  const q = JSON.parse(readFileSync(quizPath, "utf8"));
+  for (const [unit, list] of Object.entries(q.quizzes ?? {})) {
+    for (const item of list) {
+      scanPublic(item.q, `the ${unit} quiz`);
+      for (const o of item.options ?? []) scanPublic(o, `the ${unit} quiz`);
+    }
+  }
+}
+
 // the data files: they feed the level, subject and unit pages
 for (const file of ["levels.json", "subjects.json", "units.json"]) {
   const path = join(ROOT, "src/data", file);
@@ -325,6 +337,7 @@ for (const file of [
   "subject/[subject]/level/[level].astro",
   "path/[path].astro",
   "index.astro",
+  "account.astro",
 ]) {
   const path = join(ROOT, "src/pages", file);
   if (!existsSync(path)) continue;

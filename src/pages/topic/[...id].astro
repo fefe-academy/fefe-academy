@@ -6,6 +6,8 @@ import StatusPill from "../../components/StatusPill.astro";
 import FormulaTable from "../../components/FormulaTable.astro";
 import AnimationBlock from "../../components/AnimationBlock.astro";
 import LessonProgress from "../../components/LessonProgress.astro";
+import UnitQuiz from "../../components/UnitQuiz.astro";
+import { getStaticQuiz } from "../../lib/quizzes.js";
 import { levelById, subjectById, unitById, formulasFor, animationsFor, readingOrder, PATHS } from "../../lib/course";
 import { getCollection } from "astro:content";
 
@@ -54,6 +56,18 @@ const Problems = problemEntry ? (await render(problemEntry)).Content : null;
 
 const formulas = formulasFor(topic.id);
 const animations = animationsFor(topic.id);
+
+// The unit quiz belongs to the LAST available lesson of a unit. It is
+// looked up by unit id, and the title comes from units.json so the
+// heading reads "Sound and hearing: five questions" rather than "A".
+const unitId = `${d.subject}-${d.level}-${d.unit}`;
+const unitLessons = subjectChain.filter(
+  (t) => t.data.subject === d.subject && t.data.level === d.level && t.data.unit === d.unit && t.data.status !== "planned",
+);
+const isLastOfUnit = unitLessons.length > 0 && unitLessons[unitLessons.length - 1].id === topic.id;
+const quiz = isLastOfUnit ? getStaticQuiz(unitId) : null;
+const quizUnit = unitId;
+const quizUnitTitle = unit?.title ?? null;
 ---
 <Base
   title={d.title}
@@ -145,6 +159,13 @@ const animations = animationsFor(topic.id);
             />
           )
         }
+        <!-- the unit quiz: the last lesson of a unit closes it -->
+        {
+          quiz && d.status !== "planned" && (
+            <UnitQuiz unit={quizUnit} unitTitle={quizUnitTitle} questions={quiz.questions} />
+          )
+        }
+
         <!-- where it sits, and what comes next -->
         <nav class="mt-12 grid gap-3 border-t pt-6 sm:grid-cols-2" style="border-color: var(--border)">
           {

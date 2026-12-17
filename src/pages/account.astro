@@ -93,12 +93,59 @@ import Base from "../layouts/Base.astro";
 
     <!-- ───────────── signed in: the dashboard ───────────── -->
     <section id="signed-in" hidden class="space-y-6">
+      <!-- where to go next: ALWAYS the next lesson in reading order -->
+      <a
+        id="continue-card"
+        href="#"
+        class="block rounded-xl p-6"
+        style="background: linear-gradient(120deg, var(--bg-deep), var(--bg)); border: 1px solid var(--blue); text-decoration: none"
+        hidden
+      >
+        <p class="text-xs font-black uppercase tracking-widest" style="color: var(--blue)">
+          Continue
+        </p>
+        <p class="mt-1 text-xl font-bold" id="continue-title" style="color: var(--text)"></p>
+        <p class="mt-1 text-sm" id="continue-meta" style="color: var(--muted)"></p>
+        <p class="mt-3 text-sm font-semibold" style="color: var(--blue)">Open this lesson →</p>
+      </a>
+
+      <p id="recap" class="text-sm font-semibold" style="color: var(--muted)" hidden></p>
+
       <div
         class="rounded-xl p-6"
         style="background: var(--card); border: 1px solid var(--border)"
       >
         <p class="text-sm" style="color: var(--muted)">Logged in as</p>
         <p class="text-xl font-bold mb-4" id="who" style="color: var(--text)"></p>
+
+        <!-- the daily ring: one lesson a day is the whole ask -->
+        <div
+          class="mb-4 flex items-center gap-4 rounded-lg p-4"
+          style="background: var(--bg); border: 1px solid var(--border)"
+          id="daily"
+        >
+          <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" style="flex: none">
+            <circle cx="28" cy="28" r="24" fill="none" stroke="var(--border)" stroke-width="5"></circle>
+            <circle
+              id="daily-ring"
+              cx="28"
+              cy="28"
+              r="24"
+              fill="none"
+              stroke="var(--green)"
+              stroke-width="5"
+              stroke-linecap="round"
+              transform="rotate(-90 28 28)"
+              stroke-dasharray="150.8"
+              stroke-dashoffset="150.8"
+            ></circle>
+          </svg>
+          <div>
+            <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Today</p>
+            <p class="text-lg font-bold" id="daily-label" style="color: var(--text)">0 of 1 lesson</p>
+            <p class="text-xs" id="daily-note" style="color: var(--faint)">One lesson a day keeps the streak going.</p>
+          </div>
+        </div>
 
         <div class="grid grid-cols-2 gap-4 mb-6 sm:grid-cols-4">
           <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
@@ -112,6 +159,7 @@ import Base from "../layouts/Base.astro";
           <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
             <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Streak</p>
             <p class="text-2xl font-bold" id="streak" style="color: var(--yellow)">0</p>
+            <p class="mt-1 text-xs" id="freezes" style="color: var(--faint)" hidden></p>
           </div>
           <div class="rounded-lg p-4" style="background: var(--bg); border: 1px solid var(--border)">
             <p class="text-xs uppercase tracking-wide" style="color: var(--faint)">Lessons done</p>
@@ -151,7 +199,27 @@ import Base from "../layouts/Base.astro";
       </div>
 
       <div class="rounded-xl p-6" style="background: var(--card); border: 1px solid var(--border)">
-        <h2 class="font-bold mb-1" style="color: var(--text)">Badges</h2>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="font-bold mb-1" style="color: var(--text)">Badges</h2>
+          <div class="flex gap-2" role="tablist" aria-label="Badge view">
+            <button
+              type="button"
+              id="view-family"
+              role="tab"
+              aria-selected="true"
+              class="text-xs font-semibold rounded-full px-3 py-1"
+              style="border: 1px solid var(--border); color: var(--text); cursor: pointer"
+            >By family</button>
+            <button
+              type="button"
+              id="view-subject"
+              role="tab"
+              aria-selected="false"
+              class="text-xs font-semibold rounded-full px-3 py-1"
+              style="border: 1px solid var(--border); color: var(--muted); cursor: pointer"
+            >By subject</button>
+          </div>
+        </div>
         <p class="text-sm" id="badge-count" style="color: var(--faint)"></p>
         <p class="text-sm mb-4" id="badge-next" style="color: var(--muted)"></p>
         <div id="badge-list" class="space-y-6"></div>
@@ -178,7 +246,14 @@ import Base from "../layouts/Base.astro";
       getEarnedBadges,
       getLessonTitles,
       getLessonShapes,
+      getCompletedRows,
     } from "../lib/supabase.js";
+    import {
+      nextLesson,
+      lessonsToday,
+      weeklyRecap,
+      progressLabel,
+    } from "../lib/progress.js";
     import { levelFor, xpForLevel, xpToNextLevel } from "../lib/xp.js";
     import { nextBadge } from "../lib/badges.js";
 
@@ -208,6 +283,21 @@ import Base from "../layouts/Base.astro";
     const nameInput = $<HTMLInputElement>("display-name");
     const nameStatus = $("name-status");
     const signout = $<HTMLButtonElement>("signout");
+    const continueCard = $<HTMLAnchorElement>("continue-card");
+    const continueTitle = $("continue-title");
+    const continueMeta = $("continue-meta");
+    const recapEl = $("recap");
+    const dailyRing = document.getElementById("daily-ring") as SVGCircleElement | null;
+    const dailyLabel = $("daily-label");
+    const dailyNote = $("daily-note");
+    const freezesEl = $("freezes");
+    const viewFamily = $<HTMLButtonElement>("view-family");
+    const viewSubject = $<HTMLButtonElement>("view-subject");
+    let badgeView: "family" | "subject" = "family";
+    let lastCatalog: any[] = [];
+    let lastEarned = new Map<string, string>();
+    let lastShapes: any[] = [];
+    let lastDone = new Set<string>();
 
     let mode: "signin" | "signup" = "signin";
     let sb = getSupabase();
@@ -278,6 +368,114 @@ import Base from "../layouts/Base.astro";
       return li;
     }
 
+    const FAMILY = [
+      ["start", "First steps"],
+      ["streak", "Staying with it"],
+      ["progress", "How far you have got"],
+      ["explore", "Wider and wider"],
+      ["mastery", "Mastery"],
+    ] as const;
+
+    const SUBJECTS = [
+      ["physics", "Physics", "var(--blue)"],
+      ["chemistry", "Chemistry", "var(--green)"],
+      ["biology", "Biology", "var(--yellow)"],
+      ["geology", "Geology", "var(--pink)"],
+      ["maths", "Mathematics", "var(--wave)"],
+    ] as const;
+
+    function renderBadges() {
+      if (!badgeList) return;
+      badgeList.innerHTML = "";
+      if (badgeView === "family") {
+        // 28 badges in one list is a wall. Families give the count.
+        for (const [key, title] of FAMILY) {
+          const group = lastCatalog.filter((b: any) => (b.category ?? "progress") === key);
+          if (!group.length) continue;
+          const got = group.filter((b: any) => lastEarned.has(b.id)).length;
+          const h = document.createElement("h3");
+          h.className = "text-sm font-bold mb-1";
+          h.style.cssText = "color: var(--text)";
+          h.textContent = title;
+          badgeList.appendChild(h);
+          const count = document.createElement("p");
+          count.className = "text-xs mb-2";
+          count.style.cssText = "color: var(--faint)";
+          count.textContent = got + " of " + group.length;
+          badgeList.appendChild(count);
+          const ul = document.createElement("ul");
+          ul.className = "grid grid-cols-1 gap-3 sm:grid-cols-2";
+          group.forEach((b: any) => ul.appendChild(badgeCard(b, lastEarned.get(b.id) ?? null)));
+          badgeList.appendChild(ul);
+        }
+        return;
+      }
+      // The collection: one slot per subject, filling as that subject is
+      // finished. The subject badge is the slot; the count is the
+      // learner's own progress through the subject's lessons.
+      const ul = document.createElement("ul");
+      ul.className = "grid grid-cols-1 gap-3 sm:grid-cols-2";
+      for (const [id, name, colour] of SUBJECTS) {
+        const badge = lastCatalog.find((b: any) => b.id === "subject-" + id);
+        const li = document.createElement("li");
+        const earnedIt = badge ? lastEarned.has(badge.id) : false;
+        const accent = earnedIt ? "var(--green)" : "var(--border)";
+        li.style.cssText =
+          "display:flex;gap:.85rem;align-items:center;padding:1rem;border-radius:var(--radius);" +
+          "border:1px solid " + accent + ";background:var(--bg);opacity:" + (earnedIt ? "1" : "0.7");
+        const mark = document.createElement("span");
+        mark.textContent = earnedIt ? "✦" : "○";
+        mark.style.cssText =
+          "flex:none;width:2.2rem;height:2.2rem;border-radius:999px;display:flex;align-items:center;" +
+          "justify-content:center;font-weight:800;border:1px solid " + accent + ";color:" +
+          (earnedIt ? "var(--green)" : "var(--faint)");
+        li.appendChild(mark);
+        const box = document.createElement("div");
+        box.style.flex = "1";
+        const nm = document.createElement("p");
+        nm.textContent = name;
+        nm.style.cssText = "font-weight:700;color:var(--text)";
+        box.appendChild(nm);
+        const sub = document.createElement("p");
+        sub.textContent = badge ? badge.name : name;
+        sub.style.cssText = "font-size:.8rem;color:var(--muted)";
+        box.appendChild(sub);
+        // the learner's own way in: how much of this subject is done
+        const mine = lastShapes.filter((l: any) => l.subject === id);
+        const did = mine.filter((l: any) => lastDone.has(l.slug)).length;
+        const bar = document.createElement("div");
+        bar.style.cssText =
+          "height:.35rem;border-radius:999px;background:var(--border);overflow:hidden;margin:.4rem 0";
+        const fill = document.createElement("div");
+        fill.style.cssText =
+          "height:100%;width:" +
+          (mine.length ? Math.round((did / mine.length) * 100) : 0) +
+          "%;background:" + (earnedIt ? "var(--green)" : colour);
+        bar.appendChild(fill);
+        box.appendChild(bar);
+        const num = document.createElement("p");
+        num.textContent = did + " of " + mine.length + " lessons";
+        num.style.cssText = "font-size:.75rem;color:var(--faint)";
+        box.appendChild(num);
+        li.appendChild(box);
+        ul.appendChild(li);
+      }
+      badgeList.appendChild(ul);
+    }
+
+    function setBadgeView(v: "family" | "subject") {
+      badgeView = v;
+      if (viewFamily) {
+        viewFamily.setAttribute("aria-selected", String(v === "family"));
+        viewFamily.style.color = v === "family" ? "var(--text)" : "var(--muted)";
+      }
+      if (viewSubject) {
+        viewSubject.setAttribute("aria-selected", String(v === "subject"));
+        viewSubject.style.color = v === "subject" ? "var(--text)" : "var(--muted)";
+      }
+      if (lastCatalog.length) renderBadges();
+    }
+
     async function showDashboard() {
       say(status, "");
       const rec = await getProfileRecord();
@@ -323,8 +521,57 @@ import Base from "../layouts/Base.astro";
       if (doneCount) doneCount.textContent = String(slugs.size);
       if (nameInput) nameInput.value = profile?.display_name ?? "";
 
+      const shapes = await getLessonShapes();
+      lastShapes = shapes;
+      lastDone = doneSet;
+
+      // ---- the daily ring, the recap, and where to go next ----------
+      const rows = await getCompletedRows();
+      const doneSet = new Set(rows.map((r) => r.slug));
+      const today = lessonsToday(rows);
+      const goal = 1;
+      const pct = Math.min(1, today / goal);
+      if (dailyRing) {
+        const C = 2 * Math.PI * 24; // r = 24
+        dailyRing.style.strokeDasharray = String(C);
+        dailyRing.style.strokeDashoffset = String(C * (1 - pct));
+      }
+      if (dailyLabel)
+        dailyLabel.textContent = today >= 1 ? `${today} today` : "0 of 1 lesson";
+      if (dailyNote)
+        dailyNote.textContent = today >= 1
+          ? "Done for today. Anything more is a bonus."
+          : "One lesson a day keeps the streak going.";
+
+      const week = weeklyRecap(rows, shapes, profile?.streak_days ?? 0);
+      if (recapEl) {
+        recapEl.textContent = week.text ?? "";
+        recapEl.hidden = !week.text;
+      }
+
+      if (freezesEl) {
+        const held = profile?.freezes_held ?? 0;
+        freezesEl.textContent = held > 0 ? `❄ ${held} freeze${held === 1 ? "" : "s"} held` : "";
+        freezesEl.hidden = held === 0;
+      }
+
+      const nxt = nextLesson(shapes, doneSet);
+      if (continueCard && continueTitle && continueMeta) {
+        if (nxt.lesson) {
+          continueCard.href = `/topic/${nxt.lesson.slug}/`;
+          continueCard.hidden = false;
+          const titles = await getLessonTitles(new Set([nxt.lesson.slug]));
+          continueTitle.textContent = titles.get(nxt.lesson.slug)?.title ?? nxt.lesson.slug;
+          continueMeta.textContent =
+            `${nxt.lesson.subject.charAt(0).toUpperCase() + nxt.lesson.subject.slice(1)} · ` +
+            `Level ${nxt.lesson.level} · Unit ${nxt.lesson.unit} · ` +
+            `lesson ${nxt.position} of ${nxt.total} in the course`;
+        } else {
+          continueCard.hidden = true;
+        }
+      }
+
       if (badgeNext) {
-        const shapes = await getLessonShapes();
         const near = nextBadge(shapes, slugs, profile?.streak_days ?? 0, earned);
         if (!catalog.length) badgeNext.textContent = "";
         else if (!near) badgeNext.textContent = "Every badge earned. All " + catalog.length + " of them.";
@@ -333,40 +580,10 @@ import Base from "../layouts/Base.astro";
           badgeNext.textContent = b ? "Next badge: " + b.name + " — " + near.note : "";
         }
       }
-      if (badgeList) {
-        badgeList.innerHTML = "";
-        // 26 badges in one list is a wall. Show them in their families,
-        // each with the count the learner has from it.
-        const family = [
-          ["start", "First steps"],
-          ["streak", "Staying with it"],
-          ["progress", "How far you have got"],
-          ["explore", "Wider and wider"],
-          ["mastery", "Mastery"],
-        ] as const;
-        for (const [key, title] of family) {
-          const group = catalog.filter((b: any) => (b.category ?? "progress") === key);
-          if (!group.length) continue;
-          const got = group.filter((b: any) => earned.has(b.id)).length;
+      lastCatalog = catalog;
+      lastEarned = earned;
+      if (badgeList) renderBadges();
 
-          const h = document.createElement("h3");
-          h.className = "text-sm font-bold mb-1";
-          h.style.cssText = "color: var(--text)";
-          h.textContent = title;
-          badgeList.appendChild(h);
-
-          const count = document.createElement("p");
-          count.className = "text-xs mb-2";
-          count.style.cssText = "color: var(--faint)";
-          count.textContent = got + " of " + group.length;
-          badgeList.appendChild(count);
-
-          const ul = document.createElement("ul");
-          ul.className = "grid grid-cols-1 gap-3 sm:grid-cols-2";
-          group.forEach((b: any) => ul.appendChild(badgeCard(b, earned.get(b.id) ?? null)));
-          badgeList.appendChild(ul);
-        }
-      }
       if (badgeCount)
         badgeCount.textContent =
           earned.size + " of " + catalog.length + " earned" +
@@ -408,6 +625,9 @@ import Base from "../layouts/Base.astro";
         if (data?.session?.user) await showDashboard();
         else showForm();
       })();
+
+      viewFamily?.addEventListener("click", () => setBadgeView("family"));
+      viewSubject?.addEventListener("click", () => setBadgeView("subject"));
 
       tabIn?.addEventListener("click", () => setMode("signin"));
       tabUp?.addEventListener("click", () => setMode("signup"));

@@ -106,7 +106,7 @@ export async function getProfileRecord() {
   try {
     const { data, error } = await sb
       .from("profiles")
-      .select("id, display_name, xp, streak_days, created_at")
+      .select("id, display_name, xp, streak_days, freezes_held, created_at")
       .eq("id", who.user.id)
       .maybeSingle();
     if (error) return { ok: false, profile: null, gone: false };
@@ -248,5 +248,85 @@ export async function getLessonTitles(slugs) {
     return out;
   } catch {
     return out;
+  }
+}
+
+/**
+ * Every lesson this learner has finished, with the date — the ring and the
+ * weekly recap both need the day, not just the set.
+ */
+export async function getCompletedRows() {
+  const sb = getSupabase();
+  if (!sb) return [];
+  try {
+    const out = [];
+    for (let from = 0; ; from += 1000) {
+      const { data, error } = await sb
+        .from("lesson_progress")
+        .select("topic_slug, completed_at")
+        .order("completed_at", { ascending: false })
+        .range(from, from + 999);
+      if (error || !data || !data.length) break;
+      out.push(...data);
+      if (data.length < 1000) break;
+    }
+    return out.map((r) => ({ slug: r.topic_slug, completed_at: r.completed_at }));
+  } catch {
+    return [];
+  }
+}
+
+/** The units whose quiz this learner has already passed. Never throws. */
+export async function getQuizPasses() {
+  const sb = getSupabase();
+  const passed = new Set();
+  if (!sb) return passed;
+  try {
+    const { data, error } = await sb
+      .from("quiz_attempts")
+      .select("unit_id, passed, correct, total");
+    if (error || !data) return passed;
+    for (const r of data) if (r.passed) passed.add(r.unit_id);
+    return passed;
+  } catch {
+    return passed;
+  }
+}
+
+/**
+ * Submit a unit quiz. The answers are the option numbers chosen; the
+ * server has the key and marks the paper, then pays the XP once.
+ */
+export async function submitQuiz(unitId, answers) {
+  const sb = getSupabase();
+  if (!sb) return { ok: false, reason: "unavailable" };
+  try {
+    const { data, error } = await sb.rpc("submit_quiz", {
+      p_unit: unitId,
+      p_answers: answers,
+    });
+    if (error) return { ok: false, reason: error.message };
+    return { ok: true, ...data };
+  } catch (err) {
+    return { ok: false, reason: String(err) };
+  }
+}
+
+/**
+ * Report a mistake on a lesson. Signed in only; the badge is paid when
+ * the owner confirms the report, not here.
+ */
+export async function reportMistake(slug, note) {
+  const sb = getSupabase();
+  if (!sb) return { ok: false, reason: "unavailable" };
+  try {
+    const { data, error } = await sb.rpc("report_mistake", {
+      p_slug: slug,
+      p_note: note ?? "",
+    });
+    if (error) return { ok: false, reason: error.message };
+    return { ok: true, ...data };
+  } catch (err) {
+    return { ok: false, reason: String(err) };
   }
 }

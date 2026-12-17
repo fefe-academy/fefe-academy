@@ -43,6 +43,26 @@ const { slug, title, next } = Astro.props;
     <p class="text-sm" style="color: var(--faint)" id="lp-status" role="status"></p>
     <ul id="lp-badges" class="mt-3 space-y-2" hidden></ul>
 
+    <!-- found a mistake: a report goes to the teacher, not to the void -->
+    <details id="lp-report" class="mt-5">
+      <summary class="text-sm cursor-pointer" style="color: var(--faint)">
+        Found a mistake on this page?
+      </summary>
+      <form id="report-form" class="mt-3 space-y-2">
+        <label for="report-note" class="block text-sm" style="color: var(--muted)">
+          Tell us what is wrong. A wrong number or a broken formula is enough.
+        </label>
+        <textarea
+          id="report-note"
+          rows="2"
+          maxlength="500"
+          class="w-full rounded-lg px-3 py-2 text-sm"
+          style="background: var(--bg); border: 1px solid var(--border); color: var(--text)"></textarea>
+        <button type="submit" class="levelpill" style="cursor: pointer">Send the report</button>
+        <p id="report-status" class="text-sm" role="status" style="color: var(--faint)"></p>
+      </form>
+    </details>
+
     {
       next && (
         <a
@@ -61,7 +81,7 @@ const { slug, title, next } = Astro.props;
 </section>
 
 <script>
-  import { getSupabase, getCompletedSlugs, completeLesson } from "../lib/supabase.js";
+  import { getSupabase, getCompletedSlugs, completeLesson, reportMistake } from "../lib/supabase.js";
 
   const root = document.getElementById("lesson-progress");
   const btn = document.getElementById("lp-button") as HTMLButtonElement | null;
@@ -156,9 +176,69 @@ const { slug, title, next } = Astro.props;
         }
 
         showDone(res.xp_awarded ?? 0, res.total_xp ?? null, res.badges ?? []);
+        // A missed day, bridged by a freeze: say so, because the streak
+        // kept counting and the learner would otherwise not know why.
+        if (res.freeze_used) {
+          const note = document.createElement("p");
+          note.className = "text-sm mt-2";
+          note.style.cssText = "color: var(--yellow); font-weight: 600";
+          note.textContent =
+            "\u2744 A streak freeze covered the day you missed. "+ (res.freezes_held ?? 0) + " left.";
+          badgeList?.parentElement?.appendChild(note);
+        } else if (res.freeze_earned) {
+          const note = document.createElement("p");
+          note.className = "text-sm mt-2";
+          note.style.cssText = "color: var(--muted)";
+          note.textContent = "\u2744 You earned a streak freeze. " + res.freezes_held + " held.";
+          badgeList?.parentElement?.appendChild(note);
+        }
         // Let the header chip pick up the new total.
         window.dispatchEvent(new CustomEvent("fefe:xp-changed"));
       });
     })();
+  }
+
+  // The mistake report. Signed out it asks for a login — reports need a
+  // person behind them, and the badge is paid to one.
+  const reportForm = document.getElementById("report-form") as HTMLFormElement | null;
+  const reportNote = document.getElementById("report-note") as HTMLTextAreaElement | null;
+  const reportStatus = document.getElementById("report-status");
+  if (reportForm && reportNote && reportStatus) {
+    reportForm.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const note = reportNote.value.trim();
+      if (note.length < 5) {
+        reportStatus.textContent = "Say a little about what is wrong first.";
+        reportStatus.style.color = "var(--pink)";
+        return;
+      }
+      const session = sb ? (await sb.auth.getSession()).data?.session?.user : null;
+      if (!session) {
+        reportStatus.innerHTML = "";
+        reportStatus.style.color = "var(--yellow)";
+        reportStatus.append("Reports need an account, so we can tell you when it is fixed. ");
+        const a = document.createElement("a");
+        a.href = "/account/";
+        a.textContent = "Log in";
+        a.style.color = "var(--blue)";
+        a.style.textDecoration = "underline";
+        reportStatus.appendChild(a);
+        reportStatus.append(" — or just keep reading, the lesson is free either way.");
+        return;
+      }
+      reportStatus.textContent = "Sending…";
+      reportStatus.style.color = "var(--faint)";
+      const res = await reportMistake(slug, note);
+      if (res.ok) {
+        reportStatus.textContent = res.recorded
+          ? "Thank you. The report is in the list to be checked."
+          : "You have already reported this page. Thank you — it is in the list.";
+        reportStatus.style.color = "var(--green)";
+        reportNote.value = "";
+      } else {
+        reportStatus.textContent = "Could not send that. Please try again.";
+        reportStatus.style.color = "var(--pink)";
+      }
+    });
   }
 </script>
