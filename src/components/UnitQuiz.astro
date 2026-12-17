@@ -140,6 +140,15 @@ const { unit, unitTitle, questions } = Astro.props;
         tone === "ok" ? "var(--green)" : tone === "warn" ? "var(--pink)" : "var(--faint)";
     }
 
+    /**
+     * Mark one question right or wrong.
+     *
+     * `key` is the index of the right option, or -1 when the server did
+     * not send one: a failed attempt comes back with `marks` (was this
+     * question right?) and no key, so the wrong option is painted pink
+     * and the right one is NOT revealed. A passed attempt still carries
+     * the key, and every chosen option already is the key anyway.
+     */
     function markQuestion(qi: number, correct: boolean, key: number, chosen: number) {
       const li = root!.querySelector(`.quiz-q[data-q="${qi}"]`) as HTMLElement | null;
       if (!li) return;
@@ -147,13 +156,18 @@ const { unit, unitTitle, questions } = Astro.props;
       opts.forEach((o, i) => {
         const el = o as HTMLElement;
         el.dataset.marked = "1";
+        const isWrongPick = i === chosen && !correct;
         el.style.borderColor =
-          i === key ? "var(--green)" : i === chosen && !correct ? "var(--pink)" : "var(--border)";
+          i === key ? "var(--green)" : isWrongPick ? "var(--pink)" : "var(--border)";
         el.style.opacity = i === key || i === chosen ? "1" : "0.65";
       });
       const fb = li.querySelector(".quiz-feedback") as HTMLElement | null;
       if (fb) {
-        fb.textContent = correct ? "Correct." : "Not quite — the answer is marked in green.";
+        fb.textContent = correct
+          ? "Correct."
+          : key >= 0
+            ? "Not quite — the answer is marked in green."
+            : "Not quite. Try the others and check again.";
         fb.style.color = correct ? "var(--green)" : "var(--pink)";
       }
     }
@@ -223,10 +237,14 @@ const { unit, unitTitle, questions } = Astro.props;
           return;
         }
 
-        // The server returns the key after marking, so the page can show
-        // which one of the four was right.
+        // A failed attempt is marked from `marks` (one boolean per
+        // question) and carries NO key, so the page cannot reveal the
+        // right option. A passed attempt comes with the key.
         const key: number[] = Array.isArray(res.key) ? res.key : [];
-        answers.forEach((a, i) => markQuestion(i, a === key[i], key[i] ?? -1, a));
+        const marks: boolean[] = Array.isArray(res.marks) ? res.marks : [];
+        answers.forEach((a, i) =>
+          markQuestion(i, marks[i] === true || key[i] === a, key[i] ?? -1, a),
+        );
 
         if (res.passed) {
           btn.textContent = "Passed";
