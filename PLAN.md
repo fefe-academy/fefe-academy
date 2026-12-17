@@ -5,7 +5,7 @@ five subjects and five levels. The order is **subject → level → lesson**
 (see §3 and §13 — changed by the owner on 2026-12-13).
 Owner: `fefe-academy` (GitHub user, not an org) · domain `fefe.academy`
 Project home: `/home/grf/PycharmProjects/fefe-academy`
-Written: 2026-11-26 · last revised 2026-12-13
+Written: 2026-11-26 · last revised 2026-12-17
 
 ---
 
@@ -947,7 +947,14 @@ the free-tier limits it is designed around and the order of work are in
 ## 14. The account layer: sign in, progress, XP, badges — the plan
 
 *Written 2026-12-17. This section is the plan the owner asked for before any
-account UI goes on the live site. Nothing here is switched on yet.*
+account UI goes on the live site.*
+
+**Status: shipped, 2026-12-17.** All of §14 is live on `fefe.academy`:
+the account page, the lesson-end control, the header chip, the badge
+schema (`supabase/migrations/0002_badges.sql`), and the two operations
+scripts in `ops/` on systemd user timers. Verified end to end in a
+browser against the live site — sign up, mark a lesson done, the badge,
+the dashboard, sign out and back in.
 
 ### 14.1 What the visitor gets, and what stays open
 
@@ -1146,19 +1153,32 @@ for a lesson the learner has not read; the button simply sits at the end.
   lessons and the plan's ceiling is 50,000 MAU. Reaching any of these is a
   success problem, not a design problem.
 
-### 14.9 In what order it ships
+### 14.9 In what order it shipped
 
-1. **Carry the account files across by hand** from `accounts-wip` onto the
-   current tree (the four files plus the two wiring points), not a merge.
-2. **`0002_badges.sql`**, applied through the Management API; verified by
-   querying the tables and the function.
-3. **Verify the lock again** on the new tables (the same eight attacks).
-4. **The `/account/` page**, text first: sign in, sign up, dashboard,
-   sign out.
-5. **The lesson-end control** and the header chip.
-6. **Test end to end in a browser**, with a real sign-up and one lesson
-   marked done.
-7. Only then **push to `main`**, when the owner says this plan is right.
+Done in this order on 2026-12-17, the account work on branch `accounts`,
+fast-forwarded to `main` and deployed (`b61209e`):
+
+1. **Carried the account files across by hand** from `accounts-wip` onto
+   the current tree, not a merge.
+2. **`0002_badges.sql`**, applied through the Management API; the badge
+   catalogue, `user_badges`, `award_badge()` and the rewritten
+   `complete_lesson()`.
+3. **Verified the lock** on the new tables — eleven crafted requests as
+   `authenticated` and as `anon`, all refused. Also revoked what 0001
+   had left: `anon` could still read all three tables and held
+   TRUNCATE/REFERENCES/TRIGGER/MAINTAIN.
+4. **The `/account/` page** — sign in, sign up, the dashboard with level,
+   XP, streak, lessons done and the badge shelf.
+5. **The lesson-end control** and the header chip, with the badge just
+   earned shown in the card.
+6. **Tested end to end in a browser** on the live site, with a real
+   sign-up and one lesson marked done (+60 XP, First step badge).
+7. **Pushed to `main`** and watched the deploy succeed.
+
+The daily keep-alive and the weekly dump (§14.8) are in `ops/`, on
+systemd user timers (`fefe-academy-keepalive.timer`,
+`fefe-academy-dump.timer`). Note the keep-alive is a `psql` query, not a
+REST count: after 0002, `anon` reads nothing, so REST answers 401.
 
 ### 14.10 What is deliberately not in this phase
 
