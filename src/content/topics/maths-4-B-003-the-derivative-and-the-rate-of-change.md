@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The derivative is the slope of the tangent line, and it is also the speedometer of mathematics. And once you can do one, you can do them all."
@@ -123,15 +124,15 @@ And the **gradient of a curve** in thermodynamics is a quantity in its own right
 
 ## Your turn
 
-**A: find the derivative of $f(x) = 5x^3$.** By the power rule, $f'(x) = 15x^2$.
+**Find the derivative of $f(x) = 5x^3$.** By the power rule, $f'(x) = 15x^2$.
 
-**A: what is the derivative of $f(x) = \sin x$?** It is $\cos x$, and it comes from the limit $\lim_{h \to 0} \frac{\sin h}{h} = 1$.
+**What is the derivative of $f(x) = \sin x$?** It is $\cos x$, and it comes from the limit $\lim_{h \to 0} \frac{\sin h}{h} = 1$.
 
-**A: if $s(t) = 10t$ meters, what is the velocity?** It is $\frac{ds}{dt} = 10$ m/s.
+**If $s(t) = 10t$ meters, what is the velocity?** It is $\frac{ds}{dt} = 10$ m/s.
 
-**A: find the derivative of $f(x) = (2x^2)^3$.** By the chain rule, $f'(x) = 3(2x^2)^2 \times 4x = 24x^2(2x^2)^2$.
+**Find the derivative of $f(x) = (2x^2)^3$.** By the chain rule, $f'(x) = 3(2x^2)^2 \times 4x = 24x^2(2x^2)^2$.
 
-**A: why must a differentiable function also be continuous?** Because a jump or a hole in the graph would leave no single slope at the point, and the tangent line could not be defined there.
+**Why must a differentiable function also be continuous?** Because a jump or a hole in the graph would leave no single slope at the point, and the tangent line could not be defined there.
 
 ## What to take away
 

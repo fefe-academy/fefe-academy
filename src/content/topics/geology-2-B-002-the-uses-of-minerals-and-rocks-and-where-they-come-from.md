@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every material in a modern building was dug out of the ground somewhere, and the economics of getting it there explains where it all comes from."
@@ -91,15 +92,15 @@ And the reverse also matters: a very high-grade deposit can be worth working eve
 
 ## Your turn
 
-**A: why is concrete made locally rather than shipped across an ocean?** Because the raw materials, limestone and aggregate, are bulky and low in value per kilogram, so shipping costs more than the materials are worth.
+**Why is concrete made locally rather than shipped across an ocean?** Because the raw materials, limestone and aggregate, are bulky and low in value per kilogram, so shipping costs more than the materials are worth.
 
-**A: what is the cutoff grade, and why does it move?** It is the grade at which mining and processing cost as much as the commodity sells for, and it moves with prices and with technology.
+**What is the cutoff grade, and why does it move?** It is the grade at which mining and processing cost as much as the commodity sells for, and it moves with prices and with technology.
 
-**A: a deposit holds 200,000 tonnes of ore at 4 grams of metal per tonne, with 90 percent recovery. How much metal is saleable?** 200,000 times 4 grams is 800,000 grams, which is 800 kilograms, and 800 times 0.90 is 720 kilograms.
+**A deposit holds 200,000 tonnes of ore at 4 grams of metal per tonne, with 90 percent recovery. How much metal is saleable?** 200,000 times 4 grams is 800,000 grams, which is 800 kilograms, and 800 times 0.90 is 720 kilograms.
 
-**A: what is acid mine drainage?** Sulfide minerals in mine waste oxidizing in rain and oxygen to make sulfuric acid, which leaches heavy metals from the waste and carries them into streams.
+**What is acid mine drainage?** Sulfide minerals in mine waste oxidizing in rain and oxygen to make sulfuric acid, which leaches heavy metals from the waste and carries them into streams.
 
-**A: why can a deposit grow without any new rock being found?** Because higher prices or better technology can move the cutoff grade down, making previously uneconomic rock into a reserve.
+**Why can a deposit grow without any new rock being found?** Because higher prices or better technology can move the cutoff grade down, making previously uneconomic rock into a reserve.
 
 ## What to take away
 

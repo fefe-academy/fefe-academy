@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The Earth is layered like an onion: a thin crust, a thick mantle, and a two-part core of iron. Here is how each layer was found."
@@ -85,15 +86,15 @@ And the Earth loses heat at a mean rate of 87 milliwatts per square meter, which
 
 ## Your turn
 
-**A: why do S waves not pass through the outer core?** Because S waves are shear waves, and a liquid cannot support shear stress, so they stop at the core-mantle boundary.
+**Why do S waves not pass through the outer core?** Because S waves are shear waves, and a liquid cannot support shear stress, so they stop at the core-mantle boundary.
 
-**A: the Moho was discovered before anyone drilled it. How?** Earthquake waves speed up sharply when they cross from crust into mantle, and the depth at which that happened was consistent, which is what Mohorovičić noticed.
+**The Moho was discovered before anyone drilled it. How?** Earthquake waves speed up sharply when they cross from crust into mantle, and the depth at which that happened was consistent, which is what Mohorovičić noticed.
 
-**A: how thick is the crust compared with the Earth's radius?** About 35 kilometers against a radius of 6,371 kilometers, so roughly 0.55 percent of the radius.
+**How thick is the crust compared with the Earth's radius?** About 35 kilometers against a radius of 6,371 kilometers, so roughly 0.55 percent of the radius.
 
-**A: why does density increase with depth?** Because the Earth is a gravity sorting machine, and the dense elements such as iron have sunk toward the center over billions of years while the light ones stayed near the surface.
+**Why does density increase with depth?** Because the Earth is a gravity sorting machine, and the dense elements such as iron have sunk toward the center over billions of years while the light ones stayed near the surface.
 
-**A: what does a mean density of 5.51 grams per cubic centimeter tell you?** That the whole body is denser than its crust and less dense than its core, which confirms that the Earth is layered by density.
+**What does a mean density of 5.51 grams per cubic centimeter tell you?** That the whole body is denser than its crust and less dense than its core, which confirms that the Earth is layered by density.
 
 ## What to take away
 

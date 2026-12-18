@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A pump that never stops, a set of pipes that branch into billions, and a blood pressure that tells you what is going wrong. The mechanics of circulation."
@@ -109,15 +110,15 @@ And the mechanism of a heart attack is a blockage. And an atherosclerotic plaque
 
 ## Your turn
 
-**A: a person's heart rate is 80 beats a minute and their stroke volume is 65 mL. What is their cardiac output?** $80 \times 65 = 5,200$ mL a minute, which is 5.2 liters a minute.
+**A person's heart rate is 80 beats a minute and their stroke volume is 65 mL. What is their cardiac output?** $80 \times 65 = 5,200$ mL a minute, which is 5.2 liters a minute.
 
-**A: a blood pressure reading is 135/85. What is the approximate mean arterial pressure?** $85 + (135 - 85)/3 = 85 + 16.7 = 101.7$ mmHg.
+**A blood pressure reading is 135/85. What is the approximate mean arterial pressure?** $85 + (135 - 85)/3 = 85 + 16.7 = 101.7$ mmHg.
 
-**A: why is the pulmonary artery the only artery that carries deoxygenated blood?** Because it leaves the right ventricle and goes to the lungs, while every other artery carries blood away from the left side of the heart to the body.
+**Why is the pulmonary artery the only artery that carries deoxygenated blood?** Because it leaves the right ventricle and goes to the lungs, while every other artery carries blood away from the left side of the heart to the body.
 
-**A: why does a heart attack happen at a time of low exertion rather than high?** The plaque rupture is what triggers it, not the exertion, and exertion raises the heart rate and the pulse pressure, which can dislodge a fragile plaque.
+**Why does a heart attack happen at a time of low exertion rather than high?** The plaque rupture is what triggers it, not the exertion, and exertion raises the heart rate and the pulse pressure, which can dislodge a fragile plaque.
 
-**A: what is the Windkessel effect?** The elastic recoil of the aorta, which converts the sharp systolic pulse into a smoother continuous flow through the arteries.
+**What is the Windkessel effect?** The elastic recoil of the aorta, which converts the sharp systolic pulse into a smoother continuous flow through the arteries.
 
 ## What to take away
 

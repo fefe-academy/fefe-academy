@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A reaction that has run for an hour has not stopped. It runs forward and backward at the same speed, and one number says where it settles."
@@ -117,15 +118,15 @@ $$
 
 ## Your turn
 
-**A: what is the difference between the equilibrium constant and the equilibrium composition?** The constant is fixed by the temperature, and the composition is the set of concentrations that satisfy it. The composition depends on what you put in the flask.
+**What is the difference between the equilibrium constant and the equilibrium composition?** The constant is fixed by the temperature, and the composition is the set of concentrations that satisfy it. The composition depends on what you put in the flask.
 
-**A: a reaction has $K_c = 250$ for $A \rightleftharpoons 2B$, and $B$ starts at 0.100 mol/L with no $A$. What is $[B]$ at equilibrium?** Let $x$ be the concentration of $A$ formed, so $[A] = x$ and $[B] = 0.100 - 2x$. Then $250 = (0.100 - 2x)^2/x$, giving $x = 0.0363$ mol/L, so $[B] = 0.0274$ mol/L.
+**A reaction has $K_c = 250$ for $A \rightleftharpoons 2B$, and $B$ starts at 0.100 mol/L with no $A$. What is $[B]$ at equilibrium?** Let $x$ be the concentration of $A$ formed, so $[A] = x$ and $[B] = 0.100 - 2x$. Then $250 = (0.100 - 2x)^2/x$, giving $x = 0.0363$ mol/L, so $[B] = 0.0274$ mol/L.
 
-**A: why is $K$ dimensionless when $K_c$ appears to have units?** Because the thermodynamic constant is built from activities, which are pure numbers. The concentration quotient has an apparent dimension because each concentration is divided by its standard value.
+**Why is $K$ dimensionless when $K_c$ appears to have units?** Because the thermodynamic constant is built from activities, which are pure numbers. The concentration quotient has an apparent dimension because each concentration is divided by its standard value.
 
-**A: an exothermic reaction has $\Delta H^{\circ} = -80.0$ kJ/mol and $K = 5.0 \times 10^{4}$ at 298 K. Is $K$ larger or smaller at 500 K?** Smaller, because an exothermic reaction is less favored as it gets hotter: $\ln K_2 = 10.82 - 6.78 = 4.04$, so $K_2 = 5.7 \times 10^{1}$.
+**An exothermic reaction has $\Delta H^{\circ} = -80.0$ kJ/mol and $K = 5.0 \times 10^{4}$ at 298 K. Is $K$ larger or smaller at 500 K?** Smaller, because an exothermic reaction is less favored as it gets hotter: $\ln K_2 = 10.82 - 6.78 = 4.04$, so $K_2 = 5.7 \times 10^{1}$.
 
-**A: what happens to the equilibrium of $N_2 + 3H_2 \rightleftharpoons 2NH_3$ when the pressure is raised by compressing the vessel?** It shifts toward the ammonia, because four moles of gas become two and the side with fewer moles of gas is favored. The equilibrium constant itself does not change.
+**What happens to the equilibrium of $N_2 + 3H_2 \rightleftharpoons 2NH_3$ when the pressure is raised by compressing the vessel?** It shifts toward the ammonia, because four moles of gas become two and the side with fewer moles of gas is favored. The equilibrium constant itself does not change.
 
 ## What to take away
 

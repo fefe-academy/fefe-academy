@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Mountains are made from below. The forces that raise the land come from the heat inside the Earth, and they act on a scale of millions of years."
@@ -77,15 +78,15 @@ And the real mountains of the world, which is to say the Andes, the Himalaya, th
 
 ## Your turn
 
-**A: why does a mountain range have a root of low-density rock beneath it?** Because the thickened, less dense crust has to displace more of the denser mantle to stay in gravitational equilibrium, and the extra buoyancy is what supports the extra height.
+**Why does a mountain range have a root of low-density rock beneath it?** Because the thickened, less dense crust has to displace more of the denser mantle to stay in gravitational equilibrium, and the extra buoyancy is what supports the extra height.
 
-**A: what is the difference between a collisional and a non-collisional orogen?** A collisional one forms where two continents meet, and a non-collisional one where an oceanic plate is subducted beneath a continent.
+**What is the difference between a collisional and a non-collisional orogen?** A collisional one forms where two continents meet, and a non-collisional one where an oceanic plate is subducted beneath a continent.
 
-**A: calculate the root depth beneath a 4,000-meter mountain with the same densities as before?** The ratio is still 4.5, so the root is $4.5 \times 4000 = 18,000$ meters, or 18 kilometers.
+**Calculate the root depth beneath a 4,000-meter mountain with the same densities as before?** The ratio is still 4.5, so the root is $4.5 \times 4000 = 18,000$ meters, or 18 kilometers.
 
-**A: how does a chain of seamounts tell you the direction of plate motion?** The volcanoes get progressively older along the chain, so the youngest is over the current hotspot and the direction from old to young is the direction of motion.
+**How does a chain of seamounts tell you the direction of plate motion?** The volcanoes get progressively older along the chain, so the youngest is over the current hotspot and the direction from old to young is the direction of motion.
 
-**A: what would you expect to find in the eroded core of a major mountain range?** Large bodies of intrusive igneous rock, such as granite batholiths, which formed from the melting that accompanied the collision.
+**What would you expect to find in the eroded core of a major mountain range?** Large bodies of intrusive igneous rock, such as granite batholiths, which formed from the melting that accompanied the collision.
 
 ## What to take away
 

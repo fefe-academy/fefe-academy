@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 22
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-022-friction.pdf"
@@ -131,7 +132,7 @@ And **your shoes.** And when you walk, your foot pushes the ground backwards,
 and the ground pushes your foot forwards. And that push is friction — and
 it is the only reason you can walk at all.
 
-And **your tyres.** And a car grips the road through friction. And brake pads
+And **your tires.** And a car grips the road through friction. And brake pads
 work by squeezing a disc, turning your speed into heat. And that is what a
 brake is for.
 
@@ -152,20 +153,20 @@ bearing replaces sliding with rolling, and rolling friction is much smaller
 than sliding friction.
 
 And of course sometimes you want more of it, not less: the grippy edge on a
-skate, the tread on a tyre, the rough sole of a climbing shoe. And friction
+skate, the tread on a tire, the rough sole of a climbing shoe. And friction
 is a tool, and the skill is knowing which way to turn it.
 
 ## Your turn
 
-**A: what is friction, and which two words in the definition matter most?** A force that opposes the relative motion of two surfaces in contact. And the two words that matter are relative and surfaces: it needs something sliding against something else, not something moving on its own.
+**What is friction, and which two words in the definition matter most?** A force that opposes the relative motion of two surfaces in contact. And the two words that matter are relative and surfaces: it needs something sliding against something else, not something moving on its own.
 
-**A: what does the size of friction depend on most?** On how hard the two surfaces are being pressed together. And the rougher the surfaces are, the more they catch each other, and the more force it takes to slide one past the other.
+**What does the size of friction depend on most?** On how hard the two surfaces are being pressed together. And the rougher the surfaces are, the more they catch each other, and the more force it takes to slide one past the other.
 
-**A: how do your shoes let you walk?** Your foot pushes the ground backwards, and the ground pushes your foot forwards. And that push is friction, and without it your foot would simply slide and you would go nowhere.
+**How do your shoes let you walk?** Your foot pushes the ground backwards, and the ground pushes your foot forwards. And that push is friction, and without it your foot would simply slide and you would go nowhere.
 
-**A: what is friction's direction, always?** Opposite to the relative motion of the surfaces. And it is the relative motion that matters, because a conveyor belt can carry a box along with it while the belt and the box are, technically, at rest with respect to each other.
+**What is friction's direction, always?** Opposite to the relative motion of the surfaces. And it is the relative motion that matters, because a conveyor belt can carry a box along with it while the belt and the box are, technically, at rest with respect to each other.
 
-**A: when would you want less friction?** A wardrobe door that squeaks and sticks, and a skier on ice, and a skate on a rink. And when you want more, it is the opposite: a boot on a slope, a brake pad, a tyre on a road.
+**When would you want less friction?** A wardrobe door that squeaks and sticks, and a skier on ice, and a skate on a rink. And when you want more, it is the opposite: a boot on a slope, a brake pad, a tire on a road.
 
 ## What to take away
 

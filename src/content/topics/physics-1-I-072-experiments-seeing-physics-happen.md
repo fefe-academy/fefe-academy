@@ -5,6 +5,7 @@ subject: physics
 unit: "I"
 order: 72
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "How to run an experiment that proves something, and how to be honest about whether it did."
@@ -36,7 +37,7 @@ the actual work.**
 volume of a gas?" is a question. "Gas volume" is a topic.
 
 **Step two: a prediction.** Write down what you expect, and why, before
-you start. A prediction you make after the result is a rationalisation,
+you start. A prediction you make after the result is a rationalization,
 not a prediction.
 
 **Step three: the variables.** Three of them, and you must know all three.
@@ -148,15 +149,15 @@ you know which parts of the experiment matter.
 
 ## Your turn
 
-**A: what is the difference between an experiment and a demonstration?** That an experiment is set up to answer a question, and set up so that it could come out the other way. And a demonstration shows something that was never in doubt.
+**What is the difference between an experiment and a demonstration?** That an experiment is set up to answer a question, and set up so that it could come out the other way. And a demonstration shows something that was never in doubt.
 
-**A: what is step one of the method?** A question, and not a topic. And does temperature affect the volume of a gas is a question, while gas volume is a topic, and you cannot test a topic.
+**What is step one of the method?** A question, and not a topic. And does temperature affect the volume of a gas is a question, while gas volume is a topic, and you cannot test a topic.
 
-**A: what makes the four good experiments good?** That they change one thing, they measure it properly, and the result could have come out the other way. And that last one is the mark of a real experiment rather than a demonstration.
+**What makes the four good experiments good?** That they change one thing, they measure it properly, and the result could have come out the other way. And that last one is the mark of a real experiment rather than a demonstration.
 
-**A: what most separates a good experiment from a flawed one?** Honest measurement. And that means recording what you actually saw, including the trials that did not work and the results that did not fit the idea you started with.
+**What most separates a good experiment from a flawed one?** Honest measurement. And that means recording what you actually saw, including the trials that did not work and the results that did not fit the idea you started with.
 
-**A: what is the evaluation for?** To show you understand the limits of your own work. And the errors, the uncontrolled variables and the range over which the result holds are all part of it, and leaving them out is how an experiment turns into a claim.
+**What is the evaluation for?** To show you understand the limits of your own work. And the errors, the uncontrolled variables and the range over which the result holds are all part of it, and leaving them out is how an experiment turns into a claim.
 
 ## What to take away
 

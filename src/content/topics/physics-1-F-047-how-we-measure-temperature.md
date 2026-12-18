@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 47
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Why there are three scales, what the Kelvin is really for, and how a thermometer is made to be trusted."
@@ -159,15 +160,15 @@ temperature the error is a factor of about twelve.
 
 ## Your turn
 
-**A: what two things does a temperature scale have to choose?** The point chosen as zero degrees, and the size of one degree. And because of that freedom, two scales can measure the same thing and give completely different numbers.
+**What two things does a temperature scale have to choose?** The point chosen as zero degrees, and the size of one degree. And because of that freedom, two scales can measure the same thing and give completely different numbers.
 
-**A: how is the Celsius scale defined?** By two fixed points of water: zero at the freezing point and 100 at the boiling point, at standard pressure. And it is the one most of the world uses for everyday measurement.
+**How is the Celsius scale defined?** By two fixed points of water: zero at the freezing point and 100 at the boiling point, at standard pressure. And it is the one most of the world uses for everyday measurement.
 
-**A: what was Fahrenheit made for?** A specific purpose, and it shows. And Fahrenheit built his scale around the coldest temperatures he could measure in his own body and the freezing of water, which is not a general-purpose choice.
+**What was Fahrenheit made for?** A specific purpose, and it shows. And Fahrenheit built his scale around the coldest temperatures he could measure in his own body and the freezing of water, which is not a general-purpose choice.
 
-**A: why is the Kelvin scale the right one for physics?** Because its zero is absolute zero, the temperature at which the particles stop moving altogether. And so a degree of Kelvin is the same size everywhere and it never runs out at the bottom.
+**Why is the Kelvin scale the right one for physics?** Because its zero is absolute zero, the temperature at which the particles stop moving altogether. And so a degree of Kelvin is the same size everywhere and it never runs out at the bottom.
 
-**A: how does a thermometer work, whatever it is made of?** By finding something that changes predictably with temperature and using it. And a liquid that expands, a metal strip that bends and a resistor whose resistance changes are all doing exactly the same job in different ways.
+**How does a thermometer work, whatever it is made of?** By finding something that changes predictably with temperature and using it. And a liquid that expands, a metal strip that bends and a resistor whose resistance changes are all doing exactly the same job in different ways.
 
 ## What to take away
 

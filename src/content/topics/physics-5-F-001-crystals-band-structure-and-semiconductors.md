@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Why a trace of arsenic in germanium changes its conductivity by a factor of ten thousand, and how a whole class of materials gets its properties from one graph."
@@ -151,22 +152,22 @@ lattice vibrations, other electrons or photons.
 
 ## Your turn
 
-**A: why do core bands have large gaps above them?** Because the core
+**Why do core bands have large gaps above them?** Because the core
 orbitals barely overlap between neighboring atoms, so the bands stay
 narrow.
 
-**A: why is a partially filled band a conductor?** Because the electrons
+**Why is a partially filled band a conductor?** Because the electrons
 at the Fermi level have empty states of the same energy immediately
 available.
 
-**A: how many free electrons are there in 1 cm³ of pure germanium at
+**How many free electrons are there in 1 cm³ of pure germanium at
 20 °C?** About $2.5\times10^{13}$, against about $4.2\times10^{22}$ atoms.
 
-**A: what happens when arsenic is added to silicon?** Each arsenic atom
+**What happens when arsenic is added to silicon?** Each arsenic atom
 donates a free electron, so the material becomes n-type and its
 conductivity rises by a factor of about 10,000.
 
-**A: why does the number of thermally generated carriers in a semiconductor
+**Why does the number of thermally generated carriers in a semiconductor
 fall so fast with temperature?** Because $n_i$ depends on
 $e^{-E_g/kT}$, and $E_g/kT$ is a big number.
 

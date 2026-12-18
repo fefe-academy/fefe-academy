@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "An inequality is a statement about a whole region rather than a single point, and solving one means finding where a graph lies above or below a line."
@@ -83,15 +84,15 @@ And in statistics an interval is a statement of the form "the true value lies be
 
 ## Your turn
 
-**A: solve $-2x + 5 > 11$.** Subtracting 5 gives $-2x > 6$, and dividing by $-2$ reverses the sign, so $x < -3$.
+**Solve $-2x + 5 > 11$.** Subtracting 5 gives $-2x > 6$, and dividing by $-2$ reverses the sign, so $x < -3$.
 
-**A: solve $3(x - 1) \le 9$.** Dividing by 3 gives $x - 1 \le 3$, so $x \le 4$, which is the interval $(-\infty, 4]$.
+**Solve $3(x - 1) \le 9$.** Dividing by 3 gives $x - 1 \le 3$, so $x \le 4$, which is the interval $(-\infty, 4]$.
 
-**A: solve $x^2 - 1 < 0$.** The expression is zero at $x = 1$ and $x = -1$, and it is negative between them, so the solution is $-1 < x < 1$.
+**Solve $x^2 - 1 < 0$.** The expression is zero at $x = 1$ and $x = -1$, and it is negative between them, so the solution is $-1 < x < 1$.
 
-**A: why must you reverse the inequality when dividing by a negative number?** Because negative numbers are ordered the opposite way round, so $6 > 2$ becomes $-6 < -2$.
+**Why must you reverse the inequality when dividing by a negative number?** Because negative numbers are ordered the opposite way round, so $6 > 2$ becomes $-6 < -2$.
 
-**A: what region does $x + y < 4$ describe?** The half of the plane below the line $x + y = 4$, not including the line itself.
+**What region does $x + y < 4$ describe?** The half of the plane below the line $x + y = 4$, not including the line itself.
 
 ## What to take away
 

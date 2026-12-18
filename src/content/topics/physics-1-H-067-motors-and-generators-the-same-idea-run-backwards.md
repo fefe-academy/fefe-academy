@@ -4,7 +4,8 @@ level: 1
 subject: physics
 unit: "H"
 order: 67
-status: "planned"
+status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Motors and generators: the same idea, run backwards."
@@ -166,15 +167,15 @@ gets hot.
 
 ## Your turn
 
-**A: what is a motor, and which way does the energy flow through it?** A machine that turns electrical energy into mechanical energy. And it works from the force between a current-carrying conductor and a magnetic field.
+**What is a motor, and which way does the energy flow through it?** A machine that turns electrical energy into mechanical energy. And it works from the force between a current-carrying conductor and a magnetic field.
 
-**A: what is a generator, and what has to happen for it to work?** The same thing run backwards. And a coil turned in a magnetic field pushes charge along the wire, and that is where the electricity comes from.
+**What is a generator, and what has to happen for it to work?** The same thing run backwards. And a coil turned in a magnetic field pushes charge along the wire, and that is where the electricity comes from.
 
-**A: what is the practical difference between AC and DC here?** A DC motor uses a commutator to keep the turning force on the right side, and an AC generator produces alternating current naturally, without any commutator at all. And that is why big power stations use AC and small motors often use DC.
+**What is the practical difference between AC and DC here?** A DC motor uses a commutator to keep the turning force on the right side, and an AC generator produces alternating current naturally, without any commutator at all. And that is why big power stations use AC and small motors often use DC.
 
-**A: why is the answer to which is better not simple?** Because the efficiencies differ and so do the applications. And a motor is very efficient and a generator is very efficient, but they are efficient at opposite things, and the right choice depends entirely on what you are doing.
+**Why is the answer to which is better not simple?** Because the efficiencies differ and so do the applications. And a motor is very efficient and a generator is very efficient, but they are efficient at opposite things, and the right choice depends entirely on what you are doing.
 
-**A: where do you meet each of them?** Electric motors in everything from a toothbrush head to a train, and generators in every power station and in the dynamo of a bicycle. And they are the same machine.
+**Where do you meet each of them?** Electric motors in everything from a toothbrush head to a train, and generators in every power station and in the dynamo of a bicycle. And they are the same machine.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Why a hoop is harder to spin than a disc of the same mass, and why a spinning wheel walks its axis around instead of falling over."
@@ -210,21 +211,21 @@ simply falls.
 
 ## Your turn
 
-**A: a solid disc and a hoop have the same mass and radius. Which spins up
+**A solid disc and a hoop have the same mass and radius. Which spins up
 faster under the same torque?** The disc, because its moment of inertia is
 $\frac{1}{2}MR^2$ against $MR^2$ for the hoop.
 
-**A: why can a figure skater spin faster with her arms in?** Angular
+**Why can a figure skater spin faster with her arms in?** Angular
 momentum is conserved, so reducing $I$ forces $\omega$ to rise.
 
-**A: the moment of inertia of a rod about its center is 0.24 kg·m². What is
+**The moment of inertia of a rod about its center is 0.24 kg·m². What is
 it about an end 0.60 m away?** $I_{cm} + Md^2$, and with $M = 2.0$ kg that
 gives $0.96$ kg·m².
 
-**A: a gyroscope precesses at 0.020 rad/s. How long does one circuit of
+**A gyroscope precesses at 0.020 rad/s. How long does one circuit of
 the axis take?** $2\pi/0.020 = 314$ s, about 5.2 minutes.
 
-**A: what is torque-free precession?** Precession with no external torque,
+**What is torque-free precession?** Precession with no external torque,
 where the angular momentum stays fixed while the body's axis turns beneath
 it.
 

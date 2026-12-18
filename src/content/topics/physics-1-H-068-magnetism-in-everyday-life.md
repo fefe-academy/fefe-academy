@@ -5,6 +5,7 @@ subject: physics
 unit: "H"
 order: 68
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The compass, the fridge magnet, the card reader, the speaker, and the Earth itself."
@@ -154,23 +155,23 @@ attached at all.
 
 ## Your turn
 
-**A: a compass near a car.** The car's alternator and battery create a
+**A compass near a car.** The car's alternator and battery create a
 field, and the steel body is magnetized by it. The local field overwhelms
 the Earth's, and the compass points at the car rather than at north.
 
-**A: a mobile phone's compass.** A magnetometer measures the Earth's
+**A mobile phone's compass.** A magnetometer measures the Earth's
 field. But the phone also has a speaker with a magnet in it, and charging
 adds a current. So the compass needs calibrating.
 
-**A: an induction hob and a pan.** The coil's changing field induces a
+**An induction hob and a pan.** The coil's changing field induces a
 current in the base of the pan. The pan heats. The hob does not, because
 the glass is not a conductor.
 
-**A: a contactless card.** The reader's field induces a current in the
+**A contactless card.** The reader's field induces a current in the
 card's coil, which powers the chip, and the chip's own field is what the
 reader detects.
 
-**A: why does a fridge magnet stick to the fridge and not to a wooden cupboard?** The fridge door is steel, and the magnet's field holds on to the iron in it. Wood has almost no iron in it for the field to hold on to, so there is nothing to stick to.
+**Why does a fridge magnet stick to the fridge and not to a wooden cupboard?** The fridge door is steel, and the magnet's field holds on to the iron in it. Wood has almost no iron in it for the field to hold on to, so there is nothing to stick to.
 
 ## What to take away
 

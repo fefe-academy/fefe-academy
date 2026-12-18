@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "You cannot measure everybody, so you measure some. And how you pick that some determines whether the answer means anything."
@@ -81,15 +82,15 @@ And in astronomy the same problem appears with observing stars, and the standard
 
 ## Your turn
 
-**A: a researcher wants the number of hours a student spends studying to be estimated to within 0.2 hours, and the standard deviation is 1.2 hours. How large a sample is needed?** The standard error is $\frac{1.2}{\sqrt{n}} = 0.2$, so $\sqrt{n} = 6$ and $n = 36$.
+**A researcher wants the number of hours a student spends studying to be estimated to within 0.2 hours, and the standard deviation is 1.2 hours. How large a sample is needed?** The standard error is $\frac{1.2}{\sqrt{n}} = 0.2$, so $\sqrt{n} = 6$ and $n = 36$.
 
-**A: why is voluntary response sampling unreliable?** Because the people who choose to answer differ systematically from those who do not, and that difference does not average out with a larger sample.
+**Why is voluntary response sampling unreliable?** Because the people who choose to answer differ systematically from those who do not, and that difference does not average out with a larger sample.
 
-**A: a population has 70% under 30 years old. In a stratified sample of 200, how many of that group are included?** It is $\frac{70}{100} \times 200 = 140$.
+**A population has 70% under 30 years old. In a stratified sample of 200, how many of that group are included?** It is $\frac{70}{100} \times 200 = 140$.
 
-**A: what is the standard error of a sample mean?** It is $\frac{s}{\sqrt{n}}$, the standard deviation of the sample divided by the square root of the sample size.
+**What is the standard error of a sample mean?** It is $\frac{s}{\sqrt{n}}$, the standard deviation of the sample divided by the square root of the sample size.
 
-**A: why does doubling the sample size only reduce the error by about 30%?** Because the error falls as one over the square root of $n$, and $\sqrt{2}$ is about 1.41.
+**Why does doubling the sample size only reduce the error by about 30%?** Because the error falls as one over the square root of $n$, and $\sqrt{2}$ is about 1.41.
 
 ## What to take away
 

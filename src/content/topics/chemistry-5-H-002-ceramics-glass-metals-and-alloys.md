@@ -5,6 +5,7 @@ subject: chemistry
 unit: "H"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A material is chosen for what it does under load, under heat, and under water."
@@ -65,15 +66,15 @@ $$
 
 ## Your turn
 
-**A: why is a ceramic strong in compression and weak in tension?** Because ceramics have few available slip systems for dislocations to move, so they cannot deform to spread a load, and they fracture instead.
+**Why is a ceramic strong in compression and weak in tension?** Because ceramics have few available slip systems for dislocations to move, so they cannot deform to spread a load, and they fracture instead.
 
-**A: why is Pyrex less likely to crack when it goes from the fridge to the oven?** Its coefficient of thermal expansion is about 3.25 times 10⁻⁶ per degree Celsius against about 9 times 10⁻⁶ for soda-lime glass, so it strains far less when it is heated unevenly.
+**Why is Pyrex less likely to crack when it goes from the fridge to the oven?** Its coefficient of thermal expansion is about 3.25 times 10⁻⁶ per degree Celsius against about 9 times 10⁻⁶ for soda-lime glass, so it strains far less when it is heated unevenly.
 
-**A: what is the theoretical tensile strength of flawless glass, and how does it compare with commercial glass?** The theoretical figure is 14 to 35 gigapascals, but scratches, bubbles, and other microscopic flaws bring commercial glass down to a typical 14 to 175 megapascals.
+**What is the theoretical tensile strength of flawless glass, and how does it compare with commercial glass?** The theoretical figure is 14 to 35 gigapascals, but scratches, bubbles, and other microscopic flaws bring commercial glass down to a typical 14 to 175 megapascals.
 
-**A: what does annealing do to a steel that quenching does not?** Annealing relieves internal stresses and reduces hardness through recovery, recrystallization, and grain growth, while quenching creates the hard but brittle martensitic structure, which then has to be tempered.
+**What does annealing do to a steel that quenching does not?** Annealing relieves internal stresses and reduces hardness through recovery, recrystallization, and grain growth, while quenching creates the hard but brittle martensitic structure, which then has to be tempered.
 
-**A: why is stainless steel more resistant to corrosion than plain carbon steel?** Because at least 11% chromium is added, and it forms a hard oxide layer on the metal surface that protects the iron underneath.
+**Why is stainless steel more resistant to corrosion than plain carbon steel?** Because at least 11% chromium is added, and it forms a hard oxide layer on the metal surface that protects the iron underneath.
 
 ## What to take away
 

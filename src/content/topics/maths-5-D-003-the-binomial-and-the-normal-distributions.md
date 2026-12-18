@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two distributions that between them cover most of what you will ever measure. And one of them is a counting formula and the other is a curve."
@@ -95,15 +96,15 @@ And in biology the normal distribution is the model for the size of a population
 
 ## Your turn
 
-**A: what are the mean and the standard deviation of a binomial with $n = 20$ and $p = 0.3$?** The mean is 6 and the standard deviation is $\sqrt{20 \times 0.3 \times 0.7} = 2.05$.
+**What are the mean and the standard deviation of a binomial with $n = 20$ and $p = 0.3$?** The mean is 6 and the standard deviation is $\sqrt{20 \times 0.3 \times 0.7} = 2.05$.
 
-**A: why is the continuity correction needed when approximating a binomial with a normal?** Because the binomial has probability only at whole numbers while the normal is continuous, so the boundary must be moved to the nearest gap between the spikes.
+**Why is the continuity correction needed when approximating a binomial with a normal?** Because the binomial has probability only at whole numbers while the normal is continuous, so the boundary must be moved to the nearest gap between the spikes.
 
-**A: a normal distribution has mean 100 and standard deviation 15. What is the standardized value of 118?** It is $z = \frac{118 - 100}{15} = 1.2$.
+**A normal distribution has mean 100 and standard deviation 15. What is the standardized value of 118?** It is $z = \frac{118 - 100}{15} = 1.2$.
 
-**A: what does the central limit theorem say?** That the sum of many independent quantities becomes approximately normally distributed whatever their individual shapes, and that is why the mean of repeated measurements is so well behaved.
+**What does the central limit theorem say?** That the sum of many independent quantities becomes approximately normally distributed whatever their individual shapes, and that is why the mean of repeated measurements is so well behaved.
 
-**A: when is a binomial the wrong model?** When sampling is without replacement from a small population, because then the draws are not independent and the hypergeometric distribution is the right one.
+**When is a binomial the wrong model?** When sampling is without replacement from a small population, because then the draws are not independent and the hypergeometric distribution is the right one.
 
 ## What to take away
 

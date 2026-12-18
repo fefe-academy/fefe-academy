@@ -5,6 +5,7 @@ subject: maths
 unit: "F"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A model is a set of assumptions written down so that you can predict. This lesson is about building one, and about the moment it stops being useful."
@@ -68,15 +69,15 @@ And that is why physics and chemistry are full of models rather than equations, 
 
 ## Your turn
 
-**A: what are the three parts of every model?** The real system being modeled, the set of assumptions made about it, and the predictions the model produces.
+**What are the three parts of every model?** The real system being modeled, the set of assumptions made about it, and the predictions the model produces.
 
-**A: a model of an aircraft is built at 1 to 50 and the real plane has a wingspan of 34 m. What is the model wingspan?** 34 divided by 50 meters, which is 0.68 m, or 68 cm.
+**A model of an aircraft is built at 1 to 50 and the real plane has a wingspan of 34 m. What is the model wingspan?** 34 divided by 50 meters, which is 0.68 m, or 68 cm.
 
-**A: why does the constant-acceleration model fail for a falling feather?** Its assumption of negligible air resistance fails, because air resistance is large compared with the feather's weight.
+**Why does the constant-acceleration model fail for a falling feather?** Its assumption of negligible air resistance fails, because air resistance is large compared with the feather's weight.
 
-**A: why is a scale model of a mouse a bad idea?** Small objects lose heat faster because their surface-area-to-volume ratio is larger, so the model behaves differently from the real animal in exactly the respects that matter.
+**Why is a scale model of a mouse a bad idea?** Small objects lose heat faster because their surface-area-to-volume ratio is larger, so the model behaves differently from the real animal in exactly the respects that matter.
 
-**A: what is the difference between a model and a theory?** A model is a set of assumptions and predictions, while a theory is an explanation of why something happens, which is a much stronger and harder claim.
+**What is the difference between a model and a theory?** A model is a set of assumptions and predictions, while a theory is an explanation of why something happens, which is a much stronger and harder claim.
 
 ## What to take away
 

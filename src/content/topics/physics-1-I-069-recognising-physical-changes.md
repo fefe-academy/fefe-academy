@@ -1,10 +1,11 @@
 ---
-title: "Recognising Physical Changes"
+title: "Recognizing Physical Changes"
 level: 1
 subject: physics
 unit: "I"
 order: 69
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The change that alters a substance without altering what it is, and the five tests for spotting one."
@@ -73,7 +74,7 @@ change.
 is where it gets tricky, and the article is blunt about it: **many
 chemical changes are irreversible, and many physical changes are
 reversible, but reversibility is not a certain criterion for
-classification.** And **although chemical changes may be recognised by an
+classification.** And **although chemical changes may be recognized by an
 indication such as odour, color change, or production of a gas, every
 one of these indicators can result from physical change.**
 
@@ -102,7 +103,7 @@ The composition is unchanged. The structure is not.
 
 **Dissolving.** Salt in water. Recoverable by evaporation.
 
-**Magnetisation.** A piece of iron becomes a magnet. The iron is still
+**Magnetization.** A piece of iron becomes a magnet. The iron is still
 iron — it has just been rearranged internally.
 
 ## Why the distinction matters
@@ -111,7 +112,7 @@ And here is the reason this is worth a whole lesson rather than a
 paragraph.
 
 **Separating mixtures.** Physical changes are how you do it. Filtration,
-evaporation, distillation, crystallisation, chromatography — all of them
+evaporation, distillation, crystallization, chromatography — all of them
 work by physical changes, and none of them changes a single atom's
 identity.
 
@@ -168,15 +169,15 @@ are pure carbon and only the arrangement has moved.
 
 ## Your turn
 
-**A: what is a physical change?** A change affecting the form of a chemical substance but not its chemical composition. And that single phrase is the whole test: the substance is still the same substance.
+**What is a physical change?** A change affecting the form of a chemical substance but not its chemical composition. And that single phrase is the whole test: the substance is still the same substance.
 
-**A: what kinds of property change in a physical change?** Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. And what does not change is the identity of the substance and its chemical composition.
+**What kinds of property change in a physical change?** Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. And what does not change is the identity of the substance and its chemical composition.
 
-**A: what is the simplest test for a physical change?** That the original substance can be recovered unchanged. And usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off.
+**What is the simplest test for a physical change?** That the original substance can be recovered unchanged. And usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off.
 
-**A: which specific cases count as physical changes?** Melting, boiling, sublimation, and the reverses of all three. And dissolving a solid in a liquid is another one, and crushing a crystal is another.
+**Which specific cases count as physical changes?** Melting, boiling, sublimation, and the reverses of all three. And dissolving a solid in a liquid is another one, and crushing a crystal is another.
 
-**A: why is the distinction worth a whole lesson?** Because a physical change leaves you with the same substance and a chemical change makes a new one. And you cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.
+**Why is the distinction worth a whole lesson?** Because a physical change leaves you with the same substance and a chemical change makes a new one. And you cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 4
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A disease in a battery farm, an antibiotic in a river and a drought that empties a reservoir are not three problems. They are one problem wearing three coats."
@@ -67,15 +68,15 @@ And it is not a claim that humans are animals, or that all species have equal mo
 
 ## Your turn
 
-**A: what is a zoonosis, and why does the direction of transmission matter?** A disease that passes from animals to people. And the direction tells you where to look for the source and who needs protection first.
+**What is a zoonosis, and why does the direction of transmission matter?** A disease that passes from animals to people. And the direction tells you where to look for the source and who needs protection first.
 
-**A: why does treating an animal with an antibiotic affect human medicine?** Because the same drug selects for the same resistance, and resistance genes move between bacteria and between species, so the resistant strain can arrive in a hospital through the food chain.
+**Why does treating an animal with an antibiotic affect human medicine?** Because the same drug selects for the same resistance, and resistance genes move between bacteria and between species, so the resistant strain can arrive in a hospital through the food chain.
 
-**A: which four organizations make up the Quadripartite, and when did that happen?** The Food and Agriculture Organization, the World Health Organization, the World Organisation for Animal Health and the United Nations Environment Programme. And the change was marked by a memorandum of understanding in March 2022.
+**Which four organizations make up the Quadripartite, and when did that happen?** The Food and Agriculture Organization, the World Health Organization, the World Organisation for Animal Health and the United Nations Environment Programme. And the change was marked by a memorandum of understanding in March 2022.
 
-**A: where do the Twelve Manhattan Principles come from?** From the 2004 "One World, One Health" conference that the Wildlife Conservation Society held at Rockefeller University in New York.
+**Where do the Twelve Manhattan Principles come from?** From the 2004 "One World, One Health" conference that the Wildlife Conservation Society held at Rockefeller University in New York.
 
-**A: name two things that One Health explicitly does not claim.** That humans and animals are the same, and that every species has equal moral worth. And it is also not a license to treat every species identically, since the physiology of a chicken and a human is similar but not identical.
+**Name two things that One Health explicitly does not claim.** That humans and animals are the same, and that every species has equal moral worth. And it is also not a license to treat every species identically, since the physiology of a chicken and a human is similar but not identical.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A landscape is the sum of what builds it up and what wears it down, and every feature you can see is the balance of the two."
@@ -87,15 +88,15 @@ And human beings have changed the balance. And human activity has increased the 
 
 ## Your turn
 
-**A: a channel is 3.0 meters wide and 0.8 meters deep, with a mean velocity of 1.2 meters per second. What is the discharge?** 2.9 cubic meters per second, because the area is 2.4 square meters and 2.4 times 1.2 is 2.9.
+**A channel is 3.0 meters wide and 0.8 meters deep, with a mean velocity of 1.2 meters per second. What is the discharge?** 2.9 cubic meters per second, because the area is 2.4 square meters and 2.4 times 1.2 is 2.9.
 
-**A: what is the base level of a stream, and why does it matter?** The lowest level to which the stream can erode, and it sets the floor beneath which the whole drainage system cannot cut.
+**What is the base level of a stream, and why does it matter?** The lowest level to which the stream can erode, and it sets the floor beneath which the whole drainage system cannot cut.
 
-**A: a river leaves an abandoned floodplain above its current channel. What is that surface called?** A river terrace, and it records a former floodplain preserved as the channel incised.
+**A river leaves an abandoned floodplain above its current channel. What is that surface called?** A river terrace, and it records a former floodplain preserved as the channel incised.
 
-**A: how do you tell a glacial valley from a river valley in the field?** A glacial valley is U-shaped with a flat floor and steep sides, while a river valley is V-shaped, and the glacial one may carry till and erratics.
+**How do you tell a glacial valley from a river valley in the field?** A glacial valley is U-shaped with a flat floor and steep sides, while a river valley is V-shaped, and the glacial one may carry till and erratics.
 
-**A: by roughly what factor have human activities increased global soil erosion?** By between 10 and 40 times, and up to 100 times the natural rate in some intensively farmed regions.
+**By roughly what factor have human activities increased global soil erosion?** By between 10 and 40 times, and up to 100 times the natural rate in some intensively farmed regions.
 
 ## What to take away
 

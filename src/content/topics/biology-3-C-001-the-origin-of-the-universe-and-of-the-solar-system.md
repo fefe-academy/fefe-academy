@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Everything that exists came from one very hot, very dense beginning, and the first billion years turned a soup of particles into the chemistry that life would later use."
@@ -81,15 +82,15 @@ And the same calculation for the Earth is not available, because the Earth does 
 
 ## Your turn
 
-**A: why was the steady-state model of the universe rejected?** Because the cosmic microwave background, discovered in 1964, is the predicted relic radiation of a hot Big Bang and has no counterpart in a steady-state universe, and by the late 1960s most cosmologists were convinced.
+**Why was the steady-state model of the universe rejected?** Because the cosmic microwave background, discovered in 1964, is the predicted relic radiation of a hot Big Bang and has no counterpart in a steady-state universe, and by the late 1960s most cosmologists were convinced.
 
-**A: what evidence shows that the solar system formed from a flattened disc?** The planets all lie very close to a single plane, and the inclination of Jupiter's orbit to the ecliptic is only 0.32 degrees, and a system that began with random orbital orientations could not have been flattened by collisions alone without something else driving it.
+**What evidence shows that the solar system formed from a flattened disc?** The planets all lie very close to a single plane, and the inclination of Jupiter's orbit to the ecliptic is only 0.32 degrees, and a system that began with random orbital orientations could not have been flattened by collisions alone without something else driving it.
 
-**A: why does radiometric dating work on rocks billions of years old?** Because the decay rate of a radioactive isotope is constant and independent of temperature, pressure and chemical environment, so the parent-to-daughter ratio in a mineral records the time since the mineral crystallized and locked the daughter in place.
+**Why does radiometric dating work on rocks billions of years old?** Because the decay rate of a radioactive isotope is constant and independent of temperature, pressure and chemical environment, so the parent-to-daughter ratio in a mineral records the time since the mineral crystallized and locked the daughter in place.
 
-**A: what is the cosmic microwave background and when did it form?** The relic radiation from the hot early universe, released when the universe cooled enough at about 380,000 years after the beginning for electrons and nuclei to combine into neutral atoms, and it was discovered by accident in 1964.
+**What is the cosmic microwave background and when did it form?** The relic radiation from the hot early universe, released when the universe cooled enough at about 380,000 years after the beginning for electrons and nuclei to combine into neutral atoms, and it was discovered by accident in 1964.
 
-**A: why is the age of the universe from Hubble's constant only an approximation?** Because the expansion rate has not been constant over the whole history, and the simple reciprocal assumes a constant rate that the detailed models correct for.
+**Why is the age of the universe from Hubble's constant only an approximation?** Because the expansion rate has not been constant over the whole history, and the simple reciprocal assumes a constant rate that the detailed models correct for.
 
 ## What to take away
 

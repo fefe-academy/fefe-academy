@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "An equation is a claim that two things are equal, and solving one means finding the values that make the claim true. Here is how to do that without guessing."
@@ -102,15 +103,15 @@ And not every equation has exactly one answer. And $2x + 1 = 2x + 5$ has no solu
 
 ## Your turn
 
-**A: solve $7x - 9 = 26$.** Add 9 to both sides to get $7x = 35$, then divide by 7 to get $x = 5$.
+**Solve $7x - 9 = 26$.** Add 9 to both sides to get $7x = 35$, then divide by 7 to get $x = 5$.
 
-**A: solve $\frac{x}{3} + 4 = 10$.** Subtract 4 to get $\frac{x}{3} = 6$, then multiply by 3 to get $x = 18$.
+**Solve $\frac{x}{3} + 4 = 10$.** Subtract 4 to get $\frac{x}{3} = 6$, then multiply by 3 to get $x = 18$.
 
-**A: why must you do the same thing to both sides of an equation?** Because an equation says two sides have equal value, so applying the same operation to both keeps them equal, while applying it to one side alone would break the equality.
+**Why must you do the same thing to both sides of an equation?** Because an equation says two sides have equal value, so applying the same operation to both keeps them equal, while applying it to one side alone would break the equality.
 
-**A: what happens when you solve an equation and get $0 = 3$?** The equation has no solution, because the original equation was false for every value of the variable.
+**What happens when you solve an equation and get $0 = 3$?** The equation has no solution, because the original equation was false for every value of the variable.
 
-**A: a number is 7 more than twice another. Their sum is 31. What are they?** Let the smaller be $x$, so $2x + 7 + x = 31$, which gives $3x = 24$ and $x = 8$, so the numbers are 8 and 23.
+**A number is 7 more than twice another. Their sum is 31. What are they?** Let the smaller be $x$, so $2x + 7 + x = 31$, which gives $3x = 24$ and $x = 8$, so the numbers are 8 and 23.
 
 ## What to take away
 

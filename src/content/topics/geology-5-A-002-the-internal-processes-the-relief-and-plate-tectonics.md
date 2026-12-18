@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Relief exists because the Earth is trying to flatten itself. Here is the full argument, from mantle convection to the mountains on the horizon."
@@ -89,15 +90,15 @@ And the practical implication is that the measured rate of uplift is not an inde
 
 ## Your turn
 
-**A: what are the five links in the chain from heat to landscape?** Heat, mantle convection, plate motion, plate interaction at the boundaries, and erosion.
+**What are the five links in the chain from heat to landscape?** Heat, mantle convection, plate motion, plate interaction at the boundaries, and erosion.
 
-**A: why do the Himalaya still rise after 50 million years?** Because the tectonic uplift rate still exceeds the erosion rate, and the isostatic feedback keeps the relief high as the mass is removed.
+**Why do the Himalaya still rise after 50 million years?** Because the tectonic uplift rate still exceeds the erosion rate, and the isostatic feedback keeps the relief high as the mass is removed.
 
-**A: a range has a net rate of rise of 4 millimeters per year and is 4,000 meters high. How long until it reaches 4,000 meters?** 4,000 divided by 0.004, which is 1,000,000 years.
+**A range has a net rate of rise of 4 millimeters per year and is 4,000 meters high. How long until it reaches 4,000 meters?** 4,000 divided by 0.004, which is 1,000,000 years.
 
-**A: why does the unloading of an eroding mountain range make the range rise?** Because removing the rock reduces the load on the mantle, and the crust rebounds isostatically, at a rate greater than the rate of removal in a mountain setting.
+**Why does the unloading of an eroding mountain range make the range rise?** Because removing the rock reduces the load on the mantle, and the crust rebounds isostatically, at a rate greater than the rate of removal in a mountain setting.
 
-**A: what is the isostatic rebound when 500 meters of rock of density 2,700 is removed, with a density contrast of 600?** $2700 \times 500 / 600 = 2250$ meters.
+**What is the isostatic rebound when 500 meters of rock of density 2,700 is removed, with a density contrast of 600?** $2700 \times 500 / 600 = 2250$ meters.
 
 ## What to take away
 

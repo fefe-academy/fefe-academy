@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two bean-shaped filters clean your blood 180 times a day. Here is how the nephron works, and the arithmetic behind it."
@@ -85,15 +86,15 @@ And they make **renin**, which starts the renin-angiotensin-aldosterone system t
 
 ## Your turn
 
-**A: what is the daily volume of filtrate, and how many times is the blood filtered?** 180 liters a day, against about 5 liters of blood, so roughly 36 times.
+**What is the daily volume of filtrate, and how many times is the blood filtered?** 180 liters a day, against about 5 liters of blood, so roughly 36 times.
 
-**A: why does glucose appear in the urine of a person with diabetes?** Because the glucose concentration exceeds what the tubule transporters can reabsorb, so the excess stays in the filtrate and passes out.
+**Why does glucose appear in the urine of a person with diabetes?** Because the glucose concentration exceeds what the tubule transporters can reabsorb, so the excess stays in the filtrate and passes out.
 
-**A: what is the difference between excretion and egestion?** Excretion is removing metabolic waste from the blood, and egestion is removing undigested material from the gut.
+**What is the difference between excretion and egestion?** Excretion is removing metabolic waste from the blood, and egestion is removing undigested material from the gut.
 
-**A: why is the loop of Henle shaped the way it is?** The descending limb lets water out and the ascending limb lets salt out, and the counter-current arrangement makes the medulla salty so that water can be pulled out of the collecting duct.
+**Why is the loop of Henle shaped the way it is?** The descending limb lets water out and the ascending limb lets salt out, and the counter-current arrangement makes the medulla salty so that water can be pulled out of the collecting duct.
 
-**A: why does kidney failure cause anemia?** Because the diseased kidneys stop making erythropoietin, so the bone marrow is not told to make red blood cells.
+**Why does kidney failure cause anemia?** Because the diseased kidneys stop making erythropoietin, so the bone marrow is not told to make red blood cells.
 
 ## What to take away
 

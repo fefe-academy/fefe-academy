@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two equations at once, two unknowns, and one point where the lines cross. And the method you use is really just a picture of the algebra."
@@ -103,15 +104,15 @@ And multiplying the first equation by 0.2 gives $0.2x + 0.2y = 6$, and subtracti
 
 ## Your turn
 
-**A: solve $x + 2y = 7$ and $x - y = 1$.** Subtract the second from the first to get $3y = 6$, so $y = 2$ and $x = 3$.
+**Solve $x + 2y = 7$ and $x - y = 1$.** Subtract the second from the first to get $3y = 6$, so $y = 2$ and $x = 3$.
 
-**A: how many solutions does the system $y = 2x + 1$ and $y = 2x + 5$ have?** None, because the two lines are parallel and never meet.
+**How many solutions does the system $y = 2x + 1$ and $y = 2x + 5$ have?** None, because the two lines are parallel and never meet.
 
-**A: what makes a system have infinitely many solutions?** The two equations describe the same line, so every point on that line satisfies both.
+**What makes a system have infinitely many solutions?** The two equations describe the same line, so every point on that line satisfies both.
 
-**A: a system of equations models two chemicals reacting. Why do you always check the answer in both equations?** Because elimination can introduce a mistake in one equation while the other stays correct, and only substitution into both catches it.
+**A system of equations models two chemicals reacting. Why do you always check the answer in both equations?** Because elimination can introduce a mistake in one equation while the other stays correct, and only substitution into both catches it.
 
-**A: solve $2x + y = 11$ and $x - y = 1$.** Adding gives $3x = 12$, so $x = 4$, and then $y = 3$.
+**Solve $2x + y = 11$ and $x - y = 1$.** Adding gives $3x = 12$, so $x = 4$, and then $y = 3$.
 
 ## What to take away
 

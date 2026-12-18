@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two questions, two unknowns, and one answer that satisfies both at once. This lesson is about finding it, and about knowing when there is no answer at all."
@@ -110,15 +111,15 @@ And in three variables, each equation is a **plane**, and three planes either me
 
 ## Your turn
 
-**A: solve $x + y = 6$ and $x - y = 2$.** Adding gives $2x = 8$, so $x = 4$, and then $y = 2$.
+**Solve $x + y = 6$ and $x - y = 2$.** Adding gives $2x = 8$, so $x = 4$, and then $y = 2$.
 
-**A: what does it mean if eliminating from a system gives you $0 = 0$?** The two equations describe the same line, so there are infinitely many solutions.
+**What does it mean if eliminating from a system gives you $0 = 0$?** The two equations describe the same line, so there are infinitely many solutions.
 
-**A: solve $2x + y = 7$ and $x - y = 2$.** Adding gives $3x = 9$, so $x = 3$, and then $y = 1$.
+**Solve $2x + y = 7$ and $x - y = 2$.** Adding gives $3x = 9$, so $x = 3$, and then $y = 1$.
 
-**A: a shop sells pens at 2 dollars and notebooks at 5 dollars, and sells 30 items for 90 dollars. How many of each?** With $p$ pens and $n$ notebooks, $p + n = 30$ and $2p + 5n = 90$, which gives $n = 10$ and $p = 20$.
+**A shop sells pens at 2 dollars and notebooks at 5 dollars, and sells 30 items for 90 dollars. How many of each?** With $p$ pens and $n$ notebooks, $p + n = 30$ and $2p + 5n = 90$, which gives $n = 10$ and $p = 20$.
 
-**A: why can graphing tell you the case before you start algebra?** Parallel lines never meet, coincident lines meet everywhere, and crossing lines meet at one point.
+**Why can graphing tell you the case before you start algebra?** Parallel lines never meet, coincident lines meet everywhere, and crossing lines meet at one point.
 
 ## What to take away
 

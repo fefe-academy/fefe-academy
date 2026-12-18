@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Twenty amino acids, one chain, one shape. Everything a protein does follows from the fold it takes."
@@ -59,15 +60,15 @@ $$
 
 ## Your turn
 
-**A: what holds the secondary structure of a protein together?** Hydrogen bonds between the amide hydrogen and the backbone carbonyl oxygen, which is why Pauling could predict the alpha helix and the beta sheet from hydrogen bonding alone.
+**What holds the secondary structure of a protein together?** Hydrogen bonds between the amide hydrogen and the backbone carbonyl oxygen, which is why Pauling could predict the alpha helix and the beta sheet from hydrogen bonding alone.
 
-**A: why does denaturation not destroy a protein?** Because denaturation is a change of shape, not of composition, and the peptide bonds usually survive, so a denatured egg still has the same amino acids in it as a raw one.
+**Why does denaturation not destroy a protein?** Because denaturation is a change of shape, not of composition, and the peptide bonds usually survive, so a denatured egg still has the same amino acids in it as a raw one.
 
-**A: a protein has the formula $C_{645}H_{1013}N_{223}O_{442}S_{18}$.** What is its molar mass? $645(12.011) + 1013(1.008) + 223(14.007) + 442(15.999) + 18(32.06)$, which comes to about $19540\ \mathrm{g/mol}$.
+**A protein has the formula $C_{645}H_{1013}N_{223}O_{442}S_{18}$.** What is its molar mass? $645(12.011) + 1013(1.008) + 223(14.007) + 442(15.999) + 18(32.06)$, which comes to about $19540\ \mathrm{g/mol}$.
 
-**A: a protein folds in 5 microseconds and another takes 3 hours.** What is the difference likely to be? The slow one is probably passing through several intermediate states, and proline isomerization is the usual culprit, since flipping a proline ring is slow.
+**A protein folds in 5 microseconds and another takes 3 hours.** What is the difference likely to be? The slow one is probably passing through several intermediate states, and proline isomerization is the usual culprit, since flipping a proline ring is slow.
 
-**A: why does a disulfide bond matter more in a protein that works outside the cell?** Because the reducing environment inside the cell breaks disulfide bonds, so a protein that holds its shape outside has to lock it in place covalently.
+**Why does a disulfide bond matter more in a protein that works outside the cell?** Because the reducing environment inside the cell breaks disulfide bonds, so a protein that holds its shape outside has to lock it in place covalently.
 
 ## What to take away
 

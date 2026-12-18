@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The rock record is a physical archive. Here is how it is read, what it can and cannot tell you, and how the confidence in a date is assessed."
@@ -97,15 +98,15 @@ And the fourth is the **absence of evidence**, which is not evidence of absence,
 
 ## Your turn
 
-**A: what is the difference between lithostratigraphy and chronostratigraphy?** Lithostratigraphy classifies by rock type into formations and groups, while chronostratigraphy classifies by age against the geological time scale.
+**What is the difference between lithostratigraphy and chronostratigraphy?** Lithostratigraphy classifies by rock type into formations and groups, while chronostratigraphy classifies by age against the geological time scale.
 
-**A: why is a radiocarbon age of 8,450 years with a laboratory error of 120 years quoted as 8,450 plus or minus 156 years?** Because the calibration curve has a slope of 1.3, and the laboratory uncertainty has to be propagated through it.
+**Why is a radiocarbon age of 8,450 years with a laboratory error of 120 years quoted as 8,450 plus or minus 156 years?** Because the calibration curve has a slope of 1.3, and the laboratory uncertainty has to be propagated through it.
 
-**A: a sample is 50 meters from the edge of a channel that was active for between 5 and 120 years. What is the uncertainty from that source, and what is the total if the laboratory error is 100 years?** The channel contributes 57.5 years, and the total is $\sqrt{100^2 + 57.5^2} = 115$ years.
+**A sample is 50 meters from the edge of a channel that was active for between 5 and 120 years. What is the uncertainty from that source, and what is the total if the laboratory error is 100 years?** The channel contributes 57.5 years, and the total is $\sqrt{100^2 + 57.5^2} = 115$ years.
 
-**A: why does an angular unconformity record more than a simple gap in time?** Because the beds below it are tilted, so an episode of deformation as well as an episode of erosion is recorded at that surface.
+**Why does an angular unconformity record more than a simple gap in time?** Because the beds below it are tilted, so an episode of deformation as well as an episode of erosion is recorded at that surface.
 
-**A: why is a correlation based on matching rock types alone weak?** Because the same rock type can be deposited at very different times in different places, particularly across a change of depositional environment.
+**Why is a correlation based on matching rock types alone weak?** Because the same rock type can be deposited at very different times in different places, particularly across a change of depositional environment.
 
 ## What to take away
 

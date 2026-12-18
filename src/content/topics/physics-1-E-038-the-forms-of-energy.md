@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 38
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Kinetic, potential, and everything else — and the fact that the labels are a convenience, not a law of nature."
@@ -168,15 +169,15 @@ different ways.
 
 ## Your turn
 
-**A: what are the two families of energy?** Kinetic and potential. And the kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.
+**What are the two families of energy?** Kinetic and potential. And the kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.
 
-**A: which forms of energy are there, and what do they have in common?** Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. And they are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.
+**Which forms of energy are there, and what do they have in common?** Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. And they are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.
 
-**A: what is the caveat about the labels?** That they are a convenience and not a deep truth. And the same physical process can be described in more than one way, and the labels tell you which description is being used rather than what is going on.
+**What is the caveat about the labels?** That they are a convenience and not a deep truth. And the same physical process can be described in more than one way, and the labels tell you which description is being used rather than what is going on.
 
-**A: what was the deep trouble physics took two hundred years to sort out?** Whether heat is a substance or a process. And for most of the nineteenth century the caloric theory of heat was taken seriously, and the argument that settled it is the argument about conservation.
+**What was the deep trouble physics took two hundred years to sort out?** Whether heat is a substance or a process. And for most of the nineteenth century the caloric theory of heat was taken seriously, and the argument that settled it is the argument about conservation.
 
-**A: why does it matter whether the forms are interchangeable?** Because the conservation of energy only works if all the forms can be converted into one another. And a heat that could not be turned into work would break the whole scheme.
+**Why does it matter whether the forms are interchangeable?** Because the conservation of energy only works if all the forms can be converted into one another. And a heat that could not be turned into work would break the whole scheme.
 
 ## What to take away
 

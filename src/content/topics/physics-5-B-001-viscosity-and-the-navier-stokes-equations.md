@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every drop of water swirling down a drain is described by one line of mathematics, and the unknown in it is viscosity."
@@ -150,24 +151,24 @@ Hagen-Poiseuille.
 
 ## Your turn
 
-**A: why does a flow rate depend on the fourth power of the pipe radius?**
+**Why does a flow rate depend on the fourth power of the pipe radius?**
 Because the shear force is spread over the whole perimeter of the wall
 while the driving pressure acts over the cross-section, and the resulting
 balance gives the fourth power.
 
-**A: a pipe of the same length carries twice the pressure difference.
+**A pipe of the same length carries twice the pressure difference.
 What happens to the flow rate?** It doubles, because $Q$ is proportional to
 $\Delta p$ in laminar flow.
 
-**A: water at 20 °C has a dynamic viscosity of about 1.00 mPa·s, and air at
+**Water at 20 °C has a dynamic viscosity of about 1.00 mPa·s, and air at
 25 °C has 18.5 μPa·s. How many times thicker is the water?** About 54
 times.
 
-**A: why is viscosity a form of momentum transport?** Fast molecules
+**Why is viscosity a form of momentum transport?** Fast molecules
 collide with slow ones across the boundary and hand over momentum, which
 drags the slow layer forward.
 
-**A: what happens to the flow rate in a pipe if its radius is halved, with
+**What happens to the flow rate in a pipe if its radius is halved, with
 everything else fixed?** It falls to one sixteenth.
 
 ## What to take away

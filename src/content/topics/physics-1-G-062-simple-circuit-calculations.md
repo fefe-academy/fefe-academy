@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 62
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Putting Ohm's law and the two circuit rules to work on the problems you will actually be set."
@@ -200,15 +201,15 @@ which carries only its own share of the total.
 
 ## Your turn
 
-**A: what are the three equations?** V equals I R, I equals V over R, and R equals V over I. And they are the same equation rearranged, and you pick the one with the unknown on its own.
+**What are the three equations?** V equals I R, I equals V over R, and R equals V over I. And they are the same equation rearranged, and you pick the one with the unknown on its own.
 
-**A: what are the rules about combinations?** In series the resistances add. And in parallel it is the reciprocals that add, and the total is always smaller than the smallest resistance in the group.
+**What are the rules about combinations?** In series the resistances add. And in parallel it is the reciprocals that add, and the total is always smaller than the smallest resistance in the group.
 
-**A: what is the method for solving a simple circuit calculation?** Write down which quantity you want and which two you have, pick the equation that has the unknown on its own, substitute, and check the units. And doing it the same way every time is what stops you making random sign errors.
+**What is the method for solving a simple circuit calculation?** Write down which quantity you want and which two you have, pick the equation that has the unknown on its own, substitute, and check the units. And doing it the same way every time is what stops you making random sign errors.
 
-**A: a 12-volt battery is connected to a single 4-ohm resistor. What is the current?** 3 amps, because I equals V over R, and 12 divided by 4 is 3. And 3 amps through 4 ohms gives back 12 volts, so the answer checks.
+**A 12-volt battery is connected to a single 4-ohm resistor. What is the current?** 3 amps, because I equals V over R, and 12 divided by 4 is 3. And 3 amps through 4 ohms gives back 12 volts, so the answer checks.
 
-**A: a lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. And the resistances add to 18 ohms, and 24 divided by 18 is 1.333, and the lamp gets 16 volts and the resistor 8, and the same 1.33 amps runs through both.
+**A lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. And the resistances add to 18 ohms, and 24 divided by 18 is 1.333, and the lamp gets 16 volts and the resistor 8, and the same 1.33 amps runs through both.
 
 ## What to take away
 

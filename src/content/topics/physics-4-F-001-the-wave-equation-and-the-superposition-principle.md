@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A wave carries energy across a medium and leaves the medium where it found it. And because waves add rather than collide, much follows from one rule."
@@ -199,22 +200,22 @@ have to tune an instrument before you play it.
 
 ## Your turn
 
-**A: a sound wave has a frequency of 440 Hz and travels at 343 m/s in
+**A sound wave has a frequency of 440 Hz and travels at 343 m/s in
 air. What is its wavelength?** $\lambda = v/f = 343/440 = 0.78$ m.
 
-**A: what is the frequency of the second harmonic of a 0.64 m guitar
+**What is the frequency of the second harmonic of a 0.64 m guitar
 string?** It is twice the fundamental, so 156 Hz.
 
-**A: two waves of the same amplitude superpose with a phase
+**Two waves of the same amplitude superpose with a phase
 difference of 90 degrees. What is the resulting amplitude?**
 $\sqrt{A^2 + A^2 + 2A^2 \cos 90^\circ} = A\sqrt{2}$.
 
-**A: why does a sound wave slow down in cold air?** The speed of sound
+**Why does a sound wave slow down in cold air?** The speed of sound
 in a gas depends on the square root of the absolute temperature, and
 cold air is denser and its molecules move more slowly, so the wave
 travels more slowly.
 
-**A: a wave passes through a string and comes out the other side
+**A wave passes through a string and comes out the other side
 unchanged. Does the string move sideways as the wave passes?** No.
 The string moves up and down, perpendicular to the direction the wave
 travels. The energy travels along the string, and the material stays

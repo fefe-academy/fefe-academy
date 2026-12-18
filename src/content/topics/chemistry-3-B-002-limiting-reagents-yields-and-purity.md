@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The most common mistake in stoichiometry is assuming the amounts you weighed all get used. Here is the method that never goes wrong."
@@ -176,28 +177,28 @@ $$
 
 ## Your turn
 
-**A: why must the limiting reagent be identified before the percentage
+**Why must the limiting reagent be identified before the percentage
 yield can be calculated?** Because the theoretical yield is defined as the
 amount of product obtained when the limiting reagent reacts completely, so
 without it there is no denominator.
 
-**A: 5.00 g of magnesium reacts with 25.0 cm³ of 2.00 mol dm⁻³
+**5.00 g of magnesium reacts with 25.0 cm³ of 2.00 mol dm⁻³
 hydrochloric acid. Which is limiting, and what mass of hydrogen is
 produced?** n(Mg) = 0.206 mol and n(HCl) = 0.0500 mol. The reaction Mg +
 2HCl → MgCl₂ + H₂ needs 2 HCl per Mg, so the acid is limiting, giving
 0.0250 mol of hydrogen, which is 0.0504 g.
 
-**A: a reaction has a theoretical yield of 45.0 g and an actual yield of
+**A reaction has a theoretical yield of 45.0 g and an actual yield of
 31.5 g. What is the percentage yield?** 31.5/45.0 × 100 = 70.0%, which by
 the laboratory convention is a good yield.
 
-**A: an impure sample of calcium carbonate is 92.0% pure by mass and
+**An impure sample of calcium carbonate is 92.0% pure by mass and
 0.500 g of it releases 0.202 g of carbon dioxide. What is the percentage
 purity of the sample, if the reaction is quantitative?** n(CO₂) = 0.202/44.01
 = 0.004589 mol, so the pure carbonate was 0.004589 × 100.09 = 0.4593 g,
 which is 91.9% of the 0.500 g sample.
 
-**A: why can a measured yield exceed 100%?** Because the product was
+**Why can a measured yield exceed 100%?** Because the product was
 impure, so the mass weighed included impurities, and possibly because
 solvent or reagents were weighed in with it.
 

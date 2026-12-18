@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "One rule for the whole universe: an inverse-square pull between every pair of masses, with a constant so small that a paperclip outweighs it."
@@ -187,24 +188,24 @@ and that difference is the whole calculation.
 
 ## Your turn
 
-**A: the distance between two masses is doubled. By what factor does
+**The distance between two masses is doubled. By what factor does
 the gravitational force change?** It falls to one quarter, because the
 force goes as $1/r^2$ and $1/2^2 = 1/4$.
 
-**A: one mass is tripled. By what factor does the force change?** It
+**One mass is tripled. By what factor does the force change?** It
 triples, because the force is proportional to the product of the
 masses.
 
-**A: two spheres of mass 5 kg and 3 kg are 2 m apart. What force do
+**Two spheres of mass 5 kg and 3 kg are 2 m apart. What force do
 they exert on each other?** $F = 6.67430 \times 10^{-11} \times 5 \times 3
 / 4 = 2.5 \times 10^{-10}$ N.
 
-**A: the gravitational field strength at the Earth's surface is 9.81
+**The gravitational field strength at the Earth's surface is 9.81
 m/s². At twice the Earth's radius, what is it?** One quarter of it,
 $2.45$ m/s², because the field goes as $1/r^2$ outside a spherical
 body.
 
-**A: why does the potential energy of a mass near a planet carry a
+**Why does the potential energy of a mass near a planet carry a
 minus sign?** Because the zero is chosen at infinity, so as the mass
 falls inward the potential energy decreases and the kinetic energy
 increases by the same amount.

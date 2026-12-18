@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every reaction has a hill to climb, and the height of that hill decides how fast it runs."
@@ -170,26 +171,26 @@ in the process of their manufacture.
 
 ## Your turn
 
-**A: a catalyst lowers the activation energy. Why does that not move the
+**A catalyst lowers the activation energy. Why does that not move the
 equilibrium constant?** Because it does not change the energies of the
 reactants or the products, only the path between them, and the
 equilibrium constant depends on the energy difference, not on the
 barrier.
 
-**A: the rate constant of a reaction is 1.00×10⁻³ s⁻¹ at 300 K and
+**The rate constant of a reaction is 1.00×10⁻³ s⁻¹ at 300 K and
 4.00×10⁻³ s⁻¹ at 320 K. What is the activation energy?** 55.3 kJ/mol,
 from the two-point Arrhenius equation.
 
-**A: for an exothermic reaction with ΔH = −100 kJ/mol and a forward
+**For an exothermic reaction with ΔH = −100 kJ/mol and a forward
 activation energy of 60 kJ/mol, what is the reverse activation
 energy?** 160 kJ/mol, because ΔH = Ea(forward) − Ea(reverse).
 
-**A: why does a reaction need a higher temperature to get going when it
+**Why does a reaction need a higher temperature to get going when it
 is endothermic?** Because for an endothermic reaction the products sit
 above the reactants, so the forward barrier is larger than the reverse
 one.
 
-**A: why is manganese dioxide added to hydrogen peroxide in a chemistry
+**Why is manganese dioxide added to hydrogen peroxide in a chemistry
 demonstration?** It provides an alternative mechanism with a lower
 activation energy, so the oxygen comes off fast enough to see.
 

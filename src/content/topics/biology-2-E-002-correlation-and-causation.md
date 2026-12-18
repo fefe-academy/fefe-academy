@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two things moving together is not the same as one causing the other. The statistics of association and the ways it lies to you."
@@ -104,15 +105,15 @@ And this is why the same test behaves differently in a high-risk group and a low
 
 ## Your turn
 
-**A: what does a Pearson correlation of -0.85 mean?** It means a strong negative linear relationship, so one variable tends to go up as the other goes down, and it says nothing about why.
+**What does a Pearson correlation of -0.85 mean?** It means a strong negative linear relationship, so one variable tends to go up as the other goes down, and it says nothing about why.
 
-**A: ice cream sales and drownings correlate strongly. What is the confounder?** Hot weather, which drives both ice cream sales and swimming, and so it produces the correlation without causing either.
+**Ice cream sales and drownings correlate strongly. What is the confounder?** Hot weather, which drives both ice cream sales and swimming, and so it produces the correlation without causing either.
 
-**A: what is the difference between a correlation and a cause?** A correlation is a statistical relationship between two variables, and a cause is a mechanism that produces the relationship, and the second has to be established separately.
+**What is the difference between a correlation and a cause?** A correlation is a statistical relationship between two variables, and a cause is a mechanism that produces the relationship, and the second has to be established separately.
 
-**A: a test is 99 percent sensitive and 99 percent specific, and the disease affects 1 in 1,000 people. Out of 1,000 people tested, how many are true positives?** 1 person has the disease and tests positive, and about 10 of the 999 healthy people also test positive, so about 11 positives of which 1 is real.
+**A test is 99 percent sensitive and 99 percent specific, and the disease affects 1 in 1,000 people. Out of 1,000 people tested, how many are true positives?** 1 person has the disease and tests positive, and about 10 of the 999 healthy people also test positive, so about 11 positives of which 1 is real.
 
-**A: why is $r^2$ better to quote than $r$?** Because it is on a scale from 0 to 1 and it directly gives the fraction of the variation in one variable that the linear relationship accounts for.
+**Why is $r^2$ better to quote than $r$?** Because it is on a scale from 0 to 1 and it directly gives the fraction of the variation in one variable that the linear relationship accounts for.
 
 ## What to take away
 

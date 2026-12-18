@@ -1,10 +1,11 @@
 ---
-title: "Bases and Neutralisation"
+title: "Bases and Neutralization"
 level: 1
 subject: chemistry
 unit: "G"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The opposite of an acid, and the reaction that undoes it."
@@ -48,7 +49,7 @@ water** — so the water has a pH higher than 7.0 at standard conditions.
 of an acid is to increase the hydronium ion concentration in water,
 whereas bases reduce this concentration.
 
-## Neutralisation
+## Neutralization
 
 And here is the reaction that cancels one out.
 
@@ -77,14 +78,14 @@ $$
 chloride, the nitrate — is a spectator ion that sits in the solution
 doing nothing.
 
-**And that is why neutralisation is the reaction used for two entirely
+**And that is why neutralization is the reaction used for two entirely
 different jobs.** In the laboratory it is how you find out how much acid
 is in a solution, by titrating with a base of known concentration until the indicator changes color.
 
 **And in the body it is how you control your blood pH.** The stomach
-produces acid, and the pancreas produces bicarbonate to neutralise it in
+produces acid, and the pancreas produces bicarbonate to neutralize it in
 the duodenum. **And when that second one fails, you get acid reflux** —
-because there is not enough bicarbonate to neutralise the acid coming
+because there is not enough bicarbonate to neutralize the acid coming
 out of the stomach.
 
 ## Titration
@@ -144,7 +145,7 @@ the same endpoint at the same moles.
 meniscus.** And a 0.1 cm³ error on 22.5 cm³ is 0.4%, and on 5 cm³ it is
 2%.
 
-## The types of neutralisation, and the strength question
+## The types of neutralization, and the strength question
 
 And there are three, with different products.
 
@@ -163,40 +164,40 @@ the fizz.
 **And the same distinction as for acids applies to bases.**
 
 **A strong base dissociates almost completely.** Sodium hydroxide is
-fully ionised in water.
+fully ionized in water.
 
 **A weak base only partly ionizes.** Ammonia is the classic one — about
-1% ionised, which is why ammonia solution is a mild thing to smell rather
+1% ionized, which is why ammonia solution is a mild thing to smell rather
 than a caustic one.
 
-**And in every case, the neutralisation of a strong acid with a strong
-base is the most complete**, because both are fully ionised and there is
+**And in every case, the neutralization of a strong acid with a strong
+base is the most complete**, because both are fully ionized and there is
 nothing left to react.
 
 ## Your turn
 
-**A: why does milk of magnesia help heartburn?** It is a suspension of
-magnesium hydroxide, a base, and it neutralises the excess acid in the
+**Why does milk of magnesia help heartburn?** It is a suspension of
+magnesium hydroxide, a base, and it neutralizes the excess acid in the
 stomach.
 
-**A: why is sodium carbonate used to clean a pan?** It is a base, and it
-neutralises the acids in the cooked food.
+**Why is sodium carbonate used to clean a pan?** It is a base, and it
+neutralizes the acids in the cooked food.
 
-**A: why does a titration need the endpoint to be a permanent color
+**Why does a titration need the endpoint to be a permanent color
 change?** Because you are looking for the point at which the acid and the
 base have just canceled. A flash of color that goes back means you
 have not reached it yet.
 
-**A: why do you do a rough titration first?** To find roughly where the
+**Why do you do a rough titration first?** To find roughly where the
 endpoint is, so that the careful titrations can be done around it and
 without overshooting.
 
-**A: what is the difference between neutralisation and a neutral solution?** Neutralisation is a reaction in which an acid and a base cancel each other out. A neutral solution is one whose pH happens to be exactly seven, and arriving there by mixing is a different thing altogether.
+**What is the difference between neutralization and a neutral solution?** Neutralization is a reaction in which an acid and a base cancel each other out. A neutral solution is one whose pH happens to be exactly seven, and arriving there by mixing is a different thing altogether.
 
 ## What to take away
 
 A base is a proton acceptor in the Brønsted–Lowry sense, and a
-hydroxide-forming substance in the Arrhenius one. Neutralisation is acid
+hydroxide-forming substance in the Arrhenius one. Neutralization is acid
 plus base giving a salt and water, and the ionic equation shows that
 only H⁺ and OH⁻ actually take part. And the titration is the practical
 use of that: a careful measurement of how much base it takes to cancel

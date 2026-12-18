@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Bonds breaking and bonds forming, and the two numbers that decide whether the reaction gives out heat or takes it in."
@@ -147,7 +148,7 @@ Reduction is the loss of oxygen and the gain of hydrogen. That is the
 mnemonic every chemistry course teaches, and it works because oxygen is
 so electronegative.
 
-So burning methane is a redox reaction: the carbon is oxidised, the
+So burning methane is a redox reaction: the carbon is oxidized, the
 oxygen is reduced.
 
 ## Metabolic pathways
@@ -157,7 +158,7 @@ And here is where this all ends up in living things.
 **A consecutive series of chemical reactions, where the product of one
 reaction is the reactant of the next, form metabolic pathways.**
 
-**These reactions are often catalysed by protein enzymes. Enzymes
+**These reactions are often catalyzed by protein enzymes. Enzymes
 increase the rates of biochemical reactions, so that metabolic syntheses
 and decompositions impossible under ordinary conditions can occur at the
 temperature and concentrations present within a cell.**
@@ -169,22 +170,22 @@ fast you get there.
 
 ## Your turn
 
-**A: why does a reaction release heat?** More energy is released forming
+**Why does a reaction release heat?** More energy is released forming
 the new bonds than was needed to break the old ones. The surplus leaves
 as heat.
 
-**A: why is dissolving ammonium nitrate endothermic?** The process
+**Why is dissolving ammonium nitrate endothermic?** The process
 takes heat from the surroundings to proceed, so the surroundings get
 colder. That is what makes it a cold pack.
 
-**A: which is exothermic, respiration or photosynthesis?** Respiration.
+**Which is exothermic, respiration or photosynthesis?** Respiration.
 Photosynthesis is endothermic — it takes energy in from the Sun.
 
-**A: why does a catalyst not change the equilibrium?** Because it lowers
+**Why does a catalyst not change the equilibrium?** Because it lowers
 the activation energy for both directions equally. It makes the reaction
 faster in both directions; it does not change where it settles.
 
-**A: why does breaking bonds take energy rather than give it out?** Because the attraction between two atoms has to be overcome, and that takes energy. Making bonds gives energy back, and the difference between the two is what a reaction releases or takes in.
+**Why does breaking bonds take energy rather than give it out?** Because the attraction between two atoms has to be overcome, and that takes energy. Making bonds gives energy back, and the difference between the two is what a reaction releases or takes in.
 
 ## What to take away
 

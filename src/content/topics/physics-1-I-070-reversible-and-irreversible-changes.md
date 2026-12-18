@@ -5,6 +5,7 @@ subject: physics
 unit: "I"
 order: 70
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Some changes you can undo and some you cannot, and the difference is usually about where the material can go rather than about the material itself."
@@ -17,9 +18,9 @@ But put the same water in a freezer and it freezes again, and the substance is i
 
 **A physical change is reversible when you can return the substance to its starting state using physical means alone.** The means are the important part. If undoing the change needs a new chemical reaction, then what you are undoing is not the same change.
 
-So a magnetised needle is reversible. Stroking it back the other way with the same magnet takes the magnetisation away, and the needle is a needle again.
+So a magnetized needle is reversible. Stroking it back the other way with the same magnet takes the magnetization away, and the needle is a needle again.
 
-And a steel needle is also reversible in a different way, because heat takes the magnetisation out of it. Iron loses its magnetism above about 770 °C, and when it cools below that it is unmagnetised again. Nothing about the iron changed; only its temperature did.
+And a steel needle is also reversible in a different way, because heat takes the magnetization out of it. Iron loses its magnetism above about 770 °C, and when it cools below that it is unmagnetized again. Nothing about the iron changed; only its temperature did.
 
 ## Why some physical changes will not reverse
 
@@ -55,7 +56,7 @@ And here is the part that belongs in this lesson. **Every one of those joules ca
 
 ## Two meanings of the word
 
-**And in physics the word reversible means something more exacting.** A reversible process in thermodynamics is an idealised one that can be run backwards with no loss of energy at all, so the second half undoes the first exactly. **Real processes are never quite like that**, because friction and resistance turn some of the energy into heat, and the heat does not go back into the work.
+**And in physics the word reversible means something more exacting.** A reversible process in thermodynamics is an idealized one that can be run backwards with no loss of energy at all, so the second half undoes the first exactly. **Real processes are never quite like that**, because friction and resistance turn some of the energy into heat, and the heat does not go back into the work.
 
 So a physical change that you can undo in practice is not a reversible process in the thermodynamic sense. Melting ice can be undone, and the energy you put in as heat comes back out as heat. A thermodynamic reversible process would return the work as work, with nothing degraded.
 
@@ -67,15 +68,15 @@ And a change that cannot be undone has consequences that need managing rather th
 
 ## Your turn
 
-**A: a needle is magnetised by stroking it with a magnet, and then demagnetised by stroking it back the other way. Is the change reversible?** Yes, and by physical means alone, and the needle is a needle again with no new substance involved.
+**A needle is magnetized by stroking it with a magnet, and then demagnetized by stroking it back the other way. Is the change reversible?** Yes, and by physical means alone, and the needle is a needle again with no new substance involved.
 
-**A: dry ice at room pressure turns from solid to gas and cannot be turned back in an open room. Is that an irreversible physical change?** It is reversible in principle, because enough pressure makes liquid carbon dioxide again. And what defeats it in an open room is that the gas escapes, not that the chemistry forbids it.
+**Dry ice at room pressure turns from solid to gas and cannot be turned back in an open room. Is that an irreversible physical change?** It is reversible in principle, because enough pressure makes liquid carbon dioxide again. And what defeats it in an open room is that the gas escapes, not that the chemistry forbids it.
 
-**A: a cake comes out of the oven and cannot be unbaked. Is that a physical change?** No, and that is the point of using it. And the flour, sugar and eggs have been broken down and built into a new structure, and no amount of cooling or heating gives the original mixture back.
+**A cake comes out of the oven and cannot be unbaked. Is that a physical change?** No, and that is the point of using it. And the flour, sugar and eggs have been broken down and built into a new structure, and no amount of cooling or heating gives the original mixture back.
 
-**A: why does raising a 70 kg body by one kelvin need about 293 kJ?** Because $Q = mc\Delta T = 70 	imes 4186 	imes 1 = 293{,}020$ J, and water's specific heat capacity is 4186 J per kilogram per kelvin.
+**Why does raising a 70 kg body by one kelvin need about 293 kJ?** Because $Q = mc\Delta T = 70 	imes 4186 	imes 1 = 293{,}020$ J, and water's specific heat capacity is 4186 J per kilogram per kelvin.
 
-**A: in the thermodynamic sense, what makes a process reversible?** That it can be run backwards with no loss of energy at all. And real processes fall short, because friction and resistance turn some of the energy into heat that cannot go back into the work.
+**In the thermodynamic sense, what makes a process reversible?** That it can be run backwards with no loss of energy at all. And real processes fall short, because friction and resistance turn some of the energy into heat that cannot go back into the work.
 
 ## What to take away
 

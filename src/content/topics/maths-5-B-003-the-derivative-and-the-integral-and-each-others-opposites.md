@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The two halves of calculus turn out to be two halves of one idea. And the sentence that joins them is the most important theorem in the subject."
@@ -103,15 +104,15 @@ And in statistics the **area under a density curve** is a probability, and the *
 
 ## Your turn
 
-**A: state the second fundamental theorem of calculus.** If $F$ is an antiderivative of the continuous function $f$ then $\int_a^b f(x)\, dx = F(b) - F(a)$.
+**State the second fundamental theorem of calculus.** If $F$ is an antiderivative of the continuous function $f$ then $\int_a^b f(x)\, dx = F(b) - F(a)$.
 
-**A: a ball is thrown upward with velocity $v(t) = 20 - 10t$ m/s. How high does it rise?** The velocity is zero at $t = 2$ s, and the height gained is $\int_0^2 (20 - 10t)\, dt = [20t - 5t^2]_0^2 = 40 - 20 = 20$ m.
+**A ball is thrown upward with velocity $v(t) = 20 - 10t$ m/s. How high does it rise?** The velocity is zero at $t = 2$ s, and the height gained is $\int_0^2 (20 - 10t)\, dt = [20t - 5t^2]_0^2 = 40 - 20 = 20$ m.
 
-**A: what does the first fundamental theorem say in words?** That the rate at which an accumulated area grows is the height of the curve at the boundary, so the derivative of the area function is the original function.
+**What does the first fundamental theorem say in words?** That the rate at which an accumulated area grows is the height of the curve at the boundary, so the derivative of the area function is the original function.
 
-**A: evaluate $\int_0^4 e^x\, dx$.** The antiderivative is $e^x$, so the answer is $e^4 - 1 = 53.6$.
+**Evaluate $\int_0^4 e^x\, dx$.** The antiderivative is $e^x$, so the answer is $e^4 - 1 = 53.6$.
 
-**A: why is the net change theorem important in mechanics?** Because it says that integrating a velocity gives the displacement and integrating an acceleration gives the change in velocity, which is how every motion problem is set up.
+**Why is the net change theorem important in mechanics?** Because it says that integrating a velocity gives the displacement and integrating an acceleration gives the change in velocity, which is how every motion problem is set up.
 
 ## What to take away
 

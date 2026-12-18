@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Halfway through a titration the pH of the solution is the pKa of the acid, and that single point tells you what the acid is."
@@ -79,15 +80,15 @@ $$
 
 ## Your turn
 
-**A: at what volume of titrant does the half-equivalence point occur, and what is the pH there?** At 12.50 mL, half of the 25.00 mL equivalence volume, and the pH is the $\text{p}K_a = 4.74$.
+**At what volume of titrant does the half-equivalence point occur, and what is the pH there?** At 12.50 mL, half of the 25.00 mL equivalence volume, and the pH is the $\text{p}K_a = 4.74$.
 
-**A: what is the pH at 22.50 mL of titrant?** 2.250 mmol of ethanoate against 0.250 mmol of acetic acid, so $\text{pH} = 4.74 + \log_{10}(9) = 5.70$.
+**What is the pH at 22.50 mL of titrant?** 2.250 mmol of ethanoate against 0.250 mmol of acetic acid, so $\text{pH} = 4.74 + \log_{10}(9) = 5.70$.
 
-**A: why is the pH at the equivalence point of a weak acid and a strong base above 7?** Because at that point there is no acid left, only the conjugate base, and that base hydrolyzes water to produce hydroxide ions.
+**Why is the pH at the equivalence point of a weak acid and a strong base above 7?** Because at that point there is no acid left, only the conjugate base, and that base hydrolyzes water to produce hydroxide ions.
 
-**A: what is the pH of the solution at the point where 0.500 mmol of hydroxide has been added to the titration above?** 0.500 mmol of ethanoate and 2.000 mmol of acetic acid, so $\text{pH} = 4.74 + \log_{10}(0.250) = 4.14$.
+**What is the pH of the solution at the point where 0.500 mmol of hydroxide has been added to the titration above?** 0.500 mmol of ethanoate and 2.000 mmol of acetic acid, so $\text{pH} = 4.74 + \log_{10}(0.250) = 4.14$.
 
-**A: why does a weak acid titrated against a weak base need a pH meter?** Because the equivalence point is not marked by a sharp jump in pH, so there is no steep region for an indicator to pick out.
+**Why does a weak acid titrated against a weak base need a pH meter?** Because the equivalence point is not marked by a sharp jump in pH, so there is no steep region for an indicator to pick out.
 
 ## What to take away
 

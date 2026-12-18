@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A linear equation has one answer and a quadratic can have two, one or none. This lesson is about solving both, and about the formula that settles every quadratic."
@@ -132,15 +133,15 @@ And so the discriminant is simply the part under the square root, and its sign d
 
 ## Your turn
 
-**A: how many solutions does $x^2 + 2x + 5 = 0$ have?** None, because the discriminant is $4 - 20 = -16$, which is negative.
+**How many solutions does $x^2 + 2x + 5 = 0$ have?** None, because the discriminant is $4 - 20 = -16$, which is negative.
 
-**A: solve $x^2 - 7x + 12 = 0$.** It factors as $(x-3)(x-4)$, so $x = 3$ or $x = 4$.
+**Solve $x^2 - 7x + 12 = 0$.** It factors as $(x-3)(x-4)$, so $x = 3$ or $x = 4$.
 
-**A: what is the discriminant of $3x^2 - 5x + 2$?** $b^2 - 4ac = 25 - 24 = 1$, which is positive, so two distinct real roots.
+**What is the discriminant of $3x^2 - 5x + 2$?** $b^2 - 4ac = 25 - 24 = 1$, which is positive, so two distinct real roots.
 
-**A: solve $x^2 + 4x + 4 = 0$.** It is $(x+2)^2 = 0$, so the repeated root is $x = -2$.
+**Solve $x^2 + 4x + 4 = 0$.** It is $(x+2)^2 = 0$, so the repeated root is $x = -2$.
 
-**A: where is the vertex of $y = 2x^2 - 4x + 1$?** At $x = -(-4)/(2 \times 2) = 1$, and $y = 2 - 4 + 1 = -1$, so the vertex is $(1, -1)$.
+**Where is the vertex of $y = 2x^2 - 4x + 1$?** At $x = -(-4)/(2 \times 2) = 1$, and $y = 2 - 4 + 1 = -1$, so the vertex is $(1, -1)$.
 
 ## What to take away
 

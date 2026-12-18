@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Einstein built special relativity on two sentences. Both of them had been under attack for a quarter of a century."
@@ -132,25 +133,25 @@ patterns add up to.
 
 ## Your turn
 
-**A: what does the first postulate say?** That the laws of physics are
+**What does the first postulate say?** That the laws of physics are
 identical in all inertial frames, so no experiment inside a closed
 laboratory can detect uniform motion.
 
-**A: why did Einstein's second postulate cause so much trouble?** Because
+**Why did Einstein's second postulate cause so much trouble?** Because
 classical physics predicted that light would slow down for an observer
 chasing it, and every wave theory needed a medium that would define a
 preferred frame.
 
-**A: what was the result of the Michelson–Morley experiment?** No
+**What was the result of the Michelson–Morley experiment?** No
 significant difference between the speed of light along the direction of
 the supposed aether wind and across it.
 
-**A: why was the Fizeau result hard to explain at the time?** Because
+**Why was the Fizeau result hard to explain at the time?** Because
 light in moving water was dragged by the aether, but by much less than
 Fresnel's partial drag hypothesis predicted, and by a different amount
 in air.
 
-**A: what did Michelson and Morley do after their null result?** They
+**What did Michelson and Morley do after their null result?** They
 used the interferometer to measure the wavelength of light as a
 standard of length.
 

@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Most wrong answers in school and in the laboratory come from two small decisions: which unit to use, and which operation to perform. Both can be made deliberately."
@@ -81,15 +82,15 @@ And there is a second habit that is nearly as cheap: estimate the answer before 
 
 ## Your turn
 
-**A: convert 3.7 kilometers to meters.** Multiply by 1,000, so 3,700 meters.
+**Convert 3.7 kilometers to meters.** Multiply by 1,000, so 3,700 meters.
 
-**A: a tank holds 45 liters. How many 900 milliliter bottles can it fill?** 45 liters is 45,000 milliliters, and 45,000 divided by 900 is 50 bottles.
+**A tank holds 45 liters. How many 900 milliliter bottles can it fill?** 45 liters is 45,000 milliliters, and 45,000 divided by 900 is 50 bottles.
 
-**A: a shop sells 3 notebooks for 11 dollars. What is the cost of one?** The word "per" means dividing, so 11 divided by 3 is about 3.67 dollars each.
+**A shop sells 3 notebooks for 11 dollars. What is the cost of one?** The word "per" means dividing, so 11 divided by 3 is about 3.67 dollars each.
 
-**A: what is $4 + 2 \times 3$?** Ten, because the multiplication is done first and gives 6, and 4 plus 6 is 10.
+**What is $4 + 2 \times 3$?** Ten, because the multiplication is done first and gives 6, and 4 plus 6 is 10.
 
-**A: a recipe needs 0.5 liters of milk and you only have a 250 milliliter carton. How much is left over?** Half a liter is 500 milliliters, so 500 minus 250 is 250 milliliters left over.
+**A recipe needs 0.5 liters of milk and you only have a 250 milliliter carton. How much is left over?** Half a liter is 500 milliliters, so 500 minus 250 is 250 milliliters left over.
 
 ## What to take away
 

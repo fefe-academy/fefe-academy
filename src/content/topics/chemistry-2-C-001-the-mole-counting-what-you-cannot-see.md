@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "A dozen eggs. A mole is 602,214,076,000,000,000,000,000 of anything at all, and that is not a joke."
@@ -190,20 +191,20 @@ just what a mole is.
 
 ## Your turn
 
-**A: how many molecules are in 2.50 mol of a substance?** 2.50 ×
+**How many molecules are in 2.50 mol of a substance?** 2.50 ×
 6.022 × 10²³ = 1.51 × 10²⁴.
 
-**A: a sample has 9.03 × 10²³ molecules. How many moles?** 9.03/6.022 =
+**A sample has 9.03 × 10²³ molecules. How many moles?** 9.03/6.022 =
 1.50 mol.
 
-**A: one atom has a mass of 27.0 u. What is the molar mass of the
+**One atom has a mass of 27.0 u. What is the molar mass of the
 substance?** About 27.0 g/mol, because the mole is 6.022 × 10²³ atoms.
 
-**A: why does the ideal gas law have $n$ and not $N$?** Because $n$ is
+**Why does the ideal gas law have $n$ and not $N$?** Because $n$ is
 what you can measure in the laboratory — a mass, divided by a molar
 mass — and $N$ is what the model uses.
 
-**A: why do a mole of oxygen and a mole of carbon dioxide occupy the
+**Why do a mole of oxygen and a mole of carbon dioxide occupy the
 same volume at the same temperature and pressure?** Avogadro's
 hypothesis, which follows from the particles being negligible in size
 compared with the space between them.

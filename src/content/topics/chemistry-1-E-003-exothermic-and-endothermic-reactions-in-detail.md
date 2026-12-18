@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Measuring the heat of a reaction, and what the numbers actually mean."
@@ -188,25 +189,25 @@ divided by the same moles gives an enthalpy change too small in size.
 
 ## Your turn
 
-**A: the temperature falls in an endothermic reaction. What is the sign
+**The temperature falls in an endothermic reaction. What is the sign
 of ΔH?** Positive. The reaction took heat in, so the surroundings got
 colder, so ΔT is negative, so ΔH is positive — opposite signs.
 
-**A: 100 cm³ of water at 18 °C rises to 25 °C.** The heat gained is
+**100 cm³ of water at 18 °C rises to 25 °C.** The heat gained is
 $0.100 \times 4200 \times 7 = 2940$ J. So ΔH = −2.94 kJ for the
 reaction.
 
-**A: why does the mass of the water matter in the calculation?** Because
+**Why does the mass of the water matter in the calculation?** Because
 the heat released is shared between everything in the cup, and the water
 is the part you can measure. A bigger mass of water means a bigger
 temperature rise for the same heat, and a smaller change for a given
 temperature rise.
 
-**A: why are bond energies averages?** Because a bond's energy depends on
+**Why are bond energies averages?** Because a bond's energy depends on
 what is attached to the atoms, so there is no single value for a C–H
 bond — only an average over many different molecules.
 
-**A: how does the sign of the enthalpy change tell you what kind of reaction you have?** A negative enthalpy change means energy goes out of the reaction, so it is exothermic. A positive one means energy goes in, so it is endothermic. The sign is the whole story.
+**How does the sign of the enthalpy change tell you what kind of reaction you have?** A negative enthalpy change means energy goes out of the reaction, so it is exothermic. A positive one means energy goes in, so it is endothermic. The sign is the whole story.
 
 ## What to take away
 

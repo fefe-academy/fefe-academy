@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 34
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "The two words everybody uses interchangeably, and the table that finally separates them."
@@ -148,15 +149,15 @@ force, have a sixth of the work to do.
 
 ## Your turn
 
-**A: what is the difference between mass and weight?** Mass is the amount of matter in an object, and weight is the gravitational force acting on it. And one is a property of the object and the other is a property of where the object is.
+**What is the difference between mass and weight?** Mass is the amount of matter in an object, and weight is the gravitational force acting on it. And one is a property of the object and the other is a property of where the object is.
 
-**A: what units are they measured in?** Mass in kilograms, and weight in newtons. And the two are linked by the field strength, so on Earth a 70 kilogram person weighs about 686 newtons.
+**What units are they measured in?** Mass in kilograms, and weight in newtons. And the two are linked by the field strength, so on Earth a 70 kilogram person weighs about 686 newtons.
 
-**A: what does your bathroom scale really measure?** The force on the scale, which is your weight. And it reports it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.
+**What does your bathroom scale really measure?** The force on the scale, which is your weight. And it reports it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.
 
-**A: why are heavy and big not the same thing?** Because they are separate properties. And a steel ball and a beach ball of the same weight are not the same size at all, and the one that is heavier is not necessarily the bigger one.
+**Why are heavy and big not the same thing?** Because they are separate properties. And a steel ball and a beach ball of the same weight are not the same size at all, and the one that is heavier is not necessarily the bigger one.
 
-**A: why does the distinction matter?** Because weight is a force, and forces are what change motion. And mass, by contrast, appears in Newton's second law as the thing that resists being accelerated.
+**Why does the distinction matter?** Because weight is a force, and forces are what change motion. And mass, by contrast, appears in Newton's second law as the thing that resists being accelerated.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "What you change, what you measure, what you hold still. The design of an experiment is where most results are won or lost."
@@ -88,15 +89,15 @@ And **randomize the order** as well as the assignment, and if you measure all th
 
 ## Your turn
 
-**A: you are testing whether a new fertilizer increases plant growth. Name one independent variable, one dependent variable and three controlled variables.** Independent: the fertilizer. Dependent: mean plant height after four weeks. Controlled: the plant species and age, the soil volume, and the watering schedule.
+**You are testing whether a new fertilizer increases plant growth. Name one independent variable, one dependent variable and three controlled variables.** Independent: the fertilizer. Dependent: mean plant height after four weeks. Controlled: the plant species and age, the soil volume, and the watering schedule.
 
-**A: why does the order in which you run the trials matter?** Because if every trial of one treatment comes first and every trial of the other comes afterwards, then anything that drifts over the session, like the light or the temperature, is tangled up with the treatment, and the two can no longer be told apart. And randomising the order is what breaks that link.
+**Why does the order in which you run the trials matter?** Because if every trial of one treatment comes first and every trial of the other comes afterwards, then anything that drifts over the session, like the light or the temperature, is tangled up with the treatment, and the two can no longer be told apart. And randomizing the order is what breaks that link.
 
-**A: what is a confound, and why is it an alternative explanation for your result?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for the result that you failed to eliminate.
+**What is a confound, and why is it an alternative explanation for your result?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for the result that you failed to eliminate.
 
-**A: why is measuring the same plant twice not the same as repeating the experiment on a different plant?** Because the first measures the instrument and the second measures the plant, and it is the second that tells you whether the result will hold for the other plants.
+**Why is measuring the same plant twice not the same as repeating the experiment on a different plant?** Because the first measures the instrument and the second measures the plant, and it is the second that tells you whether the result will hold for the other plants.
 
-**A: a study wants to detect a difference of 1 cm with a standard deviation of 2 cm. How many subjects per group?** $n = (2 \times 2 / 1)^2 = 16$ per group.
+**A study wants to detect a difference of 1 cm with a standard deviation of 2 cm. How many subjects per group?** $n = (2 \times 2 / 1)^2 = 16$ per group.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A plant never runs out of nitrogen. It runs out of hydrogen, and the ratio in the feed decides which one that is."
@@ -71,15 +72,15 @@ $\frac{37.5\ \text{tonnes}}{39.7\ \text{tonnes}} \times 100\% = 94.4\%$
 
 ## Your turn
 
-**A: 40.0 g of iron(III) oxide reacts with 5.00 g of aluminum.** Which is limiting? The oxide gives $40.0/159.7 = 0.250$ mol, so $0.500$ mol Fe, and the aluminum gives $5.00/26.98 = 0.185$ mol, so $0.185$ mol Fe. The aluminum is limiting, and the oxide is in excess.
+**40.0 g of iron(III) oxide reacts with 5.00 g of aluminum.** Which is limiting? The oxide gives $40.0/159.7 = 0.250$ mol, so $0.500$ mol Fe, and the aluminum gives $5.00/26.98 = 0.185$ mol, so $0.185$ mol Fe. The aluminum is limiting, and the oxide is in excess.
 
-**A: in the plant example, what fraction of the nitrogen charged ends up as ammonia?** The nitrogen consumed is $1.167 \times 10^6$ mol out of $1.20 \times 10^6$ mol, so about 97.2%.
+**In the plant example, what fraction of the nitrogen charged ends up as ammonia?** The nitrogen consumed is $1.167 \times 10^6$ mol out of $1.20 \times 10^6$ mol, so about 97.2%.
 
-**A: what mass of hydrogen is left in the vessel at the end?** The hydrogen is limiting, so none is left. The excess is nitrogen: $3.33 \times 10^4$ mol, which is about $6.7 \times 10^4$ g.
+**What mass of hydrogen is left in the vessel at the end?** The hydrogen is limiting, so none is left. The excess is nitrogen: $3.33 \times 10^4$ mol, which is about $6.7 \times 10^4$ g.
 
-**A: why is the hydrogen supplied in excess rather than in exact stoichiometric ratio?** So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.
+**Why is the hydrogen supplied in excess rather than in exact stoichiometric ratio?** So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.
 
-**A: what is the theoretical mass of ammonia if the feed were exactly stoichiometric at $1.20 \times 10^6$ mol of nitrogen?** $2.40 \times 10^6$ mol of ammonia, which is $4.09 \times 10^7$ g, or 40.9 tonnes.
+**What is the theoretical mass of ammonia if the feed were exactly stoichiometric at $1.20 \times 10^6$ mol of nitrogen?** $2.40 \times 10^6$ mol of ammonia, which is $4.09 \times 10^7$ g, or 40.9 tonnes.
 
 ## What to take away
 

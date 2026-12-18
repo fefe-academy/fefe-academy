@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every right triangle gives you three ratios and one rule about squares. And with those you can find a hidden length, a hidden angle, and the reach of a shadow at noon."
@@ -89,15 +90,15 @@ And the **angle of elevation** is the angle you look up at something, and the **
 
 ## Your turn
 
-**A: a right triangle has an angle of 60 degrees and the side opposite it is 9 cm. What is the hypotenuse?** The opposite side is $\sqrt{3}$ when the hypotenuse is 2, so the hypotenuse is $9 \times 2/\sqrt{3} = 10.4$ cm.
+**A right triangle has an angle of 60 degrees and the side opposite it is 9 cm. What is the hypotenuse?** The opposite side is $\sqrt{3}$ when the hypotenuse is 2, so the hypotenuse is $9 \times 2/\sqrt{3} = 10.4$ cm.
 
-**A: you know the hypotenuse is 25 m and the opposite side is 15 m. What is the tangent of the angle?** The tangent is opposite over adjacent, and the adjacent side is $\sqrt{25^2 - 15^2} = 20$ m, so the tangent is 15 over 20, which is 0.75.
+**You know the hypotenuse is 25 m and the opposite side is 15 m. What is the tangent of the angle?** The tangent is opposite over adjacent, and the adjacent side is $\sqrt{25^2 - 15^2} = 20$ m, so the tangent is 15 over 20, which is 0.75.
 
-**A: why is it wrong to write "tan = opposite over hypotenuse"?** Because the tangent is defined as opposite over adjacent, and using the hypotenuse gives a different number that corresponds to no standard function.
+**Why is it wrong to write "tan = opposite over hypotenuse"?** Because the tangent is defined as opposite over adjacent, and using the hypotenuse gives a different number that corresponds to no standard function.
 
-**A: the sine of an angle is 0.8. What is the cosine?** It is $\sqrt{1 - 0.8^2} = \sqrt{1 - 0.64} = \sqrt{0.36} = 0.6$.
+**The sine of an angle is 0.8. What is the cosine?** It is $\sqrt{1 - 0.8^2} = \sqrt{1 - 0.64} = \sqrt{0.36} = 0.6$.
 
-**A: a 10 m ladder makes an angle of 30 degrees with the ground. How high up the wall does it reach?** The height is $10\sin 30^\circ = 5.0$ m, and the foot of the ladder is $10\cos 30^\circ = 8.7$ m from the wall.
+**A 10 m ladder makes an angle of 30 degrees with the ground. How high up the wall does it reach?** The height is $10\sin 30^\circ = 5.0$ m, and the foot of the ladder is $10\cos 30^\circ = 8.7$ m from the wall.
 
 ## What to take away
 

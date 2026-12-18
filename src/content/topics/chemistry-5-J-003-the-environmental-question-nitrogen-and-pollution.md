@@ -1,10 +1,11 @@
 ---
-title: "The Environmental Question: Nitrogen, Pollution, and What Chemistry Does Next"
+title: "Nitrogen, Pollution and What Chemistry Does Next"
 level: 5
 subject: chemistry
 unit: "J"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A reaction that fixes nitrogen out of the air feeds half the planet and burns about a hundredth of the world's energy. Both of those sentences are chemistry, and both of them are true."
@@ -59,15 +60,15 @@ $$
 
 ## Your turn
 
-**A: why does the Haber-Bosch process need an iron catalyst?** The nitrogen triple bond is so strong that iron supplies an alternative pathway with a lower activation energy.
+**Why does the Haber-Bosch process need an iron catalyst?** The nitrogen triple bond is so strong that iron supplies an alternative pathway with a lower activation energy.
 
-**A: what fraction of an ammonia molecule's mass is nitrogen?** 14.007 out of 17.031, which is 0.822.
+**What fraction of an ammonia molecule's mass is nitrogen?** 14.007 out of 17.031, which is 0.822.
 
-**A: how much more hydrogen ion is in rain at pH 4 than in rain at pH 5?** Ten times as much, because each unit of pH is a factor of ten.
+**How much more hydrogen ion is in rain at pH 4 than in rain at pH 5?** Ten times as much, because each unit of pH is a factor of ten.
 
-**A: what is the difference between a primary and a secondary pollutant?** A primary pollutant comes straight out of a source, and a secondary one is made when primaries react in the atmosphere.
+**What is the difference between a primary and a secondary pollutant?** A primary pollutant comes straight out of a source, and a secondary one is made when primaries react in the atmosphere.
 
-**A: what did green chemistry change about regulation?** It moved the effort from cleaning up emissions at the end of the pipe to preventing them by designing the process in the first place.
+**What did green chemistry change about regulation?** It moved the effort from cleaning up emissions at the end of the pipe to preventing them by designing the process in the first place.
 
 ## What to take away
 

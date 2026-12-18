@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One more axis and the plane becomes a space. And then every distance, every angle and every surface gets an equation."
@@ -111,15 +112,15 @@ And in computing, a graphics engine stores the position of a vertex as three num
 
 ## Your turn
 
-**A: find the distance between $(1, 0, 2)$ and $(4, 4, 5)$.** It is $\sqrt{9 + 16 + 9} = \sqrt{34} = 5.83$ units.
+**Find the distance between $(1, 0, 2)$ and $(4, 4, 5)$.** It is $\sqrt{9 + 16 + 9} = \sqrt{34} = 5.83$ units.
 
-**A: find the midpoint of $(0, 0, 0)$ and $(4, -2, 6)$.** It is $(2, -1, 3)$.
+**Find the midpoint of $(0, 0, 0)$ and $(4, -2, 6)$.** It is $(2, -1, 3)$.
 
-**A: what is the normal to the plane $3x + 2y - z = 5$?** It is $(3, 2, -1)$, and it is perpendicular to every line lying in the plane.
+**What is the normal to the plane $3x + 2y - z = 5$?** It is $(3, 2, -1)$, and it is perpendicular to every line lying in the plane.
 
-**A: find the distance from the origin to the plane $x + 2y + 2z = 6$.** It is $\frac{6}{\sqrt{1+4+4}} = \frac{6}{3} = 2$ units.
+**Find the distance from the origin to the plane $x + 2y + 2z = 6$.** It is $\frac{6}{\sqrt{1+4+4}} = \frac{6}{3} = 2$ units.
 
-**A: what is the equation of a sphere of radius 5 centered at the origin?** It is $x^2 + y^2 + z^2 = 25$.
+**What is the equation of a sphere of radius 5 centered at the origin?** It is $x^2 + y^2 + z^2 = 25$.
 
 ## What to take away
 

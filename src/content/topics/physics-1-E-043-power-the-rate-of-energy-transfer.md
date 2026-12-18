@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 43
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Two machines doing the same job, and the one that finishes first is the more powerful."
@@ -219,15 +220,15 @@ long it will run on a battery of a given size.
 
 ## Your turn
 
-**A: what is power, and how is it different from energy?** The amount of energy transferred or converted per unit time. And in the version you will use most, it is the energy divided by the time.
+**What is power, and how is it different from energy?** The amount of energy transferred or converted per unit time. And in the version you will use most, it is the energy divided by the time.
 
-**A: what is the SI unit of power?** The watt, written W. And one watt is one joule every second, and the name comes from James Watt, who improved the steam engine.
+**What is the SI unit of power?** The watt, written W. And one watt is one joule every second, and the name comes from James Watt, who improved the steam engine.
 
-**A: what is the form of power that is most useful?** P equals F v, the power a force does while it pushes something along at a speed. And it is the form that tells you about an engine or a wheel at a glance.
+**What is the form of power that is most useful?** P equals F v, the power a force does while it pushes something along at a speed. And it is the form that tells you about an engine or a wheel at a glance.
 
-**A: why do people care about power rather than energy?** Because energy tells you how much and power tells you how fast. And what matters for a bill, a charger or an engine is the rate, not the total.
+**Why do people care about power rather than energy?** Because energy tells you how much and power tells you how fast. And what matters for a bill, a charger or an engine is the rate, not the total.
 
-**A: what happens to the power if you double the force and halve the speed?** It stays the same. And that is exactly what P equals F v tells you, because the two changes cancel each other exactly.
+**What happens to the power if you double the force and halve the speed?** It stays the same. And that is exactly what P equals F v tells you, because the two changes cancel each other exactly.
 
 ## What to take away
 

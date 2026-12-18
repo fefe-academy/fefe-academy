@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The microscope is the reason we know any of this. Here is how one works, how to use it properly, and what it can and cannot show you."
@@ -87,15 +88,15 @@ And so you can see a bacterium at 1 micrometer, comfortably. And you can see a m
 
 ## Your turn
 
-**A: you are using a 10x eyepiece and a 100x objective. What is the total magnification?** 1000x, because 100 times 10 is 1000.
+**You are using a 10x eyepiece and a 100x objective. What is the total magnification?** 1000x, because 100 times 10 is 1000.
 
-**A: a specimen is 0.2 millimeters long and appears 10 millimeters long on screen. What is the magnification?** 50x, because 10 divided by 0.2 is 50.
+**A specimen is 0.2 millimeters long and appears 10 millimeters long on screen. What is the magnification?** 50x, because 10 divided by 0.2 is 50.
 
-**A: why does a 1000x light microscope usually show you a blurred image rather than more detail?** Because the resolution limit of visible light is about 200 nanometers, and anything past that is empty magnification, which enlarges the blur along with the image.
+**Why does a 1000x light microscope usually show you a blurred image rather than more detail?** Because the resolution limit of visible light is about 200 nanometers, and anything past that is empty magnification, which enlarges the blur along with the image.
 
-**A: why is methylene blue used on cheek cells?** Because the cells are nearly transparent, and the stain binds to the DNA in the nucleus and absorbs light, making the nucleus and the cell boundary visible.
+**Why is methylene blue used on cheek cells?** Because the cells are nearly transparent, and the stain binds to the DNA in the nucleus and absorbs light, making the nucleus and the cell boundary visible.
 
-**A: you want to find a cell at 400x. What should you do first?** Find it and center it at 10x, then increase the magnification and use only the fine adjustment knob.
+**You want to find a cell at 400x. What should you do first?** Find it and center it at 10x, then increase the magnification and use only the fine adjustment knob.
 
 ## What to take away
 

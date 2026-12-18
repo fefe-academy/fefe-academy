@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Square-law transmission losses, the coefficient of performance of a heat pump, and the falling price of a solar module: the physics of the transition."
@@ -149,21 +150,21 @@ emissions thanks to the growth of solar and wind power.
 
 ## Your turn
 
-**A: why does raising the transmission voltage reduce losses?** Because
+**Why does raising the transmission voltage reduce losses?** Because
 $P_{loss} = P^2R/V^2$, so the loss falls as the square of the voltage.
 
-**A: a 100 MW power needs 5 MW of transmission loss over a line of 8 Ω.
+**A 100 MW power needs 5 MW of transmission loss over a line of 8 Ω.
 What voltage is being used?** $V = P\sqrt{R/P_{loss}} = 10^8\sqrt{8/5\times10^6} =
 10^8 \times 1.265\times10^{-3} = 1.265\times10^5$ V, about 127 kV.
 
-**A: what is the COP of a heat pump compared with a resistance heater?**
+**What is the COP of a heat pump compared with a resistance heater?**
 Three to five against 1.0.
 
-**A: why does the electricity supply approaching peak CO2 emissions matter?**
+**Why does the electricity supply approaching peak CO2 emissions matter?**
 Because it shows that the growth in solar and wind is beginning to
 displace fossil generation rather than merely adding to it.
 
-**A: what is the Betz limit and why does it exist?** It says an extractable
+**What is the Betz limit and why does it exist?** It says an extractable
 turbine cannot capture more than about 16/27 of the undisturbed wind
 energy, because the air must slow down as it passes through the rotor.
 

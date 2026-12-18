@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 51
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Melting, boiling and condensing — and why a change of state takes energy without changing the temperature."
@@ -101,10 +102,10 @@ summer.
 kilogram without changing its temperature. There is one for each change:
 
 - $L_f$ — latent heat of fusion, for melting
-- $L_v$ — latent heat of vaporisation, for boiling
+- $L_v$ — latent heat of vaporization, for boiling
 
 Water's latent heat of fusion is about 334,000 J/kg, and its latent heat
-of vaporisation about 2,260,000 J/kg.
+of vaporization about 2,260,000 J/kg.
 
 And that second number is the reason a camping gas stove is so effective
 at boiling water: **the energy goes into turning the water into steam
@@ -115,11 +116,11 @@ great deal of energy that never got to warm the water past boiling.
 
 **Why a burn from steam is worse than from boiling water.** The steam is
 at 100 °C, but to cool it to your skin and condense it into water, it
-gives up its latent heat of vaporisation as well. Water at 100 °C gives
+gives up its latent heat of vaporization as well. Water at 100 °C gives
 up far less. The steam does much more damage.
 
 **Why sweating works.** Sweat evaporating from your skin absorbs
-2,260,000 joules per kilogram — the latent heat of vaporisation. That is
+2,260,000 joules per kilogram — the latent heat of vaporization. That is
 how your body cools itself, and it is why you are much more comfortable
 in dry heat than in humid heat. In humid air the sweat cannot evaporate
 as fast, so it just runs off.
@@ -173,15 +174,15 @@ wrong one is wrong by that factor.
 
 ## Your turn
 
-**A: what holds the states of matter together?** The arrangement of the particles and the attractions between them. And a solid holds its particles in fixed positions, a liquid lets them slide past each other, and a gas lets them fly apart.
+**What holds the states of matter together?** The arrangement of the particles and the attractions between them. And a solid holds its particles in fixed positions, a liquid lets them slide past each other, and a gas lets them fly apart.
 
-**A: what are the three changes of state, and what does each one take?** Melting, where a solid becomes a liquid and takes energy; boiling or evaporation, where a liquid becomes a gas and takes more energy; and condensation, where a gas becomes a liquid and gives energy back. And there is also sublimation, where a solid goes straight to a gas.
+**What are the three changes of state, and what does each one take?** Melting, where a solid becomes a liquid and takes energy; boiling or evaporation, where a liquid becomes a gas and takes more energy; and condensation, where a gas becomes a liquid and gives energy back. And there is also sublimation, where a solid goes straight to a gas.
 
-**A: what does the heating curve show?** The temperature rising, then a plateau at the melting point while the energy goes into breaking the bonds rather than into kinetic energy, and then the temperature rising again as the liquid warms up.
+**What does the heating curve show?** The temperature rising, then a plateau at the melting point while the energy goes into breaking the bonds rather than into kinetic energy, and then the temperature rising again as the liquid warms up.
 
-**A: what are the two numbers that come out of this?** The specific heat capacity, which is the energy needed to raise the temperature of a kilogram by one degree, and the latent heat, which is the energy needed to change the state at a fixed temperature.
+**What are the two numbers that come out of this?** The specific heat capacity, which is the energy needed to raise the temperature of a kilogram by one degree, and the latent heat, which is the energy needed to change the state at a fixed temperature.
 
-**A: why is a burn from steam worse than one from boiling water?** Because the steam is at 100 degrees Celsius but it also has to condense into water before it can cool your skin, and it gives up its latent heat as it does. And that is a far bigger amount of energy than the water alone.
+**Why is a burn from steam worse than one from boiling water?** Because the steam is at 100 degrees Celsius but it also has to condense into water before it can cool your skin, and it gives up its latent heat as it does. And that is a far bigger amount of energy than the water alone.
 
 ## What to take away
 

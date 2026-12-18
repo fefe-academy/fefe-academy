@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "How much life there is, how fast we are losing it, and what a reasonable answer looks like. The numbers here are the argument."
@@ -133,15 +134,15 @@ And so the carbon alone is worth **12 million dollars a year**, which is 80 time
 
 ## Your turn
 
-**A: a community has 5 species with 20 individuals each. What is Simpson's D?** The numerator is $5 \times 20 \times 19 = 1900$, the denominator is $100 \times 99 = 9900$, and $D = 0.192$.
+**A community has 5 species with 20 individuals each. What is Simpson's D?** The numerator is $5 \times 20 \times 19 = 1900$, the denominator is $100 \times 99 = 9900$, and $D = 0.192$.
 
-**A: what defines a biodiversity hotspot?** A region with at least 1,500 endemic vascular plant species that has lost at least 70 percent of its original vegetation, and there are 36 of them.
+**What defines a biodiversity hotspot?** A region with at least 1,500 endemic vascular plant species that has lost at least 70 percent of its original vegetation, and there are 36 of them.
 
-**A: the target is to protect 30 percent of the world's land by 2030. About what percent is protected now?** About 17 percent, so the gap is more than a doubling.
+**The target is to protect 30 percent of the world's land by 2030. About what percent is protected now?** About 17 percent, so the gap is more than a doubling.
 
-**A: a compensation scheme pays 40 households \$2,500 a year each. What is the annual cost?** \$100,000.
+**A compensation scheme pays 40 households \$2,500 a year each. What is the annual cost?** \$100,000.
 
-**A: why does the size of the killed-out group make the estimate of extinction rate so uncertain?** Because the rate and the total number of species are both poorly known, and the two uncertainties multiply, and that is why the estimates span two orders of magnitude.
+**Why does the size of the killed-out group make the estimate of extinction rate so uncertain?** Because the rate and the total number of species are both poorly known, and the two uncertainties multiply, and that is why the estimates span two orders of magnitude.
 
 ## What to take away
 

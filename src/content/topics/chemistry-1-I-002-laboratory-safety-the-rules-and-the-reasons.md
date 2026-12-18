@@ -5,6 +5,7 @@ subject: chemistry
 unit: "I"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every rule in a chemistry laboratory exists because something went wrong without it."
@@ -143,21 +144,21 @@ different handling from an ordinary electrical fire.
 
 ## Your turn
 
-**A: why are goggles better than safety glasses?** Safety glasses do not
+**Why are goggles better than safety glasses?** Safety glasses do not
 cover the sides, and a splash often comes from the side.
 
-**A: why does a sensitizer make the second exposure the dangerous one?**
+**Why does a sensitizer make the second exposure the dangerous one?**
 Because the first exposure primes the immune system, and the reaction
 comes on the second.
 
-**A: why do you work at the sash of a fume cupboard?** Because the air
+**Why do you work at the sash of a fume cupboard?** Because the air
 is drawn in at the front and out through the top, so your face is not
 in the draught of air carrying the vapor.
 
-**A: why is a small spill the person who made it?** Because it is at its
+**Why is a small spill the person who made it?** Because it is at its
 worst immediately, and because they know what it is.
 
-**A: why must you never blow out the last drop of a pipette?** Because the
+**Why must you never blow out the last drop of a pipette?** Because the
 pipette is calibrated to deliver, and that calibration already accounts
 for the film left in the bore.
 

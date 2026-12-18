@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Flat shapes have area and solid shapes have volume. And the rules for the solids are worth knowing, because they are the shapes that everything physical is made of."
@@ -91,15 +92,15 @@ And in biology the volume of a cell is what determines its surface-area-to-volum
 
 ## Your turn
 
-**A: find the volume of a cone of radius 5 cm and height 12 cm.** It is $\frac{1}{3}\pi(25)(12) = 100\pi = 314$ cm³.
+**Find the volume of a cone of radius 5 cm and height 12 cm.** It is $\frac{1}{3}\pi(25)(12) = 100\pi = 314$ cm³.
 
-**A: find the total surface area of a cylinder of radius 4 cm and height 10 cm.** It is $2\pi rh + 2\pi r^2 = 80\pi + 32\pi = 112\pi = 352$ cm².
+**Find the total surface area of a cylinder of radius 4 cm and height 10 cm.** It is $2\pi rh + 2\pi r^2 = 80\pi + 32\pi = 112\pi = 352$ cm².
 
-**A: a polyhedron has 12 vertices and 20 edges. How many faces does it have?** Euler's formula gives $12 - 20 + F = 2$, so $F = 10$.
+**A polyhedron has 12 vertices and 20 edges. How many faces does it have?** Euler's formula gives $12 - 20 + F = 2$, so $F = 10$.
 
-**A: why does a pyramid have a third of the volume of the prism with the same base and height?** Because its cross-sections shrink linearly from the base to the apex, and the average area of a linear shrink is a third of the original.
+**Why does a pyramid have a third of the volume of the prism with the same base and height?** Because its cross-sections shrink linearly from the base to the apex, and the average area of a linear shrink is a third of the original.
 
-**A: what is the slant height of a cone with radius 5 cm and height 12 cm?** It is $\sqrt{25 + 144} = 13$ cm.
+**What is the slant height of a cone with radius 5 cm and height 12 cm?** It is $\sqrt{25 + 144} = 13$ cm.
 
 ## What to take away
 

@@ -5,11 +5,12 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Descartes put numbers on the plane and turned shapes into algebra. And since then every geometric fact has had an equation attached to it."
 ---
-And for two thousand years geometry was done with pictures and words, and it was beautiful and it was also hard to check. And then René Descartes had the idea of labelling every point in the plane with two numbers, and suddenly a circle became an equation and a line became a pair of numbers and every theorem became something you could verify by arithmetic.
+And for two thousand years geometry was done with pictures and words, and it was beautiful and it was also hard to check. And then René Descartes had the idea of labeling every point in the plane with two numbers, and suddenly a circle became an equation and a line became a pair of numbers and every theorem became something you could verify by arithmetic.
 
 And the system he introduced is the **Cartesian coordinate system**, and the study of shapes by their equations is called **analytic geometry**, and it is the bridge between the geometry you draw and the algebra you calculate.
 
@@ -107,15 +108,15 @@ And the coordinate description of a curve is also how a function is graphed. And
 
 ## Your turn
 
-**A: what is the distance between $(1, 2)$ and $(4, 6)$?** It is $\sqrt{3^2 + 4^2} = 5$ units.
+**What is the distance between $(1, 2)$ and $(4, 6)$?** It is $\sqrt{3^2 + 4^2} = 5$ units.
 
-**A: what is the midpoint of $(-2, 5)$ and $(6, 1)$?** It is $(2, 3)$.
+**What is the midpoint of $(-2, 5)$ and $(6, 1)$?** It is $(2, 3)$.
 
-**A: find the center and radius of $x^2 + y^2 + 2x - 4y - 4 = 0$.** Completing the square gives $(x+1)^2 + (y-2)^2 = 9$, so the center is $(-1, 2)$ and the radius is 3.
+**Find the center and radius of $x^2 + y^2 + 2x - 4y - 4 = 0$.** Completing the square gives $(x+1)^2 + (y-2)^2 = 9$, so the center is $(-1, 2)$ and the radius is 3.
 
-**A: what is the gradient of the line joining $(0, 2)$ and $(4, 10)$?** It is $\frac{10 - 2}{4 - 0} = 2$.
+**What is the gradient of the line joining $(0, 2)$ and $(4, 10)$?** It is $\frac{10 - 2}{4 - 0} = 2$.
 
-**A: why is the equation of a circle a special case of the distance formula?** Because $(x-h)^2 + (y-k)^2 = r^2$ just says that the distance from $(x,y)$ to the center $(h,k)$ is $r$.
+**Why is the equation of a circle a special case of the distance formula?** Because $(x-h)^2 + (y-k)^2 = r^2$ just says that the distance from $(x,y)$ to the center $(h,k)$ is $r$.
 
 ## What to take away
 

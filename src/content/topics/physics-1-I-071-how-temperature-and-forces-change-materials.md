@@ -5,6 +5,7 @@ subject: physics
 unit: "I"
 order: 71
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Heat and pressure change what a material is like without changing what it is made of, and that is a very useful thing."
@@ -169,22 +170,22 @@ removed any.
 
 ## Your turn
 
-**A: a blacksmith heating a horseshoe before shaping it.** The heat
+**A blacksmith heating a horseshoe before shaping it.** The heat
 softens the iron, lowering its elastic limit, so it can be bent without
 cracking. It cools and hardens again.
 
-**A: a synthetic diamond.** Carbon compressed under high pressure at high
+**A synthetic diamond.** Carbon compressed under high pressure at high
 temperature. The atoms rearrange into the diamond structure. Pure carbon
 throughout.
 
-**A: a paperclip bent and left bent.** Plastic deformation, and it stays
+**A paperclip bent and left bent.** Plastic deformation, and it stays
 that way. Bend it back and it does not return to the original shape.
 
-**A: a stretched elastic band released.** Elastic deformation. It
+**A stretched elastic band released.** Elastic deformation. It
 returns to its original shape, and it did so because the energy stored
 in the stretched shape went back into motion.
 
-**A: why is a heated metal easier to bend?** The heat weakens the forces
+**Why is a heated metal easier to bend?** The heat weakens the forces
 between the atoms, so the atoms slide past each other more easily. The
 elastic limit drops with the temperature.
 

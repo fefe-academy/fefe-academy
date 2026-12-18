@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A ruler with no end has numbers all the way along it, past zero and into the negative. This lesson uses one straight line to hold every kind of number you will meet."
@@ -76,15 +77,15 @@ And this is why the phrase "subtracting a negative is adding a positive" is not 
 
 ## Your turn
 
-**A: where on the number line does -2.5 sit?** Halfway between -3 and -2, that is, two and a half steps to the left of zero.
+**Where on the number line does -2.5 sit?** Halfway between -3 and -2, that is, two and a half steps to the left of zero.
 
-**A: write 0.125 as a fraction in lowest terms.** Removing the decimal point gives 125 thousandths, so it is $\frac{125}{1000}$, which reduces to $\frac{1}{8}$.
+**Write 0.125 as a fraction in lowest terms.** Removing the decimal point gives 125 thousandths, so it is $\frac{125}{1000}$, which reduces to $\frac{1}{8}$.
 
-**A: a thermometer reads -7 and rises by 9 degrees. What does it read?** Two degrees, because you move nine steps to the right from minus 7.
+**A thermometer reads -7 and rises by 9 degrees. What does it read?** Two degrees, because you move nine steps to the right from minus 7.
 
-**A: why does $\frac{1}{3}$ need a bar or an ellipsis, while $\frac{1}{8}$ does not?** Because one eighth is exactly 0.125 and terminates, while one third repeats forever and never finishes.
+**Why does $\frac{1}{3}$ need a bar or an ellipsis, while $\frac{1}{8}$ does not?** Because one eighth is exactly 0.125 and terminates, while one third repeats forever and never finishes.
 
-**A: what is $4 - (-3)$?** Seven, because subtracting a negative is the same as adding that positive.
+**What is $4 - (-3)$?** Seven, because subtracting a negative is the same as adding that positive.
 
 ## What to take away
 

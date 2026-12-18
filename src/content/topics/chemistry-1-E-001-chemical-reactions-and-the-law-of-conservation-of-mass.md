@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Why nothing is ever created or destroyed in a reaction, and the man who insisted on weighing it."
@@ -166,15 +167,15 @@ approximation that works because chemical energies are small.**
 
 ## Your turn
 
-**A: balance N₂ + H₂ → NH₃.** The nitrogen balances with 1 on each side. The hydrogen needs 3 on the left for 3 on the right. So: **N₂ + 3H₂ → 2NH₃**.
+**Balance N₂ + H₂ → NH₃.** The nitrogen balances with 1 on each side. The hydrogen needs 3 on the left for 3 on the right. So: **N₂ + 3H₂ → 2NH₃**.
 
-**A: how do you check that an equation balances, and what do you count on each side?** Left: nitrogen 2, hydrogen 6. Right: nitrogen 2, hydrogen 6. It balances.
+**How do you check that an equation balances, and what do you count on each side?** Left: nitrogen 2, hydrogen 6. Right: nitrogen 2, hydrogen 6. It balances.
 
-**A: why does a candle in a sealed jar go out after a while?** The oxygen has been used up. There is only so much of it, and when it runs out there is nothing left to support the flame.
+**Why does a candle in a sealed jar go out after a while?** The oxygen has been used up. There is only so much of it, and when it runs out there is nothing left to support the flame.
 
-**A: why did the mass of burning wood decrease before Lavoisier sealed the apparatus?** Because the products — carbon dioxide and water vapor — escaped into the air. The mass was conserved; the system was not closed.
+**Why did the mass of burning wood decrease before Lavoisier sealed the apparatus?** Because the products — carbon dioxide and water vapor — escaped into the air. The mass was conserved; the system was not closed.
 
-**A: if a reaction seems to lose mass, what has usually gone wrong?** Something was open. A gas escaped and left the system, or a liquid was spilled on the bench. Weigh everything inside a closed container and the law holds exactly.
+**If a reaction seems to lose mass, what has usually gone wrong?** Something was open. A gas escaped and left the system, or a liquid was spilled on the bench. Weigh everything inside a closed container and the law holds exactly.
 
 ## What to take away
 

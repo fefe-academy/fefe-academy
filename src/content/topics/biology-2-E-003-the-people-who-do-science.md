@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Science is done by people, in teams, with funding and methods and peer review. Here is what the work actually involves and who does it."
@@ -81,15 +82,15 @@ And **pre-registration** means committing to your hypotheses and your analysis p
 
 ## Your turn
 
-**A: why was Mendel's work ignored for decades?** He published it in 1866 in a journal with little circulation, and its significance was not recognized until it was independently rediscovered around 1900 by three different groups.
+**Why was Mendel's work ignored for decades?** He published it in 1866 in a journal with little circulation, and its significance was not recognized until it was independently rediscovered around 1900 by three different groups.
 
-**A: what is the main weakness of peer review?** That it is done by busy people, often unpaid, and it is subject to bias toward established authors and toward positive results, so it is a check rather than a guarantee.
+**What is the main weakness of peer review?** That it is done by busy people, often unpaid, and it is subject to bias toward established authors and toward positive results, so it is a check rather than a guarantee.
 
-**A: what is the point of pre-registration?** Committing to the hypotheses and the analysis plan before collecting data, which prevents fishing through many analyzes for a significant one.
+**What is the point of pre-registration?** Committing to the hypotheses and the analysis plan before collecting data, which prevents fishing through many analyzes for a significant one.
 
-**A: why are rare-disease screening tests hard to interpret?** Because the base rate is so low, so the false positives from the healthy majority outnumber the true positives by a large factor.
+**Why are rare-disease screening tests hard to interpret?** Because the base rate is so low, so the false positives from the healthy majority outnumber the true positives by a large factor.
 
-**A: who does most of the labor in a research project?** The technicians, research assistants, PhD students and postdocs, whose names rarely appear on the published paper.
+**Who does most of the labor in a research project?** The technicians, research assistants, PhD students and postdocs, whose names rarely appear on the published paper.
 
 ## What to take away
 

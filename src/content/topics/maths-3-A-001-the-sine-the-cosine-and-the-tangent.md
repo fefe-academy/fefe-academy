@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three ratios turn an angle into a length and a length into an angle. And once you know them, you can work out how tall a tower is from the length of its shadow."
@@ -97,15 +98,15 @@ And in physics the same three ratios appear every time a quantity is split into 
 
 ## Your turn
 
-**A: what is the sine of 30 degrees, and where does it come from?** It is 0.5, and it comes from a right triangle with hypotenuse 2 and opposite side 1, so the ratio is 1 divided by 2.
+**What is the sine of 30 degrees, and where does it come from?** It is 0.5, and it comes from a right triangle with hypotenuse 2 and opposite side 1, so the ratio is 1 divided by 2.
 
-**A: a right triangle has an opposite side of 5 cm and a hypotenuse of 13 cm. What is the sine of the marked angle?** The sine is 5 over 13, which is about 0.385.
+**A right triangle has an opposite side of 5 cm and a hypotenuse of 13 cm. What is the sine of the marked angle?** The sine is 5 over 13, which is about 0.385.
 
-**A: why can the tangent of 90 degrees not be found from a right triangle?** Because the opposite side would have to be infinite, and the ray at 90 degrees is vertical and never meets the horizontal axis at all.
+**Why can the tangent of 90 degrees not be found from a right triangle?** Because the opposite side would have to be infinite, and the ray at 90 degrees is vertical and never meets the horizontal axis at all.
 
-**A: a circle of radius 1 is centered at the origin, and a ray meets it at the point $(-0.5, 0.866)$. What are the sine and the cosine of the angle?** The cosine is the $x$ coordinate, which is $-0.5$, and the sine is the $y$ coordinate, which is $0.866$.
+**A circle of radius 1 is centered at the origin, and a ray meets it at the point $(-0.5, 0.866)$. What are the sine and the cosine of the angle?** The cosine is the $x$ coordinate, which is $-0.5$, and the sine is the $y$ coordinate, which is $0.866$.
 
-**A: your calculator is set to radians and you want the sine of 40 degrees. What should you type?** Either switch the calculator to degrees, or type $\sin(40 \times \pi/180)$, which is $\sin(0.698)$ and gives 0.643.
+**Your calculator is set to radians and you want the sine of 40 degrees. What should you type?** Either switch the calculator to degrees, or type $\sin(40 \times \pi/180)$, which is $\sin(0.698)$ and gives 0.643.
 
 ## What to take away
 

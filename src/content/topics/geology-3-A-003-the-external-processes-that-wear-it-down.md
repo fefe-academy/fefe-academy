@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Rivers, glaciers, wind and gravity are taking the mountains apart, and they do it fast enough to matter within a human lifetime."
@@ -81,15 +82,15 @@ And if the catchment is 100 square kilometers, then 14,000 tonnes a year are lea
 
 ## Your turn
 
-**A: why is freeze-thaw weathering so effective?** Water expands about 9 percent on freezing, and in a confined crack that expansion generates enough pressure to widen the crack until the rock breaks.
+**Why is freeze-thaw weathering so effective?** Water expands about 9 percent on freezing, and in a confined crack that expansion generates enough pressure to widen the crack until the rock breaks.
 
-**A: why are tropical soils deeper than polar soils?** Because chemical weathering, which is driven by warm and wet conditions, is much faster than physical weathering in the cold and dry polar climate.
+**Why are tropical soils deeper than polar soils?** Because chemical weathering, which is driven by warm and wet conditions, is much faster than physical weathering in the cold and dry polar climate.
 
-**A: a mountain rises 4,000 meters and is uplifting at 2 millimeters per year while eroding at 1 millimeter per year. How long before it stops growing?** 4,000 meters divided by 0.001 meters per year, which is 4 million years.
+**A mountain rises 4,000 meters and is uplifting at 2 millimeters per year while eroding at 1 millimeter per year. How long before it stops growing?** 4,000 meters divided by 0.001 meters per year, which is 4 million years.
 
-**A: what are the three ways sediment is transported?** As bed load rolling along the bottom, as suspended load held up by turbulence, and as dissolved load carried in solution.
+**What are the three ways sediment is transported?** As bed load rolling along the bottom, as suspended load held up by turbulence, and as dissolved load carried in solution.
 
-**A: by how much have human activities increased global erosion rates?** By a factor of 10 to 40 globally, and by up to a factor of 100 in intensively farmed regions.
+**By how much have human activities increased global erosion rates?** By a factor of 10 to 40 globally, and by up to a factor of 100 in intensively farmed regions.
 
 ## What to take away
 

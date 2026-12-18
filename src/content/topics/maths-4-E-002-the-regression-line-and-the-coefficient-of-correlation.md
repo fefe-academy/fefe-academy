@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two numbers summarize a relationship between two measurements. And one of them says how strong it is, and the other says where the trend goes."
@@ -89,15 +90,15 @@ And the whole machinery of least squares is built on the assumption that the err
 
 ## Your turn
 
-**A: what does $r = 0$ tell you?** That there is no linear relationship between the variables, but there might still be a curved one, so you must look at the scatter plot.
+**What does $r = 0$ tell you?** That there is no linear relationship between the variables, but there might still be a curved one, so you must look at the scatter plot.
 
-**A: what is $r^2$ for a correlation of $-0.8$?** It is 0.64, so 64% of the variation in one variable is explained by the linear relationship with the other.
+**What is $r^2$ for a correlation of $-0.8$?** It is 0.64, so 64% of the variation in one variable is explained by the linear relationship with the other.
 
-**A: why must you check the scatter plot before computing $r$?** Because a strong curved relationship can give a correlation near zero, and the plot is what tells you the model is wrong.
+**Why must you check the scatter plot before computing $r$?** Because a strong curved relationship can give a correlation near zero, and the plot is what tells you the model is wrong.
 
-**A: a graph of force against extension has a gradient of 45 N/m. What is the spring constant?** It is 45 N/m, because the spring constant is the gradient of the force against extension graph.
+**A graph of force against extension has a gradient of 45 N/m. What is the spring constant?** It is 45 N/m, because the spring constant is the gradient of the force against extension graph.
 
-**A: why is a strong correlation between two quantities not evidence that one causes the other?** Because a third variable might cause both, and the data alone cannot tell the difference.
+**Why is a strong correlation between two quantities not evidence that one causes the other?** Because a third variable might cause both, and the data alone cannot tell the difference.
 
 ## What to take away
 

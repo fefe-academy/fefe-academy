@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every layer of sedimentary rock is a page in a diary, and the diary records weather, water, and life across millions of years."
@@ -92,15 +93,15 @@ And the fossils carry the rest of the story. And they give you the age, because 
 
 ## Your turn
 
-**A: why does quartz survive as a clast while feldspar does not?** Quartz is hard and it is insoluble in weak acids, while feldspar is softer and reacts with the acidic water that weathers rock.
+**Why does quartz survive as a clast while feldspar does not?** Quartz is hard and it is insoluble in weak acids, while feldspar is softer and reacts with the acidic water that weathers rock.
 
-**A: compaction and cementation are two different processes that turn sediment into rock. What does each one do?** Compaction squeezes pore space out under the weight of overburden, while cementation fills that pore space with precipitated minerals that bind the grains together.
+**Compaction and cementation are two different processes that turn sediment into rock. What does each one do?** Compaction squeezes pore space out under the weight of overburden, while cementation fills that pore space with precipitated minerals that bind the grains together.
 
-**A: a quartz grain of 0.5 mm settles 30 cm in about 42 seconds. What is its settling velocity?** 0.71 cm/s, because 30 divided by 42 is 0.71.
+**A quartz grain of 0.5 mm settles 30 cm in about 42 seconds. What is its settling velocity?** 0.71 cm/s, because 30 divided by 42 is 0.71.
 
-**A: what does an unconformity tell you?** That there is a gap in the record: a period of missing time, either because nothing was deposited or because what was deposited was eroded away.
+**What does an unconformity tell you?** That there is a gap in the record: a period of missing time, either because nothing was deposited or because what was deposited was eroded away.
 
-**A: why is a bed of coarse gravel evidence for a fast current?** Because gravel can only be carried by fast water, and a river that drops gravel has slowed enough to leave its coarsest load behind.
+**Why is a bed of coarse gravel evidence for a fast current?** Because gravel can only be carried by fast water, and a river that drops gravel has slowed enough to leave its coarsest load behind.
 
 ## What to take away
 

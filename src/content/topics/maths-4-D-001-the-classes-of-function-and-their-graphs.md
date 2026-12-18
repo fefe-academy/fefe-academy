@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every function you will ever graph belongs to one of a small number of families. And once you know the families, you can read a graph like a sentence."
@@ -85,15 +86,15 @@ And it starts slow, grows fast, and then slows as the population runs into the l
 
 ## Your turn
 
-**A: what is the domain of $f(x) = \frac{1}{x^2 - 9}$?** All real numbers except $x = 3$ and $x = -3$.
+**What is the domain of $f(x) = \frac{1}{x^2 - 9}$?** All real numbers except $x = 3$ and $x = -3$.
 
-**A: what is the range of $f(x) = 2^x + 1$?** It is $y > 1$, because $2^x$ is always positive and so the function is always above 1 and approaches 1 as $x$ goes to $-\infty$.
+**What is the range of $f(x) = 2^x + 1$?** It is $y > 1$, because $2^x$ is always positive and so the function is always above 1 and approaches 1 as $x$ goes to $-\infty$.
 
-**A: describe the graph of $f(x) = -3(x - 1)^2 + 4$.** It is a downward-opening parabola with vertex at $(1, 4)$, and the axis of symmetry is $x = 1$.
+**Describe the graph of $f(x) = -3(x - 1)^2 + 4$.** It is a downward-opening parabola with vertex at $(1, 4)$, and the axis of symmetry is $x = 1$.
 
-**A: what happens to $y = f(x)$ if you replace $x$ by $2x$?** The graph is stretched horizontally by a factor of 2, so it becomes twice as wide.
+**What happens to $y = f(x)$ if you replace $x$ by $2x$?** The graph is stretched horizontally by a factor of 2, so it becomes twice as wide.
 
-**A: why does the graph of a logarithmic function have no points for negative $x$?** Because $\log_b x$ is only defined for positive $x$, and the domain is the set of inputs the function accepts.
+**Why does the graph of a logarithmic function have no points for negative $x$?** Because $\log_b x$ is only defined for positive $x$, and the domain is the set of inputs the function accepts.
 
 ## What to take away
 

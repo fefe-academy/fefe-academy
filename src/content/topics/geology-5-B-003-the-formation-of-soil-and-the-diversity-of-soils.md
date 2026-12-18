@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Soil formation is the slowest geological process you can watch, and its product is the most biologically active layer on the planet."
@@ -89,15 +90,15 @@ And that number is the reason soil carbon is slow. And the carbon in a soil has 
 
 ## Your turn
 
-**A: why is a soil effectively non-renewable?** Because it forms at 0.025 to 0.05 millimeters per year, which is 1 centimeter in 200 to 400 years, and the soil that forms is not the same as the soil that was lost.
+**Why is a soil effectively non-renewable?** Because it forms at 0.025 to 0.05 millimeters per year, which is 1 centimeter in 200 to 400 years, and the soil that forms is not the same as the soil that was lost.
 
-**A: which climate produces the deepest soils, and why?** Warm and wet climates, because chemical weathering is faster at high temperature and the water supply is greater, so tropical soils are meters thick while polar soils are centimeters thick.
+**Which climate produces the deepest soils, and why?** Warm and wet climates, because chemical weathering is faster at high temperature and the water supply is greater, so tropical soils are meters thick while polar soils are centimeters thick.
 
-**A: a soil forms at 0.05 millimeters per year and erodes at 5 millimeters per year. What is the ratio, and how long does 15 centimeters of soil last?** The ratio is 100 to 1, and 150 millimeters divided by 5 gives 30 years.
+**A soil forms at 0.05 millimeters per year and erodes at 5 millimeters per year. What is the ratio, and how long does 15 centimeters of soil last?** The ratio is 100 to 1, and 150 millimeters divided by 5 gives 30 years.
 
-**A: why do oxisols, the most weathered tropical soils, remain poor?** Because the leaching has removed the base cations and the phosphorus is locked up in iron and aluminum oxides in forms plants cannot take up.
+**Why do oxisols, the most weathered tropical soils, remain poor?** Because the leaching has removed the base cations and the phosphorus is locked up in iron and aluminum oxides in forms plants cannot take up.
 
-**A: a soil has a carbon stock of 150 tonnes per hectare and a carbon input of 0.006 tonnes per hectare per year. What is the residence time?** 150 divided by 0.006, which is 25,000 years.
+**A soil has a carbon stock of 150 tonnes per hectare and a carbon input of 0.006 tonnes per hectare per year. What is the residence time?** 150 divided by 0.006, which is 25,000 years.
 
 ## What to take away
 

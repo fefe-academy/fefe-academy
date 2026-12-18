@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Geology and biology share a record. Here is how life is classified, how much of it we have named, and why the gap between the two is a geological problem."
@@ -107,15 +108,15 @@ And the practical consequence for conservation is that restoring the habitat doe
 
 ## Your turn
 
-**A: what are the eight principal ranks in modern taxonomy?** Domain, kingdom, phylum, class, order, family, genus and species.
+**What are the eight principal ranks in modern taxonomy?** Domain, kingdom, phylum, class, order, family, genus and species.
 
-**A: what is the biological species concept, and where does it fail?** A group of interbreeding natural populations reproductively isolated from others, and it fails for fossils, for asexual organisms and for populations that interbreed across what a geneticist would treat as a boundary.
+**What is the biological species concept, and where does it fail?** A group of interbreeding natural populations reproductively isolated from others, and it fails for fossils, for asexual organisms and for populations that interbreed across what a geneticist would treat as a boundary.
 
-**A: about what fraction of the species assessed by the IUCN Red List are listed as threatened?** About 40 percent, which is 16,119 of the 40,177 assessed.
+**About what fraction of the species assessed by the IUCN Red List are listed as threatened?** About 40 percent, which is 16,119 of the 40,177 assessed.
 
-**A: a 50 square kilometer reserve holds 120 species with $z = 0.2$. How many species would a 200 square kilometer reserve hold?** $c = 120/50^{0.2} = 120/2.186 = 54.9$, and $S = 54.9 \times 200^{0.2} = 54.9 \times 2.885 = 158$ species.
+**A 50 square kilometer reserve holds 120 species with $z = 0.2$. How many species would a 200 square kilometer reserve hold?** $c = 120/50^{0.2} = 120/2.186 = 54.9$, and $S = 54.9 \times 200^{0.2} = 54.9 \times 2.885 = 158$ species.
 
-**A: why is the extinction debt larger than the number of species lost so far?** Because a habitat that has been destroyed commits its species to extinction over decades or centuries afterwards, so the losses continue long after the cause has stopped.
+**Why is the extinction debt larger than the number of species lost so far?** Because a habitat that has been destroyed commits its species to extinction over decades or centuries afterwards, so the losses continue long after the cause has stopped.
 
 ## What to take away
 

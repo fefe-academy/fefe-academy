@@ -5,6 +5,7 @@ subject: physics
 unit: "H"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two astronomers plotted the same thing independently in 1911 and 1913, and the map they drew turned out to be the story of how stars live."
@@ -152,21 +153,21 @@ releases energy and delays the cooling of white dwarfs.
 
 ## Your turn
 
-**A: where does a star sit on the H-R diagram while it is fusing hydrogen
+**Where does a star sit on the H-R diagram while it is fusing hydrogen
 in its core?** On the main sequence.
 
-**A: what separates the red giants from the main sequence?** The
+**What separates the red giants from the main sequence?** The
 Hertzsprung gap, lying between spectral types A5 and G0 and between +1
 and −3 absolute magnitudes.
 
-**A: a cluster member has apparent magnitude 9.0 and absolute magnitude
+**A cluster member has apparent magnitude 9.0 and absolute magnitude
 4.0. What is its distance?** The distance modulus is 5.0, so
 $d = 10 \times 10^{1.0} = 100$ pc.
 
-**A: what is the significance of the Hertzsprung gap?** A star crosses it
+**What is the significance of the Hertzsprung gap?** A star crosses it
 so quickly as its internal structure changes that few are found there.
 
-**A: why did the early stellar-evolution story have to be abandoned?** It
+**Why did the early stellar-evolution story have to be abandoned?** It
 dated the Sun at only tens of millions of years, which contradicted the
 geological and biological evidence for a much older Earth.
 

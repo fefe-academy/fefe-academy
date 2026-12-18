@@ -1,10 +1,11 @@
 ---
-title: "Genetic Engineering: PCR, Restriction Enzymes, Cloning and CRISPR"
+title: "Genetic Engineering: PCR, Enzymes, Cloning, CRISPR"
 level: 4
 subject: biology
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Four tools that let you read, cut, copy and rewrite DNA, and the fourth one changed what biology is allowed to ask."
@@ -95,15 +96,15 @@ And the starting amount matters too, and 100 copies is already generous, and the
 
 ## Your turn
 
-**A: why does the polymerase have to be thermostable?** Because the denaturation step runs at 94 to 98 degrees Celsius to separate the strands, and an ordinary enzyme would denature at that temperature, and Taq, from the bacterium Thermus aquaticus, survives it.
+**Why does the polymerase have to be thermostable?** Because the denaturation step runs at 94 to 98 degrees Celsius to separate the strands, and an ordinary enzyme would denature at that temperature, and Taq, from the bacterium Thermus aquaticus, survives it.
 
-**A: why are 6-base and 8-base recognition sites more useful for mapping than 4-base ones?** Because they cut far less often by chance, every 4,096 base pairs and every 65,536 base pairs respectively, so the fragments you get reflect the real positions of the sites.
+**Why are 6-base and 8-base recognition sites more useful for mapping than 4-base ones?** Because they cut far less often by chance, every 4,096 base pairs and every 65,536 base pairs respectively, so the fragments you get reflect the real positions of the sites.
 
-**A: why does a cloning experiment need a selectable marker?** Because you need to know which bacteria took up the plasmid, and an antibiotic resistance gene lets you plate the culture on antibiotic and keep only the transformants.
+**Why does a cloning experiment need a selectable marker?** Because you need to know which bacteria took up the plasmid, and an antibiotic resistance gene lets you plate the culture on antibiotic and keep only the transformants.
 
-**A: a PCR starts with 10 copies of a target and runs 25 cycles. How many copies are there at the end?** 10 times 2 to the 25, and 2 to the 25 is 33,554,432, so that is about 3.4 times 10 to the 8 copies.
+**A PCR starts with 10 copies of a target and runs 25 cycles. How many copies are there at the end?** 10 times 2 to the 25, and 2 to the 25 is 33,554,432, so that is about 3.4 times 10 to the 8 copies.
 
-**A: what does the PAM sequence do in a CRISPR-Cas9 system?** It is a short sequence the Cas9 requires immediately next to the target, and it acts as a built-in check that the guide and the enzyme are in the right place, and engineering a Cas9 that recognizes a different PAM widens the set of sequences that can be targeted.
+**What does the PAM sequence do in a CRISPR-Cas9 system?** It is a short sequence the Cas9 requires immediately next to the target, and it acts as a built-in check that the guide and the enzyme are in the right place, and engineering a Cas9 that recognizes a different PAM widens the set of sequences that can be targeted.
 
 ## What to take away
 

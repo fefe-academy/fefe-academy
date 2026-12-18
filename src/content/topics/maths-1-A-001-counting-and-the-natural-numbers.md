@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Before there is any other mathematics, there is counting. This lesson builds the first number system from nothing and shows why ten symbols are enough to name every number there is."
@@ -64,15 +65,15 @@ And that is the end of the journey for this lesson, and it is a surprising place
 
 ## Your turn
 
-**A: what is the difference between a cardinal number and an ordinal number?** A cardinal number says how many there are, and an ordinal number says which position in an ordered list something occupies.
+**What is the difference between a cardinal number and an ordinal number?** A cardinal number says how many there are, and an ordinal number says which position in an ordered list something occupies.
 
-**A: why does the number 5 mean five, fifty and five hundred in different numerals?** Because of place value, the value of a digit comes from the place it occupies and not from the digit alone.
+**Why does the number 5 mean five, fifty and five hundred in different numerals?** Because of place value, the value of a digit comes from the place it occupies and not from the digit alone.
 
-**A: is 1 a prime number? Explain.** No. A prime must be greater than 1 and have exactly two factors, and 1 has only one.
+**Is 1 a prime number? Explain.** No. A prime must be greater than 1 and have exactly two factors, and 1 has only one.
 
-**A: what is the value of the 4 in the numeral 43,290?** Four thousand, because it stands in the thousands place.
+**What is the value of the 4 in the numeral 43,290?** Four thousand, because it stands in the thousands place.
 
-**A: two collections can be paired off perfectly, one object in each. What can you say about them?** They have the same cardinality, so they have the same number of objects in them.
+**Two collections can be paired off perfectly, one object in each. What can you say about them?** They have the same cardinality, so they have the same number of objects in them.
 
 ## What to take away
 

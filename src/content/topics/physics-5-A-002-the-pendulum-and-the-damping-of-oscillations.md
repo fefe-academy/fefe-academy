@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A pendulum's period depends on its length and on gravity, and almost on nothing else. Damping decides how it finally stops."
@@ -175,21 +176,21 @@ flattened out so that nothing rings.
 
 ## Your turn
 
-**A: a pendulum is moved to the Moon, where $g = 1.62$ m/s². What happens
+**A pendulum is moved to the Moon, where $g = 1.62$ m/s². What happens
 to its period?** It gets longer by a factor of $\sqrt{9.81/1.62} \approx 2.46$,
 because $T$ goes as $1/\sqrt{g}$.
 
-**A: why does the period of a pendulum not depend on the mass of the bob?**
+**Why does the period of a pendulum not depend on the mass of the bob?**
 The mass cancels out of the equation of motion entirely, since it appears
 in both the restoring torque and the moment of inertia.
 
-**A: a system has $\zeta = 0.8$. Does it overshoot?** Yes, because
+**A system has $\zeta = 0.8$. Does it overshoot?** Yes, because
 $\zeta < 1$, so it is underdamped and oscillates with a decaying amplitude.
 
-**A: what value of $\zeta$ returns a system to equilibrium fastest?**
+**What value of $\zeta$ returns a system to equilibrium fastest?**
 $\zeta = 1$, the critically damped case.
 
-**A: a driven oscillator has a sharp resonance. What does that say about
+**A driven oscillator has a sharp resonance. What does that say about
 its $Q$?** It says $Q$ is large, because a sharp peak means a large ratio of
 stored energy to energy lost per cycle.
 

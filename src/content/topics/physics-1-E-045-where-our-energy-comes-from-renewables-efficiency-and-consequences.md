@@ -1,10 +1,11 @@
 ---
-title: "Where Our Energy Comes From: Renewables, Efficiency and Consequences"
+title: "Where Our Energy Comes From: Renewables and Efficiency"
 level: 1
 subject: physics
 unit: "E"
 order: 45
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Fossil fuels, the renewables that do not run out, and what each one costs the environment."
@@ -125,15 +126,15 @@ Any one of them alone is not enough.
 
 ## Your turn
 
-**A: why did the fossil fuels win?** There is a reason, and it is not sentiment. And they were dense, portable and had far more energy per unit mass than anything else that could be dug out of the ground, and for a long time that mattered more than what happened when you burned them.
+**Why did the fossil fuels win?** There is a reason, and it is not sentiment. And they were dense, portable and had far more energy per unit mass than anything else that could be dug out of the ground, and for a long time that mattered more than what happened when you burned them.
 
-**A: why is carbon dioxide a problem?** Because burning fossil fuels releases it, and it is a greenhouse gas. And it traps heat that would otherwise have escaped, and that is the mechanism behind the warming.
+**Why is carbon dioxide a problem?** Because burning fossil fuels releases it, and it is a greenhouse gas. And it traps heat that would otherwise have escaped, and that is the mechanism behind the warming.
 
-**A: how does solar energy become electricity?** Directly: photons hit a photovoltaic cell and are turned into electricity. And there is no moving part and no fuel burned, and that is the attraction of it.
+**How does solar energy become electricity?** Directly: photons hit a photovoltaic cell and are turned into electricity. And there is no moving part and no fuel burned, and that is the attraction of it.
 
-**A: what is the hard part with renewable energy?** Storage. And the sun sets and the wind does not blow, and the demand does not stop, so you either store the energy or you have to have something else ready to take over.
+**What is the hard part with renewable energy?** Storage. And the sun sets and the wind does not blow, and the demand does not stop, so you either store the energy or you have to have something else ready to take over.
 
-**A: what is the other half of the answer, that the argument often leaves out?** Efficiency. And it is not about where the energy comes from at all: it is about getting more out of what you already burn, and that is a much larger prize than most people expect.
+**What is the other half of the answer, that the argument often leaves out?** Efficiency. And it is not about where the energy comes from at all: it is about getting more out of what you already burn, and that is a much larger prize than most people expect.
 
 ## What to take away
 

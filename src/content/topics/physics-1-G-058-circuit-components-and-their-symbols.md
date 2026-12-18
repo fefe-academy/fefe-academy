@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 58
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The components every circuit is built from, what each one does, and the symbols that let a diagram say it in a square centimeter."
@@ -181,15 +182,15 @@ ohms, and the value has to be written beside it.
 
 ## Your turn
 
-**A: why do circuit symbols have rules at all?** So that a circuit diagram says the same thing in every country. And a symbol is a shared language, and the alternative would be drawing the actual components.
+**Why do circuit symbols have rules at all?** So that a circuit diagram says the same thing in every country. And a symbol is a shared language, and the alternative would be drawing the actual components.
 
-**A: what does a battery or cell do?** It stores chemical energy and converts it into electrical energy. And the voltage between its terminals is the push that drives the current round the circuit.
+**What does a battery or cell do?** It stores chemical energy and converts it into electrical energy. And the voltage between its terminals is the push that drives the current round the circuit.
 
-**A: what does a resistor do?** It opposes the flow of charge. And so it turns the push from the battery into a controlled current, and it also is where the energy that is not wanted ends up as heat.
+**What does a resistor do?** It opposes the flow of charge. And so it turns the push from the battery into a controlled current, and it also is where the energy that is not wanted ends up as heat.
 
-**A: what does a switch do?** It opens or closes the path. And that is the whole of it, and it is why the switch is the component you reach for when you want to stop a circuit doing something.
+**What does a switch do?** It opens or closes the path. And that is the whole of it, and it is why the switch is the component you reach for when you want to stop a circuit doing something.
 
-**A: why does a circuit need a complete path?** Because a current needs somewhere to go. And a current cannot flow round an open circuit at all, which is why the battery is the first thing you learn about.
+**Why does a circuit need a complete path?** Because a current needs somewhere to go. And a current cannot flow round an open circuit at all, which is why the battery is the first thing you learn about.
 
 ## What to take away
 

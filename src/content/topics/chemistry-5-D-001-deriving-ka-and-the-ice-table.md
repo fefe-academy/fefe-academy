@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Ka is not a matter of opinion. It is a free energy in disguise, and the ICE table is the bridge between that number and a pH you can measure."
@@ -103,15 +104,15 @@ $$
 
 ## Your turn
 
-**A: why is the dissociation of an acid written with $H^+$ rather than with $H_3O^+$?** Because the hydronium ion is the solvent cation, and every aqueous acid produces the same one. Writing $H^+$ keeps the mass balance simple without changing the chemistry.
+**Why is the dissociation of an acid written with $H^+$ rather than with $H_3O^+$?** Because the hydronium ion is the solvent cation, and every aqueous acid produces the same one. Writing $H^+$ keeps the mass balance simple without changing the chemistry.
 
-**A: what is the $\text{pH}$ of a 0.010 mol/L solution of acetic acid, and is the approximation safe?** $x = \sqrt{(1.8 \times 10^{-5})(0.010)} = 4.24 \times 10^{-4}$ mol/L, so $\text{pH} = 3.37$. The percentage dissociation is 4.2%, which is just inside the 5% limit.
+**What is the $\text{pH}$ of a 0.010 mol/L solution of acetic acid, and is the approximation safe?** $x = \sqrt{(1.8 \times 10^{-5})(0.010)} = 4.24 \times 10^{-4}$ mol/L, so $\text{pH} = 3.37$. The percentage dissociation is 4.2%, which is just inside the 5% limit.
 
-**A: a weak acid has $K_a = 6.3 \times 10^{-5}$. What is its $\text{p}K_a$?** $\text{p}K_a = -\log_{10}(6.3 \times 10^{-5}) = 4.20$.
+**A weak acid has $K_a = 6.3 \times 10^{-5}$. What is its $\text{p}K_a$?** $\text{p}K_a = -\log_{10}(6.3 \times 10^{-5}) = 4.20$.
 
-**A: why does the second dissociation of phosphoric acid contribute so little hydrogen ion in an acidic solution?** Because the first dissociation has already put the hydrogen ion concentration up to about 0.024 mol/L, and the second step has $K_{a2} = 6.31 \times 10^{-8}$, which at that hydrogen ion concentration puts the ratio $[HPO_4^{2-}]/[H_2PO_4^-]$ at only $2.7 \times 10^{-6}$.
+**Why does the second dissociation of phosphoric acid contribute so little hydrogen ion in an acidic solution?** Because the first dissociation has already put the hydrogen ion concentration up to about 0.024 mol/L, and the second step has $K_{a2} = 6.31 \times 10^{-8}$, which at that hydrogen ion concentration puts the ratio $[HPO_4^{2-}]/[H_2PO_4^-]$ at only $2.7 \times 10^{-6}$.
 
-**A: an acid has $\Delta G^{\circ} = +15.0$ kJ/mol for its dissociation at 298 K. What is its $K_a$?** $K_a = e^{-\Delta G^{\circ}/RT} = e^{-15000/(8.314 \times 298.15)} = e^{-6.052} = 2.4 \times 10^{-3}$, so $\text{p}K_a = 2.63$.
+**An acid has $\Delta G^{\circ} = +15.0$ kJ/mol for its dissociation at 298 K. What is its $K_a$?** $K_a = e^{-\Delta G^{\circ}/RT} = e^{-15000/(8.314 \times 298.15)} = e^{-6.052} = 2.4 \times 10^{-3}$, so $\text{p}K_a = 2.63$.
 
 ## What to take away
 

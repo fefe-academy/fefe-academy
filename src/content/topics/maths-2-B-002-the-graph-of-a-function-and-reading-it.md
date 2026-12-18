@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A graph of a function is a picture of everything the rule does at once. This lesson is about reading it: where it starts, where it crosses, and how fast it climbs."
@@ -112,15 +113,15 @@ And choose equal intervals on both axes if you want to read off a gradient direc
 
 ## Your turn
 
-**A: how do you read the domain of a function from its graph?** You look at the horizontal extent of the graph and take the set of $x$ values for which the graph exists.
+**How do you read the domain of a function from its graph?** You look at the horizontal extent of the graph and take the set of $x$ values for which the graph exists.
 
-**A: does a circle pass the vertical line test?** No, because a vertical line through its center meets it in two points, so those two $y$ values would be two outputs for one input.
+**Does a circle pass the vertical line test?** No, because a vertical line through its center meets it in two points, so those two $y$ values would be two outputs for one input.
 
-**A: what is the gradient of the line joining $(2, 5)$ and $(6, 11)$?** Six over four, which is 1.5.
+**What is the gradient of the line joining $(2, 5)$ and $(6, 11)$?** Six over four, which is 1.5.
 
-**A: what is the $y$-intercept of $y = -3x + 7$?** Seven, because at $x = 0$ the function gives 7.
+**What is the $y$-intercept of $y = -3x + 7$?** Seven, because at $x = 0$ the function gives 7.
 
-**A: a graph has its lowest point at $(1, -2)$. What is the turning point?** A minimum at $(1, -2)$, because it is the point where the graph changes from falling to climbing.
+**A graph has its lowest point at $(1, -2)$. What is the turning point?** A minimum at $(1, -2)$, because it is the point where the graph changes from falling to climbing.
 
 ## What to take away
 

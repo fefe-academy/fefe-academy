@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Hydrogen bonds are about 20 kJ/mol. Covalent bonds are about 400. The ionic lattice of sodium chloride is 786. Chemistry is mostly about which one you get."
@@ -29,7 +30,7 @@ $$F-H\cdots F^- \quad 161.5\ \text{kJ/mol} \qquad O-H\cdots N \quad 29\ \text{kJ
 
 $$O-H\cdots O \quad 21\ \text{kJ/mol} \qquad N-H\cdots N \quad 13\ \text{kJ/mol} \qquad N-H\cdots O \quad 8\ \text{kJ/mol}$$
 
-**And those numbers explain a great deal of ordinary chemistry.** And the O–H···O value of 21 kJ/mol is why water boils at 100 °C when its hydrogen sulfide analogue boils at −60 °C. And the fluorine bifluoride ion at 161.5 kJ/mol is the strongest known, because fluorine is small enough for the charge to sit close.
+**And those numbers explain a great deal of ordinary chemistry.** And the O–H···O value of 21 kJ/mol is why water boils at 100 °C when its hydrogen sulfide analog boils at −60 °C. And the fluorine bifluoride ion at 161.5 kJ/mol is the strongest known, because fluorine is small enough for the charge to sit close.
 
 ## Covalent bonds
 
@@ -83,15 +84,15 @@ $$4 \times 786\ \text{kJ/mol} = 3144\ \text{kJ/mol}$$
 
 ## Your turn
 
-**A: why does the 21 kJ/mol O–H···O bond matter so much for water?** Because there are two per molecule, and breaking them is what it takes to boil it.
+**Why does the 21 kJ/mol O–H···O bond matter so much for water?** Because there are two per molecule, and breaking them is what it takes to boil it.
 
-**A: how many σ and π bonds are in a triple bond?** One σ and two π.
+**How many σ and π bonds are in a triple bond?** One σ and two π.
 
-**A: what does the Born–Landé equation say dominates the lattice energy?** The product of the charge numbers and the inverse of the interionic distance.
+**What does the Born–Landé equation say dominates the lattice energy?** The product of the charge numbers and the inverse of the interionic distance.
 
-**A: barium oxide has twice the charge numbers of sodium chloride and a similar radius.** How much larger should its lattice energy be? About four times, since the charge product enters quadratically. Measured: −3054 and −786.
+**Barium oxide has twice the charge numbers of sodium chloride and a similar radius.** How much larger should its lattice energy be? About four times, since the charge product enters quadratically. Measured: −3054 and −786.
 
-**A: why are metals good conductors of heat as well as electricity?** The same conduction electrons carry the heat, which is why the Wiedemann–Franz law ties them together.
+**Why are metals good conductors of heat as well as electricity?** The same conduction electrons carry the heat, which is why the Wiedemann–Franz law ties them together.
 
 ## What to take away
 

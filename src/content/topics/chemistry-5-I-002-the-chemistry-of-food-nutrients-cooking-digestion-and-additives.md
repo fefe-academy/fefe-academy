@@ -1,10 +1,11 @@
 ---
-title: "The Chemistry of Food: Nutrients, Cooking, Digestion and Additives"
+title: "The Chemistry of Food: Cooking, Digestion, Additives"
 level: 5
 subject: chemistry
 unit: "I"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Browning a slice of bread is a chemical reaction, and so is extracting its sugar. The same chemistry that flavors food also decides what keeps for a year on a shelf."
@@ -47,15 +48,15 @@ Food is a mixture of compounds, and eating it is a chemical process in three sta
 
 ## Your turn
 
-**A: why does bread brown in a toaster but not in a microwave?** The Maillard reaction needs a dry surface above about 140 °C, and microwaving heats the water in the bread instead, so it never gets that hot.
+**Why does bread brown in a toaster but not in a microwave?** The Maillard reaction needs a dry surface above about 140 °C, and microwaving heats the water in the bread instead, so it never gets that hot.
 
-**A: what fraction of the mass of a loaf is water the body adds during digestion?** For each glucose unit released from starch one water molecule is added, and starch has a molar mass of 162 g/mol per unit while glucose has 180 g/mol, so the mass rises by 18/162 = 11.1%.
+**What fraction of the mass of a loaf is water the body adds during digestion?** For each glucose unit released from starch one water molecule is added, and starch has a molar mass of 162 g/mol per unit while glucose has 180 g/mol, so the mass rises by 18/162 = 11.1%.
 
-**A: why is a fat more calorie-dense than a carbohydrate?** One gram of carbohydrate yields about 16 kJ on oxidation and one gram of lipid about 38 kJ, because a triglyceride carries far more oxidizable carbon per gram than a sugar does.
+**Why is a fat more calorie-dense than a carbohydrate?** One gram of carbohydrate yields about 16 kJ on oxidation and one gram of lipid about 38 kJ, because a triglyceride carries far more oxidizable carbon per gram than a sugar does.
 
-**A: why does the stomach protect itself from its own hydrochloric acid?** The lining secretes mucus and bicarbonate, and pepsinogen is released as an inactive zymogen, so the acid and the enzyme meet the food and not the wall.
+**Why does the stomach protect itself from its own hydrochloric acid?** The lining secretes mucus and bicarbonate, and pepsinogen is released as an inactive zymogen, so the acid and the enzyme meet the food and not the wall.
 
-**A: what does E260 mean on a packet of crisps?** It is the E number for acetic acid, the preservative that gives the packet its sour taste.
+**What does E260 mean on a packet of crisps?** It is the E number for acetic acid, the preservative that gives the packet its sour taste.
 
 ## What to take away
 

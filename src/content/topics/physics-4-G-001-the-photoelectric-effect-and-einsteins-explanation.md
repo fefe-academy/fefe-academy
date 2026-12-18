@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Light ejects electrons from a metal. The wave picture of light cannot explain that, and the explanation that can gave us photons."
@@ -198,24 +199,24 @@ the phosphors in an X-ray screen.
 
 ## Your turn
 
-**A: light of wavelength 500 nm falls on a metal with a work function
+**Light of wavelength 500 nm falls on a metal with a work function
 of 2.00 eV. What is the maximum kinetic energy of the emitted
 electrons?** The photon energy is $1240/500 = 2.48$ eV, so
 $K_{max} = 2.48 - 2.00 = 0.48$ eV.
 
-**A: what is the stopping potential in that case?** 0.48 V, because
+**What is the stopping potential in that case?** 0.48 V, because
 $eV_0 = K_{max}$.
 
-**A: why does increasing the intensity of the light not change the
+**Why does increasing the intensity of the light not change the
 maximum kinetic energy of the electrons?** Because intensity sets the
 number of photons arriving per second, and each electron absorbs only
 one photon and gets only that photon's energy.
 
-**A: what is the threshold wavelength for a metal with a work function
+**What is the threshold wavelength for a metal with a work function
 of 4.00 eV?** $\lambda_0 = 1240/4.00 = 310$ nm, which is in the
 ultraviolet.
 
-**A: light with a frequency below the threshold is turned up in
+**Light with a frequency below the threshold is turned up in
 intensity. Will electrons be emitted?** No. The energy is spread over
 more photons, each with too little energy to free an electron.
 

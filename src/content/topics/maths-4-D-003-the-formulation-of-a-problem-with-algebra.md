@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Most of the hard work in a word problem happens before any algebra starts. And it happens in deciding what the letters mean."
@@ -93,15 +94,15 @@ And in biology the same translation turns "the population doubles every 3 hours"
 
 ## Your turn
 
-**A: a rectangle has a perimeter of 36 cm and its length is 4 cm more than its width. Find its area.** Let the width be $w$, so the length is $w + 4$, and the perimeter gives $2w + 2(w+4) = 36$, so $4w = 28$ and $w = 7$, and the length is 11, and the area is 77 square centimeters.
+**A rectangle has a perimeter of 36 cm and its length is 4 cm more than its width. Find its area.** Let the width be $w$, so the length is $w + 4$, and the perimeter gives $2w + 2(w+4) = 36$, so $4w = 28$ and $w = 7$, and the length is 11, and the area is 77 square centimeters.
 
-**A: why is checking the answer against the story as important as checking the algebra?** Because the setup can be wrong while the algebra is perfectly correct, and only the story knows the difference.
+**Why is checking the answer against the story as important as checking the algebra?** Because the setup can be wrong while the algebra is perfectly correct, and only the story knows the difference.
 
-**A: what does it mean when the answer to a problem comes out negative?** That the setup is wrong, because a negative length or a negative time has no physical meaning, so you should go back to the translation.
+**What does it mean when the answer to a problem comes out negative?** That the setup is wrong, because a negative length or a negative time has no physical meaning, so you should go back to the translation.
 
-**A: a shop sells pens at 3 dollars each and notebooks at 5 dollars each, and 20 items cost 76 dollars. How many of each?** Let $p$ and $n$ be the numbers, and $p + n = 20$ and $3p + 5n = 76$, and subtracting three times the first from the second gives $2n = 16$, so $n = 8$ and $p = 12.
+**A shop sells pens at 3 dollars each and notebooks at 5 dollars each, and 20 items cost 76 dollars. How many of each?** Let $p$ and $n$ be the numbers, and $p + n = 20$ and $3p + 5n = 76$, and subtracting three times the first from the second gives $2n = 16$, so $n = 8$ and $p = 12.
 
-**A: what should you do first when a word problem seems impossible?** Read it twice and draw a picture, because the difficulty is almost always in the reading rather than in the mathematics.
+**What should you do first when a word problem seems impossible?** Read it twice and draw a picture, because the difficulty is almost always in the reading rather than in the mathematics.
 
 ## What to take away
 

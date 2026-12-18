@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every number you compute carries an error, and knowing how big that error is turns a rough answer into a defensible one."
@@ -72,15 +73,15 @@ And one warning is worth including. And human estimators are systematically **ov
 
 ## Your turn
 
-**A: a value is 25.4 with an uncertainty of 0.5. What is the relative error?** $0.5/25.4$, which is about 2 percent.
+**A value is 25.4 with an uncertainty of 0.5. What is the relative error?** $0.5/25.4$, which is about 2 percent.
 
-**A: two measurements of 5.0 and 12.0 have uncertainties of 0.2 and 0.5. What is the uncertainty in their sum?** The absolute errors add, so $0.2 + 0.5 = 0.7$, giving 17.0 plus or minus 0.7.
+**Two measurements of 5.0 and 12.0 have uncertainties of 0.2 and 0.5. What is the uncertainty in their sum?** The absolute errors add, so $0.2 + 0.5 = 0.7$, giving 17.0 plus or minus 0.7.
 
-**A: why do relative errors add when you multiply?** Because the fractional error in a product is roughly the sum of the fractional errors in the factors.
+**Why do relative errors add when you multiply?** Because the fractional error in a product is roughly the sum of the fractional errors in the factors.
 
-**A: what is the advantage of an interval estimate over a point estimate?** It states how much you know, so a reader can judge whether the estimate is good enough for their purpose.
+**What is the advantage of an interval estimate over a point estimate?** It states how much you know, so a reader can judge whether the estimate is good enough for their purpose.
 
-**A: a Fermi estimate of the number of grains of sand on a beach is a million times too large. Is it useless?** No, if it is right to within an order of magnitude it tells you the scale, and it can be used as a sanity check on a more careful calculation.
+**A Fermi estimate of the number of grains of sand on a beach is a million times too large. Is it useless?** No, if it is right to within an order of magnitude it tells you the scale, and it can be used as a sanity check on a more careful calculation.
 
 ## What to take away
 

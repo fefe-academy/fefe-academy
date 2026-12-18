@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The heat of a reaction can be calculated from tables, even when nobody has ever run that reaction."
@@ -189,23 +190,23 @@ at another.
 
 ## Your turn
 
-**A: why is ΔH for the combustion of methane more negative when the
+**Why is ΔH for the combustion of methane more negative when the
 water formed is liquid rather than steam?** Because condensing steam
 releases the enthalpy of vaporization, about 44 kJ/mol per mole of
 water, and two moles of water condense.
 
-**A: you reverse the equation C(graphite) + O₂ → CO₂. What happens to
+**You reverse the equation C(graphite) + O₂ → CO₂. What happens to
 ΔH?** The sign flips: −393.5 becomes +393.5 kJ/mol.
 
-**A: you double a balanced equation. What happens to the enthalpy
+**You double a balanced equation. What happens to the enthalpy
 change?** It doubles, because enthalpy is an extensive property, being
 proportional to the amount of substance.
 
-**A: the standard enthalpy of formation of O₂(g) is zero. Why?** By
+**The standard enthalpy of formation of O₂(g) is zero. Why?** By
 convention, the enthalpy of each element in its standard state is
 assigned zero, and O₂(g) is oxygen in its standard state.
 
-**A: how do you get the enthalpy of formation of a substance that does
+**How do you get the enthalpy of formation of a substance that does
 not form from its elements directly, such as CH₄?** Burn it and use
 Hess's law: the combustion equation plus the formation enthalpies of CO₂
 and H₂O let you solve for it.

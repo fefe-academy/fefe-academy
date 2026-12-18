@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "When an experiment is a sequence of yes-or-no trials, the number of successes has a distribution with a name and a formula. And for large numbers of trials, a smooth bell curve takes over."
@@ -87,15 +88,15 @@ And there is one subtlety that catches people out. And the binomial distribution
 
 ## Your turn
 
-**A: a fair coin is tossed 4 times. What is the probability of exactly 2 heads?** The binomial coefficient $\binom{4}{2} = 6$, so the probability is $6 \times (0.5)^4 = 6/16 = 0.375$.
+**A fair coin is tossed 4 times. What is the probability of exactly 2 heads?** The binomial coefficient $\binom{4}{2} = 6$, so the probability is $6 \times (0.5)^4 = 6/16 = 0.375$.
 
-**A: what is the probability of exactly 0 successes in 5 trials with success probability 0.2?** It is $(0.8)^5 = 0.328$, since the binomial coefficient for choosing nothing is 1.
+**What is the probability of exactly 0 successes in 5 trials with success probability 0.2?** It is $(0.8)^5 = 0.328$, since the binomial coefficient for choosing nothing is 1.
 
-**A: a medicine works for 70% of patients and 100 patients take it. What is the expected number helped?** It is $100 \times 0.7 = 70$, and the standard deviation is $\sqrt{100 \times 0.7 \times 0.3} = 4.6$.
+**A medicine works for 70% of patients and 100 patients take it. What is the expected number helped?** It is $100 \times 0.7 = 70$, and the standard deviation is $\sqrt{100 \times 0.7 \times 0.3} = 4.6$.
 
-**A: why does the binomial distribution need $np \ge 10$ before the normal approximation is safe?** Because when the expected successes are few the distribution is very lopsided and the bell shape of the normal is a poor description of it.
+**Why does the binomial distribution need $np \ge 10$ before the normal approximation is safe?** Because when the expected successes are few the distribution is very lopsided and the bell shape of the normal is a poor description of it.
 
-**A: what does the 68-95-99.7 rule say?** About 68% of the area of a normal curve lies within one standard deviation of the mean, 95% within two, and 99.7% within three.
+**What does the 68-95-99.7 rule say?** About 68% of the area of a normal curve lies within one standard deviation of the mean, 95% within two, and 99.7% within three.
 
 ## What to take away
 

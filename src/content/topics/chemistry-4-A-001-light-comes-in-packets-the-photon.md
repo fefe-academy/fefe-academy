@@ -1,10 +1,11 @@
 ---
-title: "Light Comes in Packets: The Photon and the Photoelectric Effect"
+title: "Light as Packets: The Photon and the Photoelectric Effect"
 level: 4
 subject: chemistry
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A dim lamp and a bright lamp make the same electrons leave a metal at the same speed. Only the color changes the answer."
@@ -175,24 +176,24 @@ maximum kinetic energy, twice as many electrons per second.
 
 ## Your turn
 
-**A: why does a dim light of high frequency eject electrons when a bright
+**Why does a dim light of high frequency eject electrons when a bright
 light of low frequency does not?** The frequency sets the energy of each
 photon, and only a photon above the threshold frequency carries enough to
 free an electron. Brightness only adds photons of the same insufficient
 energy.
 
-**A: what is the work function of a metal?** The minimum energy required to
+**What is the work function of a metal?** The minimum energy required to
 remove an electron from the surface of the material, written $W$ or
 $\Phi$.
 
-**A: a photoelectric experiment uses light of 400 nm on a metal with a work
+**A photoelectric experiment uses light of 400 nm on a metal with a work
 function of 2.00 eV. Will electrons be emitted?** A 400 nm photon carries
 $1240/400 = 3.10$ eV, which exceeds 2.00 eV, so yes.
 
-**A: what happens to the stopping potential if you double the frequency of
+**What happens to the stopping potential if you double the frequency of
 the light?** It rises linearly, because $V_0 = h(\nu - \nu_0)/e$.
 
-**A: why does the photoelectric effect rule out a purely classical
+**Why does the photoelectric effect rule out a purely classical
 description of light?** Classical theory says energy accumulates
 continuously, so a weak beam given long enough should work. It does not.
 

@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three numbers name a point in space, and three numbers can also describe a whole solid. This lesson is about coordinates in three dimensions."
@@ -82,15 +83,15 @@ And the reason to keep both is efficiency of description. And a point near the p
 
 ## Your turn
 
-**A: how many octants does three-dimensional space have?** Eight, one for each combination of signs of $x$, $y$ and $z$.
+**How many octants does three-dimensional space have?** Eight, one for each combination of signs of $x$, $y$ and $z$.
 
-**A: how far apart are the points $(0, 0, 0)$ and $(2, 3, 6)$?** The distance is $\sqrt{4 + 9 + 36} = \sqrt{49} = 7$ units.
+**How far apart are the points $(0, 0, 0)$ and $(2, 3, 6)$?** The distance is $\sqrt{4 + 9 + 36} = \sqrt{49} = 7$ units.
 
-**A: what solid is described by $x \ge 0$, $y \ge 0$, $z \ge 0$ and $x + y + z \le 3$?** A tetrahedron, because the plane cuts the three axes at 3 and the region is the corner between the origin and that plane.
+**What solid is described by $x \ge 0$, $y \ge 0$, $z \ge 0$ and $x + y + z \le 3$?** A tetrahedron, because the plane cuts the three axes at 3 and the region is the corner between the origin and that plane.
 
-**A: a cuboid has opposite corners at $(0, 0, 0)$ and $(5, 4, 2)$. What is its volume?** The extents are 5, 4 and 2, so the volume is 40 cubic units.
+**A cuboid has opposite corners at $(0, 0, 0)$ and $(5, 4, 2)$. What is its volume?** The extents are 5, 4 and 2, so the volume is 40 cubic units.
 
-**A: why is the spherical coordinate system natural for describing a point on the Earth?** Because the Earth is a sphere, so a distance from the center and two angles describe a position with no awkwardness at the poles.
+**Why is the spherical coordinate system natural for describing a point on the Earth?** Because the Earth is a sphere, so a distance from the center and two angles describe a position with no awkwardness at the poles.
 
 ## What to take away
 

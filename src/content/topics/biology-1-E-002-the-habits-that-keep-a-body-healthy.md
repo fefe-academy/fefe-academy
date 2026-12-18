@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The things that actually predict health are boring and unglamorous. Here is what the evidence says about sleep, movement, hygiene and the rest."
@@ -85,15 +86,15 @@ And **body weight** is the one that gets the most attention and the least unders
 
 ## Your turn
 
-**A: what is the body mass index of someone who weighs 84 kg and is 1.9 m tall?** $84 / 3.61 = 23.3$, which is in the healthy range.
+**What is the body mass index of someone who weighs 84 kg and is 1.9 m tall?** $84 / 3.61 = 23.3$, which is in the healthy range.
 
-**A: why does the body mass index misclassify athletes?** Because it counts muscle mass as if it were fat, and muscle is denser, so a fit athlete with a high BMI is often carrying very little body fat.
+**Why does the body mass index misclassify athletes?** Because it counts muscle mass as if it were fat, and muscle is denser, so a fit athlete with a high BMI is often carrying very little body fat.
 
-**A: why does soap remove germs from your hands?** Because soap molecules surround the fat membrane that many germs have and lift it off, and the friction of scrubbing helps too.
+**Why does soap remove germs from your hands?** Because soap molecules surround the fat membrane that many germs have and lift it off, and the friction of scrubbing helps too.
 
-**A: what is the recommended weekly amount of moderate exercise?** 150 minutes, which is about 30 minutes on five days.
+**What is the recommended weekly amount of moderate exercise?** 150 minutes, which is about 30 minutes on five days.
 
-**A: why is a consistent bedtime recommended even at weekends?** Because a stable circadian rhythm helps the body anticipate sleep and wake times and makes falling asleep easier.
+**Why is a consistent bedtime recommended even at weekends?** Because a stable circadian rhythm helps the body anticipate sleep and wake times and makes falling asleep easier.
 
 ## What to take away
 

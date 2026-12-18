@@ -5,6 +5,7 @@ subject: chemistry
 unit: "H"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Why the same substance is a gas in one room and a solid in another, and how to tell the forces apart."
@@ -161,25 +162,25 @@ evaporates, and it comes out of the skin.
 
 ## Your turn
 
-**A: why is iodine a solid while chlorine is a gas?** Both are group 7
+**Why is iodine a solid while chlorine is a gas?** Both are group 7
 and both are diatomic. But iodine molecules are much bigger, so their
 London forces are much stronger, and more energy is needed to separate
 them.
 
-**A: why does sulfur hexafluoride have a high boiling point?** It is a
+**Why does sulfur hexafluoride have a high boiling point?** It is a
 large molecule with twelve fluorine atoms, so it has a large electron
 cloud and strong dispersion forces — even though it is entirely non-polar.
 
-**A: why is bromine a liquid?** It is bigger than chlorine, so its forces
+**Why is bromine a liquid?** It is bigger than chlorine, so its forces
 are stronger — enough to hold it together at room temperature, but not
 enough to make it solid.
 
-**A: why does carbon dioxide sublimate rather than melt?** At atmospheric
+**Why does carbon dioxide sublimate rather than melt?** At atmospheric
 pressure the solid turns straight to gas, because the point where the
 intermolecular forces are overcome is below the pressure needed for the
 liquid to exist. The triple point of carbon dioxide is at 5.1 atmospheres.
 
-**A: why does a long molecule have a higher boiling point than a short one of the same kind?** The longer molecule has more surface to make contact with its neighbors, so there is more of the weak force to overcome before the molecules can pull apart. That costs more energy, so the boiling point is higher.
+**Why does a long molecule have a higher boiling point than a short one of the same kind?** The longer molecule has more surface to make contact with its neighbors, so there is more of the weak force to overcome before the molecules can pull apart. That costs more energy, so the boiling point is higher.
 
 ## What to take away
 

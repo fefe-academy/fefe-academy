@@ -5,6 +5,7 @@ subject: biology
 unit: "F"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A good experiment is a machine for eliminating explanations other than yours. Here is how to build one, and the mistakes that ruin it."
@@ -115,15 +116,15 @@ And the honest sentence sounds like this. And "Adding fertilizer increased mean 
 
 ## Your turn
 
-**A: you are testing whether a new fertilizer increases plant growth. Name one independent variable, one dependent variable and two controlled variables.** Independent: the fertilizer. Dependent: mean plant height after four weeks. Controlled: the plant species, the soil volume, and the watering schedule.
+**You are testing whether a new fertilizer increases plant growth. Name one independent variable, one dependent variable and two controlled variables.** Independent: the fertilizer. Dependent: mean plant height after four weeks. Controlled: the plant species, the soil volume, and the watering schedule.
 
-**A: why do you need a negative control as well as a control group?** The negative control tells you whether any effect comes from the active ingredient rather than from the procedure, and without it you cannot rule out the procedure as the cause.
+**Why do you need a negative control as well as a control group?** The negative control tells you whether any effect comes from the active ingredient rather than from the procedure, and without it you cannot rule out the procedure as the cause.
 
-**A: what is a confound, and what does it do to your conclusion?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for your result that you failed to eliminate.
+**What is a confound, and what does it do to your conclusion?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for your result that you failed to eliminate.
 
-**A: heights in the control group are 14, 16, 15, 13, 17. What is the mean?** $75 / 5 = 15.0$ centimeters.
+**Heights in the control group are 14, 16, 15, 13, 17. What is the mean?** $75 / 5 = 15.0$ centimeters.
 
-**A: why should the person measuring plant height not know which plant was fertilized?** Because knowing changes how carefully and accurately they measure, and that bias would show up in the results as if it were a treatment effect.
+**Why should the person measuring plant height not know which plant was fertilized?** Because knowing changes how carefully and accurately they measure, and that bias would show up in the results as if it were a treatment effect.
 
 ## What to take away
 

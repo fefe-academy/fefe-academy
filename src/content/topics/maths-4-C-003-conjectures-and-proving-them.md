@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "You see a pattern, you guess it holds, and then you have to prove it. And the difference between guessing and proving is where mathematics actually lives."
@@ -79,15 +80,15 @@ And the cycle continues today. And the Riemann hypothesis, which concerns the ze
 
 ## Your turn
 
-**A: the conjecture is that every positive integer greater than 1 is the sum of two primes. What is a counterexample?** The number 27, because 27 = 4 + 23 is not the only split, but 27 = 2 + 25 and 25 is not prime, and no other split works, so 27 is a counterexample.
+**The conjecture is that every positive integer greater than 1 is the sum of two primes. What is a counterexample?** The number 27, because 27 = 4 + 23 is not the only split, but 27 = 2 + 25 and 25 is not prime, and no other split works, so 27 is a counterexample.
 
-**A: why is a single counterexample enough to disprove a conjecture?** Because a conjecture claims something holds for every case, and one case where it fails makes the universal claim false.
+**Why is a single counterexample enough to disprove a conjecture?** Because a conjecture claims something holds for every case, and one case where it fails makes the universal claim false.
 
-**A: what are the two things an induction proof needs?** A base case showing the statement is true for the first value, and an inductive step showing that if it is true for $n$ then it is true for $n+1$.
+**What are the two things an induction proof needs?** A base case showing the statement is true for the first value, and an inductive step showing that if it is true for $n$ then it is true for $n+1$.
 
-**A: a program checks the conjecture for every integer up to $10^9$ and finds no counterexample. Is the conjecture proved?** No, because there might be a counterexample beyond $10^9$, and the Collatz conjecture was checked to $1.2 \times 10^{12}$ without being proved.
+**A program checks the conjecture for every integer up to $10^9$ and finds no counterexample. Is the conjecture proved?** No, because there might be a counterexample beyond $10^9$, and the Collatz conjecture was checked to $1.2 \times 10^{12}$ without being proved.
 
-**A: what does the proof that $\sqrt{2}$ is irrational use?** A contradiction, because assuming $\sqrt{2}$ is rational leads to a fraction in lowest terms with both parts even, which is impossible.
+**What does the proof that $\sqrt{2}$ is irrational use?** A contradiction, because assuming $\sqrt{2}$ is rational leads to a fraction in lowest terms with both parts even, which is impossible.
 
 ## What to take away
 

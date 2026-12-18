@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Light through two slits makes stripes. Electrons through two slits make the same stripes, and that single fact is the sharpest test in physics."
@@ -206,23 +207,23 @@ roads and water.
 
 ## Your turn
 
-**A: light of wavelength 600 nm falls on a double slit with separation
+**Light of wavelength 600 nm falls on a double slit with separation
 0.15 mm, and the screen is 1.5 m away. What is the fringe spacing?**
 $\Delta y = 600 \times 10^{-9} \times 1.5 / 0.15 \times 10^{-3} = 6.0$ mm.
 
-**A: why does the wavelength of light not change when it passes into
+**Why does the wavelength of light not change when it passes into
 glass?** The frequency is set by the source, and the number of wave
 crests per second cannot change at a boundary. The speed changes and
 the wavelength changes with it.
 
-**A: polarized light of intensity $I_0$ hits a polarizer at 45
+**Polarized light of intensity $I_0$ hits a polarizer at 45
 degrees. How much gets through?** $I_0 \cos^2 45^\circ = 0.50 I_0$.
 
-**A: can sound waves be polarized?** No, because sound is
+**Can sound waves be polarized?** No, because sound is
 longitudinal. The molecules oscillate along the direction the wave
 travels, leaving no perpendicular direction to be polarized in.
 
-**A: a single slit of width 0.10 mm is used with light of wavelength
+**A single slit of width 0.10 mm is used with light of wavelength
 500 nm, and the screen is 1.0 m away. What is the width of the central
 maximum?** $w = 2\lambda L/a = 2 \times 500 \times 10^{-9} \times 1.0 /
 0.10 \times 10^{-3} = 10$ mm.

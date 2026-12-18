@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One curve of binding energy per nucleon explains why iron is common in planet cores, why uranium splits, and why the Sun has been burning for 4.6 billion years."
@@ -166,20 +167,20 @@ holds protons together without adding any electrical repulsion.
 
 ## Your turn
 
-**A: what is the binding energy per nucleon of iron-56?** About 8.79 MeV.
+**What is the binding energy per nucleon of iron-56?** About 8.79 MeV.
 
-**A: why is iron the most common metal in planetary cores?** Because the
+**Why is iron the most common metal in planetary cores?** Because the
 binding energy per nucleon peaks at nickel-62 and iron-56, so nuclear
 reactions run downhill toward iron and stop there.
 
-**A: a 1 kg mass is converted entirely to energy. How much?** $8.99\times10^{16}$
+**A 1 kg mass is converted entirely to energy. How much?** $8.99\times10^{16}$
 J, which is about 21 megatons of TNT.
 
-**A: why does fusion need higher temperatures than fission?** Because
+**Why does fusion need higher temperatures than fission?** Because
 fusion requires nuclei to approach closely enough for the strong force to
 overcome the electrical repulsion, which needs around 100 million kelvin.
 
-**A: what mass defect does the Sun convert per second?** About 4.26 billion
+**What mass defect does the Sun convert per second?** About 4.26 billion
 kg per second, from about 600 billion kg of hydrogen.
 
 ## What to take away

@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Landscape evolution models are the attempt to explain the shape of a landscape from the processes acting on it, and there have been three that everybody knows."
@@ -89,15 +90,15 @@ And a steep mountain basin has a transport time of hours, and so it responds to 
 
 ## Your turn
 
-**A: name the three stages of Davis's cycle of erosion?** Youthful, mature and old, with relief rising, then narrowing the divides, then declining toward a peneplain.
+**Name the three stages of Davis's cycle of erosion?** Youthful, mature and old, with relief rising, then narrowing the divides, then declining toward a peneplain.
 
-**A: what does the slope replacement model add that the cycle of erosion lacks?** The idea that slope angle is inherited from the rock, so lithology directly controls the shape of the landscape.
+**What does the slope replacement model add that the cycle of erosion lacks?** The idea that slope angle is inherited from the rock, so lithology directly controls the shape of the landscape.
 
-**A: in the stream power law $E = K A^m S^n$, what does the exponent $m$ around 0.45 mean?** That erosion scales as the square root of the drainage area, so doubling the area increases erosion by only about 37 percent, and a basin is much more efficient than the sum of its parts.
+**In the stream power law $E = K A^m S^n$, what does the exponent $m$ around 0.45 mean?** That erosion scales as the square root of the drainage area, so doubling the area increases erosion by only about 37 percent, and a basin is much more efficient than the sum of its parts.
 
-**A: a basin has $A = 50$, $S = 0.02$, and $E = 20$ in the model units. What is $K$?** $50^{0.45} = 5.89$, and $0.02^{0.45} = 0.172$, so $K = 20/(5.89 \times 0.172) = 19.7$.
+**A basin has $A = 50$, $S = 0.02$, and $E = 20$ in the model units. What is $K$?** $50^{0.45} = 5.89$, and $0.02^{0.45} = 0.172$, so $K = 20/(5.89 \times 0.172) = 19.7$.
 
-**A: why does a mountain basin respond to a change in uplift rate faster than a lowland basin?** Because its transport time is hours rather than months, and the response time of a basin is set by the time it takes the signal to travel across it.
+**Why does a mountain basin respond to a change in uplift rate faster than a lowland basin?** Because its transport time is hours rather than months, and the response time of a basin is set by the time it takes the signal to travel across it.
 
 ## What to take away
 

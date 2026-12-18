@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Nitrogen has a higher ionization energy than oxygen, and boron a lower one than beryllium. Both surprises are the electron configuration talking."
@@ -39,7 +40,7 @@ The exceptions are not noise. They are the electron configurations showing throu
 
 **And electronegativity is a different question altogether.** And it asks: in a bond between two different atoms, which one pulls the shared electrons toward itself?
 
-**And the most commonly used method is that originally proposed by Linus Pauling, and it gives a dimensionless quantity on a relative scale running from 0.79 for caesium, the least electronegative element, to 3.98 for fluorine, the most, with hydrogen at 2.20.**
+**And the most commonly used method is that originally proposed by Linus Pauling, and it gives a dimensionless quantity on a relative scale running from 0.79 for cesium, the least electronegative element, to 3.98 for fluorine, the most, with hydrogen at 2.20.**
 
 **And Pauling built the scale out of bond dissociation energies, and the method is worth understanding because it turns electronegativity into a measured quantity rather than a defined one.** And the starting point is that a bond between two identical atoms has a dissociation energy, and a bond between two different atoms should have roughly the geometric mean of the two homonuclear bond energies:
 
@@ -85,7 +86,7 @@ $$
 
 ## The trends and their exceptions
 
-**And the periodic trend in electronegativity is the one most people picture.** And it rises to the upper right, from caesium at 0.79 to fluorine at 3.98, and it falls down each group.
+**And the periodic trend in electronegativity is the one most people picture.** And it rises to the upper right, from cesium at 0.79 to fluorine at 3.98, and it falls down each group.
 
 **And there are exceptions, and they are the same exceptions in disguise.** And fluorine has a lower electron affinity than chlorine, despite being more electronegative, because fluorine is small and the incoming electron has to fit into a crowded 2p shell that already holds five electrons. And the same reasoning explains why oxygen has a lower electron affinity than sulfur.
 
@@ -93,15 +94,15 @@ $$
 
 ## Your turn
 
-**A: why is oxygen's first ionization energy lower than nitrogen's?** Oxygen's fourth 2p electron has to pair up with another electron in the same orbital, and the repulsion between the pair makes it easier to remove.
+**Why is oxygen's first ionization energy lower than nitrogen's?** Oxygen's fourth 2p electron has to pair up with another electron in the same orbital, and the repulsion between the pair makes it easier to remove.
 
-**A: which has the larger electronegativity, and why?** Fluorine, at 3.98 against chlorine's 3.16, because it is smaller, so it pulls the shared electron pair closer to its own nucleus.
+**Which has the larger electronegativity, and why?** Fluorine, at 3.98 against chlorine's 3.16, because it is smaller, so it pulls the shared electron pair closer to its own nucleus.
 
-**A: in the Pauling method, what does the excess bond energy measure?** The ionic contribution to the bond, the energy gained from polarizing the shared pair toward the more electronegative atom.
+**In the Pauling method, what does the excess bond energy measure?** The ionic contribution to the bond, the energy gained from polarizing the shared pair toward the more electronegative atom.
 
-**A: an element has a first ionization energy of 8.3 eV and the element before it in the period has 9.3 eV.** What has happened? The outgoing electron has started a new subshell, which is higher in energy than the filled subshell before it.
+**An element has a first ionization energy of 8.3 eV and the element before it in the period has 9.3 eV.** What has happened? The outgoing electron has started a new subshell, which is higher in energy than the filled subshell before it.
 
-**A: why does hydrogen have such a high ionization energy?** It has no inner electrons at all, so its single electron feels the full nuclear charge of 1 with nothing shielding it.
+**Why does hydrogen have such a high ionization energy?** It has no inner electrons at all, so its single electron feels the full nuclear charge of 1 with nothing shielding it.
 
 ## What to take away
 

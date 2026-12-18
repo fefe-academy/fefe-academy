@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A change to a single letter of DNA is the raw material of both cancer and evolution, and the difference between the two is mostly about who reproduces."
@@ -79,15 +80,15 @@ And in a small population the same advantage can be swamped by drift within a fe
 
 ## Your turn
 
-**A: what is the difference between a mutation and a chromosomal rearrangement?** A mutation changes the sequence at one or a few positions, and a rearrangement changes the structure, and an inversion, a translocation or a large duplication moves whole blocks of sequence around.
+**What is the difference between a mutation and a chromosomal rearrangement?** A mutation changes the sequence at one or a few positions, and a rearrangement changes the structure, and an inversion, a translocation or a large duplication moves whole blocks of sequence around.
 
-**A: why is a dominant negative mutation worse than a loss-of-function mutation?** Because the mutant protein is still made and still assembles with the normal one, and the complex is non-functional, so one bad copy actively destroys the good one, whereas a simple loss-of-function leaves the other copy working.
+**Why is a dominant negative mutation worse than a loss-of-function mutation?** Because the mutant protein is still made and still assembles with the normal one, and the complex is non-functional, so one bad copy actively destroys the good one, whereas a simple loss-of-function leaves the other copy working.
 
-**A: what fraction of cancer cases are attributable to inherited mutations?** About 5 to 10%, and the rest are attributable to environment and lifestyle, and a 2017 study put 66% of the causative mutations down to random processes such as DNA copying errors.
+**What fraction of cancer cases are attributable to inherited mutations?** About 5 to 10%, and the rest are attributable to environment and lifestyle, and a 2017 study put 66% of the causative mutations down to random processes such as DNA copying errors.
 
-**A: a population of 500 individuals carries a variant at a frequency of 0.4 with a 2% selective advantage. What is the expected change in frequency in one generation?** The change is p times q times s, which is 0.4 times 0.6 times 0.02, which is 0.0048, so the frequency rises from 0.400 to about 0.405.
+**A population of 500 individuals carries a variant at a frequency of 0.4 with a 2% selective advantage. What is the expected change in frequency in one generation?** The change is p times q times s, which is 0.4 times 0.6 times 0.02, which is 0.0048, so the frequency rises from 0.400 to about 0.405.
 
-**A: why does the father's age matter for the mutation load in a child?** The replication machinery in the sperm is less thoroughly proofread than the machinery in the egg, and the number of divisions a sperm precursor goes through before fertilization increases with age, so roughly two extra mutations are passed on for every extra year of the father's age.
+**Why does the father's age matter for the mutation load in a child?** The replication machinery in the sperm is less thoroughly proofread than the machinery in the egg, and the number of divisions a sperm precursor goes through before fertilization increases with age, so roughly two extra mutations are passed on for every extra year of the father's age.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Push a current through a solution and you can make a metal, a gas, or a bleach. How much you get depends on one number: the charge."
@@ -198,21 +199,21 @@ least reactive materials available.
 
 ## Your turn
 
-**A: 5.00 A is passed for 2.00 hours through a silver nitrate solution.
+**5.00 A is passed for 2.00 hours through a silver nitrate solution.
 What mass of silver is deposited?** $Q = 5.00 \times 7200 = 36000$ C, so
 $n(e^-) = 36000/96485 = 0.373$ mol, and since $Ag^+ + e^- \rightarrow Ag$,
 $n(Ag) = 0.373$ mol, giving $0.373 \times 107.87 = 40.2$ g.
 
-**A: how much oxygen is produced by the electrolysis of water with 2.00 A
+**How much oxygen is produced by the electrolysis of water with 2.00 A
 for 45.0 minutes?** $Q = 5400$ C, so $n(e^-) = 0.0560$ mol, and the
 anode reaction $2H_2O \rightarrow O_2 + 4H^+ + 4e^-$ needs four electrons
 per oxygen molecule, so $n(O_2) = 0.0140$ mol.
 
-**A: why is the second Faraday law stated in terms of equivalent
+**Why is the second Faraday law stated in terms of equivalent
 weights?** Because the charge is shared between the ions, and the valency
 decides how many electrons each ion needs.
 
-**A: an aqueous solution of copper sulfate is electrolyzed with platinum
+**An aqueous solution of copper sulfate is electrolyzed with platinum
 electrodes. Which electrode dissolves?** Neither one, and this is the
 point of the question. Platinum is inert, so it does not take part in the
 reaction. The copper that appears on the cathode comes from the copper
@@ -221,7 +222,7 @@ broken down, giving oxygen gas and hydrogen ions. If the anode were made
 of copper instead, then the copper would dissolve and no oxygen would be
 produced.
 
-**A: what voltage does electrolysis need at least?** The decomposition
+**What voltage does electrolysis need at least?** The decomposition
 potential, the voltage needed to make the non-spontaneous reaction run.
 
 ## What to take away

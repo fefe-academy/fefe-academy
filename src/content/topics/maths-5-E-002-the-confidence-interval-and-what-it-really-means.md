@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A range of plausible values instead of one number. And what it means is subtler than most people think, and getting it right is the point."
@@ -105,15 +106,15 @@ And in ecology the confidence interval on an estimated population size tells you
 
 ## Your turn
 
-**A: a sample of 100 has a mean of 50 and a standard deviation of 10. What is the 95% confidence interval for the population mean?** The standard error is $\frac{10}{\sqrt{100}} = 1$, so the interval is $50 \pm 1.96$, which is 48.04 to 51.96.
+**A sample of 100 has a mean of 50 and a standard deviation of 10. What is the 95% confidence interval for the population mean?** The standard error is $\frac{10}{\sqrt{100}} = 1$, so the interval is $50 \pm 1.96$, which is 48.04 to 51.96.
 
-**A: what does a 95% confidence level actually mean?** That if the whole sampling procedure were repeated many times, about 95% of the resulting intervals would contain the true value.
+**What does a 95% confidence level actually mean?** That if the whole sampling procedure were repeated many times, about 95% of the resulting intervals would contain the true value.
 
-**A: how would you make the interval narrower?** By taking a larger sample, or by accepting a lower confidence level, or by reducing the spread of the measurements.
+**How would you make the interval narrower?** By taking a larger sample, or by accepting a lower confidence level, or by reducing the spread of the measurements.
 
-**A: what is the margin of error for a 99% confidence interval with a standard error of 2?** It is $2.58 \times 2 = 5.16$.
+**What is the margin of error for a 99% confidence interval with a standard error of 2?** It is $2.58 \times 2 = 5.16$.
 
-**A: why is a wider interval the price of higher confidence?** Because a higher confidence level requires capturing a larger share of the probability distribution, and the tails of the normal curve hold the extra probability.
+**Why is a wider interval the price of higher confidence?** Because a higher confidence level requires capturing a larger share of the probability distribution, and the tails of the normal curve hold the extra probability.
 
 ## What to take away
 

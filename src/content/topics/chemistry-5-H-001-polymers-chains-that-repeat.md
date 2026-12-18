@@ -5,6 +5,7 @@ subject: chemistry
 unit: "H"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Addition and condensation polymerization make the same long chain by two different routes, and the route decides the properties."
@@ -61,15 +62,15 @@ $$
 
 ## Your turn
 
-**A: what is the difference between a thermoplastic and a thermoset?** A thermoplastic has no close-meshed crosslinking, so it softens and flows on heating and hardens again on cooling, while a thermoset has close-meshed crosslinks and decomposes rather than melting when heated.
+**What is the difference between a thermoplastic and a thermoset?** A thermoplastic has no close-meshed crosslinking, so it softens and flows on heating and hardens again on cooling, while a thermoset has close-meshed crosslinks and decomposes rather than melting when heated.
 
-**A: a polymer has a number-average molar mass of 9600 g/mol and a repeat unit molar mass of 192.17 g/mol.** What is its degree of polymerization? $9600/192.17 = 50.0$, so about fifty repeat units per chain.
+**A polymer has a number-average molar mass of 9600 g/mol and a repeat unit molar mass of 192.17 g/mol.** What is its degree of polymerization? $9600/192.17 = 50.0$, so about fifty repeat units per chain.
 
-**A: why does increasing chain length raise the melt viscosity so steeply above the entanglement molecular weight?** Because above that point the chains are entangled with one another and sliding past them means moving the whole network, and the viscosity then scales with the molecular weight raised to the power 3.4.
+**Why does increasing chain length raise the melt viscosity so steeply above the entanglement molecular weight?** Because above that point the chains are entangled with one another and sliding past them means moving the whole network, and the viscosity then scales with the molecular weight raised to the power 3.4.
 
-**A: why is PET sorted by color before recycling?** Because mixing plastics of different colors produces a discolored or brown material, and industry sorts both by polymer type and by color to keep the recyclate's properties consistent.
+**Why is PET sorted by color before recycling?** Because mixing plastics of different colors produces a discolored or brown material, and industry sorts both by polymer type and by color to keep the recyclate's properties consistent.
 
-**A: which kind of recycling is generally regarded as the more sustainable, and why?** Closed-loop, because it returns the material to the same product without significant loss of quality, and so it wastes less resource.
+**Which kind of recycling is generally regarded as the more sustainable, and why?** Closed-loop, because it returns the material to the same product without significant loss of quality, and so it wastes less resource.
 
 ## What to take away
 

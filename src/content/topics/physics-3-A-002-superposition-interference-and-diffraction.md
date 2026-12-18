@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two waves crossing in a pond do not bounce off each other. They pass through, and where they overlap they add."
@@ -48,7 +49,7 @@ wave alone.
 ## Path difference
 
 **And the whole pattern is decided by one number: the difference in
-distance travelled by the two waves.**
+distance traveled by the two waves.**
 
 **And the geometry of that is simple enough to draw.** For two slits
 separated by a distance $d$, with the waves arriving at an angle
@@ -103,7 +104,7 @@ different distance to the screen, and they interfere.
 **And the rule of thumb that decides when you see it is simple: the
 diffraction pattern is pronounced when the aperture is comparable to the
 wavelength.** A doorway a meter wide diffracts visible light by a
-fraction of a millimetre, and you do not notice. A slit a micron wide
+fraction of a millimeter, and you do not notice. A slit a micron wide
 sends light around corners.
 
 ## Two worked examples
@@ -149,7 +150,7 @@ m\lambda$, where $d$ is the distance from the center of one slit to the
 center of the adjacent slit, and $m$ is an integer representing the
 propagation-mode of interest called the diffraction order.**
 
-**A grating with 5,000 lines per millimetre has a spacing of
+**A grating with 5,000 lines per millimeter has a spacing of
 $d = 1/5000$ mm $= 2.0 \times 10^{-7}$ m. Light of wavelength 600 nm
 strikes it. What is the angle of the first-order maximum?**
 
@@ -172,24 +173,24 @@ is $m \leq 0.33$ — so only the zero order comes out at all.**
 
 ## Your turn
 
-**A: two waves of the same frequency arrive at a point exactly half a
+**Two waves of the same frequency arrive at a point exactly half a
 wavelength apart. What happens?** Destructive interference. The
 amplitudes subtract, and if they are equal the resultant amplitude is
 zero.
 
-**A: why does a bright fringe in an interference pattern stay bright even
+**Why does a bright fringe in an interference pattern stay bright even
 though destructive interference happens elsewhere?** Because energy is
 conserved. It is redistributed to the bright regions.
 
-**A: a double slit has a separation of 0.2 mm and is lit with 700 nm
+**A double slit has a separation of 0.2 mm and is lit with 700 nm
 light. What is the angular fringe spacing?** $\lambda/d = 700\times10^{-9}
 /2.0\times10^{-4} = 3.5 \times 10^{-3}$ rad.
 
-**A: why do we not see diffraction around doorways?** The doorway is
+**Why do we not see diffraction around doorways?** The doorway is
 millions of wavelengths wide, so the diffraction angle is far too small
 to notice.
 
-**A: a grating with 10,000 lines per millimetre is used with 500 nm
+**A grating with 10,000 lines per millimeter is used with 500 nm
 light. What is the highest visible order?** $m \leq d/\lambda = 10^{-7}
 /5\times10^{-7} = 0.2$, so only the zero order appears.
 

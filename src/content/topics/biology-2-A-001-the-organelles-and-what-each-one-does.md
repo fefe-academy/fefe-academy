@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A cell is a factory with departments, and each department has one job. Here is the full staff list, with the evidence for what each one does."
@@ -103,15 +104,15 @@ And the whole thing is dynamic. And these fibers are constantly built and taken 
 
 ## Your turn
 
-**A: why does a red blood cell have no mitochondria?** Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin.
+**Why does a red blood cell have no mitochondria?** Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin.
 
-**A: what is the evidence that mitochondria descend from bacteria?** They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.
+**What is the evidence that mitochondria descend from bacteria?** They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.
 
-**A: why are lysosomes kept at a low pH?** So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.
+**Why are lysosomes kept at a low pH?** So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.
 
-**A: what is the difference between free and bound ribosomes?** Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes.
+**What is the difference between free and bound ribosomes?** Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes.
 
-**A: what happens to a protein that folds wrongly in the ER?** It is sent back for more folding and, if it still fails, it is destroyed and the components recycled.
+**What happens to a protein that folds wrongly in the ER?** It is sent back for more folding and, if it still fails, it is destroyed and the components recycled.
 
 ## What to take away
 

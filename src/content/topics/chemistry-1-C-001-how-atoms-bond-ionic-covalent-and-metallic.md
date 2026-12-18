@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Three ways atoms hold on to each other, and how to tell which one you are looking at."
@@ -175,15 +176,15 @@ bond is made it looks like any other covalent bond.
 
 ## Your turn
 
-**A: magnesium chloride, MgCl₂.** Magnesium has 2 outer electrons and chlorine needs 1 each, so two chlorine atoms are needed for each magnesium. Two chloride ions, one magnesium ion, and the whole thing is a lattice of alternating charges.
+**Magnesium chloride, MgCl₂.** Magnesium has 2 outer electrons and chlorine needs 1 each, so two chlorine atoms are needed for each magnesium. Two chloride ions, one magnesium ion, and the whole thing is a lattice of alternating charges.
 
-**A: oxygen, O₂.** Two non-metals sharing. Each oxygen has 6 outer electrons and needs 2 more, so the two share two pairs — a double bond.
+**Oxygen, O₂.** Two non-metals sharing. Each oxygen has 6 outer electrons and needs 2 more, so the two share two pairs — a double bond.
 
-**A: why does copper wire work and a plastic one not?** Copper's delocalized electrons carry the current. Plastic has no free electrons at all.
+**Why does copper wire work and a plastic one not?** Copper's delocalized electrons carry the current. Plastic has no free electrons at all.
 
-**A: why is a copper hammer able to flatten a sheet of metal without breaking it?** The layers of positive ions slide past each other, and the sea of delocalized electrons keeps them bonded whatever their arrangement.
+**Why is a copper hammer able to flatten a sheet of metal without breaking it?** The layers of positive ions slide past each other, and the sea of delocalized electrons keeps them bonded whatever their arrangement.
 
-**A: why does a diamond not conduct?** Every electron is tied up in a covalent bond. There are none free.
+**Why does a diamond not conduct?** Every electron is tied up in a covalent bond. There are none free.
 
 ## What to take away
 

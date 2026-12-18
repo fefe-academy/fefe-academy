@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Splitting one glucose into two pyruvate is the oldest part of metabolism and the only part that works without oxygen, and everything else builds on it."
@@ -109,15 +110,15 @@ And so the aerobic route is 16 times better than the anaerobic one, which is the
 
 ## Your turn
 
-**A: why does fermentation exist at all?** Because the electron transport chain needs oxygen as its final electron acceptor, and without it the NADH cannot be turned back into NAD+, and glycolysis would stop for want of the oxidized NAD+ it needs.
+**Why does fermentation exist at all?** Because the electron transport chain needs oxygen as its final electron acceptor, and without it the NADH cannot be turned back into NAD+, and glycolysis would stop for want of the oxidized NAD+ it needs.
 
-**A: which stage of respiration is independent of oxygen?** Glycolysis, which happens in the cytosol of every cell and yields 2 ATP and 2 NADH per glucose.
+**Which stage of respiration is independent of oxygen?** Glycolysis, which happens in the cytosol of every cell and yields 2 ATP and 2 NADH per glucose.
 
-**A: what is the role of the proton-motive force?** It stores the energy released by the electron transport chain as a gradient of protons and charge across the inner mitochondrial membrane, and the ATP synthase converts that gradient into ATP as the protons flow back.
+**What is the role of the proton-motive force?** It stores the energy released by the electron transport chain as a gradient of protons and charge across the inner mitochondrial membrane, and the ATP synthase converts that gradient into ATP as the protons flow back.
 
-**A: why can fat not be converted back to glucose in the body?** Because the pyruvate dehydrogenase step that would release the carbon as carbon dioxide is irreversible, so the acetyl units from fat cannot be turned back into pyruvate and then into glucose.
+**Why can fat not be converted back to glucose in the body?** Because the pyruvate dehydrogenase step that would release the carbon as carbon dioxide is irreversible, so the acetyl units from fat cannot be turned back into pyruvate and then into glucose.
 
-**A: an organism makes 10 NADH and 2 FADH2 per glucose and gains 4 ATP directly from substrate-level phosphorylation. How much ATP does it make in total?** 10 times 2.5 is 25, and 2 times 1.5 is 3, and 25 plus 3 plus 4 is 32 ATP per glucose.
+**An organism makes 10 NADH and 2 FADH2 per glucose and gains 4 ATP directly from substrate-level phosphorylation. How much ATP does it make in total?** 10 times 2.5 is 25, and 2 times 1.5 is 3, and 25 plus 3 plus 4 is 32 ATP per glucose.
 
 ## What to take away
 

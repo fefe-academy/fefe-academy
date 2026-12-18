@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Three numbers that describe a sound wave, and one equation that ties them together."
@@ -104,13 +105,13 @@ And here is where the numbers meet the body.
 **And the wavelengths that go with that are worth knowing.**
 
 **At 20 Hz**, the wavelength in air is 343 ÷ 20 ≈ **17 m**. That is
-about the length of a five-storey building, and it is why low-frequency
+about the length of a five-story building, and it is why low-frequency
 sound goes round corners — a wavelength that long diffracts around
 obstacles almost completely.
 
 **At 20 kHz**, the wavelength is 343 ÷ 20,000 ≈ **1.7 cm**. That is
 about the size of the ear canal, and it is why high frequencies are
-directional and why you can localise a hiss but not a rumble.
+directional and why you can localize a hiss but not a rumble.
 
 **So the whole audible range, from the lowest note to the highest, spans
 wavelengths from 17 meters down to 1.7 centimeters — a factor of a
@@ -192,22 +193,22 @@ distance.
 
 ## Your turn
 
-**A: a sound has a frequency of 200 Hz in air. What is its
+**A sound has a frequency of 200 Hz in air. What is its
 wavelength?** 343 ÷ 200 ≈ 1.7 m.
 
-**A: the wavelength of a sound is 2 m and its frequency is 343 Hz. What
+**The wavelength of a sound is 2 m and its frequency is 343 Hz. What
 is the speed?** $v = f\lambda = 343 × 2 = 686$ m/s.
 
-**A: why does a sound of 1000 Hz in water have a shorter wavelength than
+**Why does a sound of 1000 Hz in water have a shorter wavelength than
 the same sound in air?** Sound travels faster in water, and $v = f\lambda$
 with the frequency unchanged, so the wavelength must be shorter.
 
-**A: why can you hear a bass note from round a corner but not a
+**Why can you hear a bass note from round a corner but not a
 treble?** The bass note has a wavelength of several meters, and a wave
 that long diffracts around the corner almost completely. The treble's
 centimeter-scale wavelength is blocked by the wall.
 
-**A: an organ pipe is 1.37 m long and open at both ends. What note does
+**An organ pipe is 1.37 m long and open at both ends. What note does
 it play?** Half a wavelength fits, so $\lambda = 2.74$ m, and
 $f = 343/2.74 = 125$ Hz.
 

@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every shape you can draw on a piece of paper is built from a handful of families. Learn the families and you can name almost any outline you meet."
@@ -71,15 +72,15 @@ And symmetry is the reason many of the formulas in this lesson are as simple as 
 
 ## Your turn
 
-**A: a quadrilateral has three right angles. What is the fourth?** Ninety degrees, because the four angles of a quadrilateral add to 360 degrees and three of them already make 270.
+**A quadrilateral has three right angles. What is the fourth?** Ninety degrees, because the four angles of a quadrilateral add to 360 degrees and three of them already make 270.
 
-**A: is a square a rhombus?** Yes, because it has four equal sides, which is what a rhombus requires. A square is a rhombus, a rectangle and a kite all at once.
+**Is a square a rhombus?** Yes, because it has four equal sides, which is what a rhombus requires. A square is a rhombus, a rectangle and a kite all at once.
 
-**A: what is the largest possible angle in an isosceles triangle?** Ninety degrees. The two equal angles must be equal to each other, so they cannot both be obtuse, and if one of them were exactly 90 the other would have to be too, which is impossible.
+**What is the largest possible angle in an isosceles triangle?** Ninety degrees. The two equal angles must be equal to each other, so they cannot both be obtuse, and if one of them were exactly 90 the other would have to be too, which is impossible.
 
-**A: a triangle has angles 30, 80 and 70 degrees. What kind is it?** Acute and scalene, since all the angles are below 90 and no two are equal.
+**A triangle has angles 30, 80 and 70 degrees. What kind is it?** Acute and scalene, since all the angles are below 90 and no two are equal.
 
-**A: what is the circumference of a circle of radius 7 cm?** $\pi d = 2\pi r = 14\pi$ cm, about 44 cm.
+**What is the circumference of a circle of radius 7 cm?** $\pi d = 2\pi r = 14\pi$ cm, about 44 cm.
 
 ## What to take away
 

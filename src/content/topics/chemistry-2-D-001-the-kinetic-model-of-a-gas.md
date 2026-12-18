@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A gas is not a substance. It is a model of a substance: billions of particles, moving, bouncing, and behaving in a way you can write down exactly."
@@ -182,22 +183,22 @@ took another hundred and fifty years.**
 
 ## Your turn
 
-**A: why does pressure increase when you heat a sealed container?** The
+**Why does pressure increase when you heat a sealed container?** The
 particles move faster, so each collision with the wall transfers more
 momentum.
 
-**A: a gas is compressed to half its volume at constant temperature. What
+**A gas is compressed to half its volume at constant temperature. What
 happens to the pressure?** It doubles, because the same number of
 collisions per second now happens over half the wall area.
 
-**A: why is a liquid nitrogen flask dangerous to touch?** The nitrogen
+**Why is a liquid nitrogen flask dangerous to touch?** The nitrogen
 molecules are moving fast enough to boil off, and they carry heat away
 from anything they touch.
 
-**A: why does an ideal gas not cool when it expands?** Because its
+**Why does an ideal gas not cool when it expands?** Because its
 collisions are perfectly elastic, so no kinetic energy is lost in them.
 
-**A: helium atoms move faster than nitrogen molecules at the same
+**Helium atoms move faster than nitrogen molecules at the same
 temperature. Why?** The temperature is set by the average kinetic energy,
 which is the same for both; the helium atoms have a quarter of the mass,
 so they must move faster.

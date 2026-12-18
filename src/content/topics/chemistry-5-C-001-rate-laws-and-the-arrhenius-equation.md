@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Double the temperature and the rate doubles. Raise it by 60 degrees and the rate multiplies by a hundred. One number explains both."
@@ -120,15 +121,15 @@ $$
 
 ## Your turn
 
-**A: why can the order of a reaction not be deduced from its balanced equation?** Because the equation states stoichiometry, and the order reflects the mechanism.
+**Why can the order of a reaction not be deduced from its balanced equation?** Because the equation states stoichiometry, and the order reflects the mechanism.
 
-**A: a first-order reaction has $k = 2.5 \times 10^{-4}\ \text{s}^{-1}$. What is its half-life?** $t_{1/2} = 0.693/2.5 \times 10^{-4} = 2772\ \text{s}$, which is 46.2 minutes.
+**A first-order reaction has $k = 2.5 \times 10^{-4}\ \text{s}^{-1}$. What is its half-life?** $t_{1/2} = 0.693/2.5 \times 10^{-4} = 2772\ \text{s}$, which is 46.2 minutes.
 
-**A: in the ethyl acetate data, what would the rate be with $[CH_3COOC_2H_5] = 0.300$ M and $[OH^-] = 0.200$ M?** $v = k[ester][OH^-] = 6.00 \times 10^{-4}$ mol/L/s.
+**In the ethyl acetate data, what would the rate be with $[CH_3COOC_2H_5] = 0.300$ M and $[OH^-] = 0.200$ M?** $v = k[ester][OH^-] = 6.00 \times 10^{-4}$ mol/L/s.
 
-**A: what does a plot of $\ln k$ against $1/T$ look like, and what does the slope tell you?** A straight line, because the logarithm of the Arrhenius equation has that form, with slope $-E_a/R$.
+**What does a plot of $\ln k$ against $1/T$ look like, and what does the slope tell you?** A straight line, because the logarithm of the Arrhenius equation has that form, with slope $-E_a/R$.
 
-**A: a catalyst lowers the activation energy from 60.0 kJ/mol to 45.0 kJ/mol at 500 K. How much faster is the reaction?** The factor is $e^{15000/(8.314 \times 500)} = e^{3.608}$, so about 37 times faster.
+**A catalyst lowers the activation energy from 60.0 kJ/mol to 45.0 kJ/mol at 500 K. How much faster is the reaction?** The factor is $e^{15000/(8.314 \times 500)} = e^{3.608}$, so about 37 times faster.
 
 ## What to take away
 

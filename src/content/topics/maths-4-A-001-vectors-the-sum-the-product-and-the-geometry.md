@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A vector is a quantity with a size and a direction, and once you can add and multiply them, forces, velocities and fields all become simple."
@@ -87,15 +88,15 @@ And vectors also make the idea of a **basis** concrete. And in two dimensions an
 
 ## Your turn
 
-**A: what is the magnitude of the vector $(3, -4)$?** It is $\sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$.
+**What is the magnitude of the vector $(3, -4)$?** It is $\sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$.
 
-**A: are the vectors $(1, 2)$ and $(2, -1)$ perpendicular?** Their dot product is $1(2) + 2(-1) = 0$, so yes they are perpendicular.
+**Are the vectors $(1, 2)$ and $(2, -1)$ perpendicular?** Their dot product is $1(2) + 2(-1) = 0$, so yes they are perpendicular.
 
-**A: what is the angle between the vectors $(1, 0)$ and $(1, 1)$?** The dot product is 1, the magnitudes are 1 and $\sqrt{2}$, so $\cos\theta = 0.707$ and the angle is 45 degrees.
+**What is the angle between the vectors $(1, 0)$ and $(1, 1)$?** The dot product is 1, the magnitudes are 1 and $\sqrt{2}$, so $\cos\theta = 0.707$ and the angle is 45 degrees.
 
-**A: a vector of magnitude 6 N points east and one of magnitude 8 N points north. What is the magnitude of the resultant?** It is $\sqrt{6^2 + 8^2} = 10$ N, and that is the 6-8-10 right triangle.
+**A vector of magnitude 6 N points east and one of magnitude 8 N points north. What is the magnitude of the resultant?** It is $\sqrt{6^2 + 8^2} = 10$ N, and that is the 6-8-10 right triangle.
 
-**A: what does a cross product of zero tell you?** That the two vectors are parallel, or that one of them is the zero vector.
+**What does a cross product of zero tell you?** That the two vectors are parallel, or that one of them is the zero vector.
 
 ## What to take away
 

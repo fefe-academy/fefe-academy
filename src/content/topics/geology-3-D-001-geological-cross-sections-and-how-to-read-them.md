@@ -5,6 +5,7 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A map shows what is under your feet as seen from above. A cross-section cuts the ground open and shows what is under your feet as seen from the side."
@@ -99,15 +100,15 @@ And a body of rock that is **enclosed** by another is older than its host.
 
 ## Your turn
 
-**A: why is a bed always drawn flatter on a section than it really is?** Because the section rarely runs perpendicular to the strike, and the apparent dip is always less than or equal to the true dip.
+**Why is a bed always drawn flatter on a section than it really is?** Because the section rarely runs perpendicular to the strike, and the apparent dip is always less than or equal to the true dip.
 
-**A: a bed has a true dip of 45 degrees and the section runs at 30 degrees to the true dip direction. What is the apparent dip?** $\tan(\delta) = \tan 45 \times \sin 30 = 1 \times 0.5 = 0.5$, so the apparent dip is about 26.6 degrees.
+**A bed has a true dip of 45 degrees and the section runs at 30 degrees to the true dip direction. What is the apparent dip?** $\tan(\delta) = \tan 45 \times \sin 30 = 1 \times 0.5 = 0.5$, so the apparent dip is about 26.6 degrees.
 
-**A: a section is at 1:25,000 with a vertical exaggeration of 3. What does one centimeter on the page represent?** 250 meters horizontally and 750 meters vertically.
+**A section is at 1:25,000 with a vertical exaggeration of 3. What does one centimeter on the page represent?** 250 meters horizontally and 750 meters vertically.
 
-**A: what is the rule for a fault that offsets a series of layers?** The fault is younger than the layers it cuts and older than any layers that are not cut by it.
+**What is the rule for a fault that offsets a series of layers?** The fault is younger than the layers it cuts and older than any layers that are not cut by it.
 
-**A: why does a fold in a competent bed between two shales produce a repeated arch and trough?** Because the strong bed buckles into anticlines and synclines while the weak shales flow around them, and the repeated pattern is the signature of that buckling.
+**Why does a fold in a competent bed between two shales produce a repeated arch and trough?** Because the strong bed buckles into anticlines and synclines while the weak shales flow around them, and the repeated pattern is the signature of that buckling.
 
 ## What to take away
 

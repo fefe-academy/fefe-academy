@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The mathematical prism that takes a chord apart into its pitches, and turns a stubborn integral into a multiplication."
@@ -170,22 +171,22 @@ compressed video you have ever played.
 
 ## Your turn
 
-**A: a pulse of width 0.5 ms is sent down a line. What is the frequency
+**A pulse of width 0.5 ms is sent down a line. What is the frequency
 of the first zero in its spectrum?** $\xi = 1/\tau = 1/(0.5\times10^{-3})
 = 2000$ Hz.
 
-**A: why does narrowing a pulse in space widen it in frequency?** Because
+**Why does narrowing a pulse in space widen it in frequency?** Because
 the transform of a narrow function is a wide one, which is the
 uncertainty principle in its mathematical form.
 
-**A: what does the convolution theorem say in plain words?** That
+**What does the convolution theorem say in plain words?** That
 smoothing two signals together is the same as multiplying their spectra.
 
-**A: a signal has a rectangular spectrum of width 10 kHz. What does that
+**A signal has a rectangular spectrum of width 10 kHz. What does that
 tell you about the pulse?** Its first spectral zero is at 10 kHz, so the
 pulse lasts on the order of $1/10{,}000$ s, that is 0.1 ms.
 
-**A: why is the Gaussian special in all this?** It is the only shape whose
+**Why is the Gaussian special in all this?** It is the only shape whose
 transform is the same shape, and it is the case in which the uncertainty
 bound is reached exactly.
 

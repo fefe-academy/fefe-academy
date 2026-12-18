@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Meiosis is the reason every child is different from its parents, and it works by halving the chromosome number twice over while shuffling the deck on the way."
@@ -81,15 +82,15 @@ And a single crossing over changes the picture completely, because an exchange b
 
 ## Your turn
 
-**A: what is the essential difference between the two divisions of meiosis?** Meiosis I separates homologous chromosomes, so the daughter cells end up with one chromosome from each pair, while meiosis II separates sister chromatids, so the chromosomes that remain are single, unreplicated DNA molecules.
+**What is the essential difference between the two divisions of meiosis?** Meiosis I separates homologous chromosomes, so the daughter cells end up with one chromosome from each pair, while meiosis II separates sister chromatids, so the chromosomes that remain are single, unreplicated DNA molecules.
 
-**A: why does a human body cell have 46 chromosomes and a gamete 23?** Because meiosis halves the number of sets, and a human body cell is diploid with two sets of 23, while a gamete is haploid with one set of 23, and the two gametes restore the diploid number at fertilization.
+**Why does a human body cell have 46 chromosomes and a gamete 23?** Because meiosis halves the number of sets, and a human body cell is diploid with two sets of 23, while a gamete is haploid with one set of 23, and the two gametes restore the diploid number at fertilization.
 
-**A: a species has 12 pairs of chromosomes. How many chromosome combinations are possible in a gamete by independent assortment alone?** 2 to the 12, which is 4,096.
+**A species has 12 pairs of chromosomes. How many chromosome combinations are possible in a gamete by independent assortment alone?** 2 to the 12, which is 4,096.
 
-**A: what would happen if the homologues failed to separate in meiosis I?** Both homologues would go to the same pole, and the resulting gametes would have 24 chromosomes or 22, and on fertilization a normal gamete would give a zygote with 47 or 45 chromosomes, which is trisomy or monosomy.
+**What would happen if the homologues failed to separate in meiosis I?** Both homologues would go to the same pole, and the resulting gametes would have 24 chromosomes or 22, and on fertilization a normal gamete would give a zygote with 47 or 45 chromosomes, which is trisomy or monosomy.
 
-**A: why is crossing over described as a source of variation rather than as a mutation?** Because it is a programmed exchange between matching sequences that produces new combinations of existing alleles, whereas a mutation creates a new allele by changing the DNA sequence itself.
+**Why is crossing over described as a source of variation rather than as a mutation?** Because it is a programmed exchange between matching sequences that produces new combinations of existing alleles, whereas a mutation creates a new allele by changing the DNA sequence itself.
 
 ## What to take away
 

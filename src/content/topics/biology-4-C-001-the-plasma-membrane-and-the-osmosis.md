@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The membrane is a two-nanometer film that decides what the cell is exposed to, and osmosis is the physics that decides which side of it the water wants to be on."
@@ -89,15 +90,15 @@ And the potato tissue in isotonic solution has the same water potential, and tha
 
 ## Your turn
 
-**A: why does osmosis not need a protein?** Because it is the diffusion of water itself, and water crosses the lipid bilayer directly at a low rate and much faster through aquaporin channels, and the direction follows the concentration gradient just as any other diffusion does.
+**Why does osmosis not need a protein?** Because it is the diffusion of water itself, and water crosses the lipid bilayer directly at a low rate and much faster through aquaporin channels, and the direction follows the concentration gradient just as any other diffusion does.
 
-**A: what happens to a red blood cell in pure water, and why?** Water enters the cell down its own gradient, the cell swells, and because it has no cell wall to resist the internal pressure, it eventually bursts, which is called hemolysis.
+**What happens to a red blood cell in pure water, and why?** Water enters the cell down its own gradient, the cell swells, and because it has no cell wall to resist the internal pressure, it eventually bursts, which is called hemolysis.
 
-**A: a piece of tissue loses 4% of its mass in a solution. What does that tell you?** That the tissue lost water, so the solution had a lower water potential than the tissue, and the solution was therefore more concentrated in solute than the cell contents.
+**A piece of tissue loses 4% of its mass in a solution. What does that tell you?** That the tissue lost water, so the solution had a lower water potential than the tissue, and the solution was therefore more concentrated in solute than the cell contents.
 
-**A: why is the water potential of dry air about minus 100 megapascals?** Because the concentration of water vapor in dry air is very low compared with liquid water, and the water potential falls as the vapor pressure falls, and that huge difference between soil and air is what pulls water up a tree.
+**Why is the water potential of dry air about minus 100 megapascals?** Because the concentration of water vapor in dry air is very low compared with liquid water, and the water potential falls as the vapor pressure falls, and that huge difference between soil and air is what pulls water up a tree.
 
-**A: what is the significance of the 99% reabsorption of glomerular filtrate?** It means the kidney can produce a small volume of very concentrated urine from a very large volume of dilute filtrate, and it means that a loss of only a small fraction of the nephrons would soon exceed the reserve.
+**What is the significance of the 99% reabsorption of glomerular filtrate?** It means the kidney can produce a small volume of very concentrated urine from a very large volume of dilute filtrate, and it means that a loss of only a small fraction of the nephrons would soon exceed the reserve.
 
 ## What to take away
 

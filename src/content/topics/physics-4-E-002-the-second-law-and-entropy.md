@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Some processes run one way and not the other. Entropy is the quantity that picks the direction, and it counts the arrangements behind what you can see."
@@ -177,26 +178,26 @@ direction things happen. The second law does.
 
 ## Your turn
 
-**A: 2000 J of heat is transferred reversibly at a constant temperature
+**2000 J of heat is transferred reversibly at a constant temperature
 of 400 K. What is the entropy change?** $\Delta S = Q/T = 2000/400 = 5.0$
 J/K.
 
-**A: why is entropy a state function but heat is not?** Because the
+**Why is entropy a state function but heat is not?** Because the
 entropy of a system depends only on its current state, so any path
 between two states gives the same change, whereas the heat transferred
 depends entirely on the path taken.
 
-**A: a gas expands into an evacuated container. What is the entropy
+**A gas expands into an evacuated container. What is the entropy
 change of the gas?** It increases, and the increase is $nR\ln(V_2/V_1)$
 for an ideal gas. And the total entropy of the gas plus its
 surroundings increases too, because the expansion is irreversible.
 
-**A: two cups of water at 60 °C and 20 °C are mixed. What is the
+**Two cups of water at 60 °C and 20 °C are mixed. What is the
 entropy change of the combined system?** It is positive. The final
 temperature is 40 °C, and the heat that flowed from the hot cup to the
 cold one across a finite temperature difference generated entropy.
 
-**A: what is the entropy change when 1.0 mol of an ideal gas expands
+**What is the entropy change when 1.0 mol of an ideal gas expands
 isothermally and reversibly to twice its volume?** $\Delta S = nR\ln 2
 = 8.314 \times 0.693 = 5.76$ J/K.
 

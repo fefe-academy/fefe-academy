@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A pinch of salt can pull a solid back out of a saturated solution. One equilibrium constant explains why the amount falls by a factor of 750."
@@ -101,15 +102,15 @@ $$
 
 ## Your turn
 
-**A: what is the molar solubility of silver bromide if its $K_{sp}$ is $5.4 \times 10^{-13}$?** For a 1:1 salt, $s = \sqrt{K_{sp}} = 7.3 \times 10^{-7}$ mol/L.
+**What is the molar solubility of silver bromide if its $K_{sp}$ is $5.4 \times 10^{-13}$?** For a 1:1 salt, $s = \sqrt{K_{sp}} = 7.3 \times 10^{-7}$ mol/L.
 
-**A: a solution holds 0.010 mol/L of calcium ions and 0.020 mol/L of sulfate ions. Does calcium sulfate precipitate?** $Q = (0.010)(0.020) = 2.0 \times 10^{-4}$, which is larger than $K_{sp} = 4.93 \times 10^{-5}$, so yes.
+**A solution holds 0.010 mol/L of calcium ions and 0.020 mol/L of sulfate ions. Does calcium sulfate precipitate?** $Q = (0.010)(0.020) = 2.0 \times 10^{-4}$, which is larger than $K_{sp} = 4.93 \times 10^{-5}$, so yes.
 
-**A: why does the common-ion effect make a precipitation more complete in gravimetric analysis?** Because the added common ion drives the equilibrium back toward the solid, which lowers the concentration of the ion being measured in the filtrate to a negligible level.
+**Why does the common-ion effect make a precipitation more complete in gravimetric analysis?** Because the added common ion drives the equilibrium back toward the solid, which lowers the concentration of the ion being measured in the filtrate to a negligible level.
 
-**A: what is the molar solubility of calcium sulfate in 0.100 mol/L calcium chloride?** $K_{sp} = (0.100 + s)s \approx 0.100 s$, so $s = 4.93 \times 10^{-4}$ mol/L, which is 0.0671 g/L.
+**What is the molar solubility of calcium sulfate in 0.100 mol/L calcium chloride?** $K_{sp} = (0.100 + s)s \approx 0.100 s$, so $s = 4.93 \times 10^{-4}$ mol/L, which is 0.0671 g/L.
 
-**A: why does silver chloride dissolve in concentrated ammonia when it will not dissolve in water?** Because the ammonia forms the soluble diamminesilver(I) complex ion, which removes free silver ions from solution, and the dissolution equilibrium shifts to the right.
+**Why does silver chloride dissolve in concentrated ammonia when it will not dissolve in water?** Because the ammonia forms the soluble diamminesilver(I) complex ion, which removes free silver ions from solution, and the dissolution equilibrium shifts to the right.
 
 ## What to take away
 

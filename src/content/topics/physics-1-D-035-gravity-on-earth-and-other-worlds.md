@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 35
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "What decides how much you weigh on a planet, and why the biggest ones are not the heaviest."
@@ -174,15 +175,15 @@ smaller.
 
 ## Your turn
 
-**A: what two things decide your weight on a planet?** The mass of the planet, which pulls harder the more mass there is, and your distance from its center, which weakens the pull the further out you are. And a big distant planet can easily beat a small nearby one.
+**What two things decide your weight on a planet?** The mass of the planet, which pulls harder the more mass there is, and your distance from its center, which weakens the pull the further out you are. And a big distant planet can easily beat a small nearby one.
 
-**A: what does the density decide?** How strong the surface gravity is. And a dense planet packs a great deal of mass into a small radius, so its surface gravity is stronger than its size alone would suggest.
+**What does the density decide?** How strong the surface gravity is. And a dense planet packs a great deal of mass into a small radius, so its surface gravity is stronger than its size alone would suggest.
 
-**A: why is Jupiter's gravity so much lower than its mass would suggest?** Because it is enormous, and enormous means the surface is very far from the mass inside. And its surface gravity is high but not as high as its mass would predict if it were denser.
+**Why is Jupiter's gravity so much lower than its mass would suggest?** Because it is enormous, and enormous means the surface is very far from the mass inside. And its surface gravity is high but not as high as its mass would predict if it were denser.
 
-**A: what two other things does gravity depend on?** The rotation of the planet, which throws you outward a little, and your altitude above the surface. And both of them are small effects compared with the mass and the radius.
+**What two other things does gravity depend on?** The rotation of the planet, which throws you outward a little, and your altitude above the surface. And both of them are small effects compared with the mass and the radius.
 
-**A: a planet the size of a marble or a planet the size of a football, made of the same material: which surface would weigh more?** The football, because at the same density the surface gravity grows with the size of the planet. And that is worth holding on to, because it is the opposite of what you might guess from the word marble.
+**A planet the size of a marble or a planet the size of a football, made of the same material: which surface would weigh more?** The football, because at the same density the surface gravity grows with the size of the planet. And that is worth holding on to, because it is the opposite of what you might guess from the word marble.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every model of the atom has been wrong. Each one was wrong in a way that told the next scientist exactly what to fix."
@@ -162,15 +163,15 @@ configuration energies, and it works for every element.**
 
 ## Your turn
 
-**A: how many electrons can a d subshell hold?** A d subshell is ℓ = 2, so $m_ℓ$ runs from −2 to +2: five orbitals, two electrons each, ten electrons.
+**How many electrons can a d subshell hold?** A d subshell is ℓ = 2, so $m_ℓ$ runs from −2 to +2: five orbitals, two electrons each, ten electrons.
 
-**A: how many quantum numbers does an electron in a hydrogen atom need?** Four: n, ℓ, $m_ℓ$ and $m_s$.
+**How many quantum numbers does an electron in a hydrogen atom need?** Four: n, ℓ, $m_ℓ$ and $m_s$.
 
-**A: why does the second shell hold eight electrons and not sixteen?** Because of the Pauli exclusion principle — two per orbital, and there are only four orbitals in the second shell (one s and three p).
+**Why does the second shell hold eight electrons and not sixteen?** Because of the Pauli exclusion principle — two per orbital, and there are only four orbitals in the second shell (one s and three p).
 
-**A: what does the emission spectrum of an element tell you?** Its electron energy levels, and therefore its electron configuration.
+**What does the emission spectrum of an element tell you?** Its electron energy levels, and therefore its electron configuration.
 
-**A: why did Rutherford's model fail for the electron?** A classical orbiting electron radiates energy, so it should spiral into the nucleus. It does not.
+**Why did Rutherford's model fail for the electron?** A classical orbiting electron radiates energy, so it should spiral into the nucleus. It does not.
 
 ## What to take away
 

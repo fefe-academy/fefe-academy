@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Move a shape, turn it, or flip it, and there are only three ways to do it. Knowing them turns a pile of coordinates into a short calculation."
@@ -106,15 +107,15 @@ And the order of the symmetry group is a number that identifies the shape among 
 
 ## Your turn
 
-**A: which transformation preserves orientation and which reverses it?** Translations and rotations preserve it; reflections reverse it.
+**Which transformation preserves orientation and which reverses it?** Translations and rotations preserve it; reflections reverse it.
 
-**A: what are the images of $(3, 1)$ under a reflection in the $x$-axis and in the $y$-axis?** $(3, -1)$ and $(-3, 1)$.
+**What are the images of $(3, 1)$ under a reflection in the $x$-axis and in the $y$-axis?** $(3, -1)$ and $(-3, 1)$.
 
-**A: what is the result of a 90 degree anticlockwise rotation about the origin applied twice?** A 180 degree rotation, so $(x, y)$ becomes $(-x, -y)$.
+**What is the result of a 90 degree anticlockwise rotation about the origin applied twice?** A 180 degree rotation, so $(x, y)$ becomes $(-x, -y)$.
 
-**A: two reflections in lines meeting at 60 degrees produce what transformation?** A rotation of 120 degrees about the point where the lines meet.
+**Two reflections in lines meeting at 60 degrees produce what transformation?** A rotation of 120 degrees about the point where the lines meet.
 
-**A: why can a rigid transformation never change a shape's size?** Because it preserves all distances, and the distances between the vertices are what fix the shape.
+**Why can a rigid transformation never change a shape's size?** Because it preserves all distances, and the distances between the vertices are what fix the shape.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two of the great medical interventions, and the arithmetic behind both of them. How immunization works, how a body accepts a foreign organ, and what prevents disease in the first place."
@@ -100,15 +101,15 @@ And the mechanism matters. And bacteria acquire resistance by **mutation**, and 
 
 ## Your turn
 
-**A: a disease has an R0 of 6. What is the herd immunity threshold?** $1 - 1/6 = 0.833$, so about 83 percent.
+**A disease has an R0 of 6. What is the herd immunity threshold?** $1 - 1/6 = 0.833$, so about 83 percent.
 
-**A: why is a skin graft from a person's own leg not rejected?** Because it is an autograft, and the tissue carries the same identity markers, so the immune system recognizes it as self.
+**Why is a skin graft from a person's own leg not rejected?** Because it is an autograft, and the tissue carries the same identity markers, so the immune system recognizes it as self.
 
-**A: what is the difference between hyperacute and acute cellular rejection?** Hyperacute happens within minutes and is driven by pre-existing antibodies against blood group antigens, and acute cellular rejection happens over days to months and is driven by T cells reacting to the donor's HLA.
+**What is the difference between hyperacute and acute cellular rejection?** Hyperacute happens within minutes and is driven by pre-existing antibodies against blood group antigens, and acute cellular rejection happens over days to months and is driven by T cells reacting to the donor's HLA.
 
-**A: why is antibiotic resistance worse in hospitals?** Because antibiotic use is heavy, which selects for resistant strains, and because the resident bacteria already carry plasmids carrying resistance genes that they can pass to incoming bacteria.
+**Why is antibiotic resistance worse in hospitals?** Because antibiotic use is heavy, which selects for resistant strains, and because the resident bacteria already carry plasmids carrying resistance genes that they can pass to incoming bacteria.
 
-**A: how many lives does the WHO estimate vaccination saves each year?** Between 3.5 and 5 million deaths a year.
+**How many lives does the WHO estimate vaccination saves each year?** Between 3.5 and 5 million deaths a year.
 
 ## What to take away
 

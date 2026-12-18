@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 57
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Why metals conduct and plastics do not, what a semiconductor is for, and where the boundary actually sits."
@@ -168,15 +169,15 @@ the field reaches the whole wire.
 
 ## Your turn
 
-**A: where does the rule about conductors come from?** Straight back to the atomic model. And a metal has electrons that are not tied to any particular atom, so they can move right through the material, and that is the whole reason it conducts.
+**Where does the rule about conductors come from?** Straight back to the atomic model. And a metal has electrons that are not tied to any particular atom, so they can move right through the material, and that is the whole reason it conducts.
 
-**A: why do metals conduct well?** Because they have free electrons that can move through the lattice. And there are an enormous number of them, so the same current can be carried by a very small drift speed.
+**Why do metals conduct well?** Because they have free electrons that can move through the lattice. And there are an enormous number of them, so the same current can be carried by a very small drift speed.
 
-**A: why do insulators not conduct?** Because they have no free electrons. And all of theirs are tied up in chemical bonds, so there is nothing free to carry the charge across.
+**Why do insulators not conduct?** Because they have no free electrons. And all of theirs are tied up in chemical bonds, so there is nothing free to carry the charge across.
 
-**A: what are semiconductors, and why did they change the world?** A class that conducts a little, and much more when you add impurities or heat them. And that switchability is what let a whole computer be built out of them.
+**What are semiconductors, and why did they change the world?** A class that conducts a little, and much more when you add impurities or heat them. And that switchability is what let a whole computer be built out of them.
 
-**A: where does the boundary between conductor and insulator really sit?** Not cleanly. And in real life a material can sit anywhere between the two, and what matters is how well it conducts, not which side of the line it is on.
+**Where does the boundary between conductor and insulator really sit?** Not cleanly. And in real life a material can sit anywhere between the two, and what matters is how well it conducts, not which side of the line it is on.
 
 ## What to take away
 

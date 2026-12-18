@@ -5,6 +5,7 @@ subject: geology
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "There are thousands of soil types, and they are not variations on a theme. They are the product of climate, parent material and time, and they run the whole of human civilization."
@@ -87,15 +88,15 @@ And that is the number to compare with the erosion rate against, and any land wh
 
 ## Your turn
 
-**A: what are the 12 orders of the USDA Soil Taxonomy?** Entisols, Inceptisols, Aridisols, Mollisols, Vertisols, Andisols, Spodosols, Ultisols, Oxisols, Histosols, Aquolls and Aquents.
+**What are the 12 orders of the USDA Soil Taxonomy?** Entisols, Inceptisols, Aridisols, Mollisols, Vertisols, Andisols, Spodosols, Ultisols, Oxisols, Histosols, Aquolls and Aquents.
 
-**A: why do mollisols form under grassland?** Because deep grass roots die back each year and add organic matter to the topsoil, and the moderate rainfall leaches the soil only slowly, so the organic matter accumulates into a thick, dark horizon.
+**Why do mollisols form under grassland?** Because deep grass roots die back each year and add organic matter to the topsoil, and the moderate rainfall leaches the soil only slowly, so the organic matter accumulates into a thick, dark horizon.
 
-**A: what is the main limitation of oxisols?** They are deeply weathered and highly leached, so they are poor in phosphorus and in the base cations, and the phosphorus is locked up in iron and aluminum oxides.
+**What is the main limitation of oxisols?** They are deeply weathered and highly leached, so they are poor in phosphorus and in the base cations, and the phosphorus is locked up in iron and aluminum oxides.
 
-**A: calculate the plant-available water in a hectare to a depth of 0.3 meters of soil with 25 percent available water capacity?** $10000 \times 0.3 \times 0.25 = 750$ cubic meters.
+**Calculate the plant-available water in a hectare to a depth of 0.3 meters of soil with 25 percent available water capacity?** $10000 \times 0.3 \times 0.25 = 750$ cubic meters.
 
-**A: at a soil formation rate of 0.04 millimeters per year, how long does it take to make 4 centimeters of soil?** 40 millimeters divided by 0.04 millimeters per year, which is 1,000 years.
+**At a soil formation rate of 0.04 millimeters per year, how long does it take to make 4 centimeters of soil?** 40 millimeters divided by 0.04 millimeters per year, which is 1,000 years.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Mining moves more rock than any other industry on Earth. Here is the geology of it, and the arithmetic of what it costs and what it leaves behind."
@@ -99,15 +100,15 @@ And there is a fifth obligation, which is increasingly recognized: mining has a 
 
 ## Your turn
 
-**A: why is more waste than ore usually mined?** Because the ore body has to be reached through overburden, and low-grade bulk operations have far more waste to move than high-grade underground mines.
+**Why is more waste than ore usually mined?** Because the ore body has to be reached through overburden, and low-grade bulk operations have far more waste to move than high-grade underground mines.
 
-**A: a mine has 20 million tonnes of ore and 45 million tonnes of overburden. What is its stripping ratio?** 2.25 to 1.
+**A mine has 20 million tonnes of ore and 45 million tonnes of overburden. What is its stripping ratio?** 2.25 to 1.
 
-**A: why can acid mine drainage continue for decades after a mine closes?** Because the sulfide minerals in the waste are still there, and they keep oxidizing and generating acid as long as rain and oxygen reach them.
+**Why can acid mine drainage continue for decades after a mine closes?** Because the sulfide minerals in the waste are still there, and they keep oxidizing and generating acid as long as rain and oxygen reach them.
 
-**A: a deposit of 5 million tonnes at 0.8 percent metal with 75 percent recovery contains how much saleable metal?** 5 million times 0.008 is 40,000 tonnes, and 40,000 times 0.75 is 30,000 tonnes.
+**A deposit of 5 million tonnes at 0.8 percent metal with 75 percent recovery contains how much saleable metal?** 5 million times 0.008 is 40,000 tonnes, and 40,000 times 0.75 is 30,000 tonnes.
 
-**A: name the four responsibilities of mining, and why does rehabilitation money have to be set aside during operation?** Geological knowledge, site safety, rehabilitation and the preservation of information, and the money must be set aside because an operator that has gone out of business cannot fund the closure.
+**Name the four responsibilities of mining, and why does rehabilitation money have to be set aside during operation?** Geological knowledge, site safety, rehabilitation and the preservation of information, and the money must be set aside because an operator that has gone out of business cannot fund the closure.
 
 ## What to take away
 

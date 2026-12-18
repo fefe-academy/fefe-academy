@@ -5,6 +5,7 @@ subject: maths
 unit: "F"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Half of all bad mathematics starts with a vague question. This lesson is about turning a broad worry into a question with a definite number at the end of it."
@@ -64,15 +65,15 @@ And the practical habit that follows is small and worth forming. And when you me
 
 ## Your turn
 
-**A: what are the three things an answerable question needs?** Something to measure, a unit for it, and a comparison to make it meaningful.
+**What are the three things an answerable question needs?** Something to measure, a unit for it, and a comparison to make it meaningful.
 
-**A: rewrite "does this road have more traffic?" as a measurable question.** For example, what is the average number of vehicles passing a fixed point per hour between 7 and 9 in the morning, compared with the same measure on a Sunday?
+**Rewrite "does this road have more traffic?" as a measurable question.** For example, what is the average number of vehicles passing a fixed point per hour between 7 and 9 in the morning, compared with the same measure on a Sunday?
 
-**A: why is "is this design better?" not a question mathematics can answer?** Because "better" is not a measured quantity, and there is no observation that could settle it without first saying what better means.
+**Why is "is this design better?" not a question mathematics can answer?** Because "better" is not a measured quantity, and there is no observation that could settle it without first saying what better means.
 
-**A: give an operational definition of "heavy" for a suitcase.** For example, a mass of more than 15 kilograms, measured with a luggage scale.
+**Give an operational definition of "heavy" for a suitcase.** For example, a mass of more than 15 kilograms, measured with a luggage scale.
 
-**A: a study finds that plant A grew 4 cm in 7 days and plant B grew 5 cm in 9 days. Which grew faster?** Plant A, because its rate is 4 over 7, about 0.57 cm per day, against 5 over 9, about 0.56 cm per day.
+**A study finds that plant A grew 4 cm in 7 days and plant B grew 5 cm in 9 days. Which grew faster?** Plant A, because its rate is 4 over 7, about 0.57 cm per day, against 5 over 9, about 0.56 cm per day.
 
 ## What to take away
 

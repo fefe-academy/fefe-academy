@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Replace a sprawling tangle of bodies with one point, and a problem that looked impossible becomes a single line of arithmetic."
@@ -190,25 +191,25 @@ around the combined center of mass.
 
 ## Your turn
 
-**A: three masses of 1 kg, 2 kg and 3 kg sit at 0 m, 1 m and 2 m. Where
+**Three masses of 1 kg, 2 kg and 3 kg sit at 0 m, 1 m and 2 m. Where
 is the center of mass?** $R = (1 \times 0 + 2 \times 1 + 3 \times 2)/(1 + 2 + 3) = 8/6 = 1.33$ m.
 
-**A: a 100 kg person stands on a 500 kg raft in still water and walks
+**A 100 kg person stands on a 500 kg raft in still water and walks
 2 m toward the front. How far does the raft move back?** The person
 moves 2 m forward, so $100 \times 2 = 500 \times d$, giving
 $d = 0.4$ m.
 
-**A: a 1000 kg car is hit from behind by a 1500 kg truck that had
+**A 1000 kg car is hit from behind by a 1500 kg truck that had
 stopped. After the collision the combined vehicle moves at 4 m/s. What
 was the truck's speed before?** Momentum: $1500 \times u = 2500 \times
 4$, so $u = 6.7$ m/s.
 
-**A: a firework explodes in mid-air. Why does the debris still fall
+**A firework explodes in mid-air. Why does the debris still fall
 straight down?** Because the explosion is internal to the firework, so
 the center of mass continues on its original path, and that path is
 the parabola of a falling body.
 
-**A: does the center of mass of a system always coincide with the
+**Does the center of mass of a system always coincide with the
 center of mass of the people in it?** No. It depends on where the mass
 is, and a person carrying a heavy object shifts the system's center of
 mass towards the object.

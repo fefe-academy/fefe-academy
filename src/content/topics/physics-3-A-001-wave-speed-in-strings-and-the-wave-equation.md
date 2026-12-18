@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A wave on a string moves at the square root of tension over mass per meter, and you can derive that from scratch."
@@ -170,22 +171,22 @@ hundred times denser.**
 
 ## Your turn
 
-**A: a string has a tension of 40 N and a linear density of $1.0 \times
+**A string has a tension of 40 N and a linear density of $1.0 \times
 10^{-4}$ kg/m. What is the wave speed?** $\sqrt{40/1.0\times10^{-4}} =
 \sqrt{400\,000} \approx 632$ m/s.
 
-**A: you double the tension of a string. By what factor does its wave
+**You double the tension of a string. By what factor does its wave
 speed change?** By $\sqrt{2} \approx 1.41$.
 
-**A: a rope is twice as heavy per meter as another rope of the same
+**A rope is twice as heavy per meter as another rope of the same
 material and diameter, and both are stretched to the same tension. Which
 carries the faster wave?** The lighter one, by a factor of $\sqrt{2}$.
 
-**A: why does sound travel faster in water than in air?** Because water
+**Why does sound travel faster in water than in air?** Because water
 is far stiffer, so its bulk modulus is enormously larger, and the speed
 goes as $\sqrt{B/\rho_0}$.
 
-**A: a string 0.65 m long has a wave speed of 320 m/s. What is its
+**A string 0.65 m long has a wave speed of 320 m/s. What is its
 fundamental frequency?** $f_1 = v/2L = 320/1.3 \approx 246$ Hz, which
 is close to middle C.
 

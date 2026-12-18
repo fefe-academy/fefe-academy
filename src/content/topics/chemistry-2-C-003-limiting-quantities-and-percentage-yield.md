@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "In a reaction, one ingredient runs out before the others do, and the one that runs out is the one that decides how much product you actually get."
@@ -158,22 +159,22 @@ exercise, that is a plant that is losing half of what it paid for.
 
 ## Your turn
 
-**A: what makes a reagent the limiting one?** It is the one that runs
+**What makes a reagent the limiting one?** It is the one that runs
 out first, so the reaction stops when it is gone, even if the other
 reagent is still there.
 
-**A: why do you have to convert masses to moles before you can find the
+**Why do you have to convert masses to moles before you can find the
 limiting reagent?** Because the reaction happens particle by particle in
 a fixed ratio, and grams do not tell you how many particles there are.
 
-**A: 5.0 grams of magnesium reacts with 5.0 grams of sulfur. Which one
+**5.0 grams of magnesium reacts with 5.0 grams of sulfur. Which one
 runs out first?** Magnesium. It is 0.206 moles against 0.156 moles of
 sulfur, so the sulfur runs out first and is the limiting reagent.
 
-**A: a reaction has a theoretical yield of 25.0 grams and a percentage
+**A reaction has a theoretical yield of 25.0 grams and a percentage
 yield of 82 percent. What did you actually recover?** 20.5 grams.
 
-**A: why would a percentage yield over 100 percent be a warning sign?**
+**Why would a percentage yield over 100 percent be a warning sign?**
 Because it means more product was recovered than the reaction could
 have made, so there is a mistake in the working, or the product was
 impure or wet.

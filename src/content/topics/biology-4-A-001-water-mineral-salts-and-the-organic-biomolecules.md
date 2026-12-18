@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every property of life that looks like chemistry is really water doing its job, and this lesson is about the solvent in which all of biology happens."
@@ -85,15 +86,15 @@ And so the sodium gradient is more than 10 to 1 and the potassium gradient about
 
 ## Your turn
 
-**A: why does ice float, and why does that matter for life in a lake?** Water is one of the very few substances that is less dense as a solid than as a liquid, because the open hydrogen-bonded lattice of ice occupies more space, so ice floats and forms an insulating lid that keeps the water below liquid and alive through the winter.
+**Why does ice float, and why does that matter for life in a lake?** Water is one of the very few substances that is less dense as a solid than as a liquid, because the open hydrogen-bonded lattice of ice occupies more space, so ice floats and forms an insulating lid that keeps the water below liquid and alive through the winter.
 
-**A: how does high latent heat of vaporization help an animal survive heat?** Sweating evaporates water from the skin, and each gram evaporated absorbs about 2,400 joules, so the heat is carried off the body in the water vapor rather than in the sweat itself.
+**How does high latent heat of vaporization help an animal survive heat?** Sweating evaporates water from the skin, and each gram evaporated absorbs about 2,400 joules, so the heat is carried off the body in the water vapor rather than in the sweat itself.
 
-**A: what are the four jobs of mineral salts in the body?** They form structure, as in calcium phosphate in bone, they create osmotic and ionic gradients as with sodium and potassium, they act as enzyme cofactors as with magnesium, and they buffer the pH as with bicarbonate and phosphate.
+**What are the four jobs of mineral salts in the body?** They form structure, as in calcium phosphate in bone, they create osmotic and ionic gradients as with sodium and potassium, they act as enzyme cofactors as with magnesium, and they buffer the pH as with bicarbonate and phosphate.
 
-**A: why does a swimming pool of 500 cubic meters that loses 3 degrees Celsius overnight give up so much energy?** The mass of water is 500 cubic meters, which is 500,000 kilograms, so the energy is 500,000 times 4180 times 3, which is 6.27 times 10 to the 9 joules, and that is 6.27 gigajoules, and it is the heat a 500-kilowatt heater would supply in about three and a half hours.
+**Why does a swimming pool of 500 cubic meters that loses 3 degrees Celsius overnight give up so much energy?** The mass of water is 500 cubic meters, which is 500,000 kilograms, so the energy is 500,000 times 4180 times 3, which is 6.27 times 10 to the 9 joules, and that is 6.27 gigajoules, and it is the heat a 500-kilowatt heater would supply in about three and a half hours.
 
-**A: why is a solution of salt in water a good conductor of electricity, while a solution of sugar in water is not?** Salt dissociates into mobile sodium and chloride ions that carry charge, while sugar molecules dissolve as intact neutral molecules that carry no net charge.
+**Why is a solution of salt in water a good conductor of electricity, while a solution of sugar in water is not?** Salt dissociates into mobile sodium and chloride ions that carry charge, while sugar molecules dissolve as intact neutral molecules that carry no net charge.
 
 ## What to take away
 

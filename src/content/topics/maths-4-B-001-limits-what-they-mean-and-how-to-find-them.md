@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A limit is what a function approaches when you get as close as you like without quite arriving. And it is the idea that makes calculus possible."
@@ -101,15 +102,15 @@ And the limits of sums, products, quotients and powers are the sums, products, q
 
 ## Your turn
 
-**A: find $\lim_{x \to 3} \frac{x^2 - 9}{x - 3}$.** Factoring gives $(x + 3)$, which approaches 6.
+**Find $\lim_{x \to 3} \frac{x^2 - 9}{x - 3}$.** Factoring gives $(x + 3)$, which approaches 6.
 
-**A: what is $\lim_{x \to 0} \frac{\sin x}{x}$?** It is 1, and this is the standard limit that the derivation of the sine and cosine derivatives rests on.
+**What is $\lim_{x \to 0} \frac{\sin x}{x}$?** It is 1, and this is the standard limit that the derivation of the sine and cosine derivatives rests on.
 
-**A: does $\lim_{x \to 0} \frac{x^2}{|x|}$ exist?** Yes, and it is 0, because from the right the expression is $x$ and from the left it is $-x$, and both approach 0.
+**Does $\lim_{x \to 0} \frac{x^2}{|x|}$ exist?** Yes, and it is 0, because from the right the expression is $x$ and from the left it is $-x$, and both approach 0.
 
-**A: why is the limit of $\frac{x^2 - 4}{x - 2}$ at 2 equal to 4 when the function is undefined there?** Because a limit describes the behavior nearby, not at the point, and the factor $x + 2$ takes the value 4 as $x$ approaches 2 from either side.
+**Why is the limit of $\frac{x^2 - 4}{x - 2}$ at 2 equal to 4 when the function is undefined there?** Because a limit describes the behavior nearby, not at the point, and the factor $x + 2$ takes the value 4 as $x$ approaches 2 from either side.
 
-**A: what does $\lim_{x \to \infty} \frac{1}{x}$ equal?** It is 0, because the reciprocal of a very large number is very small.
+**What does $\lim_{x \to \infty} \frac{1}{x}$ equal?** It is 0, because the reciprocal of a very large number is very small.
 
 ## What to take away
 

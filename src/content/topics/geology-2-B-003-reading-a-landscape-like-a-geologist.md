@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A landscape is a set of clues, and every one of them is a process that left its signature. Here is how to read the evidence."
@@ -81,15 +82,15 @@ And the practical reading: a stream with a gradient of 1 in 800 in a humid regio
 
 ## Your turn
 
-**A: what does radial drainage tell you about the landscape?** That there is a single dome or cone of high ground, such as a volcanic cone or an eroded dome, with streams running off it in all directions.
+**What does radial drainage tell you about the landscape?** That there is a single dome or cone of high ground, such as a volcanic cone or an eroded dome, with streams running off it in all directions.
 
-**A: what is a misfit stream, and why is it evidence?** A stream too small to have cut the valley it occupies, which implies a larger agent, usually a glacier, cut the valley first.
+**What is a misfit stream, and why is it evidence?** A stream too small to have cut the valley it occupies, which implies a larger agent, usually a glacier, cut the valley first.
 
-**A: why does alternating hard and soft folded rock produce a ridge-and-valley pattern?** Because the resistant beds resist erosion and stand up as ridges, while the weak beds erode into valleys along the same trend.
+**Why does alternating hard and soft folded rock produce a ridge-and-valley pattern?** Because the resistant beds resist erosion and stand up as ridges, while the weak beds erode into valleys along the same trend.
 
-**A: a river falls 250 meters over a course of 200 kilometers. What is its gradient?** 250 divided by 200, which is 1.25 meters per kilometer, or 1 in 800.
+**A river falls 250 meters over a course of 200 kilometers. What is its gradient?** 250 divided by 200, which is 1.25 meters per kilometer, or 1 in 800.
 
-**A: what does a deep soil over a subdued landscape suggest?** A long period of stability with little erosion, during which the weathering products accumulated.
+**What does a deep soil over a subdued landscape suggest?** A long period of stability with little erosion, during which the weathering products accumulated.
 
 ## What to take away
 

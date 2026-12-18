@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Light scattered off an electron comes out with a longer wavelength, and the amount tells you how much energy the electron took."
@@ -194,22 +195,22 @@ particle went through destroys the pattern.
 
 ## Your turn
 
-**A: what is the maximum wavelength shift in Compton scattering?**
+**What is the maximum wavelength shift in Compton scattering?**
 $2\lambda_C = 4.85$ pm, at 180 degrees.
 
-**A: X-rays of wavelength 0.0243 nm are scattered at 90 degrees. What
+**X-rays of wavelength 0.0243 nm are scattered at 90 degrees. What
 is the scattered wavelength?** $\lambda' = 24.3$ pm $+ 2.426$ pm $= 26.7$
 pm.
 
-**A: why is the Compton effect evidence that light has momentum?** The
+**Why is the Compton effect evidence that light has momentum?** The
 scattered photon has lost energy and momentum, and the electron has
 gained exactly that energy and momentum.
 
-**A: why does a proton scatter X-rays with a much smaller shift than
+**Why does a proton scatter X-rays with a much smaller shift than
 an electron does?** The Compton wavelength scales as $1/m$, and a
 proton is 1836 times heavier than an electron.
 
-**A: why does the electron interfere in a double slit even though it
+**Why does the electron interfere in a double slit even though it
 arrives one at a time?** Each electron is described by a wavefunction
 that passes through both slits.
 

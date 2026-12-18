@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 18
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-018-contact-and-non-contact-forces.pdf"
@@ -144,7 +145,7 @@ answer is a number, measured in newtons per kilogram for gravity.
 ## The two lists
 
 And **contact:** friction, tension in a rope, the normal force, buoyancy,
-air resistance, and the grip between a tyre and the road.
+air resistance, and the grip between a tire and the road.
 
 And **non-contact:** gravity, magnetism, static electricity. And three of
 them — and now you have a test you can use on any force you meet for the
@@ -155,15 +156,15 @@ for this to work? And if yes, it is contact. And if no, it is not.
 
 ## Your turn
 
-**A: what is the one question that sorts every force into one of two lists?** Whether the two objects have to be touching. And that is the whole test, and it is easy to apply once you know it.
+**What is the one question that sorts every force into one of two lists?** Whether the two objects have to be touching. And that is the whole test, and it is easy to apply once you know it.
 
-**A: which forces are contact forces, and which are non-contact forces?** Contact: friction, the tension in a rope, the normal force, buoyancy, air resistance, and the grip between a tyre and the road. Non-contact: gravity, magnetism, and the electrostatic force.
+**Which forces are contact forces, and which are non-contact forces?** Contact: friction, the tension in a rope, the normal force, buoyancy, air resistance, and the grip between a tire and the road. Non-contact: gravity, magnetism, and the electrostatic force.
 
-**A: why does a paperclip jump towards a magnet?** Because the magnet's field acts on it at a distance, with nothing touching. And that is a non-contact force, and the clip is not being pushed by anything you can see.
+**Why does a paperclip jump towards a magnet?** Because the magnet's field acts on it at a distance, with nothing touching. And that is a non-contact force, and the clip is not being pushed by anything you can see.
 
-**A: which list does air resistance belong to?** The contact list, because the air has to touch the object for the drag to exist. And it is worth noticing that the air itself is made of molecules, so the force is really millions of little collisions rather than one big hand on the object.
+**Which list does air resistance belong to?** The contact list, because the air has to touch the object for the drag to exist. And it is worth noticing that the air itself is made of molecules, so the force is really millions of little collisions rather than one big hand on the object.
 
-**A: why is it worth sorting forces into two lists?** Because it tells you what to look for in a situation. And if you are working out whether something can push a thing, the first question is whether anything is in contact with it at all.
+**Why is it worth sorting forces into two lists?** Because it tells you what to look for in a situation. And if you are working out whether something can push a thing, the first question is whether anything is in contact with it at all.
 
 ## What to take away
 

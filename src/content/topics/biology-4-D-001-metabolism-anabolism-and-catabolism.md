@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every chemical reaction in a cell is either building something up or breaking something down, and the two are coupled so that the energy of one pays for the other."
@@ -93,15 +94,15 @@ And the same arithmetic on the anabolism side gives the protein cost. And a 70-k
 
 ## Your turn
 
-**A: why must catabolism and anabolism be coupled?** Because a reaction that releases free energy will simply dissipate it as heat unless it is captured, and a reaction that requires energy will not run unless it is supplied, and ATP carries energy from one to the other.
+**Why must catabolism and anabolism be coupled?** Because a reaction that releases free energy will simply dissipate it as heat unless it is captured, and a reaction that requires energy will not run unless it is supplied, and ATP carries energy from one to the other.
 
-**A: how does a cell know whether to burn or to build?** Through the ATP and AMP ratio and through citrate, and the key control enzyme phosphofructokinase is inhibited by ATP and citrate and activated by AMP, so it speeds up when energy is short.
+**How does a cell know whether to burn or to build?** Through the ATP and AMP ratio and through citrate, and the key control enzyme phosphofructokinase is inhibited by ATP and citrate and activated by AMP, so it speeds up when energy is short.
 
-**A: why can a person survive weeks without food but not days?** Because the fat store is measured in kilograms and can be broken down slowly, while the glycogen store is only about 100 to 120 grams and can be exhausted in hours, and the protein reserves cannot be used for energy without dismantling essential structures.
+**Why can a person survive weeks without food but not days?** Because the fat store is measured in kilograms and can be broken down slowly, while the glycogen store is only about 100 to 120 grams and can be exhausted in hours, and the protein reserves cannot be used for energy without dismantling essential structures.
 
-**A: how much of the energy from food ends up in ATP rather than heat?** About 43%, because 3,600 kilojoules of the 8,368 kilojoules daily requirement are captured in the ATP turnover, and the rest leaves as heat.
+**How much of the energy from food ends up in ATP rather than heat?** About 43%, because 3,600 kilojoules of the 8,368 kilojoules daily requirement are captured in the ATP turnover, and the rest leaves as heat.
 
-**A: what is the ATP cost of adding one amino acid to a growing protein chain?** About 4 ATP equivalents, three of them for the peptide bond formation itself and one for charging the transfer RNA with its amino acid.
+**What is the ATP cost of adding one amino acid to a growing protein chain?** About 4 ATP equivalents, three of them for the peptide bond formation itself and one for charging the transfer RNA with its amino acid.
 
 ## What to take away
 

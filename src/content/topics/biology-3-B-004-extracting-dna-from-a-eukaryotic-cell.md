@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 4
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "DNA is a chemical, and like any chemical it can be taken out of a mixture and cleaned up. The difficulty is that the cell was carefully built to keep it in."
@@ -85,15 +86,15 @@ Working with these reagents has real hazards and they are not optional. Nothing 
 
 ## Your turn
 
-**A: what are the four steps of a DNA extraction?** Lysis, removing the proteins, precipitation, and then purification and resuspension. And a fifth job follows: establishing what you actually extracted.
+**What are the four steps of a DNA extraction?** Lysis, removing the proteins, precipitation, and then purification and resuspension. And a fifth job follows: establishing what you actually extracted.
 
-**A: why does a eukaryotic cell give a harder extraction than a bacterium?** Because the DNA is inside a nucleus and wrapped around histone proteins, because the cell also carries mitochondrial and chloroplast DNA you may not want, and because the nucleases that destroy DNA become active the moment you break the cell open.
+**Why does a eukaryotic cell give a harder extraction than a bacterium?** Because the DNA is inside a nucleus and wrapped around histone proteins, because the cell also carries mitochondrial and chloroplast DNA you may not want, and because the nucleases that destroy DNA become active the moment you break the cell open.
 
-**A: what does EDTA do, and why is it in the mixture?** It binds the metal ions that nucleases need as cofactors, which inactivates them. And that is what stops the DNA being digested while you are busy trying to extract it.
+**What does EDTA do, and why is it in the mixture?** It binds the metal ions that nucleases need as cofactors, which inactivates them. And that is what stops the DNA being digested while you are busy trying to extract it.
 
-**A: why must the alcohol be cold?** Because warm alcohol dissolves DNA better, so some of it stays in solution and never precipitates out. And the demonstration fails for a physical reason rather than because the idea is wrong.
+**Why must the alcohol be cold?** Because warm alcohol dissolves DNA better, so some of it stays in solution and never precipitates out. And the demonstration fails for a physical reason rather than because the idea is wrong.
 
-**A: a sample gives an absorbance ratio of 1.4 at 260 and 280 nanometres. What does that tell you?** That the extract still contains protein, because clean DNA gives a ratio of about 1.8. And so the extract is not fit for PCR until it is cleaned up further.
+**A sample gives an absorbance ratio of 1.4 at 260 and 280 nanometres. What does that tell you?** That the extract still contains protein, because clean DNA gives a ratio of about 1.8. And so the extract is not fit for PCR until it is cleaned up further.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two molecules can share every atom and every bond and still be different substances, and the difference is three-dimensional."
@@ -151,20 +152,20 @@ industry actually uses.**
 
 ## Your turn
 
-**A: what is the priority order of the four groups on the chiral carbon of
+**What is the priority order of the four groups on the chiral carbon of
 butan-2-ol?** OH, then CH₂CH₃, then CH₃, then H.
 
-**A: how many stereoisomers can a molecule with two stereocenters and no
+**How many stereoisomers can a molecule with two stereocenters and no
 symmetry have?** 2² = 4, so two pairs of enantiomers.
 
-**A: a sample of a chiral compound shows +12.0° where the pure enantiomer
+**A sample of a chiral compound shows +12.0° where the pure enantiomer
 would show +48.0°. What is the enantiomeric excess?** 12.0/48.0 × 100 =
 25.0%.
 
-**A: why does a racemate not rotate light?** Because the two enantiomers
+**Why does a racemate not rotate light?** Because the two enantiomers
 rotate by equal amounts in opposite directions, and cancel.
 
-**A: why does reducing a ketone give a racemate?** Because the two faces of
+**Why does reducing a ketone give a racemate?** Because the two faces of
 the planar carbonyl carbon are equally likely to be attacked unless
 something chiral steers the reaction.
 

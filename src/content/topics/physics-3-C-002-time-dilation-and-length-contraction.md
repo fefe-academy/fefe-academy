@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A muon made at the top of the atmosphere reaches the ground. At 98% of light speed, its clock says it had plenty of time."
@@ -120,7 +121,7 @@ observers disagree, and where the whole effect comes from.
 
 **And the second piece of hard evidence came from an aeroplane.**
 
-**Hafele and Keating, in 1971, flew caesium atomic clocks east and west
+**Hafele and Keating, in 1971, flew cesium atomic clocks east and west
 around the Earth in commercial airliners, to compare the elapsed time
 against that of a clock that remained at the U.S. Naval Observatory.**
 **Two opposite effects came into play.** The clocks were expected to age
@@ -167,24 +168,24 @@ is a 20 m spacecraft at $0.95c$, as measured by you?** $L = L_0/\gamma
 
 ## Your turn
 
-**A: what is the Lorentz factor at $0.6c$?** $\gamma =
+**What is the Lorentz factor at $0.6c$?** $\gamma =
 1/\sqrt{1 - 0.36} = 1/0.8 = 1.25$.
 
-**A: a spaceship's clock runs at 2.0 times the rate of yours. How fast is
+**A spaceship's clock runs at 2.0 times the rate of yours. How fast is
 it moving?** $\gamma = 2$ means $1 - v^2/c^2 = 1/4$, so $v = c\sqrt{3/4}
 = 0.866c$.
 
-**A: how far does a muon at $0.98c$ travel in its own frame during
+**How far does a muon at $0.98c$ travel in its own frame during
 laboratory time of 170 μs?** Its proper lifetime is $170/5.03 = 33.6$
 μs, and at $0.98c$ it covers $0.98c \times 33.6\ \mu\text{s} \approx 9.9$
 km.
 
-**A: why does each of two passing observers see the other's clock
+**Why does each of two passing observers see the other's clock
 running slow without contradiction?** Because they disagree about which
 events are simultaneous, so the two intervals they are comparing are
 not the same pair of events.
 
-**A: a rod is 30 m long in its own rest frame. What is its length at
+**A rod is 30 m long in its own rest frame. What is its length at
 $0.8c$?** $\gamma = 1/0.6 = 1.667$, so $L = 30/1.667 = 18$ m.
 
 ## What to take away

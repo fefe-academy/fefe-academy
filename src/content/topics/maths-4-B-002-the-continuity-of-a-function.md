@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A function is continuous when it has no jumps, no holes and no infinite spikes. And almost every function you will meet in the sciences is continuous."
@@ -79,15 +80,15 @@ And the intermediate value theorem has a physical reading too. And if a thermome
 
 ## Your turn
 
-**A: where is $f(x) = \frac{1}{x^2 - 4}$ discontinuous?** At $x = 2$ and $x = -2$, where the denominator is zero.
+**Where is $f(x) = \frac{1}{x^2 - 4}$ discontinuous?** At $x = 2$ and $x = -2$, where the denominator is zero.
 
-**A: is $f(x) = x^2$ continuous everywhere?** Yes, because every polynomial is continuous everywhere.
+**Is $f(x) = x^2$ continuous everywhere?** Yes, because every polynomial is continuous everywhere.
 
-**A: a continuous function has $f(1) = -4$ and $f(3) = 10$. Must it have a zero between 1 and 3?** Yes, by the intermediate value theorem, because it goes from negative to positive with no jump.
+**A continuous function has $f(1) = -4$ and $f(3) = 10$. Must it have a zero between 1 and 3?** Yes, by the intermediate value theorem, because it goes from negative to positive with no jump.
 
-**A: what is the difference between a removable discontinuity and a jump?** A removable one has agreeing one-sided limits and can be fixed by defining the function at that point, and a jump has different one-sided limits and cannot.
+**What is the difference between a removable discontinuity and a jump?** A removable one has agreeing one-sided limits and can be fixed by defining the function at that point, and a jump has different one-sided limits and cannot.
 
-**A: why can a function be continuous but not differentiable?** The classic example is the absolute value at zero, where the graph has a corner, so the slope from the left is -1 and from the right is +1.
+**Why can a function be continuous but not differentiable?** The classic example is the absolute value at zero, where the graph has a corner, so the slope from the left is -1 and from the right is +1.
 
 ## What to take away
 

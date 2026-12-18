@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-12-12"
 video: "rXnxpz_Mxak"
 duration: "4 min 53 s"
 exerciseSheet: "/exercises/episode-003-physical-quantities-the-things-physics-measures.pdf"
@@ -13,7 +14,7 @@ cover: "The quantities physics measures, what each one means, and the units that
 Here is a completely true fact about a pencil. The pencil is 15.
 
 Fifteen. And that is the whole sentence, which is obviously wrong.
-Fifteen what? Fifteen centimeters? Fifteen millimetres? Fifteen of
+Fifteen what? Fifteen centimeters? Fifteen millimeters? Fifteen of
 something nobody has measured yet?
 
 Here is a second version. The pencil is 15 centimeters long. Now it is a
@@ -83,7 +84,7 @@ object: a cylinder of platinum and iridium kept in Paris, which was the
 official kilogram from 1889 until 2019.
 
 **Time.** The second. A stopwatch is not the official second, though it
-tries its best. Since 1967 the second has been defined by caesium atoms.
+tries its best. Since 1967 the second has been defined by cesium atoms.
 About nine point two billion wiggles of one atom make exactly one second,
 and laboratories all over the world keep clocks that are checked against
 it.
@@ -134,15 +135,15 @@ to read carefully.
 
 ## Your turn
 
-**A: why is "the pencil is 15" not a real fact about a pencil?** Because a number on its own says nothing at all. And the second version, the pencil is 15 centimeters long, is a real fact, and the number did not change. And what changed is that we said what kind of fifteen we meant.
+**Why is "the pencil is 15" not a real fact about a pencil?** Because a number on its own says nothing at all. And the second version, the pencil is 15 centimeters long, is a real fact, and the number did not change. And what changed is that we said what kind of fifteen we meant.
 
-**A: what makes something a physical quantity?** Any property of something that you can measure: length, mass, time, temperature, how fast it is moving, how much charge it is carrying. And a physical quantity always has a value that is a number and a unit together.
+**What makes something a physical quantity?** Any property of something that you can measure: length, mass, time, temperature, how fast it is moving, how much charge it is carrying. And a physical quantity always has a value that is a number and a unit together.
 
-**A: how many base units are there, and why so few?** Seven. And they are few because physicists chose them so that every other quantity can be built out of them, rather than making you learn a hundred separate units and the conversions between them.
+**How many base units are there, and why so few?** Seven. And they are few because physicists chose them so that every other quantity can be built out of them, rather than making you learn a hundred separate units and the conversions between them.
 
-**A: how do you check a number before you trust it?** Look at it. And check the magnitude against what you already know of the thing, and check the units, and check the order of magnitude. And a number whose magnitude is wildly out of line with what you know is telling you something went wrong, even if the arithmetic is perfect.
+**How do you check a number before you trust it?** Look at it. And check the magnitude against what you already know of the thing, and check the units, and check the order of magnitude. And a number whose magnitude is wildly out of line with what you know is telling you something went wrong, even if the arithmetic is perfect.
 
-**A: why does a quantity need a unit rather than a bare number?** Because the number only means something together with what it is measuring. And 15 what? 15 centimeters is a length you could put a ruler against, and 15 of something nobody has measured yet is not a fact at all.
+**Why does a quantity need a unit rather than a bare number?** Because the number only means something together with what it is measuring. And 15 what? 15 centimeters is a length you could put a ruler against, and 15 of something nobody has measured yet is not a fact at all.
 
 ## What to take away
 

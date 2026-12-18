@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A reaction that takes ten years in a cold flask can take ten minutes in a warm one. The reason is one number, and it sits inside an exponential."
@@ -135,7 +136,7 @@ $$
 
 
 $$
-\frac{k_{catalysed}}{k_{uncatalyzed}} = e^{(E_a - E_a')/RT} = e^{(46418 - 20000)/(8.314 \times 300)} = e^{10.60}
+\frac{k_{catalyzed}}{k_{uncatalyzed}} = e^{(E_a - E_a')/RT} = e^{(46418 - 20000)/(8.314 \times 300)} = e^{10.60}
 $$
 
  **And that is about 40,000 times faster.** And that is why the catalytic converter in a car's exhaust works so well.
@@ -153,26 +154,26 @@ $$
 
 ## Your turn
 
-**A: why does the rate of a reaction increase so sharply with
+**Why does the rate of a reaction increase so sharply with
 temperature?** Because the fraction of collisions with enough energy to
 overcome the activation energy is $e^{-E_a/(RT)}$, and that exponential is
 extremely sensitive to a change in T.
 
-**A: a reaction has a rate constant of 2.50 × 10⁻⁴ s⁻¹ at 300 K and
+**A reaction has a rate constant of 2.50 × 10⁻⁴ s⁻¹ at 300 K and
 5.00 × 10⁻⁴ s⁻¹ at 320 K. What is the activation energy?** ln 2 = 0.6931,
 and 1/300 − 1/320 = 2.0833 × 10⁻⁴ K⁻¹, so $E_a = 8.314 \times 0.6931 /
 2.0833\times10^{-4}$ = 27,660 J mol⁻¹, or 27.7 kJ mol⁻¹.
 
-**A: a catalyst lowers the activation energy of a reaction from 60 kJ/mol
+**A catalyst lowers the activation energy of a reaction from 60 kJ/mol
 to 40 kJ/mol. At 400 K, how much faster is the catalyzed reaction?**
 The ratio is $e^{20000/(8.314 \times 400)} = e^{6.01}$, which is about 410
 times faster.
 
-**A: what is the pre-exponential factor's unit for a second-order
+**What is the pre-exponential factor's unit for a second-order
 reaction?** The same as the rate constant's, which for a second-order
 reaction is dm³ mol⁻¹ s⁻¹.
 
-**A: why can a catalyst not change the yield of a reaction?** Because it
+**Why can a catalyst not change the yield of a reaction?** Because it
 lowers the activation energy of the forward and the reverse reaction by
 the same amount, so the ratio of forward to reverse rates, and therefore
 the equilibrium position, is unchanged.

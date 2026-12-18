@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Almost every potential looks like a spring near equilibrium, which is why one exactly solvable system describes molecules, crystals and nuclei alike."
@@ -182,22 +183,22 @@ wave packets with minimum uncertainty.
 
 ## Your turn
 
-**A: what is the energy of the third excited state of an oscillator with
+**What is the energy of the third excited state of an oscillator with
 $\omega = 20$ rad/s?** $E_3 = \hbar\omega(3 + 1/2) = 1.055\times10^{-34}
 \times 20 \times 3.5 = 7.4\times10^{-33}$ J.
 
-**A: why is the ground state energy not zero?** Because of the
+**Why is the ground state energy not zero?** Because of the
 uncertainty principle: the particle cannot have both zero position
 uncertainty and zero momentum uncertainty.
 
-**A: what is the energy spacing between adjacent levels?** Exactly
+**What is the energy spacing between adjacent levels?** Exactly
 $\hbar\omega$, the same for every pair.
 
-**A: how does the classical limit come about?** For large $n$ the
+**How does the classical limit come about?** For large $n$ the
 probability density develops two peaks at the classical turning points,
 which is where a classical oscillator spends most of its time.
 
-**A: what does the ladder operator $\hat{a}^\dagger$ do?** It raises the
+**What does the ladder operator $\hat{a}^\dagger$ do?** It raises the
 quantum number by one, so it takes the $n$ state to the $n+1$ state.
 
 ## What to take away

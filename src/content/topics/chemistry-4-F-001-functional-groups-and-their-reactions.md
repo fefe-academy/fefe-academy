@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A molecule's chemistry comes from one small part of it. Find that part and you can predict what it will do."
@@ -181,22 +182,22 @@ stoichiometry, the reaction stops well short of completion.
 
 ## Your turn
 
-**A: what is the suffix for an aldehyde in IUPAC naming, and what is the
+**What is the suffix for an aldehyde in IUPAC naming, and what is the
 group itself?** The suffix is -al, and the group is the formyl group
 −CHO, a carbonyl bonded to a hydrogen.
 
-**A: why does a tertiary alcohol resist oxidation?** Because there is no
+**Why does a tertiary alcohol resist oxidation?** Because there is no
 hydrogen on the carbon bearing the hydroxyl group, and the oxidation needs
 one.
 
-**A: how much ethyl ethanoate can 2.3 g of ethanol make in theory?** Half
+**How much ethyl ethanoate can 2.3 g of ethanol make in theory?** Half
 of 8.80 g, so 4.40 g.
 
-**A: why is the carboxylate anion more stable than an alkoxide ion?** Its
+**Why is the carboxylate anion more stable than an alkoxide ion?** Its
 negative charge is delocalized over two oxygens by resonance, so the
 charge is spread out.
 
-**A: what has to be done to push an esterification towards completion?**
+**What has to be done to push an esterification towards completion?**
 Remove the water as it forms, or use a large excess of one of the
 reactants, so that the equilibrium moves towards the ester.
 

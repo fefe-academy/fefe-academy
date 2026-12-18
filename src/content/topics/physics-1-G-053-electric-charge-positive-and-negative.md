@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 53
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "The two kinds of charge, the law that governs them, and why adding them together is not adding them up."
@@ -167,15 +168,15 @@ million million million, which is why the current can be so steady.
 
 ## Your turn
 
-**A: how many kinds of electric charge are there?** Exactly two, and they are called positive and negative. And there is no third kind, and there is no such thing as a small amount of either.
+**How many kinds of electric charge are there?** Exactly two, and they are called positive and negative. And there is no third kind, and there is no such thing as a small amount of either.
 
-**A: what does Coulomb's law say, and what is k?** That the force between two charges is k times q one times q two divided by r squared. And the constant k, the Coulomb constant, is about 8.99 times ten to the nine newton meters squared per coulomb squared.
+**What does Coulomb's law say, and what is k?** That the force between two charges is k times q one times q two divided by r squared. And the constant k, the Coulomb constant, is about 8.99 times ten to the nine newton meters squared per coulomb squared.
 
-**A: what does it mean that charge is additive?** That you can add charges together and get the total. And two positive charges give a bigger positive charge, and a positive and a negative give the difference between them.
+**What does it mean that charge is additive?** That you can add charges together and get the total. And two positive charges give a bigger positive charge, and a positive and a negative give the difference between them.
 
-**A: why does a charged ruler pick up bits of paper if all the charges are the same sign?** Because the paper becomes polarized: the charges in it shift slightly so that the near side is opposite and the far side is the same. And the near side is much closer, so the attraction beats the repulsion.
+**Why does a charged ruler pick up bits of paper if all the charges are the same sign?** Because the paper becomes polarized: the charges in it shift slightly so that the near side is opposite and the far side is the same. And the near side is much closer, so the attraction beats the repulsion.
 
-**A: what is an electric field, and does it exist when there is no charge in it?** The region around a charge where another charge would feel a force. And it is a real thing that exists whether or not anything is there to feel it.
+**What is an electric field, and does it exist when there is no charge in it?** The region around a charge where another charge would feel a force. And it is a real thing that exists whether or not anything is there to feel it.
 
 ## What to take away
 

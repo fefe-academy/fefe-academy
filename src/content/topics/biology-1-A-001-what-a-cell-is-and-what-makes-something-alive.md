@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every living thing is built out of cells, and a cell is the smallest piece of you that can stay alive on its own. Here is what that idea means, and how we know it is true."
@@ -87,15 +88,15 @@ And viruses are the interesting case. And a virus has genetic material and a pro
 
 ## Your turn
 
-**A: a single bacterium lives alone in a puddle. Is it a cell?** Yes. It is a prokaryotic cell with a membrane, cytoplasm, and DNA, and it needs nothing else to be alive.
+**A single bacterium lives alone in a puddle. Is it a cell?** Yes. It is a prokaryotic cell with a membrane, cytoplasm, and DNA, and it needs nothing else to be alive.
 
-**A: why did Hooke's cork cells have no contents?** Cork is dead tissue, and what he saw was the empty cell walls left behind after the living material had gone.
+**Why did Hooke's cork cells have no contents?** Cork is dead tissue, and what he saw was the empty cell walls left behind after the living material had gone.
 
-**A: a cell is 30 micrometers across. What is its volume, treating it as a sphere?** The radius is 15 micrometers, or 1.5 times 10 to the minus 5 meters, so the volume is about 1.41 times 10 to the minus 14 cubic meters, which is 1.41 times 10 to the minus 8 liters.
+**A cell is 30 micrometers across. What is its volume, treating it as a sphere?** The radius is 15 micrometers, or 1.5 times 10 to the minus 5 meters, so the volume is about 1.41 times 10 to the minus 14 cubic meters, which is 1.41 times 10 to the minus 8 liters.
 
-**A: why can a cell not simply grow bigger and bigger?** Because its volume grows faster than its surface, so past a certain size it can no longer take in food and expel waste fast enough to support itself.
+**Why can a cell not simply grow bigger and bigger?** Because its volume grows faster than its surface, so past a certain size it can no longer take in food and expel waste fast enough to support itself.
 
-**A: a crystal grows, moves, and uses energy. Why is it not alive?** Because it does not maintain its own internal conditions, and it cannot reproduce itself or pass on instructions for making more of itself.
+**A crystal grows, moves, and uses energy. Why is it not alive?** Because it does not maintain its own internal conditions, and it cannot reproduce itself or pass on instructions for making more of itself.
 
 ## What to take away
 

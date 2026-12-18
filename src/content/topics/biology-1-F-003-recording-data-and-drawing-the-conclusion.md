@@ -5,6 +5,7 @@ subject: biology
 unit: "F"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Raw numbers are not results. Here is how to turn them into something honest, and how to write the paragraph that follows."
@@ -118,15 +119,15 @@ And that is longer and it is weaker and it is true, and it is also far more usef
 
 ## Your turn
 
-**A: measurements of 5.1, 4.8, 5.4, 5.2. What is the mean and the range?** The mean is 20.5 divided by 4, which is 5.125, and the range is 5.4 minus 4.8, which is 0.6.
+**Measurements of 5.1, 4.8, 5.4, 5.2. What is the mean and the range?** The mean is 20.5 divided by 4, which is 5.125, and the range is 5.4 minus 4.8, which is 0.6.
 
-**A: why should raw data never be edited?** Because the record is the evidence, and altering it destroys the ability to check the analysis, and a gap that is filled in later cannot be distinguished from a gap that was faked.
+**Why should raw data never be edited?** Because the record is the evidence, and altering it destroys the ability to check the analysis, and a gap that is filled in later cannot be distinguished from a gap that was faked.
 
-**A: a best-fit line goes through (0, 0) and (50, 4.0). What is the gradient?** 4.0 divided by 50, which is 0.08 per unit.
+**A best-fit line goes through (0, 0) and (50, 4.0). What is the gradient?** 4.0 divided by 50, which is 0.08 per unit.
 
-**A: what goes on the vertical axis of a graph?** The dependent variable, the one you measured as the outcome.
+**What goes on the vertical axis of a graph?** The dependent variable, the one you measured as the outcome.
 
-**A: what is the difference between a bar chart and a scatter plot?** A bar chart compares categories, and a scatter plot shows the relationship between two measured variables, one point per subject.
+**What is the difference between a bar chart and a scatter plot?** A bar chart compares categories, and a scatter plot shows the relationship between two measured variables, one point per subject.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A reaction can be perfectly efficient and still wasteful. And a mole of gas is always the same size, if you say where you are standing."
@@ -210,23 +211,23 @@ $$
 
 ## Your turn
 
-**A: a reaction has 100% atom economy. What is its percent yield likely to
+**A reaction has 100% atom economy. What is its percent yield likely to
 be?** Nothing follows. Atom economy is about the equation, and yield is
 about the experiment, and they are independent.
 
-**A: what is the molar volume of an ideal gas at 25 °C and 100 kPa?**
+**What is the molar volume of an ideal gas at 25 °C and 100 kPa?**
 24.79 dm³/mol, from $V_m = RT/P$.
 
-**A: 3.00 dm³ of carbon dioxide at STP is passed into excess limewater.
+**3.00 dm³ of carbon dioxide at STP is passed into excess limewater.
 How much solid calcium carbonate forms?** The volume is
 $3.00/22.71 = 0.132$ mol, and the ratio is 1 to 1, so 0.132 mol of CaCO₃,
 which is 13.2 g.
 
-**A: why does the volume of a gas at STP depend on the pressure?** Because
+**Why does the volume of a gas at STP depend on the pressure?** Because
 $molar\ volume = RT/P$, and the pressure is in the denominator. Double the
 pressure at constant temperature and the volume halves.
 
-**A: a chemist says a reaction is 100% efficient. Does that mean the atom
+**A chemist says a reaction is 100% efficient. Does that mean the atom
 economy is 100%?** No. Efficiency of a reaction usually means the yield, and
 the atom economy depends on the equation.
 

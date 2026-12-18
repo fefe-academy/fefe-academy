@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Air and water are the two systems life cannot do without, and the numbers behind them are astonishing. Here is how they work and why they matter."
@@ -119,15 +120,15 @@ And that is about one ten-trillionth of the Earth's water. And so water is not a
 
 ## Your turn
 
-**A: why is there nitrogen in the atmosphere if nitrogen is unreactive?** Because it is the waste product of bacterial metabolism, and because being unreactive makes it a good stable diluent for oxygen.
+**Why is there nitrogen in the atmosphere if nitrogen is unreactive?** Because it is the waste product of bacterial metabolism, and because being unreactive makes it a good stable diluent for oxygen.
 
-**A: what was the concentration of carbon dioxide before industrialization?** About 280 parts per million, against roughly 420 now, which is an increase of about 50 percent.
+**What was the concentration of carbon dioxide before industrialization?** About 280 parts per million, against roughly 420 now, which is an increase of about 50 percent.
 
-**A: what fraction of Earth's water is fresh water?** 2.5 percent, and only 0.3 percent of that is in rivers and lakes, so about 0.0075 percent is accessible.
+**What fraction of Earth's water is fresh water?** 2.5 percent, and only 0.3 percent of that is in rivers and lakes, so about 0.0075 percent is accessible.
 
-**A: why is a forest said to generate rainfall over itself?** Because large trees pump vast quantities of water into the air by transpiration, and that moisture falls as rain over the same region.
+**Why is a forest said to generate rainfall over itself?** Because large trees pump vast quantities of water into the air by transpiration, and that moisture falls as rain over the same region.
 
-**A: how many tonnes of carbon dioxide are in the atmosphere?** About 3.3 trillion tonnes, using a total atmospheric mass of $5.15\times 10^{18}$ kg and 420 ppm.
+**How many tonnes of carbon dioxide are in the atmosphere?** About 3.3 trillion tonnes, using a total atmospheric mass of $5.15\times 10^{18}$ kg and 420 ppm.
 
 ## What to take away
 

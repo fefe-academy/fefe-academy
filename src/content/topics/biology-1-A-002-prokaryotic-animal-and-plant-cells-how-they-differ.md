@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every cell looks different from the next, and yet they all run on the same basic plan. This lesson sorts the three great kinds of cell and shows what each one is for."
@@ -93,15 +94,15 @@ And here is the comparison in one place.
 
 ## Your turn
 
-**A: how could you tell a bacterium from a yeast cell under a light microscope?** By size. A yeast cell is a eukaryote and runs about 5 to 10 micrometers across, while most bacteria are under 2, and a yeast cell also has a visible nucleus when properly stained.
+**How could you tell a bacterium from a yeast cell under a light microscope?** By size. A yeast cell is a eukaryote and runs about 5 to 10 micrometers across, while most bacteria are under 2, and a yeast cell also has a visible nucleus when properly stained.
 
-**A: why do antibiotics work on bacteria but not on your own cells?** Because bacterial cell walls are built from peptidoglycan and yours are not, and an antibiotic that attacks peptidoglycan has nothing to attack in a human cell.
+**Why do antibiotics work on bacteria but not on your own cells?** Because bacterial cell walls are built from peptidoglycan and yours are not, and an antibiotic that attacks peptidoglycan has nothing to attack in a human cell.
 
-**A: a plant cell is placed in pure water and it swells until it bursts. What stopped it?** The cell wall, and the fact that the wall is reinforced and the vacuole pushes outward against it, which is exactly what turgor pressure is.
+**A plant cell is placed in pure water and it swells until it bursts. What stopped it?** The cell wall, and the fact that the wall is reinforced and the vacuole pushes outward against it, which is exactly what turgor pressure is.
 
-**A: why does a bacterium need a cell wall but an animal cell does not?** A bacterium lives in water and osmotic pressure constantly pushes water in, and only a rigid wall stops it bursting, while an animal cell has a flexible membrane and can handle the pressure by changing shape.
+**Why does a bacterium need a cell wall but an animal cell does not?** A bacterium lives in water and osmotic pressure constantly pushes water in, and only a rigid wall stops it bursting, while an animal cell has a flexible membrane and can handle the pressure by changing shape.
 
-**A: give one function of the Golgi apparatus.** It modifies, sorts and packages proteins from the endoplasmic reticulum into vesicles that are either stored inside the cell or shipped out of it.
+**Give one function of the Golgi apparatus.** It modifies, sorts and packages proteins from the endoplasmic reticulum into vesicles that are either stored inside the cell or shipped out of it.
 
 ## What to take away
 

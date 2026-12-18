@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "How much dissolves, why some things will not dissolve at all, and the four ways to make the solid you need."
@@ -31,7 +32,7 @@ constantly leave the solid and come back, and the concentration stays put
 because the rates match.
 
 **And the units are worth knowing, because tables use several.** Chemical
-handbooks often express solubility as grams of solute per 100 millilitres
+handbooks often express solubility as grams of solute per 100 milliliters
 of solvent, written g/100 ml, or per liter, or per 100 grams of solvent.
 
 **And the descriptive words are in use too, and they are graded:**
@@ -172,24 +173,24 @@ properties.
 
 ## Your turn
 
-**A: the Ksp of silver chloride is 1.77×10⁻¹⁰. What is its molar
+**The Ksp of silver chloride is 1.77×10⁻¹⁰. What is its molar
 solubility in pure water?** √(1.77×10⁻¹⁰) = 1.33×10⁻⁵ mol/dm³.
 
-**A: why does adding sodium chloride to a suspension of silver chloride
+**Why does adding sodium chloride to a suspension of silver chloride
 make the silver chloride dissolve less?** The common ion effect: the
 extra chloride pushes the equilibrium back toward the solid.
 
-**A: you want to purify sodium nitrate contaminated with sodium chloride.
+**You want to purify sodium nitrate contaminated with sodium chloride.
 Which solvent would you use, and why?** Hot water, because sodium nitrate
 is far more soluble in hot water than in cold while sodium chloride barely
 changes, so the nitrate recrystallizes out on cooling and the chloride
 stays behind.
 
-**A: why is the route through a carbonate preferred when you want a pure
+**Why is the route through a carbonate preferred when you want a pure
 salt?** Because the carbon dioxide comes off as a gas and leaves nothing
 behind, so no soluble impurity is left in the solution.
 
-**A: what would happen if you tried to precipitate barium sulfate by
+**What would happen if you tried to precipitate barium sulfate by
 mixing barium chloride and sodium sulfate?** The barium sulfate would
 precipitate but the solution would also contain sodium chloride, and the
 chloride ions would be carried along as a contaminant.

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "I"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A drug has to be absorbed, survive the liver, reach one receptor among billions, and stay long enough to work. Almost every failure in that chain is a chemical problem."
@@ -59,15 +60,15 @@ $$
 
 ## Your turn
 
-**A: why does a drug given as a salt of a weak acid cross a cell membrane better in the stomach than in the intestine?** The unionized form crosses the lipid membrane, and the stomach is more acidic, so more of the drug is unionized there.
+**Why does a drug given as a salt of a weak acid cross a cell membrane better in the stomach than in the intestine?** The unionized form crosses the lipid membrane, and the stomach is more acidic, so more of the drug is unionized there.
 
-**A: what fraction of aspirin is unionized at pH 2, given a pKa of 3.5?** The ratio of ionized to unionized is $10^{2-3.5} = 0.0316$, so the unionized fraction is $1/(1+0.0316) = 96.9%$.
+**What fraction of aspirin is unionized at pH 2, given a pKa of 3.5?** The ratio of ionized to unionized is $10^{2-3.5} = 0.0316$, so the unionized fraction is $1/(1+0.0316) = 96.9%$.
 
-**A: what is the Kd of a ligand that binds its receptor with a Kd of 10 nM?** $10\times10^{-9}$ mol/L, and the affinity is high, because a low dissociation constant means a tight fit.
+**What is the Kd of a ligand that binds its receptor with a Kd of 10 nM?** $10\times10^{-9}$ mol/L, and the affinity is high, because a low dissociation constant means a tight fit.
 
-**A: which receptor family does the insulin receptor belong to?** The kinase-linked receptors, which have a single transmembrane alpha helix, with the ligand-binding site outside the cell and enzyme activity inside.
+**Which receptor family does the insulin receptor belong to?** The kinase-linked receptors, which have a single transmembrane alpha helix, with the ligand-binding site outside the cell and enzyme activity inside.
 
-**A: why does aspirin still work for days after a single dose, when most other drugs do not?** Because it inactivates its target irreversibly, and the enzyme has to be resynthesized, while a reversible inhibitor stops working as soon as it washes out.
+**Why does aspirin still work for days after a single dose, when most other drugs do not?** Because it inactivates its target irreversibly, and the enzyme has to be resynthesized, while a reversible inhibitor stops working as soon as it washes out.
 
 ## What to take away
 

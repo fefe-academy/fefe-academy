@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The Earth is the third planet from the Sun and the only one with liquid water on its surface, and that accident of position shapes everything."
@@ -80,15 +81,15 @@ And the practical version of all this is that a map of the whole Earth drawn to 
 
 ## Your turn
 
-**A: what fraction of the solar system's mass is in the Sun?** 99.86 percent, with everything else, including all eight planets, sharing the remaining 0.14 percent.
+**What fraction of the solar system's mass is in the Sun?** 99.86 percent, with everything else, including all eight planets, sharing the remaining 0.14 percent.
 
-**A: why can liquid water not exist stably on the surface of Mars today?** Because the atmospheric pressure there is below the triple point of water, so liquid water boils away or freezes instead.
+**Why can liquid water not exist stably on the surface of Mars today?** Because the atmospheric pressure there is below the triple point of water, so liquid water boils away or freezes instead.
 
-**A: calculate the Earth's orbital speed if its distance were 1.5 astronomical units and its period were 400 days?** The circumference would be $2\pi \times 2.244 \times 10^{11} \approx 1.41 \times 10^{12}$ meters, and the period would be $3.456 \times 10^7$ seconds, giving about 40,800 meters per second.
+**Calculate the Earth's orbital speed if its distance were 1.5 astronomical units and its period were 400 days?** The circumference would be $2\pi \times 2.244 \times 10^{11} \approx 1.41 \times 10^{12}$ meters, and the period would be $3.456 \times 10^7$ seconds, giving about 40,800 meters per second.
 
-**A: why is the Earth an ellipsoid rather than a sphere?** Because it is rotating, and the centrifugal effect at the equator pushes the equatorial radius outward by 43 kilometers relative to the polar one.
+**Why is the Earth an ellipsoid rather than a sphere?** Because it is rotating, and the centrifugal effect at the equator pushes the equatorial radius outward by 43 kilometers relative to the polar one.
 
-**A: how long does sunlight take to reach the Earth?** About 499 seconds, or eight and a half minutes.
+**How long does sunlight take to reach the Earth?** About 499 seconds, or eight and a half minutes.
 
 ## What to take away
 

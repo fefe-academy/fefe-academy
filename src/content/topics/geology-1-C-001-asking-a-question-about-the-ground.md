@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A good geological question can be answered by something you can see, measure or dig up. Turning a vague wonder into that kind of question is the real skill."
@@ -79,15 +80,15 @@ And notice that halving the error you demand cuts the work to a quarter. And tha
 
 ## Your turn
 
-**A: why is "why is this hill here?" not yet a scientific question?** Because it does not identify the hill, does not say which property or process is being asked about, and does not say what observation would settle it.
+**Why is "why is this hill here?" not yet a scientific question?** Because it does not identify the hill, does not say which property or process is being asked about, and does not say what observation would settle it.
 
-**A: what does it mean for a hypothesis to be falsifiable?** That there is some possible observation which, if it turned out otherwise, would count against the hypothesis, and a hypothesis with no such observation cannot be tested.
+**What does it mean for a hypothesis to be falsifiable?** That there is some possible observation which, if it turned out otherwise, would count against the hypothesis, and a hypothesis with no such observation cannot be tested.
 
-**A: why is a sample of the interesting specimens a poor one?** Because it is chosen by the property being studied, so the result tells you about the chosen specimens rather than about the population.
+**Why is a sample of the interesting specimens a poor one?** Because it is chosen by the property being studied, so the result tells you about the chosen specimens rather than about the population.
 
-**A: with $\sigma = 5.0$ millimeters and $E = 2.5$ millimeters, how many samples do you need at 95 percent confidence?** $(1.96 \times 5.0/2.5)^2 = (3.92)^2 = 15.4$, so 16 samples.
+**With $\sigma = 5.0$ millimeters and $E = 2.5$ millimeters, how many samples do you need at 95 percent confidence?** $(1.96 \times 5.0/2.5)^2 = (3.92)^2 = 15.4$, so 16 samples.
 
-**A: you find stream gravel on top of a hill. What does that tell you?** That the hill was already there when the gravel was deposited, so the valley is older than the stream that runs through it.
+**You find stream gravel on top of a hill. What does that tell you?** That the hill was already there when the gravel was deposited, so the valley is older than the stream that runs through it.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 25
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Why a book on a table does not move, and what has to change for anything to start moving."
@@ -149,15 +150,15 @@ not whether the object is at rest.
 
 ## Your turn
 
-**A: what does it mean for the forces on an object to be balanced?** That they add up to zero. And then the object's velocity does not change: it stays where it is, or keeps moving at the same speed in the same direction.
+**What does it mean for the forces on an object to be balanced?** That they add up to zero. And then the object's velocity does not change: it stays where it is, or keeps moving at the same speed in the same direction.
 
-**A: what happens when the forces are not balanced?** The object accelerates, in the direction of the net force. And that is the whole of Newton's first law in one sentence: a change of velocity needs a net force.
+**What happens when the forces are not balanced?** The object accelerates, in the direction of the net force. And that is the whole of Newton's first law in one sentence: a change of velocity needs a net force.
 
-**A: a book sits on a desk. Which forces act on it, and do they balance?** Its weight pulls down and the desk's normal force pushes up, and they balance, and that is why nothing happens. And take the desk away, as the next section does, and the book accelerates downward.
+**A book sits on a desk. Which forces act on it, and do they balance?** Its weight pulls down and the desk's normal force pushes up, and they balance, and that is why nothing happens. And take the desk away, as the next section does, and the book accelerates downward.
 
-**A: why does a hockey puck keep sliding across the ice with nothing pushing it?** Thinking that a force is needed to keep something moving. And nothing pushes a hockey puck across the ice once it is going; it keeps moving because no unbalanced force acts on it.
+**Why does a hockey puck keep sliding across the ice with nothing pushing it?** Thinking that a force is needed to keep something moving. And nothing pushes a hockey puck across the ice once it is going; it keeps moving because no unbalanced force acts on it.
 
-**A: in a tug of war, what happens if one team pulls harder than the other?** The net force is not zero, so the rope accelerates towards the stronger team. And as soon as they stop pulling harder, the forces balance again and the rope is once more at rest.
+**In a tug of war, what happens if one team pulls harder than the other?** The net force is not zero, so the rope accelerates towards the stronger team. And as soon as they stop pulling harder, the forces balance again and the rope is once more at rest.
 
 ## What to take away
 

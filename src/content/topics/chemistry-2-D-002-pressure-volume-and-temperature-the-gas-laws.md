@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three relationships between pressure, volume and temperature, each found by experiment long before anyone knew why it worked."
@@ -160,7 +161,7 @@ concept is also known as blood gas tension. In this sense, the diffusion
 of a gas in a liquid is said to be driven by differences in partial
 pressure (not concentration).**
 
-**And that is why the oxygen in your blood is measured in millimetres of
+**And that is why the oxygen in your blood is measured in millimeters of
 mercury and not in moles per liter.** **And in chemistry and
 thermodynamics, this concept is generalized to non-ideal gases and
 instead called fugacity. The partial pressure of a real gas is a measure
@@ -168,20 +169,20 @@ of its thermodynamic activity.**
 
 ## Your turn
 
-**A: a gas is at 2 atm and 300 K. It is heated to 600 K at constant
+**A gas is at 2 atm and 300 K. It is heated to 600 K at constant
 volume. What is the pressure?** Double: 4 atm. The pressure is
 proportional to the absolute temperature.
 
-**A: a gas at 100 kPa and 1 L is compressed to 0.5 L at constant
+**A gas at 100 kPa and 1 L is compressed to 0.5 L at constant
 temperature. What is the pressure?** 200 kPa, by Boyle's law.
 
-**A: why must Charles's law use kelvin?** Because the ratio $V/T$ is
+**Why must Charles's law use kelvin?** Because the ratio $V/T$ is
 only constant on an absolute scale with a true zero.
 
-**A: air is 78% nitrogen and 21% oxygen. At 1 atm total pressure, what
+**Air is 78% nitrogen and 21% oxygen. At 1 atm total pressure, what
 is the partial pressure of oxygen?** 0.21 atm.
 
-**A: a balloon is sealed at 20 °C. What happens to its volume when
+**A balloon is sealed at 20 °C. What happens to its volume when
 taken into a room at 40 °C, if the pressure stays constant?** It
 expands by a factor of 313/293 ≈ 1.07.
 

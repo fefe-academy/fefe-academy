@@ -1,10 +1,11 @@
 ---
-title: "The Global Effects: Earthquakes, Volcanoes and Mountain Belts"
+title: "Global Effects: Earthquakes, Volcanoes, Mountain Belts"
 level: 3
 subject: geology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Where the plates meet, the ground shakes, the mountains rise and the volcanoes erupt. Here is the global pattern and the numbers behind it."
@@ -99,15 +100,15 @@ And that ratio is the practical reason that building codes are so sensitive to m
 
 ## Your turn
 
-**A: why is the moment magnitude scale preferred over the Richter scale?** Because it is based on the actual seismic moment, so it does not saturate at large magnitudes, where the Richter scale stops discriminating.
+**Why is the moment magnitude scale preferred over the Richter scale?** Because it is based on the actual seismic moment, so it does not saturate at large magnitudes, where the Richter scale stops discriminating.
 
-**A: what does the Gutenberg-Richter law with $b$ close to 1 mean for earthquake numbers?** That there are about ten times as many earthquakes at each step down in magnitude, so small earthquakes vastly outnumber large ones.
+**What does the Gutenberg-Richter law with $b$ close to 1 mean for earthquake numbers?** That there are about ten times as many earthquakes at each step down in magnitude, so small earthquakes vastly outnumber large ones.
 
-**A: why do the largest earthquakes cause proportionally more damage than the middle ones?** Because energy release goes as $10^{1.5M}$, so one step up in magnitude means about 32 times the energy, and the damage rises faster still.
+**Why do the largest earthquakes cause proportionally more damage than the middle ones?** Because energy release goes as $10^{1.5M}$, so one step up in magnitude means about 32 times the energy, and the damage rises faster still.
 
-**A: what distinguishes an effusive eruption from an explosive one?** The silica content and therefore the viscosity of the magma: fluid basalt flows quietly, while viscous silica-rich magma traps gas and explodes.
+**What distinguishes an effusive eruption from an explosive one?** The silica content and therefore the viscosity of the magma: fluid basalt flows quietly, while viscous silica-rich magma traps gas and explodes.
 
-**A: a rupture area is 200 by 50 kilometers with an average slip of 3 meters and a rigidity of $3 \times 10^9$ pascals. What is the seismic moment?** $3 \times 10^9 \times 10^{11} \times 3 = 9 \times 10^{19}$ N m, which gives a moment magnitude of about 7.2.
+**A rupture area is 200 by 50 kilometers with an average slip of 3 meters and a rigidity of $3 \times 10^9$ pascals. What is the seismic moment?** $3 \times 10^9 \times 10^{11} \times 3 = 9 \times 10^{19}$ N m, which gives a moment magnitude of about 7.2.
 
 ## What to take away
 

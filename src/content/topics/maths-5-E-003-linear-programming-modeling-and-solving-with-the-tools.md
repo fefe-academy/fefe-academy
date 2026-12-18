@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Optimize something subject to limits, with everything in straight lines. And the answer is always at a corner of the region, which makes it findable by hand."
@@ -77,15 +78,15 @@ And the constraint that everything must be linear is what makes it solvable, and
 
 ## Your turn
 
-**A: maximize $P = 3x + 5y$ subject to $x + y \le 10$ and $2x + y \le 12$.** The corners are $(0, 0)$, $(6, 0)$, $(2, 8)$ and $(0, 10)$, and the profits are 0, 18, 38 and 50, so the maximum is 50 at $(0, 10)$.
+**Maximize $P = 3x + 5y$ subject to $x + y \le 10$ and $2x + y \le 12$.** The corners are $(0, 0)$, $(6, 0)$, $(2, 8)$ and $(0, 10)$, and the profits are 0, 18, 38 and 50, so the maximum is 50 at $(0, 10)$.
 
-**A: why must the optimum be at a corner of the feasible region?** Because a straight line over a polygon reaches its extreme value at a vertex, and moving along an edge never improves it.
+**Why must the optimum be at a corner of the feasible region?** Because a straight line over a polygon reaches its extreme value at a vertex, and moving along an edge never improves it.
 
-**A: what does it mean if the objective line lies along an edge of the feasible region?** There are infinitely many optimal solutions, and every point on that edge gives the same value.
+**What does it mean if the objective line lies along an edge of the feasible region?** There are infinitely many optimal solutions, and every point on that edge gives the same value.
 
-**A: a linear program turns out to be unbounded. What has probably gone wrong?** A constraint is missing, and without it the objective can be pushed further without limit.
+**A linear program turns out to be unbounded. What has probably gone wrong?** A constraint is missing, and without it the objective can be pushed further without limit.
 
-**A: what are the three parts of every linear program?** The decision variables, the objective function to optimize, and the constraints as linear inequalities.
+**What are the three parts of every linear program?** The decision variables, the objective function to optimize, and the constraints as linear inequalities.
 
 ## What to take away
 

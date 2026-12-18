@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Acid strength is a number, and once you have it you can work out the pH of anything you like."
@@ -16,7 +17,7 @@ This lesson is about the number that settles it.
 
 ## Strong and weak, defined properly
 
-**Acid strength is the tendency of an acid, symbolised by the chemical
+**Acid strength is the tendency of an acid, symbolized by the chemical
 formula HA, to dissociate into a proton, H+, and an anion, A−. The
 dissociation or ionization of a strong acid in solution is effectively
 complete, except in its most concentrated solutions.**
@@ -194,24 +195,24 @@ acidic than the same concentration of a strong acid.** The pH is only
 
 ## Your turn
 
-**A: a solution of hydrochloric acid has a pH of 3. What is its
+**A solution of hydrochloric acid has a pH of 3. What is its
 concentration in mol/dm³?** 1.0×10⁻³ mol/dm³, because a strong acid is
 fully dissociated.
 
-**A: a solution of ethanoic acid has a pH of 2.88 and a Ka of
+**A solution of ethanoic acid has a pH of 2.88 and a Ka of
 1.75×10⁻⁵. What is the concentration of the acid?** About 0.100 mol/dm³,
 since [H⁺] = 1.31×10⁻³ mol/dm³ and [H⁺] ≈ √(Ka·c).
 
-**A: why is the conjugate base of a weak acid a weak base?** Because
+**Why is the conjugate base of a weak acid a weak base?** Because
 Ka and Kb are linked by Ka × Kb = Kw = 1.0×10⁻¹⁴, so a small Ka means a
 small Kb. Acetic acid has Ka = 1.75×10⁻⁵ and acetate has
 Kb = 5.7×10⁻¹⁰.
 
-**A: why can water not tell you that perchloric acid is stronger than
+**Why can water not tell you that perchloric acid is stronger than
 hydroiodic acid?** Because both are fully dissociated in water, so both
 arrive as the same solution of H+ and the solvent has leveled them.
 
-**A: what is the pH of 0.0100 mol/dm³ ethanoic acid?** About 3.38,
+**What is the pH of 0.0100 mol/dm³ ethanoic acid?** About 3.38,
 since [H⁺] ≈ √(1.75×10⁻⁵ × 0.0100) = 4.2×10⁻⁴ mol/dm³.
 
 ## What to take away

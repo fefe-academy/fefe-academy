@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two triangles can match exactly, or match after being stretched, and those two situations have different names. One of them also gives you the most useful formula in geometry."
@@ -76,15 +77,15 @@ And the triangles whose sides are whole numbers are called **Pythagorean triples
 
 ## Your turn
 
-**A: two triangles have sides 3, 4, 5 and 6, 8, 10. Are they congruent, similar, or neither?** Similar, because all sides of one are twice the corresponding sides of the other, but not congruent because the sizes differ.
+**Two triangles have sides 3, 4, 5 and 6, 8, 10. Are they congruent, similar, or neither?** Similar, because all sides of one are twice the corresponding sides of the other, but not congruent because the sizes differ.
 
-**A: a right triangle has legs of 6 cm and 8 cm. How long is the hypotenuse?** Ten centimeters, because $6^2 + 8^2 = 36 + 64 = 100$ and the square root of 100 is 10.
+**A right triangle has legs of 6 cm and 8 cm. How long is the hypotenuse?** Ten centimeters, because $6^2 + 8^2 = 36 + 64 = 100$ and the square root of 100 is 10.
 
-**A: can a rhombus be a rectangle?** Only if it is a square, because a rhombus has equal sides and a rectangle has right angles, and having both means having both.
+**Can a rhombus be a rectangle?** Only if it is a square, because a rhombus has equal sides and a rectangle has right angles, and having both means having both.
 
-**A: why does AAA work for similarity but not for congruence?** Similarity only fixes the shape, and the angles alone fix the shape, so the size can still differ. Congruence also fixes the size, and the angles alone do not.
+**Why does AAA work for similarity but not for congruence?** Similarity only fixes the shape, and the angles alone fix the shape, so the size can still differ. Congruence also fixes the size, and the angles alone do not.
 
-**A: a ladder leans against a wall with its foot 2 m out and its top 5 m up. How long is the ladder?** Just over 5.4 meters, since the length is the square root of $2^2 + 5^2 = 29$.
+**A ladder leans against a wall with its foot 2 m out and its top 5 m up. How long is the ladder?** Just over 5.4 meters, since the length is the square root of $2^2 + 5^2 = 29$.
 
 ## What to take away
 

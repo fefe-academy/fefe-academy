@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Relief is the height difference between the highest and lowest point. Landscape is the whole shape of the ground. They are different things, and confusing them causes real mistakes."
@@ -95,15 +96,15 @@ And the usual reason is the lithology and the structure: a weak rock and a stron
 
 ## Your turn
 
-**A: a region has its highest point at 800 meters and its lowest at 250 meters. What is its absolute relief?** 550 meters, because the relief is the difference between the maximum and the minimum elevation.
+**A region has its highest point at 800 meters and its lowest at 250 meters. What is its absolute relief?** 550 meters, because the relief is the difference between the maximum and the minimum elevation.
 
-**A: why is a hill of 200 meters on a plain more prone to landslides than a 200-meter range of low hills?** Because relative relief, not absolute elevation, measures how much energy the slope can release, and the isolated hill has more of it in a short distance.
+**Why is a hill of 200 meters on a plain more prone to landslides than a 200-meter range of low hills?** Because relative relief, not absolute elevation, measures how much energy the slope can release, and the isolated hill has more of it in a short distance.
 
-**A: a slope drops 300 meters over 1,500 meters. What is its gradient and its angle?** The gradient is 300 divided by 1,500, which is 0.20 or 1 in 5, and the angle is about 11.3 degrees.
+**A slope drops 300 meters over 1,500 meters. What is its gradient and its angle?** The gradient is 300 divided by 1,500, which is 0.20 or 1 in 5, and the angle is about 11.3 degrees.
 
-**A: how much gravitational energy per kilogram is available on a 1,000-meter slope?** $9.81 \times 1000 = 9810$ J/kg, or about 9.8 kilojoules per kilogram.
+**How much gravitational energy per kilogram is available on a 1,000-meter slope?** $9.81 \times 1000 = 9810$ J/kg, or about 9.8 kilojoules per kilogram.
 
-**A: what is the difference between absolute and relative relief?** Absolute relief is the range of elevation in the area, while relative relief is how far the highest point stands above the local average.
+**What is the difference between absolute and relative relief?** Absolute relief is the range of elevation in the area, while relative relief is how far the highest point stands above the local average.
 
 ## What to take away
 

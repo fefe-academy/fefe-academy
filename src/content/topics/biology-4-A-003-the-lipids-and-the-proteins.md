@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Lipids are the hydrophobic half of life and proteins are the working half, and between them they build every membrane, every enzyme and every signal."
@@ -87,15 +88,15 @@ And so a bilayer is about 4 to 5 nanometers thick, and that matches the measurem
 
 ## Your turn
 
-**A: why are unsaturated fatty acids liquid at room temperature while saturated ones are solid?** Because the carbon-carbon double bond puts a permanent kink in the chain, which stops the molecules packing closely together, so the melting point falls.
+**Why are unsaturated fatty acids liquid at room temperature while saturated ones are solid?** Because the carbon-carbon double bond puts a permanent kink in the chain, which stops the molecules packing closely together, so the melting point falls.
 
-**A: what makes a phospholipid arrange itself as a bilayer in water?** It has a hydrophilic charged phosphate head and two hydrophobic fatty acid tails, so in water the heads face the water and the tails hide from it, and the only arrangement that satisfies both is a bilayer.
+**What makes a phospholipid arrange itself as a bilayer in water?** It has a hydrophilic charged phosphate head and two hydrophobic fatty acid tails, so in water the heads face the water and the tails hide from it, and the only arrangement that satisfies both is a bilayer.
 
-**A: how many peptide bonds does a protein of 250 amino acids contain, and how much mass did it lose to them?** 249 bonds, and the mass lost is 249 times 18, which is 4,482 grams per mole of chains.
+**How many peptide bonds does a protein of 250 amino acids contain, and how much mass did it lose to them?** 249 bonds, and the mass lost is 249 times 18, which is 4,482 grams per mole of chains.
 
-**A: why does the alpha helix have a characteristic pitch?** Because the hydrogen bonds that stabilize it connect the carbonyl oxygen of one residue to the amide hydrogen of the residue four along, and that spacing of four sets the repeat of the spiral.
+**Why does the alpha helix have a characteristic pitch?** Because the hydrogen bonds that stabilize it connect the carbonyl oxygen of one residue to the amide hydrogen of the residue four along, and that spacing of four sets the repeat of the spiral.
 
-**A: a diet gives 100 grams of fat and 300 grams of carbohydrate per day. How much energy is that in kilocalories?** Fat gives 100 times 9, which is 900 kilocalories, and carbohydrate gives 300 times 3.9, which is 1,170 kilocalories, so the total is 2,070 kilocalories.
+**A diet gives 100 grams of fat and 300 grams of carbohydrate per day. How much energy is that in kilocalories?** Fat gives 100 times 9, which is 900 kilocalories, and carbohydrate gives 300 times 3.9, which is 1,170 kilocalories, so the total is 2,070 kilocalories.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Burn a pinch of an unknown substance and weigh the ash. From two masses and one molar mass you can rebuild the whole molecule."
@@ -162,26 +163,26 @@ both reduce to the empirical formula CH₂O.
 
 ## Your turn
 
-**A: why does the combustion analysis technique determine carbon and
+**Why does the combustion analysis technique determine carbon and
 hydrogen but infer oxygen?** Because carbon comes off as carbon dioxide and
 hydrogen as water, both of which can be trapped and weighed directly,
 while oxygen contributes to neither product and has to be found by
 subtraction.
 
-**A: 0.400 g of a compound gives 0.880 g of CO₂ and 0.180 g of H₂O.
+**0.400 g of a compound gives 0.880 g of CO₂ and 0.180 g of H₂O.
 What is the empirical formula?** n(C) = 0.880/44.01 = 0.019995, n(H) =
 2 × 0.180/18.015 = 0.019983, so the mass of carbon is 0.2401 g and of
 hydrogen 0.02014 g, leaving 0.1398 g of oxygen, which is 0.008734 mol.
 Dividing by the smallest gives 2.289 : 2.288 : 1, which is roughly 2 : 2 : 1.
 
-**A: a compound has the empirical formula CH₂O and a molar mass of 90.08
+**A compound has the empirical formula CH₂O and a molar mass of 90.08
 g/mol. What is its molecular formula?** 90.08/30.03 = 3, so C₃H₆O₃.
 
-**A: why is the empirical formula of an ionic compound always the same
+**Why is the empirical formula of an ionic compound always the same
 as its formula?** Because an ionic lattice has no discrete molecules, so
 the formula describes the ratio of ions in the lattice and nothing more.
 
-**A: a combustion analysis gives 52.14% carbon, 6.72% hydrogen and 41.14%
+**A combustion analysis gives 52.14% carbon, 6.72% hydrogen and 41.14%
 oxygen by mass. What is the empirical formula?** Taking 100 g: n(C) =
 4.340, n(H) = 6.667, n(O) = 2.571, and dividing by the smallest gives
 1.688 : 2.593 : 1, which rounds to CH₂O.

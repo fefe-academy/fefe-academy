@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Whether a precipitate forms is decided by one comparison, and getting that comparison right is worth more than memorizing ten solubility rules."
@@ -187,20 +188,20 @@ $$
 
 ## Your turn
 
-**A: the solubility product of silver bromide is 5.0 × 10⁻¹³. What is its
+**The solubility product of silver bromide is 5.0 × 10⁻¹³. What is its
 molar solubility in pure water?** √(5.0 × 10⁻¹³) = 7.07 × 10⁻⁷ mol dm⁻³.
 
-**A: why does the solubility product not depend on how much solid is
+**Why does the solubility product not depend on how much solid is
 present?** Because the activity of a pure solid is defined as one, so the
 solid does not appear in the expression at all.
 
-**A: 50.0 cm³ of 0.0020 mol dm⁻³ barium chloride is mixed with 50.0 cm³ of 0.0020 mol dm⁻³ sodium sulfate.** The ion product for BaSO₄ is (0.0010)(0.0010) = 1.0 × 10⁻⁶, which is far above Ksp, so barium sulfate precipitates.
+**50.0 cm³ of 0.0020 mol dm⁻³ barium chloride is mixed with 50.0 cm³ of 0.0020 mol dm⁻³ sodium sulfate.** The ion product for BaSO₄ is (0.0010)(0.0010) = 1.0 × 10⁻⁶, which is far above Ksp, so barium sulfate precipitates.
 
-**A: a solution contains 0.010 mol dm⁻³ of both silver and lead ions. Will
+**A solution contains 0.010 mol dm⁻³ of both silver and lead ions. Will
 silver chloride precipitate if 0.010 mol dm⁻³ of chloride is added?** Q =
 0.010 × 0.010 = 1.0 × 10⁻⁴, which is far above 1.77 × 10⁻¹⁰, so yes.
 
-**A: why is recrystallization a good way to purify a solid?** Because solubility usually increases sharply with temperature, so a hot saturated solution cools and the impurities stay in solution while the pure solid crystallizes out.
+**Why is recrystallization a good way to purify a solid?** Because solubility usually increases sharply with temperature, so a hot saturated solution cools and the impurities stay in solution while the pure solid crystallizes out.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 5
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Why a molecule has a definite shape at all, and what decides whether it is polar."
@@ -174,20 +175,20 @@ the polarity of the molecule decides how well it does each of those.
 
 ## Your turn
 
-**A: what is the shape of NH₃ and why is it polar?** Trigonal pyramidal,
+**What is the shape of NH₃ and why is it polar?** Trigonal pyramidal,
 because three bonding pairs and one lone pair. The lone pair pushes the
 bonds down, and the three N–H dipoles do not cancel.
 
-**A: is SF₆ polar?** No. Six bonding pairs, octahedral, and six identical
+**Is SF₆ polar?** No. Six bonding pairs, octahedral, and six identical
 F–S dipoles cancel exactly.
 
-**A: why is CO₂ soluble in neither water nor oil?** It is non-polar, so
+**Why is CO₂ soluble in neither water nor oil?** It is non-polar, so
 it does not dissolve in polar water, and it is a gas rather than a
 liquid, so it does not dissolve in oil either.
 
-**A: what shape is PCl₅?** Trigonal bipyramidal. Five regions.
+**What shape is PCl₅?** Trigonal bipyramidal. Five regions.
 
-**A: why is iodine a violet vapor rather than a colourless one?** The
+**Why is iodine a violet vapor rather than a colorless one?** The
 iodine molecules absorb visible light and re-emit it, and the violet
 color comes from the light that survives the absorption.
 

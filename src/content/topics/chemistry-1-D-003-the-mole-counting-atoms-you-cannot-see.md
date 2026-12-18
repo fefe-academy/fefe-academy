@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "The unit that lets you count things too small to count, and why a dozen was not enough."
@@ -190,19 +191,19 @@ for a mole of water.
 
 ## Your turn
 
-**A: how many moles in 44 grams of carbon dioxide?** The molar mass of
+**How many moles in 44 grams of carbon dioxide?** The molar mass of
 CO₂ is 12 + 32 = 44. So $n = 44/44 = 1$ mole.
 
-**A: how many atoms in 1 mole of iron?** $6.022 \times 10^{23}$.
+**How many atoms in 1 mole of iron?** $6.022 \times 10^{23}$.
 
-**A: how many molecules in 0.5 moles of oxygen, O₂?** $0.5 \times 6.022
+**How many molecules in 0.5 moles of oxygen, O₂?** $0.5 \times 6.022
 \times 10^{23} = 3.011 \times 10^{23}$.
 
-**A: what is the mass of 2 moles of sodium chloride?** The molar mass of
+**What is the mass of 2 moles of sodium chloride?** The molar mass of
 NaCl is 23 + 35.5 = 58.5. So $m = n \times M = 2 \times 58.5 = 117$
 grams.
 
-**A: why does the mole exist at all?** Because you cannot count atoms.
+**Why does the mole exist at all?** Because you cannot count atoms.
 You can weigh them, and the mole converts between the count and the
 mass.
 

@@ -1,10 +1,11 @@
 ---
-title: "The Atmosphere: Its Structure, Its Dynamics and Its Functions"
+title: "The Atmosphere: Structure, Dynamics and Function"
 level: 4
 subject: geology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The air is not a lid but a layered machine, and every layer does a different job for the planet below it."
@@ -91,15 +92,15 @@ And it **is a depositional agent**. And wind is an atmosphere-driven process, an
 
 ## Your turn
 
-**A: why does temperature rise with height in the stratosphere but fall with height in the troposphere?** Because the troposphere is heated from below by the ground, while the stratosphere is heated by ozone absorbing ultraviolet radiation from above.
+**Why does temperature rise with height in the stratosphere but fall with height in the troposphere?** Because the troposphere is heated from below by the ground, while the stratosphere is heated by ozone absorbing ultraviolet radiation from above.
 
-**A: calculate the pressure at 3,000 meters using the barometric law?** The exponent is $0.029 \times 9.81 \times 3000 / 2078.5 = 0.411$, so the pressure is $101325 \times e^{-0.411} \approx 67,300$ pascals.
+**Calculate the pressure at 3,000 meters using the barometric law?** The exponent is $0.029 \times 9.81 \times 3000 / 2078.5 = 0.411$, so the pressure is $101325 \times e^{-0.411} \approx 67,300$ pascals.
 
-**A: what is the scale height of the atmosphere at sea level, and what does it mean?** About 7.3 kilometers, and it is the height at which the pressure drops by a factor of $e$, so pressure roughly halves every 5.5 kilometers.
+**What is the scale height of the atmosphere at sea level, and what does it mean?** About 7.3 kilometers, and it is the height at which the pressure drops by a factor of $e$, so pressure roughly halves every 5.5 kilometers.
 
-**A: why would the surface temperature of a planet without an atmosphere be much lower?** Because the atmosphere absorbs outgoing infrared radiation and re-radiates it downward, and without it the surface would lose heat straight to space, averaging about minus 18 degrees Celsius.
+**Why would the surface temperature of a planet without an atmosphere be much lower?** Because the atmosphere absorbs outgoing infrared radiation and re-radiates it downward, and without it the surface would lose heat straight to space, averaging about minus 18 degrees Celsius.
 
-**A: name two geological processes driven by the atmosphere?** Weathering, which uses atmospheric gases and water vapor, and aeolian erosion and deposition, which uses wind to move and sort sediment.
+**Name two geological processes driven by the atmosphere?** Weathering, which uses atmospheric gases and water vapor, and aeolian erosion and deposition, which uses wind to move and sort sediment.
 
 ## What to take away
 

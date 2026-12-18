@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The equation is a recipe, and a recipe only works if everything is accounted for."
@@ -167,7 +168,7 @@ partners. NaCl + AgNO₃ → AgCl + NaNO₃.
 
 And then there are the ones that cut across all four: **oxidation and
 reduction, which always happen together.** The reaction in worked example
-three is a redox reaction — sodium is oxidised and hydrogen is reduced.
+three is a redox reaction — sodium is oxidized and hydrogen is reduced.
 They are called **redox** reactions, and they are what combustion,
 corrosion and rusting are.
 
@@ -213,17 +214,17 @@ product stays behind on the glass.
 
 ## Your turn
 
-**A: balance H₂ + O₂ → H₂O.** As above: 2H₂ + O₂ → 2H₂O.
+**Balance H₂ + O₂ → H₂O.** As above: 2H₂ + O₂ → 2H₂O.
 
-**A: balance C₃H₈ + O₂ → CO₂ + H₂O.** Carbon: 3 and 3. Hydrogen: 8, so 4H₂O. Oxygen on the right: 6 + 4 = 10, so 5O₂. **C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.**
+**Balance C₃H₈ + O₂ → CO₂ + H₂O.** Carbon: 3 and 3. Hydrogen: 8, so 4H₂O. Oxygen on the right: 6 + 4 = 10, so 5O₂. **C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.**
 
-**A: balance Fe + O₂ → Fe₂O₃.** Iron: 2 and 2, so 2Fe. Oxygen: 2 and 3, so 3O₂ and 4Fe₂O₃. **4Fe + 3O₂ → 2Fe₂O₃.**
+**Balance Fe + O₂ → Fe₂O₃.** Iron: 2 and 2, so 2Fe. Oxygen: 2 and 3, so 3O₂ and 4Fe₂O₃. **4Fe + 3O₂ → 2Fe₂O₃.**
 
-**A: what is wrong with H₂ + O₂ → H₂O₂?** Nothing is wrong with it as a
+**What is wrong with H₂ + O₂ → H₂O₂?** Nothing is wrong with it as a
 formula balance — the atoms balance. It is just the wrong product, and
 no amount of balancing will fix that.
 
-**A: what do the state symbols (s), (l), (g) and (aq) tell you?** Which state the substance is in during that reaction. And (aq) tells you it is dissolved in water, which is the one that changes what the reaction can be.
+**What do the state symbols (s), (l), (g) and (aq) tell you?** Which state the substance is in during that reaction. And (aq) tells you it is dissolved in water, which is the one that changes what the reaction can be.
 
 ## What to take away
 

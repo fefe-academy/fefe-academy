@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The geosphere as a whole: how it is built, what it is made of, and how the heat from its own interior keeps everything moving."
@@ -85,15 +86,15 @@ And so the conclusion is forced. And most of the Earth's heat leaves through the
 
 ## Your turn
 
-**A: what is the difference between a chemical and a mechanical division of the Earth's interior?** The chemical division, crust from mantle from core, is based on composition, while the mechanical division, lithosphere from asthenosphere, is based on rigidity and behavior.
+**What is the difference between a chemical and a mechanical division of the Earth's interior?** The chemical division, crust from mantle from core, is based on composition, while the mechanical division, lithosphere from asthenosphere, is based on rigidity and behavior.
 
-**A: why is the mantle so chemically homogeneous?** Because convection has stirred it over billions of years, and the only material that escapes that stirring is the basalt that rises at the ridges.
+**Why is the mantle so chemically homogeneous?** Because convection has stirred it over billions of years, and the only material that escapes that stirring is the basalt that rises at the ridges.
 
-**A: calculate the mean heat flux at the core-mantle boundary?** The total of $4.42 \times 10^{13}$ watts divided by the core surface area of $1.52 \times 10^{14}$ square meters, which is about 0.29 watts per square meter.
+**Calculate the mean heat flux at the core-mantle boundary?** The total of $4.42 \times 10^{13}$ watts divided by the core surface area of $1.52 \times 10^{14}$ square meters, which is about 0.29 watts per square meter.
 
-**A: why does most of the Earth's heat leave through the ocean floor rather than through the continents?** Because the plates are the cooling system of the mantle, and the ocean basins are where the mantle comes closest to the surface, while the thick, cold continental roots are a poor conductor.
+**Why does most of the Earth's heat leave through the ocean floor rather than through the continents?** Because the plates are the cooling system of the mantle, and the ocean basins are where the mantle comes closest to the surface, while the thick, cold continental roots are a poor conductor.
 
-**A: what is the largest chemical difference between the whole Earth and the crust?** The whole Earth is 32.1 percent iron, while the crust has almost none of it and is instead made of the light oxides of silicon, aluminum, calcium, magnesium, potassium and sodium.
+**What is the largest chemical difference between the whole Earth and the crust?** The whole Earth is 32.1 percent iron, while the crust has almost none of it and is instead made of the light oxides of silicon, aluminum, calcium, magnesium, potassium and sodium.
 
 ## What to take away
 

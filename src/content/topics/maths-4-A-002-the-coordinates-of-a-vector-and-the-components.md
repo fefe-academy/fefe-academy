@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every vector can be written as a column of numbers, and that form is what makes vectors easy to add, subtract and put into a computer."
@@ -105,15 +106,15 @@ And in astronomy a velocity vector in space is described by its components along
 
 ## Your turn
 
-**A: what is the vector from $(2, 3)$ to $(7, 1)$?** It is $(7 - 2, 1 - 3) = (5, -2)$.
+**What is the vector from $(2, 3)$ to $(7, 1)$?** It is $(7 - 2, 1 - 3) = (5, -2)$.
 
-**A: find the magnitude of the vector $(2, 3, 6)$.** It is $\sqrt{4 + 9 + 36} = \sqrt{49} = 7$.
+**Find the magnitude of the vector $(2, 3, 6)$.** It is $\sqrt{4 + 9 + 36} = \sqrt{49} = 7$.
 
-**A: what is the unit vector in the direction of $(3, 4)$?** It is $(0.6, 0.8)$, because the magnitude is 5.
+**What is the unit vector in the direction of $(3, 4)$?** It is $(0.6, 0.8)$, because the magnitude is 5.
 
-**A: a vector of magnitude 10 points 60 degrees above the horizontal. What are its components?** The horizontal is $10\cos 60^\circ = 5.0$ and the vertical is $10\sin 60^\circ = 8.7$.
+**A vector of magnitude 10 points 60 degrees above the horizontal. What are its components?** The horizontal is $10\cos 60^\circ = 5.0$ and the vertical is $10\sin 60^\circ = 8.7$.
 
-**A: what is the projection of $(2, 3)$ onto $(1, 1)$?** The dot product is 5 and the magnitude of $(1,1)$ is $\sqrt{2}$, so the projection is $\frac{5}{\sqrt{2}} = 3.54$.
+**What is the projection of $(2, 3)$ onto $(1, 1)$?** The dot product is 5 and the magnitude of $(1,1)$ is $\sqrt{2}$, so the projection is $\frac{5}{\sqrt{2}} = 3.54$.
 
 ## What to take away
 

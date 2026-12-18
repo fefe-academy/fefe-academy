@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A cube, a cylinder and a pyramid are built from the same handful of numbers: faces, edges, vertices, surface area and volume. Here is how they work."
@@ -36,7 +37,7 @@ And you are told a prism has 7 faces, and you want the number of edges. And a pr
 
 ## The five Platonic solids
 
-And there are only five polyhedra in which every face is the same regular polygon and the same number of faces meet at every vertex. And they are the **Platonic solids**, and they were catalogued by Plato, and they have been known since the time of the Pythagoreans. And they are the tetrahedron, the cube, the octahedron, the dodecahedron and the icosahedron, and they are the only convex polyhedra that tile space perfectly.
+And there are only five polyhedra in which every face is the same regular polygon and the same number of faces meet at every vertex. And they are the **Platonic solids**, and they were cataloged by Plato, and they have been known since the time of the Pythagoreans. And they are the tetrahedron, the cube, the octahedron, the dodecahedron and the icosahedron, and they are the only convex polyhedra that tile space perfectly.
 
 And the reason only five exist is a counting argument. And if each face has $p$ sides and $q$ faces meet at each vertex, then $1/p + 1/q$ must exceed $1/2$, and the integer solutions of that inequality are exactly the five solids.
 
@@ -82,15 +83,15 @@ And they are also a good test of whether you understand the solid. And to draw a
 
 ## Your turn
 
-**A: how many faces, edges and vertices has a triangular prism?** Five faces, nine edges and six vertices, and Euler's formula checks it: 5 + 6 = 9 + 2.
+**How many faces, edges and vertices has a triangular prism?** Five faces, nine edges and six vertices, and Euler's formula checks it: 5 + 6 = 9 + 2.
 
-**A: what is the volume of a pyramid whose base area is 24 square meters and whose height is 9 meters?** One third of 24 times 9, which is 72 cubic meters.
+**What is the volume of a pyramid whose base area is 24 square meters and whose height is 9 meters?** One third of 24 times 9, which is 72 cubic meters.
 
-**A: why is a cone's volume one third of a cylinder's with the same base and height?** Because the average cross-section of a cone is one third of the base area, and Cavalieri's principle turns that into a volume ratio.
+**Why is a cone's volume one third of a cylinder's with the same base and height?** Because the average cross-section of a cone is one third of the base area, and Cavalieri's principle turns that into a volume ratio.
 
-**A: a sphere has radius 3 cm. What is its volume?** $\frac{4}{3}\pi \times 27 = 36\pi$, which is about 113 cubic centimeters.
+**A sphere has radius 3 cm. What is its volume?** $\frac{4}{3}\pi \times 27 = 36\pi$, which is about 113 cubic centimeters.
 
-**A: a cube has surface area 150 square centimeters. What is its volume?** Six faces, so each is 25 square centimeters, so the side is 5 cm, and the volume is 125 cubic centimeters.
+**A cube has surface area 150 square centimeters. What is its volume?** Six faces, so each is 25 square centimeters, so the side is 5 cm, and the volume is 125 cubic centimeters.
 
 ## What to take away
 

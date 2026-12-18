@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The Sun is running the same reaction that a hydrogen bomb runs. The difference is where it happens and how much of it there is."
@@ -160,24 +161,24 @@ part.
 
 ## Your turn
 
-**A: why does fusion release more energy per kilogram than burning
+**Why does fusion release more energy per kilogram than burning
 coal?** Because it is a nuclear process governed by $E = mc^2$, not a
 chemical one. About 21 million times more.
 
-**A: why can fusion only make elements up to iron?** Because the binding
+**Why can fusion only make elements up to iron?** Because the binding
 energy per nucleon peaks near iron-62. Beyond that, fusing costs energy
 rather than releasing it.
 
-**A: why is fusion less messy than fission as a waste problem?** Because
+**Why is fusion less messy than fission as a waste problem?** Because
 fusion of light nuclei has a small, predictable set of products —
 mostly inert helium — whereas fission produces a wide spread of
 fragments including long-lived radioactive isotopes.
 
-**A: why is a tokamak's magnetic field necessary?** To hold the plasma
+**Why is a tokamak's magnetic field necessary?** To hold the plasma
 together against its own pressure at a temperature of a hundred million
 kelvin, without the chamber walls touching it.
 
-**A: what is the triple product?** Temperature, density and confinement
+**What is the triple product?** Temperature, density and confinement
 time, multiplied together. All three have to be high at once.
 
 ## What to take away

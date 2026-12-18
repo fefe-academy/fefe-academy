@@ -1,10 +1,11 @@
 ---
-title: "How Scientists Think: Observations, Questions and Experiments"
+title: "How Scientists Think: Observation, Question, Experiment"
 level: 1
 subject: physics
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-12-12"
 video: "UVxnPRpMgt0"
 duration: "3 min 48 s"
 exerciseSheet: "/exercises/episode-002-how-scientists-think-observations-questions-and-experiments.pdf"
@@ -40,7 +41,7 @@ institute and in a space agency.
 
 And you **observe**, carefully, and write down what happened rather
 than what you expected to happen. And then you **ask a question** that
-the observation raises. And then you **hypothesise**: you commit to an
+the observation raises. And then you **hypothesize**: you commit to an
 explanation that could in principle be wrong. And then you **test** it,
 with an experiment arranged so that the hypothesis gets a chance to
 fail. And then you **conclude**, and the conclusion is allowed to be "I
@@ -135,24 +136,24 @@ give you practice at.
 
 ## Your turn
 
-**A: why is the crumpled sheet not heavier?** It weighs the same as the
+**Why is the crumpled sheet not heavier?** It weighs the same as the
 flat one, because it is the same sheet. What changed was the shape, and
 the shape changed how much air the sheet had to push out of the way.
 
-**A: what is a control, in an experiment?** Something kept the same on
+**What is a control, in an experiment?** Something kept the same on
 purpose, so that any difference you find is down to the one thing you
 changed.
 
-**A: why is a null result still a result?** Because it is information.
+**Why is a null result still a result?** Because it is information.
 The experiment was sound and the effect was not there, and that rules
 the hypothesis out just as a positive result rules it in.
 
-**A: what did Michelson and Morley actually measure?** The speed of
+**What did Michelson and Morley actually measure?** The speed of
 light in directions at right angles to each other, looking for a
 difference caused by the Earth moving through the aether. They found no
 significant difference at all.
 
-**A: what is the one rule you would write on the wall before any
+**What is the one rule you would write on the wall before any
 experiment?** Change one thing at a time. And keep everything else the
 same, because otherwise the result cannot tell you which change did the
 work.
@@ -163,7 +164,7 @@ There is a gap between what you observe and what you conclude, and
 almost everybody walks straight across it without noticing.
 
 And the scientific loop is the machinery for closing that gap: observe,
-ask, hypothesise, test, conclude. And it works by making wrong ideas
+ask, hypothesize, test, conclude. And it works by making wrong ideas
 fail cheaply, not by preventing them.
 
 And its two sharpest tools are the control, which makes sure you know

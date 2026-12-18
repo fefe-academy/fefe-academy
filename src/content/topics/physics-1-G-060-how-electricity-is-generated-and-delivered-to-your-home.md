@@ -4,7 +4,8 @@ level: 1
 subject: physics
 unit: "G"
 order: 60
-status: "planned"
+status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "How electricity is generated and delivered to your home, from the turbine to the socket."
@@ -117,7 +118,7 @@ across a whole continent.
 runs at the same frequency, because they are all connected to each
 other. If one runs fast, it drags the others with it. That is why the
 grid is the largest rotating machine in existence and why it is
-synchronised.
+synchronized.
 
 **It has to handle the losses.** Around 6% of the electricity generated
 is lost as heat in the transmission and distribution network. Older
@@ -140,15 +141,15 @@ generators**, which is why it is so hard to change.
 
 ## Your turn
 
-**A: what machine generates almost all the world's electricity?** The generator, and behind it a turbine. And it is the same machine every time: a coil turned in a magnetic field, or a magnet turned inside a coil.
+**What machine generates almost all the world's electricity?** The generator, and behind it a turbine. And it is the same machine every time: a coil turned in a magnetic field, or a magnet turned inside a coil.
 
-**A: what is the problem with AC that shaped the whole system?** That it is hard to transform. And a transformer only works on alternating current, so the fact that AC is what the grid uses comes down to this one practical problem.
+**What is the problem with AC that shaped the whole system?** That it is hard to transform. And a transformer only works on alternating current, so the fact that AC is what the grid uses comes down to this one practical problem.
 
-**A: what does a transformer do?** It steps the voltage up or down using changing magnetic fields, and it does it with no moving parts. And it is why the electricity arrives at your house at a safe voltage rather than at the voltage a power station produces.
+**What does a transformer do?** It steps the voltage up or down using changing magnetic fields, and it does it with no moving parts. And it is why the electricity arrives at your house at a safe voltage rather than at the voltage a power station produces.
 
-**A: what is the grid, and what has to stay in step for it to work?** The largest machine ever built. And it is a network of generators, transformers and cables, and everything on it has to stay in step or the whole thing falls apart.
+**What is the grid, and what has to stay in step for it to work?** The largest machine ever built. And it is a network of generators, transformers and cables, and everything on it has to stay in step or the whole thing falls apart.
 
-**A: what are the numbers you meet in most of the world?** 230 volts and 50 hertz at the socket. And the frequency is the one number that has to be exactly right, because it is set by the speed of the turbines and not by a switch.
+**What are the numbers you meet in most of the world?** 230 volts and 50 hertz at the socket. And the frequency is the one number that has to be exactly right, because it is set by the speed of the turbines and not by a switch.
 
 ## What to take away
 

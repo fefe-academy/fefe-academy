@@ -5,9 +5,10 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
-cover: "At 0 °C and 1 atm, one mole of any ideal gas takes up 22.414 litres. Molarity and molality are not the same number."
+cover: "At 0 °C and 1 atm, one mole of any ideal gas takes up 22.414 liters. Molarity and molality are not the same number."
 ---
 A chemist has to answer two questions all day: how much stuff, and how much space it is in. The units that answer them are easy to mix up, and the mix-ups cost real money.
 
@@ -108,15 +109,15 @@ a quantity at all.
 
 ## Your turn
 
-**A: what is the molarity of a solution made by dissolving 5.85 g of sodium chloride in enough water to make 100.0 mL of solution?** $5.85/58.443 = 0.1001$ mol, so $c = 0.1001/0.1000 = 1.001$ mol/L.
+**What is the molarity of a solution made by dissolving 5.85 g of sodium chloride in enough water to make 100.0 mL of solution?** $5.85/58.443 = 0.1001$ mol, so $c = 0.1001/0.1000 = 1.001$ mol/L.
 
-**A: why is 22.414 dm³/mol not the molar volume of every gas at every temperature?** Because it is the value at one temperature and pressure. At 25 °C and 1 atm the molar volume is about 24.47 dm³/mol, and it scales with T at constant pressure.
+**Why is 22.414 dm³/mol not the molar volume of every gas at every temperature?** Because it is the value at one temperature and pressure. At 25 °C and 1 atm the molar volume is about 24.47 dm³/mol, and it scales with T at constant pressure.
 
-**A: a solution has a molality of 2.0 mol/kg and a molarity of 1.8 mol/L. What does that say about the solution?** It is denser than 1 kg/L, so adding solute to water here increases the mass faster than the volume, which happens when the solvent is not water.
+**A solution has a molality of 2.0 mol/kg and a molarity of 1.8 mol/L. What does that say about the solution?** It is denser than 1 kg/L, so adding solute to water here increases the mass faster than the volume, which happens when the solvent is not water.
 
-**A: convert 250 ppm of nitrate in drinking water into a mass fraction.** $250 \times 10^{-6} = 2.50 \times 10^{-4}$, which is 0.0250%.
+**Convert 250 ppm of nitrate in drinking water into a mass fraction.** $250 \times 10^{-6} = 2.50 \times 10^{-4}$, which is 0.0250%.
 
-**A: why does a parts per million figure in a gas mean something different from the same figure in a liquid?** In a gas the denominator is volume, so the number is a mole fraction and depends on molar mass, while in a liquid it is usually a mass fraction.
+**Why does a parts per million figure in a gas mean something different from the same figure in a liquid?** In a gas the denominator is volume, so the number is a mole fraction and depends on molar mass, while in a liquid it is usually a mass fraction.
 
 ## What to take away
 

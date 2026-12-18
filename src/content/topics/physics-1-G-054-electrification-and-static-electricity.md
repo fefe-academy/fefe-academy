@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 54
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "How charging by friction, induction and conduction actually work, and why a rubber balloon keeps working."
@@ -38,7 +39,7 @@ apart two materials are on it, the bigger the charge you get.
 This is the elegant one, and it needs no contact at all.
 
 Bring a charged rod near a neutral object, without touching it. The rod's
-field **polarises** the neutral object — its charges shift slightly, the
+field **polarizes** the neutral object — its charges shift slightly, the
 opposite ones towards the rod.
 
 Then, while the rod is still there, **ground** the object. That means
@@ -68,7 +69,7 @@ exactly what it was before.
 Now, back to the balloon on the wall. The wall is neutral. The balloon is
 negative.
 
-The balloon polarises the wall's charges — the wall's negative charges
+The balloon polarizes the wall's charges — the wall's negative charges
 shift a tiny distance towards the balloon.
 
 The nearer negative charges feel a stronger attraction than the further
@@ -166,19 +167,19 @@ mats give the charge a path away.
 
 ## Your turn
 
-**A: what are the three ways of electrifying an object?** By friction, which transfers electrons between two objects; by contact, where you touch it and the charge comes across; and by induction, where a nearby charge shifts the charges in a neutral object without touching it at all.
+**What are the three ways of electrifying an object?** By friction, which transfers electrons between two objects; by contact, where you touch it and the charge comes across; and by induction, where a nearby charge shifts the charges in a neutral object without touching it at all.
 
-**A: why does the balloon keep working on the wall after you have rubbed it?** Because the charge on the balloon polarizes the wall, so the wall's near side ends up opposite. And the attraction to that near side beats the repulsion from the far side, and the balloon sticks.
+**Why does the balloon keep working on the wall after you have rubbed it?** Because the charge on the balloon polarizes the wall, so the wall's near side ends up opposite. And the attraction to that near side beats the repulsion from the far side, and the balloon sticks.
 
-**A: what do you actually notice in daily life?** The crackle of a jumper, the shock from a metal door handle, the way a nylon shirt clings to you, and the crackle of a comb through dry hair.
+**What do you actually notice in daily life?** The crackle of a jumper, the shock from a metal door handle, the way a nylon shirt clings to you, and the crackle of a comb through dry hair.
 
-**A: what are the hazards of a static charge, and why are fuel pumps earthed?** A spark of static electricity can ignite a flammable vapor. And that is why fuel pumps are earthed and why tankers have straps, and why you are told not to get out of a car at the pump.
+**What are the hazards of a static charge, and why are fuel pumps earthed?** A spark of static electricity can ignite a flammable vapor. And that is why fuel pumps are earthed and why tankers have straps, and why you are told not to get out of a car at the pump.
 
-**A: why does the charge stay on the object rather than draining away?** Because the object is a poor conductor. And the charge has nowhere to go, so it sits on the surface until something comes along to take it.
+**Why does the charge stay on the object rather than draining away?** Because the object is a poor conductor. And the charge has nowhere to go, so it sits on the surface until something comes along to take it.
 
 ## What to take away
 
-Three ways to charge: friction transfers electrons, induction polarises
+Three ways to charge: friction transfers electrons, induction polarizes
 and grounds without touching, and conduction shares charge on contact.
 Charge is conserved throughout, and a charged object attracts a neutral
-one by polarising it.
+one by polarizing it.

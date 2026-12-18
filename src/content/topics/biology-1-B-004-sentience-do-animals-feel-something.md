@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 4
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Sorting living things into kingdoms is the easy part. Deciding which of them have an experience of their own is much harder, and the answer matters more than it first appears."
@@ -39,7 +40,7 @@ A reflex alone proves nothing. What suggests something more is behavior that goe
 - **Learning with a cost.** An animal that has been hurt by something avoids it afterwards, in a way a simple withdrawal reflex cannot produce. In 2018 a study in *Current Biology* reported fruit fly larvae learning to avoid a heat stimulus that had been paired with an irritant, and altering their behavior accordingly — a form of learning in an insect whose whole nervous system has about 100,000 neurons.
 - **Guarding an injury.** An animal with a sore paw does not only avoid putting weight on it. It licks it, holds it up, or keeps it from being knocked. That is not a reflex firing once and finishing.
 - **Trade-offs.** A painful stimulus is often tolerated when the reward is large enough. An animal that limps but still goes to the food is reporting something, because the limp is costing it.
-- **The effect of an analgesic.** This is the classic test. If a drug that dulls pain, rather than one that simply relaxes muscle, changes an animal's behavior — it moves the sore part, stops guarding it, vocalises differently — then something about the experience changed and not merely the muscle tone.
+- **The effect of an analgesic.** This is the classic test. If a drug that dulls pain, rather than one that simply relaxes muscle, changes an animal's behavior — it moves the sore part, stops guarding it, vocalizes differently — then something about the experience changed and not merely the muscle tone.
 
 None of that proves sentience on its own. Together, a large body of evidence of this kind is what the science rests on.
 
@@ -57,21 +58,21 @@ And the honest position about plants: a plant responds to being cut, and it sign
 
 There is a practical reason to care about where the boundary is rather than just drawing it neatly.
 
-A denial of animal consciousness is very often used to justify something. If an animal does not feel, then hurting it is not wrong and nothing follows. And that is why the seventeenth-century French philosopher René Descartes is sometimes criticised: his "animal machine" view treated animals as automata that could be operated without moral concern, and it handed a century of people a permission that they duly used.
+A denial of animal consciousness is very often used to justify something. If an animal does not feel, then hurting it is not wrong and nothing follows. And that is why the seventeenth-century French philosopher René Descartes is sometimes criticized: his "animal machine" view treated animals as automata that could be operated without moral concern, and it handed a century of people a permission that they duly used.
 
 The uncertainty therefore cuts a particular way. Where the evidence is strong, act on it. Where it is suggestive but not conclusive, the sensible default is not to push the line further out than the evidence supports. We do not need certainty to know that a dog in pain is suffering. We do need evidence before we claim that a lobster does not.
 
 ## Your turn
 
-**A: what is the difference between nociception and pain?** Nociception is the detection of a damaging stimulus and the signal it sends; pain is the conscious experience that may or may not go with it. And an animal can show a complete nociceptive reflex and no pain.
+**What is the difference between nociception and pain?** Nociception is the detection of a damaging stimulus and the signal it sends; pain is the conscious experience that may or may not go with it. And an animal can show a complete nociceptive reflex and no pain.
 
-**A: a cat pulls its paw away from a hot plate. Does that prove the cat feels pain?** No. And the withdrawal can be carried out by the spinal cord alone, so it does not even need the brain.
+**A cat pulls its paw away from a hot plate. Does that prove the cat feels pain?** No. And the withdrawal can be carried out by the spinal cord alone, so it does not even need the brain.
 
-**A: name two things that are not the same as sentience.** Intelligence and self-awareness. And the mirror test measures self-recognition, not feeling.
+**Name two things that are not the same as sentience.** Intelligence and self-awareness. And the mirror test measures self-recognition, not feeling.
 
-**A: what would convince you that an animal feels pain?** behavior that goes past a reflex: learning a painful association at a cost, guarding a wounded part, accepting a limp to reach food, and a change in that behavior when an analgesic rather than a muscle relaxant is given.
+**What would convince you that an animal feels pain?** behavior that goes past a reflex: learning a painful association at a cost, guarding a wounded part, accepting a limp to reach food, and a change in that behavior when an analgesic rather than a muscle relaxant is given.
 
-**A: why does the case for plant sentience not go the way the case for animal sentience goes?** Because plants have no nervous tissue and no nociceptors, and their response to damage is a chemical cascade rather than a signal arriving somewhere that could feel it. And so it is a different argument, not a harder version of the same one.
+**Why does the case for plant sentience not go the way the case for animal sentience goes?** Because plants have no nervous tissue and no nociceptors, and their response to damage is a chemical cascade rather than a signal arriving somewhere that could feel it. And so it is a different argument, not a harder version of the same one.
 
 ## What to take away
 

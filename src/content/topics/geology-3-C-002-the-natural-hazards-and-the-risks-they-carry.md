@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A hazard is a geological condition. A disaster is what happens when that condition meets people who are not ready for it."
@@ -85,15 +86,15 @@ And the "100-year flood" is the most misunderstood phrase in the subject. And it
 
 ## Your turn
 
-**A: what is the difference between a hazard and a disaster?** A hazard is the adverse geological condition itself, while a disaster is the outcome when that condition meets a vulnerable community.
+**What is the difference between a hazard and a disaster?** A hazard is the adverse geological condition itself, while a disaster is the outcome when that condition meets a vulnerable community.
 
-**A: a flood has a 0.04 annual exceedance probability. What is its return period?** 25 years, because the return period is the reciprocal, 1 divided by 0.04.
+**A flood has a 0.04 annual exceedance probability. What is its return period?** 25 years, because the return period is the reciprocal, 1 divided by 0.04.
 
-**A: in the risk equation, which factor is usually the one you can change?** Vulnerability, because building codes, land use planning and warning systems act on it, while probability and exposure are largely fixed.
+**In the risk equation, which factor is usually the one you can change?** Vulnerability, because building codes, land use planning and warning systems act on it, while probability and exposure are largely fixed.
 
-**A: what is the chance of at least one 100-year flood in a 50-year period?** $1 - (1 - 0.01)^{50}$, which is about 39 percent.
+**What is the chance of at least one 100-year flood in a 50-year period?** $1 - (1 - 0.01)^{50}$, which is about 39 percent.
 
-**A: why is the phrase "natural disaster" discouraged?** Because the outcome is determined by exposure and vulnerability, which are human choices, and calling it natural lets those choices out of the picture.
+**Why is the phrase "natural disaster" discouraged?** Because the outcome is determined by exposure and vulnerability, which are human choices, and calling it natural lets those choices out of the picture.
 
 ## What to take away
 

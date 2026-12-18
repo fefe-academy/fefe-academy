@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The second law charges a tax on every conversion of heat into work, and the formula for the tax is the most useful number in engine design."
@@ -173,22 +174,22 @@ electricity mixtures.
 
 ## Your turn
 
-**A: what is the maximum efficiency of an engine working between 500 K and
+**What is the maximum efficiency of an engine working between 500 K and
 300 K?** $\eta_C = 1 - 300/500 = 0.40$, so 40%.
 
-**A: why does a Carnot engine have to run slowly?** Because the isothermals
+**Why does a Carnot engine have to run slowly?** Because the isothermals
 must be performed with an infinitesimal temperature gap between the
 working fluid and the reservoir, or heat would flow without doing work.
 
-**A: a heat pump has a COP of 3.5. How much heat does it deliver for 1 kWh
+**A heat pump has a COP of 3.5. How much heat does it deliver for 1 kWh
 of electricity?** 3.5 kWh, of which 2.5 kWh was taken from the outdoor
 air.
 
-**A: why is a resistance heater's COP of 1.0 so bad?** Because it turns
+**Why is a resistance heater's COP of 1.0 so bad?** Because it turns
 all of its electricity into heat, so every unit of useful heat costs a unit
 of electricity, and it cannot pump heat from a colder place.
 
-**A: what happens to the Carnot efficiency if the cold reservoir is made
+**What happens to the Carnot efficiency if the cold reservoir is made
 colder?** It rises, and it rises more than it would if the hot reservoir
 were made hotter by the same amount.
 

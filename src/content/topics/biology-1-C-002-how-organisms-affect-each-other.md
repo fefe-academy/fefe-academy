@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "From lions and antelope to the bacteria in your gut, organisms are locked into relationships that help or harm or both. Here is the whole vocabulary."
@@ -87,15 +88,15 @@ And the point of that arithmetic is that **a slow decline is not a slow problem*
 
 ## Your turn
 
-**A: a tapeworm and a human. What are the signs?** The tapeworm benefits and the human is harmed, so it is +/− parasitism rather than predation, because the host usually survives.
+**A tapeworm and a human. What are the signs?** The tapeworm benefits and the human is harmed, so it is +/− parasitism rather than predation, because the host usually survives.
 
-**A: two species of bird that both eat the same seeds in the same field. What are they in?** Competition, −/−, and over time one is likely to be excluded unless they partition the resource.
+**Two species of bird that both eat the same seeds in the same field. What are they in?** Competition, −/−, and over time one is likely to be excluded unless they partition the resource.
 
-**A: what is the difference between predation and parasitism?** In predation the predator kills and eats the prey, and in parasitism the parasite lives on or in the host, feeds on it, and usually does not kill it.
+**What is the difference between predation and parasitism?** In predation the predator kills and eats the prey, and in parasitism the parasite lives on or in the host, feeds on it, and usually does not kill it.
 
-**A: a population of 60 individuals is growing more slowly than a population of 300 in the same area. What is happening?** The Allee effect is operating, because at low density individuals struggle to find mates and inbreeding becomes more likely.
+**A population of 60 individuals is growing more slowly than a population of 300 in the same area. What is happening?** The Allee effect is operating, because at low density individuals struggle to find mates and inbreeding becomes more likely.
 
-**A: why can removing a predator make an ecosystem worse?** Because the prey population then grows unchecked and may overgraze its own food supply, as happened to kelp forests when sea otters were hunted out.
+**Why can removing a predator make an ecosystem worse?** Because the prey population then grows unchecked and may overgraze its own food supply, as happened to kelp forests when sea otters were hunted out.
 
 ## What to take away
 

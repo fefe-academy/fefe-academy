@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The square root of minus one is not a contradiction, it is an extension. And the complex numbers turn the whole of algebra into something cleaner and stranger."
@@ -111,15 +112,15 @@ And even the equations of physics get simpler with them. And a wave, a vibration
 
 ## Your turn
 
-**A: what is $(3 + 4i)(3 - 4i)$?** It is $3^2 + 4^2 = 25$, because a number times its conjugate is the sum of the squares of the parts.
+**What is $(3 + 4i)(3 - 4i)$?** It is $3^2 + 4^2 = 25$, because a number times its conjugate is the sum of the squares of the parts.
 
-**A: simplify $(1 + i)^2$.** It is $1 + 2i + i^2 = 1 + 2i - 1 = 2i$.
+**Simplify $(1 + i)^2$.** It is $1 + 2i + i^2 = 1 + 2i - 1 = 2i$.
 
-**A: what is the argument of $3 + 4i$?** It is $\arctan(4/3) = 53.1$ degrees, and the magnitude is 5.
+**What is the argument of $3 + 4i$?** It is $\arctan(4/3) = 53.1$ degrees, and the magnitude is 5.
 
-**A: why does multiplication by $i$ rotate a point in the complex plane?** Because $i(a + bi) = -b + ai$, which is the coordinates of the point turned 90 degrees counterclockwise.
+**Why does multiplication by $i$ rotate a point in the complex plane?** Because $i(a + bi) = -b + ai$, which is the coordinates of the point turned 90 degrees counterclockwise.
 
-**A: how many roots does a cubic equation have in the complex plane?** Exactly three, counted with multiplicity, by the fundamental theorem of algebra.
+**How many roots does a cubic equation have in the complex plane?** Exactly three, counted with multiplicity, by the fundamental theorem of algebra.
 
 ## What to take away
 

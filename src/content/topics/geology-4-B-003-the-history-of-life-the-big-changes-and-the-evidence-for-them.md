@@ -1,10 +1,11 @@
 ---
-title: "The History of Life: The Big Changes and the Evidence for Them"
+title: "The History of Life: Big Changes and the Evidence"
 level: 4
 subject: geology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Five mass extinctions, one great oxidation, and the arrival of every body plan there is. Here is what happened, and how we know."
@@ -83,15 +84,15 @@ And so the ratio between the two is about 34 to 1: the Permian extinction and re
 
 ## Your turn
 
-**A: name the four kinds of evidence for the history of life?** Fossils, including trace fossils; geochemical signatures such as carbon and oxygen isotope ratios; molecular evidence, including the molecular clock; and the rock itself, through shell beds, reefs, coal and source rocks.
+**Name the four kinds of evidence for the history of life?** Fossils, including trace fossils; geochemical signatures such as carbon and oxygen isotope ratios; molecular evidence, including the molecular clock; and the rock itself, through shell beds, reefs, coal and source rocks.
 
-**A: why did the Great Oxidation Event cause the Huronian glaciations?** Because oxygen destroyed the methane that had been warming the Earth, and methane is a powerful greenhouse gas, so removing it cooled the planet.
+**Why did the Great Oxidation Event cause the Huronian glaciations?** Because oxygen destroyed the methane that had been warming the Earth, and methane is a powerful greenhouse gas, so removing it cooled the planet.
 
-**A: which extinction is the largest, and what caused it?** The Permian-Triassic at 251.9 Ma, caused by the eruption of the Siberian Traps, which released so much carbon dioxide and sulfur dioxide that the planet warmed by 8 to 10 degrees and the oceans acidified.
+**Which extinction is the largest, and what caused it?** The Permian-Triassic at 251.9 Ma, caused by the eruption of the Siberian Traps, which released so much carbon dioxide and sulfur dioxide that the planet warmed by 8 to 10 degrees and the oceans acidified.
 
-**A: a 90 percent extinction followed by recovery to the previous diversity in 10 million years gives what recovery rate?** 9 species per million year.
+**A 90 percent extinction followed by recovery to the previous diversity in 10 million years gives what recovery rate?** 9 species per million year.
 
-**A: why is it hard to date the origin of life precisely?** Because the earliest evidence is microbial and chemically subtle, the rocks are metamorphosed, and the fossil and radiometric signals become less distinct as you go further back in time.
+**Why is it hard to date the origin of life precisely?** Because the earliest evidence is microbial and chemically subtle, the rocks are metamorphosed, and the fossil and radiometric signals become less distinct as you go further back in time.
 
 ## What to take away
 

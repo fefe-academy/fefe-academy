@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "A steady speed on a dial hides everything that matters. Acceleration is the change of a vector, and a vector has two ways to change."
@@ -188,23 +189,23 @@ And the formula cannot tell you what a passenger feels, because a passenger feel
 
 ## Your turn
 
-**A: a speedometer reads a constant 60 km/h on a straight road. Is the
+**A speedometer reads a constant 60 km/h on a straight road. Is the
 car accelerating?** Not from the speedometer's evidence. If the speed
 is steady and the road is straight, then the velocity is not changing
 and the acceleration is zero.
 
-**A: the same speedometer reads a constant 60 km/h round a bend. Is
+**The same speedometer reads a constant 60 km/h round a bend. Is
 the car accelerating?** Yes, inward, at $v^2/r$, because the
 direction of the velocity is changing even though the size is not.
 
-**A: give the two perpendicular components of acceleration in curved
+**Give the two perpendicular components of acceleration in curved
 motion.** The tangential component $dv/dt$, which changes the speed,
 and the normal component $v^2/r$, which changes the direction.
 
-**A: a body travels round a circle of radius 10 m at 5 m/s. What is the
+**A body travels round a circle of radius 10 m at 5 m/s. What is the
 inward acceleration?** $v^2/r = 25/10 = 2.5$ m/s².
 
-**A: a train is traveling at 60 m/s and the cars behind it are at
+**A train is traveling at 60 m/s and the cars behind it are at
 55 m/s. What is the acceleration of the train?** Zero. The speeds are
 constant, so the velocities are constant, so the acceleration is zero
 however large the difference between them.

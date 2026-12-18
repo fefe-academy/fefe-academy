@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "An army that learns the shape of its enemies, remembers them, and can raise a specific response in days. How the immune system actually works."
@@ -89,15 +90,15 @@ And **immunodeficiency** is when the system is not enough. And in HIV the virus 
 
 ## Your turn
 
-**A: how many different B cell specificities can the V(D)J system generate?** At least 10^11, from the combinatorial choice of segments plus junctional diversity, and that is enough to cover any pathogen that exists or will exist.
+**How many different B cell specificities can the V(D)J system generate?** At least 10^11, from the combinatorial choice of segments plus junctional diversity, and that is enough to cover any pathogen that exists or will exist.
 
-**A: why does the secondary immune response produce mainly IgG rather than IgM?** Because the first response generated memory B cells, and on re-exposure those memory cells respond faster and have class-switched to IgG.
+**Why does the secondary immune response produce mainly IgG rather than IgM?** Because the first response generated memory B cells, and on re-exposure those memory cells respond faster and have class-switched to IgG.
 
-**A: why does HIV cause death by infection rather than by the virus itself?** Because it destroys helper T cells, and without them the adaptive response cannot coordinate, so opportunistic infections get through.
+**Why does HIV cause death by infection rather than by the virus itself?** Because it destroys helper T cells, and without them the adaptive response cannot coordinate, so opportunistic infections get through.
 
-**A: what is the difference between clonal selection and clonal expansion?** Clonal selection is the activation of the lymphocyte whose receptor happens to match, and clonal expansion is the many divisions that follow.
+**What is the difference between clonal selection and clonal expansion?** Clonal selection is the activation of the lymphocyte whose receptor happens to match, and clonal expansion is the many divisions that follow.
 
-**A: how does a dendritic cell "present" an antigen?** It takes the antigen up, breaks it into peptides, and displays those peptides on its own surface bound to MHC molecules, where T cells can recognize them.
+**How does a dendritic cell "present" an antigen?** It takes the antigen up, breaks it into peptides, and displays those peptides on its own surface bound to MHC molecules, where T cells can recognize them.
 
 ## What to take away
 

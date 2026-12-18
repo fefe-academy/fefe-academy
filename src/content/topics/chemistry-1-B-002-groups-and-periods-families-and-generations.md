@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Why the elements in a column behave alike, and what the halogens and the noble gases have in common."
@@ -35,10 +36,10 @@ The main groups are the eight columns in the middle, and they are named
 after the first element of each.
 
 **Group 1: the alkali metals.** Lithium, sodium, potassium, rubidium,
-caesium, francium. **One outer electron.**
+cesium, francium. **One outer electron.**
 
 They are all soft, and they all react vigorously with water. Lithium is
-the least, caesium the most — and that is the trend down the group, with
+the least, cesium the most — and that is the trend down the group, with
 the outer electron further from the nucleus and less tightly held.
 
 **Group 2: the alkaline earth metals.** Beryllium, magnesium, calcium,
@@ -115,7 +116,7 @@ here, which is what gives them their variable oxidation states and
 their colored compounds.
 
 **The f-block** is the two rows at the bottom, the lanthanides and the
-actinides. **And a recognisably modern form of the table was reached in
+actinides. **And a recognizably modern form of the table was reached in
 1945 with Glenn T. Seaborg's discovery that the actinides were in fact
 f-block rather than d-block elements.**
 
@@ -142,25 +143,25 @@ built on.
 
 ## Your turn
 
-**A: why is potassium more reactive than sodium?** It has the same one
+**Why is potassium more reactive than sodium?** It has the same one
 outer electron, but it is further from the nucleus, so it is lost more
 easily.
 
-**A: why does helium sit above neon?** Both are group 18, but helium's
+**Why does helium sit above neon?** Both are group 18, but helium's
 electrons are in the first shell, right against the nucleus, so they are
 held far more tightly and helium is even less reactive than neon.
 
-**A: why is fluorine more reactive than chlorine?** Chlorine needs only
+**Why is fluorine more reactive than chlorine?** Chlorine needs only
 one electron, but it is further from the nucleus and shielded by a whole
 shell. Fluorine's single shell means less shielding, so it pulls that
 electron in harder.
 
-**A: why is silicon a semiconductor rather than a metal or an
+**Why is silicon a semiconductor rather than a metal or an
 insulator?** It sits on the staircase. Its four outer electrons are
 shared in a lattice, and it conducts when you warm it enough to free
 some of them — which is exactly how every chip works.
 
-**A: why do the elements in a group behave so much alike?** They all have the same number of electrons in their outer shell, and it is those outer electrons that do the reacting. Lithium and sodium both have one, so they both give it away.
+**Why do the elements in a group behave so much alike?** They all have the same number of electrons in their outer shell, and it is those outer electrons that do the reacting. Lithium and sodium both have one, so they both give it away.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A mineral is a chemical compound with an ordered structure, and a rock is a pile of them. Telling the two apart is the first skill of geology."
@@ -79,15 +80,15 @@ And the rocks you can pick up are made almost entirely of that small family, and
 
 ## Your turn
 
-**A: a sample weighs 31.5 grams and displaces 14.3 cubic centimeters of water. What is its specific gravity?** 2.20, because 31.5 divided by 14.3 is 2.20 and water has a density of 1.00 gram per cubic centimeter.
+**A sample weighs 31.5 grams and displaces 14.3 cubic centimeters of water. What is its specific gravity?** 2.20, because 31.5 divided by 14.3 is 2.20 and water has a density of 1.00 gram per cubic centimeter.
 
-**A: why is glass not a mineral?** It fails the fifth requirement, because it cools too quickly for its atoms to arrange themselves in an ordered structure, so it is a mineraloid.
+**Why is glass not a mineral?** It fails the fifth requirement, because it cools too quickly for its atoms to arrange themselves in an ordered structure, so it is a mineraloid.
 
-**A: diamond and graphite are both pure carbon. Why are they two different mineral species?** Because their atoms are arranged in different crystal structures, and the structure is part of what defines a species.
+**Diamond and graphite are both pure carbon. Why are they two different mineral species?** Because their atoms are arranged in different crystal structures, and the structure is part of what defines a species.
 
-**A: a rock is a mixture and a mineral is a compound. What does that mean for how you identify each one?** A mineral can be identified from its formula and its properties, while a rock has to be identified from the proportions and the arrangement of the minerals in it.
+**A rock is a mixture and a mineral is a compound. What does that mean for how you identify each one?** A mineral can be identified from its formula and its properties, while a rock has to be identified from the proportions and the arrangement of the minerals in it.
 
-**A: why does specific gravity carry no units?** Because it is the density of the sample divided by the density of water, and the two units cancel.
+**Why does specific gravity carry no units?** Because it is the density of the sample divided by the density of water, and the two units cancel.
 
 ## What to take away
 

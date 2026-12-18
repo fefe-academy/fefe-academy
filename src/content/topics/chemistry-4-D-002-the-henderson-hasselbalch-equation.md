@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Mix a weak acid with its own salt and the pH stops depending on how much you made. That is worth a whole equation."
@@ -217,23 +218,23 @@ cm³ of acetate.**
 
 ## Your turn
 
-**A: a buffer contains 0.020 mol of acid and 0.050 mol of base, with a
+**A buffer contains 0.020 mol of acid and 0.050 mol of base, with a
 pKa of 4.76. What is its pH?** $4.76 + \log(0.050/0.020) = 4.76 + 0.40 =
 5.16$.
 
-**A: what must the ratio of base to acid be for a buffer at pH 4.00 with a
+**What must the ratio of base to acid be for a buffer at pH 4.00 with a
 pKa of 4.76?** $10^{4.00 - 4.76} = 0.17$, so about one part base to six
 parts acid.
 
-**A: why does dilution not change the pH of a buffer?** Because both
+**Why does dilution not change the pH of a buffer?** Because both
 concentrations fall by the same factor and the ratio, which is all the
 equation uses, is unchanged.
 
-**A: a weak acid has a pKa of 5.10 and a conjugate base with a pKb of
+**A weak acid has a pKa of 5.10 and a conjugate base with a pKb of
 8.90. What does that tell you?** That $pK_a + pK_b = 14.00$, the relation
 for a conjugate acid-base pair in water at 25 °C.
 
-**A: can the Henderson-Hasselbalch equation be used for a strong acid?**
+**Can the Henderson-Hasselbalch equation be used for a strong acid?**
 Not usefully. A strong acid is fully dissociated, so there is no
 undissociated HA left to put in the ratio.
 

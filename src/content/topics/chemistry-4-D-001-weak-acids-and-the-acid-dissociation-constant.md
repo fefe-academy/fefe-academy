@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A weak acid does not fall apart in water. It falls apart a little, and how much is a number you can look up."
@@ -202,22 +203,22 @@ calculated when the pH is known.
 
 ## Your turn
 
-**A: what is the pKa of an acid whose $K_a$ is $3.2 \times 10^{-5}$?**
+**What is the pKa of an acid whose $K_a$ is $3.2 \times 10^{-5}$?**
 $-\log(3.2 \times 10^{-5}) = 4.49$.
 
-**A: which is the stronger acid, one with $K_a = 10^{-3}$ or one with
+**Which is the stronger acid, one with $K_a = 10^{-3}$ or one with
 $K_a = 10^{-7}$?** The first, by a factor of 10,000 in $K_a$.
 
-**A: a weak acid has $K_a = 2.5 \times 10^{-5}$. What is the pH of a
+**A weak acid has $K_a = 2.5 \times 10^{-5}$. What is the pH of a
 0.010 mol dm⁻³ solution?** $[H^+] = \sqrt{(2.5 \times 10^{-5})(0.010)} =
 5.0 \times 10^{-4}$, so pH = 3.30. The dissociation is 5%, right on the
 limit, so solve the quadratic for a precise answer.
 
-**A: why does the pH of an acid solution rise when the temperature
+**Why does the pH of an acid solution rise when the temperature
 rises?** Because the dissociation of most weak acids is endothermic, so
 warming shifts the equilibrium to the right and $K_a$ increases.
 
-**A: what is the pH of a solution of a weak acid at the point where half
+**What is the pH of a solution of a weak acid at the point where half
 of it has dissociated?** It equals the pKa, because at that point $[HA] =
 [A^-]$ and the equilibrium expression collapses to $K_a = [H^+]$.
 

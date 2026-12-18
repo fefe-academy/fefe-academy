@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Plants cannot move, so they answer everything with chemistry, and the five hormones they use turn out to run every decision a plant makes."
@@ -91,15 +92,15 @@ And the second calculation is the light requirement for the photoperiodic respon
 
 ## Your turn
 
-**A: how did Darwin and Boysen Jensen together establish that a chemical signal causes phototropism?** Darwin showed that the tip of the coleoptile was the part that perceives the light, and Boysen Jensen showed that the signal could pass across a cut, and therefore it had to be a transported substance rather than a pressure change.
+**How did Darwin and Boysen Jensen together establish that a chemical signal causes phototropism?** Darwin showed that the tip of the coleoptile was the part that perceives the light, and Boysen Jensen showed that the signal could pass across a cut, and therefore it had to be a transported substance rather than a pressure change.
 
-**A: why does a shoot bend toward light but a root bends away from it?** Because auxin has opposite effects in shoots and roots, promoting elongation in the shoot but inhibiting it in the root, so the shaded side of a root grows less and the root curves downward.
+**Why does a shoot bend toward light but a root bends away from it?** Because auxin has opposite effects in shoots and roots, promoting elongation in the shoot but inhibiting it in the root, so the shaded side of a root grows less and the root curves downward.
 
-**A: how does abscisic acid close the stomata?** It binds to the PYR1 receptor in the guard cells, which releases the inhibition of the SnRK2 kinases through ABI1, and the resulting signal cascade makes the guard cells lose turgor and the pore close.
+**How does abscisic acid close the stomata?** It binds to the PYR1 receptor in the guard cells, which releases the inhibition of the SnRK2 kinases through ABI1, and the resulting signal cascade makes the guard cells lose turgor and the pore close.
 
-**A: a leaf loses 1.5 grams of water and fixes 9 grams of carbon dioxide in a day. What is the water use efficiency?** 9 divided by 1.5, which is 6 grams of carbon dioxide per gram of water.
+**A leaf loses 1.5 grams of water and fixes 9 grams of carbon dioxide in a day. What is the water use efficiency?** 9 divided by 1.5, which is 6 grams of carbon dioxide per gram of water.
 
-**A: why does a flash of light in the middle of a long night prevent a short-day plant from flowering?** Because the plant measures the length of the uninterrupted darkness, and the flash resets the night, so the plant reads it as a short night and does not flower.
+**Why does a flash of light in the middle of a long night prevent a short-day plant from flowering?** Because the plant measures the length of the uninterrupted darkness, and the flash resets the night, so the plant reads it as a short night and does not flower.
 
 ## What to take away
 

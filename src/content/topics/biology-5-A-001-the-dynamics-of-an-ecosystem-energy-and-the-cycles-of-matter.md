@@ -1,10 +1,11 @@
 ---
-title: "The Dynamics of an Ecosystem: Energy and the Cycles of Matter"
+title: "Ecosystem Dynamics: Energy Flow and Matter Cycles"
 level: 5
 subject: biology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "An ecosystem runs on energy that passes through it and on matter that goes round and round it, and those two flows obey completely different rules."
@@ -87,15 +88,15 @@ And so humanity uses $24.5/4.1 \times 10^{-6}$ of the primary production, which 
 
 ## Your turn
 
-**A: why can energy not be recycled in an ecosystem?** Because every transfer between trophic levels loses most of the energy as heat, which radiates out of the system, and only the small fraction stored as biomass passes on.
+**Why can energy not be recycled in an ecosystem?** Because every transfer between trophic levels loses most of the energy as heat, which radiates out of the system, and only the small fraction stored as biomass passes on.
 
-**A: what is the competitive exclusion principle?** That two species competing for the same limiting resource cannot coexist indefinitely, and one will outcompete the other or they will end up limited by different resources.
+**What is the competitive exclusion principle?** That two species competing for the same limiting resource cannot coexist indefinitely, and one will outcompete the other or they will end up limited by different resources.
 
-**A: why is nitrogen fixation such an important process?** Because atmospheric nitrogen is chemically inert, and no organism can use it directly, and every atom of nitrogen in every living thing had to be broken out of that gas by lightning or by nitrogen-fixing bacteria.
+**Why is nitrogen fixation such an important process?** Because atmospheric nitrogen is chemically inert, and no organism can use it directly, and every atom of nitrogen in every living thing had to be broken out of that gas by lightning or by nitrogen-fixing bacteria.
 
-**A: a grassland has 8,000 kJ per square meter per year of net primary production. How much energy reaches the third trophic level?** 8,000 times 0.10 for the herbivores gives 800 kJ, and 800 times 0.10 gives 80 kJ at the third trophic level.
+**A grassland has 8,000 kJ per square meter per year of net primary production. How much energy reaches the third trophic level?** 8,000 times 0.10 for the herbivores gives 800 kJ, and 800 times 0.10 gives 80 kJ at the third trophic level.
 
-**A: humanity consumes about 0.6% of global net primary production. Why is that still a problem?** Because the sunlight is not the limiting resource, the fertile land and the fish stocks are, and the human share of those is concentrated in a few highly productive regions, and the marginal cost of getting more rises sharply.
+**Humanity consumes about 0.6% of global net primary production. Why is that still a problem?** Because the sunlight is not the limiting resource, the fertile land and the fish stocks are, and the human share of those is concentrated in a few highly productive regions, and the marginal cost of getting more rises sharply.
 
 ## What to take away
 

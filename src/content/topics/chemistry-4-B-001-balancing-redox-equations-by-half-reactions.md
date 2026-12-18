@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A redox equation balances itself if you split it in two, give each half its electrons, and put them back together."
@@ -202,24 +203,24 @@ $$
 
 ## Your turn
 
-**A: what is the oxidation state of sulfur in sulfuric acid, H₂SO₄?**
+**What is the oxidation state of sulfur in sulfuric acid, H₂SO₄?**
 Hydrogen is +1, oxygen is −2, and the molecule is neutral: $2(+1) + x +
 4(-2) = 0$, so $x = +6$.
 
-**A: what is the oxidation state of oxygen in hydrogen peroxide, H₂O₂?** −1,
+**What is the oxidation state of oxygen in hydrogen peroxide, H₂O₂?** −1,
 because oxygen is −2 only when not bonded to oxygen.
 
-**A: balance $Cr_2O_7^{2-} + I^- \rightarrow Cr^{3+} + I_2$ in acid.** The
+**Balance $Cr_2O_7^{2-} + I^- \rightarrow Cr^{3+} + I_2$ in acid.** The
 half-equations are $Cr_2O_7^{2-} + 14H^+ + 6e^- \rightarrow 2Cr^{3+} +
 7H_2O$ and $2I^- \rightarrow I_2 + 2e^-$, so multiply the iodide half by
 three and add.
 
-**A: why must the electrons cancel when you add two half-equations?**
+**Why must the electrons cancel when you add two half-equations?**
 Because the electrons are what was transferred. A coefficient that leaves
 electrons on one side describes a reaction that is not electrically
 neutral, which cannot happen.
 
-**A: which half-equation do you start with when balancing a
+**Which half-equation do you start with when balancing a
 decomposition?** Neither. Use the oxidation states directly, because a
 solid being heated has no hydrogen ions or hydroxide ions to balance with.
 

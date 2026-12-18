@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Some things double every year and some things halve every year. The functions that describe them are the same function with different settings, and they are everywhere."
@@ -98,15 +99,15 @@ And the **natural logarithm**, written $\ln x$, is the inverse of $e^x$. And so 
 
 ## Your turn
 
-**A: what is the difference between $f(x) = 2^x$ and $g(x) = 2x$?** The first grows by a factor of 2 each time, so the increments double; the second grows by a constant 2, so the increments stay the same.
+**What is the difference between $f(x) = 2^x$ and $g(x) = 2x$?** The first grows by a factor of 2 each time, so the increments double; the second grows by a constant 2, so the increments stay the same.
 
-**A: a drug has a half-life of 6 hours and you inject 40 mg. How much remains after 12 hours?** Two half-lives, so $40 \times (1/2)^2 = 10$ mg.
+**A drug has a half-life of 6 hours and you inject 40 mg. How much remains after 12 hours?** Two half-lives, so $40 \times (1/2)^2 = 10$ mg.
 
-**A: what does $a$ represent in $f(x) = ab^x$?** The starting value at $x = 0$, while $b$ is the growth factor per step.
+**What does $a$ represent in $f(x) = ab^x$?** The starting value at $x = 0$, while $b$ is the growth factor per step.
 
-**A: you have 1,000 dollars at 7 percent a year compounded annually. What is the amount after 2 years?** $1000 \times 1.07^2 = 1000 \times 1.1449$, which is about 1,145 dollars.
+**You have 1,000 dollars at 7 percent a year compounded annually. What is the amount after 2 years?** $1000 \times 1.07^2 = 1000 \times 1.1449$, which is about 1,145 dollars.
 
-**A: what test tells you whether a set of data is exponential rather than linear?** Whether the ratios between successive values are roughly constant, rather than the differences.
+**What test tells you whether a set of data is exponential rather than linear?** Whether the ratios between successive values are roughly constant, rather than the differences.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Some numbers are too big to write out and some are too small to see, so we learn two shortcuts: a way to write them compactly and a way to judge them roughly."
@@ -80,15 +81,15 @@ And the discipline that makes this honest is to state the estimate as a range ra
 
 ## Your turn
 
-**A: write 0.000007 in scientific notation.** Move the point six places right to get 7, so it is $7 \times 10^{-6}$.
+**Write 0.000007 in scientific notation.** Move the point six places right to get 7, so it is $7 \times 10^{-6}$.
 
-**A: write $6.02 \times 10^{23}$ in ordinary decimal form.** Six hundred and two followed by twenty-one zeros, that is 602,000,000,000,000,000,000,000.
+**Write $6.02 \times 10^{23}$ in ordinary decimal form.** Six hundred and two followed by twenty-one zeros, that is 602,000,000,000,000,000,000,000.
 
-**A: what is the order of magnitude of 45,000?** Its scientific notation is $4.5 \times 10^4$, so the order of magnitude is $10^4$.
+**What is the order of magnitude of 45,000?** Its scientific notation is $4.5 \times 10^4$, so the order of magnitude is $10^4$.
 
-**A: estimate how many seconds there are in a week without doing the multiplication.** Seven days times about 100,000 seconds a day is of the order $10^6$ seconds.
+**Estimate how many seconds there are in a week without doing the multiplication.** Seven days times about 100,000 seconds a day is of the order $10^6$ seconds.
 
-**A: why is it better to give an estimate as a range?** Because a range states honestly how much you know, while a single number hides the uncertainty and invites false confidence.
+**Why is it better to give an estimate as a range?** Because a range states honestly how much you know, while a single number hides the uncertainty and invites false confidence.
 
 ## What to take away
 

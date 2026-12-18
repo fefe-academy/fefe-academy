@@ -5,6 +5,7 @@ subject: chemistry
 unit: "G"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Spectroscopy and chromatography answer different questions about a molecule, and each answers its own exactly."
@@ -81,15 +82,15 @@ $$
 
 ## Your turn
 
-**A: a solution has an absorbance of 0.350 at 400 nm, with a molar absorptivity of 14000 L mol⁻¹ cm⁻¹ and a path length of 1.00 cm.** What is the concentration? $c = 0.350/14000 = 2.50 \times 10^{-5}\ \mathrm{mol\,L^{-1}}$.
+**A solution has an absorbance of 0.350 at 400 nm, with a molar absorptivity of 14000 L mol⁻¹ cm⁻¹ and a path length of 1.00 cm.** What is the concentration? $c = 0.350/14000 = 2.50 \times 10^{-5}\ \mathrm{mol\,L^{-1}}$.
 
-**A: what transmittance goes with an absorbance of 0.350?** $T = 10^{-0.350} = 0.447$, so 44.7% of the light passes through.
+**What transmittance goes with an absorbance of 0.350?** $T = 10^{-0.350} = 0.447$, so 44.7% of the light passes through.
 
-**A: why does NMR need a nucleus with a nonzero spin?** Because the resonance requires an intrinsic angular momentum and a magnetic dipole moment, and a nuclide with an odd number of protons and/or neutrons has a nonzero spin while one with even numbers of both is not NMR-active.
+**Why does NMR need a nucleus with a nonzero spin?** Because the resonance requires an intrinsic angular momentum and a magnetic dipole moment, and a nuclide with an odd number of protons and/or neutrons has a nonzero spin while one with even numbers of both is not NMR-active.
 
-**A: a mass spectrum shows a peak at m/z 3050 with isotope peaks spaced 1 apart.** Is the ion singly or doubly charged? Singly, because the isotope spacing of 1 corresponds to a charge of 1.
+**A mass spectrum shows a peak at m/z 3050 with isotope peaks spaced 1 apart.** Is the ion singly or doubly charged? Singly, because the isotope spacing of 1 corresponds to a charge of 1.
 
-**A: which region of an infrared spectrum identifies the compound rather than the functional group?** The fingerprint region below 1500 reciprocal centimeters, where the many troughs form a pattern used like a fingerprint.
+**Which region of an infrared spectrum identifies the compound rather than the functional group?** The fingerprint region below 1500 reciprocal centimeters, where the many troughs form a pattern used like a fingerprint.
 
 ## What to take away
 

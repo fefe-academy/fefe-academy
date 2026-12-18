@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Rocks are classified by how they formed and what they are made of, and a name is a summary of both."
@@ -87,15 +88,15 @@ And it tells you about **the history**, because the name is a statement about wh
 
 ## Your turn
 
-**A: why does the QAPF diagram put granite and rhyolite next to each other?** Because they are the same magma composition at different cooling rates, and the diagram separates composition from grain size.
+**Why does the QAPF diagram put granite and rhyolite next to each other?** Because they are the same magma composition at different cooling rates, and the diagram separates composition from grain size.
 
-**A: a coarse-grained rock has 10 percent quartz, 15 percent alkali feldspar, 45 percent plagioclase and 30 percent mafic minerals. What is it?** A gabbro, because the plagioclase to total feldspar ratio is $15/60 = 0.25$ and the mafic content of 30 percent places it in the gabbro field.
+**A coarse-grained rock has 10 percent quartz, 15 percent alkali feldspar, 45 percent plagioclase and 30 percent mafic minerals. What is it?** A gabbro, because the plagioclase to total feldspar ratio is $15/60 = 0.25$ and the mafic content of 30 percent places it in the gabbro field.
 
-**A: what is the color index, and what does it tell you?** The proportion of dark or ferromagnesian minerals in a rock, and it rises from felsic to ultramafic, so it is a quick measure of how mafic the rock is.
+**What is the color index, and what does it tell you?** The proportion of dark or ferromagnesian minerals in a rock, and it rises from felsic to ultramafic, so it is a quick measure of how mafic the rock is.
 
-**A: why is a silica-cemented sandstone a better building stone than a clay-cemented one of the same grain size?** Because the silica cement is much harder and bonds the grains more strongly, so the rock resists weathering and abrasion and carries higher loads.
+**Why is a silica-cemented sandstone a better building stone than a clay-cemented one of the same grain size?** Because the silica cement is much harder and bonds the grains more strongly, so the rock resists weathering and abrasion and carries higher loads.
 
-**A: how do graded bedding and cross-bedding differ, and what does each record?** Graded bedding has coarse grains below fine ones and records a waning current, while cross-bedding has inclined layers and records a migrating ripple or dune.
+**How do graded bedding and cross-bedding differ, and what does each record?** Graded bedding has coarse grains below fine ones and records a waning current, while cross-bedding has inclined layers and records a migrating ripple or dune.
 
 ## What to take away
 

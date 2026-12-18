@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The same machinery, run at different speeds and with different settings, produces two daughter cells that are identical or four that are deliberately different."
@@ -91,15 +92,15 @@ And the DNA content per gamete is therefore half that of a body cell, and that i
 
 ## Your turn
 
-**A: why does the cell cycle have checkpoints if the enzymes are already controlled?** Because the cyclin-CDK system controls timing but not correctness, and the checkpoints sense actual attachment and actual damage, and they hold the cell until the previous stage is genuinely finished.
+**Why does the cell cycle have checkpoints if the enzymes are already controlled?** Because the cyclin-CDK system controls timing but not correctness, and the checkpoints sense actual attachment and actual damage, and they hold the cell until the previous stage is genuinely finished.
 
-**A: what does the tension between cohesin and the pulling motor proteins signal?** That the kinetochore is properly attached to the spindle from one pole only, and that attachment generates tension, and that tension is what the checkpoint reads before allowing anaphase.
+**What does the tension between cohesin and the pulling motor proteins signal?** That the kinetochore is properly attached to the spindle from one pole only, and that attachment generates tension, and that tension is what the checkpoint reads before allowing anaphase.
 
-**A: a cell in metaphase has 46 chromosomes and 92 chromatids. What are its DNA content and chromosome count if the centromeres have already split?** 92 chromosomes and still 4C, because the DNA has not yet been divided between the daughters, so the chromosomes have separated in number but the cell is still one cell.
+**A cell in metaphase has 46 chromosomes and 92 chromatids. What are its DNA content and chromosome count if the centromeres have already split?** 92 chromosomes and still 4C, because the DNA has not yet been divided between the daughters, so the chromosomes have separated in number but the cell is still one cell.
 
-**A: why is prophase I of meiosis so much longer than prophase of mitosis?** Because the homologues have to be paired, held together by the synaptonemal complex, and recombined by crossing over, and none of that has any counterpart in mitosis.
+**Why is prophase I of meiosis so much longer than prophase of mitosis?** Because the homologues have to be paired, held together by the synaptonemal complex, and recombined by crossing over, and none of that has any counterpart in mitosis.
 
-**A: what would happen if meiosis II were preceded by a round of DNA replication?** Each of the two haploid cells would end up with 4C DNA instead of 1C, and the resulting gametes would carry twice the normal chromosome content, which is exactly the error of meiosis I nondisjunction but applied to both divisions.
+**What would happen if meiosis II were preceded by a round of DNA replication?** Each of the two haploid cells would end up with 4C DNA instead of 1C, and the resulting gametes would carry twice the normal chromosome content, which is exactly the error of meiosis I nondisjunction but applied to both divisions.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 59
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Two ways of joining components, and the one rule that tells you which is which at a glance."
@@ -165,15 +166,15 @@ circuit does not black out the whole building.
 
 ## Your turn
 
-**A: what is the defining feature of components in series?** They are connected along a single electrical path, and the same electric current flows through every one of them. And that is what makes the rule about adding their resistances work.
+**What is the defining feature of components in series?** They are connected along a single electrical path, and the same electric current flows through every one of them. And that is what makes the rule about adding their resistances work.
 
-**A: what is the defining feature of components in parallel?** They are joined across the same two points, so each one has the full voltage across it. And each branch carries its own current.
+**What is the defining feature of components in parallel?** They are joined across the same two points, so each one has the full voltage across it. And each branch carries its own current.
 
-**A: two 6-ohm resistors in series across a 12-volt battery. What is the total resistance and the current?** 12 ohms and 1 amp. And the resistances add, and 12 divided by 12 is 1.
+**Two 6-ohm resistors in series across a 12-volt battery. What is the total resistance and the current?** 12 ohms and 1 amp. And the resistances add, and 12 divided by 12 is 1.
 
-**A: the same two 6-ohm resistors in parallel across 12 volts. What is the total resistance and the current?** 3 ohms and 4 amps. And the total resistance in parallel is always smaller than the smallest one, and 12 divided by 3 is 4.
+**The same two 6-ohm resistors in parallel across 12 volts. What is the total resistance and the current?** 3 ohms and 4 amps. And the total resistance in parallel is always smaller than the smallest one, and 12 divided by 3 is 4.
 
-**A: what do the old-style Christmas lights teach you?** That a series string dies with a single failed bulb, because the current has one path and a gap in it stops everything. And that is why modern strings are wired in parallel.
+**What do the old-style Christmas lights teach you?** That a series string dies with a single failed bulb, because the current has one path and a gap in it stops everything. And that is why modern strings are wired in parallel.
 
 ## What to take away
 

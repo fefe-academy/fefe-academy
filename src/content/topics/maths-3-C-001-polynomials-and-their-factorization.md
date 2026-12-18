@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A polynomial is a sum of powers of one letter, and breaking one into factors is the closest mathematics gets to taking something apart and seeing how it is built."
@@ -93,15 +94,15 @@ And that is the idea behind a Taylor series, and it is how a calculator computes
 
 ## Your turn
 
-**A: what is the degree of $4x^5 - 2x^2 + 9$?** It is 5, because 5 is the largest power of $x$ present.
+**What is the degree of $4x^5 - 2x^2 + 9$?** It is 5, because 5 is the largest power of $x$ present.
 
-**A: factor $3x^2 + 12x$.** Take out the common factor $3x$ and you get $3x(x + 4)$.
+**Factor $3x^2 + 12x$.** Take out the common factor $3x$ and you get $3x(x + 4)$.
 
-**A: factor $x^2 - 25$.** It is a difference of two squares, so it is $(x - 5)(x + 5)$.
+**Factor $x^2 - 25$.** It is a difference of two squares, so it is $(x - 5)(x + 5)$.
 
-**A: use the remainder theorem to test whether $x = -3$ is a root of $x^2 + x - 6$.** Evaluate: $9 - 3 - 6 = 0$, so yes, $x = -3$ is a root.
+**Use the remainder theorem to test whether $x = -3$ is a root of $x^2 + x - 6$.** Evaluate: $9 - 3 - 6 = 0$, so yes, $x = -3$ is a root.
 
-**A: why can $3x^2 + 2x$ not be simplified?** Because $3x^2$ and $2x$ are not like terms, they have different powers of $x$, and unlike terms cannot be combined.
+**Why can $3x^2 + 2x$ not be simplified?** Because $3x^2$ and $2x$ are not like terms, they have different powers of $x$, and unlike terms cannot be combined.
 
 ## What to take away
 

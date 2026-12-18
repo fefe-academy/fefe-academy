@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Why the loudest sound you can bear and the quietest sound you can hear are a million million times apart."
@@ -175,22 +176,22 @@ real instrument.
 
 ## Your turn
 
-**A: what is the intensity level of a sound whose intensity is
+**What is the intensity level of a sound whose intensity is
 $10^{-6}$ W/m²?** $10\log_{10}(10^{-6}/10^{-12}) = 10\log_{10}(10^6) =
 60$ dB.
 
-**A: a sound is 90 dB. What is its intensity?** $I = I_0 \times
+**A sound is 90 dB. What is its intensity?** $I = I_0 \times
 10^{90/10} = 10^{-12} \times 10^9 = 10^{-3}$ W/m².
 
-**A: how much more intense is 70 dB than 40 dB?** $10^{(70-40)/10} =
+**How much more intense is 70 dB than 40 dB?** $10^{(70-40)/10} =
 10^3$ — a thousand times.
 
-**A: why does a violin and a flute playing the same note sound
+**Why does a violin and a flute playing the same note sound
 different?** Different harmonic content. The flute is nearly a pure
 tone, the violin has a rich set of overtones, and the ear reads that
 mixture as the timbre.
 
-**A: why is 120 dB dangerous and 110 dB merely loud?** The scale is
+**Why is 120 dB dangerous and 110 dB merely loud?** The scale is
 logarithmic, so 120 dB is ten times the intensity of 110 dB, and the
 ear's tolerance is exceeded well before the pain threshold.
 

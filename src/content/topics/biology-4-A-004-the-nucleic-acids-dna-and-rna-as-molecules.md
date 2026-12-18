@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 4
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "DNA and RNA are the biomolecules that carry the instructions. Here is what they are made of, and how their shape was found out."
@@ -141,25 +142,25 @@ DNA.
 
 ## Your turn
 
-**A: what are the three parts of a nucleotide?** A nitrogenous base, a
+**What are the three parts of a nucleotide?** A nitrogenous base, a
 five-carbon sugar and a phosphate group, and the phosphate links each one
 to the next to make a chain.
 
-**A: why does adenine have to pair with thymine and not with guanine?**
+**Why does adenine have to pair with thymine and not with guanine?**
 Because of size and shape. Adenine is a smaller base and guanine is a
 larger one, and only the small pairs with the small and the large with
 the large, so the helix keeps the same width all the way down.
 
-**A: what did Chargaff's rules tell you before anyone knew the
+**What did Chargaff's rules tell you before anyone knew the
 structure?** That in any species the amount of guanine equals the
 cytosine and the adenine equals the thymine, with no explanation for
 why.
 
-**A: how long would the DNA in one of your cells be if you stretched it
+**How long would the DNA in one of your cells be if you stretched it
 out?** About 2 meters, because three billion base pairs at about
 two-thirds of a nanometre each is roughly that.
 
-**A: what is the difference between RNA and DNA?** RNA usually has one
+**What is the difference between RNA and DNA?** RNA usually has one
 strand, it has ribose rather than deoxyribose, and it has uracil in
 place of thymine.
 

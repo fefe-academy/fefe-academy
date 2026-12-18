@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Four carbons and ten hydrogens make two completely different molecules. The formula does not tell you which one you have."
@@ -170,24 +171,24 @@ exactly why the IUPAC names carry those prefixes.**
 
 ## Your turn
 
-**A: how many structural isomers does $C_4H_9Br$ have?** Two skeletons
+**How many structural isomers does $C_4H_9Br$ have?** Two skeletons
 for the butyl group, and on each, the bromine can go on any of the
 distinct carbons. Count the distinct positions on each skeleton.
 
-**A: are 1-propanol and methoxyethane functional isomers?** Yes. One is an
+**Are 1-propanol and methoxyethane functional isomers?** Yes. One is an
 alcohol and the other is an ether, so the functional group is different
 and they are functional isomers even though they share a formula. The pair
 propanal and acetone is the standard example of the same thing.
 
-**A: why does neopentane have only one monobrominated product?** All
+**Why does neopentane have only one monobrominated product?** All
 twelve hydrogens are equivalent, because the molecule has the symmetry of
 a tetrahedron with identical groups at its corners.
 
-**A: why do two structural isomers have different infrared spectra?**
+**Why do two structural isomers have different infrared spectra?**
 Their functional groups vibrate differently, and the infrared spectrum is
 largely determined by those vibration modes.
 
-**A: how many structural isomers does $C_4H_{10}$ have, and what are they
+**How many structural isomers does $C_4H_{10}$ have, and what are they
 called?** Two, and they are n-butane and isobutane, or 2-methylpropane.
 
 ## What to take away

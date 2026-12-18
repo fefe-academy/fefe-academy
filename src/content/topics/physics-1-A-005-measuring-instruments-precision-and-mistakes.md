@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 5
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-005-measuring-instruments-precision-and-mistakes.pdf"
@@ -26,9 +27,9 @@ Length, you measure with a ruler. Mass, with a balance. Time, with a
 stopwatch. Temperature, with a thermometer.
 
 And every instrument has a smallest step it can show. That is called its
-**least count**. A meter rule has millimetre divisions, so its least
-count is one millimetre. A micrometer screw gauge goes down to a
-hundredth of a millimetre.
+**least count**. A meter rule has millimeter divisions, so its least
+count is one millimeter. A micrometer screw gauge goes down to a
+hundredth of a millimeter.
 
 So the comparison is simple. Smaller least count, more precise
 instrument.
@@ -97,33 +98,33 @@ where the liquid climbs up the glass. At eye level, the center of that
 curve is your reading.
 
 Second habit: **report one more digit than you are sure of**. If your
-ruler has millimetre marks, the millimetres are certain, but you can
+ruler has millimeter marks, the millimeters are certain, but you can
 usually estimate the next one. That is not cheating. That is a better
 estimate.
 
 That last habit has a name: **significant figures**. They are the digits
 you can actually trust.
 
-With a millimetre ruler, a reading of one hundred and fourteen
-millimetres has three significant figures. The one, the one and the four
+With a millimeter ruler, a reading of one hundred and fourteen
+millimeters has three significant figures. The one, the one and the four
 are all certain.
 
 And a measurement must never claim more precision than the instrument
-has. If you write one hundred and fourteen point three two millimetres,
-from a millimetre ruler, you have not measured better. You have made up
+has. If you write one hundred and fourteen point three two millimeters,
+from a millimeter ruler, you have not measured better. You have made up
 two digits.
 
-So the honest way to write it is one hundred and fourteen millimetres, or
+So the honest way to write it is one hundred and fourteen millimeters, or
 eleven point four centimeters, and to say which instrument you used.
 
 ## Reporting a measurement
 
-Let's put it together. You measure a pencil with a millimetre ruler and
-you get one hundred and seventy-eight millimetres. What is the honest way
+Let's put it together. You measure a pencil with a millimeter ruler and
+you get one hundred and seventy-eight millimeters. What is the honest way
 to report that?
 
-One hundred and seventy-eight millimetres. And because the least count is
-one millimetre, the reading could be up to half a millimetre either way.
+One hundred and seventy-eight millimeters. And because the least count is
+one millimeter, the reading could be up to half a millimeter either way.
 So really it is somewhere between one hundred and seventy-seven and a
 half, and one hundred and seventy-eight and a half.
 
@@ -133,15 +134,15 @@ to trust it.
 
 ## Your turn
 
-**A: what is the difference between accuracy and precision?** Accuracy is how close your measurement is to the true value, and precision is how close your repeated readings are to each other. And a badly adjusted ruler can be very precise and completely wrong, because it repeats the same mistake every time.
+**What is the difference between accuracy and precision?** Accuracy is how close your measurement is to the true value, and precision is how close your repeated readings are to each other. And a badly adjusted ruler can be very precise and completely wrong, because it repeats the same mistake every time.
 
-**A: what are the two kinds of error?** Systematic error, which is a bias that pushes every reading the same way in the same direction, and random error, which is scatter that lands either side of the true value. And they behave completely differently when you repeat the measurement.
+**What are the two kinds of error?** Systematic error, which is a bias that pushes every reading the same way in the same direction, and random error, which is scatter that lands either side of the true value. And they behave completely differently when you repeat the measurement.
 
-**A: why does averaging several readings reduce random error but not systematic error?** Because the random scatter cancels out: the errors fall some above and some below the true value, so the average moves toward the truth. And a systematic bias is the same wrong answer every time, so averaging it just gives you the same wrong answer more confidently.
+**Why does averaging several readings reduce random error but not systematic error?** Because the random scatter cancels out: the errors fall some above and some below the true value, so the average moves toward the truth. And a systematic bias is the same wrong answer every time, so averaging it just gives you the same wrong answer more confidently.
 
-**A: what would you use to measure the thickness of a sheet of paper, and why not a ruler?** A micrometer screw gauge, which reads to a hundredth of a millimetre. And a ruler cannot, because the paper is far thinner than the smallest division on the ruler, and what the ruler would show you is mostly its own error.
+**What would you use to measure the thickness of a sheet of paper, and why not a ruler?** A micrometer screw gauge, which reads to a hundredth of a millimeter. And a ruler cannot, because the paper is far thinner than the smallest division on the ruler, and what the ruler would show you is mostly its own error.
 
-**A: how should you report a measurement?** With the right number of significant figures, which means no more precision than the instrument really has. And the uncertainty tells you which digit is the uncertain one, and the digits before it are the ones you can trust.
+**How should you report a measurement?** With the right number of significant figures, which means no more precision than the instrument really has. And the uncertainty tells you which digit is the uncertain one, and the digits before it are the ones you can trust.
 
 ## What to take away
 

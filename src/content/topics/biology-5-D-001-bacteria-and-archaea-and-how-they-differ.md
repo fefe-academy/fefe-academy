@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two kinds of prokaryote that look alike under a microscope and are as different from each other as either is from a human."
@@ -99,15 +100,15 @@ And that matches the textbook 20 minutes, and it is the number that determines h
 
 ## Your turn
 
-**A: what are the three lines of evidence that split archaea from bacteria?** The absence of peptidoglycan in the cell wall, the presence of unusual coenzymes, and the difference in the sequence of the 16S ribosomal RNA gene.
+**What are the three lines of evidence that split archaea from bacteria?** The absence of peptidoglycan in the cell wall, the presence of unusual coenzymes, and the difference in the sequence of the 16S ribosomal RNA gene.
 
-**A: why do archaeal membranes survive extreme heat?** Because their lipids are ether-linked rather than ester-linked and their chains point in opposite directions in the two layers, which makes the membrane far less fluid and far more stable at high temperature.
+**Why do archaeal membranes survive extreme heat?** Because their lipids are ether-linked rather than ester-linked and their chains point in opposite directions in the two layers, which makes the membrane far less fluid and far more stable at high temperature.
 
-**A: why is the 70S bacterial ribosome such a useful antibiotic target?** Because it differs enough from the 80S ribosome of the eukaryotic cytoplasm that the antibiotic can bind it and not the human one, and many of the most effective antibiotics work by blocking the bacterial ribosome.
+**Why is the 70S bacterial ribosome such a useful antibiotic target?** Because it differs enough from the 80S ribosome of the eukaryotic cytoplasm that the antibiotic can bind it and not the human one, and many of the most effective antibiotics work by blocking the bacterial ribosome.
 
-**A: a culture grows from 2.0 times 10 to the 8 to 8.0 times 10 to the 8 cells per milliliter in 25 minutes. What is the generation time?** The ratio is 4, so the growth rate is the natural log of 4 divided by 25, which is 0.0554 per minute, and the generation time is the reciprocal, which is about 18 minutes.
+**A culture grows from 2.0 times 10 to the 8 to 8.0 times 10 to the 8 cells per milliliter in 25 minutes. What is the generation time?** The ratio is 4, so the growth rate is the natural log of 4 divided by 25, which is 0.0554 per minute, and the generation time is the reciprocal, which is about 18 minutes.
 
-**A: why are endospores a serious problem for sterilization?** Because they are so resistant to heat, radiation and chemicals that ordinary sterilization procedures can kill everything else and leave them viable, and they can then germinate when conditions improve.
+**Why are endospores a serious problem for sterilization?** Because they are so resistant to heat, radiation and chemicals that ordinary sterilization procedures can kill everything else and leave them viable, and they can then germinate when conditions improve.
 
 ## What to take away
 

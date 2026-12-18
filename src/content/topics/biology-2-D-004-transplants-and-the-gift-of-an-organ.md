@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 4
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A transplant is an extraordinary thing: an organ taken out of one body and made to work inside another, while an immune system watches for it the whole time."
@@ -71,15 +72,15 @@ And the thing that makes donation worth doing is arithmetic: one person can give
 
 ## Your turn
 
-**A: what is the difference between an autograft and an allograft?** An autograft is tissue moved within one person, so there is no immune problem. And an allograft is tissue between two members of the same species who are not genetically identical, and that is where rejection comes in.
+**What is the difference between an autograft and an allograft?** An autograft is tissue moved within one person, so there is no immune problem. And an allograft is tissue between two members of the same species who are not genetically identical, and that is where rejection comes in.
 
-**A: why did transplant surgery only become routine after 1978?** Because until then the immunosuppressive drugs available were too weak to let a patient survive the operation. And the arrival of ciclosporin in clinical use that year is what turned transplantation from an experiment into a routine.
+**Why did transplant surgery only become routine after 1978?** Because until then the immunosuppressive drugs available were too weak to let a patient survive the operation. And the arrival of ciclosporin in clinical use that year is what turned transplantation from an experiment into a routine.
 
-**A: what is rejection, and what two things prevent it?** It is the recipient's immune system attacking the donor organ because the HLA markers are different. And it is prevented by matching the tissue beforehand and by suppressing the immune system with drugs.
+**What is rejection, and what two things prevent it?** It is the recipient's immune system attacking the donor organ because the HLA markers are different. And it is prevented by matching the tissue beforehand and by suppressing the immune system with drugs.
 
-**A: how do opt-in and opt-out differ, and what difference does it make?** Under opt-in only people who explicitly agreed are donors; under opt-out anyone who has not refused is a donor. And the effect is large, with Spain reaching 46.91 donors per million in 2019 under its opt-out system.
+**How do opt-in and opt-out differ, and what difference does it make?** Under opt-in only people who explicitly agreed are donors; under opt-out anyone who has not refused is a donor. And the effect is large, with Spain reaching 46.91 donors per million in 2019 under its opt-out system.
 
-**A: what is the MELD score and why is it used?** It is an evidence-based measure, derived from laboratory values, that reflects how severe a patient's liver disease is. And it is used in liver allocation as a way of weighing urgency against the chance of a good outcome.
+**What is the MELD score and why is it used?** It is an evidence-based measure, derived from laboratory values, that reflects how severe a patient's liver disease is. And it is used in liver allocation as a way of weighing urgency against the chance of a good outcome.
 
 ## What to take away
 

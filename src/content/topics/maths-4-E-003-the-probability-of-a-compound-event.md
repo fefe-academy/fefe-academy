@@ -1,10 +1,11 @@
 ---
-title: "The Probability of a Compound Event"
+title: "Compound Events: Sequences and Dependence"
 level: 4
 subject: maths
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Some events happen in stages and some stages depend on each other. And the difference decides whether you multiply probabilities or add them."
@@ -85,15 +86,15 @@ And in epidemiology the compound event that matters is usually a chain of transm
 
 ## Your turn
 
-**A: a bag holds 5 red and 5 white counters. Two are drawn without replacement. What is the probability of one of each?** It is $\frac{5}{10} \times \frac{5}{9} + \frac{5}{10} \times \frac{5}{9} = 0.556$.
+**A bag holds 5 red and 5 white counters. Two are drawn without replacement. What is the probability of one of each?** It is $\frac{5}{10} \times \frac{5}{9} + \frac{5}{10} \times \frac{5}{9} = 0.556$.
 
-**A: a machine has two independent parts, each working 80% of the time. What is the probability that at least one works?** One minus the probability that neither works, which is $1 - 0.2 \times 0.2 = 0.96$.
+**A machine has two independent parts, each working 80% of the time. What is the probability that at least one works?** One minus the probability that neither works, which is $1 - 0.2 \times 0.2 = 0.96$.
 
-**A: why is drawing two counters from a bag without replacement dependent?** Because the first counter changes the contents, so the odds for the second are not the odds for the first.
+**Why is drawing two counters from a bag without replacement dependent?** Because the first counter changes the contents, so the odds for the second are not the odds for the first.
 
-**A: three independent steps each succeed with probability 0.9. What is the probability that all three succeed?** It is $0.9^3 = 0.729$.
+**Three independent steps each succeed with probability 0.9. What is the probability that all three succeed?** It is $0.9^3 = 0.729$.
 
-**A: which arrangement is more reliable, two 90% components in series or in parallel?** In parallel, because the system fails only if both fail, which is $0.1 \times 0.1 = 0.01$, so it works 99% of the time.
+**Which arrangement is more reliable, two 90% components in series or in parallel?** In parallel, because the system fails only if both fail, which is $0.1 \times 0.1 = 0.01$, so it works 99% of the time.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Water speeds up in a narrow pipe and the pressure there drops. That one fact explains the carburetor, the wing, the curveball and the speed of sound."
@@ -203,25 +204,25 @@ pressure.**
 
 ## Your turn
 
-**A: a pipe of area 0.02 m² narrows to 0.005 m². If the water flows
+**A pipe of area 0.02 m² narrows to 0.005 m². If the water flows
 at 2.0 m/s in the wide section, how fast is it in the narrow one?**
 By continuity, $v_2 = v_1 A_1/A_2 = 2.0 \times 4 = 8.0$ m/s.
 
-**A: water flows at 3.0 m/s through a horizontal pipe where the pressure
+**Water flows at 3.0 m/s through a horizontal pipe where the pressure
 is 150,000 Pa. What is the pressure where the water is moving at
 5.0 m/s?** $P_2 = 150000 + 500 \times (9 - 25) = 150000 - 8000 =
 142,000$ Pa.
 
-**A: why does the pressure drop as the pipe narrows?** Because the
+**Why does the pressure drop as the pipe narrows?** Because the
 water has to speed up to get through, and the kinetic energy it gains
 comes out of the pressure energy.
 
-**A: helium atoms and nitrogen molecules are at the same temperature.
+**Helium atoms and nitrogen molecules are at the same temperature.
 Which moves faster?** The helium, by about a factor of $\sqrt{28/4} =
 2.6$, because at the same temperature they have the same average
 kinetic energy, and the helium atoms are far lighter.
 
-**A: a cricket ball thrown with a spin curves in the direction of the
+**A cricket ball thrown with a spin curves in the direction of the
 spin. Why?** The spinning ball drags a boundary layer of air around
 with it, making the airflow faster on one side, and the lower pressure
 on that side accelerates the ball toward it. That is the Magnus

@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A human cell has the same genome as every other human cell, and the difference between a neuron and a skin cell is almost entirely in which genes are read and how much."
@@ -89,15 +90,15 @@ And so about one regulatory site in ten generations acquires a change, and that 
 
 ## Your turn
 
-**A: how does the lac operon decide whether to make the lactose enzymes?** It needs two signals at once, and lactose must be present to inactivate the repressor, and glucose must be absent to relieve catabolite repression, and only with both conditions met are the enzymes made.
+**How does the lac operon decide whether to make the lactose enzymes?** It needs two signals at once, and lactose must be present to inactivate the repressor, and glucose must be absent to relieve catabolite repression, and only with both conditions met are the enzymes made.
 
-**A: what does methylation of a CpG site do to a gene?** It switches the gene off, by blocking transcription factor binding or by recruiting proteins that compact the chromatin, and the pattern is copied to the daughter cell so the shut state is inherited.
+**What does methylation of a CpG site do to a gene?** It switches the gene off, by blocking transcription factor binding or by recruiting proteins that compact the chromatin, and the pattern is copied to the daughter cell so the shut state is inherited.
 
-**A: what is the C-value paradox?** It is that the amount of DNA per cell does not match the complexity of the organism, and some amphibians have far larger genomes than the human one, with most of the excess being repetitive sequence of unknown function.
+**What is the C-value paradox?** It is that the amount of DNA per cell does not match the complexity of the organism, and some amphibians have far larger genomes than the human one, with most of the excess being repetitive sequence of unknown function.
 
-**A: a human cell has 3.1 billion base pairs and 20,000 protein-coding genes. What is the average number of base pairs per gene?** 3.1 times 10 to the 9 divided by 20,000, which is 155,000 base pairs per gene.
+**A human cell has 3.1 billion base pairs and 20,000 protein-coding genes. What is the average number of base pairs per gene?** 3.1 times 10 to the 9 divided by 20,000, which is 155,000 base pairs per gene.
 
-**A: why is the 16S ribosomal RNA gene so useful for classifying organisms?** Because it is present in every prokaryote, because it is long enough to carry a lot of phylogenetic information, and because it diverges slowly, so even very distantly related organisms have comparable sequences.
+**Why is the 16S ribosomal RNA gene so useful for classifying organisms?** Because it is present in every prokaryote, because it is long enough to carry a lot of phylogenetic information, and because it diverges slowly, so even very distantly related organisms have comparable sequences.
 
 ## What to take away
 

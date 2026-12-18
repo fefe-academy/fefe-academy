@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The strength of the pull between ions, and the clever route to a number that cannot be measured directly."
@@ -163,23 +164,23 @@ point, a hard crystal and a poor solubility.**
 
 ## Your turn
 
-**A: why does magnesium oxide have a lattice energy of −3795 kJ/mol when
+**Why does magnesium oxide have a lattice energy of −3795 kJ/mol when
 sodium chloride has −786?** Because Mg²⁺ and O²⁻ carry four times the
 charge product of Na⁺ and Cl⁻, and the attraction scales with it.
 
-**A: the lattice energy of sodium iodide is −704 kJ/mol and of sodium
+**The lattice energy of sodium iodide is −704 kJ/mol and of sodium
 fluoride is −1030 kJ/mol. What is the trend?** Going down the group the
 cation gets bigger, the ions sit further apart, and the attraction falls.
 
-**A: in the Born-Haber cycle, which step is the unknown?** The lattice
+**In the Born-Haber cycle, which step is the unknown?** The lattice
 formation step, because it cannot be measured directly.
 
-**A: the ionization energy of sodium is 496 kJ/mol and the electron
+**The ionization energy of sodium is 496 kJ/mol and the electron
 affinity of chlorine is 349 kJ/mol. Why do they have opposite signs in
 the sum?** Ionizing removes an electron and costs energy; attaching one
 releases energy. One is endothermic and one is exothermic.
 
-**A: the calculated lattice enthalpy of NaCl is −787.3 kJ/mol and the
+**The calculated lattice enthalpy of NaCl is −787.3 kJ/mol and the
 experimental value is −786 kJ/mol. Why the small gap?** Each step is a
 measured value carrying its own uncertainty, and the subtraction
 propagates it.

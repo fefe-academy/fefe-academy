@@ -5,6 +5,7 @@ subject: chemistry
 unit: "H"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Strong bonds and weak bonds, and why the weak ones decide the shape of everything around you."
@@ -147,31 +148,31 @@ molecule, is the last lesson of the bonding unit.**
 
 ## Your turn
 
-**A: why does a diamond scratch everything?** Covalent bonds between
+**Why does a diamond scratch everything?** Covalent bonds between
 carbon atoms are exceptionally strong, and the network is rigid in every
 direction.
 
-**A: why does water have a higher boiling point than ammonia?** Both
+**Why does water have a higher boiling point than ammonia?** Both
 have hydrogen, but oxygen is smaller and holds its electrons more
 tightly, so water's hydrogen bonds are stronger. And water has two of
 them per molecule; ammonia has one.
 
-**A: why does a diamond sink in water while graphite floats?** Diamond
+**Why does a diamond sink in water while graphite floats?** Diamond
 is a rigid three-dimensional network with no free molecules. Graphite
 has sheets of carbon held to each other by weak London forces, and those
 sheets slide apart — which is also why graphite is used as a lubricant.
 
-**A: what shape is a molecule with two bonding pairs and one lone pair,
+**What shape is a molecule with two bonding pairs and one lone pair,
 like water?** Bent. The three electron pairs spread out as far as they
 can — into a triangle — and the molecule has the shape of two of the
 corners. That is why water is polar and bent rather than straight. The
 method for working it out is in the last lesson of the bonding unit.
 
-**A: why does a double bond take more energy to break than a single one?** It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. So pulling all of them apart takes proportionally more energy.
+**Why does a double bond take more energy to break than a single one?** It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. So pulling all of them apart takes proportionally more energy.
 
 ## What to take away
 
 Strong bonds build molecules; weak bonds decide what the everyday world
 is like. Hydrogen bonding explains water's boiling point, ice floating,
 and the double helix. And the shape of a molecule comes from the way its
-electron pairs spread out to minimise repulsion.
+electron pairs spread out to minimize repulsion.

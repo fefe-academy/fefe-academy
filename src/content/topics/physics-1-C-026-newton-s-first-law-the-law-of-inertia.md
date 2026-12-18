@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 26
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Why a bus jolt throws you forward, and why nothing keeps a puck moving except friction."
@@ -148,15 +149,15 @@ is not going anywhere interesting.
 
 ## Your turn
 
-**A: state Newton's first law, and which four words carry the whole law?** An object stays at rest, or in motion at constant speed in a straight line, unless acted upon by an unbalanced force. And read it again paying attention to the last four words, because that is where the whole law lives.
+**State Newton's first law, and which four words carry the whole law?** An object stays at rest, or in motion at constant speed in a straight line, unless acted upon by an unbalanced force. And read it again paying attention to the last four words, because that is where the whole law lives.
 
-**A: what is the part of it that is not intuitive?** That no force is needed to keep something moving. And a force is only ever needed to change something: to speed it up, slow it down, or turn it.
+**What is the part of it that is not intuitive?** That no force is needed to keep something moving. And a force is only ever needed to change something: to speed it up, slow it down, or turn it.
 
-**A: why do you stumble forward when a bus brakes suddenly?** Because your body keeps moving at the old speed. And the bus has stopped around you, but nothing has yet acted on your body to slow it down, so for a moment you and the bus are going at different speeds.
+**Why do you stumble forward when a bus brakes suddenly?** Because your body keeps moving at the old speed. And the bus has stopped around you, but nothing has yet acted on your body to slow it down, so for a moment you and the bus are going at different speeds.
 
-**A: what does a puck on frictionless ice do?** It keeps moving in a straight line at constant speed, in principle forever. And that is the purest demonstration of the law there is, because with no friction there is no net force at all.
+**What does a puck on frictionless ice do?** It keeps moving in a straight line at constant speed, in principle forever. And that is the purest demonstration of the law there is, because with no friction there is no net force at all.
 
-**A: what is the deeper version of the law that changes what rest means?** The relativistic one. And there is no absolute rest anywhere: every observer has their own rest frame, and the law holds in each of them, and that is something Newton could not have known.
+**What is the deeper version of the law that changes what rest means?** The relativistic one. And there is no absolute rest anywhere: every observer has their own rest frame, and the law holds in each of them, and that is something Newton could not have known.
 
 ## What to take away
 

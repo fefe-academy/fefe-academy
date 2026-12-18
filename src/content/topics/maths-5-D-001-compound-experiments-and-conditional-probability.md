@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two experiments in a row, where the first changes the odds on the second. And the machinery for that is the whole reason probability has a notation."
@@ -111,15 +112,15 @@ And in geology the same structure appears when you are trying to work out which 
 
 ## Your turn
 
-**A: $P(A) = 0.4$, $P(B) = 0.5$ and $P(A \cap B) = 0.1$. What is $P(A \mid B)$?** It is $\frac{0.1}{0.5} = 0.2$.
+**$P(A) = 0.4$, $P(B) = 0.5$ and $P(A \cap B) = 0.1$. What is $P(A \mid B)$?** It is $\frac{0.1}{0.5} = 0.2$.
 
-**A: two dice are rolled. What is the probability that the second is a 6 given that the first was a 5?** The rolls are independent, so it is $\frac{1}{6}$, and the conditioning changes nothing.
+**Two dice are rolled. What is the probability that the second is a 6 given that the first was a 5?** The rolls are independent, so it is $\frac{1}{6}$, and the conditioning changes nothing.
 
-**A: a bag holds 3 red and 5 blue counters. Two are drawn without replacement. What is the probability the second is red given the first was blue?** There are 9 counters left and 3 red ones, so it is $\frac{3}{9} = \frac{1}{3}$.
+**A bag holds 3 red and 5 blue counters. Two are drawn without replacement. What is the probability the second is red given the first was blue?** There are 9 counters left and 3 red ones, so it is $\frac{3}{9} = \frac{1}{3}$.
 
-**A: why does $P(A \mid B)$ need $P(B) > 0$?** Because you divide by $P(B)$, and an event that never happens leaves you with no information to condition on.
+**Why does $P(A \mid B)$ need $P(B) > 0$?** Because you divide by $P(B)$, and an event that never happens leaves you with no information to condition on.
 
-**A: a chain has three links, and each works independently with probability 0.9. What is the probability that the whole chain works?** It is $0.9^3 = 0.729$.
+**A chain has three links, and each works independently with probability 0.9. What is the probability that the whole chain works?** It is $0.9^3 = 0.729$.
 
 ## What to take away
 

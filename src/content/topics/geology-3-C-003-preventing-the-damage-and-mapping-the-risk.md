@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "You cannot stop an earthquake. You can map where it will hurt, and you can build so that it does not."
@@ -89,15 +90,15 @@ And if a setback moved the 200 houses out of the zone at a cost of 60,000 dollar
 
 ## Your turn
 
-**A: what does a seismic hazard map actually show?** The expected ground motion at each location for a stated probability over a stated period, usually 50 years.
+**What does a seismic hazard map actually show?** The expected ground motion at each location for a stated probability over a stated period, usually 50 years.
 
-**A: why is land use planning cheaper than building codes?** Because it acts before construction and can keep vulnerable development out of hazardous ground entirely, while codes act on buildings that are already going to be built.
+**Why is land use planning cheaper than building codes?** Because it acts before construction and can keep vulnerable development out of hazardous ground entirely, while codes act on buildings that are already going to be built.
 
-**A: in the tsunami calculation, what fraction of the death toll does the warning system remove?** It reduces expected deaths from about 57,000 to about 6,180, which is a factor of roughly 9.
+**In the tsunami calculation, what fraction of the death toll does the warning system remove?** It reduces expected deaths from about 57,000 to about 6,180, which is a factor of roughly 9.
 
-**A: a flood zone contains 200 houses worth 250,000 dollars each, with average damage of 40 percent at the 1 percent annual event. What is the expected annual loss?** 0.01 times 200 times 0.4 times 250,000, which is 200,000 dollars per year.
+**A flood zone contains 200 houses worth 250,000 dollars each, with average damage of 40 percent at the 1 percent annual event. What is the expected annual loss?** 0.01 times 200 times 0.4 times 250,000, which is 200,000 dollars per year.
 
-**A: why do warning systems fail so often?** Because the value of a warning depends on people knowing what to do when they receive it, and because the warning may be misunderstood or ignored.
+**Why do warning systems fail so often?** Because the value of a warning depends on people knowing what to do when they receive it, and because the warning may be misunderstood or ignored.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 4
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The third of the body's big functions, what it actually involves, and the two ideas about it that everybody gets wrong."
@@ -44,10 +45,10 @@ of two.
 
 And in a human body cell there are 23 pairs of chromosomes, so 46 in
 total. And meiosis, the division that makes gametes, halves that number
-to 23, and then the two gametes join at fertilisation and the count goes
+to 23, and then the two gametes join at fertilization and the count goes
 back to 46.
 
-### The calculation through meiosis and fertilisation
+### The calculation through meiosis and fertilization
 
 And the arithmetic is worth doing once, because it explains where the
 variation comes from.
@@ -151,24 +152,24 @@ about their own body.
 
 ## Your turn
 
-**A: why does sexual reproduction cost more than asexual reproduction?**
+**Why does sexual reproduction cost more than asexual reproduction?**
 Because it needs two parents and it involves building gametes, and
 because it takes longer. What it buys is variation, which protects a
 population when the environment changes.
 
-**A: how many chromosomes does a human gamete hold, and where does the
+**How many chromosomes does a human gamete hold, and where does the
 other half go?** Twenty-three, one from each pair. The other 23 come from
-the other parent at fertilisation, giving 46 again.
+the other parent at fertilization, giving 46 again.
 
-**A: why are two siblings who share parents not identical?** Because
+**Why are two siblings who share parents not identical?** Because
 meiosis shuffles the chromosomes randomly, so each child gets a
 different combination from the same two parents.
 
-**A: what makes consent valid, beyond the person saying yes?** It has to
+**What makes consent valid, beyond the person saying yes?** It has to
 be freely given, specific, informed and active, and it can be taken back
 at any time.
 
-**A: what is the difference between contraception and ending a
+**What is the difference between contraception and ending a
 pregnancy?** Contraception stops a pregnancy from starting. Ending one
 acts later, and the two are different things with different risks, and
 the law treats them differently.

@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Near the speed of light, mass is a measure of energy and energy is a measure of mass, and the conversion factor is c squared."
@@ -193,15 +194,15 @@ electromagnetics this is the Poynting vector, the energy flux of the field.
 
 ## Your turn
 
-**A: how much rest energy does an electron carry, and how does that compare with a proton's?** $m_0c^2 = 0.511$ MeV for the electron, and $938$ MeV for a proton, which is 1,836 times as much. And the ratio is just the ratio of the masses, because the same $c^2$ multiplies both.
+**How much rest energy does an electron carry, and how does that compare with a proton's?** $m_0c^2 = 0.511$ MeV for the electron, and $938$ MeV for a proton, which is 1,836 times as much. And the ratio is just the ratio of the masses, because the same $c^2$ multiplies both.
 
-**A: an electron is accelerated to 0.8c. What is its gamma factor?** $\gamma = 1/\sqrt{1-0.64} = 1/0.6 = 1.667$.
+**An electron is accelerated to 0.8c. What is its gamma factor?** $\gamma = 1/\sqrt{1-0.64} = 1/0.6 = 1.667$.
 
-**A: how much more energy does a proton at 0.99c have than at rest?** Its total energy is 7.09 times the rest energy, so the kinetic energy is 6.09 times the rest energy.
+**How much more energy does a proton at 0.99c have than at rest?** Its total energy is 7.09 times the rest energy, so the kinetic energy is 6.09 times the rest energy.
 
-**A: why does a sealed box keep the same mass after a nuclear explosion?** Because the energy cannot escape, and the total energy inside is unchanged, and the mass is just the total energy over $c^2$.
+**Why does a sealed box keep the same mass after a nuclear explosion?** Because the energy cannot escape, and the total energy inside is unchanged, and the mass is just the total energy over $c^2$.
 
-**A: what is the rest energy of 1 kg of matter in megajoules?** $8.99\times 10^{16}$ J, which is $8.99\times10^{10}$ MJ.
+**What is the rest energy of 1 kg of matter in megajoules?** $8.99\times 10^{16}$ J, which is $8.99\times10^{10}$ MJ.
 
 ## What to take away
 

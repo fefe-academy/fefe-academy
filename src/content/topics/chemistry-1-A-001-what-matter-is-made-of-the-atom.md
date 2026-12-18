@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Everything you touch is made of atoms that are mostly nothing, and the force that holds them together."
@@ -168,15 +169,15 @@ in nature.** And that is the whole of chemistry in one sentence.
 
 ## Your turn
 
-**A: an atom with 11 protons and 11 electrons.** Sodium, and neutral.
+**An atom with 11 protons and 11 electrons.** Sodium, and neutral.
 
-**A: an atom with 11 protons and 10 electrons.** Sodium, and a cation — a sodium ion, written Na⁺. It has lost an electron.
+**An atom with 11 protons and 10 electrons.** Sodium, and a cation — a sodium ion, written Na⁺. It has lost an electron.
 
-**A: an atom with 17 protons and 18 electrons.** Chlorine, and an anion — a chloride ion, Cl⁻. It has gained an electron.
+**An atom with 17 protons and 18 electrons.** Chlorine, and an anion — a chloride ion, Cl⁻. It has gained an electron.
 
-**A: why is an atom 99.94% empty space?** Because the nucleus is so much smaller than the atom. The electrons occupy a volume roughly ten thousand times larger than the nucleus.
+**Why is an atom 99.94% empty space?** Because the nucleus is so much smaller than the atom. The electrons occupy a volume roughly ten thousand times larger than the nucleus.
 
-**A: why do the electrons stay bound?** Because they are negatively charged and the protons are positively charged, and the electromagnetic attraction between them is stronger than anything else acting at that distance.
+**Why do the electrons stay bound?** Because they are negatively charged and the protons are positively charged, and the electromagnetic attraction between them is stronger than anything else acting at that distance.
 
 ## What to take away
 

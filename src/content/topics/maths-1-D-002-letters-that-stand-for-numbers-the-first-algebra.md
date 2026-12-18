@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Sometimes you know a number is not known but is related to others, and then you need a symbol for it. This lesson is about that move, and it changes what mathematics can do."
@@ -80,15 +81,15 @@ And one last piece of vocabulary. And an expression has a **value** once the var
 
 ## Your turn
 
-**A: in the expression $5ab - 3b + 2$, what are the terms?** The terms are $5ab$, $-3b$ and $2$, and only one pair would share a variable part.
+**In the expression $5ab - 3b + 2$, what are the terms?** The terms are $5ab$, $-3b$ and $2$, and only one pair would share a variable part.
 
-**A: simplify $7p + 2 - 3p + 5$.** Combining the $p$ terms gives $4p$, and the constants give 7, so the answer is $4p + 7$.
+**Simplify $7p + 2 - 3p + 5$.** Combining the $p$ terms gives $4p$, and the constants give 7, so the answer is $4p + 7$.
 
-**A: a taxi charges 4 dollars plus 1.50 per kilometer. Write the rule for the cost.** Let $d$ be the distance, then $C = 4 + 1.5d$, with $C$ in dollars and $d$ in kilometers.
+**A taxi charges 4 dollars plus 1.50 per kilometer. Write the rule for the cost.** Let $d$ be the distance, then $C = 4 + 1.5d$, with $C$ in dollars and $d$ in kilometers.
 
-**A: what does "coefficient" mean?** The number multiplying a variable in a term, so in $9t$ the coefficient is 9.
+**What does "coefficient" mean?** The number multiplying a variable in a term, so in $9t$ the coefficient is 9.
 
-**A: evaluate $2x^2 - 3$ when $x = -2$.** $2 \times 4 - 3 = 8 - 3 = 5$.
+**Evaluate $2x^2 - 3$ when $x = -2$.** $2 \times 4 - 3 = 8 - 3 = 5$.
 
 ## What to take away
 

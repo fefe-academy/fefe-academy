@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Energy cannot be created or destroyed, only moved from one place to another and changed from one form to another. The first law is the accounting."
@@ -183,22 +184,22 @@ the turbine extracts.
 
 ## Your turn
 
-**A: 500 J of heat is added to a gas and the gas does 200 J of work on
+**500 J of heat is added to a gas and the gas does 200 J of work on
 its surroundings. What happens to the internal energy?** It increases
 by 300 J, since $\Delta U = Q - W = 500 - 200 = 300$ J.
 
-**A: a gas is compressed quickly in an insulated cylinder. What is the
+**A gas is compressed quickly in an insulated cylinder. What is the
 temperature change?** It rises. The work done on the gas increases its
 internal energy, and because no heat leaves, $\Delta U = W$.
 
-**A: why does an ideal gas have no change in internal energy in an
+**Why does an ideal gas have no change in internal energy in an
 isothermal expansion?** Because its internal energy depends only on
 temperature, and the temperature has not changed.
 
-**A: for a monatomic ideal gas, what is the change in internal energy
+**For a monatomic ideal gas, what is the change in internal energy
 per kelvin per mole?** $\frac{3}{2}R = 12.5$ J/(mol·K).
 
-**A: a diatomic gas is heated by 100 K. How much does its internal
+**A diatomic gas is heated by 100 K. How much does its internal
 energy change per mole?** $\frac{5}{2} \times 8.314 \times 100 = 2079$ J,
 because at ordinary temperatures a diatomic molecule has five degrees
 of freedom.

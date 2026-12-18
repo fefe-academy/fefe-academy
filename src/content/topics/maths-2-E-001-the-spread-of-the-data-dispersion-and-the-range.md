@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two sets of data can share the same average and still be nothing alike. This lesson is about measuring how spread out a set of numbers really is."
@@ -104,15 +105,15 @@ And so which measure do you use? And the rule of thumb is this. And the **standa
 
 ## Your turn
 
-**A: why is the variance calculated with squares?** Because the deviations above and below the mean sum to zero, so squaring is what stops them from cancelling.
+**Why is the variance calculated with squares?** Because the deviations above and below the mean sum to zero, so squaring is what stops them from canceling.
 
-**A: a set of five values has a mean of 10 and a population variance of 4. What is its standard deviation?** Two, because the standard deviation is the square root of the variance.
+**A set of five values has a mean of 10 and a population variance of 4. What is its standard deviation?** Two, because the standard deviation is the square root of the variance.
 
-**A: why divide by $N-1$ for a sample?** Because the sample mean already fits the data more closely than the population mean, so dividing by $N$ would underestimate the population variance.
+**Why divide by $N-1$ for a sample?** Because the sample mean already fits the data more closely than the population mean, so dividing by $N$ would underestimate the population variance.
 
-**A: a data set has a range of 40 and an interquartile range of 6. What does that tell you?** That the extremes are far from the middle, so the data is probably skewed or contains outliers.
+**A data set has a range of 40 and an interquartile range of 6. What does that tell you?** That the extremes are far from the middle, so the data is probably skewed or contains outliers.
 
-**A: which measure of spread would you use for the heights of a class, and why?** The standard deviation, because the heights are roughly symmetric and you want every measurement counted.
+**Which measure of spread would you use for the heights of a class, and why?** The standard deviation, because the heights are roughly symmetric and you want every measurement counted.
 
 ## What to take away
 

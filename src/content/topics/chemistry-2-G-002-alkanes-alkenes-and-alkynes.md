@@ -5,6 +5,7 @@ subject: chemistry
 unit: "G"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Saturated means the carbon already holds every hydrogen it can. Everything else about hydrocarbons follows from where the spare bonds are."
@@ -132,20 +133,20 @@ arithmetic says why again: the second pi bond in a triple bond is worth only
 
 ## Your turn
 
-**A: what is the general formula of a straight-chain alkane with 12 carbons?**
+**What is the general formula of a straight-chain alkane with 12 carbons?**
 C₁₂H₂₆, because the hydrogens are 2n + 2.
 
-**A: which reacts faster with bromine, propane or propene, and why?** Propene,
+**Which reacts faster with bromine, propane or propene, and why?** Propene,
 because its double bond carries a pi bond that opens up and lets the bromine
 add straight across.
 
-**A: how many kilojoules per mole are released when ethyne is fully
+**How many kilojoules per mole are released when ethyne is fully
 hydrogenated to ethane?** 292 kJ/mol.
 
-**A: what is the bromine number of a product?** The mass of bromine, in
+**What is the bromine number of a product?** The mass of bromine, in
 grams, that 100 g of the product can react with.
 
-**A: why is a terminal alkyne more acidic than an alkane?** The negative
+**Why is a terminal alkyne more acidic than an alkane?** The negative
 charge on the conjugate base sits in an orbital with more s-character, closer
 to the nucleus, so it is held more tightly.
 

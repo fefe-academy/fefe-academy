@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One-way valves, control valves, and the printing press that put billions of them on a piece of silicon the size of a fingernail."
@@ -160,24 +161,24 @@ overheating.
 
 ## Your turn
 
-**A: why does a diode need a threshold voltage before it conducts
+**Why does a diode need a threshold voltage before it conducts
 appreciably?** Because the current-voltage relation is exponential, and the
 junction's forward barrier has to be overcome before carriers flow in
 quantity.
 
-**A: what is a diode's forward voltage drop used for?** In design, it is
+**What is a diode's forward voltage drop used for?** In design, it is
 subtracted from the supply to find the voltage across the rest of the
 circuit, which is how the resistor-and-diode calculation above works.
 
-**A: why is the MOSFET so widely used?** Because it scales down well, it
+**Why is the MOSFET so widely used?** Because it scales down well, it
 consumes very little power, and thousands can be fabricated on one wafer
 at once.
 
-**A: why are integrated circuits only viable at high production volumes?**
+**Why are integrated circuits only viable at high production volumes?**
 Because the design and the fabrication plant cost a great deal, and those
 costs are spread over the units produced.
 
-**A: what is the forward drop of a typical silicon diode at 20 mA and
+**What is the forward drop of a typical silicon diode at 20 mA and
 25 °C?** Between 0.6 V and 0.7 V, and datasheets quote a typical or
 maximum value at a specified current and temperature.
 

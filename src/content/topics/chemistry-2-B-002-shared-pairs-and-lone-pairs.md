@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Count the electron regions around the central atom and the shape of the molecule stops being a guess."
@@ -167,24 +168,24 @@ hexagon is more stable than the hypothetical 1,3,5-cyclohexatriene.
 
 ## Your turn
 
-**A: what is the steric number of sulfur in sulfur tetrafluoride, and what
+**What is the steric number of sulfur in sulfur tetrafluoride, and what
 shape does that give?** Five, from (6 + 4)/2, so trigonal bipyramidal
 with one equatorial lone pair, which is a seesaw.
 
-**A: why is the H–O–H angle in water 104.5° and not 109.5°?** Because
+**Why is the H–O–H angle in water 104.5° and not 109.5°?** Because
 the two lone pairs on the oxygen repel the bond pairs more strongly than
 bond pairs repel each other, and they squeeze the bonds together.
 
-**A: why does a nitrate ion have three identical N–O bonds when a
+**Why does a nitrate ion have three identical N–O bonds when a
 drawing shows one double bond and two single bonds?** Because the real
 molecule is the average of the three resonance structures, giving every
 N–O bond an order of 4/3.
 
-**A: a molecule has two bonding regions and two lone pairs on the
+**A molecule has two bonding regions and two lone pairs on the
 central atom. What is it called and what is its angle?** Bent, and the
 angle is below 109.5° because the lone pairs take up more room.
 
-**A: why is the triple bond in carbon monoxide, at 1077 kJ/mol, the
+**Why is the triple bond in carbon monoxide, at 1077 kJ/mol, the
 strongest bond in any neutral molecule?** Because it is one sigma bond
 and two pi bonds, with no carbon left to give another electron to the
 oxygen.

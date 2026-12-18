@@ -1,10 +1,11 @@
 ---
-title: "The Types of Boundary, the Relief They Make and the Activity at Them"
+title: "Boundary Types, the Relief They Make, and Their Activity"
 level: 5
 subject: geology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three boundary types, and from each one a predictable relief, a predictable set of earthquakes, and a predictable kind of volcano."
@@ -95,15 +96,15 @@ And that is a great earthquake, and it is the kind of event that makes mountain 
 
 ## Your turn
 
-**A: what kind of fault produces the earthquakes at each boundary type?** Normal faults at divergent boundaries, strike-slip faults at transform boundaries, and reverse or thrust faults at convergent boundaries.
+**What kind of fault produces the earthquakes at each boundary type?** Normal faults at divergent boundaries, strike-slip faults at transform boundaries, and reverse or thrust faults at convergent boundaries.
 
-**A: why is the transform boundary the one that produces the largest earthquakes on a single fault?** Because a transform fault has no length limit imposed by the lithosphere, unlike a normal fault in the thin oceanic crust or a subduction zone limited by the slab.
+**Why is the transform boundary the one that produces the largest earthquakes on a single fault?** Because a transform fault has no length limit imposed by the lithosphere, unlike a normal fault in the thin oceanic crust or a subduction zone limited by the slab.
 
-**A: calculate the depth of the slab beneath the volcanic arc where the arc is 300 kilometers from the trench and the dip is 45 degrees?** $300 \times \sin 45 = 300 \times 0.707 = 212$ kilometers.
+**Calculate the depth of the slab beneath the volcanic arc where the arc is 300 kilometers from the trench and the dip is 45 degrees?** $300 \times \sin 45 = 300 \times 0.707 = 212$ kilometers.
 
-**A: why is the arc magma more silica-rich than the ridge magma?** Because the fluids released from the subducting slab lower the melting point of the mantle wedge, so a larger fraction of it melts, and partial melting enriches the melt in silica.
+**Why is the arc magma more silica-rich than the ridge magma?** Because the fluids released from the subducting slab lower the melting point of the mantle wedge, so a larger fraction of it melts, and partial melting enriches the melt in silica.
 
-**A: a convergent boundary has a convergence rate of 6 centimeters per year and a dip of 30 degrees. What is the slip rate on the fault?** $6 \times \cos 30 = 6 \times 0.866 = 5.2$ centimeters per year.
+**A convergent boundary has a convergence rate of 6 centimeters per year and a dip of 30 degrees. What is the slip rate on the fault?** $6 \times \cos 30 = 6 \times 0.866 = 5.2$ centimeters per year.
 
 ## What to take away
 

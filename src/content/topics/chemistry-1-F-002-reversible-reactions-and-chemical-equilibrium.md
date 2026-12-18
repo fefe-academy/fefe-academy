@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The point where the forward and backward reactions run at the same speed, and how to move it deliberately."
@@ -27,7 +28,7 @@ And the notation shows it: the double arrow, with a half arrow pointing
 each way.
 
 **And this is distinct from a reversible process in thermodynamics**,
-where "reversible" means an idealised process that can be run backwards
+where "reversible" means an idealized process that can be run backwards
 with no loss. In chemistry, "reversible" is about whether the products
 can react back.
 
@@ -154,15 +155,15 @@ ammonia removal, would reach equilibrium and stop.**
 
 ## Your turn
 
-**A: why does removing water from a steam heating system help it heat faster?** Removing a product shifts the equilibrium towards the products, so more of the fuel burns.
+**Why does removing water from a steam heating system help it heat faster?** Removing a product shifts the equilibrium towards the products, so more of the fuel burns.
 
-**A: why is the equilibrium position the same whether you start with reactants or with products?** Because at equilibrium the forward and backward rates are equal, and that is a property of the mixture, not of how you got there.
+**Why is the equilibrium position the same whether you start with reactants or with products?** Because at equilibrium the forward and backward rates are equal, and that is a property of the mixture, not of how you got there.
 
-**A: why does adding a catalyst not shift the position of a reversible reaction's equilibrium?** Because it lowers the activation energy of both directions equally.
+**Why does adding a catalyst not shift the position of a reversible reaction's equilibrium?** Because it lowers the activation energy of both directions equally.
 
-**A: why does raising the temperature shift an exothermic equilibrium backwards?** Because the equilibrium shifts to counteract the change, and the exothermic direction is the one that releases heat, so adding heat pushes it the other way.
+**Why does raising the temperature shift an exothermic equilibrium backwards?** Because the equilibrium shifts to counteract the change, and the exothermic direction is the one that releases heat, so adding heat pushes it the other way.
 
-**A: at equilibrium, have the two reactions stopped?** No. They are still going, in both directions, at exactly equal rates. The amounts stop changing because the two rates cancel, but neither reaction has stopped.
+**At equilibrium, have the two reactions stopped?** No. They are still going, in both directions, at exactly equal rates. The amounts stop changing because the two rates cancel, but neither reaction has stopped.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The measurement that finds the concentration of something you cannot weigh, to four significant figures."
@@ -16,7 +17,7 @@ This lesson is about the measurement that does.
 
 ## What neutralization is
 
-**In chemistry, neutralization or neutralisation is a chemical reaction
+**In chemistry, neutralization or neutralization is a chemical reaction
 in which acid and a base react with an equivalent quantity of each
 other.**
 
@@ -184,26 +185,26 @@ $$
 
 ## Your turn
 
-**A: why does the indicator have to change color in the steep part of the
+**Why does the indicator have to change color in the steep part of the
 curve?** Because the endpoint is the indicator's color change, and the
 equivalence point is set by the stoichiometry, so the two only coincide
 if the color change happens where the pH is moving very fast.
 
-**A: 30.0 cm³ of 0.250 mol/dm³ sulfuric acid is neutralized by sodium
+**30.0 cm³ of 0.250 mol/dm³ sulfuric acid is neutralized by sodium
 hydroxide. How many moles of NaOH are needed?** 0.0150 mol of acid, so
 0.0300 mol of NaOH, because the ratio is 2:1.
 
-**A: a weak acid is titrated with a strong base. Which indicator do you
+**A weak acid is titrated with a strong base. Which indicator do you
 use, and why?** Phenolphthalein, because the equivalence point lies
 between pH 8 and 10, where the solution is basic.
 
-**A: what is the standard enthalpy change of the reaction H+ + OH− →
+**What is the standard enthalpy change of the reaction H+ + OH− →
 H₂O, and does it change if you use a weak acid instead of a strong
 one?** It is −57.30 kJ/mol for strong acid and strong base, and slightly
 less exothermic with a weak acid, because some energy goes into ionizing
 the weak acid as well.
 
-**A: why is the second titration of a pair usually better than the
+**Why is the second titration of a pair usually better than the
 first?** Because the first rough titration locates the endpoint roughly,
 so the second can be run carefully without overshooting.
 

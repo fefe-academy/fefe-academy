@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 41
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "The two energies of a swinging pendulum, and the equation that ties them together."
@@ -172,15 +173,15 @@ constant, ignoring losses to rolling resistance and drag.
 
 ## Your turn
 
-**A: what are the two kinds of energy a moving object can have, and what does each one depend on?** Kinetic energy, which is the energy of motion, and gravitational potential energy, which is the energy an object has because of where it is.
+**What are the two kinds of energy a moving object can have, and what does each one depend on?** Kinetic energy, which is the energy of motion, and gravitational potential energy, which is the energy an object has because of where it is.
 
-**A: what does the kinetic energy equation tell you?** That the kinetic energy grows with the square of the speed. And so double the speed and you have four times the energy, and that is the same squaring you meet in the braking distance.
+**What does the kinetic energy equation tell you?** That the kinetic energy grows with the square of the speed. And so double the speed and you have four times the energy, and that is the same squaring you meet in the braking distance.
 
-**A: what happens to the energy of a swinging pendulum?** It trades back and forth. And the potential energy at the top becomes kinetic energy at the bottom, and back again, and the total stays the same all the way down and back up.
+**What happens to the energy of a swinging pendulum?** It trades back and forth. And the potential energy at the top becomes kinetic energy at the bottom, and back again, and the total stays the same all the way down and back up.
 
-**A: where does the idea break down?** Where there is friction or air resistance. And then some of the mechanical energy ends up as thermal energy, and the pendulum does not swing back to its original height.
+**Where does the idea break down?** Where there is friction or air resistance. And then some of the mechanical energy ends up as thermal energy, and the pendulum does not swing back to its original height.
 
-**A: why is the zero of potential energy arbitrary?** Because only the difference in potential energy ever matters. And you can choose any level as your zero and the arithmetic will come out the same.
+**Why is the zero of potential energy arbitrary?** Because only the difference in potential energy ever matters. And you can choose any level as your zero and the arithmetic will come out the same.
 
 ## What to take away
 

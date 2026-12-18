@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The ideal gas law works almost everywhere. Two corrections to it explain liquefaction, the critical point and how to cool a gas with no machinery at all."
@@ -177,22 +178,22 @@ efficiency, and 31 MPa and 600 °C gives about 42%.
 
 ## Your turn
 
-**A: what happens to a van der Waals gas as its molar volume approaches
+**What happens to a van der Waals gas as its molar volume approaches
 $b$?** The $(v-b)$ factor drives the pressure without limit, which is the
 equation's way of saying that the molecules cannot be compressed past their
 own size.
 
-**A: what is the compressibility factor of an ideal gas?** $Z = 1$, always.
+**What is the compressibility factor of an ideal gas?** $Z = 1$, always.
 
-**A: a gas is throttled and its Joule-Thomson coefficient is negative.
+**A gas is throttled and its Joule-Thomson coefficient is negative.
 Does it cool or warm?** It warms, because a negative coefficient means the
 temperature rises through the restriction.
 
-**A: why does helium have to be cooled before it can be liquefied by
+**Why does helium have to be cooled before it can be liquefied by
 expansion?** Because helium's Joule-Thomson coefficient is positive only
 below roughly 40 K, and above that it heats up when expanded.
 
-**A: a Carnot engine works between 500 K and 300 K. What is its maximum
+**A Carnot engine works between 500 K and 300 K. What is its maximum
 efficiency?** $\eta = 1 - 300/500 = 0.40$, so 40%.
 
 ## What to take away

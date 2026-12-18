@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "A mass on a spring is the simplest oscillator there is, and its period depends on the mass and the spring, and on nothing else."
@@ -194,22 +195,22 @@ which work by driving a resonance on purpose.
 
 ## Your turn
 
-**A: the spring constant is doubled while the mass stays the same. What
+**The spring constant is doubled while the mass stays the same. What
 happens to the period?** It is divided by $\sqrt{2}$, because $T$ goes as
 $1/\sqrt{k}$.
 
-**A: why does the amplitude not appear in the formula for the period?**
+**Why does the amplitude not appear in the formula for the period?**
 Because the equation of motion is linear, and in a linear system the
 natural frequency is a property of the system alone.
 
-**A: a 0.20 kg mass on a 50 N/m spring. What is its period?**
+**A 0.20 kg mass on a 50 N/m spring. What is its period?**
 $T = 2\pi\sqrt{0.20/50} = 2\pi\sqrt{0.004} = 0.40$ s.
 
-**A: what happens to the total energy if you pull the mass from 0.10 m to
+**What happens to the total energy if you pull the mass from 0.10 m to
 0.20 m and release it from rest?** It quadruples, since $E = \frac{1}{2}kA^2$
 and the amplitude has doubled.
 
-**A: why does a bathroom scale work at all?** It is a calibrated spring,
+**Why does a bathroom scale work at all?** It is a calibrated spring,
 and $F = kx$ with a known $k$ turns an unknown weight into a reading.
 
 ## What to take away

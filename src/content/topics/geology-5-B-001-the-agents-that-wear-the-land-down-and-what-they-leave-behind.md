@@ -1,10 +1,11 @@
 ---
-title: "The Agents That Wear the Land Down, and What They Leave Behind"
+title: "What Wears the Land Down, and What It Leaves Behind"
 level: 5
 subject: geology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Water, ice, wind and gravity each work in their own way and leave their own signature. Here is how to tell them apart in the field."
@@ -103,15 +104,15 @@ And **surface texture** is the fifth. And the frosting on a wind-blown grain, an
 
 ## Your turn
 
-**A: what is the difference between competence and capacity?** Competence is the largest particle a medium can carry, and capacity is the total load it can carry, and capacity rises with velocity faster than competence does.
+**What is the difference between competence and capacity?** Competence is the largest particle a medium can carry, and capacity is the total load it can carry, and capacity rises with velocity faster than competence does.
 
-**A: why is a glacial till so poorly sorted?** Because ice is a solid medium that carries the whole range of debris together without separating it, whereas a river sorts as it slows.
+**Why is a glacial till so poorly sorted?** Because ice is a solid medium that carries the whole range of debris together without separating it, whereas a river sorts as it slows.
 
-**A: what does a well-rounded clast tell you?** That it has been carried a long way by a medium that tumbles it, which is almost always water or wave action.
+**What does a well-rounded clast tell you?** That it has been carried a long way by a medium that tumbles it, which is almost always water or wave action.
 
-**A: a stream has a discharge of 3 cubic meters per second for 4 hours with a suspended sediment concentration of 1.5 kilograms per cubic meter. What is the sediment load?** The volume is $3 \times 3600 \times 4 = 43,200$ cubic meters, and the load is $43,200 \times 1.5 = 64,800$ kilograms, or about 65 tonnes.
+**A stream has a discharge of 3 cubic meters per second for 4 hours with a suspended sediment concentration of 1.5 kilograms per cubic meter. What is the sediment load?** The volume is $3 \times 3600 \times 4 = 43,200$ cubic meters, and the load is $43,200 \times 1.5 = 64,800$ kilograms, or about 65 tonnes.
 
-**A: calculate the settling velocity of a 0.25 millimeter quartz grain?** $D/d = 0.25/0.22 = 1.14$, and the logarithm is 0.057, and so $v_d = 0.5 + 0.034 = 0.53$ centimeters per second.
+**Calculate the settling velocity of a 0.25 millimeter quartz grain?** $D/d = 0.25/0.22 = 1.14$, and the logarithm is 0.057, and so $v_d = 0.5 + 0.034 = 0.53$ centimeters per second.
 
 ## What to take away
 

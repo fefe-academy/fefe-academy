@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Momentum is conserved; acceleration is not. That is why collisions are solved with momentum and not with Newton's second law."
@@ -184,20 +185,20 @@ to find that loss.
 
 ## Your turn
 
-**A: a 2 kg object moves at 5 m/s. What is its momentum?** 10 kg·m/s.
+**A 2 kg object moves at 5 m/s. What is its momentum?** 10 kg·m/s.
 
-**A: the momentum of a system is conserved. What does that tell you
+**The momentum of a system is conserved. What does that tell you
 about the net force?** That it is zero, by Newton's second law.
 
-**A: why is momentum conserved when the system is at rest?** The
+**Why is momentum conserved when the system is at rest?** The
 translational symmetry is just as exact when nothing is moving. The
 symmetry is about where the experiment is, not what is happening.
 
-**A: a ball bounces off a wall and reverses. Its momentum changes. Is
+**A ball bounces off a wall and reverses. Its momentum changes. Is
 momentum conserved?** For the ball alone, no. For ball plus wall plus
 Earth, yes.
 
-**A: why can momentum not be conserved in an inertial frame if there is
+**Why can momentum not be conserved in an inertial frame if there is
 a net force?** Because a net force is exactly a change of momentum, by
 the second law.
 

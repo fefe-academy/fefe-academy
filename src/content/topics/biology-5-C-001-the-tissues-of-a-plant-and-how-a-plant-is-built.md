@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A plant is a plumbing system that also makes its own food, and every tissue in it is a solution to the problem of getting water up and sugar down."
@@ -83,15 +84,15 @@ And that energy comes from the sun, and the tree is running a heat engine powere
 
 ## Your turn
 
-**A: why can a plant grow from its tips but an animal cannot?** Because the meristems are the only regions with dividing cells, and they are at the tips, so growth is open-ended and localized, while an animal has to remodel and repair tissue everywhere.
+**Why can a plant grow from its tips but an animal cannot?** Because the meristems are the only regions with dividing cells, and they are at the tips, so growth is open-ended and localized, while an animal has to remodel and repair tissue everywhere.
 
-**A: how does the transpiration pull get water 100 meters up a tree?** The evaporation of water from the mesophyll cells creates a negative pressure in the leaf, and that negative pressure is transmitted down the continuous, lignified, unbroken xylem columns to the roots, and the cohesion of water to itself holds the column together.
+**How does the transpiration pull get water 100 meters up a tree?** The evaporation of water from the mesophyll cells creates a negative pressure in the leaf, and that negative pressure is transmitted down the continuous, lignified, unbroken xylem columns to the roots, and the cohesion of water to itself holds the column together.
 
-**A: why is the phloem able to transport sugar while the xylem cannot transport sugar back down?** The xylem is dead tissue and it only carries the passive flow of water, and the phloem is living tissue with active loading and unloading of sugar at the source and the sink, which creates the pressure gradient that drives the flow.
+**Why is the phloem able to transport sugar while the xylem cannot transport sugar back down?** The xylem is dead tissue and it only carries the passive flow of water, and the phloem is living tissue with active loading and unloading of sugar at the source and the sink, which creates the pressure gradient that drives the flow.
 
-**A: a crop produces 800 kilograms of dry matter per acre and the transpiration ratio is 400. How much water is used?** 800 times 400, which is 320,000 kilograms, which is 320,000 liters of water per acre over the season.
+**A crop produces 800 kilograms of dry matter per acre and the transpiration ratio is 400. How much water is used?** 800 times 400, which is 320,000 kilograms, which is 320,000 liters of water per acre over the season.
 
-**A: why do stomata close in drought, and what is the cost?** Abscisic acid acts on the guard cells, which lose water and go flaccid so the pore closes, and that stops the water loss, but it also stops the carbon dioxide coming in, so photosynthesis slows and growth stops.
+**Why do stomata close in drought, and what is the cost?** Abscisic acid acts on the guard cells, which lose water and go flaccid so the pore closes, and that stops the water loss, but it also stops the carbon dioxide coming in, so photosynthesis slows and growth stops.
 
 ## What to take away
 

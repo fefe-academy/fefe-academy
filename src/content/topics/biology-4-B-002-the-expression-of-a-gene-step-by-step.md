@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "From a stretch of DNA to a working protein there is a fixed sequence of steps, and every one of them is a place where the cell can regulate what comes out."
@@ -97,15 +98,15 @@ And so the real output is much larger than the time to build one protein suggest
 
 ## Your turn
 
-**A: what are the three signals the spliceosome reads in each intron?** A donor site with an almost invariant GU at the 5' end, a branch point with an invariant A about 20 to 50 nucleotides upstream of the acceptor, and an acceptor site ending in AG.
+**What are the three signals the spliceosome reads in each intron?** A donor site with an almost invariant GU at the 5' end, a branch point with an invariant A about 20 to 50 nucleotides upstream of the acceptor, and an acceptor site ending in AG.
 
-**A: why does a eukaryotic messenger RNA need a 5' cap and a poly(A) tail?** The cap of 7-methylguanosine protects the RNA from exonucleases and is what the export machinery and the ribosome bind, and the poly(A) tail of around 200 adenines also protects the message and is part of the ribosome's grip.
+**Why does a eukaryotic messenger RNA need a 5' cap and a poly(A) tail?** The cap of 7-methylguanosine protects the RNA from exonucleases and is what the export machinery and the ribosome bind, and the poly(A) tail of around 200 adenines also protects the message and is part of the ribosome's grip.
 
-**A: what stops the wrong amino acid being attached to a transfer RNA?** Each aminoacyl-tRNA synthetase checks the amino acid it has just charged onto its transfer RNA, and if it is wrong the amino acid is hydrolyzed off and the correct one loaded.
+**What stops the wrong amino acid being attached to a transfer RNA?** Each aminoacyl-tRNA synthetase checks the amino acid it has just charged onto its transfer RNA, and if it is wrong the amino acid is hydrolyzed off and the correct one loaded.
 
-**A: a gene has 4,500 base pairs of coding sequence. How many amino acids does its protein have?** 4,500 divided by 3 is 1,500 codons, and one of them is the stop codon, so the protein is 1,499 amino acids long.
+**A gene has 4,500 base pairs of coding sequence. How many amino acids does its protein have?** 4,500 divided by 3 is 1,500 codons, and one of them is the stop codon, so the protein is 1,499 amino acids long.
 
-**A: why does alternative splicing matter so much for complexity?** Because about 95% of human multi-exon genes are spliced in more than one way, so one gene can produce dozens of different proteins, and the number of distinct proteins in a human is far larger than the number of genes.
+**Why does alternative splicing matter so much for complexity?** Because about 95% of human multi-exon genes are spliced in more than one way, so one gene can produce dozens of different proteins, and the number of distinct proteins in a human is far larger than the number of genes.
 
 ## What to take away
 

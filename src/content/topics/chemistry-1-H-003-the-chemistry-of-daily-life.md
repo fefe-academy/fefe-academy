@@ -5,6 +5,7 @@ subject: chemistry
 unit: "H"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The substances you handle every day, and what they are actually doing at the atomic level."
@@ -97,7 +98,7 @@ biodegradable detergent.
 And it works by **oxidation**. It breaks down the molecules of colored
 and odorous compounds — which is why it removes stains and smells.
 
-**And it is a strong oxidising agent, which is why it must never be
+**And it is a strong oxidizing agent, which is why it must never be
 mixed with anything acidic.** Bleach plus an acid produces **chlorine
 gas**, which is poisonous. This is not a theoretical warning: it is one
 of the commonest causes of accidental poisoning in the home, and it is
@@ -169,24 +170,24 @@ half, which is the ratio of the coefficients in the two equations.
 
 ## Your turn
 
-**A: why does salt dissolve in water but not in oil?** Because water is
+**Why does salt dissolve in water but not in oil?** Because water is
 polar and the ions are charged. Oil is non-polar and cannot solvate
 ions.
 
-**A: why is washing soda better than soap in hard water?** The carbonate
+**Why is washing soda better than soap in hard water?** The carbonate
 ions from the washing soda precipitate the calcium and magnesium ions as
 insoluble solids that can be filtered or rinsed away, rather than forming
 a scum with the soap.
 
-**A: why does bread rise?** The yeast produces carbon dioxide, and the
+**Why does bread rise?** The yeast produces carbon dioxide, and the
 gas is trapped in the dough. It is the same reaction as the bicarbonate
 one, done by a living thing.
 
-**A: why must bleach and vinegar never be mixed?** Because an acid plus
+**Why must bleach and vinegar never be mixed?** Because an acid plus
 sodium hypochlorite produces chlorine gas, which is poisonous. The
 reaction is the reverse of one you already know.
 
-**A: why does bicarbonate of soda help a burn?** The heat and the water you put on the burn set the reaction going, and the carbon dioxide that comes off cools the skin and keeps the air away from it. The reaction is doing the work, not the powder.
+**Why does bicarbonate of soda help a burn?** The heat and the water you put on the burn set the reaction going, and the carbon dioxide that comes off cools the skin and keeps the air away from it. The reaction is doing the work, not the powder.
 
 ## What to take away
 

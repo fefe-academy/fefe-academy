@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 19
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "How a force can change an object's shape without moving it, and why a rubber band springs back but a spoon does not."
@@ -159,15 +160,15 @@ And same force. And same hand. And different material, different answer.
 
 ## Your turn
 
-**A: what is deformation, and what are the other two jobs a force can do?** A change of shape caused by a force. And it is the third job a force can do, after speeding something up and slowing it down, and it is the one that is easiest to forget.
+**What is deformation, and what are the other two jobs a force can do?** A change of shape caused by a force. And it is the third job a force can do, after speeding something up and slowing it down, and it is the one that is easiest to forget.
 
-**A: what does a spring do when you stretch it?** It stores energy in its shape. And it is elastic, which means it goes back to its original shape when you let go, and gives the energy back as it does.
+**What does a spring do when you stretch it?** It stores energy in its shape. And it is elastic, which means it goes back to its original shape when you let go, and gives the energy back as it does.
 
-**A: where does the energy go when you stretch a spring?** Into the elastic energy stored in the stretched shape. And it comes back out when the spring returns, which is why a spring can throw a ball further than the hand that threw it.
+**Where does the energy go when you stretch a spring?** Into the elastic energy stored in the stretched shape. And it comes back out when the spring returns, which is why a spring can throw a ball further than the hand that threw it.
 
-**A: what is the difference between the spoon and the rubber band?** The rubber band is elastic: stretch it and it goes back. And the spoon is plastic: bend it and it keeps its new shape. And so the spoon stores the energy and never gives it back, while the rubber band gives it all back.
+**What is the difference between the spoon and the rubber band?** The rubber band is elastic: stretch it and it goes back. And the spoon is plastic: bend it and it keeps its new shape. And so the spoon stores the energy and never gives it back, while the rubber band gives it all back.
 
-**A: what does that tell you about where energy goes?** That energy is not used up when something is deformed. And it is stored, in one form or another, and the question is whether it comes back.
+**What does that tell you about where energy goes?** That energy is not used up when something is deformed. And it is stored, in one form or another, and the question is whether it comes back.
 
 ## What to take away
 

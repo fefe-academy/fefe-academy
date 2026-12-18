@@ -1,10 +1,11 @@
 ---
-title: "Electron Affinity and Electronegativity: The Other Side of the Coin"
+title: "Electron Affinity and Electronegativity"
 level: 3
 subject: chemistry
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One number says how easily an atom loses an electron, and another says how eagerly it takes one. Together they explain most of the table."
@@ -58,7 +59,7 @@ energy levels have been changed by contact with its neighbors.
 **And electronegativity cannot be measured directly.** It has to be calculated from other atomic or molecular properties, which is why there are several scales on the market, and why you must always say which one you are using.
 
 **And the most common one runs from 0.79 to 3.98, with hydrogen at 2.20.**
-Caesium sits at the bottom of that range and fluorine at the top, and
+Cesium sits at the bottom of that range and fluorine at the top, and
 almost every table you meet uses it.
 
 **And it increases along a period and decreases down a group,** which
@@ -184,27 +185,27 @@ completely different data.**
 
 ## Your turn
 
-**A: a table gives chlorine an electron affinity of +349 kJ/mol. What
+**A table gives chlorine an electron affinity of +349 kJ/mol. What
 does that number mean physically?** That 349 kJ/mol of energy is released
 when a mole of gaseous chlorine atoms each take an electron to form
 chloride ions.
 
-**A: why do the noble gases have negative electron affinities?** Their
+**Why do the noble gases have negative electron affinities?** Their
 outer shells are already full, so an added electron is destabilized and
 is ejected again almost immediately.
 
-**A: why is the electron affinity of chlorine (349 kJ/mol) larger than
+**Why is the electron affinity of chlorine (349 kJ/mol) larger than
 that of fluorine (328 kJ/mol)?** Fluorine's 2p shell is very small, so the
 incoming electron crowds the two electrons already there, while chlorine
 has more room in its larger 3p shell.
 
-**A: using the bond energies H–H 4.52 eV, Cl–Cl 2.48 eV and H–Cl 4.43
+**Using the bond energies H–H 4.52 eV, Cl–Cl 2.48 eV and H–Cl 4.43
 eV, what is the Pauling electronegativity difference between hydrogen
 and chlorine?** The average of the homonuclear bonds is (4.52 + 2.48)/2 =
 3.50 eV, the excess is 4.43 − 3.50 = 0.93 eV, and the square root is
 0.96.
 
-**A: what is the absolute Mulliken electronegativity of an element with a
+**What is the absolute Mulliken electronegativity of an element with a
 first ionization energy of 800 kJ/mol and an electron affinity of 200
 kJ/mol?** (800 + 200)/2 = 500 kJ/mol.
 

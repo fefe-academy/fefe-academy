@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 48
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "What heat actually is at the smallest scale, and the two things a higher temperature changes."
@@ -146,15 +147,15 @@ And the mistake people make is to plug a Celsius number into it. And 20 °C is 2
 
 ## Your turn
 
-**A: what is the classical picture of the three states?** That a solid, a liquid and a gas are the same thing arranged differently. And the particles are the same particles; only the closeness and the freedom of movement change.
+**What is the classical picture of the three states?** That a solid, a liquid and a gas are the same thing arranged differently. And the particles are the same particles; only the closeness and the freedom of movement change.
 
-**A: what does heating actually do to the particles?** It raises the average kinetic energy of them, and so the average speed. And that is the honest description, and it is worth being precise about it because the common pictures of heating are not precise.
+**What does heating actually do to the particles?** It raises the average kinetic energy of them, and so the average speed. And that is the honest description, and it is worth being precise about it because the common pictures of heating are not precise.
 
-**A: what three things does a higher temperature change at once?** The average kinetic energy goes up, so the particles move faster. And the average separation goes up as well. And the pressure goes up too, if the volume is held fixed.
+**What three things does a higher temperature change at once?** The average kinetic energy goes up, so the particles move faster. And the average separation goes up as well. And the pressure goes up too, if the volume is held fixed.
 
-**A: why is temperature an average rather than a property of one particle?** Because no single particle has a temperature. And one particle might be moving far faster than average while its neighbor is barely moving, and temperature is a statement about the collection.
+**Why is temperature an average rather than a property of one particle?** Because no single particle has a temperature. And one particle might be moving far faster than average while its neighbor is barely moving, and temperature is a statement about the collection.
 
-**A: why does the temperature stop rising while a solid is melting?** Because the energy is going into breaking the bonds between particles rather than into kinetic energy. And that is what a latent heat is: energy absorbed with no change in temperature at all.
+**Why does the temperature stop rising while a solid is melting?** Because the energy is going into breaking the bonds between particles rather than into kinetic energy. And that is what a latent heat is: energy absorbed with no change in temperature at all.
 
 ## What to take away
 

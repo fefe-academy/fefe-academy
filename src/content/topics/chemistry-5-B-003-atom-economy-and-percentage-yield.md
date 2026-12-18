@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Atom economy is a property of the equation. Percentage yield is a property of the afternoon. They answer different questions."
@@ -96,15 +97,15 @@ catalyst.
 
 ## Your turn
 
-**A: what is the atom economy of the reaction $2H_2 + O_2 \rightarrow 2H_2O$?** The molar mass of water is 18.015 g/mol and the reactants total 2(2.016) + 31.999 = 36.031 g/mol, so the atom economy is $36.031/36.031 \times 100\% = 100\%$.
+**What is the atom economy of the reaction $2H_2 + O_2 \rightarrow 2H_2O$?** The molar mass of water is 18.015 g/mol and the reactants total 2(2.016) + 31.999 = 36.031 g/mol, so the atom economy is $36.031/36.031 \times 100\% = 100\%$.
 
-**A: a reaction with an atom economy of 60% gives a 90% percentage yield.** What fraction of the reactant mass became product? $0.60 \times 0.90 = 0.54$, so 54%.
+**A reaction with an atom economy of 60% gives a 90% percentage yield.** What fraction of the reactant mass became product? $0.60 \times 0.90 = 0.54$, so 54%.
 
-**A: why is the atom economy of the ammonia reaction 100%?** Because the equation has a single product, so every atom of every reactant ends up in the ammonia.
+**Why is the atom economy of the ammonia reaction 100%?** Because the equation has a single product, so every atom of every reactant ends up in the ammonia.
 
-**A: a product weighs 30.0 g and the theoretical yield was 26.0 g.** What has gone wrong? The yield figure is above 100%, so the isolated product must be impure or still wet, or the reaction went further than the equation assumed.
+**A product weighs 30.0 g and the theoretical yield was 26.0 g.** What has gone wrong? The yield figure is above 100%, so the isolated product must be impure or still wet, or the reaction went further than the equation assumed.
 
-**A: which number would you change to reduce waste: atom economy or percentage yield?** Atom economy, because it is fixed by the choice of reaction, while a percentage yield can be improved by better control of an existing process.
+**Which number would you change to reduce waste: atom economy or percentage yield?** Atom economy, because it is fixed by the choice of reaction, while a percentage yield can be improved by better control of an existing process.
 
 ## What to take away
 

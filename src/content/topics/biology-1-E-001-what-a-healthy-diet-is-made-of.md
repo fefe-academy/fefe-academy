@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Food is fuel, material and instruction, and a good diet is a balance of all three. Here is what a body actually needs, and how to work out what you are getting."
@@ -117,15 +118,15 @@ And **iodine** is needed to make thyroid hormones, and a shortage causes goiter,
 
 ## Your turn
 
-**A: a cereal gives 450 kJ per serving and you eat two servings. What percent of an 8,400 kJ day is that?** About 10.7 percent.
+**A cereal gives 450 kJ per serving and you eat two servings. What percent of an 8,400 kJ day is that?** About 10.7 percent.
 
-**A: why are essential amino acids called essential?** Because the body cannot make them itself and they have to come from the diet.
+**Why are essential amino acids called essential?** Because the body cannot make them itself and they have to come from the diet.
 
-**A: a day's food gives 2,000 kJ from fat. What percent of a 10,000 kJ day is that?** 20 percent.
+**A day's food gives 2,000 kJ from fat. What percent of a 10,000 kJ day is that?** 20 percent.
 
-**A: why does someone with anemia sometimes be told to eat vitamin C with their meals?** Because vitamin C converts plant iron into a form that the body absorbs much more efficiently.
+**Why does someone with anemia sometimes be told to eat vitamin C with their meals?** Because vitamin C converts plant iron into a form that the body absorbs much more efficiently.
 
-**A: how many kilojoules are in 100 g of fat?** 3,700 kJ, because fat gives 37 kJ per gram.
+**How many kilojoules are in 100 g of fat?** 3,700 kJ, because fat gives 37 kJ per gram.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Some things grow by a factor, not by an amount, and those curves never flatten out. And the logarithm is the question you ask when you want to undo that growth."
@@ -111,15 +112,15 @@ And a whisper and a shout differ by a factor of a million in intensity, and the 
 
 ## Your turn
 
-**A: a sample of 400 atoms has a half-life of 3 days. How many remain after 12 days?** Four half-lives give a factor of $\left(\frac{1}{2}\right)^4 = \frac{1}{16}$, so 400 divided by 16 is 25 atoms.
+**A sample of 400 atoms has a half-life of 3 days. How many remain after 12 days?** Four half-lives give a factor of $\left(\frac{1}{2}\right)^4 = \frac{1}{16}$, so 400 divided by 16 is 25 atoms.
 
-**A: what is $\log_5 125$?** It is 3, because $5^3 = 125$.
+**What is $\log_5 125$?** It is 3, because $5^3 = 125$.
 
-**A: solve $4^x = 64$.** Taking logarithms gives $x \ln 4 = \ln 64$, so $x = \frac{\ln 64}{\ln 4} = \frac{4.159}{1.386} = 3$.
+**Solve $4^x = 64$.** Taking logarithms gives $x \ln 4 = \ln 64$, so $x = \frac{\ln 64}{\ln 4} = \frac{4.159}{1.386} = 3$.
 
-**A: why is pH a logarithmic scale rather than a linear one?** Because the hydrogen ion concentration spans many orders of magnitude, and the logarithm turns that huge range into a short readable scale.
+**Why is pH a logarithmic scale rather than a linear one?** Because the hydrogen ion concentration spans many orders of magnitude, and the logarithm turns that huge range into a short readable scale.
 
-**A: what is the difference between $\log_2 8$ and $\log_8 2$?** The first is 3, because $2^3 = 8$, and the second is $\frac{1}{3}$, because $8^{1/3} = 2$.
+**What is the difference between $\log_2 8$ and $\log_8 2$?** The first is 3, because $2^3 = 8$, and the second is $\frac{1}{3}$, because $8^{1/3} = 2$.
 
 ## What to take away
 

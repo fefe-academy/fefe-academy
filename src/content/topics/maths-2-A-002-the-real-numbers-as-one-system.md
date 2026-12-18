@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Rationals and irrationals together make one complete system, with no gaps in it. This lesson is about the number line as a continuous whole and what that buys us."
@@ -70,15 +71,15 @@ And the order behaves the way you expect with the operations, with one important
 
 ## Your turn
 
-**A: what is completeness?** The property that there are no gaps, so that a sequence of numbers approaching a limit always has a limit inside the set.
+**What is completeness?** The property that there are no gaps, so that a sequence of numbers approaching a limit always has a limit inside the set.
 
-**A: are the rational numbers complete? Why not?** No, because a sequence of square roots of the counting numbers converges to the irrational number $\sqrt{5}$, which is not rational.
+**Are the rational numbers complete? Why not?** No, because a sequence of square roots of the counting numbers converges to the irrational number $\sqrt{5}$, which is not rational.
 
-**A: simplify $\frac{1}{\sqrt{3}}$.** Multiply top and bottom by $\sqrt{3}$ to get $\frac{\sqrt{3}}{3}$.
+**Simplify $\frac{1}{\sqrt{3}}$.** Multiply top and bottom by $\sqrt{3}$ to get $\frac{\sqrt{3}}{3}$.
 
-**A: is 3 the same number as 2.999...?** Yes, because 2.999... is the repeating expansion that duplicates the terminating expansion of 3.
+**Is 3 the same number as 2.999...?** Yes, because 2.999... is the repeating expansion that duplicates the terminating expansion of 3.
 
-**A: what does the intermediate value theorem say?** If a continuous function takes two values, then it takes every value between them somewhere in between.
+**What does the intermediate value theorem say?** If a continuous function takes two values, then it takes every value between them somewhere in between.
 
 ## What to take away
 

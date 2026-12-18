@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A scatter plot puts two measurements against each other and shows you at a glance whether they move together. Here is how to read one and how to build one."
@@ -78,15 +79,15 @@ And the general rule is the one from the very first data lesson. And the axes mu
 
 ## Your turn
 
-**A: what does a scatter plot with points falling from upper left to lower right show?** A negative correlation, where one variable increases as the other decreases.
+**What does a scatter plot with points falling from upper left to lower right show?** A negative correlation, where one variable increases as the other decreases.
 
-**A: what does $r = 0$ mean?** That there is no linear relationship between the variables. It does not rule out a curved one.
+**What does $r = 0$ mean?** That there is no linear relationship between the variables. It does not rule out a curved one.
 
-**A: why does the method of least squares square the residuals?** So that points above the line and points below it both pull the line toward themselves rather than cancelling.
+**Why does the method of least squares square the residuals?** So that points above the line and points below it both pull the line toward themselves rather than canceling.
 
-**A: a study finds that people who drink more coffee report more happiness. What is one plausible confounding variable?** Sleep quality, income, or social activity: any of these might affect both coffee consumption and reported happiness.
+**A study finds that people who drink more coffee report more happiness. What is one plausible confounding variable?** Sleep quality, income, or social activity: any of these might affect both coffee consumption and reported happiness.
 
-**A: why is a dual-axis chart risky?** Because the position of the second axis can be chosen freely, so the picture can be made to show almost any relationship.
+**Why is a dual-axis chart risky?** Because the position of the second axis can be chosen freely, so the picture can be made to show almost any relationship.
 
 ## What to take away
 

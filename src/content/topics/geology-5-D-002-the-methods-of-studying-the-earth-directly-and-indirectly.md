@@ -5,6 +5,7 @@ subject: geology
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Some things you can touch and some you can only infer, and the geologist's skill is knowing which is which before the drilling starts."
@@ -109,15 +110,15 @@ And that is the fundamental limitation of the indirect methods, and it is why ev
 
 ## Your turn
 
-**A: why is the Kola Superdeep Borehole both the most expensive direct method and the least informative about the deep interior?** It reached 12,262 meters, which is under 0.2 percent of the way to the center, at a cost that bought almost nothing about the deep interior, and it also found that the expected Precambrian basement was not there.
+**Why is the Kola Superdeep Borehole both the most expensive direct method and the least informative about the deep interior?** It reached 12,262 meters, which is under 0.2 percent of the way to the center, at a cost that bought almost nothing about the deep interior, and it also found that the expected Precambrian basement was not there.
 
-**A: what is a Bouguer anomaly, and what is it used to find?** The departure of the observed gravity from the value predicted by the surrounding rocks, and it is the classic tool for finding salt domes and other low-density bodies.
+**What is a Bouguer anomaly, and what is it used to find?** The departure of the observed gravity from the value predicted by the surrounding rocks, and it is the classic tool for finding salt domes and other low-density bodies.
 
-**A: what is the critical distance in a seismic refraction survey?** The offset beyond which the refracted ray from the deeper, faster layer arrives before the direct ray, and it is $x_i = 2z\sqrt{(v_2 - v_1)/(v_2 + v_1)}$.
+**What is the critical distance in a seismic refraction survey?** The offset beyond which the refracted ray from the deeper, faster layer arrives before the direct ray, and it is $x_i = 2z\sqrt{(v_2 - v_1)/(v_2 + v_1)}$.
 
-**A: why is a geophysical inversion non-unique?** Because several different subsurface configurations can produce the same measured signal, so the interpretation always has to be tested by drilling.
+**Why is a geophysical inversion non-unique?** Because several different subsurface configurations can produce the same measured signal, so the interpretation always has to be tested by drilling.
 
-**A: a spherical body of density contrast 300 produces an anomaly at 100 meters depth. What radius at 200 meters depth gives the same anomaly?** The radius scales as the depth, so it is $100 \times 2^{1/3} = 126$ meters.
+**A spherical body of density contrast 300 produces an anomaly at 100 meters depth. What radius at 200 meters depth gives the same anomaly?** The radius scales as the depth, so it is $100 \times 2^{1/3} = 126$ meters.
 
 ## What to take away
 

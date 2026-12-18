@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Getting a head and then a tail is one event with two parts, and combining the parts is what probability is mostly made of."
@@ -116,15 +117,15 @@ And the expected value of a binomial is $np$, so 5 tosses of a fair coin gives a
 
 ## Your turn
 
-**A: what is the difference between independent and dependent events?** Independent events do not affect each other's probabilities; in dependent events, the first changes the chances of the second.
+**What is the difference between independent and dependent events?** Independent events do not affect each other's probabilities; in dependent events, the first changes the chances of the second.
 
-**A: a spinner has four equal sectors and you spin twice. What is the probability of two matches?** Four paths of probability 1 over 16 each, so 4 over 16, which is 1 over 4.
+**A spinner has four equal sectors and you spin twice. What is the probability of two matches?** Four paths of probability 1 over 16 each, so 4 over 16, which is 1 over 4.
 
-**A: what is the probability of exactly 2 heads in 3 fair coin tosses?** $\binom{3}{2}(0.5)^3 = 3 \times 0.125 = 0.375$.
+**What is the probability of exactly 2 heads in 3 fair coin tosses?** $\binom{3}{2}(0.5)^3 = 3 \times 0.125 = 0.375$.
 
-**A: a coin comes up heads with probability 0.6. What is the probability of two heads in a row?** $0.6 \times 0.6 = 0.36$.
+**A coin comes up heads with probability 0.6. What is the probability of two heads in a row?** $0.6 \times 0.6 = 0.36$.
 
-**A: why does a tree diagram need different probabilities on the second set of branches for each first branch?** Because the probability of the second stage depends on what happened in the first, and that is exactly what dependence means.
+**Why does a tree diagram need different probabilities on the second set of branches for each first branch?** Because the probability of the second stage depends on what happened in the first, and that is exactly what dependence means.
 
 ## What to take away
 

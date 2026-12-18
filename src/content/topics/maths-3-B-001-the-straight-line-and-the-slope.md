@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two points fix a line, and the slope says how fast it climbs. And that single number is the beginning of nearly all of the mathematics of change."
@@ -105,15 +106,15 @@ And a line can also be read as a rule for converting between two scales. And if 
 
 ## Your turn
 
-**A: what is the gradient of the line through $(0, 3)$ and $(4, 11)$?** It is $(11 - 3)/(4 - 0) = 8/4 = 2$.
+**What is the gradient of the line through $(0, 3)$ and $(4, 11)$?** It is $(11 - 3)/(4 - 0) = 8/4 = 2$.
 
-**A: why is the gradient of a vertical line undefined?** Because the run is zero, and dividing by zero has no meaning, so there is no single rate of climb to report.
+**Why is the gradient of a vertical line undefined?** Because the run is zero, and dividing by zero has no meaning, so there is no single rate of climb to report.
 
-**A: a line has gradient 4 and passes through $(0, -3)$. What is its equation?** It is $y = 4x - 3$, because the intercept is the value of $y$ when $x$ is zero.
+**A line has gradient 4 and passes through $(0, -3)$. What is its equation?** It is $y = 4x - 3$, because the intercept is the value of $y$ when $x$ is zero.
 
-**A: what is the gradient of a line perpendicular to one of gradient $-2$?** It is $\frac{1}{2}$, because the two gradients must multiply to $-1$.
+**What is the gradient of a line perpendicular to one of gradient $-2$?** It is $\frac{1}{2}$, because the two gradients must multiply to $-1$.
 
-**A: two points are $(2, 7)$ and $(6, 9)$. What is the distance between them?** It is $\sqrt{4^2 + 2^2} = \sqrt{20} = 4.47$ units.
+**Two points are $(2, 7)$ and $(6, 9)$. What is the distance between them?** It is $\sqrt{4^2 + 2^2} = \sqrt{20} = 4.47$ units.
 
 ## What to take away
 

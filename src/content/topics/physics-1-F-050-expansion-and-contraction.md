@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 50
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Why things get bigger when you heat them, and the three everyday jobs that depend on it."
@@ -163,15 +164,15 @@ mismatched, the reinforcement would crack the concrete.
 
 ## Your turn
 
-**A: what is thermal expansion, and in which three ways does it happen?** The tendency of matter to increase in size with increasing temperature. And it happens in three ways at once: in length, in area, and in volume.
+**What is thermal expansion, and in which three ways does it happen?** The tendency of matter to increase in size with increasing temperature. And it happens in three ways at once: in length, in area, and in volume.
 
-**A: why does thermal expansion happen, and what happens to the particles?** Because the particles move faster when you heat them, and on average they push each other slightly further apart. And so the whole thing gets bigger, and the gap grows more or less in proportion to the length.
+**Why does thermal expansion happen, and what happens to the particles?** Because the particles move faster when you heat them, and on average they push each other slightly further apart. And so the whole thing gets bigger, and the gap grows more or less in proportion to the length.
 
-**A: what are the three coefficients?** The linear one, for length; the area one, for area; and the volumetric one, for volume. And each one has its own number, and they are related to each other.
+**What are the three coefficients?** The linear one, for length; the area one, for area; and the volumetric one, for volume. And each one has its own number, and they are related to each other.
 
-**A: how do solids, liquids and gases compare?** Gases expand the most for the same temperature rise, and liquids more than solids. And the differences are large, which is why a liquid thermometer works at all and a solid one is awkward.
+**How do solids, liquids and gases compare?** Gases expand the most for the same temperature rise, and liquids more than solids. And the differences are large, which is why a liquid thermometer works at all and a solid one is awkward.
 
-**A: why do engineers care so much about it?** Because a small expansion per unit length over a long distance is a large total expansion. And bridges, railway lines and pavements all have gaps and joints in them for exactly this reason.
+**Why do engineers care so much about it?** Because a small expansion per unit length over a long distance is a large total expansion. And bridges, railway lines and pavements all have gaps and joints in them for exactly this reason.
 
 ## What to take away
 

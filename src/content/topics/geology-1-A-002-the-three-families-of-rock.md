@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every rock in the world belongs to one of three families, and each family records a different chapter of the Earth's story."
@@ -74,15 +75,15 @@ And the same magma that intrudes at depth and cools at roughly 0.01 degrees per 
 
 ## Your turn
 
-**A: a rock is made of 70 percent sand, 20 percent silt and 10 percent clay. What is it called?** A sandstone, because the mud fraction, silt plus clay, is 30 percent, which is under half.
+**A rock is made of 70 percent sand, 20 percent silt and 10 percent clay. What is it called?** A sandstone, because the mud fraction, silt plus clay, is 30 percent, which is under half.
 
-**A: why is a fine-grained rock more likely to be extrusive?** Because fine grains mean slow crystal growth, and crystals grow slowly when the rock loses heat quickly, which happens at the surface.
+**Why is a fine-grained rock more likely to be extrusive?** Because fine grains mean slow crystal growth, and crystals grow slowly when the rock loses heat quickly, which happens at the surface.
 
-**A: how do compaction and cementation differ in the way they turn loose sediment into rock?** Compaction squeezes pore space out under the weight of overlying rock, while cementation fills that pore space with precipitated minerals that bind the grains.
+**How do compaction and cementation differ in the way they turn loose sediment into rock?** Compaction squeezes pore space out under the weight of overlying rock, while cementation fills that pore space with precipitated minerals that bind the grains.
 
-**A: why can a rock in a hot region stay cool while a rock in a cold region is pressed hard?** Because temperature and pressure are set by different things: temperature by how much heat there is, and pressure by how much rock is stacked above.
+**Why can a rock in a hot region stay cool while a rock in a cold region is pressed hard?** Because temperature and pressure are set by different things: temperature by how much heat there is, and pressure by how much rock is stacked above.
 
-**A: name the intrusive body that is a sheet running parallel to the layering, and the one that cuts across it?** The first is a sill and the second is a dike.
+**Name the intrusive body that is a sheet running parallel to the layering, and the one that cuts across it?** The first is a sill and the second is a dike.
 
 ## What to take away
 

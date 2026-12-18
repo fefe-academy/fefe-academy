@@ -5,6 +5,7 @@ subject: chemistry
 unit: "I"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "More than 400 million tonnes of plastic were made in 2023 alone. Almost none of it biodegrades, and the numbers explain why."
@@ -69,15 +70,15 @@ $$
 
 ## Your turn
 
-**A: why does cellulose resist human digestive enzymes but starch does not?** Cellulose links glucose with β(1→4) bonds and starch with α(1→4) bonds, and amylase cuts only the α form.
+**Why does cellulose resist human digestive enzymes but starch does not?** Cellulose links glucose with β(1→4) bonds and starch with α(1→4) bonds, and amylase cuts only the α form.
 
-**A: what would a chain of 50,000 propylene units weigh?** The repeat unit $C_3H_6$ is $3(12.011) + 6(1.008) = 42.081$ g/mol, so the chain is $50000 \times 42.081 = 2.10 \times 10^{6}$ g/mol.
+**What would a chain of 50,000 propylene units weigh?** The repeat unit $C_3H_6$ is $3(12.011) + 6(1.008) = 42.081$ g/mol, so the chain is $50000 \times 42.081 = 2.10 \times 10^{6}$ g/mol.
 
-**A: how many bottles would the 8 million tonnes entering the ocean each year represent?** At about 30 g per bottle, roughly $2.7 \times 10^{11}$ bottles a year.
+**How many bottles would the 8 million tonnes entering the ocean each year represent?** At about 30 g per bottle, roughly $2.7 \times 10^{11}$ bottles a year.
 
-**A: why does polyvinyl chloride need a heat stabilizer?** PVC starts losing hydrogen chloride near 250 °C, so processing it hot releases acid that corrodes the equipment, and the stabilizer suppresses that loss.
+**Why does polyvinyl chloride need a heat stabilizer?** PVC starts losing hydrogen chloride near 250 °C, so processing it hot releases acid that corrodes the equipment, and the stabilizer suppresses that loss.
 
-**A: what fraction of the plastic produced since 1950 has been recycled?** About 9%, with another 12% incinerated and about 79% neither.
+**What fraction of the plastic produced since 1950 has been recycled?** About 9%, with another 12% incinerated and about 79% neither.
 
 ## What to take away
 

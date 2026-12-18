@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Where the energy comes from, how oxygen gets to the mitochondria, and what happens when the chemistry runs without enough oxygen."
@@ -117,15 +118,15 @@ And that is acidemia, and the pattern of a **low bicarbonate with a low carbon d
 
 ## Your turn
 
-**A: where does glycolysis happen, and does it need oxygen?** In the cytoplasm, and no, it does not, which is why it works in anaerobic organisms and in the human muscle during a sprint.
+**Where does glycolysis happen, and does it need oxygen?** In the cytoplasm, and no, it does not, which is why it works in anaerobic organisms and in the human muscle during a sprint.
 
-**A: a NADH yields 2.5 ATP and an FADH2 yields 1.5. Why the difference?** Because FADH2 donates its electrons further along the chain, past the first proton pump, so its electrons drive fewer protons across the membrane and make less ATP.
+**A NADH yields 2.5 ATP and an FADH2 yields 1.5. Why the difference?** Because FADH2 donates its electrons further along the chain, past the first proton pump, so its electrons drive fewer protons across the membrane and make less ATP.
 
-**A: what is the maximum oxygen the blood can carry?** About 20 mL per 100 mL of blood, from 15 g/dL of hemoglobin at 1.34 mL O2 per gram.
+**What is the maximum oxygen the blood can carry?** About 20 mL per 100 mL of blood, from 15 g/dL of hemoglobin at 1.34 mL O2 per gram.
 
-**A: a blood sample has bicarbonate 20 mmol/L and a carbon dioxide partial pressure of 50 mmHg. What is the pH?** $6.1 + \log(20/1.5) = 6.1 + 1.12 = 7.22$, which is acidemia with a high carbon dioxide, so respiratory acidosis.
+**A blood sample has bicarbonate 20 mmol/L and a carbon dioxide partial pressure of 50 mmHg. What is the pH?** $6.1 + \log(20/1.5) = 6.1 + 1.12 = 7.22$, which is acidemia with a high carbon dioxide, so respiratory acidosis.
 
-**A: why does the oxygen dissociation curve shift to the right in a working muscle?** Because the muscle produces carbon dioxide and hydrogen ions, and the Bohr effect releases oxygen more readily where it is most needed.
+**Why does the oxygen dissociation curve shift to the right in a working muscle?** Because the muscle produces carbon dioxide and hydrogen ions, and the Bohr effect releases oxygen more readily where it is most needed.
 
 ## What to take away
 

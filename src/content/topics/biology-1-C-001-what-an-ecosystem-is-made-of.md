@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "An ecosystem is not a place, it is a set of relationships. Here is how the living and the non-living fit together, and why energy flows one way and matter flows both."
@@ -101,15 +102,15 @@ And a coral reef has low resistance to a bleaching event, because it changes col
 
 ## Your turn
 
-**A: what are the four components of an ecosystem?** The biotic component, the abiotic component, the interactions between them, and the space they occupy.
+**What are the four components of an ecosystem?** The biotic component, the abiotic component, the interactions between them, and the space they occupy.
 
-**A: why does energy flow one way through an ecosystem?** Because every organism uses most of the energy it takes in for its own life processes, and the rest is released as heat, and heat radiates out of the system and does not return.
+**Why does energy flow one way through an ecosystem?** Because every organism uses most of the energy it takes in for its own life processes, and the rest is released as heat, and heat radiates out of the system and does not return.
 
-**A: what would happen if the decomposers disappeared from an ecosystem?** The nutrients in dead material would be locked up and never returned to the soil, and the system would slowly run out of nitrogen and phosphorus.
+**What would happen if the decomposers disappeared from an ecosystem?** The nutrients in dead material would be locked up and never returned to the soil, and the system would slowly run out of nitrogen and phosphorus.
 
-**A: how is nitrogen fixation different from photosynthesis?** Photosynthesis captures energy from sunlight to build sugars, while nitrogen fixation converts atmospheric nitrogen gas into a form that plants can use.
+**How is nitrogen fixation different from photosynthesis?** Photosynthesis captures energy from sunlight to build sugars, while nitrogen fixation converts atmospheric nitrogen gas into a form that plants can use.
 
-**A: what is the difference between resistance and resilience?** Resistance is how well an ecosystem holds its existing state, and resilience is how well it reorganizes and recovers its function after being disturbed.
+**What is the difference between resistance and resilience?** Resistance is how well an ecosystem holds its existing state, and resilience is how well it reorganizes and recovers its function after being disturbed.
 
 ## What to take away
 

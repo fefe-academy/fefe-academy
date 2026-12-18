@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "From a molten planet to an ice age to an industrial atmosphere, here is the sequence of events that produced the world we live on."
@@ -87,15 +88,15 @@ And the most recent major change, the Great Oxidation of the carbon cycle by hum
 
 ## Your turn
 
-**A: why are the oldest zircons from Western Australia so important?** They date back as far as 4.4 billion years, which makes them the oldest direct evidence of the Earth's surface, and they survived everything since.
+**Why are the oldest zircons from Western Australia so important?** They date back as far as 4.4 billion years, which makes them the oldest direct evidence of the Earth's surface, and they survived everything since.
 
-**A: what made the Archean world different from the Proterozoic one?** The Archean was essentially anoxic and the atmosphere had no free oxygen, while the Proterozoic ended with the Great Oxidation Event.
+**What made the Archean world different from the Proterozoic one?** The Archean was essentially anoxic and the atmosphere had no free oxygen, while the Proterozoic ended with the Great Oxidation Event.
 
-**A: why are banded iron formations such good iron ore?** Because the iron precipitated out of the anoxic ocean as oxides when oxygen first entered it, and it did so at enormous scale.
+**Why are banded iron formations such good iron ore?** Because the iron precipitated out of the anoxic ocean as oxides when oxygen first entered it, and it did so at enormous scale.
 
-**A: calculate the ratio of the Proterozoic to human history?** $1.9612 \times 10^9 / 3 \times 10^5$, which is about 6,500 times.
+**Calculate the ratio of the Proterozoic to human history?** $1.9612 \times 10^9 / 3 \times 10^5$, which is about 6,500 times.
 
-**A: what ended the Mesozoic, and how long did it take to recover?** The Cretaceous-Paleogene extinction, driven by a large asteroid impact, after which the ecosystem took roughly 10 million years to recover.
+**What ended the Mesozoic, and how long did it take to recover?** The Cretaceous-Paleogene extinction, driven by a large asteroid impact, after which the ecosystem took roughly 10 million years to recover.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A geological map is the compressed form of everything you saw in the field, and reading one is a skill you can learn in an afternoon."
@@ -79,15 +80,15 @@ And that is why steep ground is expensive ground, and why the shape of the land 
 
 ## Your turn
 
-**A: on a map with a contour interval of 10 meters, contours are 2 millimeters apart at a scale of 1:25,000. What is the slope?** The run is 2 millimeters times 25,000, which is 50 meters, and the rise is 10 meters, so the slope is 0.20, or 1 in 5.
+**On a map with a contour interval of 10 meters, contours are 2 millimeters apart at a scale of 1:25,000. What is the slope?** The run is 2 millimeters times 25,000, which is 50 meters, and the rise is 10 meters, so the slope is 0.20, or 1 in 5.
 
-**A: a contour V points into a hill. Which way does it point?** The V of a contour always points uphill, so a V pointing into a hill would be the wrong way round: a V pointing away from the summit marks a valley.
+**A contour V points into a hill. Which way does it point?** The V of a contour always points uphill, so a V pointing into a hill would be the wrong way round: a V pointing away from the summit marks a valley.
 
-**A: what does an isopach map show that a geological map does not?** The thickness of each rock unit across the area, rather than just its rock type and age.
+**What does an isopach map show that a geological map does not?** The thickness of each rock unit across the area, rather than just its rock type and age.
 
-**A: why do geological maps use a standard time scale?** Because it makes the map portable: a unit labeled with a period means the same thing wherever on Earth the map was drawn.
+**Why do geological maps use a standard time scale?** Because it makes the map portable: a unit labeled with a period means the same thing wherever on Earth the map was drawn.
 
-**A: a slope has a run of 300 meters and a rise of 45 meters. What is its angle?** The tangent is 45 divided by 300, which is 0.15, so the angle is about 8.5 degrees.
+**A slope has a run of 300 meters and a rise of 45 meters. What is its angle?** The tangent is 45 divided by 300, which is 0.15, so the angle is about 8.5 degrees.
 
 ## What to take away
 

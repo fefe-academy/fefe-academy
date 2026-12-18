@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-12-11"
 video: "JfDMJDBiueE"
 duration: "4 min 38 s"
 exerciseSheet: "/exercises/episode-001-what-is-physics-and-why-should-you-care.pdf"
@@ -160,23 +161,23 @@ of a lesson is not that you read it, it is that you can then use it.
 
 ## Your turn
 
-**A: why did the heavy ball land first in Aristotle's account?** Because
+**Why did the heavy ball land first in Aristotle's account?** Because
 he thought the weight was what pulled the body down, and a heavier body
 had more of it, so it should fall faster in proportion.
 
-**A: what did Guericke's thirty horses actually demonstrate?** That the
+**What did Guericke's thirty horses actually demonstrate?** That the
 air pressing on the outside of the sealed hemispheres was holding them
 together with a force you could measure in horses.
 
-**A: how long does an object take to fall 2.0 meters?** About 0.64
+**How long does an object take to fall 2.0 meters?** About 0.64
 seconds, from $t = \sqrt{2h/g} = \sqrt{4.0/9.8}$, and the mass does not
 enter into it.
 
-**A: why does a sheet of paper land later than a brick?** Not because it
+**Why does a sheet of paper land later than a brick?** Not because it
 is lighter, but because its shape gives the air a lot more to fight.
 Both are falling at the same acceleration until the air gets in the way.
 
-**A: why does the Moon matter to this story?** It has no atmosphere, so
+**Why does the Moon matter to this story?** It has no atmosphere, so
 the hammer and the feather dropped there had nothing to slow them down,
 and they landed together exactly as the mathematics said they would.
 

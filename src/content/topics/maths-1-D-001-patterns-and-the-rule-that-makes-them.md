@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every pattern you have ever noticed in numbers was made by a rule. This lesson is about finding that rule, and about the ones that never stop."
@@ -80,15 +81,15 @@ And a third mistake is to stop one term too early. And the difference between 2,
 
 ## Your turn
 
-**A: what is the common difference of the sequence 12, 19, 26, 33?** Seven, because each term is seven more than the one before.
+**What is the common difference of the sequence 12, 19, 26, 33?** Seven, because each term is seven more than the one before.
 
-**A: a sequence starts at 3 and each term is 4 times the one before. What is the fifth term?** The terms are 3, 12, 48, 192, 768, so the fifth term is 768.
+**A sequence starts at 3 and each term is 4 times the one before. What is the fifth term?** The terms are 3, 12, 48, 192, 768, so the fifth term is 768.
 
-**A: why is the Fibonacci sequence common in nature?** Because branching and spiraling patterns naturally obey the rule that each new element is the sum of the two before it.
+**Why is the Fibonacci sequence common in nature?** Because branching and spiraling patterns naturally obey the rule that each new element is the sum of the two before it.
 
-**A: what comes before 100 in the sequence of squares, 1, 4, 9, 16, ...?** Eighty-one, since 81 is the square of 9.
+**What comes before 100 in the sequence of squares, 1, 4, 9, 16, ...?** Eighty-one, since 81 is the square of 9.
 
-**A: why is a short list of numbers not enough to pin down its rule?** Because many different rules can be made to fit the same few terms, and they only reveal their differences further along.
+**Why is a short list of numbers not enough to pin down its rule?** Because many different rules can be made to fit the same few terms, and they only reveal their differences further along.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "How fast you must go to get away, why the Moon makes the tides when the Sun pulls 10,000 times harder, and the distance inside which orbits break."
@@ -186,26 +187,26 @@ are a ring and not another moon.
 
 ## Your turn
 
-**A: escape velocity from the surface of Mars.** Mars has a mass of
+**Escape velocity from the surface of Mars.** Mars has a mass of
 $6.417 \times 10^{23}$ kg and a radius of $3.3895 \times 10^6$ m, so
 $v = \sqrt{2 \times 6.67430 \times 10^{-11} \times 6.417 \times 10^{23} / 3.3895 \times 10^6} = 5027$ m/s.
 
-**A: what is the escape velocity at twice the Earth's radius?** One
+**What is the escape velocity at twice the Earth's radius?** One
 over $\sqrt{2}$ of the surface value, since $v$ goes as $1/\sqrt{r}$:
 $11186 / 1.414 = 7910$ m/s.
 
-**A: why does a heavy object fall faster on the Moon than on the
+**Why does a heavy object fall faster on the Moon than on the
 Earth, given that both are governed by the same law?** Because the
 escape velocity from the Moon is much lower, and everything about
 falling speed scales with the same $GM/r$ combination.
 
-**A: why is the tidal pull from the Moon stronger than the tidal pull
+**Why is the tidal pull from the Moon stronger than the tidal pull
 from the Sun?** Because tides fall off as the inverse cube of the
 distance, and the Sun is 390 times further away, which is a factor of
 about 60 million, while the Sun's raw pull is only 10,000 times
 stronger.
 
-**A: a satellite made of loose rubble orbits at 1.5 times its Roche
+**A satellite made of loose rubble orbits at 1.5 times its Roche
 limit. Why is it in more danger than a solid satellite of the same
 size at the same distance?** Because the Roche limit depends on
 density, and a rubble pile has a much lower density, so its own gravity

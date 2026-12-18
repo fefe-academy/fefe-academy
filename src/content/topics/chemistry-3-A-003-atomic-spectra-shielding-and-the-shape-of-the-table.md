@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every element has a spectral fingerprint, and the reason two elements break the ionization energy trend is hiding in the same quantum numbers."
@@ -146,24 +147,24 @@ and $S$ is the shielding constant.
 
 ## Your turn
 
-**A: why does each element have a unique emission spectrum?** Because each
+**Why does each element have a unique emission spectrum?** Because each
 element has its own set of electron energy gaps, and the photon energy
 equals that gap, so each element emits its own set of wavelengths.
 
-**A: using the Rydberg formula, what is the wavelength of the Lyman alpha
+**Using the Rydberg formula, what is the wavelength of the Lyman alpha
 line, the transition from n = 2 to n = 1?** 1/λ = 1.09677583 × 10⁷ × (1 −
 1/4) = 8.2258 × 10⁶ m⁻¹, so λ = 121.6 nm, in the extreme ultraviolet.
 
-**A: what is the effective nuclear charge on a 2p electron of neon, and
+**What is the effective nuclear charge on a 2p electron of neon, and
 how much shielding does it experience?** The table gives 5.758, and since
 neon has Z = 10 the shielding constant is 10 − 5.758 = 4.242.
 
-**A: why is the second ionization energy of aluminum, 1816 kJ/mol, so
+**Why is the second ionization energy of aluminum, 1816 kJ/mol, so
 much larger than the first, 577 kJ/mol?** Aluminum is [Ne]3s²3p¹, so the
 second electron to go has to come out of the filled 3s subshell much
 closer to the nucleus, with no inner p electron screening it.
 
-**A: why do lithium and sodium have such low ionization energies for
+**Why do lithium and sodium have such low ionization energies for
 their position in the table?** Their outermost s electron feels an
 effective nuclear charge of only 1.279 in lithium and 2.507 in sodium,
 because a full inner shell is screening almost the entire nuclear charge.

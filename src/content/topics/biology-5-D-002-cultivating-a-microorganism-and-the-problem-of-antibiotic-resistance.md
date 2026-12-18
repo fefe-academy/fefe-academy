@@ -1,10 +1,11 @@
 ---
-title: "Cultivating a Microorganism and the Problem of Antibiotic Resistance"
+title: "Culturing Microbes and Antibiotic Resistance"
 level: 5
 subject: biology
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Growing a bacterium in the laboratory is a chain of procedures, and every one of them can fail in a way that looks like success."
@@ -89,15 +90,15 @@ And that is above the 10 to the 9 threshold, so the resistant population overtak
 
 ## Your turn
 
-**A: why is a streak plate better than pouring a plate for isolating a pure culture?** Because the streak progressively thins the inoculum so that single cells are separated on the later streaks, and those grow into isolated colonies, each of which is a clone.
+**Why is a streak plate better than pouring a plate for isolating a pure culture?** Because the streak progressively thins the inoculum so that single cells are separated on the later streaks, and those grow into isolated colonies, each of which is a clone.
 
-**A: why must a plate count use a dilution giving 30 to 300 colonies?** Because below 30 the sampling statistics are unreliable and above 300 the colonies merge and cannot be counted separately, so the method has a defined range of validity.
+**Why must a plate count use a dilution giving 30 to 300 colonies?** Because below 30 the sampling statistics are unreliable and above 300 the colonies merge and cannot be counted separately, so the method has a defined range of validity.
 
-**A: what did Koch's postulates get wrong?** Several things, and viruses cannot be grown in pure culture, and some pathogens cannot be grown on artificial media at all, and asymptomatic carriers break the first postulate, and the classic case is the rejection of Marshall and Warren over Helicobacter pylori.
+**What did Koch's postulates get wrong?** Several things, and viruses cannot be grown in pure culture, and some pathogens cannot be grown on artificial media at all, and asymptomatic carriers break the first postulate, and the classic case is the rejection of Marshall and Warren over Helicobacter pylori.
 
-**A: a 1 mL sample is diluted 1 in 100 and then 1 mL of that is plated, giving 87 colonies. What is the original cell count?** 87 divided by 0.001 is 87,000, and multiplied by the dilution factor of 100 gives 8.7 times 10 to the 6 cells per milliliter.
+**A 1 mL sample is diluted 1 in 100 and then 1 mL of that is plated, giving 87 colonies. What is the original cell count?** 87 divided by 0.001 is 87,000, and multiplied by the dilution factor of 100 gives 8.7 times 10 to the 6 cells per milliliter.
 
-**A: why does reducing unnecessary antibiotic prescribing slow the spread of resistance?** Because every unnecessary course applies selection pressure, and the bacteria that survive and multiply are the ones that already carry resistance, so fewer courses means fewer opportunities for that selection.
+**Why does reducing unnecessary antibiotic prescribing slow the spread of resistance?** Because every unnecessary course applies selection pressure, and the bacteria that survive and multiply are the ones that already carry resistance, so fewer courses means fewer opportunities for that selection.
 
 ## What to take away
 

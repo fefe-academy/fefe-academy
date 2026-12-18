@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A point, a line, an angle, a circle. And each one has properties that let you prove things about the other, which is where geometry gets its power."
@@ -71,15 +72,15 @@ And the theorem that ties the whole subject together is **Euclid's fifth postula
 
 ## Your turn
 
-**A: the angles of a triangle are in the ratio 2:3:4. What are they?** They add to 180, so one part is 20 degrees, and the angles are 40, 60 and 80 degrees.
+**The angles of a triangle are in the ratio 2:3:4. What are they?** They add to 180, so one part is 20 degrees, and the angles are 40, 60 and 80 degrees.
 
-**A: an angle at the center of a circle is 140 degrees. What is the angle at the circumference on the same arc?** It is half, so 70 degrees.
+**An angle at the center of a circle is 140 degrees. What is the angle at the circumference on the same arc?** It is half, so 70 degrees.
 
-**A: why is the angle in a semicircle always 90 degrees?** Because the diameter is a chord and the angle standing on it is half the angle at the center, and the angle at the center for a diameter is 180 degrees.
+**Why is the angle in a semicircle always 90 degrees?** Because the diameter is a chord and the angle standing on it is half the angle at the center, and the angle at the center for a diameter is 180 degrees.
 
-**A: what is the interior angle of a regular pentagon?** It is $\frac{(5-2) \times 180}{5} = 108$ degrees.
+**What is the interior angle of a regular pentagon?** It is $\frac{(5-2) \times 180}{5} = 108$ degrees.
 
-**A: two parallel lines are crossed by a transversal and one angle is 65 degrees. What is its co-interior angle?** It is 115 degrees, because co-interior angles add to 180.
+**Two parallel lines are crossed by a transversal and one angle is 65 degrees. What is its co-interior angle?** It is 115 degrees, because co-interior angles add to 180.
 
 ## What to take away
 

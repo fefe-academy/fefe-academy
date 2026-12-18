@@ -5,6 +5,7 @@ subject: chemistry
 unit: "G"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "One element builds more molecules than all the others put together, and the reason is a single number: four."
@@ -156,20 +157,20 @@ each. And six hydrogens is three pairs, so the three degrees are real.
 
 ## Your turn
 
-**A: how many hydrogens does an alkane with 9 carbons carry?** 2(9) + 2 = 20,
+**How many hydrogens does an alkane with 9 carbons carry?** 2(9) + 2 = 20,
 so C₉H₂₀.
 
-**A: a hydrocarbon has the formula C₄H₈. How many rings or double bonds does
+**A hydrocarbon has the formula C₄H₈. How many rings or double bonds does
 it have?** (2(4) + 2 − 8)/2 = 1, so one ring or one double bond.
 
-**A: what is the molar mass of propane, C₃H₈?**
+**What is the molar mass of propane, C₃H₈?**
 3(12.011) + 8(1.008) = 44.097, so 44.10 g/mol.
 
-**A: why does a straight-chain alkane boil higher than a branched one with the
+**Why does a straight-chain alkane boil higher than a branched one with the
 same formula?** The straight chain has more surface area in contact with its
 neighbors, so the forces between molecules are stronger.
 
-**A: why does a ring cost two hydrogens?** The two carbons that close the
+**Why does a ring cost two hydrogens?** The two carbons that close the
 ring each spend a bond on the ring instead of on a hydrogen.
 
 ## What to take away

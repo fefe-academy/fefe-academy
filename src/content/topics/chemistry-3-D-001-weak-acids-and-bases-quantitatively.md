@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A weak acid is not a vague thing. It has a number attached to it, and that number decides every pH you will ever calculate."
@@ -218,20 +219,20 @@ $$
 
 ## Your turn
 
-**A: what is the pKb of an acid whose pKa is 9.245?** 14.00 − 9.245 =
+**What is the pKb of an acid whose pKa is 9.245?** 14.00 − 9.245 =
 4.755, and Kb = 10⁻⁴·⁷⁵⁵ = 1.76×10⁻⁵.
 
-**A: a weak acid has Ka = 1.0×10⁻⁶. What is its pKa?** 6.00.
+**A weak acid has Ka = 1.0×10⁻⁶. What is its pKa?** 6.00.
 
-**A: why is methylamine a stronger base than ammonia?** Because its
+**Why is methylamine a stronger base than ammonia?** Because its
 conjugate acid has a higher pKa, 10.645 against 9.245, and a higher pKa
 for the conjugate acid means a larger Kb for the base itself.
 
-**A: 0.100 mol dm⁻³ of a weak base with Kb = 1.0×10⁻⁵ gives a pH of
+**0.100 mol dm⁻³ of a weak base with Kb = 1.0×10⁻⁵ gives a pH of
 what?** [OH⁻] ≈ √(1.0×10⁻⁵ × 0.100) = 1.0×10⁻³, so pOH = 3.00 and
 pH = 11.00.
 
-**A: a diprotic acid has pKa values of 3.00 and 8.00. Why can you treat
+**A diprotic acid has pKa values of 3.00 and 8.00. Why can you treat
 the first dissociation on its own?** Because the second dissociation is
 suppressed by the hydrogen ions the first one produced, and the gap of 5
 units is large enough for that to hold.

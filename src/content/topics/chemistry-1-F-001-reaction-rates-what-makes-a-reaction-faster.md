@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Why a reaction speeds up when you warm it, and what a catalyst actually does."
@@ -154,15 +155,15 @@ temperature, more molecules over the barrier.
 
 ## Your turn
 
-**A: why does a pressure cooker cook faster?** Higher pressure means higher temperature, and the temperature means more molecules with enough energy to get over the activation energy.
+**Why does a pressure cooker cook faster?** Higher pressure means higher temperature, and the temperature means more molecules with enough energy to get over the activation energy.
 
-**A: why does a catalyst change the rate of a reaction but not the equilibrium it settles at?** Because it lowers the activation energy of the forward and the reverse reaction by the same amount. The equilibrium position depends only on the temperature.
+**Why does a catalyst change the rate of a reaction but not the equilibrium it settles at?** Because it lowers the activation energy of the forward and the reverse reaction by the same amount. The equilibrium position depends only on the temperature.
 
-**A: why is finely divided iron used rather than a lump?** A larger surface area means more collisions per second between the reactant molecules and the catalyst.
+**Why is finely divided iron used rather than a lump?** A larger surface area means more collisions per second between the reactant molecules and the catalyst.
 
-**A: why does an enzyme work on one substrate and not others?** Its active site has a specific shape that fits the substrate, and the alternative route it provides only works for that fit.
+**Why does an enzyme work on one substrate and not others?** Its active site has a specific shape that fits the substrate, and the alternative route it provides only works for that fit.
 
-**A: how does a catalyst speed up a reaction without being used up itself?** It offers a different route with a lower activation energy. And it is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.
+**How does a catalyst speed up a reaction without being used up itself?** It offers a different route with a lower activation energy. And it is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.
 
 ## What to take away
 

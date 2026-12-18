@@ -5,6 +5,7 @@ subject: chemistry
 unit: "I"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The difference between a measuring cylinder and a volumetric flask is the difference between a guess and a measurement."
@@ -154,15 +155,15 @@ half of the rule, and it is how you report a result.
 
 ## Your turn
 
-**A: why do you invert a volumetric flask rather than shake it?** Because shaking leaves solution on the walls above the mark, and that runs down later and changes the concentration.
+**Why do you invert a volumetric flask rather than shake it?** Because shaking leaves solution on the walls above the mark, and that runs down later and changes the concentration.
 
-**A: why do you dissolve the solid in a beaker first?** Because the solid takes up space, so filling the flask directly to the mark with solid in it gives the wrong final volume.
+**Why do you dissolve the solid in a beaker first?** Because the solid takes up space, so filling the flask directly to the mark with solid in it gives the wrong final volume.
 
-**A: why is the neck of a volumetric flask so narrow?** So a small change in height is a very small change in volume, which makes the mark precise.
+**Why is the neck of a volumetric flask so narrow?** So a small change in height is a very small change in volume, which makes the mark precise.
 
-**A: your burette readings are 23.40 and 46.85 cm³. What volume was delivered?** 23.45 cm³, to 0.01 cm³.
+**Your burette readings are 23.40 and 46.85 cm³. What volume was delivered?** 23.45 cm³, to 0.01 cm³.
 
-**A: why do you weigh by difference for a hygroscopic solid?** Because it absorbs moisture from the air, so its mass changes between weighings. The difference gives the mass that actually went into the flask.
+**Why do you weigh by difference for a hygroscopic solid?** Because it absorbs moisture from the air, so its mass changes between weighings. The difference gives the mass that actually went into the flask.
 
 ## What to take away
 

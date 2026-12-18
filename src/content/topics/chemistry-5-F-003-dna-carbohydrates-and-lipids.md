@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A double helix that stores information, a sugar that stores energy, and a fat that stores both."
@@ -75,15 +76,15 @@ $$
 
 ## Your turn
 
-**A: why does adenine pair with thymine and not with cytosine?** The pairing has to be geometric as well as chemical, and adenine is a two-ring purine while thymine is a one-ring pyrimidine, so their donors and acceptors line up for two hydrogen bonds.
+**Why does adenine pair with thymine and not with cytosine?** The pairing has to be geometric as well as chemical, and adenine is a two-ring purine while thymine is a one-ring pyrimidine, so their donors and acceptors line up for two hydrogen bonds.
 
-**A: what makes replication semiconservative?** Each new molecule keeps one original strand and gains one new strand, so the original information survives in every copy.
+**What makes replication semiconservative?** Each new molecule keeps one original strand and gains one new strand, so the original information survives in every copy.
 
-**A: a double-stranded DNA is 45% guanine-cytosine.** What percentage of its base pairs are adenine-thymine? 55%, because guanine and cytosine occur in equal amounts and so do adenine and thymine, so they split the remaining 55% in half.
+**A double-stranded DNA is 45% guanine-cytosine.** What percentage of its base pairs are adenine-thymine? 55%, because guanine and cytosine occur in equal amounts and so do adenine and thymine, so they split the remaining 55% in half.
 
-**A: why does a cis double bond lower the melting point of a fat?** The kink it puts in the chain stops the chains packing closely together, so there are fewer intermolecular contacts to break.
+**Why does a cis double bond lower the melting point of a fat?** The kink it puts in the chain stops the chains packing closely together, so there are fewer intermolecular contacts to break.
 
-**A: compare the energy stored in 50 g of carbohydrate with the energy stored in 50 g of lipid.** The carbohydrate gives $50 \times 16 = 800$ kJ, and the lipid gives $50 \times 38 = 1900$ kJ, so the lipid stores about 2.4 times as much energy for the same mass.
+**Compare the energy stored in 50 g of carbohydrate with the energy stored in 50 g of lipid.** The carbohydrate gives $50 \times 16 = 800$ kJ, and the lipid gives $50 \times 38 = 1900$ kJ, so the lipid stores about 2.4 times as much energy for the same mass.
 
 ## What to take away
 

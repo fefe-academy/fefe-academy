@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Length, area and volume are three different questions about the same object, and each has its own unit and its own formulas. Getting the question right is most of the battle."
@@ -76,15 +77,15 @@ And the last tool in this family is a trick for objects with no neat formula. An
 
 ## Your turn
 
-**A: a picture frame is 50 centimeters by 80 centimeters. What is its area?** $0.5 \text{ m} \times 0.8 \text{ m} = 0.4 \text{ m}^2$, which is 4,000 square centimeters.
+**A picture frame is 50 centimeters by 80 centimeters. What is its area?** $0.5 \text{ m} \times 0.8 \text{ m} = 0.4 \text{ m}^2$, which is 4,000 square centimeters.
 
-**A: a cube has an edge of 6 centimeters. What is its volume?** $6^3 = 216$ cubic centimeters.
+**A cube has an edge of 6 centimeters. What is its volume?** $6^3 = 216$ cubic centimeters.
 
-**A: what is the area of a triangle with base 10 cm and perpendicular height 7 cm?** Half of 10 times 7, which is 35 square centimeters.
+**What is the area of a triangle with base 10 cm and perpendicular height 7 cm?** Half of 10 times 7, which is 35 square centimeters.
 
-**A: a field is 200 meters by 150 meters. What is its area in hectares?** $200 \times 150 = 30{,}000 \text{ m}^2$, and a hectare is 10,000 square meters, so it is 3 hectares.
+**A field is 200 meters by 150 meters. What is its area in hectares?** $200 \times 150 = 30{,}000 \text{ m}^2$, and a hectare is 10,000 square meters, so it is 3 hectares.
 
-**A: why does area need squared units and volume cubed units?** Because area multiplies two lengths and volume multiplies three, and the exponent records how many dimensions were multiplied.
+**Why does area need squared units and volume cubed units?** Because area multiplies two lengths and volume multiplies three, and the exponent records how many dimensions were multiplied.
 
 ## What to take away
 

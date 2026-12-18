@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A buffer does not refuse to change pH. It resists, and it runs out."
@@ -197,23 +198,23 @@ conjugate base, and the buffer property fades away.
 
 ## Your turn
 
-**A: a buffer has 0.050 mol of acid and 0.020 mol of base, with a pKa of
+**A buffer has 0.050 mol of acid and 0.020 mol of base, with a pKa of
 4.76. What is its pH?** $4.76 + \log(0.020/0.050) = 4.76 - 0.40 = 4.36$.
 
-**A: you add 0.0050 mol of strong acid to a buffer of 0.030 mol of acid
+**You add 0.0050 mol of strong acid to a buffer of 0.030 mol of acid
 and 0.030 mol of base, pKa 4.76. What is the new pH?** The base drops to
 0.025 mol and the acid rises to 0.035 mol, so pH = $4.76 + \log(0.025/0.035)
 = 4.63$.
 
-**A: why is a buffer most effective at a pH equal to its pKa?** Because
+**Why is a buffer most effective at a pH equal to its pKa?** Because
 that is where the acid and its conjugate base are equal, so there is the
 most of both available to absorb an addition of acid or of base.
 
-**A: what pH change results from adding strong acid to a buffer in which
+**What pH change results from adding strong acid to a buffer in which
 the base is ten times the acid?** A change of one unit, because the
 base-to-acid ratio has to change by a factor of ten to move the pH by one.
 
-**A: is a solution of dilute hydrochloric acid a buffer?** No. There is no
+**Is a solution of dilute hydrochloric acid a buffer?** No. There is no
 conjugate base present, so the pH moves with the addition as it would in
 pure water.
 

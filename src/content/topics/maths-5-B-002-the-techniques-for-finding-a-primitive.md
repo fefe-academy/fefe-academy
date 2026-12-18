@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Most integrals are not obvious. And there are three standard techniques that between them find almost every primitive you will ever be asked for."
@@ -121,15 +122,15 @@ And in engineering the volume of a tapered column and the drag force on an aircr
 
 ## Your turn
 
-**A: find $\int 5x^4\, dx$.** It is $\frac{5x^5}{5} + C = x^5 + C$.
+**Find $\int 5x^4\, dx$.** It is $\frac{5x^5}{5} + C = x^5 + C$.
 
-**A: find $\int x(x^2 + 3)^3\, dx$.** With $u = x^2 + 3$ and $du = 2x\, dx$, it is $\frac{1}{2} \int u^3\, du = \frac{u^4}{8} + C = \frac{(x^2+3)^4}{8} + C$.
+**Find $\int x(x^2 + 3)^3\, dx$.** With $u = x^2 + 3$ and $du = 2x\, dx$, it is $\frac{1}{2} \int u^3\, du = \frac{u^4}{8} + C = \frac{(x^2+3)^4}{8} + C$.
 
-**A: find $\int x e^{2x}\, dx$.** By parts with $u = x$ and $dv = e^{2x}\, dx$, so $v = \frac{e^{2x}}{2}$, it is $\frac{x e^{2x}}{2} - \frac{e^{2x}}{4} + C$.
+**Find $\int x e^{2x}\, dx$.** By parts with $u = x$ and $dv = e^{2x}\, dx$, so $v = \frac{e^{2x}}{2}$, it is $\frac{x e^{2x}}{2} - \frac{e^{2x}}{4} + C$.
 
-**A: why does the power rule not work for $n = -1$?** Because it would give $\frac{x^0}{0}$, and the antiderivative of $\frac{1}{x}$ is the logarithm instead.
+**Why does the power rule not work for $n = -1$?** Because it would give $\frac{x^0}{0}$, and the antiderivative of $\frac{1}{x}$ is the logarithm instead.
 
-**A: what is wrong with writing $\int 2x\, dx = x^2$?** It omits the constant of integration, and while the constant cancels in a definite integral it matters for an indefinite one.
+**What is wrong with writing $\int 2x\, dx = x^2$?** It omits the constant of integration, and while the constant cancels in a definite integral it matters for an indefinite one.
 
 ## What to take away
 

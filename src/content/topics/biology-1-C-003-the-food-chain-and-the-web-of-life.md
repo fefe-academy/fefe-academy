@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Follow the energy from a blade of grass to a hawk and you will find that nature is a set of linked chains, not a single ladder. Here is how the web is built."
@@ -101,15 +102,15 @@ And the practical problem is that the services are free. And nobody pays for the
 
 ## Your turn
 
-**A: grass → grasshopper → frog → snake. Which organism is the secondary consumer?** The frog, because it eats the grasshopper, which is the primary consumer.
+**Grass → grasshopper → frog → snake. Which organism is the secondary consumer?** The frog, because it eats the grasshopper, which is the primary consumer.
 
-**A: why is the biomass pyramid sometimes inverted in the ocean?** Because phytoplankton have a low standing biomass despite a high turnover, since they are grazed as fast as they grow.
+**Why is the biomass pyramid sometimes inverted in the ocean?** Because phytoplankton have a low standing biomass despite a high turnover, since they are grazed as fast as they grow.
 
-**A: what is a keystone species?** A species whose influence on the ecosystem is disproportionately large relative to its abundance, such as the sea otter.
+**What is a keystone species?** A species whose influence on the ecosystem is disproportionately large relative to its abundance, such as the sea otter.
 
-**A: why do more species tend to make a food web more stable?** Because there are alternative links, so when one species or one interaction fails, the energy flow can reroute around it.
+**Why do more species tend to make a food web more stable?** Because there are alternative links, so when one species or one interaction fails, the energy flow can reroute around it.
 
-**A: what is a trophic cascade?** A chain of indirect effects that runs through a food web when one species changes, so that a change at one level propagates upward and downward.
+**What is a trophic cascade?** A chain of indirect effects that runs through a food web when one species changes, so that a change at one level propagates upward and downward.
 
 ## What to take away
 

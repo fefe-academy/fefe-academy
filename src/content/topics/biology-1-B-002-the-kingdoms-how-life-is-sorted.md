@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Sorting living things into big groups is the oldest science there is, and it is also the one most often got wrong. Here is how the sorting has changed and what we use now."
@@ -63,7 +64,7 @@ And about **1.2 million species have been formally described**, and the best est
 
 ### Worked calculation: how much of life is still unnamed?
 
-And take the commonly quoted estimate of 10 million species in total and 1.2 million described, and ask what fraction has been catalogued:
+And take the commonly quoted estimate of 10 million species in total and 1.2 million described, and ask what fraction has been cataloged:
 
 $$
 \text{fraction described} = \frac{1.2\times 10^{6}}{10\times 10^{6}} = 0.12 = 12\%
@@ -89,15 +90,15 @@ And the same logic runs the other way. And the reason we now talk about a sixth 
 
 ## Your turn
 
-**A: why were fungi classified as plants for so long?** Because they do not move and they grow attached to things, so they looked plant-like, and because no one had the microscopes to see their hyphae clearly.
+**Why were fungi classified as plants for so long?** Because they do not move and they grow attached to things, so they looked plant-like, and because no one had the microscopes to see their hyphae clearly.
 
-**A: what is the difference between a kingdom and a domain?** The domain is the higher rank, and in the three-domain system all eukaryotes, including animals, plants, fungi and protists, sit inside one domain.
+**What is the difference between a kingdom and a domain?** The domain is the higher rank, and in the three-domain system all eukaryotes, including animals, plants, fungi and protists, sit inside one domain.
 
-**A: an organism has a nucleus, a cell wall, and no chloroplasts, and it absorbs its food. Which kingdom is it in?** The fungi, because a cell wall without chloroplasts and absorbing rather than ingesting food is the fungal pattern.
+**An organism has a nucleus, a cell wall, and no chloroplasts, and it absorbs its food. Which kingdom is it in?** The fungi, because a cell wall without chloroplasts and absorbing rather than ingesting food is the fungal pattern.
 
-**A: 1.2 million species are described out of an estimated 10 million. How many are undescribed?** About 8.8 million, which is 88 percent of all species.
+**1.2 million species are described out of an estimated 10 million. How many are undescribed?** About 8.8 million, which is 88 percent of all species.
 
-**A: why is ribosomal RNA a good molecule for sorting living things?** It is present in every cell, it carries out the same essential job everywhere, and it changes slowly enough that distant relatives still show a detectable similarity.
+**Why is ribosomal RNA a good molecule for sorting living things?** It is present in every cell, it carries out the same essential job everywhere, and it changes slowly enough that distant relatives still show a detectable similarity.
 
 ## What to take away
 

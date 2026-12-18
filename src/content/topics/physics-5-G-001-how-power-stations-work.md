@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Most of the world's electricity is made by boiling water, and every step of the chain is limited by the same law."
@@ -146,24 +147,24 @@ largest operating cost of a thermal power station.
 
 ## Your turn
 
-**A: why does the Rankine cycle need a pump as well as a turbine?** To
+**Why does the Rankine cycle need a pump as well as a turbine?** To
 return the condensed working fluid to the boiler at high pressure, and
 the work spent doing that has to be subtracted from the work the turbine
 produces.
 
-**A: why are alternators used instead of dynamos?** Because alternating
+**Why are alternators used instead of dynamos?** Because alternating
 current can be transformed to a high voltage for transmission, which
 reduces the current and so the $I^2R$ losses in the lines.
 
-**A: what limits the efficiency of a Rankine plant?** The temperature
+**What limits the efficiency of a Rankine plant?** The temperature
 difference between the boiler and the condenser, and the high heat of
 vaporization of the working fluid.
 
-**A: a plant burns 500 tonnes of coal a day at 38% efficiency. How much
+**A plant burns 500 tonnes of coal a day at 38% efficiency. How much
 electricity does it produce?** $500\times10^3 \times 24\times10^6 \times
 0.38 = 4.56\times10^{12}$ J per day, which is 1266 MWh.
 
-**A: why is a photovoltaic cell not limited by the Carnot efficiency?**
+**Why is a photovoltaic cell not limited by the Carnot efficiency?**
 Because it converts light directly into separated charge carriers, rather
 than using the light to make heat and then turning heat into work.
 

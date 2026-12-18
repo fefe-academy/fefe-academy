@@ -5,13 +5,14 @@ subject: physics
 unit: "B"
 order: 9
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-009-position-distance-and-displacement.pdf"
 cover: "Three words that sound like the same thing, and are not: where you are, how far you walked, and how far you ended up."
 ---
 Take three steps forward. Two steps back. One step forward. How far have
-you travelled? And how far are you from where you started?
+you traveled? And how far are you from where you started?
 
 Those are two different questions, and they have two different answers.
 The gap between them is one of the most useful ideas in all of physics.
@@ -34,10 +35,10 @@ picked.
 ## Distance
 
 Distance is simpler. It is the total length of the path you actually
-travelled. All of it. Every step, every detour, every wrong turn.
+traveled. All of it. Every step, every detour, every wrong turn.
 
 Look at our three steps. Three forward is three meters. Two back is two
-more. One forward is one more. Total distance travelled: six meters.
+more. One forward is one more. Total distance traveled: six meters.
 
 And notice what a distance is not. It is just a number. Six meters. No
 direction. Six meters in any direction is still six meters. In physics we
@@ -63,7 +64,7 @@ Every square on this grid is one meter. You start at the origin. You go
 three squares right, two squares up, one square right, and two squares
 down.
 
-**Distance first.** Add up every square you travelled: three, plus two,
+**Distance first.** Add up every square you traveled: three, plus two,
 plus one, plus two. Eight meters of ground covered.
 
 **Displacement next.** Where did you finish? Four squares to the right of
@@ -156,15 +157,15 @@ if the signs survive.
 
 ## Your turn
 
-**A: what is the difference between distance and displacement?** Distance is the total length of the path you actually took, and displacement is the straight line from the start to the finish, with a direction attached. And one of them has no direction and the other cannot do without one.
+**What is the difference between distance and displacement?** Distance is the total length of the path you actually took, and displacement is the straight line from the start to the finish, with a direction attached. And one of them has no direction and the other cannot do without one.
 
-**A: you run one full lap of a 400 meter circular track. What are your distance and your displacement?** Your distance is 400 meters, and your displacement is zero, because you finished exactly where you started. And the same lap in a straight line of 400 meters would give you a distance of 400 and a displacement of 400.
+**You run one full lap of a 400 meter circular track. What are your distance and your displacement?** Your distance is 400 meters, and your displacement is zero, because you finished exactly where you started. And the same lap in a straight line of 400 meters would give you a distance of 400 and a displacement of 400.
 
-**A: why is displacement signed and distance not?** Because displacement has a direction, so it can be positive or negative depending on which way you have chosen to call positive. And distance is a length, and a length is never negative.
+**Why is displacement signed and distance not?** Because displacement has a direction, so it can be positive or negative depending on which way you have chosen to call positive. And distance is a length, and a length is never negative.
 
-**A: what units do you use for both?** Meters, or kilometers or centimeters, because both of them are lengths. And the unit does not tell you which one you have, because a displacement and a distance can be written in exactly the same units.
+**What units do you use for both?** Meters, or kilometers or centimeters, because both of them are lengths. And the unit does not tell you which one you have, because a displacement and a distance can be written in exactly the same units.
 
-**A: how do you write down a direction?** Two ways: as a distance with a direction attached to it, or as separate components along each axis. And the second way is the one that lets you add a displacement to another one, and you will want that as soon as you are doing anything in two dimensions.
+**How do you write down a direction?** Two ways: as a distance with a direction attached to it, or as separate components along each axis. And the second way is the one that lets you add a displacement to another one, and you will want that as soon as you are doing anything in two dimensions.
 
 ## What to take away
 

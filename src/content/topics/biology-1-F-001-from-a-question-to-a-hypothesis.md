@@ -5,6 +5,7 @@ subject: biology
 unit: "F"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The step most people get wrong in science is turning a curiosity into a testable statement. Here is how to do it, and how to tell a good hypothesis from a vague one."
@@ -101,15 +102,15 @@ And a good experiment improves the estimate, and a good report says so.
 
 ## Your turn
 
-**A: turn this into a testable hypothesis: "some people get headaches from MSG."** If a person eats a meal containing MSG then the number of headaches they report over the following 24 hours will be greater than after a similar meal without MSG, because MSG excites sensory nerve endings in the face and skull.
+**Turn this into a testable hypothesis: "some people get headaches from MSG."** If a person eats a meal containing MSG then the number of headaches they report over the following 24 hours will be greater than after a similar meal without MSG, because MSG excites sensory nerve endings in the face and skull.
 
-**A: why is "plants need sunlight" not a good hypothesis?** It cannot be falsified as stated, because sunlight affects growth in many ways, and it does not predict a direction or a measurable outcome.
+**Why is "plants need sunlight" not a good hypothesis?** It cannot be falsified as stated, because sunlight affects growth in many ways, and it does not predict a direction or a measurable outcome.
 
-**A: what is the null hypothesis for a study of whether fertilizer increases plant height?** That fertilizer does not change the average height of the plant after a given time.
+**What is the null hypothesis for a study of whether fertilizer increases plant height?** That fertilizer does not change the average height of the plant after a given time.
 
-**A: an experiment finds no significant difference between two treatments. Does that prove the treatments are identical?** No. It means the experiment could not detect a difference, and if it was too small or too noisy it would miss a real one.
+**An experiment finds no significant difference between two treatments. Does that prove the treatments are identical?** No. It means the experiment could not detect a difference, and if it was too small or too noisy it would miss a real one.
 
-**A: why is the "because" clause the most valuable part of a hypothesis?** Because it links the prediction to a mechanism, and a mechanism makes the result transferable to conditions you did not test.
+**Why is the "because" clause the most valuable part of a hypothesis?** Because it links the prediction to a mechanism, and a mechanism makes the result transferable to conditions you did not test.
 
 ## What to take away
 

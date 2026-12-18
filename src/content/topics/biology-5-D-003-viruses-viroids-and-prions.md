@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three things that are not cells and not alive, and the differences between them are the differences between a machine, a molecule and a folded shape."
@@ -89,15 +90,15 @@ And the clinical incubation is 5 to 20 years, and so the in vivo rate constant i
 
 ## Your turn
 
-**A: why did Ivanovsky's filtration experiment not settle the question on its own?** Because a negative result is ambiguous, and showing that bacteria could not pass through the filter does not show what did, and Beijerinck's further demonstration that the agent multiplied inside the host cell was what established it as a distinct class of pathogen.
+**Why did Ivanovsky's filtration experiment not settle the question on its own?** Because a negative result is ambiguous, and showing that bacteria could not pass through the filter does not show what did, and Beijerinck's further demonstration that the agent multiplied inside the host cell was what established it as a distinct class of pathogen.
 
-**A: how does a viroid differ from a virus?** A viroid is a bare circle of small single-stranded RNA with no protein coat, about 350 nucleotides long, and it has no coding capacity and relies entirely on host enzymes, while a virus has a coat and usually codes for proteins.
+**How does a viroid differ from a virus?** A viroid is a bare circle of small single-stranded RNA with no protein coat, about 350 nucleotides long, and it has no coding capacity and relies entirely on host enzymes, while a virus has a coat and usually codes for proteins.
 
-**A: why is a prion able to propagate without any genetic material?** Because the abnormal folded shape of the molecule templates the conversion of normal molecules into the abnormal shape, and the abnormal conformation then templates more, so the information is carried in the shape rather than in a sequence.
+**Why is a prion able to propagate without any genetic material?** Because the abnormal folded shape of the molecule templates the conversion of normal molecules into the abnormal shape, and the abnormal conformation then templates more, so the information is carried in the shape rather than in a sequence.
 
-**A: how much bigger in diameter is a bacterium than a viroid, and how does that compare with volume?** A bacterium at 1,000 nanometers is 100 times the diameter of a 10-nanometer viroid, and the volume ratio is 100 cubed, which is a million to one.
+**How much bigger in diameter is a bacterium than a viroid, and how does that compare with volume?** A bacterium at 1,000 nanometers is 100 times the diameter of a 10-nanometer viroid, and the volume ratio is 100 cubed, which is a million to one.
 
-**A: why was Stanley's claim that tobacco mosaic virus was pure protein wrong?** Because the infectivity is in the RNA, and the coat protein alone cannot replicate, as Fraenkel-Conrat and Williams showed in 1955 by separating the two and reconstituting functional virus from them.
+**Why was Stanley's claim that tobacco mosaic virus was pure protein wrong?** Because the infectivity is in the RNA, and the coat protein alone cannot replicate, as Fraenkel-Conrat and Williams showed in 1955 by separating the two and reconstituting functional virus from them.
 
 ## What to take away
 

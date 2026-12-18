@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Life appeared on Earth within a few hundred million years of its formation, and the question of whether it happened elsewhere is now being answered by looking rather than guessing."
@@ -79,15 +80,15 @@ And the point of the isochron method is that the age comes out of the ratio of d
 
 ## Your turn
 
-**A: what was the Miller-Urey experiment and what did it show?** It passed an electric discharge through a mixture of gases meant to imitate the early atmosphere, and it produced organic molecules including amino acids, and it showed that complex organic chemistry can arise from simple inorganic precursors given energy.
+**What was the Miller-Urey experiment and what did it show?** It passed an electric discharge through a mixture of gases meant to imitate the early atmosphere, and it produced organic molecules including amino acids, and it showed that complex organic chemistry can arise from simple inorganic precursors given energy.
 
-**A: why is the RNA world hypothesis attractive?** Because RNA can both store genetic information and catalyze chemical reactions, so it could have served as both the first genetic material and the first enzyme, before DNA and proteins existed.
+**Why is the RNA world hypothesis attractive?** Because RNA can both store genetic information and catalyze chemical reactions, so it could have served as both the first genetic material and the first enzyme, before DNA and proteins existed.
 
-**A: how old is the last universal common ancestor and what did it have?** It lived about 4 billion years ago, and the genes traceable to it suggest it was anaerobic, used the Wood-Ljungdahl pathway and chemiosmosis for energy, and already had DNA, the genetic code and ribosomes.
+**How old is the last universal common ancestor and what did it have?** It lived about 4 billion years ago, and the genes traceable to it suggest it was anaerobic, used the Wood-Ljungdahl pathway and chemiosmosis for energy, and already had DNA, the genetic code and ribosomes.
 
-**A: a rock contains one sixteenth of the uranium-238 it started with, and the half-life of uranium-238 is 4.47 billion years. How old is the rock?** A sixteenth remaining means four half-lives have passed, so the age is 4 times 4.47, which is 17.9 billion years.
+**A rock contains one sixteenth of the uranium-238 it started with, and the half-life of uranium-238 is 4.47 billion years. How old is the rock?** A sixteenth remaining means four half-lives have passed, so the age is 4 times 4.47, which is 17.9 billion years.
 
-**A: why does the discovery of exoplanets in the habitable zone matter for biology?** Because a habitable zone planet has liquid water at its surface, and combined with an atmosphere and an energy source it offers the chemistry that life needed, and finding them turns the question of life elsewhere into an observational question.
+**Why does the discovery of exoplanets in the habitable zone matter for biology?** Because a habitable zone planet has liquid water at its surface, and combined with an atmosphere and an energy source it offers the chemistry that life needed, and finding them turns the question of life elsewhere into an observational question.
 
 ## What to take away
 

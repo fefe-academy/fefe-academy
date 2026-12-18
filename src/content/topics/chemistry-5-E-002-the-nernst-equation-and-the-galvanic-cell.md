@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two half-reactions held apart by a wall, with the electrons forced to travel around the outside. The voltage that comes out can be calculated before the cell is built."
@@ -100,15 +101,15 @@ $$
 
 ## Your turn
 
-**A: what is the standard voltage of a cell made from silver and magnesium?** $E^{\circ}_{cell} = 0.80 - (-2.37) = 3.17$ V, with the magnesium couple $Mg^{2+} + 2e^- \rightarrow Mg$ at −2.37 V.
+**What is the standard voltage of a cell made from silver and magnesium?** $E^{\circ}_{cell} = 0.80 - (-2.37) = 3.17$ V, with the magnesium couple $Mg^{2+} + 2e^- \rightarrow Mg$ at −2.37 V.
 
-**A: a copper half-cell has $Cu^{2+}$ at 0.010 mol/L and the copper couple has $E^{\circ} = +0.337$ V. What is the electrode potential?** $E = 0.337 - (0.05916/2)\log_{10}(0.010) = 0.337 + 0.05916 = 0.396$ V.
+**A copper half-cell has $Cu^{2+}$ at 0.010 mol/L and the copper couple has $E^{\circ} = +0.337$ V. What is the electrode potential?** $E = 0.337 - (0.05916/2)\log_{10}(0.010) = 0.337 + 0.05916 = 0.396$ V.
 
-**A: by how much does the cell voltage change if the concentration of copper ions is halved?** By $(0.05916/2)\log_{10}(2) = 0.0089$ V, so it rises by about 9 mV, because halving the copper ion concentration makes the forward reaction more favorable.
+**By how much does the cell voltage change if the concentration of copper ions is halved?** By $(0.05916/2)\log_{10}(2) = 0.0089$ V, so it rises by about 9 mV, because halving the copper ion concentration makes the forward reaction more favorable.
 
-**A: why must a salt bridge be used in a galvanic cell?** Because each half-cell builds up a charge of its own as the reaction proceeds, and without an ionic path between them the charge buildup stops the flow of electrons.
+**Why must a salt bridge be used in a galvanic cell?** Because each half-cell builds up a charge of its own as the reaction proceeds, and without an ionic path between them the charge buildup stops the flow of electrons.
 
-**A: what is the voltage of the hydrogen electrode at pH 3?** $E = -0.05916 \times 3 = -0.177$ V. The electrode is less easily reduced there than at pH 0, because the hydrogen ion concentration is a thousand times lower.
+**What is the voltage of the hydrogen electrode at pH 3?** $E = -0.05916 \times 3 = -0.177$ V. The electrode is less easily reduced there than at pH 0, because the hydrogen ion concentration is a thousand times lower.
 
 ## What to take away
 

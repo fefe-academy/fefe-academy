@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A pair of numbers can name an exact spot on a flat surface, and a grid on a map turns that spot into something you can find. This lesson is about locating things precisely."
@@ -82,15 +83,15 @@ And there is one more piece of the map that is worth knowing, because it is wher
 
 ## Your turn
 
-**A: what are the coordinates of a point 3 units right and 7 units up?** $(3, 7)$, with the horizontal distance written first.
+**What are the coordinates of a point 3 units right and 7 units up?** $(3, 7)$, with the horizontal distance written first.
 
-**A: how far apart are the points $(0, 0)$ and $(5, 12)$?** The distance is the square root of $5^2 + 12^2 = 169$, which is 13 units.
+**How far apart are the points $(0, 0)$ and $(5, 12)$?** The distance is the square root of $5^2 + 12^2 = 169$, which is 13 units.
 
-**A: a map has a scale of 1 to 100,000. What real distance does 4 centimeters represent?** 400,000 centimeters, which is 4 kilometers.
+**A map has a scale of 1 to 100,000. What real distance does 4 centimeters represent?** 400,000 centimeters, which is 4 kilometers.
 
-**A: which quadrant holds the point $(-2, 5)$?** The second, because the $x$ coordinate is negative and the $y$ coordinate is positive.
+**Which quadrant holds the point $(-2, 5)$?** The second, because the $x$ coordinate is negative and the $y$ coordinate is positive.
 
-**A: what is the midpoint of $(2, 2)$ and $(8, 6)$?** The $x$ coordinate is 5 and the $y$ coordinate is 4, so the midpoint is $(5, 4)$.
+**What is the midpoint of $(2, 2)$ and $(8, 6)$?** The $x$ coordinate is 5 and the $y$ coordinate is 4, so the midpoint is $(5, 4)$.
 
 ## What to take away
 

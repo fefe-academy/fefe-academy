@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 17
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-017-what-is-a-force.pdf"
@@ -139,15 +140,15 @@ nothing else is competing with the force.
 
 ## Your turn
 
-**A: what is the careful definition of a force?** An action that can cause an object to change its velocity, or to change its shape. And it is the word action that does the work, because a force is always something happening between two things.
+**What is the careful definition of a force?** An action that can cause an object to change its velocity, or to change its shape. And it is the word action that does the work, because a force is always something happening between two things.
 
-**A: what are the three things a force can do to an object?** Speed it up, slow it down, and change its direction. And that list is the heart of the whole subject, because every question about motion comes down to which of the three is happening and how much.
+**What are the three things a force can do to an object?** Speed it up, slow it down, and change its direction. And that list is the heart of the whole subject, because every question about motion comes down to which of the three is happening and how much.
 
-**A: why does it not make sense to say that an object has a force inside it?** Because a force is an interaction, not a possession. And there is no such thing as a force on its own: whenever there is a force there is something else there as well, and the force belongs to the pair.
+**Why does it not make sense to say that an object has a force inside it?** Because a force is an interaction, not a possession. And there is no such thing as a force on its own: whenever there is a force there is something else there as well, and the force belongs to the pair.
 
-**A: how can one force do all three jobs at once?** A footballer kicking a ball does it: the kick speeds the ball up, spins it so that different parts of it travel in different directions, and squashes it for an instant before it springs back. And one action, three jobs.
+**How can one force do all three jobs at once?** A footballer kicking a ball does it: the kick speeds the ball up, spins it so that different parts of it travel in different directions, and squashes it for an instant before it springs back. And one action, three jobs.
 
-**A: what does it mean that a force can change an object's shape?** That a force can deform something, and not only move it. And that is the link to the next lesson, where we find out what happens to the energy when you squash or stretch something.
+**What does it mean that a force can change an object's shape?** That a force can deform something, and not only move it. And that is the link to the next lesson, where we find out what happens to the energy when you squash or stretch something.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 49
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Three ways heat crosses a boundary, and the one that works even through a vacuum."
@@ -164,15 +165,15 @@ heat must cross a material that does not want to pass it on.
 
 ## Your turn
 
-**A: what are the three mechanisms by which heat moves?** Conduction, which is the direct microscopic exchange of kinetic energy between particles through the material; convection, which is the movement of the fluid itself carrying energy with it; and radiation, which is electromagnetic waves crossing any gap.
+**What are the three mechanisms by which heat moves?** Conduction, which is the direct microscopic exchange of kinetic energy between particles through the material; convection, which is the movement of the fluid itself carrying energy with it; and radiation, which is electromagnetic waves crossing any gap.
 
-**A: which mechanism dominates in a solid, in a liquid, and across a vacuum?** Conduction in a solid, convection in a liquid or a gas, and radiation across a vacuum. And in practice they overlap, often in the same system at once.
+**Which mechanism dominates in a solid, in a liquid, and across a vacuum?** Conduction in a solid, convection in a liquid or a gas, and radiation across a vacuum. And in practice they overlap, often in the same system at once.
 
-**A: which way does heat flow spontaneously?** Always from a region of high temperature to a region of lower temperature, as the second law of thermodynamics requires. And heat will not flow the other way on its own, ever.
+**Which way does heat flow spontaneously?** Always from a region of high temperature to a region of lower temperature, as the second law of thermodynamics requires. And heat will not flow the other way on its own, ever.
 
-**A: why is heat called a path quantity?** Because the amount of heat transferred depends on how you did it, and not only on the initial and the final states. And that is different from energy, which is a state quantity.
+**Why is heat called a path quantity?** Because the amount of heat transferred depends on how you did it, and not only on the initial and the final states. And that is different from energy, which is a state quantity.
 
-**A: which mechanism can cross a vacuum?** Radiation, and only radiation. And that is why a fire in a room can warm you through a closed window, and why the Sun can warm the Earth across 150 million kilometers of empty space.
+**Which mechanism can cross a vacuum?** Radiation, and only radiation. And that is why a fire in a room can warm you through a closed window, and why the Sun can warm the Earth across 150 million kilometers of empty space.
 
 ## What to take away
 

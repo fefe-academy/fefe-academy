@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 21
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-021-gravity-and-gravitational-attraction.pdf"
@@ -145,15 +146,15 @@ back to this one.
 
 ## Your turn
 
-**A: what is Newton's rule for gravitational attraction?** The force between two masses is proportional to the product of the masses and inversely proportional to the square of the distance between them. And Newton worked it out in 1687, and it is startlingly simple for something so universal.
+**What is Newton's rule for gravitational attraction?** The force between two masses is proportional to the product of the masses and inversely proportional to the square of the distance between them. And Newton worked it out in 1687, and it is startlingly simple for something so universal.
 
-**A: if everything attracts everything, why does everything fall down?** Because the Earth is so much more massive than the objects around it that its pull on them is by far the biggest of all the forces acting on them. And the pull of a brick on you is real, and it is utterly negligible next to the Earth's.
+**If everything attracts everything, why does everything fall down?** Because the Earth is so much more massive than the objects around it that its pull on them is by far the biggest of all the forces acting on them. And the pull of a brick on you is real, and it is utterly negligible next to the Earth's.
 
-**A: why was Newton's law so hard to test?** Because the force between ordinary masses is extremely small, and it took a hundred years before anybody managed to measure it at all. And Cavendish did it with a torsion balance, measuring the twist of a thin fibre under the attraction of a small weight.
+**Why was Newton's law so hard to test?** Because the force between ordinary masses is extremely small, and it took a hundred years before anybody managed to measure it at all. And Cavendish did it with a torsion balance, measuring the twist of a thin fiber under the attraction of a small weight.
 
-**A: what does the square of the distance in the law mean in practice?** That gravity falls off very fast with distance. And doubling the distance makes the force a quarter of what it was, which is why a spacecraft in low orbit feels gravity strongly and the same spacecraft near the Moon feels almost none.
+**What does the square of the distance in the law mean in practice?** That gravity falls off very fast with distance. And doubling the distance makes the force a quarter of what it was, which is why a spacecraft in low orbit feels gravity strongly and the same spacecraft near the Moon feels almost none.
 
-**A: what would a scale read inside a freely falling lift, and why is the answer not the one most people expect?** The one about what a scale would read inside a freely falling lift. And it is worth thinking about, because the answer is not the one most people expect.
+**What would a scale read inside a freely falling lift, and why is the answer not the one most people expect?** The one about what a scale would read inside a freely falling lift. And it is worth thinking about, because the answer is not the one most people expect.
 
 ## What to take away
 

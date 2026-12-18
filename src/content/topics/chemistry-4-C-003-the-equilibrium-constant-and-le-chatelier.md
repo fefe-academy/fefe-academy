@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "An equilibrium constant is a number that does not depend on how much you put in. That makes it the most useful quantity in equilibrium chemistry."
@@ -212,23 +213,23 @@ compressing it.
 
 ## Your turn
 
-**A: a reaction has $K_c = 4.0 \times 10^{-3}$. Is the equilibrium
+**A reaction has $K_c = 4.0 \times 10^{-3}$. Is the equilibrium
 favored by reactants or products?** Reactants, because $K_c$ is much less
 than 1.
 
-**A: what does a value of $Q$ of 0.2 mean when $K_c$ is 4.0?** The system
+**What does a value of $Q$ of 0.2 mean when $K_c$ is 4.0?** The system
 is not at equilibrium and the reaction will go forwards, because $Q$ is
 much smaller than $K_c$.
 
-**A: why does a catalyst not change the equilibrium position?** Because it
+**Why does a catalyst not change the equilibrium position?** Because it
 speeds up the forward and the backward reaction by the same factor, and
 $K_c = k_f/k_r$ is unchanged.
 
-**A: for $2SO_2 + O_2 \rightleftharpoons 2SO_3$, what happens to the
+**For $2SO_2 + O_2 \rightleftharpoons 2SO_3$, what happens to the
 equilibrium if the pressure is doubled?** It shifts towards the products,
 because there are three moles of gas on the left and two on the right.
 
-**A: an equilibrium mixture at 500 K has $K_c = 20$. What is $K_c$ at 600
+**An equilibrium mixture at 500 K has $K_c = 20$. What is $K_c$ at 600
 K if the reaction is exothermic?** Smaller than 20, because for an
 exothermic reaction raising the temperature decreases $K$.
 

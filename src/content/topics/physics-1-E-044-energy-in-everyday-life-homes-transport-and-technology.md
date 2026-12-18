@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 44
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Where the joules in your electricity bill actually come from, and why a bus is so much more efficient than a car."
@@ -98,7 +99,7 @@ efficiency differences are enormous.
 **A car.** The engine burns fuel, and roughly 70% to 80% of the energy
 in the fuel becomes heat — straight out of the exhaust and out of the
 radiator. Only about 20% to 30% pushes the car along, and then friction
-in the tyres and the drivetrain takes more.
+in the tires and the drivetrain takes more.
 
 **A bus.** The same engine moves a lot more people. Per person per
 kilometer, a bus uses a fraction of what a car does.
@@ -137,15 +138,15 @@ friction, and less energy lost as heat.
 
 ## Your turn
 
-**A: what is a kilowatt-hour, and why is it a unit of energy rather than of power?** A unit of energy, and not of power: a power of one kilowatt sustained for one hour. And it works out at about 3.6 million joules, which is why it is the unit on your electricity bill.
+**What is a kilowatt-hour, and why is it a unit of energy rather than of power?** A unit of energy, and not of power: a power of one kilowatt sustained for one hour. And it works out at about 3.6 million joules, which is why it is the unit on your electricity bill.
 
-**A: where does most of the energy in the world come from?** From burning something, historically. And almost all of it comes from a handful of fuels, and the energy in them is stored chemical energy that came originally from the Sun.
+**Where does most of the energy in the world come from?** From burning something, historically. And almost all of it comes from a handful of fuels, and the energy in them is stored chemical energy that came originally from the Sun.
 
-**A: why is the energy accounting in the home interesting?** Because different appliances are wildly different for the same job. And the same water can be heated on a gas hob or in an electric kettle, and the costs are not remotely comparable.
+**Why is the energy accounting in the home interesting?** Because different appliances are wildly different for the same job. And the same water can be heated on a gas hob or in an electric kettle, and the costs are not remotely comparable.
 
-**A: why are the efficiency differences in transport so enormous?** Because a car turns most of its fuel into heat rather than motion. And a train, a bus or a bicycle do far better with the same energy, and that is why one lane of motorway carries so much more than one rail line of the same width.
+**Why are the efficiency differences in transport so enormous?** Because a car turns most of its fuel into heat rather than motion. And a train, a bus or a bicycle do far better with the same energy, and that is why one lane of motorway carries so much more than one rail line of the same width.
 
-**A: what is the efficiency ladder?** The list in this lesson, from the most efficient at the top to the least at the bottom. And it is worth knowing the order, because it tells you where the biggest savings are.
+**What is the efficiency ladder?** The list in this lesson, from the most efficient at the top to the least at the bottom. And it is worth knowing the order, because it tells you where the biggest savings are.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two kinds of specific immunity, one that works with antibodies in the blood and one that works with cells attacking other cells, and a set of tricks we use to fake the first one."
@@ -85,15 +86,15 @@ And that is the number that explains why the campaigns that fell below the thres
 
 ## Your turn
 
-**A: why does the cellular response exist if antibodies cannot reach inside a cell?** Because viruses and some bacteria replicate inside cells, and an infected cell must be destroyed from within by a killer T cell that recognizes the viral peptide on the cell surface.
+**Why does the cellular response exist if antibodies cannot reach inside a cell?** Because viruses and some bacteria replicate inside cells, and an infected cell must be destroyed from within by a killer T cell that recognizes the viral peptide on the cell surface.
 
-**A: what does affinity maturation do and how does it work?** It improves the binding strength of an antibody for its antigen over weeks, and it works by hypermutating the genes of the variable regions in the germinal centers and selecting the clones that bind best.
+**What does affinity maturation do and how does it work?** It improves the binding strength of an antibody for its antigen over weeks, and it works by hypermutating the genes of the variable regions in the germinal centers and selecting the clones that bind best.
 
-**A: why is passive immunity used for rabies rather than the vaccine alone?** Because the vaccine takes weeks to produce immunity and the rabies virus travels to the brain by fast axonal transport, so the ready-made antibodies have to be given immediately while the vaccine builds protection over the following weeks.
+**Why is passive immunity used for rabies rather than the vaccine alone?** Because the vaccine takes weeks to produce immunity and the rabies virus travels to the brain by fast axonal transport, so the ready-made antibodies have to be given immediately while the vaccine builds protection over the following weeks.
 
-**A: a disease has a reproduction number of 4 and a vaccine is 95% effective. What fraction of the population must be vaccinated to stop transmission?** The effective protection is the vaccination fraction times 0.95, and that must exceed 1 over 4, so the fraction must exceed 1 over 3.8, which is about 0.26, so about 26%.
+**A disease has a reproduction number of 4 and a vaccine is 95% effective. What fraction of the population must be vaccinated to stop transmission?** The effective protection is the vaccination fraction times 0.95, and that must exceed 1 over 4, so the fraction must exceed 1 over 3.8, which is about 0.26, so about 26%.
 
-**A: why does IgA not activate complement?** Because the complement protein C1q binds the Fc region, and the Fc region of IgA does not bind C1q, even though IgG and IgM do.
+**Why does IgA not activate complement?** Because the complement protein C1q binds the Fc region, and the Fc region of IgA does not bind C1q, even though IgG and IgM do.
 
 ## What to take away
 

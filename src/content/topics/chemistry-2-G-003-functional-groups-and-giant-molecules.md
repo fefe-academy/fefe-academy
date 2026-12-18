@@ -5,6 +5,7 @@ subject: chemistry
 unit: "G"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "A small group of atoms decides what a molecule does, and a few thousand of those molecules in a row give you a bucket."
@@ -165,20 +166,20 @@ twice as heavy holds twice as many.
 
 ## Your turn
 
-**A: what is the molar mass of a molecule with the formula C₂H₆O?**
+**What is the molar mass of a molecule with the formula C₂H₆O?**
 46.07 g/mol.
 
-**A: a polymer is made by addition polymerization from ethene. If 500 g of
+**A polymer is made by addition polymerization from ethene. If 500 g of
 ethene goes in, how much polyethylene comes out?** 500 g, because nothing is
 lost.
 
-**A: what percentage of ethanoic acid's mass is oxygen?** 53.3%.
+**What percentage of ethanoic acid's mass is oxygen?** 53.3%.
 
-**A: which groups make a molecule soluble in water?** The polar groups — the
+**Which groups make a molecule soluble in water?** The polar groups — the
 hydroxyl, the carboxyl, the amino — and the more polar bonds they bring, the
 better it dissolves.
 
-**A: what is the repeat unit of polyethylene?** The two-carbon unit
+**What is the repeat unit of polyethylene?** The two-carbon unit
 —CH₂—CH₂—, made from the ethene molecule CH₂=CH₂.
 
 ## What to take away

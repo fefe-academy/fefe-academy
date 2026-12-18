@@ -1,10 +1,11 @@
 ---
-title: "The Hydrosphere: Its Structure, Its Dynamics and Its Functions"
+title: "The Hydrosphere: Structure, Dynamics and Function"
 level: 4
 subject: geology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The hydrosphere is the whole of the Earth's water, in every form and every place, and it is a closed system with a very fast turnover in some parts and an extremely slow one in others."
@@ -89,15 +90,15 @@ And if none were removed, the ocean would reach its present salinity in about 95
 
 ## Your turn
 
-**A: what fraction of the Earth's water is fresh, and what fraction of that is accessible?** 2.5 percent is fresh, and only 0.3 percent of that, which is 0.0075 percent of all the water, is in rivers, lakes and reservoirs.
+**What fraction of the Earth's water is fresh, and what fraction of that is accessible?** 2.5 percent is fresh, and only 0.3 percent of that, which is 0.0075 percent of all the water, is in rivers, lakes and reservoirs.
 
-**A: calculate the residence time of a reservoir with 500 cubic kilometers and a throughput of 5 cubic kilometers per year?** 100 years.
+**Calculate the residence time of a reservoir with 500 cubic kilometers and a throughput of 5 cubic kilometers per year?** 100 years.
 
-**A: why is the average salinity of the ocean about 3.5 percent?** Because salt has been continuously delivered by rivers and has been almost entirely retained over billions of years, while the water itself cycles in about 30,000 years.
+**Why is the average salinity of the ocean about 3.5 percent?** Because salt has been continuously delivered by rivers and has been almost entirely retained over billions of years, while the water itself cycles in about 30,000 years.
 
-**A: what determines the dominant dissolved ion in groundwater?** The rock the water has passed through, because the water picks up the soluble components of the rock it flows over.
+**What determines the dominant dissolved ion in groundwater?** The rock the water has passed through, because the water picks up the soluble components of the rock it flows over.
 
-**A: why does the residence time matter to a geologist?** Because it sets how long the water can interact with the rock, and therefore how much the rock can alter the water's chemistry.
+**Why does the residence time matter to a geologist?** Because it sets how long the water can interact with the rock, and therefore how much the rock can alter the water's chemistry.
 
 ## What to take away
 

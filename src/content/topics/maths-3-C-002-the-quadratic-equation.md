@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every quadratic equation can be solved by one formula, and the formula is worth understanding rather than memorizing. And it turns up in every branch of the sciences."
@@ -103,15 +104,15 @@ And the parabola also appears in the shape of a beam of light reflected off a cu
 
 ## Your turn
 
-**A: solve $x^2 - 5x + 6 = 0$.** Factoring gives $(x - 2)(x - 3) = 0$, so $x = 2$ or $x = 3$.
+**Solve $x^2 - 5x + 6 = 0$.** Factoring gives $(x - 2)(x - 3) = 0$, so $x = 2$ or $x = 3$.
 
-**A: what is the discriminant of $4x^2 + 3x - 2$ and what does it tell you?** It is $9 + 32 = 41$, which is positive, so there are two distinct real roots.
+**What is the discriminant of $4x^2 + 3x - 2$ and what does it tell you?** It is $9 + 32 = 41$, which is positive, so there are two distinct real roots.
 
-**A: the roots of $3x^2 + 2x - 1 = 0$ add to what?** By Vieta's formula they add to $-\frac{2}{3}$.
+**The roots of $3x^2 + 2x - 1 = 0$ add to what?** By Vieta's formula they add to $-\frac{2}{3}$.
 
-**A: solve $2x^2 + 4x + 2 = 0$.** The discriminant is $16 - 16 = 0$, so there is one root, $x = -1$, which counts twice.
+**Solve $2x^2 + 4x + 2 = 0$.** The discriminant is $16 - 16 = 0$, so there is one root, $x = -1$, which counts twice.
 
-**A: why does a negative discriminant mean the projectile never lands?** Because the equation for the time of flight has no real solution, and a time that is not a real number is not a time at which anything can happen.
+**Why does a negative discriminant mean the projectile never lands?** Because the equation for the time of flight has no real solution, and a time that is not a real number is not a time at which anything can happen.
 
 ## What to take away
 

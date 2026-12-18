@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A reaction that has stopped changing is not a reaction that has stopped. The number that says where it stopped is the equilibrium constant."
@@ -190,24 +191,24 @@ takes four moles of gas and gives two.
 
 ## Your turn
 
-**A: why is the equilibrium constant independent of the initial
+**Why is the equilibrium constant independent of the initial
 concentrations?** Because it is the value of the reaction quotient at
 equilibrium, and the equilibrium composition is determined by the constant
 itself rather than by where the system started.
 
-**A: a reaction has Kc = 4.0 for 2SO₂ + O₂ ⇌ 2SO₃. What is the
+**A reaction has Kc = 4.0 for 2SO₂ + O₂ ⇌ 2SO₃. What is the
 expression?** $K_c = [SO_3]^2 / ([SO_2]^2[O_2])$.
 
-**A: what is Δn for the reaction N₂ + 3H₂ ⇌ 2NH₃, and what does that
+**What is Δn for the reaction N₂ + 3H₂ ⇌ 2NH₃, and what does that
 tell you?** Δn = 2 − 4 = −2, so raising the pressure increases the amount
 of ammonia in the equilibrium mixture.
 
-**A: a mixture of 0.200 mol dm⁻³ A and 0.200 mol dm⁻³ B is allowed to
+**A mixture of 0.200 mol dm⁻³ A and 0.200 mol dm⁻³ B is allowed to
 react for A + B ⇌ 2C where $K_c = 4.0$. What is [C] at equilibrium?**
 $x^2/(0.200-x)^2 = 4.0$, so $2x = 4(0.200-x)$, giving $6x = 0.800$ and
 $x = 0.1333$, so [C] = 0.267 mol dm⁻³.
 
-**A: why does adding an inert gas at constant volume not shift a gas-phase
+**Why does adding an inert gas at constant volume not shift a gas-phase
 equilibrium?** The partial pressures of the reacting gases stay the same,
 so the reaction quotient is unchanged and the equilibrium is undisturbed.
 

@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A chart is a picture of data, and every chart hides something on purpose. This lesson is about reading them accurately and about what the average does and does not tell you."
@@ -98,15 +99,15 @@ And it is also worth asking what the average is an average **of**. And "the aver
 
 ## Your turn
 
-**A: the heights of five plants are 12, 15, 15, 18 and 40 cm. Find the mean, the median and the mode.** The mean is 20 cm, the median is 15 cm, and the mode is 15 cm.
+**The heights of five plants are 12, 15, 15, 18 and 40 cm. Find the mean, the median and the mode.** The mean is 20 cm, the median is 15 cm, and the mode is 15 cm.
 
-**A: why is the mode the only sensible average for a categorical variable?** Because a categorical variable has no numerical order and therefore no meaningful mean or median.
+**Why is the mode the only sensible average for a categorical variable?** Because a categorical variable has no numerical order and therefore no meaningful mean or median.
 
-**A: a bar chart of two equal bars looks like one because the axis runs from 90 to 100. What is wrong?** The axis does not start at zero, so equal bars are drawn with different lengths and the chart misleads.
+**A bar chart of two equal bars looks like one because the axis runs from 90 to 100. What is wrong?** The axis does not start at zero, so equal bars are drawn with different lengths and the chart misleads.
 
-**A: what chart would you use to show how air temperature changed over a day?** A line graph, because it shows change over a continuous quantity and makes the trend visible.
+**What chart would you use to show how air temperature changed over a day?** A line graph, because it shows change over a continuous quantity and makes the trend visible.
 
-**A: a class has test scores 70, 80, 90, 100. What is the mean and the median?** The mean is 85 and the median is also 85, because the four values split evenly in the middle.
+**A class has test scores 70, 80, 90, 100. What is the mean and the median?** The mean is 85 and the median is also 85, because the four values split evenly in the middle.
 
 ## What to take away
 

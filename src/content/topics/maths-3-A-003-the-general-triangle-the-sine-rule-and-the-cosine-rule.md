@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Most triangles in the world are not right triangles. And two rules, one built on the sine and one built on the cosine, will solve almost any of them."
@@ -105,15 +106,15 @@ And the choice comes down to what you have been given. And if you know two angle
 
 ## Your turn
 
-**A: in a triangle, $a = 7$ cm and $A = 30$ degrees. What is $a/\sin A$?** It is 7 divided by 0.5, which is 14 cm.
+**In a triangle, $a = 7$ cm and $A = 30$ degrees. What is $a/\sin A$?** It is 7 divided by 0.5, which is 14 cm.
 
-**A: two sides of a triangle are 5 cm and 9 cm with an included angle of 120 degrees. What is the third side?** By the cosine rule, $c^2 = 25 + 81 - 90\cos 120^\circ = 106 + 45 = 151$, so $c = 12.3$ cm.
+**Two sides of a triangle are 5 cm and 9 cm with an included angle of 120 degrees. What is the third side?** By the cosine rule, $c^2 = 25 + 81 - 90\cos 120^\circ = 106 + 45 = 151$, so $c = 12.3$ cm.
 
-**A: why does the sine rule have a common value of $2R$?** Because the common ratio works out to be the diameter of the circle that passes through the three vertices of the triangle.
+**Why does the sine rule have a common value of $2R$?** Because the common ratio works out to be the diameter of the circle that passes through the three vertices of the triangle.
 
-**A: what makes the ambiguous case ambiguous?** The sine of an angle is the same for an angle and its supplement, so knowing a side and a non-included angle can give two different triangles with the same three side lengths.
+**What makes the ambiguous case ambiguous?** The sine of an angle is the same for an angle and its supplement, so knowing a side and a non-included angle can give two different triangles with the same three side lengths.
 
-**A: a triangle has sides of 5 cm, 6 cm and 7 cm. Which rule do you use to find its area?** The cosine rule, to get the angle first, and then the area formula $A = \frac{1}{2}ab\sin C$ gives about 14.7 square centimeters.
+**A triangle has sides of 5 cm, 6 cm and 7 cm. Which rule do you use to find its area?** The cosine rule, to get the angle first, and then the area formula $A = \frac{1}{2}ab\sin C$ gives about 14.7 square centimeters.
 
 ## What to take away
 

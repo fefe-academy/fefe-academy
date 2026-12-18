@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 8
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-008-how-to-solve-a-physics-problem-a-system-you-can-repeat.pdf"
@@ -166,15 +167,15 @@ the same for the whole time, and a real car never quite manages that.
 
 ## Your turn
 
-**A: what is the first step of the five?** Work out what is being asked, and not what is being given. And those are different, because a problem usually hands you more than you need, and the extra numbers are there to be discarded on purpose.
+**What is the first step of the five?** Work out what is being asked, and not what is being given. And those are different, because a problem usually hands you more than you need, and the extra numbers are there to be discarded on purpose.
 
-**A: why do you have to convert the units before you substitute?** Because a formula only works when every quantity is in the unit it was written for. And if you divide 120 by 2, get 12, and only then decide the units were kilometers and hours, you have no idea whether the answer of 12 is kilometers per hour or meters per second.
+**Why do you have to convert the units before you substitute?** Because a formula only works when every quantity is in the unit it was written for. And if you divide 120 by 2, get 12, and only then decide the units were kilometers and hours, you have no idea whether the answer of 12 is kilometers per hour or meters per second.
 
-**A: what is the most common reason a physics answer comes out wrong?** Using the wrong formula. And the usual reason for that is not carelessness but picking the formula that looks right rather than the one that answers the question you actually asked.
+**What is the most common reason a physics answer comes out wrong?** Using the wrong formula. And the usual reason for that is not carelessness but picking the formula that looks right rather than the one that answers the question you actually asked.
 
-**A: how do you catch an answer that is wrong even though the arithmetic was right?** Check it against what you already know: the size, the direction and the units. And an answer that is a factor of a thousand out, or that comes out in seconds when the question asked for minutes, is telling you something even if every step of the working was correct.
+**How do you catch an answer that is wrong even though the arithmetic was right?** Check it against what you already know: the size, the direction and the units. And an answer that is a factor of a thousand out, or that comes out in seconds when the question asked for minutes, is telling you something even if every step of the working was correct.
 
-**A: why is rearranging a formula part of the method rather than an extra?** Because the formula you are given is very often not in the shape you need. And step three of the five is putting it in shape, and algebra is how you do that, and if you cannot do it you cannot do the problem.
+**Why is rearranging a formula part of the method rather than an extra?** Because the formula you are given is very often not in the shape you need. And step three of the five is putting it in shape, and algebra is how you do that, and if you cannot do it you cannot do the problem.
 
 ## What to take away
 

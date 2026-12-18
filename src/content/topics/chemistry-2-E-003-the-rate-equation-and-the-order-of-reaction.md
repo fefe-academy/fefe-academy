@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The order of a reaction is not written in the equation, and only an experiment can tell you what it is."
@@ -206,23 +207,23 @@ chain reaction or some other complex mechanism.
 
 ## Your turn
 
-**A: the rate doubles when the concentration of A doubles and nothing
+**The rate doubles when the concentration of A doubles and nothing
 else changes. What is the order with respect to A?** 1, because 2¹ = 2.
 
-**A: the rate goes up fourfold when [A] doubles. What is the order, and
+**The rate goes up fourfold when [A] doubles. What is the order, and
 what is the order of the whole reaction if the order in B is 1?** The
 order in A is 2, and the overall order is 3.
 
-**A: a reaction is first order with a rate constant of 2.50×10⁻⁴ s⁻¹.
+**A reaction is first order with a rate constant of 2.50×10⁻⁴ s⁻¹.
 What is its half-life?** 0.693/2.50×10⁻⁴ = 2772 s, which is 46.2
 minutes.
 
-**A: why does the half-life of a first-order reaction not depend on the
+**Why does the half-life of a first-order reaction not depend on the
 starting concentration, while that of a zero-order reaction does?** For
 a zero-order reaction the rate is constant, so the time to consume half
 of a large amount is longer than of a small one.
 
-**A: a reaction is catalyzed by an enzyme. Under what conditions does it
+**A reaction is catalyzed by an enzyme. Under what conditions does it
 become zero order?** When the substrate concentration is much greater
 than the enzyme concentration, so that the enzyme is saturated and the
 enzyme is the bottleneck.

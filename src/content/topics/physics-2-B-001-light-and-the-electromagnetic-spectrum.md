@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Light is one thing spread across an enormous range, and the difference between a radio wave and a gamma ray is only how fast it oscillates."
@@ -52,7 +53,7 @@ which is the narrow slice your eye is sensitive to.
 highest photon energies and the shortest wavelengths — much smaller than
 an atomic nucleus.**
 
-## Ionising and not
+## Ionizing and not
 
 And this is the line that matters most in the whole spectrum.
 
@@ -165,22 +166,22 @@ And $E = hf$ tells you what one photon can do, and nothing about how many there 
 
 ## Your turn
 
-**A: why is a microwave oven tuned to about 2.45 GHz?** Because water
+**Why is a microwave oven tuned to about 2.45 GHz?** Because water
 molecules absorb microwaves strongly at that frequency, and the food is
 mostly water.
 
-**A: how do we know a distant star contains hydrogen without visiting
+**How do we know a distant star contains hydrogen without visiting
 it?** Its light carries absorption lines at hydrogen's frequencies, and
 nothing else produces lines in exactly those places.
 
-**A: why is visible light not dangerous to your cells while X-rays
+**Why is visible light not dangerous to your cells while X-rays
 are?** A visible photon carries too little energy to ionize an atom, so
 it cannot break the chemistry of a cell. An X-ray photon can.
 
-**A: why do gamma rays have the shortest wavelengths?** Because
+**Why do gamma rays have the shortest wavelengths?** Because
 $\lambda = c/f$, and they have the highest frequencies.
 
-**A: radio waves pass through building materials. Why?** Their
+**Radio waves pass through building materials. Why?** Their
 photons have so little energy that they cannot be absorbed by the
 electrons in the material's atoms, so they pass straight through.
 
@@ -188,6 +189,6 @@ electrons in the material's atoms, so they pass straight through.
 
 The electromagnetic spectrum is one phenomenon across an enormous range
 of frequencies. The bands are named for how they are made and how they
-behave, and the boundary that matters is the ionising one: above it, a
+behave, and the boundary that matters is the ionizing one: above it, a
 photon carries enough energy to ionize an atom and to damage tissue.
 Everything else follows from how much energy the photon has.

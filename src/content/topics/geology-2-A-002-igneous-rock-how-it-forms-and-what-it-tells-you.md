@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every igneous rock is a thermometer that was left in the ground. Its grain size records how fast it cooled, and where."
@@ -81,15 +82,15 @@ And at continental rifts, the mantle rises under thinning crust and melts, and t
 
 ## Your turn
 
-**A: why is the rock of a lava flow fine-grained while the rock of a batholith is coarse-grained?** The lava cools in hours against the air, while the batholith cools over millions of years with country rock insulating it, and slow cooling gives large crystals.
+**Why is the rock of a lava flow fine-grained while the rock of a batholith is coarse-grained?** The lava cools in hours against the air, while the batholith cools over millions of years with country rock insulating it, and slow cooling gives large crystals.
 
-**A: a 5-meter dike cools in 250 years. How long would a 20-meter sill take?** Cooling time scales with the square of thickness, so 4 times the thickness means 16 times the time, which is 4,000 years.
+**A 5-meter dike cools in 250 years. How long would a 20-meter sill take?** Cooling time scales with the square of thickness, so 4 times the thickness means 16 times the time, which is 4,000 years.
 
-**A: which type of magma is more likely to erupt explosively, and why?** The felsic one, because its high silica content makes it viscous, and viscous magma traps gas, and trapped gas pressure builds until it fractures the rock.
+**Which type of magma is more likely to erupt explosively, and why?** The felsic one, because its high silica content makes it viscous, and viscous magma traps gas, and trapped gas pressure builds until it fractures the rock.
 
-**A: what does it mean that the rock cycle has no fixed order?** That a rock can go from any state to any other, and that sedimentary, igneous and metamorphic are stages in a continuous circulation rather than a ladder with fixed rungs.
+**What does it mean that the rock cycle has no fixed order?** That a rock can go from any state to any other, and that sedimentary, igneous and metamorphic are stages in a continuous circulation rather than a ladder with fixed rungs.
 
-**A: why do subduction zones produce more silica-rich magmas than mid-ocean ridges?** Water released from the subducting slab lowers the melting point of the mantle above it, and so a larger fraction of the mantle melts, and the melt is enriched in silica.
+**Why do subduction zones produce more silica-rich magmas than mid-ocean ridges?** Water released from the subducting slab lowers the melting point of the mantle above it, and so a larger fraction of the mantle melts, and the melt is enriched in silica.
 
 ## What to take away
 

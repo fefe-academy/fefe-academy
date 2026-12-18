@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Four and a half billion years, and the last 538 million of them are the only part with a good fossil record. Here is the scale, and the machinery for measuring it."
@@ -103,15 +104,15 @@ And the second is **check the order of magnitude against something known**. And 
 
 ## Your turn
 
-**A: what does "125 Ma" mean, and how does it differ from "125 million years"?** It means 125 million years before the present, whereas "125 million years" would normally mean a duration.
+**What does "125 Ma" mean, and how does it differ from "125 million years"?** It means 125 million years before the present, whereas "125 million years" would normally mean a duration.
 
-**A: what fraction of Earth's history is the Phanerozoic?** About 11.8 percent, since the Phanerozoic spans 538.8 Ma out of about 4,570 Ma.
+**What fraction of Earth's history is the Phanerozoic?** About 11.8 percent, since the Phanerozoic spans 538.8 Ma out of about 4,570 Ma.
 
-**A: if Earth's whole history were one year, how long would human history last?** About 26 seconds, since 300,000 years out of 4.54 billion is about one fifteen-thousandth.
+**If Earth's whole history were one year, how long would human history last?** About 26 seconds, since 300,000 years out of 4.54 billion is about one fifteen-thousandth.
 
-**A: a layer is bracketed between a flow dated at 250 Ma and one dated at 240 Ma. Is a date of 246 Ma acceptable?** Yes, because it falls between the two brackets, and a date outside them indicates an analytical or identification error.
+**A layer is bracketed between a flow dated at 250 Ma and one dated at 240 Ma. Is a date of 246 Ma acceptable?** Yes, because it falls between the two brackets, and a date outside them indicates an analytical or identification error.
 
-**A: why is the rock record described as a "biased" sample of Earth's history?** Because the record is made of what survived erosion and burial, so it is heavily weighted toward environments that preserve, such as marine basins, and toward times with abundant life.
+**Why is the rock record described as a "biased" sample of Earth's history?** Because the record is made of what survived erosion and burial, so it is heavily weighted toward environments that preserve, such as marine basins, and toward times with abundant life.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two systems with completely different designs for the same problem, and the whole of physiology is the study of how they divide the work."
@@ -91,15 +92,15 @@ And a hormone at a blood concentration of 1 nanomole per liter has to travel to 
 
 ## Your turn
 
-**A: why does the resting potential sit at minus 70 millivolts rather than at the potassium equilibrium of about minus 94?** Because the membrane is also slightly permeable to sodium, whose equilibrium potential is about plus 60 millivolts, and that small sodium leak pulls the resting potential up from the pure potassium value.
+**Why does the resting potential sit at minus 70 millivolts rather than at the potassium equilibrium of about minus 94?** Because the membrane is also slightly permeable to sodium, whose equilibrium potential is about plus 60 millivolts, and that small sodium leak pulls the resting potential up from the pure potassium value.
 
-**A: what makes the action potential regenerative?** Once the threshold of about minus 55 millivolts is crossed, the inward sodium current exceeds the outward potassium current, and the voltage runs toward the sodium equilibrium potential, which opens more sodium channels, and the process is self-amplifying until the channels inactivate.
+**What makes the action potential regenerative?** Once the threshold of about minus 55 millivolts is crossed, the inward sodium current exceeds the outward potassium current, and the voltage runs toward the sodium equilibrium potential, which opens more sodium channels, and the process is self-amplifying until the channels inactivate.
 
-**A: why is a nerve signal faster than a hormone signal?** A nerve impulse is a physical change in one membrane traveling at up to 100 meters per second, while a hormone must diffuse through the blood and reach its target by circulation, which takes seconds.
+**Why is a nerve signal faster than a hormone signal?** A nerve impulse is a physical change in one membrane traveling at up to 100 meters per second, while a hormone must diffuse through the blood and reach its target by circulation, which takes seconds.
 
-**A: what is the role of negative feedback in the thyroid axis?** The thyroid hormones inhibit the pituitary and the hypothalamus, so as the hormone level rises the stimulation falls and the system settles at a set point rather than running away.
+**What is the role of negative feedback in the thyroid axis?** The thyroid hormones inhibit the pituitary and the hypothalamus, so as the hormone level rises the stimulation falls and the system settles at a set point rather than running away.
 
-**A: a neuron has 140 millimolar potassium inside and 4 outside. What is the potassium equilibrium potential at 310 kelvin?** Using the Nernst equation, 0.0267 volts times the logarithm of 4 divided by 140, which is 0.0267 times minus 3.53, which is about minus 94 millivolts.
+**A neuron has 140 millimolar potassium inside and 4 outside. What is the potassium equilibrium potential at 310 kelvin?** Using the Nernst equation, 0.0267 volts times the logarithm of 4 divided by 140, which is 0.0267 times minus 3.53, which is about minus 94 millivolts.
 
 ## What to take away
 

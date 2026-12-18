@@ -5,6 +5,7 @@ subject: physics
 unit: "H"
 order: 64
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "The shape of a magnetic field, the rules for drawing it, and why the lines close."
@@ -171,15 +172,15 @@ solenoid and an electromagnet.
 
 ## Your turn
 
-**A: what is a magnetic field?** The region around a magnet where another magnet feels a force. And it is defined by what would happen, in the same way that an electric field is.
+**What is a magnetic field?** The region around a magnet where another magnet feels a force. And it is defined by what would happen, in the same way that an electric field is.
 
-**A: what do the field lines of a bar magnet look like?** They come out of the north pole and go into the south pole, and they never cross each other. And the number of lines is a convention, but the shape of them is not.
+**What do the field lines of a bar magnet look like?** They come out of the north pole and go into the south pole, and they never cross each other. And the number of lines is a convention, but the shape of them is not.
 
-**A: what happens when you bring two magnets together?** Four cases, and you can work them out without touching anything. And like poles repel, unlike poles attract, and the field in between bends accordingly.
+**What happens when you bring two magnets together?** Four cases, and you can work them out without touching anything. And like poles repel, unlike poles attract, and the field in between bends accordingly.
 
-**A: what is the link back to electricity?** That a current-carrying wire has a magnetic field around it. And a coil of wire has one much stronger, and it looks exactly like the field of a bar magnet.
+**What is the link back to electricity?** That a current-carrying wire has a magnetic field around it. And a coil of wire has one much stronger, and it looks exactly like the field of a bar magnet.
 
-**A: what three things make a magnetic field stronger?** More current, more turns of coil, and a better core material. And they are the three things you can change in an electromagnet, and that is what makes it adjustable.
+**What three things make a magnetic field stronger?** More current, more turns of coil, and a better core material. And they are the three things you can change in an electromagnet, and that is what makes it adjustable.
 
 ## What to take away
 

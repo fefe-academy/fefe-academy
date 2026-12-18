@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Your body runs on electrical signals and chemical messengers, and everything you know about the world arrives through five doors. Here is how both halves work."
@@ -107,15 +108,15 @@ And this is also why printers use large type for people with impaired vision, an
 
 ## Your turn
 
-**A: why is a reflex faster than a conscious decision?** Because the spinal cord handles the reflex and only sends a slower signal up to the brain afterwards, so the withdrawal starts before you are aware of it.
+**Why is a reflex faster than a conscious decision?** Because the spinal cord handles the reflex and only sends a slower signal up to the brain afterwards, so the withdrawal starts before you are aware of it.
 
-**A: what is the difference between a neuron and a hormone?** A neuron carries an electrical impulse along a specific fiber, and a hormone is a chemical carried in the blood to whatever cells have receptors for it.
+**What is the difference between a neuron and a hormone?** A neuron carries an electrical impulse along a specific fiber, and a hormone is a chemical carried in the blood to whatever cells have receptors for it.
 
-**A: why do you not taste sweetness only at the tip of your tongue?** Because taste receptors of all five types are distributed over the whole tongue, and the tongue map is a myth.
+**Why do you not taste sweetness only at the tip of your tongue?** Because taste receptors of all five types are distributed over the whole tongue, and the tongue map is a myth.
 
-**A: what is transduction?** The conversion of a physical stimulus such as light, sound or pressure into an electrical signal that the nervous system can carry.
+**What is transduction?** The conversion of a physical stimulus such as light, sound or pressure into an electrical signal that the nervous system can carry.
 
-**A: at what distance can a person with normal vision read a printed line?** At 40 centimeters, the resolvable detail is about 0.12 millimeters, which is the width of a letter stroke.
+**At what distance can a person with normal vision read a printed line?** At 40 centimeters, the resolvable detail is about 0.12 millimeters, which is the width of a letter stroke.
 
 ## What to take away
 

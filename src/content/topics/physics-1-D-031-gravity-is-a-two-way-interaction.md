@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 31
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "The pull that everybody imagines as a one-way thing, and what happens when you look at both ends of it."
@@ -160,15 +161,15 @@ rises and falls twice a day.
 
 ## Your turn
 
-**A: write the rule for gravitational attraction, and what does each symbol stand for?** F equals G times m one times m two, divided by r squared. And the constant G is remarkably small, which is why this force is so hard to see in a laboratory.
+**Write the rule for gravitational attraction, and what does each symbol stand for?** F equals G times m one times m two, divided by r squared. And the constant G is remarkably small, which is why this force is so hard to see in a laboratory.
 
-**A: why does the Earth barely move when you jump?** Because the force on you and the force on the Earth are equal and opposite, exactly as the third law says. And the Earth has vastly more mass, so its acceleration is vastly smaller, and you are the one who moves.
+**Why does the Earth barely move when you jump?** Because the force on you and the force on the Earth are equal and opposite, exactly as the third law says. And the Earth has vastly more mass, so its acceleration is vastly smaller, and you are the one who moves.
 
-**A: what is the point about the same law working in both directions?** That gravity is symmetric. And the pull of the Earth on a pebble and the pull of the pebble on the Earth are the same size, and neither of them is the real one.
+**What is the point about the same law working in both directions?** That gravity is symmetric. And the pull of the Earth on a pebble and the pull of the pebble on the Earth are the same size, and neither of them is the real one.
 
-**A: how is gravity different from the contact forces?** In three ways: it acts without any contact, it is always attractive and never repulsive, and it is very much weaker than the contact forces at everyday sizes.
+**How is gravity different from the contact forces?** In three ways: it acts without any contact, it is always attractive and never repulsive, and it is very much weaker than the contact forces at everyday sizes.
 
-**A: what is the number worth sitting with?** How weak the weakest gravitational force is. And between two small masses in a laboratory the attraction is so tiny that it takes extraordinary care to detect it at all.
+**What is the number worth sitting with?** How weak the weakest gravitational force is. And between two small masses in a laboratory the attraction is so tiny that it takes extraordinary care to detect it at all.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The greenhouse effect is old, the extra greenhouse gas is new, and the carbon cycle is the plumbing that decides how much of it stays."
@@ -89,15 +90,15 @@ And so the sinks are currently absorbing about 87% of what we emit, and that is 
 
 ## Your turn
 
-**A: why is carbon dioxide the greenhouse gas that matters most over a century?** Because the others, methane and the halocarbons, are either much less abundant or are already controlled, and the carbon dioxide concentration is directly proportional to the amount of fossil carbon burned, which makes it the controllable one.
+**Why is carbon dioxide the greenhouse gas that matters most over a century?** Because the others, methane and the halocarbons, are either much less abundant or are already controlled, and the carbon dioxide concentration is directly proportional to the amount of fossil carbon burned, which makes it the controllable one.
 
-**A: what is the ice-albedo feedback?** That warming melts ice, and ice reflects a large fraction of incoming sunlight while dark ocean absorbs most of it, so less ice means more absorption and more warming and more melting.
+**What is the ice-albedo feedback?** That warming melts ice, and ice reflects a large fraction of incoming sunlight while dark ocean absorbs most of it, so less ice means more absorption and more warming and more melting.
 
-**A: a soil respiration flux of 98 billion tonnes of carbon dioxide a year sounds alarming. Why is it not a net transfer of carbon to the atmosphere?** Because most of that carbon is being returned to the soil by plant growth and litter fall, so the flux is a turnover rather than an addition, and the net balance is what matters.
+**A soil respiration flux of 98 billion tonnes of carbon dioxide a year sounds alarming. Why is it not a net transfer of carbon to the atmosphere?** Because most of that carbon is being returned to the soil by plant growth and litter fall, so the flux is a turnover rather than an addition, and the net balance is what matters.
 
-**A: the atmosphere holds about 590 gigatonnes of carbon. If it was 280 parts per million before industrialization, roughly how much has been added?** About 15%, and so roughly 90 gigatonnes, and that is the quantity the land and ocean sinks have absorbed since then.
+**The atmosphere holds about 590 gigatonnes of carbon. If it was 280 parts per million before industrialization, roughly how much has been added?** About 15%, and so roughly 90 gigatonnes, and that is the quantity the land and ocean sinks have absorbed since then.
 
-**A: humanity emits about 40 gigatonnes of carbon a year and the atmosphere gains about 5. What fraction of the emissions are the sinks absorbing?** 40 minus 5 is 35, and 35 divided by 40 is 0.875, so about 87%, and that buffer is what has kept the atmospheric concentration growing more slowly than the emissions.
+**Humanity emits about 40 gigatonnes of carbon a year and the atmosphere gains about 5. What fraction of the emissions are the sinks absorbing?** 40 minus 5 is 35, and 35 divided by 40 is 0.875, so about 87%, and that buffer is what has kept the atmospheric concentration growing more slowly than the emissions.
 
 ## What to take away
 

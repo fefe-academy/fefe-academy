@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One dimensionless number decides whether a fluid flows smoothly or churns, and it lets engineers test a full-size aircraft in a small tunnel."
@@ -153,24 +154,24 @@ stays attached at high angles of attack.
 
 ## Your turn
 
-**A: what happens to the Reynolds number if you double the flow speed?**
+**What happens to the Reynolds number if you double the flow speed?**
 It doubles, because $Re$ is linear in $u$.
 
-**A: a flow has $Re = 2500$ in a pipe. Is it definitely laminar?** No.
+**A flow has $Re = 2500$ in a pipe. Is it definitely laminar?** No.
 That is in the intermittent band between 2300 and 2900, where the flow
 switches between the two regimes.
 
-**A: why must the density and viscosity of the fluid cancel out of the
+**Why must the density and viscosity of the fluid cancel out of the
 Reynolds number?** Because a number whose job is to compare different
 fluids and different geometries should depend only on the physics that
 matters, and the density cancels when you use the kinematic viscosity.
 
-**A: a model aircraft in a tunnel must match the Reynolds number of the
+**A model aircraft in a tunnel must match the Reynolds number of the
 full-size aircraft. What happens to the tunnel speed if the model is made
 smaller?** It has to increase, because $Re = uL/\nu$ and a smaller $L$
 needs a larger $u$ to compensate.
 
-**A: why do dimples on a golf ball help it go further?** They make the
+**Why do dimples on a golf ball help it go further?** They make the
 boundary layer turbulent, so it stays attached longer and leaves a
 narrower wake with less pressure drag.
 

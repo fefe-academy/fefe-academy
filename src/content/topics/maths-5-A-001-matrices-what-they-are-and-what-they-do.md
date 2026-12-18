@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A matrix is a table of numbers with rules about how the tables combine. And once you see that it is a machine for doing the same operation to many things at once, it stops being frightening."
@@ -83,15 +84,15 @@ And there is one more idea that makes matrices feel less arbitrary. And the eige
 
 ## Your turn
 
-**A: what is the size of the product of a $3 \times 5$ matrix and a $5 \times 2$ matrix?** It is $3 \times 2$, because the inner dimensions 5 and 5 must match.
+**What is the size of the product of a $3 \times 5$ matrix and a $5 \times 2$ matrix?** It is $3 \times 2$, because the inner dimensions 5 and 5 must match.
 
-**A: compute the entry in row 1, column 2 of $AB$ where $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ and $B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}$.** It is $1 \times 6 + 2 \times 8 = 22$.
+**Compute the entry in row 1, column 2 of $AB$ where $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ and $B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}$.** It is $1 \times 6 + 2 \times 8 = 22$.
 
-**A: why is matrix multiplication not commutative?** Because the top left entry of $AB$ and of $BA$ are different numbers in general, $1 \times 5 + 2 \times 7 = 19$ against $5 \times 1 + 6 \times 3 = 23$.
+**Why is matrix multiplication not commutative?** Because the top left entry of $AB$ and of $BA$ are different numbers in general, $1 \times 5 + 2 \times 7 = 19$ against $5 \times 1 + 6 \times 3 = 23$.
 
-**A: what does the identity matrix do?** Nothing, because $AI = A$, and it is the multiplicative equivalent of the number zero for addition.
+**What does the identity matrix do?** Nothing, because $AI = A$, and it is the multiplicative equivalent of the number zero for addition.
 
-**A: what does it mean for a vector to be an eigenvector of a matrix?** That applying the matrix to it leaves it pointing in the same direction, only longer or shorter by the eigenvalue.
+**What does it mean for a vector to be an eigenvector of a matrix?** That applying the matrix to it leaves it pointing in the same direction, only longer or shorter by the eigenvalue.
 
 ## What to take away
 

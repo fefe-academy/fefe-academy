@@ -4,7 +4,8 @@ level: 1
 subject: physics
 unit: "G"
 order: 61
-status: "planned"
+status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Electrical safety, and the responsible use of the power you have been given."
@@ -166,21 +167,21 @@ the current does its damage, and that is what an RCD is for.
 
 ## Your turn
 
-**A: a bird on a high-voltage wire.** It is not electrocuted, because
+**A bird on a high-voltage wire.** It is not electrocuted, because
 both feet are at the same potential. There is no voltage difference
 across it, so no current flows through its body.
 
-**A: a person touching a wire and the ground.** There is a path, the
+**A person touching a wire and the ground.** There is a path, the
 current flows, and the amount depends on the resistance of the body.
 Wet skin means a dangerous current.
 
-**A: a lightning strike.** The current is enormous but the duration is
+**A lightning strike.** The current is enormous but the duration is
 tiny — a fraction of a second. And the flash is the air being heated
 enormously.
 
-**A: why is it safer to jump clear of a fallen live wire than to run?** Because running keeps you in contact, and the alternating current makes your muscles clamp onto the conductor. Jumping clears the contact in a fraction of a second.
+**Why is it safer to jump clear of a fallen live wire than to run?** Because running keeps you in contact, and the alternating current makes your muscles clamp onto the conductor. Jumping clears the contact in a fraction of a second.
 
-**A: why is water so much more dangerous around electricity than you might expect?** Pure water barely conducts at all. But ordinary water dissolves salts and metals into ions, and it is the ions that carry the current, so a wet hand or a wet floor becomes a good conductor.
+**Why is water so much more dangerous around electricity than you might expect?** Pure water barely conducts at all. But ordinary water dissolves salts and metals into ions, and it is the ions that carry the current, so a wet hand or a wet floor becomes a good conductor.
 
 ## What to take away
 

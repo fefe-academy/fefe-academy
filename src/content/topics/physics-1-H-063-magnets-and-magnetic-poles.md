@@ -5,11 +5,12 @@ subject: physics
 unit: "H"
 order: 63
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Lodestone to fridge magnet, and the strange rule that a magnetic field cannot exist on its own."
 ---
-A lodestone is a piece of magnetite that has become magnetised by
+A lodestone is a piece of magnetite that has become magnetized by
 itself. It was the first magnet there ever was, and people have been
 using it for navigation for two thousand years.
 
@@ -38,7 +39,7 @@ Most of the responses are far too weak to feel.
 
 **Ferromagnetism** is responsible for most of the effects of magnetism
 encountered in everyday life. A ferromagnetic material is strongly
-attracted by magnetic fields and can be magnetised to become a permanent
+attracted by magnetic fields and can be magnetized to become a permanent
 magnet, producing a magnetic field itself. **Iron, cobalt, nickel and
 their alloys** are the common ones.
 
@@ -124,7 +125,7 @@ the force falls off faster than the square.
 
 And the history of magnetism is the history of navigation.
 
-**The discovery.** People noticed that lodestones — naturally magnetised
+**The discovery.** People noticed that lodestones — naturally magnetized
 pieces of magnetite — could attract iron. The word *magnet* comes from
 the Greek *magnētis lithos*, "the Magnesian stone, lodestone".
 
@@ -157,15 +158,15 @@ never been before, and come back.
 
 ## Your turn
 
-**A: what is magnetism, in the formal definition?** The class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other. And it is a field, and that is what makes it different from most forces you have met.
+**What is magnetism, in the formal definition?** The class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other. And it is a field, and that is what makes it different from most forces you have met.
 
-**A: what is ferromagnetism, and which three metals behave this way?** The type responsible for most of the effects of magnetism encountered in everyday life. And a ferromagnet is strongly attracted to a magnet and can be magnetised permanently, and that is why iron and nickel and cobalt behave the way they do.
+**What is ferromagnetism, and which three metals behave this way?** The type responsible for most of the effects of magnetism encountered in everyday life. And a ferromagnet is strongly attracted to a magnet and can be magnetized permanently, and that is why iron and nickel and cobalt behave the way they do.
 
-**A: what is the rule about the poles?** Like poles repel and unlike poles attract. And that is what makes a magnetic field different from every other field, because you can never have just one pole on its own.
+**What is the rule about the poles?** Like poles repel and unlike poles attract. And that is what makes a magnetic field different from every other field, because you can never have just one pole on its own.
 
-**A: why is the history of magnetism the history of navigation?** Because a compass is how you found your way across the ocean. And the magnetic compass was the first instrument that let somebody who could not see the stars still know where north was.
+**Why is the history of magnetism the history of navigation?** Because a compass is how you found your way across the ocean. And the magnetic compass was the first instrument that let somebody who could not see the stars still know where north was.
 
-**A: what happens if you cut a bar magnet in half?** You get two smaller magnets, each with its own north and south pole. And you never end up with a magnet that is north at one end and nothing at the other, and that is exactly what makes a magnetic field different.
+**What happens if you cut a bar magnet in half?** You get two smaller magnets, each with its own north and south pole. And you never end up with a magnet that is north at one end and nothing at the other, and that is exactly what makes a magnetic field different.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Most infections never start, because the body is a hard place for a microbe to live. Here is the architecture of that defense, and how it fails."
@@ -61,15 +62,15 @@ And the failures are instructive. And a **catheter** bypasses the urinary flush 
 
 ## Your turn
 
-**A: why is a cut that reaches the living layer of the skin more dangerous than a graze?** A graze only removes dead cells, and a deep cut exposes living tissue and blood vessels, and it also lets resident skin bacteria into the interior.
+**Why is a cut that reaches the living layer of the skin more dangerous than a graze?** A graze only removes dead cells, and a deep cut exposes living tissue and blood vessels, and it also lets resident skin bacteria into the interior.
 
-**A: what does lysozyme do?** It is an enzyme that breaks the peptidoglycan cell wall of bacteria, and it is found in tears, saliva and mucus.
+**What does lysozyme do?** It is an enzyme that breaks the peptidoglycan cell wall of bacteria, and it is found in tears, saliva and mucus.
 
-**A: why does a broad-spectrum antibiotic sometimes cause an overgrowth of *C. difficile*?** Because it kills the resident gut bacteria that were competing with it for space and nutrients.
+**Why does a broad-spectrum antibiotic sometimes cause an overgrowth of *C. difficile*?** Because it kills the resident gut bacteria that were competing with it for space and nutrients.
 
-**A: why are diabetic people more prone to skin infection?** Because high blood glucose impairs the function of the white blood cells that would normally clear early infection, and it also affects the small vessels that deliver them.
+**Why are diabetic people more prone to skin infection?** Because high blood glucose impairs the function of the white blood cells that would normally clear early infection, and it also affects the small vessels that deliver them.
 
-**A: what does the acid mantle do?** It keeps the skin surface at a pH of about 4.5 to 5.5, which is too acidic for most bacteria to grow well in.
+**What does the acid mantle do?** It keeps the skin surface at a pH of about 4.5 to 5.5, which is too acidic for most bacteria to grow well in.
 
 ## What to take away
 

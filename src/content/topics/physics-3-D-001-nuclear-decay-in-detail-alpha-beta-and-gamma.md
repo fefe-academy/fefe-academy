@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every decay moves the nucleus along a chain, and the chain has a name, a start and an end."
@@ -163,22 +164,22 @@ lead-206.** It balances exactly.
 
 ## Your turn
 
-**A: what happens to the mass number and atomic number in alpha
+**What happens to the mass number and atomic number in alpha
 decay?** The mass number drops by 4 and the atomic number drops by 2.
 
-**A: why does beta-minus decay change the atomic number but not the mass
+**Why does beta-minus decay change the atomic number but not the mass
 number?** A neutron becomes a proton, so the proton count rises by one
 while the total nucleon count is unchanged.
 
-**A: is gamma decay a form of transmutation?** No. Neither the mass
+**Is gamma decay a form of transmutation?** No. Neither the mass
 number nor the atomic number changes; the nucleus stays the same
 isotope in a lower energy state.
 
-**A: a nucleus has $A = 216$ and $Z = 84$. After two alpha decays and
+**A nucleus has $A = 216$ and $Z = 84$. After two alpha decays and
 one beta-minus decay, what are its new numbers?** $A = 216 - 8 = 208$,
 $Z = 84 - 4 + 1 = 81$, which is thallium-208.
 
-**A: how many alpha decays are needed to get from uranium-238
+**How many alpha decays are needed to get from uranium-238
 ($A=238$) to lead-206?** $(238 - 206)/4 = 8$.
 
 ## What to take away

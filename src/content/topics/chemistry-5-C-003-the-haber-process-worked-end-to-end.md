@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Fifteen percent of the nitrogen converts on each pass, and 97% converts overall. The gap between those two numbers is the whole plant."
@@ -99,15 +100,15 @@ $$
 
 ## Your turn
 
-**A: why does raising the pressure increase the yield of ammonia?** Because four moles of gas become two, and the equilibrium constant does not change. Compressing the mixture raises every partial pressure, and the reaction quotient falls below $K$, so the reaction runs forward.
+**Why does raising the pressure increase the yield of ammonia?** Because four moles of gas become two, and the equilibrium constant does not change. Compressing the mixture raises every partial pressure, and the reaction quotient falls below $K$, so the reaction runs forward.
 
-**A: a single pass converts 15% of the nitrogen in a fresh feed of 25 mol of nitrogen. How much ammonia is made?** $0.15 \times 25 = 3.75$ mol of nitrogen is consumed, and each mole gives two moles of ammonia, so 7.50 mol of ammonia.
+**A single pass converts 15% of the nitrogen in a fresh feed of 25 mol of nitrogen. How much ammonia is made?** $0.15 \times 25 = 3.75$ mol of nitrogen is consumed, and each mole gives two moles of ammonia, so 7.50 mol of ammonia.
 
-**A: what is the equilibrium constant at 100 bar if the composition is unchanged and the pressure is halved?** Since $Q_p$ scales as $1/P^2$, it becomes four times as large, so $9.26 \times 10^{-5}$ instead of $2.31 \times 10^{-5}$.
+**What is the equilibrium constant at 100 bar if the composition is unchanged and the pressure is halved?** Since $Q_p$ scales as $1/P^2$, it becomes four times as large, so $9.26 \times 10^{-5}$ instead of $2.31 \times 10^{-5}$.
 
-**A: how much methane would be needed if the hydrogen came from the primary reformer alone, giving three moles of hydrogen per mole of methane?** $2.03 \times 10^{13}/3 = 6.76 \times 10^{12}$ mol, or 108 million tonnes.
+**How much methane would be needed if the hydrogen came from the primary reformer alone, giving three moles of hydrogen per mole of methane?** $2.03 \times 10^{13}/3 = 6.76 \times 10^{12}$ mol, or 108 million tonnes.
 
-**A: what would happen to the plant if the catalyst were removed?** Nothing would happen at all at 500 °C, because the nitrogen triple bond is too strong for gas-phase collisions to break. The equilibrium position would be unchanged, but the reaction would stop.
+**What would happen to the plant if the catalyst were removed?** Nothing would happen at all at 500 °C, because the nitrogen triple bond is too strong for gas-phase collisions to break. The equilibrium position would be unchanged, but the reaction would stop.
 
 ## What to take away
 

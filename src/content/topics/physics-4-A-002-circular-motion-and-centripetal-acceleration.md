@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Constant speed is not constant velocity. That single fact is why a stone on a string, a car on a roundabout and a space station are all accelerating."
@@ -31,7 +32,7 @@ the centripetal force.
 **And here is the trap worth naming: there is no new kind of force
 called "centripetal force".** It is a name for the net force on the
 object, whatever happens to supply it. A string pulling on a stone
-supplies it. Friction between the tyres and the road supplies it for a
+supplies it. Friction between the tires and the road supplies it for a
 car. Gravity supplies it for a satellite. The inward component of the
 normal reaction supplies it on a banked road. And that is the whole
 list.
@@ -89,7 +90,7 @@ $$
 $$
 
 
-**And so the tyres must supply a sideways force equal to 0.57 of the
+**And so the tires must supply a sideways force equal to 0.57 of the
 car's weight.** The maximum sideways friction force is $\mu N$, and
 the normal force on a flat road is just the weight, $N = mg$. So:
 
@@ -178,7 +179,7 @@ $$
 
 
 And 22.9 m/s is 82.5 km/h, which is a sensible design speed for a
-curve like that. Drive it faster than that and the tyres have to make
+curve like that. Drive it faster than that and the tires have to make
 up the difference.
 
 ## The fastest speed a flat bend allows
@@ -205,37 +206,37 @@ meters per second.
 which is 51.7 km/h.
 
 *Step five, the check:* at 10 m/s the inward acceleration is 3.3 m/s²,
-inside the 6.9 m/s² the tyres can supply, and at 15 m/s it is 7.5 m/s²,
+inside the 6.9 m/s² the tires can supply, and at 15 m/s it is 7.5 m/s²,
 outside it.
 
 ## What the equation cannot tell you
 
 And the acceleration $v^2/r$ has no mass in it, so a loaded truck and a
 small car need the same grip at the same speed. And it does not promise
-the tyres can supply the force, and that is the whole reason a bend has a
+the tires can supply the force, and that is the whole reason a bend has a
 speed limit.
 
 ## Your turn
 
-**A: a speedometer shows a steady 60 km/h all the way round a bend. Is
+**A speedometer shows a steady 60 km/h all the way round a bend. Is
 the car accelerating?** Yes. Its speed is constant but its direction is
 not, so its velocity is changing and the acceleration is $v^2/r$
 toward the center of the circle.
 
-**A: what is the inward acceleration of a body on a circle of radius
+**What is the inward acceleration of a body on a circle of radius
 10 m moving at 5 m/s?** $v^2/r = 25/10 = 2.5$ m/s².
 
-**A: a cyclist leans into a corner. What supplies the centripetal
+**A cyclist leans into a corner. What supplies the centripetal
 force?** The sideways component of the force the road exerts on the
-tyres, which is friction. And that is why the lean has to match the
+tires, which is friction. And that is why the lean has to match the
 speed.
 
-**A: the space station is 400 km up and feels weightless. If gravity
+**The space station is 400 km up and feels weightless. If gravity
 there is 8.69 m/s², why is there no weight?** Because the station is in
 free fall. Gravity is what supplies its centripetal acceleration, so
 everything inside falls at exactly the same rate as the walls.
 
-**A: does the centripetal force do work on the object?** No. It is
+**Does the centripetal force do work on the object?** No. It is
 always perpendicular to the instantaneous velocity, and a force
 perpendicular to the motion changes the direction of the velocity but
 never its size.

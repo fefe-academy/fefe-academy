@@ -5,6 +5,7 @@ subject: maths
 unit: "F"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Hard problems are rarely hard because of the mathematics. They are hard because of the habits of reading, drawing, checking and estimating. Here they are."
@@ -90,15 +91,15 @@ And the arithmetic was one line. And everything else was habits.
 
 ## Your turn
 
-**A: why write down what you are asked for separately from what you are given?** Because it stops you solving for the wrong quantity, which is the most common way to lose marks on a problem you could do.
+**Why write down what you are asked for separately from what you are given?** Because it stops you solving for the wrong quantity, which is the most common way to lose marks on a problem you could do.
 
-**A: what is the point of estimating before calculating?** It gives you a rough size to compare with, so an order-of-magnitude error in the arithmetic shows up immediately.
+**What is the point of estimating before calculating?** It gives you a rough size to compare with, so an order-of-magnitude error in the arithmetic shows up immediately.
 
-**A: a problem says a plane flies 900 km in 3 hours. What is a quick estimate of its speed, and what would be a suspicious answer?** About 300 km/h, and a suspicious answer would be 3 km/h or 30,000 km/h.
+**A problem says a plane flies 900 km in 3 hours. What is a quick estimate of its speed, and what would be a suspicious answer?** About 300 km/h, and a suspicious answer would be 3 km/h or 30,000 km/h.
 
-**A: name two different checks on an answer.** Substitution back into the original problem, and a sanity check against what is physically reasonable.
+**Name two different checks on an answer.** Substitution back into the original problem, and a sanity check against what is physically reasonable.
 
-**A: you are stuck and do not know which formula to use. What do you do?** Write down what you do know, in symbols, and draw a diagram; the missing relationship usually becomes obvious.
+**You are stuck and do not know which formula to use. What do you do?** Write down what you do know, in symbols, and draw a diagram; the missing relationship usually becomes obvious.
 
 ## What to take away
 

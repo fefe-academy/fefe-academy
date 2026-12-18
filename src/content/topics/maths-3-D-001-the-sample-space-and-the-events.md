@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every probability problem starts by listing what could possibly happen. And once you have that list, most of the work is done."
@@ -85,15 +86,15 @@ And a set of apparently fair bets can be arranged so that each one in turn gains
 
 ## Your turn
 
-**A: what is the sample space for two fair coins tossed together?** It is $\{HH, HT, TH, TT\}$, four outcomes.
+**What is the sample space for two fair coins tossed together?** It is $\{HH, HT, TH, TT\}$, four outcomes.
 
-**A: a fair die is rolled. What is the probability of getting a number greater than 4?** Two outcomes out of six, so $\frac{2}{6} = \frac{1}{3}$.
+**A fair die is rolled. What is the probability of getting a number greater than 4?** Two outcomes out of six, so $\frac{2}{6} = \frac{1}{3}$.
 
-**A: why must the outcomes in a sample space be mutually exclusive?** Because if two could occur at the same time the counting would be ambiguous, and the probability of the union would no longer be the sum of the probabilities.
+**Why must the outcomes in a sample space be mutually exclusive?** Because if two could occur at the same time the counting would be ambiguous, and the probability of the union would no longer be the sum of the probabilities.
 
-**A: what is the probability that a fair coin lands heads three times in a row?** The sample space has 8 outcomes and only one of them is HHH, so $\frac{1}{8}$.
+**What is the probability that a fair coin lands heads three times in a row?** The sample space has 8 outcomes and only one of them is HHH, so $\frac{1}{8}$.
 
-**A: a component is 98% reliable. What is the probability that it fails?** The complement rule gives $1 - 0.98 = 0.02$, so 2 in every 100.
+**A component is 98% reliable. What is the probability that it fails?** The complement rule gives $1 - 0.98 = 0.02$, so 2 in every 100.
 
 ## What to take away
 

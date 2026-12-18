@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A day in the field is a day of decisions: what to look at, what to pick up, and what to write down before you forget it."
@@ -73,15 +74,15 @@ And a **core** is a cylinder of rock drilled out of the ground and brought up in
 
 ## Your turn
 
-**A: why is a sample broken off a weathered outcrop usually not representative?** Because weathering alters the mineralogy and the chemistry, so the sample represents the altered surface rather than the fresh rock beneath.
+**Why is a sample broken off a weathered outcrop usually not representative?** Because weathering alters the mineralogy and the chemistry, so the sample represents the altered surface rather than the fresh rock beneath.
 
-**A: a wet sample weighs 120 kilograms and weighs 96 kilograms after drying. What percentage was water?** 20 percent, because 24 kilograms of 120 kilograms is 0.20.
+**A wet sample weighs 120 kilograms and weighs 96 kilograms after drying. What percentage was water?** 20 percent, because 24 kilograms of 120 kilograms is 0.20.
 
-**A: a 500-gram laboratory sample contains 12 grams of mineral of interest. What is the grade of the bulk sample?** 12 divided by 500, which is 2.4 percent, or 24 kilograms per tonne.
+**A 500-gram laboratory sample contains 12 grams of mineral of interest. What is the grade of the bulk sample?** 12 divided by 500, which is 2.4 percent, or 24 kilograms per tonne.
 
-**A: why does a geologist photograph an exposure before disturbing it?** Because once you have moved the loose material or cut into it, the original arrangement is gone and cannot be photographed again.
+**Why does a geologist photograph an exposure before disturbing it?** Because once you have moved the loose material or cut into it, the original arrangement is gone and cannot be photographed again.
 
-**A: what is the difference between a sample and a specimen?** A specimen is material kept for reference or study, while a sample is material collected for a particular analysis, and the two are often the same bag handled for different reasons.
+**What is the difference between a sample and a specimen?** A specimen is material kept for reference or study, while a sample is material collected for a particular analysis, and the two are often the same bag handled for different reasons.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Algebra is a language with rules about what you may write down and what you may do to it. Learn those rules and a page of symbols becomes a set of instructions."
@@ -106,15 +107,15 @@ And every algebraic rule is a statement that two expressions are equal for all v
 
 ## Your turn
 
-**A: what are the terms, coefficients and degrees of $2x^3 - x + 5$?** The terms are $2x^3$, $-x$ and $5$; the coefficients are 2, -1 and 5; the term degrees are 3, 1 and 0.
+**What are the terms, coefficients and degrees of $2x^3 - x + 5$?** The terms are $2x^3$, $-x$ and $5$; the coefficients are 2, -1 and 5; the term degrees are 3, 1 and 0.
 
-**A: simplify $(3x + 2)(x - 1)$.** It expands to $3x^2 - 3x + 2x - 2$, which is $3x^2 - x - 2$.
+**Simplify $(3x + 2)(x - 1)$.** It expands to $3x^2 - 3x + 2x - 2$, which is $3x^2 - x - 2$.
 
-**A: what is wrong with writing $-2^2 = 4$?** The exponent applies to the 2 first, so $-2^2 = -(2^2) = -4$. You need $(-2)^2$ for 4.
+**What is wrong with writing $-2^2 = 4$?** The exponent applies to the 2 first, so $-2^2 = -(2^2) = -4$. You need $(-2)^2$ for 4.
 
-**A: simplify $7x - (3x - 5)$.** Subtracting the bracket flips both signs, giving $7x - 3x + 5 = 4x + 5$.
+**Simplify $7x - (3x - 5)$.** Subtracting the bracket flips both signs, giving $7x - 3x + 5 = 4x + 5$.
 
-**A: is $x^2 + 2x + 1$ an identity when set equal to $(x+1)^2$?** Yes, because both sides expand to the same thing for every value of $x$.
+**Is $x^2 + 2x + 1$ an identity when set equal to $(x+1)^2$?** Yes, because both sides expand to the same thing for every value of $x$.
 
 ## What to take away
 

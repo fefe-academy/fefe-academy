@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Copying 6 billion base pairs without a single error is the most impressive piece of chemistry in the cell, and it is done by an enzyme that can read and write at the same time."
@@ -95,15 +96,15 @@ And the second calculation is the telomere. And human telomeres are 5 to 10 kilo
 
 ## Your turn
 
-**A: why is the lagging strand made in fragments?** Because DNA polymerase can only synthesize in the 5' to 3' direction while the two template strands run antiparallel, so the strand that would have to be copied backwards is made as short Okazaki fragments, each one starting with its own RNA primer.
+**Why is the lagging strand made in fragments?** Because DNA polymerase can only synthesize in the 5' to 3' direction while the two template strands run antiparallel, so the strand that would have to be copied backwards is made as short Okazaki fragments, each one starting with its own RNA primer.
 
-**A: how does the cell keep its error rate near one in a billion?** With three checks inside the polymerase, a geometric fit check, a kinetic discrimination and a chemical check using the metal ions, plus a proofreading exonuclease that removes the last nucleotide and retries.
+**How does the cell keep its error rate near one in a billion?** With three checks inside the polymerase, a geometric fit check, a kinetic discrimination and a chemical check using the metal ions, plus a proofreading exonuclease that removes the last nucleotide and retries.
 
-**A: a cell completes replication with about six errors still in its genome. What happens to most of them?** The repair systems fix them, and the nucleotide excision, base excision and mismatch repair pathways act on the distorted or mismatched DNA, and only the errors that escape all of that reach the daughter cell.
+**A cell completes replication with about six errors still in its genome. What happens to most of them?** The repair systems fix them, and the nucleotide excision, base excision and mismatch repair pathways act on the distorted or mismatched DNA, and only the errors that escape all of that reach the daughter cell.
 
-**A: why do the ends of chromosomes need telomeres?** Because the enzymes that copy DNA cannot copy the extreme 3' end of a strand, so each division would shorten the chromosome a little, and telomerase maintains the repeats in the cells that need them.
+**Why do the ends of chromosomes need telomeres?** Because the enzymes that copy DNA cannot copy the extreme 3' end of a strand, so each division would shorten the chromosome a little, and telomerase maintains the repeats in the cells that need them.
 
-**A: what fraction of the human genome must be copied per second to replicate it in eight hours?** 6.37 times 10 to the 9 base pairs divided by 28,800 seconds is about 221,000 base pairs per second, and that is much slower than a single fork because the genome is copied in parallel from thousands of origins.
+**What fraction of the human genome must be copied per second to replicate it in eight hours?** 6.37 times 10 to the 9 base pairs divided by 28,800 seconds is about 221,000 base pairs per second, and that is much slower than a single fork because the genome is copied in parallel from thousands of origins.
 
 ## What to take away
 

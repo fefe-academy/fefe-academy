@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Oxidation state is a bookkeeping trick. Half-equations are where the bookkeeping turns into real chemistry."
@@ -147,7 +148,7 @@ $$
 
 **And here the electrons do not match, so the iron half is multiplied by
 two, and adding them gives the balanced overall equation** with the
-electrons cancelling exactly as they must.
+electrons canceling exactly as they must.
 
 ## The standard electrode potential
 
@@ -188,21 +189,21 @@ reaction you will ever be asked about.**
 
 ## Your turn
 
-**A: what is the oxidation state of chromium in $K_2Cr_2O_7$?** Potassium
+**What is the oxidation state of chromium in $K_2Cr_2O_7$?** Potassium
 is +1 and oxygen is −2, so $2(+1) + 2x + 7(-2) = 0$, giving $x = +6$.
 
-**A: what is the oxidation state of chlorine in $HClO_4$?** $1 + x + 4(-2)
+**What is the oxidation state of chlorine in $HClO_4$?** $1 + x + 4(-2)
 = 0$, so $x = +7$.
 
-**A: write the half-equations for the reaction of acidified permanganate
+**Write the half-equations for the reaction of acidified permanganate
 with oxalate.** $MnO_4^- + 8H^+ + 5e^- \rightarrow Mn^{2+} + 4H_2O$ and
 $2C_2O_4^{2-} \rightarrow 2CO_2 + 2e^-$, so multiply the oxalate half by
 five.
 
-**A: can zinc metal reduce copper(II) ions?** Yes, because copper's
+**Can zinc metal reduce copper(II) ions?** Yes, because copper's
 standard reduction potential of +0.34 V is greater than zinc's −0.76 V.
 
-**A: why must the oxidation states in a neutral compound sum to zero?**
+**Why must the oxidation states in a neutral compound sum to zero?**
 Because the sum of the oxidation states equals the total charge of the
 compound or ion, and a neutral compound has a total charge of zero.
 

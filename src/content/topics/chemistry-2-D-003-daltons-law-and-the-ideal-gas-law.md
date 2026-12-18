@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Air is not one gas but a mixture, and each gas in the mixture pushes on the walls as if it were the only one there."
@@ -156,22 +157,22 @@ why the gas in a room is stratified with the heavy stuff at the bottom.
 
 ## Your turn
 
-**A: what is the partial pressure of a gas in a mixture?** The pressure
+**What is the partial pressure of a gas in a mixture?** The pressure
 that gas alone would exert at the same temperature in the same volume.
 
-**A: air is 21 percent oxygen. What is the partial pressure of oxygen at
+**Air is 21 percent oxygen. What is the partial pressure of oxygen at
 1.00 atmosphere?** 0.21 atmospheres.
 
-**A: a gas holds 0.500 moles at 2.00 atmospheres and 400 kelvin. What
+**A gas holds 0.500 moles at 2.00 atmospheres and 400 kelvin. What
 volume does it fill?** Rearranging the law gives $V = nRT/P = 0.500
 \times 0.0821 \times 400 / 2.00 = 8.21$ liters.
 
-**A: why must the temperature be in kelvin in the gas law?** Because the
+**Why must the temperature be in kelvin in the gas law?** Because the
 law depends on the number of particles in the volume, and that scales
 with the absolute temperature, and the Celsius zero is not an absolute
 zero.
 
-**A: a gas has a molar mass of 32.06 grams per mole. What is its density
+**A gas has a molar mass of 32.06 grams per mole. What is its density
 at 1.00 atmosphere and 273.15 kelvin?** The molar volume is 22.4 liters
 per mole, so the density is 32.06 divided by 22.4, which is 1.43 grams
 per liter.

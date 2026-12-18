@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A function is a machine with one input and exactly one output. That single idea turns a pile of numbers into a rule you can reason about."
@@ -112,15 +113,15 @@ And the practical value of seeing this is that it tells you what a graph of the 
 
 ## Your turn
 
-**A: what makes a rule a function?** Each allowed input produces exactly one output.
+**What makes a rule a function?** Each allowed input produces exactly one output.
 
-**A: is $f(x) = x^2$ a function even though 3 and -3 both give 9?** Yes, because the restriction is on outputs, not inputs, and each input still gives exactly one output.
+**Is $f(x) = x^2$ a function even though 3 and -3 both give 9?** Yes, because the restriction is on outputs, not inputs, and each input still gives exactly one output.
 
-**A: if $f(x) = 3x - 4$, what is $f(-2)$?** Six minus 4, which is 2.
+**If $f(x) = 3x - 4$, what is $f(-2)$?** Six minus 4, which is 2.
 
-**A: what is the domain of $f(x) = \frac{1}{x-3}$?** All real numbers except 3, because at 3 the denominator is zero.
+**What is the domain of $f(x) = \frac{1}{x-3}$?** All real numbers except 3, because at 3 the denominator is zero.
 
-**A: if $f(x) = x + 1$ and $g(x) = 2x$, what is $g(f(4))$?** $f(4) = 5$, and then $g(5) = 10$.
+**If $f(x) = x + 1$ and $g(x) = 2x$, what is $g(f(4))$?** $f(4) = 5$, and then $g(5) = 10$.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 36
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "How a law written for an apple and a cannonball turned out to run the solar system."
@@ -144,22 +145,22 @@ Launch it harder still, and it falls for so long that the Earth's
 curvature catches up with it — and it misses the ground entirely. It is
 in orbit.
 
-Newton realised that if you launch it fast enough, it keeps missing. And
+Newton realized that if you launch it fast enough, it keeps missing. And
 the path it takes is an ellipse, with the Earth at one focus.
 
 That is Kepler's first law, falling out of Newton's third.
 
 ## Your turn
 
-**A: what did Newton achieve that nobody before him had?** He made the heavens and the Earth one subject. And before him they were separate, with the sky governed by perfect celestial circles and the ground by ordinary falling bodies.
+**What did Newton achieve that nobody before him had?** He made the heavens and the Earth one subject. And before him they were separate, with the sky governed by perfect celestial circles and the ground by ordinary falling bodies.
 
-**A: what did Newton build his work on?** On Kepler's laws, which were empirical, and on Hooke's work on orbital motion. And it would be wrong to leave Hooke out of the story.
+**What did Newton build his work on?** On Kepler's laws, which were empirical, and on Hooke's work on orbital motion. And it would be wrong to leave Hooke out of the story.
 
-**A: what was the punchline of the proof that came later?** That the law of gravitation was not a separate fact but a consequence of a deeper theory. And the theory of the inverse square was shown to imply Kepler's laws exactly, with no special pleading.
+**What was the punchline of the proof that came later?** That the law of gravitation was not a separate fact but a consequence of a deeper theory. And the theory of the inverse square was shown to imply Kepler's laws exactly, with no special pleading.
 
-**A: what does gravity do in the solar system?** It holds the planets in orbit. And a planet's orbital speed is the resultant of gravity pulling it inward and its own inertia carrying it straight on.
+**What does gravity do in the solar system?** It holds the planets in orbit. And a planet's orbital speed is the resultant of gravity pulling it inward and its own inertia carrying it straight on.
 
-**A: why are the orbits ellipses and not circles?** Because gravity falls off with the square of the distance, so a planet is pulled hardest when it is closest. And a circle would need the pull to be constant, and it is not.
+**Why are the orbits ellipses and not circles?** Because gravity falls off with the square of the distance, so a planet is pulled hardest when it is closest. And a circle would need the pull to be constant, and it is not.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The immune system is a series of layers of decreasing generality, and the work it does is not to keep you sterile but to find and destroy what got in."
@@ -83,15 +84,15 @@ $$
 
 ## Your turn
 
-**A: why is the innate response described as the fast one and the adaptive one as the slow one?** Because the innate response uses receptors that recognize general patterns and needs no clonal expansion, so it acts within minutes to hours, while the adaptive response needs days because it requires the rare matching lymphocyte to multiply first.
+**Why is the innate response described as the fast one and the adaptive one as the slow one?** Because the innate response uses receptors that recognize general patterns and needs no clonal expansion, so it acts within minutes to hours, while the adaptive response needs days because it requires the rare matching lymphocyte to multiply first.
 
-**A: what is the difference between class I and class II MHC molecules?** Class I presents peptides made inside the cell, such as viral proteins, and activates CD8 killer T cells, while class II presents peptides taken up from outside the cell and activates CD4 helper T cells.
+**What is the difference between class I and class II MHC molecules?** Class I presents peptides made inside the cell, such as viral proteins, and activates CD8 killer T cells, while class II presents peptides taken up from outside the cell and activates CD4 helper T cells.
 
-**A: how does the complement system kill a bacterium?** The pathways converge on C3, and C3b opsonizes the target and joins the membrane attack complex from C5b to C9, which forms a pore that lets ions in and the cell swells and lyses.
+**How does the complement system kill a bacterium?** The pathways converge on C3, and C3b opsonizes the target and joins the membrane attack complex from C5b to C9, which forms a pore that lets ions in and the cell swells and lyses.
 
-**A: what is opsonization?** It is the coating of a pathogen by C3b or by an antibody so that phagocytes bind it more easily and engulf it, and it is one of the ways the innate and adaptive systems cooperate.
+**What is opsonization?** It is the coating of a pathogen by C3b or by an antibody so that phagocytes bind it more easily and engulf it, and it is one of the ways the innate and adaptive systems cooperate.
 
-**A: why do only 1 to 2% of lymphocytes recirculate each hour?** So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.
+**Why do only 1 to 2% of lymphocytes recirculate each hour?** So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.
 
 ## What to take away
 

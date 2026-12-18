@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "118 elements, arranged so that the table tells you what an element will do before you have met it."
@@ -151,17 +152,17 @@ proportions in it are a decision rather than a fact.
 
 ## Your turn
 
-**A: an element with atomic number 26.** Iron. The atomic number is the
+**An element with atomic number 26.** Iron. The atomic number is the
 identity; nothing else matters.
 
-**A: two atoms of the same element with different numbers of neutrons.**
+**Two atoms of the same element with different numbers of neutrons.**
 Isotopes of that element. Same chemistry, different mass.
 
-**A: why did Mendeleev's table work when he thought it was about atomic mass?** Because for most of the table, atomic mass increases with atomic number, so the two give nearly the same ordering. The exceptions were the noble gases, and Mendeleev simply left gaps for them — and predicted their existence.
+**Why did Mendeleev's table work when he thought it was about atomic mass?** Because for most of the table, atomic mass increases with atomic number, so the two give nearly the same ordering. The exceptions were the noble gases, and Mendeleev simply left gaps for them — and predicted their existence.
 
-**A: why is the top right of the table the nonmetallic region?** Because those elements have high atomic numbers and few outer electrons, so they gain electrons rather than losing them.
+**Why is the top right of the table the nonmetallic region?** Because those elements have high atomic numbers and few outer electrons, so they gain electrons rather than losing them.
 
-**A: what would happen to the table if you arranged the elements by atomic mass instead of atomic number?** The table would fall apart. Argon weighs 40 and potassium weighs 39, so by mass the noble gas would come first and the two would sit in the wrong order. Atomic number is the ordering that works.
+**What would happen to the table if you arranged the elements by atomic mass instead of atomic number?** The table would fall apart. Argon weighs 40 and potassium weighs 39, so by mass the noble gas would come first and the two would sit in the wrong order. Atomic number is the ordering that works.
 
 ## What to take away
 

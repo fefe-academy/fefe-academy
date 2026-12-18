@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A concave mirror can make an image ten times the size of the object and five meters behind you. One equation decides which."
@@ -153,23 +154,23 @@ shapes, glued together precisely to cancel each other's aberrations.
 
 ## Your turn
 
-**A: a concave mirror has $f = 0.50$ m and the object is at 1.5 m. Find
+**A concave mirror has $f = 0.50$ m and the object is at 1.5 m. Find
 the image distance and the magnification.** $1/d_i = 2.00 - 0.667 =
 1.333$, so $d_i = 0.75$ m, and $M = -0.75/1.5 = -0.50$. Real, inverted,
 half the size.
 
-**A: a convex mirror has $f = -0.60$ m and the object is at 1.2 m. Find
+**A convex mirror has $f = -0.60$ m and the object is at 1.2 m. Find
 the image distance.** $1/d_i = -1.667 - 0.833 = -2.50$, so
 $d_i = -0.40$ m. Virtual, behind the mirror.
 
-**A: why is the passenger-side mirror in a car convex rather than
+**Why is the passenger-side mirror in a car convex rather than
 flat?** A convex mirror gives a wider field of view, so more of what is
 behind the car is visible, and the image is upright and diminished.
 
-**A: what is the magnification of the convex mirror in the previous
+**What is the magnification of the convex mirror in the previous
 question?** $M = -(-0.40)/1.2 = +0.33$. Upright and a third the size.
 
-**A: a concave mirror has a radius of curvature of 40 cm. What is its
+**A concave mirror has a radius of curvature of 40 cm. What is its
 focal length?** $f = R/2 = 20$ cm.
 
 ## What to take away

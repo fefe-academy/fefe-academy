@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 40
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The rule that lets you solve problems you cannot solve, and the reason no perpetual motion machine can exist."
@@ -153,15 +154,15 @@ And "perfect" is not available.
 
 ## Your turn
 
-**A: state the law of conservation of energy, and what does it say the total energy of an isolated system does?** The total energy of an isolated system remains constant. And energy can neither be created nor destroyed, only moved and transformed.
+**State the law of conservation of energy, and what does it say the total energy of an isolated system does?** The total energy of an isolated system remains constant. And energy can neither be created nor destroyed, only moved and transformed.
 
-**A: why is the law so useful?** Because it lets you skip the hard part. And you can work out the energy at one end of a process from what you know at the other end, without working out the details in between.
+**Why is the law so useful?** Because it lets you skip the hard part. And you can work out the energy at one end of a process from what you know at the other end, without working out the details in between.
 
-**A: how old is the idea?** Very. And the earliest thinkers had it in some form, long before anyone could state it as a law, and Leibniz believed it was conserved.
+**How old is the idea?** Very. And the earliest thinkers had it in some form, long before anyone could state it as a law, and Leibniz believed it was conserved.
 
-**A: what was the decisive argument?** The argument about heat, and the fact that heat could be turned into work and work into heat, and that no machine could produce work from nothing. And that is what made energy a conserved quantity rather than a useful idea.
+**What was the decisive argument?** The argument about heat, and the fact that heat could be turned into work and work into heat, and that no machine could produce work from nothing. And that is what made energy a conserved quantity rather than a useful idea.
 
-**A: what is the practical consequence of the law?** That no perpetual motion machine is possible, of either kind. And not a machine that keeps going forever, and not a machine that produces more energy than you put in.
+**What is the practical consequence of the law?** That no perpetual motion machine is possible, of either kind. And not a machine that keeps going forever, and not a machine that produces more energy than you put in.
 
 ## What to take away
 

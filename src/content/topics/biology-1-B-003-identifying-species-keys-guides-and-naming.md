@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Giving a living thing a universal name and working out what it is are two different jobs. Here is how the naming works and how a biologist actually identifies an unknown."
@@ -92,15 +93,15 @@ And behind all of these tools sit the collections. And the great museums hold te
 
 ## Your turn
 
-**A: why are species names written in Latin when the organisms are not?** Because a Latin name is the same in every language and is regulated by international code, while common names vary by region and language and can point to different species.
+**Why are species names written in Latin when the organisms are not?** Because a Latin name is the same in every language and is regulated by international code, while common names vary by region and language and can point to different species.
 
-**A: what is the type specimen?** The single preserved physical example of a species that serves as the formal reference point for its name.
+**What is the type specimen?** The single preserved physical example of a species that serves as the formal reference point for its name.
 
-**A: a key has seven pairs of choices. How many species can it distinguish?** $2^7 = 128$.
+**A key has seven pairs of choices. How many species can it distinguish?** $2^7 = 128$.
 
-**A: why is a key built on leaf shape better than one built on flower color?** Leaf shape is usually visible for most of the year and does not fade, while flowers are seasonal and colors change.
+**Why is a key built on leaf shape better than one built on flower color?** Leaf shape is usually visible for most of the year and does not fade, while flowers are seasonal and colors change.
 
-**A: how do you know a *Homo sapiens* and a *Homo neanderthalensis* are in the same genus?** Because they share the genus name *Homo*, which is the first part of the binomial.
+**How do you know a *Homo sapiens* and a *Homo neanderthalensis* are in the same genus?** Because they share the genus name *Homo*, which is the first part of the binomial.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A gram of carbon-14 decays at 165 billion decays per second. The number is the activity, and it is how you date a piece of wood."
@@ -194,22 +195,22 @@ in 1960.**
 
 ## Your turn
 
-**A: a sample has a half-life of 8 hours. What fraction remains after 24
+**A sample has a half-life of 8 hours. What fraction remains after 24
 hours?** Three half-lives, so $1/8 = 12.5\%$.
 
-**A: the decay constant of a nuclide is $2.31 \times 10^{-6}$ s$^{-1}$.
+**The decay constant of a nuclide is $2.31 \times 10^{-6}$ s$^{-1}$.
 What is its half-life?** $t_{1/2} = 0.693/2.31 \times 10^{-6} = 3.0 \times
 10^5$ s, about 3.5 days.
 
-**A: a sample's activity is 640 Bq and the decay constant is $1.6 \times
+**A sample's activity is 640 Bq and the decay constant is $1.6 \times
 10^{-6}$ s$^{-1}$. How many nuclei does it contain?** $N = A/\lambda =
 640/1.6 \times 10^{-6} = 4.0 \times 10^8$.
 
-**A: a bone sample has 20% of the carbon-14 of a living sample. How old
+**A bone sample has 20% of the carbon-14 of a living sample. How old
 is it?** $N/N_0 = 0.20$, so $t = t_{1/2}\ln(5)/0.693 = 2.32
 t_{1/2} = 2.32 \times 5730 \approx 13\,300$ years.
 
-**A: why can carbon-14 not be used to date an oil well?** Oil is
+**Why can carbon-14 not be used to date an oil well?** Oil is
 millions of years old, so its carbon-14 has decayed away entirely, and
 any carbon-14 in the surrounding rock has been diluted by the
 atmospheric change caused by burning fossil fuels.

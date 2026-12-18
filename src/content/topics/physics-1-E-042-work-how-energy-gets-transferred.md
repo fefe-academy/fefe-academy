@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 42
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "The everyday word that means something much narrower in physics, and why pushing a wall is not work."
@@ -156,15 +157,15 @@ than the number of joules suggests.
 
 ## Your turn
 
-**A: what is work, and what two things does it depend on?** The energy transferred to or from an object via the application of force along a displacement. And in its simplest form, for a constant force in the same direction as the motion, it is the force times the distance.
+**What is work, and what two things does it depend on?** The energy transferred to or from an object via the application of force along a displacement. And in its simplest form, for a constant force in the same direction as the motion, it is the force times the distance.
 
-**A: why is pushing a wall not work?** Because the wall does not move. And there is no displacement, so there is no energy transferred, and you have done yourself a good deal of work and the wall none at all.
+**Why is pushing a wall not work?** Because the wall does not move. And there is no displacement, so there is no energy transferred, and you have done yourself a good deal of work and the wall none at all.
 
-**A: what does the sign of the work tell you?** Which way the energy is going. And a positive sign means energy has been transferred to the object, and a negative one means energy has been taken out of it, as with a spring being compressed.
+**What does the sign of the work tell you?** Which way the energy is going. And a positive sign means energy has been transferred to the object, and a negative one means energy has been taken out of it, as with a spring being compressed.
 
-**A: what is the work done when the force and the displacement are at right angles?** Zero. And the work is the dot product of the two, so only the component of the force along the displacement does anything at all.
+**What is the work done when the force and the displacement are at right angles?** Zero. And the work is the dot product of the two, so only the component of the force along the displacement does anything at all.
 
-**A: what is the unit of work?** The joule, the same unit as energy. And that is not a coincidence, because work is energy being transferred and the two are the same thing under two names.
+**What is the unit of work?** The joule, the same unit as energy. And that is not a coincidence, because work is energy being transferred and the two are the same thing under two names.
 
 ## What to take away
 

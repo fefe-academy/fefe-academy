@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Work and energy are two accounts of the same ledger. Knowing how to check the books in either currency is the whole point."
@@ -171,20 +172,20 @@ measure.**
 
 ## Your turn
 
-**A: a 2 kg object moves at 6 m/s. What is its kinetic energy?** ½ ×
+**A 2 kg object moves at 6 m/s. What is its kinetic energy?** ½ ×
 2 × 36 = 36 J.
 
-**A: you push a box with 50 N over 3 m in the same direction. How much
+**You push a box with 50 N over 3 m in the same direction. How much
 work?** 150 J.
 
-**A: you push with 50 N at 90° to the motion, over 3 m. How much
+**You push with 50 N at 90° to the motion, over 3 m. How much
 work?** Zero, because $W = Fs\cos 90° = 0$.
 
-**A: why is the sign of the work done by gravity negative when you throw
+**Why is the sign of the work done by gravity negative when you throw
 a ball upwards?** Because gravity has a component opposite to the
 displacement, so it removes energy from the ball as it rises.
 
-**A: a ball has 100 J of kinetic energy at 4 m/s. What does it have at
+**A ball has 100 J of kinetic energy at 4 m/s. What does it have at
 8 m/s?** The energy goes as $v^2$, so it quadruples: 400 J.
 
 ## What to take away

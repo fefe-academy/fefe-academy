@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "A thrown ball traces a parabola. Split the flight into two straight-line problems and the curve becomes arithmetic you can do in your head."
@@ -218,23 +219,23 @@ is still moving sideways at the full 15.3 m/s.
 
 ## Your turn
 
-**A: a ball is rolled off a 1.0 m high table at 12 m/s horizontally.
+**A ball is rolled off a 1.0 m high table at 12 m/s horizontally.
 How long does it take to reach the ground?** It is a horizontal launch,
 so the time comes from the vertical motion alone:
 $t = \sqrt{2h/g} = \sqrt{2 \times 1.0 / 9.81} = 0.45$ s.
 
-**A: how far from the foot of the table does it land?** The horizontal
+**How far from the foot of the table does it land?** The horizontal
 speed is constant at 12 m/s, so $x = 12 \times 0.45 = 5.4$ m.
 
-**A: a ball is kicked at 60 degrees and another at 30 degrees, with the
+**A ball is kicked at 60 degrees and another at 30 degrees, with the
 same speed. Which one goes further?** The same distance, because
 $\sin 120^\circ = \sin 60^\circ$.
 
-**A: why does the mass of the ball not appear in the range formula?**
+**Why does the mass of the ball not appear in the range formula?**
 Because gravity accelerates every object at the same rate, so the
 mass cancels out of every equation of motion.
 
-**A: a ball is thrown straight up at 20 m/s. How high does it go?**
+**A ball is thrown straight up at 20 m/s. How high does it go?**
 $h = v^2/(2g) = 400/19.62 = 20.4$ m.
 
 ## What to take away

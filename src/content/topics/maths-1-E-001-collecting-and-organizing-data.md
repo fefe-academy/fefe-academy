@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Numbers do not arrive in a neat pile. This lesson is about how to gather them honestly and how to arrange them so that the shape of the answer starts to show."
@@ -90,15 +91,15 @@ And all three summaries are describing the same 20 numbers, and they are describ
 
 ## Your turn
 
-**A: give an example of a categorical variable and of a quantitative one.** Blood type is categorical, because it puts each person in a group; height is quantitative, because it is a number that means something on its own.
+**Give an example of a categorical variable and of a quantitative one.** Blood type is categorical, because it puts each person in a group; height is quantitative, because it is a number that means something on its own.
 
-**A: is the number of cars passing a junction in an hour discrete or continuous?** Discrete, because it can only take whole-number values.
+**Is the number of cars passing a junction in an hour discrete or continuous?** Discrete, because it can only take whole-number values.
 
-**A: a survey of 200 people found 54 under 30. What is the relative frequency?** 54 divided by 200 is 0.27, that is, 27 percent.
+**A survey of 200 people found 54 under 30. What is the relative frequency?** 54 divided by 200 is 0.27, that is, 27 percent.
 
-**A: why is a large unrepresentative sample still bad data?** Because it estimates the population well only if it looks like the population, and a skewed sample gives a confidently wrong answer however large it is.
+**Why is a large unrepresentative sample still bad data?** Because it estimates the population well only if it looks like the population, and a skewed sample gives a confidently wrong answer however large it is.
 
-**A: what should you do about a reading you know was botched?** Record it as missing rather than deleting it, and report how many are missing.
+**What should you do about a reading you know was botched?** Record it as missing rather than deleting it, and report how many are missing.
 
 ## What to take away
 

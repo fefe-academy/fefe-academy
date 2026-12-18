@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The continents move, and the proof is not a guess: it is fossils on two shores, sea floors that get younger outward, and GPS that measures the drift every day."
@@ -95,15 +96,15 @@ And the evidence is now so complete that plate tectonics is not a hypothesis in 
 
 ## Your turn
 
-**A: why is the fossil reptile Mesosaurus hard evidence for continental drift?** Because it lived in freshwater and could not cross an ocean, so the two populations must have been connected when it was alive.
+**Why is the fossil reptile Mesosaurus hard evidence for continental drift?** Because it lived in freshwater and could not cross an ocean, so the two populations must have been connected when it was alive.
 
-**A: what is recorded in the magnetic stripes on the ocean floor?** The direction and intensity of the Earth's magnetic field at the moment each batch of magma cooled, which makes the sea floor a reversals tape recorder.
+**What is recorded in the magnetic stripes on the ocean floor?** The direction and intensity of the Earth's magnetic field at the moment each batch of magma cooled, which makes the sea floor a reversals tape recorder.
 
-**A: the sea floor is 300 kilometers from a ridge and 20 million years old. What is the half-spreading rate?** $3 \times 10^5$ meters over $2 \times 10^7$ years, which is 15 millimeters per year, and the full rate is 30 millimeters per year.
+**The sea floor is 300 kilometers from a ridge and 20 million years old. What is the half-spreading rate?** $3 \times 10^5$ meters over $2 \times 10^7$ years, which is 15 millimeters per year, and the full rate is 30 millimeters per year.
 
-**A: why is the oldest sea floor only about 180 million years old while continental rocks are 4 billion years old?** Because oceanic crust is continuously created at ridges and destroyed by subduction, so it is recycled, while continental crust escapes subduction and survives.
+**Why is the oldest sea floor only about 180 million years old while continental rocks are 4 billion years old?** Because oceanic crust is continuously created at ridges and destroyed by subduction, so it is recycled, while continental crust escapes subduction and survives.
 
-**A: how does the polar wander curve prove relative motion?** Because the curves for two continents are different in absolute terms but identical in shape, so sliding one back along the other lines them up, which shows the continents moved relative to each other.
+**How does the polar wander curve prove relative motion?** Because the curves for two continents are different in absolute terms but identical in shape, so sliding one back along the other lines them up, which shows the continents moved relative to each other.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every nucleus has an energy per nucleon, and the shape of that curve decides whether fusion or fission releases energy."
@@ -174,25 +175,25 @@ made by capture and fission.
 
 ## Your turn
 
-**A: why does fusion release energy when light nuclei join?** Because the
+**Why does fusion release energy when light nuclei join?** Because the
 binding energy per nucleon rises steeply from deuterium's 1.1 MeV up
 toward iron's 8.8 MeV, so the products are more tightly bound and the
 difference is released.
 
-**A: why does fission release energy when heavy nuclei split?** Because
+**Why does fission release energy when heavy nuclei split?** Because
 the products land near iron, where the binding energy per nucleon is
 about 8.5 MeV against the actinides' 7.6 MeV. The 0.9 MeV per nucleon
 difference is the energy.
 
-**A: iron-56 has a total binding energy of 492.275 MeV. What is the
+**Iron-56 has a total binding energy of 492.275 MeV. What is the
 binding energy per nucleon?** $492.275/56 = 8.79$ MeV.
 
-**A: why does splitting a nucleus into free nucleons require energy
+**Why does splitting a nucleus into free nucleons require energy
 rather than releasing it?** Because the bound nucleus has less mass than
 its parts, and making it less massive takes energy supplied from
 outside.
 
-**A: why can fusion make elements only up to iron?** Because past
+**Why can fusion make elements only up to iron?** Because past
 nickel-62 the curve comes back down, so fusing past that point costs
 energy rather than releasing it.
 

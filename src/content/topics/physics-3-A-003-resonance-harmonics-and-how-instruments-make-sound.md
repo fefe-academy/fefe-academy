@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A flute, a violin and a trumpet all make the same note. They get there by completely different routes."
@@ -155,23 +156,23 @@ sits.
 
 ## Your turn
 
-**A: a closed pipe is 0.50 m long and the speed of sound is 343 m/s.
+**A closed pipe is 0.50 m long and the speed of sound is 343 m/s.
 What is its fundamental?** $f_1 = v/4L = 343/2.0 = 171.5$ Hz.
 
-**A: why does a clarinet sound different from a flute at the same
+**Why does a clarinet sound different from a flute at the same
 pitch?** A closed pipe supports only odd harmonics, so the missing even
 harmonics change the timbre.
 
-**A: a system has a Q factor of 500. Is it lightly or heavily damped?**
+**A system has a Q factor of 500. Is it lightly or heavily damped?**
 Lightly. A high Q means a low rate of energy loss relative to the
 stored energy.
 
-**A: the driving frequency is 1% above the natural frequency of a
+**The driving frequency is 1% above the natural frequency of a
 lightly damped oscillator. Will the response be large?** No. The
 resonance is narrow, and 1% off the peak the amplitude has fallen well
 below its maximum.
 
-**A: why does pushing a swing work only if you push in step with it?**
+**Why does pushing a swing work only if you push in step with it?**
 So that your push does positive work at the moment the swing is moving
 most, adding energy to the system instead of taking it out.
 

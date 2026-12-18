@@ -5,6 +5,7 @@ subject: chemistry
 unit: "J"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The alchemists were wrong about gold and right about everything else. What Lavoisier did in 1774 was weigh the reaction, and the scale did the rest."
@@ -65,15 +66,15 @@ $$
 
 ## Your turn
 
-**A: why was the phlogiston theory so hard to kill?** Because it explained combustion, rusting and the reduction of ores with one principle, and its defenders had a ready answer for every awkward observation.
+**Why was the phlogiston theory so hard to kill?** Because it explained combustion, rusting and the reduction of ores with one principle, and its defenders had a ready answer for every awkward observation.
 
-**A: what did Lavoisier's sealed vessel rule out that an open pan could not?** The escape of the gases, whose buoyancy made a gaining reaction look like a losing one.
+**What did Lavoisier's sealed vessel rule out that an open pan could not?** The escape of the gases, whose buoyancy made a gaining reaction look like a losing one.
 
-**A: what is the difference between an absolute atomic weight and a relative one?** A relative atomic weight is a ratio to a reference, in Dalton's case hydrogen at 1, and it has no unit.
+**What is the difference between an absolute atomic weight and a relative one?** A relative atomic weight is a ratio to a reference, in Dalton's case hydrogen at 1, and it has no unit.
 
-**A: why did the alchemists need a secret vocabulary?** To keep their methods from being copied, and the cost was that the words stopped meaning anything.
+**Why did the alchemists need a secret vocabulary?** To keep their methods from being copied, and the cost was that the words stopped meaning anything.
 
-**A: what would have happened to Dalton's oxygen value if he had assumed $H_2O$?** It would have been 15.87 rather than 7.94, and every oxide-derived weight in his table would have been roughly doubled.
+**What would have happened to Dalton's oxygen value if he had assumed $H_2O$?** It would have been 15.87 rather than 7.94, and every oxide-derived weight in his table would have been roughly doubled.
 
 ## What to take away
 

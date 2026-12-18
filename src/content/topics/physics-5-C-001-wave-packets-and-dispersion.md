@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A pulse is a mixture of frequencies, and the mixture does not always travel at the speed of any one of its parts."
@@ -178,23 +179,23 @@ atom spreads so fast that it is unrecognizable within one orbit.
 
 ## Your turn
 
-**A: a medium has $\omega = ck^2$. What are the phase and group
+**A medium has $\omega = ck^2$. What are the phase and group
 velocities?** $v_p = \omega/k = ck$, and $v_g = \partial\omega/\partial k = 2ck$, so the group moves twice as fast as the crests.
 
-**A: why can a single frequency not carry a sharp pulse?** Because a
+**Why can a single frequency not carry a sharp pulse?** Because a
 finite-width signal needs a range of frequencies, and a range of
 frequencies means a range of group velocities.
 
-**A: the Kelvin wake angle is 19.47°. What is the ratio of group to phase
+**The Kelvin wake angle is 19.47°. What is the ratio of group to phase
 velocity for deep water waves?** $\sin(19.47°) = 1/3$, and since $v_g =
 v_p/2$ the ratio is 0.5. And the wake geometry involves $v_p/(2v_g)$, which
 gives $1/3$.
 
-**A: what happens to the dispersion of a pulse traveling through glass as
+**What happens to the dispersion of a pulse traveling through glass as
 it gets longer?** It spreads more, because the different frequency
 components accumulate more separation over a longer distance.
 
-**A: why does a narrow wave packet mean a large momentum spread?** Because
+**Why does a narrow wave packet mean a large momentum spread?** Because
 the Fourier transform of a narrow function is a wide one, and position and
 momentum wave functions are Fourier transform pairs.
 

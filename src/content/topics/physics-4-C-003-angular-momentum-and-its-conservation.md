@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Pull your arms in while spinning and you speed up. A conserved quantity most people never meet, and the reason the Moon is drifting away."
@@ -15,7 +16,7 @@ holds its orientation against a turn that would flip anything else.
 
 And none of that involves a force in the ordinary sense.
 
-## The spin analogue of momentum
+## The spin analog of momentum
 
 **Angular momentum is the rotational counterpart of linear momentum. It
 is the product of a body's moment of inertia and its angular
@@ -169,26 +170,26 @@ and working out what those forces are would be hopeless.
 
 ## Your turn
 
-**A: a skater spinning at 4.0 rev/s with a moment of inertia of 0.80
+**A skater spinning at 4.0 rev/s with a moment of inertia of 0.80
 kg·m² pulls her arms in to 0.20 kg·m². What is her new spin rate?**
 $\omega_2 = 0.80 \times 4.0 / 0.20 = 16$ rev/s.
 
-**A: a 2 kg ball on a 0.5 m string is whirled at 4 rev/s. What is its
+**A 2 kg ball on a 0.5 m string is whirled at 4 rev/s. What is its
 angular momentum?** $L = mr^2\omega = 2 \times 0.5^2 \times 2\pi \times 4
 = 12.6$ kg·m²/s.
 
-**A: a ball on a string is whirled at 2 rev/s with a radius of 1 m and
+**A ball on a string is whirled at 2 rev/s with a radius of 1 m and
 the string is pulled in to 0.5 m. What is the new rotation rate?**
 Since $L$ is conserved and $L = mr^2\omega$, the rate scales as
 $1/r^2$, so the new rate is $2 \times (1/0.5)^2 = 8$ rev/s.
 
-**A: why does a spinning skater's breathing matter when she pulls her
+**Why does a spinning skater's breathing matter when she pulls her
 arms in?** Because her diaphragm and her chest muscles exert a torque
 on the rest of her body, and that torque has a component along the
 vertical axis, which changes the angular momentum of the parts but not
 of the whole.
 
-**A: a tall ladder falls over. Which way does the center of mass go
+**A tall ladder falls over. Which way does the center of mass go
 after it hits the ground?** It comes to rest lower than where it
 started, because some of the potential energy became heat and sound
 and deformation, and the angular momentum about the point of contact

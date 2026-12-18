@@ -5,6 +5,7 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Soil is made by the slow meeting of rock, water, air, climate and life. Here is how a barren surface becomes the thinnest and most productive layer on Earth."
@@ -101,15 +102,15 @@ And that is the scale on which soil carbon is discussed, and it is the reason th
 
 ## Your turn
 
-**A: what are the five factors in Jenny's equation?** Climate, relief, organisms, parent material and time, and the soil is a function of all five acting together.
+**What are the five factors in Jenny's equation?** Climate, relief, organisms, parent material and time, and the soil is a function of all five acting together.
 
-**A: what is a solum?** The A and B horizons together, which are the part of the profile that is soil proper and where most of the biological activity is concentrated.
+**What is a solum?** The A and B horizons together, which are the part of the profile that is soil proper and where most of the biological activity is concentrated.
 
-**A: why is a B horizon often red or yellow?** Because iron oxides have been illuviated into it from above, and the iron colors the horizon red or yellow.
+**Why is a B horizon often red or yellow?** Because iron oxides have been illuviated into it from above, and the iron colors the horizon red or yellow.
 
-**A: calculate the mass of soil in a hectare to a depth of 0.5 meters at a bulk density of 1.4 megagrams per cubic meter?** $10000 \times 0.5 \times 1.4 = 7000$ tonnes.
+**Calculate the mass of soil in a hectare to a depth of 0.5 meters at a bulk density of 1.4 megagrams per cubic meter?** $10000 \times 0.5 \times 1.4 = 7000$ tonnes.
 
-**A: what is the difference between humification and mineralization?** Humification converts organic matter into stable humus, while mineralization releases nutrients from organic matter into forms that plants can absorb.
+**What is the difference between humification and mineralization?** Humification converts organic matter into stable humus, while mineralization releases nutrients from organic matter into forms that plants can absorb.
 
 ## What to take away
 

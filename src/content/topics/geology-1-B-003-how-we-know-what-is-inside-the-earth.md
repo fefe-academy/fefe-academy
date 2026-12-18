@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Nobody has ever seen the inside of the Earth. Here is how seismologists worked it out from sound, gravity and a single crucial absence."
@@ -111,15 +112,15 @@ And **the free oscillations** of the whole Earth, which ring for hours after a g
 
 ## Your turn
 
-**A: why is the mean density of the Earth higher than the density of surface rocks?** Because the surface rocks are only the thin low-density crust, and the denser materials, mostly iron, have sunk to the center over billions of years.
+**Why is the mean density of the Earth higher than the density of surface rocks?** Because the surface rocks are only the thin low-density crust, and the denser materials, mostly iron, have sunk to the center over billions of years.
 
-**A: what does the S-wave shadow zone tell you, and why?** That the outer core is liquid, because shear waves cannot travel through a liquid and they disappear for stations between 103 and 143 degrees from the epicenter.
+**What does the S-wave shadow zone tell you, and why?** That the outer core is liquid, because shear waves cannot travel through a liquid and they disappear for stations between 103 and 143 degrees from the epicenter.
 
-**A: a station records the P wave at 10:00:00 and the S wave at 10:00:50. How far away was the earthquake?** 50 seconds times the velocity difference of 2.5 kilometers per second, which is 125 kilometers.
+**A station records the P wave at 10:00:00 and the S wave at 10:00:50. How far away was the earthquake?** 50 seconds times the velocity difference of 2.5 kilometers per second, which is 125 kilometers.
 
-**A: why does the P wave speed drop sharply at the core-mantle boundary?** Because the outer core is liquid rather than solid, and a liquid transmits compressional waves much more slowly than a solid of the same composition.
+**Why does the P wave speed drop sharply at the core-mantle boundary?** Because the outer core is liquid rather than solid, and a liquid transmits compressional waves much more slowly than a solid of the same composition.
 
-**A: how do the free oscillations of the Earth check the internal model?** Because they depend on the whole structure at once, so matching them requires the model to be right everywhere and not just at the boundaries the seismology already located.
+**How do the free oscillations of the Earth check the internal model?** Because they depend on the whole structure at once, so matching them requires the model to be right everywhere and not just at the boundaries the seismology already located.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every rate constant depends on temperature in the same way, and that dependence is a straight line you can draw."
@@ -215,23 +216,23 @@ transition state, which is the same thing as lowering the barrier.
 
 ## Your turn
 
-**A: a reaction has $k = 4.0 \times 10^{-3}\ \text{s}^{-1}$ at 300 K and
+**A reaction has $k = 4.0 \times 10^{-3}\ \text{s}^{-1}$ at 300 K and
 $1.6 \times 10^{-2}\ \text{s}^{-1}$ at 340 K. What is the activation
 energy?** $\ln(4) = 1.386$, and $1/300 - 1/340 = 3.9216 \times 10^{-4}$,
 so $E_a = (8.314)(1.386)/(3.9216 \times 10^{-4}) = 29.4$ kJ/mol.
 
-**A: does a catalyst change the equilibrium constant?** No. It changes the
+**Does a catalyst change the equilibrium constant?** No. It changes the
 rate at which equilibrium is reached, not where it sits.
 
-**A: what does the pre-exponential factor $A$ represent?** The frequency
+**What does the pre-exponential factor $A$ represent?** The frequency
 of collisions with the correct orientation, and it is the ceiling on how
-fast the reaction could go however favourable the energy.
+fast the reaction could go however favorable the energy.
 
-**A: why does the rate of a reaction roughly double for every 10 °C?**
+**Why does the rate of a reaction roughly double for every 10 °C?**
 Because the fraction of collisions with energy above the activation
 barrier, $\exp(-E_a/RT)$, grows with temperature.
 
-**A: a catalyst lowers the activation energy from 80 to 50 kJ/mol. What
+**A catalyst lowers the activation energy from 80 to 50 kJ/mol. What
 happens to the rate at 300 K?** The exponential factor changes from
 $\exp(-80000/(8.314 \times 300)) = 1.18 \times 10^{-14}$ to
 $\exp(-50000/(8.314 \times 300)) = 1.97 \times 10^{-9}$, so the reaction

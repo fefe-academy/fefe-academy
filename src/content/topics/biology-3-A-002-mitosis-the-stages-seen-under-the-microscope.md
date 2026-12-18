@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Mitosis is the one piece of cell biology you can watch happen in a school microscope, and every stage of it tells you something about how a cell builds and repairs."
@@ -83,15 +84,15 @@ And that is the shape of every result you will ever analyze, and the number is a
 
 ## Your turn
 
-**A: what is the difference between a chromosome and a chromatid?** A chromosome is the unit that gets counted, one centromere with DNA attached, and a chromatid is one of the two DNA threads that make up a duplicated chromosome, and the two chromatids become two chromosomes when they separate in anaphase.
+**What is the difference between a chromosome and a chromatid?** A chromosome is the unit that gets counted, one centromere with DNA attached, and a chromatid is one of the two DNA threads that make up a duplicated chromosome, and the two chromatids become two chromosomes when they separate in anaphase.
 
-**A: how do you tell a cell in metaphase from a cell in interphase under the microscope?** A cell in metaphase has visible condensed chromosomes and has lost its intact nuclear envelope, while a cell in interphase has an intact nucleus with no visible chromosomes inside it.
+**How do you tell a cell in metaphase from a cell in interphase under the microscope?** A cell in metaphase has visible condensed chromosomes and has lost its intact nuclear envelope, while a cell in interphase has an intact nucleus with no visible chromosomes inside it.
 
-**A: why can a plant cell not divide by pinching in the middle?** Because the rigid cell wall prevents the membrane from constricting, so the cell builds a cell plate in the middle instead and grows it outward until it joins the existing walls.
+**Why can a plant cell not divide by pinching in the middle?** Because the rigid cell wall prevents the membrane from constricting, so the cell builds a cell plate in the middle instead and grows it outward until it joins the existing walls.
 
-**A: a photomicrograph shows a chromosome 40 mm long at a total magnification of 500 times. What is its real length?** 40 millimeters divided by 500 is 0.08 millimeters, which is 80 micrometers.
+**A photomicrograph shows a chromosome 40 mm long at a total magnification of 500 times. What is its real length?** 40 millimeters divided by 500 is 0.08 millimeters, which is 80 micrometers.
 
-**A: you find 24 mitotic cells out of 600 cells in a root tip. What is the mitotic index?** 24 divided by 600 is 0.04, which is 4%.
+**You find 24 mitotic cells out of 600 cells in a root tip. What is the mitotic index?** 24 divided by 600 is 0.04, which is 4%.
 
 ## What to take away
 

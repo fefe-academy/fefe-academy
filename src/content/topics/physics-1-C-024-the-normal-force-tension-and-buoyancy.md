@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 24
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-024-the-normal-force-tension-and-buoyancy.pdf"
@@ -150,15 +151,15 @@ a submarine can do that on purpose.
 
 ## Your turn
 
-**A: what is the normal force?** The push from a surface that stops an object moving through it. And it is called the normal force because it acts perpendicular, at right angles to the surface, whatever angle the surface is at.
+**What is the normal force?** The push from a surface that stops an object moving through it. And it is called the normal force because it acts perpendicular, at right angles to the surface, whatever angle the surface is at.
 
-**A: what is the strange rule about the normal force?** That it takes whatever value it needs to take to stop the object penetrating the surface. And it is not a fixed quantity, so you cannot know it until you know what else is acting on the object.
+**What is the strange rule about the normal force?** That it takes whatever value it needs to take to stop the object penetrating the surface. And it is not a fixed quantity, so you cannot know it until you know what else is acting on the object.
 
-**A: what is tension, and in which direction does it pull?** The stretching force in a rope or a cable, and it pulls along the length of the rope. And it is a strange rule too, because a rope can only pull and never push.
+**What is tension, and in which direction does it pull?** The stretching force in a rope or a cable, and it pulls along the length of the rope. And it is a strange rule too, because a rope can only pull and never push.
 
-**A: where does buoyancy come from?** From the pressure difference between below and above the object. And the pressure is greater the deeper you go, so the fluid pushes up on the bottom of the object harder than it pushes down on the top.
+**Where does buoyancy come from?** From the pressure difference between below and above the object. And the pressure is greater the deeper you go, so the fluid pushes up on the bottom of the object harder than it pushes down on the top.
 
-**A: drop something into a fluid. When does it sink, float, or hang there?** It depends on the comparison. And if the weight is greater than the buoyant force it sinks, if the two are equal it floats, and if the buoyant force is greater it hangs there and you have to push it down.
+**Drop something into a fluid. When does it sink, float, or hang there?** It depends on the comparison. And if the weight is greater than the buoyant force it sinks, if the two are equal it floats, and if the buoyant force is greater it hangs there and you have to push it down.
 
 ## What to take away
 

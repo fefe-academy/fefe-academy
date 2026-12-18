@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 37
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "What energy is, and why it is the most useful idea in physics."
@@ -146,20 +147,20 @@ modern sense.
 work and the generation of heat — the finding that closed the argument
 about whether heat was a substance called caloric.
 
-**William Thomson (Lord Kelvin).** Formalised conservation of energy into
+**William Thomson (Lord Kelvin).** Formalized conservation of energy into
 the field of thermodynamics.
 
 ## Your turn
 
-**A: where does the word energy come from?** From the ancient Greek energeia, which meant activity or operation. And it was Leibniz who proposed it as a quantity, in the late 1600s, and who believed it was conserved.
+**Where does the word energy come from?** From the ancient Greek energeia, which meant activity or operation. And it was Leibniz who proposed it as a quantity, in the late 1600s, and who believed it was conserved.
 
-**A: what is the SI unit of energy?** The joule, written J. And it is named after James Prescott Joule, who spent years of his life measuring heat and finding out how much work it could do.
+**What is the SI unit of energy?** The joule, written J. And it is named after James Prescott Joule, who spent years of his life measuring heat and finding out how much work it could do.
 
-**A: what problem does energy solve?** That there are many different kinds of transfer going on at once, and physicists wanted a single thing they could measure them all with. And energy is that thing.
+**What problem does energy solve?** That there are many different kinds of transfer going on at once, and physicists wanted a single thing they could measure them all with. And energy is that thing.
 
-**A: what is the test for something having energy?** That it can do work. And if you can get energy out of it by pushing something else, then it had energy to give.
+**What is the test for something having energy?** That it can do work. And if you can get energy out of it by pushing something else, then it had energy to give.
 
-**A: why is the bookkeeping so important?** Because it lets you follow a change through without tracking every mechanism. And you can ask where the energy went and get an answer that is worth something.
+**Why is the bookkeeping so important?** Because it lets you follow a change through without tracking every mechanism. And you can ask where the energy went and get an answer that is worth something.
 
 ## What to take away
 

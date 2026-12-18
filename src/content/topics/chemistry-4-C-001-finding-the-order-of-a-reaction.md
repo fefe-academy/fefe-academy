@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The coefficients in the equation are a guess. The order of the reaction is a measurement, and it has to be measured."
@@ -180,22 +181,22 @@ from the stoichiometric expectation.
 
 ## Your turn
 
-**A: the rate quadruples when one concentration doubles. What is the
+**The rate quadruples when one concentration doubles. What is the
 order?** Order 2, because $4 = 2^x$ gives $x = 2$.
 
-**A: a reaction is first order in A and zero order in B. What is the rate
+**A reaction is first order in A and zero order in B. What is the rate
 equation?** $v = k[A]$. Doubling B changes nothing at all.
 
-**A: what is the overall order of a reaction that is second order in A and
+**What is the overall order of a reaction that is second order in A and
 first order in B?** Three, and the units of $k$ are $\text{dm}^6\,
 \text{mol}^{-2}\ \text{s}^{-1}$.
 
-**A: why can you not read the order of reaction off the balanced
+**Why can you not read the order of reaction off the balanced
 equation?** Because the equation describes the overall change, while the
 rate describes the individual step that is slow, and a multi-step reaction
 can have any order at all.
 
-**A: what does a rate constant of $2.5 \times 10^{-3}\ \text{s}^{-1}$ tell
+**What does a rate constant of $2.5 \times 10^{-3}\ \text{s}^{-1}$ tell
 you about the units?** The reaction is first order, because the units are
 inverse seconds, and that is the signature of a first-order rate constant.
 

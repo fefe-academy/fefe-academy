@@ -5,6 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Divergent, convergent and transform: three kinds of boundary, and each one builds a different landscape and a different set of hazards."
@@ -85,15 +86,15 @@ And so a steeper slab is a shorter slab, and it puts the same amount of mantle i
 
 ## Your turn
 
-**A: why is there no net growth in the Earth's surface area?** Because the crust created at divergent boundaries is exactly balanced by the crust destroyed at convergent boundaries by subduction.
+**Why is there no net growth in the Earth's surface area?** Because the crust created at divergent boundaries is exactly balanced by the crust destroyed at convergent boundaries by subduction.
 
-**A: which type of boundary produces the highest mountains, and why?** Continent-continent convergence, because neither plate can subduct, so the crust is crumpled and thickened instead of being recycled.
+**Which type of boundary produces the highest mountains, and why?** Continent-continent convergence, because neither plate can subduct, so the crust is crumpled and thickened instead of being recycled.
 
-**A: a fault offsets a road by 250 meters, and the offset road is 20,000 years old. What is the slip rate?** 250 meters over 20,000 years, which is 12.5 millimeters per year.
+**A fault offsets a road by 250 meters, and the offset road is 20,000 years old. What is the slip rate?** 250 meters over 20,000 years, which is 12.5 millimeters per year.
 
-**A: why does the surface of a transform fault often form a valley?** Because the fault zone is crushed, fractured and weak, and streams preferentially cut into it.
+**Why does the surface of a transform fault often form a valley?** Because the fault zone is crushed, fractured and weak, and streams preferentially cut into it.
 
-**A: a slab reaches 200 kilometers depth at 45 degrees. How long is the slab?** $\sin 45 = 0.707$, so the length is 200 divided by 0.707, which is about 283 kilometers.
+**A slab reaches 200 kilometers depth at 45 degrees. How long is the slab?** $\sin 45 = 0.707$, so the length is 200 divided by 0.707, which is about 283 kilometers.
 
 ## What to take away
 

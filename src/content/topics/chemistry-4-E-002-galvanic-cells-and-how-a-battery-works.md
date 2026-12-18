@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two half-reactions, a wire, and something in the wire that lets the ions through. That is the whole of a battery."
@@ -189,23 +190,23 @@ of up to 85% can be obtained.
 
 ## Your turn
 
-**A: a cell has a copper electrode and a magnesium electrode. Which is the
+**A cell has a copper electrode and a magnesium electrode. Which is the
 anode?** Magnesium, because its standard reduction potential is far lower
 than copper's, so magnesium is oxidized.
 
-**A: why does the salt bridge have to be in the circuit at all?** Because
+**Why does the salt bridge have to be in the circuit at all?** Because
 charge builds up in each half-cell as the reaction proceeds, and the
 build-up stops the current.
 
-**A: what happens to the cell potential if you double every coefficient in
+**What happens to the cell potential if you double every coefficient in
 the balanced equation?** Nothing. The standard electrode potential is an
 intensive property.
 
-**A: a cell has $E^{\ominus}_{cell} = +0.46$ V and transfers 2 moles of
+**A cell has $E^{\ominus}_{cell} = +0.46$ V and transfers 2 moles of
 electrons. What is $\Delta G^{\ominus}$?**
 $-(2)(96485)(0.46) = -88.8$ kJ/mol.
 
-**A: why are fuel cells stacked in series?** Because each one produces
+**Why are fuel cells stacked in series?** Because each one produces
 only about 0.7 volts, which is far too little for anything useful.
 
 ## What to take away

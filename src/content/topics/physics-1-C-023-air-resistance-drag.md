@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 23
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-023-air-resistance-drag.pdf"
@@ -147,15 +148,15 @@ negotiation with the air.
 
 ## Your turn
 
-**A: what is drag, and in which direction does it act?** A force acting opposite to the direction of motion of an object moving through a fluid. And a fluid means a gas or a liquid, so the same force is what slows a falling stone and a swimmer.
+**What is drag, and in which direction does it act?** A force acting opposite to the direction of motion of an object moving through a fluid. And a fluid means a gas or a liquid, so the same force is what slows a falling stone and a swimmer.
 
-**A: what three things about the object make drag bigger?** Its size, its shape, and most of all its speed. And the size and the shape matter because they decide how much air has to be pushed aside, and the speed matters because there is more air to push aside the faster you go.
+**What three things about the object make drag bigger?** Its size, its shape, and most of all its speed. And the size and the shape matter because they decide how much air has to be pushed aside, and the speed matters because there is more air to push aside the faster you go.
 
-**A: why does a parachute work?** Because it is very large and very light, so a huge amount of air has to be moved for very little mass, and the drag builds up quickly and balances the weight at a low speed. And a low speed is the whole point of a parachute.
+**Why does a parachute work?** Because it is very large and very light, so a huge amount of air has to be moved for very little mass, and the drag builds up quickly and balances the weight at a low speed. And a low speed is the whole point of a parachute.
 
-**A: why does drag get much bigger as you go faster?** Because the faster you go, the more air you have to push out of the way every second. And it grows faster than in proportion to the speed, which is why doubling your speed more than doubles the drag.
+**Why does drag get much bigger as you go faster?** Because the faster you go, the more air you have to push out of the way every second. And it grows faster than in proportion to the speed, which is why doubling your speed more than doubles the drag.
 
-**A: when do you want more drag, and when less?** More when you want to stop quickly or to fall slowly: a parachute, a parachute brake, a parachute on a dragster. And less when you want to go quickly: a streamlined car, a bicycle in a time trial, a swimmer's suit.
+**When do you want more drag, and when less?** More when you want to stop quickly or to fall slowly: a parachute, a parachute brake, a parachute on a dragster. And less when you want to go quickly: a streamlined car, a bicycle in a time trial, a swimmer's suit.
 
 ## What to take away
 

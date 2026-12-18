@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Integration is the area under a curve, and it is also the sum of infinitely many tiny contributions. And that second meaning is the one the sciences actually use."
@@ -95,15 +96,15 @@ And in biology the total number of bacteria produced over a growth curve is the 
 
 ## Your turn
 
-**A: what is the value of $\int_0^3 2x\, dx$?** It is $[x^2]_0^3 = 9$.
+**What is the value of $\int_0^3 2x\, dx$?** It is $[x^2]_0^3 = 9$.
 
-**A: why does $\int_{-1}^{1} x\, dx = 0$?** Because the integrand is odd, and the region above the axis exactly cancels the region below it.
+**Why does $\int_{-1}^{1} x\, dx = 0$?** Because the integrand is odd, and the region above the axis exactly cancels the region below it.
 
-**A: a current of 3 A flows for 5 seconds. How much charge passes?** $Q = \int_0^5 3\, dt = 15$ C.
+**A current of 3 A flows for 5 seconds. How much charge passes?** $Q = \int_0^5 3\, dt = 15$ C.
 
-**A: why does the indefinite integral need a constant of integration?** Because the derivative of a constant is zero, so adding any constant to an antiderivative gives another antiderivative of the same function.
+**Why does the indefinite integral need a constant of integration?** Because the derivative of a constant is zero, so adding any constant to an antiderivative gives another antiderivative of the same function.
 
-**A: what is $\int x^3\, dx$?** It is $\frac{x^4}{4} + C$.
+**What is $\int x^3\, dx$?** It is $\frac{x^4}{4} + C$.
 
 ## What to take away
 

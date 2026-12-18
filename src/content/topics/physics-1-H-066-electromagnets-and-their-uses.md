@@ -5,6 +5,7 @@ subject: physics
 unit: "H"
 order: 66
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "A magnet you can switch on and off, and the machine that turns a crane into a pair of tongs."
@@ -157,21 +158,21 @@ a limit to how much current they can carry.
 **They need a current to hold.** A permanent magnet holds with no power.
 An electromagnet holding a load uses electricity the whole time.
 
-**And they can be demagnetised or damaged.** A strong field, or a
+**And they can be demagnetized or damaged.** A strong field, or a
 reversed field applied too quickly, can reduce the magnetism of a magnet
 — which is why loudspeaker magnets are designed to withstand it.
 
 ## Your turn
 
-**A: what is an electromagnet, and what is it made of?** A coil of wire around a soft iron core, carrying a current. And the current makes the core magnetic, and the core makes the field far stronger than the bare coil would.
+**What is an electromagnet, and what is it made of?** A coil of wire around a soft iron core, carrying a current. And the current makes the core magnetic, and the core makes the field far stronger than the bare coil would.
 
-**A: why does the core matter so much?** Because soft iron is easily magnetized and just as easily demagnetised. And so the field is strong while the current flows and gone the moment it stops.
+**Why does the core matter so much?** Because soft iron is easily magnetized and just as easily demagnetized. And so the field is strong while the current flows and gone the moment it stops.
 
-**A: why are electromagnets better than permanent magnets?** Because they switch on when you want them on and off when you want them off, and you can make them stronger by turning the current up. And a permanent magnet cannot do either.
+**Why are electromagnets better than permanent magnets?** Because they switch on when you want them on and off when you want them off, and you can make them stronger by turning the current up. And a permanent magnet cannot do either.
 
-**A: what is a relay, and how does it let a small current control a large one?** An electrically operated switch. And a small current through its coil moves the contacts, so a tiny current can control a much larger one, and that is the idea that made electronics possible.
+**What is a relay, and how does it let a small current control a large one?** An electrically operated switch. And a small current through its coil moves the contacts, so a tiny current can control a much larger one, and that is the idea that made electronics possible.
 
-**A: what are the practical points to be careful of?** That the coil heats up, because the current through it stays high. And relays are rated for much more than the control current, and they need a small voltage to work at all.
+**What are the practical points to be careful of?** That the coil heats up, because the current through it stays high. And relays are rated for much more than the control current, and they need a small voltage to work at all.
 
 ## What to take away
 

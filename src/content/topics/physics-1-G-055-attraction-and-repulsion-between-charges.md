@@ -4,7 +4,8 @@ level: 1
 subject: physics
 unit: "G"
 order: 55
-status: "planned"
+status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Attraction and repulsion between charges, and the rule that explains both."
@@ -161,15 +162,15 @@ add up to the same total they added up to before you started.
 
 ## Your turn
 
-**A: what is an electric field, and how is it defined?** The region around a charge where another charge would feel a force. And it is defined by what would happen, not by what is there.
+**What is an electric field, and how is it defined?** The region around a charge where another charge would feel a force. And it is defined by what would happen, not by what is there.
 
-**A: what does the field look like between two like charges?** It points away from both of them, and the field lines spread out and bend around the space in between. And between two unlike charges the lines run from one to the other instead.
+**What does the field look like between two like charges?** It points away from both of them, and the field lines spread out and bend around the space in between. And between two unlike charges the lines run from one to the other instead.
 
-**A: what does Coulomb's law say about like and unlike charges?** That like charges repel and unlike charges attract, and that in both cases the force falls off with the square of the distance between them.
+**What does Coulomb's law say about like and unlike charges?** That like charges repel and unlike charges attract, and that in both cases the force falls off with the square of the distance between them.
 
-**A: how do you get the force on a charge from the field?** Multiply the field strength by the charge. And that is the useful way to put it, because it lets you find the force from a field map without measuring the separation at all.
+**How do you get the force on a charge from the field?** Multiply the field strength by the charge. And that is the useful way to put it, because it lets you find the force from a field map without measuring the separation at all.
 
-**A: what is the field inside a conductor?** Zero, everywhere inside. And that is exactly why any excess charge on a metal ends up on its outside surface and not in the middle.
+**What is the field inside a conductor?** Zero, everywhere inside. And that is exactly why any excess charge on a metal ends up on its outside surface and not in the middle.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The conversion of light into sugar happens in two linked systems separated by a membrane, and every milligram of wood on Earth was made by that arrangement."
@@ -99,15 +100,15 @@ And the second calculation is the ATP budget. And 3 ATP and 2 NADPH are needed p
 
 ## Your turn
 
-**A: why does RuBisCO accepting oxygen cause a problem?** Because when it oxygenates ribulose 1,5-bisphosphate the products are lost as carbon dioxide, so the plant has already paid the ATP and NADPH to fix a carbon and then gets most of it back, and that is photorespiration.
+**Why does RuBisCO accepting oxygen cause a problem?** Because when it oxygenates ribulose 1,5-bisphosphate the products are lost as carbon dioxide, so the plant has already paid the ATP and NADPH to fix a carbon and then gets most of it back, and that is photorespiration.
 
-**A: how do C4 plants reduce photorespiration?** They concentrate carbon dioxide around RuBisCO in the bundle sheath cells, so the enzyme fixes carbon rather than oxygen, and the extra ATP cost is worth it in hot climates.
+**How do C4 plants reduce photorespiration?** They concentrate carbon dioxide around RuBisCO in the bundle sheath cells, so the enzyme fixes carbon rather than oxygen, and the extra ATP cost is worth it in hot climates.
 
-**A: why do CAM plants open their stomata at night?** Because the carbon dioxide concentration is higher at night and the temperature is lower, so the water loss is much smaller, and the carbon dioxide is stored as malic acid and released the next day.
+**Why do CAM plants open their stomata at night?** Because the carbon dioxide concentration is higher at night and the temperature is lower, so the water loss is much smaller, and the carbon dioxide is stored as malic acid and released the next day.
 
-**A: a plant fixes 20 moles of carbon dioxide per square meter per day. How much glucose does it make?** The carbon is 240 grams, and the ratio of carbon to glucose is 72 to 180, so the glucose is 240 times 180 divided by 72, which is 600 grams per square meter per day.
+**A plant fixes 20 moles of carbon dioxide per square meter per day. How much glucose does it make?** The carbon is 240 grams, and the ratio of carbon to glucose is 72 to 180, so the glucose is 240 times 180 divided by 72, which is 600 grams per square meter per day.
 
-**A: how does the pressure-flow mechanism move sugar down a plant?** Sugar is loaded into the sieve tubes at the source, which lowers their water potential, water enters from the xylem by osmosis, the pressure rises, and the pressure difference between source and sink drives the flow along the tube.
+**How does the pressure-flow mechanism move sugar down a plant?** Sugar is loaded into the sieve tubes at the source, which lowers their water potential, water enters from the xylem by osmosis, the pressure rises, and the pressure difference between source and sink drives the flow along the tube.
 
 ## What to take away
 

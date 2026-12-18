@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The mole is the bridge between a number you can count and a mass you can weigh, and molar mass is how you cross it."
@@ -160,23 +161,23 @@ moles.
 
 ## Your turn
 
-**A: what is one mole, in a single sentence?** It is exactly
+**What is one mole, in a single sentence?** It is exactly
 $6.02214076 \times 10^{23}$ particles, and the number is exact rather
 than rounded.
 
-**A: the periodic table lists chlorine as 35.45. What is that number
+**The periodic table lists chlorine as 35.45. What is that number
 measuring?** The average mass of a chlorine atom in daltons, and also
 the molar mass in grams per mole, because the two are numerically equal.
 
-**A: a sample of sodium carbonate weighs 15.0 grams. How many moles is
+**A sample of sodium carbonate weighs 15.0 grams. How many moles is
 that?** The molar mass of sodium carbonate is 105.99 grams per mole, so
 15.0 divided by 105.99 gives 0.142 moles.
 
-**A: you have 2.50 moles of magnesium. What is its mass?** The molar
+**You have 2.50 moles of magnesium. What is its mass?** The molar
 mass of magnesium is 24.305 grams per mole, so 2.50 moles weigh 60.8
 grams.
 
-**A: why is a mole of water heavier than a mole of hydrogen peroxide,
+**Why is a mole of water heavier than a mole of hydrogen peroxide,
 when both are made of hydrogen and oxygen?** Because a mole of water is
 18.015 grams and a mole of hydrogen peroxide is 34.015 grams, because
 the peroxide molecule carries one extra oxygen atom.

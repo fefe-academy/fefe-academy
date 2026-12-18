@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three systems that keep the inside of your body steady: bringing in oxygen, moving it around, and taking out the waste. Here is how they fit together."
@@ -105,15 +106,15 @@ And that number is the point of the whole design, and it is also why the kidneys
 
 ## Your turn
 
-**A: what is the tidal volume and how much of it reaches the alveoli?** The tidal volume is about 500 mL, and about 350 mL of that reaches the alveoli, because roughly 150 mL fills the dead space of the conducting airways.
+**What is the tidal volume and how much of it reaches the alveoli?** The tidal volume is about 500 mL, and about 350 mL of that reaches the alveoli, because roughly 150 mL fills the dead space of the conducting airways.
 
-**A: how much blood does the heart pump in one hour at a resting output of 5 liters a minute?** 300 liters an hour.
+**How much blood does the heart pump in one hour at a resting output of 5 liters a minute?** 300 liters an hour.
 
-**A: why is the small volume of air left in the alveoli useful?** It buffers the composition of the alveolar air, so the oxygen and carbon dioxide levels there stay nearly constant from breath to breath.
+**Why is the small volume of air left in the alveoli useful?** It buffers the composition of the alveolar air, so the oxygen and carbon dioxide levels there stay nearly constant from breath to breath.
 
-**A: what is the difference between filtration and reabsorption in the kidney?** Filtration pushes plasma out of the blood into the nephron, and reabsorption pulls the useful parts of that filtrate back into the blood.
+**What is the difference between filtration and reabsorption in the kidney?** Filtration pushes plasma out of the blood into the nephron, and reabsorption pulls the useful parts of that filtrate back into the blood.
 
-**A: how do you get 99 percent reabsorption from 180 liters of filtrate down to 1.5 liters of urine?** By reclaiming nearly all the water and all the useful solutes along the tubule, and leaving behind only what the body does not need.
+**How do you get 99 percent reabsorption from 180 liters of filtrate down to 1.5 liters of urine?** By reclaiming nearly all the water and all the useful solutes along the tubule, and leaving behind only what the body does not need.
 
 ## What to take away
 

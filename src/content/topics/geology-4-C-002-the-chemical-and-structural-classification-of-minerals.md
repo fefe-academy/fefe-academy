@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Six thousand minerals, sorted into a handful of chemical families and seven crystal systems. Here is the system that makes the catalog usable."
@@ -107,15 +108,15 @@ And that is the point of the check. And a density that comes out at 7.8 tells yo
 
 ## Your turn
 
-**A: what are the two dominant chemical classifications of minerals, and what is the difference between them?** The Dana classification, organized on the anion, and the Strunz classification, which adds the crystal structure and the formula.
+**What are the two dominant chemical classifications of minerals, and what is the difference between them?** The Dana classification, organized on the anion, and the Strunz classification, which adds the crystal structure and the formula.
 
-**A: which chemical family makes up about 90 percent of the Earth's crust, and why is it so dominant?** The silicates, because silicon and oxygen are the second and third most abundant elements and they form a stable tetrahedral structure that links to every other cation.
+**Which chemical family makes up about 90 percent of the Earth's crust, and why is it so dominant?** The silicates, because silicon and oxygen are the second and third most abundant elements and they form a stable tetrahedral structure that links to every other cation.
 
-**A: what mineral is the example of the monoclinic system, and what is the example of the cubic system?** Gypsum is monoclinic and halite is cubic.
+**What mineral is the example of the monoclinic system, and what is the example of the cubic system?** Gypsum is monoclinic and halite is cubic.
 
-**A: calculate the density of a cubic mineral with a cell edge of 5.0 angstroms, a molar mass of 60 and four formula units?** The cell volume is $1.25 \times 10^{-22}$ cubic centimeters, and the density is $240/(6.022 \times 10^{23} \times 1.25 \times 10^{-22}) = 240/75.3 \approx 3.2$ grams per cubic centimeter.
+**Calculate the density of a cubic mineral with a cell edge of 5.0 angstroms, a molar mass of 60 and four formula units?** The cell volume is $1.25 \times 10^{-22}$ cubic centimeters, and the density is $240/(6.022 \times 10^{23} \times 1.25 \times 10^{-22}) = 240/75.3 \approx 3.2$ grams per cubic centimeter.
 
-**A: why does a mineral's crystal system matter practically?** Because it determines the cleavage, since cleavage happens along planes in the lattice, and it controls the symmetry of the optical and physical properties.
+**Why does a mineral's crystal system matter practically?** Because it determines the cleavage, since cleavage happens along planes in the lattice, and it controls the symmetry of the optical and physical properties.
 
 ## What to take away
 

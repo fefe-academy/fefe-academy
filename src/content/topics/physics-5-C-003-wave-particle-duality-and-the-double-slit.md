@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Fire one electron at a time through a slit and the interference pattern still appears. It is the sharpest experiment in physics."
@@ -144,23 +145,23 @@ other, because the interference appears with one particle at a time.
 
 ## Your turn
 
-**A: why does a single electron produce a single dot?** Because it is
+**Why does a single electron produce a single dot?** Because it is
 detected as one localized event carrying a whole quantum of action, and
 the probability of where that event lands is set by the wave.
 
-**A: if you fire electrons one at a time, when does the pattern appear?**
+**If you fire electrons one at a time, when does the pattern appear?**
 Only after enough electrons have landed, and then the statistics match the
 interference pattern exactly.
 
-**A: what happens to the pattern if you can tell which slit each electron
+**What happens to the pattern if you can tell which slit each electron
 went through?** It disappears, because knowing the path is incompatible
 with observing the interference.
 
-**A: a slit separation of 0.2 mm and a wavelength of 500 nm. What is the
+**A slit separation of 0.2 mm and a wavelength of 500 nm. What is the
 fringe spacing at 2 m?** $w = z\lambda/d = 2 \times 500\times10^{-9} /
 0.2\times10^{-3} = 5.0$ mm.
 
-**A: why did de Broglie get the Nobel Prize in 1929?** For his discovery
+**Why did de Broglie get the Nobel Prize in 1929?** For his discovery
 of the wave nature of electrons, the hypothesis that confirmed the wave
 characteristics of light and other electromagnetic radiation.
 

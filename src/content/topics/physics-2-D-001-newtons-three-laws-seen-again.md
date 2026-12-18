@@ -5,9 +5,10 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
-cover: "Newton wrote three laws that work for almost everything you will ever calculate. Knowing where they stop working matters more than memorising them."
+cover: "Newton wrote three laws that work for almost everything you will ever calculate. Knowing where they stop working matters more than memorizing them."
 ---
 At the level below, you met Newton's three laws. At this level they are
 worth meeting again, because now you can see what they assume and where
@@ -103,7 +104,7 @@ down at all.**
 
 **And in the time since Newton, new insights, especially around the
 concept of energy, built the field of classical mechanics on his
-foundations.** Energy turned out to be a better organising idea than
+foundations.** Energy turned out to be a better organizing idea than
 force, and much of modern physics is written in terms of what is
 conserved rather than what is pushed.
 
@@ -143,25 +144,25 @@ And the third law is the one people misuse most, because its two forces act on d
 
 ## Your turn
 
-**A: why is the first law not circular?** Because it claims there exist
+**Why is the first law not circular?** Because it claims there exist
 reference frames in which it holds, and those frames are defined by the
 property itself. The law is a statement about which frames are special.
 
-**A: a spacecraft passes Earth at 30,000 km/s. Which of Newton's
+**A spacecraft passes Earth at 30,000 km/s. Which of Newton's
 assumptions has failed?** The classical one that time passes the same for
 everyone and that mass is constant. Relativistic effects become
 measurable at that speed.
 
-**A: why do we not see a tennis ball diffract?** Because its de Broglie
+**Why do we not see a tennis ball diffract?** Because its de Broglie
 wavelength is far smaller than its size. Diffraction becomes visible
 only when the wavelength is comparable with the object's size, which a
 ball would reach only at about 1.7 × 10⁻³¹ m/s.
 
-**A: does a rocket work in deep space?** Yes. It pushes on its own
+**Does a rocket work in deep space?** Yes. It pushes on its own
 exhaust, and the exhaust pushes back. Newton's third law needs no
 surrounding medium.
 
-**A: what happens to the second law for an object drifting in deep space with nothing pushing it?** It keeps going in a straight line at constant speed. That is what inertia means, and the second law only describes what happens when a force does act.
+**What happens to the second law for an object drifting in deep space with nothing pushing it?** It keeps going in a straight line at constant speed. That is what inertia means, and the second law only describes what happens when a force does act.
 
 ## What to take away
 

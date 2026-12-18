@@ -5,14 +5,15 @@ subject: physics
 unit: "A"
 order: 4
 status: "available"
+updated: "2026-12-13"
 video: "oUbOs8MpBkk"
 duration: "4 min 29 s"
 exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"
 cover: "The seven base units, the metric prefix ladder, and how to convert between them without a calculator."
 ---
-Two numbers. One thousand millimetres. And one meter. Which is longer?
+Two numbers. One thousand millimeters. And one meter. Which is longer?
 
-They are exactly the same. One meter is one thousand millimetres. The
+They are exactly the same. One meter is one thousand millimeters. The
 digits did not change at all. Only the unit did.
 
 And here is what makes this easy. Every prefix in the metric system is a
@@ -48,7 +49,7 @@ it. Every step is a factor of ten.
 | exa | $10^{18}$ | exameter |
 | deci | $10^{-1}$ | decimetre |
 | centi | $10^{-2}$ | centimeter |
-| milli | $10^{-3}$ | millimetre |
+| milli | $10^{-3}$ | millimeter |
 | micro | $10^{-6}$ | micrometer |
 | nano | $10^{-9}$ | nanometre |
 | pico | $10^{-12}$ | picometer |
@@ -134,15 +135,15 @@ tonnes is heavier than most ships. The unit decides what a number means.
 
 ## Your turn
 
-**A: what are the seven base units?** The meter, the kilogram, the second, the ampere, the kelvin, the mole and the candela. And every other unit in the system is built out of those seven.
+**What are the seven base units?** The meter, the kilogram, the second, the ampere, the kelvin, the mole and the candela. And every other unit in the system is built out of those seven.
 
-**A: what does a prefix do to a unit?** It scales it by a power of ten. And kilo means a thousand, centi means a hundredth, milli means a thousandth, and the whole ladder runs from yocto up to yotta in steps of a thousand.
+**What does a prefix do to a unit?** It scales it by a power of ten. And kilo means a thousand, centi means a hundredth, milli means a thousandth, and the whole ladder runs from yocto up to yotta in steps of a thousand.
 
-**A: why does the kilogram carry a prefix when it is itself a base unit?** Because it is the one base unit whose name already contains a prefix. And that is why you never write a kilogram with a prefix in front of it, and why the kilogram is a bit of an exception to the pattern of the other six.
+**Why does the kilogram carry a prefix when it is itself a base unit?** Because it is the one base unit whose name already contains a prefix. And that is why you never write a kilogram with a prefix in front of it, and why the kilogram is a bit of an exception to the pattern of the other six.
 
-**A: what is a conversion chain, and why do it that way?** Multiplying by the conversion factor one step at a time, so that the units cancel as you go. And a car doing 30 meters per second becomes 30 times 100 centimeters, which is 3000 centimeters per second, and every step was easy because every step was a simple multiplying or dividing.
+**What is a conversion chain, and why do it that way?** Multiplying by the conversion factor one step at a time, so that the units cancel as you go. And a car doing 30 meters per second becomes 30 times 100 centimeters, which is 3000 centimeters per second, and every step was easy because every step was a simple multiplying or dividing.
 
-**A: what is wrong with the idea that a prefix changes how much of something there is?** It changes the unit, not the amount. And 5 kilometers and 5000 meters are the same distance written two ways, and if a prefix did change the amount then the number would have to change with it, and it does not.
+**What is wrong with the idea that a prefix changes how much of something there is?** It changes the unit, not the amount. And 5 kilometers and 5000 meters are the same distance written two ways, and if a prefix did change the amount then the number would have to change with it, and it does not.
 
 ## What to take away
 

@@ -5,13 +5,14 @@ subject: physics
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Sharp lines at specific wavelengths and nothing in between, which is the first hard evidence that atomic energy comes in discrete amounts."
 ---
 Every element has a signature in light, and the signature is a set of sharp
 lines at specific wavelengths and nothing at all between them. And for
-helium, thallium and caesium, the spectrum was how the element was
+helium, thallium and cesium, the spectrum was how the element was
 discovered.
 
 And the lines are the direct evidence that the energy inside an atom comes
@@ -179,28 +180,28 @@ other cases the line is designated by the level of ionization with a
 Roman numeral: Cu II is copper with a +1 charge, and Fe III is iron with
 a +2 charge. And the hydrogen lines carry names from their series.
 
-And several elements, including helium, thallium and caesium, were
+And several elements, including helium, thallium and cesium, were
 discovered by spectroscopic means. And spectral lines depend on temperature
 and density as well as on composition, which is how the conditions of a
 distant star are determined from its light alone.
 
 ## Your turn
 
-**A: why does an element's spectrum have lines rather than a continuous
+**Why does an element's spectrum have lines rather than a continuous
 rainbow?** Because the electron energy levels are discrete, and only
 specific energy differences are available.
 
-**A: an emission line at 589 nm. What is the energy of the photon?**
+**An emission line at 589 nm. What is the energy of the photon?**
 $E = hc/\lambda = 1240/589 = 2.10$ eV.
 
-**A: what does the Rydberg formula become for neutral hydrogen with $n_f
+**What does the Rydberg formula become for neutral hydrogen with $n_f
 = 2$?** The Balmer series, the one in the visible.
 
-**A: why is the Bohr model wrong for the ground state of hydrogen?**
+**Why is the Bohr model wrong for the ground state of hydrogen?**
 Because it predicts orbital angular momentum of $\hbar$, where the true
 ground state has zero.
 
-**A: how did the Bohr model earn acceptance so quickly?** Because it
+**How did the Bohr model earn acceptance so quickly?** Because it
 reproduced the Rydberg formula exactly, derived the value of the Rydberg
 constant from first principles, and predicted spectral series that had not
 yet been observed.

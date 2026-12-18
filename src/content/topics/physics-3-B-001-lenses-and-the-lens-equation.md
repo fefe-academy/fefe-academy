@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One equation, 1/f = 1/d_o + 1/d_i, decides where a lens puts the image and how big it is."
@@ -186,23 +187,23 @@ and a long focal length is what magnifies distant objects.
 
 ## Your turn
 
-**A: a converging lens has $f = 0.50$ m and the object is at 1.5 m. Find
+**A converging lens has $f = 0.50$ m and the object is at 1.5 m. Find
 the image distance.** $1/d_i = 2.00 - 0.667 = 1.333$, so $d_i = 0.75$ m,
 between $f$ and $2f$, and real and inverted.
 
-**A: a diverging lens has $f = -0.40$ m and the object is at 0.80 m. Find
+**A diverging lens has $f = -0.40$ m and the object is at 0.80 m. Find
 the image distance.** $1/d_i = -2.50 - 1.25 = -3.75$, so $d_i = -0.267$
 m — negative, so virtual, on the same side as the object.
 
-**A: why is the image in a camera inverted?** Because the image is real,
+**Why is the image in a camera inverted?** Because the image is real,
 and a real image formed by a single thin lens is inverted. The minus
 sign in $M = -d_i/d_o$ records it.
 
-**A: what is the magnification of the lens in the previous question?**
+**What is the magnification of the lens in the previous question?**
 $M = -(-0.267)/0.80 = +0.33$, so the image is upright and one third the
 size of the object.
 
-**A: a biconvex lens of index 1.50 has surfaces of radius 0.10 m each.
+**A biconvex lens of index 1.50 has surfaces of radius 0.10 m each.
 What is its focal length?** $1/f = 0.50 \times (10 + 10) = 10$, so
 $f = 0.10$ m.
 

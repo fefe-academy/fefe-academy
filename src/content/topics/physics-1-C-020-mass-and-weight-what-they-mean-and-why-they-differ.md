@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 20
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-020-mass-and-weight-what-they-mean-and-why-they-differ.pdf"
@@ -141,15 +142,15 @@ includes the pull of gravity, and gravity is different everywhere.
 
 ## Your turn
 
-**A: what is mass, and what does it not depend on?** The amount of stuff in an object. And it is a property of the object itself, and it does not change where you take it.
+**What is mass, and what does it not depend on?** The amount of stuff in an object. And it is a property of the object itself, and it does not change where you take it.
 
-**A: what is weight, and how does it differ from the mass of the same object?** A completely different thing: the gravitational force on that mass. And the formula is W equals m g, with the field strength measured in newtons per kilogram, and about 9.8 on the surface of the Earth.
+**What is weight, and how does it differ from the mass of the same object?** A completely different thing: the gravitational force on that mass. And the formula is W equals m g, with the field strength measured in newtons per kilogram, and about 9.8 on the surface of the Earth.
 
-**A: what does your bathroom scale actually measure?** The force on the scale, which is your weight. And it shows it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.
+**What does your bathroom scale actually measure?** The force on the scale, which is your weight. And it shows it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.
 
-**A: which of mass and weight changes when you travel to the Moon?** Weight, because the field strength out there is about a sixth of the Earth's, so the same mass weighs about a sixth as much. And mass stays exactly the same, because it is the same amount of stuff.
+**Which of mass and weight changes when you travel to the Moon?** Weight, because the field strength out there is about a sixth of the Earth's, so the same mass weighs about a sixth as much. And mass stays exactly the same, because it is the same amount of stuff.
 
-**A: why do astronauts on the Moon weigh so little on a scale?** Because the scale is measuring the push on it, and with a weaker field there is less push. And the mass reading would be unchanged, and it is the mass that a spacecraft has to push and accelerate.
+**Why do astronauts on the Moon weigh so little on a scale?** Because the scale is measuring the push on it, and with a weaker field there is less push. And the mass reading would be unchanged, and it is the mass that a spacecraft has to push and accelerate.
 
 ## What to take away
 

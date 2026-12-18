@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 4
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "How to get from grams to molecules to liters of gas, and back again, without losing your place."
@@ -184,22 +185,22 @@ smaller amount of product.**
 
 ## Your turn
 
-**A: how many moles in 25 grams of calcium carbonate?** The molar mass
+**How many moles in 25 grams of calcium carbonate?** The molar mass
 is 40 + 12 + 48 = 100. So 25/100 = 0.25 moles.
 
-**A: what mass of calcium oxide comes from 25 grams of calcium
+**What mass of calcium oxide comes from 25 grams of calcium
 carbonate?** CaCO₃ → CaO + CO₂. The ratio is 1:1. So 0.25 moles of CaO,
 and its molar mass is 56, so 14 grams.
 
-**A: what volume of carbon dioxide is that?** 0.25 moles × 24 L/mol = 6
+**What volume of carbon dioxide is that?** 0.25 moles × 24 L/mol = 6
 liters.
 
-**A: why must you find the limiting reactant before calculating the
+**Why must you find the limiting reactant before calculating the
 product?** Because the product is set by whichever runs out first, and
 using both amounts gives more product than the reaction can actually
 make.
 
-**A: what is a limiting reactant?** It is the reactant that is used up first, and so it alone decides how much product can form. Whatever is left over at the end is the other reactant, in excess.
+**What is a limiting reactant?** It is the reactant that is used up first, and so it alone decides how much product can form. Whatever is left over at the end is the other reactant, in excess.
 
 ## What to take away
 

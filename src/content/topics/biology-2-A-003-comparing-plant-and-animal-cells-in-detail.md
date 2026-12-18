@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Same basic plan, different fittings. Here is the structural difference between plant and animal cells, and what each structure actually buys the organism."
@@ -103,15 +104,15 @@ And the summary is worth keeping.
 
 ## Your turn
 
-**A: why can a plant cell not divide by pinching in two?** Because the rigid cell wall is in the way, so it builds a cell plate across the middle and grows a new wall from it.
+**Why can a plant cell not divide by pinching in two?** Because the rigid cell wall is in the way, so it builds a cell plate across the middle and grows a new wall from it.
 
-**A: what happens to an animal cell placed in pure water, and why?** Water enters by osmosis and the cell swells and may burst, because it has a flexible membrane and no rigid wall to resist the pressure.
+**What happens to an animal cell placed in pure water, and why?** Water enters by osmosis and the cell swells and may burst, because it has a flexible membrane and no rigid wall to resist the pressure.
 
-**A: why do plants store starch while animals store glycogen?** Both are alpha-glucose polymers, but plants make branched starch and animals make glycogen, and the difference in branching and structure changes how quickly they can be broken down, and in any case humans cannot digest starch at all.
+**Why do plants store starch while animals store glycogen?** Both are alpha-glucose polymers, but plants make branched starch and animals make glycogen, and the difference in branching and structure changes how quickly they can be broken down, and in any case humans cannot digest starch at all.
 
-**A: what is the advantage of a chloroplast having internal thylakoid membranes?** The folds multiply the surface area available for the electron transport chain and for ATP synthase, so a single chloroplast can carry out far more light reactions than a flat membrane of the same area would allow.
+**What is the advantage of a chloroplast having internal thylakoid membranes?** The folds multiply the surface area available for the electron transport chain and for ATP synthase, so a single chloroplast can carry out far more light reactions than a flat membrane of the same area would allow.
 
-**A: why do plants need chloroplasts and animals need mitochondria, but plants need mitochondria too?** A plant cell respires as well as photosynthesizes, and photosynthesis only works in daylight, so plants need mitochondria to release energy from sugar around the clock.
+**Why do plants need chloroplasts and animals need mitochondria, but plants need mitochondria too?** A plant cell respires as well as photosynthesizes, and photosynthesis only works in daylight, so plants need mitochondria to release energy from sugar around the clock.
 
 ## What to take away
 

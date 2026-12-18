@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two molecules can have the same formula and the same bonds and still be different substances, and the difference is three-dimensional."
@@ -144,21 +145,21 @@ inflammation and pain.
 
 ## Your turn
 
-**A: how many structural isomers does C₄H₁₀ have?** Two: butane and
+**How many structural isomers does C₄H₁₀ have?** Two: butane and
 2-methylpropane.
 
-**A: what is the maximum number of stereoisomers of a molecule with four
+**What is the maximum number of stereoisomers of a molecule with four
 chiral centers?** 2⁴ = 16.
 
-**A: why is CHFClBr chiral while CH₂ClF is not?** CHFClBr has four
+**Why is CHFClBr chiral while CH₂ClF is not?** CHFClBr has four
 different groups on the carbon, so its mirror image is not superimposable,
 while CH₂ClF has two identical hydrogens, so a half-turn superimposes the
 mirror image.
 
-**A: why does tartaric acid have three stereoisomers and not four?** The
+**Why does tartaric acid have three stereoisomers and not four?** The
 (2R,3S) and (2S,3R) forms are the same meso compound.
 
-**A: why is "3-propanol" not a third isomer of C₃H₈O?** Because numbering
+**Why is "3-propanol" not a third isomer of C₃H₈O?** Because numbering
 the chain from the other end converts the name into propan-1-ol, so it is the
 same molecule rather than a different one.
 

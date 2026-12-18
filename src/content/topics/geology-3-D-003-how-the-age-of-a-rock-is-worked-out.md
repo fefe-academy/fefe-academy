@@ -5,6 +5,7 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Radiometric dating turns a rock into a clock. Here is the physics of the clock, and how the number is calculated from a measurement."
@@ -113,15 +114,15 @@ And the precision of a dating method depends on the half-life of the isotope, an
 
 ## Your turn
 
-**A: why does a long half-life make dating a young sample difficult?** Because very little of the parent decays in a short time, so very little daughter is produced, and the measurement is correspondingly uncertain.
+**Why does a long half-life make dating a young sample difficult?** Because very little of the parent decays in a short time, so very little daughter is produced, and the measurement is correspondingly uncertain.
 
-**A: a sample retains 12.5 percent of its carbon-14. How old is it?** One-eighth is three half-lives, so 3 times 5,730, which is 17,190 years.
+**A sample retains 12.5 percent of its carbon-14. How old is it?** One-eighth is three half-lives, so 3 times 5,730, which is 17,190 years.
 
-**A: a sample has 200 milligrams of parent left and 300 milligrams of daughter. What is the original amount of parent, and what is the age ratio?** The original amount was 500 milligrams, so $N_0/N = 500/200 = 2.5$.
+**A sample has 200 milligrams of parent left and 300 milligrams of daughter. What is the original amount of parent, and what is the age ratio?** The original amount was 500 milligrams, so $N_0/N = 500/200 = 2.5$.
 
-**A: why is metamorphic rock hard to date directly?** Because metamorphism heats the rock and opens the chemical system, so the radiogenic daughter can escape or be added, which resets the clock.
+**Why is metamorphic rock hard to date directly?** Because metamorphism heats the rock and opens the chemical system, so the radiogenic daughter can escape or be added, which resets the clock.
 
-**A: how does the lead-lead method provide a cross-check on uranium-lead dating?** The same sample provides two independent clocks, one from uranium-235 to lead-207 and one from uranium-238 to lead-206, and they should agree.
+**How does the lead-lead method provide a cross-check on uranium-lead dating?** The same sample provides two independent clocks, one from uranium-235 to lead-207 and one from uranium-238 to lead-206, and they should agree.
 
 ## What to take away
 

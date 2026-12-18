@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 4
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Why a metal conducts, why it bends instead of breaking, and why some metals are brittle."
@@ -159,22 +160,22 @@ which wavelengths those free electrons absorb and re-emit.
 
 ## Your turn
 
-**A: why is a copper wire drawn into a thin wire rather than hammered?**
+**Why is a copper wire drawn into a thin wire rather than hammered?**
 Both work, because copper is ductile as well as malleable. Drawing leaves
 the metal stronger, because the layers are stretched rather than disturbed.
 
-**A: why does a diamond not conduct, though it is made of carbon?** Every
+**Why does a diamond not conduct, though it is made of carbon?** Every
 carbon electron in diamond is tied up in a covalent bond. There are none
 free to move.
 
-**A: why is steel harder than iron?** The carbon atoms are a different
+**Why is steel harder than iron?** The carbon atoms are a different
 size from the iron atoms, so they distort the lattice and stop the
 layers sliding.
 
-**A: why does a metal feel cold to the touch?** The free electrons carry
+**Why does a metal feel cold to the touch?** The free electrons carry
 heat away from your skin very quickly.
 
-**A: why is copper used for wire and not aluminum?** Copper conducts
+**Why is copper used for wire and not aluminum?** Copper conducts
 better. Aluminum is used where the weight matters, because it is much
 lighter for the same conductivity.
 

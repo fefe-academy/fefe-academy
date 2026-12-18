@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Two atoms that share instead of take, and the shapes that sharing produces."
@@ -162,22 +163,22 @@ anything, and carbon dioxide is the case that shows it.
 
 ## Your turn
 
-**A: why is carbon dioxide non-polar while water is polar?** CO₂ is
+**Why is carbon dioxide non-polar while water is polar?** CO₂ is
 linear so the two C=O dipoles cancel. Water is bent so its two O–H
 dipoles do not.
 
-**A: what shape is a molecule with three bonding pairs and one lone
+**What shape is a molecule with three bonding pairs and one lone
 pair, like ammonia?** Trigonal pyramidal.
 
-**A: why is the H–C–H angle in methane larger than the H–O–H angle in
+**Why is the H–C–H angle in methane larger than the H–O–H angle in
 water?** Lone pairs take up more space than bonding pairs, and water has
 two of them pushing the bonds together.
 
-**A: why does nitrogen gas not react readily with anything?** The triple
+**Why does nitrogen gas not react readily with anything?** The triple
 bond is exceptionally strong, and N₂ is already a molecule with both
 atoms having full outer shells.
 
-**A: why is a lone pair described as taking up more space?** Because it
+**Why is a lone pair described as taking up more space?** Because it
 is held by only one nucleus rather than two, so its electron cloud sits
 closer to that nucleus and spreads out more.
 

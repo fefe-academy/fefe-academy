@@ -5,6 +5,7 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A cliff, a quarry, a mine and a footprint in stone are all evidence. Here is what geological heritage is, and how it is looked after."
@@ -91,15 +92,15 @@ And so the cost of mapping and describing one square kilometer is roughly 15,000
 
 ## Your turn
 
-**A: what are the five principles of geoconservation?** Make an inventory of sites, assess their value, manage their conservation, monitor the sites, and interpret them for the public.
+**What are the five principles of geoconservation?** Make an inventory of sites, assess their value, manage their conservation, monitor the sites, and interpret them for the public.
 
-**A: why is geological heritage weaker than archaeological heritage in law?** Because rock is often perceived as renewable, when in practice a particular exposure exists once and cannot be made again.
+**Why is geological heritage weaker than archaeological heritage in law?** Because rock is often perceived as renewable, when in practice a particular exposure exists once and cannot be made again.
 
-**A: which is the largest threat to geological sites?** Commercial extraction, because it removes the whole sequence at once and the economic case for the aggregate usually outweighs the scientific one.
+**Which is the largest threat to geological sites?** Commercial extraction, because it removes the whole sequence at once and the economic case for the aggregate usually outweighs the scientific one.
 
-**A: a 30-meter cliff of unconsolidated material erodes at 1 meter per year. How long will it last?** 30 years.
+**A 30-meter cliff of unconsolidated material erodes at 1 meter per year. How long will it last?** 30 years.
 
-**A: a course of 150 students visits a site every year for 25 years, and the visit is valued at 50 dollars per student. What is the total teaching value?** 150 times 25 times 50, which is 187,500 dollars.
+**A course of 150 students visits a site every year for 25 years, and the visit is valued at 50 dollars per student. What is the total teaching value?** 150 times 25 times 50, which is 187,500 dollars.
 
 ## What to take away
 

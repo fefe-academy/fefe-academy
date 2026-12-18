@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Given the evidence, what is the chance of the cause? And the answer turns out to need one extra piece of arithmetic, which is the whole point."
@@ -116,15 +117,15 @@ And in astronomy the same arithmetic decides whether a signal in the data is a r
 
 ## Your turn
 
-**A: what is the total probability theorem?** It says that the probability of an event is the weighted average of its conditional probability in each of a set of mutually exclusive and exhaustive cases, weighted by the probability of each case.
+**What is the total probability theorem?** It says that the probability of an event is the weighted average of its conditional probability in each of a set of mutually exclusive and exhaustive cases, weighted by the probability of each case.
 
-**A: a test is 99% accurate and the disease affects 1 in 10,000. Roughly what is the chance that a positive result is a false positive?** Very high, because the false positives come from a group 10,000 times larger, and the answer is around 99%.
+**A test is 99% accurate and the disease affects 1 in 10,000. Roughly what is the chance that a positive result is a false positive?** Very high, because the false positives come from a group 10,000 times larger, and the answer is around 99%.
 
-**A: what are the prior odds of an event with probability 0.25?** They are 0.25 to 0.75, which is 1 to 3.
+**What are the prior odds of an event with probability 0.25?** They are 0.25 to 0.75, which is 1 to 3.
 
-**A: why is the base rate fallacy committed so often?** Because people read a sensitivity of 95% as "95% of positive results are true positives", when it actually means "95% of sick people test positive".
+**Why is the base rate fallacy committed so often?** Because people read a sensitivity of 95% as "95% of positive results are true positives", when it actually means "95% of sick people test positive".
 
-**A: how does a Bayes factor of 1 change your beliefs?** It does not change them at all, because a factor of 1 leaves the prior odds unchanged.
+**How does a Bayes factor of 1 change your beliefs?** It does not change them at all, because a factor of 1 leaves the prior odds unchanged.
 
 ## What to take away
 

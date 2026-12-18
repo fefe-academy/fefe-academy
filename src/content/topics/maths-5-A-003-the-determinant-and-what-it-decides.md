@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One number computed from a matrix decides whether it can be inverted, whether it stretches or flattens the plane, and whether a system has a solution."
@@ -93,15 +94,15 @@ And in structural engineering the determinant of the stiffness matrix of a frame
 
 ## Your turn
 
-**A: find the determinant of $\begin{pmatrix} 4 & 2 \\ 3 & 1 \end{pmatrix}$.** It is $4 \times 1 - 2 \times 3 = 4 - 6 = -2$.
+**Find the determinant of $\begin{pmatrix} 4 & 2 \\ 3 & 1 \end{pmatrix}$.** It is $4 \times 1 - 2 \times 3 = 4 - 6 = -2$.
 
-**A: what does a determinant of zero tell you?** That the matrix is singular, that it has no inverse, and that the corresponding system has either no solution or infinitely many.
+**What does a determinant of zero tell you?** That the matrix is singular, that it has no inverse, and that the corresponding system has either no solution or infinitely many.
 
-**A: a matrix has determinant 3. What happens to area under the transformation it represents?** Every area is multiplied by 3.
+**A matrix has determinant 3. What happens to area under the transformation it represents?** Every area is multiplied by 3.
 
-**A: why is a reflection's determinant negative?** Because it reverses the orientation of the plane, and the sign of the determinant records that orientation.
+**Why is a reflection's determinant negative?** Because it reverses the orientation of the plane, and the sign of the determinant records that orientation.
 
-**A: apply Cramer's rule to $3x + 2y = 7$ and $x - y = 1$.** The determinant is $3(-1) - 2(1) = -5$, and replacing the first column gives $\begin{pmatrix} 7 & 2 \\ 1 & -1 \end{pmatrix}$ with determinant $-9$, so $x = \frac{-9}{-5} = 1.8$, and replacing the second gives $\begin{pmatrix} 3 & 7 \\ 1 & 1 \end{pmatrix}$ with determinant $-4$, so $y = \frac{-4}{-5} = 0.8$.
+**Apply Cramer's rule to $3x + 2y = 7$ and $x - y = 1$.** The determinant is $3(-1) - 2(1) = -5$, and replacing the first column gives $\begin{pmatrix} 7 & 2 \\ 1 & -1 \end{pmatrix}$ with determinant $-9$, so $x = \frac{-9}{-5} = 1.8$, and replacing the second gives $\begin{pmatrix} 3 & 7 \\ 1 & 1 \end{pmatrix}$ with determinant $-4$, so $y = \frac{-4}{-5} = 0.8$.
 
 ## What to take away
 

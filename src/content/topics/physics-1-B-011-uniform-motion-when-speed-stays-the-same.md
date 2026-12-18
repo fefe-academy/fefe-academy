@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 11
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-011-uniform-motion-when-speed-stays-the-same.pdf"
@@ -43,7 +44,7 @@ $$
 A train runs at a steady 80 kilometers per hour for two and a half hours.
 How far does it go?
 
-*Step one, find the question:* the distance travelled, in kilometers.
+*Step one, find the question:* the distance traveled, in kilometers.
 
 *Step two, the givens:* the speed is 80 kilometers per hour, and the
 time is two and a half hours.
@@ -144,15 +145,15 @@ numbers are enormous, and the division is the same one the train used.
 
 ## Your turn
 
-**A: what does uniform motion require?** That the speed stays exactly the same AND the direction stays exactly the same, all the way through. And both halves matter, because changing direction at a steady speed is still an acceleration.
+**What does uniform motion require?** That the speed stays exactly the same AND the direction stays exactly the same, all the way through. And both halves matter, because changing direction at a steady speed is still an acceleration.
 
-**A: a train runs at a steady 80 kilometers per hour for two and a half hours. How far does it go?** 200 kilometers, because 80 times 2.5 is 200. And that multiplication is the whole of uniform motion, because the speed never changes and so you can multiply it by the time and be done.
+**A train runs at a steady 80 kilometers per hour for two and a half hours. How far does it go?** 200 kilometers, because 80 times 2.5 is 200. And that multiplication is the whole of uniform motion, because the speed never changes and so you can multiply it by the time and be done.
 
-**A: what does a graph of uniform motion look like?** A straight line on a distance-time graph, because the distance goes up by the same amount every second, and a horizontal line on a speed-time graph, because the speed is not changing.
+**What does a graph of uniform motion look like?** A straight line on a distance-time graph, because the distance goes up by the same amount every second, and a horizontal line on a speed-time graph, because the speed is not changing.
 
-**A: why is a constant speed not automatically uniform motion?** Because the direction might be changing. And a car going round a bend at a steady 60 kilometers per hour has a constant speed and is still accelerating, because its velocity is changing direction.
+**Why is a constant speed not automatically uniform motion?** Because the direction might be changing. And a car going round a bend at a steady 60 kilometers per hour has a constant speed and is still accelerating, because its velocity is changing direction.
 
-**A: a car accelerates away from a junction, cruises, and then brakes to a stop at a light. Is that uniform motion, and what does its distance-time graph look like?** No, and that is the trap: assuming that constant speed means uniform motion. And uniform motion needs the speed and the direction to stay constant, and here the speed changes twice. And on the graph the line starts flat, bends upward as the car accelerates, straightens while it cruises, and flattens again as it brakes.
+**A car accelerates away from a junction, cruises, and then brakes to a stop at a light. Is that uniform motion, and what does its distance-time graph look like?** No, and that is the trap: assuming that constant speed means uniform motion. And uniform motion needs the speed and the direction to stay constant, and here the speed changes twice. And on the graph the line starts flat, bends upward as the car accelerates, straightens while it cruises, and flattens again as it brakes.
 
 ## What to take away
 

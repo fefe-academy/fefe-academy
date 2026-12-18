@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One of your reactants runs out first. Which one, and how much product do you actually have?"
@@ -182,23 +183,23 @@ desired product was formed in ratio to the undesired product.
 
 ## Your turn
 
-**A: 10 g of hydrogen and 10 g of oxygen react to make water. Which is
+**10 g of hydrogen and 10 g of oxygen react to make water. Which is
 limiting?** The equation is $2H_2 + O_2 \rightarrow 2H_2O$. The moles are
 5.0 of H₂ and 0.3125 of O₂, and dividing by the coefficients gives 2.5 and
 0.3125, so oxygen is limiting.
 
-**A: why can the product weigh more than the limiting reagent?** Because
+**Why can the product weigh more than the limiting reagent?** Because
 the product takes atoms from every reactant, not only from the limiting
 one. Water weighs more than the oxygen that made it.
 
-**A: a reaction has a theoretical yield of 12.0 g and gives 9.4 g. What is
+**A reaction has a theoretical yield of 12.0 g and gives 9.4 g. What is
 the percent yield?** $9.4/12.0 \times 100 = 78\%$.
 
-**A: a reaction goes 100% complete but gives only half the theoretical
+**A reaction goes 100% complete but gives only half the theoretical
 yield. Is that possible?** Yes, and it means the loss happened during
 isolation and purification rather than during the reaction itself.
 
-**A: what is the difference between conversion and yield?** Conversion is
+**What is the difference between conversion and yield?** Conversion is
 the fraction of a reactant that reacted. Yield is the amount of desired
 product formed compared with the maximum possible.
 

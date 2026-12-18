@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Some diseases come from a pathogen and pass between people, and some come from how a body lives. Here is how the two kinds differ and what they have in common."
@@ -101,15 +102,15 @@ And **nutritional diseases** include the deficiencies, and scurvy and rickets an
 
 ## Your turn
 
-**A: what is the difference between incidence and prevalence?** Incidence counts new cases over a period, and prevalence counts all existing cases at a moment, so a long-lasting non-fatal disease has high prevalence and low incidence.
+**What is the difference between incidence and prevalence?** Incidence counts new cases over a period, and prevalence counts all existing cases at a moment, so a long-lasting non-fatal disease has high prevalence and low incidence.
 
-**A: why do antibiotics not work against a cold?** Because the common cold is caused by a virus, and antibiotics act on bacterial structures such as the cell wall that viruses do not have.
+**Why do antibiotics not work against a cold?** Because the common cold is caused by a virus, and antibiotics act on bacterial structures such as the cell wall that viruses do not have.
 
-**A: why is measles so much harder to control than influenza?** Because its R0 is around 12 to 18 against about 2 for influenza, so the vaccination coverage needed is far higher.
+**Why is measles so much harder to control than influenza?** Because its R0 is around 12 to 18 against about 2 for influenza, so the vaccination coverage needed is far higher.
 
-**A: a vector-borne disease is spreading. Why does vaccinating the people not work?** Because the vector, a mosquito or tick, is what carries the pathogen between hosts, and the reservoir and the vector both need controlling.
+**A vector-borne disease is spreading. Why does vaccinating the people not work?** Because the vector, a mosquito or tick, is what carries the pathogen between hosts, and the reservoir and the vector both need controlling.
 
-**A: what is a prion and why are ordinary disinfectants unreliable against it?** A prion is a misfolded protein with no genetic material, and because it is protein rather than a living cell it is unusually resistant to heat, chemicals and UV light.
+**What is a prion and why are ordinary disinfectants unreliable against it?** A prion is a misfolded protein with no genetic material, and because it is protein rather than a living cell it is unusually resistant to heat, chemicals and UV light.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The table is not a list. It is a map of the elements, and it tells you things you have not been told."
@@ -37,7 +38,7 @@ exceptions are where the interesting chemistry is.
 of outer electrons, and that is why they behave alike.
 
 **Metallic character increases going down a group.** Lithium is a
-different sort of metal from caesium.
+different sort of metal from cesium.
 
 **Horizontal, across a period.** **Nonmetallic character increases going
 from the bottom left of the periodic table to the top right.**
@@ -126,7 +127,7 @@ Here are the values you will use most:
 | Sulfur | 2.58 |
 | Sodium | 0.93 |
 | Potassium | 0.82 |
-| Caesium | 0.79 |
+| Cesium | 0.79 |
 
 ## What the trends tell you
 
@@ -166,7 +167,7 @@ C–O, $3.44 - 2.55 = 0.89$.
 
 *Step five, the check:* and 1.65 is about 1.85 times 0.89, so the Na–S
 bond is the more ionic. And the largest difference on the table is 3.19,
-for caesium fluoride, so 1.65 sits mid-scale.
+for cesium fluoride, so 1.65 sits mid-scale.
 
 ## What the number cannot tell you
 
@@ -180,23 +181,23 @@ under it, and yet sodium sulfide conducts when melted.
 
 ## Your turn
 
-**A: which is more electronegative, sodium or chlorine?** Chlorine, by a
+**Which is more electronegative, sodium or chlorine?** Chlorine, by a
 long way — 3.16 against 0.93. Which is why sodium chloride is ionic.
 
-**A: which bond is more polar, C–O or C–C?** C–O. The difference in
+**Which bond is more polar, C–O or C–C?** C–O. The difference in
 electronegativity is 3.44 − 2.55 = 0.89 for C–O, and zero for C–C.
 
-**A: why is fluorine the most electronegative element?** It is at the top
+**Why is fluorine the most electronegative element?** It is at the top
 right of the table: few protons pulling, but the outer electrons are
 very close to the nucleus because there is only one shell, so they feel
 the pull strongly.
 
-**A: why is caesium the most reactive metal?** It is at the bottom left:
+**Why is cesium the most reactive metal?** It is at the bottom left:
 a large atomic radius, so the outer electron is far from the nucleus and
 weakly held, and a low electronegativity, so it gives the electron away
 readily.
 
-**A: why does the atomic radius shrink as you go across a period from left to right?** The protons keep increasing across the period, so the nuclear charge grows, and the extra electrons all go into the same shell. The stronger pull on the same shell pulls the atoms in tighter, and each one gets smaller.
+**Why does the atomic radius shrink as you go across a period from left to right?** The protons keep increasing across the period, so the nuclear charge grows, and the extra electrons all go into the same shell. The stronger pull on the same shell pulls the atoms in tighter, and each one gets smaller.
 
 ## What to take away
 

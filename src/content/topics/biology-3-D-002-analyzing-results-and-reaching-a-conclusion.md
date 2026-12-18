@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The step from numbers to meaning is where most scientific mistakes are made, and it is a step that can be done well if you know what the numbers are allowed to say."
@@ -81,15 +82,15 @@ And that is the whole lesson of the base rate, and it is why the same test has t
 
 ## Your turn
 
-**A: why do you report the standard error rather than only the standard deviation?** Because the standard deviation describes the spread of the individual measurements, while the standard error describes the precision of the mean, and what you want to know is usually how well you know the average.
+**Why do you report the standard error rather than only the standard deviation?** Because the standard deviation describes the spread of the individual measurements, while the standard error describes the precision of the mean, and what you want to know is usually how well you know the average.
 
-**A: a treatment gives 12.1 cm and the control gives 9.4 cm, each with a standard deviation of 2.8 cm over 10 plants. Is the difference convincing?** Not on that information alone, because the standard error of each mean is 2.8 divided by the square root of 10, which is 0.89 cm, and the difference of 2.7 cm is about 2.2 combined standard errors, which is suggestive but needs a proper test and a check that the two spreads are comparable.
+**A treatment gives 12.1 cm and the control gives 9.4 cm, each with a standard deviation of 2.8 cm over 10 plants. Is the difference convincing?** Not on that information alone, because the standard error of each mean is 2.8 divided by the square root of 10, which is 0.89 cm, and the difference of 2.7 cm is about 2.2 combined standard errors, which is suggestive but needs a proper test and a check that the two spreads are comparable.
 
-**A: why does a p-value of 0.04 not mean the result is 96% likely to be true?** Because the p-value is the probability of seeing data this extreme if the null hypothesis were true, not the probability that the null hypothesis is false, and the two are different quantities that are easy to confuse.
+**Why does a p-value of 0.04 not mean the result is 96% likely to be true?** Because the p-value is the probability of seeing data this extreme if the null hypothesis were true, not the probability that the null hypothesis is false, and the two are different quantities that are easy to confuse.
 
-**A: a screening test has a 5% false positive rate and the condition affects 1 in 1,000 people. Out of 10,000 people screened, about how many will test positive?** The condition affects 10 people and all 10 will test positive, and of the remaining 9,990 people 5% will test false positive, which is 499.5, so about 510 positives of which 10 are real, which is about 2%.
+**A screening test has a 5% false positive rate and the condition affects 1 in 1,000 people. Out of 10,000 people screened, about how many will test positive?** The condition affects 10 people and all 10 will test positive, and of the remaining 9,990 people 5% will test false positive, which is 499.5, so about 510 positives of which 10 are real, which is about 2%.
 
-**A: what is the difference between "supports" and "proves" in a scientific conclusion?** Supports means the evidence is consistent with the claim and weighs in its favor, and proves means no other explanation is possible, and science almost never earns the second word, because an alternative explanation that has not been excluded yet always remains available.
+**What is the difference between "supports" and "proves" in a scientific conclusion?** Supports means the evidence is consistent with the claim and weighs in its favor, and proves means no other explanation is possible, and science almost never earns the second word, because an alternative explanation that has not been excluded yet always remains available.
 
 ## What to take away
 

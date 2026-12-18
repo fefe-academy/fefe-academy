@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every time a cut heals and every time a child grows, cells are dividing on schedule, and the schedule is run by checkpoints, chemical clocks and brakes."
@@ -91,15 +92,15 @@ And that arithmetic is the arithmetic of a tumor as much as of a culture. And a 
 
 ## Your turn
 
-**A: why does the number of chromosomes stay the same through S phase when the amount of DNA doubles?** Because S phase copies the DNA inside each chromosome, so each chromosome becomes two sister chromatids joined at the centromere, and they are still counted as one chromosome until they separate.
+**Why does the number of chromosomes stay the same through S phase when the amount of DNA doubles?** Because S phase copies the DNA inside each chromosome, so each chromosome becomes two sister chromatids joined at the centromere, and they are still counted as one chromosome until they separate.
 
-**A: what would happen if the metaphase checkpoint were removed?** Cells would enter anaphase with chromosomes that were not all attached to the spindle, and would be pulled unevenly to the poles, so the daughters would end up with the wrong number of chromosomes, which is aneuploidy.
+**What would happen if the metaphase checkpoint were removed?** Cells would enter anaphase with chromosomes that were not all attached to the spindle, and would be pulled unevenly to the poles, so the daughters would end up with the wrong number of chromosomes, which is aneuploidy.
 
-**A: a cell has passed the restriction point. What is it committed to?** To copying its DNA in S phase and completing the division, and it will go on even if conditions turn unfavorable, because the cycle is now driven by its own internal machinery.
+**A cell has passed the restriction point. What is it committed to?** To copying its DNA in S phase and completing the division, and it will go on even if conditions turn unfavorable, because the cycle is now driven by its own internal machinery.
 
-**A: which protein links DNA damage to the cell cycle brakes?** The tumor protein p53, which activates the inhibitor p21, and p21 then blocks cyclin-kinase complexes and arrests the cell in G1.
+**Which protein links DNA damage to the cell cycle brakes?** The tumor protein p53, which activates the inhibitor p21, and p21 then blocks cyclin-kinase complexes and arrests the cell in G1.
 
-**A: a culture of 500 cells divides every 6 hours. How many cells are there after 24 hours?** Four doublings have happened, so the number is $500 \times 2^4 = 500 \times 16 = 8{,}000$ cells.
+**A culture of 500 cells divides every 6 hours. How many cells are there after 24 hours?** Four doublings have happened, so the number is $500 \times 2^4 = 500 \times 16 = 8{,}000$ cells.
 
 ## What to take away
 

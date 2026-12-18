@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Electrons are not little planets circling a nucleus. They are standing waves, and the equation that describes them is one line long."
@@ -90,7 +91,7 @@ possible energy an electron can take is similar to the fundamental
 frequency of a wave on a string, and higher energy states are similar to
 harmonics of that fundamental frequency.
 
-**And that is where quantisation comes from, and it comes from the wave
+**And that is where quantization comes from, and it comes from the wave
 character rather than being imposed on it.** And it is why the hydrogen
 atom has a set of allowed energies rather than a continuum, and why the
 spectrum of hydrogen is a set of sharp lines rather than a smear.
@@ -154,24 +155,24 @@ exactly where the Lyman series sits.
 
 ## Your turn
 
-**A: what does the Schrödinger equation give you, and what does it not?**
+**What does the Schrödinger equation give you, and what does it not?**
 It gives the wave function, and from the wave function the probability of
 finding the electron in any region. It does not give a path.
 
-**A: why does an electron in an atom have only certain allowed energies?**
+**Why does an electron in an atom have only certain allowed energies?**
 Because it is a standing wave, and standing waves with fixed ends have
 only whole-number multiples of a fundamental frequency.
 
-**A: what are the three quantum numbers, and what do they mean?**
+**What are the three quantum numbers, and what do they mean?**
 $n$, $\ell$ and $m_\ell$, corresponding to the electron's energy, its
 orbital angular momentum, and that angular momentum projected along a
 chosen axis.
 
-**A: an orbital can hold how many electrons, and why?** Two, because two
+**An orbital can hold how many electrons, and why?** Two, because two
 electrons in the same orbital must have opposite spins, and the Pauli
 exclusion principle forbids more.
 
-**A: an electron drops from $n = 4$ to $n = 1$ in hydrogen. What is the
+**An electron drops from $n = 4$ to $n = 1$ in hydrogen. What is the
 photon energy?** $13.6(1 - 1/16) = 12.75$ eV, which is in the far
 ultraviolet, in the Lyman series.
 

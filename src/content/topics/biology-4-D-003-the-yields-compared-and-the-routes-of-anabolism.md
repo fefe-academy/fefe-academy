@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The same carbon skeleton can be burned for energy or built into fat, and the price of each choice is a number you can calculate."
@@ -103,15 +104,15 @@ And so one mole of glucose costs 183 kilojoules to rebuild, against the 976 the 
 
 ## Your turn
 
-**A: why does the aerobic pathway capture energy more efficiently than fermentation, when the percentage efficiencies are similar?** Because the aerobic pathway releases far more energy from the same glucose, about 2,870 kilojoules against 196, so even at a similar percentage it captures roughly 16 times as much ATP.
+**Why does the aerobic pathway capture energy more efficiently than fermentation, when the percentage efficiencies are similar?** Because the aerobic pathway releases far more energy from the same glucose, about 2,870 kilojoules against 196, so even at a similar percentage it captures roughly 16 times as much ATP.
 
-**A: what is the futile cycle and what is its purpose?** It is the simultaneous running of a reaction and its reverse, which would waste energy continuously, and it is prevented by the bifunctional enzyme that carries out both directions under opposite phosphorylation states.
+**What is the futile cycle and what is its purpose?** It is the simultaneous running of a reaction and its reverse, which would waste energy continuously, and it is prevented by the bifunctional enzyme that carries out both directions under opposite phosphorylation states.
 
-**A: why is gluconeogenesis more expensive than glycolysis?** Because two of glycolysis's steps are irreversible, and the reverse of those steps costs 4 ATP and 2 GTP, so making glucose from pyruvate costs 6 high-energy bonds where glycolysis recovers only 2.
+**Why is gluconeogenesis more expensive than glycolysis?** Because two of glycolysis's steps are irreversible, and the reverse of those steps costs 4 ATP and 2 GTP, so making glucose from pyruvate costs 6 high-energy bonds where glycolysis recovers only 2.
 
-**A: why is protein a poor energy store compared with fat?** Because it is 4 kilocalories per gram against 9 for fat, and because unlike fat it is not stored in a dedicated depot but is structural, so using it means dismantling something the body needs.
+**Why is protein a poor energy store compared with fat?** Because it is 4 kilocalories per gram against 9 for fat, and because unlike fat it is not stored in a dedicated depot but is structural, so using it means dismantling something the body needs.
 
-**A: a cell makes 32 ATP from one glucose and the combustion of that glucose releases 2,870 kilojoules. What is the efficiency?** 32 times 30.5 is 976 kilojoules captured, and 976 divided by 2,870 is 0.34, so about 34%.
+**A cell makes 32 ATP from one glucose and the combustion of that glucose releases 2,870 kilojoules. What is the efficiency?** 32 times 30.5 is 976 kilojoules captured, and 976 divided by 2,870 is 0.34, so about 34%.
 
 ## What to take away
 

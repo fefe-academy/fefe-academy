@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Four kinds of tissue build every animal that has ever lived, and the whole of histology is the study of how those four are arranged."
@@ -85,15 +86,15 @@ And that is the design principle of every muscle in the body, and it is why a mu
 
 ## Your turn
 
-**A: why are epithelia avascular?** Because they are avascular by design, and they rely on diffusion from the connective tissue underneath for their nutrients, and that only works if the epithelium is thin, and a layer of cells needs a blood supply it does not have.
+**Why are epithelia avascular?** Because they are avascular by design, and they rely on diffusion from the connective tissue underneath for their nutrients, and that only works if the epithelium is thin, and a layer of cells needs a blood supply it does not have.
 
-**A: what makes cardiac muscle different from skeletal muscle at the cell level?** It is involuntary, it has one or two central nuclei rather than many peripheral ones, and it has intercalated discs with gap junctions that let the electrical signal pass from cell to cell so the heart contracts as one.
+**What makes cardiac muscle different from skeletal muscle at the cell level?** It is involuntary, it has one or two central nuclei rather than many peripheral ones, and it has intercalated discs with gap junctions that let the electrical signal pass from cell to cell so the heart contracts as one.
 
-**A: why is bone stronger under tension than a mineral of the same composition alone?** Because the mineral gives the hardness and the collagen fibers give the toughness and the ability to resist tension, and the two together are much harder to break than either alone.
+**Why is bone stronger under tension than a mineral of the same composition alone?** Because the mineral gives the hardness and the collagen fibers give the toughness and the ability to resist tension, and the two together are much harder to break than either alone.
 
-**A: a tube of radius 0.5 centimeters has a surface area to volume ratio of what?** It is 2 over r, so 2 divided by 0.5, which is 4 per centimeter, or 400 per meter.
+**A tube of radius 0.5 centimeters has a surface area to volume ratio of what?** It is 2 over r, so 2 divided by 0.5, which is 4 per centimeter, or 400 per meter.
 
-**A: why do smooth muscle and cardiac muscle fatigue less than skeletal muscle?** Because they have a much larger mitochondrial density and rely on aerobic respiration almost exclusively, and they are continuously supplied with oxygen and glucose, while skeletal muscle can and does run anaerobically.
+**Why do smooth muscle and cardiac muscle fatigue less than skeletal muscle?** Because they have a much larger mitochondrial density and rely on aerobic respiration almost exclusively, and they are continuously supplied with oxygen and glucose, while skeletal muscle can and does run anaerobically.
 
 ## What to take away
 

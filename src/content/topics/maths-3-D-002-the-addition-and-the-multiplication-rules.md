@@ -5,6 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Two rules do most of the work in probability: add when you want at least one of two things, and multiply when you want both."
@@ -109,15 +110,15 @@ And the safest habit is to write the event down as a set before you compute anyt
 
 ## Your turn
 
-**A: two fair dice are rolled. What is the probability that the sum is 3 or 7?** The sums of 3 are 2 outcomes and of 7 are 6 outcomes, and they do not overlap, so the probability is 8 over 36, which is 2 over 9.
+**Two fair dice are rolled. What is the probability that the sum is 3 or 7?** The sums of 3 are 2 outcomes and of 7 are 6 outcomes, and they do not overlap, so the probability is 8 over 36, which is 2 over 9.
 
-**A: a fair coin is tossed four times. What is the probability of four heads?** The sample space has 16 outcomes and one of them is HHHH, so the probability is $\frac{1}{16}$.
+**A fair coin is tossed four times. What is the probability of four heads?** The sample space has 16 outcomes and one of them is HHHH, so the probability is $\frac{1}{16}$.
 
-**A: a bag has 4 red and 6 blue counters and one is drawn. What is $P(\text{red} \mid \text{not blue})$?** Every counter that is not blue is red, so the probability is 1.
+**A bag has 4 red and 6 blue counters and one is drawn. What is $P(\text{red} \mid \text{not blue})$?** Every counter that is not blue is red, so the probability is 1.
 
-**A: why is $P(A \mid B)$ not the same as $P(B \mid A)$?** Because they are probabilities of different things, and they are equal only when the events are independent.
+**Why is $P(A \mid B)$ not the same as $P(B \mid A)$?** Because they are probabilities of different things, and they are equal only when the events are independent.
 
-**A: a light bulb survives 1000 hours with probability 0.9, and independently another identical bulb survives with probability 0.8. What is the probability that both survive?** Independence gives $0.9 \times 0.8 = 0.72$.
+**A light bulb survives 1000 hours with probability 0.9, and independently another identical bulb survives with probability 0.8. What is the probability that both survive?** Independence gives $0.9 \times 0.8 = 0.72$.
 
 ## What to take away
 

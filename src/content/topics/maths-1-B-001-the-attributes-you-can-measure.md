@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Everything you can put a number on has a small list of basic properties, and once you know them you can measure any object in the world. Here they are."
@@ -62,15 +63,15 @@ And when you combine measurements, the uncertainties combine too, and this is wh
 
 ## Your turn
 
-**A: what are the seven SI base quantities?** Length, mass, time, electric current, temperature, luminous intensity, and amount of substance.
+**What are the seven SI base quantities?** Length, mass, time, electric current, temperature, luminous intensity, and amount of substance.
 
-**A: what is the unit of speed, derived from first principles?** Length divided by time, so meters per second, or kilometers per hour.
+**What is the unit of speed, derived from first principles?** Length divided by time, so meters per second, or kilometers per hour.
 
-**A: why is it wrong to add 5 kilograms to 3 meters?** Because the units are different kinds of quantity, and the rule is that only like units may be added.
+**Why is it wrong to add 5 kilograms to 3 meters?** Because the units are different kinds of quantity, and the rule is that only like units may be added.
 
-**A: a ruler is marked in millimeters and you read 12.4 centimeters. What is the uncertainty?** About 0.05 centimeters, half of the smallest division, so 12.4 plus or minus 0.05 centimeters.
+**A ruler is marked in millimeters and you read 12.4 centimeters. What is the uncertainty?** About 0.05 centimeters, half of the smallest division, so 12.4 plus or minus 0.05 centimeters.
 
-**A: what is wrong with writing the mass of a sample as 2.340 grams when the balance reads only to 0.01 grams?** It claims a precision the instrument does not have, and the honest value is 2.34 grams.
+**What is wrong with writing the mass of a sample as 2.340 grams when the balance reads only to 0.01 grams?** It claims a precision the instrument does not have, and the honest value is 2.34 grams.
 
 ## What to take away
 

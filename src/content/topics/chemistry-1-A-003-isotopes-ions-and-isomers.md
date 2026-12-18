@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Three ways atoms that look alike are not the same, and why carbon-14 is a clock that dates the dead."
@@ -173,22 +174,22 @@ is isobutane and not butane.
 
 ## Your turn
 
-**A: an atom with 8 protons and 10 neutrons.** Oxygen-18. Same element
+**An atom with 8 protons and 10 neutrons.** Oxygen-18. Same element
 as oxygen-16, heavier, and the same chemistry.
 
-**A: an atom with 8 protons and 7 electrons.** An oxide ion, O²⁻. It has
+**An atom with 8 protons and 7 electrons.** An oxide ion, O²⁻. It has
 gained two electrons.
 
-**A: how is carbon-14 different from carbon-12 chemically?** Not at all.
+**How is carbon-14 different from carbon-12 chemically?** Not at all.
 Both have 6 protons and both form the same bonds. The difference is
 purely in the nucleus, and that is why carbon dating works on material
 that was once alive and on nothing else.
 
-**A: why are isomers different substances?** Because the bonds are in
+**Why are isomers different substances?** Because the bonds are in
 different places, and chemistry is about which atoms are bonded to
 which.
 
-**A: a sample of dead bone has 25% of the carbon-14 it had when the
+**A sample of dead bone has 25% of the carbon-14 it had when the
 animal died. How long has it been dead?** One half-life, so about 5,730
 years.
 

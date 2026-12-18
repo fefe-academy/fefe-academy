@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The square root of 2 cannot be written as a fraction. That fact cost the ancient Greeks a voyage, and it created a whole family of numbers."
@@ -66,15 +67,15 @@ And the general lesson is worth stating, because it is one of the deepest habits
 
 ## Your turn
 
-**A: what is the definition of an irrational number?** A real number that cannot be written as a ratio of two integers, and equivalently one whose decimal expansion neither terminates nor repeats.
+**What is the definition of an irrational number?** A real number that cannot be written as a ratio of two integers, and equivalently one whose decimal expansion neither terminates nor repeats.
 
-**A: why is $0.3333...$ rational while $0.31415926...$ is not?** The first repeats a block of digits forever, and any repeating decimal is a fraction; the second has no repeating block.
+**Why is $0.3333...$ rational while $0.31415926...$ is not?** The first repeats a block of digits forever, and any repeating decimal is a fraction; the second has no repeating block.
 
-**A: show that $2\sqrt{3}$ is irrational.** If it were rational, dividing by the rational number 2 would make $\sqrt{3}$ rational, which it is not.
+**Show that $2\sqrt{3}$ is irrational.** If it were rational, dividing by the rational number 2 would make $\sqrt{3}$ rational, which it is not.
 
-**A: is the sum of two irrational numbers always irrational?** No. $\sqrt{2}$ and $-\sqrt{2}$ are both irrational and their sum is 0, which is rational.
+**Is the sum of two irrational numbers always irrational?** No. $\sqrt{2}$ and $-\sqrt{2}$ are both irrational and their sum is 0, which is rational.
 
-**A: how do you know the hypotenuse of a right triangle with legs of 1 must have a length?** The Pythagorean theorem says its square is 2, and a positive length whose square is 2 exists, and that length is $\sqrt{2}$.
+**How do you know the hypotenuse of a right triangle with legs of 1 must have a length?** The Pythagorean theorem says its square is 2, and a positive length whose square is 2 exists, and that length is $\sqrt{2}$.
 
 ## What to take away
 

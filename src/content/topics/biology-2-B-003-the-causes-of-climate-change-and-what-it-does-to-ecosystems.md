@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Why the planet is warming, how the physics works, and what it is already doing to the living world. With the numbers."
@@ -89,15 +90,15 @@ And **the Paris Agreement**, agreed in 2015, commits nations to keep warming wel
 
 ## Your turn
 
-**A: what is the radiative forcing from carbon dioxide at 500 ppm against a pre-industrial 280 ppm?** $5.35 \ln(500/280) = 5.35 \times 0.579 = 3.1$ W/m².
+**What is the radiative forcing from carbon dioxide at 500 ppm against a pre-industrial 280 ppm?** $5.35 \ln(500/280) = 5.35 \times 0.579 = 3.1$ W/m².
 
-**A: what is the ratio of carbon dioxide now to the pre-industrial level?** $420/280 = 1.5$, so about 50 percent more.
+**What is the ratio of carbon dioxide now to the pre-industrial level?** $420/280 = 1.5$, so about 50 percent more.
 
-**A: why does the pH of the ocean falling by 0.1 units represent such a large chemical change?** Because pH is logarithmic, so 0.1 pH units is a factor of 10 to the power of 0.1, which is about 1.26, and the hydrogen ion concentration rises by about 26 percent, sometimes rounded to 30 percent.
+**Why does the pH of the ocean falling by 0.1 units represent such a large chemical change?** Because pH is logarithmic, so 0.1 pH units is a factor of 10 to the power of 0.1, which is about 1.26, and the hydrogen ion concentration rises by about 26 percent, sometimes rounded to 30 percent.
 
-**A: why does the ice-albedo feedback amplify warming?** Ice reflects most incoming sunlight while dark water absorbs most of it, so melting exposes more dark surface, which absorbs more heat, which melts more ice.
+**Why does the ice-albedo feedback amplify warming?** Ice reflects most incoming sunlight while dark water absorbs most of it, so melting exposes more dark surface, which absorbs more heat, which melts more ice.
 
-**A: what is the difference between a positive and a negative feedback in the climate system?** A positive feedback amplifies the initial change, like ice-albedo or water vapor, and a negative feedback damps it, like the carbon sink drawing down carbon dioxide.
+**What is the difference between a positive and a negative feedback in the climate system?** A positive feedback amplifies the initial change, like ice-albedo or water vapor, and a negative feedback damps it, like the carbon sink drawing down carbon dioxide.
 
 ## What to take away
 

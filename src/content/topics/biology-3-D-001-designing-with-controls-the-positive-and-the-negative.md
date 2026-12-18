@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A good experiment is built so that it could have failed, and the two kinds of control are the two ways of making sure it really tested what you meant it to test."
@@ -77,15 +78,15 @@ And that is the point of the positive control, and it is the difference between 
 
 ## Your turn
 
-**A: what is the difference between a negative control and a positive control?** A negative control is set up to show no effect, and it tests the background and the procedure for confounding factors, while a positive control is set up to show the expected effect, and it proves that the experiment could have detected it.
+**What is the difference between a negative control and a positive control?** A negative control is set up to show no effect, and it tests the background and the procedure for confounding factors, while a positive control is set up to show the expected effect, and it proves that the experiment could have detected it.
 
-**A: why does a failed positive control invalidate a negative result?** Because a positive control failing means the method is not sensitive enough to detect a known effect, so a null result from the treatment arm could be a real absence of effect or simply a broken experiment, and the two cannot be told apart without the control.
+**Why does a failed positive control invalidate a negative result?** Because a positive control failing means the method is not sensitive enough to detect a known effect, so a null result from the treatment arm could be a real absence of effect or simply a broken experiment, and the two cannot be told apart without the control.
 
-**A: what does randomization protect against?** It protects against a systematic difference between the samples that is not the treatment, such as one group of samples being placed in a slightly warmer spot, and it does that by making the assignment of treatments to samples independent of anything about the samples.
+**What does randomization protect against?** It protects against a systematic difference between the samples that is not the treatment, such as one group of samples being placed in a slightly warmer spot, and it does that by making the assignment of treatments to samples independent of anything about the samples.
 
-**A: a test gives a positive result of 5.0 units and a negative control gives 4.8 units. What is the apparent effect, and is it trustworthy?** The apparent effect is 0.2 units, but it is only 4% of the baseline reading, and if the measurement precision is around 0.5 units then the result is indistinguishable from noise, so a larger negative control effect than this would make the treatment claim unusable.
+**A test gives a positive result of 5.0 units and a negative control gives 4.8 units. What is the apparent effect, and is it trustworthy?** The apparent effect is 0.2 units, but it is only 4% of the baseline reading, and if the measurement precision is around 0.5 units then the result is indistinguishable from noise, so a larger negative control effect than this would make the treatment claim unusable.
 
-**A: why is blinding described as the subtlest of the three design features?** Because the bias it removes is not a mistake in the arithmetic but a change in how the instrument is read or applied, and it happens without the observer intending it, which means it cannot be corrected for after the fact.
+**Why is blinding described as the subtlest of the three design features?** Because the bias it removes is not a mistake in the arithmetic but a change in how the instrument is read or applied, and it happens without the observer intending it, which means it cannot be corrected for after the fact.
 
 ## What to take away
 

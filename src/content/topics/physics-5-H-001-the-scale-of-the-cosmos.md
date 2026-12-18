@@ -5,6 +5,7 @@ subject: physics
 unit: "H"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "A universe 93 billion light years across, a galaxy 100,000 light years wide, and a Sun that makes up 99.86% of its solar system."
@@ -151,21 +152,21 @@ a person because its core is enormous, not because it burns harder.
 
 ## Your turn
 
-**A: how many times bigger is the observable universe than the Milky
+**How many times bigger is the observable universe than the Milky
 Way?** The observable universe is 93 billion light years across and the
 Milky Way about 100,000 light years, so roughly a million times.
 
-**A: what is the Sun's surface temperature?** About 5800 K, against a
+**What is the Sun's surface temperature?** About 5800 K, against a
 core temperature of close to 15.7 million kelvin.
 
-**A: how much of the Sun's mass is in hydrogen and helium?** 74.9% and
+**How much of the Sun's mass is in hydrogen and helium?** 74.9% and
 23.8% respectively, leaving under 2% for everything heavier.
 
-**A: why is the Sun described as the object closest to a perfect sphere
+**Why is the Sun described as the object closest to a perfect sphere
 ever observed?** Because its oblateness is only 8.2×10⁻⁶, 8 parts per
 million.
 
-**A: what does the cosmic event horizon at 16 billion light years mean?**
+**What does the cosmic event horizon at 16 billion light years mean?**
 It is the limit beyond which a signal emitted now will never reach Earth,
 even traveling at the speed of light.
 

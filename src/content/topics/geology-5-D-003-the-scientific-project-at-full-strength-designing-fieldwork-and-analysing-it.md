@@ -1,10 +1,11 @@
 ---
-title: "The Scientific Project at Full Strength: Designing Fieldwork and Analysing It"
+title: "The Scientific Project: Designing Fieldwork and Analyzing It"
 level: 5
 subject: geology
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The last lesson is the whole method end to end, from a question that can be answered to a conclusion that can be defended."
@@ -103,15 +104,15 @@ And one more, and it is the most damaging. And **not reporting the null result**
 
 ## Your turn
 
-**A: what are the four tests a geological question must pass?** Answerable, falsifiable, bounded and feasible.
+**What are the four tests a geological question must pass?** Answerable, falsifiable, bounded and feasible.
 
-**A: why is the analysis plan written before the fieldwork?** Because it specifies in advance what would count as a result and what would count as a null, which is what stops the analysis from being shaped by the answer.
+**Why is the analysis plan written before the fieldwork?** Because it specifies in advance what would count as a result and what would count as a null, which is what stops the analysis from being shaped by the answer.
 
-**A: calculate the sample size needed to estimate a mean to within 3 units when the standard deviation is 12 units and the confidence is 95 percent?** $n = (1.96 \times 12/3)^2 = (7.84)^2 = 61.5$, so 62.
+**Calculate the sample size needed to estimate a mean to within 3 units when the standard deviation is 12 units and the confidence is 95 percent?** $n = (1.96 \times 12/3)^2 = (7.84)^2 = 61.5$, so 62.
 
-**A: calculate the standard error of the mean for a standard deviation of 12 and a sample of 62?** $SE = 12/\sqrt{62} = 12/7.874 = 1.52$ units.
+**Calculate the standard error of the mean for a standard deviation of 12 and a sample of 62?** $SE = 12/\sqrt{62} = 12/7.874 = 1.52$ units.
 
-**A: why is reporting a null result important?** Because it is the result that the hypothesis was wrong, and it is what makes the positive results credible, and suppressing it is what destroys trust in the whole report.
+**Why is reporting a null result important?** Because it is the result that the hypothesis was wrong, and it is what makes the positive results credible, and suppressing it is what destroys trust in the whole report.
 
 ## What to take away
 

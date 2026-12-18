@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "DNA is a shape and a language at once, and almost everything modern biology does comes from the fact that it can carry instructions and be copied."
@@ -77,15 +78,15 @@ And the mass is small. And a diploid human nucleus holds 6.37 gigabase pairs and
 
 ## Your turn
 
-**A: why do the two strands of a double helix have to run in opposite directions?** Because DNA polymerase can only add a nucleotide to a 3' end and can only copy a template read in the 3' to 5' direction, and because each strand is itself a 3' to 5' chain, an antiparallel arrangement is the only one in which both can be copied at once.
+**Why do the two strands of a double helix have to run in opposite directions?** Because DNA polymerase can only add a nucleotide to a 3' end and can only copy a template read in the 3' to 5' direction, and because each strand is itself a 3' to 5' chain, an antiparallel arrangement is the only one in which both can be copied at once.
 
-**A: a sample of DNA is 35% adenine. What percentage is guanine?** Adenine pairs with thymine, so thymine is also 35%, and adenine plus thymine is 70%, so guanine plus cytosine is 30%, and guanine is 15%.
+**A sample of DNA is 35% adenine. What percentage is guanine?** Adenine pairs with thymine, so thymine is also 35%, and adenine plus thymine is 70%, so guanine plus cytosine is 30%, and guanine is 15%.
 
-**A: why is RNA less stable than DNA?** Because the 2' carbon of ribose keeps a hydroxyl group, and that hydroxyl can attack the phosphodiester bond next to it and cleave the backbone, and DNA has no such group.
+**Why is RNA less stable than DNA?** Because the 2' carbon of ribose keeps a hydroxyl group, and that hydroxyl can attack the phosphodiester bond next to it and cleave the backbone, and DNA has no such group.
 
-**A: what is the function of the major and minor grooves?** They are the surfaces a protein binds to when it reads a specific DNA sequence, and the width and depth of each groove make different sequences produce different shapes, so a protein can recognize a base pair without ever seeing the base itself.
+**What is the function of the major and minor grooves?** They are the surfaces a protein binds to when it reads a specific DNA sequence, and the width and depth of each groove make different sequences produce different shapes, so a protein can recognize a base pair without ever seeing the base itself.
 
-**A: a genome has 3.2 billion base pairs. How many turns of the double helix does it contain?** About 3.2 billion divided by 10.5 base pairs per turn, which is roughly 305 million turns.
+**A genome has 3.2 billion base pairs. How many turns of the double helix does it contain?** About 3.2 billion divided by 10.5 base pairs per turn, which is roughly 305 million turns.
 
 ## What to take away
 

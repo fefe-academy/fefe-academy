@@ -5,6 +5,7 @@ subject: chemistry
 unit: "H"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A reaction that works in a flask has to survive a plant, and the plant decides whether it is worth building."
@@ -75,15 +76,15 @@ $$
 
 ## Your turn
 
-**A: why does the contact process not run at a lower temperature?** Because the reaction is exothermic and reversible, so a lower temperature gives a higher equilibrium conversion, but the rate becomes uneconomical.
+**Why does the contact process not run at a lower temperature?** Because the reaction is exothermic and reversible, so a lower temperature gives a higher equilibrium conversion, but the rate becomes uneconomical.
 
-**A: why is sulfur trioxide dissolved in concentrated sulfuric acid rather than in water?** Because the reaction with water is so exothermic that acidic vapors and mists form instead of a liquid, so the heat is taken up in a controlled way by the less exothermic step into oleum.
+**Why is sulfur trioxide dissolved in concentrated sulfuric acid rather than in water?** Because the reaction with water is so exothermic that acidic vapors and mists form instead of a liquid, so the heat is taken up in a controlled way by the less exothermic step into oleum.
 
-**A: a plant must remove 5.0 MW of heat from a reactor.** How much cooling water per hour does that need at a 30 K temperature difference? $\dot{m} = 5.0 \times 10^6 \times 3600/(4.18 \times 30) = 1.43 \times 10^8\ \mathrm{kg\,h^{-1}}$, which is about 143000 tonnes an hour.
+**A plant must remove 5.0 MW of heat from a reactor.** How much cooling water per hour does that need at a 30 K temperature difference? $\dot{m} = 5.0 \times 10^6 \times 3600/(4.18 \times 30) = 1.43 \times 10^8\ \mathrm{kg\,h^{-1}}$, which is about 143000 tonnes an hour.
 
-**A: why are specialty chemicals made in batch plants rather than continuous ones?** Because the volumes are small and there are many formulations, and a batch plant can change from one product to the next, whereas a continuous plant is optimized for one product at high volume.
+**Why are specialty chemicals made in batch plants rather than continuous ones?** Because the volumes are small and there are many formulations, and a batch plant can change from one product to the next, whereas a continuous plant is optimized for one product at high volume.
 
-**A: what is the first principle of green chemistry, and why is it first?** Prevention, because preventing waste is better than treating or cleaning up waste after it has been created, and the waste is cheaper never made.
+**What is the first principle of green chemistry, and why is it first?** Prevention, because preventing waste is better than treating or cleaning up waste after it has been created, and the waste is cheaper never made.
 
 ## What to take away
 

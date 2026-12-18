@@ -1,10 +1,11 @@
 ---
-title: "Elastic and Inelastic Collisions: The Coefficient of Restitution"
+title: "Collisions: The Coefficient of Restitution"
 level: 4
 subject: physics
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Momentum always survives a collision. Kinetic energy often does not, and the number that tells you which is which is the coefficient of restitution."
@@ -211,24 +212,24 @@ collision calculation.
 
 ## Your turn
 
-**A: a rubber ball is dropped from 2.0 m and bounces back to 0.50 m.
+**A rubber ball is dropped from 2.0 m and bounces back to 0.50 m.
 What is its coefficient of restitution?** $e = \sqrt{0.50/2.0} = 0.50$.
 
-**A: in a perfectly elastic collision between two equal masses, one
+**In a perfectly elastic collision between two equal masses, one
 moving at 3 m/s and one at rest, what happens?** The moving one stops
 dead and the stationary one takes off at 3 m/s. The velocity is simply
 exchanged.
 
-**A: a 3 kg trolley at 4 m/s hits a 1 kg trolley at rest and they stick
+**A 3 kg trolley at 4 m/s hits a 1 kg trolley at rest and they stick
 together. What is their common speed?** $v = (3 \times 4 + 1 \times
 0)/(3 + 1) = 3$ m/s.
 
-**A: why is the coefficient of restitution a property of the pair of
+**Why is the coefficient of restitution a property of the pair of
 surfaces rather than of one object?** Because what is being measured is
 how much energy survives a particular collision, and that depends on
 both materials together.
 
-**A: a ball dropped from 3.0 m rebounds to 1.2 m. What fraction of the
+**A ball dropped from 3.0 m rebounds to 1.2 m. What fraction of the
 impact energy was kept?** The rebound height ratio is $1.2/3.0 = 0.40$,
 so $e = \sqrt{0.40} = 0.63$, and the kinetic energy kept is
 $e^2 = 0.40$, that is 40%.

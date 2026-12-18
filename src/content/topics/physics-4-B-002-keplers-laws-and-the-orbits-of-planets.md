@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three patterns in the planetary data, and all three turn out to be one force law seen from three angles. One of them predicted Neptune before anyone saw it."
@@ -192,22 +193,22 @@ the predicted position on the night of 23 September 1846.
 
 ## Your turn
 
-**A: what is the orbital period of a planet whose semi-major axis is
+**What is the orbital period of a planet whose semi-major axis is
 4 AU?** $T^2 \propto a^3$, so $T = \sqrt{4^3} = 8$ years.
 
-**A: a planet orbits at 16 times the Earth's distance. How long does its
+**A planet orbits at 16 times the Earth's distance. How long does its
 year take?** $T = \sqrt{16^3} = 64$ years.
 
-**A: why does a planet speed up as it approaches the Sun?** Because it
+**Why does a planet speed up as it approaches the Sun?** Because it
 sweeps out equal areas in equal times, and near the Sun it is moving
 along a shorter arc to do so, so it must move faster.
 
-**A: use the third law to weigh Jupiter from the orbit of its moon
+**Use the third law to weigh Jupiter from the orbit of its moon
 Io.** Io orbits at $4.217 \times 10^8$ m with a period of 1.769 days,
 which is 152,842 s, so
 $M = 4\pi^2 a^3/(GT^2) = 1.90 \times 10^{27}$ kg.
 
-**A: why does a planet in an elliptical orbit keep missing the Sun?**
+**Why does a planet in an elliptical orbit keep missing the Sun?**
 Because gravity bends its path, and the bending is exactly what keeps
 it from falling straight in.
 

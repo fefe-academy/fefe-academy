@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The filling order of the periodic table has one exception, and the exception is the most interesting part."
@@ -166,25 +167,25 @@ that is the period trend in one line.
 
 ## Your turn
 
-**A: what does the Madelung rule say?** Electrons fill subshells in
+**What does the Madelung rule say?** Electrons fill subshells in
 order of $n + \ell$, and where two subshells have the same $n + \ell$, the
 one with the lower $n$ fills first.
 
-**A: what is the electron configuration of copper, and why is it an
+**What is the electron configuration of copper, and why is it an
 exception?** [Ar] 3d¹⁰ 4s¹, where the Madelung rule predicts [Ar] 3d⁹
 4s². A filled d subshell is more stable than a filled s subshell, so the
 atom borrows an electron.
 
-**A: why does 4s fill before 3d?** Because the 4s electrons penetrate
+**Why does 4s fill before 3d?** Because the 4s electrons penetrate
 closer to the nucleus and are held more tightly, so 4s really is lower in
 energy than 3d in a neutral atom. And it stops being true once the atom
 is ionized.
 
-**A: how is effective nuclear charge defined?** $Z_{eff} = Z - S$: the
+**How is effective nuclear charge defined?** $Z_{eff} = Z - S$: the
 atomic number minus the shielding constant. It is the charge an electron
 actually feels.
 
-**A: why does ionization energy decrease down a group?** The effective
+**Why does ionization energy decrease down a group?** The effective
 nuclear charge stays roughly constant down a group, but each row adds a
 shell, so the valence electron is further from the nucleus and less
 tightly held.

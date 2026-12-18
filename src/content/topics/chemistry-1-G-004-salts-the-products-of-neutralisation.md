@@ -1,10 +1,11 @@
 ---
-title: "Salts: The Products of Neutralisation"
+title: "Salts: The Products of Neutralization"
 level: 1
 subject: chemistry
 unit: "G"
 order: 4
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A crystal you can build out of a metal and an acid, and what its shape tells you about it."
@@ -50,7 +51,7 @@ always electrically insulating, **but when melted or dissolved they become
 highly conductive, because the ions become mobile.**
 
 Every one of those properties falls out of the structure, and that is
-what makes ionic bonding worth understanding rather than memorising.
+what makes ionic bonding worth understanding rather than memorizing.
 
 **High melting point** — because the electrostatic attraction between
 opposite charges is strong, and it takes a lot of energy to break it.
@@ -66,7 +67,7 @@ cannot carry charge.
 to move and carry the charge.
 
 **That contrast is the cleanest demonstration of ionic bonding there
-is**, and it is the reason molten salt is used to electrolyse aluminum
+is**, and it is the reason molten salt is used to electrolyze aluminum
 rather than solid.
 
 ## The properties that follow from the ion
@@ -83,14 +84,14 @@ except those of sodium, potassium, ammonium and calcium.**
 decides whether a precipitation reaction happens at all.**
 
 **And color.** And this one surprises people: **a salt is white or
-colourless unless one of its ions is colored.** Sodium chloride is
+colorless unless one of its ions is colored.** Sodium chloride is
 white. Copper sulfate is blue. And it is the copper ion, not the sulfate,
 that gives the color.
 
 ## How salts are made
 
 And there are three ways, and they map onto the three types of
-neutralisation.
+neutralization.
 
 **Acid + metal → salt + hydrogen.** For metals above hydrogen in the
 reactivity series. Zinc and hydrochloric acid give zinc chloride and
@@ -174,22 +175,22 @@ preserve food.
 
 ## Your turn
 
-**A: why is sodium chloride white while copper sulfate is blue?** The
+**Why is sodium chloride white while copper sulfate is blue?** The
 color comes from the metal ion. Copper(II) is colored, sodium is not.
 
-**A: why is molten sodium chloride used to make aluminum rather than
+**Why is molten sodium chloride used to make aluminum rather than
 solid?** Because the ions must be free to move to carry the charge, and
 in a solid they are locked in place.
 
-**A: why does a salt solution conduct electricity but a solid salt not?**
+**Why does a salt solution conduct electricity but a solid salt not?**
 Same reason. In solution the ions are mobile; in the solid they are fixed
 in the lattice.
 
-**A: why is silver nitrate soluble when silver chloride is not?** The
+**Why is silver nitrate soluble when silver chloride is not?** The
 solubility rules. Nitrates are soluble, and chlorides are soluble except
 for silver, lead and mercury(I).
 
-**A: why do cattle need salt blocks but a lion does not?** The lion eats
+**Why do cattle need salt blocks but a lion does not?** The lion eats
 meat, which carries plenty of sodium already. Cattle eat plants, which
 are poor in sodium.
 

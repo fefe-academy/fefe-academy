@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every power station throws most of its energy away, and that is not bad engineering. It is the second law, and the ceiling has a formula."
@@ -178,27 +179,27 @@ of it.
 
 ## Your turn
 
-**A: a Carnot engine works between 500 K and 250 K. What is its
+**A Carnot engine works between 500 K and 250 K. What is its
 efficiency?** $1 - 250/500 = 0.50$, so 50%.
 
-**A: a Carnot engine takes in 1000 J per cycle from a reservoir at 800 K
+**A Carnot engine takes in 1000 J per cycle from a reservoir at 800 K
 and rejects 400 J to a reservoir at 300 K. Is this possible?**
 $\eta = 1 - 300/800 = 0.625$, and $W = 1000 - 400 = 600$ J, which is
 60%. And $Q_C/T_C = 400/300 = 1.333$ while $Q_H/T_H = 1000/800 = 1.25$.
 The two do not match, so the cycle is not reversible and not possible
 as a Carnot engine.
 
-**A: why can a refrigerator be more than 100% efficient?** Because the
+**Why can a refrigerator be more than 100% efficient?** Because the
 efficiency figure compares the heat removed to the work put in, and
 the heat removed is pumped rather than generated. The total heat
 delivered is the sum.
 
-**A: an engine works between 900 K and 300 K and achieves 45% of the
+**An engine works between 900 K and 300 K and achieves 45% of the
 Carnot limit. What is its actual efficiency?** The Carnot limit is
 $1 - 300/900 = 66.7\%$, so the actual efficiency is $0.45 \times 66.7\% =
 30\%$.
 
-**A: why must a real engine have a lower efficiency than the Carnot
+**Why must a real engine have a lower efficiency than the Carnot
 limit?** Because the real cycle is not reversible. There is friction,
 there is heat loss, and there is finite temperature difference across
 which heat flows, and each of those generates entropy.

@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Diffusion, facilitated diffusion, active transport and bulk transport are four different answers to one question, and the cell uses all four at once."
@@ -87,15 +88,15 @@ And the mass works out as $50 \text{ kg}$ of ATP, and with a molar mass of 507 g
 
 ## Your turn
 
-**A: how do you tell simple diffusion from facilitated diffusion experimentally?** Plot rate against concentration, and simple diffusion keeps rising linearly while facilitated diffusion rises and then plateaus, because the carriers are saturated.
+**How do you tell simple diffusion from facilitated diffusion experimentally?** Plot rate against concentration, and simple diffusion keeps rising linearly while facilitated diffusion rises and then plateaus, because the carriers are saturated.
 
-**A: why is the sodium-potassium pump electrogenic?** Because it moves 3 positive charges out for every 2 it brings in, a net removal of one positive charge from the cytoplasm per ATP, which makes the inside of the cell relatively negative.
+**Why is the sodium-potassium pump electrogenic?** Because it moves 3 positive charges out for every 2 it brings in, a net removal of one positive charge from the cytoplasm per ATP, which makes the inside of the cell relatively negative.
 
-**A: what is the difference between phagocytosis and pinocytosis?** Phagocytosis takes in large particles over about 0.75 micrometers, specifically, and pinocytosis takes in droplets of extracellular fluid nonspecifically in vesicles of 0.5 to 5 micrometers.
+**What is the difference between phagocytosis and pinocytosis?** Phagocytosis takes in large particles over about 0.75 micrometers, specifically, and pinocytosis takes in droplets of extracellular fluid nonspecifically in vesicles of 0.5 to 5 micrometers.
 
-**A: a cell hydrolyzes ATP at 1,000 molecules per second and each ATP drives the pump. How many sodium ions leave per second?** The pump moves 3 sodium ions out per ATP, so 1,000 times 3, which is 3,000 sodium ions per second.
+**A cell hydrolyzes ATP at 1,000 molecules per second and each ATP drives the pump. How many sodium ions leave per second?** The pump moves 3 sodium ions out per ATP, so 1,000 times 3, which is 3,000 sodium ions per second.
 
-**A: why is 70% of a nerve cell's ATP going to the pump a problem for a large brain?** Because the brain has a fixed energy budget, and if a large fraction of it is spent simply maintaining ion gradients, then the extra neurons in a larger brain add heat and metabolic demand without adding much extra computing.
+**Why is 70% of a nerve cell's ATP going to the pump a problem for a large brain?** Because the brain has a fixed energy budget, and if a large fraction of it is spent simply maintaining ion gradients, then the extra neurons in a larger brain add heat and metabolic demand without adding much extra computing.
 
 ## What to take away
 

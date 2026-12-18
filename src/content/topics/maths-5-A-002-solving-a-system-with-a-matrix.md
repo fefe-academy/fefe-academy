@@ -5,6 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three equations in three unknowns looks hopeless until you notice they are all one kind of statement. And then the algebra does itself."
@@ -107,15 +108,15 @@ And in computing, the fast solution of a large sparse system is the practical re
 
 ## Your turn
 
-**A: what are the three row operations allowed in Gaussian elimination?** Swapping two rows, multiplying a row by a nonzero number, and adding a multiple of one row to another.
+**What are the three row operations allowed in Gaussian elimination?** Swapping two rows, multiplying a row by a nonzero number, and adding a multiple of one row to another.
 
-**A: what does a row of zeros with a nonzero constant in the augmented matrix mean?** That the system has no solution, because it says that a nonzero number equals zero.
+**What does a row of zeros with a nonzero constant in the augmented matrix mean?** That the system has no solution, because it says that a nonzero number equals zero.
 
-**A: write the matrix equation for $3x + 2y = 7$ and $x - y = 1$.** It is $\begin{pmatrix} 3 & 2 \\ 1 & -1 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 7 \\ 1 \end{pmatrix}$.
+**Write the matrix equation for $3x + 2y = 7$ and $x - y = 1$.** It is $\begin{pmatrix} 3 & 2 \\ 1 & -1 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 7 \\ 1 \end{pmatrix}$.
 
-**A: what is the inverse of a matrix?** The matrix that undoes it, so that $AA^{-1} = A^{-1}A = I$.
+**What is the inverse of a matrix?** The matrix that undoes it, so that $AA^{-1} = A^{-1}A = I$.
 
-**A: why does row reduction work on an augmented matrix?** Because each row operation corresponds to an operation on the equation that row represents, and each of the three operations leaves the solution set unchanged.
+**Why does row reduction work on an augmented matrix?** Because each row operation corresponds to an operation on the equation that row represents, and each of the three operations leaves the solution set unchanged.
 
 ## What to take away
 

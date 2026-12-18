@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A voltage that appears across a conductor for no reason other than a magnetic field, and the matter that loses its resistance entirely below 4.2 kelvin."
@@ -167,24 +168,24 @@ phone base stations.
 
 ## Your turn
 
-**A: what does a negative Hall coefficient tell you?** That the charge
+**What does a negative Hall coefficient tell you?** That the charge
 carriers are electrons, since $R_H = 1/(nq)$ is negative for negative
 charge.
 
-**A: why does the Hall voltage depend on the thickness of the sample?**
+**Why does the Hall voltage depend on the thickness of the sample?**
 Because $V_H = R_H I B/t$, and the current density $j_x = I/(wt)$ falls as
 the sample gets thicker while the Hall field stays the same for a given
 carrier density.
 
-**A: what distinguishes a superconductor from a perfect conductor?** The
+**What distinguishes a superconductor from a perfect conductor?** The
 Meissner effect: a superconductor expels magnetic fields from its interior,
 which a merely perfect conductor would not do.
 
-**A: why is liquid nitrogen important for high-temperature
+**Why is liquid nitrogen important for high-temperature
 superconductors?** Because it boils at 77 K, and any material with $T_c >
 77$ K can be cooled with it.
 
-**A: what is the critical temperature of the material in which
+**What is the critical temperature of the material in which
 superconductivity was first discovered?** 4.2 K, in solid mercury.
 
 ## What to take away

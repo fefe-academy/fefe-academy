@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Mendel's peas started the science of inheritance, and the ideas of genotype and phenotype still organize almost every genetic result you will meet."
@@ -93,15 +94,15 @@ And for p of 0.7 and q of 0.3, that gives 0.49, 0.42 and 0.09, and the 0.42 is t
 
 ## Your turn
 
-**A: what is the difference between genotype and phenotype?** The genotype is the genetic constitution, the set of alleles an organism carries, and the phenotype is what you can observe, which is the result of the genotype interacting with the environment.
+**What is the difference between genotype and phenotype?** The genotype is the genetic constitution, the set of alleles an organism carries, and the phenotype is what you can observe, which is the result of the genotype interacting with the environment.
 
-**A: why did Mendel get a ratio of 3 to 1 in the F2 generation?** Because each F1 parent was heterozygous and made gametes that were half A and half a, so crossing two of them gave a quarter AA, a half Aa and a quarter aa, and since A is dominant that is 3 purple to 1 white.
+**Why did Mendel get a ratio of 3 to 1 in the F2 generation?** Because each F1 parent was heterozygous and made gametes that were half A and half a, so crossing two of them gave a quarter AA, a half Aa and a quarter aa, and since A is dominant that is 3 purple to 1 white.
 
-**A: a gene is dominant in one species and recessive in another. What does that tell you?** That dominance is not a property of the gene alone, and it depends on what the gene does and what the heterozygote can manage to do with one working copy.
+**A gene is dominant in one species and recessive in another. What does that tell you?** That dominance is not a property of the gene alone, and it depends on what the gene does and what the heterozygote can manage to do with one working copy.
 
-**A: in a population, the frequency of allele A is 0.7. What fraction of individuals is heterozygous?** The heterozygote frequency is 2pq, and q is 0.3, so 2 times 0.7 times 0.3, which is 0.42, or 42%.
+**In a population, the frequency of allele A is 0.7. What fraction of individuals is heterozygous?** The heterozygote frequency is 2pq, and q is 0.3, so 2 times 0.7 times 0.3, which is 0.42, or 42%.
 
-**A: why did Mendel's contemporaries reject his work?** Because he proposed a factor with no physical basis, and because his explanation of the 3 to 1 ratio in terms of visible pigment was wrong, and because the mathematical framework they were used to was about blending inheritance, which his results did not fit.
+**Why did Mendel's contemporaries reject his work?** Because he proposed a factor with no physical basis, and because his explanation of the 3 to 1 ratio in terms of visible pigment was wrong, and because the mathematical framework they were used to was about blending inheritance, which his results did not fit.
 
 ## What to take away
 

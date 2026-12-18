@@ -5,6 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Replace the straight line with a curve and the algebra gets a little harder, but the picture gets much better. And the parabola is the shape that a thrown ball makes."
@@ -95,15 +96,15 @@ And there is a practical reason the parabola matters beyond the drawing. And a q
 
 ## Your turn
 
-**A: what are the vertex and the axis of symmetry of $f(x) = -(x - 4)^2 + 10$?** The vertex is at $(4, 10)$ and the axis of symmetry is $x = 4$, and the vertex is a maximum because $a$ is negative.
+**What are the vertex and the axis of symmetry of $f(x) = -(x - 4)^2 + 10$?** The vertex is at $(4, 10)$ and the axis of symmetry is $x = 4$, and the vertex is a maximum because $a$ is negative.
 
-**A: how many real roots does $3x^2 + 2x + 5 = 0$ have?** None, because the discriminant is $2^2 - 4 \times 3 \times 5 = 4 - 60 = -56$, which is negative.
+**How many real roots does $3x^2 + 2x + 5 = 0$ have?** None, because the discriminant is $2^2 - 4 \times 3 \times 5 = 4 - 60 = -56$, which is negative.
 
-**A: what is the minimum value of $f(x) = x^2 - 8x + 3$?** Completing the square gives $f(x) = (x - 4)^2 - 13$, so the minimum is $-13$, reached at $x = 4$.
+**What is the minimum value of $f(x) = x^2 - 8x + 3$?** Completing the square gives $f(x) = (x - 4)^2 - 13$, so the minimum is $-13$, reached at $x = 4$.
 
-**A: a ball is thrown and its height in meters is $h = -5t^2 + 20t$. When does it hit the ground?** Set the height to zero: $-5t^2 + 20t = 0$ gives $t(20 - 5t) = 0$, so the nonzero answer is $t = 4$ s.
+**A ball is thrown and its height in meters is $h = -5t^2 + 20t$. When does it hit the ground?** Set the height to zero: $-5t^2 + 20t = 0$ gives $t(20 - 5t) = 0$, so the nonzero answer is $t = 4$ s.
 
-**A: why does the discriminant decide how many roots there are?** Because it is the number under the square root in the quadratic formula, and a square root is either positive, zero or not real.
+**Why does the discriminant decide how many roots there are?** Because it is the number under the square root in the quadratic formula, and a square root is either positive, zero or not real.
 
 ## What to take away
 

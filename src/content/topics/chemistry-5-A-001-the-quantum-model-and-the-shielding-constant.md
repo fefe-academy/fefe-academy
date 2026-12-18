@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The nucleus holds charge 26. The outermost electron of iron feels charge 3.75. Slater's rules tell you how to get from one to the other."
@@ -125,15 +126,15 @@ $$
 
 ## Your turn
 
-**A: what does the shielding constant $S$ represent?** The total screening by all the other electrons in the atom, so that $Z_{eff} = Z - S$ is the charge the electron in question actually feels.
+**What does the shielding constant $S$ represent?** The total screening by all the other electrons in the atom, so that $Z_{eff} = Z - S$ is the charge the electron in question actually feels.
 
-**A: why does a 1s electron contribute only 0.30 to the shielding of its partner when other same-group electrons contribute 0.35?** Because the two 1s electrons are much closer together and to the nucleus, so their screening is nearly complete.
+**Why does a 1s electron contribute only 0.30 to the shielding of its partner when other same-group electrons contribute 0.35?** Because the two 1s electrons are much closer together and to the nucleus, so their screening is nearly complete.
 
-**A: an electron in a 3d subshell feels $Z_{eff} = 6.25$ in iron.** Where does the 1.75 in the shielding constant come from? The five other 3d electrons, each counted at 0.35 because they are in the same group.
+**An electron in a 3d subshell feels $Z_{eff} = 6.25$ in iron.** Where does the 1.75 in the shielding constant come from? The five other 3d electrons, each counted at 0.35 because they are in the same group.
 
-**A: why do the 4s electrons leave before the 3d electrons when iron forms $Fe^{2+}$?** Because the 4s electron feels an effective charge of only 3.75 while the 3d electron feels 6.25, so it is the looser of the two.
+**Why do the 4s electrons leave before the 3d electrons when iron forms $Fe^{2+}$?** Because the 4s electron feels an effective charge of only 3.75 while the 3d electron feels 6.25, so it is the looser of the two.
 
-**A: an atom has $Z = 11$ and the configuration $1s^2\,2s^2\,2p^6\,3s^1$.** What is $Z_{eff}$ for the 3s electron? $S = 0.85 \times 8 + 1.00 \times 2 = 8.80$, so $Z_{eff} = 11.00 - 8.80 = 2.20$.
+**An atom has $Z = 11$ and the configuration $1s^2\,2s^2\,2p^6\,3s^1$.** What is $Z_{eff}$ for the 3s electron? $S = 0.85 \times 8 + 1.00 \times 2 = 8.80$, so $Z_{eff} = 11.00 - 8.80 = 2.20$.
 
 ## What to take away
 

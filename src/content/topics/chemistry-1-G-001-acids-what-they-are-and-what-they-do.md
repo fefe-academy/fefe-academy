@@ -5,6 +5,7 @@ subject: chemistry
 unit: "G"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Three definitions of an acid, and the one that matters when the definitions disagree."
@@ -109,7 +110,7 @@ strong enough to dissolve metal.
 weak acid, which is what makes it safe to have in a kitchen.
 
 **Sulfuric acid** — used in car batteries. It is the classic strong acid,
-and it is used to make fertilisers.
+and it is used to make fertilizers.
 
 **Citric acid** — found in citrus fruits.
 
@@ -133,7 +134,7 @@ that gives carbonate tablets their effervescence.
 gives copper sulfate and water. **This is how metal oxides are turned
 into soluble salts.**
 
-**With a base: a salt and water.** And that is **neutralisation**, which
+**With a base: a salt and water.** And that is **neutralization**, which
 is the subject of the next lesson.
 
 ## Strong and weak
@@ -143,7 +144,7 @@ And finally, the distinction that decides how much you need.
 **A strong acid dissociates almost completely in water.** Hydrochloric
 acid is one molecule in a million that stays as HCl; the rest is ions.
 
-**A weak acid dissociates only partially.** Acetic acid is about 1% ionised
+**A weak acid dissociates only partially.** Acetic acid is about 1% ionized
 in water.
 
 **And the strength of an acid is not the same as its concentration.**
@@ -156,22 +157,22 @@ is the ionization that sets it.
 
 ## Your turn
 
-**A: why does vinegar fizz on baking soda?** Acetic acid and the carbonate
+**Why does vinegar fizz on baking soda?** Acetic acid and the carbonate
 ion react, and the carbon dioxide gas comes off. It is an acid-carbonate
 reaction.
 
-**A: is a Lewis acid always a Brønsted acid?** No. BF₃ is a Lewis acid
+**Is a Lewis acid always a Brønsted acid?** No. BF₃ is a Lewis acid
 and not a Brønsted one, because no proton moves.
 
-**A: why does the stomach not dissolve itself?** Because the acid is
+**Why does the stomach not dissolve itself?** Because the acid is
 secreted in a way that keeps it away from the stomach wall until it is
 needed, and the cells are protected by a layer of mucus and bicarbonate.
 
-**A: why is ethanoic acid safer than hydrochloric acid?** Because it is
+**Why is ethanoic acid safer than hydrochloric acid?** Because it is
 weak — it only partly ionizes, so it is a gentler acid, and it is not
 corrosive in the same way.
 
-**A: what is the difference between a strong acid and a weak one?** Not how concentrated it is, but how completely it ionizes in water. A strong acid splits essentially every molecule into ions, and a weak one splits only a small fraction, so a weak acid needs more of it to do the same work.
+**What is the difference between a strong acid and a weak one?** Not how concentrated it is, but how completely it ionizes in water. A strong acid splits essentially every molecule into ions, and a weak one splits only a small fraction, so a weak acid needs more of it to do the same work.
 
 ## What to take away
 

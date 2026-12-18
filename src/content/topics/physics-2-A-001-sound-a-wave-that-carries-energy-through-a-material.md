@@ -5,6 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Sound cannot travel through a vacuum, and that single fact tells you most of what a sound wave is."
@@ -22,7 +23,7 @@ This lesson is about what sound actually is.
 **Sound is a phenomenon in which pressure disturbances propagate through
 an elastic material medium.**
 
-**In the context of physics, it is characterised as a mechanical wave of
+**In the context of physics, it is characterized as a mechanical wave of
 pressure or related quantities (such as displacement).**
 
 And there are two halves to that, and both matter.
@@ -133,7 +134,7 @@ waves, vibrations, sound, ultrasound, and infrasound in gaseous, liquid,
 or solid media.**
 
 **And a scientist who works in the field of acoustics is called an
-acoustician**, while an individual specialising in acoustical engineering
+acoustician**, while an individual specializing in acoustical engineering
 may be referred to as an acoustical engineer. **An audio engineer, by
 contrast, is concerned with the recording, manipulation, mixing, and
 reproduction of sound.**
@@ -144,22 +145,22 @@ definition is not decorative.
 
 ## Your turn
 
-**A: why is there no sound in space?** Sound is a mechanical wave and
+**Why is there no sound in space?** Sound is a mechanical wave and
 needs particles to carry the disturbance. Space has essentially none.
 
-**A: why is sound faster in steel than in air?** The particles in a solid
+**Why is sound faster in steel than in air?** The particles in a solid
 are tightly packed and bonded, so the disturbance is passed along much
 faster.
 
-**A: a clap happens 100 m away. How long before you hear it?** The sound
+**A clap happens 100 m away. How long before you hear it?** The sound
 takes 100 ÷ 343 ≈ 0.29 s. You see the clap essentially immediately,
 because light covers 100 m in about 0.3 microseconds.
 
-**A: why does a struck tuning fork push the air along the direction of
+**Why does a struck tuning fork push the air along the direction of
 its vibration?** Because in air the wave must be longitudinal, so the
 particle motion is along the direction of travel.
 
-**A: what does the air near the bell actually do?** It moves a little and
+**What does the air near the bell actually do?** It moves a little and
 comes back. It does not travel to your ear; the disturbance does.
 
 ## What to take away

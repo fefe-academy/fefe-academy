@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The three kinds of bond are a convenience, not a law. Here is what happens when you look closely at where the boundaries actually fall."
@@ -111,28 +112,28 @@ $$
 
 ## Your turn
 
-**A: why is aluminum iodide largely covalent while aluminum fluoride
+**Why is aluminum iodide largely covalent while aluminum fluoride
 is ionic?** The iodide ion is large and easily polarized, so the small
 Al³⁺ distorts its electron cloud severely; the fluoride ion is small and
 holds its electrons tightly, so it cannot be polarized nearly as much.
 
-**A: why is mercury(II) chloride covalent when calcium chloride is
+**Why is mercury(II) chloride covalent when calcium chloride is
 ionic, despite both cations carrying a 2+ charge?** The Hg²⁺ ion does not
 have a noble gas configuration, so it shields poorly and its polarizing
 power is greater than that of Ca²⁺, which does have one.
 
-**A: in the Born–Landé equation, what happens to the lattice energy if
+**In the Born–Landé equation, what happens to the lattice energy if
 the charge on both ions doubles?** The charge product in the numerator
 goes up by a factor of four, so the lattice energy becomes roughly four
 times more negative, and the compound will have a much higher melting
 point.
 
-**A: what is the ratio of the lattice energies of MgO and NaCl, given
+**What is the ratio of the lattice energies of MgO and NaCl, given
 that the charges are (+2, −2) and (+1, −1) and the bond radii are 210 and
 283 picometers?** The charges predict a factor of 4 and the radii reduce
 it by 210/283 = 0.74, so about 2.97.
 
-**A: in the reaction between ammonia and boron trifluoride, which atom is
+**In the reaction between ammonia and boron trifluoride, which atom is
 the electron pair donor and which is the acceptor?** Nitrogen donates its
 lone pair, and boron accepts it, because boron has only six electrons
 around it.

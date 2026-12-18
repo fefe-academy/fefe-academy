@@ -5,6 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A vector in three dimensions does the same job as a vector in two, and it does it with one more number. And that is enough to describe any motion in the universe."
@@ -103,15 +104,15 @@ And in robotics the position and orientation of a joint are a position vector an
 
 ## Your turn
 
-**A: find the magnitude of the vector $(1, 1, 1)$.** It is $\sqrt{3} = 1.73$ units.
+**Find the magnitude of the vector $(1, 1, 1)$.** It is $\sqrt{3} = 1.73$ units.
 
-**A: are the vectors $(1, 1, 0)$ and $(1, -1, 0)$ perpendicular?** Their dot product is $1 - 1 + 0 = 0$, so yes they are perpendicular.
+**Are the vectors $(1, 1, 0)$ and $(1, -1, 0)$ perpendicular?** Their dot product is $1 - 1 + 0 = 0$, so yes they are perpendicular.
 
-**A: find the cross product of $(1, 2, 0)$ and $(0, 0, 3)$.** It is $(2 \times 3 - 0 \times 0,\\; 0 \times 0 - 1 \times 3,\\; 0) = (6, -3, 0)$.
+**Find the cross product of $(1, 2, 0)$ and $(0, 0, 3)$.** It is $(2 \times 3 - 0 \times 0,\\; 0 \times 0 - 1 \times 3,\\; 0) = (6, -3, 0)$.
 
-**A: what does a negative dot product tell you about two vectors?** That the angle between them is more than 90 degrees, so they point in broadly opposite directions.
+**What does a negative dot product tell you about two vectors?** That the angle between them is more than 90 degrees, so they point in broadly opposite directions.
 
-**A: a particle moves along $\mathbf{r}(t) = (2t, t^2, 3)$. What is its velocity at $t = 1$?** Differentiating component by component gives $\mathbf{v}(t) = (2, 2t, 0)$, so the velocity at $t = 1$ is $(2, 2, 0)$ units per second.
+**A particle moves along $\mathbf{r}(t) = (2t, t^2, 3)$. What is its velocity at $t = 1$?** Differentiating component by component gives $\mathbf{v}(t) = (2, 2t, 0)$, so the velocity at $t = 1$ is $(2, 2, 0)$ units per second.
 
 ## What to take away
 

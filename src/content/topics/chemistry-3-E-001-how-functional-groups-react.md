@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every functional group has a reaction it does better than any other, and once you know the group you know the reaction."
@@ -154,24 +155,24 @@ spectator, and the group is what reacts.
 
 ## Your turn
 
-**A: why does the same functional group behave the same way in different
+**Why does the same functional group behave the same way in different
 molecules?** Because the group's characteristic reactions come from its own
 bonding, which is the same wherever it appears, though nearby groups can
 modify it.
 
-**A: what is the molar mass of C₂H₆O, and of C₆H₆?** 46.07 g/mol and
+**What is the molar mass of C₂H₆O, and of C₆H₆?** 46.07 g/mol and
 78.11 g/mol.
 
-**A: why does an ester hydrolyze back to an acid and an alcohol?** Because
+**Why does an ester hydrolyze back to an acid and an alcohol?** Because
 the hydrolysis is the reverse of the esterification, and both are equilibrium
 processes under acid catalysis, so the equilibrium runs in whichever
 direction the conditions favor.
 
-**A: which is stronger as a base, an amine or an amide?** An amine, by a
+**Which is stronger as a base, an amine or an amide?** An amine, by a
 long way, because the amide's nitrogen lone pair is delocalized into the
 carbonyl and is less available.
 
-**A: how many moles of ester groups are in 100 g of ethyl ethanoate,
+**How many moles of ester groups are in 100 g of ethyl ethanoate,
 C₄H₈O₂?** Its molar mass is 88.106 g/mol, so 100/88.106 = 1.135 mol, and
 each molecule carries one ester group, so 1.135 mol of ester groups.
 

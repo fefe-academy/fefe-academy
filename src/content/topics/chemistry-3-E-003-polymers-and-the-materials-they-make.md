@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every plastic bottle, every nylon rope and every Kevlar vest is the same idea repeated a few hundred thousand times, and that number is a choice."
@@ -156,23 +157,23 @@ dipole bonds.
 
 ## Your turn
 
-**A: what is the degree of polymerization of a polyethylene sample with a
+**What is the degree of polymerization of a polyethylene sample with a
 number-average molar mass of 140,000 g/mol?** The repeat unit is C₂H₄ at
 28.05 g/mol, so DP = 140,000/28.05 = about 4990.
 
-**A: why does branching lower the density of polyethylene?** Because the
+**Why does branching lower the density of polyethylene?** Because the
 branches stop the chains packing closely together, so the material occupies
 more volume for the same mass.
 
-**A: why is a thermoset stronger than a thermoplastic of the same
+**Why is a thermoset stronger than a thermoplastic of the same
 chemistry?** Because its close-meshed cross-linking stops the chains sliding
 past each other.
 
-**A: what fraction of the mass fed into a PET plant ends up in the
+**What fraction of the mass fed into a PET plant ends up in the
 polymer?** 192.17/228.20 = 84.2%, with the remaining 15.8% leaving as
 water.
 
-**A: why is a composite stronger than either of its constituents?** Because
+**Why is a composite stronger than either of its constituents?** Because
 the two have complementary properties, with the stiff fiber carrying the load
 and the ductile polymer protecting it.
 

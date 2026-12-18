@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "How do you tell a living thing from a rock, a flame, or a very clever robot? Here are the criteria that biologists actually use, and the awkward cases that test them."
@@ -97,15 +98,15 @@ And a **seed** fails on almost every observable test for months and then passes 
 
 ## Your turn
 
-**A: a virus is inside a host cell and reproduces there. Is it alive?** It is usually described as being on the boundary rather than inside it, because it has no metabolism of its own and cannot reproduce independently.
+**A virus is inside a host cell and reproduces there. Is it alive?** It is usually described as being on the boundary rather than inside it, because it has no metabolism of its own and cannot reproduce independently.
 
-**A: why is a fire not classified as a living thing?** It uses energy and grows and moves, but it has no homeostasis and no reproduction, and it does not make a copy of itself.
+**Why is a fire not classified as a living thing?** It uses energy and grows and moves, but it has no homeostasis and no reproduction, and it does not make a copy of itself.
 
-**A: what is the difference between growth and development?** Growth is an increase in mass and size, while development is the organized change in shape and function that turns one stage of an organism into the next.
+**What is the difference between growth and development?** Growth is an increase in mass and size, while development is the organized change in shape and function that turns one stage of an organism into the next.
 
-**A: a seed lies in the ground for two years before it germinates. Is it doing anything?** Very little visibly, but it is maintaining itself, and it is repairing damage and losing water slowly, and it is alive in a state of dormancy.
+**A seed lies in the ground for two years before it germinates. Is it doing anything?** Very little visibly, but it is maintaining itself, and it is repairing damage and losing water slowly, and it is alive in a state of dormancy.
 
-**A: name the property of living things that respiration depends on and the one that depends on nutrition.** Respiration releases energy from food, so it depends on nutrition, and both require the ability to take in energy and use it.
+**Name the property of living things that respiration depends on and the one that depends on nutrition.** Respiration releases energy from food, so it depends on nutrition, and both require the ability to take in energy and use it.
 
 ## What to take away
 

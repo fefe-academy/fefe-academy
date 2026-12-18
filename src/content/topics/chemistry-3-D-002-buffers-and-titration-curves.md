@@ -5,6 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A buffer is a solution that refuses to change its pH, and the mathematics of why it works is the same mathematics as a half-neutralized acid."
@@ -179,17 +180,17 @@ $$
 
 ## Your turn
 
-**A: why does a buffer work when you add acid to it?** The added hydrogen ions are consumed by the conjugate base, shifting the equilibrium to replace them, so the free hydrogen ion concentration barely moves.
+**Why does a buffer work when you add acid to it?** The added hydrogen ions are consumed by the conjugate base, shifting the equilibrium to replace them, so the free hydrogen ion concentration barely moves.
 
-**A: a buffer contains equal amounts of a weak acid and its conjugate base. What is its pH?** Equal amounts means the log term is zero, so the pH equals the pKa of the acid.
+**A buffer contains equal amounts of a weak acid and its conjugate base. What is its pH?** Equal amounts means the log term is zero, so the pH equals the pKa of the acid.
 
-**A: 0.0500 mol of HCl is added to 1.00 dm³ of a buffer containing 0.200 mol dm⁻³ of acetic acid and 0.200 mol dm⁻³ of acetate.** The acetate drops to 0.150 mol dm⁻³ and the acid rises to 0.250 mol dm⁻³, so pH = 4.756 + log(0.150/0.250) = 4.54.
+**0.0500 mol of HCl is added to 1.00 dm³ of a buffer containing 0.200 mol dm⁻³ of acetic acid and 0.200 mol dm⁻³ of acetate.** The acetate drops to 0.150 mol dm⁻³ and the acid rises to 0.250 mol dm⁻³, so pH = 4.756 + log(0.150/0.250) = 4.54.
 
-**A: what is the pH at the equivalence point of 25.0 cm³ of 0.100 mol
+**What is the pH at the equivalence point of 25.0 cm³ of 0.100 mol
 dm⁻³ acetic acid with 0.100 mol dm⁻³ sodium hydroxide?** 8.73, because
 the acetate at 0.0500 mol dm⁻³ hydrolyzes to give [OH⁻] = 5.34×10⁻⁶.
 
-**A: why is a pH meter better than an indicator for a weak acid titrated with a weak base?** Because the curve is irregular and no indicator changes over a sharp enough pH range to mark the equivalence point.
+**Why is a pH meter better than an indicator for a weak acid titrated with a weak base?** Because the curve is irregular and no indicator changes over a sharp enough pH range to mark the equivalence point.
 
 ## What to take away
 

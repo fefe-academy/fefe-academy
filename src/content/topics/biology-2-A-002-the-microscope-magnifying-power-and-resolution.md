@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Magnification makes things bigger. Resolution makes them legible. Here is the physics that decides the smallest thing you can ever see."
@@ -127,15 +128,15 @@ And **electron microscopy** has been pushed further with aberration-corrected le
 
 ## Your turn
 
-**A: what is the total magnification with a 15x eyepiece and a 40x objective?** 600x.
+**What is the total magnification with a 15x eyepiece and a 40x objective?** 600x.
 
-**A: a light microscope uses light of wavelength 500 nm with a numerical aperture of 0.65. What is its resolution?** $0.61 \times 500/0.65 = 469$ nm, so about 0.47 micrometers.
+**A light microscope uses light of wavelength 500 nm with a numerical aperture of 0.65. What is its resolution?** $0.61 \times 500/0.65 = 469$ nm, so about 0.47 micrometers.
 
-**A: why does a school microscope stop being useful past about 1000x?** Because the diffraction limit of visible light is about 200 to 240 nanometers, and beyond that the magnification only enlarges the blur.
+**Why does a school microscope stop being useful past about 1000x?** Because the diffraction limit of visible light is about 200 to 240 nanometers, and beyond that the magnification only enlarges the blur.
 
-**A: why is oil used with the 100x objective?** Oil has nearly the same refractive index as glass, so much less light is bent away at the interface, and more light enters the lens, which improves both brightness and resolution.
+**Why is oil used with the 100x objective?** Oil has nearly the same refractive index as glass, so much less light is bent away at the interface, and more light enters the lens, which improves both brightness and resolution.
 
-**A: a virus is 80 nm across. Can a light microscope resolve it?** No. The best light microscope resolves about 240 nm, so an 80 nm virus is below the limit.
+**A virus is 80 nm across. Can a light microscope resolve it?** No. The best light microscope resolves about 240 nm, so an 80 nm virus is below the limit.
 
 ## What to take away
 

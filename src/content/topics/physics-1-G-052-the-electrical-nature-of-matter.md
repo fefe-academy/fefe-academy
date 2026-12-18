@@ -5,11 +5,12 @@ subject: physics
 unit: "G"
 order: 52
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "How a piece of matter turned out to be mostly empty space with a tiny swarm of electrons in it."
 ---
-A piece of graphite. A copper wire. The rubber on a tyre. The salt in
+A piece of graphite. A copper wire. The rubber on a tire. The salt in
 water. These look nothing alike, and they have one thing in common: they
 are built from atoms, and atoms are mostly nothing.
 
@@ -150,15 +151,15 @@ far sooner, and the count on the meter is the same in both cases.
 
 ## Your turn
 
-**A: what is electricity, in the formal definition?** The set of physical phenomena associated with the presence and motion of matter possessing an electric charge. And it is worth noticing that the definition is about charge, and not about wires.
+**What is electricity, in the formal definition?** The set of physical phenomena associated with the presence and motion of matter possessing an electric charge. And it is worth noticing that the definition is about charge, and not about wires.
 
-**A: what is matter actually made of?** Atoms, which are very nearly empty space: a tiny dense nucleus with electrons around it, and almost all of the volume of the atom is nothing at all.
+**What is matter actually made of?** Atoms, which are very nearly empty space: a tiny dense nucleus with electrons around it, and almost all of the volume of the atom is nothing at all.
 
-**A: what is charge, and what are the two kinds of it?** The property that makes it all work. And there is a positive kind and a negative kind, and every charged thing in the universe has one or the other.
+**What is charge, and what are the two kinds of it?** The property that makes it all work. And there is a positive kind and a negative kind, and every charged thing in the universe has one or the other.
 
-**A: why do the electrons matter more than the protons?** Because the electrons are the ones that move. And they can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.
+**Why do the electrons matter more than the protons?** Because the electrons are the ones that move. And they can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.
 
-**A: where do the electrons come from when you rub a balloon against your jumper?** From one to the other. And the balloon ends up with an excess of electrons and the jumper with a deficit, and both are now charged.
+**Where do the electrons come from when you rub a balloon against your jumper?** From one to the other. And the balloon ends up with an excess of electrons and the jumper with a deficit, and both are now charged.
 
 ## What to take away
 

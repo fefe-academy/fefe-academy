@@ -5,6 +5,7 @@ subject: chemistry
 unit: "G"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The atmosphere, the rain, and the water supply are all chemistry, and all of them are changing."
@@ -83,15 +84,15 @@ $$
 
 ## Your turn
 
-**A: why is unpolluted rain slightly acidic rather than neutral?** Because it dissolves carbon dioxide from the air, and the carbonic acid that forms ionizes enough to give hydronium ions, so the pH is a little below 7.
+**Why is unpolluted rain slightly acidic rather than neutral?** Because it dissolves carbon dioxide from the air, and the carbonic acid that forms ionizes enough to give hydronium ions, so the pH is a little below 7.
 
-**A: what is the hydronium concentration in rain at pH 3.9?** $10^{-3.9} = 1.26 \times 10^{-4}\ \mathrm{mol\,dm^{-3}}$.
+**What is the hydronium concentration in rain at pH 3.9?** $10^{-3.9} = 1.26 \times 10^{-4}\ \mathrm{mol\,dm^{-3}}$.
 
-**A: how much more hydronium is there in rain at pH 4.2 than in unpolluted rain at pH 5.6?** A factor of $10^{5.6-4.2} = 10^{1.4}$, which is about 25 times more.
+**How much more hydronium is there in rain at pH 4.2 than in unpolluted rain at pH 5.6?** A factor of $10^{5.6-4.2} = 10^{1.4}$, which is about 25 times more.
 
-**A: why does a wet scrubber help a coal power station?** It reacts the sulfur dioxide in the stack gas with calcium carbonate, turning an acid gas into calcium sulfate, which is removed as a solid rather than released into the air.
+**Why does a wet scrubber help a coal power station?** It reacts the sulfur dioxide in the stack gas with calcium carbonate, turning an acid gas into calcium sulfate, which is removed as a solid rather than released into the air.
 
-**A: what does the activated carbon layer on top of a rapid sand filter remove?** The organic compounds that cause taste and odor, which pass straight through the sand below it.
+**What does the activated carbon layer on top of a rapid sand filter remove?** The organic compounds that cause taste and odor, which pass straight through the sand below it.
 
 ## What to take away
 

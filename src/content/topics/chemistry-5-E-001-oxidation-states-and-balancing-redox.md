@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The oxidation state of an atom is the charge it would have if every bond were ionic. Get that number right and half of chemistry becomes arithmetic."
@@ -115,15 +116,15 @@ $$
 
 ## Your turn
 
-**A: what is the oxidation state of chromium in $\text{K}_2\text{Cr}_2\text{O}_7$?** The potassiums are +1 each and the oxygens −2 each, so $2(+1) + 2Cr + 7(-2) = 0$, which gives Cr = +6.
+**What is the oxidation state of chromium in $\text{K}_2\text{Cr}_2\text{O}_7$?** The potassiums are +1 each and the oxygens −2 each, so $2(+1) + 2Cr + 7(-2) = 0$, which gives Cr = +6.
 
-**A: why is the oxygen in hydrogen peroxide −1 rather than −2?** Because the rule for −2 applies only when oxygen is not bonded to another oxygen atom. In the peroxide the two oxygens form an O–O bond and share the electrons equally, so each ends up one electron short of −2.
+**Why is the oxygen in hydrogen peroxide −1 rather than −2?** Because the rule for −2 applies only when oxygen is not bonded to another oxygen atom. In the peroxide the two oxygens form an O–O bond and share the electrons equally, so each ends up one electron short of −2.
 
-**A: balance $\text{Cr}_2\text{O}_7^{2-} + \text{Fe}^{2+} \rightarrow \text{Cr}^{3+} + \text{Fe}^{3+}$ in acidic solution.** The reduction half is $Cr_2O_7^{2-} + 14H^+ + 6e^- \rightarrow 2Cr^{3+} + 7H_2O$, and the oxidation half is $Fe^{2+} \rightarrow Fe^{3+} + e^-$, so multiply the iron half by six and add: $Cr_2O_7^{2-} + 14H^+ + 6Fe^{2+} \rightarrow 2Cr^{3+} + 7H_2O + 6Fe^{3+}$. 
+**Balance $\text{Cr}_2\text{O}_7^{2-} + \text{Fe}^{2+} \rightarrow \text{Cr}^{3+} + \text{Fe}^{3+}$ in acidic solution.** The reduction half is $Cr_2O_7^{2-} + 14H^+ + 6e^- \rightarrow 2Cr^{3+} + 7H_2O$, and the oxidation half is $Fe^{2+} \rightarrow Fe^{3+} + e^-$, so multiply the iron half by six and add: $Cr_2O_7^{2-} + 14H^+ + 6Fe^{2+} \rightarrow 2Cr^{3+} + 7H_2O + 6Fe^{3+}$. 
 
-**A: what is the oxidation state of nitrogen in ammonium nitrate, $\text{NH}_4\text{NO}_3$?** The ammonium nitrogen is −3 and the nitrate nitrogen is +5, because the compound is better written as $\text{NH}_4^+$ and $\text{NO}_3^-$. 
+**What is the oxidation state of nitrogen in ammonium nitrate, $\text{NH}_4\text{NO}_3$?** The ammonium nitrogen is −3 and the nitrate nitrogen is +5, because the compound is better written as $\text{NH}_4^+$ and $\text{NO}_3^-$. 
 
-**A: why does an oxidizing agent get reduced?** An oxidizing agent gains electrons, and gaining electrons lowers its oxidation state, so it is reduced.
+**Why does an oxidizing agent get reduced?** An oxidizing agent gains electrons, and gaining electrons lowers its oxidation state, so it is reduced.
 
 ## What to take away
 

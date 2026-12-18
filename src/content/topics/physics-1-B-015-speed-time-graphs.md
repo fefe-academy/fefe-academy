@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 15
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-015-speed-time-graphs.pdf"
@@ -62,7 +63,7 @@ squared. And the negative sign says it is slowing down.
 ## The area under the line
 
 And now the surprising part. And **the area under the speed–time graph is
-the distance travelled.**
+the distance traveled.**
 
 And here is why it works. And imagine the journey is one second long and
 you are doing ten meters per second. And the distance is ten meters. And
@@ -155,20 +156,20 @@ being everything the vehicle covered.
 
 ## Your turn
 
-**A: what does the gradient of a speed-time graph give you?** The acceleration. And it is the same rise-over-run as before, except that now the quantity on the vertical axis is speed and the one along the bottom is time.
+**What does the gradient of a speed-time graph give you?** The acceleration. And it is the same rise-over-run as before, except that now the quantity on the vertical axis is speed and the one along the bottom is time.
 
-**A: what does the area under a speed-time graph give you?** The distance traveled. And it is the surprising one, because an area under a graph is not the kind of thing you normally read off a graph, and it works because the height of the strip is the speed and its width is the time.
+**What does the area under a speed-time graph give you?** The distance traveled. And it is the surprising one, because an area under a graph is not the kind of thing you normally read off a graph, and it works because the height of the strip is the speed and its width is the time.
 
-**A: a car accelerates from rest at 5 meters per second squared for 4 seconds, then holds a steady 20 meters per second for 10 seconds. How far does it go?** 240 meters. And the first part is a triangle: half of 4 times 20, which is 40 meters. And the second part is a rectangle: 20 times 10, which is 200 meters. And 40 plus 200 is 240.
+**A car accelerates from rest at 5 meters per second squared for 4 seconds, then holds a steady 20 meters per second for 10 seconds. How far does it go?** 240 meters. And the first part is a triangle: half of 4 times 20, which is 40 meters. And the second part is a rectangle: 20 times 10, which is 200 meters. And 40 plus 200 is 240.
 
-**A: what does a horizontal line on a speed-time graph mean?** That the speed is constant, and so the acceleration is zero. And a line sloping downward means the object is slowing down, and the steepness of that slope is how fast it is slowing.
+**What does a horizontal line on a speed-time graph mean?** That the speed is constant, and so the acceleration is zero. And a line sloping downward means the object is slowing down, and the steepness of that slope is how fast it is slowing.
 
-**A: why is the area under the graph so useful?** Because it means you can get the distance from a graph of speed alone, with no measuring of the road at all. And that is how you find out how far a car went when all you have is its speedometer reading over time.
+**Why is the area under the graph so useful?** Because it means you can get the distance from a graph of speed alone, with no measuring of the road at all. And that is how you find out how far a car went when all you have is its speedometer reading over time.
 
 ## What to take away
 
 The height is the speed. The gradient is the acceleration. The area
-underneath is the distance travelled. Three different things, one
+underneath is the distance traveled. Three different things, one
 picture. Flat means constant speed, sloping up means speeding up,
 sloping down means slowing down.
 

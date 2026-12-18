@@ -5,6 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "From the first division of the germ cell to the milk in the mammary gland, animal reproduction is a sequence of hormonal cycles layered on top of cell division."
@@ -79,15 +80,15 @@ And the second calculation is the hormone concentrations. And human chorionic go
 
 ## Your turn
 
-**A: why is there a huge difference in the number of gametes produced by males and females?** Because spermatogenesis is a continuous process from puberty while oogenesis is a fixed stock set before birth, and most oocytes degenerate without ever being ovulated.
+**Why is there a huge difference in the number of gametes produced by males and females?** Because spermatogenesis is a continuous process from puberty while oogenesis is a fixed stock set before birth, and most oocytes degenerate without ever being ovulated.
 
-**A: what does the LH surge do?** It triggers ovulation about 36 hours after it begins, and it converts the ruptured follicle into the corpus luteum, and the progesterone the corpus luteum then makes is what maintains the pregnancy.
+**What does the LH surge do?** It triggers ovulation about 36 hours after it begins, and it converts the ruptured follicle into the corpus luteum, and the progesterone the corpus luteum then makes is what maintains the pregnancy.
 
-**A: why is the release of GnRH in pulses rather than continuous?** Because the pituitary desensitizes to continuous GnRH, and the pulse frequency carries information about the stage of the cycle.
+**Why is the release of GnRH in pulses rather than continuous?** Because the pituitary desensitizes to continuous GnRH, and the pulse frequency carries information about the stage of the cycle.
 
-**A: with a 25% chance of conception per cycle, what is the expected number of cycles to conceive and the standard deviation?** The expected number is 1 divided by 0.25, which is 4 cycles, and the standard deviation is the square root of 0.75 divided by 0.25, which is about 3.46 cycles.
+**With a 25% chance of conception per cycle, what is the expected number of cycles to conceive and the standard deviation?** The expected number is 1 divided by 0.25, which is 4 cycles, and the standard deviation is the square root of 0.75 divided by 0.25, which is about 3.46 cycles.
 
-**A: how does the feedback loop work during labor?** The contractions of the uterus stretch the cervix, and the stretch causes more oxytocin to be released from the posterior pituitary, and the stronger contractions stretch the cervix further.
+**How does the feedback loop work during labor?** The contractions of the uterus stretch the cervix, and the stretch causes more oxytocin to be released from the posterior pituitary, and the stronger contractions stretch the cervix further.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A pencil in a glass of water looks broken. Nothing is broken, and the explanation is the speed of light changing."
@@ -177,27 +178,27 @@ so it must bend towards the normal — and 22° is less than 30°. Correct.
 
 ## Your turn
 
-**A: why does a pool look deeper than it is?** Light from the bottom
+**Why does a pool look deeper than it is?** Light from the bottom
 travels up through water, which is slower, so it bends towards the
 normal on the way out, and your eye traces it back to a point deeper than
 the bottom.
 
-**A: why is a rough wall not a mirror?** Its surface normals point in
+**Why is a rough wall not a mirror?** Its surface normals point in
 every direction, so the reflection scatters rather than staying
 parallel.
 
-**A: light goes from water into air at an angle of incidence of 50°.
+**Light goes from water into air at an angle of incidence of 50°.
 What is the angle of refraction?** $\sin\theta_2 = 1.33 \times
 \sin 50° = 1.019$, which is more than 1 — so there is **total internal
 reflection**, and no ray leaves at all.
 
-**A: why does a rainbow form?** **The refractive index of materials
+**Why does a rainbow form?** **The refractive index of materials
 varies with the wavelength of light, and thus the angle of the refraction
 also varies correspondingly. This is called dispersion and allows
 certain prisms and raindrops in rainbows to divide white light into its
 constituent spectral colors.**
 
-**A: why does a stick look bent when it is half in the water?** The light coming from the submerged part of the stick is refracted at the surface on its way to your eye, so it reaches you from a direction that does not match the straight line. Your brain places the stick along that line, and it looks bent.
+**Why does a stick look bent when it is half in the water?** The light coming from the submerged part of the stick is refracted at the surface on its way to your eye, so it reaches you from a direction that does not match the straight line. Your brain places the stick along that line, and it looks bent.
 
 ## What to take away
 

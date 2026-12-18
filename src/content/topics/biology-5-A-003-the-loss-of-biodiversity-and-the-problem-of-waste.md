@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Biodiversity is not a decoration on the functioning of an ecosystem, it is the functioning, and the waste problem is the clearest place where that is visible."
@@ -91,15 +92,15 @@ And that is about 780,000 tonnes of oxygen destroyed in one dead zone in one yea
 
 ## Your turn
 
-**A: why does a more diverse ecosystem handle disturbance better?** Because functional redundancy means several species can fill each role, so losing one is absorbed, and the genetic diversity within species lets the survivors respond to a new pathogen or a new condition.
+**Why does a more diverse ecosystem handle disturbance better?** Because functional redundancy means several species can fill each role, so losing one is absorbed, and the genetic diversity within species lets the survivors respond to a new pathogen or a new condition.
 
-**A: what did the split-lake experiment at the Experimental Lakes Area show?** That the lakes were phosphorus-limited rather than nitrogen-limited, and that adding phosphate was what triggered the algal blooms, which was a decisive finding because it identified a specific limiting nutrient.
+**What did the split-lake experiment at the Experimental Lakes Area show?** That the lakes were phosphorus-limited rather than nitrogen-limited, and that adding phosphate was what triggered the algal blooms, which was a decisive finding because it identified a specific limiting nutrient.
 
-**A: what makes a species invasive rather than merely introduced?** An introduced species becomes invasive when it causes economic or environmental harm, and the usual hallmarks are a rapid reproduction rate, an efficient dispersal mechanism and the ability to persist at low densities before the population grows.
+**What makes a species invasive rather than merely introduced?** An introduced species becomes invasive when it causes economic or environmental harm, and the usual hallmarks are a rapid reproduction rate, an efficient dispersal mechanism and the ability to persist at low densities before the population grows.
 
-**A: a country produces 400,000 tonnes of plastic a year with a population of 10 million. What is the per capita figure, and what mass is untreated if 79% is untreated?** The per capita figure is 400,000 times 1,000 divided by 10 million, which is 40 kilograms, and the untreated mass is 400,000 times 0.79, which is 316,000 tonnes a year.
+**A country produces 400,000 tonnes of plastic a year with a population of 10 million. What is the per capita figure, and what mass is untreated if 79% is untreated?** The per capita figure is 400,000 times 1,000 divided by 10 million, which is 40 kilograms, and the untreated mass is 400,000 times 0.79, which is 316,000 tonnes a year.
 
-**A: why is plastic in the ocean worse than plastic in a landfill?** Because in the ocean it fragments into ever smaller pieces that enter the food chain, and 90% of seabirds now carry plastic in their bodies, and the fragments persist for centuries, while landfill plastic at least stays in one place.
+**Why is plastic in the ocean worse than plastic in a landfill?** Because in the ocean it fragments into ever smaller pieces that enter the food chain, and 90% of seabirds now carry plastic in their bodies, and the fragments persist for centuries, while landfill plastic at least stays in one place.
 
 ## What to take away
 

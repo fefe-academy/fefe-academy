@@ -5,6 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Molten salt gives you sodium metal. The same salt dissolved in water gives you hydrogen. The difference is what the water does at the electrodes."
@@ -75,15 +76,15 @@ $
 
 ## Your turn
 
-**A: why does molten sodium chloride give sodium metal but aqueous sodium chloride give hydrogen?** The sodium ion is far too hard to reduce, at −2.71 V, so in water the hydrogen ions of the water are reduced instead, and the sodium stays in solution as an ion.
+**Why does molten sodium chloride give sodium metal but aqueous sodium chloride give hydrogen?** The sodium ion is far too hard to reduce, at −2.71 V, so in water the hydrogen ions of the water are reduced instead, and the sodium stays in solution as an ion.
 
-**A: what current deposits 2.50 g of copper in one hour?** $n(Cu) = 2.50/63.546 = 0.03935$ mol, needing 0.07870 mol of electrons, which is 7593 C, so $I = 7593/3600 = 2.11$ A.
+**What current deposits 2.50 g of copper in one hour?** $n(Cu) = 2.50/63.546 = 0.03935$ mol, needing 0.07870 mol of electrons, which is 7593 C, so $I = 7593/3600 = 2.11$ A.
 
-**A: how much chlorine comes off a cell carrying 3.00 A for 20.0 minutes?** $Q = 3600$ C, so $n(e^-) = 0.03732$ mol and $n(Cl_2) = 0.01866$ mol, which is 1.32 g.
+**How much chlorine comes off a cell carrying 3.00 A for 20.0 minutes?** $Q = 3600$ C, so $n(e^-) = 0.03732$ mol and $n(Cl_2) = 0.01866$ mol, which is 1.32 g.
 
-**A: why does concentrated brine give chlorine and dilute brine give oxygen?** Chloride is easier to oxidize than the water when there is a lot of it, and the overpotential for releasing oxygen is high, so concentration decides which reaction wins.
+**Why does concentrated brine give chlorine and dilute brine give oxygen?** Chloride is easier to oxidize than the water when there is a lot of it, and the overpotential for releasing oxygen is high, so concentration decides which reaction wins.
 
-**A: what would you expect the mass ratio of copper to silver to be, for the same charge passed through the two cells in series?** The ratio of the equivalent weights, which is $(107.87/1)/(63.546/2) = 3.40$ to 1.
+**What would you expect the mass ratio of copper to silver to be, for the same charge passed through the two cells in series?** The ratio of the equivalent weights, which is $(107.87/1)/(63.546/2) = 3.40$ to 1.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Almost no scientific result is one person's work, and the checks that make a result trustworthy are social, institutional and spread over decades."
@@ -83,15 +84,15 @@ And a single small study has a 70% chance of missing a real effect, and that is 
 
 ## Your turn
 
-**A: what does peer review actually check?** It checks the quality of the work and the clarity of the argument and the adequacy of the methods, and it is not a certificate that the conclusion is true.
+**What does peer review actually check?** It checks the quality of the work and the clarity of the argument and the adequacy of the methods, and it is not a certificate that the conclusion is true.
 
-**A: what is p-hacking and why does it inflate false positives?** It is running the same data through many tests and reporting only the one that crosses the threshold, and with 20 tests at a 5% threshold the chance of at least one false positive is about 64%.
+**What is p-hacking and why does it inflate false positives?** It is running the same data through many tests and reporting only the one that crosses the threshold, and with 20 tests at a 5% threshold the chance of at least one false positive is about 64%.
 
-**A: why is a null result from a small study not evidence that there is no effect?** Because a small study has low statistical power, so a 30% chance of detecting a real effect means a 70% chance of missing one, and the null result therefore carries very little information.
+**Why is a null result from a small study not evidence that there is no effect?** Because a small study has low statistical power, so a 30% chance of detecting a real effect means a 70% chance of missing one, and the null result therefore carries very little information.
 
-**A: why is a shared sequence database scientifically valuable?** Because it makes the result checkable by anyone, citable, and reusable, so later work depends on it rather than repeating it, and the first genome sequence was deposited in 1977.
+**Why is a shared sequence database scientifically valuable?** Because it makes the result checkable by anyone, citable, and reusable, so later work depends on it rather than repeating it, and the first genome sequence was deposited in 1977.
 
-**A: what did Henry Oldenburg contribute, and when was the term peer review first used?** Oldenburg, who died in 1677, is regarded as the father of modern scientific peer review, and the term itself was not used until the early 1970s, with Nature making it standard practice in 1973.
+**What did Henry Oldenburg contribute, and when was the term peer review first used?** Oldenburg, who died in 1677, is regarded as the father of modern scientific peer review, and the term itself was not used until the early 1970s, with Nature making it standard practice in 1973.
 
 ## What to take away
 

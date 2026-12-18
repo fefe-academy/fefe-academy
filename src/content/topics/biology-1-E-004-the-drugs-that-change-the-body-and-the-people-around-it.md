@@ -5,6 +5,7 @@ subject: biology
 unit: "E"
 order: 4
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "What a drug does to a body, why some of them are so hard to stop, and why the people around you are part of the story."
@@ -48,13 +49,13 @@ And here is the arithmetic of a single drink, because it makes the
 concentration concrete.
 
 And spirits are labeled by the percentage of the liquid that is ethanol,
-and a 40 percent spirit is 40 millilitres of ethanol in every 100
-millilitres of liquid. And so a 25 mL measure of it holds 10 mL of pure
-ethanol, and ethanol has a density of about 0.79 grams per millilitre, so
+and a 40 percent spirit is 40 milliliters of ethanol in every 100
+milliliters of liquid. And so a 25 mL measure of it holds 10 mL of pure
+ethanol, and ethanol has a density of about 0.79 grams per milliliter, so
 that 10 mL weighs about 7.9 grams of pure alcohol.
 
 And that is the number that matters, and it is worth knowing, because the
-label tells you the percentage and the size tells you the millilitres,
+label tells you the percentage and the size tells you the milliliters,
 and the mass of pure alcohol is what every medical guideline is written
 against.
 
@@ -140,25 +141,25 @@ clearly means.
 
 ## Your turn
 
-**A: why does inhaled nicotine reach the brain so fast?** Because the
+**Why does inhaled nicotine reach the brain so fast?** Because the
 lungs are built for gas exchange, with a huge thin surface right next to
 the blood, so the nicotine is in the bloodstream and at the brain within
 seconds.
 
-**A: what is tolerance, and why does it matter?** It is the body's
+**What is tolerance, and why does it matter?** It is the body's
 adjustment to a repeated dose, so the same effect takes more and more,
 and the withdrawal when you stop is the body reacting to the change.
 
-**A: how much pure alcohol is in a 25 mL measure of a 40 percent
-spirit?** About 7.9 grams, because 10 millilitres of ethanol at a
-density of 0.79 grams per millilitre comes to that.
+**How much pure alcohol is in a 25 mL measure of a 40 percent
+spirit?** About 7.9 grams, because 10 milliliters of ethanol at a
+density of 0.79 grams per milliliter comes to that.
 
-**A: why is passive smoking a biology topic rather than just a bad
+**Why is passive smoking a biology topic rather than just a bad
 habit?** Because the smoke carries the same carbon monoxide and tar into
 the air other people breathe, so the effect crosses from the smoker into
 the room.
 
-**A: what is the difference between a question about legality and a
+**What is the difference between a question about legality and a
 question about safety?** Legality asks what a state has decided to do
 about a behavior. Safety asks what the substance does to a body. And
 they have different answers.

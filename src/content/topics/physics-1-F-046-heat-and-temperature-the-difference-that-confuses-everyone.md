@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 46
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "Heat is energy in transit. Temperature is a measure of hotness. They are not the same, and the difference matters."
@@ -155,15 +156,15 @@ resistor loses its energy as heat.
 
 ## Your turn
 
-**A: what is heat, and how is it different from the energy a body carries?** Energy in transfer between a body and its surroundings, other than through work or through the transfer of matter. And the phrase in transfer is doing all the work: heat is a process, not a thing you can have.
+**What is heat, and how is it different from the energy a body carries?** Energy in transfer between a body and its surroundings, other than through work or through the transfer of matter. And the phrase in transfer is doing all the work: heat is a process, not a thing you can have.
 
-**A: what does temperature measure, in terms of the particles in a body?** A macroscopic state variable that reflects the average kinetic energy of the particles in a system. And it gives a quantitative measure of how hot something is, and it is a property of the collection and not of any one particle.
+**What does temperature measure, in terms of the particles in a body?** A macroscopic state variable that reflects the average kinetic energy of the particles in a system. And it gives a quantitative measure of how hot something is, and it is a property of the collection and not of any one particle.
 
-**A: what is the unit of heat?** The joule. And heat is energy being transferred, so it is measured in exactly the same unit as every other form of energy.
+**What is the unit of heat?** The joule. And heat is energy being transferred, so it is measured in exactly the same unit as every other form of energy.
 
-**A: a metal spoon and a wooden spoon are both in a hot drink. Why does the metal one feel colder?** Because they are both at the same temperature, and the metal conducts heat away from your hand far faster, so it feels colder. And the wood barely conducts at all, so it feels almost like the drink itself.
+**A metal spoon and a wooden spoon are both in a hot drink. Why does the metal one feel colder?** Because they are both at the same temperature, and the metal conducts heat away from your hand far faster, so it feels colder. And the wood barely conducts at all, so it feels almost like the drink itself.
 
-**A: what are the three ways heat can get into something?** Conduction, convection and radiation. And they are three different mechanisms rather than three names for one, and which one is doing the work depends entirely on the situation.
+**What are the three ways heat can get into something?** Conduction, convection and radiation. And they are three different mechanisms rather than three names for one, and which one is doing the work depends entirely on the situation.
 
 ## What to take away
 

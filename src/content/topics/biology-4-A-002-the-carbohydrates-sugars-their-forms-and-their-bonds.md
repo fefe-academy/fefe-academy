@@ -5,6 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Carbohydrates are the simplest of the four great biomolecules and the most structurally varied, and they are built by one bond and broken by one bond."
@@ -93,15 +94,15 @@ And the chain is 90% the mass of the monomers it came from.
 
 ## Your turn
 
-**A: why does iodine turn blue-black with starch but not with cellulose?** Because the alpha-1,4 bonds make the amylose chain helical and the helix has a cavity that fits iodine, and the beta-1,4 bonds of cellulose make a straight ribbon with no such cavity.
+**Why does iodine turn blue-black with starch but not with cellulose?** Because the alpha-1,4 bonds make the amylose chain helical and the helix has a cavity that fits iodine, and the beta-1,4 bonds of cellulose make a straight ribbon with no such cavity.
 
-**A: how many stereoisomers does a monosaccharide with 5 chiral carbons have?** Two to the power of 5, which is 32, and that is why a hexose such as glucose, with four chiral carbons, has 16 stereoisomers of which only two are actually glucose.
+**How many stereoisomers does a monosaccharide with 5 chiral carbons have?** Two to the power of 5, which is 32, and that is why a hexose such as glucose, with four chiral carbons, has 16 stereoisomers of which only two are actually glucose.
 
-**A: what is the difference between sucrose and maltose in terms of which plants and animals handle them?** Sucrose is glucose plus fructose joined alpha-1,2 and is the transport sugar of plants, and it must be hydrolyzed by sucrase, while maltose is glucose plus glucose joined alpha-1,4 and is the product of starch breakdown, and it is hydrolyzed by maltase.
+**What is the difference between sucrose and maltose in terms of which plants and animals handle them?** Sucrose is glucose plus fructose joined alpha-1,2 and is the transport sugar of plants, and it must be hydrolyzed by sucrase, while maltose is glucose plus glucose joined alpha-1,4 and is the product of starch breakdown, and it is hydrolyzed by maltase.
 
-**A: a food label says 30 grams of carbohydrate per 100 grams. Roughly how many kilocalories does that contribute?** At about 3.9 kilocalories per gram for carbohydrate, that is 30 times 3.9, which is 117 kilocalories per 100 grams.
+**A food label says 30 grams of carbohydrate per 100 grams. Roughly how many kilocalories does that contribute?** At about 3.9 kilocalories per gram for carbohydrate, that is 30 times 3.9, which is 117 kilocalories per 100 grams.
 
-**A: why can a cow live on grass but a human cannot?** Grass is cellulose, a beta-1,4 linked glucose polymer, and the bacteria in the cow's rumen make cellulase, which hydrolyzes those bonds, while a human makes no cellulase and cannot break them.
+**Why can a cow live on grass but a human cannot?** Grass is cellulose, a beta-1,4 linked glucose polymer, and the bacteria in the cow's rumen make cellulase, which hydrolyzes those bonds, while a human makes no cellulase and cannot break them.
 
 ## What to take away
 

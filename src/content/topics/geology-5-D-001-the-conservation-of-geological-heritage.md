@@ -5,6 +5,7 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The final unit of the course is about responsibility, and this lesson is about the oldest responsibility: looking after the record itself."
@@ -101,15 +102,15 @@ And so the arithmetic is: spend 24,000 dollars now to record a site that will be
 
 ## Your turn
 
-**A: why is geological heritage protected more weakly than archaeological heritage?** Because it is often perceived as renewable, when an exposure of rock is a product of 4.5 billion years and cannot be remade.
+**Why is geological heritage protected more weakly than archaeological heritage?** Because it is often perceived as renewable, when an exposure of rock is a product of 4.5 billion years and cannot be remade.
 
-**A: what is the replacement cost argument?** It is the argument that the value of a site is what it would cost to replace the information it holds, which is the cost of the survey plus the cost of an equivalent facility.
+**What is the replacement cost argument?** It is the argument that the value of a site is what it would cost to replace the information it holds, which is the cost of the survey plus the cost of an equivalent facility.
 
-**A: a course of 120 students visits a site annually for 20 years, valued at 50 dollars per student. What is the total value?** 120 times 20 times 50, which is 120,000 dollars.
+**A course of 120 students visits a site annually for 20 years, valued at 50 dollars per student. What is the total value?** 120 times 20 times 50, which is 120,000 dollars.
 
-**A: a 40-meter cliff of soft rock erodes at 2 meters per year. How long does it last, and what is the documentation cost worth?** 20 years, and about 24,000 dollars for a survey of 2 square kilometers is well spent because the alternative is nothing.
+**A 40-meter cliff of soft rock erodes at 2 meters per year. How long does it last, and what is the documentation cost worth?** 20 years, and about 24,000 dollars for a survey of 2 square kilometers is well spent because the alternative is nothing.
 
-**A: name the four values used to assess a geological site?** Scientific, educational, aesthetic and economic.
+**Name the four values used to assess a geological site?** Scientific, educational, aesthetic and economic.
 
 ## What to take away
 

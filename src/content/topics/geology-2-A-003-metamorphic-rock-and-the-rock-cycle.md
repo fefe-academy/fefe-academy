@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Metamorphic rock is rock that changed in the solid state, and the minerals it grew tell you exactly how hot and how squeezed it was."
@@ -83,15 +84,15 @@ And the whole circulation is powered by the heat coming out of the Earth, which 
 
 ## Your turn
 
-**A: why does rock deform without melting?** Because the solid state is not rigid: atoms can migrate slowly through the crystal lattice, and bonds can break and reform, given enough time and enough heat.
+**Why does rock deform without melting?** Because the solid state is not rigid: atoms can migrate slowly through the crystal lattice, and bonds can break and reform, given enough time and enough heat.
 
-**A: a non-foliated metamorphic rock tells you what about the pressure it formed under?** That the confining pressure dominated over the directed pressure, because its equant minerals had no shape to align.
+**A non-foliated metamorphic rock tells you what about the pressure it formed under?** That the confining pressure dominated over the directed pressure, because its equant minerals had no shape to align.
 
-**A: which index minerals would you expect in a high-grade rock, and how do you know the order?** Garnet, staurolite and kyanite, because the standard sequence runs chlorite, biotite, garnet, staurolite, kyanite, and each appears at a higher temperature than the last.
+**Which index minerals would you expect in a high-grade rock, and how do you know the order?** Garnet, staurolite and kyanite, because the standard sequence runs chlorite, biotite, garnet, staurolite, kyanite, and each appears at a higher temperature than the last.
 
-**A: calculate the pressure at 20 kilometers in rock of density 2,700 kilograms per cubic meter?** $2700 \times 9.81 \times 20000 \approx 5.3 \times 10^8$ Pa, or 530 megapascals.
+**Calculate the pressure at 20 kilometers in rock of density 2,700 kilograms per cubic meter?** $2700 \times 9.81 \times 20000 \approx 5.3 \times 10^8$ Pa, or 530 megapascals.
 
-**A: why is marble usually free of fossils?** Because the recrystallization that makes marble destroys the original shells and skeletal remains and replaces them with interlocking calcite crystals.
+**Why is marble usually free of fossils?** Because the recrystallization that makes marble destroys the original shells and skeletal remains and replaces them with interlocking calcite crystals.
 
 ## What to take away
 

@@ -1,10 +1,11 @@
 ---
-title: "The Periodic Table: Reading the Patterns"
+title: "The Periodic Table: Why It Has That Shape"
 level: 2
 subject: chemistry
 unit: "A"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "The periodic table is not a filing system. It is a map of which atoms have the same outer electrons."
@@ -100,7 +101,7 @@ the one that predicts whether two atoms will bond.**
 of electrons.**
 
 **And the trend is simple.** It rises across a row and falls down a
-group. Fluorine is the most electronegative element; caesium is the
+group. Fluorine is the most electronegative element; cesium is the
 least.
 
 **And the practical use is this: if two bonded atoms have very different
@@ -160,23 +161,23 @@ And the difference says nothing about bond strength, and nothing about how the s
 
 ## Your turn
 
-**A: why is chlorine in the same column as fluorine, but not the same
+**Why is chlorine in the same column as fluorine, but not the same
 row as sodium?** The column is the outer electron count — both have
 seven. The row is the number of shells.
 
-**A: an element is in group 12. How many outer electrons does it have?**
+**An element is in group 12. How many outer electrons does it have?**
 The simple rule gives two, but the d-block metals make this one a
 special case: zinc has a full 3d subshell and a full 4s, so its outer
 electrons behave differently from the group 2 metals.
 
-**A: which bond would you expect between sodium and chlorine?** Ionic.
+**Which bond would you expect between sodium and chlorine?** Ionic.
 Their electronegativities are far apart.
 
-**A: why is a chloride ion bigger than a chlorine atom?** The atom
+**Why is a chloride ion bigger than a chlorine atom?** The atom
 gains an electron; the same protons now hold more electrons, so the
 cloud spreads.
 
-**A: an atom is smaller than the element to its left in the same
+**An atom is smaller than the element to its left in the same
 period. Why?** More protons in the same shell pull the electrons in
 harder.
 

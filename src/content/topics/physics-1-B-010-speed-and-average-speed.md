@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 10
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-010-speed-and-average-speed.pdf"
@@ -20,7 +21,7 @@ why is the whole point of this lesson.
 ## The formula
 
 Speed tells you how fast something is moving. And it tells you by dividing
-the distance travelled by the time it took.
+the distance traveled by the time it took.
 
 
 $
@@ -164,15 +165,15 @@ and your answer is in kilometers per hour, you have not finished yet.
 
 ## Your turn
 
-**A: how is average speed calculated, and what is its weakness as a single number?** The total distance divided by the total time. And it is a single number that summarizes the whole journey, and that is exactly its strength and its weakness.
+**How is average speed calculated, and what is its weakness as a single number?** The total distance divided by the total time. And it is a single number that summarizes the whole journey, and that is exactly its strength and its weakness.
 
-**A: a train travels 150 kilometers in 2 hours 30 minutes. What is its average speed?** 60 kilometers per hour, because 2 hours 30 minutes is 2.5 hours, and 150 divided by 2.5 is 60. And putting the time into hours first is the step that makes it come out right.
+**A train travels 150 kilometers in 2 hours 30 minutes. What is its average speed?** 60 kilometers per hour, because 2 hours 30 minutes is 2.5 hours, and 150 divided by 2.5 is 60. And putting the time into hours first is the step that makes it come out right.
 
-**A: you drive ten kilometers at sixty kilometers per hour and then ten kilometers at thirty. What is your average speed for the whole trip, and why is it not forty-five?** That the speed on each part of the journey can be completely different, and the average hides it. And the first ten kilometers at sixty took ten minutes while the second ten at thirty took twenty, so two thirds of the time was spent at thirty. Twenty kilometers over half an hour is forty kilometers per hour, not forty-five.
+**You drive ten kilometers at sixty kilometers per hour and then ten kilometers at thirty. What is your average speed for the whole trip, and why is it not forty-five?** That the speed on each part of the journey can be completely different, and the average hides it. And the first ten kilometers at sixty took ten minutes while the second ten at thirty took twenty, so two thirds of the time was spent at thirty. Twenty kilometers over half an hour is forty kilometers per hour, not forty-five.
 
-**A: what does an average speed not tell you?** The speed at any particular moment. And it does not tell you whether you were speeding up or slowing down, and it does not tell you whether there was a long wait, because a stopped hour counts the same as a fast hour.
+**What does an average speed not tell you?** The speed at any particular moment. And it does not tell you whether you were speeding up or slowing down, and it does not tell you whether there was a long wait, because a stopped hour counts the same as a fast hour.
 
-**A: what units do you measure speed in?** Meters per second, or kilometers per hour. And the units have to be written down, because the number on its own does not say whether you were doing 60 or 0.06, and those are very different speeds.
+**What units do you measure speed in?** Meters per second, or kilometers per hour. And the units have to be written down, because the number on its own does not say whether you were doing 60 or 0.06, and those are very different speeds.
 
 ## What to take away
 

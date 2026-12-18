@@ -5,6 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One star, eight planets, a belt of leftovers and a vast halo of icy debris: the solar system is mostly empty space, and the empty space is the point."
@@ -73,15 +74,15 @@ And Kepler's third law is also how exoplanets were found, because when a planet 
 
 ## Your turn
 
-**A: what fraction of the solar system's mass is in the Sun, and why does that matter for life?** The Sun holds 99.86% of the mass, and it matters because the planets are a very small leftover, and the leftover is what the Earth is made of, along with the debris that never gathered into a planet.
+**What fraction of the solar system's mass is in the Sun, and why does that matter for life?** The Sun holds 99.86% of the mass, and it matters because the planets are a very small leftover, and the leftover is what the Earth is made of, along with the debris that never gathered into a planet.
 
-**A: why are the inner planets rocky and the outer planets gaseous?** The disc of the forming solar system had a temperature gradient, and rock and metal could only condense in the hot inner region, while water, ammonia and methane stayed as ice further out, where they could be gathered into large cores that captured gas around them.
+**Why are the inner planets rocky and the outer planets gaseous?** The disc of the forming solar system had a temperature gradient, and rock and metal could only condense in the hot inner region, while water, ammonia and methane stayed as ice further out, where they could be gathered into large cores that captured gas around them.
 
-**A: a planet orbits its star with a period of 10 years. What is the radius of its orbit in astronomical units?** The cube root of 10 squared, which is the cube root of 100, which is 4.64 astronomical units.
+**A planet orbits its star with a period of 10 years. What is the radius of its orbit in astronomical units?** The cube root of 10 squared, which is the cube root of 100, which is 4.64 astronomical units.
 
-**A: what is the Oort cloud and why does it matter?** It is a vast halo of icy bodies surrounding the solar system, probably starting beyond 2,000 astronomical units, and it is the source of the long-period comets, and it preserves the early composition of the disc the solar system formed from.
+**What is the Oort cloud and why does it matter?** It is a vast halo of icy bodies surrounding the solar system, probably starting beyond 2,000 astronomical units, and it is the source of the long-period comets, and it preserves the early composition of the disc the solar system formed from.
 
-**A: how were exoplanets first detected, and how does that confirm Kepler's third law?** By measuring the wobble a planet induces in its star, either spectroscopically or by the timing of transits, and the orbital period that comes out of the measurement matches the one predicted by the third law from the orbital radius.
+**How were exoplanets first detected, and how does that confirm Kepler's third law?** By measuring the wobble a planet induces in its star, either spectroscopically or by the timing of transits, and the orbital period that comes out of the measurement matches the one predicted by the third law from the orbital radius.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
+updated: "2026-11-30"
 video: null
 duration: null
 cover: "You can never predict when a single atom will decay. You can predict, exactly, how long it takes for half of them to go."
@@ -169,15 +170,15 @@ something is.
 
 ## Your turn
 
-**A: a sample has 800 atoms of a substance with a half-life of 4 days. How many are left after 12 days?** Three half-lives: 800 → 400 → 200 → 100. **100 atoms.**
+**A sample has 800 atoms of a substance with a half-life of 4 days. How many are left after 12 days?** Three half-lives: 800 → 400 → 200 → 100. **100 atoms.**
 
-**A: why is carbon-14 useful for dating and uranium-238 not, for the same task?** Carbon-14's half-life is about 5,730 years, so it is useful for material up to tens of thousands of years old. Uranium-238's is about 4.5 billion years, so by the time you have measurable decay, the sample is geologically old.
+**Why is carbon-14 useful for dating and uranium-238 not, for the same task?** Carbon-14's half-life is about 5,730 years, so it is useful for material up to tens of thousands of years old. Uranium-238's is about 4.5 billion years, so by the time you have measurable decay, the sample is geologically old.
 
-**A: a bone has 25% of the carbon-14 it had when the animal died. How long has it been?** Two half-lives: 100% → 50% → 25%. **About 11,460 years.**
+**A bone has 25% of the carbon-14 it had when the animal died. How long has it been?** Two half-lives: 100% → 50% → 25%. **About 11,460 years.**
 
-**A: why does radioactive decay change the element?** Because the number of protons in the nucleus changes, and the number of protons is what defines the element.
+**Why does radioactive decay change the element?** Because the number of protons in the nucleus changes, and the number of protons is what defines the element.
 
-**A: a rock contains uranium and lead. Is that evidence of decay?** Yes. Uranium decays into lead through a chain, so lead in old rock is partly radiogenic.
+**A rock contains uranium and lead. Is that evidence of decay?** Yes. Uranium decays into lead through a chain, so lead in old rock is partly radiogenic.
 
 ## What to take away
 

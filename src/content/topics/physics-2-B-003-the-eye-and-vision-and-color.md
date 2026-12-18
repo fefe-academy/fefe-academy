@@ -5,6 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Your eye is a living optical instrument with a hundred and twenty million light detectors in it, and the reason it does not show color in the dark is that the color detectors are switched off."
@@ -146,21 +147,21 @@ for it, because you cannot see it at all.
 
 ## Your turn
 
-**A: roughly how many rods and cones are in one human retina?** About
+**Roughly how many rods and cones are in one human retina?** About
 120 million rods and about 6 million cones.
 
-**A: why does everything look gray at night?** Because the rods are the
+**Why does everything look gray at night?** Because the rods are the
 detectors that work in dim light, and they do not distinguish colors.
 
-**A: why is a red object hard to see in very dim light?** The rods are
+**Why is a red object hard to see in very dim light?** The rods are
 far less sensitive to long wavelengths than the cones are, so at low
 light levels a red surface reflects almost nothing the rods can detect.
 
-**A: how do three kinds of cone produce the whole range of colors?** By
+**How do three kinds of cone produce the whole range of colors?** By
 comparing how strongly each of them responds, so a color is the pattern
 of the three responses rather than any single wavelength.
 
-**A: what is dispersion, and where else does it show up?** The bending of
+**What is dispersion, and where else does it show up?** The bending of
 different wavelengths by different amounts, which a prism uses to spread
 white light into a spectrum, and which a diffraction grating does in a
 different way to put the rainbow bands on a CD.

@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Pressure is not a property of a material. It is what the surrounding material does to a surface, and it grows by ρg for every meter you go down."
@@ -191,24 +192,24 @@ And the rule assumes the fluid is at rest, so moving water needs another argumen
 
 ## Your turn
 
-**A: what is the pressure 30 m below the surface of the sea?**
+**What is the pressure 30 m below the surface of the sea?**
 $P = 101325 + 1025 \times 9.81 \times 30 = 403,000$ Pa, about 4 atm.
 
-**A: a hydraulic press has piston areas of 5 cm² and 500 cm². What
+**A hydraulic press has piston areas of 5 cm² and 500 cm². What
 force is needed on the small piston to lift 10,000 N on the large
 one?** The ratio is 100, so the force is $10,000/100 = 100$ N.
 
-**A: why does a diver feel pressure on their ears at depth?** Because
+**Why does a diver feel pressure on their ears at depth?** Because
 the water pressure outside the eardrum exceeds the air pressure inside
 it, and the eardrum has to push against that difference.
 
-**A: a 5 cm cube of steel, density 7850 kg/m³, sits on the sea floor.
+**A 5 cm cube of steel, density 7850 kg/m³, sits on the sea floor.
 What is the pressure on it from the water above?** The pressure at that
 depth is the same everywhere, so it does not matter that the block is
 there: at 100 m depth it is $101325 + 1025 \times 9.81 \times 100 =
 1.11$ MPa.
 
-**A: why does a diving bell work at all?** Because the air inside it is
+**Why does a diving bell work at all?** Because the air inside it is
 kept at a pressure higher than the surrounding water, and the bell's
 open bottom traps that air against the water.
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "H"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The same radiation balance gives −18 °C for a bare Earth and +14 °C with an atmosphere, and the difference is 159 watts per square meter."
@@ -164,21 +165,21 @@ have kept the climate stable over the long run.
 
 ## Your turn
 
-**A: what would the Earth's surface temperature be without any greenhouse
+**What would the Earth's surface temperature be without any greenhouse
 effect?** About −18 °C, or 255 K, calculated from the absorbed solar
 radiation and the Stefan-Boltzmann law.
 
-**A: why is the greenhouse effect measured as 159 W/m²?** Because 398 W/m²
+**Why is the greenhouse effect measured as 159 W/m²?** Because 398 W/m²
 of longwave radiation leaves the surface and only 239 W/m² reaches space.
 
-**A: why does the atmosphere warm the surface rather than the whole
+**Why does the atmosphere warm the surface rather than the whole
 planet?** Because the surface absorbs the shortwave sunlight directly, and
 the atmosphere is transparent to most of it.
 
-**A: what fraction of the Earth's retained energy goes into the oceans?**
+**What fraction of the Earth's retained energy goes into the oceans?**
 Over 90%.
 
-**A: why is Venus hotter than Mercury despite being further from the Sun?**
+**Why is Venus hotter than Mercury despite being further from the Sun?**
 Because Venus has a dense carbon dioxide atmosphere with a runaway
 greenhouse effect, and Mercury has almost no atmosphere.
 

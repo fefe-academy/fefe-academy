@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every atom has a price for losing an electron, and that price is the reason one element reacts while another sits still."
@@ -159,23 +160,23 @@ in a given group (that is, column).**
 
 ## Your turn
 
-**A: why is the ionization energy of a positive ion always larger than
+**Why is the ionization energy of a positive ion always larger than
 that of the same atom?** Because you have already taken an electron away,
 so the remaining electrons feel a larger effective nuclear charge.
 
-**A: an element has ionization energies of 500, 4600, and then 6100
+**An element has ionization energies of 500, 4600, and then 6100
 kJ/mol for its first three. How many valence electrons does it have?**
 Two, because the jump from the second to the third is the big one, and the
 jump marks the end of the outer shell.
 
-**A: convert an ionization energy of 9.3 eV into kJ/mol.** 9.3 × 96.485 =
+**Convert an ionization energy of 9.3 eV into kJ/mol.** 9.3 × 96.485 =
 897 kJ/mol, which is the figure usually quoted for beryllium.
 
-**A: why does sodium have a second ionization energy of 4560 kJ/mol when
+**Why does sodium have a second ionization energy of 4560 kJ/mol when
 its first is only 496?** Because the second electron has to come out of
 the filled neon core, which is right down against the nucleus.
 
-**A: in the Bohr model, what would the ionization energy of
+**In the Bohr model, what would the ionization energy of
 $\mathrm{Li}^{2+}$ be?** $Z = 3$ and $n = 1$, so $E_1 = -13.6 \times 9 =
 -122.4$ eV, and the ionization energy is 122.4 eV, or 11,805 kJ/mol.
 

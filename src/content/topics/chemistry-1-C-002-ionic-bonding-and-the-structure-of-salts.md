@@ -5,6 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Why table salt has no molecules, and what a crystal lattice actually is."
@@ -182,22 +183,22 @@ it with.
 
 ## Your turn
 
-**A: why is sodium chloride brittle but sodium metal is malleable?** In
+**Why is sodium chloride brittle but sodium metal is malleable?** In
 the salt, shifting a layer brings like charges together and the lattice
 shatters. In the metal, shifting a layer of ions keeps them surrounded
 by the same sea of electrons, so it holds.
 
-**A: why does molten sodium chloride conduct but solid does not?** The
+**Why does molten sodium chloride conduct but solid does not?** The
 ions are fixed in the solid and free in the melt.
 
-**A: why is aluminum oxide so hard?** Al³⁺ and O²⁻ — small ions with
+**Why is aluminum oxide so hard?** Al³⁺ and O²⁻ — small ions with
 large charges, so a very strong lattice.
 
-**A: why does a solution of sodium chloride conduct?** The ions have
+**Why does a solution of sodium chloride conduct?** The ions have
 been pulled out of the lattice by the water molecules and are free to
 move.
 
-**A: why is sodium chloride written as a formula unit rather than as a molecule?** A salt is a continuous lattice with no separate molecules in it at all. The smallest piece you can name is one sodium ion sitting next to one chloride ion, and that is what the formula NaCl says.
+**Why is sodium chloride written as a formula unit rather than as a molecule?** A salt is a continuous lattice with no separate molecules in it at all. The smallest piece you can name is one sodium ion sitting next to one chloride ion, and that is what the formula NaCl says.
 
 ## What to take away
 

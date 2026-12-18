@@ -5,6 +5,7 @@ subject: geology
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Six rules govern how you read a stack of rocks, and they are what let a geologist order events in time without dating anything."
@@ -93,15 +94,15 @@ And the same calculation gives you the check on the whole record. And if you fin
 
 ## Your turn
 
-**A: what does the law of superposition say, and what is its one exception?** In an undisturbed sequence a layer is younger than the one below and older than the one above, and the exception is an overturned sequence.
+**What does the law of superposition say, and what is its one exception?** In an undisturbed sequence a layer is younger than the one below and older than the one above, and the exception is an overturned sequence.
 
-**A: what does the principle of lateral continuity tell you?** That a layer extends in all directions when it was deposited, so where it ends against another unit, that unit was deposited later.
+**What does the principle of lateral continuity tell you?** That a layer extends in all directions when it was deposited, so where it ends against another unit, that unit was deposited later.
 
-**A: a dike cuts a horizontal limestone and does not cut an underlying folded sandstone. What does that tell you?** The dike is younger than the limestone and younger than the sandstone, but the folding and the intrusion cannot be ordered from this evidence alone.
+**A dike cuts a horizontal limestone and does not cut an underlying folded sandstone. What does that tell you?** The dike is younger than the limestone and younger than the sandstone, but the folding and the intrusion cannot be ordered from this evidence alone.
 
-**A: does uniformitarianism claim that the rates of erosion have always been the same?** No, it claims that the processes have operated by the same rules, and explicitly not that the rates have been constant.
+**Does uniformitarianism claim that the rates of erosion have always been the same?** No, it claims that the processes have operated by the same rules, and explicitly not that the rates have been constant.
 
-**A: a 900-meter section spans 9 million years. What is the average accumulation rate?** 900 meters over $9 \times 10^6$ years, which is $10^{-4}$ meters per year, or 0.1 millimeters per year.
+**A 900-meter section spans 9 million years. What is the average accumulation rate?** 900 meters over $9 \times 10^6$ years, which is $10^{-4}$ meters per year, or 0.1 millimeters per year.
 
 ## What to take away
 

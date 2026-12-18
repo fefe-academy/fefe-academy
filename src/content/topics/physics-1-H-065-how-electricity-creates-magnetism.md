@@ -5,6 +5,7 @@ subject: physics
 unit: "H"
 order: 65
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "Oersted and Faraday, the two experiments that joined electricity and magnetism for good."
@@ -22,7 +23,7 @@ magnetism for good.
 ## The first: Ørsted, 1819–1820
 
 **The discovery.** The current was flowing in a wire, and the compass
-needle moved. Not because the wire was magnetised — but because the
+needle moved. Not because the wire was magnetized — but because the
 current made a field.
 
 And the recognition of electromagnetism, the unity of electric and
@@ -32,7 +33,7 @@ magnetic phenomena, is due to **Ørsted and André-Marie Ampère in
 Ampère went further and did the mathematics. He worked out the force
 between two current-carrying wires, and he gave us the symbol $I$ for
 current — the French *intensité du courant* — in formulating his force
-law of 1820. The notation travelled from France to Britain, where it
+law of 1820. The notation traveled from France to Britain, where it
 became standard.
 
 ## The rules
@@ -175,15 +176,15 @@ rule gives its direction.
 
 ## Your turn
 
-**A: what did Ørsted discover in 1819?** That a current flowing in a wire deflects a compass needle. And the discovery was an accident, and it opened the whole subject of electromagnetism.
+**What did Ørsted discover in 1819?** That a current flowing in a wire deflects a compass needle. And the discovery was an accident, and it opened the whole subject of electromagnetism.
 
-**A: what is the right-hand grip rule?** Point your right thumb along the current, and your fingers curl in the direction of the magnetic field around the wire. And it is the way to get the direction right without guessing.
+**What is the right-hand grip rule?** Point your right thumb along the current, and your fingers curl in the direction of the magnetic field around the wire. And it is the way to get the direction right without guessing.
 
-**A: what did Faraday do in 1831?** The reverse experiment. And a changing magnetic field induces a current in a circuit, so that the field makes the current rather than the other way round.
+**What did Faraday do in 1831?** The reverse experiment. And a changing magnetic field induces a current in a circuit, so that the field makes the current rather than the other way round.
 
-**A: what do the two together give you?** Electromagnetism. And a current makes a magnetic field, and a changing magnetic field makes a current, and that pair of facts is the whole of the subject.
+**What do the two together give you?** Electromagnetism. And a current makes a magnetic field, and a changing magnetic field makes a current, and that pair of facts is the whole of the subject.
 
-**A: what is the practical payoff of the pair?** The generator. And turning a coil in a magnetic field makes electricity, and that is how nearly every watt in the world is made.
+**What is the practical payoff of the pair?** The generator. And turning a coil in a magnetic field makes electricity, and that is how nearly every watt in the world is made.
 
 ## What to take away
 

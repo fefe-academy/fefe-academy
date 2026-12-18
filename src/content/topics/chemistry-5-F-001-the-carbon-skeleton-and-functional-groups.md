@@ -5,6 +5,7 @@ subject: chemistry
 unit: "F"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Carbon forms four bonds and strings them into chains and rings. A functional group decides what those bonds will do."
@@ -92,15 +93,15 @@ $$
 
 ## Your turn
 
-**A: what is a functional group?** Any substituent or moiety in a molecule that causes its characteristic chemical reactions, and it reacts the same way wherever it sits.
+**What is a functional group?** Any substituent or moiety in a molecule that causes its characteristic chemical reactions, and it reacts the same way wherever it sits.
 
-**A: a molecule has the formula $C_6H_{10}$.** How many degrees of unsaturation, and what could they be? Two, so either two double bonds or one ring and one double bond.
+**A molecule has the formula $C_6H_{10}$.** How many degrees of unsaturation, and what could they be? Two, so either two double bonds or one ring and one double bond.
 
-**A: why does SN2 give inversion of configuration while SN1 gives a racemic product?** SN2 is a single concerted step, so the nucleophile attacks from the side opposite the leaving group and the geometry flips. SN1 passes through a planar carbocation attacked from either face.
+**Why does SN2 give inversion of configuration while SN1 gives a racemic product?** SN2 is a single concerted step, so the nucleophile attacks from the side opposite the leaving group and the geometry flips. SN1 passes through a planar carbocation attacked from either face.
 
-**A: a substitution reaction has $k = 2.4 \times 10^{-3}\ \mathrm{dm^3\,mol^{-1}\,s^{-1}}$.** Is it first order or second order? Second order, because the units carry one concentration factor, so the rate law is $k[\mathrm{Sub}][\mathrm{Nuc}]$.
+**A substitution reaction has $k = 2.4 \times 10^{-3}\ \mathrm{dm^3\,mol^{-1}\,s^{-1}}$.** Is it first order or second order? Second order, because the units carry one concentration factor, so the rate law is $k[\mathrm{Sub}][\mathrm{Nuc}]$.
 
-**A: why is the Williamson ether synthesis limited to primary haloalkanes?** Because a strong base such as an alkoxide takes the E2 route on secondary and tertiary substrates, where E2 outruns substitution.
+**Why is the Williamson ether synthesis limited to primary haloalkanes?** Because a strong base such as an alkoxide takes the E2 route on secondary and tertiary substrates, where E2 outruns substitution.
 
 ## What to take away
 

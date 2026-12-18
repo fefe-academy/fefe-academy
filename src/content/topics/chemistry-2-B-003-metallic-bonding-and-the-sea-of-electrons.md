@@ -5,6 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A metal is a lattice of positive ions in a cloud of free electrons, and that is why copper wires work."
@@ -170,23 +171,23 @@ interstitial position, such as carbon in iron.
 
 ## Your turn
 
-**A: why does copper wire heat up when you push current through it?**
+**Why does copper wire heat up when you push current through it?**
 The free electrons collide with the vibrating lattice of ions, transferring
 energy to it. In plastic there are no free electrons at all.
 
-**A: silver has the lowest resistivity of any material, so why is copper
+**Silver has the lowest resistivity of any material, so why is copper
 used for wiring?** Copper is much cheaper and far less prone to
 reacting with oxygen, so the small loss in conductivity is worth it.
 
-**A: a copper cable has a resistance of 0.084 Ω at 20 °C. What is it at
+**A copper cable has a resistance of 0.084 Ω at 20 °C. What is it at
 100 °C?** 0.111 Ω, because copper's temperature coefficient is
 4.04×10⁻³ K⁻¹.
 
-**A: what is the conduction electron density in copper?** 8.47×10²⁸
+**What is the conduction electron density in copper?** 8.47×10²⁸
 electrons per cubic meter, from the density of 8.935 g/cm³ and a molar
 mass of 63.546 g/mol.
 
-**A: why is a heating element made of constantan rather than of copper?**
+**Why is a heating element made of constantan rather than of copper?**
 Because constantan's temperature coefficient is 0.008×10⁻³ K⁻¹, almost
 zero, so its resistance stays constant as it heats up.
 

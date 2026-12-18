@@ -5,6 +5,7 @@ subject: physics
 unit: "F"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The siren rises as the fire engine comes and falls as it goes. The sound has not changed; the rate at which the crests reach you has."
@@ -187,22 +188,22 @@ bat whether the moth is closing in or moving away.
 
 ## Your turn
 
-**A: a source of sound at 500 Hz moves toward an observer at 25 m/s.
+**A source of sound at 500 Hz moves toward an observer at 25 m/s.
 What frequency does the observer hear?** $f' = 343/(343 - 25) \times
 500 = 539$ Hz.
 
-**A: an observer in a car at 25 m/s drives toward a stationary source
+**An observer in a car at 25 m/s drives toward a stationary source
 sounding at 500 Hz. What is heard?** $f' = (343 + 25)/343 \times 500 =
 536$ Hz.
 
-**A: a source at 600 Hz recedes from a stationary observer at 20 m/s.
+**A source at 600 Hz recedes from a stationary observer at 20 m/s.
 What is heard?** $f' = 343/(343 + 20) \times 600 = 568$ Hz.
 
-**A: a police radar operating at 10.6 GHz detects a car at 25 m/s.
+**A police radar operating at 10.6 GHz detects a car at 25 m/s.
 What is the frequency shift?** $\Delta f = 2 \times 25 \times 10.6
 \times 10^9 / 2.998 \times 10^8 = 1768$ Hz.
 
-**A: why does the drop in pitch as a car recedes exceed the rise in
+**Why does the drop in pitch as a car recedes exceed the rise in
 pitch as it approaches?** Because the sound takes time to reach you.
 During the approach, the crests emitted earlier in the journey are
 packed closer together than the emission interval, and during the

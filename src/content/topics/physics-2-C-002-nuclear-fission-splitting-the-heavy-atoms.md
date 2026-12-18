@@ -5,6 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Splitting one uranium atom releases about a hundred million times the energy of burning one carbon atom."
@@ -137,25 +138,25 @@ cooling water.
 
 ## Your turn
 
-**A: why does splitting a uranium nucleus release energy?** Because the
+**Why does splitting a uranium nucleus release energy?** Because the
 binding energy per nucleon is higher for the medium-weight fragments
 than for uranium. The difference is released.
 
-**A: why does a reactor need a moderator?** Uranium-235 is fissile and
+**Why does a reactor need a moderator?** Uranium-235 is fissile and
 splits with slow neutrons, but the neutrons born in fission are fast. A
 moderator slows them so the chain can continue.
 
-**A: what is the difference between critical and supercritical?** In a
+**What is the difference between critical and supercritical?** In a
 critical state each fission has on average one descendant, so the rate
 is steady. In a supercritical state there are more than one, so the
 reaction runs away.
 
-**A: why is spent fuel harder to handle than fresh fuel?** Because its
+**Why is spent fuel harder to handle than fresh fuel?** Because its
 composition is unpredictable and it contains long-lived radioactive
 daughters, whose heat and radiation continue long after the reactor is
 shut down.
 
-**A: what does "transmutation" mean here?** A change of element. The
+**What does "transmutation" mean here?** A change of element. The
 fragments are different elements from the parent.
 
 ## What to take away

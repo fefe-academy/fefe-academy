@@ -5,6 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The number on the periodic table is a weighted average, and the reason it has decimals is that the element is a mixture of atoms that differ by a single neutron."
@@ -131,25 +132,25 @@ Copenhagen in 1937.
 
 ## Your turn
 
-**A: why does the atomic mass of chlorine end in .45 and not .50?** Because
+**Why does the atomic mass of chlorine end in .45 and not .50?** Because
 chlorine is a mixture of chlorine-35 and chlorine-37, and chlorine-35 is
 nearly three times as common, so the weighted average is pulled down from
 the midpoint of 35.453.
 
-**A: which part of the atom decides the element, and which part decides
+**Which part of the atom decides the element, and which part decides
 the mass?** The proton count decides the element, because it sets the
 number of electrons and therefore the chemistry, and the neutron count
 decides the mass.
 
-**A: chlorine-35 and chlorine-37 both form the same salt with sodium.
+**Chlorine-35 and chlorine-37 both form the same salt with sodium.
 Why?** Because the chemistry is done by the electrons, and the two
 isotopes have the same number of electrons, so they react identically.
 
-**A: a mass spectrometer reports m/z. What does the z stand for?** The
+**A mass spectrometer reports m/z. What does the z stand for?** The
 number of charges on the ion, because the machine sorts by mass per
 charge rather than by mass alone.
 
-**A: why is carbon-12 the standard for the dalton rather than hydrogen or
+**Why is carbon-12 the standard for the dalton rather than hydrogen or
 oxygen?** Because carbon-12 has exactly twelve nucleons and can be made
 in a pure form, so its mass can be fixed and measured with great care,
 and everything else is quoted against it.

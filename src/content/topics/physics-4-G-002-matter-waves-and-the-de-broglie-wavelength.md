@@ -5,6 +5,7 @@ subject: physics
 unit: "G"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Every particle has a wavelength, and for a fast electron it is a hundred picometers across. That single line of algebra gave us electron microscopes."
@@ -173,27 +174,27 @@ with a definite path.
 
 ## Your turn
 
-**A: an electron is accelerated through 100 V. What is its
+**An electron is accelerated through 100 V. What is its
 de Broglie wavelength?** $K = 100$ eV, $p = \sqrt{2mK} = 5.69 \times
 10^{-24}$ kg·m/s, so $\lambda = h/p = 1.16 \times 10^{-10}$ m, or 116
 pm.
 
-**A: why is a heavier particle at the same momentum harder to
+**Why is a heavier particle at the same momentum harder to
 resolve?** Its de Broglie wavelength is $h/p$, and at the same momentum
 that is the same for both. Heavier particles at the same energy have a
 longer wavelength, since $p = \sqrt{2mK}$ grows with the square root
 of the mass.
 
-**A: why can an electron microscope see atoms?** Because the
+**Why can an electron microscope see atoms?** Because the
 de Broglie wavelength of a fast electron is far shorter than an atom.
 At 20,000 V it is 8.7 pm.
 
-**A: a neutron in a reactor has a wavelength of 180 pm. What can it
+**A neutron in a reactor has a wavelength of 180 pm. What can it
 diffract off?** Crystal planes, because the spacing between atoms in a
 crystal is of the same order. And that is how the structures of
 biological molecules are mapped.
 
-**A: why does an electron make a diffraction pattern but a thrown ball
+**Why does an electron make a diffraction pattern but a thrown ball
 does not?** The electron's de Broglie wavelength is comparable to the
 spacing of the atoms in the crystal, while the wavelength associated
 with a thrown ball is absurdly small by comparison.

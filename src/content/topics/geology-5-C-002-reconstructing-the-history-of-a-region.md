@@ -5,6 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Putting a region back together is a detective story with a fixed method. Here is the sequence, and the reasoning that goes with each step."
@@ -103,15 +104,15 @@ And that is the practical trap. And the same bed outcrops at 173 meters on one s
 
 ## Your turn
 
-**A: what goes into a correlation table?** Every unit in the area listed against every other unit, with each intersection marked by the relative age relation, and it is built entirely from the principles without any ages.
+**What goes into a correlation table?** Every unit in the area listed against every other unit, with each intersection marked by the relative age relation, and it is built entirely from the principles without any ages.
 
-**A: why is the map pattern the most reliable evidence of structure?** Because the outcrop pattern is a direct projection of the three-dimensional structure onto the horizontal surface, and a repeating parallel pattern cannot be produced by any other geometry.
+**Why is the map pattern the most reliable evidence of structure?** Because the outcrop pattern is a direct projection of the three-dimensional structure onto the horizontal surface, and a repeating parallel pattern cannot be produced by any other geometry.
 
-**A: what is the structural depth, and why is it useful?** The level below which the deformation dies out, and it sets the scale of the tectonic structure and the limit of how far the folding can be traced.
+**What is the structural depth, and why is it useful?** The level below which the deformation dies out, and it sets the scale of the tectonic structure and the limit of how far the folding can be traced.
 
-**A: a bed of true thickness 40 meters has an outcrop width of 200 meters on a slope. What is the true thickness if the angle between the bed and the slope is 12 degrees?** $t = W \sin\beta = 200 \times 0.208 = 41.6$ meters.
+**A bed of true thickness 40 meters has an outcrop width of 200 meters on a slope. What is the true thickness if the angle between the bed and the slope is 12 degrees?** $t = W \sin\beta = 200 \times 0.208 = 41.6$ meters.
 
-**A: name the two errors in the final interpretive step?** Uniqueness, the mistake of believing one interpretation has been found when the evidence does not discriminate, and causal overreach, the mistake of asserting a mechanism that is consistent but not actually supported.
+**Name the two errors in the final interpretive step?** Uniqueness, the mistake of believing one interpretation has been found when the evidence does not discriminate, and causal overreach, the mistake of asserting a mechanism that is consistent but not actually supported.
 
 ## What to take away
 

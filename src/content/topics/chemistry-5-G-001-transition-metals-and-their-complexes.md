@@ -5,6 +5,7 @@ subject: chemistry
 unit: "G"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "A bare metal ion is not interesting. Add ligands, and the d electrons start making color."
@@ -65,15 +66,15 @@ $$
 
 ## Your turn
 
-**A: what is the coordination number of $[Pt(en)_2]^{2+}$ and why is it not 2?** It is 4, because the coordination number counts donor atoms, and each bidentate ethylenediamine supplies two nitrogen donors.
+**What is the coordination number of $[Pt(en)_2]^{2+}$ and why is it not 2?** It is 4, because the coordination number counts donor atoms, and each bidentate ethylenediamine supplies two nitrogen donors.
 
-**A: why is a tetrahedral complex almost always high spin?** Its splitting is only about four ninths of the octahedral one, so it is smaller than the cost of pairing two electrons in one orbital.
+**Why is a tetrahedral complex almost always high spin?** Its splitting is only about four ninths of the octahedral one, so it is smaller than the cost of pairing two electrons in one orbital.
 
-**A: what is the crystal field stabilization energy of a low-spin d6 complex?** All six electrons sit in the $t_{2g}$ set, so it is $6 \times \frac{2}{5}\Delta_{oct} = 2.4\Delta_{oct}$.
+**What is the crystal field stabilization energy of a low-spin d6 complex?** All six electrons sit in the $t_{2g}$ set, so it is $6 \times \frac{2}{5}\Delta_{oct} = 2.4\Delta_{oct}$.
 
-**A: why is permanganate so intensely colored?** Its color comes from a ligand-to-metal charge transfer transition rather than a d-d one, and charge transfer bands are far more intense.
+**Why is permanganate so intensely colored?** Its color comes from a ligand-to-metal charge transfer transition rather than a d-d one, and charge transfer bands are far more intense.
 
-**A: a complex is paramagnetic.** What does that tell you about its d-electron configuration? That it has unpaired d electrons, and so it is likely in the high-spin arrangement.
+**A complex is paramagnetic.** What does that tell you about its d-electron configuration? That it has unpaired d electrons, and so it is likely in the high-spin arrangement.
 
 ## What to take away
 

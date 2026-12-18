@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Probability is a number between 0 and 1 that says how likely an event is, and it can be worked out exactly. Here is how to calculate it and how to read it."
@@ -102,15 +103,15 @@ And the practical consequence is that short-term results say very little. And a 
 
 ## Your turn
 
-**A: a bag holds 4 red and 6 blue counters. What is the probability of drawing a red one?** Four favorable outcomes out of ten, so 0.4.
+**A bag holds 4 red and 6 blue counters. What is the probability of drawing a red one?** Four favorable outcomes out of ten, so 0.4.
 
-**A: two fair coins are tossed. What is the probability of two heads?** There are 4 equally likely outcomes and 1 is two heads, so the probability is 0.25.
+**Two fair coins are tossed. What is the probability of two heads?** There are 4 equally likely outcomes and 1 is two heads, so the probability is 0.25.
 
-**A: what is the probability of an event that is certain?** One, since every outcome in the sample space is in the event.
+**What is the probability of an event that is certain?** One, since every outcome in the sample space is in the event.
 
-**A: you roll a die. What is the probability of an even number or a number greater than 4?** Five out of six, since the favorable outcomes are 2, 4, 5 and 6.
+**You roll a die. What is the probability of an even number or a number greater than 4?** Five out of six, since the favorable outcomes are 2, 4, 5 and 6.
 
-**A: why is the probability of two reds from a bag of 3 red and 5 blue not 9 out of 64?** Because the draws are not independent, since removing the first counter changes what is left for the second, and the correct product is 3 over 8 times 2 over 7.
+**Why is the probability of two reds from a bag of 3 red and 5 blue not 9 out of 64?** Because the draws are not independent, since removing the first counter changes what is left for the second, and the correct product is 3 over 8 times 2 over 7.
 
 ## What to take away
 

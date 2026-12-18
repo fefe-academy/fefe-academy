@@ -5,6 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Food is fuel, building material, and a set of instructions, and your body has to take it apart to get at any of it. Here is how the journey works."
@@ -90,15 +91,15 @@ And here is the arithmetic that catches people out. And a slice of cake and a sl
 
 ## Your turn
 
-**A: what is the difference between a calorie and a Calorie?** A lowercase calorie is too small to be useful for food, and a capital-C Calorie, which is what a kilocalorie means, is the unit on food labels, and it is 4,184 joules.
+**What is the difference between a calorie and a Calorie?** A lowercase calorie is too small to be useful for food, and a capital-C Calorie, which is what a kilocalorie means, is the unit on food labels, and it is 4,184 joules.
 
-**A: why does the stomach have an acidic pH of about 2?** The acid denatures proteins so enzymes can work on them, it activates pepsinogen into pepsin, and it kills most of the bacteria that came in with the food.
+**Why does the stomach have an acidic pH of about 2?** The acid denatures proteins so enzymes can work on them, it activates pepsinogen into pepsin, and it kills most of the bacteria that came in with the food.
 
-**A: why does the small intestine have folds, villi and microvilli?** Because the rate of diffusion across a membrane is proportional to its area, and the three levels of folding multiply the absorptive surface by about sixty times.
+**Why does the small intestine have folds, villi and microvilli?** Because the rate of diffusion across a membrane is proportional to its area, and the three levels of folding multiply the absorptive surface by about sixty times.
 
-**A: what is bile and is it an enzyme?** It is not, and it is made by the liver and stored in the gallbladder, and its job is emulsification, which is the physical breaking of large fat droplets into small ones so that lipase can reach them.
+**What is bile and is it an enzyme?** It is not, and it is made by the liver and stored in the gallbladder, and its job is emulsification, which is the physical breaking of large fat droplets into small ones so that lipase can reach them.
 
-**A: a day's food gives 100 g of carbohydrate, 70 g of protein and 80 g of fat. How many kilojoules is that in total?** $100 \times 17 + 70 \times 17 + 80 \times 37 = 1700 + 1190 + 2960 = 5850$ kJ.
+**A day's food gives 100 g of carbohydrate, 70 g of protein and 80 g of fat. How many kilojoules is that in total?** $100 \times 17 + 70 \times 17 + 80 \times 37 = 1700 + 1190 + 2960 = 5850$ kJ.
 
 ## What to take away
 

@@ -5,6 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "The upward force on a submerged body equals the weight of the water pushed aside. It is not magic; it is an imbalance of pressures."
@@ -199,22 +200,22 @@ a water drop is only $2\gamma/r$.
 
 ## Your turn
 
-**A: an object of density 800 kg/m³ floats in water. What fraction of
+**An object of density 800 kg/m³ floats in water. What fraction of
 its volume is submerged?** $800/1000 = 0.80$, so 80%.
 
-**A: an object of density 1200 kg/m³ is placed in water. What
+**An object of density 1200 kg/m³ is placed in water. What
 happens?** It sinks, because $1200 > 1000$, so the buoyant force is
 less than its weight.
 
-**A: a 2.0 kg object of volume 5.0 × 10⁻⁴ m³ is lowered into water.
+**A 2.0 kg object of volume 5.0 × 10⁻⁴ m³ is lowered into water.
 What is the buoyant force on it?** $F_b = 1000 \times 5.0 \times 10^{-4}
 \times 9.81 = 4.9$ N.
 
-**A: a ship doubles its cargo. What happens to the depth it sits at?**
+**A ship doubles its cargo. What happens to the depth it sits at?**
 It sits deeper, because it must displace more seawater to support the
 extra weight.
 
-**A: why does a drop of water on a waxed surface stay spherical while
+**Why does a drop of water on a waxed surface stay spherical while
 water on clean glass spreads out?** The wax makes the surface tension
 at the edge weak enough that the drop is not pulled out flat.
 

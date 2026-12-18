@@ -5,6 +5,7 @@ subject: chemistry
 unit: "G"
 order: 3
 status: "available"
+updated: "2026-12-10"
 video: null
 duration: null
 cover: "A logarithmic scale that runs backwards, and the number that decides the strength of an acid."
@@ -117,7 +118,7 @@ And this is why it is worth learning.
 
 **In agriculture**, the pH of the soil decides which nutrients a plant
 can take up. **Most plants do best between pH 6 and 7.** And **lime is
-added to acid soils** — and lime is a base, so it neutralises.
+added to acid soils** — and lime is a base, so it neutralizes.
 
 **In medicine**, the pH of the blood must stay between about 7.35 and
 7.45, and the body works hard to keep it there. **Outside that range,
@@ -141,7 +142,7 @@ And the colored substances that let you see pH.
 **Methyl orange** changes from red to yellow between pH 3.1 and 4.4, so
 it is used for strong acid to weak acid titrations.
 
-**Phenolphthalein** changes from colourless to pink between pH 8.2 and
+**Phenolphthalein** changes from colorless to pink between pH 8.2 and
 10.0, so it is used for weak acid to strong base titrations.
 
 **And the choice of indicator in a titration is not arbitrary.** You need
@@ -186,21 +187,21 @@ hydrogen concentration rises.
 
 ## Your turn
 
-**A: a solution has a pH of 3. What is the hydrogen ion
+**A solution has a pH of 3. What is the hydrogen ion
 concentration?** 10⁻³ mol/L.
 
-**A: how much more acidic is a solution at pH 3 than one at pH 5?** A
+**How much more acidic is a solution at pH 3 than one at pH 5?** A
 hundred times, because each unit is a factor of ten and there are two
 units between them.
 
-**A: why does the stomach need such a low pH?** To kill bacteria, and
+**Why does the stomach need such a low pH?** To kill bacteria, and
 to activate the digestive enzymes properly. And the stomach protects
 itself with a layer of mucus and bicarbonate.
 
-**A: why is neutral at 50 °C not pH 7?** Because the value of $K_w$ changes
+**Why is neutral at 50 °C not pH 7?** Because the value of $K_w$ changes
 with temperature, so the neutral point moves. At 50 °C it is about 6.7.
 
-**A: what happens to the pH when the number of hydrogen ions goes up by ten?** The pH goes down by exactly one. And that is the whole point of the logarithmic scale: a change of one unit on the pH scale is a tenfold change in how acidic the solution is.
+**What happens to the pH when the number of hydrogen ions goes up by ten?** The pH goes down by exactly one. And that is the whole point of the logarithmic scale: a change of one unit on the pH scale is a tenfold change in how acidic the solution is.
 
 ## What to take away
 

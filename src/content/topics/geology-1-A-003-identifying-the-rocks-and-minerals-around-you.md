@@ -5,6 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Six tests and a scratch kit will let you name most of the minerals you will ever pick up, and tell you what each one is good for."
@@ -80,15 +81,15 @@ And graphite is the "lead" in pencils, and it is also a dry lubricant, and it is
 
 ## Your turn
 
-**A: a mineral scratches calcite but is not scratched by fluorite. What is its hardness?** Between 3 and 4 on the Mohs scale.
+**A mineral scratches calcite but is not scratched by fluorite. What is its hardness?** Between 3 and 4 on the Mohs scale.
 
-**A: why is streak more useful than the color of a hand specimen?** Because it is a consistent property of the mineral, whereas the surface color can be altered by a thin film or by weathering.
+**Why is streak more useful than the color of a hand specimen?** Because it is a consistent property of the mineral, whereas the surface color can be altered by a thin film or by weathering.
 
-**A: a sample weighs 20.0 grams in air and 12.0 grams in water. What is its specific gravity?** 2.50, because the loss of weight is 8.0 grams, which is the weight of 8.0 cubic centimeters of water.
+**A sample weighs 20.0 grams in air and 12.0 grams in water. What is its specific gravity?** 2.50, because the loss of weight is 8.0 grams, which is the weight of 8.0 cubic centimeters of water.
 
-**A: what mineral would you expect from a colorless, vitreous, non-metallic sample that scratches glass and fizzes in acid?** Calcite, because calcite has a hardness of 3 and reacts with dilute acid, while glass itself has a hardness near 5.5.
+**What mineral would you expect from a colorless, vitreous, non-metallic sample that scratches glass and fizzes in acid?** Calcite, because calcite has a hardness of 3 and reacts with dilute acid, while glass itself has a hardness near 5.5.
 
-**A: why is mica easy to split into thin sheets?** Because its crystal structure is built in flat layers held together by bonds that are much weaker than the bonds inside each layer.
+**Why is mica easy to split into thin sheets?** Because its crystal structure is built in flat layers held together by bonds that are much weaker than the bonds inside each layer.
 
 ## What to take away
 

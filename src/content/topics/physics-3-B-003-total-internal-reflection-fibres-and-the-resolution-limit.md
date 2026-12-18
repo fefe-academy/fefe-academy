@@ -1,22 +1,23 @@
 ---
-title: "Total Internal Reflection, Optical Fibres and the Resolution Limit"
+title: "Total Internal Reflection and Optical Fibers"
 level: 3
 subject: physics
 unit: "B"
 order: 3
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
-cover: "A fibre optic cable is a glass thread that carries light by refusing to let it out."
+cover: "A fiber optic cable is a glass thread that carries light by refusing to let it out."
 ---
 A ray of light traveling in water at a steep angle to the surface
 cannot get out. It hits the boundary and comes straight back.
 
-This is the reason a fibre optic cable works, the reason a diamond
+This is the reason a fiber optic cable works, the reason a diamond
 sparkles, and the reason a lens has a hard limit on how sharply it can
 focus.
 
-This lesson is about that boundary behavior, about the fibres built on
+This lesson is about that boundary behavior, about the fibers built on
 it, and about the diffraction limit that no lens can beat.
 
 ## When the ray cannot leave
@@ -62,15 +63,15 @@ especially suitable for this treatment, because its high refractive index
 and consequently small critical angle yield the desired behavior over a
 wide range of viewing angles.**
 
-**And a fibre optic cable is the same physics at enormous scale.**
+**And a fiber optic cable is the same physics at enormous scale.**
 **Optical fibers typically include a core surrounded by a transparent
 cladding material with a lower index of refraction. Light is kept in the
 core by the phenomenon of total internal reflection which causes the
 fiber to act as a waveguide.** The light bounces back and forth off the
-boundary between the core and the cladding, zigzagging down the fibre,
+boundary between the core and the cladding, zigzagging down the fiber,
 and none of it escapes sideways.
 
-**And the engineering problem is that you cannot make the fibre
+**And the engineering problem is that you cannot make the fiber
 perfectly pure.** **Charles Kao and George Hockham of the British
 company Standard Telephones and Cables were the first to promote the
 idea that the attenuation in optical fibers could be reduced below 20
@@ -81,7 +82,7 @@ scattering. **And they were right.**
 
 ## Single mode and multi mode
 
-**And fibres come in two kinds, and the difference is about how many
+**And fibers come in two kinds, and the difference is about how many
 paths the light can take down the core.**
 
 **Fibers that support many propagation paths or transverse modes are
@@ -97,7 +98,7 @@ numerical aperture lets you couple light in from a wide range of
 angles, but it increases dispersion, because rays at different angles
 take different paths and therefore different times to get to the end.
 
-**And single-mode fibre wins on distance.** **Single-mode fibers are
+**And single-mode fiber wins on distance.** **Single-mode fibers are
 used for most communication links longer than 1,050 meters**, because
 there is only one path, so there is no dispersion penalty at all.
 
@@ -172,22 +173,22 @@ wavelength of the light you use.
 
 ## Your turn
 
-**A: what is the critical angle for light going from glass with index
+**What is the critical angle for light going from glass with index
 1.6 into air?** $\sin\theta_c = 1/1.6 = 0.625$, so $\theta_c = 38.7°$.
 
-**A: a lens has a 0.10 m aperture and works at 600 nm. What is its
+**A lens has a 0.10 m aperture and works at 600 nm. What is its
 angular resolution?** $1.22 \times 600 \times 10^{-9}/0.10 = 7.3 \times
 10^{-6}$ rad, about 1.5 arcseconds.
 
-**A: why must total internal reflection happen with the light starting
+**Why must total internal reflection happen with the light starting
 in the denser medium?** Because the critical angle is defined by
 $n_2/n_1$, and it only exists when $n_1 > n_2$. Light going the other
 way has no critical angle to exceed.
 
-**A: why is single-mode fibre better for long links?** Because with one
+**Why is single-mode fiber better for long links?** Because with one
 path there is no dispersion, so pulses spread far less over distance.
 
-**A: a grating has 5,000 lines per millimetre. What is the highest
+**A grating has 5,000 lines per millimeter. What is the highest
 diffraction order available at 500 nm?** $m \leq d/\lambda =
 2.0\times10^{-7}/5.0\times10^{-7} = 0.4$, so only the zero order.
 
@@ -195,7 +196,7 @@ diffraction order available at 500 nm?** $m \leq d/\lambda =
 
 Light traveling in a dense medium hits a boundary at a steep enough
 angle and cannot escape at all; it is entirely reflected. That is total
-internal reflection, and it is what keeps light inside a fibre and what
+internal reflection, and it is what keeps light inside a fiber and what
 makes a cut diamond bright. And the same wave physics that produced
 interference puts a floor under how sharply any lens can focus: the
 Rayleigh criterion, $\theta \approx 1.22\lambda/D$, which no amount of

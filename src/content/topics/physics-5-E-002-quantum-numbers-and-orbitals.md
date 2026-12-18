@@ -5,6 +5,7 @@ subject: physics
 unit: "E"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Four integers decide which orbital an electron is in, and the rule for filling them is why the periodic table looks the way it does."
@@ -28,8 +29,8 @@ combinations of values.**
 And the first is the principal quantum number $n$, which describes the
 electron shell. And its values run $n = 1, 2, 3, \dots$, and the average
 distance between the electron and the nucleus increases with $n$. And in
-caesium the outermost valence electron is in the shell with energy level
-6, so an electron in caesium can have an $n$ value from 1 to 6.
+cesium the outermost valence electron is in the shell with energy level
+6, so an electron in cesium can have an $n$ value from 1 to 6.
 
 And the second is the azimuthal quantum number $\ell$, also called the
 orbital angular momentum quantum number, which describes the subshell and
@@ -146,20 +147,20 @@ neutrons in an atomic nucleus, and the same rules apply.
 
 ## Your turn
 
-**A: how many electrons can the fourth shell hold?** $2n^2 = 2 \times 16 =
+**How many electrons can the fourth shell hold?** $2n^2 = 2 \times 16 =
 32$.
 
-**A: how many orbitals does the f subshell have?** $\ell = 3$, so $2\ell + 1
+**How many orbitals does the f subshell have?** $\ell = 3$, so $2\ell + 1
 = 7$, and each holds 2 electrons, so 14.
 
-**A: why are there three p orbitals but only one s orbital?** Because
+**Why are there three p orbitals but only one s orbital?** Because
 $\ell = 1$ gives $m_\ell = -1, 0, +1$, while $\ell = 0$ gives only
 $m_\ell = 0$.
 
-**A: in which subshell does the first d orbital appear?** The third shell,
+**In which subshell does the first d orbital appear?** The third shell,
 because $\ell = 2$ requires $n \geq 3$.
 
-**A: what determines the order in which subshells fill?** The $n + \ell$
+**What determines the order in which subshells fill?** The $n + \ell$
 rule: lower $n + \ell$ first, and lower $n$ first where those tie.
 
 ## What to take away

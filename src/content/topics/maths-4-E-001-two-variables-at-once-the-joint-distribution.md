@@ -5,6 +5,7 @@ subject: maths
 unit: "E"
 order: 1
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "One variable is a table. Two variables is a grid, and the grid carries information that neither table has on its own."
@@ -95,15 +96,15 @@ And in meteorology the joint distribution of temperature and humidity is what a 
 
 ## Your turn
 
-**A: two events have $P(A) = 0.6$, $P(B) = 0.5$ and $P(A \cap B) = 0.35$. Are they independent?** No, because independence needs $P(A \cap B) = P(A)P(B)$, and $P(A)P(B) = 0.6 \times 0.5 = 0.30$, which is not 0.35.
+**Two events have $P(A) = 0.6$, $P(B) = 0.5$ and $P(A \cap B) = 0.35$. Are they independent?** No, because independence needs $P(A \cap B) = P(A)P(B)$, and $P(A)P(B) = 0.6 \times 0.5 = 0.30$, which is not 0.35.
 
-**A: in the table above, what is the probability that a student studies neither subject?** It is the bottom right cell, which is 0.25.
+**In the table above, what is the probability that a student studies neither subject?** It is the bottom right cell, which is 0.25.
 
-**A: why is the conditional probability of physics given chemistry not the same as chemistry given physics?** Because they have different denominators, the row total and the column total, and those differ whenever the two variables are associated.
+**Why is the conditional probability of physics given chemistry not the same as chemistry given physics?** Because they have different denominators, the row total and the column total, and those differ whenever the two variables are associated.
 
-**A: how do you test whether two categorical variables are independent?** You compare the observed counts with the expected counts, the row total times the column total over the grand total, and the chi-squared test measures how far they differ.
+**How do you test whether two categorical variables are independent?** You compare the observed counts with the expected counts, the row total times the column total over the grand total, and the chi-squared test measures how far they differ.
 
-**A: why does the covariance depend on the units of measurement?** Because it is a product of a deviation in one variable and a deviation in another, so changing the unit changes the number.
+**Why does the covariance depend on the units of measurement?** Because it is a product of a deviation in one variable and a deviation in another, so changing the unit changes the number.
 
 ## What to take away
 

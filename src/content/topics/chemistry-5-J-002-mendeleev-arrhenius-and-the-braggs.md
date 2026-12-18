@@ -1,10 +1,11 @@
 ---
-title: "Mendeleev, Arrhenius, the Braggs, and the Chemistry of the Twentieth Century"
+title: "Mendeleev, Arrhenius and the Braggs"
 level: 5
 subject: chemistry
 unit: "J"
 order: 2
 status: "available"
+updated: "2026-11-29"
 video: null
 duration: null
 cover: "Mendeleev left holes in his table and dared the world to fill them. Arrhenius said the salt was already split before the current ever flowed. And the Braggs turned a beam of X-rays into a ruler for the atom."
@@ -93,15 +94,15 @@ $$
 
 ## Your turn
 
-**A: what made Mendeleev's table different from Meyer's?** The gaps and the predictions. Meyer arranged 28 elements by valence and stopped there.
+**What made Mendeleev's table different from Meyer's?** The gaps and the predictions. Meyer arranged 28 elements by valence and stopped there.
 
-**A: why was Arrhenius's doctoral defense so cold?** His examiners found the ion theory implausible, and it took years and more evidence before it was accepted.
+**Why was Arrhenius's doctoral defense so cold?** His examiners found the ion theory implausible, and it took years and more evidence before it was accepted.
 
-**A: what does the exponent in the Arrhenius equation contain?** The ratio of the activation energy to the thermal energy, $E_a/RT$, and that ratio sets how fast a reaction runs.
+**What does the exponent in the Arrhenius equation contain?** The ratio of the activation energy to the thermal energy, $E_a/RT$, and that ratio sets how fast a reaction runs.
 
-**A: how does Bragg's law turn an angle into a distance?** By rearranging it to $d = n\lambda/(2\sin\theta)$, so a measured angle at a known wavelength gives the spacing.
+**How does Bragg's law turn an angle into a distance?** By rearranging it to $d = n\lambda/(2\sin\theta)$, so a measured angle at a known wavelength gives the spacing.
 
-**A: why is the periodic law a law rather than a pattern?** Because it predicts properties of substances that do not yet exist, and predictions made in 1871 were confirmed in 1875 and 1886.
+**Why is the periodic law a law rather than a pattern?** Because it predicts properties of substances that do not yet exist, and predictions made in 1871 were confirmed in 1875 and 1886.
 
 ## What to take away
 
