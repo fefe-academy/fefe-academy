@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Three numbers name a point in space, and three numbers can also describe a whole solid. This lesson is about coordinates in three dimensions."

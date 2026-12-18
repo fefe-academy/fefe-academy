@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Three relationships between pressure, volume and temperature, each found by experiment long before anyone knew why it worked."

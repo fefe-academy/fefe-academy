@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The Sun is running the same reaction that a hydrogen bomb runs. The difference is where it happens and how much of it there is."

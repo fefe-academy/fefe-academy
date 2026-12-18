@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A kilogram of matter contains about 90 trillion joules. Turning that into a useful number took Einstein a paper."

@@ -5,7 +5,7 @@ subject: physics
 unit: "I"
 order: 71
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Heat and pressure change what a material is like without changing what it is made of, and that is a very useful thing."

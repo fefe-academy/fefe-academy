@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "More than 400 million tonnes of plastic were made in 2023 alone. Almost none of it biodegrades, and the numbers explain why."

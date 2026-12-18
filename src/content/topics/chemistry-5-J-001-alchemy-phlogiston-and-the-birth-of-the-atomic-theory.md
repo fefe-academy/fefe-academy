@@ -5,7 +5,7 @@ subject: chemistry
 unit: "J"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The alchemists were wrong about gold and right about everything else. What Lavoisier did in 1774 was weigh the reaction, and the scale did the rest."

@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Most triangles in the world are not right triangles. Two rules, one built on the sine and one built on the cosine, will solve almost any of them."

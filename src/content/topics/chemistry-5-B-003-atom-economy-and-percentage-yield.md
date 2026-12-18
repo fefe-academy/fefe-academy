@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Atom economy is a property of the equation. Percentage yield is a property of the afternoon. They answer different questions."

@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Four kinds of tissue build every animal that has ever lived, and the whole of histology is the study of how those four are arranged."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The number on the periodic table is a weighted average, and the reason it has decimals is that the element is a mixture of atoms that differ by a single neutron."

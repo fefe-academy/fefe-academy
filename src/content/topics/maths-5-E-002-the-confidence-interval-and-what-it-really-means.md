@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A range of plausible values instead of one number. What it means is subtler than most people think, and getting it right is the point."

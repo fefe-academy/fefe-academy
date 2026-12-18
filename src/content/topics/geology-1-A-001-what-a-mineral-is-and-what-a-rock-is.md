@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A mineral is a chemical compound with an ordered structure, and a rock is a pile of them. Telling the two apart is the first skill of geology."

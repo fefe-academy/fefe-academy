@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Some things grow by a factor, not by an amount, and those curves never flatten out. The logarithm is the question you ask when you want to undo that growth."

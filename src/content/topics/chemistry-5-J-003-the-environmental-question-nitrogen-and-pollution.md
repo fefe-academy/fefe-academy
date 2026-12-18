@@ -5,7 +5,7 @@ subject: chemistry
 unit: "J"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A reaction that fixes nitrogen out of the air feeds half the planet and burns about a hundredth of the world's energy. Both of those sentences are chemistry, and both of them are true."

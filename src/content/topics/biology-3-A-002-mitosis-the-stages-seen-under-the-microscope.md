@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Mitosis is the one piece of cell biology you can watch happen in a school microscope, and every stage of it tells you something about how a cell builds and repairs."

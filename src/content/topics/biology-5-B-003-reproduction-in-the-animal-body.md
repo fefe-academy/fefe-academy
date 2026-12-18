@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "From the first division of the germ cell to the milk in the mammary gland, animal reproduction is a sequence of hormonal cycles layered on top of cell division."

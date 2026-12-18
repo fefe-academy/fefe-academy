@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A drug has to be absorbed, survive the liver, reach one receptor among billions, and stay long enough to work. Almost every failure in that chain is a chemical problem."

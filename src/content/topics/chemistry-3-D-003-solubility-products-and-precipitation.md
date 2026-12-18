@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Whether a precipitate forms is decided by one comparison, and getting that comparison right is worth more than memorizing ten solubility rules."

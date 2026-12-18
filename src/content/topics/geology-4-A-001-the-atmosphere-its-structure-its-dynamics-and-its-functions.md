@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The air is not a lid but a layered machine, and every layer does a different job for the planet below it."

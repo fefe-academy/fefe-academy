@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The hydrosphere is the whole of the Earth's water, in every form and every place, and it is a closed system with a very fast turnover in some parts and an extremely slow one in others."

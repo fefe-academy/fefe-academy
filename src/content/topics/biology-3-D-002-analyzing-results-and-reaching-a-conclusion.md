@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The step from numbers to meaning is where most scientific mistakes are made, and it is a step that can be done well if you know what the numbers are allowed to say."

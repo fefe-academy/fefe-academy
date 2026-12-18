@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "From lions and antelope to the bacteria in your gut, organisms are locked into relationships that help or harm or both. Here is the whole vocabulary."

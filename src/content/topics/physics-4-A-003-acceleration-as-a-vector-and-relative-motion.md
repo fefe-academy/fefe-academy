@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A steady speed on a dial hides everything that matters. Acceleration is the change of a vector, and a vector has two ways to change."

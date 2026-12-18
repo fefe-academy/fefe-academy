@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The microscope is the reason we know any of this. Here is how one works, how to use it properly, and what it can and cannot show you."

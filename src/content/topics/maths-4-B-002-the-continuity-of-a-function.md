@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A function is continuous when it has no jumps, no holes and no infinite spikes. Almost every function you will meet in the sciences is continuous."

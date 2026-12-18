@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A weak acid does not fall apart in water. It falls apart a little, and how much is a number you can look up."

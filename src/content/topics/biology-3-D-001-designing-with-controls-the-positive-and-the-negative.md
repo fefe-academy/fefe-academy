@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A good experiment is built so that it could have failed, and the two kinds of control are the two ways of making sure it really tested what you meant it to test."

@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Pressure is not a property of a material. It is what the surrounding material does to a surface, and it grows by ρg for every meter you go down."

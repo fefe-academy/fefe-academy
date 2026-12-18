@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every vector can be written as a column of numbers, and that form is what makes vectors easy to add, subtract and put into a computer."

@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Descartes put numbers on the plane and turned shapes into algebra. Since then every geometric fact has had an equation attached to it."

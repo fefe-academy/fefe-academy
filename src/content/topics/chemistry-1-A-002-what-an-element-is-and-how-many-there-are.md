@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "118 elements, arranged so that the table tells you what an element will do before you have met it."

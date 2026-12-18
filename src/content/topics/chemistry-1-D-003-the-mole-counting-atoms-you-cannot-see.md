@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The unit that lets you count things too small to count, and why a dozen was not enough."

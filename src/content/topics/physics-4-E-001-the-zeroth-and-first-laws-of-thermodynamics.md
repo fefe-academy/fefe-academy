@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Energy cannot be created or destroyed, only moved from one place to another and changed from one form to another. The first law is the accounting."

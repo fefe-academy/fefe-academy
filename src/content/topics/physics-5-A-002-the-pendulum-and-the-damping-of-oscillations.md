@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A pendulum's period depends on its length and on gravity, and almost on nothing else. Damping decides how it finally stops."

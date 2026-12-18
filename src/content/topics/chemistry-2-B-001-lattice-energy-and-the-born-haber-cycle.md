@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The strength of the pull between ions, and the clever route to a number that cannot be measured directly."

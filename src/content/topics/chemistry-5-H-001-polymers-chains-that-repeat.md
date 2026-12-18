@@ -5,7 +5,7 @@ subject: chemistry
 unit: "H"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Addition and condensation polymerization make the same long chain by two different routes, and the route decides the properties."

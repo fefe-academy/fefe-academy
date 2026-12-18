@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A linear equation has one answer and a quadratic can have two, one or none. This lesson is about solving both, and about the formula that settles every quadratic."

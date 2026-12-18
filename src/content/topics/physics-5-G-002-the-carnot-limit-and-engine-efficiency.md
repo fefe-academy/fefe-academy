@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The second law charges a tax on every conversion of heat into work, and the formula for the tax is the most useful number in engine design."

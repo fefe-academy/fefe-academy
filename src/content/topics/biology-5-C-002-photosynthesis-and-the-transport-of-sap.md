@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The conversion of light into sugar happens in two linked systems separated by a membrane, and every milligram of wood on Earth was made by that arrangement."

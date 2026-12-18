@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Earthquakes come from below and landslides come from the slope, and they differ in where they act, how fast they act, and how much warning you get."

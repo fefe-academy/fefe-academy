@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Four and a half billion years, and the last 538 million of them are the only part with a good fossil record. Here is the scale, and the machinery for measuring it."

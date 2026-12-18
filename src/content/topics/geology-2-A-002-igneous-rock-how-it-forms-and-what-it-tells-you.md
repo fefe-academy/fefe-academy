@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every igneous rock is a thermometer that was left in the ground. Its grain size records how fast it cooled, and where."

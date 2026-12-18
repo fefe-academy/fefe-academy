@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two half-reactions, a wire, and something in the wire that lets the ions through. That is the whole of a battery."

@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 27
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The equation that ties every force lesson together, and why the same push does very different things to different masses."

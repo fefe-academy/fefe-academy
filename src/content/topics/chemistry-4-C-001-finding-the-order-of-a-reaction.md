@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The coefficients in the equation are a guess. The order of the reaction is a measurement, and it has to be measured."

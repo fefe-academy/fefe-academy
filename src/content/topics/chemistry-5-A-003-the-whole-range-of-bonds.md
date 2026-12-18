@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Hydrogen bonds are about 20 kJ/mol. Covalent bonds are about 400. The ionic lattice of sodium chloride is 786. Chemistry is mostly about which one you get."

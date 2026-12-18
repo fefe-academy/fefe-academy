@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A landscape is the sum of what builds it up and what wears it down, and every feature you can see is the balance of the two."

@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A graph of a function is a picture of everything the rule does at once. This lesson is about reading it: where it starts, where it crosses, and how fast it climbs."

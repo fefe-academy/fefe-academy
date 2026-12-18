@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "One rule for the whole universe: an inverse-square pull between every pair of masses, with a constant so small that a paperclip outweighs it."

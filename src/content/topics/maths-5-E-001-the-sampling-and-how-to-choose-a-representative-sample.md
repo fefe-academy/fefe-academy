@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "You cannot measure everybody, so you measure some. How you pick that some determines whether the answer means anything."

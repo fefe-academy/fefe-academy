@@ -5,7 +5,7 @@ subject: physics
 unit: "I"
 order: 70
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Some changes you can undo and some you cannot, and the difference is usually about where the material can go rather than about the material itself."

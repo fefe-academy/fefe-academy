@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Sharp lines at specific wavelengths and nothing in between, which is the first hard evidence that atomic energy comes in discrete amounts."

@@ -5,7 +5,7 @@ subject: physics
 unit: "I"
 order: 72
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "How to run an experiment that proves something, and how to be honest about whether it did."

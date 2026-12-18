@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A vector is a quantity with a size and a direction, and once you can add and multiply them, forces, velocities and fields all become simple."

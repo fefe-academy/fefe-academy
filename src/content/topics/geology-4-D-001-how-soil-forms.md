@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Soil is made by the slow meeting of rock, water, air, climate and life. Here is how a barren surface becomes the thinnest and most productive layer on Earth."

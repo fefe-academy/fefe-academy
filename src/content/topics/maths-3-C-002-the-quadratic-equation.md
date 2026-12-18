@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every quadratic equation can be solved by one formula, and the formula is worth understanding rather than memorizing. It turns up in every branch of the sciences."

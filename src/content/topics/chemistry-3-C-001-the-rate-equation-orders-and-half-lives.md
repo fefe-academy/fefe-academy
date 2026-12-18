@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The order of a reaction is not something you read off the equation. It is something you measure, and it decides how fast a reaction runs."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Fifteen percent of the nitrogen converts on each pass, and 97% converts overall. The gap between those two numbers is the whole plant."

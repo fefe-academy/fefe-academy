@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Momentum is conserved; acceleration is not. That is why collisions are solved with momentum and not with Newton's second law."

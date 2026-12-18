@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The derivative is the slope of the tangent line, and it is also the speedometer of mathematics. Once you can do one, you can do them all."

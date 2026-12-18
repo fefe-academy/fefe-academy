@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Diffusion, facilitated diffusion, active transport and bulk transport are four different answers to one question, and the cell uses all four at once."

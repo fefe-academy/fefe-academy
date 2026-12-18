@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two triangles can match exactly, or match after being stretched, and those two situations have different names. One of them also gives you the most useful formula in geometry."

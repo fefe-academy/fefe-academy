@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 58
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The components every circuit is built from, what each one does, and the symbols that let a diagram say it in a square centimeter."

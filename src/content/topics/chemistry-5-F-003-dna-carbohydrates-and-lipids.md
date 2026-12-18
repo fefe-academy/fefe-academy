@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A double helix that stores information, a sugar that stores energy, and a fat that stores both."

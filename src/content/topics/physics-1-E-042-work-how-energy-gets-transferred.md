@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 42
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The everyday word that means something much narrower in physics, and why pushing a wall is not work."

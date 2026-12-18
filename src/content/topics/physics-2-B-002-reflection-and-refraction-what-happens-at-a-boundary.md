@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A pencil in a glass of water looks broken. Nothing is broken, and the explanation is the speed of light changing."

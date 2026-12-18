@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "One variable is a table. Two variables is a grid, and the grid carries information that neither table has on its own."

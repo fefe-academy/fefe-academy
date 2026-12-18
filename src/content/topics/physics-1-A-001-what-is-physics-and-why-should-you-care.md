@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-11"
+updated: "2026-12-18"
 video: "JfDMJDBiueE"
 duration: "4 min 38 s"
 exerciseSheet: "/exercises/episode-001-what-is-physics-and-why-should-you-care.pdf"

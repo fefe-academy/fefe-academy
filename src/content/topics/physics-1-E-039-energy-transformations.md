@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 39
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A dropped book that never stops changing form, and the rule that governs every change it makes."

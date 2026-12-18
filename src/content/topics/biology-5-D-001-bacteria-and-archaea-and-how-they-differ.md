@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two kinds of prokaryote that look alike under a microscope and are as different from each other as either is from a human."

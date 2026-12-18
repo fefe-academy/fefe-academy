@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A weak acid is not a vague thing. It has a number attached to it, and that number decides every pH you will ever calculate."

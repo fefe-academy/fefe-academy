@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 49
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Three ways heat crosses a boundary, and the one that works even through a vacuum."

@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every power station throws most of its energy away, and that is not bad engineering. It is the second law, and the ceiling has a formula."

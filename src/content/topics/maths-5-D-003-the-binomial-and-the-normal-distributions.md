@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two distributions that between them cover most of what you will ever measure. One of them is a counting formula and the other is a curve."

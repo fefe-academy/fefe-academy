@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The rock record is a physical archive. Here is how it is read, what it can and cannot tell you, and how the confidence in a date is assessed."

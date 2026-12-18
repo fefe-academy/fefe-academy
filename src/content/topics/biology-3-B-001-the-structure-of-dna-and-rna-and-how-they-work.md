@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "DNA is a shape and a language at once, and almost everything modern biology does comes from the fact that it can carry instructions and be copied."

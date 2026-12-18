@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Lipids are the hydrophobic half of life and proteins are the working half, and between them they build every membrane, every enzyme and every signal."

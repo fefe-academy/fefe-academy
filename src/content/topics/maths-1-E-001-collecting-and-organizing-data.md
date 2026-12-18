@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Numbers do not arrive in a neat pile. This lesson is about how to gather them honestly and how to arrange them so that the shape of the answer starts to show."

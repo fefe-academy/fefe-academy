@@ -5,7 +5,7 @@ subject: biology
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The step most people get wrong in science is turning a curiosity into a testable statement. Here is how to do it, and how to tell a good hypothesis from a vague one."

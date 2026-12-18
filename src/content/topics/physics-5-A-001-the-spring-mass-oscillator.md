@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A mass on a spring is the simplest oscillator there is, and its period depends on the mass and the spring, and on nothing else."

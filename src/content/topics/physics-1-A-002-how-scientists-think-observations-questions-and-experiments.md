@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-12"
+updated: "2026-12-18"
 video: "UVxnPRpMgt0"
 duration: "3 min 48 s"
 exerciseSheet: "/exercises/episode-002-how-scientists-think-observations-questions-and-experiments.pdf"

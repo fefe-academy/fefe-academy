@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every drop of water swirling down a drain is described by one line of mathematics, and the unknown in it is viscosity."

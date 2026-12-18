@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A dozen eggs. A mole is 602,214,076,000,000,000,000,000 of anything at all, and that is not a joke."

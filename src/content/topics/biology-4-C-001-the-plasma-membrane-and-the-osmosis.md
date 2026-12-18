@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The membrane is a two-nanometer film that decides what the cell is exposed to, and osmosis is the physics that decides which side of it the water wants to be on."

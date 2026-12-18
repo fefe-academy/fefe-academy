@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Why table salt has no molecules, and what a crystal lattice actually is."

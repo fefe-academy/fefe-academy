@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two numbers summarize a relationship between two measurements. One of them says how strong it is, and the other says where the trend goes."

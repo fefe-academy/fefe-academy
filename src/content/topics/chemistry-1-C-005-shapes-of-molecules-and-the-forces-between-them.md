@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 5
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Why a molecule has a definite shape at all, and what decides whether it is polar."

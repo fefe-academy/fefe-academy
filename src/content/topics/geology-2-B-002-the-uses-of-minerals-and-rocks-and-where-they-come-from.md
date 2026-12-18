@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every material in a modern building was dug out of the ground somewhere, and the economics of getting it there explains where it all comes from."

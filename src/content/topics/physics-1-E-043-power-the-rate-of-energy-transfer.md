@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 43
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two machines doing the same job, and the one that finishes first is the more powerful."

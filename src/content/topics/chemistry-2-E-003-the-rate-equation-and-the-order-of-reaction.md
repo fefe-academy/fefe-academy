@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The order of a reaction is not written in the equation, and only an experiment can tell you what it is."

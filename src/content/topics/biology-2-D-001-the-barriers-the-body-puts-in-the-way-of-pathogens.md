@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Most infections never start, because the body is a hard place for a microbe to live. Here is the architecture of that defense, and how it fails."

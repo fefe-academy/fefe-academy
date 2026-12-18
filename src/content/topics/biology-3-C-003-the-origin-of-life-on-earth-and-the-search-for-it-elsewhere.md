@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Life appeared on Earth within a few hundred million years of its formation, and the question of whether it happened elsewhere is now being answered by looking rather than guessing."

@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "An army that learns the shape of its enemies, remembers them, and can raise a specific response in days. How the immune system actually works."

@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-12"
+updated: "2026-12-18"
 video: "rXnxpz_Mxak"
 duration: "4 min 53 s"
 exerciseSheet: "/exercises/episode-003-physical-quantities-the-things-physics-measures.pdf"

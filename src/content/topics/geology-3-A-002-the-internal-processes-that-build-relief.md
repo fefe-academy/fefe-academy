@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Mountains are made from below. The forces that raise the land come from the heat inside the Earth, and they act on a scale of millions of years."

@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Some processes run one way and not the other. Entropy is the quantity that picks the direction, and it counts the arrangements behind what you can see."

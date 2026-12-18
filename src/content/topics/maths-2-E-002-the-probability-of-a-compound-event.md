@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Getting a head and then a tail is one event with two parts, and combining the parts is what probability is mostly made of."

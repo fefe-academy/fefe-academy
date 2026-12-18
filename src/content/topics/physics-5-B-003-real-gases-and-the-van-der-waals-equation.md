@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The ideal gas law works almost everywhere. Two corrections to it explain liquefaction, the critical point and how to cool a gas with no machinery at all."

@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Most of the world's electricity is made by boiling water, and every step of the chain is limited by the same law."

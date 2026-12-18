@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The atmosphere, the rain, and the water supply are all chemistry, and all of them are changing."

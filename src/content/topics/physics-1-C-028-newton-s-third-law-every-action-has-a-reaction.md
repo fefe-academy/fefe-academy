@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 28
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The law that explains why you cannot walk, and why the forces on two objects never cancel out."

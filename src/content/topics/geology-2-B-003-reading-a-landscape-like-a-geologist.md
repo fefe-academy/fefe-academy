@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A landscape is a set of clues, and every one of them is a process that left its signature. Here is how to read the evidence."

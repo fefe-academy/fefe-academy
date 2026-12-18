@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A hazard is a geological condition. A disaster is what happens when that condition meets people who are not ready for it."

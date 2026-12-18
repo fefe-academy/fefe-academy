@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two atoms that share instead of take, and the shapes that sharing produces."

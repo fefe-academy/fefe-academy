@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Newton wrote three laws that work for almost everything you will ever calculate. Knowing where they stop working matters more than memorizing them."

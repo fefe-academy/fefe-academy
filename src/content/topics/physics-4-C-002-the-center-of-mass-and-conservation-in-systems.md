@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Replace a sprawling tangle of bodies with one point, and a problem that looked impossible becomes a single line of arithmetic."

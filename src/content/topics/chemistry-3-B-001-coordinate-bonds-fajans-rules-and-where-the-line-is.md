@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The three kinds of bond are a convenience, not a law. Here is what happens when you look closely at where the boundaries actually fall."

@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Most of the hard work in a word problem happens before any algebra starts. It happens in deciding what the letters mean."

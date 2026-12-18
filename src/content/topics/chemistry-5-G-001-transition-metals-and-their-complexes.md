@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A bare metal ion is not interesting. Add ligands, and the d electrons start making color."

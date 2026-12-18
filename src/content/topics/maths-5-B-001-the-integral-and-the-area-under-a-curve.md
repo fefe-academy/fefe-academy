@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Integration is the area under a curve, and it is also the sum of infinitely many tiny contributions. That second meaning is the one the sciences actually use."

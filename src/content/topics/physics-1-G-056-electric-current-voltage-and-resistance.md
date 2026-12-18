@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 56
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The three quantities every circuit is about, the law that relates them, and what actually flows down the wire."

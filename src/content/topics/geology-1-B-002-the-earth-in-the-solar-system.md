@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The Earth is the third planet from the Sun and the only one with liquid water on its surface, and that accident of position shapes everything."

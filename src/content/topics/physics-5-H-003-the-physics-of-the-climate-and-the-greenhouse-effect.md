@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The same radiation balance gives −18 °C for a bare Earth and +14 °C with an atmosphere, and the difference is 159 watts per square meter."

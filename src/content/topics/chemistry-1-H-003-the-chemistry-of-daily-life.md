@@ -5,7 +5,7 @@ subject: chemistry
 unit: "H"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The substances you handle every day, and what they are actually doing at the atomic level."

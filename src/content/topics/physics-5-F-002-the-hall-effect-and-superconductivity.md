@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A voltage that appears across a conductor for no reason other than a magnetic field, and the matter that loses its resistance entirely below 4.2 kelvin."

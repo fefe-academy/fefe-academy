@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The same carbon skeleton can be burned for energy or built into fat, and the price of each choice is a number you can calculate."

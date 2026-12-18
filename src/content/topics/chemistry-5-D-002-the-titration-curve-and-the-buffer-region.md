@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Halfway through a titration the pH of the solution is the pKa of the acid, and that single point tells you what the acid is."

@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Meiosis is the reason every child is different from its parents, and it works by halving the chromosome number twice over while shuffling the deck on the way."

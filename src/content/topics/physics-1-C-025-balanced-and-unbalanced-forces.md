@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 25
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Why a book on a table does not move, and what has to change for anything to start moving."

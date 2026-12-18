@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A geological map is the compressed form of everything you saw in the field, and reading one is a skill you can learn in an afternoon."

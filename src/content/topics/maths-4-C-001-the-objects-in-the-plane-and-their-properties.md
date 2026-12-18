@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A point, a line, an angle, a circle. Each one has properties that let you prove things about the other, which is where geometry gets its power."

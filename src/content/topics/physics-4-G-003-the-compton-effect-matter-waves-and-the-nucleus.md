@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Light scattered off an electron comes out with a longer wavelength, and the amount tells you how much energy the electron took."

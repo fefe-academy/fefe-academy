@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 57
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Why metals conduct and plastics do not, what a semiconductor is for, and where the boundary actually sits."

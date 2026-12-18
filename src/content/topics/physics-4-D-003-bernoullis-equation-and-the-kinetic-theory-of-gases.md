@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Water speeds up in a narrow pipe and the pressure there drops. That one fact explains the carburetor, the wing, the curveball and the speed of sound."

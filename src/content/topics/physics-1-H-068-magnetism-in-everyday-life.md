@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 68
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The compass, the fridge magnet, the card reader, the speaker, and the Earth itself."

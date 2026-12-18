@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "From a stretch of DNA to a working protein there is a fixed sequence of steps, and every one of them is a place where the cell can regulate what comes out."

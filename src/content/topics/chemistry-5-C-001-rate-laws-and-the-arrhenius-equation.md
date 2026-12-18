@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Double the temperature and the rate doubles. Raise it by 60 degrees and the rate multiplies by a hundred. One number explains both."

@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two of the great medical interventions, and the arithmetic behind both of them. How immunization works, how a body accepts a foreign organ, and what prevents disease in the first place."

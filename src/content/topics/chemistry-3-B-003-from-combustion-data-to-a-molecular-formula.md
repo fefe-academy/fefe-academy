@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Burn a pinch of an unknown substance and weigh the ash. From two masses and one molar mass you can rebuild the whole molecule."

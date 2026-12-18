@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Growing a bacterium in the laboratory is a chain of procedures, and every one of them can fail in a way that looks like success."

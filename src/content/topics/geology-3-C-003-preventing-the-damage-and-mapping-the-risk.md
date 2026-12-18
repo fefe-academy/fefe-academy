@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "You cannot stop an earthquake. You can map where it will hurt, and you can build so that it does not."

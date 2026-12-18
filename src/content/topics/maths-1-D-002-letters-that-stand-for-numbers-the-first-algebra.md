@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Sometimes you know a number is not known but is related to others, and then you need a symbol for it. This lesson is about that move, and it changes what mathematics can do."

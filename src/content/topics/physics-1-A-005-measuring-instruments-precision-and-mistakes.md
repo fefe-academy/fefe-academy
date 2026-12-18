@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 5
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-005-measuring-instruments-precision-and-mistakes.pdf"

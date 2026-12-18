@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Three equations in three unknowns looks hopeless until you notice they are all one kind of statement. Then the algebra does itself."

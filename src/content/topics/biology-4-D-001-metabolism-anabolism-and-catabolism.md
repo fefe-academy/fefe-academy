@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every chemical reaction in a cell is either building something up or breaking something down, and the two are coupled so that the energy of one pays for the other."

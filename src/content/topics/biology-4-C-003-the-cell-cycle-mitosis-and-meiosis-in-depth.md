@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The same machinery, run at different speeds and with different settings, produces two daughter cells that are identical or four that are deliberately different."

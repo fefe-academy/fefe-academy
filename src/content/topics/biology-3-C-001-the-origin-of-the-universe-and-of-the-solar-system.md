@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Everything that exists came from one very hot, very dense beginning, and the first billion years turned a soup of particles into the chemistry that life would later use."

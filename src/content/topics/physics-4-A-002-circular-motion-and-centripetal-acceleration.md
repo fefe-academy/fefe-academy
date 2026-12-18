@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Constant speed is not constant velocity. That single fact is why a stone on a string, a car on a roundabout and a space station are all accelerating."

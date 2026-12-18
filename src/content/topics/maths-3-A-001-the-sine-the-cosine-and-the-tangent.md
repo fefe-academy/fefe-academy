@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Three ratios turn an angle into a length and a length into an angle. Once you know them, you can work out how tall a tower is from the length of its shadow."

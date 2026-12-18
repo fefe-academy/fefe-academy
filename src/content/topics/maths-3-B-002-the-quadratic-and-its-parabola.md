@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Replace the straight line with a curve and the algebra gets a little harder, but the picture gets much better. The parabola is the shape that a thrown ball makes."

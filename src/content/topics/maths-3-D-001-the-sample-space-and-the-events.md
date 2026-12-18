@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every probability problem starts by listing what could possibly happen. Once you have that list, most of the work is done."

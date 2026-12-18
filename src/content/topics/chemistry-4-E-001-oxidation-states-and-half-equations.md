@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Oxidation state is a bookkeeping trick. Half-equations are where the bookkeeping turns into real chemistry."

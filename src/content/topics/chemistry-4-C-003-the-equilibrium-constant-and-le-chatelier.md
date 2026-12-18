@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "An equilibrium constant is a number that does not depend on how much you put in. That makes it the most useful quantity in equilibrium chemistry."

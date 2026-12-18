@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Browning a slice of bread is a chemical reaction, and so is extracting its sugar. The same chemistry that flavors food also decides what keeps for a year on a shelf."

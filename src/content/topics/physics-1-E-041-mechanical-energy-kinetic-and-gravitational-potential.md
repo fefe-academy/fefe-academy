@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 41
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The two energies of a swinging pendulum, and the equation that ties them together."

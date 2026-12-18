@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every right triangle gives you three ratios and one rule about squares. With those you can find a hidden length, a hidden angle, and the reach of a shadow at noon."

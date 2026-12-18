@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Water, ice, wind and gravity each work in their own way and leave their own signature. Here is how to tell them apart in the field."

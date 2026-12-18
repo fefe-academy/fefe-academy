@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Light through two slits makes stripes. Electrons through two slits make the same stripes, and that single fact is the sharpest test in physics."

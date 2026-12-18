@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Before there is any other mathematics, there is counting. This lesson builds the first number system from nothing and shows why ten symbols are enough to name every number there is."

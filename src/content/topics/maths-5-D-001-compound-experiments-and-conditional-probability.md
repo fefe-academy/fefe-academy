@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two experiments in a row, where the first changes the odds on the second. The machinery for that is the whole reason probability has a notation."

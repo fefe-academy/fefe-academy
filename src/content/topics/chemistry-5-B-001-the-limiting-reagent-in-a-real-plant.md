@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A plant never runs out of nitrogen. It runs out of hydrogen, and the ratio in the feed decides which one that is."

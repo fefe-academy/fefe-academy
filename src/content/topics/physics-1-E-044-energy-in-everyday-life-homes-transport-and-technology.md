@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 44
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Where the joules in your electricity bill actually come from, and why a bus is so much more efficient than a car."

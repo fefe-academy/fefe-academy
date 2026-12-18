@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 18
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-018-contact-and-non-contact-forces.pdf"

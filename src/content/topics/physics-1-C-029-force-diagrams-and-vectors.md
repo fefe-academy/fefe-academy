@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 29
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "How to draw the forces on an object, and how to work out what happens when they do not line up."

@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Everything you can put a number on has a small list of basic properties, and once you know them you can measure any object in the world. Here they are."

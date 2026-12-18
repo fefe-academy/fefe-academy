@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 1
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A universe 93 billion light years across, a galaxy 100,000 light years wide, and a Sun that makes up 99.86% of its solar system."

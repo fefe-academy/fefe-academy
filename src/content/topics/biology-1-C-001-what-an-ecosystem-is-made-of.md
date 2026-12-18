@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "An ecosystem is not a place, it is a set of relationships. Here is how the living and the non-living fit together, and why energy flows one way and matter flows both."

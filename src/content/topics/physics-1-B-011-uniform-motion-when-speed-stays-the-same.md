@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 11
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-011-uniform-motion-when-speed-stays-the-same.pdf"

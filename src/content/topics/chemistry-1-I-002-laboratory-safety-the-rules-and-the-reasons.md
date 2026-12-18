@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every rule in a chemistry laboratory exists because something went wrong without it."

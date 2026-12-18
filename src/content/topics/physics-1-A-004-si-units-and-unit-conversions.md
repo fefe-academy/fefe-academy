@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-13"
+updated: "2026-12-18"
 video: "oUbOs8MpBkk"
 duration: "4 min 29 s"
 exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"

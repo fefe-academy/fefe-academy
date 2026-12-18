@@ -5,7 +5,7 @@ subject: biology
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The immune system is a series of layers of decreasing generality, and the work it does is not to keep you sterile but to find and destroy what got in."

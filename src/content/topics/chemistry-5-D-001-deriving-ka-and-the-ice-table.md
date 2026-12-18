@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Ka is not a matter of opinion. It is a free energy in disguise, and the ICE table is the bridge between that number and a pH you can measure."

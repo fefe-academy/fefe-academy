@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Three boundary types, and from each one a predictable relief, a predictable set of earthquakes, and a predictable kind of volcano."

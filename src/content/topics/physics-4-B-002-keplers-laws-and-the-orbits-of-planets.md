@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Three patterns in the planetary data, and all three turn out to be one force law seen from three angles. One of them predicted Neptune before anyone saw it."

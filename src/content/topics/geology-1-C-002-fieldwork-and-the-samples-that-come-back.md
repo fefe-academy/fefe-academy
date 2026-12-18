@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A day in the field is a day of decisions: what to look at, what to pick up, and what to write down before you forget it."

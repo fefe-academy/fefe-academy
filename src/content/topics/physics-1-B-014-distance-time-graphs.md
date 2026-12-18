@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 14
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-014-distance-time-graphs.pdf"

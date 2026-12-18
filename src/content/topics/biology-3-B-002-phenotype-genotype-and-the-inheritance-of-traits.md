@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Mendel's peas started the science of inheritance, and the ideas of genotype and phenotype still organize almost every genetic result you will meet."

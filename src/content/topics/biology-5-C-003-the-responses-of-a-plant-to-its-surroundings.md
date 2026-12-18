@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Plants cannot move, so they answer everything with chemistry, and the five hormones they use turn out to run every decision a plant makes."

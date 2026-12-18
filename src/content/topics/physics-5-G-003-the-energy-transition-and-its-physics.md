@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Square-law transmission losses, the coefficient of performance of a heat pump, and the falling price of a solar module: the physics of the transition."

@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 19
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "How a force can change an object's shape without moving it, and why a rubber band springs back but a spoon does not."

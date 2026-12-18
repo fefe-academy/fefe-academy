@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Metamorphic rock is rock that changed in the solid state, and the minerals it grew tell you exactly how hot and how squeezed it was."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Measuring the heat of a reaction, and what the numbers actually mean."

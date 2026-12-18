@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "From a molten planet to an ice age to an industrial atmosphere, here is the sequence of events that produced the world we live on."

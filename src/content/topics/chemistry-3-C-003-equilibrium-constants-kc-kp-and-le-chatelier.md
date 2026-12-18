@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A reaction that has stopped changing is not a reaction that has stopped. The number that says where it stopped is the equilibrium constant."

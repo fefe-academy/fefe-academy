@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every particle has a wavelength, and for a fast electron it is a hundred picometers across. That single line of algebra gave us electron microscopes."

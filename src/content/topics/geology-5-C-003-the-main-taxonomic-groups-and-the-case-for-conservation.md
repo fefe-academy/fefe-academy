@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Geology and biology share a record. Here is how life is classified, how much of it we have named, and why the gap between the two is a geological problem."

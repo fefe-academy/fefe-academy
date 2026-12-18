@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 20
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-020-mass-and-weight-what-they-mean-and-why-they-differ.pdf"

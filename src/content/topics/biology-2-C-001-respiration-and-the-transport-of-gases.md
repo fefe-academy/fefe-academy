@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Where the energy comes from, how oxygen gets to the mitochondria, and what happens when the chemistry runs without enough oxygen."

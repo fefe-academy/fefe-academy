@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "An inequality is a statement about a whole region rather than a single point, and solving one means finding where a graph lies above or below a line."

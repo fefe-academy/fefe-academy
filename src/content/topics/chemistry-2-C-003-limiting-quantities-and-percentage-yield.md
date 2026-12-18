@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "In a reaction, one ingredient runs out before the others do, and the one that runs out is the one that decides how much product you actually get."

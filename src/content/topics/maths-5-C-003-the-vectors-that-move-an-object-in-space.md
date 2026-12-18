@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A vector in three dimensions does the same job as a vector in two, and it does it with one more number. That is enough to describe any motion in the universe."

@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Nobody has ever seen the inside of the Earth. Here is how seismologists worked it out from sound, gravity and a single crucial absence."

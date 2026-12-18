@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 62
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Putting Ohm's law and the two circuit rules to work on the problems you will actually be set."

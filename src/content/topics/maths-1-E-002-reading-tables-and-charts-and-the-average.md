@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A chart is a picture of data, and every chart hides something on purpose. This lesson is about reading them accurately and about what the average does and does not tell you."

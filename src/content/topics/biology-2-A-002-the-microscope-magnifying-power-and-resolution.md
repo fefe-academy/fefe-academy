@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Magnification makes things bigger. Resolution makes them legible. Here is the physics that decides the smallest thing you can ever see."

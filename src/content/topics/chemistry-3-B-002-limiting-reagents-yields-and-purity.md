@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The most common mistake in stoichiometry is assuming the amounts you weighed all get used. Here is the method that never goes wrong."

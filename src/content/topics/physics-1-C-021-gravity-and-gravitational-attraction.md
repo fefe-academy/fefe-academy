@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 21
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-021-gravity-and-gravitational-attraction.pdf"

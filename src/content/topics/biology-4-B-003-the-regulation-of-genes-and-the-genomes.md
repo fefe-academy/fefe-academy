@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A human cell has the same genome as every other human cell, and the difference between a neuron and a skin cell is almost entirely in which genes are read and how much."

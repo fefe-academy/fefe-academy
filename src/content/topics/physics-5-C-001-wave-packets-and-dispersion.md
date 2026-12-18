@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A pulse is a mixture of frequencies, and the mixture does not always travel at the speed of any one of its parts."

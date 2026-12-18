@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A reaction that has run for an hour has not stopped. It runs forward and backward at the same speed, and one number says where it settles."

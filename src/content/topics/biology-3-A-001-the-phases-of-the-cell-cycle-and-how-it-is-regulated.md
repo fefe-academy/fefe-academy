@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every time a cut heals and every time a child grows, cells are dividing on schedule, and the schedule is run by checkpoints, chemical clocks and brakes."

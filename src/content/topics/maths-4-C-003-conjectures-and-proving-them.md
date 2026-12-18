@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "You see a pattern, you guess it holds, and then you have to prove it. The difference between guessing and proving is where mathematics actually lives."

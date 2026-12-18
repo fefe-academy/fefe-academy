@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "How do you tell a living thing from a rock, a flame, or a very clever robot? Here are the criteria that biologists actually use, and the awkward cases that test them."

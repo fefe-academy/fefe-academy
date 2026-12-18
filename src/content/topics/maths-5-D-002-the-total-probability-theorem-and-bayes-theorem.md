@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Given the evidence, what is the chance of the cause? The answer turns out to need one extra piece of arithmetic, which is the whole point."

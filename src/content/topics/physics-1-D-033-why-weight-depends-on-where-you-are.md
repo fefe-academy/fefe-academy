@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 33
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The same person, weighing the same amount of stuff, and a different weight in every place they stand."

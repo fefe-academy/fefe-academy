@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Most integrals are not obvious. There are three standard techniques that between them find almost every primitive you will ever be asked for."

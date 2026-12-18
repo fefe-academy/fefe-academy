@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A polynomial is a sum of powers of one letter, and breaking one into factors is the closest mathematics gets to taking something apart and seeing how it is built."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "How to get from grams to molecules to liters of gas, and back again, without losing your place."

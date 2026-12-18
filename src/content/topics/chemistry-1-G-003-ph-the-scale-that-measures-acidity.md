@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A logarithmic scale that runs backwards, and the number that decides the strength of an acid."

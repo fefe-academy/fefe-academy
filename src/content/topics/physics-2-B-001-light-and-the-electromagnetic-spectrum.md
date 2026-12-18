@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Light is one thing spread across an enormous range, and the difference between a radio wave and a gamma ray is only how fast it oscillates."

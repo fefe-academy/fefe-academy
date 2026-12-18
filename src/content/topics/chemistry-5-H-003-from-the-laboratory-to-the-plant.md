@@ -5,7 +5,7 @@ subject: chemistry
 unit: "H"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A reaction that works in a flask has to survive a plant, and the plant decides whether it is worth building."

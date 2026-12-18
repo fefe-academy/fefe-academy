@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Rationals and irrationals together make one complete system, with no gaps in it. This lesson is about the number line as a continuous whole and what that buys us."

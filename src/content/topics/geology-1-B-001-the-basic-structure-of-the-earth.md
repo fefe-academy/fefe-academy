@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The Earth is layered like an onion: a thin crust, a thick mantle, and a two-part core of iron. Here is how each layer was found."

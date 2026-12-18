@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 64
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The shape of a magnetic field, the rules for drawing it, and why the lines close."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Count the electron regions around the central atom and the shape of the molecule stops being a guess."

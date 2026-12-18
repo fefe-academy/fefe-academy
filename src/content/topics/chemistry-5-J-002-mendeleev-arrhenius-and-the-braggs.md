@@ -5,7 +5,7 @@ subject: chemistry
 unit: "J"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Mendeleev left holes in his table and dared the world to fill them. Arrhenius said the salt was already split before the current ever flowed. The Braggs turned a beam of X-rays into a ruler for the atom."

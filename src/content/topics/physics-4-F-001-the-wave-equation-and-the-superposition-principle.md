@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A wave carries energy across a medium and leaves the medium where it found it. Because waves add rather than collide, much follows from one rule."

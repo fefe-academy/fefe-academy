@@ -5,7 +5,7 @@ subject: biology
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Four tools that let you read, cut, copy and rewrite DNA, and the fourth one changed what biology is allowed to ask."

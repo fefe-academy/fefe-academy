@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every functional group has a reaction it does better than any other, and once you know the group you know the reaction."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A small group of atoms decides what a molecule does, and a few thousand of those molecules in a row give you a bucket."

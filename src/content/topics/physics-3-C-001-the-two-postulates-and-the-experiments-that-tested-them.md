@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Einstein built special relativity on two sentences. Both of them had been under attack for a quarter of a century."

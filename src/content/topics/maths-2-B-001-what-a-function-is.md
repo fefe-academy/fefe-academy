@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A function is a machine with one input and exactly one output. That single idea turns a pile of numbers into a rule you can reason about."

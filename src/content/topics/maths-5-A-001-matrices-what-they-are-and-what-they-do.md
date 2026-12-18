@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A matrix is a table of numbers with rules about how the tables combine. Once you see that it is a machine for doing the same operation to many things at once, it stops being frightening."

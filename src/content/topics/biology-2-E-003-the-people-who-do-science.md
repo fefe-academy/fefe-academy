@@ -5,7 +5,7 @@ subject: biology
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Science is done by people, in teams, with funding and methods and peer review. Here is what the work actually involves and who does it."

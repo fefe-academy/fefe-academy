@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Copying 6 billion base pairs without a single error is the most impressive piece of chemistry in the cell, and it is done by an enzyme that can read and write at the same time."

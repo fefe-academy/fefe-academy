@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Three definitions of an acid, and the one that matters when the definitions disagree."

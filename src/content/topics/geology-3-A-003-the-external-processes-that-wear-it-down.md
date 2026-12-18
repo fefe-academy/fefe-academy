@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Rivers, glaciers, wind and gravity are taking the mountains apart, and they do it fast enough to matter within a human lifetime."

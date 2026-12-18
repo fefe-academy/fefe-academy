@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 55
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Attraction and repulsion between charges, and the rule that explains both."

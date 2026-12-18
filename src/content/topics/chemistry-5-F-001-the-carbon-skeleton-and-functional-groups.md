@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Carbon forms four bonds and strings them into chains and rings. A functional group decides what those bonds will do."

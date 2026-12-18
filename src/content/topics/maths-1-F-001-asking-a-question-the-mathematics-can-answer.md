@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Half of all bad mathematics starts with a vague question. This lesson is about turning a broad worry into a question with a definite number at the end of it."

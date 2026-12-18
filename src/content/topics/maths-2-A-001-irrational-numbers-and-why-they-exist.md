@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The square root of 2 cannot be written as a fraction. That fact cost the ancient Greeks a voyage, and it created a whole family of numbers."

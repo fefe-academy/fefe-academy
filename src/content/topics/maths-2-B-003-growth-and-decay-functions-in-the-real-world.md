@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Some things double every year and some things halve every year. The functions that describe them are the same function with different settings, and they are everywhere."

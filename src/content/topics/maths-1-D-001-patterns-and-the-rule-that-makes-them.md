@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Every pattern you have ever noticed in numbers was made by a rule. This lesson is about finding that rule, and about the ones that never stop."

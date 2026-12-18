@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "When an experiment is a sequence of yes-or-no trials, the number of successes has a distribution with a name and a formula. For large numbers of trials, a smooth bell curve takes over."

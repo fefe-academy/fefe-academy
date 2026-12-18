@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Momentum always survives a collision. Kinetic energy often does not, and the number that tells you which is which is the coefficient of restitution."

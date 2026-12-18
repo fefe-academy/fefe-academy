@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Splitting one glucose into two pyruvate is the oldest part of metabolism and the only part that works without oxygen, and everything else builds on it."

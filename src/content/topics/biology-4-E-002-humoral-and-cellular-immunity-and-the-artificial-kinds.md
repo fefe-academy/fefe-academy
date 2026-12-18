@@ -5,7 +5,7 @@ subject: biology
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Two kinds of specific immunity, one that works with antibodies in the blood and one that works with cells attacking other cells, and a set of tricks we use to fake the first one."

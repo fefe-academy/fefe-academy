@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Move a shape, turn it, or flip it, and there are only three ways to do it. Knowing them turns a pile of coordinates into a short calculation."

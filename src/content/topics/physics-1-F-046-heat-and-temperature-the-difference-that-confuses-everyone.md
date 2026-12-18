@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 46
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Heat is energy in transit. Temperature is a measure of hotness. They are not the same, and the difference matters."

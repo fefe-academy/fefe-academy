@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 12
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-012-acceleration-a-change-in-velocity.pdf"

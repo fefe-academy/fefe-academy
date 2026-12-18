@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Why a hoop is harder to spin than a disc of the same mass, and why a spinning wheel walks its axis around instead of falling over."

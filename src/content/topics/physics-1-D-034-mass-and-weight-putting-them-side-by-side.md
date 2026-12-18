@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 34
 status: "available"
-updated: "2026-11-30"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The two words everybody uses interchangeably, and the table that finally separates them."

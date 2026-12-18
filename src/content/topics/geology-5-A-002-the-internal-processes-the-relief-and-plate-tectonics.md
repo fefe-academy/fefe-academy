@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Relief exists because the Earth is trying to flatten itself. Here is the full argument, from mantle convection to the mountains on the horizon."

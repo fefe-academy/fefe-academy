@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "One curve of binding energy per nucleon explains why iron is common in planet cores, why uranium splits, and why the Sun has been burning for 4.6 billion years."

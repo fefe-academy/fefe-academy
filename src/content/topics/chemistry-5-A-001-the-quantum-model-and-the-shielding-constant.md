@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "The nucleus holds charge 26. The outermost electron of iron feels charge 3.75. Slater's rules tell you how to get from one to the other."

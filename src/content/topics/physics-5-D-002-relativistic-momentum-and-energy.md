@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "Near the speed of light, mass is a measure of energy and energy is a measure of mass, and the conversion factor is c squared."

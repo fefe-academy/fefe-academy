@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "A ruler with no end has numbers all the way along it, past zero and into the negative. This lesson uses one straight line to hold every kind of number you will meet."

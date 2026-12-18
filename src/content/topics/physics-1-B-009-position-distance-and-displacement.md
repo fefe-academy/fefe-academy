@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 9
 status: "available"
-updated: "2026-12-10"
+updated: "2026-12-18"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-009-position-distance-and-displacement.pdf"

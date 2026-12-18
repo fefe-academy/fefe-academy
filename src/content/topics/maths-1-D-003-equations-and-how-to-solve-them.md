@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-11-29"
+updated: "2026-12-18"
 video: null
 duration: null
 cover: "An equation is a claim that two things are equal, and solving one means finding the values that make the claim true. Here is how to do that without guessing."
