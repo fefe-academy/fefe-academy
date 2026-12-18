@@ -5,6 +5,7 @@ import Base from "../layouts/Base.astro";
 <Base
   title="Your progress"
   description="Log in to FEFE Academy to keep your progress and earn experience. Every lesson stays free to read without an account."
+  noindex
 >
   <div class="mx-auto max-w-2xl px-4 py-12">
     <h1 class="text-3xl font-bold mb-2" style="color: var(--text)">Your progress</h1>
@@ -415,7 +416,7 @@ import Base from "../layouts/Base.astro";
       // learner's own progress through the subject's lessons.
       const ul = document.createElement("ul");
       ul.className = "grid grid-cols-1 gap-3 sm:grid-cols-2";
-      for (const [id, name, colour] of SUBJECTS) {
+      for (const [id, name, color] of SUBJECTS) {
         const badge = lastCatalog.find((b: any) => b.id === "subject-" + id);
         const li = document.createElement("li");
         const earnedIt = badge ? lastEarned.has(badge.id) : false;
@@ -450,7 +451,7 @@ import Base from "../layouts/Base.astro";
         fill.style.cssText =
           "height:100%;width:" +
           (mine.length ? Math.round((did / mine.length) * 100) : 0) +
-          "%;background:" + (earnedIt ? "var(--green)" : colour);
+          "%;background:" + (earnedIt ? "var(--green)" : color);
         bar.appendChild(fill);
         box.appendChild(bar);
         const num = document.createElement("p");

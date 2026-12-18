@@ -26,8 +26,9 @@ const levels = LEVELS.map((l) => {
 
 <Base
   title={subject.name}
-  description={subject.blurb}
+  description={`${subject.blurb} Five levels, every lesson in order.`}
   currentSubject={subject.id}
+  image={`/brand/og/subject-${subject.id}.png`}
   trail={[{ href: "/", label: "Home" }, { href: `/subject/${subject.id}/`, label: subject.name }]}
 >
   <div class="mx-auto max-w-6xl px-4 pt-10">

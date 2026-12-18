@@ -41,6 +41,26 @@ const animations = read(join(ROOT, "src/data/animations.json")).animations;
 const problems = [];
 const fail = (msg) => problems.push(msg);
 
+/**
+ * The question paragraphs of one lesson: everything under "Your turn" up to
+ * "What to take away", split on blank lines, each opening with a bold span.
+ * Returns the text INSIDE that opening bold span for each paragraph.
+ */
+function yourTurnQuestions(body) {
+  const i = body.indexOf("## Your turn");
+  const j = body.indexOf("## What to take away");
+  if (i < 0 || j < 0 || j < i) return [];
+  const seg = body.slice(i, j);
+  const out = [];
+  for (const para of seg.split(/\n\s*\n/)) {
+    const p = para.trim();
+    if (!p || p === "## Your turn") continue;
+    const m = p.match(/^\*\*([\s\S]*?)\*\*/);
+    if (m) out.push(m[1].replace(/\s+/g, " ").trim());
+  }
+  return out;
+}
+
 const levelIds = new Set(levels.map((l) => l.id));
 const subjectIds = new Set(subjects.map((s) => s.id));
 const unitIds = new Set(units.map((u) => u.id));
@@ -92,9 +112,17 @@ for (const file of files) {
   // Every lesson asks the reader the same number of questions, so that
   // a learner who does five on one page knows what to expect on the next.
   const body = raw.replace(/^---[\s\S]*?---\n/, "");
-  const questions = (body.match(/^\*\*A: /gm) || []).length;
+  // Five question paragraphs under "Your turn", each an opening **bold**
+  // span followed by the answer. The bold span may wrap over several lines
+  // and the answer may itself contain a bold span, so the count comes from
+  // the paragraphs rather than from the markers.
+  const questions = yourTurnQuestions(body).length;
   if (questions !== 5)
     fail(`${file}: it has ${questions} questions; every lesson asks exactly five`);
+  for (const q of yourTurnQuestions(body)) {
+    if (/^\s*[a-z]/.test(q))
+      fail(`${file}: a question starts in lower case: "${q.slice(0, 40)}"`);
+  }
 
   // A bold marker that falls inside an inline maths span is swallowed by
   // the maths, and the bold text never renders. That is how a question
@@ -115,8 +143,8 @@ for (const file of files) {
 
   // A prompt that says "this lesson" tells the reader nothing about what
   // to think about, and a few of them started as placeholders.
-  for (const m of body.matchAll(/^\*\*A: ([^*]*)\*\*/gm)) {
-    if (/\bthis lesson\b/i.test(m[1]))
+  for (const q of yourTurnQuestions(body)) {
+    if (/\bthis lesson\b/i.test(q))
       fail(`${file}: a question says "this lesson" instead of asking about the lesson`);
   }
 
@@ -354,7 +382,7 @@ const BRITISH = new Map(Object.entries({
   aluminium: "aluminum", sulphur: "sulfur", sulphate: "sulfate",
   sulphuric: "sulfuric", defence: "defense", offence: "offense",
   licence: "license", programme: "program", catalogue: "catalog",
-  travelling: "traveling", modelling: "modeling", artefact: "artifact",
+  travelling: "traveling", modelling: "modeling", modelled: "modeled", artefact: "artifact",
   litre: "liter", centimetre: "centimeter", kilometre: "kilometer",
   micrometre: "micrometer", picometre: "picometer", exametre: "exameter",
   petametre: "petameter", terametre: "terameter", labelled: "labeled",
@@ -376,6 +404,43 @@ const BRITISH = new Map(Object.entries({
   marvellous: "marvelous", woollen: "woolen", speciality: "specialty",
   cheque: "check", cosy: "cozy", jewellery: "jewelry",
   organisation: "organization", organisations: "organizations",
+  // the gaps the audit found: words the map never held, and the
+  // doubled-consonant and -ise forms the suffix rule could not reach
+  tyre: "tire", storey: "story", storeys: "stories",
+  fibre: "fiber", fibres: "fibers", caesium: "cesium",
+  analogue: "analog", analogues: "analogs",
+  neutralise: "neutralize", neutralisation: "neutralization",
+  millimetre: "millimeter", millilitre: "milliliter",
+  fertilisation: "fertilization", crystallisation: "crystallization",
+  characterised: "characterized", characterise: "characterize",
+  minimise: "minimize", electrolyse: "electrolyze",
+  favourable: "favorable", colourless: "colorless",
+  cancelling: "canceling", labelling: "labeling", travelled: "traveled",
+  recognisably: "recognizably",
+  specialise: "specialize",
+
+  // the -ise verbs the suffix rule could not reach: the base itself was
+  // never in the map, so "magnetised", "polarising", "quantisation" all
+  // slipped through. Add the base and the -ed/-ing/-s forms follow.
+  magnetise: "magnetize", magnetised: "magnetized", magnetisation: "magnetization",
+  demagnetise: "demagnetize", demagnetised: "demagnetized",
+  polarise: "polarize", polarised: "polarized", polarises: "polarizes", polarisation: "polarization",
+  idealise: "idealize", idealised: "idealized",
+  vocalise: "vocalize", vocalises: "vocalizes",
+  synchronise: "synchronize", synchronised: "synchronized",
+  rationalise: "rationalize", rationalisation: "rationalization",
+  randomise: "randomize", randomising: "randomizing", randomisation: "randomization",
+  quantise: "quantize", quantisation: "quantization",
+  localise: "localize", localisation: "localization",
+  formalise: "formalize", formalised: "formalized",
+  hypothesise: "hypothesize", hypothesised: "hypothesized",
+  vaporise: "vaporize", vaporisation: "vaporization",
+  fertilise: "fertilize", fertiliser: "fertilizer", fertilisers: "fertilizers",
+  normalise: "normalize", normalisation: "normalization",
+  ionise: "ionize", ionisation: "ionization",
+  minimise: "minimize", maximise: "maximize", optimise: "optimize", optimisation: "optimization",
+  characterise: "characterize", characterised: "characterized", characterisation: "characterization",
+  summarise: "summarize", emphasise: "emphasize", specialise: "specialize", specialised: "specialized",
 }));
 
 /* Some names are spelled in British English on purpose, because that is
@@ -385,20 +450,45 @@ const PROTECTED = [
   "World Organisation for Animal Health",
 ];
 
+/* Words that are spelled the same in American English, but that the
+ * inflection rule would reach through a British base: "programme" gives
+ * "program", and "program" doubles its "m" before -ing and -ed, which is
+ * already the American spelling. */
+const SAME_IN_BOTH = new Set([
+  "programming", "programmed", "programmer", "programmers",
+  // "analyses" is the plural of "analysis" in both dialects, and the
+  // analysis/analyse families are not the same word
+  "analyses",
+]);
+
 function americanise(word) {
   const lower = word.toLowerCase();
-  if (BRITISH.has(lower)) return BRITISH.get(lower);
-  for (const [suffix, tail] of [
-    ["s", "s"], ["es", "es"], ["ed", "ed"], ["ing", "ing"],
-    ["isation", "ization"], ["ised", "ized"], ["ising", "izing"],
-  ]) {
+  if (SAME_IN_BOTH.has(lower)) return null;
+  // keep the capital the word came in with: "Neutralisation" -> "Neutralization"
+  const sameCase = (fixed) =>
+    word[0] === word[0].toUpperCase() ? fixed[0].toUpperCase() + fixed.slice(1) : fixed;
+  if (BRITISH.has(lower)) return sameCase(BRITISH.get(lower));
+  // An inflection. The stem left after the suffix is not always the
+  // spelling the map holds: the -ise verbs lose their "e" before -ed and
+  // -ing ("ionised", "ionising"), and the -e nouns keep it ("tyres").
+  for (const suffix of ["s", "es", "ed", "ing"]) {
     if (!lower.endsWith(suffix)) continue;
-    const base = lower.slice(0, -suffix.length);
-    if (!BRITISH.has(base)) continue;
-    const fixed = BRITISH.get(base) + tail;
-    return word[0] === word[0].toUpperCase()
-      ? fixed[0].toUpperCase() + fixed.slice(1)
-      : fixed;
+    const stem = lower.slice(0, -suffix.length);
+    // the noun form: "tyres" -> "tyre" + "s", "organisations" -> "organisation" + "s"
+    if (BRITISH.has(stem)) return sameCase(BRITISH.get(stem) + suffix);
+    // the verb form: "ionis" + "e" = "ionise" -> "ionize". The -ed and -ing
+    // forms drop the "e" again, and "catalogue" -> "catalog" has none to
+    // drop, so the American stem decides which ending it takes.
+    if (!BRITISH.has(stem + "e")) continue;
+    const american = BRITISH.get(stem + "e");
+    const hasE = american.endsWith("e");
+    if (suffix === "s" || suffix === "es") return sameCase(american + "s");
+    if (suffix === "ed") return sameCase(hasE ? american + "d" : american + "ed");
+    // "programme" -> "program" must not turn "programming" into "programing":
+    // an -ing form that is already spelled the same in American English is
+    // left alone.
+    const ing = hasE ? american.slice(0, -1) + "ing" : american + "ing";
+    return ing === lower ? null : sameCase(ing);
   }
   return null;
 }
@@ -421,6 +511,50 @@ for (const file of files) {
     if (fixed && fixed !== word && !seen.has(fixed)) {
       seen.add(fixed);
       fail(`${file}: "${word}" is the British spelling; the course is in American English, so it should be "${fixed}"`);
+    }
+  }
+}
+
+/* The title and the cover are printed on the page and in the description
+   that search engines show, so they are held to the same spelling rule.
+   Only those two fields are checked: the rest of the frontmatter is
+   slugs, dates and ids, where the spelling is fixed by the file name. */
+for (const file of files) {
+  const raw = readFileSync(join(TOPICS, file), "utf8");
+  const head = (raw.match(/^---\n([\s\S]*?)\n---\n/) || [])[1] || "";
+  for (const field of ["title", "cover"]) {
+    const value = (head.match(new RegExp(`^${field}:\\s*"(.*)"$`, "m")) || [])[1] || "";
+    if (!value) continue;
+    let held = value;
+    for (const phrase of PROTECTED) held = held.split(phrase).join("\u0000");
+    const seen = new Set();
+    for (const word of held.match(/[A-Za-z]+/g) ?? []) {
+      const fixed = americanise(word);
+      if (fixed && fixed !== word && !seen.has(fixed)) {
+        seen.add(fixed);
+        fail(`${file} (${field}): "${word}" is the British spelling; it should be "${fixed}"`);
+      }
+    }
+  }
+}
+
+/* The formula notes are read by the student on the level pages and the
+   cheatsheets, so they are public prose and get the same check. The
+   quizzes are generated from the lessons, which were checked above. */
+const publicData = [
+  ...formulas.flatMap((f) =>
+    ["meaning", "when", "units", "symbol"].map((k) => [`the formula for ${f.topic} (${k})`, String(f[k] ?? "")])
+  ),
+];
+for (const [where, text] of publicData) {
+  let held = text;
+  for (const phrase of PROTECTED) held = held.split(phrase).join("\u0000");
+  const seen = new Set();
+  for (const word of held.match(/[A-Za-z]+/g) ?? []) {
+    const fixed = americanise(word);
+    if (fixed && fixed !== word && !seen.has(fixed)) {
+      seen.add(fixed);
+      fail(`${where}: "${word}" is the British spelling; it should be "${fixed}"`);
     }
   }
 }

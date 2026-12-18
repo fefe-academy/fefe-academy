@@ -41,19 +41,19 @@ function field(front, key) {
   return m ? m[1].trim() : null;
 }
 
-/** The five "**A: q** a" pairs of one lesson. */
+/** The five "**q** a" pairs of one lesson under "Your turn". */
 function yourTurn(body) {
   const i = body.indexOf("## Your turn");
   const j = body.indexOf("## What to take away");
   if (i < 0 || j < 0 || j < i) return [];
   const seg = body.slice(i, j);
-  // Split on the marker rather than a lookahead: in JavaScript `\Z` is
-  // the letter Z, not the end of the string, and an answer containing a
-  // $Z_{eff}$ was being cut at the Z.
-  const parts = seg.split(/\*\*A:\s*/).slice(1);
   const out = [];
-  for (const part of parts) {
-    const m = part.match(/^([\s\S]*?)\*\*\s*([\s\S]*)$/);
+  for (const para of seg.split(/\n\s*\n/)) {
+    const p = para.trim();
+    if (!p || p === "## Your turn") continue;
+    // The question is the opening **bold** span. Match lazily so the
+    // closing marker is the end of THAT span, not a later bold answer.
+    const m = p.match(/^\*\*([\s\S]*?)\*\*\s*([\s\S]*)$/);
     if (!m) continue;
     out.push({
       q: m[1].replace(/\s+/g, " ").trim(),

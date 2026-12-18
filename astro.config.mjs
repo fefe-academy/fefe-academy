@@ -5,6 +5,10 @@ import tailwindcss from "@tailwindcss/vite";
 import sitemap from "@astrojs/sitemap";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
+import { topicDates } from "./scripts/sitemap-dates.mjs";
+
+// Read the topic dates once at config load rather than once per URL.
+const TOPIC_DATES = topicDates();
 
 /**
  * FEFE Academy — a static site. Every page is HTML and CSS, so it is
@@ -25,7 +29,28 @@ export default defineConfig({
   },
   // The sitemap picks up every route automatically, so a new subject or
   // level appears in it without anyone remembering to add it.
-  integrations: [sitemap()],
+  //
+  // Three groups are kept out on purpose:
+  //  - `/search/` and `/account/` carry `noindex`; a sitemap should never
+  //    list a URL whose own page says "do not index".
+  //  - `/level/N/` and `/path/*/` are 301 redirects now. @astrojs/sitemap
+  //    emits redirect routes like any page, but a sitemap entry should be
+  //    a 200 — listing a redirect is a crawl error waiting to happen.
+  integrations: [
+    sitemap({
+      filter: (page) =>
+        !/fefe\.academy\/(search|account)\/$/.test(page) &&
+        !/fefe\.academy\/(level\/\d+|path\/[a-z]+)\/$/.test(page),
+      // Each topic URL carries the day its lesson text last changed,
+      // read from the frontmatter. Pages with no real date are left
+      // undated rather than stamped with the build time, which would
+      // tell a crawler every page changed on every deploy.
+      serialize(item) {
+        const d = TOPIC_DATES.get(item.url);
+        return d ? { ...item, lastmod: new Date(`${d}T00:00:00Z`).toISOString() } : item;
+      },
+    }),
+  ],
   markdown: {
     // The maths is rendered at build time with remark-math and
     // rehype-katex, so a formula is HTML and CSS in the page: no

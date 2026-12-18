@@ -6,7 +6,7 @@ interface Props {
   /** the public name of the level: Foundation, Core, Advanced... */
   levelName?: string;
   unit?: string;
-  /** the accent rail colour for the placeholder */
+  /** the accent rail color for the placeholder */
   accent?: "blue" | "green" | "yellow" | "pink";
 }
 
@@ -32,6 +32,14 @@ const rail = `var(--${accent === "green" ? "green" : accent === "yellow" ? "yell
           </svg>
         </span>
       </button>
+      <a
+        class="watch"
+        href={`https://www.youtube.com/watch?v=${video}`}
+        target="_blank"
+        rel="noopener"
+        style="display:block;margin-top:0.5rem;font-size:0.875rem;color:var(--accent)"
+        >Watch it on YouTube →</a
+      >
     </div>
   ) : (
     <div class="videoblock">

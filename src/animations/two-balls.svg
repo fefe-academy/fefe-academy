@@ -57,7 +57,7 @@
     .tb-label  { fill: var(--faint, #a9b8e6); font: 600 11px ui-sans-serif, system-ui, sans-serif; letter-spacing: .08em; }
     .tb-note   { fill: var(--faint, #a9b8e6); font: 400 12.5px ui-sans-serif, system-ui, sans-serif; }
     /* The labels sit on the balls, so they need the page's ground
-       colour behind them. A class rule beats a fill attribute, so
+       color behind them. A class rule beats a fill attribute, so
        this has to be a rule of its own. */
     .tb-onball {
       fill: var(--bg, #011e63);

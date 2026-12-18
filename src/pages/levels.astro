@@ -8,7 +8,7 @@ const countIn = (subject: string, level: number) =>
   topics.filter((t) => t.data.subject === subject && t.data.level === level).length;
 
 /*
- * The whole catalogue on one screen: every subject against every level,
+ * The whole catalog on one screen: every subject against every level,
  * and each cell is a link to that subject's level page. It is the map a
  * learner uses to see that the course is complete — five subjects by
  * five levels — and to jump straight to the cell they are in.
@@ -19,6 +19,13 @@ const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
 <Base
   title="Every subject and level"
   description="The whole FEFE Academy course on one page: five subjects, five levels each, and the lessons behind every cell."
+  course={{
+    name: "FEFE Academy",
+    description:
+      "A complete free science course: physics, chemistry, biology, geology and mathematics, five levels each, every lesson written out and open to anyone.",
+    provider: "FEFE Academy",
+    lessonCount: topics.length,
+  }}
 >
   <div class="mx-auto max-w-6xl px-4 pt-12">
     <h1 class="text-3xl sm:text-4xl">The whole course</h1>

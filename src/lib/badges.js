@@ -4,7 +4,7 @@
  * The badge itself is awarded on the server (award_badge inside
  * complete_lesson) and never here. This file only works out, from the
  * learner's own finished lessons, which unearned badge is nearest and
- * what it would take. It is pure: it takes the lesson catalogue, the
+ * what it would take. It is pure: it takes the lesson catalog, the
  * set of finished slugs, the streak, the earned badge ids and the
  * number of lessons finished today, and returns one line.
  *

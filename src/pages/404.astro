@@ -1,0 +1,43 @@
+---
+import Base from "../layouts/Base.astro";
+import { SUBJECTS, accentOf } from "../lib/course";
+
+/*
+ * The 404 page. GitHub Pages serves it for every unknown path, so a
+ * mistyped or dead link lands here instead of on GitHub's own page.
+ * It gives the reader one way forward — the five subjects — rather
+ * than a dead end, and it is kept out of the index.
+ */
+const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+---
+
+<Base title="Page not found" description="That page does not exist. Start from the five subjects, or search the course for the lesson you were looking for." noindex>
+  <div class="mx-auto max-w-3xl px-4 pt-16">
+    <p class="text-sm font-black tracking-widest" style="color: var(--faint)">404</p>
+    <h1 class="mt-2 text-3xl sm:text-5xl">That page is not here.</h1>
+    <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">
+      The link may be old, or typed a little wrong. Every lesson is still where it was — pick a
+      subject and it is a couple of clicks away.
+    </p>
+
+    <div class="mt-8 grid gap-3 sm:grid-cols-2">
+      {
+        subjects.map((s) => (
+          <a href={`/subject/${s.id}/`} class="tile">
+            <span class="accent-rail" style={`background: ${accentOf(s.accent)}`} />
+            <p class="text-lg font-bold">{s.name}</p>
+            <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">
+              {s.blurb}
+            </p>
+          </a>
+        ))
+      }
+    </div>
+
+    <p class="mt-8 text-sm" style="color: var(--faint)">
+      Or <a href="/levels/" style="color: var(--accent)">see the whole course</a>,
+      <a href="/search/" style="color: var(--accent)">search it</a>, or
+      <a href="/" style="color: var(--accent)">go back to the start</a>.
+    </p>
+  </div>
+</Base>

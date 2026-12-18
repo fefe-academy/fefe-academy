@@ -22,6 +22,8 @@ const topics = defineCollection({
     unit: z.string(),
     order: z.number().int(),
     status: z.enum(["available", "in-production", "scripted", "planned"]),
+    /** the date the lesson's text last changed, as YYYY-MM-DD */
+    updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     video: z.string().nullable().default(null),
     duration: z.string().nullable().default(null),
     cover: z.string().optional(),

@@ -1,96 +1,20 @@
 ---
-import Base from "../../layouts/Base.astro";
-import { PATHS, UNITS, SUBJECTS, accentOf } from "../../lib/course";
-import { getCollection } from "astro:content";
+import { PATHS } from "../../lib/course";
 
 /**
- * One pathway, at the top of the course.
+ * One pathway page, `/path/<id>/`, listed every subject's Level 5 units
+ * for that pathway in one column. The course is subject first now, and
+ * a pathway means a different thing in every subject — the sciences
+ * pathway in Physics is not the sciences pathway in Chemistry — so the
+ * subject's own Level 5 page is the only correct place to read it.
  *
- * This page used to list every subject's units for a pathway in one
- * long column. The course is organized by subject first now, so a
- * pathway means a different thing in every subject — the sciences
- * pathway in Physics is not the sciences pathway in Chemistry — and
- * this page is the choice between them: pick the subject, and its own
- * Level 5 page has the pathway's lessons.
- *
- * It is not a redirect for the same reason `/level/N/` is not: a link
- * to `/path/sciences/` never said which subject the reader wanted.
+ * Nothing on the site linked any of these six pages; a crawler reached
+ * them only from the sitemap. They now point at `/levels/`, where the
+ * reader picks subject and level in one step.
  */
 export function getStaticPaths() {
-  return PATHS.map((p) => ({ params: { path: p.id }, props: { path: p } }));
+  return PATHS.map((p) => ({ params: { path: p.id } }));
 }
 
-const { path } = Astro.props;
-const all = await getCollection("topics");
-
-const subjectsHere = [...SUBJECTS]
-  .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
-  .map((s) => {
-    const units = UNITS.filter((u) => u.level === 5 && u.subject === s.id && u.path === path.id);
-    const lessons = all.filter(
-      (t) =>
-        t.data.level === 5 &&
-        t.data.subject === s.id &&
-        units.some((u) => u.letter === t.data.unit),
-    );
-    return { subject: s, units, lessons };
-  })
-  .filter((x) => x.units.length > 0);
-
-const isCore = path.id === "core";
+return Astro.redirect("/levels/", 301);
 ---
-
-<Base
-  title={`Level 5 · ${path.name}`}
-  description={path.blurb}
-  trail={[
-    { href: "/", label: "Home" },
-    { href: "/levels", label: "Every level" },
-    { href: "/level/5/", label: "Level 5" },
-    { href: `/path/${path.id}/`, label: path.name },
-  ]}
->
-  <div class="mx-auto max-w-6xl px-4 pt-10">
-    <p class="text-sm font-black tracking-widest" style="color: var(--faint)">
-      LEVEL 5 · {isCore ? "THE COMMON CORE" : "PATHWAY"}
-    </p>
-    <h1 class="mt-2 text-3xl sm:text-5xl">{path.name}</h1>
-    <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{path.blurb}</p>
-
-    <h2 class="mt-10 text-2xl">Pick a subject</h2>
-    <p class="mt-2 max-w-2xl" style="color: var(--muted)">
-      {isCore
-        ? "Every subject has its own common core at Level 5. Choose one and its lessons are listed in order."
-        : "The same pathway is a different set of lessons in each subject. Choose the subject you are here for."}
-    </p>
-
-    <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {
-        subjectsHere.map(({ subject: s, units, lessons }) => (
-          <a
-            href={
-              isCore
-                ? `/subject/${s.id}/level/5/`
-                : `/subject/${s.id}/level/5/${path.id}/`
-            }
-            class="tile"
-          >
-            <span class="accent-rail" style={`background: ${accentOf(s.accent)}`} />
-            <p class="text-lg font-bold">{s.name}</p>
-            <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">
-              {units.map((u) => u.title).join(" · ")}
-            </p>
-            <p class="mt-3 text-xs" style="color: var(--faint)">
-              {units.length} {units.length === 1 ? "unit" : "units"} · {lessons.length}{" "}
-              {lessons.length === 1 ? "lesson" : "lessons"}
-            </p>
-          </a>
-        ))
-      }
-    </div>
-
-    <p class="mt-10 border-t pt-6 text-sm" style="border-color: var(--border)">
-      <a href="/level/5/" style="color: var(--muted)">← Level 5, all its subjects</a>
-    </p>
-  </div>
-</Base>

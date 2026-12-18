@@ -24,7 +24,7 @@ const BRITISH = new Map(Object.entries({
   aluminium: "aluminum", sulphur: "sulfur", sulphate: "sulfate",
   sulphuric: "sulfuric", defence: "defense", offence: "offense",
   licence: "license", programme: "program", catalogue: "catalog",
-  travelling: "traveling", modelling: "modeling", artefact: "artifact",
+  travelling: "traveling", modelling: "modeling", modelled: "modeled", artefact: "artifact",
   litre: "liter", centimetre: "centimeter", kilometre: "kilometer",
   micrometre: "micrometer", picometre: "picometer", exametre: "exameter",
   petametre: "petameter", terametre: "terameter", labelled: "labeled",
@@ -46,6 +46,43 @@ const BRITISH = new Map(Object.entries({
   marvellous: "marvelous", woollen: "woolen", speciality: "specialty",
   cheque: "check", cosy: "cozy", jewellery: "jewelry",
   organisation: "organization", organisations: "organizations",
+  // the gaps the audit found: words the map never held, and the
+  // doubled-consonant and -ise forms the suffix rule could not reach
+  tyre: "tire", storey: "story", storeys: "stories",
+  fibre: "fiber", fibres: "fibers", caesium: "cesium",
+  analogue: "analog", analogues: "analogs",
+  neutralise: "neutralize", neutralisation: "neutralization",
+  millimetre: "millimeter", millilitre: "milliliter",
+  fertilisation: "fertilization", crystallisation: "crystallization",
+  characterised: "characterized", characterise: "characterize",
+  minimise: "minimize", electrolyse: "electrolyze",
+  favourable: "favorable", colourless: "colorless",
+  cancelling: "canceling", labelling: "labeling", travelled: "traveled",
+  recognisably: "recognizably",
+  specialise: "specialize",
+
+  // the -ise verbs the suffix rule could not reach: the base itself was
+  // never in the map, so "magnetised", "polarising", "quantisation" all
+  // slipped through. Add the base and the -ed/-ing/-s forms follow.
+  magnetise: "magnetize", magnetised: "magnetized", magnetisation: "magnetization",
+  demagnetise: "demagnetize", demagnetised: "demagnetized",
+  polarise: "polarize", polarised: "polarized", polarises: "polarizes", polarisation: "polarization",
+  idealise: "idealize", idealised: "idealized",
+  vocalise: "vocalize", vocalises: "vocalizes",
+  synchronise: "synchronize", synchronised: "synchronized",
+  rationalise: "rationalize", rationalisation: "rationalization",
+  randomise: "randomize", randomising: "randomizing", randomisation: "randomization",
+  quantise: "quantize", quantisation: "quantization",
+  localise: "localize", localisation: "localization",
+  formalise: "formalize", formalised: "formalized",
+  hypothesise: "hypothesize", hypothesised: "hypothesized",
+  vaporise: "vaporize", vaporisation: "vaporization",
+  fertilise: "fertilize", fertiliser: "fertilizer", fertilisers: "fertilizers",
+  normalise: "normalize", normalisation: "normalization",
+  ionise: "ionize", ionisation: "ionization",
+  minimise: "minimize", maximise: "maximize", optimise: "optimize", optimisation: "optimization",
+  characterise: "characterize", characterised: "characterized", characterisation: "characterization",
+  summarise: "summarize", emphasise: "emphasize", specialise: "specialize", specialised: "specialized",
 }));
 
 /* Some names are spelled in British English on purpose, because that is
@@ -70,20 +107,45 @@ function protect(text) {
   return { out, held };
 }
 
+/* Words that are spelled the same in American English, but that the
+ * inflection rule would reach through a British base: "programme" gives
+ * "program", and "program" doubles its "m" before -ing and -ed, which is
+ * already the American spelling. */
+const SAME_IN_BOTH = new Set([
+  "programming", "programmed", "programmer", "programmers",
+  // "analyses" is the plural of "analysis" in both dialects, and the
+  // analysis/analyse families are not the same word
+  "analyses",
+]);
+
 function americanise(word) {
   const lower = word.toLowerCase();
-  if (BRITISH.has(lower)) return BRITISH.get(lower);
-  for (const [suffix, tail] of [
-    ["s", "s"], ["es", "es"], ["ed", "ed"], ["ing", "ing"],
-    ["isation", "ization"], ["ised", "ized"], ["ising", "izing"],
-  ]) {
+  if (SAME_IN_BOTH.has(lower)) return null;
+  // keep the capital the word came in with: "Neutralisation" -> "Neutralization"
+  const sameCase = (fixed) =>
+    word[0] === word[0].toUpperCase() ? fixed[0].toUpperCase() + fixed.slice(1) : fixed;
+  if (BRITISH.has(lower)) return sameCase(BRITISH.get(lower));
+  // An inflection. The stem left after the suffix is not always the
+  // spelling the map holds: the -ise verbs lose their "e" before -ed and
+  // -ing ("ionised", "ionising"), and the -e nouns keep it ("tyres").
+  for (const suffix of ["s", "es", "ed", "ing"]) {
     if (!lower.endsWith(suffix)) continue;
-    const base = lower.slice(0, -suffix.length);
-    if (!BRITISH.has(base)) continue;
-    const fixed = BRITISH.get(base) + tail;
-    return word[0] === word[0].toUpperCase()
-      ? fixed[0].toUpperCase() + fixed.slice(1)
-      : fixed;
+    const stem = lower.slice(0, -suffix.length);
+    // the noun form: "tyres" -> "tyre" + "s", "organisations" -> "organisation" + "s"
+    if (BRITISH.has(stem)) return sameCase(BRITISH.get(stem) + suffix);
+    // the verb form: "ionis" + "e" = "ionise" -> "ionize". The -ed and -ing
+    // forms drop the "e" again, and "catalogue" -> "catalog" has none to
+    // drop, so the American stem decides which ending it takes.
+    if (!BRITISH.has(stem + "e")) continue;
+    const american = BRITISH.get(stem + "e");
+    const hasE = american.endsWith("e");
+    if (suffix === "s" || suffix === "es") return sameCase(american + "s");
+    if (suffix === "ed") return sameCase(hasE ? american + "d" : american + "ed");
+    // "programme" -> "program" must not turn "programming" into "programing":
+    // an -ing form that is already spelled the same in American English is
+    // left alone.
+    const ing = hasE ? american.slice(0, -1) + "ing" : american + "ing";
+    return ing === lower ? null : sameCase(ing);
   }
   return null;
 }

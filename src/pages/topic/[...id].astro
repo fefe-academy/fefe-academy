@@ -19,6 +19,17 @@ export async function getStaticPaths() {
 const { topic } = Astro.props;
 const { Content } = await render(topic);
 const d = topic.data;
+// "4 min 38 s" -> "PT4M38S", the ISO 8601 form schema.org wants for a
+// VideoObject duration. Anything unparseable is dropped rather than
+// guessed at.
+function isoDuration(text: string): string | undefined {
+  const m = text.match(/(?:(\d+)\s*hr)?\s*(?:(\d+)\s*min)?\s*(?:(\d+)\s*s)?/);
+  if (!m || (!m[1] && !m[2] && !m[3])) return undefined;
+  const h = m[1] ? `${m[1]}H` : "";
+  const mi = m[2] ? `${m[2]}M` : "";
+  const s = m[3] ? `${m[3]}S` : "";
+  return `PT${h}${mi}${s}`;
+}
 const level = levelById(d.level);
 const subject = subjectById(d.subject);
 const unit = unitById(`${d.subject}-${d.level}-${d.unit}`);
@@ -71,8 +82,16 @@ const quizUnitTitle = unit?.title ?? null;
 ---
 <Base
   title={d.title}
-  description={d.cover ?? `${d.title} — a lesson in the FEFE Academy course.`}
+  description={
+    d.cover && d.cover.length >= 100
+      ? d.cover
+      : `${d.cover ?? d.title + "."} Lesson ${lessonNumber} of ${inLevel.length} in ${subject.name}, Level ${d.level} (${level.name}). Part of the FEFE Academy course.`
+  }
   currentSubject={d.subject}
+  image={`/brand/og/subject-${d.subject}.png`}
+  video={d.video ?? undefined}
+  videoDuration={d.duration ? isoDuration(d.duration) : undefined}
+  updated={d.updated}
   trail={[
     { href: "/", label: "Home" },
     { href: `/subject/${d.subject}/`, label: subject.name },
@@ -170,7 +189,7 @@ const quizUnitTitle = unit?.title ?? null;
         <nav class="mt-12 grid gap-3 border-t pt-6 sm:grid-cols-2" style="border-color: var(--border)">
           {
             prev ? (
-              <a href={`/topic/${prev.id}`} class="tile">
+              <a href={`/topic/${prev.id}/`} class="tile">
                 <span class="text-xs font-bold" style="color: var(--faint)">← Previous</span>
                 <p class="mt-1 font-semibold leading-snug">{prev.data.title}</p>
               </a>
@@ -180,7 +199,7 @@ const quizUnitTitle = unit?.title ?? null;
           }
           {
             next ? (
-              <a href={`/topic/${next.id}`} class="tile text-right">
+              <a href={`/topic/${next.id}/`} class="tile text-right">
                 <span class="text-xs font-bold" style="color: var(--faint)">Next →</span>
                 <p class="mt-1 font-semibold leading-snug">{next.data.title}</p>
               </a>
@@ -250,6 +269,13 @@ const quizUnitTitle = unit?.title ?? null;
             )}
           </dl>
         </div>
+
+        <!-- who is responsible for this page, and when it last changed -->
+        <p class="mt-4 px-1 text-xs leading-relaxed" style="color: var(--faint)">
+          Written and checked by
+          <a href="/about/" style="color: var(--accent)">FEFE Academy</a>. Last updated
+          <time datetime={d.updated}>{d.updated}</time>.
+        </p>
       </aside>
     </div>
   </div>

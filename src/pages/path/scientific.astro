@@ -1,10 +1,9 @@
 ---
-import Base from "../../layouts/Base.astro";
-
 /**
  * The plan names this direction `/path/scientific/`, while the course
- * map calls it "sciences". Both URLs work: this one points at the
- * same page, so a link written from the plan is not a dead end.
+ * map calls it "sciences". Both used to work; now that every pathway
+ * page redirects, this one points straight at `/levels/` so a reader
+ * never walks two redirects in a row.
  */
-return Astro.redirect("/path/sciences/", 301);
+return Astro.redirect("/levels/", 301);
 ---

@@ -3,12 +3,12 @@
 /* ------------------------------------------------------------------
    FEFE ACADEMY — the design system.
 
-   One system, two themes. Every colour is a token with a dark value
+   One system, two themes. Every color is a token with a dark value
    and a light value, so light and dark are the same design rather
    than two designs. Dark is the default: the channel is navy, the
    banner is navy, and the videos are navy.
 
-   The four letter colours of the wordmark are used CATEGORICALLY,
+   The four letter colors of the wordmark are used CATEGORICALLY,
    exactly as in the videos: blue is the thing being explained, green
    is the correct or positive state, yellow is the variable or the
    question, pink is the surprising or counterintuitive part.
@@ -26,7 +26,7 @@
   --border: #2a3a7a;
   --border-soft: #1d2c66;
 
-  /* the four letter colours */
+  /* the four letter colors */
   --blue: #009afe;
   --green: #30f974;
   --yellow: #fec402;
@@ -52,7 +52,7 @@
   --border: #d7deec;
   --border-soft: #e8edf7;
 
-  /* the same four colours, darkened so they hold their contrast on
+  /* the same four colors, darkened so they hold their contrast on
      white: the yellow and the green in particular cannot carry the
      dark theme's values on a light ground */
   --blue: #0066c4;
@@ -129,9 +129,9 @@ a:hover { text-decoration-thickness: 2px; }
 ::selection { background: var(--wave); color: #ffffff; }
 
 /* ------------------------------------------------------------------
-   The wordmark: four letters, four colours. The letters keep their
-   colours in both themes, because they are the brand and not a
-   semantic colour.
+   The wordmark: four letters, four colors. The letters keep their
+   colors in both themes, because they are the brand and not a
+   semantic color.
    ------------------------------------------------------------------ */
 .wordmark {
   display: inline-flex;

@@ -76,7 +76,7 @@ export const subjectOrder = (
 ) => readingOrder(topics.filter((t) => t.data.subject === subject));
 
 
-/** The accent colour token for a level or a subject. */
+/** The accent color token for a level or a subject. */
 export const accentOf = (name?: string | null) => {
   switch (name) {
     case "green": return "var(--green)";

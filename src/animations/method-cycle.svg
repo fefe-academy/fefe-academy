@@ -1,6 +1,6 @@
 <svg viewBox="0 0 680 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="smTitle smDesc">
   <title id="smTitle">The scientific method as a cycle</title>
-  <desc id="smDesc">Four stages in a loop: observe, question, hypothesise, test. A marker travels the loop. When a test comes back positive the answer holds and you stop; when it comes back negative you go back to the observation rather than to the answer.</desc>
+  <desc id="smDesc">Four stages in a loop: observe, question, hypothesize, test. A marker travels the loop. When a test comes back positive the answer holds and you stop; when it comes back negative you go back to the observation rather than to the answer.</desc>
 
   <style>
     .sm-loop   { fill: none; stroke: var(--border, #2a3a7a); stroke-width: 2.5; marker-end: url(#smHead); }
@@ -47,7 +47,7 @@
   <g>
     <rect class="sm-box" x="435" y="262" width="150" height="56" rx="12" />
     <text class="sm-step" x="510" y="284" text-anchor="middle">STEP 3</text>
-    <text class="sm-name" x="510" y="306" text-anchor="middle">Hypothesise</text>
+    <text class="sm-name" x="510" y="306" text-anchor="middle">Hypothesize</text>
   </g>
   <g>
     <rect class="sm-box" x="95" y="262" width="150" height="56" rx="12" />
@@ -62,7 +62,7 @@
   <!-- back to the observation: the test did not support the hypothesis -->
   <path class="sm-loopback" d="M 170 242 L 170 138" />
 
-  <!-- the marker travelling the loop -->
+  <!-- the marker traveling the loop -->
   <circle class="sm-marker" r="9" fill="var(--yellow,#fec402)" stroke="var(--bg,#011e63)" stroke-width="2">
     <animateMotion dur="12s" repeatCount="indefinite" rotate="auto">
       <mpath href="#smCycle" />

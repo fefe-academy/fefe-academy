@@ -1,92 +1,20 @@
 ---
-import Base from "../../layouts/Base.astro";
-import { LEVELS, levelById, unitsFor, accentOf, SUBJECTS, FORMULAS } from "../../lib/course";
-import { getCollection } from "astro:content";
+import { LEVELS } from "../../lib/course";
 
 /**
  * `/level/N/` used to list one level across every subject. The course
- * is now subject first, so this page is the choice: the subjects that
- * run at this level, each leading to its own list of lessons.
+ * is subject first now: `/levels/` is the one place a reader picks a
+ * subject and a level, and every lesson sits under
+ * `/subject/<subject>/level/<level>/`.
  *
- * It stays a page and is not a redirect because a link to `/level/2/`
- * does not say which subject the reader wanted, and guessing would drop
- * a chemistry reader into the physics lessons.
+ * Nothing linked here any more, so a crawler reached it only through
+ * the sitemap — and it published the same five level names as the
+ * subject pages on a much thinner page. A redirect route keeps the old
+ * URL alive for anyone who bookmarked it and stays out of the sitemap.
  */
 export function getStaticPaths() {
   return LEVELS.map((l) => ({ params: { level: String(l.id) } }));
 }
 
-const level = levelById(Number(Astro.params.level));
-const all = await getCollection("topics");
-
-const subjectsHere = [...SUBJECTS]
-  .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
-  .map((s) => {
-    const units = unitsFor(level.id, s.id);
-    const lessons = all.filter((t) => t.data.subject === s.id && t.data.level === level.id);
-    return { subject: s, units, lessons };
-  })
-  .filter((x) => x.units.length > 0);
-
-const accentName =
-  level.accent === "green" || level.accent === "yellow" || level.accent === "pink"
-    ? level.accent
-    : "blue";
-
-// How many formulas this level holds, for the reference link.
-const topicIds = new Set(all.filter((t) => t.data.level === level.id).map((t) => t.id.toLowerCase()));
-const formulaCount = FORMULAS.filter((f) => topicIds.has(f.topic.toLowerCase())).length;
+return Astro.redirect("/levels/", 301);
 ---
-
-<Base
-  title={`Level ${level.id} · ${level.name}`}
-  description={`Level ${level.id}, ${level.name}: choose a subject to see its lessons.`}
-  trail={[
-    { href: "/", label: "Home" },
-    { href: "/levels", label: "Every level" },
-    { href: `/level/${level.id}/`, label: `Level ${level.id} · ${level.name}` },
-  ]}
->
-  <div class="mx-auto max-w-6xl px-4 pt-10">
-    <p class="text-sm font-black tracking-widest" style="color: var(--faint)">LEVEL {level.id}</p>
-    <h1 class="mt-2 text-3xl sm:text-5xl">{level.name}</h1>
-    <p class="mt-2 font-semibold" style={`color: ${accentOf(accentName)}`}>{level.tagline}</p>
-    <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{level.blurb}</p>
-    <p class="mt-4 max-w-2xl" style="color: var(--faint)">
-      <strong style="color: var(--muted)">What this level assumes:</strong> {level.assumes}
-    </p>
-
-    <h2 class="mt-10 text-2xl">Pick a subject</h2>
-    <p class="mt-2 max-w-2xl" style="color: var(--muted)">
-      Each subject has its own lessons at this level. Choose one and they are listed in order,
-      grouped by unit.
-    </p>
-
-    <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-      {
-        subjectsHere.map(({ subject: s, units, lessons }) => (
-          <a href={`/subject/${s.id}/level/${level.id}/`} class="tile">
-            <span class="accent-rail" style={`background: ${accentOf(s.accent)}`} />
-            <p class="text-lg font-bold">{s.name}</p>
-            <p class="mt-1.5 text-sm leading-relaxed" style="color: var(--muted)">
-              {s.blurb}
-            </p>
-            <p class="mt-3 text-xs" style="color: var(--faint)">
-              {units.length} {units.length === 1 ? "unit" : "units"} · {lessons.length}{" "}
-              {lessons.length === 1 ? "lesson" : "lessons"}
-            </p>
-          </a>
-        ))
-      }
-    </div>
-
-    {
-      formulaCount > 0 && (
-        <p class="mt-4 text-sm" style="color: var(--faint)">
-          {formulaCount} formulas are used at this level —{" "}
-          <a href="/formulas">see them all</a>.
-        </p>
-      )
-    }
-  </div>
-</Base>

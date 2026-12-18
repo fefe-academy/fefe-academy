@@ -1,5 +1,5 @@
 {
-  "$comment": "The five levels of the course: Foundation, Core, Advanced, Specialised and Pathways. These are the names the course uses everywhere it appears.",
+  "$comment": "The five levels of the course: Foundation, Core, Advanced, Specialized and Pathways. These are the names the course uses everywhere it appears.",
   "levels": [
     {
       "id": 1,
@@ -27,7 +27,7 @@
     },
     {
       "id": 4,
-      "name": "Specialised",
+      "name": "Specialized",
       "tagline": "The full course, in depth",
       "blurb": "The most demanding material in the course: mechanics and gravitation, fluid mechanics and thermodynamics, quantum ideas, chemical equilibrium, electrochemistry, the chemistry of carbon, molecular biology, and the calculus that the sciences are written in.",
       "accent": "pink",

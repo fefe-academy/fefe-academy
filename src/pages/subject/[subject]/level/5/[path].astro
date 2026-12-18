@@ -62,8 +62,13 @@ const lessonCount = units.reduce(
 
 <Base
   title={`${subject.name} · Level 5 · ${pathName}`}
-  description={`${subject.name} at Level 5: the ${pathName} pathway, every lesson in order.`}
+  description={
+    `${subject.name} at Level 5, ${pathName}: ${lessonCount} lessons in order. ${pathBlurb}`.length > 160
+      ? `${subject.name} at Level 5, ${pathName}: ${lessonCount} lessons. ${pathBlurb}`
+      : `${subject.name} at Level 5, ${pathName}: ${lessonCount} lessons in order. ${pathBlurb}`
+  }
   currentSubject={subject.id}
+  image={`/brand/og/subject-${subject.id}.png`}
   trail={[
     { href: "/", label: "Home" },
     { href: `/subject/${subject.id}/`, label: subject.name },

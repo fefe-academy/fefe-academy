@@ -11,6 +11,17 @@ interface Props {
   currentSubject?: string;
   /** the breadcrumb trail above the title */
   trail?: { href: string; label: string }[];
+  /** keep this page out of the search index and the sitemap */
+  noindex?: boolean;
+  /** the social preview image, a path under /brand/og/ */
+  image?: string;
+  /** a video lesson: its YouTube id, for VideoObject structured data */
+  video?: string;
+  videoDuration?: string;
+  /** the date the page's content last changed, as YYYY-MM-DD */
+  updated?: string;
+  /** the course catalogue page: adds Course structured data once, site-wide */
+  course?: { name: string; description: string; provider: string; lessonCount: number };
 }
 
 const {
@@ -18,7 +29,121 @@ const {
   description = "A free course in science: five subjects, five levels, every lesson written out.",
   currentSubject,
   trail = [],
+  noindex = false,
+  image = "/brand/og/fefe-og.png",
+  video,
+  videoDuration,
+  updated,
+  course,
 } = Astro.props;
+
+const SITE = "https://fefe.academy";
+const canonical = new URL(Astro.url.pathname, SITE).href;
+const ogImage = new URL(image, SITE).href;
+// The browser-tab title. The full "<title> · FEFE Academy" runs past the
+// 60 characters a search result shows on about a third of the pages, so
+// a long title gives up the word "Academy" first and the suffix second.
+const pageTitle =
+  `${title} · FEFE Academy`.length <= 60
+    ? `${title} · FEFE Academy`
+    : `${title} · FEFE`.length <= 60
+      ? `${title} · FEFE`
+      : title;
+
+// A search result shows about 160 characters of the description. When a
+// cover runs longer than that it is cut at the end of a sentence if that
+// leaves something worth reading, and otherwise at the last whole word.
+const metaDescription = (() => {
+  const text = description.trim();
+  if (text.length <= 160) return text;
+  const window = text.slice(0, 161);
+  const stop = Math.max(window.lastIndexOf(". "), window.lastIndexOf("? "), window.lastIndexOf("! "));
+  if (stop >= 99) return window.slice(0, stop + 1);
+  const word = window.slice(0, 157).lastIndexOf(" ");
+  return `${window.slice(0, word).replace(/[,;:\s]+$/, "")}…`;
+})();
+
+// One JSON-LD graph per page: the site and its organisation, the
+// breadcrumb trail when there is one, and the video when the lesson
+// has one. The @id values tie the pieces together so a crawler reads
+// one entity rather than several unrelated ones.
+const graph = [
+  {
+    "@type": "Organization",
+    "@id": `${SITE}/#organization`,
+    name: "FEFE Academy",
+    url: `${SITE}/`,
+    logo: `${SITE}/brand/fefe-wordmark.png`,
+    description: "Free Education For Everyone: a complete, free course in science.",
+    sameAs: [
+      "https://www.youtube.com/@free-education-for-everyone",
+      "https://github.com/fefe-academy/fefe-academy",
+    ],
+  },
+  {
+    "@type": "WebSite",
+    "@id": `${SITE}/#website`,
+    url: `${SITE}/`,
+    name: "FEFE Academy",
+    inLanguage: "en",
+    publisher: { "@id": `${SITE}/#organization` },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: { "@type": "EntryPoint", urlTemplate: `${SITE}/search/?q={search_term_string}` },
+      "query-input": "required name=search_term_string",
+    },
+  },
+];
+
+if (trail.length > 0) {
+  graph.push({
+    "@type": "BreadcrumbList",
+    "@id": `${canonical}#breadcrumb`,
+    itemListElement: trail.map((t, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: t.label,
+      item: new URL(t.href, SITE).href,
+    })),
+  });
+}
+
+if (video) {
+  graph.push({
+    "@type": "VideoObject",
+    name: title,
+    description,
+    thumbnailUrl: [`https://i.ytimg.com/vi/${video}/maxresdefault.jpg`],
+    uploadDate: updated ?? "2026-11-29",
+    ...(videoDuration ? { duration: videoDuration } : {}),
+    embedUrl: `https://www.youtube-nocookie.com/embed/${video}`,
+  });
+}
+
+/* Course structured data, once, on the catalogue page: a free course
+   with an explicit price of 0, because "free" is the whole point. */
+if (course) {
+  graph.push({
+    "@type": "Course",
+    "@id": `${canonical}#course`,
+    name: course.name,
+    description: course.description,
+    inLanguage: "en",
+    url: canonical,
+    provider: { "@id": `${SITE}/#organization` },
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD", availability: "https://schema.org/InStock" },
+    hasCourseInstance: {
+      "@type": "CourseInstance",
+      courseMode: "online",
+      courseWorkload: "PT1H",
+      location: { "@type": "VirtualLocation", url: canonical },
+    },
+    numberOfLessons: course.lessonCount,
+  });
+}
+
+const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
 ---
 
 <!doctype html>
@@ -26,13 +151,26 @@ const {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · FEFE Academy</title>
-    <meta name="description" content={description} />
-    <link rel="canonical" href={Astro.site ? new URL(Astro.url.pathname, Astro.site) : Astro.url.pathname} />
-    <meta property="og:title" content={`${title} · FEFE Academy`} />
-    <meta property="og:description" content={description} />
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="FEFE Academy" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImage} />
+    {updated && <meta property="article:modified_time" content={updated} />}
     <meta name="theme-color" content="#011E63" />
+    <script type="application/ld+json" set:html={jsonLd} />
     <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml" />
 
     <!--
@@ -75,7 +213,7 @@ const {
 
           <div class="flex items-center gap-2">
             <a
-              href="/search"
+              href="/search/"
               class="levelpill"
               style="min-width: 44px; justify-content: center"
               aria-label="Search the course"
@@ -171,10 +309,10 @@ const {
             <p class="font-semibold mb-2" style="color: var(--text)">More</p>
             <ul class="space-y-1.5" style="color: var(--muted)">
               <li><a href="/levels/">The whole course</a></li>
-              <li><a href="/formulas">All the formulas</a></li>
-              <li><a href="/exercises">Exercise sheets</a></li>
-              <li><a href="/search">Search</a></li>
-              <li><a href="/about">About FEFE</a></li>
+              <li><a href="/formulas/">All the formulas</a></li>
+              <li><a href="/exercises/">Exercise sheets</a></li>
+              <li><a href="/search/">Search</a></li>
+              <li><a href="/about/">About FEFE</a></li>
             </ul>
           </div>
         </div>

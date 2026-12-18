@@ -1,7 +1,7 @@
 /**
  * Where the learner is, in the one order the course has.
  *
- * Everything in this file is pure: it takes the lesson catalogue (the
+ * Everything in this file is pure: it takes the lesson catalog (the
  * shapes the site already loads), the set of finished slugs, and today's
  * date, and returns a value. No fetching, no Supabase, no DOM. That is
  * what lets the same rule be tested in node and used on three pages.

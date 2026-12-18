@@ -74,8 +74,13 @@ for (const t of topics) {
 
 <Base
   title={`${subject.name} · Level ${level.id}: ${level.name}`}
-  description={`${subject.name} at Level ${level.id}, ${level.name}: every lesson in order, grouped by unit.`}
+  description={
+    level.id < 5
+      ? `${subject.name} at Level ${level.id}, ${level.name}: ${topics.length} lessons in order, grouped by unit. ${level.tagline}.${level.id === 4 ? " Read in order, one level to the next, all the way through." : " Read in order, one level to the next."}`
+      : `${subject.name} at Level 5, Pathways: ${topics.length} lessons in all. The common core first, then one of four directions to go deeper. Read the core first, then your pathway.`
+  }
   currentSubject={subject.id}
+  image={`/brand/og/subject-${subject.id}.png`}
   trail={[
     { href: "/", label: "Home" },
     { href: `/subject/${subject.id}/`, label: subject.name },
@@ -86,7 +91,7 @@ for (const t of topics) {
     <p class="text-xs font-black uppercase tracking-widest" style="color: var(--faint)">
       {subject.name} · Level {level.id}
     </p>
-    <h1 class="mt-2 text-3xl sm:text-5xl">{level.name}</h1>
+    <h1 class="mt-2 text-3xl sm:text-5xl">{subject.name} · {level.name}</h1>
     <p class="mt-2 font-semibold" style="color: var(--muted)">{level.tagline}</p>
     <p class="mt-3 max-w-2xl text-lg" style="color: var(--muted)">{level.blurb}</p>
 
