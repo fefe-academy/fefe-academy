@@ -38,7 +38,8 @@ store, rotate or revoke.
 | the name | `fefe-academy` |
 | the owner | the `fefe-academy` account |
 | the visibility | public — GitHub Pages on the free plan serves public repositories only |
-| the description | The FEFE Academy: a free course in physics and chemistry, in five levels. |
+| the description | The FEFE Academy: a free course in physics, chemistry, biology, geology and mathematics, in five levels. |
+| the homepage | `https://fefe.academy` |
 
 It was created through the official GitHub MCP server, which is the same
 server Hermes is wired to. The Pages site is already enabled on the
