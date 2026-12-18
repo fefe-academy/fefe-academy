@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Electrons are not little planets circling a nucleus. They are standing waves, and the equation that describes them is one line long."
 ---
-The last lesson ended with light behaving like particles. This one goes
-the other way: matter behaving like a wave.
+What does this lesson cover after the last lesson ended with light behaving like particles? It goes the other way: matter behaving like a wave.
 
 That is the step that turned a pile of experimental rules about atoms into
 a theory.
 
-## The idea that started it
+## What idea started the wave theory of matter?
 
 **It began with a symmetry argument, made by Louis de Broglie in
 1924.** If light, which is a wave, can also behave as particles, why not
@@ -37,7 +36,7 @@ George Thomson.** Both groups showed that a beam of electrons scattered
 off a crystal produced a diffraction pattern, which is exactly what a
 wave does and exactly what a stream of particles does not.
 
-## The equation that replaced the orbit
+## Which equation replaced the orbit?
 
 **For a single particle in one dimension it looks like this:**
 
@@ -58,11 +57,11 @@ $$
   constant, which has units of action, energy multiplied by time.**
 
 **The equation was postulated by Schrödinger based on a postulate of
-Louis de Broglie that all matter has an associated matter wave.** And the
+Louis de Broglie that all matter has an associated matter wave.** The
 payoff was immediate: the equation predicted bound states of the atom in
 agreement with experimental observations.
 
-## What an orbital actually is
+## What is an orbital actually?
 
 **Here is where most people get it wrong, so it is worth being
 precise.** An orbital is not a path. An electron does not whiz around the
@@ -81,7 +80,7 @@ size of that region. The electron's charge acts like it is smeared out
 in space in a continuous distribution, proportional at any point to the
 squared magnitude of the electron's wave function.
 
-## Why the levels are quantized
+## Why are energy levels quantized?
 
 **Here is the payoff of doing this with waves.** An electron bound to
 a nucleus is a standing wave, like a vibrating string with fixed ends.
@@ -92,13 +91,13 @@ frequency of a wave on a string, and higher energy states are similar to
 harmonics of that fundamental frequency.
 
 **That is where quantization comes from, and it comes from the wave
-character rather than being imposed on it.** And it is why the hydrogen
+character rather than being imposed on it.** It is why the hydrogen
 atom has a set of allowed energies rather than a continuum, and why the
 spectrum of hydrogen is a set of sharp lines rather than a smear.
 
 **The levels are labeled by $n$, the principal quantum number, and
 the number of electrons a subshell can hold is $2(2\ell + 1)$, giving 2,
-6, 10 and 14 for the s, p, d and f subshells.** And the number of
+6, 10 and 14 for the s, p, d and f subshells.** The number of
 electrons in a whole shell is $2n^2$.
 
 **The repeating periodicity of blocks of 2, 6, 10 and 14 elements
@@ -107,7 +106,7 @@ number of electrons that occupy a complete set of s, p, d and f orbitals
 respectively.** The shape of the periodic table is not a convention. It is
 the shape of the quantum states.
 
-## Worked calculation
+## How do you calculate a de Broglie wavelength?
 
 **Here is a calculation that ties all of this together.** The energy of
 the $n$th level of the hydrogen atom is:
@@ -148,7 +147,7 @@ $$
 
 
 **That is the red line at 656 nm, the famous H-alpha line of hydrogen's
-visible spectrum.** And that line was known from the laboratory long
+visible spectrum.** That line was known from the laboratory long
 before Schrödinger wrote the equation down. The same arithmetic for
 the $n = 2$ to $n = 1$ drop gives 121.6 nm, in the ultraviolet, which is
 exactly where the Lyman series sits.

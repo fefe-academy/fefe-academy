@@ -11,12 +11,9 @@ duration: null
 exerciseSheet: "/exercises/episode-020-mass-and-weight-what-they-mean-and-why-they-differ.pdf"
 cover: "Two words that everybody uses, that almost mean opposite things, and that change completely the moment you leave the Earth."
 ---
-Take a suitcase to the airport. You struggle with it. The
-check-in desk says twenty-three kilograms. That is not what you are
-feeling. You are feeling something else — and it is measured in
-newtons, not kilograms.
+Why do mass and weight differ? Mass is the stuff in an object; weight is the force of gravity on it. Take a suitcase to the airport: you struggle with it, the check-in desk says twenty-three kilograms. That is not what you feel: you feel something else — measured in newtons, not kilograms.
 
-## Mass
+## What is mass?
 
 Mass is the amount of stuff in an object. It is measured in
 kilograms. Here is the important part: **it does not change. Ever.**
@@ -28,7 +25,7 @@ has been added and nothing has been taken away.
 Mass is a property of the object itself. It goes with the object
 everywhere.
 
-## Weight
+## What is weight?
 
 Weight is a different thing entirely. Weight is **the force of
 gravity acting on an object** — and it is measured in newtons.
@@ -41,7 +38,7 @@ Here is the key difference. Weight is not a property of the object
 on its own. **It is a property of the object and where it happens to
 be.**
 
-## The formula
+## What formula links mass and weight?
 
 The two ideas are joined by one formula:
 
@@ -66,7 +63,7 @@ Six times lighter to lift. Their mass? Still sixty
 kilograms. Exactly the same. The person has not lost an ounce of
 themselves.
 
-### Worked example
+### How do you calculate weight on Earth and Moon?
 
 A suitcase has a mass of 15 kg. What is its weight on Earth, where
 $g = 9.81$ m/s², and what is its weight on the Moon, where
@@ -86,7 +83,7 @@ the Moon, $W = 15 \times 1.63 = 24.5$ N.
 and 147 divided by 24.5 is six. The mass has not changed at all by the
 journey, which is the whole point.
 
-## Which one does a bathroom scale read?
+## What does a bathroom scale actually measure?
 
 Here is where it gets confusing. Your bathroom scale — the one
 that says seventy-two point five. What is it actually measuring?
@@ -111,7 +108,7 @@ That is also why heavy and big get confused. A foam armchair is
 enormous and weighs almost nothing. A steel ball is tiny and heavy.
 Mass is not size. Weight is not size either.
 
-## Why the pull is different in different places
+## Why is the pull different in different places?
 
 The field strength $g$ is a property of the place, not of the object.
 On the surface of the Earth it is about 9.8 newtons per kilogram, and
@@ -127,7 +124,7 @@ When a textbook says $g = 9.8$, it means a rounded average for the
 surface of the Earth. The mass of an object does not care about any of
 that. The weight of an object does.
 
-## The two side by side, and traveling
+## How do mass and weight compare when traveling?
 
 **Mass:** constant. Wherever you go and whatever you do — sixty
 kilograms. It is the amount of stuff.

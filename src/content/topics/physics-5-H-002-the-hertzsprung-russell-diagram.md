@@ -10,16 +10,13 @@ video: null
 duration: null
 cover: "Two astronomers plotted the same thing independently in 1911 and 1913, and the map they drew turned out to be the story of how stars live."
 ---
-In 1911 Ejnar Hertzsprung published a diagram. In 1913 Henry Norris
-Russell published one too, independently, and neither knew about the
-other. What they had both plotted was the same thing: the
-temperature of a star against its luminosity.
+What did Ejnar Hertzsprung and Henry Norris Russell plot? In 1911 Ejnar Hertzsprung published a diagram, and in 1913 Henry Norris Russell published one too, independently, and neither knew about the other; what they had both plotted was the same thing: the temperature of a star against its luminosity.
 
 That diagram turned out to be the map of stellar evolution. Almost
 everything a modern astronomer knows about how stars live and die can be
 read off it.
 
-## The diagram
+## What is a Hertzsprung-Russell diagram?
 
 **A Hertzsprung-Russell diagram is a scatter plot of stars showing the
 relationship between the stars' absolute magnitudes or luminosities and
@@ -44,7 +41,7 @@ hydrogen Balmer lines, which serve as a proxy for temperature. Because
 all the stars in a cluster are at the same distance, apparent magnitude is
 equivalent to absolute magnitude.
 
-## The main sequence
+## What is the main sequence?
 
 **Most of the stars occupy the region in the diagram along the line called
 the main sequence, with low-mass stars at the cooler and less luminous end
@@ -61,7 +58,7 @@ it is a snapshot of a process. A star on it is converting its hydrogen
 into helium, and the more massive it is, the faster it burns and the
 shorter it lives.
 
-## The giants
+## What are the red giants and their varieties?
 
 A prominent group of cool stars is found at higher luminosities and
 larger sizes than main-sequence stars. These are known as red giants,
@@ -85,7 +82,7 @@ stars are horizontal-branch stars in a section of the diagram called the
 instability strip, and Cepheid variables also fall on the instability
 strip, at higher luminosities.
 
-## Using the diagram to measure distance
+## How can the H-R diagram measure distance?
 
 Here is the practical payoff. The H-R diagram can be used to
 measure roughly how far away a star cluster is from Earth. The method
@@ -98,7 +95,7 @@ This technique is known as main sequence fitting, and it is a type of
 spectroscopic parallax. The tip of the red giant branch can be used
 too.
 
-### Worked calculation: the distance modulus
+### How do you calculate the distance modulus?
 
 The distance modulus is defined as
 
@@ -124,7 +121,7 @@ $$
 That is about 1300 light years, and it is the distance to a cluster
 whose stars have a main sequence position matching the Sun's.
 
-## The argument that made it a physics diagram
+## What argument made the diagram a physics diagram?
 
 The diagram was not just a catalog. Contemplating it, astronomers
 speculated that it might demonstrate stellar evolution, with stars

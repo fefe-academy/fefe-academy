@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Most integrals are not obvious. And there are three standard techniques that between them find almost every primitive you will ever be asked for."
+cover: "Most integrals are not obvious. There are three standard techniques that between them find almost every primitive you will ever be asked for."
 ---
-Finding an antiderivative is the reverse of differentiating, and like any reverse process it needs more than one tool. The **power rule** reversed handles most polynomials, and then **substitution** and **integration by parts** handle everything else that appears regularly.
+What tools do you need to find an antiderivative? Finding one is the reverse of differentiating, and like any reverse process it needs more than one tool: the **power rule** reversed handles most polynomials, and then **substitution** and **integration by parts** handle everything else that appears regularly.
 
 The reason these work is that they are the reversals of the chain rule and the product rule, which is exactly what you would expect.
 
-## The power rule reversed
+## How do you reverse the power rule?
 
 The rule is that:
 
@@ -24,17 +24,17 @@ $$
 
 It works for every $n$ except $-1$, and the reason for that exception is worth seeing. If you apply the rule formally to $n = -1$ you get $\frac{x^0}{0}$, which is division by zero, and the actual answer is the logarithm.
 
-### Worked calculation: a polynomial integral
+### How do you work through a polynomial integral?
 
 $\int (3x^2 - 4x + 5)\, dx$ is $\frac{3x^3}{3} - \frac{4x^2}{2} + 5x + C = x^3 - 2x^2 + 5x + C$. The check is to differentiate: $3x^2 - 4x + 5$, which is the original.
 
-## Substitution
+## How does substitution work in integration?
 
 **Substitution** is the reverse of the chain rule, and it is what you use when the integrand contains a function whose derivative also appears.
 
 The procedure is to spot the inner function, set it equal to $u$, replace $dx$ with $\frac{du}{u'}$, integrate, and then substitute back.
 
-### Worked calculation: a substitution
+### How do you work through a substitution integral?
 
 You want $\int 2x(x^2 + 1)^4\, dx$. The inner function is $u = x^2 + 1$, and its derivative is $du = 2x\, dx$, which is exactly the other factor.
 
@@ -46,7 +46,7 @@ The check is to differentiate, and the chain rule brings the $2x$ back exactly w
 
 Sometimes the substitution needs a small adjustment. $\int \frac{2x}{x^2 + 1}\, dx$ has the same shape, and with $u = x^2 + 1$ it becomes $\int \frac{1}{u}\, du = \ln|u| + C = \ln(x^2 + 1) + C$.
 
-## Integration by parts
+## How does integration by parts work?
 
 **Integration by parts** is the reverse of the product rule, and it is what you use when one factor can be differentiated easily and the other can be integrated easily, and substitution is not working.
 
@@ -60,7 +60,7 @@ The reason it works is that you start from the product rule, $d(uv) = u\, dv + v
 
 The choice of which factor to call $u$ is the skill. The standard advice is to call $u$ the factor that gets simpler when you differentiate it, and $dv$ the factor that gets simpler when you integrate it, and the usual list of candidates for $u$ in order is: a power of $x$, a logarithm, an exponential, a sine or cosine, and anything else.
 
-### Worked calculation: integration by parts
+### How do you work through integration by parts?
 
 You want $\int x e^x\, dx$. $u = x$ and $dv = e^x\, dx$, so $du = dx$ and $v = e^x$. Then:
 
@@ -70,7 +70,7 @@ $$
 
 The check is to differentiate: $\frac{d}{dx}[e^x(x-1)] = e^x(x-1) + e^x = xe^x$, which is the original.
 
-### Worked calculation: the classic case
+### How do you work through the classic case?
 
 You want $\int x\cos x\, dx$. $u = x$ and $dv = \cos x\, dx$, so $du = dx$ and $v = \sin x$.
 
@@ -80,7 +80,7 @@ $$
 
 The check is $\frac{d}{dx}(x\sin x + \cos x) = \sin x + x\cos x - \sin x = x\cos x$, which is right.
 
-## A worked example of each technique
+## How do you work an example of each technique?
 
 It is worth seeing all three applied to one integral, because the choice between them is the skill.
 
@@ -94,7 +94,7 @@ The check is to differentiate, and $e^x(x^2 - 2x + 2) + e^x(2x - 2) = e^x x^2$, 
 
 Notice that the second integral also needed integration by parts, and that a single application is often not enough.
 
-### Worked calculation: choosing between them
+### How do you choose between them in a calculation?
 
 Consider $\int x\sqrt{x^2 + 1}\, dx$. The power rule does not apply because of the root. Integration by parts would work but is clumsy. Substitution is right, because the inner function $x^2 + 1$ has derivative $2x$, and:
 
@@ -104,7 +104,7 @@ $$
 
 The rule of thumb that works is this: if you can see an inner function whose derivative appears as a factor outside, substitute, and if you cannot, and one factor is a polynomial, integrate by parts.
 
-## The choices that catch people out
+## Which choices catch people out?
 
 There are two mistakes that account for most of the wrong answers.
 
@@ -112,7 +112,7 @@ The first is forgetting the constant. $\int 2x\, dx$ is $x^2 + C$ and not $x^2$,
 
 The second is the coefficient in a substitution. When you substitute $u = x^2 + 1$ you must also replace $dx$, and getting that wrong loses a factor of $2x$ and the answer does not check.
 
-## Where the sciences need these
+## Where do the sciences need these?
 
 The techniques are not decoration, they are how the physical integrals get done. The work done in stretching a spring is $\int kx\, dx$, and the energy stored is $\int_0^x kx'\, dx'$. The charge on a capacitor is $\int \frac{V}{R} e^{-t/RC}\, dt$, and that is a substitution. The mass of a thin rod, and the moment of inertia of a disk, are both integrals where by parts or by substitution is what makes them manageable.
 

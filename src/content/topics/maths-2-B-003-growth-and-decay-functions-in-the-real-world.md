@@ -11,11 +11,9 @@ duration: null
 cover: "Some things double every year and some things halve every year. The functions that describe them are the same function with different settings, and they are everywhere."
 ---
 
-A culture of bacteria doubles every hour. A sample of a radioactive isotope halves every four days. A population grows, and a population falls. The mathematics underneath all of these is one family of functions, and it is called the **exponential function**.
+What family of functions describes a culture of bacteria doubling every hour, a sample of a radioactive isotope halving every four days, and populations growing and falling? The mathematics underneath all of these is one family of functions, and it is called the **exponential function**.
 
-This lesson is about that family, about how to model with it, and about how to tell exponential growth apart from the ordinary linear growth that it is easily mistaken for.
-
-## The shape of an exponential function
+## What is the shape of an exponential function?
 
 An exponential function has the form
 
@@ -27,11 +25,11 @@ The base $a$ does all the work. $a$ must be positive, and if $a > 1$ the functio
 
 The more common form in applications is $f(x) = ab^x$, where $a$ is the starting amount and $b$ is the growth factor, and that is the version you will actually use.
 
-## Linear growth and exponential growth
+## How do linear growth and exponential growth differ?
 
 The crucial comparison is with a **linear** function, $f(x) = mx + c$, which grows by the same amount each time. The difference is in the increments.
 
-### Worked calculation: the same 10 percent, two ways
+### How does the same 10 percent work two ways?
 
 You start with 100 units.
 
@@ -45,11 +43,11 @@ $$
 
 After ten steps the linear version is at 200 while the exponential is at 259, and after thirty steps the linear is at 400 and the exponential is at 1,746. The gap widens without limit, and that is the practical difference.
 
-## Decay
+## How does decay work?
 
 Decay is the same formula with a factor between 0 and 1. A radioactive sample with a **half-life** of 5 days follows $N(t) = N_0 \times (1/2)^{t/5}$, and so does a drug in a bloodstream with a half-life of 4 hours.
 
-### Worked calculation: a decaying sample
+### How do you calculate a decaying sample?
 
 A sample has a mass of 200 grams and a half-life of 5 days. The mass after 15 days is $200 \times (1/2)^3$, because 15 days is three half-lives. $(1/2)^3 = 1/8$, and 200 over 8 is 25. The sample has 25 grams left.
 
@@ -57,7 +55,7 @@ $$
 m = 200 \times \left(\tfrac{1}{2}\right)^{15/5} = 200 \times \tfrac{1}{8} = 25 \text{ g}
 $$
 
-## Compound interest
+## How does compound interest work?
 
 The most familiar exponential is money. The **compound interest** formula is
 
@@ -67,7 +65,7 @@ $$
 
 Here $P$ is the principal, the amount you start with, $r$ is the annual rate as a decimal, $n$ is the number of times a year the interest is added, and $t$ is the number of years.
 
-### Worked calculation: compound interest
+### How do you calculate compound interest?
 
 You put 2,000 into an account at 5 percent a year, compounded annually. Then after 10 years the amount is $2000 \times 1.05^{10}$, and $1.05^{10}$ is about 1.629, and so the amount is about 3,258.
 
@@ -77,19 +75,19 @@ $$
 
 The same money at simple interest, where the interest is calculated on the original amount only, would be $2000 + 2000 \times 0.05 \times 10 = 3{,}000$. Compound interest gives you 258 more, and the gap grows with both the rate and the time.
 
-## The doubling time
+## How do you find the doubling time?
 
 There is a lovely piece of arithmetic that comes out of this, and it is worth knowing because it needs no formula at all. If something grows by a factor $b$ each step, then the number of steps to double is about 70 divided by the percentage growth. The rule of thumb is that money doubles every 70 years at 1 percent, every 35 years at 2 percent, and every 7 years at 10 percent.
 
 The reason is simple. If it doubles in $n$ steps then $b^n = 2$, and $b = 1 + r$, and for small $r$ the binomial expansion gives $(1+r)^n \approx 1 + nr$, so $nr \approx 1$, and $n \approx 1/r$, which is 100 divided by the percentage.
 
-## When to use which model
+## How do you decide which model to use?
 
 The practical question is how you tell exponential growth apart from linear growth in real data. The test is simple: look at the increments. If the differences between successive values stay roughly constant, the model is linear. If the ratios between successive values stay roughly constant, the model is exponential.
 
 One warning is worth giving. A population that grows exponentially cannot grow that way for long, because resources run out. The famous example is the rabbits of Australia, imported in 1859, whose population was projected to fill the continent within a few decades, and which in fact crashed within about two years when the pasture ran out. The exponential model was never wrong about the mathematics. It was wrong about the assumptions.
 
-## The natural base and the natural logarithm
+## What are the natural base and natural logarithm?
 
 There is one base in this family that is more natural than the others, and it is $e$, which is about 2.71828. It is called the base of the natural logarithms, and it shows up in continuous growth and decay rather than in the discrete steps of a table.
 

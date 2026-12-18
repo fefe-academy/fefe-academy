@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "How a force can change an object's shape without moving it, and why a rubber band springs back but a spoon does not."
 ---
-Take a metal spoon and bend it. It stays bent. Now take a
-rubber band and stretch it, and let go — it springs straight back. Same
-force. Same pull. Completely different result. Why?
+Why does the same force and pull give a completely different result—a bent metal spoon stays bent, while a stretched rubber band springs straight back? Bend the spoon and it stays bent; stretch the rubber band and let go—it springs straight back. One stays deformed; the other returns to its original shape.
 
 A force can change motion. It can also change something else
 entirely — the shape of an object — without moving it at all.
 
-## Deformation
+## What is deformation?
 
 Remember the three things a force can do. Change the speed. 
 change the direction. Change the shape. The first two are about
@@ -30,7 +28,7 @@ yet a force has done real work on it.
 A force can change an object's shape without changing its motion.
 That is what **deformation** is: a change of shape caused by a force.
 
-## What a spring does
+## What happens when you stretch or squash a spring?
 
 A spring is made of a coil of wire. Pull the ends apart and the
 coil opens up: the spring gets longer. Let go, and the coil closes
@@ -43,7 +41,7 @@ never returns.
 Squash it instead and the coils come closer together. Same story.
 It goes back to its original shape when you let go.
 
-Here is the word you want. **Elastic deformation.** And the
+Here is the word you want. **Elastic deformation.** The
 object is deformed, and when you remove the force it returns to its
 original shape.
 
@@ -56,7 +54,7 @@ have to keep pushing, and your fingers get tired. The shape change
 happens whether you do it slowly or quickly, and it stays changed. 
 plastic deformation is permanent.
 
-## Hooke's law and the numbers
+## How does Hooke's law relate force and extension?
 
 A spring is a machine for measuring force, because it always answers
 the same way. The rule was published by Robert Hooke in 1678: the
@@ -72,7 +70,7 @@ per meter, and $x$ is the extension in meters. The spring constant
 belongs to the spring and not to you: a stiff spring has a large $k$, and
 a soft one has a small $k$.
 
-### Worked example
+### How do you calculate the force on a spring?
 
 A spring has a spring constant of 300 N/m, and it is stretched by
 4 mm. What force is needed to stretch it that far?
@@ -90,7 +88,7 @@ A spring has a spring constant of 300 N/m, and it is stretched by
 stretching a spring by 4 mm, and a spring twice as stiff would need twice
 the force.
 
-### Stress and strain
+### What are stress and strain?
 
 Hooke's law is the everyday version of a rule engineers use all the
 time, and the general version is about materials rather than one
@@ -108,7 +106,7 @@ because a length divided by a length is just a number. The general
 form of Hooke's law says that stress is proportional to strain, and the
 constant of proportionality is called the Young modulus.
 
-## Where the energy goes
+## Where does the energy in a stretched spring go?
 
 Now here is the thing about the elastic case. A stretched spring
 stores energy while it is stretched. That energy is called **elastic
@@ -124,12 +122,12 @@ further, store more. Let go, and the spring gives all of it back —
 that is what makes it fly across the room.
 
 That is the deepest idea here. **Work done on an object does not
-have to make it move.** And it can go into changing its shape instead.
+have to make it move.** It can go into changing its shape instead.
 
 The second half of that sentence is exactly why a stretched spring can
 sit perfectly still on a desk and still be full of energy.
 
-## Elastic and plastic
+## What are elastic and plastic deformation?
 
 Stretch a rubber band and let go and it goes back to where it started:
 that is elastic. Stretch a spring too far and it does not: that is
@@ -146,13 +144,13 @@ to be.
 That is why a spring scale has a scale that stops. The numbers on
 it mark the force where the spring stops returning to its original shape.
 
-## The spoon and the rubber band
+## Why do the spoon and rubber band behave differently?
 
-**The rubber band is elastic.** And stretch it and it stores energy in
+**The rubber band is elastic.** Stretch it and it stores energy in
 its shape. Let go and it springs back, giving the energy back to the
 air as motion.
 
-**The spoon is plastic.** And bend it and the new shape is permanent.
+**The spoon is plastic.** Bend it and the new shape is permanent.
 The energy you put in went into rearranging the metal — and it stays
 there, as the new shape of the spoon.
 

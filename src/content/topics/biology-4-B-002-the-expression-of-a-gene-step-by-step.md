@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "From a stretch of DNA to a working protein there is a fixed sequence of steps, and every one of them is a place where the cell can regulate what comes out."
 ---
-The path from a gene to a protein is a pipeline with four stages, and the cell regulates the output at every one of them, and a cell with the same genome as another cell can still be a completely different cell because of which stages it uses.
+How does a gene become a protein, and why do cells with identical genomes differ? The gene-to-protein path is a four-stage pipeline whose output the cell regulates at every stage, and a cell with the same genome as another can still be a completely different cell because of which stages it uses.
 
 The four stages are transcription, processing, export and translation, and the chemistry of each is different from the last.
 
-## Transcription: copying the gene
+## How does transcription copy a gene?
 
 Transcription begins when RNA polymerase binds to the promoter, the stretch of DNA just upstream of the gene, and the enzyme then reads the template strand in the 3' to 5' direction and builds the transcript in the 5' to 3' direction.
 
@@ -24,7 +24,7 @@ In eukaryotes there are three polymerases doing different jobs, and RNA polymera
 
 Transcription is where most of the regulation of gene expression happens, and the regulatory machinery is large, and it works by binding DNA sequences near the gene and physically blocking or physically encouraging the polymerase.
 
-## Processing: making the message usable
+## How does processing make the message usable?
 
 The raw transcript from a eukaryotic gene is not the final message, and the processing is substantial.
 
@@ -42,11 +42,11 @@ The reason introns exist is not settled, and one strong idea is that they make r
 
 The alternative splicing that results is a big deal, and about 95% of human multi-exon genes are spliced in more than one way, and one human gene can make dozens of different proteins.
 
-## Export
+## How does mature messenger RNA leave the nucleus?
 
 The mature messenger RNA leaves the nucleus through a pore in the nuclear envelope, and the cap-binding complex and the poly(A) tail are what it is grabbed by, and it is escorted into the cytoplasm by an export receptor.
 
-## Translation: making the protein
+## How does translation make the protein?
 
 Translation happens on the ribosome, and the ribosome has two subunits, a large one and a small one, and the small one binds the messenger RNA and the transfer RNAs, and the large one catalyzes the peptide bonds.
 
@@ -58,7 +58,7 @@ The three steps of the elongation cycle are the binding of the aminoacyl-tRNA, t
 
 The cycle runs at about 5 to 10 amino acids per second in a bacterium and slower in a eukaryote.
 
-## After the protein
+## What happens after the protein is made?
 
 The protein that comes off the ribosome is not necessarily the finished protein, and it usually needs to be folded, and it often needs to be cut, and it often needs to be modified chemically.
 
@@ -68,7 +68,7 @@ The modifications include glycosylation, phosphorylation and lipid anchors, and 
 
 The whole system is regulated at every stage, and the regulation of translation itself is done by microRNAs, which pair with messenger RNA and block translation or trigger degradation.
 
-### Worked calculation
+### How do you calculate translation speed?
 
 The arithmetic of a single gene is worth doing, because it shows how much information a cell is reading at any moment.
 

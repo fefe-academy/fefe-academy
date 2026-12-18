@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The final unit of the course is about responsibility, and this lesson is about the oldest responsibility: looking after the record itself."
 ---
-Everything in this course has been an argument about a record. The last two lessons are about what happens to the record, and to the people who depend on it.
+What happens to the record, and to the people who depend on it? Everything in this course has been an argument about a record, and the last two lessons address that question.
 
 This one is about the record itself, and it is deliberately placed last because it is the part that outlives all of us.
 
-## Why geological heritage is different
+## Why is geological heritage different?
 
 The first thing to say is that geological heritage is heritage in a stricter sense than most heritage, and the reason is that it cannot be made again.
 
@@ -24,7 +24,7 @@ That has a direct consequence for how it is valued.
 
 The currency is the **replacement cost**, and it is the standard argument in the literature. It goes like this: if the site were destroyed, how much would it cost to replace the information it holds?
 
-## The system of protection
+## What is the system of protection?
 
 The instruments run from the global to the local.
 
@@ -36,7 +36,7 @@ The **World Heritage Convention** covers sites of outstanding universal value, a
 
 **Local and regional instruments** do most of the practical work.
 
-## The four values
+## What are the four kinds of value?
 
 The assessment of a site is normally made against four kinds of value, and it is worth being precise about them because the assessment is what decides the site.
 
@@ -50,7 +50,7 @@ The **economic** value is the value of the resources, and it is a genuine value 
 
 The standard practice is to record the economic value of the site, so that the trade-off is explicit rather than hidden, and so that the case for protection can be made on the site, not only in the abstract.
 
-## The threats and the responses
+## What are the threats and the responses?
 
 The threats are consistent, and so are the responses.
 
@@ -66,11 +66,11 @@ The threats are consistent, and so are the responses.
 
 **The lack of legal status** is the underlying problem, and the response is the campaign to have geological sites recognized in the same way as archaeological ones.
 
-## Worked calculation: the value of a site and the cost of losing it
+## How do you calculate a site's value and loss?
 
 Here is the calculation that goes into the planning decision.
 
-### Worked calculation
+### What does the worked calculation show?
 
 Take a site that is the only exposure of a particular formation in the region, and that is visited by a geology course of 180 students every year for 30 years, and each visit is valued at 70 dollars per student.
 
@@ -82,7 +82,7 @@ The teaching facility.
 
 The comparison is then stark.
 
-### Worked calculation: the erosion clock
+### How do you calculate the erosion clock?
 
 The second calculation is the one that sets the deadline.
 

@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "Where the plates meet, the ground shakes, the mountains rise and the volcanoes erupt. Here is the global pattern and the numbers behind it."
 ---
-The boundaries you have just met produce three things on a global scale: earthquakes, volcanoes and mountain belts. They are not three separate subjects. They are all consequences of the same thing, which is stress accumulating in rock until it fails.
+What do the boundaries you have just met produce on a global scale? They produce three things: earthquakes, volcanoes and mountain belts. They are not three separate subjects; they are all consequences of the same thing, which is stress accumulating in rock until it fails.
 
-## Earthquakes
+## What are earthquakes?
 
 An earthquake is the sudden release of strain energy accumulated in rock, and it happens at a fault, and the fault slips.
 
@@ -32,7 +32,7 @@ This is why the statistics are so lopsided: there are thousands of small earthqu
 
 Most earthquakes are not at plate boundaries at all. About 90 percent of them are on the boundaries, and the remaining 10 percent are on intraplate faults, and those intraplate events are what have caused some of the deadliest earthquakes in history, because nobody was expecting them.
 
-## Volcanoes
+## What are volcanoes?
 
 Volcanoes come in two behaviors, and the difference is about viscosity.
 
@@ -44,7 +44,7 @@ The **volcanic explosivity index**, or VEI, runs from 0 for Hawaiian-type erupti
 
 About 90 percent of the world's volcanoes are found along the Ring of Fire, the belt of subduction zones around the Pacific.
 
-## Mountain belts
+## What are mountain belts?
 
 The mountain belts are the accumulated product of the same boundaries. The two great families are the cordilleras of the Americas and the collision belts of the Old World.
 
@@ -56,7 +56,7 @@ Both belts are still active, and the Himalaya are still growing at about 5 to 10
 
 The Andes are the other great case, and they are unusual because they are a young range, only about 20 to 30 million years old, and they are still rising while the Himalaya are already in the stage of being taken apart.
 
-## Worked calculation: the energy in an earthquake
+## How do you calculate the energy in an earthquake?
 
 Here is the calculation that makes the magnitude scale concrete.
 
@@ -68,7 +68,7 @@ $$
 
 Where $\mu$ is the rigidity of the rock, $A$ is the rupture area and $\Delta$ is the average slip.
 
-### Worked calculation
+### What calculation makes the magnitude scale concrete?
 
 Take an earthquake with a rupture area of 300 kilometers by 100 kilometers, which is $3 \times 10^5$ meters by $10^5$ meters, so $A = 3 \times 10^{10}$ square meters.
 

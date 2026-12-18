@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Soil formation is the slowest geological process you can watch, and its product is the most biologically active layer on the planet."
 ---
-Soil formation is the slowest geological process that happens on the surface of the Earth, and it produces the most biologically active layer on the planet, and both of those facts are connected.
+How fast does soil form, and why does its rate matter? Soil formation is the slowest geological process on Earth's surface, and it produces the planet's most biologically active layer; both facts are connected.
 
 At this level the question is not what a soil profile looks like but **how fast it forms and what controls its rate**, because the rate is what sets the pace of everything that depends on the soil.
 
-## The rate, and why it is the important number
+## Why is the rate the important number?
 
 The rates are small. Soil forms at about 0.025 to 0.05 millimeters per year under natural conditions, and that is roughly 1 centimeter in 200 to 400 years.
 
@@ -26,7 +26,7 @@ The second is that the rate is **strongly controlled**, and therefore the rate i
 
 The third is that the rate is the denominator in every soil-related calculation, from the nutrient budget to the carbon stock to the erosion tolerance.
 
-## What controls the rate
+## What controls how fast soil forms?
 
 There are five controls, and they act at very different scales.
 
@@ -40,7 +40,7 @@ There are five controls, and they act at very different scales.
 
 The **parent material** is the fifth, and it sets the starting chemistry and the rate at which the material can be broken down.
 
-## The diversity
+## What makes soils so diverse?
 
 The diversity of soils is the diversity of these five factors combined, and it is systematic.
 
@@ -52,11 +52,11 @@ The **aridisols** of the drylands are the opposite, because the scarce water mea
 
 The vertical zonation on a single mountain compresses the whole global sequence into a few kilometers.
 
-## Worked calculation: the soil formation rate and the erosion tolerance
+## How are soil formation rate and erosion tolerance calculated?
 
 Here is the calculation that governs land use.
 
-### Worked calculation
+### How do you compare erosion with soil formation?
 
 Take a soil forming at 0.04 millimeters per year, and take a field on a 5 degree slope with an annual soil loss of 15 millimeters per year under cultivation.
 
@@ -74,7 +74,7 @@ The ratio is $3/0.04 = 75$, and the time to lose 20 centimeters is $200/3 \appro
 
 Now the decisive calculation. If the erosion is reduced to 0.04 millimeters per year, the rate of formation, then the time to lose 20 centimeters is $200/0.04 = 5,000$ years.
 
-### Worked calculation: the carbon stock and the residence time
+### How do you calculate carbon stock and residence time?
 
 The second calculation is about carbon, and it links back to the climate.
 

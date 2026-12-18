@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Motors and generators: the same idea, run backwards."
 ---
-Turn a coil in a magnetic field and you get electricity. Push current
-through a coil in a magnetic field and it turns. Those are not two
-machines. It is one machine, used in opposite directions.
+Are motors and generators two different machines? Turn a coil in a magnetic field and you get electricity; push current through a coil in a magnetic field and it turns. They are not two machines. It is one machine, used in opposite directions.
 
 This lesson is about both, and about what happens when you change your
 mind halfway through.
 
-## The motor
+## How does a motor work?
 
 A motor is the more immediately useful of the two.
 
@@ -37,7 +35,7 @@ produces a **turning force** rather than a sideways one.
 That is a motor. In a real one, the **coil is the armature**, turning
 between the poles of a permanent magnet or an electromagnet.
 
-## The generator
+## How does a generator work?
 
 The generator is the same thing run backwards.
 
@@ -67,7 +65,7 @@ same law.**
 Neither is more fundamental. They are the same relationship between
 charge, motion and field, read in opposite directions.
 
-## AC and DC
+## What is the difference between AC and DC?
 
 Here is the practical difference that decides which you use where.
 
@@ -94,7 +92,7 @@ in electronics.
 **Inverters** do the reverse, turning DC into AC. Every modern
 electric car and every solar inverter has one.
 
-## The efficiency question
+## How efficient are motors and generators?
 
 There is one number worth knowing, because it explains why the
 answer to "which is better" is not simple.
@@ -114,12 +112,12 @@ dynamo, a wind turbine, a hydroelectric turbine — all of them have
 something turning already, so making electricity from it costs almost
 nothing.
 
-**A motor is better where you need the motion.** And because an electric
+**A motor is better where you need the motion.** Because an electric
 motor is so efficient, that is a large part of why electrifying transport
 helps: an electric car is far more efficient than a combustion one,
 because the combustion engine throws away most of its energy as heat.
 
-## The applications
+## Which is better for a given application?
 
 **Electric motors:** in everything from a toothbrush head to a train.
 In a car, for the traction motors, the windows, the wipers, the seats,
@@ -131,7 +129,7 @@ wind turbines, in the alternator of every car, and in a hand crank.
 **Both together:** regenerative braking, in cars, in lifts, in
 cranes, and in roller coasters.
 
-## How hard the wire is pushed
+## How hard is the wire pushed?
 
 The motor effect has a size, and it is worth writing down.
 
@@ -156,7 +154,7 @@ wire in the field is 0.15 m long.
 about a coin, and that is the right size for one wire in a small motor. 
 tesla times amps times meters is newtons.
 
-## The current that fights back
+## What is the current that fights back?
 
 A running motor is also a generator, and the voltage it makes points
 against the supply. A 12-volt motor with a 2.0-ohm winding would take

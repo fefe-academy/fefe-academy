@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "Biodiversity is not a decoration on the functioning of an ecosystem, it is the functioning, and the waste problem is the clearest place where that is visible."
 ---
-The rate of species loss is the fastest in the history of life, and it matters not sentimentally but because the diversity is what makes an ecosystem work, and the waste problem is where you can watch one fail.
+Why does the fastest rate of species loss in the history of life matter, and where can we watch an ecosystem fail? This matters not sentimentally but because the diversity is what makes an ecosystem work, and the waste problem is where you can watch one fail.
 
-## How much is there, and how much is going
+## How much life exists and how much is lost?
 
 The estimate of how much life there is has itself changed enormously.
 
@@ -28,7 +28,7 @@ The causes are in a short list, and habitat loss is the largest, and the second 
 
 The definition used in United States Executive Order 13112 is that an invasive species is an alien species whose introduction does or is likely to cause harm.
 
-## Why diversity is functional
+## Why does diversity matter to how an ecosystem works?
 
 The reason diversity is not a decoration is that the stability of an ecosystem depends on it, and the mechanism is redundancy.
 
@@ -40,7 +40,7 @@ There is a second mechanism, and that is the interaction network, which makes a 
 
 There is a third, and that is the genetic diversity within a species, which lets a population respond to a new disease.
 
-## The waste problem
+## What is the problem with waste?
 
 Waste is the clearest demonstration that an ecosystem is a system, and that the cycles of matter can be broken.
 
@@ -58,7 +58,7 @@ The plastic problem is the one everybody sees, and the production numbers have g
 
 The plastic that is not recycled goes to landfill or the environment, and 79% of plastic products are treated inefficiently.
 
-### Worked calculation
+### How much plastic has been recycled or incinerated?
 
 The waste arithmetic is worth doing, because it is the part that turns a general worry into a number you can argue about.
 

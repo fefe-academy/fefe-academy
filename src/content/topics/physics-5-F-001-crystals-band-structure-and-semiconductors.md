@@ -10,17 +10,14 @@ video: null
 duration: null
 cover: "Why a trace of arsenic in germanium changes its conductivity by a factor of ten thousand, and how a whole class of materials gets its properties from one graph."
 ---
-A copper wire conducts electricity perfectly well and a piece of the same
-copper, doped with a trace of arsenic, conducts a thousand times better or
-a million times worse depending on the direction of the current. 
-neither fact has anything to do with copper.
+Does conductivity depend on the copper itself? A copper wire conducts electricity perfectly well, and a piece of the same copper, doped with a trace of arsenic, conducts a thousand times better or a million times worse depending on the direction of the current; neither fact has anything to do with copper.
 
 The reason is that a solid does not contain isolated atoms. It
 contains bands of energy states, and gaps between them, and where an
 electron sits in that structure decides everything about how the material
 behaves.
 
-## The repeating pattern
+## What is the repeating pattern?
 
 **Crystal structure is a description of the ordered arrangement of atoms,
 ions, or molecules in a crystalline material, and the smallest group of
@@ -38,7 +35,7 @@ space are described by 230 space groups.
 The symmetry matters because it determines physical properties such as
 cleavage, band structure and optical transparency.
 
-## Why bands form
+## Why do energy bands form?
 
 Here is the key idea, and it takes two complementary models to see it.
 
@@ -65,7 +62,7 @@ so there are large gaps between them, while higher bands involve larger
 orbitals with more overlap and become progressively wider, so there are no
 band gaps at the top.
 
-## The Fermi level and the metals
+## What does the Fermi level mean for metals?
 
 The states in a band are filled from the bottom up, and the highest
 occupied state at absolute zero is the Fermi level.
@@ -80,7 +77,7 @@ A semiconductor is the interesting middle case, with a band gap of the
 order of 1 eV, small enough that thermal energy at room temperature
 excites a few electrons across it.
 
-## Doping and the numbers
+## What is doping, and what are the numbers?
 
 The conductivity of a semiconductor can be changed by introducing
 impurities into its crystal lattice, and this process is called doping.
@@ -109,7 +106,7 @@ Group III elements like boron have three valence electrons, so they
 accept an electron from the lattice, leaving a mobile hole, and the
 material is p-type.
 
-### Worked calculation: the Fermi level position
+### How do you calculate the Fermi level position?
 
 The Fermi level in a semiconductor sits near the middle of the band
 gap at absolute zero, because there are no thermally excited carriers at
@@ -138,7 +135,7 @@ That is the number of electron-hole pairs per cubic centimeter in pure
 silicon at room temperature, and doping raises it by many orders of
 magnitude, and that is what makes transistors possible.
 
-## What band theory assumes
+## What does band theory assume?
 
 Band theory is an approximation, and it is worth knowing its limits.
 

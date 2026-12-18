@@ -11,13 +11,9 @@ duration: null
 cover: "Two molecules can share every atom and every bond and still be different substances, and the difference is three-dimensional."
 ---
 
-Two molecules can have the same atoms, the same bonds, and the same formula,
-and still be different substances. They can even come out of the same jar
-of reagent.
+How can two molecules have the same atoms, the same bonds, and the same formula and still be different substances? They can be different substances despite this, and they can even come out of the same jar of reagent.
 
-The only thing that differs is how the atoms sit in space.
-
-## The priority rules that name a shape
+## How do the priority rules name a shape?
 
 **A molecule is chiral if it cannot be superposed on its mirror image by
 any combination of rotations, translations, and some conformational changes.**
@@ -31,17 +27,17 @@ stereocenter and E and Z to each double bond.
 
 **The first rule is simple: compare the atomic number of the atoms
 directly attached to the stereocenter, and the group having the atom of
-higher atomic number receives priority 1.** And if there is a tie, the atoms
+higher atomic number receives priority 1.** If there is a tie, the atoms
 at distance 2 are considered, and at the earliest difference the group with
 the higher atomic number wins. A double bond counts as a double
 connection.
 
-**Then the sense of rotation decides the letter.** And you point the
+**Then the sense of rotation decides the letter.** You point the
 lowest-priority group away from you, and look at the path from 1 to 2 to 3:
 clockwise is R, from the Latin rectus for right, and counterclockwise is S,
 from sinister for left.
 
-**A worked one.** And take butan-2-ol, with the chiral carbon carrying OH,
+**A worked one.** Take butan-2-ol, with the chiral carbon carrying OH,
 H, a methyl group and an ethyl group. The priorities: the oxygen of the
 hydroxyl is atomic number 8, so the hydroxyl is first, and the hydrogen,
 atomic number 1, is last. The methyl and the ethyl groups both start with
@@ -56,9 +52,9 @@ $$
 With the hydrogen pointing back, a clockwise path from 1 to 2 to 3 gives
 (R)-butan-2-ol, and a counterclockwise path gives (S)-butan-2-ol.
 
-## E and Z for a double bond
+## What are E and Z for a double bond?
 
-**The same rules name the geometry of a double bond.** And when a double
+**The same rules name the geometry of a double bond.** When a double
 bond carries two different groups on each carbon, the two arrangements are
 named E and Z, from the German entgegen and zusammen, for opposite and
 together. The priority rule picks which side each group is on: if the
@@ -66,7 +62,7 @@ two higher-priority groups are on the same side of the double bond the bond
 is Z, and if they are on opposite sides it is E. Cis and trans are the
 older names for the same thing.
 
-## Enantiomers, racemates and optical activity
+## What are enantiomers, racemates and optical activity?
 
 **Two stereoisomers that are not mirror images are diastereomers**, and
 they have different physical properties, which is how they get separated from
@@ -76,12 +72,12 @@ out. The first one ever found was racemic acid, which Louis Pasteur
 showed to be a mixture of the two enantiomeric isomers of tartaric acid, and
 he separated it by hand, picking apart the differently shaped crystals.
 
-**The rotation itself is measurable.** And plane-polarized light is
+**The rotation itself is measurable.** Plane-polarized light is
 rotated by a chiral sample, and the angle depends on the concentration of
 the solution, the length of the tube, and the temperature. The direction
 of rotation has nothing to do with the R and S label.
 
-## Nucleophilic acyl substitution: the acid family
+## What is nucleophilic acyl substitution in the acid family?
 
 **The reactions of alcohols, carboxylic acids and esters are all
 variations on one move:** a nucleophile attacks the carbonyl carbon, and
@@ -93,7 +89,7 @@ alcohols to give esters, and with amines to give amides, though that
 conversion typically does not occur by direct reaction, because esters are
 far better substrates, so the ester is made first and the amide from it.
 
-**The more reactive derivatives are made by going up the ladder.** And the
+**The more reactive derivatives are made by going up the ladder.** The
 hydroxyl on a carboxylic acid may be replaced with a chlorine atom using
 thionyl chloride to give an acyl chloride, and an acyl chloride reacts with
 an alcohol to give an ester, and that reaction is irreversible, which
@@ -105,21 +101,21 @@ ethylene glycol with methanol coming off. Because the leaving group is
 also an alcohol, a large excess of the reactant alcohol drives the reaction
 to completion.
 
-## Reactions that make and break stereocenters
+## How do reactions make and break stereocenters?
 
 **A stereocenter is destroyed when the reaction flattens a tetrahedral
-carbon into a planar one.** And oxidizing a secondary alcohol to a ketone
+carbon into a planar one.** Oxidizing a secondary alcohol to a ketone
 removes the stereocenter it was carrying, because the carbonyl carbon has
 only three groups on it. Reducing a ketone back puts one in, and gives a
 racemate unless something chiral decides which face gets the hydrogen.
 
 **The same logic explains why most chiral products made in the laboratory
-are racemic.** And a chiral molecule made in organic chemistry is racemic
+are racemic.** A chiral molecule made in organic chemistry is racemic
 unless a chiral reagent was present in the same reaction. Enzymes and
 chiral catalysts are the exceptions, and they are what the pharmaceutical
 industry uses when it wants one enantiomer rather than half of each.
 
-## Worked calculation: enantiomeric excess
+## How do you calculate enantiomeric excess?
 
 **The enantiomeric excess is the number that tells you how pure a chiral
 sample is**, and it is the difference between how much of one enantiomer is

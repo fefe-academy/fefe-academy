@@ -10,9 +10,7 @@ video: null
 duration: null
 cover: "One equation, 1/f = 1/d_o + 1/d_i, decides where a lens puts the image and how big it is."
 ---
-A magnifying glass is a lens, a camera lens is a lens, and the pair of
-glasses you are wearing are two lenses in a frame. Three very different
-jobs, and one equation that handles all of them.
+What handles these three very different lens jobs? A magnifying glass is a lens, a camera lens is a lens, and the pair of glasses you are wearing are two lenses in a frame. One equation handles all three very different jobs.
 
 That equation also tells you where the image is, whether it is real or
 imaginary, whether it is upright or inverted, and how much bigger than
@@ -20,7 +18,7 @@ the object it is.
 
 This lesson is about that equation and what it means.
 
-## What a lens actually does
+## What does a lens actually do?
 
 **Before the equation, the mechanism. A lens works because it
 changes the direction of light rays as they cross a curved boundary, and
@@ -43,7 +41,7 @@ length is a signed quantity, and the sign is the whole of the sign
 convention.** A converging lens has $f > 0$; a diverging lens has
 $f < 0$.
 
-## The three rays
+## What are the three rays?
 
 **The equation comes from tracing three rays, and you only ever
 need two of them plus the lens.**
@@ -58,7 +56,7 @@ passes through the center of the lens will not change its direction.**
 image.** Draw them from the top of an object and you have the whole
 construction.
 
-## The lens equation
+## What is the lens equation?
 
 **Here is the equation itself. By following the paths of these
 rays, the relationship between the object distance $d_o$ and the image
@@ -89,7 +87,7 @@ is upright.
 images are inverted, virtual images are upright, and the minus sign in
 the magnification formula is the bookkeeping for it.
 
-## Where the focal length comes from
+## Where does the focal length come from?
 
 **The focal length is not a free choice. It is set by the shape of
 the glass and the index of refraction of the glass.**
@@ -118,7 +116,7 @@ concave and negative if it is convex.**
 **For a symmetric biconvex lens, the two radii have equal magnitude
 and opposite signs, so the two terms add.**
 
-## Worked example
+## How do you work a lens equation example?
 
 **A converging lens has a focal length of 0.200 m. An object is placed
 0.300 m in front of it. Where is the image, and how big is it?**

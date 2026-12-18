@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The things that actually predict health are boring and unglamorous. Here is what the evidence says about sleep, movement, hygiene and the rest."
 ---
-Nobody got healthy by drinking green juice on an empty stomach, and the evidence for most of the trendy advice is thin. The evidence for a short list of ordinary habits is strong.
+Which habits keep a body healthy? Nobody got healthy by drinking green juice on an empty stomach, and the evidence for most of the trendy advice is thin. The evidence for a short list of ordinary habits is strong.
 
 This lesson is about that short list, and about why each one works.
 
-## Movement
+## Why does movement keep the body healthy?
 
 The single most consistent finding in the whole of public health is that people who move more live longer and are healthier while doing it.
 
@@ -28,7 +28,7 @@ There are two kinds, and they do different things. **Aerobic** exercise uses lar
 
 The finding about small amounts is encouraging. Adding just two or three minutes of moderate activity a day, for people who currently do none, reduces the risk of early death by about 10 percent. You do not need to become a different person.
 
-### Worked calculation: what the body mass index tells you
+### What does the body mass index calculation tell you?
 
 One number that gets quoted constantly is the **body mass index**, and it is worth knowing what it is and what it is not.
 
@@ -50,7 +50,7 @@ Here is what the number does not do. It does not distinguish muscle from fat, an
 
 It is a useful rough screening tool and a bad individual diagnosis, and it was never designed as a diagnosis.
 
-## Sleep
+## Why is sleep a healthy habit?
 
 Sleep is the least glamorous and most under-rated of the healthy habits.
 
@@ -62,7 +62,7 @@ The cost of not getting it is measurable. Chronic short sleep is associated with
 
 This is why the advice to have a consistent bedtime, including at weekends, exists. A body that gets a regular rhythm does not have to re-adjust every night.
 
-## Hygiene and prevention
+## How do hygiene and prevention protect health?
 
 This is the least glamorous section and one of the most valuable.
 
@@ -76,7 +76,7 @@ This is the least glamorous section and one of the most valuable.
 
 That study is useful not because the factors are surprising but because they are few.
 
-## Smoking, alcohol and weight
+## How do smoking, alcohol and weight affect health?
 
 **Smoking** is the clearest case in all of public health, and the mechanism is not that smoke damages lungs, which it does, but that it delivers carbon monoxide to the blood and nicotine to the brain, and nicotine is one of the most addictive substances known.
 

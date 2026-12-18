@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "A landscape is the sum of what builds it up and what wears it down, and every feature you can see is the balance of the two."
 ---
-Geomorphology is the study of the origin and evolution of the landforms at or near the Earth's surface, and its central idea is simple enough to fit in one sentence.
+How is a landscape shaped? Geomorphology—the study of the origin and evolution of the landforms at or near the Earth's surface—has a central idea simple enough for one sentence: **A landscape is the balance between the processes that build relief upward and the processes that wear it down.**
 
 **A landscape is the balance between the processes that build relief upward and the processes that wear it down.**
 
 Every landscape you have ever seen is that balance, frozen at one moment, in one place.
 
-## The two families of process
+## What are the two families of process?
 
 The processes fall into two groups, and the distinction matters because they operate on completely different scales and timescales.
 
@@ -26,7 +26,7 @@ The processes fall into two groups, and the distinction matters because they ope
 
 The surface we walk on is an intersection of the two, and geomorphology is the study of that intersection.
 
-## The main external agents
+## What are the main external agents?
 
 There are four that do most of the work.
 
@@ -38,7 +38,7 @@ There are four that do most of the work.
 
 **Gravity** moves material downslope directly, in **mass wasting**. The types are distinguished by how fast they move and by how they move: creep, solifluction, rockfalls, debris flows and landslides. Creep is slow and long-term and deforms roads and breaks pipelines, while landslides are seconds.
 
-## The landform vocabulary
+## What landform terms should you know?
 
 A few terms carry a lot of weight.
 
@@ -52,7 +52,7 @@ A **knickpoint**, a step in the profile of a river, marks where the base level h
 
 **Incision** is the cutting of a channel into a former floodplain, and the abandoned floodplain is left as a **terrace**, and terraces are the fossil shorelines of a river system that has been rising.
 
-## Worked calculation: the discharge of a river
+## How do you calculate the discharge of a river?
 
 A river's capacity to carry sediment and to cut a channel depends on its discharge, and discharge is simple arithmetic.
 
@@ -62,7 +62,7 @@ $$
 
 $Q$ is the discharge in cubic meters per second, $A$ is the cross-sectional area of the channel in square meters, and $v$ is the mean velocity in meters per second.
 
-### Worked calculation
+### How do you work through a river discharge example?
 
 A stream at a gauging station is 4.0 meters wide and 1.2 meters deep at its bankfull stage, and the mean velocity across the section is 1.5 meters per second.
 
@@ -76,7 +76,7 @@ The bankfull flow is six times the low flow, and the bankfull flood is the one t
 
 The same arithmetic works for sediment: a flood that carries 7.2 cubic meters per second for 6 hours moves $7.2 \times 3600 \times 6 = 155,520$ cubic meters of water, and if that water carries 2 kilograms of sediment per cubic meter, the flood moves about 311 tonnes of sediment past the gauge in a single event.
 
-## How a landscape changes
+## How does a landscape change?
 
 The modern picture of landscape evolution is a competition, and it has a name.
 

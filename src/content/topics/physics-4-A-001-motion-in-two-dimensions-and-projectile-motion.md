@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "A thrown ball traces a parabola. Split the flight into two straight-line problems and the curve becomes arithmetic you can do in your head."
 ---
-A ball leaves your foot and immediately stops being a projectile and
-starts being two separate problems: one going sideways at a constant
-speed, and one falling straight down at a constant acceleration.
+What happens to a ball after it leaves your foot? It immediately stops being a projectile and starts being two separate problems: one going sideways at a constant speed, and one falling straight down at a constant acceleration.
 
 Put those two answers together and you get the whole curve. This
 is the first piece of physics where a two-dimensional problem turns
 out to be easier than the one-dimensional problems that came before it.
 
-## The two motions do not talk to each other
+## Why are horizontal and vertical motion independent?
 
 **Galileo set out the principle of compound motion in 1638: the
 horizontal and vertical parts of a projectile's motion are independent,
@@ -70,7 +68,7 @@ showed that a projectile in a vacuum traces a parabola, and he also
 showed that the path is straight in the special case where the object
 is thrown directly upward or directly downward.
 
-## A worked trajectory: the football kick
+## How do you calculate a football kick's trajectory?
 
 Now some numbers. A footballer kicks a stationary ball with a speed
 of 20 m/s at an angle of 40 degrees above the horizontal, and we take
@@ -135,7 +133,7 @@ R = \frac{v_0^2 \sin 2\theta}{g} = \frac{(20 \text{ m/s})^2 \times \sin 80^\circ
 $$
 
 
-## Why 45 degrees is the best angle
+## Why is 45 degrees the best angle?
 
 The range formula contains $\sin 2\theta$, and a sine is at its
 largest when its argument is 90 degrees. The range is greatest when
@@ -163,7 +161,7 @@ all, so a cricket ball and a ping-pong ball thrown with the same speed
 and angle would follow the same parabola, if the air did not get in the
 way.
 
-## What the model leaves out
+## What does the model leave out?
 
 Two real effects break the parabola, and both are worth knowing
 about.
@@ -174,7 +172,7 @@ radius of the Earth. With that correction the true path is not a
 parabola but a very slightly elliptical arc, and it is a parabola only
 over the short distances that a human can throw.
 
-**The second is air resistance.** And drag is not a simple force:
+**The second is air resistance.** Drag is not a simple force:
 at low speeds it grows in proportion to the speed, which is Stokes
 drag, and at high speeds it grows in proportion to the square of the
 speed, which is Newton drag. The transition between the two depends
@@ -184,7 +182,7 @@ in air, the drag force is almost always quadratic in the speed, which
 is why a good footballer aims to keep the ball moving fast and low for
 as long as possible.
 
-## The speed at any moment
+## What is the speed at any moment?
 
 The two components are separate, and the speed is the two of them
 put back together:
@@ -209,7 +207,7 @@ $v = \sqrt{15.3^2 + 6.72^2} = 16.7$ m/s.
 *Step five, the check:* the ball is 6.18 m above the ground at that
 moment, so it has to be slower than the 20 m/s it left with, and 16.7 is.
 
-## The mistake people make with the two motions
+## What mistake do people make with the two motions?
 
 The launch speed is not the horizontal speed, and treating it as one
 gives a range the ball never reaches. The vertical speed passes

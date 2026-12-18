@@ -10,15 +10,14 @@ video: null
 duration: null
 cover: "Why the loudest sound you can bear and the quietest sound you can hear are a million million times apart."
 ---
-The faintest sound a healthy ear can detect and the loudest it can bear
-are separated by a factor of a million million.
+Why is sound measured in decibels? The faintest sound a healthy ear can detect and the loudest it can bear are separated by a factor of a million million.
 
 That is not a curiosity about biology. It is why sound is measured in
 decibels.
 
 This lesson is about how loudness is measured and how the ear works.
 
-## The problem with ordinary numbers
+## What is the problem with ordinary numbers?
 
 The problem is worth understanding, because it drives everything
 else.
@@ -40,7 +39,7 @@ million million times more intense.
 **A scale that runs over twelve orders of magnitude is not a scale you
 can do arithmetic on.** That is what the decibel is for.
 
-## The decibel
+## What is the decibel and what does it measure?
 
 **The intensity level of a sound, measured in decibels, is:**
 
@@ -68,7 +67,7 @@ logarithmic.
 **60 dB is not twice as loud as 30 dB.** It is **a thousand times**
 the intensity. Loudness rises much more slowly than intensity.
 
-## Why that matters: hearing damage
+## How does the decibel scale relate to hearing damage?
 
 Here is where the numbers become urgent.
 
@@ -79,11 +78,11 @@ energy, and the ear's tolerance for that is limited.**
 120 dB above the threshold of hearing** — a factor of a million million
 in intensity.
 
-**Sound above about 85 dB over prolonged periods causes damage.** And
+**Sound above about 85 dB over prolonged periods causes damage.** 
 **the damage is cumulative and permanent.** The tiny hairs in the cochlea
 that detect the vibration do not grow back.
 
-**This is why the occupational limits exist.** And why the exposure
+**This is why the occupational limits exist.** Why the exposure
 limits are halved for every 3 dB of extra noise — because the energy
 arrives twice as fast.
 
@@ -92,7 +91,7 @@ rises with age, and it rises faster in people who have had more noise
 exposure.** Which is why the same club is unbearably loud to a
 seventeen-year-old and merely loud to their parents.
 
-## Turning the scale back into watts
+## How do you convert decibels back to watts?
 
 **The equation can be turned around, because a level in decibels is
 only useful if you can get back to the intensity:**
@@ -120,7 +119,7 @@ exactly 0.1 W/m², so 102 dB has to land just above 0.01, and 0.0158 does.
 85 dB is 0.00032 W/m², so this drill is about 50 times more intense
 than the level at which damage begins.
 
-## What the decibel cannot tell you
+## What can the decibel not tell you?
 
 **A level in decibels says nothing about how long you stood in it.**
 That is the whole reason the exposure limits are written as times and
@@ -128,7 +127,7 @@ not as levels. 17 dB above the 85 dB limit is about 50 times the
 energy arriving per second, so a working day that is safe at 85 dB has to
 shrink by that same factor at 102 dB.
 
-## The loudness level
+## What is the loudness level?
 
 There is a second, different scale, for a reason.
 
@@ -149,7 +148,7 @@ as the "volume" button.** The volume changes the actual intensity. The
 loudness control changes the balance between the frequencies, so that
 the result sounds the same at a lower setting.
 
-## Pitch, loudness and timbre
+## What are pitch, loudness and timbre?
 
 There are three attributes of a sound, and they are worth keeping
 apart.
@@ -158,7 +157,7 @@ apart.
 scale from low to high. **Since pitch is such a close proxy for
 frequency, it is almost entirely determined by how quickly the sound wave
 is making the air vibrate, and has almost nothing to do with the
-intensity or amplitude of the wave.** So "high" pitch means very rapid
+intensity or amplitude of the wave.** "High" pitch means very rapid
 oscillation, and "low" pitch corresponds to slower oscillation.
 
 **Loudness** is the perception of the intensity.

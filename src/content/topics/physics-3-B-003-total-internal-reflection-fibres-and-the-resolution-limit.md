@@ -10,8 +10,7 @@ video: null
 duration: null
 cover: "A fiber optic cable is a glass thread that carries light by refusing to let it out."
 ---
-A ray of light traveling in water at a steep angle to the surface
-cannot get out. It hits the boundary and comes straight back.
+What happens to a ray of light traveling in water at a steep angle to the surface? It cannot get out: it hits the boundary and comes straight back.
 
 This is the reason a fiber optic cable works, the reason a diamond
 sparkles, and the reason a lens has a hard limit on how sharply it can
@@ -20,7 +19,7 @@ focus.
 This lesson is about that boundary behavior, about the fibers built on
 it, and about the diffraction limit that no lens can beat.
 
-## When the ray cannot leave
+## When can a ray of light not leave?
 
 **When waves are refracted from a medium of lower propagation speed
 (higher refractive index) to a medium of higher propagation speed
@@ -53,12 +52,12 @@ diamond behaves so differently from a cut glass stone.
 **It is a one-way street.** Light going from air into water can
 never be trapped, because the denser medium is the other way round.
 
-## The brilliant cut
+## How does the brilliant cut make a diamond bright?
 
 **The first application of that is the diamond.** **The round "brilliant" cut of a diamond is designed to refract light
 incident on the front facets, reflect it twice by total internal
 reflection off the back facets, and transmit it out again through the
-front facets, so that the stone looks bright.** **And diamond is
+front facets, so that the stone looks bright.** **Diamond is
 especially suitable for this treatment, because its high refractive index
 and consequently small critical angle yield the desired behavior over a
 wide range of viewing angles.**
@@ -80,7 +79,7 @@ medium, in 1965.** They proposed that the light-loss was caused by
 impurities rather than by fundamental physical effects such as
 scattering. **They were right.**
 
-## Single mode and multi mode
+## What is the difference between single-mode and multi-mode fibers?
 
 **Fibers come in two kinds, and the difference is about how many
 paths the light can take down the core.**
@@ -102,7 +101,7 @@ take different paths and therefore different times to get to the end.
 used for most communication links longer than 1,050 meters**, because
 there is only one path, so there is no dispersion penalty at all.
 
-## The resolution limit
+## What is the resolution limit of a lens?
 
 **In classical physics, diffraction is described by the Huygens–Fresnel
 principle, and the result is that a circular aperture produces a
@@ -129,7 +128,7 @@ diffraction pattern.** The number is more precisely 1.21966989.
 **There are two things to take from this.** Bigger aperture,
 better resolution. Shorter wavelength, better resolution.
 
-## Worked example
+## How do you calculate the resolution limit?
 
 **A telescope has an aperture of 8.0 m and observes in visible light at
 a wavelength of 550 nm. What is the smallest angular separation it can

@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Two machines doing the same job, and the one that finishes first is the more powerful."
 ---
-Two athletes lift the same weight to the same height. One takes ten
-seconds, and the other takes five.
+What does power measure? Two athletes lift the same weight to the same height, one in ten seconds and the other in five, so power is the rate of doing that work.
 
 They did the same job, and they did the same amount of work. One of
 them did it twice as fast, and that difference has a name.
 
-## The definition
+## What is the definition of power?
 
 **Power is the amount of energy transferred or converted per unit time.**
 
@@ -35,7 +34,7 @@ $$
 Power is a rate. It says nothing at all about how much energy was
 moved — only how quickly.
 
-## The unit
+## What is the SI unit of power?
 
 The SI unit is the **watt**, written W. One watt is one joule per
 second.
@@ -45,12 +44,12 @@ Industrial Revolution. He also did the work of getting the unit system
 into shape, and he defined the horsepower to compare his engines with
 horses.
 
-**One watt is one joule of energy every second.** And a 60-watt
+**One watt is one joule of energy every second.** A 60-watt
 light bulb uses 60 joules every second. A human being at rest uses
 roughly 100 watts — roughly the power of a light bulb, though it is going
 into keeping them alive and warm rather than into light.
 
-## The form that matters
+## How is power calculated from force and velocity?
 
 
 $$
@@ -97,7 +96,7 @@ Double the speed, double the power — at the same force. That is why
 racing cars have such large engines: they need a lot of force *and* they
 are going very fast, and the power is the product.
 
-## The other forms
+## What are the other forms of power?
 
 Power shows up in several equivalent forms, and each is useful in a
 different place.
@@ -152,7 +151,7 @@ $$
 $m$ is the mass in kilograms, and $v$ is the speed in meters per second,
 and $E_k$ comes out in joules.
 
-### Worked example
+### How do you calculate a car's average power?
 
 A car of mass 1000 kg accelerates from rest to 20 m/s in 5 s. What
 is the average power the engine delivers?
@@ -171,7 +170,7 @@ and the time is 5 s.
 hard acceleration, and a lot more than the 15 kW it needs to crawl along a
 flat road.
 
-## Why it matters
+## Why is power the number that matters?
 
 Here is why power, rather than energy, is the number people care about.
 
@@ -199,7 +198,7 @@ day, every day. A 3000-watt kettle is more than thirty times that, for
 two minutes. That is why a kettle can boil faster than you can run up
 the stairs.
 
-## Power is not energy
+## How is power different from energy?
 
 The number on the back of an appliance is a power, which is a rate. 
 what the bill charges you for is an energy, which is a rate multiplied by a

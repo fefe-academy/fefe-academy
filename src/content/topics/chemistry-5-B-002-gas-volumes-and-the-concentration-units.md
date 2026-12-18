@@ -10,53 +10,53 @@ video: null
 duration: null
 cover: "At 0 °C and 1 atm, one mole of any ideal gas takes up 22.414 liters. Molarity and molality are not the same number."
 ---
-A chemist has to answer two questions all day: how much stuff, and how much space it is in. The units that answer them are easy to mix up, and the mix-ups cost real money.
+How much stuff is there, and how much space is it in? A chemist has to answer these two questions all day; the units that answer them are easy to mix up, and the mix-ups cost real money.
 
-**There are four of them, and they divide cleanly into two families.** And molarity and molar volume are reciprocal, because one counts moles in a volume and the other counts volume per mole. Molality, mass fraction and parts per million all avoid the volume of the solution entirely, because the volume of a solution changes with temperature.
+**There are four of them, and they divide cleanly into two families.** Molarity and molar volume are reciprocal, because one counts moles in a volume and the other counts volume per mole. Molality, mass fraction and parts per million all avoid the volume of the solution entirely, because the volume of a solution changes with temperature.
 
-## Moles per liter: molarity
+## What is molarity in moles per liter?
 
-**Molar concentration, or molarity, is the number of moles of solute per liter of solution.** And it is written with the concentration in square brackets, and it is the unit that titrations, spectroscopy and most laboratory work use.
+**Molar concentration, or molarity, is the number of moles of solute per liter of solution.** It is written with the concentration in square brackets, and it is the unit that titrations, spectroscopy and most laboratory work use.
 
-**The unit is mol/L, and it is the only one of these four that carries a dimension of volume in the denominator.** And the relationship is simply
+**The unit is mol/L, and it is the only one of these four that carries a dimension of volume in the denominator.** The relationship is simply
 
 $c = \frac{n}{V}$
 
-**A solution of sodium carbonate with a formal concentration of 1 mol/L does not contain 1 mol/L of carbonate ions.** And it contains 2 mol/L of sodium ions, because the salt dissociates, and the formal concentration counts the formula units that were dissolved while the molar concentration counts the individual species. That distinction is the one that catches people out.
+**A solution of sodium carbonate with a formal concentration of 1 mol/L does not contain 1 mol/L of carbonate ions.** It contains 2 mol/L of sodium ions, because the salt dissociates, and the formal concentration counts the formula units that were dissolved while the molar concentration counts the individual species. That distinction is the one that catches people out.
 
-## Liters per mole: the molar volume of a gas
+## How many liters per mole does a gas occupy?
 
-**The molar volume of a substance is the quotient of the volume it occupies by the amount of it, and it is also equal to the molar mass divided by the density.** And for an ideal gas it comes straight out of the gas equation:
+**The molar volume of a substance is the quotient of the volume it occupies by the amount of it, and it is also equal to the molar mass divided by the density.** For an ideal gas it comes straight out of the gas equation:
 
 $V_m = \frac{RT}{P}$
 
-**Standard temperature and pressure has been defined twice, and the difference is small but real.** And until 1982 it meant 273.15 K and exactly 1 standard atmosphere, 101,325 Pa, and since 1982 it has meant 273.15 K and exactly 1 bar, 100,000 Pa. That gives
+**Standard temperature and pressure has been defined twice, and the difference is small but real.** Until 1982 it meant 273.15 K and exactly 1 standard atmosphere, 101,325 Pa, and since 1982 it has meant 273.15 K and exactly 1 bar, 100,000 Pa. That gives
 
 $V_m = \frac{8.3145 \times 273.15}{101.325} = 22.414\ \text{dm}^3/\text{mol} \quad \text{at } 0\,^\circ\text{C and } 101.325\ \text{kPa}$
 
 $V_m = \frac{8.3145 \times 273.15}{100.000} = 22.711\ \text{dm}^3/\text{mol} \quad \text{at } 0\,^\circ\text{C and } 100\ \text{kPa}$
 
-**The difference between those two numbers is 1.3%, and it matters whenever a contract is written in standard cubic meters.** And a related standard, standard ambient temperature and pressure, is 298.15 K and 1 atm, and it is the one used for gas volume corrections in laboratory work.
+**The difference between those two numbers is 1.3%, and it matters whenever a contract is written in standard cubic meters.** A related standard, standard ambient temperature and pressure, is 298.15 K and 1 atm, and it is the one used for gas volume corrections in laboratory work.
 
-**Here is the calculation.** And 5.00 mol of a gas at 0 °C and 101.325 kPa occupies
+**Here is the calculation.** 5.00 mol of a gas at 0 °C and 101.325 kPa occupies
 
 $V = n \times V_m = 5.00\ \text{mol} \times 22.414\ \text{dm}^3/\text{mol} = 112.1\ \text{dm}^3$
 
-**The same gas at 25 °C and the same pressure needs the gas equation rather than the standard table.** And with $R = 8.3145$ J/(mol K),
+**The same gas at 25 °C and the same pressure needs the gas equation rather than the standard table.** With $R = 8.3145$ J/(mol K),
 
 $V = \frac{nRT}{P} = \frac{5.00 \times 8.3145 \times 298.15}{101325} = 0.1223\ \text{m}^3 = 122.3\ \text{dm}^3$
 
 **The ratio of those two volumes is 122.3/112.1 = 1.091, and that is exactly 298.15/273.15, which is the only thing that changed.**
 
-## Moles per kilogram: molality
+## What is molality in moles per kilogram?
 
-**Molality is a measure of the amount of solute relative to a given mass of solvent, and it contrasts with molarity, which is based on a given volume of solution.** And the unit is mol/kg, and
+**Molality is a measure of the amount of solute relative to a given mass of solvent, and it contrasts with molarity, which is based on a given volume of solution.** The unit is mol/kg, and
 
 $b = \frac{n_{\text{solute}}}{m_{\text{solvent}}}$
 
-**The reason to reach for molality is that it does not change with temperature.** And the volume of most solutions changes slightly with temperature through thermal expansion, and a concentration expressed per unit volume therefore drifts, and a concentration expressed per unit mass of solvent does not.
+**The reason to reach for molality is that it does not change with temperature.** The volume of most solutions changes slightly with temperature through thermal expansion, and a concentration expressed per unit volume therefore drifts, and a concentration expressed per unit mass of solvent does not.
 
-**Here is a chain of conversions with one number.** And 10.0 g of sodium chloride is dissolved in 90.0 g of water, and the molar mass of sodium chloride is 58.443 g/mol, so
+**Here is a chain of conversions with one number.** 10.0 g of sodium chloride is dissolved in 90.0 g of water, and the molar mass of sodium chloride is 58.443 g/mol, so
 
 $n(NaCl) = \frac{10.0\ \text{g}}{58.443\ \text{g/mol}} = 0.1711\ \text{mol}$
 
@@ -66,9 +66,9 @@ $b = \frac{0.1711\ \text{mol}}{0.0900\ \text{kg}} = 1.90\ \text{mol/kg}$
 
 $w = \frac{10.0\ \text{g}}{100.0\ \text{g}} = 0.100 = 10.0\%$
 
-**10.0% is 100,000 parts per million, because a part per million is one part in a million.** And in dilute aqueous work it is common to assume the density of water is 1.00 g/mL, so 1 kg of water is 1 L of water, and 1 ppm corresponds to 1 mg/L while 1 ppb corresponds to 1 µg/L. That last assumption is the one that makes parts per million so convenient in water analysis and so dangerous anywhere else.
+**10.0% is 100,000 parts per million, because a part per million is one part in a million.** In dilute aqueous work it is common to assume the density of water is 1.00 g/mL, so 1 kg of water is 1 L of water, and 1 ppm corresponds to 1 mg/L while 1 ppb corresponds to 1 µg/L. That last assumption is the one that makes parts per million so convenient in water analysis and so dangerous anywhere else.
 
-## The volume of a mole that is not a gas
+## What volume does a non-gaseous mole occupy?
 
 The molar volume has a second form, and it works for liquids and
 solids as well:
@@ -99,7 +99,7 @@ takes 22,414 cm³, which is 1,242 times as much room, and a liquid whose
 molecules touch should take far less space than a gas whose molecules fly
 apart.
 
-## What the number cannot tell you
+## What can a concentration number not tell you?
 
 22.414 dm³/mol is the ideal gas value, and an ideal gas is a
 fiction. Real molecules have size and attract one another, so a real

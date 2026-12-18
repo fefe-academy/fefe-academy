@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "A dozen eggs. A mole is 602,214,076,000,000,000,000,000 of anything at all, and that is not a joke."
 ---
-A baker measures flour by the dozen. A chemist measures atoms by the
-mole, and one mole is about six hundred and twenty-two thousand
-million million million of them.
+How do chemists count what they cannot see? A baker measures flour by the dozen; a chemist measures atoms by the mole, and one mole is about six hundred and twenty-two thousand million million million of them.
 
 This lesson is about the unit that makes chemistry possible.
 
-## The definition, and what it is for
+## What is the mole and what is it for?
 
 **In chemistry, the Avogadro constant, commonly denoted $N_A$, is a
 conversion constant or ratio between an amount of substance and the
@@ -63,7 +61,7 @@ $M(X)$. That is, $M(X) = m(X) \cdot N_A$.**
 cannot weigh an atom. You can weigh a mole of atoms, and the ratio
 between the two is $N_A$.
 
-## Two conversions, worked
+## How do you work through two conversions?
 
 **Here is the calculation that shows why.**
 
@@ -113,7 +111,7 @@ $$
 count. The reason it works is that $M$ and $N_A$ are related by that
 one equation.
 
-## The molar volume
+## What is the molar volume?
 
 The gas law turns Avogadro's hypothesis into a number. One mole of
 any gas, at a given temperature and pressure, fills the same volume, and
@@ -135,7 +133,7 @@ $$
 
 *Step five, the check:* one mole of gas at 298 K and one atmosphere fills 24.5 L, so a 2.00 L flask holds about a twelfth of a mole, and 0.0818 mol is a twelfth of a mole to within a few percent.
 
-## What the mole cannot tell you
+## What can the mole not tell you?
 
 The mole counts particles, and it says nothing else. It cannot tell
 you the mass, because a mole of lead and a mole of water hold the same
@@ -147,7 +145,7 @@ It cannot tell you how the particles are joined. One mole of
 hydrogen atoms and one mole of hydrogen molecules are different amounts of
 the same element, and only the formula tells you which one you have.
 
-## The mole in the gas law
+## How does the mole appear in the gas law?
 
 **The mole is not only a way of counting. It is what makes the ideal
 gas law work.**
@@ -175,13 +173,13 @@ molecule is bigger and heavier than an oxygen molecule.
 than their average distance apart**, so the size of the particle
 essentially does not matter; only the number of them does.
 
-## The scale
+## What is the scale of the mole?
 
 **One more thing, because the number deserves to be felt rather than
 just read.**
 
 **One mole of water is 18 grams, and it is about 18 milliliters — a
-tablespoonful.** **And it contains 6.022 × 10²³ molecules. If you
+tablespoonful.** **It contains 6.022 × 10²³ molecules. If you
 counted them at, say, one per second, it would take about 1.9 × 10¹⁶ years.**
 
 **The reason that number is worth sitting with: the molecules in a

@@ -10,12 +10,11 @@ video: null
 duration: null
 cover: "Measuring the heat of a reaction, and what the numbers actually mean."
 ---
-Put a known mass of water in a polystyrene cup. Drop in some sodium
-hydroxide. Stir. The cup gets hot.
+What happens when sodium hydroxide is dropped into a known mass of water in a polystyrene cup and stirred? The cup gets hot.
 
 That is an exothermic reaction, and you can put a number on it.
 
-## Measuring it
+## How do you measure the heat given out?
 
 This is the experiment, because it is the one that makes the idea
 concrete.
@@ -43,7 +42,7 @@ rise.
 **Then divide by the moles of reactant used** to get the molar
 enthalpy change, in kJ/mol.
 
-## Reading the signs
+## What do the signs of ΔT and ΔH mean?
 
 This is where the convention matters, and it is the single most
 common thing to get wrong in an exam.
@@ -65,7 +64,7 @@ endothermic one.**
 **A neat way to remember it: the sign of ΔT and the sign of ΔH are
 opposite.**
 
-## Worked example
+## How do you calculate q and ΔH?
 
 **50 cm³ of water, 4.2 °C at the start, rises to 21.8 °C when a solution
 of sodium hydroxide is added. The mass of the solution used is 50 g.**
@@ -97,7 +96,7 @@ the molar enthalpy change, in kJ/mol.
 **Step four, the check.** The water got warmer, so the reaction released
 heat, so ΔH must be negative. **It is.** Consistent.
 
-## The bond-energy route
+## How do you calculate energy from bond energies?
 
 There is a second way to get the same number, and it is worth
 knowing because it works for any reaction rather than only the ones you
@@ -120,7 +119,7 @@ route gives a good estimate, not a precise figure.
 per cent.** The experimental method measures what actually happened in
 your cup; the bond-energy method adds up averages.
 
-## The calorimeter, and where the energy goes
+## What is a calorimeter and where does energy go?
 
 In the laboratory, the same idea with better insulation.
 
@@ -148,7 +147,7 @@ somewhere.
 **That is what an enthalpy change is: the energy difference between the
 products and the reactants.**
 
-## The number the experiment is after
+## What number is the experiment trying to find?
 
 The cup gives the heat, and one more division turns it into the figure
 that belongs in a table.
@@ -160,7 +159,7 @@ $$
 $q$ is the heat the solution gained, in joules, and $n$ is the amount of
 reactant that took part, in moles.
 
-### A worked calculation
+### How do you calculate molar enthalpy change?
 
 50.0 cm³ of 1.00 mol/L hydrochloric acid is mixed with 50.0 cm³ of
 1.00 mol/L sodium hydroxide, and the temperature rises from 18.0 °C to
@@ -180,7 +179,7 @@ $\Delta H = -2856/0.0500 = -57\,120$ J/mol, which is about −57 kJ/mol.
 *Step five, the check:* the accepted figure for a strong acid and a strong
 base is about 57 kJ/mol, and the sign is negative because the cup got hotter.
 
-### Why a school result is usually a little short
+### Why is a school result usually a little short?
 
 A polystyrene cup loses heat to the air and to itself, so the measured
 rise is smaller than the reaction would really give, and a smaller $q$

@@ -10,22 +10,21 @@ video: null
 duration: null
 cover: "Push a current through a solution and you can make a metal, a gas, or a bleach. How much you get depends on one number: the charge."
 ---
-Every industrial metal that does not come out of the ground as a metal
-came out of an electrolytic cell. Aluminum, copper, zinc, silver, gold.
+Which industrial metals come from an electrolytic cell? Every industrial metal that does not come out of the ground as a metal came out of an electrolytic cell: aluminum, copper, zinc, silver, gold.
 
 The rule that tells you how much you get is 190 years old and still
 exact.
 
-## What electrolysis is
+## What is electrolysis?
 
 **Electrolysis is a technique that uses direct electric current to drive
-an otherwise non-spontaneous biological and physical reaction.** And the
+an otherwise non-spontaneous biological and physical reaction.** The
 voltage that is needed for electrolysis to occur is called the decomposition
 potential.
 
 **The word was coined by Michael Faraday in 1834, from the Greek for
 amber, associated since the seventeenth century with electrical phenomena,
-and for dissolution.** And the tool itself, used to obtain pure elements,
+and for dissolution.** The tool itself, used to obtain pure elements,
 precedes the name.
 
 **The earliest sustained demonstration came in 1800**, when William
@@ -57,20 +56,20 @@ pulls electrons toward it, and the anode is positive. **The reaction
 at the anode is still oxidation and at the cathode still reduction**,
 because the names follow the reactions, not the charges.
 
-## Faraday's laws
+## What are Faraday's laws?
 
 **The quantitative rules were published by Michael Faraday in 1833.**
 
 **The first law says that the mass of a substance deposited or
 liberated at an electrode during electrolysis is directly proportional to
-the charge passed through the electrolyte.** And the constant of
+the charge passed through the electrolyte.** The constant of
 proportionality is the electro-chemical equivalent of the substance, the
 mass deposited per unit charge.
 
 **The second law says that when the same amount of electric current is
 passed through different electrolytes connected in series, the masses of the
 substances deposited or liberated at the electrodes are directly
-proportional to their respective chemical equivalent weights.** And the
+proportional to their respective chemical equivalent weights.** The
 equivalent weight is the molar mass divided by the valency:
 
 
@@ -109,7 +108,7 @@ n = \frac{It}{vF}
 $$
 
 
-## Worked calculation
+## How do you calculate the mass of deposited copper?
 
 **Here is a real one.** 2.00 A of current is passed through a copper
 sulfate solution for 30.0 minutes. What mass of copper is deposited on the
@@ -172,7 +171,7 @@ $2H^+(aq) + 2e^- \rightarrow H_2(g)$, so $v = 2$ again and
 $n(H_2) = \frac{It}{2F}$. **The useful check is with the volume.**
 0.01865 mol of hydrogen at 22.71 dm³/mol is 0.423 dm³.
 
-## Where the numbers come from
+## Where do the numbers in the equation come from?
 
 **The electro-chemical equivalent, the mass deposited per unit charge,
 links all of this.** For copper with a valency of 2,

@@ -10,17 +10,17 @@ video: null
 duration: null
 cover: "A human cell has the same genome as every other human cell, and the difference between a neuron and a skin cell is almost entirely in which genes are read and how much."
 ---
-Every cell in your body carries the same genome, roughly the same 6.4 billion base pairs, and yet a neuron and a liver cell are made of entirely different proteins and behave in entirely different ways.
+Why do cells with the same genome make different proteins and behave differently? Every cell in your body carries the same genome, roughly the same 6.4 billion base pairs, and yet a neuron and a liver cell are made of entirely different proteins and behave in entirely different ways because different genes are switched on, and how strongly, and when.
 
 The difference is not which genes are present, it is which genes are switched on, and how strongly, and when, and the machinery that does that switching is what this lesson is about.
 
-## How many genes are there
+## How many genes are there?
 
 The human genome holds about 20,000 protein-coding genes spread over 3.1 billion base pairs, and the protein-coding part is only about 1.5% of the DNA.
 
 The rest is not junk. It includes regulatory sequences, introns, repetitive elements, satellite DNA, and a large set of long non-coding RNAs, with estimates of between 16,000 and 100,000 long non-coding RNA genes.
 
-## The prokaryotic way: operons
+## How does the prokaryotic operon system work?
 
 The simplest and best-understood system is the bacterial operon, and the lac operon of E. coli was the first gene regulation system to be identified, in 1961, by François Jacob and André Lwoff, and the 1965 Nobel Prize in Physiology or Medicine went to Jacob, Lwoff and Monod for it.
 
@@ -32,7 +32,7 @@ The repressor can be blocked by an inducer, and that is what happens with lactos
 
 The system is not simply on or off, because it has a second input, and glucose also regulates it through catabolite repression, so the lactose enzymes are made only when lactose is present and glucose is absent.
 
-## The eukaryotic way: many kinds of control
+## How do eukaryotes control genes in many ways?
 
 Eukaryotes do not use operons much, and they regulate genes with a much larger and more varied apparatus.
 
@@ -46,7 +46,7 @@ The fourth layer is the enhancer, which can sit thousands of base pairs away fro
 
 The fifth layer is the RNA itself, and microRNAs pair with messenger RNA and block its translation or trigger its destruction, and the Fire and Mello discovery of microRNA won the Nobel Prize in 2006.
 
-## Epigenetics
+## How does epigenetics control genes without changing the sequence?
 
 There is one more level of control that is not in the sequence at all, and it is the methylation of cytosine bases.
 
@@ -56,7 +56,7 @@ Methylation of a promoter region switches the gene off, by blocking transcriptio
 
 That is why a cell type can be stably different from its parent without any change in the sequence, and why one X chromosome is shut down in each female mammalian cell.
 
-## The genomes themselves
+## What are genomes made of?
 
 The last thing worth knowing is that genomes are not all the same size.
 
@@ -66,7 +66,7 @@ The puzzle is the C-value paradox, which is that the amount of DNA per cell does
 
 The excess is mostly repetitive, and much of it is transcribed, and its function is not known.
 
-### Worked calculation
+### How do you work through a calculation?
 
 The arithmetic of gene density and of the cost of a mutation is worth doing, because it explains why the regulation is so tight.
 

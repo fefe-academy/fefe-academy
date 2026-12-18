@@ -10,14 +10,11 @@ video: null
 duration: null
 cover: "The mole is the bridge between a number you can count and a mass you can weigh, and molar mass is how you cross it."
 ---
-You can weigh a lump of copper on a balance, and you can count the atoms
-in a sample of copper, but neither of those numbers is useful on its own.
-You cannot put an atom on a balance, and you cannot weigh a
-number.
+How do you connect mass to a particle count? You can weigh a lump of copper on a balance, and you can count the atoms in a sample of copper, but neither of those numbers is useful on its own, because you cannot put an atom on a balance and you cannot weigh a number; the mole is the bridge.
 
 You need a bridge, and the bridge is called the mole.
 
-## What the mole actually is
+## What does the mole actually mean?
 
 **The mole is a counting unit, and one mole is exactly
 $6.02214076 \times 10^{23}$ particles.**
@@ -32,7 +29,7 @@ That number is called Avogadro's number, and it is enormous, and the
 point of it is not that you could ever count it. The point is that
 it lets you do arithmetic about particles that you cannot see.
 
-## The number on the periodic table is the bridge
+## How is the periodic table number a bridge?
 
 Here is the useful part. The atomic mass of an element is the
 average mass of its atoms in daltons, and the molar mass of that element
@@ -46,7 +43,7 @@ periodic table IS the molar mass.
 For a compound, you add the molar masses of the elements in the
 formula. That is how you get from a formula to a mass.
 
-### The calculation for sodium chloride
+### How do you calculate sodium chloride's molar mass?
 
 Sodium chloride is NaCl, so you add the molar mass of sodium to the
 molar mass of chlorine. Sodium is 22.990 and chlorine is 35.453, so:
@@ -60,7 +57,7 @@ That number says something very concrete: one mole of salt weighs
 would weigh $58.443 / 6.02214076 \times 10^{23}$ grams, which is about
 $9.7 \times 10^{-23}$ grams, which is far too small to see.
 
-## From mass to moles
+## How do you convert mass to moles?
 
 With the molar mass in hand, the step from a weighed sample to a
 count of particles is one division.
@@ -73,7 +70,7 @@ $n$ is the number of moles, $m$ is the mass in grams, and $M$ is
 the molar mass in grams per mole. The units cancel perfectly, which
 is the sign of a formula that means what it says.
 
-### The calculation for a sample of calcium carbonate
+### What is the calculation for a calcium carbonate sample?
 
 Suppose a sample of calcium carbonate weighs 25.0 grams, and you
 want to know how many moles it holds, and how many formula units that
@@ -95,7 +92,7 @@ That is 0.2498 moles of calcium carbonate, and each mole is
 $6.02214076 \times 10^{23}$ formula units, so the sample holds about
 $1.504 \times 10^{23}$ of them.
 
-## And moles to mass, which is the same step backwards
+## How do you convert moles to mass in reverse?
 
 The same formula turned round is the one you use when you know the
 moles and want the mass. It is worth being comfortable in both
@@ -111,7 +108,7 @@ then the mass is $0.400 \times 40.000 = 16.0$ grams, because the molar
 mass of sodium hydroxide is sodium at 22.990 plus oxygen at 15.999 plus
 hydrogen at 1.008, which comes to 39.997, and rounds to 40.000.
 
-## The mole in an actual experiment
+## How is the mole used in an experiment?
 
 Here is where the mole earns its keep, because in a laboratory you
 almost never weigh out a mole. What you do instead is make a gas and
@@ -142,7 +139,7 @@ You never touched a single atom, and you never counted a single
 molecule, and you know the answer exactly. That is the mole doing
 its job.
 
-## Why the mole is worth the trouble
+## Why is the mole worth the trouble?
 
 Here is the thing that makes the mole earn its place.
 

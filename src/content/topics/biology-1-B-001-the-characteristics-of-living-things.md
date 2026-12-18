@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "How do you tell a living thing from a rock, a flame, or a very clever robot? Here are the criteria that biologists actually use, and the awkward cases that test them."
 ---
-Put a rock and a cat side by side and the question sounds easy. Then put a flame and a seed and a bacterium next to them and it stops being easy at all.
+What makes something alive? Put a rock and a cat side by side and the question sounds easy; then put a flame, a seed and a bacterium next to them and the answer stops being easy, because it is not one property but a list of them.
 
 Biology has spent a long time working out what the difference actually is, and the answer is not a single property but a list of them, and the interesting part is what happens when a thing meets most of the list but not all of it.
 
-## The list
+## What are the properties of living things?
 
 Here is the working list of the properties of living things.
 
@@ -26,7 +26,7 @@ They **move**, at least internally, because everything alive is busy rearranging
 
 Above all of these, and underneath all of them, they **carry instructions**, and they pass those instructions on.
 
-## Nutrition: taking in what you need
+## How do living things take in what they need?
 
 **Nutrition** is how a living thing obtains the raw material and the energy it needs.
 
@@ -34,7 +34,7 @@ There are two broad strategies, and they split neatly by where the food comes fr
 
 **Autotrophs** make their own food, either by photosynthesis, using sunlight to build sugars out of carbon dioxide, or by chemosynthesis, using the energy from chemical reactions such as the oxidation of hydrogen sulfide at deep-sea vents. Plants, algae, and cyanobacteria are autotrophs, and **heterotrophs** cannot make their own food, so they get it by eating other organisms or by absorbing their remains. Animals, fungi, and most bacteria are heterotrophs, and that distinction decides where the energy in an ecosystem enters.
 
-## Respiration: releasing energy from food
+## How is energy released from food?
 
 **Respiration** is the controlled release of energy from food, and it is what makes everything else possible.
 
@@ -44,27 +44,27 @@ The energy comes out of the bonds of sugar. A glucose molecule holds about 2,900
 
 A crucial detail is that respiration is **controlled**. The difference between a fire and a cell is not the chemistry but the way it is regulated, because a cell holds its reactions inside membranes and enzyme systems so that the energy is released in small, manageable steps rather than all at once.
 
-## Sensitivity and response
+## How do living things sense and respond to stimuli?
 
 A living thing detects changes in its environment and reacts to them, in ways that are not random, so that the reaction helps it survive. You can see this in a plant, which is rooted in one place and cannot run away, and so it grows toward light and sends roots toward water. **Sensitivity** is the detection, and **response** is the reaction, and a person who flinches from a hot pan has both working correctly.
 
-## Excretion
+## How do living things get rid of waste?
 
 Living things produce waste as they run their chemistry, and they have to get rid of it, because some metabolic waste is poisonous even in small amounts.
 
 The waste of nitrogen is the clearest example. When proteins are broken down, the nitrogen is released as **urea**, and urea is soluble and can be carried away in water, but it is still toxic, and so the body must filter it out and pass it in urine. A plant does not excrete urea the way an animal does, and instead it recycles most of its nitrogen, which is one of the reasons plants are so good at building biomass.
 
-## Movement
+## How do living things move?
 
 Movement in living things is not limited to the obvious kind. A whole category of it happens inside the cell. Chromosomes move when a cell divides. The cytoplasm streams around inside a plant cell. A muscle cell contracts. Cilia beat. None of these change the organism's position in the world, while at the whole-organism level movement brings food to you or brings you to food, carries waste away, and helps with temperature control.
 
-## Growth, development and reproduction
+## How do living things grow, develop and reproduce?
 
 **Growth** is the permanent increase in size that comes from making more of your own material, and it clearly separates living from non-living, because a crystal that grows in a saturated solution is not building a copy of itself.
 
 **Development** is the ordered change in shape and function that turns a fertilized egg into a body, and it is programmed by the instructions the organism carries. **Reproduction** is the production of new individuals, and it can be sexual, which mixes instructions from two parents and produces variation, or asexual, which is cheaper and faster and produces near-copies.
 
-### Worked calculation: how much energy a cell releases
+### How much energy does a cell release?
 
 Respiration is the clearest place to do arithmetic, because the numbers are large and the answer is surprisingly small.
 
@@ -84,7 +84,7 @@ $$
 
 That is about 560 grams of glucose a day, and it is the reason that a day's food is measured in hundreds of grams of carbohydrate rather than in molecules, and it is also the reason that a starving body burns its own protein, because when the glucose runs out the only thing left to burn is muscle.
 
-## Where the list breaks down
+## Where does the list of properties break down?
 
 This is the interesting part. The list of life is not a definition, because no single test works for everything.
 

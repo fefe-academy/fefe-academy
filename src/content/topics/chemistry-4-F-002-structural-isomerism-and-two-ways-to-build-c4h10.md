@@ -10,17 +10,15 @@ video: null
 duration: null
 cover: "Four carbons and ten hydrogens make two completely different molecules. The formula does not tell you which one you have."
 ---
-Butane and isobutane have the same formula, C4H10. They are different
-molecules with different boiling points, different densities, and
-different behavior in every chemical reaction.
+What can the formula C4H10 tell you about butane and isobutane? Butane and isobutane have the same formula, C4H10, but they are different molecules with different boiling points, different densities, and different behavior in every chemical reaction.
 
 The formula, on its own, cannot tell you which one you are holding.
 
-## The definition
+## What is a structural isomer?
 
 **A structural isomer, or constitutional isomer, is a compound that
 contains the same number and type of atoms, but with a different
-connectivity, the arrangement of bonds between them.** And the example that
+connectivity, the arrangement of bonds between them.** The example that
 appears in every textbook is the one that shows how much this matters.
 
 **Butanol, $H_3C-(CH_2)_3-OH$, methyl propyl ether, $H_3C-(CH_2)_2-O-CH_3$,
@@ -39,7 +37,7 @@ different kinds of argument.**
 opposed to stereoisomerism, in which the atoms and bonding scheme are the
 same, but only the relative spatial arrangement of the atoms is different.
 
-## The isomers of C4H10
+## What are the isomers of C4H10?
 
 **Here is the case in the title, and it is the simplest one there is.**
 The formula $C_4H_{10}$ allows exactly two structures.
@@ -48,7 +46,7 @@ The formula $C_4H_{10}$ allows exactly two structures.
 straight chain of four.**
 
 **The second is isobutane, also called 2-methylpropane, $(CH_3)_3CH$,
-with three carbons attached to a central one.** And the name comes from the
+with three carbons attached to a central one.** The name comes from the
 longest chain: the longest chain through that molecule has three carbons,
 so it is a propane, with a methyl group on the middle carbon.
 
@@ -84,7 +82,7 @@ has two as well, but in different proportions, because the hydrogen on the
 carbon bonded to three other carbons is easier to break than one on a
 carbon bonded to only one.
 
-## Position and functional isomerism
+## What are position and functional isomerism?
 
 **Position isomerism is easier to see.** Take the pentane chain and
 replace one of its hydrogens with a hydroxyl group, and you can get three
@@ -116,7 +114,7 @@ different vibration modes. That is why 1-propanol and 2-propanol have
 relatively similar infrared spectra, because of the hydroxyl group, which
 are fairly different from that of methyl ethyl ether.
 
-## Worked calculation
+## How do you count the isomers of an alkane?
 
 **Here is the arithmetic of isomers, which is a standard examination
 question and a genuinely useful skill.**

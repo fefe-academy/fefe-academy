@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "Pressure is not a property of a material. It is what the surrounding material does to a surface, and it grows by ρg for every meter you go down."
 ---
-Stand in a swimming pool 2 m down and feel the pressure on your ears.
-Fill a bucket, put it under a tap, and cover it with a board. Then
-watch the water stay in the bucket when the tap is running.
+What is pressure, and how does it act in a fluid at rest? Pressure is force per unit area, and in a fluid at rest it increases with depth. Stand 2 m down in a swimming pool and feel pressure on your ears; fill a bucket under a tap, cover it with a board, and watch the water stay as the tap runs.
 
 Those are the same phenomenon. The reason water can stay in a
 bucked that is open at the top is that the atmosphere is pressing down
 on it with a force far larger than its weight.
 
-## Pressure
+## What is pressure?
 
 **Pressure is the force acting on a unit area, measured in pascals,
 where one pascal is one newton per square meter.**
@@ -83,7 +81,7 @@ pressure inside a diesel engine's cylinder at full load, and it explains
 why the submarine hulls that go there are designed as spheres, because a
 sphere has no corners to concentrate the stress.
 
-## Pascal's principle
+## What is Pascal's principle?
 
 **Pascal's law, also called the principle of transmission of
 fluid-pressure, states that a pressure change applied at any point of a
@@ -127,7 +125,7 @@ F_{large} = P \times A_{large} = 1.5 \times 10^6 \text{ Pa} \times 4.0 \times 10
 $$
 
 
-**60,000 N, which is the weight of about 6 tonnes.** And the
+**60,000 N, which is the weight of about 6 tonnes.** The
 distance moved by the large piston is 200 times less than the
 distance moved by the small one, because the volumes must match. 
 that is the trade: force multiplied, distance divided.
@@ -136,12 +134,12 @@ This is exactly how a workshop car jack works, and how hydraulic
 brakes work, and how the wing flaps of a modern airliner are moved.
 
 **The important qualification to Pascal's law is that it holds for
-an incompressible fluid.** And water and oil are very nearly
+an incompressible fluid.** Water and oil are very nearly
 incompressible, so they transmit pressure almost perfectly. Gases
 are compressible, which is why pneumatic systems behave differently and
 why you cannot build a working pneumatic press on the same principle.
 
-## The shape of a fluid at rest
+## Does container shape affect fluid pressure at rest?
 
 Because the pressure in a fluid at rest depends only on depth and
 not on the shape of the container, all the containers in the world
@@ -157,10 +155,10 @@ Emperor is supposed to have been unimpressed.
 
 The other thing that follows from the pressure rule is that a
 fluid cannot sustain a shear stress. **A fluid at rest cannot hold a
-shape.** And that single fact is the difference between a liquid and a
+shape.** That single fact is the difference between a liquid and a
 solid, and it is why liquids flow and solids do not.
 
-## The trade the machine makes
+## What trade does a hydraulic machine make?
 
 The force is multiplied because the distance is divided:
 
@@ -170,7 +168,7 @@ $$
 
 That is just the volume of oil staying the same, and it is why a lift gives nothing for free.
 
-### Worked example
+### How do you calculate force in a hydraulic lift?
 
 The same lift, raising the car 0.30 m.
 
@@ -184,7 +182,7 @@ The same lift, raising the car 0.30 m.
 
 *Step five, the check:* And the work in is $300 \times 60 = 18,000$ J and the work out is $60,000 \times 0.30 = 18,000$ J, so the two agree.
 
-## What the pressure rule cannot tell you
+## What can the pressure rule not tell you?
 
 $\rho g h$ gives the pressure at a depth and nothing about the container's shape, which is why an eardrum and a hull at the same depth feel the same pressure and very different forces.
 

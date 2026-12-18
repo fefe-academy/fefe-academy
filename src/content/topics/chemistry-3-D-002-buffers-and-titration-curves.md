@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "A buffer is a solution that refuses to change its pH, and the mathematics of why it works is the same mathematics as a half-neutralized acid."
 ---
-Add a pinch of acid to a beaker of blood and the pH does not move.
+Why does adding a pinch of acid to a beaker of blood not move the pH? That is not a metaphor: the bicarbonate system in blood holds the pH between about 7.35 and 7.45, and if it did not, the proteins in your body would start changing shape and stop working.
 
 That is not a metaphor. The bicarbonate system in blood holds the pH
 between about 7.35 and 7.45, and if it did not, the proteins in your body
 would start changing shape and stop working.
 
-## What a buffer is made of
+## What is a buffer made of?
 
 **A buffer solution is a solution whose pH does not change significantly on dilution or on the addition of small amounts of acid or base.**
 
@@ -28,7 +28,7 @@ would start changing shape and stop working.
 
 **Most of the added hydroxide ion is consumed in the reaction** $\mathrm{HA + OH^- \rightarrow A^- + H_2O}$ **and only a little is consumed in the neutralization reaction** (which is the reaction that results in an increase in pH). **Once the acid is more than 95% deprotonated, the pH rises rapidly.**
 
-## The equation that runs a buffer
+## What is the equation that runs a buffer?
 
 **There is a compact way to say all of that, and it was worked out in 1908 by the biophysicist Lawrence Henderson and the biochemist Albert Hasselbalch.**
 
@@ -71,7 +71,7 @@ $$
 
  **There are assumptions hiding in there, and they are worth stating because they tell you when the equation will not work.** The acid is assumed to be monobasic and to dissociate simply, and the self-ionization of water is ignored, which is not strictly speaking valid with pH values close to 7. The equation can be applied to a polybasic acid only if its consecutive pK values differ by at least 3.
 
-## Worked calculation: a buffer under attack
+## How do you calculate a buffer under acid attack?
 
 **Here is the worked example, and it is the kind of question that appears in every laboratory.**
 
@@ -118,7 +118,7 @@ $$
 
 **There is a beautiful special case hidden in that equation.** When the acid and the base are present in equal amounts, the log term is zero and the pH equals the pKa exactly. **That is the half-neutralization point of a titration, which is why the pH at half the volume of titrant equals the pKa.**
 
-## Buffer capacity: how much can it take
+## How much can a buffer take?
 
 **The buffer capacity (β) is a measure of the amount (number of moles or gram-equivalents) of strong acid or strong base needed to change the pH of one liter of a buffer by one unit.**
 
@@ -137,7 +137,7 @@ $$\beta = 2.303\left([\mathrm{H}^+] + \frac{T_{HA}K_a[\mathrm{H}^+]}{(K_a + [\ma
 
 **In nature the bicarbonate buffering system serves to regulate the pH of blood, and bicarbonate also acts as a buffer in the ocean.**
 
-## Titration curves and choosing an indicator
+## How do titration curves help choose an indicator?
 
 **A titration curve is the pH plotted against the volume of titrant added, and it is the shape of that curve that tells you what is going on.**
 

@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Everything you touch is made of atoms that are mostly nothing, and the force that holds them together."
 ---
-Take a drop of water. It contains about a sextillion molecules.
-Take one of those molecules apart, and you find a nucleus about ten
-thousand times smaller in volume than the whole thing, surrounded by a
-cloud of electrons.
+What is matter made of? Take a drop of water: it contains about a sextillion molecules, and if you take one of those molecules apart, you find a nucleus about ten thousand times smaller in volume than the whole thing, surrounded by a cloud of electrons.
 
 That is where the course starts, and not with a list of substances to
 memorize, but with what matter actually is.
 
-## Atoms
+## What are atoms?
 
 **Atoms are the basic particles of the chemical elements and the
 fundamental building blocks of matter.**
@@ -35,7 +32,7 @@ Any atom with 11 protons is sodium, and any atom with 29 protons is
 copper. That number is the whole of the identity of an element, and
 nothing else changes what an element *is*.
 
-## How small
+## How small are atoms?
 
 Here is the scale, because it is genuinely hard to hold in your head.
 
@@ -48,11 +45,11 @@ so humans cannot see them with conventional microscopes at all, because
 a microscope resolves by wavelength.
 
 They are so small that **accurately predicting their behavior using
-classical physics is not possible due to quantum effects.** And the
+classical physics is not possible due to quantum effects.** The
 electron is not a little ball on a track, it is a probability
 distribution, and much of the course exists because of that.
 
-## Why we talk about relative masses
+## Why do we talk about relative masses?
 
 **More than 99.94% of an atom's mass is in the nucleus**, and
 everything else — all the electrons, all the space between them — is
@@ -78,7 +75,7 @@ are a great many of it. Because the standard is one twelfth of a
 carbon atom, carbon's relative atomic mass is exactly 12. $A_r$ is a
 ratio, and ratios have no units.
 
-### Worked example
+### How do you calculate relative atomic mass?
 
 A magnesium atom has a mass of $4.0 \times 10^{-26}$ kg, and a
 carbon-12 atom has a mass of $1.99 \times 10^{-26}$ kg. What is the
@@ -101,13 +98,13 @@ $A_r = 4.0 \times 10^{-26}/1.658 \times 10^{-27} = 24.1$.
 *Step five, the check:* magnesium's relative atomic mass is about 24.3,
 so 24.1 from such rough masses is as good as the numbers allow.
 
-## The charges, and why they hold together
+## How do charges hold atoms together?
 
 **Protons have a positive electric charge. Neutrons have no
-charge.** And so the nucleus is positive overall.
+charge.** The nucleus is positive overall.
 
 **The electrons are negatively charged, and this opposing charge
-binds them to the nucleus.** And the attraction is electromagnetic, the
+binds them to the nucleus.** The attraction is electromagnetic, the
 same force that made an electron attract a ruler.
 
 Inside the nucleus there is a second force: **the nuclear force**
@@ -116,11 +113,11 @@ stronger than the repulsion between protons.
 
 Not always. **Under certain circumstances the repelling
 electromagnetic force becomes stronger than the nuclear force. In this
-case the nucleus splits and leaves behind different elements.** And that
+case the nucleus splits and leaves behind different elements.** That
 is nuclear decay, and it is why the elements heavier than uranium do not
 exist naturally.
 
-## Neutral, and not
+## When are atoms neutral and when not?
 
 **If the numbers of protons and electrons are equal, as they
 normally are, then the atom is electrically neutral.**
@@ -128,7 +125,7 @@ normally are, then the atom is electrically neutral.**
 They are not always equal, and when they are not, names come
 up.
 
-**A charged atom is called an ion.** And if an atom has more
+**A charged atom is called an ion.** If an atom has more
 electrons than protons it is a negative ion, an **anion**, and if it has
 more protons than electrons it is a positive ion, a **cation**.
 
@@ -138,7 +135,7 @@ you know a great deal of chemistry. Sodium chloride is not a
 molecule; it is a crystal of sodium cations and chloride anions held
 together by their opposite charges.
 
-## How we know any of this
+## How do we know any of this?
 
 Nobody has ever seen an atom, and it is fair to ask how the numbers
 above were arrived at.
@@ -158,14 +155,14 @@ fingerprint of wavelengths, like a barcode.
 The numbers were built up over a century out of many experiments
 that agreed, and that agreement is the only reason to believe them.
 
-## Atoms join together
+## How do atoms join together?
 
 **Atoms can attach to one or more other atoms by chemical bonds to
 form chemical compounds such as molecules or crystals.**
 
 The reason that matters: **the ability of atoms to attach and detach
 from each other is responsible for most of the physical changes observed
-in nature.** And that is the whole of chemistry in one sentence.
+in nature.** That is the whole of chemistry in one sentence.
 
 ## Your turn
 

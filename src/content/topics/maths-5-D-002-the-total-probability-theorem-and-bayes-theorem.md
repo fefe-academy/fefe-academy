@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Given the evidence, what is the chance of the cause? And the answer turns out to need one extra piece of arithmetic, which is the whole point."
+cover: "Given the evidence, what is the chance of the cause? The answer turns out to need one extra piece of arithmetic, which is the whole point."
 ---
-There is a question that probability was invented to answer and that the simple rules cannot reach on their own. You have a test, and the test gives a positive result, and you want to know the chance that the person is actually ill.
+What is the chance that someone is actually ill after a positive test? Probability was invented to answer this question, and the simple rules cannot reach it on their own; the answer is the reverse of what the test tells you: you have a test that gives a positive result, and you want to know that chance.
 
 The difficulty is that the conditional probability you want, $P(\text{ill} \mid \text{positive})$, is not the one the test tells you, which is $P(\text{positive} \mid \text{ill})$. Reversing that is what Bayes' theorem is for.
 
-## The total probability theorem
+## What is the total probability theorem?
 
 Before you can reverse anything you need to gather the pieces, and the **law of total probability** does that.
 
@@ -26,7 +26,7 @@ $$
 
 In words: the probability of $A$ is the weighted average of the probability of $A$ in each of the cases, weighted by how likely each case is.
 
-### Worked calculation: the total probability
+### How do you calculate the total probability?
 
 A disease affects 1 in 1000 people. 90% of healthy people test negative, and 95% of sick people test positive. We want the overall chance of a positive test.
 
@@ -41,7 +41,7 @@ $$
 
 About 10.1% of the population tests positive, and that number is not the same as either of the two conditional probabilities, and it is the one that a public health calculation needs.
 
-## Bayes' theorem
+## What is Bayes' theorem?
 
 Now you can reverse. Bayes' theorem is:
 
@@ -51,7 +51,7 @@ $$
 
 It follows directly from the two ways of computing $P(A \cap B)$, and it says that a **prior probability**, multiplied by a **likelihood**, divided by the **evidence**, gives a **posterior probability**.
 
-### Worked calculation: the medical test
+### How does the medical test calculation work?
 
 With the numbers above, we want $P(\text{sick} \mid \text{positive})$.
 
@@ -63,7 +63,7 @@ The chance that someone who tests positive is actually sick is about 0.94%. That
 
 The reason is that the disease is so rare. There are 1000 people, and about 1 is sick and tests positive, and about 100 of the 999 healthy people also test positive, because the false positive rate of 10% applies to a very large group. Of the 101 positive results, only 1 is a true positive.
 
-### Worked calculation: the same test in a different population
+### How does the same test perform in another population?
 
 Now suppose the same test is used where the disease affects 1 in 10 people. $P(\text{positive}) = 0.95 \times 0.1 + 0.10 \times 0.9 = 0.095 + 0.09 = 0.185$, and:
 
@@ -75,7 +75,7 @@ The same test, with the same sensitivity and the same false positive rate, now m
 
 That is the **base rate fallacy**, and it is one of the most consequential mistakes made with statistics, and it is why a test that is 95% accurate is not 95% accurate in the sense people take it to mean.
 
-## The partition of the sample space
+## What is a partition of the sample space?
 
 The total probability theorem is really about a **partition** of the sample space, and that is a general idea worth having.
 
@@ -83,13 +83,13 @@ Any set of mutually exclusive events that together cover the whole sample space 
 
 The two-step structure of Bayes' theorem is then obvious. The first step, the total probability theorem, finds $P(B)$ by summing over the cases. The second step, Bayes' theorem, uses that denominator to reverse the direction of the conditional probability.
 
-### Worked calculation: reversing with the total probability theorem
+### How do you reverse with the total probability theorem?
 
 You want $P(\text{ill} \mid \text{positive})$ and you have the pieces. $P(\text{positive}) = 0.101$ from the total probability theorem, and $P(\text{positive} \mid \text{ill})P(\text{ill}) = 0.00095$, and dividing gives $0.00095/0.101 = 0.0094$.
 
 It is worth writing it out as the two steps it really is, because that is the form that generalizes when there are more than two cases.
 
-## Bayes in odds form
+## What is Bayes' theorem in odds form?
 
 There is a form of the theorem that is used more in practice, and it comes from dividing the posterior odds by the prior odds:
 
@@ -99,11 +99,11 @@ $$
 
 In the language of odds, that says **prior odds times the Bayes factor gives posterior odds**, and the Bayes factor is the ratio of the two likelihoods.
 
-### Worked calculation: odds
+### How do you calculate odds in a worked example?
 
 With the rare disease, the prior odds of being sick are $0.001 : 0.999$, which is 1 to 999. The Bayes factor is $\frac{0.95}{0.10} = 9.5$, and so the posterior odds are 9.5 to 999, which is about 1 to 105, and that is a probability of about 0.0094, which matches the answer above.
 
-## Where the sciences need this
+## Where do the sciences need this?
 
 In medicine this is the whole of evidence-based diagnosis, and the false positive rate of a test has to be considered alongside the prevalence of the disease.
 

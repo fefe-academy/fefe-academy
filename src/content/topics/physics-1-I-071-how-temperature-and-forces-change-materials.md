@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Heat and pressure change what a material is like without changing what it is made of, and that is a very useful thing."
 ---
-Anneal a piece of steel and it becomes soft and workable. Hammer it and
-it becomes hard and brittle. Same steel, same composition, and a
-completely different set of properties.
+How can temperature and forces change a material's properties? Anneal a piece of steel and it becomes soft and workable. Hammer it and it becomes hard and brittle. This is the same steel, with the same composition, but a completely different set of properties.
 
 This lesson is about how you change a material without changing what it
 is made of.
 
-## The distinction again
+## What makes a change physical rather than chemical?
 
 **Physical changes are changes affecting the form of a chemical
 substance, but not its chemical composition.**
@@ -37,9 +35,9 @@ Diamond and graphite are the extreme example. Both are pure carbon. One
 is the hardest substance known. The other is so soft it is used as a
 lubricant. The difference is entirely in the arrangement of the atoms.
 
-## Heat
+## How does heat change a material's structure?
 
-**Heat changes the structure of a material.** And the change depends on
+**Heat changes the structure of a material.** The change depends on
 how much heat and for how long.
 
 **Tempering steel** is the worked example the reference article gives. A
@@ -62,7 +60,7 @@ stresses and gives back some toughness without losing all the hardness.
 **Only the properties change. The composition does not.** That is what
 makes it a physical change.
 
-## Pressure
+## How does pressure change a material's structure?
 
 **Pressure changes the structure of a material too**, and this is where
 the story gets genuinely surprising.
@@ -84,7 +82,7 @@ graphite. Which is why a diamond in a hot fire eventually turns into
 graphite — and why a diamond left in a hearth can survive while one
 dropped in a pan of hot cooking fat does not.
 
-## Stress and strain
+## What are stress and strain?
 
 There is a third way, which is the one that shapes things.
 
@@ -107,7 +105,7 @@ its temperature.** Heat it and the limit drops. Which is why a
 manufacturer can shape a hot plastic by pressing it, and why the same
 plastic is brittle when cold.
 
-## The numbers behind stress and strain
+## What are the numbers behind stress and strain?
 
 Stress is force over area, and strain is extension over original
 length, and their ratio is Young's modulus:
@@ -116,7 +114,7 @@ $$
 \sigma = \frac{F}{A}, \qquad \varepsilon = \frac{\Delta L}{L}, \qquad E = \frac{\sigma}{\varepsilon}
 $$
 
-### Worked calculation
+### How do you calculate stress and strain?
 
 A steel tie rod 2.0 m long with a 1.0 cm² cross-section carries
 20,000 N, and steel's Young's modulus is 200 GPa.
@@ -137,7 +135,7 @@ $\Delta L = 10^{-3} \times 2.0 = 0.0020$ m, which is 2.0 mm.
 of millimeters, and doubling the load doubles the stretch to 4.0 mm,
 which is the straight-line behavior below the elastic limit.
 
-## What the modulus cannot tell you
+## What does the modulus not tell you?
 
 A big Young's modulus means stiff, and it says nothing about hardness
 or about how much punishment the material takes before it snaps. The
@@ -145,7 +143,7 @@ straight line only holds below the elastic limit, and past it the strain
 runs away while the stress barely rises. Heat moves that limit, which
 is why the same steel is soft hot and brittle cold.
 
-## The pressure that makes a diamond
+## What pressure makes a diamond?
 
 The pressure in the diamond story is force over area:
 
@@ -156,7 +154,7 @@ $$
 10 GPa on a 1 cm² anvil face is $10^{10} \times 10^{-4} = 10^{6}$ N,
 about 102,000 tonnes-force on one square centimeter.
 
-## What does not change
+## What does not change in a physical change?
 
 It is worth being clear about what all of this leaves alone.
 

@@ -10,14 +10,14 @@ video: null
 duration: null
 cover: "A reaction that takes ten years in a cold flask can take ten minutes in a warm one. The reason is one number, and it sits inside an exponential."
 ---
-Warm a reaction by ten degrees and the rate roughly doubles or triples.
+Why does warming a reaction by ten degrees roughly double or triple its rate? The Arrhenius equation explains this temperature dependence.
 
 That is not a rough rule of thumb, it is a consequence of the
 Arrhenius equation, and once you have the equation you can work out
 exactly how much a given change in temperature will do, and how much a
 catalyst will buy you.
 
-## The equation and what each piece means
+## What does each part of the Arrhenius equation mean?
 
 **In physical chemistry, the Arrhenius equation is a formula for the temperature dependence of reaction rates. In 1889 while working with Wilhelm Ostwald at Leipzig University, Svante Arrhenius proposed the equation on the basis of the work of Dutch chemist Jacobus Henricus van 't Hoff, who had noted in 1884 that the Van 't Hoff equation for the temperature dependence of equilibrium constants suggests such a formula for the rates of both forward and reverse reactions.**
 
@@ -43,7 +43,7 @@ $$
 
 **The exponential factor is the fraction of molecules with energy greater than or equal to $E_a$**, and this is where the extreme temperature sensitivity comes from, because $E_a$ sits in the exponent divided by a small number.
 
-## Worked calculation: activation energy from two rate constants
+## How do two rate constants give activation energy?
 
 **Here is the practical form of the equation, and it is the one that
 comes up whenever you have two rate constants at two temperatures.**
@@ -128,7 +128,7 @@ $$
 
 **The rough rule at the start of the lesson is now a consequence rather than a coincidence.** For this reaction, going from 300 K to 310 K multiplies k by 1.82, and the article's observation holds generally: it can be roughly estimated that the rate of reaction increases by a factor of about 2 to 3 for every rise in temperature, for common values of activation energy and temperature range.
 
-## Catalysts, and what they cannot do
+## What can catalysts do and not do?
 
 **The exponential form is exactly why a catalyst is worth so much.** A catalyst works by providing an alternative pathway with a lower activation energy, and the lower the barrier the more of the collision energy survives, so a modest reduction in $E_a$ buys an enormous increase in rate.
 
@@ -139,7 +139,7 @@ $$
 \frac{k_{catalyzed}}{k_{uncatalyzed}} = e^{(E_a - E_a')/RT} = e^{(46418 - 20000)/(8.314 \times 300)} = e^{10.60}
 $$
 
- **That is about 40,000 times faster.** And that is why the catalytic converter in a car's exhaust works so well.
+ **That is about 40,000 times faster.** That is why the catalytic converter in a car's exhaust works so well.
 
 **The catalysis article puts the mechanism precisely.** Catalysts generally react with a reactant, and in doing so they offer an alternative reaction pathway with a lower activation energy. The catalyst is then returned to its initial state at the end of the reaction.
 

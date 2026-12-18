@@ -11,21 +11,20 @@ duration: null
 cover: "Three numbers name a point in space, and three numbers can also describe a whole solid. This lesson is about coordinates in three dimensions."
 ---
 
-In two dimensions you needed two numbers to name a point. In three dimensions you need three, and the coordinate system works exactly as before except that there is a third axis, usually drawn pointing upward and usually called $z$.
 
-This lesson is about coordinates in space, and about the two ways of describing a solid with them: by its corners, and by the rules that say which points are inside it.
+How do coordinates work in three dimensions? In two dimensions you needed two numbers to name a point; in three dimensions you need three, and the coordinate system works exactly as before except that there is a third axis, usually drawn pointing upward and usually called $z$.
 
-## The third axis
+## What is the third axis?
 
 A three-dimensional **Cartesian coordinate system** is built from three axes, which are mutually perpendicular lines through a common origin. The horizontal plane is the $xy$-plane, the vertical plane facing you is the $xz$-plane, and the other one is the $yz$-plane. The three planes divide space into eight regions called **octants**, just as the two axes divide a plane into four quadrants.
 
 The coordinates of a point are written as an ordered triple $(x, y, z)$, and the unit points on the axes are $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$.
 
-### Worked calculation: reading a point in space
+### How do you read a point in space?
 
 You are given the point $P = (3, -2, 5)$. The $x$ coordinate says 3 units along the $x$-axis, the $y$ coordinate says 2 units back along the $y$-axis, and the $z$ coordinate says 5 units up. The point is 3 forward, 2 back and 5 up, and it lies in the octant where $x$ is positive, $y$ is negative and $z$ is positive.
 
-## Distance in three dimensions
+## How do you find distance in three dimensions?
 
 The distance formula extends to three dimensions in the obvious way, because the geometry is still a right triangle.
 
@@ -33,7 +32,7 @@ $$
 d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}
 $$
 
-### Worked calculation: distance between two points in space
+### How is distance between two points in space found?
 
 The two points are $A = (1, 2, 3)$ and $B = (4, 6, 3)$. The differences are 3 in $x$, 4 in $y$ and 0 in $z$. The distance is $\sqrt{9 + 16 + 0} = \sqrt{25} = 5$ units.
 
@@ -43,21 +42,21 @@ $$
 
 You can see this is two applications of the Pythagorean theorem, once to make a flat triangle and once to make the spatial one.
 
-## Describing a solid by its vertices
+## How do you describe a solid by its vertices?
 
 The first way to describe a solid is by naming its corners, and then saying which faces join which corners. A **cuboid** can be described by its two opposite corners, because once you have one corner and the opposite one, the other six are fixed.
 
-### Worked calculation: a cuboid from two corners
+### How do you find a cuboid from two corners?
 
 One corner of a cuboid is at $(1, 1, 1)$ and the opposite one at $(4, 3, 2)$. The cuboid has an $x$-extent of 3, a $y$-extent of 2 and a $z$-extent of 1, and its volume is 3 times 2 times 1, which is 6 cubic units. Its eight vertices are all the combinations of choosing $x$ from 1 and 4, $y$ from 1 and 3, and $z$ from 1 and 2.
 
-## Describing a solid by inequalities
+## How do you describe a solid by inequalities?
 
 The second way is more powerful, and it is the way that connects geometry to the rest of mathematics. You describe a solid by giving the rules that say which points are inside it. Each rule is an **inequality**.
 
 The cuboid above is described by $1 \le x \le 4$, $1 \le y \le 3$ and $1 \le z \le 2$, all three at once. A point is in the solid if and only if it satisfies all three.
 
-### Worked calculation: a solid described by inequalities
+### How do you find a solid described by inequalities?
 
 Consider the solid defined by $x \ge 0$, $y \ge 0$, $x + y \le 4$ and $0 \le z \le 2$. In the $xy$-plane the region $x \ge 0$, $y \ge 0$, $x + y \le 4$ is a triangle with vertices at $(0, 0)$, $(4, 0)$ and $(0, 4)$, because the line $x + y = 4$ meets the axes at those points. The solid is that triangle swept up through a height of 2 in $z$, so it is a triangular prism.
 
@@ -67,13 +66,13 @@ $$
 V = \tfrac{1}{2}(4)(4) \times 2 = 16 \text{ units}^3
 $$
 
-## Cross-sections
+## What is a cross-section?
 
 One last idea ties this to the previous lesson. A **cross-section** is what you see when you cut a solid with a plane. A sphere cut through its center gives a circle, and a cylinder cut perpendicular to its axis gives a circle, and a cylinder cut along its axis gives a rectangle. The cross-section of a solid by a plane is what lets you relate a three-dimensional object to the two-dimensional shapes you already know.
 
 This is the method that Archimedes used to find the area of a circle and the volume of a sphere, and it is still the method used in engineering to work out the strength of a structure from the shape of its cross-section.
 
-## Other coordinate systems
+## What other coordinate systems are there?
 
 The Cartesian system is not the only way to find a place in space. The **polar coordinates** in the plane use a distance from the origin and an angle, so the point 3 units away at 60 degrees is written $(3, 60^\circ)$ instead of $(1.5, 2.6)$.
 

@@ -10,15 +10,15 @@ video: null
 duration: null
 cover: "Carbon forms four bonds and strings them into chains and rings. A functional group decides what those bonds will do."
 ---
-Carbon is the only element that builds long chains of itself while still bonding to something else, and that one fact accounts for more known compounds than the rest of the periodic table put together. Reading an organic molecule means reading two things at once: the skeleton of carbon atoms, and the groups attached to it.
+How do you read an organic molecule? You read two things at once: the skeleton of carbon atoms, and the groups attached to it. Carbon is the only element that builds long chains of itself while still bonding to something else, and that one fact accounts for more known compounds than the rest of the periodic table put together.
 
-## The skeleton and its count of unsaturation
+## How does the carbon skeleton give its unsaturation count?
 
-**A functional group is any substituent or moiety in a molecule that causes the molecule's characteristic chemical reactions.** And the same group undergoes the same reactions regardless of the rest of the molecule, and that regularity is why organic chemistry can be learned as a set of rules instead of a catalog of exceptions.
+**A functional group is any substituent or moiety in a molecule that causes the molecule's characteristic chemical reactions.** The same group undergoes the same reactions regardless of the rest of the molecule, and that regularity is why organic chemistry can be learned as a set of rules instead of a catalog of exceptions.
 
-**Carbon has four valence electrons and needs four more, so it forms four covalent bonds.** And those four bonds can be single, double, or triple, or they can be spread around a ring as delocalized electrons, and the chains and rings they build are the skeleton that carries everything else.
+**Carbon has four valence electrons and needs four more, so it forms four covalent bonds.** Those four bonds can be single, double, or triple, or they can be spread around a ring as delocalized electrons, and the chains and rings they build are the skeleton that carries everything else.
 
-**The count of unsaturation falls out of that valence bookkeeping.** And for a molecule of only carbon and hydrogen the number of degrees of unsaturation is
+**The count of unsaturation falls out of that valence bookkeeping.** For a molecule of only carbon and hydrogen the number of degrees of unsaturation is
 
 $$
 \mathrm{DBE} = \frac{2C + 2 - H}{2}
@@ -30,11 +30,11 @@ $$
 \mathrm{DBE} = \frac{2(8) + 2 - 10}{2} = \frac{8}{2} = 4
 $$
 
-**Each degree of unsaturation is one ring or one double bond, so $C_8H_{10}$ describes a ring and three double bonds, the shape of ethylbenzene.** And the same arithmetic rejects a wrong formula, since a neutral hydrocarbon cannot have an odd number of hydrogens.
+**Each degree of unsaturation is one ring or one double bond, so $C_8H_{10}$ describes a ring and three double bonds, the shape of ethylbenzene.** The same arithmetic rejects a wrong formula, since a neutral hydrocarbon cannot have an odd number of hydrogens.
 
-## The groups and what they predict
+## What do functional groups predict about a molecule?
 
-**The groups come in a small number of kinds.** And here is the working set.
+**The groups come in a small number of kinds.** Here is the working set.
 
 - **And the alkene $C=C$ and the alkyne $C\equiv C$ are the source of addition reactions, because a pi bond is open to attack.**
 - **And the haloalkane $C{-}X$ is the source of substitution and elimination, because a halide is a good leaving group.**
@@ -43,17 +43,17 @@ $$
 - **And the carboxylic acid $-COOH$, the ester $-COOR$, and the amide $-CONH_2$ are the carbonyl compounds that hydrolyze, esterify, and amidate.**
 - **And the amine $-NH_2$ and the nitro $-NO_2$ are the nitrogen groups, and the amine is basic for the same reason the alcohol is nucleophilic.**
 
-**Each group carries characteristic physical properties as well as characteristic reactions.** And that is the whole of the rule that like dissolves like.
+**Each group carries characteristic physical properties as well as characteristic reactions.** That is the whole of the rule that like dissolves like.
 
-## Substitution: the nucleophile takes the leaving group's place
+## How does nucleophilic substitution replace a leaving group?
 
-**In a nucleophilic substitution an electron-rich species replaces a functional group in an electron-deficient molecule.** And the attacker is the nucleophile, the molecule it attacks is the substrate, and the group that departs is the leaving group. The general form is
+**In a nucleophilic substitution an electron-rich species replaces a functional group in an electron-deficient molecule.** The attacker is the nucleophile, the molecule it attacks is the substrate, and the group that departs is the leaving group. The general form is
 
 $$
 \mathrm{Nuc{:} + R{-}LG \longrightarrow R{-}Nuc + LG{:}}
 $$
 
-**There are two mechanisms, and Edward D. Hughes and Christopher Ingold separated them in 1935.** And in the SN2 mechanism the nucleophile arrives and the leaving group departs together, in one concerted step, and the rate law is
+**There are two mechanisms, and Edward D. Hughes and Christopher Ingold separated them in 1935.** In the SN2 mechanism the nucleophile arrives and the leaving group departs together, in one concerted step, and the rate law is
 
 $$
 \mathrm{rate} = k[\mathrm{Sub}][\mathrm{Nuc}]
@@ -61,11 +61,11 @@ $$
 
 **The carbon is attacked from the side opposite the leaving group, so the configuration inverts.**
 
-**A tertiary carbocation is more stable than a secondary one, and a secondary one more stable than a primary one, so substituted carbons favor SN1 while primary ones favor SN2.** And a leaving group is judged by the strength of the conjugate base it makes, and the weaker that base, the better the leaving group, which puts halides near the top of the list and amines at the bottom.
+**A tertiary carbocation is more stable than a secondary one, and a secondary one more stable than a primary one, so substituted carbons favor SN1 while primary ones favor SN2.** A leaving group is judged by the strength of the conjugate base it makes, and the weaker that base, the better the leaving group, which puts halides near the top of the list and amines at the bottom.
 
-## Worked calculation: reading the rate laws
+## How do you read rate laws in a calculation?
 
-**The rate law tells you which mechanism is running, and the units of the rate constant tell you how many concentrations belong in it.** And suppose a primary alkyl bromide reacts with hydroxide in acetone at 25 °C, with $k = 1.8 \times 10^{-3}\ \mathrm{dm^3\,mol^{-1}\,s^{-1}}$ for the SN2 path and $k = 4.0 \times 10^{-5}\ \mathrm{s^{-1}}$ for the SN1 path, at $[\mathrm{RBr}] = 0.25$ and $[\mathrm{OH^-}] = 0.40\ \mathrm{mol\,dm^{-3}}$.
+**The rate law tells you which mechanism is running, and the units of the rate constant tell you how many concentrations belong in it.** Suppose a primary alkyl bromide reacts with hydroxide in acetone at 25 °C, with $k = 1.8 \times 10^{-3}\ \mathrm{dm^3\,mol^{-1}\,s^{-1}}$ for the SN2 path and $k = 4.0 \times 10^{-5}\ \mathrm{s^{-1}}$ for the SN1 path, at $[\mathrm{RBr}] = 0.25$ and $[\mathrm{OH^-}] = 0.40\ \mathrm{mol\,dm^{-3}}$.
 
 **The SN2 rate is the product of three numbers, and the SN1 rate has no nucleophile in it at all, so**
 
@@ -77,17 +77,17 @@ $$
 \mathrm{rate}_{\mathrm{SN1}} = (4.0 \times 10^{-5})(0.25) = 1.0 \times 10^{-5}\ \mathrm{mol\,dm^{-3}\,s^{-1}}
 $$
 
-**The SN2 path runs eighteen times faster here.** And the diagnostic experiment is to double the nucleophile. Raising $[\mathrm{OH^-}]$ to $0.80\ \mathrm{mol\,dm^{-3}}$ doubles the SN2 rate to $3.6 \times 10^{-4}\ \mathrm{mol\,dm^{-3}\,s^{-1}}$ and leaves the SN1 rate untouched, because the nucleophile is absent from that rate law.
+**The SN2 path runs eighteen times faster here.** The diagnostic experiment is to double the nucleophile. Raising $[\mathrm{OH^-}]$ to $0.80\ \mathrm{mol\,dm^{-3}}$ doubles the SN2 rate to $3.6 \times 10^{-4}\ \mathrm{mol\,dm^{-3}\,s^{-1}}$ and leaves the SN1 rate untouched, because the nucleophile is absent from that rate law.
 
-## Elimination and addition
+## How do elimination and addition reactions work?
 
-**An elimination removes two substituents and turns a σ bond into a π bond, the reverse of an addition.** And the numbers in the symbols refer to the molecularity of the rate law, not the number of steps.
+**An elimination removes two substituents and turns a σ bond into a π bond, the reverse of an addition.** The numbers in the symbols refer to the molecularity of the rate law, not the number of steps.
 
-**In the E2 mechanism the base removes a hydrogen as the leaving group leaves, in one bimolecular step.** And the two groups must end up on opposite sides of the carbon-carbon bond, so they have to be antiperiplanar, the staggered arrangement and not the eclipsed one. The hybridization drops from sp³ to sp² as the π bond forms.
+**In the E2 mechanism the base removes a hydrogen as the leaving group leaves, in one bimolecular step.** The two groups must end up on opposite sides of the carbon-carbon bond, so they have to be antiperiplanar, the staggered arrangement and not the eclipsed one. The hybridization drops from sp³ to sp² as the π bond forms.
 
-**In the E1 mechanism the leaving group leaves alone first, exactly as in SN1, and the carbocation then loses a proton.** And E1 and SN1 share the same intermediate and compete, and rearrangements happen because the carbocation can move.
+**In the E1 mechanism the leaving group leaves alone first, exactly as in SN1, and the carbocation then loses a proton.** E1 and SN1 share the same intermediate and compete, and rearrangements happen because the carbocation can move.
 
-**Elimination wins over substitution when there is more crowding around the carbon, a stronger base, a higher temperature, or a base that is a poor nucleophile.** And potassium tert-butoxide is the example of the last of those, and the consequence is sharp, because the Williamson ether synthesis is limited to primary haloalkanes.
+**Elimination wins over substitution when there is more crowding around the carbon, a stronger base, a higher temperature, or a base that is a poor nucleophile.** Potassium tert-butoxide is the example of the last of those, and the consequence is sharp, because the Williamson ether synthesis is limited to primary haloalkanes.
 
 **Addition puts two groups across a double bond, and it comes in two polar varieties, electrophilic and nucleophilic, and two non-polar varieties, free-radical addition and cycloadditions.**
 

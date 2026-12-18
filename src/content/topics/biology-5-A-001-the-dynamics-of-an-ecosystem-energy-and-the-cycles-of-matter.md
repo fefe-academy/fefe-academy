@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "An ecosystem runs on energy that passes through it and on matter that goes round and round it, and those two flows obey completely different rules."
 ---
-Every ecosystem on Earth runs on the same two flows, and they behave in opposite ways, and almost every practical question about ecology comes from the fact that one of them is not renewable.
+How do the same two flows that every ecosystem on Earth runs on differ? They behave in opposite ways, and almost every practical question about ecology comes from the fact that one of them is not renewable.
 
 Energy enters as sunlight and leaves as heat, and it is used up, and matter cycles, and nothing is used up at all.
 
-## The energy flow
+## How does energy flow through an ecosystem?
 
 The energy enters with sunlight, and only 1 to 2% of the energy that reaches the Earth's surface is absorbed by photosynthesis and converted into food.
 
@@ -32,7 +32,7 @@ A 2013 study estimates the average trophic level of human beings at 2.21, simila
 
 The pyramids, and they come in three shapes, and the pyramid of numbers can be inverted, because a single tree can support thousands of insects, and the pyramid of biomass is usually upright, and the pyramid of energy is always upright, and always has to be.
 
-## The cycles of matter
+## How does matter cycle through an ecosystem?
 
 Matter behaves completely differently, and it cycles.
 
@@ -50,7 +50,7 @@ The other half of the cycle is denitrification, and the bacteria that do it redu
 
 The water cycle is the third, and the ocean holds 97% of the water on the planet, and 86% of global evaporation is over the ocean, and about 505,000 cubic kilometers of water falls as precipitation each year, and a water molecule spends about 9 days in the atmosphere before condensing, and groundwater can spend over 10,000 years underground.
 
-## The parts and the whole
+## What is an ecological niche?
 
 An ecosystem is not just the flows, it is also the structure, and the niche is the key concept.
 
@@ -60,7 +60,7 @@ The whole was put in its modern form by Hutchinson in 1942 with the niche as an 
 
 The practical value is in the management, and the Millenium Ecosystem Assessment, a synthesis by over 1,000 of the world's leading biological scientists, measured 24 ecosystem services and found that only four had improved over the previous 50 years, 15 were in serious decline and five were in a precarious condition.
 
-### Worked calculation
+### How do you calculate energy transfer between trophic levels?
 
 The energy pyramid is the calculation to do, because it makes the ten percent law concrete.
 

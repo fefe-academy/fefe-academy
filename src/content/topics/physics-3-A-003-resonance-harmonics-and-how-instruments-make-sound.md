@@ -10,8 +10,7 @@ video: null
 duration: null
 cover: "A flute, a violin and a trumpet all make the same note. They get there by completely different routes."
 ---
-Push a playground swing at the right moment and it goes higher and
-higher. Push it at the wrong moment and you achieve nothing at all.
+Why does timing a push matter? Push a playground swing at the right moment and it goes higher and higher; push it at the wrong moment and you achieve nothing at all.
 
 Nothing about the swing has changed. Only the timing of your push
 relative to the swing's own motion.
@@ -20,7 +19,7 @@ This lesson is about resonance, about the harmonics that sit on top of
 it, and about how three quite different instruments end up playing the
 same note.
 
-## Resonance
+## What is resonance and how does it work?
 
 **All systems tend to vibrate at a natural frequency depending upon
 their structure. When an oscillating force is applied at a resonant
@@ -49,7 +48,7 @@ defined as $Q = 2\pi \times$ (maximum energy stored) / (total energy
 lost per cycle at resonance). **A high Q means a narrow band of
 frequencies that produce a big response.**
 
-## Standing waves
+## What are standing waves, nodes and antinodes?
 
 **Resonance in the form of standing waves underlies the sound
 produced by musical instruments, and it is what a string or a column of
@@ -71,7 +70,7 @@ stays put while the medium inside it oscillates in and out.** That is
 why the frequency of a standing wave is fixed by the boundary
 conditions, and why the pattern of nodes is what you see.
 
-## Three instruments, three routes
+## How do three instruments produce the same note differently?
 
 **Here is where the same physics produces three completely
 different sounds.**
@@ -86,12 +85,12 @@ second harmonic, at $f_2 = 2f_1$, and the series continues at
 $f_n = nf_1$.**
 
 **A column of air open at both ends.** **Standing waves inside such an
-open-open tube will be multiples of a half-wavelength.** So $f_1 = v/2L$
+open-open tube will be multiples of a half-wavelength.** $f_1 = v/2L$
 again, but the note comes from the air, not from a solid.
 
 **A column of air closed at one end.** **The closed end must be a
 displacement node, and the open end a displacement antinode, so the
-fundamental is a quarter wavelength: $f_1 = v/4L$.** **And here is the
+fundamental is a quarter wavelength: $f_1 = v/4L$.** **Here is the
 consequence that makes the clarinet sound different from the flute: a
 closed pipe supports only the odd harmonics — $f_1, 3f_1, 5f_1$ — and
 no even ones.** The missing second harmonic gives a clarinet its
@@ -107,12 +106,12 @@ tension and its mass per unit length — $f_1 = \frac{1}{2L}\sqrt{T/\mu}$
 — so a violin changes pitch by pressing the string down against the
 fingerboard, which shortens the vibrating length.**
 
-## Timbre
+## What is timbre?
 
 **This is where harmonics stop being physics and become music.**
 
 **A harmonic is a sinusoidal wave whose frequency is a positive integer
-multiple of the fundamental frequency in a periodic signal.** And a note
+multiple of the fundamental frequency in a periodic signal.** A note
 on a piano and the same note on a violin have the same fundamental but
 completely different collections of harmonics above it. **That
 collection is the timbre, and it is what lets you tell a flute from a
@@ -127,7 +126,7 @@ overtones settle into exact multiples. **Application of the bow
 close to the bridge produces an intense sound that acoustically
 emphasizes the upper harmonics.**
 
-## Worked example
+## How do you calculate harmonic frequencies?
 
 **A violin string is 0.320 m long, under a tension of 55 N, and has a
 linear density of $5.6 \times 10^{-4}$ kg/m. What is its fundamental

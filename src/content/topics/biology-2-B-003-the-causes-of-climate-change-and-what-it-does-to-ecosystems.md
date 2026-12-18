@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Why the planet is warming, how the physics works, and what it is already doing to the living world. With the numbers."
 ---
-The climate is changing, and it is changing because of us, and the important part of that sentence is the second half, because a natural cause would not be something we could stop.
+Why does it matter that the climate is changing because of us? It matters because the important part of that sentence is the second half: a natural cause would not be something we could stop.
 
 This lesson is about the mechanism, the measurements, and the consequences for ecosystems.
 
-## The greenhouse effect
+## What is the greenhouse effect?
 
 The Sun bathes the Earth in light, and the Earth absorbs it and warms, and then it radiates that energy back out as infrared radiation, and infrared is what makes the planet habitable.
 
@@ -26,7 +26,7 @@ The greenhouse effect is not a recent invention and it is not a problem. The pro
 
 The crucial detail is that the effect is driven by the **rate of energy loss to space**, and the Earth has been in radiative balance for millions of years with about 280 parts per million of carbon dioxide, and it had to lose a little more energy than before to stay at the same temperature, and that is the extra heat.
 
-## What has changed
+## What do the measurements show has changed?
 
 The measurements are unambiguous and come from several independent lines.
 
@@ -34,7 +34,7 @@ The CO2 record comes from the **Mauna Loa Observatory** in Hawaii, which has bee
 
 The current concentration is not just above the historical range, it is **above the highest level in 800,000 years of ice core data**, and by the margin of roughly 40 percent above the pre-industrial 280 ppm. The temperature record. 2024 was the warmest year in the instrumental record, at about **+1.55 °C** above the pre-industrial baseline, and the warming is not uniform across the planet, and the Arctic is warming several times faster than the global average, which is called **Arctic amplification**. The ocean has absorbed the bulk of the extra heat, and it has taken up about 90 percent of it, and this is why sea level has risen, because seawater expands as it warms, and the sea level has risen about **20 centimeters** since 1880, and the rate has accelerated to about 3 to 4 millimeters a year.
 
-### Worked calculation: the energy the extra carbon dioxide traps
+### How is energy trapped by extra carbon dioxide calculated?
 
 There is a standard, well-tested approximation for how much extra energy carbon dioxide traps, and it is called the **radiative forcing** formula:
 
@@ -58,7 +58,7 @@ The ratio 420/280 = 1.5 is a bit over half a doubling, and half a doubling of a 
 
 This is a good check, and it is worth doing because it shows the model and the measurement agreeing.
 
-## The feedbacks
+## What are the climate feedbacks?
 
 Climate change is not a simple linear response, and two feedbacks dominate.
 
@@ -68,7 +68,7 @@ The second is the **water vapor feedback**, and it is the strongest positive fee
 
 There is also a negative feedback, and it is worth knowing about, and it is called the **carbon cycle feedback**, and it works like this. Warmer temperatures speed up plant growth in some places, and warmer oceans absorb more carbon dioxide, and both draw down the greenhouse effect. This feedback is currently only taking out about half of what the human emissions put in. The feedbacks are why the relationship between emissions and temperature is **not** linear, and why emissions cuts late are less effective than emissions cuts early.
 
-## What it does to ecosystems
+## What does climate change do to ecosystems?
 
 The consequences for the living world fall into several groups, and they are already measurable.
 
@@ -82,7 +82,7 @@ The consequences for the living world fall into several groups, and they are alr
 
 **Permafrost thaw** is the fifth, and it is a carbon bomb, because frozen ground holds about **1,500 billion tonnes of carbon**, roughly twice what is currently in the atmosphere, and thawing releases both carbon dioxide and methane. **Range and severity of wildfires and pests** is the sixth, because the beetles that kill trees are moving north and up, and the fire season is lengthening.
 
-## What can be done
+## What can be done about climate change?
 
 The options are known and they work, and the difficulty is entirely about scale and speed.
 

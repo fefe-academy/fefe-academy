@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "The equation is a recipe, and a recipe only works if everything is accounted for."
 ---
-Write a reaction down wrongly and you will get the wrong answer without
-knowing it. Every mark lost on an equation is a mark lost on the
-calculation that follows.
+What happens if you write a reaction down wrongly? You will get the wrong answer without knowing it. Every mark lost on an equation is a mark lost on the calculation that follows.
 
 This lesson is about writing equations properly.
 
-## What an equation is
+## What is a chemical equation?
 
 **A chemical equation is a symbolic representation of a reaction**: the
 reactants on the left, the products on the right, and an arrow between
@@ -43,18 +41,18 @@ $$
 $$
 
 
-## Why it must balance
+## Why must a chemical equation balance?
 
 Here is the rule that governs everything.
 
 **An equation is only correct when the number of atoms of every element is
-the same on both sides.** And that is not a convention — it follows from
+the same on both sides.** That is not a convention — it follows from
 the law of conservation of mass. If the atoms do not balance, you have
 mass appearing or disappearing, which does not happen.
 
 **A balanced equation is a statement that the mass is conserved.**
 
-## Balancing, step by step
+## How do you balance an equation step by step?
 
 There is a method that works every time.
 
@@ -76,7 +74,7 @@ total charge must be the same on both sides.
 factor if you can. H₂ + O₂ → H₂O balanced as 2H₂ + O₂ → 2H₂O, not
 4H₂ + 2O₂ → 4H₂O.
 
-## Worked example one
+## How do you balance the combustion of methane?
 
 **The combustion of methane.**
 
@@ -111,7 +109,7 @@ there is nothing left to balance.
 
 **Step six:** the coefficients 1, 2, 1, 2 have no common factor. Done.
 
-## Worked example two
+## How do you balance the formation of water?
 
 The one that catches everyone: **the formation of water from hydrogen
 and oxygen.**
@@ -133,7 +131,7 @@ $$
 **This is the one that teaches the method.** You cannot fix a mismatch on
 one side by only touching that side. You have to work back.
 
-## Worked example three
+## How do you balance sodium reacting with water?
 
 One with brackets, because that is where the marks are.
 
@@ -148,7 +146,7 @@ balanced equation has to reflect that.
 **The commonest bracket error is forgetting them.** Calcium
 hydroxide is Ca(OH)₂, not CaOH₂. The 2 applies to the whole hydroxide.
 
-## The types of reaction
+## What are the types of chemical reaction?
 
 It helps to know the four patterns, because most reactions are one of
 them.
@@ -172,7 +170,7 @@ three is a redox reaction — sodium is oxidized and hydrogen is reduced.
 They are called **redox** reactions, and they are what combustion,
 corrosion and rusting are.
 
-## What the coefficients are worth in grams
+## What are the coefficients worth in grams?
 
 A balanced equation is also a recipe in amounts, and the amount of a
 substance is its mass divided by its molar mass:
@@ -181,7 +179,7 @@ $$
 n = \frac{m}{M}
 $$
 
-### Worked calculation
+### How do you calculate masses using a balanced equation?
 
 16 g of methane burns completely in oxygen, and the molar masses are
 16 g/mol for CH₄, 32 g/mol for O₂, 44 g/mol for CO₂ and 18 g/mol for
@@ -204,7 +202,7 @@ $2 \times 18 = 36$ g.
 in, and 44 g plus 36 g is 80 g coming out. That is the conservation
 of mass, counted in grams.
 
-## What a balanced equation cannot tell you
+## What can a balanced equation not tell you?
 
 The equation fixes the proportions and says nothing about speed. 
 it does not say whether the reaction happens at all at room temperature,

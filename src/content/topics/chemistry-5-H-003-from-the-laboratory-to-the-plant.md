@@ -10,49 +10,49 @@ video: null
 duration: null
 cover: "A reaction that works in a flask has to survive a plant, and the plant decides whether it is worth building."
 ---
-A reaction that works in a flask can be a disaster in a plant, and the distance between the two is measured in tonnes per year. Chemical engineering is the discipline of closing that distance: designing a reaction into a set of vessels, pipes, temperatures, and pressures that will still be running in twenty years.
+How does a flask reaction become a plant process? A reaction that works in a flask can be a disaster in a plant, and the distance between the two is measured in tonnes per year. Chemical engineering is the discipline that closes that distance, designing a reaction into a set of vessels, pipes, temperatures, and pressures that will still be running in twenty years.
 
-## What an engineer actually designs
+## What does an engineer actually design?
 
-**A chemical engineer uses chemistry, physics, mathematics, biology, and economics to efficiently use, produce, design, transport and transform energy and materials.** And the work ranges from nanotechnology in the laboratory to large-scale industrial processes that convert raw materials into useful forms, and it includes safety assessments, process design, modeling, control engineering, and operating instructions.
+**A chemical engineer uses chemistry, physics, mathematics, biology, and economics to efficiently use, produce, design, transport and transform energy and materials.** The work ranges from nanotechnology in the laboratory to large-scale industrial processes that convert raw materials into useful forms, and it includes safety assessments, process design, modeling, control engineering, and operating instructions.
 
-**The design is broken into two kinds of operation.** And unit operations, such as crystallization, filtration, drying and evaporation, prepare reactants, purify and separate products, recycle unspent reactants, and control energy transfer in reactors.
+**The design is broken into two kinds of operation.** Unit operations, such as crystallization, filtration, drying and evaporation, prepare reactants, purify and separate products, recycle unspent reactants, and control energy transfer in reactors.
 
-**The physics that has to be modeled is transport.** And modeling and analysis of transport phenomena is essential for many industrial applications, and transport phenomena involve fluid dynamics, heat transfer and mass transfer, which are governed mainly by momentum transfer, energy transfer and transport of chemical species.
+**The physics that has to be modeled is transport.** Modeling and analysis of transport phenomena is essential for many industrial applications, and transport phenomena involve fluid dynamics, heat transfer and mass transfer, which are governed mainly by momentum transfer, energy transfer and transport of chemical species.
 
-**The drawing that carries the whole design is the process flow diagram.** And process design requires the definition of equipment types and sizes as well as how they are connected and the materials of construction, and the details are often printed on a process flow diagram, used to control the capacity and reliability of a new or existing factory.
+**The drawing that carries the whole design is the process flow diagram.** Process design requires the definition of equipment types and sizes as well as how they are connected and the materials of construction, and the details are often printed on a process flow diagram, used to control the capacity and reliability of a new or existing factory.
 
-## The classic case: sulfuric acid
+## What is the classic case involving sulfuric acid?
 
-**The contact process is the textbook demonstration of how a reaction is built into a plant.** And it has four stages: sulfur and oxygen are combined to form sulfur dioxide, which is purified; excess oxygen is added to the sulfur dioxide in the presence of vanadium pentoxide at 450 °C and 1 to 2 atm; the sulfur trioxide is added to sulfuric acid to give oleum; and the oleum is added to water to form sulfuric acid.
+**The contact process is the textbook demonstration of how a reaction is built into a plant.** It has four stages: sulfur and oxygen are combined to form sulfur dioxide, which is purified; excess oxygen is added to the sulfur dioxide in the presence of vanadium pentoxide at 450 °C and 1 to 2 atm; the sulfur trioxide is added to sulfuric acid to give oleum; and the oleum is added to water to form sulfuric acid.
 
-**The second stage is a compromise between equilibrium and rate.** And the reaction is
+**The second stage is a compromise between equilibrium and rate.** The reaction is
 
 $$
 \mathrm{2\,SO_2(g) + O_2(g) \rightleftharpoons 2\,SO_3(g)}
 $$
 
-**It is exothermic, with an enthalpy change of -197 kJ per mole of reaction.** And by Le Chatelier's principle lower temperatures favor the formation of sulfur trioxide, but if the temperature is too low the reaction rate becomes uneconomical, and in industrial practice the oxidation is carried out at about 420 to 620 °C over vanadium(V) oxide catalysts, typically around 450 °C, at near-atmospheric pressure. Below that range the catalyst is deactivated by vanadium(IV) compounds.
+**It is exothermic, with an enthalpy change of -197 kJ per mole of reaction.** By Le Chatelier's principle lower temperatures favor the formation of sulfur trioxide, but if the temperature is too low the reaction rate becomes uneconomical, and in industrial practice the oxidation is carried out at about 420 to 620 °C over vanadium(V) oxide catalysts, typically around 450 °C, at near-atmospheric pressure. Below that range the catalyst is deactivated by vanadium(IV) compounds.
 
-**The heat is handled by design, not by accident.** And to conserve energy the mixture is heated by exhaust gases through heat exchangers, and the sulfur trioxide is dissolved in concentrated sulfuric acid in the absorption tower to form oleum rather than added directly to water, because that reaction is so exothermic that acidic vapors and mists form instead of a liquid.
+**The heat is handled by design, not by accident.** To conserve energy the mixture is heated by exhaust gases through heat exchangers, and the sulfur trioxide is dissolved in concentrated sulfuric acid in the absorption tower to form oleum rather than added directly to water, because that reaction is so exothermic that acidic vapors and mists form instead of a liquid.
 
-## Yield and scale
+## How do yield and scale affect plant economics?
 
-**The economics of a plant are set by the yield and the scale.** And a reaction that gives 95% yield in a flask gives a different number in a plant, because the plant runs on a continuous feed and product stream, and the unreacted material is recycled rather than thrown away.
+**The economics of a plant are set by the yield and the scale.** A reaction that gives 95% yield in a flask gives a different number in a plant, because the plant runs on a continuous feed and product stream, and the unreacted material is recycled rather than thrown away.
 
-**Specialty chemicals are the opposite case.** And specialty and fine chemical manufacturing are mostly made in discrete batch processes, and those manufacturers are often found in multi-sector business parks.
+**Specialty chemicals are the opposite case.** Specialty and fine chemical manufacturing are mostly made in discrete batch processes, and those manufacturers are often found in multi-sector business parks.
 
-## Safety
+## How does scale affect industrial safety?
 
-**The history of industrial accidents is a history of scale.** And the 1974 Flixborough disaster in the United Kingdom resulted in 28 deaths, as well as damage to a chemical plant and three nearby villages, and the 1984 Bhopal disaster in India resulted in at least 4,000 deaths.
+**The history of industrial accidents is a history of scale.** The 1974 Flixborough disaster in the United Kingdom resulted in 28 deaths, as well as damage to a chemical plant and three nearby villages, and the 1984 Bhopal disaster in India resulted in at least 4,000 deaths.
 
-**Those incidents changed the profession.** And they affected the reputation of the trade as industrial safety and environmental protection were given more focus, and in response the IChemE required safety to be part of every degree course it accredited after 1982, and by the 1970s legislation and monitoring agencies had been instituted in various countries, and the systematic application of safety principles to process plants became a discipline, known as process safety.
+**Those incidents changed the profession.** They affected the reputation of the trade as industrial safety and environmental protection were given more focus, and in response the IChemE required safety to be part of every degree course it accredited after 1982, and by the 1970s legislation and monitoring agencies had been instituted in various countries, and the systematic application of safety principles to process plants became a discipline, known as process safety.
 
-**The environmental argument grew alongside the safety argument.** And Silent Spring, published in 1962, alerted its readers to the harmful effects of DDT, and green chemistry emerged from the same period, with the design of products and processes that reduce or eliminate the use and generation of hazardous substances.
+**The environmental argument grew alongside the safety argument.** Silent Spring, published in 1962, alerted its readers to the harmful effects of DDT, and green chemistry emerged from the same period, with the design of products and processes that reduce or eliminate the use and generation of hazardous substances.
 
-## Worked calculation: the heat from an exothermic reaction
+## How do you calculate heat from an exothermic reaction?
 
-**The heat duty of a reactor is what decides how much cooling it needs.** And take the oxidation stage of the contact process, and suppose a plant oxidizes 100000 mol of sulfur dioxide per hour, and the enthalpy change is -197 kJ per mole of reaction as written, which consumes 2 mol of sulfur dioxide.
+**The heat duty of a reactor is what decides how much cooling it needs.** Take the oxidation stage of the contact process, and suppose a plant oxidizes 100000 mol of sulfur dioxide per hour, and the enthalpy change is -197 kJ per mole of reaction as written, which consumes 2 mol of sulfur dioxide.
 
 **The heat released per hour is**
 
@@ -60,13 +60,13 @@ $$
 Q = 100000\ \mathrm{mol} \times \frac{197\ \mathrm{kJ}}{2\ \mathrm{mol}} = 9.85 \times 10^6\ \mathrm{kJ\,h^{-1}}
 $$
 
-**That is a rate of about 2.74 megawatts of heat to remove.** And the calculation in watts is
+**That is a rate of about 2.74 megawatts of heat to remove.** The calculation in watts is
 
 $$
 P = \frac{9.85 \times 10^6\ \mathrm{kJ\,h^{-1}}}{3600\ \mathrm{s\,h^{-1}}} \times 10^3\ \mathrm{W\,kJ^{-1}} = 2.74 \times 10^6\ \mathrm{W}
 $$
 
-**That number sets the size of the heat exchanger.** And if the coolant enters and leaves at a temperature difference of 30 K, then the mass flow rate of the coolant follows from the heat capacity of water, which is about 4.18 kJ per kilogram per kelvin, so
+**That number sets the size of the heat exchanger.** If the coolant enters and leaves at a temperature difference of 30 K, then the mass flow rate of the coolant follows from the heat capacity of water, which is about 4.18 kJ per kilogram per kelvin, so
 
 $$
 \dot{m} = \frac{9.85 \times 10^6}{4.18 \times 30} = 7.85 \times 10^4\ \mathrm{kg\,h^{-1}}

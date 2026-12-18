@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Three ways heat crosses a boundary, and the one that works even through a vacuum."
 ---
-Heat is always on the move, from somewhere hotter to somewhere cooler.
-It moves in three quite different ways, which is why a metal spoon,
-a radiator and the Sun all heat you differently.
+How does heat move? Heat is always on the move, from somewhere hotter to somewhere cooler. It moves in three quite different ways, which is why a metal spoon, a radiator and the Sun all heat you differently.
 
-## The three mechanisms
+## What are the three mechanisms of heat transfer?
 
-### Conduction
+### What is conduction?
 
 **Conduction** is the direct microscopic exchange of kinetic energy of
 particles — molecules, or lattice waves in a solid — through the boundary
@@ -37,7 +35,7 @@ second across a gap, because the particles are far apart. Water
 conducts about four hundred times better than air, but nowhere near as
 well as a metal.
 
-### Convection
+### What is convection?
 
 **Convection** is when the bulk flow of a fluid carries its heat through
 the fluid. All convective processes also move heat partly by
@@ -59,7 +57,7 @@ warms up and rises too. You get a circulating loop.
 up a chimney.** Convection is also why a heated room has warm air
 collecting near the ceiling.
 
-### Radiation
+### What is thermal radiation?
 
 **Thermal radiation** is the transfer of energy by photons, or
 electromagnetic waves. It travels through a vacuum, or any transparent
@@ -72,7 +70,7 @@ radiation.
 Radiation is also the only mechanism that works with no matter in between
 at all. Everything else needs something to pass the energy along.
 
-## Which one dominates
+## Which heat transfer mechanism dominates?
 
 In practice they overlap, often in the same system at once.
 
@@ -93,7 +91,7 @@ up the chimney. Conduction into the hearth.
 The atmosphere then moves it around by convection, and the ground
 passes it on by conduction.
 
-## The rule that governs the direction
+## What rule governs the direction of heat flow?
 
 **Spontaneous heat transfer always occurs from a region of high
 temperature to a region of lower temperature**, as the second law of
@@ -106,7 +104,7 @@ You can heat a cold spoon in a mug, and it will warm up — but it will
 never become warmer than the tea. The tea will cool down until it
 matches the spoon. They meet in the middle.
 
-## Heat transfer is a path quantity
+## Why is heat transfer a path quantity?
 
 One more piece of terminology worth having, because it explains why the
 amount of heat depends on *how* you did something.
@@ -120,7 +118,7 @@ Two different routes between the same two states transfer different
 amounts of heat. That is the same idea as the work being path-dependent,
 and it is why heat and work are treated differently from internal energy.
 
-## How fast the heat flows
+## How fast does heat flow?
 
 Conduction has an equation, and it is a rate:
 
@@ -148,14 +146,14 @@ $Q/t = 0.6 \times 10 \times 20 / 0.20 = 600$ W.
 which is exactly half, and a thicker wall leaking less heat is what the
 equation is for.
 
-## What the equation cannot tell you
+## What can the equation not tell you?
 
 That equation is conduction only, and it has nothing to say about a
 flame heating your face across a gap. Radiation follows its own law,
 where the power goes as the fourth power of the temperature, so a surface
 at twice the absolute temperature radiates sixteen times as much.
 
-## Where it shows up in daily life
+## Where does heat transfer show up in daily life?
 
 This is the whole of insulation. A vacuum flask removes the air
 between two walls, which kills conduction and convection at once, and

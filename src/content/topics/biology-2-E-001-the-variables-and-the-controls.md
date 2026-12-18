@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "What you change, what you measure, what you hold still. The design of an experiment is where most results are won or lost."
 ---
-A good experiment is a machine for removing explanations. Every part of the design is there to rule something out, and the parts are the variables, the controls, the repeats and the blinding.
+What makes a good experiment a machine for removing explanations? Every part of the design is there to rule something out, and the parts are the variables, the controls, the repeats and the blinding.
 
 This lesson is about that machinery.
 
-## The three variables
+## What are the three variables in an experiment?
 
 Every experiment has exactly three kinds of variable, and sorting them out is most of the design.
 
@@ -37,7 +37,7 @@ The **controlled variables** are everything else, and they are held constant so 
 
 Every row in the controlled column is there for a reason, and if you cannot say what a variable is doing there, it does not belong there.
 
-## The control group
+## What does a control group do?
 
 The **control group** receives no treatment, and it gives you the baseline, and without it you have no way of knowing whether your result means anything at all. There are two kinds, and they do different jobs.
 
@@ -45,7 +45,7 @@ A **negative control** is the group that gets the procedure without the active i
 
 A **positive control** is a group given something already known to work, and it tells you whether the experiment could have detected the effect at all. If the positive control shows nothing, then something is wrong with the setup, and you learn that before you waste a month collecting data. The placebo. A **placebo** is an inactive substance that looks like the treatment, and it works partly because of what the person expects, and the reason for a placebo group is to measure that expectation effect and subtract it out.
 
-## Replication, randomization, blinding
+## What are replication, randomization and blinding?
 
 Three more decisions separate a convincing experiment from a weak one.
 
@@ -55,7 +55,7 @@ Three more decisions separate a convincing experiment from a weak one.
 
 **Blinding** means the person taking the measurements does not know which group each subject is in, and it works because expectation changes what you measure, and if you know which plant got the fertilizer, you will measure that plant more carefully than the other one, and the difference will show up in the data as a treatment effect that is not one. A **double-blind** design blinds both the person setting the experiment up and the person measuring it, and it is the standard in drug trials, where the person handing out the pills and the person analyzing the results both do not know which is which.
 
-### Worked calculation: how many subjects you need
+### How do you calculate how many subjects you need?
 
 The sample size follows from how big an effect you hope to detect, and this is where design meets statistics.
 
@@ -81,7 +81,7 @@ $$
 
 A 1 centimeter effect needs 36 plants per group, four times as many, and a half centimeter effect needs 144 per group. The lesson. **Halving the effect you hope to detect quadruples the work**. That is why a study that finds nothing may simply have been too small, and it is the reason the same experiment done twice with different sample sizes can give different answers, and it is why a null result needs to be reported with the effect size it could have detected.
 
-## Order and timing
+## Why do order and timing matter in an experiment?
 
 Two more things catch people out.
 

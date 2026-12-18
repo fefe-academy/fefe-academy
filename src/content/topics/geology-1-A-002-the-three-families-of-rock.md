@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "Every rock in the world belongs to one of three families, and each family records a different chapter of the Earth's story."
 ---
-There are thousands of rock names in the geological literature, and every one of them is a member of one of three families. The family is not an aesthetic judgment. It is a record of how the rock came to be, and once you can read that record, the rock tells you about the temperature, the pressure and the water that were around when it formed.
+What do the three families of rock record? There are thousands of rock names in the geological literature, and every one of them is a member of one of three families. The family is not an aesthetic judgment. It is a record of how the rock came to be, and once you can read that record, the rock tells you about the temperature, the pressure and the water that were around when it formed.
 
-## The three families
+## What are the three families of rock?
 
 **Igneous rock** formed by the cooling and crystallization of magma or lava. **Sedimentary rock** formed from material that was deposited at the surface and then hardened. **Metamorphic rock** formed when existing rock was changed in the solid state by heat, pressure and chemically active fluids, without ever melting.
 
@@ -20,7 +20,7 @@ That is the whole classification, and it is a classification by origin rather th
 
 The melting point of most rocks lies somewhere between 600 and 1,200 degrees Celsius, and below that temperature a rock does not melt but it does change, and the change is called metamorphism.
 
-## Igneous rock: cooling tells you the story
+## What does cooling tell you about igneous rock?
 
 Igneous rocks divide cleanly by where the cooling happened.
 
@@ -32,7 +32,7 @@ Granite is the classic intrusive rock and basalt is the classic extrusive one, a
 
 The intrusive bodies have their own names based on their shape and their relation to the country rock they intruded: batholiths and stocks are large irregular bodies, sills are sheets that run parallel to the layering, and dikes are sheets that cut across it.
 
-## Sedimentary rock: three ways to make it
+## What are the three ways to make sedimentary rock?
 
 Sedimentary rocks come in three flavors, and the flavor tells you about the environment that produced them.
 
@@ -44,7 +44,7 @@ Sedimentary rocks come in three flavors, and the flavor tells you about the envi
 
 Then there is lithification, the turning of loose sediment into rock, and it comes in two parts: compaction, where the weight of the overlying material squeezes the pore space out, and cementation, where minerals precipitate in that pore space and glue the grains together.
 
-## Metamorphic rock: changed in the solid state
+## How is metamorphic rock changed in the solid state?
 
 Metamorphic rock is any rock that has been altered in the solid state, and it is graded by how much it has been changed, from slightly altered slate through schist and gneiss up to fully melted rock again.
 
@@ -52,7 +52,7 @@ The grade depends on the temperature and the pressure, and those two are not the
 
 Metamorphic rocks are divided by texture: the foliated ones have platy minerals aligned into bands, and the non-foliated ones do not, and the difference tells you which kind of pressure did the work.
 
-## Worked calculation: naming a clastic rock
+## How do you name a clastic rock?
 
 Here is the grain-size scheme that geologists actually use, called the Udden-Wentworth scale, and it is the naming rule for every clastic rock.
 
@@ -65,7 +65,7 @@ Suppose you sieve 1,000 grains from a bed and count 12 of gravel, 640 of sand, 2
 
 The mud fraction, which is silt plus clay, is 280 plus 68, which is 348 grains out of 1,000, which is 34.8 percent. A rock is called a mudrock when the mud fraction is more than half, and this one is well under half, so the rock is a sandstone.
 
-### Worked calculation: reading a cooling history
+### How do you read a cooling history?
 
 The same logic works for igneous rock, because cooling rate and grain size travel together.
 

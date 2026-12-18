@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "The Earth is the third planet from the Sun and the only one with liquid water on its surface, and that accident of position shapes everything."
 ---
-The Earth is the third rock from the Sun, and it is the only one we know of with oceans of liquid water at its surface. That fact is not luck in any cosmic sense, but it is a consequence of where the Earth happens to sit and what it happens to be made of.
+Why does the Earth have oceans of liquid water at its surface? The Earth is the third rock from the Sun, and it is the only one we know of with oceans of liquid water at its surface. That fact is not luck in any cosmic sense, but it is a consequence of where the Earth happens to sit and what it happens to be made of.
 
-## The neighborhood
+## What is the Earth's neighborhood like?
 
 The solar system formed about 4.6 billion years ago when a dense region of a molecular cloud collapsed, and most of the material that fell toward the center of that cloud became the Sun, and the rest formed a disc of gas and dust from which the planets assembled.
 
@@ -22,7 +22,7 @@ The Earth orbits at a distance where one astronomical unit, or about 149.6 milli
 
 The four rocky planets, Mercury, Venus, Earth and Mars, sit inside the frost line at roughly 5 astronomical units, and beyond it are the two gas giants and the two ice giants.
 
-## Why there is water here
+## Why is there water here?
 
 The frost line is the distance from the Sun beyond which it is cold enough for water to freeze, and it is why the inner planets are rock and metal and the outer ones are mostly gas and ice.
 
@@ -32,7 +32,7 @@ Mars has a thin atmosphere and lost most of it, and its surface pressure is belo
 
 The Earth has both, and it has had them for most of its history, and that is the whole reason there is geology to study and biology to describe.
 
-## The Moon, and the tides
+## How are the Moon and tides connected?
 
 The Earth is the largest of the four rocky planets, and it is 81 times as massive as the Moon, and it is the densest planet in the solar system.
 
@@ -42,7 +42,7 @@ The Moon also does something for the Earth that nothing else does, and that is t
 
 That matters for geology, because tides slow the Earth's rotation, and they do it steadily, and the day gets a little shorter every century, and the tidal rhythm is written into the growth rings of corals and the shells of creatures with a daily growth cycle.
 
-## Worked calculation: the speed of the Earth's orbit
+## How do you calculate the Earth's orbital speed?
 
 Here is a calculation that makes the orbit concrete.
 
@@ -58,7 +58,7 @@ The numerator is $9.40 \times 10^{11}$ meters, and dividing by $3.156 \times 10^
 
 That is the speed the Earth is carrying you around the Sun at, every second of every day, without you feeling it at all.
 
-### Worked calculation: a light-second at the Earth's distance
+### How long does sunlight take to reach Earth?
 
 Light travels at 299,792 kilometers per second, and so sunlight takes about
 
@@ -68,7 +68,7 @@ $$
 
 That is eight and a half minutes. When you stand in the open on a clear day, the sunlight on your face left the Sun eight and a half minutes ago, and if the Sun went out right now you would carry on seeing it for another eight and a half minutes before it went out.
 
-## The shape of the Earth
+## What is the shape of the Earth?
 
 The Earth is not a perfect sphere, and it is an ellipsoid, bulging at the equator, and its diameter is 43 kilometers longer there than it is from pole to pole, and that bulge is caused by the rotation.
 

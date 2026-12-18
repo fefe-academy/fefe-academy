@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A pump that never stops, a set of pipes that branch into billions, and a blood pressure that tells you what is going wrong. The mechanics of circulation."
 ---
-The heart is a muscular pump that has been beating without a break since before you were born, and it will beat about 2.5 billion times over an average lifetime without ever taking a rest.
+How does the heart keep pumping blood without rest? The heart is a muscular pump that has been beating without a break since before you were born, and it will beat about 2.5 billion times over an average lifetime without ever taking a rest.
 
 This lesson is about how it does it, and about what the numbers that describe it actually mean.
 
-## The muscle and the beat
+## How does the heart's structure produce its beat?
 
 The heart sits in the **mediastinum**, the middle compartment of the chest, between the lungs, tilted slightly to the left, and it weighs **250 to 350 grams**, and it is about the size of your fist.
 
@@ -26,7 +26,7 @@ The wall itself has three layers, and the **myocardium** is the middle one, and 
 
 That 0.1 second delay is why the heart is a two-stage pump rather than one squeeze, and it is also what the **electrocardiogram** records, because the P wave is the atria and the QRS complex is the ventricles.
 
-## The circuit
+## How does blood travel around the double circuit?
 
 The blood goes round a **double circuit**, and the two halves are the pulmonary and the systemic circulations.
 
@@ -34,7 +34,7 @@ The **pulmonary circuit** is short. Blood leaves the right ventricle through the
 
 The **systemic circuit** is long, and it leaves the left ventricle through the **aorta**, which is the largest artery in the body at about 25 millimeters across, and it branches into the arteries, then arterioles, then capillaries, then venules, and then the veins, and the venae cavae return the blood to the right atrium. The one-way design. The four valves, the tricuspid, the pulmonary, the mitral and the aortic, open and close with each beat, and they are what stop the heart from pumping backward, and when a valve leaks or narrows, that is one of the four main things a heart valve can do wrong.
 
-## The tubes
+## How are blood vessels adapted to their jobs?
 
 The vessels are not a plumbing diagram, they are a set of trades-offs, and each vessel type is optimized for one job.
 
@@ -46,7 +46,7 @@ The vessels are not a plumbing diagram, they are a set of trades-offs, and each 
 
 **Veins** carry blood back, and they hold about **60 to 70 percent** of the body's blood volume at any time, and they have thin walls, and they have **valves** to stop blood running back down, and they rely on the leg muscles to pump, which is why walking helps your circulation.
 
-### Worked calculation: cardiac output and the pressure it makes
+### How do you calculate cardiac output and its pressure?
 
 The number that ties the whole system together is the **cardiac output**, and it is the product of the heart rate and the stroke volume.
 
@@ -76,7 +76,7 @@ $$
 
 The mean arterial pressure is the number that matters for the organs, because that is the pressure the capillaries actually work against, and it is what the kidneys filter against, and when it falls too low the kidneys start to fail. The scale of the job. The heart pumps about **7,000 liters of blood a day**, and with a blood volume of roughly **5 liters**, that means the entire blood supply goes round roughly 1,400 times a day.
 
-### Worked calculation: what happens when you exercise
+### How do you calculate what happens during exercise?
 
 The output has to rise by a factor of about five during hard exercise, and it does it by changing both terms.
 
@@ -94,7 +94,7 @@ $$
 
 Nearly four times the resting output. The heart rate is limited by how fast the myocardium can contract and refill, and that limit is what sets the maximum, and it is why the maximum heart rate falls by about one beat per minute per year of age after the mid-twenties.
 
-## What the blood carries
+## What does the blood carry?
 
 Blood is a **connective tissue** and it is about **45 percent cells** and **55 percent plasma**, and the plasma is 90 percent water and 10 percent proteins, and most of those proteins are the **clotting factors** and **immunoglobulins**.
 
@@ -102,7 +102,7 @@ The **red blood cells** are the most abundant, and there are about **5 million p
 
 The **white blood cells** are the immune cells, and there are far fewer of them, on the order of 7,000 per microliter, and they are divided into the **granulocytes**, which are the neutrophils, eosinophils and basophils, and the **agranulocytes**, which are the lymphocytes and the monocytes. The **platelets**, which are cell fragments rather than whole cells, and they number about 250,000 per microliter, and their job is to plug small damaged vessels.
 
-## The diseases
+## What diseases can affect the heart and circulation?
 
 Cardiovascular disease is the largest cause of death in the world, and it accounts for roughly **30 percent** of all deaths globally, and more than three quarters of that is coronary artery disease and stroke.
 

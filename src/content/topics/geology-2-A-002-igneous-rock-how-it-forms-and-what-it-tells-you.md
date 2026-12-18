@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Every igneous rock is a thermometer that was left in the ground. Its grain size records how fast it cooled, and where."
 ---
-Igneous rock is rock that formed from magma or lava, and the cooling rate is written into its texture with a precision that is hard to match in any other branch of geology.
+How does igneous rock form and what does it tell you? Igneous rock is rock that formed from magma or lava, and the cooling rate is written into its texture with a precision that is hard to match in any other branch of geology.
 
-The rule is simple: **slow cooling gives big crystals, fast cooling gives small ones.** And everything else in this lesson follows from that.
+The rule is simple: **slow cooling gives big crystals, fast cooling gives small ones.** Everything else in this lesson follows from that.
 
-## Magma and lava
+## What are magma and lava?
 
 The story starts with magma, which is molten rock underground, and lava, which is magma that has reached the surface.
 
@@ -26,7 +26,7 @@ Magma is not just melted granite. Its composition, and the temperature at which 
 
 The silica content sets the melting point: a basaltic magma melts at around 1,100 to 1,200 degrees Celsius, while a granitic one needs about 650 to 900, which is why silica-rich magma stays liquid at lower temperatures.
 
-## Intrusive and extrusive
+## What are intrusive and extrusive rocks?
 
 The two settings of cooling are **intrusive** and **extrusive**.
 
@@ -38,17 +38,17 @@ If the cooling was so fast that no crystals formed at all, the result is volcani
 
 The intrusive bodies have their own names by shape. **Batholiths** and **stocks** are large irregular bodies, and **sills** are sheets running parallel to the layering, and **dikes** cut across it, and **laccoliths** are mushroom-shaped intrusions that dome the layers above them.
 
-## The rock cycle in one process
+## How does the rock cycle work in one process?
 
 Igneous rock is the entry point of the rock cycle, and it is worth seeing the whole loop before going further.
 
 Magma cools and crystallizes into igneous rock. Then weathering and erosion break that igneous rock down into sediment. Then deposition and lithification turn the sediment into sedimentary rock. Then heat and pressure change that into metamorphic rock. Then further heating melts it back into magma.
 
-This is the crucial point: **there is no fixed order.** And a piece of granite can be melted and re-erupted as basalt, and a sandstone can be buried and melted without ever becoming metamorphic rock, and a metamorphic rock can be uplifted and eroded and re-deposited as sediment.
+This is the crucial point: **there is no fixed order.** A piece of granite can be melted and re-erupted as basalt, and a sandstone can be buried and melted without ever becoming metamorphic rock, and a metamorphic rock can be uplifted and eroded and re-deposited as sediment.
 
 The cycle has no fixed start and no fixed end, and it is driven entirely by the three great engines: heat from below, gravity, and water.
 
-## Worked calculation: how long does it take to cool?
+## How do you calculate how long cooling takes?
 
 The grain size of an igneous rock is set by how long the crystals had to grow, and cooling time in turn depends on how far the magma is from the surface.
 
@@ -60,7 +60,7 @@ $$
 
 This is the law behind the practical observation that a small dike and a large batholith made of the same magma look completely different.
 
-### Worked calculation
+### How much longer does the sill take to cool?
 
 Suppose a 10-meter-thick dike of basalt cools in about 1,000 years. The same basalt as a 100-meter-thick sill cools much more slowly.
 
@@ -70,7 +70,7 @@ The sill takes about 100,000 years to cool instead of 1,000. With a cooling rate
 
 That is why the coarse-grained gabbro of a large intrusion looks nothing like the fine-grained basalt of a lava flow, even though their chemistry is nearly identical.
 
-## The volcanic rock cycle in practice
+## How does the volcanic rock cycle work in practice?
 
 Volcanoes are the visible part of this, and their settings are predictable.
 

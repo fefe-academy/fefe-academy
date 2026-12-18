@@ -11,17 +11,16 @@ duration: null
 cover: "A cube, a cylinder and a pyramid are built from the same handful of numbers: faces, edges, vertices, surface area and volume. Here is how they work."
 ---
 
-A cube has 6 faces, 12 edges and 8 vertices. Does a square-based pyramid, except it has 5 faces and 5 vertices and 8 edges. You can work out one of those numbers from the others, and that is because the counting is constrained in a very specific way.
 
-This lesson is about the solids: how they are named, how many faces, edges and vertices they have, and the formulas for their volume and surface area.
+How are the numbers of faces, edges and vertices of a solid related? A cube has 6 faces, 12 edges and 8 vertices, while a square-based pyramid has 5 faces, 5 vertices and 8 edges. You can work out one of those numbers from the others, and that is because the counting is constrained in a very specific way.
 
-## Naming the parts
+## How are solids and their parts named?
 
 A **solid** is a three-dimensional shape, and it is built from flat **faces** joined along **edges**, and the corners where edges meet are **vertices**. A **polyhedron** is any solid made entirely of flat polygonal faces.
 
 Some solids have special names because they are so common. A **prism** is a solid with two identical parallel faces, called the bases, joined by parallelogram sides. A **cuboid** is a rectangular prism, and a **cube** is a prism whose faces are all squares. A **pyramid** has one polygonal base and triangular faces meeting at a single point above it, the **apex**. A **cylinder** has two circular bases and a curved side. A **cone** has one circular base and a curved surface meeting at an apex. A **sphere** has no faces at all, because its whole surface is curved.
 
-## Euler's formula
+## What is Euler's formula?
 
 Here is the constraint that governs all of them. For any polyhedron, the number of faces plus the number of vertices is always two more than the number of edges. This is **Euler's formula**:
 
@@ -31,23 +30,23 @@ $$
 
 For the cube it gives $6 + 8 = 12 + 2$, which is 14 on both sides, and it works. For a square-based pyramid it gives $5 + 5 = 8 + 2$, which is 10 on both sides.
 
-### Worked calculation: finding the missing number
+### How do you find the missing number?
 
 You are told a prism has 7 faces, and you want the number of edges. A prism with $n$ sides on its base has $n + 2$ faces, 2 bases of $n$ sides each, and $n$ edges joining them, so $3n$ edges. A prism with 7 faces has 5-sided bases, so it has $5 \times 3 = 15$ edges. Euler's formula confirms it: $7 + 10 = 15 + 2$, and $17 = 17$.
 
-## The five Platonic solids
+## What are the five Platonic solids?
 
 There are only five polyhedra in which every face is the same regular polygon and the same number of faces meet at every vertex. They are the **Platonic solids**, and they were cataloged by Plato, and they have been known since the time of the Pythagoreans. They are the tetrahedron, the cube, the octahedron, the dodecahedron and the icosahedron, and they are the only convex polyhedra that tile space perfectly.
 
 The reason only five exist is a counting argument. If each face has $p$ sides and $q$ faces meet at each vertex, then $1/p + 1/q$ must exceed $1/2$, and the integer solutions of that inequality are exactly the five solids.
 
-## Volume
+## How is volume measured and calculated?
 
 **Volume** measures the space inside. The formulas come from the same idea as before, from counting how many unit cubes fit, and the general shape of most of them is base area times height.
 
 A cuboid with sides $l$, $w$ and $h$ has volume $lwh$, and a cube of side $a$ has volume $a^3$. A prism has volume $Bh$, where $B$ is the area of the base. A pyramid has one third of that, $V = \frac{1}{3}Bh$. A cylinder has volume $\pi r^2 h$. A cone has one third of that, $V = \frac{1}{3}\pi r^2 h$. A sphere has volume $\frac{4}{3}\pi r^3$.
 
-### Worked calculation: a cylinder and a cone
+### How do you calculate cylinder and cone volumes?
 
 A cylindrical tank has a radius of 0.5 m and a height of 1.2 m, and its volume is $\pi \times 0.5^2 \times 1.2$, which is about 0.94 cubic meters, which is 940 liters.
 
@@ -57,7 +56,7 @@ $$
 V_{\text{cone}} = \tfrac{1}{3}\pi r^2 h \approx 0.31 \text{ m}^3
 $$
 
-## Surface area
+## How is surface area measured and calculated?
 
 **Surface area** measures the total area of the outside, and it is what you need when you are painting, cladding or wrapping something. For a cuboid of sides $l$, $w$ and $h$, it is $2(lw + lh + wh)$, because there are two faces of each of the three kinds.
 
@@ -65,7 +64,7 @@ For a cylinder, the curved surface unrolls into a rectangle of width equal to th
 
 For a sphere the surface area is $4\pi r^2$, which is interesting because it is exactly the area of four great circles of the same radius, and that fact is what Archimedes discovered and what he used to prove that the sphere is the shape that encloses the greatest volume for a given surface area.
 
-### Worked calculation: surface area of a cylinder
+### How do you find a cylinder's surface area?
 
 A cylinder has radius 0.5 m and height 1.2 m. The total surface area is $2\pi r(r+h)$, which is $2\pi \times 0.5 \times 1.7$, which is about 5.34 square meters.
 
@@ -73,7 +72,7 @@ $$
 A = 2\pi r(r+h) = 2\pi(0.5)(1.7) \approx 5.34 \text{ m}^2
 $$
 
-## Nets, and why they matter
+## What are nets and why do they matter?
 
 A **net** is the flat pattern you cut a solid into so that you can fold it up. Every solid has nets, and the number of distinct nets varies: a cube has eleven, and a tetrahedron has two, and a square pyramid has eight.
 

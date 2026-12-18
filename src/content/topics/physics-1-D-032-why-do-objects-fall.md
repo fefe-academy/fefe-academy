@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "The heaviest thing and the lightest thing fall at the same speed, and it took the world two thousand years to be sure."
 ---
-Drop a hammer and a feather. The hammer lands first. Every
-time. It is one of the most reliable facts in ordinary experience.
+Why do objects fall? Gravity pulls them, and in a vacuum all objects accelerate equally; in ordinary experience, a dropped hammer lands before a feather every time, one of the most reliable facts.
 
 In a vacuum, with no air to blame, they land together. Every time.
 Which is stranger, and much harder to believe.
 
-## The wrong answer that held for two thousand years
+## What wrong answer held for two thousand years?
 
 Aristotle got this wrong, and so did everybody after him for a very
 long time. The Aristotelian answer was that heavier things fall faster
@@ -25,7 +24,7 @@ everything, and heavy things have more of a claim on it.
 
 It is completely intuitive. It is also wrong.
 
-## The evidence that broke it
+## What evidence broke the wrong answer?
 
 The mid-sixteenth century is when the experiments start. Domingo
 de Soto wrote in 1551 that bodies in free fall accelerate uniformly. 
@@ -43,7 +42,7 @@ enough that the effect of air resistance could not be mistaken for the
 effect of mass. Stevin was removing the confound three hundred years
 before anybody had the word for it.
 
-## Galileo finished the job
+## How did Galileo finish the job?
 
 Galileo took the argument further, and his method was the modern one.
 He did not drop objects — he rolled them down a gentle slope.
@@ -63,7 +62,7 @@ it hit the water. His careful measurements of balls rolling down
 inclines established firmly that gravitational acceleration is the same
 for every object.
 
-## The real reason
+## What is the real reason?
 
 Now the physics, and it comes straight from Newton's second law.
 
@@ -87,7 +86,7 @@ $$
 g = \frac{GM}{r^2} \approx 9.8\ \text{m/s}^2
 $$
 
-**The mass cancels.** And that is the whole reason.
+**The mass cancels.** That is the whole reason.
 
 It means something remarkable: a feather and a football, in a vacuum,
 accelerate at exactly the same rate and land at exactly the same time.
@@ -114,7 +113,7 @@ $$
 v^2 = u^2 + 2as
 $$
 
-### Worked example
+### How do you calculate fall time and landing speed?
 
 A ball is dropped from rest from a height of 45 m. How long does
 it take to reach the ground, and how fast is it going when it lands?
@@ -130,7 +129,7 @@ speed, in meters per second.
 
 *Step five, the check:* $v^2 = 883$, and $u^2 + 2as = 0 + 2 \times 9.81 \times 45 = 883$. A fall of 45 m takes a bit over three seconds, which sounds right.
 
-## But the feather still falls slowly in air
+## Why does a feather fall slowly in air?
 
 In air, the feather does fall slowly. The reason is not that it
 is less affected by gravity.
@@ -143,10 +142,10 @@ velocity quickly, and a low one.
 The ball is heavy and compact, so the resistance is a tiny fraction of
 its weight. It keeps accelerating almost as if it were in a vacuum.
 
-**The difference is entirely the air.** And remove the air and the
+**The difference is entirely the air.** Remove the air and the
 difference vanishes.
 
-## What would happen with no atmosphere
+## What would happen if there were no atmosphere?
 
 On the Moon there is no air to speak of, and that changes the story.
 Without air there is no drag, and without drag there is no terminal

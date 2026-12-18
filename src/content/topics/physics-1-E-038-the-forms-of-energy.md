@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Kinetic, potential, and everything else — and the fact that the labels are a convenience, not a law of nature."
 ---
-A rolling ball has energy. A raised ball has energy. A hot ball has
-energy. A charged ball has energy. It is the *same* energy in all
-four cases, wearing different clothes.
+What forms does energy take? A rolling ball has energy, a raised ball has energy, a hot ball has energy, and a charged ball has energy. It is the *same* energy in all four cases, wearing different clothes.
 
 This lesson is about the forms it wears.
 
-## The two families
+## What are the two families of energy?
 
 Energy comes in a huge variety of forms. They all fall into two
 families, and the division is simple.
@@ -29,7 +27,7 @@ or what is stored within it.
 Every form of energy belongs to one or the other — or, usually, a
 mixture of both.
 
-## The long list
+## What forms of energy are there?
 
 **Kinetic energy** — the energy of a moving object. A moving car, a
 falling stone, the molecules of a gas, the electrons in a wire.
@@ -57,7 +55,7 @@ waves, X-rays, infrared.
 **Rest energy** — the energy an object has simply by existing, because
 of its mass.
 
-## But the labels are a convenience
+## Are energy labels just a convenience?
 
 Here is the important caveat, and it is a subtle one.
 
@@ -75,7 +73,7 @@ atomic nucleus.
 These are useful labels for handling a particular situation. They are not
 separate things. They are bookkeeping entries.
 
-## The deeper trouble
+## Is heat a substance or a process?
 
 Here is the thing that took physics two hundred years to sort out:
 **whether heat is a substance or a process.**
@@ -97,7 +95,7 @@ was a fluid and work was a force times a distance, and there was no
 reason to think they were the same thing. After it, they were two names
 for one quantity.
 
-## The mechanical equivalent of heat
+## What is the mechanical equivalent of heat?
 
 Joule's result is an equation, and it is the moment two subjects
 became one. The energy a falling weight starts with is its
@@ -109,7 +107,7 @@ $$
 m_1 g h = m_2 c \Delta T
 $$
 
-### Worked calculation
+### How do you calculate the water's temperature rise?
 
 A 5.0 kg weight falls 2.0 m, turning a paddle in 200 g of water.
 
@@ -132,7 +130,7 @@ and a gram of water needs 4.184 J for a whole degree, so the rise has to
 land near a tenth of a degree. It does, which is why Joule's weights
 had to fall again and again before a thermometer moved.
 
-## One unit for all of it
+## Why use one unit for all energy?
 
 The forms can be traded because they are all counted in the same
 unit, the joule:
@@ -145,14 +143,14 @@ A slice of bread at 80 Calories is about 335,000 J of chemical
 energy. A kilowatt-hour on an electricity bill is 3.6 million J.
 A phone battery at 2,000 mAh and 3.7 V holds 26,640 J.
 
-## Where the accounting seems to go wrong
+## Where does energy accounting seem to go wrong?
 
 A ball dropped on a hard floor bounces lower every time, and the
 tempting conclusion is that energy has been used up. The books still
 balance, because each bounce turns a share of the kinetic energy into
 heat in the ball and the floor, and into sound in the air.
 
-## The forms are really the same thing
+## Are the forms really the same thing?
 
 The reason this matters is that the conservation of energy only works if
 all the forms are interchangeable.

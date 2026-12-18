@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "You cannot stop an earthquake. You can map where it will hurt, and you can build so that it does not."
 ---
-Nobody can prevent an earthquake, and nobody can call off a tsunami, and nobody can stop a hillside from failing. The whole of the discipline of reducing geological risk is about changing what happens next.
+What can be done about geological hazards that cannot be prevented? Nobody can prevent an earthquake, call off a tsunami, or stop a hillside from failing; the whole of the discipline of reducing geological risk is about changing what happens next.
 
 It comes down to four things: you map it, you regulate it, you build for it, and you prepare for it.
 
-## Mapping the hazard
+## How are geological hazards mapped?
 
 A hazard map is a map of where a given event is likely to happen, at a stated probability, over a stated time period.
 
@@ -32,7 +32,7 @@ A **flood hazard map**, better known as a flood plain map, shows the flood zone 
 
 The maps are now often digital, continuously updated layers rather than printed sheets, and that matters, because a map is only useful if it is current.
 
-## Regulating what gets built
+## How do we regulate what gets built?
 
 The map only matters if something is done with it, and that something is the **building code** and the **land use plan**.
 
@@ -44,7 +44,7 @@ The codes are written around the hazard. A region with a 1-in-200-year ground mo
 
 That is cheap mitigation, because the cheapest thing to do with a hazardous site is not to build on it.
 
-## What is actually effective
+## Which measures actually work?
 
 The honest state of the evidence is that some things work very well and some things do not.
 
@@ -56,7 +56,7 @@ The building code is the single most effective measure, because it applies to ev
 
 **Nature-based mitigation** is the newer tool, and it works with the process rather than against it. A **wetland** absorbs storm surge and stores flood water, and a **mangrove** does the same and holds the sediment with its roots, and **vegetation on slopes** slows mass wasting, and these are often cheaper and more durable than concrete.
 
-## Worked calculation: the value of a warning system
+## How do you calculate a warning system's value?
 
 Here is the calculation that justifies warning systems.
 
@@ -66,7 +66,7 @@ Suppose that with a warning system, 90 percent of the population evacuates in ti
 
 The mortality rate among those who evacuate is 0.001, and among those who do not, it is 0.3.
 
-### Worked calculation
+### What calculation justifies warning systems?
 
 With the warning system: 200,000 times 0.9 is 180,000 evacuated, and 20,000 left behind, and the deaths are $180000 \times 0.001 + 20000 \times 0.3 = 180 + 6000 = 6180$.
 
@@ -76,7 +76,7 @@ The warning system reduces the expected deaths from about 57,000 to about 6,000,
 
 The number that matters most is not the one in the calculation. It is that the whole calculation is only valid if the people who receive the warning know what to do with it, which is why preparedness and education are not a secondary measure but the condition on which the warning system works.
 
-### Worked calculation: the benefit of a setback
+### How do you calculate the benefit of a setback?
 
 Here is the simpler arithmetic of land use planning.
 

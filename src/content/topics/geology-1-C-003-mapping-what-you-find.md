@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A geological map is the compressed form of everything you saw in the field, and reading one is a skill you can learn in an afternoon."
 ---
-A geological map is a picture of what is under your feet, seen from above. The whole discipline of geological mapping is the art of turning a day's observations in a place into that picture over a whole area.
+What is a geological map? A geological map is a picture of what is under your feet, seen from above. The whole discipline of geological mapping is the art of turning a day's observations in a place into that picture over a whole area.
 
 The payoff is large, because the map is what lets the next person, or the next generation, use your observations without going back to the field.
 
-## What a geological map shows
+## What does a geological map show?
 
 Unlike an ordinary topographic map, a geological map shows **rock types and their ages** rather than just the shape of the ground.
 
@@ -26,7 +26,7 @@ The map also carries **structural information**: the traces of faults, the strik
 
 The oldest preserved geological map is the Turin papyrus, from about 1150 BCE, which shows the location of building stone and gold deposits in Egypt. The earliest geological map of the modern era is the 1771 *Map of Part of Auvergne*, which shows the lava flows of the extinct volcanoes there.
 
-## The two maps that go together
+## Which two maps go together?
 
 The topographic map and the geological map are read together, and each answers a question the other cannot.
 
@@ -36,11 +36,11 @@ The geological map shows the pattern of rocks across the surface. Where the two 
 
 There is a third map that comes up constantly: the **isopach map**, which shows the thickness of each rock unit rather than its rock type, and it is what you use to reconstruct how the sediment was deposited.
 
-## Reading a contour map
+## How do you read a contour map?
 
 The rules for reading contours are simple and worth learning properly, because they are used on every kind of map.
 
-**The gradient is always perpendicular to the contour lines.** And so where contours are close together the slope is steep, and where they are far apart the slope is gentle.
+**The gradient is always perpendicular to the contour lines.** Where contours are close together the slope is steep, and where they are far apart the slope is gentle.
 
 A contour line that forms a V shape pointing upslope points into a valley, and one that forms a V pointing downhill points into a ridge. The V always points uphill, and that is the single most useful thing to remember about contours.
 
@@ -50,7 +50,7 @@ The contours do not only describe the present. They also record the past, becaus
 
 That is the deeper point of mapping: the map is not only a description of what is there. It is an argument about how it got there, drawn in colors, and it can be checked by going back out and looking.
 
-## Worked calculation: slope from a contour map
+## How do you calculate slope from a contour map?
 
 Here is the standard calculation.
 
@@ -66,7 +66,7 @@ $$
 
 That is a slope of 1 in 10, which is about 5.7 degrees. You can convert it to an angle with the tangent: $\tan \theta = 0.10$, so $\theta \approx 5.7$ degrees.
 
-### Worked calculation: the length of a slope on the ground
+### How do you calculate slope length on the ground?
 
 That same slope has a real length along the ground, which is what a hiker would walk. The horizontal run is 200 meters and the rise is 20 meters, so the distance along the slope is
 

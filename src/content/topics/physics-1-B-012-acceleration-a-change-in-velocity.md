@@ -11,13 +11,12 @@ duration: null
 exerciseSheet: "/exercises/episode-012-acceleration-a-change-in-velocity.pdf"
 cover: "What acceleration means, how to measure it, and why turning a corner counts as speeding up."
 ---
-A cyclist is going round a bend at a steady twenty kilometers per hour.
-His speedometer does not move at all. Is he accelerating?
+Is a cyclist going round a bend at a steady twenty kilometers per hour accelerating? Yes, even though his speedometer does not move at all.
 
 Yes. That surprises almost everybody. Acceleration is not only about
 going faster. It is about anything about your motion changing.
 
-## What the word means
+## What does the word acceleration mean?
 
 Acceleration is how fast something's **velocity** is changing. It
 is not the same thing as how fast the thing is moving: one is a rate of
@@ -32,13 +31,13 @@ not changing, so the speedometer is still. His direction is changing
 the whole time round the corner. His velocity is changing, and so
 he is accelerating.
 
-## The unit
+## What is the unit of acceleration?
 
 The unit of acceleration is **meters per second squared**. Read it
 as meters per second, per second. It means that for every second that
 goes by, your speed changes by that many meters per second.
 
-## The formula
+## What is the formula for acceleration?
 
 The acceleration formula has the same shape as the speed formula.
 
@@ -63,7 +62,7 @@ steadily the average is very nearly the acceleration at any one moment,
 and for something that changes speed in a step, like a car hitting the
 brakes, the average tells you how hard the braking was overall.
 
-### Worked example
+### How do you work out average acceleration?
 
 A car accelerates from rest to 20 meters per second in 5 seconds. What is
 its average acceleration, and what does that mean for the car's speed each
@@ -89,7 +88,7 @@ A car that reaches 20 meters per second in 4 seconds is brisker still:
 brisk acceleration, and a family car can manage it, and a shopping
 trolley would have a hard time.
 
-### The one where the sign matters
+### How do you calculate acceleration when the sign matters?
 
 A train is doing 30 meters per second, and it slows down to 10 meters
 per second over 8 seconds.
@@ -110,7 +109,7 @@ the velocity is going down. The magnitude, the size of the change, is
 2.5 meters per second squared each second. A train braking is
 accelerating at minus 2.5.
 
-## The ways your motion can change
+## In what ways can your motion change?
 
 You can **speed up**, which is positive acceleration. You can
 **slow down**, which is negative acceleration. You can carry on at the
@@ -119,7 +118,7 @@ same speed but change direction, and that is acceleration too.
 A fourth case: nothing changes at all. A steady speed on a
 straight line. Then the acceleration is zero.
 
-## The sign of acceleration
+## What does the sign of acceleration mean?
 
 The sign of the acceleration is not decoration: it is the whole
 difference between speeding up and slowing down. A deceleration is
@@ -138,7 +137,7 @@ that is called a centripetal acceleration. That is what pushes the
 car outward against the road, and what makes a fast bend feel as though
 it is throwing you to the outside.
 
-## How big accelerations get
+## How big can accelerations get?
 
 A family car going from nought to a hundred kilometers an hour in
 about nine seconds is pulling at around three meters per second squared.

@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Magnification makes things bigger. Resolution makes them legible. Here is the physics that decides the smallest thing you can ever see."
 ---
-Two numbers get confused more than any others in microscopy, and the difference between them is the difference between a useful image and a useless one.
+Why does confusing two numbers matter in microscopy? Two numbers get confused more than any others, and their difference is the difference between a useful image and a useless one.
 
 **Magnification** is how much bigger the image is than the object. **Resolution** is the smallest distance between two points at which you can still tell that they are two points and not one.
 
 You can have all the magnification you like and still see nothing, and this lesson is about why.
 
-## The two numbers of a light microscope
+## What are the two numbers of a light microscope?
 
 A school microscope has two adjustable magnifications. The total is the product:
 
@@ -28,7 +28,7 @@ A typical eyepiece is 10x, and typical objectives are 4x, 10x, 40x and 100x, giv
 
 The 100x objective is the **oil immersion** lens, and it works because a drop of immersion oil between the lens and the slide has nearly the same refractive index as glass, and so far less light is bent away at the interface. Without oil, the same lens resolves noticeably worse, and it also gives a dimmer image, which is why the oil must be cleaned off after use, because it is corrosive to the seals.
 
-## Empty magnification
+## What is empty magnification?
 
 Here is the thing that frustrates everyone who pushes a school microscope to 1000x. The useful magnification of a light microscope runs out at about **1000x**, and beyond that you get **empty magnification**, which enlarges the image without adding any information.
 
@@ -44,7 +44,7 @@ $$
 
 Where $\lambda$ is the wavelength of the light and $NA$ is the **numerical aperture** of the lens, which is $n\sin\theta$, the refractive index of the medium times the sine of the half-angle of the cone of light that can enter the lens.
 
-### Worked calculation: the resolution limit of a light microscope
+### How do you calculate a light microscope's resolution limit?
 
 Take visible light at the blue-green end of the useful range, at a wavelength of **550 nanometers**, and a good oil immersion objective with a numerical aperture of **1.4**, which is close to the theoretical maximum for a light microscope.
 
@@ -58,7 +58,7 @@ Now the practical consequence. A bacterium at 1 micrometer is comfortably above 
 
 No amount of clever lens-making with visible light will ever show you a ribosome, and that is not a practical limitation, it is a statement about the wavelength of light.
 
-## Numerical aperture and how to read it
+## How do you read numerical aperture?
 
 The number engraved on an objective tells you its **magnification** and its **numerical aperture**, and the second one is the one that matters for resolution.
 
@@ -68,13 +68,13 @@ There is a useful rule for working out the useful magnification of an objective.
 
 A second rule is that the **resolution improves with square root of the numerical aperture**, so doubling the NA improves the resolution by about 1.4 times and not twice, which is why lenses are expensive.
 
-## The electron microscope
+## What is an electron microscope?
 
 The way round the diffraction limit is to change the wavelength, and the electron microscope does exactly that.
 
 Electrons are particles, and particles have wave properties, and the wavelength of an electron depends on its momentum. In an electron microscope the electrons are accelerated through a voltage, and a higher voltage means a shorter wavelength.
 
-### Worked calculation: the wavelength of an electron
+### How do you calculate an electron's wavelength?
 
 The wavelength is given by the de Broglie relation, and in the form used in microscopy:
 
@@ -108,7 +108,7 @@ A 100 kV electron microscope resolves about **1.7 picometers**, and it can see i
 
 The price is real. The specimen has to be in a vacuum, and it has to be dead and fixed and stained with heavy metals, because electrons do not pass through a living cell, and the image is a shadow of electron scattering rather than a picture of the living thing, and the sample is destroyed.
 
-## The two kinds of electron microscope
+## What are the two kinds of electron microscope?
 
 A **transmission electron microscope** fires electrons through an ultra-thin specimen, and the electrons that pass through unscattered form the image, and it gives you internal structure at very high resolution, and it gives a flat two-dimensional view.
 
@@ -116,7 +116,7 @@ A **scanning electron microscope** sweeps a beam across the surface and detects 
 
 Ernst Ruska and Gerd Binnig built the first working electron microscope, and they shared the Nobel Prize in 1986.
 
-## Getting past the limit
+## How do you get past the resolution limit?
 
 There is a final twist, and it is a good one, and it is that the diffraction limit is a limit on **far-field** imaging, where the light is collected by a lens.
 

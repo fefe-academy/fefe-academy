@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "The same person, weighing the same amount of stuff, and a different weight in every place they stand."
 ---
-You are sixty kilograms. That does not change. You get on a
-plane and you are still sixty kilograms, with the same amount of you, the
-same history, the same everything.
+Why does your weight depend on where you are? You are sixty kilograms, and that does not change. You get on a plane and you are still sixty kilograms, with the same amount of you, the same history, the same everything; your weight changes with place because gravity changes, while your mass does not.
 
 Your weight — the force of gravity acting on you — changes. It
 changes with altitude. It changes with latitude. It changes so
 much between the Earth and the Moon that you would weigh a sixth as much.
 
-## Weight is not a property of you
+## Why is weight not a property of you?
 
 This is the heart of the idea. **Weight is the gravitational force
 acting on you. It depends on where you are, and it changes with the
@@ -31,7 +29,7 @@ standing.
 The phrase that captures it: **weight depends on location; mass does
 not.**
 
-## The equation again, and what depends on what
+## What depends on what in the equation?
 
 This is the acceleration due to gravity at a place:
 
@@ -52,7 +50,7 @@ A number worth having: at the top of Everest, about 8,848 meters above
 sea level, you weigh about a third of a percent less than at sea level.
 You would not notice, and your body would.
 
-**Latitude.** And this one surprises people. If the Earth were not
+**Latitude.** This one surprises people. If the Earth were not
 rotating, weight would be the same everywhere on its surface. It
 does rotate, and a rotating body pushes objects outwards — the
 **centrifugal effect**. The effective gravity is gravity minus
@@ -65,12 +63,12 @@ furthest from the axis, and zero at the poles. You weigh slightly
 About half a percent. Small, but real, and it is why a kilogram
 in different places is not quite the same thing.
 
-**The world itself.** And this is the big one. On the Moon, $M$
+**The world itself.** This is the big one. On the Moon, $M$
 is about one eightieth of the Earth's mass and $r$ is a little over a
 quarter of its radius. Both changes push $g$ down, and the result is
 that lunar gravity is about one sixth of Earth's.
 
-## From mass to weight
+## How do you get from mass to weight?
 
 The field strength $g$ is one half of the story, and the mass the
 other half, and the two are joined by a single line:
@@ -84,7 +82,7 @@ is the field strength in newtons per kilogram. That is the whole of
 the difference between the two words: the mass is yours, and the field
 strength belongs to the place, and the weight is their product.
 
-### Worked example
+### How do you calculate weight in different places?
 
 A person of mass 70 kg. What is their weight on Earth, on the
 Moon and on Mars, where $g$ is 9.81, 1.63 and 3.71 m/s² respectively?
@@ -102,27 +100,27 @@ gives $70 \times 1.63 = 114$ N, and Mars gives $70 \times 3.71 = 260$ N.
 687 divided by 114 is six, and Mars's is a bit over a third, which is
 about right.
 
-## The consequences
+## What happens to your weight in different places?
 
-**The Moon.** And your weight there is about a sixth of your Earth
+**The Moon.** Your weight there is about a sixth of your Earth
 weight. A sixty-kilogram person weighs about ninety-eight newtons
 instead of five hundred and eighty-eight.
 
-**The space station.** And up there, you and the station are falling
+**The space station.** Up there, you and the station are falling
 together around the Earth at the same rate. The station's floor
 pushes up on you exactly as much as you push down on it, and you feel
 weightless. You have lost no mass at all. You have lost your
 weight, because the gravity up there acts on both of you equally.
 
-**Jupiter.** And its radius is eleven times the Earth's, and its mass
+**Jupiter.** Its radius is eleven times the Earth's, and its mass
 is about three hundred times. $g$ there is about 2.5 times Earth's.
 You would weigh two and a half times as much, and find it hard to walk.
 
-**The Moon's surface is one sixth.** And **Jupiter's is about two and
-a half times.** And **Neptune's is a bit over one times.** And the Sun's
+**The Moon's surface is one sixth.** **Jupiter's is about two and
+a half times.** **Neptune's is a bit over one times.** The Sun's
 is about twenty-eight times.
 
-## A trap worth naming
+## Does weightlessness mean there is no gravity?
 
 The "one sixth gravity" and the "one sixth mass" get confused
 constantly, and they are different things.
@@ -138,7 +136,7 @@ That is why the phrase "the Moon's gravity is one sixth of ours" is
 carefully worded. It is the *field strength* that is one sixth, and
 the weight follows from that, but the mass never changes.
 
-## The planets are not that different in mass
+## Are the planets not that different in mass?
 
 It is tempting to picture every other world as a smaller copy of the
 Earth, and they are not. Mars has about a tenth of the Earth's mass,

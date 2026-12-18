@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Two half-reactions, a wire, and something in the wire that lets the ions through. That is the whole of a battery."
 ---
-Put a strip of zinc into copper sulfate solution and something happens
-immediately: dark solid collects on the zinc, and the blue fades from the
-solution.
+What happens when you put a strip of zinc into copper sulfate solution? Something happens immediately: dark solid collects on the zinc, and the blue fades from the solution.
 
 The reaction runs, and the energy it releases leaves as heat. The trick is
 to make it leave as electricity instead.
 
-## The cell
+## What is a galvanic cell?
 
 **A galvanic cell, or voltaic cell, is an electrochemical cell in which
 an electric current is generated from spontaneous oxidation–reduction
@@ -34,7 +32,7 @@ $$
 
 
 **When the metals are in separate beakers, the electrons have to travel
-through the wire instead of straight from one atom to the next.** And that
+through the wire instead of straight from one atom to the next.** That
 is what turns a chemical reaction into a circuit.
 
 **The salt bridge does the other half of the job.** As zinc atoms
@@ -65,7 +63,7 @@ electrode, cathode and anode, electrolyte, and ion.
 **The names still used today come from that work.** Oxidation happens
 at the anode and reduction at the cathode.
 
-## The cell potential
+## How do you find the cell potential?
 
 **The potential of a galvanic cell comes from the difference between
 the two electrode potentials.** For a redox reaction that takes place in a
@@ -79,10 +77,10 @@ $$
 
 **The electrode potentials are independent of the number of electrons
 transferred, because they are expressed in volts, which measure energy per
-electron transferred.** And so the two can be combined even if different
+electron transferred.** The two can be combined even if different
 numbers of electrons are involved in the two electrode reactions.
 
-## Worked calculation
+## How do you calculate a galvanic cell's potential?
 
 **Here is the classic cell.** A zinc electrode in zinc sulfate solution
 and a copper electrode in copper sulfate solution, with a salt bridge
@@ -127,7 +125,7 @@ $$
 
 
 **Here $n$ is the number of moles of electrons per mole of products
-and $F$ is the Faraday constant, about 96,485 C/mol.** And since $n$ and
+and $F$ is the Faraday constant, about 96,485 C/mol.** Since $n$ and
 $F$ are both positive, a negative $\Delta G$ requires a positive
 $E_{cell}$. **That is the rule: if $E^{\ominus}_{cell} > 0$, the process
 is spontaneous and the cell is galvanic; if it is negative, the reaction
@@ -161,10 +159,10 @@ $$
 **Rearranging gives $E^{\ominus}_{cell} = \frac{RT}{nF}\ln K$, so a
 large equilibrium constant and a large cell potential mean the same.
 
-## Batteries and fuel cells
+## How do batteries and fuel cells work?
 
 **A battery is a galvanic cell, or a stack of them, packaged so that
-it can be carried around.** And a zinc–air battery sits halfway between a
+it can be carried around.** A zinc–air battery sits halfway between a
 battery and a fuel cell: the reactions produce a theoretical voltage of
 1.65 volts, reduced to 1.35–1.4 V in available cells, and the zinc is the
 fuel, so the oxidized paste can be replaced with fresh.

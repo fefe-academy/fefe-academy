@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Every living thing is built out of cells, and a cell is the smallest piece of you that can stay alive on its own. Here is what that idea means, and how we know it is true."
 ---
-Put a drop of pond water under a microscope and you will see a whole world turning. In that drop there are thousands of separate little bodies, each one alive, each one swimming or drifting or dividing.
+What is a cell? Put a drop of pond water under a microscope and you will see a whole world turning: in that drop there are thousands of separate little bodies, each one alive, each one swimming or drifting or dividing. A cell is one of them.
 
 Each of those bodies is a cell. The cell is the smallest thing you can point at and still say it is alive.
 
 That is a much stronger claim than it sounds. A drop of water is not alive. A single cell is. The difference between the two is not a matter of size or of complexity.
 
-## Where the word came from
+## Where did the word come from?
 
 In 1665, Robert Hooke cut a piece of cork, looked at it through one of his own homemade microscopes, and saw that it was made of thousands of tiny empty boxes. The boxes looked to him like the rooms that monks lived in, and the rooms were called cells, so that is what he called the boxes.
 
@@ -26,7 +26,7 @@ It took nearly two more centuries for the name to pick up the meaning we give it
 
 We arrived at **cell theory**: all living things are made of cells, the cell is the basic unit of structure and function, and all cells come from cells that were alive before them.
 
-## What every cell has in common
+## What do all cells have in common?
 
 Whatever else a cell does, it must do it inside a boundary, and it must carry its own instructions.
 
@@ -38,13 +38,13 @@ Between the membrane and the DNA there is **cytoplasm**, a thick, watery jelly i
 
 That is the minimum kit, and a bacterium has nothing else, and it manages to eat, breathe, grow, respond and copy itself.
 
-## How small is a cell, really
+## How small is a cell really?
 
 Cells are small, and the reason they are small is not a matter of fashion but of physics, because a cell has to get everything it needs in and everything it wastes out through its own surface.
 
 It is worth doing the arithmetic of one cell and seeing where it leads.
 
-### Worked calculation: the mass of one cell, and how many make a body
+### How do you calculate cell mass and cell count?
 
 Take a roughly round animal cell about 20 micrometers across, which is a reasonable average for a human cell.
 
@@ -72,7 +72,7 @@ $$
 
 That is about seventeen trillion cells, and the real figure for an adult human is nearer thirty trillion, which tells you that the average cell is a good deal smaller than the one we chose.
 
-## What actually makes something alive
+## What actually makes something alive?
 
 Size is not what makes a cell alive. A drop of pond water is not alive, and a crystal of salt is not alive, and a very small machine is not alive either.
 

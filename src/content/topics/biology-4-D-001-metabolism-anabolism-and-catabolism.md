@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Every chemical reaction in a cell is either building something up or breaking something down, and the two are coupled so that the energy of one pays for the other."
 ---
-Metabolism is the sum of all the chemical reactions in an organism, and in a cell it is going on constantly, and the two halves of it run in opposite directions and are tied together.
+What is metabolism, and how do its two halves relate? Metabolism is the sum of all the chemical reactions in an organism, and in a cell it is going on constantly, and the two halves of it run in opposite directions and are tied together.
 
 The two halves are catabolism, which breaks molecules down and releases energy, and anabolism, which builds molecules up and consumes energy.
 
 Neither can run alone, and the coupling between them is what makes a living cell possible.
 
-## Catabolism: taking things apart
+## How does catabolism take things apart?
 
 Catabolism starts with the food, and the first step is digestion, and the macromolecules are broken down by hydrolysis into their monomers, and the bond-breaking is not spontaneous because it needs an enzyme and it needs water.
 
@@ -28,7 +28,7 @@ The energy is captured, and it is captured in ATP, and ATP is the universal curr
 
 The reduction of NADP+ to NADPH in the pentose phosphate pathway is the other half of the capture, and NADPH is the reducing power used for biosynthesis.
 
-## Anabolism: building things up
+## How does anabolism build things up?
 
 Anabolism is the reverse set of reactions, and it uses ATP and NADPH to build the complex molecules of the cell from the simple ones.
 
@@ -42,7 +42,7 @@ The fat store is the largest, and it is measured in kilograms, and that is why a
 
 The cost of building protein is the number worth knowing, and it takes about 4 ATP equivalents per amino acid added to a chain, and three of those go into the peptide bond itself and one into the charging of the transfer RNA.
 
-## The coupling
+## How are the two halves of metabolism coupled?
 
 The coupling is the central idea, and it is worth stating precisely.
 
@@ -54,7 +54,7 @@ The two halves of metabolism are therefore tied, and the energy released by cata
 
 The switching between them is done by the enzymes at the branch points, and those enzymes are regulated by the cell's energy state, and the sensor is the ATP and ADP ratio itself.
 
-## The control of metabolism
+## How is metabolism controlled?
 
 The control is layered, and the first layer is the enzyme itself, and the most important single control point in all of metabolism is the enzyme phosphofructokinase in glycolysis.
 
@@ -66,7 +66,7 @@ The fourth layer is the hormones, and they coordinate between tissues, and the t
 
 The fifth layer is the substrate supply itself, and the availability of a substrate changes the rate of the reaction that uses it.
 
-### Worked calculation
+### How should a worked calculation be done?
 
 The energy budget of a human being is worth doing in full, because it ties the two halves of metabolism together with a number.
 

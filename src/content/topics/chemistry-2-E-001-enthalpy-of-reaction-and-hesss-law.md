@@ -10,14 +10,11 @@ video: null
 duration: null
 cover: "The heat of a reaction can be calculated from tables, even when nobody has ever run that reaction."
 ---
-You cannot put every reaction in a bomb calorimeter. There are millions
-of them, some of them would take a furnace at 3000 °C to happen at all,
-and some of them happen so slowly that a calorimeter would outlive the
-experimenter.
+How can you work out the heat of a reaction you cannot put in a bomb calorimeter? You cannot put every reaction in a bomb calorimeter: there are millions of them, some of them would take a furnace at 3000 °C to happen at all, and some of them happen so slowly that a calorimeter would outlive the experimenter. Yet you can calculate their heats.
 
 Yet you can calculate their heats.
 
-## What an enthalpy change is
+## What is an enthalpy change?
 
 **The first thing to get straight is that enthalpy is a state
 function, and that single fact is what makes the whole subject work.**
@@ -56,7 +53,7 @@ enthalpies are given at 298 K.
 element in its standard state is assigned a value of zero, and that is
 why the sums above have no entries for O₂ or for graphite.
 
-## Worked example: burning methane
+## How do you calculate the enthalpy of burning methane?
 
 **Here is the calculation, using only tabulated numbers.** The
 reaction is the combustion of methane:
@@ -103,7 +100,7 @@ $$
 enthalpy of vaporizing the two moles of water.** A small, satisfying
 check that the arithmetic is behaving.
 
-## Hess's law
+## What is Hess's law?
 
 **The reason the calculation above works is a law with a name.**
 Hess's law of constant heat summation states that the total enthalpy
@@ -166,10 +163,10 @@ $$
 $$
 
 
-## What Hess's law is good for
+## What is Hess's law useful for?
 
 **Hess's law allows the enthalpy change for a reaction to be
-calculated even when it cannot be measured directly.** And it is
+calculated even when it cannot be measured directly.** It is
 specifically useful for the enthalpies of formation of unstable
 intermediates like CO(g) and NO(g), for heat changes in phase and
 allotropic transitions, for lattice energies of ionic substances by
@@ -216,6 +213,6 @@ and H₂O let you solve for it.
 Enthalpy is a state function, and the enthalpy change of a reaction depends
 only on where you start and where you end, never on the route. **That is
 why you can add enthalpies, reverse them, multiply them, and assemble a
-reaction you have never run, and the numbers stay honest.** And with the
+reaction you have never run, and the numbers stay honest.** With the
 tabulated enthalpies of formation you can get the heat of any reaction to
 a few kJ/mol without touching a calorimeter.

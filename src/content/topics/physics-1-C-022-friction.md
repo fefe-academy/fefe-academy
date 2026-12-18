@@ -11,15 +11,13 @@ duration: null
 exerciseSheet: "/exercises/episode-022-friction.pdf"
 cover: "The force people think of as the enemy, and that you could not walk, ride or stop without."
 ---
-Put a heavy box on the floor and push it. It does not move. 
-push harder — and finally it gives way. Something was resisting you the
-whole time, and you could only tell by looking at the box.
+What is friction? Friction is the force that opposes motion. Put a heavy box on the floor and push it. It does not move. Push harder — and finally it gives way. Something was resisting you the whole time, and you could only tell by looking at the box.
 
 That something is friction: the force that opposes motion. The
 subject here is a force people think of as the enemy — and that you could not
 walk, ride or stop without.
 
-## The definition
+## What is the definition of friction?
 
 Friction is a force that opposes the **relative motion** of two
 **surfaces** in contact.
@@ -36,7 +34,7 @@ enough.
 Friction is really two forces: static friction, which prevents the
 sliding, and sliding friction, which takes over once it has started.
 
-## How big is it
+## How large is the force of friction?
 
 It depends on one main thing: how hard the two surfaces are pressed
 together.
@@ -49,7 +47,7 @@ The rule is that friction is proportional to the load pressing the
 surfaces together. Double the load and you roughly double the friction.
 
 Here is the surprise: **friction does not depend on how big the area in
-contact is.** And a brick on its edge slides just as hard as the same brick
+contact is.** A brick on its edge slides just as hard as the same brick
 lying flat.
 
 The whole rule fits in one line:
@@ -63,7 +61,7 @@ materials, and $N$ is the normal force, the push holding the surfaces
 together. The sign on the left is the part worth reading: the friction
 force is *at most* $\mu N$, and never more however hard you push.
 
-### Worked example
+### How do you calculate the starting force?
 
 A box of mass 20 kg sits on a floor. The coefficient of friction
 between the box and the floor is 0.40, and $g = 9.8$ m/s². What
@@ -85,7 +83,7 @@ most $0.40 \times 196 = 78.4$ N.
 friction simply grows to match the push, until 60 N. A push of 90 N
 will move it, because 90 N is more than the 78.4 N the friction can manage.
 
-## Static friction adjusts itself; sliding friction does not
+## Why does static friction adjust itself, unlike sliding friction?
 
 The inequality above is easy to misread as an equality, and the
 difference is worth a moment.
@@ -105,7 +103,7 @@ have to lift one set of bumps over the other, and once they are sliding they
 ride up and over instead of having to be lifted clear. The static
 coefficient is always the larger of the two.
 
-## Why the rule is a rule and not a law
+## Why is the rule a rule, not a law?
 
 A rule is not a law. A law is exact and universal, and a rule is an
 approximation that holds well enough to use.
@@ -126,20 +124,20 @@ The rule was worked out by experiment long before anyone knew why it
 held. Leonardo da Vinci found the laws of sliding friction in 1493, and
 Guillaume Amontons rediscovered them in 1699.
 
-## Where friction earns its keep
+## Where does friction earn its keep?
 
-**Your shoes.** And when you walk, your foot pushes the ground backwards,
+**Your shoes.** When you walk, your foot pushes the ground backwards,
 and the ground pushes your foot forwards. That push is friction — and
 it is the only reason you can walk at all.
 
-**Your tires.** And a car grips the road through friction. Brake pads
+**Your tires.** A car grips the road through friction. Brake pads
 work by squeezing a disc, turning your speed into heat. That is what a
 brake is for.
 
 Matches, and chewing gum, and the grip of a climbing shoe on a wall. 
 friction is everywhere you would rather it was not.
 
-## When you want less of it
+## When do you want less friction?
 
 A wardrobe door that squeaks and sticks. A zip that jams. A
 machine part that heats up and wears away.

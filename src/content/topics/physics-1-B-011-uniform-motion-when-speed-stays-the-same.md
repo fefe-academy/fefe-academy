@@ -11,9 +11,7 @@ duration: null
 exerciseSheet: "/exercises/episode-011-uniform-motion-when-speed-stays-the-same.pdf"
 cover: "The special case where nothing changes, and why a constant speed is not quite the same thing as uniform motion."
 ---
-A car does fifty kilometers in the first hour. Fifty kilometers in the
-second hour. Fifty in the third. Is the car doing the same speed the
-whole time?
+Is the car doing the same speed the whole time? Not necessarily: a car does fifty kilometers in the first hour, fifty kilometers in the second hour, and fifty in the third, and yet its speed need not stay the same.
 
 Not necessarily. It could have done a hundred in the first hour, sat at a
 light for an hour, and fifty in the third. The totals look identical. The
@@ -23,7 +21,7 @@ This lesson is about **uniform motion**, the special case where the speed
 never changes. About why a graph can show you something the numbers
 cannot.
 
-## What uniform motion means
+## What does uniform motion mean?
 
 Uniform motion means the speed stays exactly the same, and the direction
 stays exactly the same, all the way through. **Two things staying
@@ -39,7 +37,7 @@ $$
 s = vt
 $$
 
-## A worked example
+## How do you calculate distance from speed and time?
 
 A train runs at a steady 80 kilometers per hour for two and a half hours.
 How far does it go?
@@ -61,7 +59,7 @@ You can turn it round as well. Distance divided by time gives you the
 speed, and time equals distance divided by speed. Three forms of the same
 equation, and in uniform motion they all work.
 
-## What the graph shows
+## What does a distance–time graph show?
 
 Here is the same journey three ways.
 
@@ -89,7 +87,7 @@ flat parts are where it starts and where it stops.
 A curve on a distance–time graph means the speed is changing. A
 completely horizontal line means the object is not moving at all.
 
-## Two journeys, one set of totals
+## What do two journeys with the same totals show?
 
 Back to the question at the start. Three hours, fifty kilometers in each
 one. Two completely different journeys.
@@ -107,7 +105,7 @@ Identical. **The average speed on its own cannot tell you whether the
 speed was constant.** To know that, you have to look at the shape of the
 journey.
 
-## The trap
+## Does constant speed always mean uniform motion?
 
 A constant speed does not automatically mean uniform motion.
 
@@ -118,7 +116,7 @@ it is not uniform motion.
 Uniform motion needs both. Constant speed and a constant direction. A
 steady, straight line.
 
-## What the equation cannot tell you
+## What can the equation not tell you?
 
 The multiplication gives you a number and nothing else, because it
 has no direction in it and no shape. It returns the same 200
@@ -127,7 +125,7 @@ went round a loop and came back. An outward journey and the return
 trip have a distance of twice the track and a displacement of zero, and
 the equation cannot tell the two apart.
 
-## Where the units bite
+## Where do the units trip you up?
 
 The units are where this goes wrong in practice, because the equation
 will multiply anything by anything. 80 kilometers per hour is 22.2
@@ -135,7 +133,7 @@ meters per second, since 80,000 meters divided by 3,600 seconds is 22.2.
 A car covering 100 kilometers per hour for 45 minutes goes 75
 kilometers, and that only works because 45 minutes is 0.75 of an hour.
 
-## The same equation on a beam of light
+## How does the same equation apply to light?
 
 Uniform motion reaches further than trains and cars. The Sun is
 $1.496 \times 10^{11}$ meters away and light travels at

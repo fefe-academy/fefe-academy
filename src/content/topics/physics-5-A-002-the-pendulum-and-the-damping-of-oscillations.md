@@ -10,17 +10,14 @@ video: null
 duration: null
 cover: "A pendulum's period depends on its length and on gravity, and almost on nothing else. Damping decides how it finally stops."
 ---
-A pendulum is the oldest precision instrument in physics, and it was the
-first device to show that time can be counted rather than merely measured.
-What makes it work is a small piece of trigonometry that turns the pull
-of gravity into a restoring force.
+What makes the pendulum the oldest precision instrument in physics and the first device to show that time can be counted rather than merely measured? It works through a small piece of trigonometry that turns the pull of gravity into a restoring force.
 
 The pendulum also exposes the limits of the simple oscillator model,
 because a real pendulum is not ideal. It loses energy to the air and to
 its pivot, and eventually it stops, and the way it stops tells you about
 damping everywhere else in physics.
 
-## The equation of motion
+## What equation describes a pendulum's motion?
 
 A pendulum is a bob of mass $m$ on a massless cord of length $L$,
 pivoted at the top. When the bob is displaced to an angle $\theta$ from
@@ -44,7 +41,7 @@ $$
 
 That equation is not linear, because $\sin\theta$ is not linear.
 
-## The small-angle approximation
+## What does the small-angle approximation state?
 
 Here is where the mathematics earns its keep. For small angles,
 measured in radians, $\sin\theta \approx \theta$, and the equation becomes
@@ -62,10 +59,10 @@ $$
 
 The pendulum shares the spring's most striking property: **the period
 does not depend on the mass of the bob, and to a good approximation it does
-not depend on the amplitude either.** And that property, called
+not depend on the amplitude either.** That property, called
 isochronism, is why a pendulum can be a clock.
 
-### Worked calculation
+### How do you carry out a damping calculation?
 
 A pendulum of length 0.994 m in a laboratory where $g = 9.81$ m/s² has
 a period of
@@ -82,7 +79,7 @@ The approximation has a price. At an amplitude of 0.4 radians, about
 23°, the true period is 1% longer than the formula predicts, and the error
 grows steadily as the swing gets wider.
 
-### The history in the numbers
+### What does the history in the numbers reveal?
 
 Christiaan Huygens built the first pendulum clock in 1656, and it became
 the world's standard manner of timekeeping for several centuries, and the
@@ -92,7 +89,7 @@ seismometer built by the Chinese scientist Zhang Heng in the first century
 used a suspended weight to report the direction of distant earthquakes,
 dropping a ball into the mouth of one of eight bronze frogs.
 
-## When the swing dies away
+## Why does a pendulum's swing eventually die away?
 
 A real pendulum loses energy every cycle, and the mechanism is friction
 in the pivot plus drag from the air. A general model for a damped
@@ -120,7 +117,7 @@ damping, and a car door closer is designed to produce it. For
 $\zeta > 1$ the system creeps back to equilibrium with no oscillation at all,
 and this is overdamping.
 
-### Worked calculation
+### How do you calculate the damping ratio?
 
 Take the 0.50 kg mass on the 200 N/m spring from before, and add a
 damping coefficient of 4.0 N·s/m.
@@ -156,7 +153,7 @@ $$
 Q = \frac{1}{2\zeta} = \frac{1}{0.40} = 2.5
 $$
 
-## Resonance and the Q factor
+## What do resonance and the Q factor describe?
 
 A damped oscillator driven at a fixed frequency settles into motion at
 that frequency, with an amplitude that depends on how close the driving

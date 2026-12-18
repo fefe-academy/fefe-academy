@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "The geosphere is the solid Earth, and it is the slowest, densest and most ancient of the four spheres, and it drives the other three."
 ---
-The word **geosphere** has been used in more than one sense, and the useful modern one comes from Earth system science, where it means the solid parts of the Earth, sitting alongside the atmosphere, the hydrosphere and the biosphere.
+What does the word **geosphere** mean? It has been used in more than one sense, and the useful modern one comes from Earth system science, where it means the solid parts of the Earth, sitting alongside the atmosphere, the hydrosphere and the biosphere.
 
 In that context the term **lithosphere** is sometimes used instead, and the two are not quite the same: the lithosphere refers only to the uppermost layers, the oceanic and continental crust and the uppermost mantle, while the geosphere is the whole solid body.
 
 There is a broader usage in which the geosphere is taken to include the hydrosphere, the cryosphere and the atmosphere as well, and in that sense it means the whole Earth system.
 
-## Structure
+## How is the geosphere structured?
 
 The geosphere is layered by density, and the layers are the ones you have already met.
 
@@ -28,7 +28,7 @@ The **outer core** is liquid, from 2,890 to 5,100 kilometers, and the **inner co
 
 Above the mantle, the **lithosphere** is the rigid shell, about 0 to 100 kilometers, broken into plates, and the **asthenosphere** beneath it is the weak layer the plates ride on.
 
-## Composition
+## What is the geosphere made of?
 
 The whole Earth is made of a few elements, and the proportions are set by the way the planet sorted itself.
 
@@ -38,7 +38,7 @@ In the core the proportions are different, because the dense elements sank: the 
 
 Over 99 percent of the crust is composed of various oxides of 11 elements, principally silicon, aluminum, iron, calcium, magnesium, potassium and sodium, and that is why the silicate minerals dominate.
 
-## Dynamics
+## What are the dynamics of the geosphere?
 
 The dynamics of the geosphere are the plate tectonics that you have already met, and they can be summarized in three statements.
 
@@ -48,7 +48,7 @@ The **second** is that the geosphere is a recycler. Oceanic crust is created at 
 
 The **third** is that the geosphere is a slow system coupled to fast ones. The mantle convects at centimeters per year, and the atmosphere circulates at meters per second, and the coupling between them is what makes both landscapes and climates.
 
-## Worked calculation: the heat flowing out
+## How do you calculate the heat flowing out?
 
 Here is the calculation that ties the geosphere to the others.
 
@@ -58,7 +58,7 @@ $$
 
 $Q$ is the total heat flow, $A$ is the surface area of the Earth, and $q$ is the mean heat flux.
 
-### Worked calculation
+### How do you carry out this heat flow calculation?
 
 The Earth's surface area is $4\pi r^2$, with $r = 6.371 \times 10^6$ meters.
 
@@ -76,7 +76,7 @@ Now the geothermal gradient, which is what a geologist actually measures undergr
 
 That is a comfortable estimate to check a real one against. In a normal continental area the gradient is 25 to 30 degrees Celsius per kilometer, and in an area of high heat flow, like the Yellowstone caldera or a young volcanic province, it can be 100 or more, and that is how geothermal prospectors find the hot rocks.
 
-### Worked calculation: the age of the ocean floor
+### How is the ocean floor's age calculated?
 
 Here is the other end of the recycling.
 

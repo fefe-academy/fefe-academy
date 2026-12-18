@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "A dim lamp and a bright lamp make the same electrons leave a metal at the same speed. Only the color changes the answer."
 ---
-Everything in the chemistry you do with light rests on one strange fact:
-light arrives in packets, and a packet either has enough energy to do the
-job or it has none at all.
+What does the chemistry you do with light rest on? Everything in that chemistry rests on one strange fact: light arrives in packets, and a packet either has enough energy to do the job or it has none at all.
 
 That fact is what the photoelectric effect proved, and it is where the
 quantum model begins.
 
-## The problem with classical light
+## What is the problem with classical light?
 
 **A classical wave carries energy smoothly and continuously.** Any amount
 of energy can be delivered to any receiver, spread over any time, if you
@@ -26,7 +24,7 @@ the photoelectric effect, and that prediction is wrong.
 
 **The photoelectric effect is the emission of electrons from a material
 caused by electromagnetic radiation such as ultraviolet light. Electrons
-emitted in this manner are called photoelectrons.** And the experiments
+emitted in this manner are called photoelectrons.** The experiments
 that reveal it are simple: a clean metal surface in an evacuated tube, a
 light source, a collector electrode, and a variable voltage between them.
 
@@ -50,7 +48,7 @@ duration of exposure.** A low-frequency beam at a high intensity does not
 build up the energy required to produce photoelectrons, as would be the
 case if light's energy accumulated over time from a continuous wave.
 
-## Planck's quanta
+## What are Planck's quanta?
 
 **The story starts in 1900, with a problem that had nothing to do with
 chemistry.** Max Planck was trying to explain the radiation from a hot
@@ -76,7 +74,7 @@ E = h\nu = \frac{hc}{\lambda}
 $$
 
 
-## Einstein's explanation
+## What was Einstein's explanation?
 
 **Einstein applied the photon idea to the photoelectric effect, and
 the results fell out exactly.** If light is a stream of photons, and each
@@ -127,7 +125,7 @@ $$
 utterly tiny, so chemists measure it per mole, using $1\ \text{eV} =
 96.485$ kJ/mol.
 
-## Worked calculation
+## How do you calculate photon and photoelectron energy?
 
 **Here is a real number to work with.** Sodium street lamps emit
 light dominated by a single yellow line at 589 nm, and that line is

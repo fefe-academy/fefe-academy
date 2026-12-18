@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A good geological question can be answered by something you can see, measure or dig up. Turning a vague wonder into that kind of question is the real skill."
 ---
-Geology is a science, and a science is a way of turning curiosity into something you can check. The very first step of that is the hardest, because the question has to be shaped so that the ground itself can answer it.
+How do you turn curiosity about the ground into something you can check? Geology is a science, and a science is a way of turning curiosity into something you can check; the very first step of that is the hardest, because the question has to be shaped so that the ground itself can answer it.
 
 This is worth saying plainly: most geological errors are not made because someone measured badly. They are made because nobody agreed what was being measured.
 
-## What makes a question answerable
+## What makes a question about the ground answerable?
 
 A question about the ground becomes answerable when four things are true of it.
 
@@ -26,19 +26,19 @@ It names **which property**. A question about "the rock" has no answer until you
 
 It names **how you would know**. This is the one people skip, and it is the one that separates science from guessing.
 
-## From a vague question to a testable one
+## How can a vague question become testable?
 
 Take a question that everybody asks at some point: *why is there a hill here?*
 
 That question cannot be answered as it stands, because it does not say which hill and it does not say what kind of answer would count. You turn it into a question with a shape.
 
-You could ask: *is this hill made of the same rock as the valley floor, and if not, what is the boundary between them like?* And now there is an observation that would settle it: go and look at the exposures, and see whether the rock changes at any level.
+You could ask: *is this hill made of the same rock as the valley floor, and if not, what is the boundary between them like?* Now there is an observation that would settle it: go and look at the exposures, and see whether the rock changes at any level.
 
-You could ask: *has the stream that runs through this valley cut its own valley, or is the valley older than the stream?* And that has an answer too: look for gravel on the hilltops. If the gravel is there, the valley was already there when the gravel was laid down, and the stream has been filling it in ever since.
+You could ask: *has the stream that runs through this valley cut its own valley, or is the valley older than the stream?* That has an answer too: look for gravel on the hilltops. If the gravel is there, the valley was already there when the gravel was laid down, and the stream has been filling it in ever since.
 
-You could ask: *is the hill a volcano, a fold in the rock, or a block of ground pushed up by a fault?* And each of those has an observation that would tell them apart: a cone with a crater, a stack of folded layers seen in a quarry, or a straight fault scarp crossing the landscape.
+You could ask: *is the hill a volcano, a fold in the rock, or a block of ground pushed up by a fault?* Each of those has an observation that would tell them apart: a cone with a crater, a stack of folded layers seen in a quarry, or a straight fault scarp crossing the landscape.
 
-## Prediction, not just observation
+## Why is prediction not just observation?
 
 This is where the scientific method earns its keep, and the key word is **prediction**.
 
@@ -48,7 +48,7 @@ Suppose you think the hill is a volcano because it is conical. You predict that 
 
 A hypothesis that cannot be shown to be wrong is not a scientific hypothesis at all, and it is worth saying that the great value of a wrong hypothesis is that it was still testable.
 
-## The sample is the thing that usually goes wrong
+## Why is sampling where things usually go wrong?
 
 Once you have a question, the next decision is what to look at, and this is where most bad geology happens.
 
@@ -58,7 +58,7 @@ A sample that is picked to be interesting is worthless for most purposes. A samp
 
 This is not a flaw in geology, it is the ordinary condition of working, and the whole discipline of sampling exists to manage it.
 
-## Worked calculation: how many samples do you need?
+## How do you calculate how many samples you need?
 
 Here is the arithmetic that sits underneath good fieldwork. The idea is simple: if the spread of your measurements is $\sigma$, and you want your estimate of the mean to be good to within $E$, then the number of samples you need is
 
@@ -68,7 +68,7 @@ $$
 
 $z$ is the number of standard deviations that corresponds to your confidence level, and for 95 percent confidence $z = 1.96$.
 
-### Worked calculation
+### What arithmetic sits underneath good fieldwork?
 
 Suppose you are measuring the average grain diameter of a sandstone, and the standard deviation of the individual grains is $\sigma = 4.0$ millimeters, and you want the mean to be within $E = 1.0$ millimeter.
 

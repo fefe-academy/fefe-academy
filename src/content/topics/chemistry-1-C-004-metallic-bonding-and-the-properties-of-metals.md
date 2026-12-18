@@ -10,14 +10,14 @@ video: null
 duration: null
 cover: "Why a metal conducts, why it bends instead of breaking, and why some metals are brittle."
 ---
-Push a copper wire and it moves. Push a copper spoon and it snaps.
+Why does a copper wire move when pushed, while a copper spoon snaps? Push a copper wire and it moves. Push a copper spoon and it snaps.
 
 Same element. Same bonds. The difference is what the metal is made of
 and how it is put together.
 
 This lesson is about metallic bonding.
 
-## The picture, and why metals conduct
+## What is the picture, and why do metals conduct?
 
 **In a metal, the outer electrons are delocalized** — free to move
 throughout the material.
@@ -45,7 +45,7 @@ which is why a metal spoon heats up and a wooden one does not.
 This is also why a metal is a good conductor of heat even in the
 absence of electricity. It is the same electrons doing both jobs.
 
-## Why metals bend, and why some are brittle
+## Why do metals bend, and why are some brittle?
 
 **Metals are malleable**, because the layers of positive ions slide past
 each other when you hit them with a hammer.
@@ -77,7 +77,7 @@ copper to make brass — **distorts the lattice so that layers cannot slide
 past each other easily.** The alloy is harder and stronger than the pure
 metal, because the layers can no longer move.
 
-## Why metals are shiny
+## Why are metals shiny?
 
 **Metals are shiny because the delocalized electrons absorb and re-emit
 light very easily.** A layer of free electrons absorbs incoming photons
@@ -93,7 +93,7 @@ from which wavelengths the free electrons absorb. Gold's electrons absorb
 blue and green and reflect the rest, so gold looks yellow. Copper's
 absorb blue, so copper looks red.
 
-## The transition metals
+## What are the transition metals?
 
 Then there is a group with its own character.
 
@@ -106,7 +106,7 @@ Cu⁺ and Cu²⁺. The reason is the d electrons: there are five d
 orbitals, and they fill one at a time, so different numbers of d
 electrons are available to lose.
 
-**Their compounds are often colored.** And again the reason is the d
+**Their compounds are often colored.** Again the reason is the d
 electrons. A d electron can absorb a photon and jump to a higher d
 orbital, and that absorption is in the visible range — so the compound
 looks colored.
@@ -118,7 +118,7 @@ orbitals falls in the visible range.
 contribute to the bonding in more than one direction, which is what is
 called metallic bonding of higher order.
 
-## How many electrons are in the sea
+## How many electrons are in the sea?
 
 Every metal atom puts its outer electrons into the shared pool, and the
 size of that pool can be counted:
@@ -148,7 +148,7 @@ $0.0787 \times 6.022 \times 10^{23} = 4.74 \times 10^{22}$ electrons.
 answer has to land near a thirteenth of the Avogadro constant, and
 $4.74 \times 10^{22}$ does.
 
-## What the model cannot tell you
+## What does the model not tell you?
 
 The count of electrons does not tell you how hard the metal is. 
 sodium puts one electron into the sea and can be cut with a knife, while

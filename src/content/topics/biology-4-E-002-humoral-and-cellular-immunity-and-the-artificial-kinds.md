@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Two kinds of specific immunity, one that works with antibodies in the blood and one that works with cells attacking other cells, and a set of tricks we use to fake the first one."
 ---
-The adaptive response splits into two halves, and they are not two versions of the same thing but two different solutions to two different problems.
+Why does the adaptive response split into two halves? They are not two versions of the same thing but two different solutions to two different problems.
 
 The humoral response deals with what is outside the cells, and the cellular response deals with what is inside them, and the split is not arbitrary, it follows from what the two kinds of pathogen do.
 
-## Humoral immunity: fighting what is outside the cells
+## What does humoral immunity fight outside the cells?
 
 The humoral response is the antibody response, and it is carried out by B cells and by the plasma cells they turn into.
 
@@ -32,7 +32,7 @@ The affinity of an antibody for its antigen improves with time, and that is affi
 
 The class of antibody also changes, and that is class switching, and the IgG has an exceptionally long half-life of 3 to 4 weeks because of the FcRn receptor that protects it from breakdown, and IgG3 has mutations at the FcRn binding site that reduce that affinity, which is thought to have evolved to limit the very inflammatory effects of that subclass.
 
-## Cellular immunity: fighting what is inside the cells
+## What does cellular immunity fight inside the cells?
 
 A virus gets inside a cell and the humoral response cannot reach it, and that is what the cellular response is for.
 
@@ -44,7 +44,7 @@ Helper T cells are the coordinators, and they make cytokines that activate macro
 
 The whole thing is regulated by regulatory T cells, and the failure of that regulation is what makes an autoimmune disease, and the common ones are Hashimoto's thyroiditis, rheumatoid arthritis, type 1 diabetes and systemic lupus erythematosus.
 
-## The artificial kinds
+## What are the artificial kinds of immunity?
 
 The artificial kinds are the ones we do on purpose, and they are all ways of giving a patient the specific response without the infection.
 
@@ -60,7 +60,7 @@ The third kind is passive natural immunity, and that is the antibodies in the br
 
 The fourth is active natural immunity, and that is the immunity you get from having the disease, and it is the most complete and the most durable, and it is also the most dangerous way to acquire it.
 
-### Worked calculation
+### How do you work through a calculation?
 
 The effectiveness of a vaccine is worth doing, because it is a calculation with a real-world consequence and it depends on the base rate.
 

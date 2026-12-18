@@ -11,17 +11,16 @@ duration: null
 cover: "Most wrong answers in school and in the laboratory come from two small decisions: which unit to use, and which operation to perform. Both can be made deliberately."
 ---
 
-A recipe says to add 250 grams of flour. If you weigh out 250 ounces instead, the bread will be wrong in a way that is hard to diagnose. A car covers 60 kilometers in 40 minutes, and dividing instead of multiplying, or minutes instead of hours, gives a number that is confidently wrong. The arithmetic is not where these mistakes are made. The mistakes are made before the arithmetic starts, in two decisions: what unit, and what operation.
 
-This lesson is about making those two decisions on purpose instead of by habit.
+What two decisions come before the arithmetic? A recipe says to add 250 grams of flour. If you weigh out 250 ounces instead, the bread will be wrong in a way that is hard to diagnose. A car covers 60 kilometers in 40 minutes, and dividing instead of multiplying, or minutes instead of hours, gives a number that is confidently wrong. The arithmetic is not where these mistakes are made; the mistakes are made before the arithmetic starts, in two decisions: what unit, and what operation.
 
-## Getting the unit right
+## How do you choose the right unit?
 
 The first decision is which unit to work in. The rule is not to pick the unit you like but to pick the unit that makes the numbers small. Because the metric system is built on powers of ten, converting between its units is a matter of moving the decimal point, and that is why scientists work in the metric system almost without exception.
 
 The prefixes do the work. **Kilo** means a thousand, so a kilometer is 1,000 meters, and **centi** means a hundredth, so a centimeter is one hundredth of a meter, and **milli** means a thousandth, so a millimeter is one thousandth of a meter, and **micro** means a millionth. The prefixes stack, so a millimeter is also a tenth of a centimeter and a thousandth of a meter.
 
-### Worked calculation: converting units in one step
+### How do you convert units in one step?
 
 You need to express 0.045 kilometers in meters. The conversion is that 1 kilometer equals 1,000 meters. 0.045 kilometers is less than a tenth of a kilometer, so you expect the answer to be tens of meters.
 
@@ -31,13 +30,13 @@ $$
 
 The reason this works as one step, rather than two, is that the conversion factor is written as a fraction with the unwanted unit on top and the wanted unit on the bottom, so it cancels. That is a habit worth forming, because it makes the units of the answer obvious before you even do the numbers.
 
-### Worked calculation: working in the sensible unit
+### How do you work in a sensible unit?
 
 A rod is 5.5 meters long. You want the length in centimeters, because that is what the workshop ruler reads. You multiply by 100, and you get 550 centimeters. If you wanted the length in kilometers, you would divide by 1,000 and get 0.0055 kilometers, and both numbers describe the same rod exactly.
 
 The arithmetic is identical either way. The reason for choosing the sensible unit is not that the other choice is wrong but that a number in the wrong range is easy to misread and easy to get wrong when you check it, and a length of 0.0055 kilometers is much harder to sanity-check against a 5.5 meter rod than 550 centimeters is.
 
-## Getting the operation right
+## How do you choose the right operation?
 
 The second decision is which operation the words of the problem are asking for. There are four operations, and each of them has a signature that you can learn to spot.
 
@@ -48,11 +47,11 @@ The second decision is which operation the words of the problem are asking for. 
 
 The giveaway is that "per" almost always means division, and it usually means the answer will be in a different unit from the things being divided.
 
-## Reading the operation from the words
+## How do you read the operation from the words?
 
 Once you know which operation the words are pointing at, the units of the answer tell you what to divide by what, or what to multiply by what. That is the second half of the decision, and it is the half that the unit check confirms.
 
-### Worked calculation: spotting the operation from the words
+### How do you spot the operation from the words?
 
 A car travels 240 kilometers in 3 hours. The question asks for the average speed. The word "per" tells you to divide, and the units of the answer tell you what to divide by what, because speed is distance per time.
 
@@ -62,7 +61,7 @@ $$
 
 The check is the units. Kilometers per hour is a speed, and it comes out at a number you recognize as a plausible highway speed, so the arithmetic is probably right.
 
-### Worked calculation: the order of operations
+### How do you apply the order of operations?
 
 Sometimes a problem needs more than one operation, and then the order matters. "Twice 8 plus 3" is 19, because you do the doubling first, while "3 plus twice 8" is also 19 but for a different reason. The convention, encoded in the **order of operations**, is that you do brackets first, then powers, then multiplication and division from left to right, then addition and subtraction from left to right.
 
@@ -72,7 +71,7 @@ $$
 
 The brackets do the work here. Without them, $2 \times 8 + 3$ is 19, because the multiplication happens first.
 
-## A habit that catches everything
+## What habit catches every mistake?
 
 The habit that catches nearly every mistake in this lesson is the one that costs the least: write the units on every number before you compute anything, and then look at the units of your answer and check they are the ones the question asked for. If you are asked for a speed and your answer comes out in kilometers, you have made a mistake, and you have made it before the arithmetic could hide it.
 

@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "A muon made at the top of the atmosphere reaches the ground. At 98% of light speed, its clock says it had plenty of time."
 ---
-Two clocks pass each other. Each sees the other's running slow.
+Why is it not a contradiction that two clocks pass each other and each sees the other's running slow? The observers disagree about which events are simultaneous.
 
 That sounds like a contradiction, and it was the central puzzle of
 special relativity for a decade before Einstein's own students put it
@@ -20,7 +20,7 @@ nicest results in the subject.
 This lesson is about the two effects that follow from the postulates:
 time dilation and length contraction.
 
-## The clocks
+## What is proper time, and why is dilation reciprocal?
 
 **The first thing to say is what "proper time" means.**
 **Minkowski introduced the concept of proper time, which clarified the
@@ -43,7 +43,7 @@ either frame.** The resolution is that the two observers do not agree on
 which events are simultaneous, and once you account for that, both
 measure the same total elapsed time for a round trip.
 
-## The Lorentz factor
+## What is the Lorentz factor?
 
 **All of this is packaged into one number.**
 
@@ -74,9 +74,9 @@ $0.999999991c$, where $\gamma$ is about $7460$. Its clock runs
 correction applied to the machine's data. It is the reason the machine
 can keep a proton in a circle at all.**
 
-## The evidence: muons and aeroplanes
+## What is the evidence from muons and aeroplanes?
 
-**The first convincing evidence came from the sky.** **And the
+**The first convincing evidence came from the sky.** **The
 classical prediction is what makes it dramatic:** a muon traveling at
 98% of light speed covers the 10 km from the top of the atmosphere to
 the ground in about 34 μs, which is less than a sixteenth of its own
@@ -91,11 +91,11 @@ decaying in a laboratory.**
 **Here are the numbers.** **Taking the muon lifetime at rest as the
 laboratory value of 2.197 μs, the lifetime of a cosmic-ray-produced
 muon traveling at 98% of the speed of light is about five times longer,
-in agreement with observations.** And $\gamma$ at $0.98c$ is
+in agreement with observations.** $\gamma$ at $0.98c$ is
 $1/\sqrt{1 - 0.9604} = 5.03$. **The prediction and the measurement
 agree to within a percent or so.**
 
-## Length contraction
+## What is length contraction?
 
 **The companion effect is that a moving object is shorter.**
 
@@ -114,7 +114,7 @@ $$
 
 
 **where $L$ is the length observed by an observer in motion relative to
-the object, and $L_0$ is the proper length.** **And the length is
+the object, and $L_0$ is the proper length.** **The length is
 measured by subtracting the simultaneously measured distances of both
 ends of the object** — and "simultaneously" is exactly where the two
 observers disagree, and where the whole effect comes from.
@@ -136,7 +136,7 @@ east or west.**
 **That is the point.** The prediction was made before the flight,
 with a number attached to it, and the number came out.
 
-## Worked example
+## How do you calculate time dilation and length contraction?
 
 **A muon is traveling at 0.95c past you. Its proper lifetime is
 2.197 μs. How long does it live in your frame?**

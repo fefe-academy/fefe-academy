@@ -10,8 +10,7 @@ video: null
 duration: null
 cover: "The periodic table is not a filing system. It is a map of which atoms have the same outer electrons."
 ---
-Take any two elements from the same column of the periodic table — say
-sodium and chlorine — and they react with almost everything.
+Why does the periodic table have that shape? **It is a map of electron arrangement.** Take any two elements from the same column of the periodic table — say sodium and chlorine — and they react with almost everything.
 
 Take any two from the same row — sodium and chlorine are also in the
 same row — and they have almost nothing in common.
@@ -21,7 +20,7 @@ a map of electron arrangement.**
 
 This lesson is about how to read it.
 
-## Why the table has its shape
+## Why does the periodic table have its shape?
 
 The shape is the argument.
 
@@ -45,7 +44,7 @@ because it has fewer protons. Iodine follows tellurium in the modern
 table and precedes it by mass. The modern arrangement is the correct
 one, and it is the one that makes the chemistry work.
 
-## What a column tells you, and what a row tells you
+## What do a column and a row tell you?
 
 **A column — a group — tells you how many electrons an atom has in
 its outer shell.**
@@ -92,7 +91,7 @@ holding more protons, which pull the electrons in harder.
 **The trend down a column is the opposite: atomic radius grows, because
 each step down adds a shell.**
 
-## Electronegativity
+## What is electronegativity?
 
 **There is one number that ties the whole table together, and it is
 the one that predicts whether two atoms will bond.**
@@ -112,12 +111,12 @@ same, the bond is covalent and shares evenly.**
 **That single number is what lets you predict a bond's type from the
 periodic table alone, before you know anything else about the two atoms.**
 
-## The sizes
+## How do atomic sizes change?
 
 **Atomic radius follows the same two trends.** It decreases across a
 period and increases down a group.
 
-**There is a second size worth knowing: ionic radius.** And the rule
+**There is a second size worth knowing: ionic radius.** The rule
 for it is not the same at all.
 
 **Cations are smaller than their parent atom; anions are larger.** The
@@ -131,7 +130,7 @@ differently, even though they are the same group.** The ion sizes are
 different, so the lattices are different, and their properties differ
 with them.
 
-## The difference that predicts the bond
+## What difference predicts the bond?
 
 The practical rule is a subtraction:
 
@@ -141,7 +140,7 @@ $$
 
 Below about 0.4 the bond is covalent, and above about 1.7 it is ionic.
 
-### Worked example
+### How do you use electronegativity to predict bonding?
 
 Sodium chloride against hydrogen chloride.
 
@@ -155,7 +154,7 @@ Sodium chloride against hydrogen chloride.
 
 *Step five, the check:* And 2.23 sits above 1.7 and 0.96 sits between the thresholds, so one bond is ionic and the other is polar covalent, which is what the table predicts for a metal and a nonmetal.
 
-## What the number cannot tell you
+## What can electronegativity not tell you?
 
 The difference says nothing about bond strength, and nothing about how the substance will dissolve or conduct. It is a rule of thumb with a wide gray band in the middle, which is why two atoms near 1.7 can go either way.
 

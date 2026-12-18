@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Carbohydrates are the simplest of the four great biomolecules and the most structurally varied, and they are built by one bond and broken by one bond."
 ---
-Carbohydrates are the simplest class of biomolecule, and their name comes from the formula, because many of them are made of carbon with water, and the empirical formula of most of them is CH2O.
+What are carbohydrates? Carbohydrates are the simplest class of biomolecule, and their name comes from the formula, because many of them are made of carbon with water, and the empirical formula of most of them is CH2O.
 
 The general formula for a monosaccharide is $(CH_2O)_n$, and they are called simple sugars, and they are the units from which the more complex carbohydrates are built.
 
-## The simplest and the smallest
+## What is the smallest carbohydrate that matters?
 
 The smallest carbohydrate that matters is glyceraldehyde, a triose with three carbons and one chiral carbon, and it has two stereoisomers, the D form and the L form.
 
@@ -24,7 +24,7 @@ Glucose is an aldohexose with six carbons and four chiral centers, so it has $2^
 
 Hermann Emil Fischer established the stereochemical configuration of all the known sugars between 1891 and 1894 and correctly predicted the possible isomers, and he received the Nobel Prize in Chemistry in 1902 for his work on sugars and purines.
 
-## Rings and anomers
+## What are rings and anomers in sugars?
 
 The straight-chain form of glucose is a small minority. In aqueous solution, less than 0.02% of the glucose molecules are in the open chain form, and the rest have cyclized.
 
@@ -34,7 +34,7 @@ Because the ring can close in two ways, the anomeric carbon can carry the hydrox
 
 That is why glucose has a specific rotation that changes with temperature, because the alpha and beta forms interconvert in solution and the balance shifts with temperature, and that is called mutarotation.
 
-## The glycosidic bond
+## What is a glycosidic bond?
 
 When the anomeric hydroxyl of one sugar reacts with the hydroxyl of another, a molecule of water is released and a glycosidic bond forms, and this is a dehydration synthesis.
 
@@ -54,7 +54,7 @@ Those hydroxyls hydrogen-bond to each other, and cellulose becomes a rigid cryst
 
 Humans cannot digest cellulose, because we have no enzyme for a beta-1,4 bond, and the bacteria in the rumen of a cow do.
 
-## Disaccharides and what they do
+## What are disaccharides and what do they do?
 
 The disaccharides are made of two monosaccharides joined by one glycosidic bond, and the common ones have 12 carbons and the formula C12H22O11.
 
@@ -66,7 +66,7 @@ Maltose is glucose plus glucose with an alpha-1,4 bond, and it is what starch hy
 
 The alpha and beta difference shows up in digestibility, and there is a parallel with proteins, where hydrolyzing a peptide bond releases 8 to 16 kilojoules per mole, and the whole of digestion is a set of bonds being broken with water added back.
 
-### Worked calculation
+### How do you calculate the number of stereoisomers?
 
 The energy content of carbohydrate is worth knowing, and it is quoted in food calories, where one food calorie is a kilocalorie.
 

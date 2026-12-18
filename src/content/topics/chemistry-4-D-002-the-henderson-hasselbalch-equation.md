@@ -10,12 +10,11 @@ video: null
 duration: null
 cover: "Mix a weak acid with its own salt and the pH stops depending on how much you made. That is worth a whole equation."
 ---
-Mix acetic acid with sodium acetate and the pH does something remarkable:
-it hardly matters how much you dilute it.
+What happens when you mix acetic acid with sodium acetate? The pH does something remarkable: it hardly matters how much you dilute it.
 
 That is worth an equation, and the equation has a name.
 
-## The equation
+## What is the Henderson–Hasselbalch equation?
 
 **In chemistry and biochemistry, the pH of weakly acidic chemical
 solutions can be estimated using the Henderson–Hasselbalch equation:**
@@ -38,7 +37,7 @@ solution. In 1909, Sørensen introduced the pH terminology, which allowed
 Hasselbalch to re-express Henderson's equation in logarithmic terms,
 resulting in the Henderson–Hasselbalch equation.
 
-## Where it comes from
+## Where does the Henderson–Hasselbalch equation come from?
 
 **The derivation is short, because it is just the equilibrium expression
 with logarithms taken.** Starting from:
@@ -88,7 +87,7 @@ $RNH_3^+ \rightleftharpoons RNH_2 + H^+$.
 **It can be applied to a polybasic acid only if its consecutive pK
 values differ by at least 3. Phosphoric acid is such an acid.**
 
-## Worked calculation
+## How do you work through the buffer calculation?
 
 **Here is the standard buffer calculation.** You have 20.0 cm³ of
 0.100 mol dm⁻³ acetic acid, with $pK_a = 4.76$, and you add 6.0 cm³ of
@@ -150,7 +149,7 @@ $$
 **That is the answer. The arithmetic is forgiving**, because you
 work in moles and never have to worry about the total volume.
 
-## The special case that makes the equation valuable
+## What special case makes the equation valuable?
 
 **Here is where the equation earns its keep, and it is the case where
 a buffer is disturbed.**
@@ -160,7 +159,7 @@ a buffer is disturbed.**
 pure water to ten times its volume.
 
 **The concentrations both drop by a factor of ten, and the ratio
-between them does not change at all.** So the pH does not change at all.
+between them does not change at all.** The pH does not change at all.
 That is exactly the property that defines a buffer solution: **a
 solution whose pH does not change significantly on dilution or if a small
 amount of strong acid or base is added to it at constant temperature.**
@@ -170,7 +169,7 @@ $[A^-] = [HA]$, the logarithm is zero and the pH equals the pKa. **
 that is the pH at the half-equivalence point of a titration, and it is the
 pH at which the buffer has its greatest capacity.**
 
-## The other use: finding how much to add
+## What other use is finding how much to add?
 
 **The equation is also useful for determining the volumes of the
 reagents needed before preparing buffer solutions, which prevents

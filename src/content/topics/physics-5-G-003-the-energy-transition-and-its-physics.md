@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "Square-law transmission losses, the coefficient of performance of a heat pump, and the falling price of a solar module: the physics of the transition."
 ---
-Over three-quarters of the world's energy needs are met by burning fossil fuels.
-Every joule of that came from sunlight that fell on plants millions of
-years ago and was buried and cooked into coal, oil and gas.
+Where does most of the world's energy come from, and where did that energy originally come from? Over three-quarters of the world's energy needs are met by burning fossil fuels. Every joule of that came from sunlight that fell on plants millions of years ago and was buried and cooked into coal, oil and gas.
 
 The transition away from that is not a policy question. It is a
 question of physics and cost, and the physics has more to say about it
 than most of the argument suggests.
 
-## What electricity actually costs
+## What does electricity actually cost?
 
 Electricity is not free to deliver. The physics of that is one
 formula: the power lost in a transmission line carrying current $I$ through
@@ -41,7 +39,7 @@ be stepped up by transformers for transmission and stepped down at the
 other end, and the current in the wires is small, and the losses are
 small.
 
-### Worked calculation: why the voltage is so high
+### How do you calculate why voltage is so high?
 
 A line has a total resistance of 10 Ω and delivers 1.0 GW.
 
@@ -63,7 +61,7 @@ raising the voltage by a factor of 20 cuts the loss by a factor of 400.
 This is why transmission lines carry hundreds of kilovolts, and why
 the price of electricity depends on how far it has to travel.
 
-## Storage
+## Why does the energy transition need storage?
 
 The second physics problem of the transition is storage. Solar
 power varies with cloud cover and at best is only available during
@@ -84,7 +82,7 @@ percent through 2030, and the International Energy Agency reported that
 battery storage deployment in the power sector more than doubled in 2023,
 adding 42 GW globally.
 
-## The transition itself
+## What is an energy transition?
 
 **An energy transition is a major structural change to energy supply and
 consumption in an energy system, and the current transition aims to reduce
@@ -110,7 +108,7 @@ and energy democracy emphasize the equitable distribution of energy costs
 and benefits, inclusive decision-making processes, and the recognition of
 historically marginalized groups.
 
-## Electrification and heat pumps
+## What are electrification and heat pumps?
 
 Heating of buildings is being electrified, with heat pumps being the
 most efficient technology by far. The reason is the coefficient of
@@ -128,7 +126,7 @@ energy storage and super grids is vital to enable the use of variable,
 weather-dependent technologies. Fossil-fuel subsidies are slowing the
 energy transition.
 
-## The physics of what is left
+## What is the physics of what remains?
 
 There are limits to how much renewables can supply, and they are
 physical limits. The solar resource is fixed by the Sun's luminosity

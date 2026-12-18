@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "The rule that lets you solve problems you cannot solve, and the reason no perpetual motion machine can exist."
 ---
-Here is a problem that cannot be solved by working out the details: a
-pendulum swings, a ball bounces, two cars crash. Track every detail of
-the motion and the calculation is hopeless.
+Why is conservation of energy useful? It helps because a problem cannot be solved by working out the details: a pendulum swings, a ball bounces, two cars crash. Track every detail of the motion and the calculation is hopeless.
 
 You do not have to. If you know the total energy before and after,
 you know a great deal about what happened in between, without knowing
 any of it.
 
-## The law, and why it is so useful
+## What is the law, and why is it useful?
 
 **The total energy of an isolated system remains constant.** Energy can
 neither be created nor destroyed. It can only be transformed or
@@ -38,7 +36,7 @@ bounce, and work out from that how much was lost to heat and sound.
 **Conservation of energy is a constraint on the answer, and often it is
 enough to find the answer.**
 
-## The earliest thinkers, and the decisive argument
+## What did early thinkers say, and what proved decisive?
 
 The idea is old. Thales of Miletus, around 550 BC, had inklings of the
 conservation of some underlying substance. Empedocles, writing between
@@ -70,13 +68,13 @@ would depend on how you heated the water, not just on the work done.
 Once work and heat are linked, "energy" becomes the quantity that both of
 them are measured in, and conservation follows.
 
-## The mathematical proof
+## What is the mathematical proof?
 
 Then there is the deepest reason of all, which is much later and much
 harder.
 
 In 1918, the mathematician Emmy Noether showed that **every continuous
-symmetry of the laws of physics gives rise to a conservation law.** And
+symmetry of the laws of physics gives rise to a conservation law.** 
 the symmetry in question here is time translation symmetry: the laws of
 physics do not change over time.
 
@@ -87,7 +85,7 @@ yesterday.
 The conservation of momentum, likewise, follows from the symmetry of
 space. Angular momentum from rotational symmetry.
 
-## The equation, and a worked example
+## What is the equation, and how is it used?
 
 The law is a sentence you can also write down and put numbers
 into:
@@ -118,7 +116,7 @@ so the energy that came back should be 61% of the energy that went in,
 because for one ball both are proportional to height. 3.43 J out of
 8.82 J is 39%, which leaves the other 61% behind.
 
-## What the law cannot tell you
+## What can the law not tell you?
 
 A constraint on a total is silent about everything else. It says
 nothing about how long the ball took to fall, and nothing about how hard
@@ -130,7 +128,7 @@ twice the noise. The law is doing the job it was built for, which is
 settling the account without asking for the details. A question about
 the time needs a different tool, and a question about the force does too.
 
-## The consequence: no perpetual motion machines
+## Why does the law rule out perpetual motion machines?
 
 This is the practical payoff, and it is absolute.
 

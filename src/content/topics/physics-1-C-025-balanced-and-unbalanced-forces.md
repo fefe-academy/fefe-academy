@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "Why a book on a table does not move, and what has to change for anything to start moving."
 ---
-A book lies on a desk. Gravity is pulling it down with a force of
-about six newtons. The desk is pushing it up with a force of about six
-newtons. The book sits there, perfectly still, for as long as you like.
+Why does a book lie still on a desk? Gravity is pulling it down with a force of about six newtons. The desk is pushing it up with a force of about six newtons. The book sits there, perfectly still, for as long as you like.
 
 Two forces. Both of them real. Yet the book does not move at
 all. The subject here is why — and about the one thing that has to
 change for anything to start moving.
 
-## Balanced forces
+## What are balanced forces?
 
 Forces act on an object, and they add up. The total of all the
 forces acting on an object is called the **resultant force**, and it is the
@@ -49,7 +47,7 @@ the same way, and a minus sign when they push against each other. The
 second half of that line is Newton's second law, and it says what the
 resultant force actually does: it accelerates the object.
 
-## Unbalanced forces
+## What are unbalanced forces?
 
 Now remove the desk, and the book falls, because the only force left is
 gravity pulling it down.
@@ -61,7 +59,7 @@ The direction of the acceleration is the direction of the resultant
 force. Always. Not the direction of the biggest force, and not the
 direction you would guess. The direction of the *sum*.
 
-### Worked example
+### How do you calculate resultant force and acceleration?
 
 Two people push a trolley of mass 60 kg. One pushes with 30 N and
 the other with 18 N, both in the same direction. What is the resultant
@@ -86,7 +84,7 @@ the acceleration is $12/60 = 0.2$ m/s².
 acceleration fell by a factor of four too, because the mass never changed
 at any point.
 
-## A tug of war
+## What happens in a tug of war?
 
 Two teams pulling on a rope. If both pull equally hard, the
 resultant force is zero and nothing happens. The rope goes nowhere.
@@ -98,29 +96,29 @@ This is worth sitting with, because it explains a great deal about the
 world. Whenever something moves, look for the unbalanced force that
 caused it.
 
-## The everyday examples
+## What are everyday examples of balanced and unbalanced forces?
 
-**A book on a desk.** And weight down, normal force up, balanced,
+**A book on a desk.** Weight down, normal force up, balanced,
 nothing happens.
 
-**A book sliding across a desk.** And weight down, normal force up, and
+**A book sliding across a desk.** Weight down, normal force up, and
 friction opposing the slide. The friction is unbalanced, so it slows
 down — and it slows down because of the friction, not in spite of it.
 
-**A kicked football.** And the boot pushes it, so it speeds up. Then
+**A kicked football.** The boot pushes it, so it speeds up. Then
 the boot stops touching it, and friction from the grass and the air slow it
 down. Different forces, different parts of the story.
 
-**A car at a steady speed on a level road.** And the engine pushes
+**A car at a steady speed on a level road.** The engine pushes
 forward, and drag and resistance push back. Balanced, so the car keeps
 going at a steady speed.
 
-**A car accelerating.** And the engine now pushes harder than the
+**A car accelerating.** The engine now pushes harder than the
 resistance does, so the resultant force is forward, and the car speeds up.
 It is not the engine alone that accelerates the car. It is the
 engine minus everything fighting it.
 
-## The trap worth naming
+## What trap is worth naming?
 
 Here is the mistake that catches everybody: **thinking a force is
 needed to keep something moving.**
@@ -132,7 +130,7 @@ same speed, in the same direction. The first law says exactly that.
 What you need is a force to **change** the motion. Speed up, slow
 down, or turn. Keeping something moving steadily needs no force at all.
 
-## Balanced does not mean still
+## Does balanced mean an object is still?
 
 A skater moving across the ice at a steady 5 m/s has a balanced force
 situation, because there is no net force acting.

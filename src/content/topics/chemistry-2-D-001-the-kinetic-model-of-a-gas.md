@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "A gas is not a substance. It is a model of a substance: billions of particles, moving, bouncing, and behaving in a way you can write down exactly."
 ---
-You cannot see the particles in a gas. You cannot see them in a liquid
-either. You can predict, to a few decimal places, how a gas will
-behave — and that prediction starts with a picture of a room full of
-billiard balls.
+How can we predict how a gas will behave when we cannot see its particles? You cannot see the particles in a gas, and you cannot see them in a liquid either, yet you can predict, to a few decimal places, how a gas will behave — and that prediction starts with a picture of a room full of billiard balls.
 
 This lesson is about the model, and about the strange fact that it works
 so well.
 
-## The model
+## What is the kinetic model of gases?
 
 **The kinetic theory of gases is a simple classical model of the
 thermodynamic behavior of gases. Its introduction allowed many principal
@@ -38,7 +35,7 @@ collisions with the walls. Temperature is explained by the speed of the
 particles. Volume is the space the particles are in.** Every macroscopic
 quantity gets a microscopic explanation.
 
-## The assumptions
+## What assumptions does the kinetic model make?
 
 **The basic version of the model describes an ideal gas. It treats the
 collisions as perfectly elastic and as the only interaction between the
@@ -63,7 +60,7 @@ collisions in a real gas are not perfectly elastic, and the energy that
 is lost in the inelastic ones is what makes a real gas cool when it
 expands.
 
-## Where pressure comes from
+## Where does pressure come from in the model?
 
 **Here is the first payoff, and it is a good one because the
 explanation is so clean.**
@@ -99,7 +96,7 @@ $$
 **This is the whole bridge between the microscopic and the
 macroscopic in one line.**
 
-## Temperature
+## How does the model define temperature?
 
 **This is where the model does something slightly startling, because
 it defines temperature rather than describing it.**
@@ -121,7 +118,7 @@ same is true of hot water and cold water: the molecules in hot water are
 moving faster, so they escape the surface more easily and carry more
 heat away per molecule.**
 
-## The ideal gas law
+## What is the ideal gas law?
 
 **From the model, the ideal gas law falls out.**
 

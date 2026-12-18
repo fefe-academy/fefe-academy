@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "The order of a reaction is not written in the equation, and only an experiment can tell you what it is."
 ---
-Hydrogen and chlorine react explosively. Hydrogen and nitrogen react so
-slowly that a factory has to push hard to make anything at all.
+What describes reaction speed? A rate equation quantifies it: hydrogen and chlorine react explosively; hydrogen and nitrogen react so slowly that a factory must push hard to make anything.
 
 In both cases the equation is simple, and in neither case does the
 equation tell you the speed.
 
-## The rate equation
+## What is the rate equation?
 
 **The way to describe a speed quantitatively is a rate equation.**
 The rate equation is an empirical mathematical expression for the reaction
@@ -52,7 +51,7 @@ stoichiometric coefficients, so the order must be measured.
 **That is the whole reason the order has to be measured.** The
 equation tells you what is consumed, not what governs how fast.
 
-## The rate itself
+## How is reaction rate defined?
 
 **The formal definition of reaction rate handles a subtlety that
 matters when the coefficients differ.** For a reaction
@@ -72,7 +71,7 @@ as defined is the same number either way.
 **The units of the rate are mol dm⁻³ s⁻¹, and the IUPAC recommends
 that the unit of time should always be the second.**
 
-## Worked example: finding the order
+## How is the order found in a worked example?
 
 **Here is the experimental method, and it is simple.** You run the
 reaction several times, changing one concentration at a time, and measure
@@ -142,7 +141,7 @@ $$
 **A plot of ln v against ln[A] is a straight line whose slope is
 the order x.** The same trick works for the other reactant.
 
-## Zero order, first order, and half-lives
+## What do zero order, first order, and half-lives mean?
 
 **The orders that come up most often have shapes you can recognize at
 a glance.**
@@ -232,5 +231,5 @@ The rate equation is an experimental fact, not a piece of bookkeeping: the
 order of a reaction cannot be deduced from the stoichiometry and must be
 measured. **In the worked example the rate went up fourfold when [A]
 doubled and twofold when [B] doubled, giving rate = k[A]²[B] and an
-overall order of 3.** And the order tells you which concentrations to
+overall order of 3.** The order tells you which concentrations to
 change, while the half-life formulas tell you how long to wait.

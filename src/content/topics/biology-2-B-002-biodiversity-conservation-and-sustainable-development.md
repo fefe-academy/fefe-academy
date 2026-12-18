@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "How much life there is, how fast we are losing it, and what a reasonable answer looks like. The numbers here are the argument."
 ---
-Every species that goes extinct is a unique set of chemistry that will never exist again, and the number of species going extinct is running far ahead of the number being discovered.
+How fast is biodiversity being lost? Every species that goes extinct is a unique set of chemistry that will never exist again, and the number of species going extinct is running far ahead of the number being discovered.
 
 This lesson is about the measurement of that, and about what can actually be done.
 
-## Three levels of diversity
+## What are the three levels of diversity?
 
 **Biodiversity** is measured at three levels, and they are not interchangeable.
 
@@ -24,7 +24,7 @@ This lesson is about the measurement of that, and about what can actually be don
 
 **Ecosystem diversity** is the variety of ecosystems themselves, and it is the level that matters most for human livelihoods, because a landscape with a forest, a wetland, a grassland and a river provides more services than four forests.
 
-### Worked calculation: measuring evenness
+### How do you calculate evenness?
 
 Here is a way to compare two communities that have the same number of species.
 
@@ -54,7 +54,7 @@ Two random individuals from Community A are very likely to be of different speci
 
 The lesson of that arithmetic is that **species count is a poor summary of diversity**, and that the shape of a community matters as much as its size.
 
-## Where diversity is, and is not
+## Where is diversity found, and where is it not?
 
 Diversity is not spread evenly. There is a **latitudinal gradient**, and diversity rises as you move toward the equator.
 
@@ -64,7 +64,7 @@ The reasons are usually given as the **energy-availability hypothesis**, more su
 
 Some places are **biodiversity hotspots**, and these are officially defined as regions holding at least 1,500 endemic vascular plant species and having lost at least 70 percent of their original vegetation. There are 36 of them, and they cover about 3 percent of the Earth's land area and hold a disproportionate share of the species that are actually at risk.
 
-## How fast are we losing it?
+## How fast is biodiversity being lost?
 
 The honest answer is that we do not know exactly, and the estimates differ by an order of magnitude, and that itself is a finding.
 
@@ -74,7 +74,7 @@ This ongoing loss is called the **Holocene extinction**, and some scientists des
 
 The main causes are in a rough order. **Habitat loss** is the biggest, and the driver of that is agriculture, and the World Wildlife Fund's Living Planet Report has repeatedly found that land-use change accounts for the majority of the decline. **Overexploitation** is next, and then **invasive species**, and then **pollution**, and then **climate change**, which is growing.
 
-### Worked calculation: the rate of loss
+### How do you calculate the rate of loss?
 
 Here is how the arithmetic behind a headline number works, and it is worth being able to do.
 
@@ -94,7 +94,7 @@ The range is from 10 to 1,000 species a year, and the honest summary is that the
 
 The reason the range is so wide is instructive. The numerator is the rate and it is poorly known, and the denominator is the total and it is poorly known, and the two uncertainties multiply.
 
-## Conservation: the toolkit
+## What tools are in the conservation toolkit?
 
 **Conservation biology** became a discipline in 1978, at a conference at the University of California, San Diego, and its self-description is that of a **discipline with a deadline**, and the founding figures included Michael Soulé and Thomas Lovejoy.
 
@@ -110,7 +110,7 @@ The tools are worth knowing by name.
 
 **De-extinction** is the new and controversial end of the spectrum, and it aims to bring back a lost species using preserved DNA and closely related living species. All of these are dwarfed in area by the simplest intervention of all, which is **not converting the habitat you already have**.
 
-## Sustainable development
+## What is sustainable development?
 
 **Sustainable development** is defined as development that meets the needs of the present without compromising the ability of future generations to meet their own needs, and the definition comes from the 1987 **Brundtland Report**, *Our Common Future*.
 
@@ -118,7 +118,7 @@ The framework that follows from it is the **triple bottom line**, which says tha
 
 The **Rio Earth Summit** in 1992 put this on the international agenda, and the **Sustainable Development Goals** adopted in 2015 set 17 targets for 2030, and they cover poverty, climate, biodiversity and peace. The criticisms are real and worth stating. Some scholars argue the phrase is an **oxymoron**, because development as usually practiced is inherently unsustainable. Some argue it is so vague that it can be used to justify anything. The 2015 targets have been criticized for being unfunded and for using indicators that can be gamed, and the biodiversity target has been diluted in negotiation. The more fundamental tension is between the two halves of the word. Conservation asks you to stop using something. Development asks you to use it to improve people's lives now. Almost every hard case in conservation is that tension in a specific place, with specific people.
 
-### Worked calculation: what a protected area has to pay for
+### How do you calculate a protected area's costs?
 
 Here is a way to make the trade-off concrete.
 

@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Newton wrote three laws that work for almost everything you will ever calculate. Knowing where they stop working matters more than memorizing them."
 ---
-At the level below, you met Newton's three laws. At this level they are
-worth meeting again, because now you can see what they assume and where
-they break.
+Why meet Newton's three laws again at this level? At the level below, you met them; now they are worth meeting again because you can see what they assume and where they break.
 
 This lesson is about the laws themselves, and their limits.
 
-## What they are
+## What are Newton's three laws of motion?
 
 **Newton's laws of motion are three physical laws that describe the
 relationship between the motion of an object and the forces acting on
@@ -34,7 +32,7 @@ Natural Philosophy), originally published in 1687.**
 **Newton used them to investigate and explain the motion of many
 physical objects and systems.**
 
-## What they assume
+## What do Newton's laws assume?
 
 **This is the part that matters at this level, because it is where the
 laws are limited.**
@@ -66,7 +64,7 @@ those frames are the inertial frames.**
 new theories were consequently developed, such as quantum mechanics and
 relativity to address the physics of objects in more extreme cases.**
 
-## Where they break
+## Where do Newton's laws break down?
 
 **The limits are not vague. They are three, and each has a scale.**
 
@@ -87,7 +85,7 @@ almost everything you will calculate, and it is still the law used to
 plan a spacecraft to Mars. **It is not the real story at the scale
 of the universe, where general relativity is.**
 
-## Why they are still worth learning
+## Why are Newton's laws still worth learning?
 
 **The honest answer is: because they are almost always the right
 answer.**
@@ -108,7 +106,7 @@ foundations.** Energy turned out to be a better organizing idea than
 force, and much of modern physics is written in terms of what is
 conserved rather than what is pushed.
 
-## The second law, and the wavelength that breaks it
+## At what wavelength does the second law break?
 
 The second law is one line, and every calculation in this unit comes back to it:
 
@@ -122,7 +120,7 @@ $$
 \lambda = \frac{h}{mv}
 $$
 
-### Worked example
+### How fast would a tennis ball need to diffract?
 
 An electron and a tennis ball, at ordinary speeds.
 
@@ -136,7 +134,7 @@ An electron and a tennis ball, at ordinary speeds.
 
 *Step five, the check:* And an atom is about $10^{-10}$ m across, so the electron's wavelength is a few atomic diameters. The ball is 0.067 m across, $1.8 \times 10^{32}$ times its wavelength, so it never diffracts.
 
-## What the laws leave out
+## What do Newton's laws leave out?
 
 The equations tell you how a body responds, and nothing about what the force is made of, so $ma$ is the same for a hand as for a magnet.
 

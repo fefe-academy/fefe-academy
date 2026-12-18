@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Every property of life that looks like chemistry is really water doing its job, and this lesson is about the solvent in which all of biology happens."
 ---
-Water is the most abundant molecule in living organisms, and it is not just the background, it is the mechanism, and almost every physical property of life comes down to the way water behaves.
+Why is water so important to life? Water is the most abundant molecule in living organisms, and it is not just the background, it is the mechanism, and almost every physical property of life comes down to the way water behaves.
 
 Water covers about 71% of the Earth's surface, and the seas and oceans hold about 96.5% of the planet's water, and fresh water is a rounding error, and that scarcity shaped the whole history of life on land.
 
-## The shape of the molecule
+## What is the shape of a water molecule?
 
 Water is H2O, and the reason it behaves so oddly is its shape. The oxygen atom is bigger than the hydrogen atoms, and it pulls the shared electrons toward itself, and the result is a molecule with a slight negative charge on the oxygen side and a slight positive charge on the hydrogen side.
 
@@ -24,7 +24,7 @@ The consequence is hydrogen bonding, and a hydrogen bond forms when the partiall
 
 That single fact explains most of what water does.
 
-## The properties that follow
+## What properties follow from water's hydrogen bonds?
 
 The first property is that water is an excellent solvent for other polar molecules, and it is the reason the chemistry of the cell happens in solution at all, and it is why ions, which are charged, are held in solution and available for reactions.
 
@@ -38,11 +38,11 @@ That is why ice floats, and why a lake freezes from the top, and why the water b
 
 The sixth is that water is a good solvent for ionic compounds but a poor one for nonpolar ones, and it is also the medium in which the polymers of life are built and broken down.
 
-## Water in the cell
+## How much water is in a cell?
 
 The cell is mostly water, and in a typical mammalian cell water makes up about 70% of the mass, and the rest is protein, and the protein and the water are in constant competition for the same space.
 
-## The mineral salts
+## What jobs do mineral salts do?
 
 The other half of the inorganic side of life is the mineral salts, and these are the ions of the body, and they have four jobs.
 
@@ -56,7 +56,7 @@ The fourth is as acid-base buffers, and the bicarbonate and phosphate systems ho
 
 You need these in small but definite amounts, and they are the trace minerals, and the daily requirement of each is a number in the millions of people, and the requirement for iron is measured in milligrams and the requirement for iodine in micrograms.
 
-## The organic biomolecules
+## What are the organic biomolecules?
 
 Then there are the organic molecules, and the surprise is how few kinds there are.
 
@@ -66,7 +66,7 @@ Carbon is the reason, because carbon forms four bonds and makes chains and rings
 
 The great classes are the carbohydrates, the lipids, the proteins and the nucleic acids, and the levels build on each other, and the unit goes through them in that order, and this lesson is the frame for all four.
 
-### Worked calculation
+### How do you calculate the energy to vaporize water?
 
 The heat capacity of water is 4.18 joules per gram per kelvin, and that is worth using, because it turns a vague sense of how much water holds heat into a number.
 

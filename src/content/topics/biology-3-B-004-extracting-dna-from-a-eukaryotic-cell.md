@@ -11,15 +11,15 @@ duration: null
 cover: "DNA is a chemical, and like any chemical it can be taken out of a mixture and cleaned up. The difficulty is that the cell was carefully built to keep it in."
 ---
 
-## Why you would want the DNA
+## Why would you want the DNA?
 
-Every technique in molecular biology starts with the same requirement: DNA that is free of everything else. PCR needs it clean, because a polymerase will happily copy a template that has other nucleic acid mixed into it. Sequencing needs it clean, because a fragment of foreign DNA becomes a line in the output that a reader has to interpret. DNA extraction is also how the material for a vaccine is made. All of them begin with the same physical act of taking DNA out of a cell and getting rid of everything else that was in there.
+Why does molecular biology need DNA that is free of everything else? Every technique in molecular biology starts with the same requirement: DNA that is free of everything else. PCR needs it clean, because a polymerase will happily copy a template that has other nucleic acid mixed into it. Sequencing needs it clean, because a fragment of foreign DNA becomes a line in the output that a reader has to interpret. DNA extraction is also how the material for a vaccine is made. All of them begin with the same physical act of taking DNA out of a cell and getting rid of everything else that was in there.
 
-## The first isolation
+## When was DNA first isolated, and by whom?
 
 The first isolation of DNA was done in 1869 by Friedrich Miescher. The molecule he separated was called nuclein, and he found it in the nuclei of the white blood cells he collected from surgical dressings. At the time the role of the nucleus was not understood at all.
 
-## The eukaryotic complication
+## Why is eukaryotic DNA extraction more complicated?
 
 A bacterium is a straightforward source of DNA: one membrane, no nucleus, one circular chromosome. Break the membrane and the DNA comes out. A eukaryotic cell is harder, in three specific ways.
 
@@ -29,7 +29,7 @@ Second, the cell contains **other DNA** that you may not want: every mitochondri
 
 Third, eukaryotic cells are full of **nucleases**: enzymes whose job is to break down damaged DNA, and which are active the moment the cell is broken open. The clock starts the instant you lyse, and the DNA is being chewed from that moment.
 
-## The four steps
+## What are the four steps of DNA extraction?
 
 Almost every method is the same four moves with different chemistry.
 
@@ -38,7 +38,7 @@ Almost every method is the same four moves with different chemistry.
 3. **Precipitation.** Bring the DNA out of solution so it can be collected.
 4. **Purification and resuspension.** Remove the last of the contaminants and put the DNA into a buffer that will not damage it.
 
-## What each reagent does
+## What does each reagent do?
 
 | Reagent | What it does |
 |---|---|
@@ -52,7 +52,7 @@ Almost every method is the same four moves with different chemistry.
 
 Read that table and the logic of the method is visible. The detergent opens the door. The protease unties the DNA from its packaging. The chelating agent stops the enzymes that would destroy it. The salt keeps it soluble. The alcohol takes it out of solution. Each step is aimed at a different thing that was trying to keep the DNA where it was.
 
-## A worked example: the classroom version
+## How do you extract DNA in the classroom?
 
 The reagents have been simplified for school laboratories, and the simplifications are instructive. Dish soap replaces the detergent, because the surfactant in washing-up liquid does the same job on a cell membrane. Table salt replaces the salt solution, a warm incubation replaces the protease enzyme, and cold rubbing alcohol, which is mostly ethanol with some isopropanol, replaces the laboratory ethanol.
 
@@ -62,7 +62,7 @@ The DNA comes out at the interface, as a white stringy precipitate. The reason i
 
 One detail is worth more than it looks: the alcohol must be **cold**. Warm alcohol is a better solvent for DNA, and at room temperature some of it stays dissolved. The demonstration fails for a physical reason, not because the idea is wrong.
 
-## How you know you got it
+## How do you know you got the DNA?
 
 A white precipitate tells you something came out, not that it was DNA, and certainly not that it was clean.
 
@@ -76,11 +76,11 @@ A ratio well below that means protein is still in the sample.
 
 An **agarose gel** separates the fragments by size as an electric field pulls them through a gel. Stained and lit, the DNA appears as bands, and a marker of known sizes alongside tells you the size of what you extracted. If the sample has been chewed up by nucleases, the DNA smears instead of sitting in tidy bands, and that smear is the diagnosis.
 
-## Why purity matters more than it sounds
+## Why does purity matter more than it sounds?
 
 A contaminated extract does not just give a messy result. It gives a **wrong** result, and quietly. Phenol left behind in the sample inhibits the DNA polymerase used in PCR, so the reaction fails and you cannot tell the difference between a negative result and a bad extract. RNA contamination inflates the measured concentration, because RNA absorbs at 260 nanometres too.
 
-## The rules of the bench
+## What are the rules of the bench?
 
 Working with these reagents has real hazards and they are not optional. Nothing from the laboratory goes into your mouth: no eating, no drinking, no pipetting by mouth, ever. Gloves on, and change them between samples. The ethanol is highly flammable and stays away from any flame. The tubes and the alcohol layer are chemical waste, never the sink. The extracted DNA is itself potentially infectious.
 

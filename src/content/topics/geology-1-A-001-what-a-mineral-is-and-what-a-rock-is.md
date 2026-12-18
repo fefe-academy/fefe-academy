@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A mineral is a chemical compound with an ordered structure, and a rock is a pile of them. Telling the two apart is the first skill of geology."
 ---
-Hold a piece of granite in your hand and you are holding two different things at once. One of them is a chemical compound with a formula you could write on paper, and the other one is a mixture of a dozen such compounds, each with its own grain size, its own color, and its own arrangement of atoms.
+What is the difference between a mineral and a rock? Hold a piece of granite in your hand and you are holding two different things at once: a mineral is a chemical compound with a formula you could write on paper, and a rock is a mixture of a dozen such compounds, each with its own grain size, its own color, and its own arrangement of atoms.
 
 The whole of geology rests on keeping those two ideas apart.
 
-## The definition of a mineral
+## What is the definition of a mineral?
 
 A mineral is a naturally occurring, inorganic, solid substance with a definite chemical composition and an ordered internal structure. The International Mineralogical Association, the body that names minerals, has five requirements for something to count as a distinct species, and every one of them has bitten somebody at some point.
 
@@ -30,7 +30,7 @@ The fifth is that it has an ordered internal structure, which means the atoms si
 
 As of August 2026 the IMA recognizes 6,228 official mineral species, and every one of them has a name, a formula and a set of physical properties recorded in the international literature.
 
-## The definition of a rock
+## What is the definition of a rock?
 
 A rock is a bulk solid geologic material that is relatively homogeneous at a large enough scale. It is normally an aggregate of one or more minerals, spatially segregated into distinct phases, and it need not have any of the five mineral requirements.
 
@@ -38,7 +38,7 @@ Granite is a rock because it is a mass of stuff big enough to hold, and because 
 
 The practical difference is this: a mineral has an identity you can state in a formula, and a rock has a recipe you can only state in percentages.
 
-## Two minerals with the same formula
+## How can two minerals have the same formula?
 
 Here is the sharpest way to see that the crystal structure is doing real work.
 
@@ -48,7 +48,7 @@ The same chemistry can appear under several names: diamond, graphite and lonsdal
 
 This matters practically, because the arrangement is what gives a mineral its hardness, its luster and its cleavage, and those are the properties you actually use to tell samples apart in the field.
 
-## Measuring a mineral
+## How do you measure a mineral?
 
 The first measurement worth making on any mineral sample is its density, and density is mass divided by volume.
 
@@ -62,7 +62,7 @@ $$
 SG = \frac{\rho_{\text{mineral}}}{\rho_{\text{water}}}
 $$
 
-### Worked calculation
+### How do you calculate density and specific gravity?
 
 Suppose a pale, translucent crystal comes out of a granite and weighs 25.0 grams, and it displaces 9.42 cubic centimeters of water.
 
@@ -72,7 +72,7 @@ Quartz has a specific gravity of 2.65, and feldspar sits near 2.56, and calcite 
 
 Notice that the arithmetic was trivial and the identification was decisive. That is the usual bargain in geology: the measurements are easy and the interpretation is the work.
 
-## Where the rocks come from
+## Where do the rocks come from?
 
 One last piece of scale belongs here. Silicate minerals make up roughly 90 percent of the Earth's crust by volume, which means that the recipe of most of the solid Earth is variations on silicon, oxygen, aluminum, iron, calcium, magnesium, potassium and sodium tied together in crystal lattices.
 

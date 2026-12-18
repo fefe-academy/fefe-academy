@@ -10,17 +10,15 @@ video: null
 duration: null
 cover: "Every functional group has a reaction it does better than any other, and once you know the group you know the reaction."
 ---
-Learn that a molecule has a hydroxyl group and you know it will react with
-sodium metal, and it will form an ester, and it will oxidize to a carbonyl
-compound.
+What does a hydroxyl group tell you about a molecule? If a molecule has a hydroxyl group, you know it will react with sodium metal, it will form an ester, and it will oxidize to a carbonyl compound.
 
 That is a remarkable thing to be able to do, because the rest of the
 molecule can be almost anything at all.
 
-## The idea that makes organic chemistry possible
+## What idea makes organic chemistry possible?
 
 **A functional group is any substituent or moiety in a molecule that
-causes the molecule's characteristic chemical reactions.** And the same
+causes the molecule's characteristic chemical reactions.** The same
 functional group will undergo the same or similar chemical reactions
 regardless of the rest of the molecule's composition.
 
@@ -38,7 +36,7 @@ electrophilicity with lower pKa and increased nucleophile strength with
 higher pKa. More basic groups attack electrophilic groups with a lower
 pKa on another molecule, or within the same molecule.
 
-## The reactions, group by group
+## What reaction does each functional group undergo?
 
 **Each family has a reaction it does better than any other**, and this
 is the table worth learning.
@@ -96,7 +94,7 @@ called saponification.
 they react with acids to form salts, and the lone pair on the nitrogen is
 what does the work.
 
-## Naming the molecule
+## How do you name a molecule?
 
 **The names of the groups are the names of the compounds, and there is a
 systematic convention for putting them together.** Combining the names of
@@ -127,7 +125,7 @@ meet:**
 | Carboalkoxy | RCOOR′ | alkanoyloxy- | alkyl alkanoate |
 | Ether | ROR′ | alkoxy- | alkyl ether |
 
-## Worked calculation: counting the handles
+## How do you count handles in a worked example?
 
 **The useful thing about a functional group is that you can count them**,
 and that turns a mass of a compound into a number of reactions.

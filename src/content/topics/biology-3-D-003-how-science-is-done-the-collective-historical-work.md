@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Almost no scientific result is one person's work, and the checks that make a result trustworthy are social, institutional and spread over decades."
 ---
-The picture of a lone genius working alone until the truth appears is the version that survives in popular retelling, and it is not how science works.
+How is science done? The picture of a lone genius working alone until the truth appears is the version that survives in popular retelling, and it is not how science works.
 
 The DNA structure is the standard example, and it took Rosalind Franklin's diffraction photographs, Maurice Wilkins's work at King's College, Watson and Crick's model building at Cambridge, and a formal paper, and it took four people and about two years.
 
 The work of science is collective in three separate ways, and they are the community that checks a result now, the accumulated record that supports it later, and the students who carry the methods on.
 
-## Peer review
+## What is peer review and what is it for?
 
 Peer review is the first of these, and its modern form has a short history. Henry Oldenburg, who died in 1677, is regarded as the father of modern scientific peer review, and the term itself was not used until the early 1970s.
 
@@ -26,7 +26,7 @@ Peer review is not a certificate of truth, and it is not a test of the truth of 
 
 There is a prototype in the medical literature, and Ishāq ibn ʻAlī al-Ruhāwī recommended a form of it in his Ethics of the Physician in the 9th century, which is a reminder that the idea is older than the journals.
 
-## The replication problem
+## What is the replication problem in science?
 
 The second check is replication, and here the story is uncomfortable and important.
 
@@ -42,7 +42,7 @@ Stefan Schmidt's 2009 review opened the modern discussion with the observation t
 
 The practical response has been to insist on larger samples, to preregister the hypotheses and the plan of analysis, and to publish null results.
 
-## Credit, priority and the collective
+## How do credit, priority and training work collectively?
 
 The third kind of collective work is the sharing of credit and the training of people.
 
@@ -52,7 +52,7 @@ The way this gets corrected is the citation, and every paper carries the chain o
 
 The training is just as important, and a technique only becomes part of the science when enough people can do it that it can be checked, and that is what turns a private discovery into a public method.
 
-## Databases and shared infrastructure
+## Why do shared databases matter in science?
 
 There is one more collective structure that has quietly become enormous, and it is the shared database.
 
@@ -62,7 +62,7 @@ A sequence that is deposited in a shared database becomes checkable by anyone, a
 
 The same is true of the protein structure databases and the collection of fossils, and it is why the rate of progress in some fields accelerates when a good database appears.
 
-### Worked calculation
+### How do you calculate the inflated false positive rate?
 
 The false positive problem can be quantified, and it is worth doing because it explains why replication rates look alarming.
 

@@ -10,15 +10,14 @@ video: null
 duration: null
 cover: "The point where the forward and backward reactions run at the same speed, and how to move it deliberately."
 ---
-Seal a flask of hydrogen and iodine. Leave it. Over the course of a
-few minutes, HI appears — and then stops appearing.
+What happens when you seal a flask of hydrogen and iodine and leave it? Over the course of a few minutes, HI appears — and then stops appearing.
 
 It has not stopped. The reverse reaction is running just as fast.
 
 This lesson is about equilibrium, and about the one law that lets you
 control it.
 
-## What reversible means
+## What does reversible mean?
 
 **A reversible reaction is a reaction in which the conversion of
 reactants to products and the conversion of products to reactants occur
@@ -32,7 +31,7 @@ where "reversible" means an idealized process that can be run backwards
 with no loss. In chemistry, "reversible" is about whether the products
 can react back.
 
-## The history
+## What is the history of reversible reactions?
 
 It is worth knowing, because this idea was nearly two centuries old
 before it arrived.
@@ -57,7 +56,7 @@ principle**, which extended the same idea to a more general statement on
 the effects of factors other than concentration on the position of the
 equilibrium.
 
-## The law of mass action
+## What is the law of mass action?
 
 **The concentrations of reactants and products in an equilibrium mixture
 are determined by the analytical concentrations of the reagents and the
@@ -78,7 +77,7 @@ That is the subtlety worth holding on to. **"Irreversible" in practice
 almost always means the reverse reaction is negligible, not that it is
 literally impossible.**
 
-## What equilibrium actually is
+## What does equilibrium actually mean?
 
 This is the part that people get wrong most often.
 
@@ -94,7 +93,7 @@ That is why the equilibrium constant can be reached from either
 direction, and why the position is the same whichever way you approach
 it.
 
-## Le Chatelier's principle
+## What is Le Chatelier's principle?
 
 Now the useful part.
 
@@ -122,7 +121,7 @@ direction.
 directions equally, so the equilibrium is reached sooner and is exactly
 the same.
 
-## The industrial application
+## How is equilibrium used in industry?
 
 This is where the principle earns its keep.
 

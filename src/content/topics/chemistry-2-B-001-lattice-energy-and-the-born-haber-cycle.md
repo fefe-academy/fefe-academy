@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "The strength of the pull between ions, and the clever route to a number that cannot be measured directly."
 ---
-Sodium chloride melts at 801 °C. Magnesium oxide melts at 2852 °C. Both are
-lattices of charged ions, and the number that explains the difference
-between them is called the lattice energy.
+Why does sodium chloride melt at 801 °C while magnesium oxide melts at 2852 °C? Both are lattices of charged ions, and the number that explains the difference between them is called the lattice energy.
 
 It is one of the few quantities in chemistry you cannot put on a
 balance and measure. You have to build a path to it.
 
-## What the lattice energy is
+## What is the lattice energy?
 
 **In chemistry, the lattice energy is the energy change (released) upon
 formation of one mole of a crystalline compound from its infinitely
@@ -38,7 +36,7 @@ gaseous ions in vacuum, an endothermic process.
 size.** For sodium chloride the energy of formation is −786 kJ/mol, and
 the energy required to take it apart is +786 kJ/mol.
 
-## Why the charges decide everything
+## Why do the charges decide everything?
 
 **Barium oxide is the cleanest demonstration, because it removes one
 variable.** It has the NaCl structure, and therefore the same Madelung
@@ -72,7 +70,7 @@ the charge, the bigger the lattice energy. The closer the ions, the
 bigger the lattice energy, which is why the lithium and sodium halides
 fall steadily from LiF down to CsI as the cation grows.
 
-## The Born-Haber cycle
+## What is the Born-Haber cycle?
 
 **The theory can predict the number, but the measurement has to come
 from somewhere, and the measurement is a loop.**
@@ -100,7 +98,7 @@ four energies from the net enthalpy of formation.
 **The word cycle refers to the fact that the total enthalpy change
 for a cyclic process, starting and ending at the same solid, is zero.**
 
-## Worked example: sodium chloride
+## How do you work through the sodium chloride example?
 
 **Here is the whole thing with the numbers in it, for the reaction
 Na(s) + ½Cl₂(g) → NaCl(s), whose enthalpy of formation is −411.12
@@ -151,7 +149,7 @@ most compounds include covalent contributions to the bonding and to the
 lattice energy. Polarization matters here: in iron pyrite, FeS₂,
 neglecting it led to a 15% error, and including it cut that to 2%.
 
-## What the number buys you
+## What does the lattice energy number buy you?
 
 **A crystal held together by 12150 kJ/mol of lattice energy per mole
 of TiO₂ is a very different material from one held together by 704 kJ/mol
@@ -192,5 +190,5 @@ sodium chloride, set by the charges on the ions and the distance between
 them. **It cannot be measured directly, so the Born-Haber cycle measures
 everything else and lets the lattice energy fall out of the closing sum,
 and the number it produces agrees with experiment to about one part in a
-thousand.** And because that number governs melting point, hardness and
+thousand.** Because that number governs melting point, hardness and
 solubility, one calculation predicts a lot of measurable behavior.

@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Replace a sprawling tangle of bodies with one point, and a problem that looked impossible becomes a single line of arithmetic."
 ---
-Momentum conservation is easy to apply to two objects. It is much
-harder to apply to the twelve people in a rowboat, or the twenty
-people on a trolley, or the entire contents of a car that has hit a
-tree.
+What makes momentum conservation hard to apply to many objects? Momentum conservation is easy to apply to two objects, but it is much harder to apply to the twelve people in a rowboat, or the twenty people on a trolley, or the entire contents of a car that has hit a tree.
 
 The solution to that difficulty is a single idea: replace the whole
 mess with one point.
 
-## The center of mass
+## What is the center of mass?
 
 **The center of mass of a system of particles is the unique point at
 which the weighted relative positions of the distributed mass sum to
@@ -48,7 +45,7 @@ external forces on the system, applied at the center of mass.**
 That single sentence is why the center of mass is the right place
 to do the bookkeeping.
 
-## A worked example: two people and a plank
+## How do you solve the two-people plank example?
 
 Now a real problem. A 2.0 kg person stands at the front of a 6.0 kg
 plank of length 4.0 m, which is floating in still water. Then the
@@ -104,12 +101,12 @@ d = 1.0 \text{ m}
 $$
 
 
-**The plank has moved 1.0 m backward.** And you can see the
+**The plank has moved 1.0 m backward.** You can see the
 result without any algebra at all: the 2 kg person moved 4 m forward,
 the 6 kg plank moved 1 m backward, and the products $2 \times 4$ and
 $6 \times 1$ are both 8, so the center of mass has not moved.
 
-## When the system is not floating
+## What happens when the system is not floating?
 
 The plank case is the easy one, because the center of mass simply
 does not move. **When there is a net external force, the center of
@@ -160,17 +157,17 @@ $$
 
 
 **The man and the board recoil at 0.31 m/s, backward, and they roll
-away slowly while the ball flies off quickly.** And that is the same
+away slowly while the ball flies off quickly.** That is the same
 conservation law that makes a rocket work, and a recoil rifle, and the
 splash when you dive into a pool.
 
-## The center of mass in space
+## Where is the center of mass in space?
 
 The most striking use of the idea is in space, where there is no
 gravity to push things around and no friction to slow them down.
 
 **In the absence of external forces, the center of mass of a system
-moves at constant velocity, in a straight line.** And every part of
+moves at constant velocity, in a straight line.** Every part of
 the system may be doing something quite different, and none of it
 changes the center of mass.
 

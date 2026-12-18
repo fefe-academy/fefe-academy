@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "There are thousands of soil types, and they are not variations on a theme. They are the product of climate, parent material and time, and they run the whole of human civilization."
 ---
-Walk a hundred kilometers in any direction and the soil under your feet will change, and it will change for reasons. The reasons are the same five factors, and the result is a world of soil that is genuinely diverse.
+Why does the soil under your feet change as you walk a hundred kilometers in any direction? It changes for reasons, and those reasons are the same five factors; the result is a world of soil that is genuinely diverse.
 
 That diversity is not a curiosity. It is the reason that the same crop, the same fertilizer and the same plowing can produce a bumper harvest in one place and a failure in another.
 
-## The two classification systems
+## What are the two soil classification systems?
 
 There are two main ways of classifying soils, and they answer different questions.
 
@@ -26,7 +26,7 @@ The 12 USDA orders are: **Entisols**, which are barely developed; **Inceptisols*
 
 The two systems are complementary, and a full soil description cites both.
 
-## What controls the distribution
+## What controls the distribution of soil types?
 
 The big picture is a band of soil types from pole to equator, and it tracks the climate almost exactly.
 
@@ -40,7 +40,7 @@ In the drylands, the scarce water means that the water-soluble salts and carbona
 
 The vertical zonation matters too. As you go up a mountain, the climate changes over a distance of a few kilometers, and so the soil changes, and the sequence on a single mountainside can be the whole global sequence compressed.
 
-## Why it matters
+## Why does soil diversity matter?
 
 The reasons to care are practical, ecological and financial.
 
@@ -56,11 +56,11 @@ There is a fourth reason, and it is the most direct one.
 
 A soil that is lost to erosion is not recovered in a human lifetime, or in several.
 
-## Worked calculation: the texture triangle and the water holding capacity
+## How do you calculate water-holding capacity from texture?
 
 Here is the calculation that turns texture into a practical number.
 
-### Worked calculation
+### What calculation turns texture into a practical number?
 
 Take a soil with 40 percent sand, 30 percent silt and 30 percent clay. Plotting that on the texture triangle puts it in the **clay loam** class, and clay loam is a good general-purpose agricultural soil.
 
@@ -74,7 +74,7 @@ Now the same calculation for the same hectare under pure sand at 15 percent: $10
 
 The clay loam holds a third more plant-available water than the sand does, and in a dry season that is the difference between a crop surviving and a crop failing.
 
-### Worked calculation: the rate of soil formation
+### How do you calculate the rate of soil formation?
 
 Now the rate that should govern every land-use decision.
 

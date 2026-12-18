@@ -10,28 +10,26 @@ video: null
 duration: null
 cover: "How to draw the forces on an object, and how to work out what happens when they do not line up."
 ---
-Here is a car on a slope. Three forces act on it: weight straight
-down, the road's push straight out at right angles to the slope, and
-friction along the slope. The car is sitting still.
+How can three forces balance on a car sitting still on a slope if they do not all point the same way? Weight straight down, the road's push straight out at right angles to the slope, and friction along the slope act on it; their components balance.
 
 That sentence contains a problem. If the forces do not all point
 the same way, how can they balance? The whole idea here is about
 drawing forces properly, and about what happens when they do not line up.
 
-## The one rule
+## Which forces should a free body diagram show?
 
 A **free body diagram** shows one object, with an arrow for every
 force acting on it.
 
 There is one rule that people break constantly: **draw only the
-forces on the object you have chosen.** And not the forces it exerts on
+forces on the object you have chosen.** Not the forces it exerts on
 anything else. If you have picked the car, the car pushing the road
 does not go on the diagram.
 
 The diagram asks one question: what is pushing this object, and in
 which direction?
 
-## What goes on the diagram
+## What forces usually go on a free body diagram?
 
 A free body diagram for an object usually has these on it:
 
@@ -52,10 +50,10 @@ the air.
 
 **Applied forces.** A push or a pull, in the direction you are pushing.
 
-## The rule about vectors
+## What rule applies when forces are vectors?
 
 Here is the part that makes the diagrams work. **Forces are
-vectors.** And they have both a size and a direction, and they add as
+vectors.** They have both a size and a direction, and they add as
 vectors.
 
 A vector is drawn as an arrow: the length of the arrow is the size of
@@ -63,7 +61,7 @@ the force, and the direction the arrow points is the direction of the
 force. All the arrows on one diagram share a scale.
 
 The crucial consequence: **two forces only cancel if they are equal
-in size and exactly opposite in direction.** And equal forces at an angle
+in size and exactly opposite in direction.** Equal forces at an angle
 do not cancel, and add to something smaller than either.
 
 That is the whole answer to the puzzle at the top. On the slope,
@@ -71,7 +69,7 @@ the weight and the normal force are not opposite — they are at an angle.
 They do not cancel each other out. What cancels is the
 weight's component down the slope, against friction.
 
-## Components
+## How can a force be split into components?
 
 That is what **components** are for. A vector can be split into
 parts along chosen directions, and those parts are the components.
@@ -97,7 +95,7 @@ $$
 The angle is measured from the horizontal, and the cosine goes with
 the horizontal, the sine with the vertical.
 
-### Worked example
+### How do you calculate horizontal and vertical components?
 
 A force of sixty newtons acts at thirty degrees above the
 horizontal. What are its horizontal and vertical components?
@@ -121,7 +119,7 @@ the vertical component is half the force because 30° is half of 90°.
 That check works every time: put the components back together and
 you get the force you started with.
 
-## Adding vectors head to tail
+## How do you add vectors head to tail?
 
 There is a second way to add two forces, and it is the way that
 makes vectors feel like something you can draw. The rule is: put the
@@ -139,7 +137,7 @@ square root of the sum of the squares, not the sum of the two. The
 reason it is not the sum is that only forces pointing the same way add
 directly.
 
-## Doing the sums
+## How do you do the vector addition sums?
 
 **Adding two forces in the same direction:** add the sizes. Ten
 newtons plus five is fifteen, pointing that way.

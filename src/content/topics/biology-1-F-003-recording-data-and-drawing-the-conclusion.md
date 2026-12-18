@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "Raw numbers are not results. Here is how to turn them into something honest, and how to write the paragraph that follows."
 ---
-A page of numbers in a lab notebook is not a finding, and the gap between the two is where most of the craft of science lives. The gap has three steps, and they are recording properly, analyzing honestly, and concluding carefully.
+How does a page of numbers become a finding? A page of numbers in a lab notebook is not a finding, and the gap between the two is where most of the craft of science lives; the gap has three steps, and they are recording properly, analyzing honestly, and concluding carefully.
 
-## Recording: what goes on the page
+## What should go on the recording page?
 
 Good recording has three properties.
 
@@ -26,11 +26,11 @@ Here is the practical convention. **Raw data** means the numbers you actually me
 
 Then there are **processed data**, which are the derived numbers, and these live in a table or a spreadsheet that always keeps the raw data alongside.
 
-## The mean and the spread
+## What are the mean and the spread?
 
 The two numbers you need from a set of repeats are the **mean** and the **spread**, and quoting one without the other is the most common statistical sin in school science.
 
-### Worked calculation: a mean and a range
+### How do you calculate a mean and a range?
 
 Here is a set of five measurements of the height of a plant, in centimeters: 12.4, 13.1, 11.8, 12.9, 12.6.
 
@@ -62,7 +62,7 @@ The result reads: mean 12.56 centimeters, standard deviation 0.45.
 
 In a school report, the mean and the range are enough, and the standard deviation earns its keep as soon as you are comparing two groups.
 
-## Presenting the data
+## How should I present the data?
 
 A **table** is for the numbers and a **graph** is for the pattern, and using each for the wrong job is common.
 
@@ -74,7 +74,7 @@ The choice of chart depends on the data. A **line graph** shows a continuous rel
 
 For a scatter plot, add a **line of best fit**, and it must be drawn by eye with a ruler, and it must go through the middle of the data rather than near the top or the bottom. Then the **gradient** of that line gives you the rate, and that is usually the number the hypothesis was about.
 
-### Worked calculation: getting a rate from a graph
+### How do you get a rate from a graph?
 
 Suppose you measure the volume of oxygen produced by a plant in a light-and-water cycle, and you get these points.
 
@@ -101,7 +101,7 @@ There is a check worth doing. If you take a different pair, the points (20, 1.2)
 
 Always put units on the gradient, and always say which two points you used.
 
-## Drawing the conclusion
+## How should I draw a conclusion?
 
 This is the part where careful people go wrong, and the reason is that they are trying to say what they hoped to say.
 
@@ -113,7 +113,7 @@ The second is **what it means**, and here you compare against the hypothesis, an
 
 The third is **what you would do next**, and it follows from the limitation you identified, and it names the specific thing that would fix it.
 
-The sentence that people are tempted to write, and should not, is "this proves that fertilizer makes plants grow." And what you can honestly write is: "In this experiment, mean height in the fertilized group was 16.8 cm against 14.2 cm in the control group, a difference of 2.6 cm which is larger than the spread within either group. This supports the hypothesis that the fertilizer increases growth in this species under these conditions, but a single classroom trial with 10 plants per group cannot be generalized to other species or conditions."
+The sentence that people are tempted to write, and should not, is "this proves that fertilizer makes plants grow." What you can honestly write is: "In this experiment, mean height in the fertilized group was 16.8 cm against 14.2 cm in the control group, a difference of 2.6 cm which is larger than the spread within either group. This supports the hypothesis that the fertilizer increases growth in this species under these conditions, but a single classroom trial with 10 plants per group cannot be generalized to other species or conditions."
 
 That is longer and it is weaker and it is true, and it is also far more useful than the strong claim, because it tells the next person exactly what is still unknown.
 

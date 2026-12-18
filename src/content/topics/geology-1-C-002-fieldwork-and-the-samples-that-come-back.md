@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A day in the field is a day of decisions: what to look at, what to pick up, and what to write down before you forget it."
 ---
-The field is where geology happens. Everything a geologist knows about a piece of ground comes from either their own eyes and hands, or from a record someone else made.
+Where does geological knowledge come from? The field is where geology happens, and everything a geologist knows about a piece of ground comes from either their own eyes and hands, or from a record someone else made.
 
 The record is only as good as the decisions behind it.
 
-## What a geologist does in a day
+## What does a geologist do in a day?
 
 The work is more ordinary than the photographs suggest. You arrive at an exposure, which is any place where the rock is actually exposed rather than buried under soil or vegetation.
 
@@ -28,7 +28,7 @@ Then you do four things in roughly this order: you look, you record, you measure
 
 **Sampling** is taking material back, and it has to be labeled at the point of collection, because a bag of rock with no label is a bag of rock forever.
 
-## The rules of a good sample
+## What are the rules for a good sample?
 
 A sample has to be representative, and it has to be traceable, and it has to be fit for the purpose.
 
@@ -38,7 +38,7 @@ A sample has to be representative, and it has to be traceable, and it has to be 
 
 **Fit for purpose** means the sample is the right size and the right type. A sample for a grain-size analysis is a different sample from one for a geochemical assay, and one for fossil hunting is different again, and there is no point carrying a 30-kilogram boulder back to the office.
 
-## The numbers that go wrong
+## What numbers go wrong in representative sampling?
 
 There is a specific arithmetic that catches most field mistakes, and it is about **representative sampling**.
 
@@ -46,7 +46,7 @@ A gravel bed is a mixture of grains of many sizes, and if you grab a handful at 
 
 Then the sample is weighed and a fraction of it is taken for laboratory analysis.
 
-### Worked calculation: reducing a bulk sample
+### How do you reduce a bulk sample by calculation?
 
 You dig a channel sample that weighs 120 kilograms of wet sediment, and after drying in the laboratory it weighs 96 kilograms, so the drying removed 24 kilograms of water.
 
@@ -58,7 +58,7 @@ Now the useful part. If the laboratory finds that the 500-gram sample contains 1
 
 The water content was not a detail: had you sent the wet 120 kilograms and reported 12 grams, the apparent grade would have been half what it really is, and the mistake would have been invisible until the resource estimate came out wrong.
 
-## What the samples are for
+## What are the samples used for?
 
 The reason for all this care is that the samples answer specific questions.
 

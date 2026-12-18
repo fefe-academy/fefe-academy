@@ -11,14 +11,11 @@ duration: null
 exerciseSheet: "/exercises/episode-015-speed-time-graphs.pdf"
 cover: "The same journey drawn a different way, where the gradient means acceleration and the area means distance."
 ---
-Here is a journey drawn a different way. Instead of distance
-against time, it is speed against time. On this graph, the height of
-the line is the speed at that moment. The area underneath the line is
-the distance.
+How is a journey drawn as a speed–time graph? Instead of distance against time, it is speed against time; on this graph, the height of the line is the speed at that moment, and the area underneath the line is the distance.
 
 That sounds strange. It is not.
 
-## Reading the shape
+## What does the shape of the graph tell you?
 
 Two axes again. Time across the bottom, speed up the side. The
 shape tells you what is happening, instantly.
@@ -35,7 +32,7 @@ graph is showing you the deceleration.
 On this graph the height is the speed, and the slope is the
 acceleration. Two different things, read off the same picture.
 
-## The gradient
+## How do you find the gradient?
 
 The same idea as the distance–time graph: rise over run.
 
@@ -60,7 +57,7 @@ thirty meters per second to ten over eight seconds. The gradient is
 minus twenty over eight, which is minus two and a half meters per second
 squared. The negative sign says it is slowing down.
 
-## The area under the line
+## What does the area under the line show?
 
 Now the surprising part. **The area under the speed–time graph is
 the distance traveled.**
@@ -81,7 +78,7 @@ When the speed is changing, the area is a triangle or a trapezium
 instead of a rectangle. The area of a triangle is half the base times
 the height.
 
-### Worked example
+### How do you calculate the total distance traveled?
 
 A car accelerates uniformly from rest to 20 meters per second in 10
 seconds, and then travels at a steady 20 meters per second for another 30
@@ -104,7 +101,7 @@ m. The total is $100 + 600 = 700$ m.
 *Step five, the check:* the average speed over the whole 40 seconds is
 $700/40 = 17.5$ m/s, and that sits sensibly between 0 and 20 m/s.
 
-## A full journey
+## How do you read a full journey?
 
 A car accelerates from rest at five meters per second squared for
 four seconds, then holds a steady twenty meters per second for ten
@@ -121,7 +118,7 @@ The total distance is two hundred and forty meters. The gradient
 of the first part is twenty divided by four, which is five meters per
 second squared — the acceleration, exactly as the line says.
 
-## The same journey, two ways
+## How is the same journey drawn another way?
 
 Now the lovely part. The same journey, drawn as a distance–time
 graph instead.
@@ -134,7 +131,7 @@ Look at that: the height of the speed–time graph is the steepness of
 the distance–time graph. The same journey, seen two ways. The
 steepness of one is the height of the other.
 
-## Reading a journey off the graph
+## How do you read a journey off the graph?
 
 You can read a whole journey off a speed–time graph, and that is
 worth doing carefully, because the graph tells you the story in order.

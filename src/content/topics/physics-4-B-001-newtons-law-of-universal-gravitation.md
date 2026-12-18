@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "One rule for the whole universe: an inverse-square pull between every pair of masses, with a constant so small that a paperclip outweighs it."
 ---
-Every mass in the universe pulls on every other mass. Until 1687
-nobody had a rule for how strong that pull should be, or how it
-changes with distance, or how it relates to the falling objects and the
-orbits that everyone could see.
+How strong is the pull between masses, how does it change with distance, and how does it relate to falling objects and visible orbits? Every mass in the universe pulls on every other mass; until 1687 nobody had a rule for how strong that pull should be, or how it changes with distance, or how it relates to the falling objects and orbits that everyone could see, but Newton's law of universal gravitation is that rule.
 
 Newton found that rule, and it turned out to be simple enough to
 write on one line.
 
-## The law
+## What does Newton's law of universal gravitation state?
 
 **Newton's law of universal gravitation states that two bodies attract
 each other with a force that is directly proportional to the product
@@ -35,7 +32,7 @@ $$
 
 
 **The constant $G$ is the Newtonian constant of gravitation, with
-the value $6.67430 \times 10^{-11}$ m³ kg⁻¹ s⁻².** And it is the
+the value $6.67430 \times 10^{-11}$ m³ kg⁻¹ s⁻².** It is the
 smallest of the fundamental constants, which is why gravity is such a
 weak force compared with electricity or with the nuclear force.
 
@@ -50,7 +47,7 @@ distance and it drops to a ninth. This is not an arbitrary
 choice: it is the only power law that keeps the field of a spherical
 body looking the same from every direction.
 
-## A worked example: the force between two masses
+## How do you calculate the force between two masses?
 
 Now some numbers, because the scale of $G$ is hard to feel.
 
@@ -63,7 +60,7 @@ $$
 
 
 **That force is about a fifteen-billionth of the weight of a
-paperclip.** And yet Henry Cavendish managed to measure it in 1798,
+paperclip.** Yet Henry Cavendish managed to measure it in 1798,
 with a torsion balance, and that measurement is the origin of the
 modern value of $G$.
 
@@ -82,13 +79,13 @@ $$
 the whole story of the weight on your feet: it is Newton's law with
 the Earth's numbers plugged in.
 
-## The field and the potential
+## What are gravitational field strength and potential?
 
 It is worth introducing two ideas that make gravity much easier to
 think about.
 
 **The gravitational field strength $g$ at a point is the force per unit
-mass on a small test mass placed there.** And for a spherical body
+mass on a small test mass placed there.** For a spherical body
 outside its surface, it is:
 
 
@@ -119,7 +116,7 @@ The potential itself, per unit mass, is $\Phi = -GM/r$, and the
 work done by gravity in moving a mass from one radius to another is
 just the difference in potential energy.
 
-## A second worked example: the Moon's pull on the Earth
+## How do you calculate the Moon's pull on Earth?
 
 Here is a calculation that shows the asymmetry of the inverse
 square in a way you can feel.
@@ -149,7 +146,7 @@ difference in the pull across the Earth. That difference falls off
 much faster than the pull itself, and it is the subject of a later
 lesson on escape velocity and tidal forces.
 
-## The inverse square in one line
+## What is the inverse square in one line?
 
 The scaling law has a compact form, and it is the one that makes the
 worked questions easy:
@@ -176,7 +173,7 @@ $0.99862^2 = 0.99724$. $687 \times 0.99724 = 685.1$ N.
 fall by about twice that, and 687 N down to 685.1 N is a fall of 0.276%.
 The highest mountain on Earth changes your weight by under 2 N.
 
-## What the law cannot tell you
+## What can the law not tell you?
 
 The law tells you how hard two masses pull and nothing else. It
 says nothing about why mass attracts mass, and nothing about how fast the

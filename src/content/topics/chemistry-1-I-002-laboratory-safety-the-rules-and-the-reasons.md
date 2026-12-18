@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Every rule in a chemistry laboratory exists because something went wrong without it."
 ---
-Chemistry is the only subject where the practical work can put you in
-hospital. Everything else about the safety rules is a list of things
-that have happened to other people.
+What makes laboratory safety rules necessary? Chemistry is the only subject where the practical work can put you in hospital; everything else about the safety rules is a list of things that have happened to other people.
 
 This lesson is about what the risks are and what protects you from
 them.
 
-## What is actually dangerous
+## What is actually dangerous?
 
 Here is the honest list.
 
@@ -40,12 +38,12 @@ eyes or mucous membranes.**
 
 **The point about sensitizers is worth dwelling on.** A sensitizer does
 not hurt you the first time. **It sets your immune system up, and then
-the second exposure is what causes the reaction.** So a substance that
+the second exposure is what causes the reaction.** A substance that
 caused nothing at all on Tuesday can shut you down on Wednesday. That is
 why you never develop a lax attitude about a chemical you have handled
 many times.
 
-## The measures
+## What measures prevent laboratory accidents?
 
 Here is what actually prevents accidents.
 
@@ -63,7 +61,7 @@ legislation.** That is not decoration — it means your employer is legally
 obliged to provide training, equipment and a safe procedure, and in most
 places to report serious accidents.
 
-## The rules you will actually be told
+## Which laboratory safety rules will you be told?
 
 The practical list, with the reason for each.
 
@@ -98,7 +96,7 @@ start**, not when you need them.
 dangerous. Not because two sets of hands are twice as good, but because
 **one person cannot help themselves if they are the one who is hurt.**
 
-## The waste rules
+## What are the laboratory waste rules?
 
 This is the part that surprises people, because it feels like
 housekeeping rather than safety.
@@ -118,7 +116,7 @@ wrong thing in the wrong container can contaminate a whole batch of
 waste, which then has to be treated as hazardous and costs a great deal
 more than separating it at the bench would have.
 
-## What to do in an emergency
+## What should you do in an emergency?
 
 This is worth reading before you need it.
 

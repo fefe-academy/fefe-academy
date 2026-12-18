@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Water speeds up in a narrow pipe and the pressure there drops. That one fact explains the carburetor, the wing, the curveball and the speed of sound."
 ---
-Water flows downhill. Yet, if you push water through a narrow
-pipe, it speeds up, and the pressure where it speeds up goes down. 
-if you hold a spoon over a fast stream of water, the water bends
-around it.
+Why does water speed up and lose pressure, and why does a spoon bend a fast stream? Water flows downhill, yet pushed through a narrow pipe it speeds up, and the pressure where it speeds up goes down; held over a fast stream, a spoon bends the water around it.
 
 A jet of water from a hose rises up into the air, and a curveball
 does something stranger still.
 
-## The continuity equation
+## What is the continuity equation?
 
 The first piece of the puzzle is about how much water goes past a
 point per second.
@@ -32,7 +29,7 @@ fluid. It means that wherever the pipe narrows, the water must
 speed up to get through. That is the whole reason the next law
 matters, because faster flow comes with lower pressure.
 
-## Bernoulli's principle
+## What is Bernoulli's principle?
 
 **Bernoulli's principle states that for a steady flow of an
 incompressible, non-viscous fluid along a streamline, the sum of the
@@ -47,7 +44,7 @@ P + \frac{1}{2}\rho v^2 + \rho g h = \text{constant}
 $$
 
 
-**A worked example.** And this one is worth doing properly because
+**A worked example.** This one is worth doing properly because
 it shows all three terms at once. Consider water flowing through a
 horizontal pipe which narrows from a cross-section of 0.010 m² to
 0.0025 m², and let the pressure in the wide section be 101,325 Pa with
@@ -110,7 +107,7 @@ up a tube, because $h = \Delta P / (\rho g) = 7500 / (1000 \times 9.81)
 **That is exactly how a Venturi meter measures the flow rate in a
 pipe**, and how a carburetor works, and how an atomizer sprays.
 
-## Where Bernoulli shows up
+## Where does Bernoulli's principle show up?
 
 The three applications are worth separating, because they look
 quite different and are the same physics.
@@ -121,7 +118,7 @@ a Venturi meter exploits that to measure the volume flow rate in a
 pipe, and the same principle lets a carburetor draw fuel into the
 airstream.
 
-**The second is the airplane wing.** And the standard explanation is
+**The second is the airplane wing.** The standard explanation is
 that the air over the top of a wing must travel further and therefore
 faster, so the pressure above the wing is lower, and the wing is
 lifted. That explanation is incomplete, because it compares the
@@ -132,7 +129,7 @@ involves the wing's angle of attack and the downwash it produces. What
 is not in doubt is the outcome, which is that a wing produces lift,
 and that lift is a pressure difference.
 
-**The third is the curveball.** And this one is about spin rather than
+**The third is the curveball.** This one is about spin rather than
 about the shape of a pipe. The boundary layer of air dragged
 around by the spinning ball is dragged in the direction of the spin, so
 that on one side of the ball the air is moving faster than on the
@@ -143,7 +140,7 @@ and it is the same effect that makes a spinning cylinder curve.
 The same effect explains why a submarine's propeller makes it move
 faster than the hull alone would.
 
-## The kinetic theory of gases
+## What is the kinetic theory of gases?
 
 The last topic here is the microscopic explanation of the same
 things, because a gas is a swarm of moving particles and everything
@@ -151,7 +148,7 @@ about its behavior comes from that.
 
 **The central result of the kinetic theory is that the pressure of
 a gas is explained by the collisions of its particles with the walls of
-their container.** And that leads to the equation that connects the
+their container.** That leads to the equation that connects the
 microscopic and the macroscopic:
 
 
@@ -170,11 +167,11 @@ $$
 
 That is a remarkably strong statement. **It means that the average
 kinetic energy of a gas particle depends only on the temperature, and
-not on what the particle is.** And that is why helium atoms at room
+not on what the particle is.** That is why helium atoms at room
 temperature move about four times faster than nitrogen molecules do:
 they have a quarter of the mass, and the same average kinetic energy.
 
-**Here is a worked example.** And the root-mean-square speed of
+**Here is a worked example.** The root-mean-square speed of
 the molecules in a gas is:
 
 

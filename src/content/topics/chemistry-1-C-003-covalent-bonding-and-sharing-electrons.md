@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Two atoms that share instead of take, and the shapes that sharing produces."
 ---
-Two hydrogen atoms, each with one lonely electron, come together. Neither
-one gives anything away. They share — and the sharing is what holds them
-together.
+Why do two hydrogen atoms share electrons rather than give them away? Two hydrogen atoms, each with one lonely electron, come together. Neither one gives anything away. They share — and the sharing is what holds them together.
 
 This lesson is about covalent bonding, and about the shapes it produces.
 
-## The shared pair
+## What is a shared pair of electrons?
 
 **Covalent bonding happens between two non-metal atoms, which share one
 or more pairs of electrons.**
@@ -35,7 +33,7 @@ each gets to count both.
 single line is a single bond, two lines are a double bond, three lines
 are a triple bond.
 
-## The cases, one by one
+## What are the main cases of covalent bonding?
 
 **Water, H₂O.** Oxygen has six outer electrons and needs two more. Each
 hydrogen brings one. The oxygen shares a pair with each hydrogen: two
@@ -55,7 +53,7 @@ the air by something with an enormous amount of energy to spend. The
 lightning in the Haber process, and the bacteria in a root nodule, both
 do it.
 
-## Two kinds of covalent bond
+## What are the two kinds of covalent bond?
 
 There is a distinction worth making, because it explains a lot.
 
@@ -74,7 +72,7 @@ molecule is slightly negative and the hydrogen ends slightly positive.
 
 **That is a dipole**, and it is why water behaves the way it does.
 
-## The shapes
+## What determines the shape of a molecule?
 
 Here is where covalent bonding stops being a list and becomes a
 predictive tool.
@@ -99,7 +97,7 @@ atom and letting them spread out as far as possible:
 Then the lone pairs push the bonds around a little, which is where
 the interesting shapes come from.
 
-## The shapes that matter
+## Which molecular shapes are important to know?
 
 **Methane, CH₄.** Four bonding pairs, no lone pairs, tetrahedral. Every
 H–C–H angle is 109.5°. It is the same shape as the carbon atom's
@@ -131,7 +129,7 @@ shapes are different, and so are the boiling points: ammonia boils at
 chemistry: **trigonal planar**, with the carbon, the oxygen and the two
 hydrogens all in one plane, 120° apart.
 
-## The size of a polar bond
+## What is the size of a polar bond?
 
 A polar bond is a dipole, and a dipole has a size. The size is the
 dipole moment, and it is the charge at one end multiplied by the distance
@@ -153,7 +151,7 @@ $$
 
 *Step five, the check:* moving a whole electron across that bond would give 6.1 debye, and the measured 1.08 debye is a little over a sixth of that, which is the partial charge a polar covalent bond should carry.
 
-## What the number cannot tell you
+## What can the number not tell you?
 
 A bond dipole says how polar that one bond is, and a molecule's dipole
 says whether the whole molecule is polar. A molecule with polar bonds

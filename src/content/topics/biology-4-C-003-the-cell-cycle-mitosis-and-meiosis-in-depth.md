@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The same machinery, run at different speeds and with different settings, produces two daughter cells that are identical or four that are deliberately different."
 ---
-The difference between mitosis and meiosis is not a difference of mechanism, it is a difference of settings, and once you can see the machine clearly the two divisions turn out to be the same machine with the brake and the clutch changed.
+What is the difference between mitosis and meiosis? It is not a difference of mechanism; it is a difference of settings, and once you can see the machine clearly, the two divisions turn out to be the same machine with the brake and the clutch changed.
 
 This lesson takes the cycle apart at the level of the molecular machinery and asks what each piece is actually doing.
 
-## The control system
+## How does the cell cycle control system work?
 
 The timing is done by the cyclin-CDK system, and the kinases are the executors and the cyclins are the switches, and a cyclin is made, binds its kinase, activates it, and is then destroyed, and the kinase switches off again.
 
@@ -26,7 +26,7 @@ The checkpoint is a different kind of control entirely, and it is not about timi
 
 The three checkpoints are at G1 to S, at G2 to M, and the metaphase checkpoint, and they are why the whole thing is safe.
 
-## The machinery of mitosis
+## What machinery does mitosis use?
 
 The spindle is built from microtubules, which are hollow tubes of tubulin, and they are dynamic, growing and shrinking as they search for the kinetochores.
 
@@ -40,7 +40,7 @@ The sister chromatids are held together by cohesin, and the removal of that by t
 
 In animal cells the cleavage furrow is made of actin and myosin in a contractile ring, and in plant cells the cell plate forms in the middle of the cell, and its position was set earlier by the preprophase band of microtubules.
 
-## The chemistry of chromosome movement
+## What chemistry drives chromosome movement?
 
 The movement of a chromosome depends on the polymerization and depolymerization of the microtubules themselves, and the two motor systems pull in opposite directions, and the balance between them sets the speed of the chromosome.
 
@@ -48,7 +48,7 @@ The mitotic spindle is not a fixed structure, and it is assembled and disassembl
 
 The machinery is the same in meiosis, and that is the point, and meiosis uses the same motors and the same kinetochores and the same checkpoint, and what changes is that the connections are made between homologues rather than sisters.
 
-## Meiosis: the same machine, differently set
+## How is meiosis the same machine, set differently?
 
 In meiosis I the kinetochores of one homologue attach to one pole and those of the other homologue to the other pole, and that is the whole of the difference, and it is what makes the homologues separate rather than the sisters.
 
@@ -58,7 +58,7 @@ The number of crossovers is regulated, and there is a minimum of one per chromos
 
 The second division is then an ordinary equational division, and meiosis II has no DNA replication in between, and that is the difference from mitosis that people most often forget.
 
-## What the divisions are for
+## What are the divisions for?
 
 The reason for the difference is the reason for the whole of sexual reproduction, and it is that meiosis halves the chromosome number so that fertilization can restore it, and mitosis keeps it constant so that a cell line can grow.
 
@@ -66,7 +66,7 @@ A multicellular organism is a body built by repeated mitosis from a single cell,
 
 Meiosis is the other half, and it is the only way that a genome can be shuffled and recombined, and it is what makes the population variable on which selection can act.
 
-### Worked calculation
+### What does the worked calculation show?
 
 The DNA content through the cycle is worth tabulating, because it is where the confusion lives.
 

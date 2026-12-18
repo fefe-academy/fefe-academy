@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Every particle has a wavelength, and for a fast electron it is a hundred picometers across. That single line of algebra gave us electron microscopes."
 ---
-In 1924 a doctoral student at the University of Paris proposed that
-electrons, and atoms, and everything else, might have a wavelength
-associated with them, and could be diffracted like light.
+Can electrons, atoms and everything else have a wavelength and be diffracted like light? In 1924 a doctoral student at the University of Paris proposed that they might.
 
 Four years later, in 1927, two independent experiments confirmed it.
 
-## de Broglie's proposal
+## What did de Broglie propose?
 
 **The de Broglie wavelength is the wavelength associated with a particle
 of momentum $p$, and it is related to the momentum by the Planck
@@ -37,7 +35,7 @@ with energy $E = h\nu$ and momentum $p = E/c$ has
 $\lambda = c/\nu = hc/E = h/p$.
 
 **The second piece is that if light can be particles, then particles
-might be waves.** And de Broglie's thesis ran to the idea that the wave
+might be waves.** De Broglie's thesis ran to the idea that the wave
 associated with a particle would have a frequency given by the Planck
 relation $E = h\nu$, so that the phase velocity of it is:
 
@@ -69,7 +67,7 @@ $$
 $$
 
 
-## A worked calculation
+## How do you calculate an electron's wavelength?
 
 Now some numbers, and the numbers here are the point, because a
 matter wavelength is an astonishingly small number.
@@ -113,7 +111,7 @@ reactor has a de Broglie wavelength of about 180 pm**, which matches
 interatomic spacing, and that is exactly why neutrons diffract off
 crystal planes and map the structures of proteins and DNA.
 
-## The experimental confirmation
+## Which experiments confirmed matter waves?
 
 Two experiments settled it in 1927, independently and in different
 countries.
@@ -149,7 +147,7 @@ All of this came from a single line of algebra written by a
 student who was, at the time, working on a problem about gas
 statistics and had no apparatus of his own.
 
-## What a matter wave is
+## What is a matter wave?
 
 It is worth being clear about what de Broglie waves actually are,
 because they are not sound waves in the material.
@@ -161,7 +159,7 @@ something you can measure.
 
 This is why the double-slit experiment with electrons is so
 striking. **A single electron going through one slit or the other
-would produce a smear on the screen.** And a single electron going
+would produce a smear on the screen.** A single electron going
 through two slits produces an interference pattern, one dot at a time,
 and the dots build up into the fringe pattern of a wave. The
 electron is not split. It goes through both, in the sense that it is

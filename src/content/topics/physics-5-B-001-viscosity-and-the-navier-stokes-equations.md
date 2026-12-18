@@ -10,16 +10,13 @@ video: null
 duration: null
 cover: "Every drop of water swirling down a drain is described by one line of mathematics, and the unknown in it is viscosity."
 ---
-Water does not fall straight down a drain. It spirals. That spiral,
-which you can watch in a sink or a bath, is the visible signature of a set
-of equations that describe every drop of water, every gust of wind and
-every flow of air around an aircraft.
+Why does water spiral down a drain? Water does not fall straight down a drain; it spirals, and that spiral, which you can watch in a sink or a bath, is the visible signature of a set of equations that describe every drop of water, every gust of wind and every flow of air around an aircraft.
 
 The equations have a name: the Navier-Stokes equations. They are
 built from three ingredients, of which two you already know and one you
 have not met, and the unknown one is viscosity.
 
-## What viscosity is
+## What is viscosity?
 
 **Viscosity is the measure of a fluid's resistance to flow, and it is
 defined by the shear force per unit area needed to slide one layer of
@@ -51,7 +48,7 @@ zero viscosity would not flow past a wall, and the boundary layer would not
 exist, and drag on an aircraft wing would be a different phenomenon
 entirely.
 
-## From a molecule of momentum to an equation
+## How does molecular momentum lead to an equation?
 
 The mechanism is simple. Picture a layer of fluid moving faster
 than the layer below it. The molecules in the fast layer are randomly
@@ -69,7 +66,7 @@ through a pipe, the fast central core drags the slower near-wall layers
 along, and shear spreads across the whole cross-section until, in
 developed laminar flow, the velocity profile is a parabola.
 
-## The Navier-Stokes equations
+## What are the Navier-Stokes equations?
 
 The equations themselves are a statement of Newton's second law for a
 small element of fluid. In their most common form for an incompressible
@@ -98,7 +95,7 @@ equations have a unique smooth solution for arbitrary initial conditions in
 three dimensions is one of the seven Millennium Prize Problems, and a
 prize of a million dollars sits unclaimed.
 
-## Worked calculation: flow through a pipe
+## How do you calculate flow through a pipe?
 
 The most useful exact solution is laminar flow in a straight pipe, known
 as Hagen-Poiseuille flow. The flow rate through a pipe of radius $R$ and
@@ -112,7 +109,7 @@ The remarkable feature of that formula is the $R^4$. Halving the
 radius of a pipe cuts the flow rate by a factor of sixteen. This is
 why intravenous lines are narrow, and why arteries matter.
 
-### The numbers
+### What numbers are worth knowing about viscosity?
 
 Consider a 1.0 mm radius capillary, 0.30 m long, carrying water at
 $\mu = 1.00 \times 10^{-3}$ Pa·s under a pressure difference of 2.0 kPa.
@@ -137,7 +134,7 @@ The mean speed follows from $Q = \pi R^2 \bar{v}$, so
 $\bar{v} = 2.62\times10^{-6}/\pi\times10^{-6} = 0.83$ m/s. The profile
 is parabolic, so the centerline speed is twice that, at 1.67 m/s.
 
-## Two cautions about the equations
+## What two cautions apply to the equations?
 
 The first caution is that the laminar solution above assumes the flow
 is steady, axisymmetric, and fully developed, and it fails close to the

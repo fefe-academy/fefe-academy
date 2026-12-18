@@ -10,8 +10,7 @@ video: null
 duration: null
 cover: "A weak acid does not fall apart in water. It falls apart a little, and how much is a number you can look up."
 ---
-Hydrochloric acid in water is gone. There is no HCl left, only hydronium
-ions and chloride ions.
+What happens to hydrochloric acid in water? It is gone, with no HCl left, only hydronium ions and chloride ions.
 
 Acetic acid in water is not gone. Most of the molecules are still intact,
 and a small fraction have given up a proton.
@@ -19,7 +18,7 @@ and a small fraction have given up a proton.
 That difference is the whole subject, and it has a number attached
 to it.
 
-## The equilibrium
+## What does equilibrium mean for a weak acid?
 
 **The equilibrium of a weak acid in water is written like this:**
 
@@ -43,7 +42,7 @@ $$
 
 
 **The quantities in square brackets are the molar concentrations of the
-species at equilibrium.** And the system is said to be in equilibrium when
+species at equilibrium.** The system is said to be in equilibrium when
 the concentrations of its components do not change over time, because both
 forward and backward reactions are occurring at the same rate.
 
@@ -55,7 +54,7 @@ at equilibrium the two rates are equal.
 **A lower $K_a$ corresponds to a weaker acid, an acid that is less
 dissociated at equilibrium.**
 
-## pKa, and why chemists use it
+## What is pKa, and why do chemists use it?
 
 **The logarithmic form is the one you will actually use:**
 
@@ -70,7 +69,7 @@ logarithmic scale, and a lower $pK_a$ corresponds to a stronger acid.**
 
 **Here are the numbers you should know.**
 
-**For acetic acid, $K_a = 1.8 \times 10^{-5}$, so $pK_a = 4.7$.** And
+**For acetic acid, $K_a = 1.8 \times 10^{-5}$, so $pK_a = 4.7$.** 
 the carboxylic acid article gives the slightly different figure of 4.76
 for acetic acid, and 3.75 for formic acid. Trifluoroacetic acid, with
 a trifluoromethyl substituent, has a $pK_a$ of 0.23.
@@ -94,7 +93,7 @@ based on the number of =O and −OH groups in oxyacids.
 When the reaction is endothermic, $K_a$ increases and $pK_a$ decreases
 with increasing temperature; the opposite is true for exothermic reactions.
 
-## Worked calculation
+## How do you calculate the pH of acetic acid?
 
 **Here is the calculation that shows what a weak acid actually does.**
 
@@ -183,12 +182,12 @@ $K_a$ gives more dissociation, and a bigger concentration $c$ gives more
 dissociation too, because there is more acid to dissociate and the
 equilibrium shifts to the right.
 
-## Where the constant comes from
+## Where does the acid dissociation constant come from?
 
 **The acid dissociation constant for an acid is a direct consequence
 of the underlying thermodynamics of the dissociation reaction, and the
 pKa value is directly proportional to the standard Gibbs free energy change
-for the reaction.** And that is why pKa is such a useful number: it is the
+for the reaction.** That is why pKa is such a useful number: it is the
 free energy of ionization, compressed onto a scale you can read.
 
 **Experimentally, pKa values can be determined by potentiometric (pH)

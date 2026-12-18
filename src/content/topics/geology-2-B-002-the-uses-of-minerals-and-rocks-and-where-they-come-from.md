@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Every material in a modern building was dug out of the ground somewhere, and the economics of getting it there explains where it all comes from."
 ---
-Nothing in a modern building was made from nothing. Every material in it was dug out of the ground, processed, and moved, and the cost of those three things is what decides where it came from.
+What decides where building materials come from? Nothing in a modern building was made from nothing: every material in it was dug out of the ground, processed, and moved, and the cost of those three things decides where it came from.
 
 That is the whole of economic geology in one sentence.
 
-## The raw materials
+## Which raw materials are used?
 
 The list is shorter than people expect, because the same handful of minerals does most of the work.
 
@@ -32,7 +32,7 @@ The list is shorter than people expect, because the same handful of minerals doe
 
 The metals with special properties are mined in small quantities and used in large values: gold for corrosion resistance and electronics, silver for conductivity, zinc for galvanizing steel, aluminum for its strength-to-weight ratio, uranium for fuel, and lithium and cobalt for batteries.
 
-## Why the location matters
+## Why does location matter?
 
 The economics are dominated by one simple fact: **bulk materials are not shipped far, and special materials are shipped anywhere.**
 
@@ -44,7 +44,7 @@ Gold is different again, because a tonne of ore may contain only a few grams of 
 
 There is a general rule: the value per kilogram rises with the degree of processing, and the distance you can afford to move it rises with it too.
 
-## Resources and reserves
+## What are resources and reserves?
 
 The professional vocabulary here is precise and worth learning.
 
@@ -58,7 +58,7 @@ The **cutoff grade** is the number that does this work: it is the grade at which
 
 This means that most of the world's mineral resources are in the ground as rock that nobody will ever mine, and the reason is economic, not geological.
 
-## The environmental cost
+## What is the environmental cost?
 
 Every one of these numbers comes with a liability.
 
@@ -72,13 +72,13 @@ Land is disturbed, and the disturbance is large: an open-pit mine is a hole kilo
 
 Reclamation is the industry's answer, and it means reshaping the pit, capping the tailings, and re-establishing vegetation, and it works reasonably well in some climates and badly in others.
 
-## Worked calculation: the contained metal in a deposit
+## How is contained metal calculated in a deposit?
 
 This is the calculation behind every resource estimate, and it is straightforward.
 
 A deposit contains 500,000 tonnes of ore, and the assay says the metal grade is 2.5 grams per tonne.
 
-### Worked calculation
+### How do you carry out a worked calculation?
 
 The contained metal is 500,000 tonnes times 2.5 grams per tonne, which is 1,250,000 grams.
 

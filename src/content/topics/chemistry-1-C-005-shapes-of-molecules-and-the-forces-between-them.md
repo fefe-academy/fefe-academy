@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Why a molecule has a definite shape at all, and what decides whether it is polar."
 ---
-Why does water have a shape? Why does carbon dioxide not? Why
-does the arrangement of atoms in a molecule decide whether it dissolves in
-water?
+Why does the arrangement of atoms decide a molecule’s shape and whether it dissolves in water? The shape decides how the molecule behaves, so water has a shape and carbon dioxide does not.
 
 Molecular geometry is where everything about bonding comes together,
 because the shape of a molecule decides the way it behaves.
 
-## The three steps
+## What are the three steps of the method?
 
 There is a method for working out the shape of any molecule. It
 comes in three steps, in order.
@@ -46,7 +44,7 @@ is trigonal planar. In three dimensions the angles change: four pairs
 sit at the corners of a tetrahedron at 109.5°, and six pairs sit at the
 corners of an octahedron with the bonds at 90° and 180°.
 
-### Worked example one: water
+### How do you work out the shape of water?
 
 **H₂O** is the simplest case to start with. The oxygen has six
 valence electrons, and two bonds to the two hydrogens, and two lone pairs
@@ -60,7 +58,7 @@ pairs push the bonding pairs together**, so the two O–H bonds end up at
 
 **Bent, and polar.**
 
-### Worked example two: carbon dioxide
+### How do you find carbon dioxide's shape?
 
 **CO₂**. The carbon has four valence electrons, and the two
 oxygens have six each, and two double bonds, and two lone pairs on each
@@ -75,7 +73,7 @@ The two C=O bonds are polar — oxygen is much more electronegative
 than carbon — but they point in exactly opposite directions, so **the
 dipoles cancel and the molecule is non-polar.**
 
-### Worked example three: methane
+### How do you find the shape of methane?
 
 **CH₄**. Four bonding pairs and no lone pairs on the carbon.
 
@@ -85,16 +83,16 @@ because the four bond dipoles cancel symmetrically.
 **CH₄ is non-polar, and its tetrahedral shape is the same one that
 carries on all the way through to diamond.**
 
-### Worked example four: methanal
+### How do you find the shape of methanal?
 
 **CH₂O, the simplest aldehyde.** The carbon has a double bond to the
 oxygen and single bonds to two hydrogens, so **three regions on the
-carbon: trigonal planar, 120° apart.** And this shape governs all of
+carbon: trigonal planar, 120° apart.** This shape governs all of
 organic chemistry, because **every carbon atom in an organic molecule is
 tetrahedral or trigonal planar**, and so chains, rings and branches all
 build cleanly.
 
-## Why the lone pair matters
+## Why does a lone pair matter?
 
 The lone pair matters because it is still a pair of electrons sitting
 near the central atom, and it takes up more room than a bond, because both
@@ -104,7 +102,7 @@ pair in a bond is shared and spread out between two nuclei.
 The lone pair pushes the bonds closer together and makes the angle
 smaller.
 
-### Worked example
+### What shapes and angles do NH₃ and SF₆ have?
 
 The task is to find the shape of ammonia, NH₃, and what is its bond
 angle, and then the shape of SF₆.
@@ -129,7 +127,7 @@ the shape is an octahedron, with bonds at 90° and 180°.
 less than the tetrahedral 109.5°, and that is the lone pair pushing the
 bonds closer together.
 
-## The polar and non-polar list
+## Which molecules are polar and which are non-polar?
 
 This is worth having as a list, because it is examinable and it is
 useful.
@@ -153,7 +151,7 @@ cancel. H₂O, NH₃, SO₂, OF₂.
 center and a symmetric shape, it is non-polar; if it is lopsided, it is
 polar.**
 
-## Why it matters
+## Why does the shape of a molecule matter?
 
 **Polarity decides solubility.** "Like dissolves like." A polar
 molecule dissolves in a polar solvent, and a non-polar molecule dissolves

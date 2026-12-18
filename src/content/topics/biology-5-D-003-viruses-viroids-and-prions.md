@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Three things that are not cells and not alive, and the differences between them are the differences between a machine, a molecule and a folded shape."
 ---
-The boundary of life is drawn at the cell, and there are three classes of infectious agent on the other side of it, and they are less alive than a bacterium in different ways.
+Where is the boundary of life drawn, and what lies on the other side? The boundary of life is drawn at the cell, and there are three classes of infectious agent on the other side of it, and they are less alive than a bacterium in different ways.
 
 A virus is a particle that cannot reproduce by itself, a viroid is a bare loop of RNA with no protein coat at all, and a prion is a misfolded protein with no genetic material whatsoever.
 
 The third of those is the one that genuinely unsettles people, and it is the one that took the longest to be believed.
 
-## Viruses
+## What are viruses?
 
 A virus was not discovered as a living thing at all, and the first one was found by accident.
 
@@ -34,7 +34,7 @@ HIV is a retrovirus, and it is about 120 nanometers across and roughly spherical
 
 The bacteriophages are the other great group, and there are estimated to be more than $10^{31}$ of them on the planet, more than every living organism including bacteria combined.
 
-## Viroids
+## What are viroids?
 
 Viroids are smaller and simpler still, and they are naked RNA.
 
@@ -44,7 +44,7 @@ It is a short circular single-stranded RNA molecule of about 350 nucleotides wit
 
 Viroids cause disease in plants only, and they are transmitted by pollen and by grafting and by mechanical damage, and they are of agricultural importance because they can cause losses in potato, tomato, cucumber and coconut.
 
-## Prions
+## What are prions?
 
 The prion is the one with no genome at all, and it is a protein and nothing else.
 
@@ -58,7 +58,7 @@ That is the mechanism, and it is why the disease spreads without any replication
 
 The incubation period for the human prion diseases is 5 to 20 years or more, and once symptoms appear the disease progresses rapidly to brain damage and death.
 
-### Worked calculation
+### How do the infectious agents compare in size?
 
 The size comparison is the calculation that makes the scale of these three things clear, and it is worth doing.
 

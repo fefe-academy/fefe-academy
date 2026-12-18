@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "One of your reactants runs out first. Which one, and how much product do you actually have?"
 ---
-A balanced equation tells you the ratio. It does not tell you whether you
-had the right amounts, and in a real laboratory you never do.
+Why isn't a balanced equation enough? A balanced equation tells you the ratio. It does not tell you whether you had the right amounts, and in a real laboratory you never do.
 
 This is the calculation that catches people out, and it is worth getting
 exactly right.
 
-## What limiting means
+## What does limiting mean?
 
 **The limiting reagent is the reactant that is totally consumed when
 the chemical reaction is completed.** The amount of product formed is
@@ -49,7 +48,7 @@ present. The limiting reactant is the one which can form the smallest
 amount of the product considered. This method extends to any number of
 reactants more easily than the first.
 
-## Worked example: finding the limiting reagent
+## How do you find the limiting reagent?
 
 **Here is a reaction you will meet in a lab: making copper sulfate
 from copper oxide and sulfuric acid.**
@@ -92,7 +91,7 @@ $$
 
 
 **The smaller number wins, so the sulfuric acid is the limiting
-reagent.** And that means the copper oxide is in excess, and some of it
+reagent.** That means the copper oxide is in excess, and some of it
 will be left over at the end.
 
 **Here is the trap that catches people.** A student who uses all
@@ -121,7 +120,7 @@ sulfate.** The rest is water and the leftover copper oxide. **The
 copper came from the excess reagent**, which is why the product can weigh
 more than the limiting reagent that made it.
 
-## The shortcut
+## What shortcut is worth knowing?
 
 **There is a shortcut worth knowing, and it comes straight from the
 definition.** The amount of product formed from each reagent is
@@ -144,7 +143,7 @@ limiting**, which agrees with the calculation by product amounts: the oxide
 gives 0.125 × 2 = 0.250 mol of iron while the aluminum would give
 $0.297 \times 2/2 = 0.297$ mol.
 
-## Percentage yield
+## What is percentage yield?
 
 **The limiting reagent gives you the theoretical yield, and real
 chemistry does not deliver the theoretical yield.** Reactions are

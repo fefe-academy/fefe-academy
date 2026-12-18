@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The greenhouse effect is old, the extra greenhouse gas is new, and the carbon cycle is the plumbing that decides how much of it stays."
 ---
-The greenhouse effect is not a new thing, and it is not a problem in itself, and without it the Earth would be about minus 18 degrees Celsius instead of about 14.
+Is the greenhouse effect new or a problem? No: it is not a new thing, and it is not a problem in itself, and without it the Earth would be about minus 18 degrees Celsius instead of about 14.
 
 What is new is the amount of greenhouse gas, and the question is not whether the greenhouse effect works but how much extra of it we have added and where the carbon is going.
 
-## How the greenhouse effect works
+## How does the greenhouse effect work?
 
 The mechanism is simple, and it was proposed by Joseph Fourier in 1824 and strengthened by Claude Pouillet in 1827 and 1838.
 
@@ -26,7 +26,7 @@ The name "greenhouse" was first applied by Nils Gustaf Ekholm in 1901.
 
 The modern warming is about 1.2 degrees Celsius since the Industrial Revolution, rising at 0.18 degrees Celsius per decade since 1981, and 2024 was the warmest year on record at plus 1.60 degrees Celsius since regular tracking began in 1850.
 
-## The carbon cycle under pressure
+## What is putting the carbon cycle under pressure?
 
 The carbon cycle is the plumbing, and the human addition is running the taps.
 
@@ -42,7 +42,7 @@ The water vapor feedback is stronger, and it is that warmer air holds more water
 
 The carbon feedback is the dangerous one, and it is that warming speeds up decomposition in the soil, and soil respiration has been rising by about 0.1% a year between 1989 and 2008.
 
-## The other greenhouse gases
+## What are the other greenhouse gases?
 
 Carbon dioxide is the one that matters most for the long term, but it is not the only one, and the others matter for the shorter term.
 
@@ -50,7 +50,7 @@ Methane is about 80 times more potent than carbon dioxide as a greenhouse gas ov
 
 The halocarbons, including the CFCs, were successfully controlled by the Montreal Protocol, and that is the one story in this area that went well.
 
-## What happens to the ecosystems
+## What happens to the ecosystems?
 
 The biology of climate change is not about the atmosphere, it is about what happens to the organisms in it, and there are three standard responses.
 
@@ -62,7 +62,7 @@ The third is to adapt in place, and that is possible but slow, and it is limited
 
 The numbers are stark. The 2015 Paris Agreement commits nations to keep warming well under 2 degrees Celsius, and with the pledges actually made under the Agreement the warming would still reach about 2.8 degrees Celsius by the end of the century.
 
-### Worked calculation
+### How do you calculate the rate of warming?
 
 The carbon budget is the calculation that turns the atmospheric number into a physical quantity, and it is worth doing carefully.
 

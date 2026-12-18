@@ -10,12 +10,9 @@ video: null
 duration: null
 cover: "Where the joules in your electricity bill actually come from, and why a bus is so much more efficient than a car."
 ---
-Open a electricity bill and you will find a number in kilowatt-hours. It
-looks like an abstraction, and it is exactly the amount of energy you
-bought. This lesson is about where that energy comes from, how it is
-used, and what it costs in emissions.
+Where does the energy in your electricity bill come from, how is it used, and what does it cost in emissions? Open an electricity bill and you will find a number in kilowatt-hours. It looks like an abstraction, and it is exactly the amount of energy you bought; this lesson answers where that energy comes from, how it is used, and what it costs in emissions.
 
-## The kilowatt-hour
+## What is a kilowatt-hour?
 
 First, the unit. A **kilowatt-hour** is the energy used by a one-kilowatt
 appliance running for one hour.
@@ -34,7 +31,7 @@ kilowatt-hour is an **energy**, not a power. The kilowatt is the rate and
 the hour is how long you ran at it. It is exactly the same confusion as
 kilometers per hour versus kilometers.
 
-## Where the energy comes from
+## Where does the energy come from?
 
 Almost all of it, historically, comes from burning something.
 
@@ -64,7 +61,7 @@ electricity directly — no turbine, no steam, no heat. That is a much
 shorter chain, and it is why solar has a much higher practical limit on
 efficiency than thermal generation.
 
-## Using it at home
+## How is energy used at home?
 
 This is where the energy accounting gets interesting, because
 different appliances are wildly different.
@@ -91,7 +88,7 @@ move heat *out* of a cold space and dump it into a warm room. They are
 always running, and they work against the natural direction of heat
 flow.
 
-## Transport
+## How is energy used in transport?
 
 Now the other half of the energy in your life, and this is where the
 efficiency differences are enormous.
@@ -118,7 +115,7 @@ emissions are at the power station, where they are much easier to
 remove — and if the electricity comes from wind or solar, they are very
 small indeed.
 
-## The efficiency ladder
+## How do different energy uses compare in efficiency?
 
 Here is the whole lesson in one list. Energy per person per kilometer,
 from most to least efficient:

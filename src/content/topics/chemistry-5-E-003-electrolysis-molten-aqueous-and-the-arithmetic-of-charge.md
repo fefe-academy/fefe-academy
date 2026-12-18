@@ -10,39 +10,39 @@ video: null
 duration: null
 cover: "Molten salt gives you sodium metal. The same salt dissolved in water gives you hydrogen. The difference is what the water does at the electrodes."
 ---
-Electrolysis runs a chemical reaction backwards, and what it makes depends on what is dissolved in the cell. Push a current through molten salt and the metal and the halogen come out as elements. Push the same current through that salt dissolved in water and something else comes out entirely, because water joins the competition at both electrodes.
+What does electrolysis produce, and why does it depend on the cell contents? It runs a chemical reaction backwards; what it makes depends on what is dissolved in the cell. A current through molten salt brings out the metal and halogen as elements. The same current through that salt dissolved in water yields something else entirely, because water joins the competition at both electrodes.
 
-## The three parts a cell needs
+## What three parts does an electrolysis cell need?
 
-**Electrolysis is a technique that uses direct electric current to drive an otherwise non-spontaneous reaction.** And the components are always the same: an electrolyte, two electrodes, and an external power source. A partition, such as a membrane or a salt bridge, is optional, and its only job is to stop the products from diffusing over to the electrode where they do not belong.
+**Electrolysis is a technique that uses direct electric current to drive an otherwise non-spontaneous reaction.** The components are always the same: an electrolyte, two electrodes, and an external power source. A partition, such as a membrane or a salt bridge, is optional, and its only job is to stop the products from diffusing over to the electrode where they do not belong.
 
-**The electrolyte has one hard requirement, which is that its ions must be able to move.** And a solid salt fails it, because the ions are locked in the lattice, and so the salt has to be melted or dissolved first. A molten compound is the simplest case there is, because only its own ions compete.
+**The electrolyte has one hard requirement, which is that its ions must be able to move.** A solid salt fails it, because the ions are locked in the lattice, and so the salt has to be melted or dissolved first. A molten compound is the simplest case there is, because only its own ions compete.
 
-**The voltage that has to be supplied is called the decomposition potential, which is the minimum difference in electrode potential for the reaction to run at all.** And in practice you need more than that, and the extra is called the overpotential, and it is especially important when the product is a gas. The word electrolysis was coined by Michael Faraday in 1834, from the Greek for amber and for dissolution.
+**The voltage that has to be supplied is called the decomposition potential, which is the minimum difference in electrode potential for the reaction to run at all.** In practice you need more than that, and the extra is called the overpotential, and it is especially important when the product is a gas. The word electrolysis was coined by Michael Faraday in 1834, from the Greek for amber and for dissolution.
 
-## Molten and aqueous are different problems
+## How are molten and aqueous electrolytes different?
 
-**In a molten electrolyte, the competition is between the ions of the compound and nothing else.** And so the cation is reduced at the cathode and the anion is oxidized at the anode, and for molten sodium chloride that means sodium metal and chlorine gas:
+**In a molten electrolyte, the competition is between the ions of the compound and nothing else.** The cation is reduced at the cathode and the anion is oxidized at the anode, and for molten sodium chloride that means sodium metal and chlorine gas:
 
 $
 2Na^+ + 2e^- \rightarrow 2Na \qquad 2Cl^- \rightarrow Cl_2 + 2e^-
 $
 
-**In an aqueous electrolyte, water is present in enormous excess and it can be reduced or oxidized instead of the ions.** And the rule at the cathode is that the cation wins only if it is easier to reduce than the hydrogen ions of the water, and the standard electrode potentials decide that. Copper at +0.34 V is more positive than the hydrogen couple at 0.00 V, so copper plates out, while zinc at −0.76 V is more negative, so hydrogen gas is evolved instead.
+**In an aqueous electrolyte, water is present in enormous excess and it can be reduced or oxidized instead of the ions.** The rule at the cathode is that the cation wins only if it is easier to reduce than the hydrogen ions of the water, and the standard electrode potentials decide that. Copper at +0.34 V is more positive than the hydrogen couple at 0.00 V, so copper plates out, while zinc at −0.76 V is more negative, so hydrogen gas is evolved instead.
 
-**The rule at the anode is that the anion wins if it is easier to oxidize than the hydroxide and the water.** And chloride, bromide and iodide all give off their halogen, while a sulfate ion cannot be oxidized further and so the water is oxidized instead and oxygen comes off. Concentrated chloride solution gives chlorine at the anode while dilute chloride solution gives oxygen.
+**The rule at the anode is that the anion wins if it is easier to oxidize than the hydroxide and the water.** Chloride, bromide and iodide all give off their halogen, while a sulfate ion cannot be oxidized further and so the water is oxidized instead and oxygen comes off. Concentrated chloride solution gives chlorine at the anode while dilute chloride solution gives oxygen.
 
-## Three cells worked out
+## How do you work out three electrolysis cells?
 
-**The first cell is molten sodium chloride, and the amounts are set by the charge.** And the second is aqueous copper(II) sulfate with inert electrodes, where the copper ion is reduced at the cathode and the water is oxidized at the anode:
+**The first cell is molten sodium chloride, and the amounts are set by the charge.** The second is aqueous copper(II) sulfate with inert electrodes, where the copper ion is reduced at the cathode and the water is oxidized at the anode:
 
 $
 2Cu^{2+} + 4e^- \rightarrow 2Cu \qquad 2H_2O \rightarrow O_2 + 4H^+ + 4e^-
 $
 
-**With 2.50 A running for 45.0 minutes, the charge that passes is 6750 C, which is 0.0700 mol of electrons, and that deposits 0.0350 mol of copper, which is 2.22 g.** And the same charge drives 0.0175 mol of oxygen, which is 0.56 g.
+**With 2.50 A running for 45.0 minutes, the charge that passes is 6750 C, which is 0.0700 mol of electrons, and that deposits 0.0350 mol of copper, which is 2.22 g.** The same charge drives 0.0175 mol of oxygen, which is 0.56 g.
 
-**The third cell is the one the chemical industry runs, and it is brine, a concentrated solution of sodium chloride.** And the chloride ions are oxidized to chlorine at the anode, the water is reduced to hydrogen at the cathode, and the sodium ions left behind combine with the hydroxide ions to make sodium hydroxide in solution:
+**The third cell is the one the chemical industry runs, and it is brine, a concentrated solution of sodium chloride.** The chloride ions are oxidized to chlorine at the anode, the water is reduced to hydrogen at the cathode, and the sodium ions left behind combine with the hydroxide ions to make sodium hydroxide in solution:
 
 $
 2NaCl + 2H_2O \rightarrow Cl_2 + H_2 + 2NaOH
@@ -50,9 +50,9 @@ $
 
 **This is the chloralkali process, and it produced about 97 million tonnes of chlorine in 2022, against 35 million in 1987, and it consumes roughly 2500 kWh of electricity for every tonne of sodium hydroxide it makes.**
 
-## Faraday's laws and the numbers
+## What do Faraday's laws say about the numbers?
 
-**Faraday's laws of electrolysis are quantitative relationships based on the electrochemical research published by Michael Faraday in 1833.** And the first law states that the mass of a substance deposited or liberated at an electrode is directly proportional to the charge that passed through the electrolyte. The second law states that when the same amount of current is passed through different electrolytes connected in series, the masses deposited are proportional to their chemical equivalent weights, which are the molar masses divided by the valency of the ions.
+**Faraday's laws of electrolysis are quantitative relationships based on the electrochemical research published by Michael Faraday in 1833.** The first law states that the mass of a substance deposited or liberated at an electrode is directly proportional to the charge that passed through the electrolyte. The second law states that when the same amount of current is passed through different electrolytes connected in series, the masses deposited are proportional to their chemical equivalent weights, which are the molar masses divided by the valency of the ions.
 
 **Put together, and with the Faraday constant $F = 96485$ C/mol, the two laws give the mass deposited:**
 
@@ -60,19 +60,19 @@ $
 m = \frac{It}{F} \times \frac{M}{v} \qquad n = \frac{It}{vF}
 $
 
-**Here is the arithmetic on the molten sodium chloride cell.** And the charge is $Q = It = 2.50 \times 2700 = 6750$ C, and the amount of electrons is
+**Here is the arithmetic on the molten sodium chloride cell.** The charge is $Q = It = 2.50 \times 2700 = 6750$ C, and the amount of electrons is
 
 $
 n(e^-) = \frac{Q}{F} = \frac{6750}{96485} = 0.06996\ \text{mol}
 $
 
-**One electron makes one sodium atom, so the sodium is 0.06996 mol, which is 1.61 g.** And chlorine needs two electrons per molecule, so there is 0.03498 mol of chlorine, which is 2.48 g. The mass balance closes: 0.06996 mol of sodium chloride is 4.09 g, and 1.61 g of sodium plus 2.48 g of chlorine is 4.09 g.
+**One electron makes one sodium atom, so the sodium is 0.06996 mol, which is 1.61 g.** Chlorine needs two electrons per molecule, so there is 0.03498 mol of chlorine, which is 2.48 g. The mass balance closes: 0.06996 mol of sodium chloride is 4.09 g, and 1.61 g of sodium plus 2.48 g of chlorine is 4.09 g.
 
-## What industry does with all this
+## What does industry do with all this?
 
-**Electrolysis is how the elements that do not occur as metals are obtained.** And in 1808 Humphry Davy used it to discover potassium, sodium, barium, calcium and magnesium, and in 1886 Ferdinand Moissan made fluorine by electrolyzing anhydrous hydrogen fluoride, and several chemists who tried the same thing died doing it.
+**Electrolysis is how the elements that do not occur as metals are obtained.** In 1808 Humphry Davy used it to discover potassium, sodium, barium, calcium and magnesium, and in 1886 Ferdinand Moissan made fluorine by electrolyzing anhydrous hydrogen fluoride, and several chemists who tried the same thing died doing it.
 
-**The aluminum industry is the biggest user of the idea.** And in 1886 Charles Martin Hall and Paul Héroult both filed patents on the electrolysis of aluminum, and the Hall–Héroult process dropped the price of aluminum from four dollars a pound to thirty cents.
+**The aluminum industry is the biggest user of the idea.** In 1886 Charles Martin Hall and Paul Héroult both filed patents on the electrolysis of aluminum, and the Hall–Héroult process dropped the price of aluminum from four dollars a pound to thirty cents.
 
 ## Your turn
 

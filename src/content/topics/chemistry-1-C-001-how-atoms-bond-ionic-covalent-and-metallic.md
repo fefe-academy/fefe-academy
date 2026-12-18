@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Three ways atoms hold on to each other, and how to tell which one you are looking at."
 ---
-Drop some sodium into water and it explodes. Drop some sodium
-chloride into water and it just dissolves. The same sodium gives two
-completely different behaviors, and the difference is how the atoms are
-bonded.
+How do atoms bond? They bond ionically, covalently or metallically. Drop some sodium into water and it explodes. Drop some sodium chloride into water and it just dissolves. The same sodium gives two completely different behaviors, and the difference is how the atoms are bonded.
 
 There are three kinds of bonding, and what follows is how to tell which
 one you are looking at.
 
-## The three kinds
+## What are the three kinds of bonding?
 
 **Ionic bonding** — one atom loses electrons and another gains them,
 and the two ions attract.
@@ -31,7 +28,7 @@ delocalized electrons.
 To tell them apart, ask one question: **what happens to the
 electrons?**
 
-### Telling them apart with electronegativity
+### How does electronegativity tell bonding types apart?
 
 There is a number that decides which kind of bonding it is, called
 **electronegativity**: how strongly an atom pulls on a shared pair of
@@ -45,7 +42,7 @@ The thresholds are rough but they work most of the time: under about
 0.4 is non-polar covalent, 0.4 to 1.7 polar covalent, and over 1.7
 ionic.
 
-### Worked example
+### How do you classify bonding in these examples?
 
 The task is to classify the bonding in sodium chloride, in water, and
 in magnesium metal. The electronegativities are H 2.20, Na 0.93,
@@ -68,7 +65,7 @@ difference is not zero.
 of zero, and a metal is not made of molecules at all, so it is metallic
 bonding, with the outer electrons free to move.
 
-## Ionic bonding
+## What is ionic bonding?
 
 Ionic bonding happens between a metal and a non-metal.
 
@@ -83,7 +80,7 @@ find stable.
 - Sodium: 11 protons, 11 electrons → loses one → **Na⁺**, 10 electrons.
 - Chlorine: 17 protons, 17 electrons → gains one → **Cl⁻**, 18 electrons.
 
-**The two ions attract.** And that electrostatic attraction is the ionic
+**The two ions attract.** That electrostatic attraction is the ionic
 bond, and it is strong — which is why sodium chloride is a hard solid with a
 high melting point, and why it only dissolves in water if the water
 molecules can get in between the ions.
@@ -94,11 +91,11 @@ bond and there are no free sodium ions to react with water. Dissolve the
 chloride in water first and the ions are free, and then they react
 violently.
 
-## Covalent bonding
+## What is covalent bonding?
 
 Covalent bonding happens between two non-metals, and it is a sharing.
 
-**Two atoms share one or more pairs of electrons.** And the shared pair
+**Two atoms share one or more pairs of electrons.** The shared pair
 is the covalent bond, and it holds the two atoms together.
 
 **Hydrogen** is the simplest case: one electron, needs one more for a
@@ -124,7 +121,7 @@ That is why water is a polar molecule, and why it dissolves salt and
 sugar so well, and why it has such a high boiling point for such a
 small molecule.
 
-## Metallic bonding
+## What is metallic bonding?
 
 Metallic bonding happens between metal atoms.
 
@@ -153,7 +150,7 @@ It explains why a metal bond is different in kind: there is no pairing,
 no partner atom. Every ion is surrounded by many others, and the
 bonding is spread throughout the structure.
 
-## Why a metal conducts and an ionic solid does not
+## Why do metals conduct but ionic solids not?
 
 A metal has delocalized electrons that can move through the whole
 structure, so a current can flow through it. In an ionic solid the
@@ -162,7 +159,7 @@ sodium chloride will not conduct, even though the melted liquid does,
 because melting frees the ions to move. That is why a wet crystal
 conducts and a dry one does not.
 
-## Dative bonds
+## What are dative bonds?
 
 Sometimes one atom supplies both electrons of a shared pair, which
 happens with the ammonium ion and with the water complex of a copper ion,

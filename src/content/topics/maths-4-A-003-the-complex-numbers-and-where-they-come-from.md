@@ -8,15 +8,15 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "The square root of minus one is not a contradiction, it is an extension. And the complex numbers turn the whole of algebra into something cleaner and stranger."
+cover: "The square root of minus one is not a contradiction, it is an extension. The complex numbers turn the whole of algebra into something cleaner and stranger."
 ---
-There is one thing you cannot do with real numbers. You cannot take the square root of a negative number, because every real number squared is positive or zero. Mathematicians who needed to do that in the sixteenth century found a way around it, and what they found turned out to be more useful than the problem that started it.
+What is the one thing you cannot do with real numbers, and how did mathematicians get around it? You cannot take the square root of a negative number, because every real number squared is positive or zero. Mathematicians who needed to do that in the sixteenth century found a way around it, and what they found turned out to be more useful than the problem that started it.
 
 A **complex number** is a number of the form $a + bi$, where $a$ and $b$ are real numbers and $i$ is the **imaginary unit**, defined by $i^2 = -1$. $a$ is the **real part** and $b$ is the **imaginary part**, and $i$ itself is not imaginary in any misleading sense, it is simply a number that behaves differently from the real ones.
 
 The whole subject rests on one piece of algebra. If you accept that $i$ is a number like any other, with $i^2 = -1$, then everything else follows.
 
-## The arithmetic of complex numbers
+## How do you do arithmetic with complex numbers?
 
 Addition and subtraction work exactly as you would hope, with the real parts adding and the imaginary parts adding:
 
@@ -30,7 +30,7 @@ $$
 (a + bi)(c + di) = (ac - bd) + (ad + bc)i
 $$
 
-### Worked calculation: multiplying complex numbers
+### How do you multiply complex numbers?
 
 $(2 + 3i)(1 - 2i)$. Expanding gives $2(1) + 2(-2i) + 3i(1) + 3i(-2i) = 2 - 4i + 3i - 6i^2$. Since $i^2 = -1$, the last term is $-6(-1) = 6$, and so the answer is $8 - i$.
 
@@ -40,7 +40,7 @@ $$
 (a + bi)(a - bi) = a^2 + b^2
 $$
 
-### Worked calculation: dividing complex numbers
+### How do you divide complex numbers?
 
 $\frac{1 + 2i}{1 - i}$. Multiply numerator and denominator by the conjugate of the denominator, which is $1 + i$:
 
@@ -50,13 +50,13 @@ $$
 
 The answer is $-0.5 + 1.5i$.
 
-## The complex plane
+## What is the complex plane?
 
 Here is the part that makes the subject feel less strange. A complex number $a + bi$ corresponds exactly to the point $(a, b)$ in the plane, and the plane of these points is called the **complex plane**.
 
 Addition then becomes addition of the points, and multiplication becomes a rotation combined with a scaling. Multiplying by $i$ turns the point 90 degrees, because $i(a + bi) = -b + ai$, and that is the coordinates of the original point turned a quarter turn.
 
-## Polar form and Euler's formula
+## What are polar form and Euler's formula?
 
 There is a second way to write a complex number that turns out to be far more powerful. In **polar form** you give the distance from the origin and the angle:
 
@@ -80,15 +80,15 @@ $$
 
 To multiply two complex numbers you multiply their magnitudes and add their arguments, and to divide you divide the magnitudes and subtract the arguments.
 
-### Worked calculation: multiplying in polar form
+### How do you multiply complex numbers in polar form?
 
 $z_1 = 2(\cos 30^\circ + i\sin 30^\circ)$ and $z_2 = 3(\cos 45^\circ + i\sin 45^\circ)$. The product has magnitude $2 \times 3 = 6$ and angle $30 + 45 = 75$ degrees, so $z_1z_2 = 6(\cos 75^\circ + i\sin 75^\circ) = 1.55 + 5.80i$.
 
-## Roots of complex numbers
+## How do you find roots of complex numbers?
 
 The polar form pays off again when you want the square roots of a complex number. To find the $n$th roots of $z = re^{i\theta}$ you write $z = re^{i(\theta + 2\pi k)}$, take the modulus to the $1/n$ power and divide the angle by $n$, and you get $n$ roots evenly spaced around a circle.
 
-### Worked calculation: the square roots of a complex number
+### How do you calculate a complex number's square roots?
 
 You want the square roots of $-4$. $-4$ has modulus 4 and argument 180 degrees, and the two square roots have modulus $\sqrt{4} = 2$ and arguments $90$ degrees and $270$ degrees. They are $2(\cos 90^\circ + i\sin 90^\circ) = 2i$ and $2(\cos 270^\circ + i\sin 270^\circ) = -2i$.
 
@@ -96,11 +96,11 @@ The check is easy: $(2i)^2 = 4i^2 = -4$, and the other one gives the same.
 
 The roots of a real negative number are always of the form $a + bi$ and $a - bi$, and that is what the phrase "complex conjugates" means in practice.
 
-## Solving equations with complex numbers
+## How do you solve equations with complex numbers?
 
 The polar form makes some equations trivial. To solve $z^3 = 8$ you write it as $z^3 = 8e^{i0}$, take the cube root, and get modulus 2 and arguments $0$, 120 and 240 degrees. The three roots are $2$, $2(\cos 120^\circ + i\sin 120^\circ) = -1 + 1.73i$ and $-1 - 1.73i$, and their product is $-8$, as it must be for a monic cubic with these roots.
 
-## Why the complex numbers matter
+## Why do complex numbers matter?
 
 The payoff is that the **fundamental theorem of algebra** holds over the complex numbers. Every polynomial of degree $n$ has exactly $n$ roots in the complex plane, counted with multiplicity, and so the quadratic equation always has its two roots and the cubic always has its three.
 

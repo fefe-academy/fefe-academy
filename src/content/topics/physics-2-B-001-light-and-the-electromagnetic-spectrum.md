@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Light is one thing spread across an enormous range, and the difference between a radio wave and a gamma ray is only how fast it oscillates."
 ---
-Your radio picks up a station at 88 MHz. A doctor's X-ray machine makes
-waves at ten thousand million million times that frequency.
+What do your radio and a doctor's X-ray machine have in common? Both are electromagnetic waves; the difference is only frequency: your radio picks up a station at 88 MHz, while the X-ray machine makes waves at ten thousand million million times that frequency.
 
 Both are electromagnetic waves. The difference is only the frequency.
 
 This lesson is about the spectrum and what it means.
 
-## What the spectrum is
+## What is the electromagnetic spectrum?
 
 **The electromagnetic spectrum is the full range of electromagnetic
 radiation, organized by frequency or wavelength.**
@@ -53,7 +52,7 @@ which is the narrow slice your eye is sensitive to.
 highest photon energies and the shortest wavelengths — much smaller than
 an atomic nucleus.**
 
-## Ionizing and not
+## What makes radiation ionizing or non-ionizing?
 
 This is the line that matters most in the whole spectrum.
 
@@ -72,7 +71,7 @@ light is not.** A visible photon cannot damage a cell's chemistry
 directly. An X-ray photon can, and a gamma ray can ionize atoms
 through several centimeters of tissue.
 
-## The history, and the science it made
+## How did the history of light lead to spectroscopy?
 
 The story of how we found this out is one of the better pieces of
 scientific history.
@@ -111,7 +110,7 @@ helium, calcium, iron and sodium.**
 in a mineral, what is in a sample of water, and what a suspected drug
 actually contains.**
 
-## The photon
+## What is a photon?
 
 There is one more idea that ties the spectrum together, and it is
 the one that came later.
@@ -136,7 +135,7 @@ reflected. An X-ray passes through flesh and is stopped by bone.
 
 **Same wave. Same physics. Different frequency, different consequences.**
 
-## Putting a number on a radio wave
+## How do you put a number on radio waves?
 
 Frequency and wavelength are tied together by the speed of light:
 
@@ -146,7 +145,7 @@ $$
 
 A high frequency means a short wavelength, which orders the bands.
 
-### Worked example
+### How do you calculate photon energy?
 
 The station from the opening, at 88 MHz.
 
@@ -160,7 +159,7 @@ The station from the opening, at 88 MHz.
 
 *Step five, the check:* And a quarter of 3.41 m is 0.85 m, the length of a car aerial. That energy is 37 million times smaller than the 13.6 eV that strips an electron off hydrogen.
 
-## What the photon energy cannot tell you
+## What can photon energy not tell you?
 
 $E = hf$ tells you what one photon can do, and nothing about how many there are, which is why a dim X-ray source is dangerous and a bright radio transmitter is not.
 

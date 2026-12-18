@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The step from numbers to meaning is where most scientific mistakes are made, and it is a step that can be done well if you know what the numbers are allowed to say."
 ---
-A table of numbers is not a conclusion, and the gap between the two is where most of the bad science in the world happens.
+How do you analyze results and reach a conclusion? A table of numbers is not a conclusion, and the gap between the two is where most of the bad science in the world happens.
 
 The reason it is hard is that the temptation to over-read a result is strongest exactly when you have worked hardest to get it, and a good analysis is one that survives being told the disappointing answer.
 
-## Start with the uncertainty
+## Why should you start with the uncertainty?
 
 The first thing to compute is not the difference between the groups but the spread within them, because a difference smaller than the noise is not a difference.
 
@@ -24,7 +24,7 @@ A more honest approach for a small sample is the standard error of the mean, whi
 
 A useful rule of thumb in biology is that the variation between replicate samples of the same treatment is often smaller than the variation between treatments, and if that is not true, the experiment has not separated the treatments cleanly.
 
-## Significance and what it does not mean
+## What does significance mean and not mean?
 
 The statistical test compares the observed difference with the difference you would expect by chance, and the p-value is the probability of getting a difference at least this large if there were in fact no real effect.
 
@@ -36,7 +36,7 @@ A p-value of 0.04 is not meaningfully different from a p-value of 0.06, and the 
 
 The deeper problem is that with enough repetitions almost anything becomes significant, and a study with 20 comparisons and a 5% threshold will produce at least one result that looks significant by chance alone, and the probability of that is $1 - 0.95^{20}$, which is 64%.
 
-## The base rate problem
+## What is the base rate problem?
 
 There is a second, subtler trap, and it is the one that catches medical screening hardest.
 
@@ -48,7 +48,7 @@ The reason is that the true cases are rare, so most positives are false positive
 
 The general lesson is that the same test behaves differently in different populations, and a screening program that works where the condition is common can be nearly useless where it is rare, and the threshold has to be chosen with the base rate in mind.
 
-## From numbers to claim
+## How do you turn numbers into a claim?
 
 A conclusion has three parts, and they are worth separating deliberately.
 
@@ -58,7 +58,7 @@ A good conclusion names all three, and says what would change it.
 
 The words that do damage are the ones that overreach, and a result supports a claim, it is consistent with a claim, and it suggests a claim, and it is the strongest single piece of evidence for a claim, and each of those is weaker than the one before.
 
-### Worked calculation
+### How do you calculate the screening arithmetic by hand?
 
 The arithmetic of screening is worth doing by hand, because the result is counter-intuitive enough to be worth the trouble.
 

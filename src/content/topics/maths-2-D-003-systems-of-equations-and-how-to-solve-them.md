@@ -11,11 +11,10 @@ duration: null
 cover: "Two questions, two unknowns, and one answer that satisfies both at once. This lesson is about finding it, and about knowing when there is no answer at all."
 ---
 
-Some problems have two unknowns and two conditions, and the conditions have to hold at the same time. A **system of equations** is that situation written down. The point of a system is that the solution is a single pair that satisfies every equation simultaneously, and finding it is a different kind of problem from solving one equation.
 
-This lesson is about the two methods that work, and about the three possible outcomes.
+What is a system of equations, and what makes its solution different? Some problems have two unknowns and two conditions, and the conditions have to hold at the same time. A **system of equations** is that situation written down. The point of a system is that the solution is a single pair that satisfies every equation simultaneously, and finding it is a different kind of problem from solving one equation.
 
-## What a system looks like
+## What does a system look like?
 
 A **system** is two or more equations in the same variables. The standard example is:
 
@@ -25,11 +24,11 @@ $$
 
 A **solution** of the system is a pair of values that makes every equation true at once. You can check a candidate by substituting it into both equations.
 
-## The elimination method
+## What is the elimination method?
 
 The first method is **elimination**, and it works by making the $x$ terms (or the $y$ terms) cancel, so that you are left with one equation in one unknown.
 
-### Worked calculation: eliminating
+### How do you calculate by eliminating?
 
 The system is $x + y = 10$ and $2x + y = 16$. You subtract the first equation from the second, and because the $y$ terms are identical they cancel, leaving $x = 6$.
 
@@ -39,7 +38,7 @@ $$
 
 Then you substitute back into the first equation: $6 + y = 10$, so $y = 4$. The check: $6 + 4 = 10$ and $12 + 4 = 16$, so both hold.
 
-### Worked calculation: eliminating with multiplication
+### How do you eliminate using multiplication?
 
 The system is $3x + 2y = 16$ and $x - y = 2$. Here the $x$ terms are 3 and 1, so you multiply the second equation by 3 to get $3x - 3y = 6$, and then subtract the first equation from it, and now the $x$ terms do cancel, because 3 minus 3 is zero.
 
@@ -49,11 +48,11 @@ $$
 
 Then $x - 2 = 2$, so $x = 4$. The check: 3 times 4 plus 2 times 2 is 12 plus 4, which is 16, and 4 minus 2 is 2.
 
-## The substitution method
+## What is the substitution method?
 
 The second method is **substitution**, and it is usually shorter when one equation is already solved for one variable. You solve that equation for the variable, put the result into the other equation, solve, and substitute back.
 
-### Worked calculation: substitution
+### How do you calculate by substitution?
 
 The system is $y = 3x + 2$ and $y = 5x - 6$. You put $3x + 2$ in place of $y$ in the second equation.
 
@@ -63,13 +62,13 @@ $$
 
 Then $y = 3 \times 4 + 2 = 14$. The check: $5 \times 4 - 6 = 14$.
 
-## The graph method
+## What is the graph method?
 
 The third method is to **graph** both equations and look for where they cross. Each equation is a straight line, and the crossing point is the pair that satisfies both.
 
 Graphing is slow but diagnostic, because the graph tells you which of the three cases you are in before any algebra.
 
-## Three cases, not two
+## Why are there three cases, not two?
 
 This is the part that surprises people. A system of two linear equations in two unknowns has one of **three** outcomes, not two.
 
@@ -77,7 +76,7 @@ The first is a **unique solution**, where the lines cross at exactly one point. 
 
 The elimination step alone tells you which case you are in: $0 = 0$ means infinitely many, and $0 = 5$ means none.
 
-### Worked calculation: identifying the case
+### How do you identify the case?
 
 The system is $2x + 3y = 12$ and $4x + 6y = 30$. You double the first equation to get $4x + 6y = 24$, and subtract that from the second, and you get $0 = 6$, which is false. The lines are parallel and there is no solution.
 
@@ -87,11 +86,11 @@ $$
 
 The system $2x + 3y = 12$ and $4x + 6y = 24$ is the second case, because doubling the first gives the second, and eliminating leaves $0 = 0$, which is true, so every point on the line is a solution.
 
-## Systems in the world
+## How are systems used in the world?
 
 Two conditions on two unknowns are the norm in real problems, and the algebra is the same every time.
 
-### Worked calculation: a problem with two unknowns
+### How do you solve a problem with two unknowns?
 
 A shop sells coffee at 9 dollars a bag and tea at 6 dollars a bag, and on one morning the shop sold 30 bags for 210 dollars. How many of each were there?
 
@@ -103,7 +102,7 @@ $$
 
 Then $t = 30 - 10 = 20$. The check: 10 coffee bags at 9 dollars is 90, and 20 tea bags at 6 dollars is 120, and 90 plus 120 is 210.
 
-## The geometry behind the algebra
+## What is the geometry behind the algebra?
 
 It is worth seeing what the three cases look like, because the algebra is really just geometry in disguise. In two variables, each linear equation is a line in the plane. Two lines either cross at one point, or are parallel and never meet, or are the same line. That is the whole of the three cases.
 

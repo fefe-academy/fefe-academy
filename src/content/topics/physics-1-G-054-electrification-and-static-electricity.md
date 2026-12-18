@@ -10,16 +10,14 @@ video: null
 duration: null
 cover: "How charging by friction, induction and conduction actually work, and why a rubber balloon keeps working."
 ---
-Rub a balloon on your jumper and it sticks to the wall. Rub a plastic
-comb on your hair and it lifts the strands. Take off a jumper and you
-sometimes get a small crackle and a shock.
+What do rubbing, shocks and sticking have in common? They are all static electricity: rub a balloon on your jumper and it sticks to the wall; rub a plastic comb on your hair and it lifts the strands; take off a jumper and you sometimes get a small crackle and a shock.
 
 All of it is the same physics, and there are only three ways to charge an
 object.
 
-## The three ways
+## What are the three ways to charge an object?
 
-### By friction
+### How does charging by friction work?
 
 Rubbing transfers electrons between two objects. The one that **loses**
 electrons becomes **positively** charged; the one that **gains** them
@@ -34,7 +32,7 @@ Which one gains and which loses depends on the materials. There's a
 give up electrons. Rubber and fur are far apart on that list; the further
 apart two materials are on it, the bigger the charge you get.
 
-### By induction
+### How does charging by induction work?
 
 This is the elegant one, and it needs no contact at all.
 
@@ -54,7 +52,7 @@ charged — and it was never touched by the rod.
 The charge it ends up with is **opposite** to the rod's. Bring a
 negative rod near, and you leave a positive charge behind.
 
-### By conduction
+### How does charging by conduction work?
 
 Touch the charged object directly. Charges move between them until they
 have the same charge. Then separate them, and both are charged.
@@ -64,7 +62,7 @@ to a negatively charged one, you do not destroy anything. You end up with
 two spheres carrying equal and opposite charges, whose total is zero —
 exactly what it was before.
 
-## Why the balloon keeps working
+## Why does the balloon keep working?
 
 Now, back to the balloon on the wall. The wall is neutral. The balloon is
 negative.
@@ -82,7 +80,7 @@ been charged at all.
 This is why the balloon works again and again: it never gave anything
 up to the wall, so nothing was used up.
 
-## What you actually notice
+## What do you actually notice?
 
 Here is the practical side, because the effects are more visible than
 the theory suggests.
@@ -104,7 +102,7 @@ become charged, and an aeroplane flying through that cloud accumulates
 charge. Static wicks on the trailing edges let it bleed off continuously,
 so it cannot build up enough to discharge through the aircraft.
 
-## How strong the pull is
+## How strong is the pull between charges?
 
 The law behind every one of those effects is Coulomb's law, and it
 is worth writing down because it decides whether the balloon sticks:
@@ -135,7 +133,7 @@ The inverse square is what makes the effect so sensitive to
 distance. At 5 cm the same charges push with 0.90 N, four times as
 hard.
 
-## What the law cannot tell you
+## What can Coulomb's law not tell you?
 
 Coulomb's law gives you the force and nothing else. It says
 nothing about whether the charges stay on the balloon, which depends on
@@ -148,7 +146,7 @@ charge. The law assumes two small charges far apart, and at 10 cm the
 balloon is a few centimeters across, so the real force is a little
 different. It is close enough to be useful anyway.
 
-## The hazards
+## What are the hazards of static electricity?
 
 One thing worth knowing, because it is a genuine risk.
 

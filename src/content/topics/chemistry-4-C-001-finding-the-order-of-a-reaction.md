@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "The coefficients in the equation are a guess. The order of the reaction is a measurement, and it has to be measured."
 ---
-Ask a chemist how fast a reaction is and you will usually get a rate
-constant. Ask what that constant means and you will get an order of
-reaction, a number that says how the rate depends on the concentrations.
+How do you find the order of a reaction? Measure it: ask a chemist how fast a reaction is and you will usually get a rate constant; ask what that constant means and you will get an order of reaction, a number that says how the rate depends on the concentrations.
 
 The number you will not get is one you can read off the equation. The
 order has to be measured.
 
-## The rate equation
+## What is the rate equation?
 
 **The rate equation is an empirical differential mathematical
 expression for the reaction rate of a given reaction in terms of
@@ -56,11 +54,11 @@ from the stoichiometry and must be determined experimentally.**
 of use for deduction of the reaction mechanism.** The order is a clue to
 how the reaction actually happens at the molecular level.
 
-## Finding the order by the initial-rate method
+## How does the initial-rate method find reaction order?
 
 **The standard way to measure the order is to run the reaction several
 times with different starting concentrations and compare the initial
-rates.** And the method is beautifully simple.
+rates.** The method is beautifully simple.
 
 **The key move is to design the experiments so that only one
 concentration changes at a time.** If you compare two runs where [A]
@@ -77,7 +75,7 @@ $$
 quadruples, $x = 2$. If it does not change at all, $x = 0$ and the
 reaction is independent of that reactant.
 
-## Worked calculation
+## How do you calculate orders from initial-rate data?
 
 **Here is a set of initial-rate data.** The reaction of iodine with
 acetone in acidic solution, one of the classic rate experiments:
@@ -151,7 +149,7 @@ stoichiometric coefficients are 1 and 1, and the orders are 1 and 1. **
 that means this reaction might well be a single step**, which is not
 something the equation alone can tell you.
 
-## A worked example with a different answer
+## How can a worked example have a different answer?
 
 **Here is a case where the order is not what the equation suggests.**
 The decomposition of hydrogen peroxide in solution:

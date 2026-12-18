@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A cliff, a quarry, a mine and a footprint in stone are all evidence. Here is what geological heritage is, and how it is looked after."
 ---
-Geological heritage is the record of the Earth written in rock, and it is heritage in exactly the sense that a building is heritage: something whose loss cannot be repaired, because it cannot be made again.
+What is geological heritage? Geological heritage is the record of the Earth written in rock, and it is heritage in exactly the sense that a building is heritage: something whose loss cannot be repaired, because it cannot be made again.
 
 The reason that is true here is worth stating plainly.
 
-## What counts as geological heritage
+## What counts as geological heritage?
 
 **Geoconservation** is the practice of recognizing, protecting and managing sites and landscapes which have value for their geology or geomorphology.
 
@@ -30,7 +30,7 @@ The value can be several kinds at once.
 
 The principles of geoconservation are standard. You make an **inventory** of sites, you **assess** their value, you **manage** their conservation, you **monitor** them, and you **interpret** them for the public.
 
-## How it is protected
+## How is geological heritage protected?
 
 The protection runs from the national down to the local.
 
@@ -44,7 +44,7 @@ At the regional and local level the instruments are more varied. Over 3,000 site
 
 **Geoparks** are the tool that has grown fastest, because they couple the protection of the geology with the development of the local economy, through tourism, education and local enterprise.
 
-## The threats
+## What are the threats to geological heritage?
 
 The threats are consistent everywhere.
 
@@ -60,11 +60,11 @@ The threats are consistent everywhere.
 
 The **lack of legal status** is the underlying problem. Geological sites are often protected more weakly than archaeological sites, and the reason is the perception that rock is renewable, which it is not on any timescale that matters.
 
-## Worked calculation: the cost of losing a site
+## How is the cost of losing a site calculated?
 
 Here is the calculation that makes the case, and it is the standard argument used in the literature.
 
-### Worked calculation
+### How is the cost calculation worked out?
 
 Suppose a cliff exposure shows a complete sequence of rocks that is 40 meters high, and it is the only such exposure in the region.
 
@@ -78,7 +78,7 @@ The site is worth more to students over 30 years than a replacement building cos
 
 That is the argument, and it works at the level of one site. At the level of a whole landscape the numbers are much larger, because a landscape is worth more than the sum of its parts, since it is the combination that carries the information.
 
-### Worked calculation: the erosion rate and the lifetime of a site
+### How do you calculate erosion rate and site lifetime?
 
 The second calculation is about how much time there is.
 

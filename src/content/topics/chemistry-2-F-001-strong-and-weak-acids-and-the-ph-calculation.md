@@ -10,12 +10,11 @@ video: null
 duration: null
 cover: "Acid strength is a number, and once you have it you can work out the pH of anything you like."
 ---
-A lemon and a vinegar are both acidic. They are not equally acidic, and
-neither is it obvious which is stronger.
+Which is stronger, a lemon or a vinegar, and how can a number settle it? Both are acidic, but they are not equally acidic, and neither is it obvious which is stronger; a number settles it.
 
 This lesson is about the number that settles it.
 
-## Strong and weak, defined properly
+## How are strong and weak acids properly defined?
 
 **Acid strength is the tendency of an acid, symbolized by the chemical
 formula HA, to dissociate into a proton, H+, and an anion, A−. The
@@ -60,7 +59,7 @@ solutions of H+.
 solvent. Hydrogen chloride is a strong acid in aqueous solution, but it
 is a weak acid when dissolved in glacial acetic acid.
 
-## The acid dissociation constant
+## What is the acid dissociation constant?
 
 **The definition is short, and it is the number that does the work.**
 
@@ -100,7 +99,7 @@ $$
 **At 25 °C the pKw is 13.9965, and the pH of a neutral solution is
 half of it**, which is 6.998.
 
-## Worked example: a strong acid
+## How do you calculate pH for a strong acid?
 
 **The first calculation is the easy one, and it is worth doing
 properly because it shows what a strong acid actually does.**
@@ -131,7 +130,7 @@ $$
 because there is no equilibrium to solve.** That is the whole difference
 between a strong acid and a weak one.
 
-## Worked example: a weak acid
+## How do you calculate pH for a weak acid?
 
 **Now the interesting one.** Take 0.100 mol/dm³ of ethanoic acid,
 with Ka = 1.75×10⁻⁵, and work out how much of it actually dissociates.

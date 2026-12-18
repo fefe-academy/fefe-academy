@@ -10,13 +10,9 @@ video: null
 duration: null
 cover: "The upward force on a submerged body equals the weight of the water pushed aside. It is not magic; it is an imbalance of pressures."
 ---
-Every ship ever built floats because of a force that pushes up on it
-from below. The reason that force is exactly predictable, and
-exactly equal to the weight of the water pushed aside, was worked out
-more than two thousand years ago by a man who was, according to the
-story, taking a bath.
+What makes every ship ever built float? A force pushes up on it from below, and the reason that force is exactly predictable, and exactly equal to the weight of the water pushed aside, was worked out more than two thousand years ago by a man who was, according to the story, taking a bath.
 
-## The principle
+## What is Archimedes' principle?
 
 **Archimedes' principle states that the upward buoyant force exerted on
 a body immersed in a fluid, whether fully or partially, is equal to
@@ -45,7 +41,7 @@ $$
 $$
 
 
-## Deriving the principle
+## How do you derive Archimedes' principle?
 
 The derivation is the part that makes this satisfying, because it
 does not need any new physics at all.
@@ -66,7 +62,7 @@ the block.
 
 Now swap the fluid block for the real body. **The pressure forces
 on the body are exactly the same, because they depend only on the
-shape and the depth.** And so the net upward force on the body must be
+shape and the depth.** The net upward force on the body must be
 exactly equal to the weight of the fluid block, which is the weight of
 the displaced fluid.
 
@@ -75,7 +71,7 @@ mysterious. It is the imbalance of the pressure forces that the
 surrounding fluid exerts, and that imbalance is precisely the weight of
 the fluid that was in the way.
 
-## A worked example: the floating block
+## How do you work through the floating block example?
 
 Now some numbers. A wooden block of dimensions 0.20 m by 0.10 m
 by 0.05 m floats in water. The density of the wood is 600 kg/m³ and
@@ -122,7 +118,7 @@ $$
 $$
 
 
-**60% of the block is below the surface.** And of course that
+**60% of the block is below the surface.** Of course that
 is just the density ratio, 600 over 1000. That is the general
 result for a floating object:
 
@@ -132,7 +128,7 @@ V_{submerged} = V_{total} \frac{\rho_{body}}{\rho_{fluid}}
 $$
 
 
-## A second worked example: the ship
+## How do you work through the second ship example?
 
 Now something on a larger scale. A cargo ship of mass
 $2.0 \times 10^7$ kg floats in seawater of density 1025 kg/m³.
@@ -146,7 +142,7 @@ V = \frac{2.0 \times 10^7}{1025} = 19512 \text{ m}^3
 $$
 
 
-**That is about 19,500 cubic meters of seawater pushed aside.** And
+**That is about 19,500 cubic meters of seawater pushed aside.** 
 it does not matter how the ship is shaped, or how deep it sits, or
 what the weather is doing. The ship displaces its own weight in
 seawater, and it floats.
@@ -156,7 +152,7 @@ why a submarine is hard to manage.** A submarine has to change its
 displaced volume to change its buoyancy, and it does that by taking
 water into and out of ballast tanks. To dive, it takes water in.
 
-## Surface tension
+## What is surface tension?
 
 There is one more force that fluids exert, and it is easy to
 overlook because it acts over a surface rather than through a volume.

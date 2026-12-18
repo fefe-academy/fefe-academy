@@ -8,17 +8,17 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Two numbers summarize a relationship between two measurements. And one of them says how strong it is, and the other says where the trend goes."
+cover: "Two numbers summarize a relationship between two measurements. One of them says how strong it is, and the other says where the trend goes."
 ---
-When you have two measurements for each of many subjects, you want to know two things. You want to know how strong the relationship is, and you want to know the line that best describes the trend so that you can predict one from the other. The two numbers that answer those questions are the coefficient of correlation and the regression line.
+How strong is the relationship between two measurements, and what line best describes the trend so that you can predict one from the other? When you have two measurements for each of many subjects, you want to know these two things, and the two numbers that answer them are the coefficient of correlation and the regression line.
 
 The difference between them matters. The correlation says nothing about where the line sits, and the regression line says nothing about how tight the cloud is, and you need both.
 
-## The scatter plot first
+## Why do you draw the scatter plot first?
 
 Before any arithmetic you draw the **scatter plot**, the points $(x_i, y_i)$ for each subject. The shape tells you most of what you need to know. A cloud that slopes upward and is tightly packed means a strong positive relationship, and a cloud that slopes downward means a negative one, and a round blob means no linear relationship at all. A curve in the cloud means a straight line is the wrong model.
 
-## The coefficient of correlation
+## What is the coefficient of correlation?
 
 The **Pearson correlation coefficient** $r$ measures the strength and direction of the linear relationship, and it is the covariance divided by the two standard deviations:
 
@@ -28,7 +28,7 @@ $$
 
 Because it is a ratio with the units canceled, $r$ has no units, and it always lies between $-1$ and $1$. $r = 1$ is a perfect straight line sloping upward, $r = -1$ is a perfect straight line sloping downward, and $r = 0$ means no linear relationship.
 
-### Worked calculation: the correlation coefficient
+### How do you calculate the correlation coefficient?
 
 You have four measurements, with $x = 1, 2, 3, 4$ and $y = 2, 4, 5, 7$. The means are $\bar{x} = 2.5$ and $\bar{y} = 4.5$.
 
@@ -38,7 +38,7 @@ The sum of the squared deviations of $x$ is $2.25 + 0.25 + 0.25 + 2.25 = 5$, and
 
 That is a very strong positive relationship, and the four points lie almost exactly on the line $y = 1.6x + 0.5$.
 
-## The regression line
+## What is the regression line?
 
 The line of best fit is the one that minimizes the sum of the squared vertical distances from the points to the line, and that is the **least squares** line. It is written:
 
@@ -48,29 +48,29 @@ $$
 
 The slope is $b = r\frac{s_y}{s_x}$ and the intercept is $a = \bar{y} - b\bar{x}$. The hat on the $y$ matters, because it says this is a **predicted** value and not an observed one.
 
-### Worked calculation: the regression line
+### How do you calculate the regression line?
 
 With the same four measurements, $b = 0.992 \times \frac{1.803}{1.118} = 0.992 \times 1.613 = 1.60$, and $a = 4.5 - 1.60 \times 2.5 = 4.5 - 4.00 = 0.50$.
 
 The line is $\hat{y} = 0.50 + 1.60x$, and the prediction at $x = 5$ is $0.50 + 8.00 = 8.5$.
 
-## The line in the raw data
+## What does the line mean in the raw data?
 
 The regression line is worth describing in plain words before the formulas. The slope says how many units of $y$ you get for each unit of $x$, and the intercept says what $y$ is when $x$ is zero, which is often outside the data and should not be over-interpreted.
 
 There is also a version that minimizes the horizontal distances instead of the vertical ones, and it is not the same line unless the two variables have the same standard deviation. The vertical version is the one that is used, because $y$ is the variable you want to predict.
 
-### Worked calculation: the line and the data
+### How do you compare the line with the data?
 
 With the four measurements, the line $\hat{y} = 0.50 + 1.60x$ predicts $2.1, 3.7, 5.3$ and $6.9$ for $x = 1, 2, 3, 4$, and the observed values are $2, 4, 5$ and $7$, and the residuals are $-0.1, 0.3, -0.3$ and $0.1$, and they add to zero, which they must.
 
-## The coefficient of determination
+## What is the coefficient of determination?
 
 $r^2$ is the proportion of the variation in $y$ that the linear model accounts for. Here $r^2 = 0.992^2 = 0.984$, so 98.4% of the variation in $y$ is explained by the linear relationship with $x$, and only 1.6% is left over.
 
 This is the number to quote, because "r squared" is the proportion of the variance explained, and that is a statement about the model.
 
-## The dangers
+## What are the dangers?
 
 There are two classic ways to misuse all of this.
 
@@ -78,7 +78,7 @@ The first is **extrapolation**, which is using the line to predict outside the r
 
 The second is that correlation is not causation. Two quantities can be strongly correlated because one causes the other, or because a third thing causes both, or by pure coincidence. The third case is the dangerous one, and the classic example is that ice cream sales and drownings rise together because summer causes both.
 
-## Where this is used
+## Where is this used?
 
 In physics the regression line is how you get a calibration constant. The slope of a graph of stretching against force is the spring constant, and the slope of a graph of current against voltage is the resistance, and the slope of a cooling curve is the decay constant.
 

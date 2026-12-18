@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Why the same substance is a gas in one room and a solid in another, and how to tell the forces apart."
 ---
-Carbon dioxide is a gas. Diamond is solid. Both are pure carbon. The
-difference between them is not the atoms — it is the forces between them.
+Why is carbon dioxide a gas and diamond a solid when both are pure carbon? The difference between them is not the atoms — it is the forces between them.
 
 This lesson is about the forces between molecules, and how they give
 substances their states.
 
-## Three states
+## What are the three states of matter?
 
 **Solid.** The particles are close together in a fixed arrangement, held
 in place by strong intermolecular forces. They vibrate about their
@@ -36,7 +35,7 @@ volume**, and they fill whatever container they are put in.
 The difference between them is not the particles. **It is the
 intermolecular forces.**
 
-## The four categories
+## What are the four categories of intermolecular forces?
 
 This is the useful part, because it lets you predict the state from
 the formula.
@@ -57,7 +56,7 @@ full positive and negative ions. Those are far stronger than anything
 else here, and an ionic solid has a high melting point for exactly that
 reason.
 
-## How the forces decide the state
+## How do intermolecular forces decide the state?
 
 Here is the reasoning that connects them.
 
@@ -80,7 +79,7 @@ distributed.
 is a gas, xenon is a gas — but xenon is much more easily liquefied than
 neon, because it is bigger and its dispersion forces are stronger.
 
-## Boiling and melting points
+## What are boiling and melting points?
 
 This gives you a way to read a data table.
 
@@ -123,7 +122,7 @@ Here is the series, and every step of it is explained by the forces:
 molecule than any of the hydrocarbons and yet boils 200 degrees higher
 than the largest of them.
 
-## The shape of a molecule decides the polarities
+## How does molecular shape decide polarities?
 
 There is one more connection that ties this unit together, and it is
 the reason the shapes matter.
@@ -147,14 +146,14 @@ that. Water is bent, so it has hydrogen bonds, so it boils at 100 °C.
 Carbon dioxide is linear, so it has only dispersion forces, so it
 sublimes at −78 °C — which is the dry ice effect.
 
-## What the enthalpy cannot tell you
+## What can enthalpy not tell you?
 
 A large enthalpy of vaporization says the forces are strong, and it
 does not fix the boiling point on its own. The outside pressure
 decides where the liquid gives up, which is why water boils lower on a
 mountain.
 
-## Where it shows up in daily life
+## Where do intermolecular forces show up in daily life?
 
 This is why steam burns worse than boiling water, and why a runner
 cools down by sweating. The 40.7 kJ per mole is paid when the sweat

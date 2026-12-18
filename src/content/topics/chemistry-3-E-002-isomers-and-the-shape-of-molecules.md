@@ -11,23 +11,20 @@ duration: null
 cover: "Two molecules can have the same formula and the same bonds and still be different substances, and the difference is three-dimensional."
 ---
 
-Molecular formula C₄H₁₀ describes two different substances. Butane is a gas
-that condenses at about −0.5 °C, and isobutane condenses at about −11.7 °C.
 
-The same formula, with the same atoms, in a different arrangement, is a
-completely different chemical.
+How can one formula describe two substances? Molecular formula C₄H₁₀ describes two different substances: butane is a gas that condenses at about −0.5 °C, and isobutane condenses at about −11.7 °C.
 
 **Isomers are molecules or polyatomic ions with an identical molecular
 formula, that is the same number of atoms of each element, but distinct
-arrangements of atoms in space.** And there are two main forms, and they
+arrangements of atoms in space.** There are two main forms, and they
 differ in what is allowed to change. Structural isomerism is when the bonds
 between the atoms differ, and stereoisomerism is when the bonds are the same
 type but the atoms sit in different relative positions in space.
 
-## Structural isomers: same formula, different bonds
+## How do same-formula structural isomers differ in bonds?
 
 **Structural isomers have the same number of atoms of each element, and
-the atoms are connected in distinct ways.** And they come in kinds worth
+the atoms are connected in distinct ways.** They come in kinds worth
 learning. Position isomers have the same molecular formula and the same
 functional group, but the group is attached at a different position on the
 carbon chain, and C₃H₈O has two of them: propan-1-ol, where the hydroxyl is
@@ -46,10 +43,10 @@ are called tautomers, and two or more species co-exist in equilibrium, and
 the important examples are keto-enol tautomerism and the zwitterionic form of
 an amino acid.
 
-## Stereoisomers: the same bonds, different shapes
+## How do same-bond stereoisomers differ in shape?
 
 **Stereoisomers have the same atoms connected by bonds of the same type,
-but differ in the relative positions of those atoms in space.** And there are
+but differ in the relative positions of those atoms in space.** There are
 two broad types of them, enantiomers and diastereomers.
 
 **Enantiomers are the mirror-image pair.** Two compounds are said to be
@@ -71,7 +68,7 @@ it carries two identical hydrogens.
 
 **Enantiomers behave identically in chemical reactions, except when
 reacting with chiral compounds or in the presence of chiral catalysts, such as
-most enzymes.** And that is the source of the enormous biological activity
+most enzymes.** That is the source of the enormous biological activity
 differences between stereoisomers, because the body is a chiral environment.
 The two enantiomers have the same physical properties, except that they
 often have opposite optical activities, which is why enantiomers were
@@ -81,7 +78,7 @@ formerly called optical isomers.
 not enantiomers, and some may contain chiral centers and some may not, and
 unlike enantiomers they have different physical properties.
 
-## Counting the possibilities
+## How many stereoisomers can a molecule have?
 
 **There is a piece of arithmetic here, and it is one of the most useful
 rules in the chapter.** A molecule with *n* stereocenters will usually have
@@ -102,11 +99,11 @@ same molecule seen from the other side, and that one is the meso compound,
 bisected by an internal plane of symmetry that the other two do not have.
 
 **The rule for the count is therefore this: the maximum is 2ⁿ, and you
-subtract one for each meso form the molecule can have.** And a compound with
+subtract one for each meso form the molecule can have.** A compound with
 only one stereogenic carbon is always chiral, and a compound with several is
 typically, but not always, chiral.
 
-## Cis-trans, and the geometry that causes it
+## What is cis-trans isomerism and what causes it?
 
 **Cis-trans isomerism, formerly called geometric isomerism, occurs in
 molecules where the relative orientation of two distinguishable functional
@@ -121,7 +118,7 @@ two chlorines on the same side called cis and on opposite sides called trans.
 They are not mirror images of each other, which is what makes them
 diastereomers rather than enantiomers.
 
-## Why this matters more than it looks
+## Why does molecular shape matter more than it seems?
 
 **The reason for all this careful machinery is that the two enantiomers
 of a chiral compound can behave completely differently in a living body.**

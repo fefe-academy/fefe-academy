@@ -8,9 +8,9 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "A limit is what a function approaches when you get as close as you like without quite arriving. And it is the idea that makes calculus possible."
+cover: "A limit is what a function approaches when you get as close as you like without quite arriving. It is the idea that makes calculus possible."
 ---
-There are questions you cannot answer by plugging numbers in. What is the value of $\frac{x^2 - 4}{x - 2}$ at $x = 2$? Plugging in gives 0 over 0, which is not a number, and yet the function is perfectly well behaved everywhere else, and the limit of the expression as $x$ approaches 2 is 4.
+What is a limit, and how do you find one when there are questions you cannot answer by plugging numbers in? For $\frac{x^2 - 4}{x - 2}$ at $x = 2$, plugging in gives 0 over 0, which is not a number, and yet the function is perfectly well behaved everywhere else, and the limit of the expression as $x$ approaches 2 is 4.
 
 A **limit** is the value a function approaches as the input gets arbitrarily close to a point, without necessarily reaching it. The notation is:
 
@@ -20,19 +20,19 @@ $$
 
 This is the single idea that calculus is built on, and it was formalized in the nineteenth century by Bolzano, Cauchy and Weierstrass, and it is worth understanding because it turns "infinitely close" into something you can actually reason with.
 
-## The idea behind the definition
+## What is the idea behind the definition?
 
 The informal statement is that $f(x)$ gets closer and closer to $L$ as $x$ gets closer and closer to $a$. To make that precise you use two tolerances. For every positive number $\varepsilon$ you must be able to find a positive number $\delta$ such that whenever $x$ is within $\delta$ of $a$, the value $f(x)$ is within $\varepsilon$ of $L$.
 
 The point is that $\varepsilon$ is chosen by you, the challenger, and $\delta$ is chosen by the defender. No matter how tight a tolerance you demand, a good function can meet it.
 
-## Limits that are easy to compute
+## Which limits are easy to compute?
 
 Most limits are found by simple algebra, and there are three techniques that cover the large majority of cases.
 
 The first is **direct substitution**, which works whenever the function is defined at the point. The second is **factoring**, which is how you deal with a 0 over 0. The third is **rationalizing**, which does the same job for square roots.
 
-### Worked calculation: the limit that is not the value
+### How can a limit differ from the value?
 
 You want $\lim_{x \to 2} \frac{x^2 - 4}{x - 2}$. Direct substitution gives $\frac{0}{0}$, which is not a number, so the function has a hole there. You factor the numerator as $(x - 2)(x + 2)$, and for $x$ close to 2 but not equal to 2 you can cancel the factor:
 
@@ -42,7 +42,7 @@ $$
 
 The cancellation is not valid at $x = 2$ itself, and that is exactly why the limit exists and the function value does not. The value at $x = 2$ is a separate question, and the two can disagree.
 
-### Worked calculation: rationalizing
+### How do you calculate a limit by rationalizing?
 
 You want $\lim_{x \to 4} \frac{\sqrt{x} - 2}{x - 4}$. Substituting gives 0 over 0 again. You multiply the numerator and the denominator by the conjugate $\sqrt{x} + 2$, which makes the numerator a difference of two squares:
 
@@ -52,7 +52,7 @@ $$
 
 The answer is $0.25$, and the sanity check is that the square root function has slope $\frac{1}{2\sqrt{x}} = \frac{1}{4}$ at $x = 4$, and a limit like this is that slope.
 
-## One-sided limits
+## What are one-sided limits?
 
 You approach a point from two sides, and sometimes the two answers differ. A limit exists only if the **left-hand limit** and the **right-hand limit** agree:
 
@@ -62,11 +62,11 @@ $$
 
 When they do not agree, the function has a **jump** at that point, and the limit does not exist.
 
-### Worked calculation: a jump
+### How do you calculate a limit with a jump?
 
 $f(x) = \frac{|x|}{x}$ for $x \ne 0$. Approaching from the right, $x$ is positive and $|x| = x$, so the ratio is 1. Approaching from the left, $|x| = -x$, so the ratio is $-1$. The one-sided limits differ, so the limit at zero does not exist, even though the function is perfectly well defined everywhere else.
 
-## Limits at infinity
+## What are limits at infinity?
 
 Sometimes you ask what happens as the input grows without bound. $\lim_{x \to \infty} f(x) = L$ means that for large enough $x$ the function is as close to $L$ as you ask.
 
@@ -74,11 +74,11 @@ For a rational function the limit at infinity is found by looking at the highest
 
 The vertical asymptotes of a rational function come from the same place. They are the values of $x$ where the denominator is zero, because the function grows without limit as $x$ approaches them.
 
-### Worked calculation: a limit at infinity
+### How do you calculate a limit at infinity?
 
 $\lim_{x \to \infty} \frac{3x^2 + 5x}{x^2 - 2}$. The degrees are equal, so the limit is the ratio of the leading coefficients, which is 3 over 1, so 3. You can see it by dividing numerator and denominator by $x^2$ and letting $x$ grow: $\frac{3 + 5/x}{1 - 2/x} \to \frac{3}{1} = 3$.
 
-## Limits and the graphs they explain
+## How do limits explain graphs?
 
 The limit is the numerical version of a question you can already ask about a graph. The limit of $f(x)$ as $x$ approaches $a$ is the height the graph is heading towards as it nears the vertical line $x = a$, whether or not it actually gets there.
 
@@ -86,17 +86,17 @@ That reading makes the three kinds of discontinuity visible at a glance. A hole 
 
 There is one more graph feature the limit settles. If $\lim_{x \to \infty} f(x) = L$ then the horizontal line $y = L$ is an **asymptote** of the graph, and that is how you recognize the horizontal asymptote of a rational function without any algebra.
 
-## Limits and the sciences
+## How are limits used in the sciences?
 
 In physics the limit is how a derivative is made precise, and a derivative is how a velocity is defined without assuming constant acceleration. In relativity the speed of light is a limiting speed, and the factor $\gamma = \frac{1}{\sqrt{1 - v^2/c^2}}$ blows up as $v$ approaches $c$.
 
 In chemistry the limit of the concentration as time goes to infinity tells you what a reaction tends towards, and for an exponential decay that limit is zero.
 
-### Worked calculation: a limit in chemistry
+### How do you calculate a limit in chemistry?
 
 A first-order reaction obeys $[A] = [A]_0e^{-kt}$, and as $t$ grows the exponent goes to $-\infty$ and the exponential to 0, so $\lim_{t \to \infty} [A] = 0$, and the reaction goes as far as it can go.
 
-## The limit laws
+## What are the limit laws?
 
 The limits of sums, products, quotients and powers are the sums, products, quotients and powers of the limits, provided the limits exist. There is one that surprises people: the limit of a sine or a cosine of $x$ as $x$ approaches 0 is the sine or cosine of 0, and the limit of $\frac{\sin x}{x}$ as $x$ approaches 0 is 1. That last one is the doorway to all of trigonometry-based calculus.
 

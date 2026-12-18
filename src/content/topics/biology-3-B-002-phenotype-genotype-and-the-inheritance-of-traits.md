@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Mendel's peas started the science of inheritance, and the ideas of genotype and phenotype still organize almost every genetic result you will meet."
 ---
-In 1856 an Austrian monk crossed pea plants in the garden at Brno, and in 1866 he published the results, and nobody read them carefully for thirty-five years. When they were read, they turned out to be the rules by which traits are passed, and they still run underneath almost everything in genetics.
+How were the rules of inheritance discovered? In 1856 an Austrian monk crossed pea plants in the garden at Brno, and in 1866 he published the results, and nobody read them carefully for thirty-five years. When they were read, they turned out to be the rules by which traits are passed, and they still run underneath almost everything in genetics.
 
 The reason Mendel's work was ignored for so long is instructive, because he did the statistics properly and then argued the statistics, and he was wrong about the argument and right about the counts.
 
-## What is actually inherited
+## What is actually inherited?
 
 The first thing to get straight is the difference between what a thing looks like and what it is made of internally.
 
@@ -24,7 +24,7 @@ The two are not the same thing, and the gap between them is where most of the in
 
 A trait that is fully determined by genotype, with no environmental contribution at all, is called genetically fixed, and very few human traits are in that category.
 
-## Mendel's experiments
+## What did Mendel's experiments show?
 
 Mendel worked with garden peas for two reasons that turned out to be perfect, and he chose a plant that self-fertilizes, so each line was naturally pure, and he chose one with clear, separate flower colors, white and purple, and he could pollinate by hand.
 
@@ -34,7 +34,7 @@ Then he crossed the F1 plants with each other, and the F2 generation was not all
 
 The ratio of 3 to 1 is the signature of a single gene with two alleles, and the white flower is recessive and the purple flower is dominant.
 
-## Why the ratio works
+## Why does the 3 to 1 ratio work?
 
 The explanation is that a gene comes in two forms, and a plant with one of each is heterozygous, and it makes one of two versions of the enzyme, and the dominant version makes enough functional enzyme for a purple flower on its own.
 
@@ -44,7 +44,7 @@ The arithmetic comes from a Punnett square, and it is worth doing by hand once, 
 
 There is one further thing Mendel did that almost nobody did at the time, and it is that he counted. He counted 3,470 purple and 781 white in the F2, and the ratio is 4.44 to 1, close enough to 3 to 1, and he checked whether the deviation was bigger than chance, and he said it was not.
 
-## Beyond one gene
+## What happens beyond one gene?
 
 Mendel also worked out the law of independent assortment, and the law of segregation.
 
@@ -54,7 +54,7 @@ Mendel did not know about chromosomes, and his contemporaries rejected his work 
 
 Then Thomas Hunt Morgan found the fruit fly with white eyes in 1910, and his student Alfred Sturtevant made the first genetic map in 1913 by measuring how far apart genes were, and the gene turned out to be on the chromosome.
 
-## Dominance is not a law of nature
+## Why is dominance not a law of nature?
 
 The interesting thing is that dominance is a property of a particular gene in a particular organism, and not a law of nature at all.
 
@@ -64,7 +64,7 @@ There is also the case where a heterozygote is more severely affected than eithe
 
 The practical consequence is that a dominance ratio cannot be read off a gene sequence without knowing what the gene does.
 
-### Worked calculation
+### How does a Punnett square calculate the ratio?
 
 In a cross between two heterozygotes, Aa and Aa, each parent makes gametes that are half A and half a.
 

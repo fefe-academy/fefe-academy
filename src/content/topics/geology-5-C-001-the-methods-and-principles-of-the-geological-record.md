@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The rock record is a physical archive. Here is how it is read, what it can and cannot tell you, and how the confidence in a date is assessed."
 ---
-The geological record is an archive, and an archive has two problems. The first is that it is incomplete, because most of what happened left no trace, and the second is that it is **reworked**, because the rocks have been buried, heated, deformed, eroded and redeposited since they were made.
+What are the two problems with the geological record? It is an archive, and an archive has two problems: the first is that it is incomplete, because most of what happened left no trace, and the second is that it is **reworked**, because the rocks have been buried, heated, deformed, eroded and redeposited since they were made.
 
 Every method in this field exists to deal with one of those two problems.
 
-## The three subfields of stratigraphy
+## What are the three subfields of stratigraphy?
 
 **Stratigraphy** is the study of rock layers and layering, and it has three related subfields, and each answers a different question.
 
@@ -26,7 +26,7 @@ Every method in this field exists to deal with one of those two problems.
 
 The three are related but not identical, and the difference between them is a source of endless confusion.
 
-## The principles, again and in earnest
+## What are the principles, and can they fail?
 
 At this level the principles are not a list but a logical system, and they are used in a fixed order of authority.
 
@@ -40,7 +40,7 @@ The **principle of uniformitarianism**, or actualism, is the framework assumptio
 
 The **principle of uniformitarianism** has a corollary that matters. It does not claim that the rates have been constant.
 
-## Correlating between sequences
+## How do you correlate between sequences?
 
 The practical problem of stratigraphy is that a single exposure gives you a local sequence, and you have to connect it to every other exposure, and there are three ways to do it.
 
@@ -52,11 +52,11 @@ The practical problem of stratigraphy is that a single exposure gives you a loca
 
 The hierarchy of these three is worth stating. The **fossil** is the primary correlation tool, and the **radiometric date** is the check, and the **rock type** is the descriptive framework.
 
-## Worked calculation: the confidence of a date
+## How do you calculate the confidence of a date?
 
 Here is the calculation that has become standard in the literature, and it is called the **CITAGE** approach, and it works by propagating the uncertainty of every input.
 
-### Worked calculation
+### How do you calculate uncertainty in a radiocarbon date?
 
 Take a date from the radiocarbon method. The laboratory reports an age of 8,450 plus or minus 120 years, and the calibration curve for that part of the range has a slope of 1.3 calendar years per radiocarbon year.
 
@@ -84,7 +84,7 @@ $$
 
 That is the number that should appear in the final report, and it is 185 years and not 120. The difference is not a small correction, and it comes from two places: the calibration, which on its own turns 120 into 156, and the uncertainty in the layer the sample came from.
 
-## The limits of the record
+## What are the limits of the geological record?
 
 There are four limits worth naming explicitly, because they are where geological arguments go wrong.
 

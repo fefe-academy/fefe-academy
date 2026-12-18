@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Why the elements in a column behave alike, and what the halogens and the noble gases have in common."
 ---
-The seven columns on the left of the table are metals. The staircase in the
-middle divides them from everything else. The far right column does
-nothing at all.
+Which columns of the table are metals, and what divides them from everything else? The seven columns on the left of the table are metals. The staircase in the middle divides them from everything else. The far right column does nothing at all.
 
 This lesson is about the families.
 
-## Why a group is a family
+## Why is a group called a family?
 
 **Elements in the same group tend to show similar chemical characteristics.**
 
@@ -30,7 +28,7 @@ the single most useful fact about an element for predicting its
 chemistry. Sodium has one, chlorine has seven, and everything that
 follows from that is chemistry you can predict without being told.
 
-## The main groups
+## What are the main groups?
 
 The main groups are the eight columns in the middle, and they are named
 after the first element of each.
@@ -81,7 +79,7 @@ from the idea that they would not stoop to common chemical company.
 fluorine and oxygen under the right conditions, and helium is used in
 liquid helium refrigerators precisely because of how weakly it bonds.
 
-## The periods
+## What are the periods?
 
 **The periods are the horizontal rows.** Each period is one step through
 the electron shells.
@@ -100,7 +98,7 @@ is the longest.
 Each period ends with a noble gas, because that is where the shell
 fills up.
 
-## The blocks
+## What are the blocks?
 
 The table is also divided into **four roughly rectangular areas
 called blocks**: s, p, d and f.
@@ -120,7 +118,7 @@ actinides. **A recognizably modern form of the table was reached in
 1945 with Glenn T. Seaborg's discovery that the actinides were in fact
 f-block rather than d-block elements.**
 
-## The metals and the staircase
+## Where are the metals and the staircase?
 
 **Metallic character increases going down a group and from right to left
 across a period. Nonmetallic character increases going from the bottom

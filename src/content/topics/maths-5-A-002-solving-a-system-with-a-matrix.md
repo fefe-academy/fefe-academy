@@ -8,9 +8,9 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Three equations in three unknowns looks hopeless until you notice they are all one kind of statement. And then the algebra does itself."
+cover: "Three equations in three unknowns looks hopeless until you notice they are all one kind of statement. Then the algebra does itself."
 ---
-A system of linear equations is a set of equations where each unknown appears only to the first power and is never multiplied by another unknown. The reason a matrix handles one so well is that a system of equations is a single algebraic object, and the matrix is the way of writing it down.
+How do you solve a system of linear equations with a matrix? A system of linear equations is a set of equations where each unknown appears only to the first power and is never multiplied by another unknown; a matrix handles one so well because a system of equations is a single algebraic object, and the matrix is the way of writing it down.
 
 The standard form is:
 
@@ -20,7 +20,7 @@ $$
 
 $A$ is the matrix of **coefficients**, $\mathbf{x}$ is the column of unknowns, and $\mathbf{b}$ is the column of constants. Writing it this way is not a trick, it is the observation that lets you manipulate the whole system at once.
 
-### Worked calculation: writing a system as a matrix
+### How do you write a system as a matrix?
 
 The equations are $2x + y = 5$ and $x - 3y = -1$. The matrix equation is:
 
@@ -30,7 +30,7 @@ $$
 
 You check it by multiplying out, and the first row gives $2x + y$ and the second gives $x - 3y$, which are the original equations.
 
-## Gaussian elimination
+## What is Gaussian elimination?
 
 The method for solving the system is **Gaussian elimination**, and it is the same method as ordinary elimination done with the whole equation at once.
 
@@ -44,7 +44,7 @@ Then you use three **row operations**, and only three, and they are all things y
 
 You can **swap** two rows. You can **multiply** a row by a nonzero number. You can **add** a multiple of one row to another.
 
-### Worked calculation: eliminating
+### How do you carry out the elimination?
 
 The augmented matrix is $\left(\begin{array}{cc|c} 2 & 1 & 5 \\ 1 & -3 & -1 \end{array}\right)$.
 
@@ -60,13 +60,13 @@ The bottom row now says $7y = 7$, so $y = 1$, and the top row says $x - 3(1) = -
 
 The check: $2(2) + 1 = 5$ and $2 - 3(1) = -1$. Both hold.
 
-## Back substitution and the upper triangular form
+## How do back substitution and upper triangular form work?
 
 What the elimination has produced is an **upper triangular** matrix, where everything below the diagonal is zero, and that is a form you can read the answer from by **back substitution**, working from the bottom row upward.
 
 The shape of the result is worth noticing. You can see the diagonal $1, 7$ and the fact that no row has become all zeros means the system has a unique solution.
 
-## The inverse matrix
+## What is the inverse matrix?
 
 There is another route, and it is worth knowing because it is the one that generalizes.
 
@@ -78,7 +78,7 @@ $$
 
 The inverse is the matrix that undoes $A$, so that $AA^{-1} = A^{-1}A = I$. Finding it is itself a piece of row reduction, because you augment $A$ with the identity matrix and row-reduce the left half to $I$, and whatever happens to the right half is the inverse.
 
-### Worked calculation: the inverse of a 2 by 2
+### How do you invert a 2 by 2 matrix?
 
 $A = \begin{pmatrix} 2 & 1 \\ 1 & 3 \end{pmatrix}$. For a $2 \times 2$ matrix the inverse is $\frac{1}{ad - bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$, and here $ad - bc = 6 - 1 = 5$, so:
 
@@ -90,7 +90,7 @@ Then $\mathbf{x} = A^{-1}\mathbf{b}$ with $\mathbf{b} = \begin{pmatrix} 5 \\ -1 
 
 The check is $A\mathbf{x} = \begin{pmatrix} 2(3.2) - 1.4 \\ 3.2 + 3(-1.4) \end{pmatrix} = \begin{pmatrix} 5 \\ -1 \end{pmatrix}$, which is right.
 
-## The cases that have no answer
+## Which cases have no answer?
 
 Sometimes the elimination gives you a row of zeros, and then you have to stop and read the situation rather than push on.
 
@@ -98,7 +98,7 @@ A row of zeros with a nonzero constant means $0 = c$ with $c \ne 0$, which is a 
 
 The first case is the one worth checking for in the sciences, because it means the model you set up cannot be satisfied by any physical situation.
 
-## Where this is used
+## Where is this method used?
 
 This is the standard tool of applied mathematics. The equilibrium of a network of chemical reactions is a matrix equation, and the growth of a population with age structure is a matrix equation, and the circuit equations of an electrical network are a matrix equation.
 

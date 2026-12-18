@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Copying 6 billion base pairs without a single error is the most impressive piece of chemistry in the cell, and it is done by an enzyme that can read and write at the same time."
 ---
-Every time a cell divides it copies its entire genome, and in a human that is 6.4 billion base pairs, and the copy has to be accurate to better than one error in a billion nucleotides.
+How does a cell copy its entire genome with such accuracy? Every time a cell divides it copies its entire genome, and in a human that is 6.4 billion base pairs, and the copy has to be accurate to better than one error in a billion nucleotides.
 
 The machine that does it is DNA polymerase, and the accuracy is not a property of the enzyme alone but of a whole system of checks built around it.
 
-## The problem of direction
+## Why is direction a problem in DNA replication?
 
 The chemistry constrains everything. DNA polymerase adds a nucleotide only to a 3' end, and it reads the template only in the 3' to 5' direction, and the two strands of the double helix run antiparallel.
 
@@ -24,7 +24,7 @@ The leading strand is the easy one, because it can be copied continuously in the
 
 The lagging strand has to be copied in fragments away from the fork, and those fragments are the Okazaki fragments, and they are later joined.
 
-## The machinery at the fork
+## What machinery works at the replication fork?
 
 The fork is where the work happens, and it has three permanent components.
 
@@ -34,7 +34,7 @@ The single-strand binding proteins, or SSB, coat the two separated strands and k
 
 The primase lays down a short primer of RNA, about 10 nucleotides long, and it has to, because DNA polymerase cannot start a strand from nothing, it can only extend one.
 
-## Proofreading
+## How does proofreading improve replication accuracy?
 
 The accuracy is where the interesting part is.
 
@@ -52,7 +52,7 @@ With all of that together, the fidelity of replication is better than one mistak
 
 That number matters more than it looks, because it is why the mutation rate in humans is about 1 in 100 million base pairs per generation, and why your genome is not a random string.
 
-## Repair, and what happens when it fails
+## How does repair work, and what if it fails?
 
 Some damage gets past all of that, and the cell has a repair machinery that is even more sophisticated than the copying machinery.
 
@@ -64,13 +64,13 @@ The telomeres are the last line of defense, and they are the repetitive ends of 
 
 The enzyme that maintains them is telomerase, and it is active in germ cells and stem cells and mostly inactive in the rest of the body, and telomere shortening in somatic cells is one of the clocks that counts divisions.
 
-## The rate of copying
+## How fast does DNA copying happen?
 
 The speed was first measured with bacteriophage T4 replicating inside E. coli, and at 37 degrees Celsius the rate of DNA elongation was 749 nucleotides per second.
 
 With multiple origins firing at once, a human chromosome is copied in about an hour, and the whole genome takes roughly eight hours.
 
-### Worked calculation
+### How do you work through the calculation?
 
 The numbers of replication deserve to be done once, because they show how the fidelity requirement scales.
 

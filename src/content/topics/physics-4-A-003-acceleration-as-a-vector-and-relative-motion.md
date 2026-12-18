@@ -10,8 +10,7 @@ video: null
 duration: null
 cover: "A steady speed on a dial hides everything that matters. Acceleration is the change of a vector, and a vector has two ways to change."
 ---
-Acceleration is the rate of change of velocity, and the whole point of
-the word "velocity" is that it has a direction as well as a size.
+What does acceleration as a vector mean? Acceleration is the rate of change of velocity, and the whole point of the word "velocity" is that it has a direction as well as a size.
 
 That makes acceleration the awkward quantity in elementary
 mechanics. Most school measurements give you a speed on a dial, and
@@ -20,7 +19,7 @@ accelerating. A passenger in a car doing 90 km/h in a straight line on
 a motorway feels nothing at all. The same passenger in a car doing
 90 km/h round a circle feels thrown sideways.
 
-## What acceleration actually measures
+## What does acceleration actually measure?
 
 **Acceleration is the rate at which the velocity vector changes, and
 it is measured in meters per second squared.**
@@ -51,7 +50,7 @@ perfectly steady 60 km/h around a roundabout, the velocity direction
 changes continuously, so there is an acceleration. It is just not
 visible on the speedometer.
 
-## The two perpendicular pieces
+## What are the two perpendicular pieces?
 
 For motion along a curved path, the acceleration splits cleanly
 into two components that are always at right angles to each other.
@@ -88,7 +87,7 @@ In uniform circular motion $a_t$ is zero, and everything is $a_n$.
 In straight-line acceleration at constant speed $a_n$ is zero, and
 everything is $a_t$. In between, both are present.
 
-## A worked example: a car speeding up round a bend
+## How does a speeding car accelerate on a bend?
 
 Now some numbers. A car goes round a roundabout of radius 50 m and
 accelerates from 10 m/s to 20 m/s over 5 seconds.
@@ -132,7 +131,7 @@ $$
 That 14 degrees is what makes a car that is both speeding up and
 turning feel different from a car that is only doing one of the two.
 
-## Acceleration belongs to a frame
+## Does acceleration belong to a frame?
 
 There is one more piece of care needed, and it catches people out
 regularly.
@@ -153,7 +152,7 @@ effect of using a rotating coordinate system. This is why
 Coriolis force deflects the wind in a rotating storm, and why it
 deflects a falling object to the right in the northern hemisphere.
 
-## The relative velocity, written down
+## How is relative velocity written down?
 
 The sentence about frames becomes an equation when you write the two velocities side by side:
 
@@ -167,7 +166,7 @@ $$
 \vec{a}_{A/B} = \vec{a}_A - \vec{a}_B
 $$
 
-### Worked example
+### How do you work through a relative velocity example?
 
 A van pulls out beside a train.
 
@@ -181,7 +180,7 @@ A van pulls out beside a train.
 
 *Step five, the check:* And the van started 20 m/s behind and gained 15 m/s, so 5 m/s behind is right, and the minus sign says that. The driver measures the same 1.5 m/s² as the van's driver.
 
-## What the split cannot tell you
+## What can the split not tell you?
 
 The tangential and normal pieces describe the path, and say nothing about what is pushing. A car round a bend at a steady speed has a normal acceleration of $v^2/r$ whatever the engine does, because the road's geometry fixes it.
 

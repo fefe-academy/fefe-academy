@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Air is not one gas but a mixture, and each gas in the mixture pushes on the walls as if it were the only one there."
 ---
-Air looks like one substance. You walk through it without noticing
-it, and it fills a room without filling anything.
+Is air one substance? Air looks like one substance—you walk through it without noticing it, and it fills a room without filling anything—but it is a mixture of gases.
 
 It is not one substance at all. It is a mixture of nitrogen, oxygen,
 argon, carbon dioxide and a long tail of rarer gases, each one mixed in
 at its own share.
 
-## Each gas pushes as if it were alone
+## Why does each gas push as if alone?
 
 **Dalton's law of partial pressures says that the total pressure of a
 mixture of non-reacting gases equals the sum of the partial pressures of
@@ -30,7 +29,7 @@ the other gases, so they never collide with anything except the walls.
 Each gas hits the walls at its own rate, at its own speed, and
 contributes its own pressure, and the total is just the sum.
 
-### The calculation with the air in this room
+### How do you calculate partial pressures in room air?
 
 Dry air at sea level is about 78 percent nitrogen, 21 percent
 oxygen and 1 percent argon, and the total pressure is 1.00 atmosphere.
@@ -49,7 +48,7 @@ $30 \times 0.21 = 6.3$ atmospheres, and that is enough to poison the
 body over time, which is why divers breathe a mixture with less oxygen
 in it at depth.
 
-## Putting the whole gas law together
+## How do you put the whole gas law together?
 
 The individual gas laws, like Boyle's and Charles's, each hold a
 quantity fixed. When you want to change everything at once, you use
@@ -73,7 +72,7 @@ It is called the ideal gas law because real gases do not quite obey
 it. They obey it well at low pressure and high temperature, when the
 molecules are far enough apart that they do not care about each other.
 
-### The calculation for a sample of oxygen
+### How do you calculate moles in an oxygen sample?
 
 Suppose you have 2.50 liters of oxygen gas at 1.00 atmosphere and
 300 kelvin, and you want to know how many moles it holds. You
@@ -86,7 +85,7 @@ $$
 That is about $6.1 \times 10^{22}$ molecules, which is the sort of
 number that makes the mole feel reasonable.
 
-## Temperature in kelvin, always
+## Why must temperature always be in kelvin?
 
 There is one detail that catches everyone out once. The
 temperature in the gas law is the **absolute temperature**, in kelvin,
@@ -104,7 +103,7 @@ kelvin, one mole of any ideal gas occupies 22.4 liters. That number,
 mole of gas from its volume at room conditions without any algebra at
 all.
 
-## Where the ideal gas law stops working
+## Where does the ideal gas law stop working?
 
 The ideal gas law is called ideal for a reason, and it is worth
 knowing where the edges are.
@@ -127,7 +126,7 @@ carbon dioxide in it is a liquid under pressure, and when the valve is
 opened the pressure drops and the liquid boils into a gas that is denser
 than air and smothers the fire.
 
-## Checking a gas calculation afterwards
+## How do you check a gas calculation afterwards?
 
 One habit is worth forming. Once you have an answer from the gas
 law, check that it is the kind of number it should be.
@@ -138,7 +137,7 @@ mole at those conditions, you are right, and if it gives you 224
 liters, you have left a factor of ten somewhere. If it gives you
 0.0224 liters, you have gone the other way.
 
-## Density, which joins the two ideas together
+## How does density join the two ideas together?
 
 There is one more result worth having, because it is where the gas
 law and the molar mass meet.

@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Heat is energy in transit. Temperature is a measure of hotness. They are not the same, and the difference matters."
 ---
-Hold a cup of hot tea and a cup of cold milk. Both are at the same
-temperature, say twenty degrees. Now pour them together and the mixture
-ends up somewhere in between. Nothing was "hot" in the tea — it was just
-warmer than the milk was.
+What is the difference between heat and temperature? Heat is energy in transfer; temperature is a measure of hotness. Hold a cup of hot tea and a cup of cold milk. Both are at the same temperature, say twenty degrees. Now pour them together and the mixture ends up somewhere in between. Nothing was "hot" in the tea — it was just warmer than the milk was.
 
 The difference between heat and temperature is what almost everybody
 gets wrong, and what everything after it depends on.
 
-## Heat is a process, not a thing
+## Is heat a process, not a thing?
 
 Here is the definition that does the work:
 
@@ -28,7 +25,7 @@ than through work or through transfer of matter.**
 Now notice what that says. Heat is not something an object *has*.
 It is something that is *moving*, from one place to another.
 
-**A thermodynamic system does not contain heat.** And that is the
+**A thermodynamic system does not contain heat.** That is the
 strange and important part. You can say how much energy a body has. 
 you cannot say how much heat a body has.
 
@@ -41,10 +38,10 @@ pressure, volume, temperature. Heat depends on the *path* taken to get
 there. A gas heated by a flame and a gas heated by rubbing end in the
 same state, but have taken different amounts of heat.
 
-## Temperature is a measure of hotness
+## Is temperature a measure of hotness?
 
 **Temperature is a macroscopic state variable that reflects the average
-kinetic energy of the particles in a system.** And it gives a quantitative
+kinetic energy of the particles in a system.** It gives a quantitative
 measure of how energy is distributed among microscopic degrees of freedom.
 
 Which is the everyday meaning: relative hotness or coldness.
@@ -52,7 +49,7 @@ Which is the everyday meaning: relative hotness or coldness.
 Temperature is a property of a body, and heat is a transfer. You
 measure temperature with a thermometer. Heat is measured by what it does.
 
-## The number of the joules
+## What units and signs describe heat?
 
 Heat is energy, so its unit is the **joule**. The standard unit for
 the *rate* of heating is the **watt** — one joule per second.
@@ -65,17 +62,17 @@ The rate of heat flow is written with a dot over the Q — $\dot{Q}$ — but
 it is **not** a time derivative of a state function, because heat is not a
 state function.
 
-## The distinction that pays off
+## Why does the heat-temperature distinction matter?
 
 Here is the case that makes the difference concrete.
 
 Two pans of water. One holds a liter at twenty degrees, and the
 other holds two liters at twenty degrees.
 
-**The same temperature.** And so the same average kinetic energy per
+**The same temperature.** The same average kinetic energy per
 molecule.
 
-**The bigger pan holds more energy.** And it has twice as many
+**The bigger pan holds more energy.** It has twice as many
 molecules, each with the same average kinetic energy. Twice as much
 thermal energy.
 
@@ -84,7 +81,7 @@ faster — because there is less energy to raise, and the energy arrives at
 the same rate.
 
 Temperature says how hot something is, and heat says how much
-energy is being moved.** And a bathtub of warm water holds far more heat
+energy is being moved.** A bathtub of warm water holds far more heat
 than a mug of near-boiling water, and it will take much longer to heat up.
 
 Now the number that goes with it. The energy needed to raise a
@@ -102,7 +99,7 @@ $Q$ is the energy in joules, and $m$ the mass in kilograms, and $c$ the
 specific heat capacity in joules per kilogram per kelvin, and $\Delta t$ the
 temperature change in kelvin.
 
-### Worked example
+### How do you calculate heat for a temperature change?
 
 How much energy does it take to heat 2.0 kg of water by 10 °C, and 2.0
 kg of aluminum by the same 10 °C?
@@ -121,7 +118,7 @@ kg of aluminum by the same 10 °C?
 *Step five, the check:* and the water needs about 4.6 times as much energy,
 and 4186 divided by 900 is about 4.6, so the ratio comes out right.
 
-## Why the radiator is hotter than the room
+## Why is the radiator hotter than the room?
 
 The room temperature is a measurement of how fast the particles in the
 air are moving, and the radiator is hotter because it is putting energy into
@@ -132,20 +129,20 @@ specific heat capacity is small — about 1000 joules per kilogram per kelvin,
 against water's 4186 — and it raises the temperature of water a great deal,
 because water's is large.
 
-## How heat gets in
+## How does heat get in?
 
 This is the other half of the story. Heat enters or leaves a body
 in three ways:
 
-**Thermal conduction.** And the direct microscopic exchange of kinetic
+**Thermal conduction.** The direct microscopic exchange of kinetic
 energy between particles through the boundary between two systems. This
 is the hot end of a spoon heating your hand.
 
-**Convection.** And the bulk movement of a fluid, carrying energy with it
+**Convection.** The bulk movement of a fluid, carrying energy with it
 as it goes. This is how a radiator heats a room, and how the water in a
 heated pan carries energy from the bottom to the top.
 
-**Electromagnetic radiation.** And the transfer of energy by photons. 
+**Electromagnetic radiation.** The transfer of energy by photons. 
 this is the Sun warming your face, and it is the only one that works through
 a vacuum.
 

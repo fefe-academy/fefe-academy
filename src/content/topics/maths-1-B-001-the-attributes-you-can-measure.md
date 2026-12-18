@@ -11,11 +11,10 @@ duration: null
 cover: "Everything you can put a number on has a small list of basic properties, and once you know them you can measure any object in the world. Here they are."
 ---
 
-Every measurement you will ever make is a number attached to a property of something. The mass of a sample is a number attached to how much matter is in it. The length of a wire is a number attached to how long it is. The temperature of the air is a number attached to how hot it is.
 
-It turns out that a small list of basic properties covers everything. When you have measured those, everything else you might want to know can be worked out from them by arithmetic. This lesson introduces that list, and explains the two ideas that make measurement a science rather than a guess: a **unit**, which is the agreed yardstick the number is measured against, and an **uncertainty**, which is the honest statement of how much you can trust the number.
+What is a measurement? Every measurement you will ever make is a number attached to a property of something: the mass of a sample is a number attached to how much matter is in it, the length of a wire is a number attached to how long it is, and the temperature of the air is a number attached to how hot it is.
 
-## What a measurement really is
+## What does a measurement really mean?
 
 A **unit of measurement** is a definite magnitude of a quantity, defined and adopted by convention or by law, and used as a standard for measuring other quantities of the same kind. A length is a physical quantity, and the meter is a unit of length, and 10 meters is the number that goes with it.
 
@@ -25,7 +24,7 @@ People have always needed agreed units, and long before the modern system the un
 
 The modern system exists because different nations had different units, and converting between them was a permanent source of error. In 1795 France defined the metric system by law, with the meter, the liter and the kilogram as its three foundation stones, and the rest of the world followed over the following two centuries.
 
-## The seven base quantities
+## What are the seven base quantities?
 
 The modern system, the **SI**, is built on seven **base quantities**, which are the properties that are defined directly and cannot be expressed in terms of others. They are length, mass, time, electric current, temperature, luminous intensity, and amount of substance. Each has one **base unit**: the meter, the kilogram, the second, the ampere, the kelvin, the candela, and the mole.
 
@@ -33,7 +32,7 @@ Everything else is built from these by multiplying and dividing. An area is a le
 
 Two of the base units are special, and knowing which is instructive. The kilogram is the only SI base unit defined in terms of an object, namely a cylinder of platinum-iridium kept under lock in Paris, and the second is defined by the number of oscillations of a cesium atom, and the meter by the speed of light. Each definition gets better over time, because a definition tied to a physical constant cannot drift.
 
-### Worked calculation: getting a unit from first principles
+### How do you get a unit from first principles?
 
 You want the unit of density, which is mass per unit volume. The unit of mass is the kilogram. The unit of volume is the cubic meter. The unit of density is kilograms per cubic meter.
 
@@ -43,17 +42,17 @@ $$
 
 The same reasoning works for anything you have never seen before, and that is the point of doing it. You do not need to memorize the unit of density, you derive it.
 
-## Units combine by the rules of indices
+## How do units combine by the rules of indices?
 
 Here is a rule that saves an enormous number of mistakes. Units can be multiplied and divided freely, exactly as the numbers they accompany can be. A unit multiplied by itself gains an exponent, so meters times meters is meters squared. Units can only be added to other units of the same kind, because adding a length to a mass has no meaning at all.
 
-### Worked calculation: checking an answer
+### How do you check a calculated answer?
 
 A student writes that a car traveling at 20 kilometers per hour covers 60 kilometers in 20 minutes. Check the units: 20 kilometers per hour is a speed, and multiplying it by a time gives a distance, and the time you have is 20 minutes, not 20 hours. The calculation should have been 20 kilometers per hour times one third of an hour, which is about 6.7 kilometers, and the student's figure of 60 kilometers is off by a factor of nine because the hours and the minutes were confused.
 
 The unit check caught the error before the arithmetic did, and that is the real lesson. Units obey the laws of indices, and if your answer does not have the right dimensions, the arithmetic was never going to save you.
 
-## Precision, and being honest about it
+## What is precision, and why does honesty matter?
 
 A measurement is never a bare number. "The length is 4.0 centimeters" and "the length is 4 centimeters" are different claims, because the first promises the measurement was taken to within a millimeter and the second promises only to within a centimeter. The number of digits you write should match the precision of your instrument, and writing extra digits is a kind of dishonesty.
 

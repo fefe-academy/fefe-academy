@@ -10,16 +10,13 @@ video: null
 duration: null
 cover: "One dimensionless number decides whether a fluid flows smoothly or churns, and it lets engineers test a full-size aircraft in a small tunnel."
 ---
-A canoe moving through still water leaves a smooth V-shaped wake. The
-same canoe on a fast river leaves a churning mess of eddies behind it. 
-nothing about the canoe changed, only the ratio of two forces that are
-always present in a moving fluid.
+Why does a canoe moving through still water leave a smooth V-shaped wake while the same canoe on a fast river leaves a churning mess of eddies? Nothing about the canoe changed; only the ratio of two forces that are always present in a moving fluid changed.
 
 That ratio has a number, and the number is the Reynolds number. It
 is one of the most useful quantities in engineering, because it lets you
 predict the behavior of a flow without solving any equations.
 
-## What the Reynolds number measures
+## What does the Reynolds number measure?
 
 **The Reynolds number is the ratio of inertial forces to viscous forces
 within a fluid that is subjected to relative internal movement due to
@@ -43,7 +40,7 @@ moving in a straight line once it has been pushed, and viscosity is what
 slows it down by dragging it against nearby layers and against the walls.
 When inertia wins, the flow goes turbulent.
 
-## The thresholds
+## What are the Reynolds number thresholds?
 
 The thresholds are known and they are sharp. For fully developed
 flow in a straight pipe, laminar flow persists while
@@ -76,7 +73,7 @@ Dictyostelium amoeba is around $10^{-6}$, both so small that viscosity
 dominates their entire lives, which is why the world of the very small is
 governed by different rules.
 
-## The experiment that named it
+## What experiment named the Reynolds number?
 
 The number comes from a 1883 paper by Osborne Reynolds, and the
 experiment was beautifully simple. He used water in a large glass pipe
@@ -92,7 +89,7 @@ The same paper introduced the idea of splitting a turbulent velocity
 into a mean part and a fluctuating part, which is still the standard way of
 describing turbulence statistically.
 
-## Worked calculation: does it go turbulent?
+## How do you calculate whether a flow is turbulent?
 
 A garden hose of internal diameter 10 mm pushes water at 2.0 m/s. 
 water at 20 °C has $\rho = 998$ kg/m³ and $\nu = 1.00\times10^{-6}$ m²/s.
@@ -114,7 +111,7 @@ $$
 1000 is below 2300, so the flow in the needle is laminar. The
 difference between the hose and the needle was nothing but diameter.
 
-### The same flow, the same Reynolds number
+### Does the same flow have the same Reynolds number?
 
 Here is the real payoff of the number. If you want to know how a
 model behaves in a wind tunnel, you need the model's Reynolds number to
@@ -135,7 +132,7 @@ $$
 That is a wind tunnel speed, and it is why tank testing at scale is
 standard practice in ship design.
 
-## Turbulence in the real world
+## Where does turbulence appear in the real world?
 
 Turbulence is not a defect. The mixing it produces is exactly what
 makes a power station burn fuel evenly, and a river carry sediment to the

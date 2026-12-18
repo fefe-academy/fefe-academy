@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Same basic plan, different fittings. Here is the structural difference between plant and animal cells, and what each structure actually buys the organism."
 ---
-Take a slice of a leaf and a slice of your fingertip and put them under the same microscope, and they look almost identical. They are built on the same plan, with the same organelles, and they are running the same core chemistry.
+How do plant and animal cells compare? Take a slice of a leaf and a slice of your fingertip and put them under the same microscope, and they look almost identical. They are built on the same plan, with the same organelles, and they are running the same core chemistry.
 
 The differences are all about fitting the cell to a way of life, and once you see them that way, the list stops being a list of facts and starts being a set of solutions.
 
-## The shared foundation
+## What do plant and animal cells have in common?
 
 Both are eukaryotes, and both have a nucleus enclosed in a double membrane, and both have mitochondria, ribosomes, endoplasmic reticulum, Golgi apparatus, lysosomes or their equivalent, and a cytoskeleton.
 
@@ -22,7 +22,7 @@ The differences are concentrated in four places, and they are worth naming as a 
 
 They are the **outer boundary**, and whether it is flexible or rigid. They are the **shape**, and whether it can change. They are the **energy system**, and whether the cell makes its own food. They are the **storage**, and what it stores and where.
 
-## The cell wall
+## What is the cell wall?
 
 The first and biggest difference is the **cell wall**.
 
@@ -40,7 +40,7 @@ There is a second consequence of the wall, and it is about division. An animal c
 
 There is a third, and it is about shape. A plant cell is boxy, because the wall sets a fixed geometry, and it is what lets a plant hold up a flat leaf facing the light.
 
-## The chloroplast and photosynthesis
+## How do chloroplasts carry out photosynthesis?
 
 Plant cells contain **chloroplasts**, and these are the organelles where photosynthesis happens.
 
@@ -54,7 +54,7 @@ Animal cells have no chloroplasts, and they cannot make their own food, and so t
 
 There is a second kind of plastid, and it is worth knowing. **Amyloplasts** store starch and they are the reason a potato is a store of energy, and **chromoplasts** hold yellow, orange and red pigments, and they are why a tomato is red and a carrot is orange.
 
-## The vacuole
+## What is the role of the vacuole?
 
 The third big difference is the **large central vacuole**.
 
@@ -66,7 +66,7 @@ It does four jobs. It **stores** water, salts, pigments, and waste products that
 
 Animal cells have **small** vacuoles, and they are not a storage organ, they are more like temporary bubbles, and they are used for transport and for storing water or food temporarily.
 
-### Worked calculation: why the cell wall limits cell size
+### How do you calculate a cell wall's size limit?
 
 The shape of a cell is not a matter of taste, and the arithmetic of surface area against volume is why.
 
@@ -82,7 +82,7 @@ At $s = 10$ micrometers, the ratio is $6/10 = 0.6$ micrometers of surface for ev
 
 Doubling the side of a cell **halves** its surface-to-volume ratio, and a cell that doubles its size has to do everything through a surface that has grown only fourfold, and its volume has grown eightfold. This is the constraint that shapes a plant cell specifically. A plant cell cannot change shape, because the wall is rigid, and so it cannot round itself off to increase its surface area the way an animal cell can, and it cannot divide without building a new wall, and so its size is limited to something that the wall can support and something that the surface can feed.
 
-## Storage and the whole comparison
+## How does storage complete the whole comparison?
 
 Animals store carbohydrate as **glycogen**, and plants store it as **starch**, and the difference is chemical and it is about the shape of the glucose molecule.
 

@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "Three numbers that describe a sound wave, and one equation that ties them together."
 ---
-Three numbers describe almost every sound you will ever meet: how fast
-the air is vibrating, how far apart the compressions are, and how fast
-the wave travels.
+What three numbers describe almost every sound you will ever meet? They are how fast the air is vibrating, how far apart the compressions are, and how fast the wave travels.
 
 They are not independent. One equation ties them together.
 
 This lesson is about those numbers.
 
-## The three quantities
+## What are the three quantities?
 
 **Frequency** is how many times a second the medium oscillates. It is
 measured in **hertz (Hz)**, and **1 Hz means one oscillation per second**.
@@ -40,7 +38,7 @@ $$
 where $v$ is the speed, $f$ the frequency and $\lambda$ the
 wavelength.
 
-## Reading the equation
+## How should you read the wave equation?
 
 The equation is worth reading carefully, because it says something
 surprising.
@@ -63,7 +61,7 @@ high.
 it down.** Pressing a string shortens the part that is vibrating. The
 frequency goes up, and the wavelength in the air goes down.
 
-## Worked example
+## How do you calculate a wavelength?
 
 Here is a calculation.
 
@@ -95,7 +93,7 @@ a note at 440 Hz is the A above middle C — a note with a wavelength
 roughly the size of a piano's soundboard. That is the right order of
 magnitude.
 
-## The frequency range of hearing
+## What is the frequency range of hearing?
 
 Here is where the numbers meet the body.
 
@@ -117,7 +115,7 @@ directional and why you can localize a hiss but not a rumble.
 wavelengths from 17 meters down to 1.7 centimeters — a factor of a
 thousand.**
 
-## Standing waves
+## What is a standing wave?
 
 There is one more kind of wave, and it is the one that makes music
 possible.
@@ -147,7 +145,7 @@ sharp of the pure air-column calculation. In the other direction, a
 violin's pitch depends on the string, not the air inside the body at
 all — the body is a resonator that amplifies it.
 
-## The length of a pipe sets its note
+## How does a pipe's length set its note?
 
 Those rules are equations. A pipe open at both ends holds half a
 wavelength, and one closed at one end holds a quarter:
@@ -156,7 +154,7 @@ $$
 f = \frac{v}{2L}, \qquad f = \frac{v}{4L}
 $$
 
-### Worked calculation
+### How do you calculate a pipe's note?
 
 A stopped organ pipe is 0.60 m long, and sound travels at 343 m/s in
 air.
@@ -175,7 +173,7 @@ about 143 Hz.
 343/1.20 = 286 Hz, exactly twice as high, and a stopped pipe always
 sounds an octave below the open pipe of the same length.
 
-## Where the wave equation turns up
+## Where does the wave equation turn up?
 
 A ship's depth sounder sends a 20 kHz pulse down through seawater at
 1500 m/s, and the echo returns 0.080 s later, so the seabed is
@@ -183,7 +181,7 @@ $1500 \times 0.080/2 = 60$ m down. A medical ultrasound probe works at
 3 MHz in tissue, where sound travels at 1540 m/s, which gives a
 wavelength of $1540/(3 \times 10^{6}) = 0.51$ mm.
 
-## What the equation cannot tell you
+## What can the wave equation not tell you?
 
 The wave equation ties frequency, wavelength and speed together, and
 it says nothing about loudness. A shout and a whisper at the same

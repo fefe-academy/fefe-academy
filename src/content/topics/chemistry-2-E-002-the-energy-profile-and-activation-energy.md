@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Every reaction has a hill to climb, and the height of that hill decides how fast it runs."
 ---
-Coal sits in a fireplace and does nothing. You strike a match, and now
-it burns.
+Why does coal sit in a fireplace and do nothing until a match is struck? Coal sits in a fireplace and does nothing; when you strike a match, it now burns.
 
 The coal did not change. The products did not change. What changed
 is that the hill got climbed.
 
-## The shape of a reaction
+## What is the shape of a reaction?
 
 **A reaction can be drawn as a landscape, with energy on the vertical
 axis and the progress of the reaction on the horizontal one.**
@@ -52,7 +51,7 @@ lowers the forward barrier and the reverse barrier by the same amount,
 and that is why a catalyst speeds up the approach to equilibrium without
 moving the equilibrium at all.
 
-## The Arrhenius equation
+## What is the Arrhenius equation?
 
 **The barrier is not a qualitative idea. It has an equation.**
 The Arrhenius equation gives the quantitative basis of the relationship
@@ -134,7 +133,7 @@ accounted for by the pre-exponential factor A.
 ordinary life.** For a one-step unimolecular process whose half-life at
 room temperature is about 2 hours, ΔG‡ is approximately 23 kcal/mol.
 
-## What a catalyst actually does
+## What does a catalyst actually do?
 
 **A catalyst is not a magic ingredient. It is a different road over
 the same mountains.**
@@ -200,6 +199,6 @@ the reaction above it was 55.3 kJ/mol, found from two rate constants at
 two temperatures with the two-point Arrhenius equation. **The forward
 and reverse barriers differ by exactly the enthalpy change of the
 reaction, which is why a catalyst, which lowers both by the same amount,
-speeds up the reaction without moving the equilibrium.** And because the
+speeds up the reaction without moving the equilibrium.** Because the
 rate constant depends on temperature through an exponential, small
 temperature changes make large differences in how fast the world runs.

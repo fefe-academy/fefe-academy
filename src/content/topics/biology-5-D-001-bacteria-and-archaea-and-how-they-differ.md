@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Two kinds of prokaryote that look alike under a microscope and are as different from each other as either is from a human."
 ---
-For most of the twentieth century bacteria and archaea were lumped together as prokaryotes, and the split between them was only proposed in 1977, and it changed the tree of life at the root.
+Why are bacteria and archaea separate domains? For most of the twentieth century they were lumped together as prokaryotes, and the split between them was proposed only in 1977, which changed the tree of life at the root.
 
 Carl Woese and George Fox gave three lines of evidence, and they were that archaea have no peptidoglycan in their cell walls, that they have unusual coenzymes, and that their 16S ribosomal RNA sequences are different.
 
 The consequence is that they are not bacteria that are a bit different, they are a separate line of descent, and the three domains of life, Bacteria, Archaea and Eukarya, are all sisters.
 
-## What a bacterium is
+## What defines a bacterium?
 
 A prokaryotic cell is small and simple, and it is between 1 and 10 micrometers across, though the range is from 0.2 micrometers in Thermodiscus to 750 micrometers in Thiomargarita namibiensis.
 
@@ -30,7 +30,7 @@ The cell wall is the peptidoglycan, and it is a mesh of alternating N-acetylgluc
 
 That thickness is why the Gram stain works, and Hans Christian Gram created it in 1884, and it is still the first test run on any unknown bacterium.
 
-## How archaea differ
+## How do archaea differ from bacteria?
 
 The differences between the two domains are not marginal, they are structural.
 
@@ -46,7 +46,7 @@ The archaea were long assumed to be extremophiles, and by the end of the 20th ce
 
 They are estimated to be at 18 to 23 phyla, of which only 8 have representatives that have been cultured and studied directly.
 
-## Their way of life
+## What kinds of metabolism do prokaryotes use?
 
 The metabolic diversity of the prokaryotes is the other thing that sets them apart, and they run every kind of metabolism there is.
 
@@ -60,7 +60,7 @@ Most of them live in symbiosis, and there are at least 10 to 14 different kinds 
 
 The archaea in the human gut, the methanogens, are essential, because they take the hydrogen produced by the other bacteria and turn it into methane, and without them the fermentation stalls.
 
-### Worked calculation
+### How do you calculate the cell volume ratio?
 
 The growth of a bacterial culture is the calculation worth doing, because the arithmetic is startling.
 

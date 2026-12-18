@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Momentum always survives a collision. Kinetic energy often does not, and the number that tells you which is which is the coefficient of restitution."
 ---
-Two carts collide on a frictionless track, and afterwards one of them
-is moving faster than either was before, and the other is moving
-backwards, and together they have less kinetic energy than they
-started with.
+What happens when two carts collide on a frictionless track? Afterwards one of them is moving faster than either was before, and the other is moving backwards, and together they have less kinetic energy than they started with.
 
 Nothing has been destroyed. That apparent contradiction is the
 whole subject of this lesson.
 
-## Two kinds of collision
+## What are the two kinds of collision?
 
 **A collision is elastic if the total kinetic energy before it equals
 the total kinetic energy after it, and inelastic if it does not.**
@@ -44,7 +41,7 @@ coefficient of restitution close to 1. A ball of plasticine hitting
 the floor does not bounce at all, so it has a coefficient of restitution
 close to 0.
 
-## The coefficient of restitution
+## What is the coefficient of restitution?
 
 **Newton's law of restitution states that the relative speed of
 separation of two surfaces immediately after a collision is directly
@@ -80,7 +77,7 @@ That follows from the same physics: the fall converts height to
 speed, the bounce converts speed back to height, and if the bounce is
 elastic then $h = H$.
 
-## A worked example: a billiard ball and a block
+## What does the billiard ball and block example calculate?
 
 Now some numbers. A 2.0 kg ball moving at 3.0 m/s hits a 1.0 kg
 block at rest on a frictionless table, and the coefficient of
@@ -110,7 +107,7 @@ $$
 $$
 
 
-**That gives $|v_b - v_a| = 1.8$ m/s.** And now there are two
+**That gives $|v_b - v_a| = 1.8$ m/s.** Now there are two
 possible signs, and you have to pick the physical one: the ball must
 separate from the block, so $v_b$ must be greater than $v_a$.
 
@@ -140,7 +137,7 @@ v_a = 1.4 \text{ m/s} \qquad v_b = 3.2 \text{ m/s}
 $$
 
 
-**Both objects are moving in the original direction.** And that is
+**Both objects are moving in the original direction.** That is
 not what most people expect, but it is right: a 2 kg ball at 3 m/s has
 twice the momentum of a 1 kg block at rest, so there is plenty of
 momentum to share, and the block, being lighter, ends up moving faster
@@ -162,14 +159,14 @@ K_{after} = \frac{1}{2} \times 2.0 \times 1.4^2 + \frac{1}{2} \times 1.0 \times 
 $$
 
 
-**1.92 J has gone missing.** And it has not been destroyed. It
+**1.92 J has gone missing.** It has not been destroyed. It
 has been converted into internal energy: the block and the ball are
 warmer, they are deformed, and some of it left as sound. The
 coefficient of restitution of 0.60 predicts exactly this, because the
 kinetic energy lost in the collision is $(1 - e^2)$ of the kinetic
 energy available in the center-of-mass frame.
 
-## The two special cases
+## What are the two special collision cases?
 
 It is worth solving the general problem in the center-of-mass
 frame, because then the algebra collapses.

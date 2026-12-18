@@ -8,35 +8,35 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Replace the straight line with a curve and the algebra gets a little harder, but the picture gets much better. And the parabola is the shape that a thrown ball makes."
+cover: "Replace the straight line with a curve and the algebra gets a little harder, but the picture gets much better. The parabola is the shape that a thrown ball makes."
 ---
-A **quadratic function** is a function of the form $f(x) = ax^2 + bx + c$, where $a$ is not zero. Its graph is always a **parabola**, a single smooth curve shaped like a bowl or an upside-down bowl. That shape is not decoration, because the parabola is exactly the path a projectile follows under gravity and exactly the shape of the light from a reflecting telescope.
+What is a quadratic function, and what is its graph like? A **quadratic function** is a function of the form $f(x) = ax^2 + bx + c$, where $a$ is not zero, and its graph is always a **parabola**, a single smooth curve shaped like a bowl or an upside-down bowl. That shape is not decoration, because the parabola is exactly the path a projectile follows under gravity and exactly the shape of the light from a reflecting telescope.
 
 The quadratic is also where algebra and geometry meet properly. The roots of the quadratic, the values of $x$ where the function is zero, are exactly the points where the parabola crosses the horizontal axis, and the discriminant tells you in advance how many of them there will be.
 
-## The three forms of a quadratic
+## What are the three forms of a quadratic?
 
 The same quadratic can be written in three ways, and each form answers a different question. The **standard form** $ax^2 + bx + c$ is what you get from expanding and is what the quadratic formula works with. The **factored form** $a(x - r_1)(x - r_2)$ shows the roots directly, because a product is zero exactly when one of its factors is zero. The **vertex form** $a(x - h)^2 + k$ shows the turning point directly, because the smallest or largest value of the whole function is the value of $k$.
 
 The **vertex** is the point where the parabola turns, and its coordinates are $h$ and $k$.
 
-## The shape of the parabola
+## What is the shape of the parabola?
 
 The coefficient $a$ decides which way up the parabola opens and how wide it is. If $a > 0$ the parabola opens upward and the vertex is a **minimum**, and if $a < 0$ it opens downward and the vertex is a **maximum**. The larger the magnitude of $a$, the narrower the parabola.
 
 The axis of symmetry sits at $x = h$, and it passes straight through the vertex.
 
-### Worked calculation: reading the vertex form
+### How do you read the vertex form?
 
 The function is $f(x) = 2(x - 3)^2 + 5$. The vertex form tells you immediately that the vertex is at $(3, 5)$, and since $a = 2 > 0$ the vertex is a minimum. The axis of symmetry is $x = 3$. The minimum value of the function is 5.
 
 To find where the curve crosses the axis you set the function to zero and solve, and here that means $2(x-3)^2 = -5$, which has no real solution, because a square is never negative. That is worth pausing on: the parabola never reaches the axis, and it does not touch it either.
 
-## Converting between the forms
+## How do you convert between the forms?
 
 Converting from the standard form to the vertex form is done by **completing the square**, and the name describes exactly what happens.
 
-### Worked calculation: completing the square
+### How do you complete the square?
 
 The function is $f(x) = x^2 + 6x + 5$. The coefficient of $x$ is 6, so you take half of it, which is 3, and square it, which is 9, and you add and subtract that 9 so that the value of the function is unchanged:
 
@@ -46,7 +46,7 @@ $$
 
 Now the function is in vertex form with $h = -3$ and $k = -4$, so the vertex is at $(-3, -4)$ and the axis of symmetry is $x = -3$. The minimum value is $-4$.
 
-## The discriminant and the number of roots
+## How does the discriminant show the number of roots?
 
 There is a way to know how many times the parabola crosses the axis without solving anything, and it is called the **discriminant**:
 
@@ -56,7 +56,7 @@ $$
 
 If $\Delta > 0$ the parabola crosses the axis at two distinct points, and if $\Delta = 0$ it touches the axis at exactly one point, the vertex, and if $\Delta < 0$ it never reaches the axis at all. Because $\Delta$ is the number under the square root in the quadratic formula, the three cases are simply the three things that can happen to a square root.
 
-### Worked calculation: reading the discriminant
+### How do you read the discriminant?
 
 The function is $f(x) = 2x^2 - 5x + 2$. The discriminant is $(-5)^2 - 4 \times 2 \times 2 = 25 - 16 = 9$, which is positive, so the parabola crosses the axis twice. The roots come from the quadratic formula:
 
@@ -66,19 +66,19 @@ $$
 
 The roots are $x = 2$ and $x = 0.5$, and you can check in the factored form $2(x - 2)(x - 0.5)$, which expands back to $2x^2 - 5x + 2$.
 
-## Reading the graph from the standard form
+## How do you read the graph from standard form?
 
 When you only have the standard form, the axis of symmetry and the vertex can still be recovered, and the axis is at $x = -\frac{b}{2a}$. The reason is that the two roots, if there are two, sit symmetrically either side of it.
 
-### Worked calculation: the axis and the vertex from the standard form
+### How does standard form show the axis and vertex?
 
 The function is $f(x) = 3x^2 - 12x + 5$. The axis of symmetry is at $x = -\frac{-12}{2 \times 3} = \frac{12}{6} = 2$. The vertex is then found by putting $x = 2$ into the function: $f(2) = 3(4) - 12(2) + 5 = 12 - 24 + 5 = -7$. The vertex is at $(2, -7)$ and the curve opens upward, so $-7$ is the minimum value.
 
-## The width of the parabola
+## What determines the width of the parabola?
 
 A parabola with $|a| = 1$ is the reference shape, and multiplying $a$ by 4 makes the curve four times narrower, squeezed horizontally toward the axis.
 
-## The parabola in the world
+## Where does the parabola appear in the world?
 
 A ball thrown from a window follows a parabola, and the mathematics of the flight is a quadratic in time. If you launch it from a height of 20 m with an upward velocity of 15 m/s, then the height in meters after $t$ seconds is:
 

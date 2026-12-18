@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "An ecosystem is not a place, it is a set of relationships. Here is how the living and the non-living fit together, and why energy flows one way and matter flows both."
 ---
-Stand at the edge of a pond and you are looking at an ecosystem. What makes it an ecosystem is not the water or the fish or the weeds, but the fact that all of those things are affecting each other.
+What makes a pond an ecosystem? Stand at its edge and you are looking at an ecosystem; what makes it an ecosystem is not the water or the fish or the weeds, but the fact that all of those things are affecting each other.
 
 The word itself says so. It comes from the Greek *oikos*, meaning house, and *logos*, meaning study, and it was coined by the British ecologist Arthur Tansley in 1935.
 
-## The four parts
+## What are the four parts of an ecosystem?
 
 Tansley's insight was that an ecosystem has four ingredients, and you need all four for it to work.
 
@@ -36,7 +36,7 @@ The levels of organization run like this, and each one contains the one below it
 | Ecosystem | The stream, its water, its stones, its light and its heat |
 | Biome | Every stream on Earth |
 
-## Where the energy comes from
+## Where does the energy in an ecosystem come from?
 
 Almost every ecosystem on Earth runs on sunlight, and the plants capture it.
 
@@ -50,7 +50,7 @@ Energy moves in one direction only, and it does not come back. Every ecosystem i
 
 There are exceptions. At deep-sea hydrothermal vents, where no sunlight reaches at all, the producers are bacteria that get their energy from hydrogen sulfide coming out of the vent, and they build a whole food web with no sun in it whatsoever.
 
-## Where the matter comes from
+## Where does matter in an ecosystem come from?
 
 Here is the beautiful contrast. Matter behaves completely differently from energy.
 
@@ -62,7 +62,7 @@ The **nitrogen cycle** works in a similar way, and it depends on bacteria in a w
 
 A field that has been farmed with fertilizer for years is dependent on that fixation, and the fertilizer is made from nitrogen taken out of the air by a chemical process in a factory, which is one of the largest industrial processes on Earth.
 
-## The food web in miniature
+## What is a food web in miniature?
 
 Every ecosystem has a food web running through it, and it works in three jobs.
 
@@ -70,7 +70,7 @@ Every ecosystem has a food web running through it, and it works in three jobs.
 
 The decomposers are the part that closes the loop, and without them the system would run out of nitrogen and phosphorus within a few decades.
 
-### Worked calculation: how much energy reaches the top
+### How do you calculate the energy reaching the top?
 
 Consumers convert only about **10 percent** of the chemical energy in their food into their own biomass, and this is called the **ten percent law**. The rest is used for life processes and lost as heat and waste.
 
@@ -90,7 +90,7 @@ Written out as a table:
 
 The hawk is living on one ten-thousandth of the energy that the grass captured. That is why there are never many hawks, and it is also why food chains are short, because by the time you get to the fifth level there is simply not enough energy left to support a population.
 
-## Why ecosystems are not static
+## Why are ecosystems not static?
 
 A common picture of an ecosystem is a balanced, still picture, and it is not like that at all.
 

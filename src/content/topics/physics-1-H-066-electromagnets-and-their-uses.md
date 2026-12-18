@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "A magnet you can switch on and off, and the machine that turns a crane into a pair of tongs."
 ---
-A crane at a scrap yard lifts a car engine with a magnet. Nothing is
-burning, nothing is moving mechanically. When the operator wants to
-drop it, the magnet simply stops being a magnet.
+How does a crane at a scrap yard lift a car engine with a magnet and then drop it? Nothing is burning, nothing is moving mechanically. When the operator wants to drop it, the magnet simply stops being a magnet.
 
 This lesson is about the electromagnet, and the machines built on it.
 
-## How it works
+## How does an electromagnet work?
 
 **An electromagnet is a coil of wire around a soft iron core, carrying
 a current.**
@@ -37,7 +35,7 @@ it magnetizes easily and it **loses its magnetism as soon as the current
 stops**. That is exactly what you want in an electromagnet — the magnet
 must disappear when you switch off.
 
-## Why they are better than permanent magnets
+## Why are electromagnets better than permanent magnets?
 
 Here is the comparison that decides it.
 
@@ -55,7 +53,7 @@ one side and release it on the other.
 where you want it — through a pipe, around a core, at the end of a
 fork.
 
-## The uses
+## What are electromagnets used for?
 
 The uses are everywhere, because the property — *on when you want it
 on* — is so useful.
@@ -95,7 +93,7 @@ touches the track — so there is no friction and no wear.
 **The electric bell and the telephone.** Both work by an electromagnet
 pulling a striker against a gong.
 
-## The relay, in detail
+## How does a relay work in detail?
 
 The relay deserves its own moment, because it is the idea that made
 electronics possible.
@@ -115,7 +113,7 @@ does the work.
 bit. A processor is millions of transistors and relays, switching each
 other on and off, and that is arithmetic.
 
-## How strong the field is
+## How strong is the field?
 
 The field of a coil can be worked out, and it depends on the current
 and on how tightly the turns are packed:
@@ -139,7 +137,7 @@ That is the field of the bare coil, and the core multiplies it.
 
 *Step five, the check:* the Earth's field is about $5 \times 10^{-5}$ T, so this coil is a hundred times stronger, and at 4.0 A it gives 0.010 T, exactly double.
 
-## Where the formula stops working
+## Where does the formula stop working?
 
 The equation says the field grows without limit as the current grows,
 and the iron core is the reason it does not. Once every domain in the
@@ -147,7 +145,7 @@ core is lined up, more current adds almost nothing to the field. The
 extra current turns into heat instead, so a big electromagnet is limited by
 its cooling.
 
-## The things to be careful of
+## What are the things to be careful of?
 
 There are a few practical points.
 

@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Food is fuel, material and instruction, and a good diet is a balance of all three. Here is what a body actually needs, and how to work out what you are getting."
 ---
-Every diet advice you have ever heard is an argument about proportions. Eat more of this, and less of that, and the versions you hear depend on which study funded them.
+What is a healthy diet made of? Proportions: every diet advice you have ever heard is an argument about proportions, so eat more of this, and less of that, and the versions you hear depend on which study funded them.
 
 Underneath the arguments there is a fairly settled set of facts about what the human body needs and in what quantities, and this lesson is about those facts.
 
-## The five things you must get
+## What five things must you get?
 
 There are five categories of nutrient, and they do different jobs.
 
@@ -30,7 +30,7 @@ There are five categories of nutrient, and they do different jobs.
 
 On top of that come the **micronutrients**, the vitamins and minerals, which are needed in very small amounts but which you cannot make for yourself.
 
-## The five food groups
+## What are the five food groups?
 
 National dietary guidance divides all of that into five groups, and it is worth knowing the shape of the plate.
 
@@ -44,7 +44,7 @@ National dietary guidance divides all of that into five groups, and it is worth 
 
 **Fatty and sugary foods**, which should be the smallest share, and which in practice means the things that come in packets and are designed to be hard to stop eating.
 
-## Working out what you actually eat
+## How do you work out what you actually eat?
 
 The number on the food label is not always what you think it is, and it is worth being able to check.
 
@@ -54,7 +54,7 @@ The old **Calorie** with a capital C is a kilocalorie, and one kcal is 4,184 kil
 
 The label also gives **percentages of your daily reference intake**, and those percentages are calculated against a reference adult and are the most useful number on the packet.
 
-### Worked calculation: reading a label and checking a day
+### How do you read labels and check a day?
 
 Here is a real exercise. Take a packet of cereal that says 450 kilojoules per 40 gram serving, and the label says 6 percent of your daily value for iron and 25 percent for calcium.
 
@@ -78,7 +78,7 @@ Now check a whole day against the guidance. Suppose breakfast is that bowl of ce
 
 That is a reasonable total against a reference of about 8,400, and it leaves about 1,250 kilojoules for the rest of the day, which is fine. The problem with this day is not the total, and it is the fat and the sugar, and that is only visible if you look at the breakdown.
 
-### Worked calculation: where the fat comes from
+### How do you calculate where the fat comes from?
 
 Take the same day and split it by macronutrient. Say the day's food contained 90 grams of carbohydrate, 60 grams of protein and 70 grams of fat. The energy each one contributes:
 
@@ -104,7 +104,7 @@ Half the energy in that day came from fat, and the guidance is under about 35 pe
 
 The visible lesson is that a calorie is a calorie, and the difference between two diets with the same total energy is entirely in the composition, and the composition is what decides whether the extra energy goes into muscle or into fat around your middle.
 
-## The micronutrients worth knowing
+## Which micronutrients are worth knowing?
 
 There are more than a dozen vitamins, and the classic ones have memorable stories.
 

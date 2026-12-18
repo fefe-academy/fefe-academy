@@ -11,25 +11,25 @@ duration: null
 cover: "A disease in a battery farm, an antibiotic in a river and a drought that empties a reservoir are not three problems. They are one problem wearing three coats."
 ---
 
-## The problem that will not stay in its category
+## Why won't a health problem stay in one category?
 
-Consider a virus in a poultry flock: a veterinary problem until a farm worker gets it, then a public health problem, and if it reaches enough people a pandemic. Consider an antibiotic sprayed on a field: an agricultural practice, until the resistance gene it selects for turns up in a bacterium in a hospital ward.
+Why can't health problems stay in one category? A virus in a poultry flock is a veterinary problem until a farm worker gets it, then a public health problem, and if it reaches enough people a pandemic. An antibiotic sprayed on a field is an agricultural practice until the resistance gene it selects for turns up in a bacterium in a hospital ward.
 
 Health is usually taught in departments: animals in one, people in another, the environment in a third. One Health is the idea that this division describes how we organize ourselves, not how the world works.
 
-## What a zoonosis is
+## What is a zoonosis?
 
 A **zoonosis** is a disease that passes from animals to people: rabies from mammals, avian influenza from birds, brucellosis and bovine tuberculosis from cattle, salmonella from poultry. There are also diseases that run the other way, and diseases that need several hosts to keep going.
 
 The zoonoses are not a marginal category. The great majority of new or emerging infectious diseases in people cross from animals, and so do most of the persistent ones. A virus that can only exist in a bat cave has a very small route into the world; a virus that can move through a pig, a person and a farm has a very large one.
 
-## The same body, the same drug
+## What does 'the same body, the same drug' mean?
 
 Here is the part that makes this more than a slogan. Humans and other animals are built from broadly the same biochemistry: they get the same zoonotic diseases, and they can be treated with the same drugs, or with drugs that are structurally related to one another.
 
 If you treat a zoonotic infection in an animal with the same antibiotic you would use in a person, you are not only treating the animal. You are putting pressure on the microbe, and the pressure selects for resistance. Resistance does not stay in the animal either: it moves between species of bacterium, and it moves into hospitals through the food chain. The choice of whether to treat, and with what, is a decision about the resistance that will turn up in a human being later.
 
-## How the idea was named
+## How did One Health get its name?
 
 The phrase was built in stages, and the stages show what the idea was responding to.
 
@@ -37,7 +37,7 @@ In 2004 the Wildlife Conservation Society held a conference called "One World, O
 
 For years the three main organizations — the Food and Agriculture Organization, the World Health Organization and the World Organisation for Animal Health, formerly the OIE — worked as the **Tripartite**. In February 2021 they invited the United Nations Environment Programme to join, and in March 2022 all four signed a memorandum of understanding marking the change to a **Quadripartite** partnership, whose joint plan of action covers 2022 to 2026.
 
-## The definition
+## What is the definition of One Health?
 
 The Quadripartite's own words are the best summary available:
 
@@ -45,7 +45,7 @@ The Quadripartite's own words are the best summary available:
 
 Every clause is doing work. "Unifying" says the sectors are not separate. "Balance and optimize" says this is not only about disease. "Plants and ecosystems" puts the whole living world in. "Mobilizes multiple sectors and disciplines" is the operational part: the veterinarian, the physician and the hydrologist have to be in the same conversation.
 
-## A worked example: antimicrobial resistance
+## What does the antimicrobial resistance example show?
 
 Take the most concrete case, because the arithmetic is instructive.
 
@@ -55,7 +55,7 @@ Now put a number to it. If 70 percent of the antibiotics used worldwide go into 
 
 The same molecule of antibiotic, used once in a shed, can produce a bacterium that will not be treatable in a ward. The argument for waiting for a better drug stops working, because the patient is waiting for a drug that still exists, not for a better one.
 
-## What it changes in practice
+## What does One Health change in practice?
 
 The point of a framework is that it changes what somebody does on a Thursday morning:
 

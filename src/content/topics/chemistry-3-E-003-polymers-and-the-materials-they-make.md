@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Every plastic bottle, every nylon rope and every Kevlar vest is the same idea repeated a few hundred thousand times, and that number is a choice."
 ---
-A plastic bottle is not a molecule. It is one molecule, roughly, with a few
-hundred thousand atoms in it, and it is made of a few thousand identical
-building blocks stuck together end to end.
+What are polymers and what materials do they make? A plastic bottle is not a molecule. It is one molecule, roughly, with a few hundred thousand atoms in it, and it is made of a few thousand identical building blocks stuck together end to end.
 
 Almost everything interesting about materials is a consequence of how long
 that chain is, how it is branched, and what holds the chains to each other.
 
-## What a polymer is
+## What is a polymer?
 
 **A polymer is a substance or material that consists of very large
 molecules, or macromolecules, that are constituted by many repeating
@@ -40,7 +38,7 @@ been used for centuries, and cellulose is the main constituent of wood and
 paper. The synthetic list, in order of demand, starts with polyethylene,
 polypropylene, and polystyrene.
 
-## The two ways of building a chain
+## What are the two ways of building a chain?
 
 **Synthetic methods are generally divided into two categories**, and the
 essential difference is that in chain polymerization, monomers are added to
@@ -50,7 +48,7 @@ as in polyester.
 
 **Step-growth polymerization can be divided into polycondensation, in
 which a low-molar-mass by-product is formed in every reaction step, and
-polyaddition.** And polycondensation is the interesting one, because it is
+polyaddition.** Polycondensation is the interesting one, because it is
 the route to the polyesters and the polyamides. The polyester PET comes
 from terephthalic acid and ethylene glycol, and the polyamide nylon-6,6 from
 hexamethylenediamine and adipic acid, and in both cases a molecule of water
@@ -59,7 +57,7 @@ leaves every time the chain grows.
 **That water loss is not a rounding error, it is a sixth of the mass that
 goes in.**
 
-## Worked calculation: the repeat unit and the chain length
+## How do you calculate repeat units and chain length?
 
 **Here is the calculation that ties the structure to the property.** The
 repeat unit of PET is C₁₀H₈O₄, and its molar mass is:
@@ -105,10 +103,10 @@ $$
 and the remaining 15.8% leaves as water, which is why the feedstock has to be
 dried first.
 
-## Shape decides behavior
+## How does shape decide behavior?
 
 **The architecture of the chain, and what holds it to its neighbors,
-decides what the material does.** And branched and unbranched polymers are
+decides what the material does.** Branched and unbranched polymers are
 usually thermoplastics, which melt and can be reshaped by heating because the
 chains are held to each other by weak secondary forces. Many elastomers
 have a wide-meshed cross-linking between the main chains, just enough to stop
@@ -133,7 +131,7 @@ low-density grades to 80% in the high-density ones. The melting point
 runs from 105 to 115 °C for low-density polyethylene and 120 to 130 °C for
 high-density ones.
 
-## Materials, and the way they are put together
+## How are materials put together?
 
 **Materials science is the discipline that takes this further**, and in
 engineering practice it is described through the processing, structure,
@@ -150,7 +148,7 @@ fiber-reinforced plastics the glass fiber is strong and stiff but brittle,
 and the polymer is ductile but weak, so the fiberglass is stiff, strong,
 flexible, and ductile at once.
 
-**The polymer backbone is what makes the fiber strong.** And the aramid
+**The polymer backbone is what makes the fiber strong.** The aramid
 fibers in Kevlar are held to each other by hydrogen bonds, which is why Kevlar
 is stronger and stiffer than a polyester, held together only by weaker
 dipole bonds.

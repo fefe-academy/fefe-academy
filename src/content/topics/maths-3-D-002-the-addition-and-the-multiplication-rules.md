@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "Two rules do most of the work in probability: add when you want at least one of two things, and multiply when you want both."
 ---
-There are two rules that between them answer most probability questions, and the whole trick is telling which one you need. The **addition rule** is for "at least one of these", and the **multiplication rule** is for "both of these", and choosing wrongly between them is the single most common error in the subject.
+Which probability rule should you use? There are two rules that between them answer most probability questions, and the whole trick is telling which one you need. The **addition rule** is for "at least one of these", and the **multiplication rule** is for "both of these", and choosing wrongly between them is the single most common error in the subject.
 
-## The addition rule
+## What is the addition rule?
 
 For two events $A$ and $B$, the addition rule in its general form is:
 
@@ -22,7 +22,7 @@ $$
 
 The correction term matters whenever the events overlap. When they are mutually exclusive the intersection has probability zero and the rule collapses to the simple $P(A) + P(B)$.
 
-### Worked calculation: adding two events
+### How do you add the probabilities of two events?
 
 A card is drawn at random from a standard deck of 52. We want the probability that it is a heart or a king. There are 13 hearts and 4 kings, but the king of hearts is counted twice, so the overlap has 1 card in it.
 
@@ -32,7 +32,7 @@ $$
 
 The answer is about 0.31, and the naive answer of 17 over 52 would be too big.
 
-## The multiplication rule
+## What is the multiplication rule?
 
 For two events the multiplication rule is:
 
@@ -48,7 +48,7 @@ $$
 P(A \cap B) = P(A) P(B)
 $$
 
-### Worked calculation: independent events
+### How do you calculate probabilities for independent events?
 
 A fair die is rolled twice and we want both scores to be 6. The rolls are independent, so the probability is $\frac{1}{6} \times \frac{1}{6} = \frac{1}{36}$.
 
@@ -60,7 +60,7 @@ $$
 
 The answer is about 0.54.
 
-## Conditional probability
+## What is conditional probability?
 
 The conditional probability $P(A \mid B)$ is defined by the proportion of $B$'s outcomes that are also in $A$:
 
@@ -70,7 +70,7 @@ $$
 
 That is worth reading carefully, because it is a ratio of two probabilities and not a probability itself, and it is only defined when $P(B) > 0$.
 
-### Worked calculation: conditional probability from a table
+### How do you calculate conditional probability from a table?
 
 A class of 30 students is tested and 18 study science and 12 do not, and 15 of the science students and 6 of the others pass. We want the probability that a student who passes studied science.
 
@@ -78,27 +78,27 @@ The number who pass is $15 + 6 = 21$, and of those 21, 15 studied science, so th
 
 The other direction, the probability that a science student passes, is $\frac{15}{18} = 0.83$. The two are different numbers, and swapping them is the classic mistake, and they would only be equal if passing and studying were independent.
 
-## Tree diagrams
+## What is a tree diagram used for?
 
 When a problem involves several stages, a **tree diagram** keeps the picture straight. Each branch is labeled with a conditional probability, and the probability of a route is the product along it, and the probability of the whole event is the sum over the routes that produce it.
 
-### Worked calculation: a tree
+### How do you calculate probability with a tree?
 
 A factory has two machines. The first machine is 90% reliable, and if the first passes then the second is 95% reliable, but if the first fails the second is only 50% reliable because it is given a damaged part. We want the probability that a component passes both.
 
 The route through a good first machine has probability $0.9 \times 0.95 = 0.855$. The route through a bad first machine has probability $0.1 \times 0.50 = 0.05$. Adding them gives $0.855 + 0.05 = 0.905$, so about 90.5% of components pass, which is better than the naive $0.9 \times 0.95 = 0.855$ and worse than $0.9$ alone.
 
-## Independence is a statement about information
+## What does independence say about information?
 
 It is worth being clear about what independence means, because it is not the same as being unrelated. Two events are independent when the probability of one is the same whatever you know about the other, and that is a statement about **information**, not about physical connection.
 
 Two events can be independent without having anything to do with each other in the physical world. A fair coin and a fair die are independent because the die knows nothing about the coin. A person's height and their taste in music are independent in the mathematical sense if knowing one tells you nothing about the other, which is a claim you would test with data rather than assume.
 
-### Worked calculation: testing independence
+### How do you test for independence?
 
 In a class of 40 students, 20 study French and 20 study German, and 12 study both. If the two were independent then the number studying both would be $\frac{20 \times 20}{40} = 10$, because $P(\text{French}) \times P(\text{German}) = \frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$, and a quarter of 40 is 10. The observed number is 12, not 10, so the events are not independent, and students who study French are somewhat more likely to study German.
 
-## Which rule do I use
+## Which rule should I use?
 
 The test is the wording of the question. "At least one", "or", "either" all ask for the addition rule. "Both", "and", "exactly" all ask for the multiplication rule.
 

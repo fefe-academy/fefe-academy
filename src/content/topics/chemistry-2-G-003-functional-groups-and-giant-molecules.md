@@ -10,17 +10,15 @@ video: null
 duration: null
 cover: "A small group of atoms decides what a molecule does, and a few thousand of those molecules in a row give you a bucket."
 ---
-Swap one hydrogen for a hydroxyl group and a gas becomes a liquid that mixes
-with water. String a few thousand of those molecules end to end and you
-get a plastic.
+What can functional groups do? Swap one hydrogen for a hydroxyl group and a gas becomes a liquid that mixes with water. String a few thousand of those molecules end to end and you get a plastic.
 
 Both tricks come from the same small piece of the molecule, and that
 piece has a name.
 
-## The part that decides
+## What does a functional group decide?
 
 **A functional group is any substituent or moiety in a molecule that
-causes the molecule's characteristic chemical reactions.** And the same
+causes the molecule's characteristic chemical reactions.** The same
 functional group will undergo the same or similar chemical reactions
 regardless of the rest of the molecule's composition.
 
@@ -35,7 +33,7 @@ that interact strongly with each other. When a group is more
 electronegative than the atoms it hangs from, it becomes polar, and the whole
 molecule becomes polar with it.
 
-## The groups you will meet most
+## Which functional groups will you meet most?
 
 | group | formula | family | what it does to the molecule |
 |---|---|---|---|
@@ -55,7 +53,7 @@ molecule becomes polar with it.
 −al for an aldehyde, −one for a ketone, −oic acid for a carboxylic acid, and
 −oate for an ester.
 
-## Giant molecules
+## What are giant molecules?
 
 **A polymer is a substance or material that consists of very large
 molecules, or macromolecules, that are constituted by many repeating
@@ -80,7 +78,7 @@ The same idea runs through nature: cellulose is the main constituent of
 wood and paper, and wool, silk and natural rubber are all polymers, and so
 are DNA and the proteins.
 
-## Worked calculation
+## How do you calculate molar masses and percentage composition?
 
 **The calculation is easier than it looks, because the two ways of
 building a chain differ in whether mass is lost.** The molar masses first.
@@ -141,7 +139,7 @@ $M_{\text{repeat}} = M_{\text{acid}} + M_{\text{diol}} - 2 M_{\text{water}}$.
 directly gives $10(12.011) + 8(1.008) + 4(15.999) = 192.17$ g/mol, so the
 two routes agree.
 
-## What the molar mass cannot tell you
+## What can molar mass not tell you?
 
 The molar mass predicts nothing about behavior, because the arrangement
 decides that. Ethanol and dimethyl ether are both C₂H₆O at 46.07 g/mol,
@@ -152,7 +150,7 @@ A short alcohol and a long one carry the same hydroxyl group, and the
 long one boils far higher and dissolves far less, because the chain grows
 while the group stays the same size.
 
-## How many repeat units are in a chain
+## How many repeat units are in a chain?
 
 The molar mass of a chain divided by the molar mass of its repeat unit
 is the number of units in it:

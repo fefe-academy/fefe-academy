@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "The substances you handle every day, and what they are actually doing at the atomic level."
 ---
-Soap, baking soda, bleach, vinegar, salt. Five things in a kitchen
-cabinet, and between them they cover most of what chemistry is about.
+What is everyday chemistry? Soap, baking soda, bleach, vinegar and salt: five things in a kitchen cabinet; between them they cover most of what chemistry is about.
 
 This lesson is about everyday chemistry — what these things are, what
 they are made of, and what they do.
 
-## Water and salt
+## What are the properties of water and salt?
 
 **Water is the most important substance on Earth, and the most unusual.**
 It is the only common substance that is a liquid at room temperature and
@@ -39,7 +38,7 @@ sodium cation, and the slightly positive hydrogen end wraps around a
 chloride anion. **That is why salt dissolves in water and not in
 petrol**, which is non-polar and cannot do that job.
 
-## Baking soda and vinegar
+## What do baking soda and vinegar do?
 
 **Baking soda.** NaHCO₃.
 
@@ -73,7 +72,7 @@ $$
 demonstration of an acid reacting with a carbonate, and it is the reason
 the bicarbonate volcano works.
 
-## Soap and bleach
+## How do soap and bleach work?
 
 **Soap is a molecule with two ends that do opposite things.**
 
@@ -104,7 +103,7 @@ gas**, which is poisonous. This is not a theoretical warning: it is one
 of the commonest causes of accidental poisoning in the home, and it is
 why the label says not to mix with acids or ammonia.
 
-## The chemistry of cooking
+## What is the chemistry of cooking?
 
 A last one, because cooking is chemistry that most people do every
 day without noticing.
@@ -122,7 +121,7 @@ give different sugars and different colors.
 failing** — both are perfectly ordinary chemical reactions with atoms
 rearranged and nothing lost.
 
-## How much gas a spoonful makes
+## How much gas does a spoonful make?
 
 The reaction equations tell you what comes out, and the moles tell
 you how much. A mole is a count, and for a solid the count is the
@@ -136,7 +135,7 @@ $n$ is the amount in moles, and $m$ is the mass in grams. $M$ is
 the molar mass in grams per mole, which for sodium bicarbonate is 84.0.
 One mole of any gas at room temperature fills about 24 liters.
 
-### Worked calculation
+### How do you calculate the gas a spoonful makes?
 
 A cook tips 5.0 g of baking soda into a bowl and pours vinegar over
 it.
@@ -158,7 +157,7 @@ $0.0595 \times 44.0 = 2.62$ g, and 2.62 g is about half of the 5.0 g of
 powder, which is what the ratio of the two molar masses, 44.0 over 84.0,
 predicts.
 
-## Why the oven and the bowl do not match
+## Why do the oven and the bowl not match?
 
 The two equations in this lesson give different amounts of gas from
 the same spoonful, because the oven reaction makes one molecule of carbon

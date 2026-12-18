@@ -8,9 +8,9 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "When an experiment is a sequence of yes-or-no trials, the number of successes has a distribution with a name and a formula. And for large numbers of trials, a smooth bell curve takes over."
+cover: "When an experiment is a sequence of yes-or-no trials, the number of successes has a distribution with a name and a formula. For large numbers of trials, a smooth bell curve takes over."
 ---
-A **Bernoulli trial** is a single experiment with only two possible outcomes, usually called a success and a failure, with the success having probability $p$. A **Bernoulli process** is a sequence of such trials that are independent of each other and have the same $p$ every time. The number of successes in $n$ trials then has a **binomial distribution**, written $X \sim B(n, p)$.
+What is a binomial distribution? A **Bernoulli trial** is a single experiment with only two possible outcomes, usually called a success and a failure, with the success having probability $p$. A **Bernoulli process** is a sequence of such trials that are independent of each other and have the same $p$ every time. The number of successes in $n$ trials then has a **binomial distribution**, written $X \sim B(n, p)$.
 
 This is one of the most used distributions in the sciences, because so many experiments are exactly of this shape. A coin toss, a blood test, a manufacturing item passing inspection, a photon being detected, a patient recovering after an operation.
 
@@ -18,7 +18,7 @@ The binomial model assumes the trials are independent, and that is exactly what 
 
 Sampling 20 of 200 items from a production line where 10% are defective gives a slightly different answer from the binomial, and the binomial overstates the spread because it pretends the draws are more independent than they are.
 
-## The probability of exactly k successes
+## What is the probability of exactly k successes?
 
 The probability of getting exactly $k$ successes in $n$ trials is:
 
@@ -28,7 +28,7 @@ $$
 
 The three parts of the formula each have a meaning. $\binom{n}{k}$ counts the ways to choose which $k$ of the $n$ trials are the successes. $p^k$ is the probability of those $k$ successes happening. $(1-p)^{n-k}$ is the probability of the other $n - k$ trials failing. The binomial coefficient is often written "n choose k" and is the number of ways of picking $k$ objects from $n$ without regard to order.
 
-### Worked calculation: a binomial probability
+### How do you calculate a binomial probability?
 
 A fair coin is tossed 5 times and we want the probability of exactly 3 heads. $n = 5$, $k = 3$ and $p = 0.5$, and $\binom{5}{3} = 10$, so:
 
@@ -38,7 +38,7 @@ $$
 
 The three parts of the formula say it plainly: there are 10 ways to arrange 3 heads in 5 tosses, and each particular arrangement has probability $\frac{1}{32}$, and 10 over 32 is 0.3125.
 
-## The mean and the variance
+## What are the mean and the variance?
 
 The binomial distribution has a mean and a variance that you can write down without any calculation:
 
@@ -48,11 +48,11 @@ $$
 
 The mean $np$ makes sense, because if every trial succeeds with probability $p$ then over $n$ trials you expect about $np$ successes. The standard deviation is $\sqrt{np(1-p)}$.
 
-### Worked calculation: the mean as a prediction
+### How can the mean be used as a prediction?
 
 A factory makes items with a 4% defect rate and a day's output is 500 items. The expected number of defects is $500 \times 0.04 = 20$, and the standard deviation is $\sqrt{500 \times 0.04 \times 0.96} = \sqrt{19.2} = 4.4$. A day with 20 defects is entirely ordinary, and a day with 40 defects would be more than four standard deviations away and worth investigating.
 
-## The normal approximation
+## What is the normal approximation?
 
 When $n$ is large the binomial distribution is very nearly the smooth **normal distribution**, the bell curve, and using the bell curve instead of the exact formula saves a great deal of arithmetic.
 
@@ -60,11 +60,11 @@ The normal curve is described by two numbers, its **mean** $\mu$ and its **stand
 
 The normal curve is symmetric about its mean, and about 68% of its area lies within one standard deviation, about 95% within two, and about 99.7% within three. Those three numbers are the **68-95-99.7 rule**, and they are worth memorizing because they let you estimate a probability without any tables at all.
 
-### Worked calculation: a normal approximation
+### How do you calculate using a normal approximation?
 
 A coin is tossed 100 times and we want the probability of between 45 and 55 heads. The mean is $100 \times 0.5 = 50$ and the standard deviation is $\sqrt{100 \times 0.5 \times 0.5} = 5$. The range from 45 to 55 is one standard deviation on either side of the mean, and the 68-95-99.7 rule says about 68% of the mass lies there.
 
-## The normal curve itself
+## What is the normal curve itself?
 
 It is worth saying what the normal distribution actually is, because it is defined by a formula that comes out of a differential equation rather than out of a counting argument.
 
@@ -78,11 +78,11 @@ A density is not a probability, it is a probability per unit of $x$, and the pro
 
 The **standard normal distribution** is the special case with $\mu = 0$ and $\sigma = 1$, and its density is $\frac{1}{\sqrt{2\pi}}e^{-z^2/2}$, where $z$ is the standardized value $z = \frac{x - \mu}{\sigma}$. Every normal distribution can be turned into the standard one by that substitution, and that is why there is only ever one table of normal probabilities in existence.
 
-### Worked calculation: standardizing
+### How do you standardize a value?
 
 A measurement is normally distributed with mean 250 and standard deviation 5, and you want the probability that a reading is above 260. The standardized value is $z = \frac{260 - 250}{5} = 2$, and the probability above 2 standard deviations is about 2.3%, by the 68-95-99.7 rule.
 
-## The continuity correction
+## What is the continuity correction?
 
 There is one subtlety that catches people out. The binomial distribution is made of separate spikes at whole numbers, and the normal is a smooth curve, and so when you want the probability of "at least 45 heads" using the normal you must ask for "at least 44.5 heads" instead, because 45 is a whole number and the boundary has to be moved to the nearest gap between the spikes. That adjustment is the **continuity correction**, and skipping it makes the answer slightly wrong.
 

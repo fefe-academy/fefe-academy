@@ -10,12 +10,11 @@ video: null
 duration: null
 cover: "How to run an experiment that proves something, and how to be honest about whether it did."
 ---
-An experiment is not a demonstration. A demonstration shows you what
-happens. An experiment tests an idea, and it can come out wrong.
+What is an experiment? An experiment is not a demonstration: a demonstration shows you what happens; an experiment tests an idea, and it can come out wrong.
 
 This is the last lesson of Level 1, and it is about how to do the work.
 
-## The difference
+## What is the difference between the two?
 
 The difference is the whole point.
 
@@ -31,7 +30,7 @@ If the result does not match the prediction, one of two things is true:
 your idea was wrong, or your experiment was wrong. **Finding out which is
 the actual work.**
 
-## The method
+## What are the steps of the method?
 
 **Step one: a question, not a topic.** "Does temperature affect the
 volume of a gas?" is a question. "Gas volume" is a topic.
@@ -63,7 +62,7 @@ values you never measured.
 **Step seven: evaluate.** This is the part everybody skips and the part
 that shows whether you understood what you did.
 
-## The good experiments
+## What are examples of good experiments?
 
 Here are four that teach the method by being good at it.
 
@@ -86,7 +85,7 @@ the data.
 measure how far it goes. Then repeat with different masses and get
 the same answer, which is the point.
 
-## Measuring, honestly
+## How should you measure honestly?
 
 Here is the part that most separates a good experiment from a
 flawed one.
@@ -108,7 +107,7 @@ pendulum's period depends on its length, but it also depends slightly on
 the amplitude and on the local gravitational field. A good experimenter
 notes that, and either controls it or states it.
 
-## Evidence and conclusions
+## How do evidence and conclusions connect?
 
 Then the last part, which is where a lot of marks are won or lost.
 
@@ -129,7 +128,7 @@ experiment tested that.
 conclusion**, provided you say what you expected and what you got, and
 what you think the discrepancy means.
 
-## Evaluating the experiment
+## How do you evaluate the experiment?
 
 The evaluation is where you show you understand the limits of your
 own work.

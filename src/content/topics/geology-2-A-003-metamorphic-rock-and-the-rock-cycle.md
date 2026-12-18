@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Metamorphic rock is rock that changed in the solid state, and the minerals it grew tell you exactly how hot and how squeezed it was."
 ---
-Metamorphic rock is rock that was changed without ever melting, and the reason it can change without melting is that the solid state is not rigid.
+What is metamorphic rock, and why can it change without melting? Metamorphic rock is rock that was changed without ever melting, because the solid state is not rigid.
 
 Rocks deform. They deform in three ways at once: they can change shape without changing volume, they can change volume by losing material, and they can recrystallize, which is the real business and the one that makes new minerals.
 
 The melting point of most rocks is between 600 and 1,200 degrees Celsius, and below that the same rock can be squashed and heated and turn into something else entirely.
 
-## What the pressure does
+## What does pressure do to rock?
 
 Pressure in the crust comes from three sources, and they behave differently.
 
@@ -28,7 +28,7 @@ Pressure in the crust comes from three sources, and they behave differently.
 
 Metamorphism needs one more ingredient, and it is heat, and the source of that heat is threefold: the heat of the Earth itself, the heat of the magma intruding into the crust, and the heat of friction from the shearing of a fault.
 
-## Grade and index minerals
+## What are grade and index minerals?
 
 Metamorphic rocks are described by their **grade**, which is how far the change has gone.
 
@@ -40,7 +40,7 @@ The **index minerals** are the ones that appear at a particular grade and then d
 
 The metamorphic grade is therefore a thermometer that survived the rock.
 
-## Foliated and non-foliated
+## How do foliated and non-foliated rocks differ?
 
 The other dividing line is **texture**, and it is the one that tells you what kind of pressure did the work.
 
@@ -52,11 +52,11 @@ Marble is the standard non-foliated example: it is limestone that was recrystall
 
 Quartzite is the other one, and it is quartz sandstone whose quartz grains have been welded together by the growth of new quartz between them, and it is much harder than the sandstone it came from.
 
-## Worked calculation: reading the pressure from the rock
+## How do you read pressure from a rock?
 
 The pressure at depth can be estimated from the rock itself, and there is a neat way to do it using the thickness of the crust and the density of the rock.
 
-### Worked calculation
+### How deep was the schist?
 
 Suppose you find a schist whose index minerals include garnet and whose foliation is strongly developed, and you want to know roughly how deep it was.
 
@@ -72,7 +72,7 @@ The check works: the mineral and the estimate agree, and you can trust the depth
 
 The pressure also tells you the direction, in the sense that a strongly foliated rock at that pressure is telling you that the stress was directed, which means the rock was in a zone of shear, which means it was near a fault or a mountain belt.
 
-## The cycle, closed
+## How does the rock cycle close?
 
 Metamorphic rock completes the loop, and the cycle is now closed.
 

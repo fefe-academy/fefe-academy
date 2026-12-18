@@ -10,16 +10,13 @@ video: null
 duration: null
 cover: "Almost every potential looks like a spring near equilibrium, which is why one exactly solvable system describes molecules, crystals and nuclei alike."
 ---
-The spring on the kitchen scales is a classical harmonic oscillator, and so is
-the pendulum in a clock. Both of them, when you apply quantum mechanics
-to them, turn into something with a ladder of energy levels, a ground state
-that is not at rest, and a set of wavefunctions with names.
+What happens when you apply quantum mechanics to a classical harmonic oscillator? The spring on the kitchen scales is a classical harmonic oscillator, and so is the pendulum in a clock; when you apply quantum mechanics to them, both turn into something with a ladder of energy levels, a ground state that is not at rest, and a set of wavefunctions with names.
 
 The quantum harmonic oscillator is the one quantum system whose exact
 solution is known in closed form. For that reason it is where most
 people meet quantum mechanics properly.
 
-## Why it is the important model
+## Why is it the important model?
 
 **The quantum harmonic oscillator is the quantum-mechanical analog of the
 classical harmonic oscillator, and because an arbitrary smooth potential
@@ -30,7 +27,7 @@ quantum mechanics.**
 That last clause is the deep one. It means that almost every
 quantum system, at small enough amplitude, behaves like this one.
 
-## The Hamiltonian
+## What is the Hamiltonian?
 
 The classical oscillator has a Hamiltonian
 
@@ -56,7 +53,7 @@ $$
 That single formula contains four of the strangest results in quantum
 mechanics.
 
-## Four things the spectrum tells you
+## What four things does the spectrum tell you?
 
 The first is that the energies are quantized. Only
 integer-plus-half multiples of $\hbar\omega$ are allowed, and this is a
@@ -92,7 +89,7 @@ $\langle p \rangle = 0$ for every level, by the symmetry of the problem.
 The fourth is that the levels are nondegenerate, so every eigenvalue
 is associated with exactly one state.
 
-### Worked calculation: the spacing of a molecular vibration
+### How do you calculate a molecular vibration's spacing?
 
 The stretching vibration of an H-H bond in a hydrogen molecule is
 approximately a harmonic oscillator with a force constant of about 575 N/m
@@ -121,7 +118,7 @@ That number is a real experimental measurement. The infrared
 absorption spectrum of hydrogen molecules shows lines separated by exactly
 1.72 eV, and the same number comes out of the model.
 
-### Worked calculation: the ground state of a simple oscillator
+### How do you calculate a simple oscillator's ground state?
 
 Take an oscillator with $m = 0.50$ kg and $k = 200$ N/m, the same
 spring from before. $\omega = \sqrt{200/0.50} = 20$ rad/s.
@@ -145,7 +142,7 @@ $$
 That is far smaller than a nucleus, and that is why the classical world
 looks classical.
 
-## The ladder operator method
+## How does the ladder operator method work?
 
 There is a shortcut, and it was developed by Paul Dirac. Instead of
 solving the differential equation, you define two operators, $\hat{a}$ and
@@ -164,7 +161,7 @@ This is the method that gave Dirac the ladder picture of the
 hydrogen atom, and later the creation and annihilation operators of quantum
 field theory.
 
-## Where the classical world comes back
+## Where does the classical world come back?
 
 The last piece is the correspondence principle. In the ground state,
 the probability density is concentrated at the origin, so the particle

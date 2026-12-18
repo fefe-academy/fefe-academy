@@ -10,9 +10,7 @@ video: null
 duration: null
 cover: "A wave on a string moves at the square root of tension over mass per meter, and you can derive that from scratch."
 ---
-A stretched guitar string and a plank of steel carry a wave in exactly the
-same way: a disturbance travels along the material, and the material
-itself barely moves.
+How do a stretched guitar string and a plank of steel carry a wave? They do so in exactly the same way: a disturbance travels along the material, and the material itself barely moves.
 
 The speed of that disturbance is not a property of the material alone.
 It is a competition between the thing pulling the material back toward
@@ -21,7 +19,7 @@ its rest position and the amount of material there is to pull.
 This lesson is about that competition, and about the wave equation it
 produces.
 
-## The wave equation again, and what it hides
+## What does the wave equation hide?
 
 **The wave equation relates the speed of a wave to its frequency and
 wavelength: $v = f\lambda$.**
@@ -45,7 +43,7 @@ along a vibrating string is directly proportional to the square root of
 the tension of the string divided by the linear mass density: $v =
 \sqrt{T/\mu}$, where $\mu$ is the mass per unit length of the string.**
 
-## Where the two come from
+## Where do the two wave-speed formulas come from?
 
 **The reason both have a square root is the same, and it is worth
 seeing rather than being told.**
@@ -75,7 +73,7 @@ $$
 
 
 **Then, for a wave of the form $y = A\sin(kx - \omega t)$, the
-coefficient in front of the spatial derivative is $v^2$.** So
+coefficient in front of the spatial derivative is $v^2$.** 
 $v^2 = T/\mu$ and therefore $v = \sqrt{T/\mu}$.
 
 **Notice what fell out on the way.** The restoring force grew with
@@ -83,7 +81,7 @@ the slope, and the mass being moved grew with the amount of material.
 The speed is the square root of the ratio, and nothing else in the
 physics entered.
 
-## Worked example
+## How do you calculate wave speed in a string?
 
 **A steel guitar string has a tension of 60 N and a mass per unit
 length of $6.0 \times 10^{-4}$ kg/m. How fast does a wave travel along
@@ -117,7 +115,7 @@ string compared with a solid block of metal.
 faster, about 447 m/s.** That is why turning a tuning peg tightens the
 pitch rather than just changing the note by a semitone.
 
-## What the formula predicts
+## What does the formula predict?
 
 **The ratio structure of the formula makes two predictions that are
 easy to check.**
@@ -149,7 +147,7 @@ $$
 instrument ever built.** Length, tension and mass per unit length are
 the three things a maker chooses.
 
-## The other kind of wave speed
+## What is the other kind of wave speed?
 
 **It is worth putting the two media side by side, because the
 structure is identical.**

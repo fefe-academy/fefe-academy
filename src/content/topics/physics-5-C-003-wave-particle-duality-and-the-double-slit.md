@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Fire one electron at a time through a slit and the interference pattern still appears. It is the sharpest experiment in physics."
 ---
-Send one electron at a time through a double slit and hit a screen. You
-would expect a scatter of dots with no pattern at all. That is what you
-get at first. Keep going, and after a few thousand electrons a
-pattern emerges out of the noise, and it is the interference pattern.
+What happens if you send one electron at a time through a double slit and hit a screen? You would expect a scatter of dots with no pattern at all. That is what you get at first. Keep going, and after a few thousand electrons a pattern emerges out of the noise, and it is the interference pattern.
 
 Nothing about the experiment changed between the first electron and
 the last. The only thing that changed was the number of electrons.
 
-## Two histories, both true
+## How did physics discover the same thing twice?
 
 The history of this is physics discovering the same thing twice, in
 opposite order.
@@ -61,7 +58,7 @@ which one you see depends on what you measure.
 
 
 
-## The classical double slit
+## How does the classical double slit work?
 
 Before the quantum version, the ordinary optics. Illuminate two
 parallel slits with a single laser. If the slit width is much less
@@ -81,7 +78,7 @@ $$
 w = \frac{z\lambda}{d}
 $$
 
-### The numbers
+### How do you calculate the fringe spacing here?
 
 With slits separated by 0.5 mm, a laser of wavelength 0.6 μm, and a
 screen 1 m away, the fringe spacing is
@@ -93,7 +90,7 @@ $$
 If the slit width $b$ is not negligible compared to the wavelength, the
 single-slit diffraction envelope has to be multiplied in as well.
 
-## The quantum version
+## What happens in the quantum double slit?
 
 Now the remarkable part. Illuminating the double slit with a very
 weak source produces single particles, detected one at a time as white
@@ -112,7 +109,7 @@ gleaned from thinking through the implications of this single experiment.
 He also proposed that if detectors were placed before each slit, the
 interference pattern would disappear.
 
-## Which path, and the quantum eraser
+## What is which-path information and the quantum eraser?
 
 That thought experiment took decades to realize. The naive version
 is impossible, because a photon cannot be detected without being
@@ -121,7 +118,7 @@ the 1970s.
 
 The result is the law of complementarity: **photons can behave as
 either particles or waves, but cannot be observed as both at the same
-time.** And an experiment in 1987 showed that partial information about
+time.** An experiment in 1987 showed that partial information about
 which path a particle took could be obtained without destroying the
 interference altogether, and the relation between the visibility of the
 pattern and the distinguishability of the paths became an inequality.

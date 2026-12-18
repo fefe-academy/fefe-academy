@@ -10,32 +10,30 @@ video: null
 duration: null
 cover: "The two kinds of charge, the law that governs them, and why adding them together is not adding them up."
 ---
-Every object you have ever touched has a huge number of charges in it.
-Almost all of them cancel out. Yet the net charge on that object can
-still be a few thousand electrons out of ten to the twenty-eight.
+What is electric charge, and how can an object have a net charge? Every object you have ever touched has a huge number of charges in it. Almost all of them cancel out. Yet the net charge on that object can still be a few thousand electrons out of ten to the twenty-eight.
 
 This is about charge itself.
 
-## Two kinds
+## What are the two kinds of electric charge?
 
 There are exactly two kinds of electric charge, and they are called
 positive and negative.
 
 You can define which is which by the behavior: **like charges repel, and
-unlike charges attract.** And that is not a definition of positive and
+unlike charges attract.** That is not a definition of positive and
 negative — it is a definition of the *interaction*, and the names are
 assigned by convention.
 
 Here is the conservation law that follows from it.
 
-**The total charge of an isolated system is conserved.** And charge is
+**The total charge of an isolated system is conserved.** Charge is
 never created and never destroyed. It is transferred.
 
 That is why Franklin's kite worked the way it did. The cloud carried
 up a charge, the string carried it down, and the key delivered a spark.
 **Charge moved, and it did not appear.**
 
-## The strength of the interaction
+## How strong is the force between charges?
 
 Coulomb's law gives the force between two charges:
 
@@ -58,7 +56,7 @@ Note the sign. If $q_1$ and $q_2$ have the same sign, the force is
 repulsive — positive. If they have opposite signs, it is attractive —
 negative. The law handles both cases without a separate rule.
 
-## The thing about adding charges
+## What happens when you add charges?
 
 Here is the first law of electricity that surprises people, and it has
 a name: **charge is additive.**
@@ -66,7 +64,7 @@ a name: **charge is additive.**
 Add two positive charges and you get a bigger positive charge. Add a
 positive and a negative and you get **less**, possibly nothing.
 
-**Adding charges does not mean adding their magnitudes.** And it means
+**Adding charges does not mean adding their magnitudes.** It means
 adding them algebraically.
 
 This is not true of most things. If you add two kilograms you get
@@ -74,7 +72,7 @@ two kilograms. If you add two temperatures you do not get twice the
 temperature — you get something in between, because temperature is an
 average. Charges behave like temperature in that respect, not like mass.
 
-## Why a charged object attracts
+## Why does a charged object attract things?
 
 This is the question everybody asks eventually: **why does a charged
 ruler pick up bits of paper, if the charges are all the same sign?**
@@ -88,18 +86,18 @@ The nearer negative charges now experience a stronger attraction than
 the further positive charges experience a repulsion — because the force falls
 off with the square of the distance, and the near charges are much nearer.
 
-**The net force is an attraction.** And the paper was neutral, and it is
+**The net force is an attraction.** The paper was neutral, and it is
 still neutral — it has not been charged. It has merely had its charges
 shifted a tiny amount.
 
 That is the same principle behind static electricity picking up your
 hair, and behind why a charged balloon sticks to a wall.
 
-## Fields
+## What is an electric field?
 
 Now the idea that ties it together.
 
-**The presence of a charge produces an electric field.** And the field is
+**The presence of a charge produces an electric field.** The field is
 the region around the charge where another charge would feel a force.
 
 An electric field is a real thing, not just a convenience. It has
@@ -118,11 +116,11 @@ $$
 The sign matters: a negative charge feels the force the other way.
 
 Here is the key step for what comes next: **the motion of charge
-carriers is an electric current, and it produces a magnetic field.** And
+carriers is an electric current, and it produces a magnetic field.** 
 charge makes a field. Moving charge makes a current. A current makes
 a magnetic field.
 
-## Charge comes in whole packets
+## Does electric charge come in whole packets?
 
 The smallest charge anyone has ever seen carried is the charge on one
 proton or one electron, and everything bigger is a whole number of those.
@@ -146,7 +144,7 @@ $Q$ is the charge in coulombs, and $I$ is the current in amperes, and
 $t$ is the time in seconds. One ampere is one coulomb every second, and
 that is the whole definition of the ampere.
 
-### Worked example
+### How do you work through an electric charge example?
 
 A current of 2.0 A flows through a lamp for 30 s. How much charge
 passes through, and how many electrons is that?

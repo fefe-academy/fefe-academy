@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Bonds breaking and bonds forming, and the two numbers that decide whether the reaction gives out heat or takes it in."
 ---
-Burning a gas hob. Two molecules of methane react with five of oxygen,
-and you get two of carbon dioxide and four of water.
+What actually happens at the level of the atoms? Atoms are rearranged: burning a gas hob, two molecules of methane react with five of oxygen, and you get two of carbon dioxide and four of water.
 
 What actually happens at the level of the atoms? This lesson is about
 that.
 
-## What a reaction is
+## What is a chemical reaction?
 
 **When chemical reactions occur, the atoms are rearranged and the reaction
 is accompanied by an energy change as new products are generated.**
@@ -36,11 +35,11 @@ sequence of individual sub-steps**, the so-called elementary reactions.
 reaction mechanism.** What looks like one reaction is often a chain of
 them, each with its own barrier.
 
-## Breaking and making
+## What happens when bonds break and form?
 
 Here is the part that explains the energy change.
 
-**Every reaction breaks some bonds and makes others.** And that is the
+**Every reaction breaks some bonds and makes others.** That is the
 whole accounting.
 
 **Breaking a bond takes energy.** You have to pull two atoms apart
@@ -60,7 +59,7 @@ $$
 **Whether that number is positive or negative decides the two kinds of
 reaction.**
 
-## Exothermic and endothermic
+## What are exothermic and endothermic reactions?
 
 **Some reactions produce heat and are called exothermic reactions.**
 
@@ -80,7 +79,7 @@ $$
 
 
 **Others may require heat to enable the reaction to occur, which are
-called endothermic reactions.** And these are written the other way:
+called endothermic reactions.** These are written the other way:
 
 
 $$
@@ -92,7 +91,7 @@ $$
 the enthalpy change ΔH is negative, because the system loses energy. In
 an endothermic reaction ΔH is positive.
 
-## The everyday examples
+## What are everyday examples of exothermic and endothermic reactions?
 
 **Exothermic: burning, and rusting.** Rusting is slow but it is the same
 kind of reaction — iron plus oxygen gives iron oxide, releasing heat
@@ -113,7 +112,7 @@ heat from the water around it, and the water gets cold.
 **Endothermic: thermal decomposition.** Heating calcium carbonate
 breaks it down, and the energy goes into the bonds of the products.
 
-## Reaction rates
+## How fast do chemical reactions happen?
 
 Then there is the speed of the reaction, which is a separate question
 from whether it is exothermic.
@@ -129,7 +128,7 @@ fractions of a second.**
 **For most reactions, the rate decreases as the reaction proceeds** —
 because the reactants are being used up, so there is less of them to react.
 
-## Redox
+## What is a redox reaction?
 
 One classification that cuts across all of it.
 
@@ -137,7 +136,7 @@ One classification that cuts across all of it.
 occur, or non-redox, in which neither occurs.**
 
 **Oxidation is the loss of electrons. Reduction is the gain of
-electrons.** And they always happen together, because every electron lost
+electrons.** They always happen together, because every electron lost
 by one atom is gained by another.
 
 **Most simple redox reactions may be classified as a combination, a
@@ -151,7 +150,7 @@ so electronegative.
 Burning methane is a redox reaction: the carbon is oxidized, the
 oxygen is reduced.
 
-## Metabolic pathways
+## What are metabolic pathways?
 
 Here is where this all ends up in living things.
 

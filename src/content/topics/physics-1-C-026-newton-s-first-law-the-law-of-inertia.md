@@ -10,15 +10,14 @@ video: null
 duration: null
 cover: "Why a bus jolt throws you forward, and why nothing keeps a puck moving except friction."
 ---
-The bus brakes. You lurch forwards. Nobody pushed you — the
-bus pushed itself, and you went on.
+Why do you lurch forwards when the bus brakes? The bus brakes, you lurch forwards, and nobody pushed you — the bus pushed itself, and you went on.
 
 Yet the law that explains it says you should have stayed exactly where
 you were. This is the first of Newton's three laws, and the one that
 sounds most obviously wrong until you have thought about it for five
 minutes.
 
-## The law
+## What does Newton's first law say?
 
 **An object stays at rest, or in motion at a constant speed in a straight
 line, unless acted upon by an unbalanced force.**
@@ -37,7 +36,7 @@ $$
 Read that as one sentence: when the acceleration is zero, the net force
 is zero. The whole of the first law follows from the second.
 
-## The bit that is not intuitive
+## Which part of the law is not intuitive?
 
 Here is the puzzle. A ball rolling on a table slows down and stops.
 The law says an object in motion stays in motion at a constant speed
@@ -55,7 +54,7 @@ tendency of an object to keep doing what it is already doing. A thing at
 rest wants to stay at rest, and a thing moving wants to keep moving at the
 same speed in the same direction.
 
-## The bus
+## Why do you lurch forwards when the bus brakes?
 
 Back to the bus. It brakes, the car slows down, and you keep going
 forward at the speed you had. The seatbelt is the unbalanced force that
@@ -70,7 +69,7 @@ That tells you something important. When the bus accelerates, what
 you feel is the force from the thing you are in contact with — the seat,
 the belt, the floor. The lurching is your inertia resisting the change.
 
-### Worked example
+### How do you work through the suitcase example?
 
 A suitcase stands on the floor of a train. The train pulls away, and
 the suitcase appears to fall backwards. Why?
@@ -90,7 +89,7 @@ started, and the train moves out from under it.
 *Step five, the check:* if the suitcase had been tied to the floor, the floor
 would have pushed it forward, and it would have accelerated with the train.
 
-## The law is about the net force, not about stillness
+## Is the law about net force or stillness?
 
 The law says nothing about objects at rest; those are just the case
 where the velocity happens to be zero. It does not say a moving object
@@ -107,7 +106,7 @@ object stays still too.
 
 The ice rink is where all of this gets checked out.
 
-### The ice rink
+### What does the ice rink demonstrate?
 
 The purest demonstration is a puck on frictionless ice. Push it
 once, gently, and it slides at the same speed, forever, in the same
@@ -115,7 +114,7 @@ straight line. Nothing pushes it along, and nothing keeps it moving
 either — the motion simply continues. This is why hockey pucks glide so
 far, and why a curling stone travels smoothly.
 
-## Galileo got there first
+## Did Galileo get there first?
 
 Newton was not the first to see this. Galileo, three hundred years
 earlier, noticed something odd about the ground: it is easier to keep a
@@ -127,13 +126,13 @@ chute, a ball, and a water bowl, and he measured how far the ball rolled
 after rolling down different heights. The pattern he found led directly
 to the first law.
 
-## The part that changes your mind
+## What changes your mind about the law?
 
 There is a deeper version of the law worth knowing, because it changes
 what "rest" means.
 
 The modern reading is this: **there is no way to tell, by any experiment
-inside a closed system, which of two observers is really moving.** And one
+inside a closed system, which of two observers is really moving.** One
 observer's state of rest is another observer's state of uniform motion in a
 straight line, and no experiment can say which is correct.
 
@@ -142,7 +141,7 @@ observer. Is the passenger sitting in the train, feeling nothing
 unusual. From inside the train everything is at rest — and that is just
 as true as your view.
 
-**There is no absolute standard of rest.** And motion only means anything
+**There is no absolute standard of rest.** Motion only means anything
 relative to something else. We say "the Earth is still" because it is
 convenient, and because the ground is in our reference frame, and the Earth
 is not going anywhere interesting.

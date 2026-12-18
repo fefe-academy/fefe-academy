@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The step most people get wrong in science is turning a curiosity into a testable statement. Here is how to do it, and how to tell a good hypothesis from a vague one."
 ---
-Most people's idea of how science works is that a scientist notices something, has a flash of insight, and is right. What actually happens is slower and much more useful, and the first step, turning a curiosity into something testable, is where most good ideas die.
+How does science actually work? Most people's idea of how science works is that a scientist notices something, has a flash of insight, and is right, but what actually happens is slower and much more useful: the first step, turning a curiosity into something testable, is where most good ideas die.
 
 This lesson is about that step.
 
-## Start with an observation, not a question
+## Should you start with an observation, not a question?
 
 It is worth being precise about the difference, because the two words get confused.
 
@@ -26,7 +26,7 @@ That distinction sounds pedantic and it is not, because the observation is the p
 
 The reason to prefer a measurable observation is that it cannot be argued with. "The plant in the corner looks leggy" is a description, and "the plant in the corner is 18 cm tall, the plant in the middle is 9 cm, and the corner plant has longer internodes" is a measurement, and the second one tells you what to measure next.
 
-## Turning an observation into a question
+## How do you turn an observation into a question?
 
 A good question is one that can be answered by observation, and this rules out most of the questions people find interesting.
 
@@ -38,7 +38,7 @@ The trick is to find the version of the question that is **measurable** and **an
 
 A useful test for any question is to ask whether you could design an experiment whose outcome would tell you the answer, and if you cannot describe what you would measure, the question is not ready.
 
-## Stating a hypothesis
+## How do you state a hypothesis?
 
 A hypothesis is a **testable, falsifiable proposed explanation**. Both words matter.
 
@@ -52,7 +52,7 @@ There is an **if**, and there is a **then**, and there is a **because**, and the
 
 The **because** is the part that students drop and it is the part that makes the hypothesis scientifically interesting, because it ties the prediction to a mechanism, and a mechanism is what makes the result transferable to a situation you did not test.
 
-## The null hypothesis
+## What is the null hypothesis?
 
 There is one more statement you need, and it is the one that carries the weight, and it is the **null hypothesis**, which is the formal claim that there is no effect, that the difference you are looking for is not there.
 
@@ -64,7 +64,7 @@ The logic runs like this. You set up the experiment so that the null hypothesis 
 
 Crucially, and this is the point students always miss, **failing to reject the null hypothesis is not the same as proving the null hypothesis is true**. A small experiment with a big natural variation will fail to find a difference even when there is one, and so "no significant difference found" means "this experiment could not detect a difference", and not "there is no difference".
 
-## Making it falsifiable
+## How can a hypothesis be made falsifiable?
 
 A hypothesis has to be able to lose. This is called **falsifiability**, and it is the property that separates science from other ways of finding things out.
 
@@ -74,7 +74,7 @@ A common way to fail this is to state a hypothesis so broadly that it can absorb
 
 This is not a flaw in the method, it is the method working. The ability to say "this was wrong, and here is what we learned instead" is the engine that has produced most of what biology knows.
 
-## Writing it down properly
+## How should you write it down properly?
 
 A hypothesis is stronger when it predicts a **number** and a **direction**, and not just a difference.
 
@@ -82,7 +82,7 @@ A hypothesis is stronger when it predicts a **number** and a **direction**, and 
 
 This is what connects a hypothesis to the design of the experiment and to the statistics, because a hypothesis with a predicted effect size is what tells you how many plants you need.
 
-### Worked calculation: turning a prediction into a measurement
+### How do you turn a prediction into a measurement?
 
 Take a class growing plants under two conditions, and suppose the hypothesis predicts that the well-lit plants will be 20 percent taller.
 

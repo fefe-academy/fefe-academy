@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The membrane is a two-nanometer film that decides what the cell is exposed to, and osmosis is the physics that decides which side of it the water wants to be on."
 ---
-The plasma membrane is about 7 to 8 nanometers thick, which is a film ten thousand times thinner than a sheet of paper, and it is the boundary that makes a cell a cell rather than a bag of chemicals.
+What is the plasma membrane? It is about 7 to 8 nanometers thick, which is a film ten thousand times thinner than a sheet of paper, and it is the boundary that makes a cell a cell rather than a bag of chemicals.
 
 It is built as a bilayer of phospholipids with proteins embedded in it, and the model that describes it, the fluid mosaic model of Singer and Nicolson from 1972, is still the one that works.
 
-## The barrier and the gate
+## How does the membrane act as barrier and gate?
 
 The bilayer works because the phospholipid is amphipathic, and the hydrophilic head faces the water on both sides while the hydrophobic tails hide in the middle.
 
@@ -24,7 +24,7 @@ The cell's problem is that it needs those things, and the answer is the proteins
 
 There are channels, which make a hydrophilic pore through the membrane, and carriers, which bind a specific molecule and change shape to move it across, and pumps, which move a specific molecule against its concentration gradient using energy.
 
-## Osmosis: the movement of water
+## What is osmosis and how does water move?
 
 Osmosis is the diffusion of water through a semipermeable membrane, and it was first documented by Jean-Antoine Nollet in 1748, and the word comes from the Greek for push.
 
@@ -40,7 +40,7 @@ In a solution of sucrose that is more concentrated than the cell, the water leav
 
 The measurement of this is the standard way of finding the water potential of a tissue, and you weigh a cylinder of tissue before and after, and the percentage change in mass tells you which way the water went.
 
-## Water potential
+## What is water potential?
 
 Water potential is the number that puts everything on one scale, and it is the potential energy of water per unit volume, and it is measured in pascals or in megapascals.
 
@@ -58,7 +58,7 @@ The numbers in the soil are worth knowing, and at a potential of 0 kilopascals t
 
 In the air the numbers are far more negative, because dry air has a water potential of about minus 100 megapascals, and that difference between soil and air is what drives transpiration.
 
-## The kidney: osmosis made useful
+## How does the kidney make use of osmosis?
 
 The clearest demonstration that osmosis is a working part of a body comes from the kidney.
 
@@ -68,7 +68,7 @@ The reabsorption is osmosis driven by the active pumping of solutes, and the loo
 
 The aquaporins are the water channels, and they are gated, and they let water through faster than it would diffuse, and they are what make the reabsorption efficient enough to work.
 
-### Worked calculation
+### How do you calculate water potential from mass change?
 
 The mass change method is the practical one, and it is worth walking through carefully because the percentages are easy to get wrong.
 

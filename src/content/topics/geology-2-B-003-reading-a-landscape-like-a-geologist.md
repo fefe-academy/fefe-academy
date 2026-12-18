@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A landscape is a set of clues, and every one of them is a process that left its signature. Here is how to read the evidence."
 ---
-A landscape looks like scenery to most people. To a geologist it is a document with lines through it, and the reading is a matter of knowing which processes leave which signatures.
+How do geologists read a landscape? A landscape looks like scenery to most people. To a geologist it is a document with lines through it, and the reading is a matter of knowing which processes leave which signatures.
 
 This is a skill that transfers to any place you visit, and it is the first thing a geologist does on arriving anywhere.
 
-## Start with the big shape
+## Is the shape being built or destroyed?
 
 The first question is always the same: **is the shape being built or being destroyed?**
 
@@ -22,7 +22,7 @@ A mountain range with deep, steep-sided valleys cut into it is being destroyed, 
 
 A landscape that is being actively destroyed has **high relief**: sharp ridges, deep valleys, exposed rock everywhere. A landscape that has been mostly destroyed has **low relief**: gentle slopes, deep soil, few exposures.
 
-## Read the drainage
+## What does the drainage pattern tell you?
 
 The drainage pattern is the second thing, and it is the most diagnostic.
 
@@ -36,7 +36,7 @@ The drainage pattern is the second thing, and it is the most diagnostic.
 
 The drainage tells you about the rock. A resistant bed forms a ridge and a weak bed forms a valley, and that is the standard trick of the Appalachian Ridge and Valley province, where the ridge-and-valley pattern is simply the erosion of folded alternating sandstone and shale.
 
-## Read the rock
+## How do you read the rock and soil?
 
 The third question is what the rock is doing, and there are three common patterns.
 
@@ -50,7 +50,7 @@ Then there is the soil itself, and its thickness is a direct measure of how long
 
 The color of the soil often tells you about the rock below: red soils over oxidized iron-rich rocks, black soils over basalt or shale, pale soils over limestone.
 
-## Read the process that left the shape
+## Which process made this shape?
 
 The fourth question is the one that pulls it all together: **which process made this?**
 
@@ -62,13 +62,13 @@ If a flat-floored valley has no stream in it at all, then it might be a dry vall
 
 One more: a single isolated block of rock standing on a flat plain is probably a **rock pedestal**, and the flat plain around it was once at a higher level and has been lowered by erosion.
 
-## Worked calculation: the gradient of a river
+## How do you calculate the gradient of a river?
 
 The last piece of practical skill is quantitative, and it is the gradient, because a river's gradient controls what it can carry and how fast it flows.
 
 The gradient is the fall in height divided by the distance over which it happens.
 
-### Worked calculation
+### How do you calculate a river's gradient?
 
 A river flows from a source at 400 meters above sea level to its mouth at sea level, over a course of 320 kilometers. Its gradient is 400 divided by 320, which is 1.25 meters per kilometer.
 

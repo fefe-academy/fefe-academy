@@ -10,12 +10,9 @@ video: null
 duration: null
 cover: "Why there are three scales, what the Kelvin is really for, and how a thermometer is made to be trusted."
 ---
-There are three temperature scales in ordinary use, and they do not agree.
-The same water is twenty degrees on one, sixty-eight on another, and
-293 on the third. None of them is wrong. They are counting the same
-thing differently.
+Why do temperature scales disagree? There are three temperature scales in ordinary use, and they do not agree: the same water is twenty degrees on one, sixty-eight on another, and 293 on the third. None of them is wrong. They are counting the same thing differently.
 
-## What a scale needs
+## What does a temperature scale need?
 
 A temperature scale needs two things chosen: **the point chosen as
 zero degrees**, and **the size of one degree**.
@@ -23,7 +20,7 @@ zero degrees**, and **the size of one degree**.
 Everything else follows from those two choices. Which is why there is
 more than one scale — and why they are all measuring the same thing.
 
-## The Celsius scale
+## What is the Celsius scale?
 
 **Celsius** is the one most of the world uses for everyday measurement.
 It is an empirical scale that developed historically: zero degrees is the
@@ -36,7 +33,7 @@ Since the Kelvin was adopted as the SI base unit, Celsius has been
 redefined in terms of it. One degree Celsius is now exactly one kelvin in
 size, though the two scales differ numerically by an offset of 273.15.
 
-## The Fahrenheit scale
+## What is the Fahrenheit scale?
 
 **Fahrenheit** was made for a specific purpose, and it shows. Daniel
 Fahrenheit wanted a scale that did not produce absurdly small numbers
@@ -51,7 +48,7 @@ that is not the point.) 212 degrees is the boiling point of water.
 The scale is still used in the United States, and in weather forecasts
 and oven temperatures almost everywhere.
 
-## The Kelvin scale
+## What is the Kelvin scale?
 
 **Kelvin** is the one that matters in physics.
 
@@ -64,12 +61,12 @@ approached very closely, but not actually reached — the third law of
 thermodynamics says so, and it is one of the few absolute statements in
 physics.
 
-## Why the Kelvin is the right one
+## Why is the Kelvin scale the right one?
 
 This is the part that matters, and it is not just tidiness.
 
 **Temperature is a measure of the average kinetic energy of the
-particles.** And kinetic energy is proportional to $T$ — to the absolute
+particles.** Kinetic energy is proportional to $T$ — to the absolute
 temperature. The Kelvin scale is the one on which the energy is
 *directly* proportional to the number.
 
@@ -108,7 +105,7 @@ unreachable, and the whole scale is anchored to it. That gives the scale
 a physical meaning rather than an arbitrary one, and it is why the
 kelvin — not the Celsius or the Fahrenheit — is the base unit.
 
-## How a thermometer works
+## How does a thermometer work?
 
 The idea behind every thermometer is the same: find something that
 changes predictably with temperature, and use it.
@@ -133,7 +130,7 @@ thermostat and in a thermostat on a radiator.
 off a surface and work out the temperature from it. Instant, no contact,
 and they do not need to be attached to anything.
 
-## Calibrating a thermometer
+## How do you calibrate a thermometer?
 
 The last piece: a thermometer is only as good as its calibration.
 
@@ -146,13 +143,13 @@ thing is checked afterwards against reference thermometers kept at
 national standards laboratories, because a thermometer that is a fraction
 of a degree out will drift.
 
-## What the average cannot tell you
+## What can the average not tell you?
 
 That number is an average, and no single molecule has it. Some
 molecules move much faster than the average and some much slower, and
 every collision passes energy between them.
 
-## The mistake people make
+## What mistake do people make using Celsius?
 
 It is putting a Celsius number into a formula that wants kelvin. 
 a gas law or an energy sum goes wrong the same way, and at room

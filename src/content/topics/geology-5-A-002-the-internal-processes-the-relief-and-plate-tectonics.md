@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Relief exists because the Earth is trying to flatten itself. Here is the full argument, from mantle convection to the mountains on the horizon."
 ---
-The relief of the Earth is not a fixed property. It is the standing result of two opposed tendencies, one building and one destroying, and the whole of plate tectonics is the machinery of the first one.
+What produces the relief of the Earth? The relief of the Earth is not a fixed property; it is the standing result of two opposed tendencies, one building and one destroying, and the whole of plate tectonics is the machinery of the first one.
 
 This lesson puts the argument together, because at this level the pieces are not separate topics but one causal chain.
 
-## The chain, from the bottom up
+## What is the chain from the bottom up?
 
 The chain has five links.
 
@@ -30,7 +30,7 @@ The chain has five links.
 
 The result, at any moment, is the landscape.
 
-## The balance, quantified
+## How is the uplift-erosion balance quantified?
 
 This is the number that makes the whole thing physical.
 
@@ -44,7 +44,7 @@ Where uplift exceeds erosion, the mountains grow, and they grow for as long as t
 
 The practical consequence is that the **uplift rate sets the erosional rate**, through the feedback of relief on precipitation and on river gradients, and through the isostatic response, and that coupling is why mountain belts are such effective erosional machines.
 
-## The isostatic feedback
+## How does the isostatic feedback work?
 
 This is the part that is easy to miss, and it is the part that closes the loop.
 
@@ -54,11 +54,11 @@ The same works in the other direction. When a glacier builds up on a mountain, t
 
 The same feedback operates at continental scale. When a large area of continental crust thickens in an orogeny, it sinks into the mantle, and the surrounding regions rise in response, and that is part of why the Tibetan Plateau is so high and why the regions around it were uplifted.
 
-## Worked calculation: the lifetime of a mountain range
+## How do you calculate a mountain range's lifetime?
 
 Here is the calculation that closes the argument.
 
-### Worked calculation
+### What are the steps in the lifetime calculation?
 
 Take a mountain range with a mean elevation of 5,000 meters, uplifting at 5 millimeters per year, and eroding at 2 millimeters per year.
 
@@ -70,7 +70,7 @@ The time for the range to be destroyed if the uplift stopped and the erosion con
 
 The range has a characteristic lifetime of a couple of million years, and it is currently about 50 million years old, which is consistent with a range that is in a late stage of its life.
 
-### Worked calculation: the isostatic response to unloading
+### How do you calculate the isostatic response to unloading?
 
 Now the isostatic calculation, which is the one that surprises people.
 

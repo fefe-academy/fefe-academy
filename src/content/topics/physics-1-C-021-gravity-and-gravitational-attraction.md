@@ -11,24 +11,22 @@ duration: null
 exerciseSheet: "/exercises/episode-021-gravity-and-gravitational-attraction.pdf"
 cover: "The rule that governs every pull in the universe, why everything falls down, and how it was first measured."
 ---
-Put two heavy steel balls on a table, a few centimeters apart, and roll
-one gently towards the other. Now watch. As it gets close, the
-second ball starts to move — before the first one has ever touched it.
+How does gravity act between two masses? Put two heavy steel balls on a table, a few centimeters apart, and roll one gently towards the other. Now watch: as it gets close, the second ball starts to move — before the first one has ever touched it.
 
 That is gravity. An attraction between every mass in the universe
 and every other mass — and here we find out how strong it is, and how we
 finally measured it.
 
-## The rule
+## What is the rule for gravitational pull?
 
 Newton worked it out in 1687, and it is startlingly simple. Any
 mass attracts any other mass. The strength of the pull depends on two
 things only.
 
-**First: how much mass.** And more mass means a stronger pull. An
+**First: how much mass.** More mass means a stronger pull. An
 object with twice the mass pulls twice as hard.
 
-**Second: how far apart they are.** And this one is not a gentle rule.
+**Second: how far apart they are.** This one is not a gentle rule.
 Double the distance and the pull drops to a quarter of what it was.
 
 The pull grows with the product of the two masses, and it falls
@@ -53,7 +51,7 @@ times meters squared, divided by kilograms squared, which is exactly what
 the formula needs when you put in masses in kilograms and a distance in
 meters and want the answer in newtons.
 
-### Worked example
+### How do you calculate gravitational force?
 
 What is the gravitational force between two masses of 1.0 kg each,
 1.0 m apart?
@@ -72,7 +70,7 @@ and dividing that by $1.0^2$ gives $6.67 \times 10^{-11}$ N.
 mistake. Two one-kilogram masses a meter apart pull on each other with
 far less force than the weight of a small coin.
 
-## Why everything falls down
+## Why does everything fall down?
 
 If everything attracts everything, why does everything fall down?
 
@@ -87,7 +85,7 @@ and an enormous distance from the Earth's center.
 The rule is symmetrical. **The bigger mass pulls harder — and the
 bigger mass moves less.**
 
-## How weak gravity actually is
+## How weak is gravity actually?
 
 The weakness is the whole reason you can stand on the ground. The
 Earth's pull on you is about 700 newtons, and the pull of everything else
@@ -101,7 +99,7 @@ it is a very small number multiplied by an enormous amount of mass.
 gravity is not a strong force between small things, and it only looks
 strong from up close.
 
-## Where the law stops being simple
+## Where does the law stop being simple?
 
 The inverse-square rule holds when you are far enough from a mass that
 it looks like a point. Inside a mountain, or in a mine shaft, the mass
@@ -113,7 +111,7 @@ The square of the distance is a rule about the outside of a mass,
 and the inside is a different story. In a mine, the deeper you go, the
 less you weigh, and the scale down there agrees with you.
 
-## How it was first measured
+## How was the gravitational constant first measured?
 
 Newton's law was so hard to test that it was a hundred years before
 anybody managed to measure it.
@@ -131,7 +129,7 @@ that hardly anybody believed it was there at all. From that
 measurement he worked out a number for the strength of gravity itself —
 the gravitational constant.
 
-## A question for later
+## What question is left for later?
 
 Here is a thought experiment for later. If you found a planet ten
 times the radius of the Earth, would you weigh more, or less?

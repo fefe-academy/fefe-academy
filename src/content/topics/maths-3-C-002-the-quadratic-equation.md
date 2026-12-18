@@ -8,9 +8,9 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Every quadratic equation can be solved by one formula, and the formula is worth understanding rather than memorizing. And it turns up in every branch of the sciences."
+cover: "Every quadratic equation can be solved by one formula, and the formula is worth understanding rather than memorizing. It turns up in every branch of the sciences."
 ---
-A **quadratic equation** is an equation that can be rearranged into the standard form $ax^2 + bx + c = 0$, where $a$ is not zero. The word comes from the Latin for square, and the idea is that a quadratic always has two roots counted with multiplicity, even when the two roots turn out to be the same number.
+What is a quadratic equation? A **quadratic equation** is an equation that can be rearranged into the standard form $ax^2 + bx + c = 0$, where $a$ is not zero. The word comes from the Latin for square, and the idea is that a quadratic always has two roots counted with multiplicity, even when the two roots turn out to be the same number.
 
 The solution of such an equation is given by the **quadratic formula**:
 
@@ -20,13 +20,13 @@ $$
 
 That single line solves every quadratic that has ever been asked, and it is worth knowing where it comes from rather than treating it as a spell.
 
-## Where the formula comes from
+## Where does the quadratic formula come from?
 
 The formula is the **completing the square** done properly. You start with $ax^2 + bx + c = 0$, divide through by $a$ to get $x^2 + \frac{b}{a}x = -\frac{c}{a}$, and then you add $\frac{b^2}{4a^2}$ to both sides. The left side is now a perfect square, because $x^2 + 2\left(\frac{b}{2a}\right)x + \left(\frac{b}{2a}\right)^2 = \left(x + \frac{b}{2a}\right)^2$.
 
 You get $\left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2}$, and taking the square root of both sides and rearranging gives the formula.
 
-### Worked calculation: solving a quadratic with the formula
+### How do you solve a quadratic with the formula?
 
 The equation is $2x^2 - 7x + 3 = 0$. $a = 2$, $b = -7$ and $c = 3$, so the discriminant is $(-7)^2 - 4(2)(3) = 49 - 24 = 25$, and the square root of 25 is 5.
 
@@ -36,19 +36,19 @@ $$
 
 The two answers are $x = \frac{12}{4} = 3$ and $x = \frac{2}{4} = 0.5$. You check them: at $x = 3$, $2(9) - 21 + 3 = 0$, and at $x = 0.5$, $2(0.25) - 3.5 + 3 = 0$.
 
-## The three cases, decided by the discriminant
+## How does the discriminant decide the three cases?
 
 The quantity under the square root is the **discriminant**, $\Delta = b^2 - 4ac$, and it decides everything before you start.
 
 If $\Delta > 0$ there are two distinct real roots, and if $\Delta = 0$ there is one real root that counts twice, and if $\Delta < 0$ there are no real roots at all, and the two roots are complex conjugates of each other.
 
-### Worked calculation: reading the discriminant
+### How do you read the discriminant of a quadratic?
 
 The equation is $x^2 + 2x + 5 = 0$. The discriminant is $4 - 20 = -16$, which is negative, so there are no real roots. In fact the roots are $\frac{-2 \pm 4i}{2} = -1 \pm 2i$, and a quick check by multiplying them out: $(-1 + 2i)(-1 - 2i) = 1 + 4 = 5$, which is the constant term, as it must be.
 
 The name comes from the British mathematician James Joseph Sylvester, who coined the word in 1851.
 
-## Solving the equation the direct way
+## How can you solve the equation the direct way?
 
 Before reaching for the formula it is worth seeing that the equation can be solved by other routes, and that each route tells you something different.
 
@@ -62,17 +62,17 @@ $$
 
 Then $x - 3 = \pm 2$, so $x = 5$ or $x = 1$. The formula is exactly this process with the numbers left in the letters.
 
-## The formula, written for reading
+## How do you read the quadratic formula?
 
 It is worth knowing how to read the formula, because a formula you can read is a formula you can use on unfamiliar numbers. The numerator $-b \pm \sqrt{b^2 - 4ac}$ gives two values, one above and one below $-b/2a$, and the denominator $2a$ is twice the leading coefficient.
 
 The two roots always straddle the axis of symmetry $x = -b/2a$, and they are equally far from it, and that is the geometric meaning of the plus and the minus.
 
-### Worked calculation: a quadratic with awkward numbers
+### How do you solve a quadratic with awkward numbers?
 
 The equation is $3x^2 - 2x - 7 = 0$. The discriminant is $4 + 84 = 88$, and the square root of 88 is 9.38. The roots are $\frac{2 \pm 9.38}{6}$, which are $\frac{11.38}{6} = 1.90$ and $\frac{-7.38}{6} = -1.23$. The check: the roots should add to $\frac{2}{3} = 0.67$, and $1.90 + (-1.23) = 0.67$, which agrees.
 
-## The relation between the roots
+## What is the relation between the roots?
 
 There is a pair of facts about the roots that save a lot of arithmetic, and they are known as **Vieta's formulas**:
 
@@ -82,11 +82,11 @@ $$
 
 For $2x^2 - 7x + 3 = 0$ the roots must add to $\frac{7}{2} = 3.5$ and multiply to $\frac{3}{2} = 1.5$. Our roots 3 and 0.5 add to 3.5 and multiply to 1.5, so they check out.
 
-### Worked calculation: building a quadratic from its roots
+### How do you build a quadratic from its roots?
 
 You want the quadratic whose roots are 2 and $-3$. The sum is $-1$ and the product is $-6$, so the quadratic is $x^2 - (-1)x + (-6) = x^2 + x - 6$. Expanding $(x - 2)(x + 3)$ gives $x^2 + x - 6$, confirming it.
 
-## When a quadratic has no real answer
+## When does a quadratic have no real answer?
 
 A negative discriminant is not a failure, it is information. In physics a negative discriminant usually means the situation described cannot happen. If you set up the equation for the time at which a projectile hits the ground and the discriminant is negative, that means it never hits the ground.
 
@@ -96,7 +96,7 @@ A negative discriminant is also what tells you that a circuit will not oscillate
 
 The complex roots are not a failure of the mathematics either. When the discriminant is negative the two roots are of the form $p + qi$ and $p - qi$, and they are called **complex conjugates**, and they have the same real part and opposite imaginary parts. That symmetry is not an accident, because the coefficients of the equation are real and so the equation cannot distinguish between the two roots.
 
-## Quadratics in the sciences
+## How are quadratics used in the sciences?
 
 The quadratic equation is the algebra behind the projectile. A ball launched at speed $u$ at angle $\theta$ lands at a distance $R = \frac{u^2\sin 2\theta}{g}$, and that formula comes from solving a quadratic for the time of flight.
 

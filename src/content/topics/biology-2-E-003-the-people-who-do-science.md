@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Science is done by people, in teams, with funding and methods and peer review. Here is what the work actually involves and who does it."
 ---
-Science is often described as a method, and it is a method, and it is also a job, done by people, in institutions, with all the strengths and weaknesses that implies.
+What is science? It is often described as a method, and it is one, and it is also a job, done by people, in institutions, with all the strengths and weaknesses that implies.
 
 This lesson is about the people and the machinery, because understanding the machinery is part of understanding why a result is trustworthy.
 
-## The names behind the work
+## Who are the people behind the work?
 
 The great names are worth knowing, and so are the facts about how they worked.
 
@@ -28,7 +28,7 @@ The great names are worth knowing, and so are the facts about how they worked.
 
 The pattern in these stories is the same one. Good work by people who were not part of the establishment, and work that was ignored or dismissed for a long time, and then a later reappraisal.
 
-## What a working scientist actually does
+## What does a working scientist actually do?
 
 The honest list is less glamorous than the public image.
 
@@ -42,13 +42,13 @@ The honest list is less glamorous than the public image.
 
 **Supervising** students and postdocs, and **administering** grants and ethics approvals and equipment, and **peer reviewing** other people's papers. The emotional side of it. Science involves long periods of not knowing, and of being wrong in public, and **replication crisis** is the term for the discovery that a large fraction of published psychology results do not repeat, and the corrective work of the last decade has been substantial and is still going on.
 
-## Peer review
+## What is peer review and what does it do?
 
 **Peer review** is the evaluation of work by others in the same field, and it is the main quality control on the whole system. It began with **Henry Oldenburg** in the seventeenth century, and the journal *Nature* made it standard practice in 1973, and the term itself was first used in the early 1970s. What it actually does. Reviewers check whether the methods are sound, whether the analysis is correct, whether the conclusions follow from the data, and whether the work is worth publishing, and they check whether it is **reproducible**, which is the question that matters most. Its limitations. Review is done by busy people, often on their own time, and it is **unpaid** in most journals, and it is prone to **bias** toward established authors and toward positive results, and it is not a certificate of correctness. There are famous cases where a paper passed review and turned out to be fraudulent, and there are famous cases where a paper was rejected and turned out to be right. The newer arrangements. **Preprints**, where a paper is posted publicly before review, have spread rapidly and they speed up the spread of results, and they also expose unreviewed work to the public, which is a genuine tension.
 
 **Open peer review**, where the reviewer's identity is published, is growing, and so is the practice of **publishing the data and the code**, which makes replication much easier.
 
-### Worked calculation: how many studies a claim rests on
+### How many studies does a claim rest on?
 
 The arithmetic of evidence is worth doing, because it is counter-intuitive.
 
@@ -62,7 +62,7 @@ $
 
 **40 percent**. A group that runs 20 experiments has a 64 percent chance of at least one false positive, because $1 - (0.95)^{20} = 0.64$, and a group that runs 30 has a 79 percent chance. This is the arithmetic behind the replication crisis, and it is not a scandal about cheating. It is a straight consequence of testing many things and reporting the ones that reach a threshold, and the fix that the field adopted is **pre-registration**, which fixes in advance which analysis is the one that counts, and it is also why the number of replications needed rises as the effect gets smaller.
 
-## The structure of the system
+## How is the system structured?
 
 A paper has a fixed anatomy, and knowing it lets you read critically.
 
@@ -74,7 +74,7 @@ The **methods** are the part that must be detailed enough to replicate, and this
 
 The **results** are the numbers, and the **discussion** is the interpretation, and the two should be kept distinct, because the most common weakness in published papers is a discussion that overreaches the results. The wider system. **Replication** is the real test, and the **replication crisis** showed how much published work does not survive it, and there are now large consortium replication efforts in psychology, in cancer biology and in nutrition. Who does the work. There are far more **technicians, research assistants, data managers, PhD students and postdocs** than there are principal investigators, and the visible names on a paper are a small fraction of the people whose labor produced it, and that is a structural problem in how science is credited.
 
-## The culture
+## What is the culture of science like?
 
 The culture has been changing, and the changes are worth knowing about.
 

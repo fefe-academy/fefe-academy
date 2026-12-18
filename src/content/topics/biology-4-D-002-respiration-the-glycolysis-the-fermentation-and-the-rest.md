@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Splitting one glucose into two pyruvate is the oldest part of metabolism and the only part that works without oxygen, and everything else builds on it."
 ---
-Cellular respiration is one long oxidation of glucose, and it happens in four stages, and only the first of them works without oxygen, and that first stage is the one that works in every cell on Earth.
+Which stage of cellular respiration works without oxygen? Cellular respiration is one long oxidation of glucose, and it happens in four stages, and only the first of them works without oxygen, and that first stage is the one that works in every cell on Earth.
 
 The four stages are glycolysis, the link reaction, the Krebs cycle and the electron transport chain, and the first of them happens in the cytosol and the other three in the mitochondrion.
 
-## Glycolysis
+## What does glycolysis do?
 
 Glycolysis converts one glucose into two pyruvate, and it was the first pathway to be fully worked out, and it took nearly a century, from Buchner's fermentation experiments in the 1890s through Harden and Young's work in 1905 to 1911 and Meyerhof's linking of the pieces in the 1920s.
 
@@ -28,7 +28,7 @@ Four more ATP are made, two per triose, by substrate-level phosphorylation, and 
 
 The molecule at the end is pyruvate, and it is the junction where the aerobic and anaerobic routes diverge.
 
-## The link reaction
+## What does the link reaction do?
 
 With oxygen available, pyruvate enters the mitochondrion and is converted to acetyl-CoA by the pyruvate dehydrogenase complex.
 
@@ -38,7 +38,7 @@ The enzyme works with five coenzymes, and the one derived from a vitamin is thia
 
 The irreversibility of this step is why fat cannot be converted back to carbohydrate, because the carbon is lost as carbon dioxide.
 
-## The Krebs cycle
+## What does the Krebs cycle do?
 
 The Krebs cycle, the citric acid cycle or the tricarboxylic acid cycle, oxidizes the acetyl group of acetyl-CoA back to carbon dioxide, and it does it in a cyclic shape because the oxaloacetate that starts it is regenerated at the end.
 
@@ -50,7 +50,7 @@ The cycle was worked out by Hans Krebs in the 1930s and 1940s, and it was the la
 
 The NADH and FADH2 made here carry the electrons to the last stage.
 
-## The electron transport chain
+## How does the electron transport chain make ATP?
 
 The electron transport chain is where the energy is actually harvested, and it works by pumping protons across the inner mitochondrial membrane and letting them flow back through an enzyme that makes ATP.
 
@@ -62,7 +62,7 @@ The gradient has a membrane potential of about minus 170 millivolts, and the tot
 
 The ATP synthase itself is a rotary motor, and the protons flow through it and turn it, and the rotation drives the catalytic sites.
 
-## Fermentation
+## What happens during fermentation without oxygen?
 
 Without oxygen, the pyruvate goes to fermentation instead, and the reason is that the electron transport chain needs oxygen as its final acceptor, and without it the NADH cannot be oxidized back to NAD+, and glycolysis would stop.
 
@@ -76,7 +76,7 @@ The yield is 2 ATP per glucose, against 30 to 32 for the aerobic route, and aero
 
 The disadvantage is the fuel, and the brain cannot use it, which is why sprinting and long-distance running feel completely different.
 
-### Worked calculation
+### How do you calculate the ATP yield per glucose?
 
 The ATP bookkeeping of one glucose is the calculation that ties the four stages together, and it is worth doing line by line.
 

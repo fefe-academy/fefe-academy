@@ -8,17 +8,17 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Some things grow by a factor, not by an amount, and those curves never flatten out. And the logarithm is the question you ask when you want to undo that growth."
+cover: "Some things grow by a factor, not by an amount, and those curves never flatten out. The logarithm is the question you ask when you want to undo that growth."
 ---
-A **linear** function adds the same amount for every step, and an **exponential** function multiplies by the same factor for every step. That difference sounds small and is enormous, because a linear function stays controllable while an exponential function grows faster and faster forever, or decays toward zero faster and faster.
+How does a **linear** function differ from an **exponential** function? A **linear** function adds the same amount for every step, and an **exponential** function multiplies by the same factor for every step; that difference sounds small and is enormous, because a linear function stays controllable while an exponential function grows faster and faster forever, or decays toward zero faster and faster.
 
 The **logarithm** is the function that undoes the exponential, and between them they describe radioactive decay, compound interest, bacterial growth, the pH scale, and the way the pressure drops with altitude in the atmosphere.
 
-## Exponential growth and decay
+## What are exponential growth and decay?
 
 An exponential function has the form $f(x) = a \times b^x$, where $a$ is the starting value and $b$ is the **base**, the factor by which the value changes for every unit of $x$. When $b > 1$ the function grows, and when $0 < b < 1$ it decays.
 
-### Worked calculation: growth and decay
+### How do you calculate growth and decay?
 
 A culture of bacteria doubles every hour, and starts with 500 cells. The number after $n$ hours is:
 
@@ -30,11 +30,11 @@ After 10 hours that is $500 \times 1024 = 512{,}000$ cells, and the arithmetic i
 
 The same shape with a base below 1 describes decay.
 
-## The natural exponential and the number e
+## What are the natural exponential and the number e?
 
 There is one exponential function with a special status. It is written $e^x$, where $e \approx 2.71828$ is **Euler's number**, and it is the base of what is called the **natural exponential function**. What makes it special is that it is its own derivative, in the sense that the slope of the curve $y = e^x$ at any point equals the height of the curve at that point. That single property is why it appears so often in the laws of physics, because physical laws are usually about rates.
 
-## The logarithm
+## What is a logarithm?
 
 The **logarithm** of a number $x$ to base $b$ is the exponent you need to raise $b$ to in order to get $x$. In symbols:
 
@@ -52,7 +52,7 @@ $$
 
 That turns multiplication into addition, and it is the reason John Napier could help navigators in 1614 with tables that turned a multiplication into a sum of two lookups.
 
-### Worked calculation: using the laws of logarithms
+### How do you use the laws of logarithms?
 
 You want to solve $2^x = 40$. Take the natural logarithm of both sides, which gives $x\ln 2 = \ln 40$, and then divide:
 
@@ -62,7 +62,7 @@ $$
 
 The check is direct: $2^{5.32} \approx 40$. The answer is not a round number, and that is normal, because exponential equations rarely have tidy answers.
 
-## Solving exponential and logarithmic equations
+## How do you solve exponential and logarithmic equations?
 
 The rule of thumb is that you take a logarithm of both sides whenever the unknown is in the exponent, and you exponentiate both sides whenever the unknown is inside a logarithm.
 
@@ -70,17 +70,17 @@ $e^{2x} = 7$ becomes $2x = \ln 7 = 1.946$, giving $x = 0.97$.
 
 $3 \log(x) = 6$ becomes $\log(x) = 2$, so $x = 100$ in base 10.
 
-## Where the two curves meet
+## Where do the two curves meet?
 
 The graph of $y = b^x$ and the graph of $y = \log_b x$ are reflections of each other in the line $y = x$, and they cross on that line at the point $(1, 1)$. The exponential is always above the horizontal axis and always increasing, and the logarithm is always increasing and always defined only for positive arguments.
 
-## The laws of logarithms
+## What are the laws of logarithms?
 
 The three laws that make the logarithm useful come from the three laws of exponents, and they are worth writing out because you will use them constantly.
 
 The product law says $\log_b(xy) = \log_b x + \log_b y$, and the quotient law says $\log_b\left(\frac{x}{y}\right) = \log_b x - \log_b y$, and the power law says $\log_b(x^n) = n\log_b x$.
 
-### Worked calculation: simplifying a logarithm
+### How do you simplify a logarithm?
 
 You want to write $\log_{10}\left(\frac{x^3 \sqrt{y}}{z^2}\right)$ as a sum of simple logarithms. The power law takes the 3 and the half outside, and the quotient law splits the fraction, and the product law splits the product:
 
@@ -88,7 +88,7 @@ $$
 \log_{10}\left(\frac{x^3 \sqrt{y}}{z^2}\right) = 3\log_{10} x + \frac{1}{2}\log_{10} y - 2\log_{10} z
 $$
 
-## The change of base
+## How do you change the base of a logarithm?
 
 There is rarely an inverse key for the base you want, and the **change of base** formula gets around that:
 
@@ -98,7 +98,7 @@ $$
 
 $\log_2 10$ becomes $\frac{\ln 10}{\ln 2} = \frac{2.303}{0.693} = 3.32$, and any calculator can do that even if it only has a natural logarithm key.
 
-## The sciences lean on both
+## Why do the sciences lean on both?
 
 In chemistry, pH is a negative logarithm, $\text{pH} = -\log_{10}[H^+]$, and that is why the pH scale runs from 0 to 14 and not from 1 to 100. In physics, the pressure of the atmosphere falls off exponentially with altitude, and the radioactive decay of a sample is exponential, and the decay of the amplitude in a damped oscillator is exponential.
 

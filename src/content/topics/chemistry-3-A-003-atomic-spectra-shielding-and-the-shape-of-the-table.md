@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Every element has a spectral fingerprint, and the reason two elements break the ionization energy trend is hiding in the same quantum numbers."
 ---
-Put a piece of sodium salt in a flame and it goes yellow. Put indium in the
-same flame and it goes blue.
+Why do elements give different flame colors? Their spectra are unique: a piece of sodium salt in a flame goes yellow; indium in the same flame goes blue.
 
 No other element gives you either of those colors. That is not a
 coincidence of chemistry, it is the closest thing chemistry has to a
 fingerprint, and it is how we know what stars are made of.
 
-## Line spectra and what they prove
+## What do line spectra prove?
 
 **The emission spectrum of a chemical element or chemical compound is the specific and unique set of frequencies of electromagnetic radiation that are emitted when the atoms of the element or compound are excited.**
 
@@ -36,7 +35,7 @@ $$
 
 **The practical version of this is the flame test**, and it is exactly the same phenomenon as a neon sign, just differently arranged. When platinum wire dipped in a sodium nitrate solution is inserted into a flame, the sodium atoms emit an amber yellow color. When indium is inserted, the flame becomes blue.
 
-## Worked calculation: the Rydberg formula
+## How do you calculate with the Rydberg formula?
 
 **In 1888 a Swedish physicist named Johannes Rydberg found the empirical formula that fits the wavelengths of the hydrogen lines,** and it is remarkable how many separate lines one simple expression gets right.
 
@@ -86,7 +85,7 @@ $$
 $$
 
 
-## Shielding: why the outer electron is not feeling the whole nucleus
+## Why does the outer electron feel less nuclear charge?
 
 **The spectra say that the energies of the levels are quantized, but they do not by themselves tell you how the levels are arranged in multi-electron atoms.**
 
@@ -106,7 +105,7 @@ $$
 where $Z$ is the number of protons in the nucleus, the atomic number,
 and $S$ is the shielding constant.
 
-**$S$ is the accumulated screening of all the electrons between the one you are asking about and the nucleus.** And that is not a fudge: the inner electrons push back, and the outer electron feels a smaller charge than the atomic number suggests.
+**$S$ is the accumulated screening of all the electrons between the one you are asking about and the nucleus.** That is not a fudge: the inner electrons push back, and the outer electron feels a smaller charge than the atomic number suggests.
 
 **You can see the effect plainly in iron.** The nucleus of iron contains 26 protons. The 1s electron, the closest one to the nucleus, sees an effective atomic number of 25. The 4s electrons, furthest from the nucleus, feel an effective atomic number of only 5.43.
 
@@ -114,7 +113,7 @@ and $S$ is the shielding constant.
 
 **There is a rule set for working out $S$ without a computer: the simplest method for determining the shielding constant for a given electron is the use of Slater's rules, devised by John C. Slater, and published in 1930.**
 
-## Worked calculation: reading the exceptions off the numbers
+## How do you read the exceptions off the numbers?
 
 **Now the payoff, because this is where the shielding and penetration numbers turn into the exceptions in the table.**
 

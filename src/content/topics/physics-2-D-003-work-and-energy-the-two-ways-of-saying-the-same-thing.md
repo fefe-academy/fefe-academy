@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Work and energy are two accounts of the same ledger. Knowing how to check the books in either currency is the whole point."
 ---
-Everything in this unit so far has been about forces and motion. This
-lesson is about the other way of saying the same things: in terms of
-energy.
+How else can forces and motion be described? Everything in this unit so far has been about forces and motion; this lesson is about the other way of saying the same things: in terms of energy.
 
 This lesson is about work, kinetic energy, and why the second one is
 usually the easier calculation.
 
-## Work
+## What is work in science?
 
 **In science, work is the energy transferred to or from an object via the
 application of force along a displacement. In its simplest form, for a
@@ -56,7 +54,7 @@ $$
 **The cos θ is the whole reason for the sign rule.** Push at 90° and
 you do no work at all, however hard you push.
 
-## Kinetic energy
+## What is kinetic energy?
 
 **Kinetic energy is the energy an object has because it is moving.**
 
@@ -80,7 +78,7 @@ roots in the Greek word *κίνησις* kinesis, meaning "motion". The
 dichotomy between kinetic energy and potential energy can be traced back
 to Aristotle's concepts of actuality and potentiality.**
 
-## Why energy is the easier way
+## Why is energy the easier way?
 
 **Here is the practical reason this lesson exists.**
 
@@ -97,7 +95,7 @@ done against friction equals the final kinetic energy. Solve for $v$.**
 **The reason this is easier is that you do not need to know how long
 anything took, or what the forces were at each instant.**
 
-## The work-energy theorem
+## What is the work-energy theorem?
 
 **The relationship between the two is worth writing down, because it
 is the equation that makes the energy route the short one.**
@@ -109,10 +107,10 @@ $$
 
 
 **The net work is the work done by every force added up, with the
-signs attached.** And a push along the motion adds to it. Friction
+signs attached.** A push along the motion adds to it. Friction
 takes away from it.
 
-**The trolley makes it concrete.** And a 12 kg trolley is pushed with
+**The trolley makes it concrete.** A 12 kg trolley is pushed with
 30 N over 4 m, starting from rest, on a smooth floor. The question is
 how fast it is going at the end.
 
@@ -132,20 +130,20 @@ for a pushed trolley. Over 8 m the work would be 240 J and the speed
 6.32 m/s, which is 1.41 times as fast rather than twice. 1.41 is
 $\sqrt{2}$.
 
-## What the theorem leaves out
+## What does the work-energy theorem leave out?
 
 **The theorem is a shortcut with a price, and the price is worth
-knowing.** And it gives you the speed and nothing else, because time
+knowing.** It gives you the speed and nothing else, because time
 never appears in it. It cannot tell you the acceleration along the
 way either.
 
 **The mistake people make is using the force you apply instead of the
-net force.** And with 10 N of friction on that trolley, the net force is
+net force.** With 10 N of friction on that trolley, the net force is
 20 N and the work is 80 J, which gives 3.65 m/s rather than 4.47 m/s. 
 the wrong number is about 22% too high, which is a big error to get from
 a small amount of friction.
 
-## The history
+## What is the history of kinetic energy?
 
 **The formula was not Newton's, and that is worth knowing.**
 

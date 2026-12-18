@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Rocks are classified by how they formed and what they are made of, and a name is a summary of both."
 ---
-Rock names are not arbitrary labels. Each one is a compressed statement about origin and composition, and if you can decode a name you can often predict how the rock will behave.
+What do rock names mean? They are not arbitrary labels: each is a compressed statement about origin and composition, and if you can decode a name you can often predict how the rock will behave.
 
 The classification system has three parts: the **origin**, which says how it formed; the **composition**, which says what minerals are in it; and the **texture**, which says how those minerals are arranged.
 
-## Classifying by origin
+## How are rocks classified by origin?
 
 The origin classification is the coarse one, and it is the one you met first: igneous, sedimentary and metamorphic.
 
@@ -26,7 +26,7 @@ In the **sedimentary** family, the split is clastic, biochemical and chemical, a
 
 In the **metamorphic** family, the split is by texture, foliated and non-foliated, and then by grade.
 
-## The QAPF diagram
+## What is the QAPF diagram?
 
 The standard tool for the composition of an igneous rock is the **QAPF diagram**, a diamond-shaped field plot with four vertices.
 
@@ -38,7 +38,7 @@ The granitic and rhyolitic fields are joined by a line, because a fine-grained g
 
 The practical value of the diagram is that it is objective. Two geologists classifying the same rock will get the same answer if they count the same minerals in the same proportions.
 
-## Texture
+## What is texture in a rock?
 
 Texture is what makes the classification work at hand-specimen scale, and it is the thing you can actually see.
 
@@ -48,11 +48,11 @@ Texture is what makes the classification work at hand-specimen scale, and it is 
 
 **Cement** matters in a sedimentary rock. A silica-cemented sandstone is much harder and more resistant to weathering than a clay-cemented one of the same grain size, and that difference shows up in every cliff face you look at.
 
-## Worked calculation: identifying an unknown rock
+## How do you identify an unknown rock?
 
 Here is the method in practice.
 
-### Worked calculation: the QAPF plot
+### How do you work out a QAPF plot?
 
 Suppose you count the minerals in a coarse-grained intrusive rock and find 55 percent quartz, 20 percent alkali feldspar, 15 percent plagioclase and 10 percent ferromagnesian minerals.
 
@@ -64,7 +64,7 @@ The second step is the sum of the three light minerals, quartz plus alkali felds
 
 The color index is the 10 percent of ferromagnesian minerals, and the rock is pale, and so the rock is a **granite**.
 
-### Worked calculation: the specific gravity check
+### How do you check specific gravity?
 
 Here is the second check, and it uses density.
 
@@ -74,7 +74,7 @@ A diorite, with more plagioclase and less quartz and more hornblende, comes out 
 
 The density confirms the mineral count, and the two methods are independent, which is what makes the identification reliable.
 
-## The practical use
+## What is the practical use of this method?
 
 The reason to learn this classification properly is that it turns a rock into a prediction.
 

@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "A molecule's chemistry comes from one small part of it. Find that part and you can predict what it will do."
 ---
-Methanol and methane differ by one oxygen atom and one hydrogen atom.
-That difference turns an unreactive gas into a liquid that dissolves in
-water and burns.
+Why do methanol and methane behave differently? They differ by one oxygen atom and one hydrogen atom; that difference turns an unreactive gas into a liquid that dissolves in water and burns.
 
 The difference is a functional group, and it is the single most useful idea
 in organic chemistry.
 
-## What a functional group is
+## What is a functional group?
 
 **A functional group is any substituent or moiety in a molecule that
 causes the molecule's characteristic chemical reactions.** The same
@@ -29,7 +27,7 @@ list of thousands of unrelated reactions. It is a list of about thirty
 functional groups and a much smaller number of reactions per group.
 
 **A functional group is a group of atoms in a molecule with distinctive
-chemical properties, regardless of the other atoms in the molecule.** And
+chemical properties, regardless of the other atoms in the molecule.** 
 the atoms in it are linked to each other and to the rest of the molecule by
 covalent bonds.
 
@@ -65,12 +63,12 @@ IUPAC system the group with the highest precedence names the compound:
 -ol for an alcohol, -al for an aldehyde, -one for a ketone, -oic acid for a
 carboxylic acid, and -oate for an ester.
 
-## Three groups and their reactions
+## What are three groups and their reactions?
 
 **Here are three of the most important groups, with their reactions.**
 
 **The alcohol is a compound that carries at least one hydroxyl, −OH,
-functional group bound to a saturated carbon atom.** And alcohols are then
+functional group bound to a saturated carbon atom.** Alcohols are then
 classified into primary, secondary and tertiary, based upon the number of
 carbon atoms connected to the carbon that bears the hydroxyl group.
 Primary alcohols have the general formula $RCH_2OH$, secondary alcohols
@@ -82,14 +80,14 @@ alcohol oxidizes to a ketone, and a tertiary alcohol resists oxidation
 because there is no hydrogen on the carbon bearing the hydroxyl.
 
 **The carboxylic acid is a polar, organic acid that contains a carboxyl
-group, −C(=O)−OH, attached to an R-group.** And carboxylic acids are
+group, −C(=O)−OH, attached to an R-group.** Carboxylic acids are
 typically weak acids, meaning that they only partially dissociate into
 hydronium cations and carboxylate anions in neutral aqueous solution: in a
 1-molar solution of acetic acid, only 0.001% is dissociated.
 
 **The carboxylate anion is resonance stabilized, because the negative
 charge is delocalized over the two oxygen atoms, which increases the
-stability of the anion.** And that is why a carboxylic acid is so much
+stability of the anion.** That is why a carboxylic acid is so much
 more acidic than an alcohol: the alkoxide ion has nowhere to put the
 negative charge.
 
@@ -105,7 +103,7 @@ $$
 
 
 **The equilibrium constant for such reactions is about 5 for typical
-esters, such as ethyl acetate.** And the reaction is slow in the absence
+esters, such as ethyl acetate.** The reaction is slow in the absence
 of a catalyst, and sulfuric acid is a typical catalyst.
 
 **That equilibrium constant of about 5 tells you that esterification
@@ -123,7 +121,7 @@ weight are commonly used as fragrances and are found in essential oils and
 pheromones. Esters often have a pleasant characteristic, fruity odor,
 which leads to their extensive use in the fragrance and flavor industry.
 
-## Worked calculation
+## How do you work through a calculation?
 
 **Here is the arithmetic of a preparation.** You react 4.6 g of ethanol
 with excess ethanoic acid, and you want to know how much ethyl ethanoate

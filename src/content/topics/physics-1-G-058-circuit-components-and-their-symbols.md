@@ -10,11 +10,9 @@ video: null
 duration: null
 cover: "The components every circuit is built from, what each one does, and the symbols that let a diagram say it in a square centimeter."
 ---
-Every circuit you will ever meet is built from a handful of components.
-A battery, some wires, a switch, a lamp or a resistor. Learn these and
-you can read almost any diagram.
+What components is every circuit built from? Every circuit you will ever meet is built from a handful of components: a battery, some wires, a switch, a lamp or a resistor. Learn these and you can read almost any diagram.
 
-## The symbols
+## What do the circuit symbols stand for?
 
 A circuit diagram is a drawing with rules, and the rules exist so that
 the diagram says the same thing in every country.
@@ -40,9 +38,9 @@ components, not their shape.** A resistor is a rectangle whether it is a
 little carbon one the size of a grain of rice or a big ceramic one you
 can hold in your hand.
 
-## The components, and what each does
+## What are the components and what does each do?
 
-### The battery or cell
+### What does a battery or cell do?
 
 **Stores chemical energy and converts it into electrical energy.**
 
@@ -54,7 +52,7 @@ Inside, the chemistry separates charge: electrons are driven to one
 terminal and removed from the other. That separation creates the electric
 field that pushes the current round the circuit.
 
-### The resistor
+### What does a resistor do?
 
 **Opposes the current and turns the energy into heat.**
 
@@ -67,7 +65,7 @@ and the temperature. Longer wire has more resistance, thicker wire less.
 Which is why a fuse is a very thin piece of wire: it has to heat up and
 melt before the wiring does.
 
-### The lamp
+### What does a lamp do?
 
 **Converts electrical energy into light and heat.**
 
@@ -80,7 +78,7 @@ That is also why a light bulb flickers when it is about to fail. The
 filament thins, the hot spot gets thinner still, and eventually it
 melts at that point.
 
-### The switch
+### What does a switch do?
 
 **Opens or closes the path.**
 
@@ -91,7 +89,7 @@ large voltage spike across the switch as it opens. That is the spark you
 see in the dark, and the reason light switches are rated for the current
 they carry.
 
-### The fuse
+### What does a fuse do?
 
 **Protects the wiring.**
 
@@ -102,7 +100,7 @@ The important detail: **a fuse protects the wire, not the
 appliance.** A blown fuse means something drew too much current. It is a
 symptom, not a fix.
 
-### The LED
+### What does an LED do?
 
 **A diode that emits light when current flows forwards through it.**
 
@@ -116,7 +114,7 @@ voltage, typically about 2 volts for a red LED, and once past it the
 current rises very steeply. That steepness is exactly why the series
 resistor is not optional.
 
-### The thermistor
+### What does a thermistor do?
 
 **A resistor whose resistance changes with temperature.**
 
@@ -127,7 +125,7 @@ That makes them the sensing element in almost everything that has a
 temperature control: ovens, fridges, central heating, hair dryers, and
 the sensors in a modern car engine.
 
-## Why a circuit needs a complete path
+## Why does a circuit need a complete path?
 
 One last thing, which is the reason the first thing you learn about
 circuits is the battery.
@@ -140,7 +138,7 @@ That is why a switch works: opening it makes the path incomplete.
 It is why a circuit diagram is drawn as a **loop**. Every component
 has to be connected to the next, and the last one back to the first.
 
-## What the resistance of a wire depends on
+## What does the resistance of a wire depend on?
 
 The resistance of a length of wire can be written down:
 
@@ -168,13 +166,13 @@ $R = \frac{1.7 \times 10^{-8} \times 2.0}{1.0 \times 10^{-6}} = 0.034$ ohm.
 come out far smaller, and 0.034 ohm is about 180 times smaller, which is why
 the flex stays cool and the lamp does the heating.
 
-## What the formula leaves out
+## What does the formula leave out?
 
 There is no temperature in that equation, and yet the resistance of a
 metal rises as it gets hotter. The formula holds at one temperature only,
 which is why a filament lamp is non-ohmic.
 
-## What the symbols cannot tell you
+## What can the symbols not tell you?
 
 A symbol names a component and says nothing about its value. A
 rectangle is every resistor from a fraction of an ohm to several million
@@ -182,7 +180,7 @@ ohms, and the value has to be written beside it.
 
 ## Your turn
 
-**Why do circuit symbols have rules at all?** So that a circuit diagram says the same thing in every country. A symbol is a shared language, and the alternative would be drawing the actual components.
+**Why do circuit symbols have rules at all?** That a circuit diagram says the same thing in every country. A symbol is a shared language, and the alternative would be drawing the actual components.
 
 **What does a battery or cell do?** It stores chemical energy and converts it into electrical energy. The voltage between its terminals is the push that drives the current round the circuit.
 

@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Six rules govern how you read a stack of rocks, and they are what let a geologist order events in time without dating anything."
 ---
-Read a cliff face with 30 layers in it and you now face a problem: you cannot tell their ages from looking at them. Yet you can order them, and the rules that let you do it are among the most powerful ideas in the subject.
+How can you order the 30 layers in a cliff face when you cannot tell their ages by looking at them? You now face a problem, yet you can order them, and the rules that let you do it are among the most powerful ideas in the subject.
 
 They were worked out between 1669 and the early nineteenth century, by people with no way to measure an age directly.
 
-## The principles
+## What are the principles used here?
 
 The **law of superposition**, from Nicholas Steno in 1669, says that in an undisturbed sequence of sedimentary rock, a layer is younger than the one beneath it and older than the one above it.
 
@@ -30,7 +30,7 @@ The **principle of faunal succession** says that fossil species appear and disap
 
 With **uniformitarianism**, these are the tools.
 
-## Actualism, and what it does not say
+## What does actualism say and not say?
 
 **Uniformitarianism**, or actualism, is the principle that the processes operating now have operated in much the same way over geologic time.
 
@@ -42,7 +42,7 @@ The important qualification is that actualism does not say the rates have always
 
 This is what lets you interpret an ancient rock using modern physics, and it is the reason that the discovery of the S-wave shadow zone was so decisive, because a process operating in the present, the passage of a seismic wave, explained a structure formed 4.5 billion years ago.
 
-## The logic of relative dating
+## What is the logic behind relative dating?
 
 The great thing about relative dating is that it needs no clocks at all.
 
@@ -56,7 +56,7 @@ That is the entire method, and it is how the geological column was built, one ov
 
 William Smith, the "Father of English geology", recognized the significance of the strata and the importance of fossil markers for correlating them, and he made the first geological map of England. Georges Cuvier and Alexandre Brongniart applied the same reasoning around Paris, and Giovanni Arduino had already divided the crust into four successive orders in 1759: Primary, Secondary, Tertiary and Quaternary.
 
-## Worked calculation: working out the order of events
+## How do you work out the order of events?
 
 Here is the standard exercise, and it is worth doing slowly.
 
@@ -74,7 +74,7 @@ The **fault** cuts the dike, so it is younger than the dike.
 
 The order of events is: deposition of the sandstone, folding, erosion, deposition of the limestone, emplacement of the dike, and the faulting. That is the answer, and it took no clock at all.
 
-### Worked calculation: the rate of sediment accumulation
+### How do you calculate the rate of sediment accumulation?
 
 Now the numerical anchor, and this is where relative dates become absolute ones.
 

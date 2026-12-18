@@ -10,16 +10,15 @@ video: null
 duration: null
 cover: "A reaction that has stopped changing is not a reaction that has stopped. The number that says where it stopped is the equilibrium constant."
 ---
-Seal a flask of hydrogen and iodine and leave it. Over the course of a
-few minutes HI appears, and then stops appearing.
+What happens when a flask of hydrogen and iodine is sealed and left? Over the course of a few minutes HI appears and then stops appearing, because the reverse reaction runs just as fast; the equilibrium constant gives the balance.
 
 It has not stopped. The reverse reaction is running just as fast, and
 the number that tells you the balance between the two directions is the
 equilibrium constant.
 
-## What the constant is
+## What is the equilibrium constant?
 
-**The equilibrium constant of a chemical reaction is the value of its reaction quotient at equilibrium.** And it is defined at a specific temperature, and it does not change as the reaction proceeds.
+**The equilibrium constant of a chemical reaction is the value of its reaction quotient at equilibrium.** It is defined at a specific temperature, and it does not change as the reaction proceeds.
 
 **That independence is the striking thing about it.** Change the
 amount you start with, and you change how much product there is at
@@ -62,7 +61,7 @@ $$
 **The exponent is negative, and that single sign is the entire
 explanation of why the Haber process runs at 200 atmospheres.**
 
-## Worked calculation: an ICE table
+## How do you use an ICE table?
 
 **Here is the standard way of solving an equilibrium problem, and the
 method has a name that makes it easy to remember.** Set up an initial
@@ -133,7 +132,7 @@ $$
 **It comes back to 16.0, which it must, because that is where it
 started.**
 
-## Le Chatelier, made quantitative
+## How do you apply Le Chatelier quantitatively?
 
 **The principle itself, stated plainly, is this.** If the equilibrium of a system is disturbed by a change in one or more of the determining factors (as temperature, pressure, or concentration) the system tends to adjust itself to a new equilibrium by counteracting as far as possible the effect of the change.
 
@@ -161,7 +160,7 @@ the forward reaction is exothermic, which is why the industrial process
 runs at a compromise temperature of about 450 °C rather than as hot as it
 could go.
 
-## The worked example: what pressure does to ammonia
+## How does pressure affect the ammonia equilibrium?
 
 **Here is the calculation that ties the two halves of the lesson
 together.** Take the ammonia reaction at 450 K with $K_c = 0.50$ in

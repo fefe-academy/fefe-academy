@@ -10,12 +10,12 @@ video: null
 duration: null
 cover: "The change that alters a substance without altering what it is, and the five tests for spotting one."
 ---
-Ice melts. A piece of paper tears. A magnet picks up a nail. Iron rusts.
+Which change is chemical? Ice melts, a piece of paper tears, a magnet picks up a nail, and iron rusts—only rusting is chemical.
 
 Four changes, and only one of them is a chemical change. This lesson is
 about telling them apart, and about why the distinction matters.
 
-## The definition
+## What is the definition of a physical change?
 
 **Physical changes are changes affecting the form of a chemical
 substance, but not its chemical composition.**
@@ -32,7 +32,7 @@ The general rule: **in general a physical change is reversible using
 physical means.** Salt dissolved in water can be recovered by letting the
 water evaporate.
 
-## What counts as a physical change
+## What counts as a physical change?
 
 A physical change involves a change in **physical properties**. Here
 is the list of the ones you need to recognize:
@@ -52,7 +52,7 @@ is the list of the ones you need to recognize:
 That is the whole checklist. **If one of those changed and the
 composition did not, it was a physical change.**
 
-## The tests
+## What tests can spot a physical change?
 
 Here are five ways to spot one, which is what you need in an exam.
 
@@ -74,7 +74,7 @@ change.
 is where it gets tricky, and the article is blunt about it: **many
 chemical changes are irreversible, and many physical changes are
 reversible, but reversibility is not a certain criterion for
-classification.** And **although chemical changes may be recognized by an
+classification.** **Although chemical changes may be recognized by an
 indication such as odour, color change, or production of a gas, every
 one of these indicators can result from physical change.**
 
@@ -82,7 +82,7 @@ A fizzy tablet is a chemical change (new substances, and the gas is
 carbon dioxide). A sealed bottle of warm water that fizzes is just
 dissolved gas coming out of solution — a physical change.
 
-## The specific cases
+## What are the specific cases of physical change?
 
 **Melting, boiling, sublimation.** Many elements and some compounds
 change from solids to liquids and from liquids to gases when heated, and
@@ -90,7 +90,7 @@ the reverse when cooled. **Some substances such as iodine and carbon
 dioxide go directly from solid to gas in a process called sublimation.**
 Dry ice is carbon dioxide, and it does exactly this.
 
-**Changes of crystal form.** And this one is interesting, because the
+**Changes of crystal form.** This one is interesting, because the
 composition stays identical while the arrangement of the atoms changes
 completely. Diamond and graphite are both pure carbon. They are both
 physical forms of the same element — but their properties are utterly
@@ -106,7 +106,7 @@ The composition is unchanged. The structure is not.
 **Magnetization.** A piece of iron becomes a magnet. The iron is still
 iron — it has just been rearranged internally.
 
-## Why the distinction matters
+## Why does this distinction matter?
 
 Here is the reason this is worth a whole lesson rather than a
 paragraph.
@@ -123,7 +123,7 @@ and oxygen, you need an electrolysis, which is a chemical change.
 **In industry and in life, the distinction decides whether a process
 can be reversed at all.**
 
-## Putting a number on the change
+## How can you put a number on a change?
 
 The checklist above includes density, and density is the one property
 on it you can put a number on.
@@ -137,7 +137,7 @@ mass in kilograms. $V$ is the volume in cubic meters. In a
 physical change the mass stays where it was and the volume moves, so the
 density moves with it.
 
-### Worked calculation
+### How do you work through the calculation?
 
 A 1.00 kg block of ice sits in a glass and melts.
 
@@ -158,7 +158,7 @@ the difference is 90.5 cm³.
 bigger than the water, and 90.5 cm³ out of 1000 cm³ is 9.0%, and water
 expands by about a tenth when it freezes.
 
-## What the number cannot tell you
+## What can the number not tell you?
 
 A change in density on its own does not tell you which kind of change
 it was. Rust is a third less dense than the iron it came from, and

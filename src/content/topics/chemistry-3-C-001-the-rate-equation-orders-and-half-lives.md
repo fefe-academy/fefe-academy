@@ -10,11 +10,9 @@ video: null
 duration: null
 cover: "The order of a reaction is not something you read off the equation. It is something you measure, and it decides how fast a reaction runs."
 ---
-Two reactions can have identical equations and completely different speeds.
-The reason is not the chemistry of the bonds, it is the shape of the
-rate law that sits underneath.
+Why can two reactions with identical equations have completely different speeds? The reason is not the chemistry of the bonds, it is the shape of the rate law that sits underneath.
 
-## What a rate equation actually says
+## What does a rate equation actually say?
 
 **In chemistry, the rate equation (also known as the rate law or empirical differential equations) is a function that relates the rate of the chemical reaction with respect to the concentrations of the reactants.**
 
@@ -39,7 +37,7 @@ or negative.**
 
 **That difference is what makes the study of mechanisms possible.** If the observed rate law does not match the stoichiometry, the reaction cannot be a single step, and you have found the first clue about what is really happening.
 
-## The rate itself, with the stoichiometry in it
+## How is the rate defined with stoichiometry?
 
 **The definition of the rate needs the stoichiometric coefficients, because a reaction that produces two moles of product for every mole of reactant consumed has a rate of change of product that is twice the rate of change of reactant.**
 
@@ -56,7 +54,7 @@ negative sign for a reactant.
 
 **That definition is what makes the rate a single number rather than a collection of them.**
 
-## The method of initial rates
+## How does the method of initial rates work?
 
 **There are three standard ways to find the order, and the first one
 is the one you will use most.**
@@ -91,7 +89,7 @@ $$
 
  **It is the method of choice when the reaction is fast**, because it lets you isolate the reactant you care about.
 
-## Worked calculation: a fractional order
+## How do you calculate a fractional order?
 
 **Here is a worked example with a twist, because the order is not an
 integer and you have to find it with logarithms rather than by inspection.**
@@ -168,7 +166,7 @@ $$
 
 **A fractional order is not a rounding error, it is a message.** A fractional order often indicates a chain reaction or some other complex mechanism, because a single elementary collision between two molecules cannot produce a half-power dependence.
 
-## Half-lives, and why they differ
+## Why do half-lives differ?
 
 **The integrated forms of the rate law are what you use when you want
 to know how long something will take, and the half-life is the summary

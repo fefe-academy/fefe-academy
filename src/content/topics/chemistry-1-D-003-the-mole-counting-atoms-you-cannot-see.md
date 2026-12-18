@@ -10,26 +10,24 @@ video: null
 duration: null
 cover: "The unit that lets you count things too small to count, and why a dozen was not enough."
 ---
-A dozen eggs. You can count them. A mole of carbon atoms
-contains 602,214,076,000,000,000,000,000 of them, and you cannot count
-that anywhere near that way.
+How can you count atoms you cannot see? You can count a dozen eggs, but a mole of carbon atoms contains 602,214,076,000,000,000,000,000 of them, and you cannot count that anywhere near that way.
 
 The mole is the unit that lets you work with atoms as if they were
 objects on a bench.
 
-## The problem the mole solves
+## What problem does the mole solve?
 
 **Conceptually, the mole is similar to the concept of dozen** — a
 convenient grouping used to discuss collections of identical objects.
 
 **Because laboratory-scale objects contain a vast number of tiny atoms,
 the number of entities in the grouping must be huge to be useful for
-work.** And not just trillions but trillions-of-trillions of atoms are
+work.** Not just trillions but trillions-of-trillions of atoms are
 needed to create an aggregate large enough to work with.
 
 The mole is a dozen, scaled to the size of atoms.
 
-## Why a dozen is not enough
+## Why is a dozen not enough?
 
 The size of the number is worth putting in perspective, because it is
 the sort of number that makes people look away.
@@ -47,7 +45,7 @@ the molar mass tells you how many grams one mole weighs, and from those
 two numbers you get a number of atoms that nobody could ever count by
 hand.
 
-## The definition
+## What is the definition of a mole?
 
 **One mole is an aggregate of exactly 6.02214076 × 10²³ elementary
 entities**, which can be atoms, molecules, ions, ion pairs, or other
@@ -65,13 +63,13 @@ $$
 $$
 
 **The Avogadro constant is an SI defining constant with the exact value
-6.02214076 × 10²³ mol⁻¹.** And it is exact, because the mole is now defined
+6.02214076 × 10²³ mol⁻¹.** It is exact, because the mole is now defined
 in terms of it.
 
 The name: **both the constant and the number are named after the
 Italian physicist and chemist Amedeo Avogadro.**
 
-### The older definition
+### What was the older definition of a mole?
 
 Here is the history, because the older definition is the one you will
 meet in textbooks and it is the more intuitive.
@@ -85,15 +83,15 @@ mole of carbon atoms.
 
 **Which made the molar mass of a compound in grams per mole numerically
 equal to the average molecular mass of the compound expressed in
-daltons.** And so water, with a molecular mass of 18, has a molar mass of
+daltons.** Water, with a molecular mass of 18, has a molar mass of
 18 grams per mole.
 
 **With the 2019 revision of the SI, the numerical equivalence is now
-only approximate, but may still be assumed with high accuracy.** And the
+only approximate, but may still be assumed with high accuracy.** The
 mole is now defined by the particle count, and the molar masses are derived
 from it rather than the other way round.
 
-## What it is for
+## What is the mole used for?
 
 **The mole is widely used in chemistry as a convenient way to express
 amounts of reactants and amounts of products of chemical reactions.**
@@ -110,7 +108,7 @@ concentration**, defined as the amount of dissolved substance per unit
 volume of solution, for which the unit typically used is mole per liter,
 mol/L.
 
-### What a mole of gas is
+### What is a mole of gas?
 
 One mole of any gas at 0 °C and 1 atmosphere takes up about 22.4 dm³,
 and at room temperature about 24 dm³.
@@ -127,7 +125,7 @@ That is why the molar volume is so handy. A syringe holding
 24 cm³ of gas at room temperature holds exactly a thousandth of a mole,
 because 24 cm³ is 0.024 dm³.
 
-## The two working equations
+## What are the two working equations?
 
 There are two equations you will use constantly.
 
@@ -164,7 +162,7 @@ $$
 It is worth noticing that $N$ counts particles and $n$ counts moles,
 and that the two letters are different on purpose.
 
-### Worked example
+### How do you work through a mole example?
 
 The task is to find how many atoms are in 0.25 mol of copper, and what
 the mass of 0.25 mol of copper is. Copper's molar mass is 63.5 g/mol.
@@ -181,7 +179,7 @@ the mass of 0.25 mol of copper is. Copper's molar mass is 63.5 g/mol.
 *Step five, the check:* $1.5 \times 10^{23}$ is about a quarter of a mole
 of atoms, and a quarter of 63.5 g is about 16 g.
 
-### A second worked example: 18 grams of water
+### How do you work through 18 grams of water?
 
 **How many molecules are in 18 grams of water?** The molar mass of
 water is 18 grams per mole, so $n = m/M = 18/18 = 1$ mole, and

@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Two systems with completely different designs for the same problem, and the whole of physiology is the study of how they divide the work."
 ---
-A body has two coordination systems, and they work by opposite principles, and almost every question about how the body regulates itself comes down to which system is in charge of a given problem.
+Which system is in charge? A body has two coordination systems that work by opposite principles, and almost every question about how the body regulates itself comes down to which system is in charge of a given problem.
 
 One is the nervous system, which is fast, specific and short-lived, and the other is the endocrine system, which is slow, general and long-lasting.
 
-## The nervous system
+## How does the nervous system work?
 
 The nervous system first arose in wormlike organisms about 550 to 600 million years ago, and it is built from neurons and glia, and the neuron is the cell that does the signaling.
 
@@ -36,7 +36,7 @@ Two neurons are joined by a synapse, and the word was introduced in 1897 by Char
 
 The neurotransmitter arrives at receptors, and the two most common in the brain are glutamate and GABA, with largely consistent actions, and dopamine, serotonin and acetylcholine have their own systems.
 
-## The endocrine system
+## How does the endocrine system work?
 
 The endocrine system is the slow system, and its messengers are hormones, and the definition came from Ernest Starling in 1905, who coined the word from the Greek to arouse or excite, defining hormones as the chemical messengers speeding from cell to cell along the blood stream that coordinate the activities and growth of different parts of the body.
 
@@ -50,7 +50,7 @@ The feedback is negative, and that is the design, and it is the same design at e
 
 The pancreas is a good special case, and it contains nearly 1 to 2 million islets, and the beta cells make up 60% of the cells in them and make insulin, and the delta cells are 5% and make somatostatin.
 
-## The two systems together
+## How do the two systems work together?
 
 The division of labor is by timescale, and a nerve impulse arrives in milliseconds and lasts milliseconds, while a hormone takes seconds to arrive and lasts minutes to days.
 
@@ -58,7 +58,7 @@ The adrenal medulla is the clearest illustration, because it is innervated by a 
 
 The stress response is the canonical example, and it runs from the hypothalamus through the pituitary to the adrenal cortex and cortisol.
 
-### Worked calculation
+### What does the worked calculation demonstrate?
 
 The action potential is the calculation to do, because the numbers are the whole point.
 

@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "What H₂O and 2H₂O actually say, and the one rule that tells you which is which."
 ---
-The formula H₂O means one water molecule, and the formula 2H₂O
-means two, and the difference is a single character, and it changes the
-meaning completely.
+How do H₂O and 2H₂O differ? The formula H₂O means one water molecule, and the formula 2H₂O means two, and the difference is a single character, and it changes the meaning completely.
 
 Reading chemical formulas properly sounds like a small thing, and it
 is not.
 
-## What a formula tells you
+## What does a chemical formula tell you?
 
 A chemical formula tells you **which atoms are in a molecule, and how
 many of each.**
@@ -29,10 +27,10 @@ atom.
 
 There is a rule about the ones that are not one to one.
 
-**The one is never written.** So H₂O not H₂O₁, and CO₂ not C₁O₂, and
+**The one is never written.** H₂O not H₂O₁, and CO₂ not C₁O₂, and
 NaCl not Na₁Cl₁.
 
-**The two comes after.** So it is H₂O and not HO₂, and that is not
+**The two comes after.** It is H₂O and not HO₂, and that is not
 arbitrary — it is because the number applies to the element before it.
 
 The numbers are **subscripts**: they count atoms in the molecule. 
@@ -50,7 +48,7 @@ groups, plus the one calcium.
 
 **Ca(OH)₂** and **CaO·H₂O** are the same compound, written two ways.
 
-## Why the brackets and the dot are there
+## Why are the brackets and the dot there?
 
 The brackets are there because the subscript applies to the whole
 group inside them, and without them there would be no way to say so. 
@@ -75,7 +73,7 @@ $$
 \text{atoms in a formula unit} = \text{the sum of the subscripts}
 $$
 
-### Worked example
+### How do you count atoms in a formula unit?
 
 The task is to count the atoms of each element in one formula unit
 of calcium hydroxide, Ca(OH)₂, and in one formula unit of copper sulfate
@@ -96,7 +94,7 @@ five waters add 10 hydrogen and 5 more oxygen, so 1 Cu, 1 S, 9 O, 10 H.
 *Step five, the check:* the waters are counted exactly like the rest, and
 the dot multiplies only the part after it.
 
-## The four types of formula
+## What are the four types of formula?
 
 There are four kinds, each telling you something different.
 
@@ -119,7 +117,7 @@ different condensed structural formulas.
 
 **The molecular formula alone cannot tell you what a substance is.**
 
-## Empirical and molecular formulas
+## How do empirical and molecular formulas differ?
 
 An empirical formula is the simplest whole-number ratio of the atoms,
 and a molecular formula is the actual number of atoms in one molecule, and
@@ -137,7 +135,7 @@ the molar mass. If a compound has an empirical formula of CH₂O and a
 molar mass of 180 g/mol, then the multiplier is 180 divided by 30, which
 is six, and the molecular formula is C₆H₁₂O₆.
 
-## Ionic compounds have a different kind of formula
+## How are ionic compound formulas different?
 
 Here is a trap worth naming.
 
@@ -156,7 +154,7 @@ it.
 chloride ions for each magnesium ion, because magnesium forms a 2+ ion
 and chloride a 1− ion, and the charges must balance.
 
-## The charges
+## What are the charges?
 
 That brings us to the ion charges, which are worth having as a
 table.

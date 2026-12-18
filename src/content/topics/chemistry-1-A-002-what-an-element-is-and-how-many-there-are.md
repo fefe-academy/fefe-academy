@@ -10,16 +10,14 @@ video: null
 duration: null
 cover: "118 elements, arranged so that the table tells you what an element will do before you have met it."
 ---
-The periodic table is the most successful piece of predictive thinking
-in science. It lets a chemist look at an element they have never
-worked with and predict roughly how it will behave, and be right.
+Why is the periodic table the most successful piece of predictive thinking in science? It lets a chemist look at an element they have never worked with and predict roughly how it will behave, and be right.
 
 This is about what the table is and how to read it.
 
-## What an element is
+## What is a chemical element?
 
 **A chemical element is a species of atom defined by its number of
-protons.** And the number of protons is called the **atomic number** of
+protons.** The number of protons is called the **atomic number** of
 that element.
 
 Oxygen has an atomic number of 8: each oxygen atom has 8 protons in
@@ -34,7 +32,7 @@ $$
 its nuclei, and those variants have a name of their own.**
 
 **Atoms of one element can be transformed into atoms of a different
-element in nuclear reactions, which change an atom's atomic number.** And
+element in nuclear reactions, which change an atom's atomic number.** 
 that is how transuranium elements are made — you change the protons.
 
 There is a historical wrinkle worth knowing. **The term
@@ -45,7 +43,7 @@ water consists of the elements hydrogen and oxygen even though it does
 not contain the substances hydrogen and oxygen — the H₂O molecule is a
 different thing from an H₂ molecule and an O₂ molecule.
 
-### Worked example
+### How do you find an element and its neutrons?
 
 An atom has 26 protons, and its mass number is 56. What element is
 it, and how many neutrons does it have?
@@ -64,7 +62,7 @@ iron. The neutrons are $56 - 26 = 30$.
 atom of iron with 30 neutrons is the commonest atom in the crust under
 your feet.
 
-## How many
+## How many chemical elements are there?
 
 **By November 2016, the International Union of Pure and Applied
 Chemistry (IUPAC) recognized a total of 118 elements.**
@@ -73,15 +71,15 @@ Chemistry (IUPAC) recognized a total of 118 elements.**
 synthetic elements produced in nuclear reactions.**
 
 There is more to come. **The discovery and synthesis of further new
-elements is an ongoing area of scientific study.** And it is not known
+elements is an ongoing area of scientific study.** It is not known
 how many more elements are possible, and theoretical calculations suggest
 the unknown region beyond the known table will not follow the same
 patterns.
 
-## The periodic law
+## What is the periodic law?
 
 **The periodic table is an ordered arrangement of the chemical
-elements into rows ("periods") and columns ("groups").** And elements in
+elements into rows ("periods") and columns ("groups").** Elements in
 the same group tend to show similar chemical characteristics.
 
 The law it depicts: **when the elements are arranged in order of
@@ -94,10 +92,10 @@ and to make predictions about exceedingly transient nuclides not yet
 observed, and the potential compounds these unknown elements might
 form.**
 
-## Mendeleev
+## What did Mendeleev do for the periodic table?
 
 **The first periodic table to become generally accepted was that of
-the Russian chemist Dmitri Mendeleev in 1869.** And he published the
+the Russian chemist Dmitri Mendeleev in 1869.** He published the
 first recognizable periodic table, organizing the elements by increasing
 atomic number into rows in which the columns share recurring physical
 and chemical properties.
@@ -109,7 +107,7 @@ established until the early 1900s.
 
 **As not all elements were then known, there were gaps in his table,
 and Mendeleev successfully used the periodic law to predict some
-properties of some of the missing elements.** And he predicted the
+properties of some of the missing elements.** He predicted the
 existence and the properties of germanium, gallium and scandium years
 before they were discovered, and when they were found, the properties
 matched.
@@ -117,9 +115,9 @@ matched.
 **The periodic law was recognized as a fundamental discovery in the
 late 19th century.**
 
-## The table
+## What is the periodic table?
 
-**The arrangement of the table is not arbitrary.** And a
+**The arrangement of the table is not arbitrary.** A
 recognizably modern form of the table was reached in 1945 with Glenn T.
 Seaborg's discovery that the actinides were in fact f-block rather than
 d-block elements.
@@ -129,10 +127,10 @@ blocks, and the trends run in three directions:** down a group, across
 a period, and along the diagonals.
 
 **What those trends are, and how to read them, is the whole of the
-next unit.** And here it is enough to say that the arrangement is not a
+next unit.** Here it is enough to say that the arrangement is not a
 filing system — it is a set of predictions laid out in a shape.
 
-## Elements, compounds and mixtures
+## How do elements, compounds and mixtures differ?
 
 An element is a substance whose every atom has the same number of
 protons, and a compound is a substance whose atoms are chemically bonded

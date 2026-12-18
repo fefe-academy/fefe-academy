@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The continents move, and the proof is not a guess: it is fossils on two shores, sea floors that get younger outward, and GPS that measures the drift every day."
 ---
-The idea that the continents move was ridiculed when it was proposed, and it was not ridiculed because the evidence was weak. It was ridiculed because the mechanism was missing, and nobody had any idea how continents could push through ocean crust.
+Why was the idea that the continents move ridiculed when it was proposed? It was not ridiculed because the evidence was weak. It was ridiculed because the mechanism was missing, and nobody had any idea how continents could push through ocean crust.
 
 Then in the 1960s the mechanism was found, and the evidence that had been accumulating for fifty years suddenly had somewhere to go.
 
-## The fit of the coasts
+## How do the coastlines fit together?
 
 The first piece of evidence is the one that everybody knows: the coastlines of South America and Africa fit together.
 
@@ -26,7 +26,7 @@ There are more of them. The fossil reptile Lystrosaurus is found in Africa, in A
 
 The third argument was Wegener's weakest and also his most prescient: he said that the continents were being pushed by convection currents in the mantle, and everyone said the forces were far too weak, but he had identified the right mechanism in the wrong form.
 
-## The fossil evidence in detail
+## What does the fossil evidence show in detail?
 
 The fossils are stronger than they look, because of how the pattern works.
 
@@ -36,7 +36,7 @@ The fossil evidence is not just about continents. The **apparent polar wander** 
 
 That is the observation that showed the continents had moved relative to each other, and it did it before the mechanism was known.
 
-## The ocean floor
+## What evidence comes from the ocean floor?
 
 Then in 1963 the second great discovery was made, and it came from the sea floor.
 
@@ -50,7 +50,7 @@ Reading the tape gives the spreading rate directly, and it also gives the revers
 
 The third piece of evidence is the age of the ocean floor. The crust is youngest at the ridge and gets older outward, reaching a maximum age of about 180 million years before it is subducted and recycled, while the continental crust has rocks up to 4 billion years old. The conclusion follows: oceanic crust is short-lived and continental crust is not.
 
-## The GPS measurements
+## What do GPS measurements show?
 
 The modern proof is the most boring and the most conclusive.
 
@@ -60,13 +60,13 @@ Because the Earth's surface points are not perfectly fixed in the Earth's frame,
 
 The measurement agrees with the geology, and it does so to within a few millimeters per year, which is remarkable for a process occurring at speeds of a few centimeters per year.
 
-## Worked calculation: the rate of seafloor spreading
+## How do you calculate the rate of seafloor spreading?
 
 Here is the calculation that turns the tape into a rate.
 
 Suppose you measure the distance from the ridge axis to a point where the sea floor is 10 million years old, and it is 150 kilometers.
 
-### Worked calculation
+### How do you calculate plate motion?
 
 The spreading rate on that side is 150 kilometers divided by 10 million years.
 
@@ -78,15 +78,15 @@ $$
 
 If the spreading is symmetric, then the full spreading rate of the ridge is twice that, which is 30 millimeters per year, or 3 centimeters per year.
 
-The general figure for plate motion is worth holding on to: **the relative movement of the plates typically ranges from zero to 10 centimeters annually.** And the largest rates of convergence reach 11 centimeters per year.
+The general figure for plate motion is worth holding on to: **the relative movement of the plates typically ranges from zero to 10 centimeters annually.** The largest rates of convergence reach 11 centimeters per year.
 
 A sanity check: at 3 centimeters per year, the 150-kilometer half-width would take 50,000 years to form, and the full ocean width of about 6,000 kilometers would take 200 million years, which matches the age of the oldest ocean floor almost exactly.
 
-## The whole picture
+## How does the evidence fit together?
 
 Here is the case, assembled.
 
-**The coasts fit.** And **the fossils match across the break**, including the freshwater reptile and the identical polar wander curves.
+**The coasts fit.** **The fossils match across the break**, including the freshwater reptile and the identical polar wander curves.
 
 **The sea floor is a magnetic tape**, symmetrical about the ridges, with ages increasing outward from zero to about 180 million years.
 

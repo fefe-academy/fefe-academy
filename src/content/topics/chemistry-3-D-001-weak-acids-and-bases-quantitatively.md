@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "A weak acid is not a vague thing. It has a number attached to it, and that number decides every pH you will ever calculate."
 ---
-Two solutions can have the same concentration of acid and differ in pH by
-almost two whole units.
+Why can two solutions have the same concentration of acid and differ in pH by almost two whole units? The difference is not a matter of concentration or taste: it is a single number per compound.
 
 The difference is not a matter of concentration or taste. It is a
 single number per compound, and once you have it every calculation
 becomes arithmetic.
 
-## The two numbers you need
+## Which two numbers do you need?
 
 **There are two equilibrium constants, and they are tied together.**
 
@@ -73,7 +72,7 @@ pK_a + pK_b = pK_w = 14.00
 $$
 
 
-## Worked calculation: ammonia
+## How do you work through the ammonia calculation?
 
 **Here is a worked example of a weak base, and the point of it is that
 the base constant is not given, it is derived.**
@@ -141,7 +140,7 @@ $$
 
 **The comparison with the acid case is the one worth keeping.** A 0.100 mol dm⁻³ solution of a weak acid with Ka = 1.76 × 10⁻⁵ has a pH of 2.88, while a 0.100 mol dm⁻³ solution of the weak base ammonia with Kb = 1.76 × 10⁻⁵ has a pH of 11.12, and the two are mirror images because the products of water dissociation differ by exactly the factor of ten.
 
-## What the pKa table is actually telling you
+## What is the pKa table actually telling you?
 
 **Once you have a table of pKa values, you can answer a huge range of
 questions without any calculation at all, and that is the point of having
@@ -187,7 +186,7 @@ therefore its Kb is much larger.
 
 **There is a striking example of how oxidation state changes things, and it comes from the oxyacids of chlorine.** The effect is much larger than could be explained by the negative charge being shared among a larger number of oxygen atoms, which would lead to a difference in pKa of log10(1/4) = −0.6 between hypochlorous acid and perchloric acid. As the oxidation state of the central chlorine atom increases, more electron density is drawn from the oxygen atoms onto the chlorine, diminishing the partial negative charge of individual oxygen atoms, and the positive partial charge on the hydrogen increases. This explains the observed increased acidity with an increasing oxidation state.
 
-## Polyprotic acids: three protons, three different answers
+## Why do three-proton polyprotic acids give three answers?
 
 **A polyprotic acid has more than one ionizable hydrogen, and each one
 has its own dissociation constant and its own pKa.**

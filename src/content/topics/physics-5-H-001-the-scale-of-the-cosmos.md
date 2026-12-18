@@ -10,17 +10,13 @@ video: null
 duration: null
 cover: "A universe 93 billion light years across, a galaxy 100,000 light years wide, and a Sun that makes up 99.86% of its solar system."
 ---
-The universe is 93 billion light years across, and the part of it we can see is
-46.5 billion light years, and the Milky Way is 100,000 light years across
-and contains something like a hundred billion stars. The Sun is one of
-them, in an ordinary spiral arm, and it holds 99.86% of the mass of the
-Solar System.
+How big is the cosmos, and where is the Sun in it? The universe is 93 billion light years across, and the part of it we can see is 46.5 billion light years, and the Milky Way is 100,000 light years across and contains something like a hundred billion stars. The Sun is one of them, in an ordinary spiral arm, and it holds 99.86% of the mass of the Solar System.
 
 These numbers are not decorations. Almost all of them are the
 result of one equation, gravity, and the fact that the universe is mostly
 hydrogen.
 
-## How big is the universe
+## How big is the universe?
 
 The universe's size is unknown, and it may be infinite in extent. 
 some parts of the universe are too far away for the light emitted since
@@ -44,7 +40,7 @@ light-years. The space inside that can be called the reachable
 universe, and it is exactly the difference between the future visibility
 limit and the current visibility limit.
 
-## The Sun, as a worked example
+## How is the Sun a worked example?
 
 The Sun is a G-type main-sequence star that makes up about 99.86% of
 the mass of the Solar System. It is classed as a G2 star, and its
@@ -67,7 +63,7 @@ kelvin, while the surface temperature is about 5800 K. The Sun
 rotates faster at its equator than at its poles, with a period of
 approximately 25.6 days at the equator and 33.5 days at the poles.
 
-### Worked calculation: the power of the Sun
+### How do you calculate the power of the Sun?
 
 The Sun converts hydrogen into helium through the proton-proton chain,
 and it fuses four free protons into a single alpha particle, releasing
@@ -101,7 +97,7 @@ The Sun is not special. It is a G2 star in a population of
 hundreds of billions, and the physics that makes it shine is the physics
 that makes every other star in the galaxy shine.
 
-## The Milky Way
+## How big is the Milky Way?
 
 The Milky Way is a barred spiral galaxy, and the Sun orbits its
 center at about 220 kilometers per second, with a period of about
@@ -117,7 +113,7 @@ chemical fingerprint of that whole history. Every atom of carbon in
 your body was manufactured in a star and dispersed into the gas from which
 the Solar System formed.
 
-## The observable universe is a look back in time
+## Why does the observable universe look back in time?
 
 There is one consequence of the expansion that changes how the
 universe is observed. Because light takes time to travel, every
@@ -130,7 +126,7 @@ measure. The expansion rate appears to be accelerating, and regions
 distant from observers are expanding away faster than the speed of light,
 at rates estimated by Hubble's law.
 
-## The expansion has an equation too
+## What is the equation for expansion as well?
 
 The redshift of a distant galaxy is a speed, and the speed is the
 distance times a constant:
@@ -143,7 +139,7 @@ At $H_0 = 70$ km/s for every megaparsec, a galaxy 100 Mpc away
 recedes at 7000 km/s, which is 2.3% of the speed of light. That is
 the same arithmetic the whole way out.
 
-## The power density is the surprise
+## Why is the power density the surprise?
 
 A person at rest gives off about 100 W from a volume of roughly
 0.07 m³, which is about 1,400 W for every cubic meter. The center of

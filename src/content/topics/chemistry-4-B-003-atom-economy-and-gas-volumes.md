@@ -8,21 +8,19 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "A reaction can be perfectly efficient and still wasteful. And a mole of gas is always the same size, if you say where you are standing."
+cover: "A reaction can be perfectly efficient and still wasteful. A mole of gas is always the same size, if you say where you are standing."
 ---
-Two questions come up constantly in any chemistry that matters: how much of
-what you put in actually ends up in the product you wanted, and how much
-room does the gas take up.
+How much of what you put in actually ends up in the product you wanted, and how much room does the gas take up? Atom economy answers the first question and molar volume answers the second; these two questions come up constantly in any chemistry that matters.
 
 The first is about efficiency. The second is about volume.
 
-## Atom economy
+## What does atom economy mean?
 
 **Atom economy is a way of asking the first question before the
 experiment is done.** The definition is short.
 
 **Atom economy is the conversion efficiency of a chemical process in terms
-of all atoms involved and the desired products produced.** And it is
+of all atoms involved and the desired products produced.** It is
 defined as the ratio between the molar mass of the desired product and the
 total molar mass of the reactants, expressed as a percentage:
 
@@ -39,7 +37,7 @@ incorporated in the desired products and only small amounts of unwanted
 byproducts are formed, reducing the economic and environmental impact of
 waste disposal.
 
-**The number to remember is that optimal atom economy is 100%.** And
+**The number to remember is that optimal atom economy is 100%.** 
 that is achievable, whenever the reaction is an addition: if every atom
 of the reactants ends up in the product, the atom economy is exactly 100%,
 because mass is conserved.
@@ -50,7 +48,7 @@ distinction is the whole point of the metric: yield asks how much product
 you got out of the material you had, and atom economy asks how much of the
 material could ever have been product.
 
-## Worked calculation
+## How can you calculate a gas's volume?
 
 **Here is a reaction with a poor atom economy, and the numbers are
 worth computing.** Making chloroform by chlorinating methane:
@@ -99,7 +97,7 @@ produces a stoichiometric quantity of phthalic acid salts.
 for example Evans auxiliary groups.** However, if this can be avoided it is
 more desirable, as recovery processes will never be 100%.
 
-## The molar volume
+## How is the molar volume of a gas defined?
 
 **Now the second question.** The molar volume is the quotient of the
 volume occupied by a substance to the amount of substance, and for an ideal
@@ -134,7 +132,7 @@ one atmosphere. **Good practice always incorporates the reference
 conditions, because STP means two different things in two different
 decades.**
 
-## Worked calculation
+## How do you calculate atom economy?
 
 **Here is a gas calculation that uses everything at once.** 5.00 g of
 calcium carbonate is treated with excess hydrochloric acid:

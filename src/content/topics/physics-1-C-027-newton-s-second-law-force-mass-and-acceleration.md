@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "The equation that ties every force lesson together, and why the same push does very different things to different masses."
 ---
-Push a heavy wardrobe and it barely moves. Push a shopping
-trolley with the same effort and it flies across the floor. The force
-you applied was the same. What changed was the mass.
+Why does the same force barely move a heavy wardrobe but send a shopping trolley flying? Push a heavy wardrobe and it barely moves; push a shopping trolley with the same effort and it flies across the floor. The force you applied was the same; what changed was the mass.
 
 This is the second law, and it is the equation that ties every force
 lesson together.
 
-## The law
+## What is Newton's second law?
 
 **The net force on an object is equal to its mass multiplied by its
 acceleration.**
@@ -38,19 +36,19 @@ the pushes on the object, and not just one of them, and the mass is the
 amount of stuff there is, and the acceleration is how fast the velocity
 is changing.
 
-## Reading the equation
+## What does the equation tell you in each form?
 
 The equation says three different things depending on which piece you
 look at.
 
-**Force = mass × acceleration.** And this is the most familiar form:
+**Force = mass × acceleration.** This is the most familiar form:
 find the acceleration, multiply by the mass, and you have the force
 needed.
 
-**Force ÷ mass = acceleration.** And this is the form you use when you
+**Force ÷ mass = acceleration.** This is the form you use when you
 know the force and want to know how the object will respond.
 
-**Force ÷ acceleration = mass.** And this is the form that lets you weigh
+**Force ÷ acceleration = mass.** This is the form that lets you weigh
 something by shaking it.
 
 The second of those three is the one that comes up most often in
@@ -64,7 +62,7 @@ The units take care of themselves. A newton is a kilogram times a
 meter per second squared, so newtons divided by kilograms leaves meters
 per second squared.
 
-### The equation in full
+### When does the simple equation not apply?
 
 The simple form has an assumption in it: that the mass is constant.
 When the mass changes — a rocket losing fuel as it burns, a raindrop
@@ -80,14 +78,14 @@ Where momentum is the mass multiplied by the velocity. It is
 worth knowing that this is the form Newton actually wrote, and that the
 simpler $F = ma$ falls out of it when the mass does not change.
 
-## The two things it tells you
+## What two things does the law tell you?
 
-**Mass resists acceleration.** And acceleration equals force divided
+**Mass resists acceleration.** Acceleration equals force divided
 by mass, so the bigger the mass, the smaller the acceleration from the
 same force. That is the wardrobe and the trolley. The wardrobe
 has twenty times the mass, so it has a twentieth of the acceleration.
 
-**Force is not the same as motion.** And here is the mistake that
+**Force is not the same as motion.** Here is the mistake that
 costs the most marks in every physics course ever written. If the
 net force is zero, then the acceleration is zero, whatever the object is
 doing.
@@ -97,7 +95,7 @@ force of exactly zero. The engines push forward, and the wings push
 back just as hard. Balanced, so the acceleration is zero, so it goes
 on at the same speed.
 
-## Force is not what keeps things moving
+## Why is force not what keeps things moving?
 
 Here is the part that trips people up most often. A puck gliding
 across frictionless ice needs no force to keep going. It does not
@@ -113,9 +111,9 @@ doing. If the velocity is changing, there is a net force, and if it
 is not changing, the net force is zero, whatever the object looks like
 it is doing.
 
-## A worked example
+## How do you solve a force and mass example?
 
-### Worked example
+### What is the acceleration for each mass?
 
 A net force of twenty newtons acts on a mass of five kilograms. 
 what is its acceleration? What would the acceleration be if the same
@@ -137,7 +135,7 @@ acceleration is two meters per second squared.
 *Step five, the check:* doubling the mass halves the acceleration, and
 that is the whole content of the second law in one line.
 
-### And the same law on a car
+### How does the same law apply to a car?
 
 A car has a mass of twelve hundred kilograms, and the resultant force
 on it is three thousand six hundred newtons.
@@ -159,7 +157,7 @@ seconds it is doing thirty meters per second, which is about a hundred
 kilometers an hour. That feels about right for a car with that much
 power.
 
-## Mass, weight, and the difference
+## What is the difference between mass and weight?
 
 Here is where the second law connects to the idea of weight. From
 Newton's law of universal gravitation:
@@ -180,7 +178,7 @@ g = \frac{GM}{r^2} \approx 9.8 \ \text{m/s}^2
 $$
 
 
-**That is why everything falls at the same rate.** And a feather and a
+**That is why everything falls at the same rate.** A feather and a
 football, in a vacuum, accelerate identically. The heavier object has
 a bigger weight, but it also has a bigger mass, and the two cancel.
 

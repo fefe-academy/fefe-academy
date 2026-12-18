@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "A concave mirror can make an image ten times the size of the object and five meters behind you. One equation decides which."
 ---
-The side mirror in a car is convex on purpose. A make-up mirror is
-concave on purpose. A satellite dish is parabolic. Three very different
-shapes, and the geometry of a curved reflecting surface is behind all
-of them.
+Why is the side mirror in a car convex, a make-up mirror concave, and a satellite dish parabolic? The side mirror in a car is convex on purpose. A make-up mirror is concave on purpose. A satellite dish is parabolic. Three very different shapes, and the geometry of a curved reflecting surface is behind all of them.
 
 This lesson is about curved mirrors, how they form images, and what
 makes them fail.
 
-## The two kinds
+## What are the two kinds of curved mirror?
 
 **A curved mirror is a mirror with a curved reflecting surface. The
 surface may be either convex (bulging outward) or concave (recessed
@@ -46,7 +43,7 @@ provide a magnified image of the face for applying make-up or shaving,
 and to gather light from a small source and direct it outward in a beam,
 as in torches, headlamps and spotlights.
 
-## The mirror equation
+## What is the mirror equation?
 
 **The mathematics is almost the same as for a lens, with the signs
 worked out differently.**
@@ -84,11 +81,11 @@ located "behind" the mirror.**
 actually passed through the image; their extensions do), diminished
 (smaller), and upright.**
 
-## The cases for a concave mirror
+## What images does a concave mirror form?
 
 **A concave mirror does something a lens rarely does: it produces
 several different kinds of image depending on where you put the
-object.** And it is the sign of $d_i$ that tells you which.
+object.** It is the sign of $d_i$ that tells you which.
 
 **Object beyond the center of curvature.** The image is real, inverted,
 and diminished, between $f$ and $2f$.
@@ -113,7 +110,7 @@ $d_i = -0.333$ m and $M = -(-0.333)/0.25 = +1.33$. **A cheap make-up
 mirror magnifies by about a third. A shaving mirror with a 5 cm focal
 length used at 10 cm gives $M = +2$.**
 
-## Where the focal length comes from
+## Where does the focal length come from?
 
 **For a spherical mirror the focal length is half the radius of
 curvature, because the geometry of reflection gives it.**
@@ -130,7 +127,7 @@ where the focus of a shaving mirror is, and you can just see the edge of
 the mirror, hold a pencil against the mirror and move your eye until
 the pencil's reflection is just out of sight — that is the focal point.
 
-## Spherical aberration
+## What is spherical aberration?
 
 **Here is the failure mode, and it is the reason professional
 telescopes do not use spherical mirrors.**

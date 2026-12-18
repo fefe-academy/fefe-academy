@@ -11,17 +11,15 @@ duration: null
 cover: "Hard problems are rarely hard because of the mathematics. They are hard because of the habits of reading, drawing, checking and estimating. Here they are."
 ---
 
-There is a puzzle that almost nobody can solve, and the mathematics in it is trivial. There is a calculation that looks impossible and takes thirty seconds once it is set up properly. The difference between them is not intelligence or experience. The difference is a small set of habits that can be learned and then used without thinking about them.
+What makes a puzzle that almost nobody can solve, despite trivial mathematics, different from a calculation that looks impossible and takes thirty seconds once it is set up properly? The difference is not intelligence or experience, but a small set of habits that can be learned and then used without thinking about them.
 
-This lesson is that set of habits, and it is the last lesson of the foundation level because everything in it applies to everything else.
-
-## Read it twice, and write down what is asked
+## Why read it twice and write what is asked?
 
 The first habit is to read the problem twice, and the second is to write down, separately, what you are being asked for. These are different things, and confusing them is the single most common cause of a wrong answer to a problem that was perfectly solvable.
 
-### Worked calculation: what is actually being asked
+### How do you calculate what is actually being asked?
 
-The problem says: "a rectangle has a perimeter of 30 cm and its length is twice its width. Find its area." And what you are asked for is the area, and the perimeter and the relation between length and width are given, not wanted.
+The problem says: "a rectangle has a perimeter of 30 cm and its length is twice its width. Find its area." What you are asked for is the area, and the perimeter and the relation between length and width are given, not wanted.
 
 You draw a rectangle, label the width $w$, label the length $2w$, and write down that the perimeter gives $2(w + 2w) = 30$, so $6w = 30$, so $w = 5$ cm and the length is 10 cm, and the area is 50 square centimeters.
 
@@ -31,47 +29,47 @@ $$
 
 The habits of drawing and labeling did more work here than the algebra did.
 
-## Draw it, and label everything
+## Why draw it and label everything?
 
 The second habit is to make a **diagram**, even for a problem in pure arithmetic, because a labeled drawing shows you the relationships that words hide. Label everything with a variable and a unit, because a label like $x$ alone is a label you will forget the units of by the third line of working.
 
 A diagram also catches errors immediately. If your diagram shows a triangle where the problem describes a rectangle, you have found the misunderstanding before you have wasted twenty minutes on it.
 
-## Estimate before you calculate
+## Why estimate before you calculate?
 
 The third habit is to estimate. The estimate says roughly how big the answer should be, and it costs you ten seconds, and it catches a decimal point that has moved.
 
-### Worked calculation: the estimate that saves you
+### How do you calculate the estimate that saves you?
 
 You are calculating $\frac{0.048 \times 0.06}{0.003}$. You can estimate: 0.05 times 0.06 is about 0.003, and 0.003 divided by 0.003 is about 1. The answer is of the order of 1.
 
 The exact calculation gives $0.048 \times 0.06 = 0.00288$, and $0.00288/0.003 = 0.96$. The answer 0.96 is right there next to the estimate of 1, so you know the calculation is probably correct. If instead you had got 96, the estimate would have told you immediately that something was wrong.
 
-## Do one thing at a time
+## Why do one thing at a time?
 
 The fourth habit is to work in small steps and to write each one down. Long chains of mental arithmetic are where errors breed, because you cannot check a step you did not record.
 
 This applies to the symbols too. You should never cancel a factor of $x$ from both sides of an equation unless you know that $x$ is not zero, and the habit of writing the step down is what stops you forgetting.
 
-## Check the answer, in two ways
+## Why check the answer in two ways?
 
 The fifth habit is to check, and to check in two different ways, because the two ways fail differently.
 
 The first check is **substitution**: put your answer back into the original problem and see that it works. The second is a **sanity check**: does the answer make sense in the world? If the problem said a car travels 30 meters in 2 seconds and your speed comes out as 15 kilometers per hour, that is a correct calculation of a physically silly statement, and the sanity check finds it while the substitution does not.
 
-## Ask what you do not know
+## Why ask what you do not know?
 
 The sixth habit is the hardest and the most valuable. When you get stuck, ask what you would need to know, and that question usually names the missing fact. If the problem mentions a shape and you cannot see it, draw it. If it mentions two quantities and you do not know how they are related, write down what you do know. If you genuinely do not know a piece of information, then you have found the thing to go and look up, which is a far better outcome than grinding.
 
 Finally, and this is the one that separates people who get better at mathematics from people who do not: when you get an answer wrong, work out where the method broke down rather than only what the right answer was.
 
-## Where the difficulty actually lives
+## Where does the difficulty actually live?
 
 It is worth noticing where the difficulty sits in a hard problem. Almost never is the hard part the calculation itself. The hard part is nearly always one of three things: working out what the words mean in terms of quantities, finding the relationship between the quantities, or deciding which quantities you do not know and which you do.
 
 Every habit in this lesson attacks one of those three. The diagram and the labels attack the first, and the diagram and the algebra setup attack the second, and the "ask what you do not know" habit attacks the third. None of them is about doing arithmetic faster.
 
-## A worked example end to end
+## How is a worked example done end to end?
 
 Here is one complete problem, done with every habit in turn, so that you can see the whole shape of the method.
 

@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Relief is the height difference between the highest and lowest point. Landscape is the whole shape of the ground. They are different things, and confusing them causes real mistakes."
 ---
-Two words get used as if they mean the same thing, and they do not, and the difference between them is the difference between a number and a picture.
+What is the difference between relief and landscape? The two words get used as if they mean the same thing, and they do not: the difference between them is the difference between a number and a picture.
 
 **Relief is the vertical distance between the highest and lowest points of an area. Landscape is the entire configuration of the surface, its shape, its materials, its drainage and its history.**
 
 Relief is something you can put a number on. Landscape is something you can only describe.
 
-## The distinction, precisely
+## What exactly is the distinction?
 
 Consider a flat plain at 300 meters above sea level with a single isolated hill rising 200 meters above it.
 
@@ -30,7 +30,7 @@ The two numbers answer different questions. **Elevation** is height above a datu
 
 This is why relief matters more than elevation for most purposes. A place with 2,000 meters of relief has enormous potential for landslides, flash floods and avalanches, regardless of whether it is at sea level or on top of a plateau.
 
-## Why the distinction is practical
+## Why does the distinction matter in practice?
 
 The practical consequences run through everything.
 
@@ -44,7 +44,7 @@ The practical consequences run through everything.
 
 **Communication** depends on relief, because every pass, gorge and gradient is a pinch point on a route.
 
-## The measures of relief
+## What are the measures of relief?
 
 There are three numbers you should be able to define.
 
@@ -56,7 +56,7 @@ There are three numbers you should be able to define.
 
 There is a fourth, useful, measure: the **relief ratio**, which is the relative relief divided by the horizontal distance over which it occurs, and that ratio is a measure of how steep the landscape is overall, and it is what tells you whether a landscape looks mountainous or flat from a distance.
 
-## Worked calculation: relief, and the energy behind it
+## How do you calculate relief and its energy?
 
 Here is the arithmetic, and it is the reason relief is the number that matters.
 
@@ -74,7 +74,7 @@ $$
 
 That is nearly 4 kilojoules of energy available for each kilogram of material, per kilogram, if it all goes into moving down the slope.
 
-### Worked calculation: comparing two slopes
+### How do you compare two slopes?
 
 Now compare that with a 40-meter drop over 2 kilometers, a slope of 0.02, or 1.1 degrees.
 
@@ -84,7 +84,7 @@ The steep slope has ten times the gravitational energy available to move materia
 
 This is the core of relief as a geomorphic variable: **relief is stored gravitational energy, and erosion spends it.**
 
-## Landscape, not just relief
+## Why is landscape more than relief?
 
 The final point is that landscape carries information that relief cannot.
 

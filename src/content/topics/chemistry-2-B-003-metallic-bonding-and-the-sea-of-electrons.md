@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "A metal is a lattice of positive ions in a cloud of free electrons, and that is why copper wires work."
 ---
-A copper wire carries current. A copper wire bends without snapping. A
-copper wire conducts heat away from a soldering iron.
+Why does a copper wire carry current, bend without snapping, and conduct heat away from a soldering iron? One picture explains all three, and it is a picture of something you cannot see.
 
 One picture explains all three, and it is a picture of something you
 cannot see.
 
-## The picture
+## What picture explains metallic bonding?
 
 **Metallic bonding is a type of chemical bonding that arises from the
 electrostatic attractive force between conduction electrons, in the form of
@@ -40,7 +39,7 @@ because there is little to no difference, even in alloys, among the
 electronegativities of the atoms taking part in the bonding. It is an
 extremely delocalized communal form of covalent bonding.
 
-## Conductivity, with numbers
+## How well do materials conduct, in numbers?
 
 **The electrons in the cloud are not decorations. They are the
 charge carriers, and you can measure how well they do their job.**
@@ -81,7 +80,7 @@ unattached electrons that travel aimlessly around like a crowd of
 displaced persons, and when a wire is subjected to electric force they
 rush along it, which is what we call an electric current.
 
-## Worked example: a copper wire
+## How do you work out a copper wire's resistance?
 
 **The numbers turn into a resistance you can design with.**
 
@@ -129,7 +128,7 @@ temperature coefficient of just 0.008×10⁻³ K⁻¹, and nichrome has
 110×10⁻⁸ Ω·m with 0.40×10⁻³ K⁻¹, so a heating element barely changes
 resistance as it warms up.
 
-## How many electrons are in there?
+## How many electrons does it contain?
 
 **The sea of electrons is countable, and counting it tells you how
 much charge a metal can carry.**
@@ -148,7 +147,7 @@ the conduction electron density is 8.47×10²⁸ electrons per cubic meter.**
 That is an enormous number of charge carriers in every cubic centimeter
 of metal you own.
 
-## Beyond the simple picture
+## What lies beyond the simple picture?
 
 **The sea of electrons is the right picture for a first course, and
 the real one is more complicated in an instructive way.**
@@ -198,7 +197,7 @@ electrons, and those electrons are the charge carriers, which is why
 metals conduct at 63×10⁶ S/m while insulators sit at 10⁻¹³ S/m. **The
 resistivity of the metal and its temperature coefficient turn that picture
 into numbers you can design with: copper is 1.68×10⁻⁸ Ω·m at 20 °C and
-its resistance climbs about 32% by 100 °C.** And the simple sea of
+its resistance climbs about 32% by 100 °C.** The simple sea of
 electrons is the right first picture and the wrong final one, because a
 single electron in a periodic lattice is not the same thing as an electron
 in a gas.

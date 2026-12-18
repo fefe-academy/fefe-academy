@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Fossil fuels, the renewables that do not run out, and what each one costs the environment."
 ---
-About eighty per cent of the world's energy still comes from burning
-something. Coal, oil, gas. The physics of that is a problem with
-three separate parts: the carbon dioxide, the heat, and the fact that the
-fuel is finite.
+Where does our energy come from, and what is wrong? About eighty per cent of the world's energy still comes from burning something — coal, oil, gas — and the physics of that is a problem with three separate parts: the carbon dioxide, the heat, and the fact that the fuel is finite.
 
 This lesson is about where our energy comes from, and about the
 alternatives.
 
-## Why the fossil fuels won
+## Why did fossil fuels win?
 
 There is a reason, and it is not sentiment. Fossil fuels are **energy
 that took hundreds of millions of years to store**.
@@ -41,7 +38,7 @@ For two hundred years, compactness won. Now the arithmetic has changed,
 because the price of a solar panel has fallen so far and the cost of
 keeping a coal plant running has risen.
 
-## The three problems
+## What are the three problems?
 
 **Carbon dioxide.** Burning fossil fuels releases carbon dioxide, and
 carbon dioxide is a greenhouse gas. It lets sunlight in and slows the
@@ -56,7 +53,7 @@ every joule of that waste heat ends up in the atmosphere or the water.
 **Finite supply.** There is a set amount. Coal, oil and gas each have
 estimates of how much is left, and the easy ones are being used up.
 
-## The renewables
+## What are the renewable energy sources?
 
 **Solar.** Photons hit a photovoltaic cell and become electricity
 directly. No combustion, no turbine, no steam. The chain is short, which
@@ -88,7 +85,7 @@ matters for a grid.
 renewable if you replant, though the carbon and land-use questions are
 real.
 
-## Storage, the hard part
+## Why is storage the hard part?
 
 Here is the difficulty that stops renewable energy from simply taking
 over, and it is worth being honest about.
@@ -109,7 +106,7 @@ for a system where a small number of large power stations generated
 predictably and sent the power in one direction. A grid with millions
 of small generators needs a different kind of network.
 
-## Efficiency is the other half
+## Why is efficiency the other half?
 
 This is the part that often gets lost in the argument, because it is
 not about where the energy comes from at all.

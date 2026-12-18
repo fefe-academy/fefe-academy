@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Two ways of joining components, and the one rule that tells you which is which at a glance."
 ---
-Two batteries. Two ways to join them. One gives twice the
-voltage. The other gives the same voltage but lasts twice as long.
+How do two ways of joining two batteries differ? One way gives twice the voltage; the other gives the same voltage but lasts twice as long.
 
 That difference comes down to whether you join them in series or in
 parallel, and it is one of the first things you need to be able to spot
 on sight.
 
-## The defining feature
+## What defines series and parallel connections?
 
 **Components connected in series are connected along a single "electrical
 path",** and each component has the **same electric current** through it,
@@ -36,16 +35,16 @@ Here is the shortcut that makes it instant:
 
 There is a test you can apply to any diagram. **If you can remove
 one component and the rest of the circuit still works, the components are
-in parallel.** And if removing one of them breaks the whole thing, they are
+in parallel.** If removing one of them breaks the whole thing, they are
 in series. That single question settles almost every circuit you will
 ever be shown.
 
-## Series
+## What happens when components are connected in series?
 
 Join two components one after another and there is a single path. The
 current has nowhere else to go, so the same current flows through both.
 
-**The voltages add.** And two 1.5-volt cells in series give 3 volts.
+**The voltages add.** Two 1.5-volt cells in series give 3 volts.
 
 **The resistances add too:**
 
@@ -54,18 +53,18 @@ R_{series} = R_1 + R_2
 $$
 
 The consequence people forget: **if one component fails, the whole
-circuit fails.** And break the loop anywhere and no current flows anywhere.
+circuit fails.** Break the loop anywhere and no current flows anywhere.
 
 That is why old Christmas lights were wired in series — one bulb blowing
 killed the whole string. It is why the "one fuse protects the
 wiring" arrangement works: the fuse is in series with everything.
 
-## Parallel
+## What happens when components are connected in parallel?
 
 Join two components across the same two points and each gets the full
 voltage.
 
-**The currents add.** And two 1.5-volt cells in parallel still give 1.5
+**The currents add.** Two 1.5-volt cells in parallel still give 1.5
 volts, but they can supply twice the current, so they last twice as long.
 
 **The resistances combine differently:**
@@ -75,7 +74,7 @@ $$
 $$
 
 The practical consequence: **if one component fails, the others keep
-working.** And that is why house lighting is wired in parallel — a blown
+working.** That is why house lighting is wired in parallel — a blown
 bulb in one room leaves the rest of the house lit.
 
 Here is why the parallel resistance always comes out *smaller* than
@@ -85,7 +84,7 @@ means less resistance overall. That is the opposite of the series rule,
 where more components means more resistance, because there the current has
 to squeeze through all of them in turn.
 
-## The worked example
+## How do voltage and resistance set the current?
 
 The current in a circuit is set by the voltage and the resistance
 together:
@@ -98,7 +97,7 @@ $$
 
 Here is a circuit with two resistors in series across a battery.
 
-### Worked example
+### How do the series and parallel results compare?
 
 Two resistors of 6.0 ohm each are connected to a 12 V supply. What
 is the total resistance and the current, first in series and then in
@@ -128,7 +127,7 @@ across the same two points.
 **Parallel gives more current for the same supply. That is why the
 resistance is lower.**
 
-## Why a lamp in parallel makes the others brighter
+## Why does a lamp in parallel make others brighter?
 
 It is because the supply voltage does not change when you add a branch,
 so the other lamps get exactly the same voltage as before and draw exactly
@@ -144,23 +143,23 @@ same voltage across it, and each lamp still carries its own current. In
 series, opening one gap stops the current everywhere, and every lamp goes
 out at once.
 
-## What you meet in the wild
+## What circuits will you meet in real life?
 
-**Christmas lights.** And the old ones, in series, so one failure kills
+**Christmas lights.** The old ones, in series, so one failure kills
 the string. The modern ones have a small chip in each bulb that bypasses
 the filament if it fails, so the string keeps working.
 
-**House lighting.** And parallel. Every lamp gets the full mains
+**House lighting.** Parallel. Every lamp gets the full mains
 voltage and works independently.
 
-**Car headlights.** And often wired so that the dipped beam is on one
+**Car headlights.** Often wired so that the dipped beam is on one
 side and the main beam on the other, in series, so a failed bulb leaves you
 with one headlight rather than none.
 
-**Multiple batteries.** And in series for more voltage; in parallel for
+**Multiple batteries.** In series for more voltage; in parallel for
 more current and longer life. Sometimes both, in banks of cells.
 
-**Christmas lighting on a large building.** And sometimes many
+**Christmas lighting on a large building.** Sometimes many
 identical circuits in parallel, each with its own fuse, so one faulty
 circuit does not black out the whole building.
 

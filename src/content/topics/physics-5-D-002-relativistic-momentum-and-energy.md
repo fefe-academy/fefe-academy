@@ -10,16 +10,13 @@ video: null
 duration: null
 cover: "Near the speed of light, mass is a measure of energy and energy is a measure of mass, and the conversion factor is c squared."
 ---
-Newton's second law, $F = ma$, works because the mass of an object does not
-change when it moves faster. That assumption fails completely near the
-speed of light. The fix is not a small correction to the force law: it
-changes what momentum is, what energy is, and what mass means.
+Why does Newton's second law fail near the speed of light? Newton's second law, $F = ma$, works because the mass of an object does not change when it moves faster, but that assumption fails completely near the speed of light. The fix is not a small correction to the force law: it changes what momentum is, what energy is, and what mass means.
 
 The payoff is the most famous equation in physics, $E = mc^2$, which
 turns mass into energy and energy into mass with a conversion factor of
 $c^2 = 9.0\times10^{16}$ joules per kilogram.
 
-## Momentum has to change
+## Why does momentum have to change?
 
 The problem starts with Newton's second law. In special relativity
 the equations of motion must be invariant under the Lorentz
@@ -61,7 +58,7 @@ when he scattered X-rays off electrons and found the shift in wavelength
 matched a collision in which the photon transferred momentum like a
 particle.
 
-## Energy and the invariant mass
+## What are energy and the invariant mass?
 
 The energy of a particle is
 
@@ -96,7 +93,7 @@ $P^\mu$ transforms exactly like a spacetime coordinate under the
 Lorentz transformations, and its Minkowski inner product is the
 invariant.
 
-### Worked calculation: a proton at 0.99c
+### How do you calculate a proton at 0.99c?
 
 Take a proton, with rest mass $m_0 = 938$ MeV/$c^2$, accelerated to
 $0.99c$.
@@ -128,7 +125,7 @@ The kinetic energy alone is $6650 - 938 = 5712$ MeV, which is six
 times the rest energy. A particle accelerator has to supply that much
 energy every time it fires one.
 
-## What $E = mc^2$ actually says
+## What does $E = mc^2$ actually say?
 
 The formula usually gets stated as if mass is a substance that can be
 converted into energy, like a lump of coal. That is misleading. The
@@ -157,7 +154,7 @@ the difference is the energy released when the molecule formed, divided by
 $c^2$. A stick of dynamite weighs slightly more than its fragments
 after the explosion.
 
-## Mass is not conserved
+## Why is mass not conserved?
 
 This is the consequence that unsettles people. Classical physics
 conserves mass. Relativity does not, in the sense that the mass of a
@@ -174,7 +171,7 @@ parts as observed from the center-of-momentum frame, including kinetic
 energy and potential energy. The masses add up only if the constituents
 are at rest in that frame and neither attract nor repel.
 
-## Four-vectors and the conservation laws
+## What are four-vectors and the conservation laws?
 
 The cleanest statement of all uses the four-momentum. In any
 reaction, the total four-momentum is conserved:

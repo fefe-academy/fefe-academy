@@ -10,16 +10,14 @@ video: null
 duration: null
 cover: "Why table salt has no molecules, and what a crystal lattice actually is."
 ---
-A single grain of salt. Pick it up and look at it: a perfect cube. Under
-a magnifying glass it is a stack of cubes, each made of two kinds of
-atom in strict alternation.
+What is the structure of a single grain of salt? Pick it up and look at it: a perfect cube. Under a magnifying glass it is a stack of cubes, each made of two kinds of atom in strict alternation.
 
 Here is the strange thing: **there is no molecule.** Not one grain of
 table salt contains a single NaCl molecule.
 
 This lesson is about why.
 
-## How the bond forms
+## How does the bond form?
 
 **Ionic bonding happens when a metal atom transfers its outer electrons to
 a non-metal atom**, and the two are then held together by the attraction
@@ -38,7 +36,7 @@ shell, and both get what they want in the transfer.
 covalent bond.** The attraction is between whole ions, each with a charge
 of one or more, and it acts in every direction.
 
-## The lattice
+## How do the ions arrange themselves?
 
 That last part is the key.
 
@@ -63,7 +61,7 @@ charges that were aligned are now misaligned, and the lattice shatters.
 in between the ions to pull them apart, and only a polar solvent can do
 that.
 
-## The formula follows from the charges
+## How do the charges determine the formula?
 
 This is the part that makes the formulas predictable.
 
@@ -81,7 +79,7 @@ This is the part that makes the formulas predictable.
 phosphate group, because it takes two of them to balance three calcium
 ions.
 
-## The evidence that it is a lattice
+## What evidence shows that salt is a lattice?
 
 There is an experiment you can do at home that settles it.
 
@@ -100,7 +98,7 @@ freed, as in a metal. It is from whole ions traveling.
 rather than a substance made of molecules.** If it were made of NaCl
 molecules, the liquid would not conduct at all.
 
-## The lattice energy
+## What is lattice energy?
 
 There is a number for how strong the arrangement is.
 
@@ -124,7 +122,7 @@ point of 2852 °C while sodium chloride melts at 801 °C.
 It also depends on the size of the ions: smaller ions get closer
 together, and closer charges attract more strongly.
 
-## The force between two ions
+## How strong is the force between two ions?
 
 The attraction has an equation:
 
@@ -155,7 +153,7 @@ gives $2.09 \times 10^{-8}$ N, which is 7.2 times the sodium chloride
 force, and that is what four times the charge and the square of
 $282/210$ predicts.
 
-## What the equation cannot tell you
+## What can the equation not tell you?
 
 The force between one pair of ions is a different quantity from the
 lattice energy, and the two scale differently. The energy of a whole
@@ -166,7 +164,7 @@ One magnesium oxide pair pulls 7.2 times harder than one sodium
 chloride pair, while the lattice energy of magnesium oxide is only 4.8
 times that of sodium chloride.
 
-## Why the salt dissolves anyway
+## Why does the salt dissolve anyway?
 
 A lattice energy of 787 kJ/mol sounds like a reason for salt never
 to dissolve, and it dissolves in water all the same. An ion leaving

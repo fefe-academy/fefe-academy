@@ -10,9 +10,7 @@ video: null
 duration: null
 cover: "A gram of carbon-14 decays at 165 billion decays per second. The number is the activity, and it is how you date a piece of wood."
 ---
-A sample of radioactive material does not decay all at once and it does
-not decay at a steady rate. It decays faster when there is more of it,
-because there are more nuclei to decay.
+How does a sample of radioactive material decay? It does not decay all at once or at a steady rate: it decays faster when there is more of it, because there are more nuclei to decay.
 
 That single fact — that the rate depends on how much is left — is
 what makes the mathematics exponential, and what makes dating possible.
@@ -20,7 +18,7 @@ what makes the mathematics exponential, and what makes dating possible.
 This lesson is about activity, the decay constant, half-life, and how a
 piece of wood gets its age.
 
-## The rate law
+## What is the rate law for radioactive decay?
 
 **Here is the law, in its compact form.** **A quantity is subject to
 exponential decay if it decreases at a rate proportional to its current
@@ -45,7 +43,7 @@ quantity, and $\lambda$ is a positive rate called the exponential decay
 constant, disintegration constant, rate constant, or transformation
 constant.**
 
-## Activity
+## What is activity and how is it measured?
 
 **The number of decays per second is called the activity, and it
 has its own unit.**
@@ -70,9 +68,9 @@ property of the isotope — is unchanged.
 
 **There is an older unit still in use. The curie was originally
 defined in 1910 and is equal to $3.7 \times 10^{10}$ s$^{-1}$, which was
-the activity of one gram of radium-226.** So one curie is 37 gigabecquerels.
+the activity of one gram of radium-226.** One curie is 37 gigabecquerels.
 
-## Half-life and the decay constant
+## How are half-life and the decay constant related?
 
 **The three parameters of a decay are related in one line:**
 
@@ -105,7 +103,7 @@ the age of the universe.**
 - **Thorium-232**: 14.0 billion years.
 - **Potassium-40**: 1.248 billion years.
 
-## Two worked examples
+## How do you work through two decay examples?
 
 **Now the arithmetic, and there are two ways to do it.**
 
@@ -126,7 +124,7 @@ N = N_0 e^{-\lambda t} = 8.0 \times 10^{20} \times e^{-0.1733 \times 12} = 8.0 \
 $$
 
 
-**Which is $1.0 \times 10^{20}$ again.** And the second method is the
+**Which is $1.0 \times 10^{20}$ again.** The second method is the
 one you use when the time is not a whole number of half-lives, because
 it does not care whether the arithmetic is tidy.
 
@@ -161,11 +159,11 @@ $$
 
 
 **About 166 billion decays per second, from a lump of carbon smaller
-than a matchbox.** And that is what makes carbon dating possible at
+than a matchbox.** That is what makes carbon dating possible at
 all: the sample is measurably radioactive from the moment it is
 collected.
 
-## Radiocarbon dating
+## How does radiocarbon dating work?
 
 **The application that made the whole subject respectable.**
 
@@ -179,14 +177,14 @@ decay.**
 
 **There are limits, and they are worth knowing precisely. The oldest
 dates that can be reliably measured by this process date to approximately
-50,000 years ago.** **And there is a calibration curve, because the
+50,000 years ago.** **There is a calibration curve, because the
 amount of carbon-14 in the atmosphere has not been constant over
 50,000 years.**
 
 **There is a contamination problem with a sharp edge. Because the
 time it takes to convert biological materials to fossil fuels is
 substantially longer than the time it takes for their carbon-14 to decay
-below detectable levels, fossil fuels contain almost no carbon-14.** So
+below detectable levels, fossil fuels contain almost no carbon-14.** 
 burning coal and oil dilutes the atmospheric carbon-14, and this has
 already affected the dating of recent samples.
 

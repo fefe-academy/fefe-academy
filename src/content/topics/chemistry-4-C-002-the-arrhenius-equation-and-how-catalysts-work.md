@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Every rate constant depends on temperature in the same way, and that dependence is a straight line you can draw."
 ---
-A rate constant is not a constant. It changes with temperature, and it
-changes a lot: a reaction that goes reasonably fast in a warm flask can be
-glacially slow in a cold one.
+How does a rate constant change with temperature? A rate constant is not a constant: it changes with temperature, and it changes a lot—a reaction that goes reasonably fast in a warm flask can be glacially slow in a cold one.
 
 The dependence is not a mystery. It has a name, a formula, and a
 straight-line graph.
 
-## The equation
+## What is the Arrhenius equation?
 
 **In physical chemistry, the Arrhenius equation is a formula for the
 temperature dependence of reaction rates.** In 1889, while working with
@@ -59,7 +57,7 @@ this equation it can be roughly estimated that the rate of reaction
 increases by a factor of about 2 to 3 for every 10 °C rise in temperature,
 for common values of activation energy.
 
-## The straight line
+## How does the Arrhenius equation become a straight line?
 
 **Taking the natural logarithm of the Arrhenius equation turns the
 exponential into a line, and that is where the practical value is:**
@@ -71,13 +69,13 @@ $$
 
 
 **A plot of $\ln k$ against $1/T$ is a straight line, with a slope
-of $-E_a/R$ and an intercept of $\ln A$.** And two rate constants at two
+of $-E_a/R$ and an intercept of $\ln A$.** Two rate constants at two
 temperatures give you the activation energy without any plotting at all.
 
 **That is the two-point method, and it is the calculation worth
 having.**
 
-## Worked calculation: the two-point method
+## How do you use the two-point method?
 
 **Here is a real pair of numbers.** For the decomposition of hydrogen
 peroxide in solution, the rate constant is $1.6 \times 10^{-3}\ \text{s}^{-1}$
@@ -174,7 +172,7 @@ activation energy.
 **In general, chemical reactions occur faster in the presence of a
 catalyst because the catalyst provides an alternative reaction mechanism,
 reaction pathway having a lower activation energy than the noncatalyzed
-mechanism.** And in catalyzed mechanisms, the catalyst is regenerated.
+mechanism.** In catalyzed mechanisms, the catalyst is regenerated.
 
 **The mechanism matters, and here is a worked example.** The reaction
 $2SO_2 + O_2 \rightarrow 2SO_3$ can be catalyzed by adding nitric oxide,

@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "How a law written for an apple and a cannonball turned out to run the solar system."
 ---
-Newton worked out his law of gravitation because of two things: falling
-apples, and the Moon. He was trying to answer a question that had
-occupied astronomers for two thousand years — and in answering it, he
-unified the falling apple with the solar system in a single equation.
+What did Newton's law of gravitation unify? Newton worked it out because of two things: falling apples and the Moon, trying to answer a question that had occupied astronomers for two thousand years. In answering it, he unified the falling apple with the solar system in a single equation.
 
 This lesson is about what that law does, and about the discovery that
 proved it right.
 
-## The achievement
+## What did Newton's law achieve?
 
 Before Newton, the heavens and the Earth were separate. There was a
 physics for things that fell, and there was an astronomy for things that
@@ -45,7 +42,7 @@ Newton verified this with the numbers available at the time. He knew the
 Moon's distance and its orbital period, and the radius of the Earth and
 the period of a falling body. They agreed.
 
-## Kepler's laws, and how Newton got there
+## How did Newton build on Kepler's laws?
 
 Newton was not working from nothing. Johannes Kepler had already
 described the planets' motion in three laws, worked out from Tycho Brahe's
@@ -68,7 +65,7 @@ manuscript in 1684 titled *De motu corporum in gyrum* — *On the motion of
 bodies in an orbit*. Halley was so impressed he urged Newton to expand
 it. Three years later, the Principia appeared.
 
-## Hooke's part
+## What part did Hooke play?
 
 It would be wrong to leave Hooke out. He published his ideas in
 *Micrographia* in 1657, including the idea that the Moon must have its
@@ -87,7 +84,7 @@ Hooke claimed the inverse-square law was his "notion". The priority
 argument has run for three hundred years. Hooke had the insight; Newton
 had the proof.
 
-## The proof that came later
+## How was Newton's law later proved right?
 
 Here is the part that makes this a story with a punchline.
 
@@ -105,7 +102,7 @@ there within a day of the prediction.**
 They had found Neptune without ever seeing it. They had calculated its
 position from a law about an apple.
 
-## What gravity does in the solar system
+## What does gravity do in the solar system?
 
 **It holds the planets in orbit.** A planet's orbital speed is the
 resultant of gravity pulling it in and its own inertia carrying it
@@ -129,7 +126,7 @@ only force there is. It gathered the primordial hydrogen and the dark
 matter into the clouds that became stars, and the stars into the
 galaxies.
 
-## Why orbits are ellipses, not circles
+## Why are orbits ellipses, not circles?
 
 One last piece of the picture, and it is worth having.
 

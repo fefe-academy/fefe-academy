@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Why nothing is ever created or destroyed in a reaction, and the man who insisted on weighing it."
 ---
-Lavoisier weighed everything. He put a sealed jar over a burning
-candle, weighed the whole thing before and after, and found the mass had
-not changed. It was the same in every experiment he tried.
+Does mass change during a chemical reaction? Lavoisier weighed everything: he put a sealed jar over a burning candle, weighed the whole thing before and after, and found the mass had not changed. It was the same in every experiment he tried.
 
 That single result is the foundation of the whole of chemistry.
 
-## What happens in a reaction
+## What happens in a chemical reaction?
 
 **When chemical reactions occur, the atoms are rearranged and the
 reaction is accompanied by an energy change as new products are
@@ -26,15 +24,15 @@ generated.**
 the same atoms that went in come out, in a different arrangement.
 
 **The substances involved in a chemical reaction are called reactants
-or reagents.** And they **yield one or more products**, which usually
+or reagents.** They **yield one or more products**, which usually
 have properties different from the reactants.
 
 **Chemical reactions involve only changes in the positions of
-electrons as bonds form and break, with no change to the nuclei.** And no
+electrons as bonds form and break, with no change to the nuclei.** No
 change to the elements present, and that is what separates a chemical
 reaction from a nuclear one.
 
-## The law
+## What is the law of conservation of mass?
 
 Here is the law that Lavoisier established:
 
@@ -49,7 +47,7 @@ This is not a complication, and it is a consequence of what a reaction
 is: if the atoms are only rearranged, and atoms do not vanish, then the
 mass cannot change.
 
-### A worked example
+### How do you count atoms in methane combustion?
 
 Methane burns in oxygen:
 
@@ -63,10 +61,10 @@ match. The mass matches too: 16 + 64 = 80 on the left, and 44 + 36 =
 80 on the right.
 
 **Here is the practical rule: an equation is only balanced when the
-atoms balance.** And if you write an equation and the atoms do not match,
+atoms balance.** If you write an equation and the atoms do not match,
 it is wrong — you have not finished writing it.
 
-## Balancing is not guessing
+## How do you balance a chemical equation?
 
 The coefficients in a balanced equation are fixed by the atoms that
 are available, and you find them by counting atoms on each side and
@@ -88,7 +86,7 @@ $$
 \text{mass ratio} = \frac{\text{relative formula mass of the product}}{\text{relative formula mass of the reactant}}
 $$
 
-### Worked example
+### How much sodium chloride forms from sodium and chlorine?
 
 The task is to find how much sodium chloride is formed when 10.0 g of
 sodium reacts with 19.5 g of chlorine gas. The equation is
@@ -114,7 +112,7 @@ of chlorine atoms, so 4.1 g of chlorine is left over. 10.0 + 19.5 =
 29.5 g went in, and 25.4 g of sodium chloride and 4.1 g of chlorine came
 out. 29.5 g in is 29.5 g out.
 
-## The man who insisted on weighing it
+## Who was the man who insisted on weighing everything?
 
 **Antoine Lavoisier, in 1774, showed that the mass of a reaction's
 products equals the mass of the reactants** — and he did it by weighing
@@ -124,16 +122,16 @@ Before him, the dominant idea was **phlogiston**: that things burned
 by giving off a substance, and that a burnt thing weighed less because
 that substance had left it.
 
-**Lavoisier showed that the mass went UP.** And burning wood produces
+**Lavoisier showed that the mass went UP.** Burning wood produces
 ash that weighs less than the wood, but the missing mass had gone into the
 air as carbon dioxide and water vapor. He closed the system, and the
 mass stopped changing.
 
 That is the real achievement: **not a new theory, but a way of
-measuring.** And he was executed in 1794, for his work as a tax collector during the
+measuring.** He was executed in 1794, for his work as a tax collector during the
 French Revolution.
 
-## Where the mass goes in a gas reaction
+## Where does the mass go in a gas reaction?
 
 Nowhere: a reaction between two solids that makes a gas still
 conserves the mass, because the gas was made out of the atoms that were
@@ -148,11 +146,11 @@ an open beaker, where the fizzing carbon dioxide leaves and the mass on
 the balance falls, and the same reaction in a sealed flask with a balloon
 on top catches the gas, and then the mass does not change.
 
-## Why the law is not quite right — and why it still works
+## Why is the law not exact yet still works?
 
 Here is the subtlety.
 
-**Strictly, mass is not conserved in a nuclear reaction.** And a small
+**Strictly, mass is not conserved in a nuclear reaction.** A small
 amount of mass is converted into energy, and by $E = mc^2$ that energy
 has mass.
 

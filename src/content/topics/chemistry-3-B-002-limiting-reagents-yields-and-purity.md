@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "The most common mistake in stoichiometry is assuming the amounts you weighed all get used. Here is the method that never goes wrong."
 ---
-You have 20.0 g of chalk and 100 mL of hydrochloric acid. The reaction
-runs. How much calcium chloride do you end up with?
+How much calcium chloride do you end up with when you have 20.0 g of chalk and 100 mL of hydrochloric acid and the reaction runs? The honest answer is that you have to work it out, because one of those two amounts runs out first and the other is simply left over sitting in the flask.
 
 The honest answer is that you have to work it out, because one of
 those two amounts runs out first and the other is simply left over
 sitting in the flask.
 
-## The reagent that runs out
+## Which reagent runs out first?
 
 **The limiting reagent (or limiting reactant or limiting agent) in a
 chemical reaction is a reactant that is totally consumed when the chemical
@@ -51,7 +50,7 @@ moles of reagent X divided by the stoichiometric coefficient of reagent X.
 The reagent that decreases to zero moles with the lowest value is the
 limiting reagent.
 
-## Worked calculation: chalk and acid, all the way through
+## How do you calculate chalk and acid in full?
 
 **Here is a problem with four parts, worked all the way through.**
 
@@ -108,7 +107,7 @@ $$
 
 
 **The acid gives less, so the hydrochloric acid is the limiting
-reagent, and the calcium carbonate is in excess.** And the check with the
+reagent, and the calcium carbonate is in excess.** The check with the
 other method agrees: reacting all 0.1698 mol of calcium carbonate would
 need 0.3397 mol of HCl, and there is only 0.200 mol, so the acid runs out
 first.
@@ -136,7 +135,7 @@ $$
 
 **The excess calcium carbonate is worth calculating, because it is often what is left in the flask.**
 
-## Percentage yield: where reality disagrees with the equation
+## Why does percentage yield disagree with the equation?
 
 **The number you have just calculated is a theoretical yield, and it
 is the most the reaction can possibly give you. The actual yield is what
@@ -161,7 +160,7 @@ $$
 \text{percentage yield} = \frac{3.00}{11.10} \times 100 = 27.0\%
 $$
 
- **That is a terrible yield, and the question worth asking is why.** And there are five standard reasons, and they are worth knowing because each one has a different fix.
+ **That is a terrible yield, and the question worth asking is why.** There are five standard reasons, and they are worth knowing because each one has a different fix.
 
 **The first is that the reaction did not go to completion.** Many reactions are incomplete and the reactants are not completely converted to products, and if a reverse reaction occurs, the final state contains both reactants and products in a state of chemical equilibrium.
 
@@ -169,7 +168,7 @@ $$
 
 **The third is that losses occurred during the separation and purification of the desired product from the reaction mixture.** Purification steps always lower the yield, through losses incurred during the transfer of material between reaction vessels and purification apparatus or imperfect separation of the product from impurities.
 
-**The fourth is that the starting material was impure.** And the fifth is that there was a mechanical loss, a spilled flask or a transfer down the sink.
+**The fourth is that the starting material was impure.** The fifth is that there was a mechanical loss, a spilled flask or a transfer down the sink.
 
 **The grading of a yield is a matter of laboratory convention.** Yields close to 100% are called quantitative, yields above 90% are excellent, yields above 80% are very good, yields above 70% are good, yields above 50% are fair, and yields below 40% are called poor.
 

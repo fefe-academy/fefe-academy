@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Your body runs on electrical signals and chemical messengers, and everything you know about the world arrives through five doors. Here is how both halves work."
 ---
-You touch a hot pan and pull your hand back before you have decided to. Then, a fraction of a second later, you feel the pain, decide it was hot, and form a plan.
+How do the two systems differ? You touch a hot pan and pull your hand back before deciding; a fraction of a second later, you feel the pain, decide it was hot, and form a plan—two entirely different systems, one fast, one slow.
 
 That sequence involves two entirely different systems, and understanding the difference is the whole of this lesson.
 
-## Two systems, two speeds
+## What are the two systems and their speeds?
 
 The **nervous system** is the fast one, and it works by **neurons**, which carry electrical impulses.
 
@@ -34,7 +34,7 @@ An example of the difference. When you are frightened, your adrenal glands relea
 
 The two systems talk to each other constantly. The brain and the adrenal glands are linked, and stress is a case where the fast system and the slow system drive each other in a loop.
 
-## The hardware
+## How is the nervous system organized?
 
 The nervous system has two halves.
 
@@ -44,7 +44,7 @@ The **peripheral nervous system** is everything else, and it is the wiring, and 
 
 The **autonomic nervous system** handles everything you do not consciously control, and it has two halves. The **sympathetic** system mobilizes energy for emergencies, and it raises your heart rate, dilates your pupils, and redirects blood to your muscles. The **parasympathetic** system does the opposite, and it is what slows the heart rate down after the danger has passed and starts digestion.
 
-## A neuron and its signal
+## How does a neuron send its signal?
 
 A neuron has a cell body with a nucleus, and it has **dendrites** that receive signals, and it has an **axon** that carries them away, and often the axon is wrapped in a myelin sheath with gaps called **nodes of Ranvier**.
 
@@ -56,7 +56,7 @@ At the end of the axon, the signal crosses a **synapse** to the next cell, and i
 
 One property of the action potential matters for everything downstream, and it is called the **all-or-none law**. An action potential is a full-strength event every time, and a stronger stimulus does not make a bigger signal, it makes the signal happen more often, and this is why sensation is coded by frequency rather than by amplitude.
 
-### Worked calculation: how fast does the signal travel?
+### How do you calculate how fast the signal travels?
 
 The speed depends mostly on whether the axon is myelinated, and on its diameter, and for myelinated axons the speed in meters per second is roughly 5 or 6 times the diameter in micrometers.
 
@@ -72,7 +72,7 @@ Now the unmyelinated case, and this is where the arithmetic explains the design.
 
 That gap is the reason the reflex works. The withdrawal reflex is handled entirely in the **spinal cord**, and the pain signal to the brain travels at the slow unmyelinated speed, and so your hand is already off the pan before you consciously feel anything.
 
-## The senses
+## How do the senses work?
 
 Sensation is **transduction**, which means turning a physical stimulus into an electrical signal that the brain can read.
 
@@ -90,7 +90,7 @@ The traditional five are only five of many.
 
 Beyond the five there is **proprioception**, the sense of where your body parts are, and **interoception**, the sense of what is going on inside you, and hunger and thirst and nausea are interoceptive, and the vagus nerve carries much of that information.
 
-### Worked calculation: the resolution of the eye
+### How do you calculate the resolution of the eye?
 
 The eye's angular resolution is about **1 arcminute**, which is one sixtieth of a degree, because that is the limit set by the spacing of the cone cells in the fovea.
 

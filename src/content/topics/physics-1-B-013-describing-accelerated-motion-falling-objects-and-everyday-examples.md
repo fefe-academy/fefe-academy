@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "Falling objects, parachutists, and the everyday moments where your motion changes without you noticing."
 ---
-Drop a ball. Now take three snapshots of it as it falls, at equal
-intervals of time. Here is the thing: the gaps between the snapshots get
-bigger. The ball is speeding up. Nobody pushed it.
+What is accelerated motion, and how do snapshots show a falling ball speeding up? Drop a ball and take three snapshots of it as it falls, at equal intervals of time: the gaps between the snapshots get bigger, so the ball is speeding up, even though nobody pushed it.
 
 This is about describing accelerated motion, and about the two
 equations that describe it. It is about falling objects, parachutists,
 and the moments when your motion changes unnoticed.
 
-## The three ways motion changes
+## What are the three ways motion can change?
 
 You can speed up. You can slow down. You can keep the same
 speed and change direction.
@@ -31,7 +29,7 @@ a force: the pull of the Earth, pulling the ball down all the way through
 the fall. The important thing is that the force is there, and it never
 stops.
 
-## Reading a set of snapshots
+## How do you read a set of snapshots?
 
 Three pictures of the same ball, at equal intervals of time.
 
@@ -45,7 +43,7 @@ push every second. If the extra kept getting smaller, the
 acceleration was dropping. That is what happens to a falling ball,
 because of something not met yet.
 
-## The feather and the ball
+## Why do a feather and a ball fall differently?
 
 Hold a ball and a feather, side by side, and drop them both. In a
 sealed tube with no air in it, they land together.
@@ -71,7 +69,7 @@ the two forces happen to balance at. Change the object and the balance
 point moves: a parachute pushes a lot of air and balances slowly, a dart
 balances fast.
 
-## The equations of a fall
+## What are the equations for a fall?
 
 Far everything has been in words. For a number, you need two
 equations for a fall at constant acceleration. The first gives the
@@ -96,7 +94,7 @@ near the Earth's surface, and that number has a name: it is called $g$.
 The sign matters: take upward as positive, and then gravity is
 $a = -9.8$ meters per second squared.
 
-### Worked example
+### How long and how high does the ball go?
 
 A ball is thrown straight up at 20 meters per second from the ground.
 Take upward as positive and $g = 9.8$ meters per second squared, so
@@ -122,7 +120,7 @@ top: $s = 0 + \tfrac{1}{2}(-9.8)(2.04)^2 = -20.4$ m, so 20.4 m above
 the ground, and then 20.4 m back down. On the way down the ball has
 20 m/s again, where it started.
 
-## Everything falls at the same rate
+## Do all objects fall at the same rate?
 
 In a vacuum a feather and a hammer hit the ground together, and in
 air they nearly do, because the feather's drag catches up with its low
@@ -139,7 +137,7 @@ Tower of Pisa and watched them land together, though the story comes from
 his pupil rather than from Galileo himself. In 1971 an astronaut on
 the Moon dropped a hammer and a feather, and they landed together.
 
-## Back to the road
+## How does acceleration apply to the road?
 
 A car pulling away from a junction: the engine pushes, the car speeds
 up, and then the engine and the resistance balance and it cruises.

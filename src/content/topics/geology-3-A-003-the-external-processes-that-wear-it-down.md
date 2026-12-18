@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Rivers, glaciers, wind and gravity are taking the mountains apart, and they do it fast enough to matter within a human lifetime."
 ---
-Every mountain range on Earth is being dismantled by the weather at the same time as it is being built from below, and the two rates are close enough that the shape of the range is a running argument between them.
+What shapes a mountain range? Every mountain range on Earth is being dismantled by the weather at the same time as it is being built from below, and the two rates are close enough that the shape of the range is a running argument between them.
 
 The tools doing the dismantling are four, and they are all external: water, ice, wind and gravity.
 
-## Weathering comes first
+## What comes before erosion moves broken rock?
 
 Before anything can be moved, it has to be broken up, and that is **weathering**, the deterioration of rock at or near the surface by contact with water, atmospheric gases, sunlight and organisms.
 
@@ -28,7 +28,7 @@ The mechanism of freeze-thaw is worth understanding, because it is the strongest
 
 The balance between physical and chemical weathering depends on climate. Physical weathering dominates in cold and dry places, and chemical weathering dominates in warm and wet places, which is why tropical soils are deep and layered and polar soils are thin and stony.
 
-## Erosion and transport
+## What happens during erosion and transport?
 
 Once the material is broken up, it is **eroded**, moved and deposited.
 
@@ -38,7 +38,7 @@ The grain size of a deposit is the record of the energy that was available when 
 
 **Mass wasting** is the movement of material downslope under gravity alone, with no flowing medium carrying it, and it includes creep, solifluction, rockfalls, debris flows and landslides, and the timescales run from seconds to hundreds of years.
 
-## How fast it happens
+## How fast do these processes happen?
 
 The numbers are worth having, because they set the scale of everything.
 
@@ -50,7 +50,7 @@ The comparison that makes it startling is with human activity: **human activity 
 
 The erosion that took ten thousand years under natural conditions can now take a century or two.
 
-## Worked calculation: how long does a mountain last?
+## How do you calculate how long a mountain lasts?
 
 Here is the calculation that puts the whole of this lesson in one place.
 
@@ -58,7 +58,7 @@ Suppose a mountain range has a mean elevation of 4,000 meters and it is being up
 
 The **net rate of rise** is the uplift minus the erosion, which is 2 minus 1, which is 1 millimeter per year.
 
-### Worked calculation: the lifetime of the range
+### How do you calculate the lifetime of a range?
 
 The time to erode the whole 4,000 meters at that net rate is 4,000 meters divided by 0.001 meters per year, which is 4,000,000 years.
 
@@ -68,7 +68,7 @@ Now the same calculation with the erosion rate raised by human activity. If eros
 
 Change the numbers the other way, and the range is still losing height but at a thousandth of the rate, so it looks permanent to anyone planning for a lifetime, and it is not.
 
-### Worked calculation: sediment from a hillside
+### How do you calculate sediment from a hillside?
 
 A hillside loses 1 millimeter of material per year over an area of 1 square kilometer, and the bulk density of the soil is 1,400 kilograms per cubic meter.
 

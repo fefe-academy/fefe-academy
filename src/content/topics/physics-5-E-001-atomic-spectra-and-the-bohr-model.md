@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Sharp lines at specific wavelengths and nothing in between, which is the first hard evidence that atomic energy comes in discrete amounts."
 ---
-Every element has a signature in light, and the signature is a set of sharp
-lines at specific wavelengths and nothing at all between them. For
-helium, thallium and cesium, the spectrum was how the element was
-discovered.
+What is an element's signature in light? Every element has a signature in light, and it is a set of sharp lines at specific wavelengths and nothing at all between them. For helium, thallium and cesium, the spectrum was how the element was discovered.
 
 The lines are the direct evidence that the energy inside an atom comes
 in discrete amounts.
 
-## Two kinds of spectrum
+## What are the two kinds of spectrum?
 
 **A spectral line is a weaker or stronger region in an otherwise uniform
 and continuous spectrum, and it may result from either emission or
@@ -38,7 +35,7 @@ and for an atom that usually means an electron changing orbitals. The
 energy is absorbed and then spontaneously re-emitted, either as one photon
 at the same frequency or in a cascade.
 
-## Emission and absorption in practice
+## How do emission and absorption work in practice?
 
 **The emission spectrum of a chemical element or compound is the spectrum
 of frequencies of electromagnetic radiation emitted due to electrons making
@@ -65,7 +62,7 @@ a single wavelength would be observed at any instant. Several
 emissions are seen at once because the sample contains many atoms in
 different initial states.
 
-## The hydrogen formula
+## What is the hydrogen formula?
 
 Beginning in the late 1860s, Johann Balmer and later Johannes Rydberg
 and Walther Ritz developed increasingly accurate empirical formulas
@@ -83,7 +80,7 @@ The remarkable thing is that no theory of the atom could reproduce
 these simple formulas. They were empirical fits with no explanation
 for two decades, until Bohr.
 
-## Bohr's answer
+## How did Bohr explain the hydrogen formula?
 
 Niels Bohr put the model together in 1913, and the decisive step was
 the quantization of angular momentum:
@@ -106,7 +103,7 @@ $$
 
 For hydrogen, $Z = 1$.
 
-### Worked calculation: the Lyman series
+### How do you calculate the Lyman series?
 
 Take an electron falling from $n_i = 3$ to $n_f = 1$. The Rydberg
 formula gives
@@ -135,7 +132,7 @@ The agreement was so good that the model was accepted almost at once,
 and the series that had not yet been observed were predicted before they
 were found.
 
-### Worked calculation: the energy of a transition
+### How do you calculate the energy of a transition?
 
 The energy of the photon emitted in the same transition is the
 difference between the two levels:
@@ -148,7 +145,7 @@ With $E = hc/\lambda$ and $hc = 1240$ eV·nm, that gives
 $\lambda = 1240/12.1 = 102$ nm, the same answer to the precision of the
 rounding.
 
-## What the Bohr model got wrong
+## What did the Bohr model get wrong?
 
 The Bohr model was obsolete within fifteen years, and its failures
 are instructive.

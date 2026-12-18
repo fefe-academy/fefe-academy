@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Melting, boiling and condensing — and why a change of state takes energy without changing the temperature."
 ---
-Warm ice in a glass and watch it melt. The ice gets warmer — and then it
-stops getting warmer, and melts instead. Then it warms up again as water.
+Why does ice stop getting warmer while it melts? Warm ice in a glass and watch it melt: the ice gets warmer — and then it stops getting warmer, and melts instead. Then it warms up again as water.
 
 **The temperature stops rising while the ice melts.** That is the strange
 part, and it is where a lot of the physics of this unit lives.
 
-## The states, and what holds them together
+## What are the states and what holds them together?
 
 We have met the particle picture. Now the arrangements:
 
@@ -32,9 +31,9 @@ weak forces.
 The rule for changing state: **to go further apart, you have to
 break more of the forces between the particles.** That takes energy.
 
-## The three changes, and what each one costs
+## What are the three changes and each one's cost?
 
-### Melting
+### What happens when a solid melts?
 
 Solid becomes liquid. The particles need to break free of their fixed
 positions and start moving past each other.
@@ -42,7 +41,7 @@ positions and start moving past each other.
 **Energy goes in, but the temperature does not change.** The energy is
 going into breaking the forces, not into speeding the particles up.
 
-### Boiling
+### What happens when a liquid boils?
 
 Liquid becomes gas. The particles need to break almost all the forces
 between them.
@@ -50,7 +49,7 @@ between them.
 **More energy goes in than for melting, and again the temperature does
 not change.**
 
-### Condensing and freezing
+### What happens during condensing and freezing?
 
 The reverse. Gas becomes liquid, liquid becomes solid. **Energy comes
 out**, and the temperature stays constant while it does.
@@ -59,7 +58,7 @@ That is why a pan of boiling water stays at 100 °C no matter how big the
 flame underneath it. The extra energy goes into turning water into
 steam, not into making it hotter.
 
-## The heating curve
+## What does a heating curve show?
 
 This is the picture that ties it all together. Plot temperature
 against time as you heat a substance steadily:
@@ -79,7 +78,7 @@ The *length* of a plateau tells you something: the longer it is, the
 more energy that change of state took, for that mass and that rate of
 heating.
 
-## Specific heat capacity and latent heat
+## What are specific heat capacity and latent heat?
 
 Two numbers come out of this.
 
@@ -112,7 +111,7 @@ at boiling water: **the energy goes into turning the water into steam
 rather than into raising its temperature.** The steam carries away a
 great deal of energy that never got to warm the water past boiling.
 
-## The everyday consequences
+## What are the everyday consequences of changes of state?
 
 **Why a burn from steam is worse than from boiling water.** The steam is
 at 100 °C, but to cool it to your skin and condense it into water, it
@@ -134,7 +133,7 @@ the latent heat of fusion as well as the sensible heat of the food,
 because the water in the food has to be frozen, and that takes energy
 out with no change in temperature. Much more energy to remove.
 
-## The energy a change of state takes
+## How much energy does a change of state take?
 
 The amount is set by the mass and by the latent heat:
 
@@ -158,14 +157,14 @@ of water is 334,000 J/kg.
 takes 2,100 J, so melting the ice has to cost far more than a degree of
 warming, and 167,000 J would have warmed it by about 80 degrees instead.
 
-## What the number cannot tell you
+## What can the number not tell you?
 
 The energy says nothing about the time. A kettle and a candle can
 deliver the same 167,000 J, and one of them does it in minutes while the
 other takes all day, because the rate is set by the power and the energy
 only says how much.
 
-## The mistake people make with the two latent heats
+## What mistake do people make with both latent heats?
 
 The two numbers are easy to swap, and they are far apart. Melting a
 kilogram of ice takes 334,000 J while boiling a kilogram of water takes

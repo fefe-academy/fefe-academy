@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Three definitions of an acid, and the one that matters when the definitions disagree."
 ---
-Lemon juice tastes sour. Battery fluid eats your hand. Vinegar dissolves
-rust. All three are acids, and there are three different ways of
-defining what that word means.
+What are acids, and how can chemists define them? Lemon juice tastes sour, battery fluid eats your hand, and vinegar dissolves rust; all three are acids, and there are three different ways of defining what that word means.
 
 This lesson is about acids, and about why chemists needed three
 definitions.
 
-## Three definitions
+## What are the three definitions of an acid?
 
 **An acid is a molecule or ion capable of either donating a proton
 (hydrogen cation, H⁺), known as a Brønsted–Lowry acid, or forming a
@@ -36,7 +34,7 @@ most useful one for most purposes.
 **The Lewis definition** is about accepting an electron pair, and it is
 the most general.
 
-## Brønsted–Lowry: the proton donor
+## What is a Brønsted–Lowry proton donor?
 
 Here is the definition that matters most.
 
@@ -61,7 +59,7 @@ acid of the water.
 **This is why the strength of an acid depends on what it is dissolved
 in.** A conjugate pair is only as strong as the weakness of its partner.
 
-## Lewis: the electron pair acceptor
+## What is a Lewis electron pair acceptor?
 
 The most general definition, which handles the cases the others
 miss.
@@ -72,7 +70,7 @@ electron pair.**
 **It turns out that every Brønsted–Lowry acid is also a Lewis acid**,
 because a proton is the smallest possible acceptor of an electron pair.
 
-**Not every Lewis acid is a Brønsted–Lowry acid.** And the classic
+**Not every Lewis acid is a Brønsted–Lowry acid.** The classic
 example is how BF₃ behaves with ammonia.
 
 **BF₃ has only six electrons around the boron** — it is short of an
@@ -84,7 +82,7 @@ NH₃ is a Lewis base, and neither is a Brønsted acid or base.
 complexes, and it is the framework the whole of coordination chemistry
 rests on.**
 
-## The everyday properties
+## What everyday properties do acids have?
 
 Here is what an acid does that you can see.
 
@@ -99,7 +97,7 @@ certain metals (like calcium) to form salts.**
 are exceptions such as carboranes and boric acid.** That is worth knowing,
 because it means "acid" and "corrosive" are not the same thing.
 
-## The common ones
+## What are the common acids?
 
 **Hydrochloric acid** — a solution of hydrogen chloride. **Found in gastric
 acid in the stomach, where it activates digestive enzymes.** The
@@ -118,7 +116,7 @@ and it is used to make fertilizers.
 sense, can be solutions or pure substances, and can be derived from
 acids, in the strict sense, that are solids, liquids or gases.**
 
-## The reactions acids do
+## What reactions do acids undergo?
 
 These are the four you need.
 
@@ -126,7 +124,7 @@ These are the four you need.
 zinc chloride and hydrogen gas. This is the reaction that makes the
 hydrogen for fuel cells.
 
-**With a carbonate: a salt, water and carbon dioxide.** And this is the
+**With a carbonate: a salt, water and carbon dioxide.** This is the
 fizzing — the one that makes the bicarbonate volcano work, and the one
 that gives carbonate tablets their effervescence.
 
@@ -134,10 +132,10 @@ that gives carbonate tablets their effervescence.
 gives copper sulfate and water. **This is how metal oxides are turned
 into soluble salts.**
 
-**With a base: a salt and water.** And that is **neutralization**, which
+**With a base: a salt and water.** That is **neutralization**, which
 is the subject of the next lesson.
 
-## Strong and weak
+## What makes an acid strong or weak?
 
 Finally, the distinction that decides how much you need.
 

@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Putting Ohm's law and the two circuit rules to work on the problems you will actually be set."
 ---
-A battery, a resistor, a lamp. Three quantities, one law, and a couple of
-rules about how components combine. That is enough to answer almost every
-question you will be set in this topic.
+How do you do simple circuit calculations? A battery, a resistor, a lamp, three quantities, one law, and a couple of rules about how components combine: that is enough to answer almost every question you will be set in this topic.
 
 This lesson is the working one.
 
-## The three equations
+## What are the three equations?
 
 Start here, and know these cold:
 
@@ -36,7 +34,7 @@ $$
 Power is measured in watts, and one watt is one joule per second. A
 watermark on an appliance tells you its power.
 
-## The two rules
+## What are the two rules for combining components?
 
 Then the rules about combinations, which are where most marks are
 lost.
@@ -56,7 +54,7 @@ $$
 Those two are the whole of series and parallel. Everything else is
 arithmetic.
 
-## The method
+## What method should you follow every time?
 
 Here is a routine that works every time.
 
@@ -81,7 +79,7 @@ and you solve the combination first and then treat it as one component.
 everywhere in a series circuit? Do the voltages add up to the supply? Is
 the answer a sensible size?
 
-## Worked example one
+## How do you find current and power?
 
 **A 12-volt battery is connected to a single 4-ohm resistor. Find the
 current and the power.**
@@ -96,7 +94,7 @@ current and the power.**
 
 *Check:* $V = IR = 3 \times 4 = 12$ volts. It fits.
 
-## Worked example two
+## How do you calculate two resistors in series?
 
 **Two 6-ohm resistors in series across a 12-volt battery.**
 
@@ -113,7 +111,7 @@ which matches the supply. It fits.
 *Power in each:* $P = I^2 R = 1^2 \times 6 = 6$ watts. 12 watts
 total, which is $VI = 12 \times 1 = 12$ watts. It fits.
 
-## Worked example three
+## How do you calculate two resistors in parallel?
 
 **The same two 6-ohm resistors in parallel across 12 volts.**
 
@@ -133,7 +131,7 @@ which matches the total. It fits.
 gives 12 watts; parallel gives 48. Four times the power, because the
 total resistance is a quarter.
 
-## Worked example four
+## How do you find current and lamp voltage?
 
 **A lamp with resistance 12 ohms is connected in series with a 6-ohm
 resistor across a 24-volt supply. Find the current, and the voltage
@@ -151,7 +149,7 @@ across the lamp.**
 The power in the lamp: $P = VI = 16 \times 1.33 = 21.3$ watts. 
 it is a 24-volt-ish lamp of about 21 watts.
 
-## The energy the circuit uses
+## How much energy does the circuit use?
 
 The power equations give a rate, and one more equation turns that rate
 into a total.
@@ -178,7 +176,7 @@ $0.0213 \times 2 = 0.0426$ kWh, about 0.043 kWh.
 *Step five, the check:* 0.0426 kWh times 3.6 million joules is 153 360 J,
 which is the figure the first route gave, so the two answers agree.
 
-## What the equations cannot tell you
+## What can the equations not tell you?
 
 Every number on this page belongs to an ideal component, and a real one
 has a tolerance and a temperature. The resistance of a metal rises as it
@@ -189,7 +187,7 @@ The supply has the same weakness, because a battery is never exactly
 12 volts, and what it delivers falls as it discharges and as the current
 drawn from it rises.
 
-## The mistakes that come up most often
+## What mistakes come up most often?
 
 The two combination rules get swapped, which is easy to do because the
 two sentences sound alike. In parallel the voltage is the same across

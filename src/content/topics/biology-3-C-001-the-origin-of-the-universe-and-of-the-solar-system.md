@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Everything that exists came from one very hot, very dense beginning, and the first billion years turned a soup of particles into the chemistry that life would later use."
 ---
-The story of the universe is the longest story biology sits inside, because every atom of carbon in your body was manufactured in a star that died before the Earth existed, and every molecule of oxygen you breathe was made the same way.
+Why is the story of the universe the longest story biology sits inside? It is because every atom of carbon in your body was manufactured in a star that died before the Earth existed, and every molecule of oxygen you breathe was made the same way.
 
 The timeline itself is the lesson. The universe is 13.787 billion years old, give or take 0.02 billion, and the Earth is 4.54 billion years old, and life appears in the fossil record at 3.8 billion years, and that ordering is what makes biology possible at all.
 
-## The first seconds
+## What happened in the first seconds?
 
 The standard model says the universe began as a hot, dense state and has been expanding and cooling ever since.
 
@@ -28,7 +28,7 @@ Then matter and antimatter annihilated, and one particle in a hundred million su
 
 At about 380,000 years after the beginning the universe cooled enough that electrons and nuclei joined into neutral atoms, mostly hydrogen, and that event is called recombination, and the light still moving through the universe from that moment is the cosmic microwave background, discovered by accident in 1964.
 
-## What the universe is made of
+## What is the universe made of?
 
 The composition is worth holding, because it surprises people. About 68% of the energy density of the universe is dark energy, and 27% is dark matter, and less than 5% is the luminous matter, the stars and planets and gas.
 
@@ -36,7 +36,7 @@ The dark matter was found by the way it affects the rotation of galaxies and the
 
 The ordinary matter is mostly hydrogen and helium, and every heavier element was made in stars.
 
-## The solar system forms
+## How did the solar system form?
 
 Our part of the story begins about 4.6 billion years ago, when a dense region of a molecular cloud collapsed under its own gravity.
 
@@ -50,7 +50,7 @@ The evidence for it is still visible, and one of the most striking facts about t
 
 The reason for the flatness is that collisions damp out any vertical motion, and a system that has been collisionally flattened like this cannot have started with planets on wildly tilted orbits.
 
-## The clock: how old is the Earth
+## How old is the Earth?
 
 The age of the Earth is not a guess, and it comes from radiometric dating of calcium-aluminum-rich inclusions in carbonaceous chondrite meteorites, which are the oldest material in the solar system at 4.54 billion years.
 
@@ -60,7 +60,7 @@ That is what makes the method work on rocks that are billions of years old, beca
 
 The same technique, applied to meteorites and to the oldest Earth rocks, gives 4.54 billion years for the Earth and around 4.57 billion years for the earliest solar system solids.
 
-### Worked calculation
+### How do you calculate the age of the Earth?
 
 The universe's age comes from the expansion rate, and the expansion rate is described by Hubble's constant, and a current value is about 70 kilometers per second per megaparsec, and a megaparsec is 3.26 million light years.
 

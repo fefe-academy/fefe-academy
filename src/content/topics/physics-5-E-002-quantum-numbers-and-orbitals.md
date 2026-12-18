@@ -10,17 +10,13 @@ video: null
 duration: null
 cover: "Four integers decide which orbital an electron is in, and the rule for filling them is why the periodic table looks the way it does."
 ---
-The word orbital entered physics in 1932, when Robert S. Mulliken coined it as a
-short form for one-electron orbital wave function. The word marks the
-distance physics had traveled. Bohr had described electrons revolving
-in circles, and the modern word describes a shape of wavefunction, which is
-not a circle at all.
+What is an orbital? The word orbital entered physics in 1932, when Robert S. Mulliken coined it as a short form for one-electron orbital wave function. The word marks the distance physics had traveled. Bohr had described electrons revolving in circles, and the modern word describes a shape of wavefunction, which is not a circle at all.
 
 Four numbers, each with a restricted set of allowed values, decide
 which orbital an electron is in. Those four numbers are why the
 periodic table has the shape it has.
 
-## Four quantum numbers
+## What are the four quantum numbers?
 
 **Atomic orbitals can be uniquely defined by a set of integers known as
 quantum numbers, and these quantum numbers occur only in certain
@@ -62,7 +58,7 @@ contains five.
 The fourth is the spin quantum number $m_s$, which is $+1/2$ or
 $-1/2$.
 
-### Worked calculation: counting the orbitals
+### How do you count the orbitals in a shell?
 
 How many orbitals are available in the third shell? $\ell$ runs
 from 0 to $n-1 = 2$, so there are three subshells. Each has $2\ell + 1$
@@ -80,7 +76,7 @@ For the subshells: an s subshell holds 2 electrons, a p subshell 6, a
 d subshell 10 and an f subshell 14, and the formula for that is
 $2(2\ell+1)$.
 
-## Filling the atom
+## How do electrons fill an atom?
 
 The Aufbau principle says it plainly: **in the ground state of an atom
 or ion, electrons first fill subshells of the lowest available energy,
@@ -105,7 +101,7 @@ The zinc atom, with 30 electrons, has the ground-state configuration
 $1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^{10}$, which is usually abbreviated to
 $[\text{Ar}]\,4s^2 3d^{10}$.
 
-### Worked calculation: a full shell
+### How do you calculate electrons in a full shell?
 
 Consider chlorine, with 17 electrons. Filling in the Madelung order,
 the 1s takes 2, the 2s takes 2, the 2p takes 6, the 3s takes 2, and the
@@ -114,7 +110,7 @@ short, has the configuration $1s^2 2s^2 2p^6 3s^2 3p^5$, or $[\text{Ne}]\,3s^2
 3p^5$. That one missing electron in the outer p subshell is why
 chlorine wants one more electron so badly, and why it forms salts.
 
-## The shapes
+## What shapes do orbitals have?
 
 The quantum numbers fix the shape of the orbital, and the shape fixes
 the chemistry.
@@ -134,7 +130,7 @@ The shapes are not decoration. The azimuthal quantum number
 specifies the shape of an atomic orbital and strongly influences chemical
 bonds and bond angles.
 
-## A quantum number and its meaning
+## What does a quantum number mean?
 
 There is a way to state what the four numbers do in one line each. 
 $n$ sets the size of the orbital, and $\ell$ sets its shape, and $m_\ell$

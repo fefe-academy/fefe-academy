@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A map shows what is under your feet as seen from above. A cross-section cuts the ground open and shows what is under your feet as seen from the side."
 ---
-A geological map is a view from above, and a **cross-section** is the same thing cut open and seen from the side.
+What is a geological cross-section? A geological map is a view from above, and a **cross-section** is the same thing cut open and seen from the side.
 
 The cross-section is the single most useful picture in geology, because it shows what a map cannot: the shape of the rock bodies underneath, their order, their thickness and their relationships to each other.
 
-## What a cross-section is made of
+## What is a cross-section made of?
 
 A geological cross-section has four components.
 
@@ -28,7 +28,7 @@ The **rock bodies** are shown as patterns and colors, and the patterns are chose
 
 The whole point of the convention is that the reader can see the geometry at a glance.
 
-## The three shapes a rock body can have
+## What three shapes can a rock body have?
 
 Once you can read the symbols, the shapes carry the meaning.
 
@@ -40,7 +40,7 @@ A **folded layer** means the rock was folded, and there are two kinds: synclines
 
 A **fault** appears as a line that cuts and displaces other units, and the key question about any fault is whether it cuts the older or the younger units, because that tells you which came first.
 
-## How the section is built
+## How is a cross-section built?
 
 The method is worth knowing, because it is where errors creep in.
 
@@ -52,13 +52,13 @@ The crucial rule is that the section must be consistent with the map. If the sec
 
 The alternative to a straight line is a **geological long section**, which follows a single traverse, and it is useful for showing a vertical sequence, and it is not the same thing at all, and the confusion between them is common.
 
-## Worked calculation: true depth from a true thickness
+## How do you find true depth from true thickness?
 
 Here is the calculation that comes up in every cross-section, and it is the correction for vertical exaggeration.
 
 A bed is 500 meters thick measured perpendicular to the bedding, and the beds dip at 30 degrees from horizontal. The section is drawn with a vertical exaggeration of 2, meaning that one meter on the page is 2 meters of real height.
 
-### Worked calculation: correcting a dip
+### How do you correct a dip?
 
 The apparent dip of a bed is not the true dip unless the section happens to run perpendicular to the strike.
 
@@ -78,7 +78,7 @@ The lesson is that a bed always looks flatter on the section than it really is, 
 
 The vertical exaggeration then matters for the thickness. A bed whose true thickness is 500 meters and which dips at 30 degrees has a vertical extent of $500 \times \cos 30 = 433$ meters, and at an exaggeration of 2 it will be drawn as 866 meters on the page, while the horizontal width of the outcrop band will be $500 / \sin 30 = 1000$ meters, which is not exaggerated at all.
 
-### Worked calculation: the scale of a section
+### How do you calculate the scale of a section?
 
 Now the check that catches almost every error. A section drawn at 1:10,000 with a vertical exaggeration of 2 means that one centimeter on the page is 100 meters horizontally and 200 meters vertically.
 
@@ -86,7 +86,7 @@ A bed drawn 3 centimeters thick on the page is 600 meters of real vertical thick
 
 That number is the one to put on the section, and everything else follows from it.
 
-## The four relationships
+## What four relationships does a cross-section show?
 
 When you read any section, you are really looking for four kinds of relationship, and they are the whole vocabulary of stratigraphy.
 

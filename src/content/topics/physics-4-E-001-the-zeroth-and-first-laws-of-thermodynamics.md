@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Energy cannot be created or destroyed, only moved from one place to another and changed from one form to another. The first law is the accounting."
 ---
-Fill a bicycle pump and then push the piston down. The air inside gets
-hot, the pump gets hot, and the valve is hard to push against. Now let
-a compressed gas expand and it gets cold. Put a cold can of beer on a
-warm table and it warms up and the table cools down.
+What do the zeroth and first laws of thermodynamics explain? They explain what happens when you fill a bicycle pump and then push the piston down: the air inside gets hot, the pump gets hot, and the valve is hard to push against. Let a compressed gas expand and it gets cold. Put a cold can of beer on a warm table and it warms up and the table cools down.
 
 Nothing is happening that the first law of thermodynamics does not
 already account for. The first law is bookkeeping.
 
-## The zeroth law
+## What is the zeroth law?
 
 Before the first law, there is the zeroth law, and it is the one
 that makes the whole subject possible.
@@ -35,7 +32,7 @@ established.
 
 The point of the law is transitivity. **If A is in equilibrium with
 C, and B is in equilibrium with C, then A and B are in equilibrium with
-each other.** And that lets you build a scale. You put a thermoscope
+each other.** That lets you build a scale. You put a thermoscope
 next to a series of bodies whose temperatures you have calibrated by
 other means, and you have a thermometer, and then you can define
 temperature as the property that decides whether two bodies are in
@@ -46,7 +43,7 @@ measure of how badly the energy in a system is distributed. Two bodies
 in thermal equilibrium have energy flowing between them with no net
 transfer, and that is the whole definition.
 
-## Internal energy
+## What is internal energy?
 
 **Internal energy is the total energy contained within a system,
 excluding the bulk kinetic energy of its motion as a whole.**
@@ -78,7 +75,7 @@ energy to it. If you let it expand into a vacuum, its temperature
 falls, because the molecules have used up their own kinetic energy to
 push the container apart.**
 
-## The first law
+## What is the first law?
 
 **The first law of thermodynamics states that when energy passes into or
 out of a system, as work, heat or matter, the system's internal energy
@@ -98,13 +95,13 @@ that sign convention is where most confusion comes from, so it is worth
 being explicit. $W = P \Delta V$ for a gas doing work by pushing
 its surroundings apart.
 
-**A worked example.** And here is one that touches every term. 
+**A worked example.** Here is one that touches every term. 
 consider 1.0 mol of ideal monatomic gas in a cylinder with a movable
 piston, at 300 K and occupying 0.0246 m³, which is the volume of one
 mole at that temperature and one atmosphere.
 
 **Now heat the gas slowly and isothermally until its volume
-doubles.** And the temperature is unchanged, so for an ideal gas
+doubles.** The temperature is unchanged, so for an ideal gas
 $\Delta U = 0$. Therefore:
 
 
@@ -123,12 +120,12 @@ $$
 
 
 **1729 J of heat must have gone in, and 1729 J of work came
-out, and the internal energy is unchanged.** And that is the picture
+out, and the internal energy is unchanged.** That is the picture
 that makes the first law intuitive: energy entered as heat and left as
 work, and the temperature never changed because the molecules did not
 get any faster on average.
 
-**Now a contrasting case.** And consider the same gas heated at
+**Now a contrasting case.** Consider the same gas heated at
 constant volume, so that no work is done at all, since the piston does
 not move:
 
@@ -158,7 +155,7 @@ the difference between the two cases in one comparison: at constant
 volume all the heat stays inside, and at constant pressure some of it
 is spent pushing the surroundings aside.
 
-## Enthalpy
+## What is enthalpy?
 
 There is one more quantity that shows up constantly in chemistry
 and engineering, and it exists because of exactly this distinction.

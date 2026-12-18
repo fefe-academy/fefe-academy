@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "The last lesson is the whole method end to end, from a question that can be answered to a conclusion that can be defended."
 ---
-This is the last lesson, and it is the one that ties everything together. It is not a summary of the course. It is the complete procedure, from the first question to the last sentence of the report, and it is designed to be used.
+What does this last lesson do? It ties everything together, and it is not a summary of the course. It is the complete procedure, from the first question to the last sentence of the report, and it is designed to be used.
 
-## Phase one: the question
+## What tests must the project question meet?
 
 The first deliverable of a geological project is a question, and it has to meet four tests.
 
@@ -26,7 +26,7 @@ It must be **feasible**, which means the budget, the time and the access will ac
 
 The most common failure is the unbounded question, and the most expensive failure is the infeasible one.
 
-## Phase two: the design
+## What components make up the design?
 
 The design has three components, and the third is the one that is usually skipped.
 
@@ -36,7 +36,7 @@ The **measurement protocol** says how each observation will be made, and it has 
 
 The **analysis plan** says what the data will be compared against, and what would count as a result, and what would count as a null result. Writing that down in advance is what protects the analysis from being shaped by the result.
 
-## Phase three: the fieldwork
+## What does the fieldwork phase involve?
 
 The fieldwork itself is a routine, and the routine is the point.
 
@@ -44,7 +44,7 @@ Every observation is recorded at the moment it is made, with the location, the t
 
 The safety rules are not optional, and they are not a formality either. The ground is the hazard, and the rules about not working alone, about not going onto unstable ground, and about the weather are what make the fieldwork produce data rather than an accident.
 
-## Phase four: the analysis
+## What steps does the analysis involve?
 
 The analysis is where the discipline is.
 
@@ -56,7 +56,7 @@ The third step is the **comparison** with the model or the prediction.
 
 The fourth step is the **uncertainty**, and it must include the measurement uncertainty, the sampling uncertainty and the model uncertainty, and they are not interchangeable.
 
-### Worked calculation: the sample size for a given precision
+### How does precision determine the sample size?
 
 Here is the calculation that connects the design to the fieldwork.
 
@@ -66,7 +66,7 @@ $$
 
 $z$ is the number of standard deviations for the confidence level, $\sigma$ is the standard deviation of the population, and $E$ is the error that will be tolerated.
 
-### Worked calculation
+### How do you work through the sample size calculation?
 
 Suppose you are measuring the mean clast diameter in a conglomerate, and a pilot study of 12 clasts gives a standard deviation of 8 millimeters, and you want the mean to within 2 millimeters at 95 percent confidence, so $z = 1.96$.
 
@@ -76,7 +76,7 @@ Now the question that a good design answers: what if the tolerance is 1 millimet
 
 What if the pilot standard deviation had been 4 millimeters rather than 8? $n = (1.96 \times 4/2)^2 = (3.92)^2 = 15.4$, so 16 clasts. The standard deviation from the pilot is the most influential number in the design, and it is the one most worth measuring well.
 
-### Worked calculation: the standard error and the confidence interval
+### How are standard error and confidence interval calculated?
 
 The standard error of the mean is
 
@@ -90,7 +90,7 @@ The 95 percent confidence interval on the mean is then the mean plus or minus $1
 
 The check is that the interval half-width must equal the tolerance $E$, because that is what the design was for. $1.96 \times 1.02 = 2.0$. The design and the result agree.
 
-## Phase five: the report
+## What does the report phase involve?
 
 The report has one job, which is to let a reader check the work.
 
@@ -98,7 +98,7 @@ The structure is standard. The **abstract** states the question, the method, the
 
 The **conclusion** states what was found, and it is the only place a claim should appear that has not already been supported by the results.
 
-The errors that recur are worth naming. **Over-generalization** from a local study to a regional or global claim. **Causal overreach**, asserting a mechanism that the data are consistent with but do not demonstrate. **Confusing absence of evidence with evidence of absence.** And **burying the uncertainty** in a footnote instead of the results.
+The errors that recur are worth naming. **Over-generalization** from a local study to a regional or global claim. **Causal overreach**, asserting a mechanism that the data are consistent with but do not demonstrate. **Confusing absence of evidence with evidence of absence.** **Burying the uncertainty** in a footnote instead of the results.
 
 One more, and it is the most damaging. **Not reporting the null result**, which is the result that the hypothesis was wrong, and which is the one that makes the other results credible.
 

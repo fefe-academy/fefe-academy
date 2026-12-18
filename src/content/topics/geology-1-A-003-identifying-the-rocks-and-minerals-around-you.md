@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Six tests and a scratch kit will let you name most of the minerals you will ever pick up, and tell you what each one is good for."
 ---
-You do not need a laboratory to identify a mineral. You need a pocket knife, a steel file, a bit of unglazed porcelain and about ten minutes of patience, and with those you can name most of what you find.
+How can you identify a mineral without a laboratory? You do not need a laboratory to identify a mineral: with a pocket knife, a steel file, a bit of unglazed porcelain and about ten minutes of patience, you can name most of what you find.
 
 The reason that works is that minerals are consistent, and the consistency shows up in a small number of properties.
 
-## The scratch test
+## How does the scratch test work?
 
 The workhorse is the **Mohs scale of hardness**, which runs from 1 to 10 and was introduced in 1812 by the German mineralogist Friedrich Mohs. The scale is ordinal rather than linear, and the reference minerals are all common enough to carry with you.
 
@@ -35,7 +35,7 @@ The test is simple: scratch the sample with each reference in turn and note the 
 
 The numbers in the last column are what the scale is hiding. Corundum at 9 is twice as hard as topaz at 8, and diamond at 10 is about four times as hard as corundum, and the steps are not even.
 
-## The other five tests
+## What are the other five tests?
 
 Hardness is only one of the properties you record.
 
@@ -51,11 +51,11 @@ The **specific gravity** is measured by weighing the sample in air and then in w
 
 The **reaction to acid** is the last quick test, and dilute hydrochloric acid fizzes on calcite, and it does nothing at all to quartz.
 
-## Worked calculation: the density of a sample
+## How do you calculate the density of a sample?
 
 Here is a real example of using the scale, and it is the sort of thing you can do with a kitchen balance and a measuring cylinder.
 
-### Worked calculation
+### How do you calculate specific gravity from weight loss?
 
 A pale green crystal weighs 19.6 grams in air, and 12.7 grams when it is suspended in water.
 
@@ -65,7 +65,7 @@ The specific gravity is therefore the weight in air divided by the loss of weigh
 
 You can do the same thing with density alone if you measure the volume of the crystal with a graduated cylinder, and then the ratio to water is the same number.
 
-## What the minerals are used for
+## What are the minerals used for?
 
 Identification is not just an academic exercise, because these materials do the work of civilization.
 

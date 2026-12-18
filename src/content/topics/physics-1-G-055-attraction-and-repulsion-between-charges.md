@@ -10,50 +10,48 @@ video: null
 duration: null
 cover: "Attraction and repulsion between charges, and the rule that explains both."
 ---
-Two charged spheres on sticks. Bring them together and they either
-repel, or attract — and if they attract, the closer they get the harder
-they pull.
+What happens when two charged spheres on sticks are brought together? They either repel or attract — and if they attract, the closer they get, the harder they pull.
 
 This is about the interaction itself, and about the shape of the field
 that describes it.
 
-## The shape of the field
+## What is the shape of the electric field?
 
 An electric field is the region around a charge where another charge
 would feel a force. It can be drawn.
 
-**The field lines of a positive charge point outwards.** And they start
+**The field lines of a positive charge point outwards.** They start
 at the charge and spread away to infinity.
 
-**The field lines of a negative charge point inwards.** And they come in
+**The field lines of a negative charge point inwards.** They come in
 from infinity and end at the charge.
 
 The density of the lines carries information: **where the lines are
-close together, the field is strong.** And where they are spread out, it is
+close together, the field is strong.** Where they are spread out, it is
 weak.
 
 That is not a picture of something imaginary. The field is real — it
 has energy stored in it, it can do work, and it can be stored deliberately in
 a capacitor.
 
-## The field between charges
+## What is the field between charges?
 
 This is where the shapes become genuinely useful.
 
-**Two like charges.** And the field lines bend away from each other. 
+**Two like charges.** The field lines bend away from each other. 
 there is a **neutral point** between them where the field is zero, and a
 charged object placed there feels no force at all.
 
-**Two unlike charges.** And the field lines run from the positive charge
+**Two unlike charges.** The field lines run from the positive charge
 to the negative one. They connect directly, and there is no neutral
 point between them.
 
-**Two equal and opposite charges, far apart.** And this is the
+**Two equal and opposite charges, far apart.** This is the
 arrangement that looks like a dipole, and its field far away looks very much
 like that of a single charge. Which is a nice illustration of how much
 the *arrangement* matters, not just the amounts.
 
-## The law, and the two cases
+## What does Coulomb's law say in the two cases?
 
 The force between two charges is Coulomb's law:
 
@@ -76,14 +74,14 @@ they pull together.
 zero.
 
 The square on the distance is worth feeling. **Double the distance
-and the force drops to a quarter.** And triple it and the force drops to a
+and the force drops to a quarter.** Triple it and the force drops to a
 ninth.
 
 That is a very steep fall-off, and it has an everyday consequence. 
 two objects that are very close together can exert an enormous force on each
 other, while the same objects a short distance apart barely interact at all.
 
-### Worked example
+### How do you calculate force between two charges?
 
 Two charges, $+2.0\ \mu\text{C}$ and $-3.0\ \mu\text{C}$, are 0.50 m
 apart. What force do they exert on each other?
@@ -101,7 +99,7 @@ is 0.50 m, and $k = 8.99 \times 10^9$.
 *Step five, the check:* and 0.216 N is about the weight of a small spool of
 thread, and the charges attract because they are of opposite sign.
 
-## The field, and the force
+## How are the electric field and force related?
 
 Here is the useful way to put it.
 
@@ -110,20 +108,20 @@ field strength and $q$ is the charge.
 
 Which lets you say two things at once:
 
-**A bigger charge feels a bigger force.** And double the charge, double
+**A bigger charge feels a bigger force.** Double the charge, double
 the force.
 
-**A negative charge feels a force in the opposite direction.** And if
+**A negative charge feels a force in the opposite direction.** If
 the field points one way, a positive charge is pushed that way and a
 negative charge is pushed the other way. This is why the electron —
 which has a negative charge — moves opposite to the field lines, while the
 conventional current goes with them.
 
-## The field inside a conductor
+## What is the electric field inside a conductor?
 
 There is one more thing about the field that is genuinely useful.
 
-**In a conductor, the electric field inside is zero in equilibrium.** And
+**In a conductor, the electric field inside is zero in equilibrium.** 
 the free electrons redistribute until they exactly cancel any internal
 field.
 
@@ -136,7 +134,7 @@ stays on the outside, and its sharp point concentrates the field so
 strongly that the air ionizes and the charge leaks away continuously,
 instead of building up and discharging as a bolt.
 
-## Charging by rubbing and charging by induction
+## What are charging by rubbing and charging by induction?
 
 Rubbing transfers electrons between the two materials and does not
 create any, and induction does not even touch: a charged rod held near a

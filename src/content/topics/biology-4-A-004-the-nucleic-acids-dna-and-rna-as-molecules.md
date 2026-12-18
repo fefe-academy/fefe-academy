@@ -10,9 +10,7 @@ video: null
 duration: null
 cover: "DNA and RNA are the biomolecules that carry the instructions. Here is what they are made of, and how their shape was found out."
 ---
-The other biomolecules in this unit are all about what a cell is made of
-and what it does with it. The sugars, the lipids and the proteins are
-the working parts, the machinery and the fuel.
+What are the other biomolecules in this unit, and what do they do? They are all about what a cell is made of and what it does with it, and the sugars, the lipids and the proteins are the working parts, the machinery and the fuel.
 
 There is one more, and it is the one that carries the instructions.
 It is the most complicated molecule in the cell by a very long way,
@@ -20,7 +18,7 @@ and almost everything else about it is easy to miss, because the double
 helix you have seen in a textbook is a drawing of a shape and not a
 picture of a thing.
 
-## What a nucleotide is
+## What is a nucleotide?
 
 **A nucleotide is made of three parts: a nitrogenous base, a pentose
 sugar and a phosphate group.**
@@ -40,7 +38,7 @@ called bases because they behave like bases and not like acids, and
 because two of them, adenine and guanine, are also found free in
 another biomolecule.
 
-## The chain, and which way it runs
+## Which way does the chain run?
 
 A strand of DNA is a chain of nucleotides, and every one of them
 carries a phosphate and a sugar and a base. The chain has a
@@ -57,7 +55,7 @@ The backbone is the part that does not change. The order of the
 bases along it is the part that carries the information, and that order
 is what the cell reads as a set of instructions.
 
-## Two strands, wound together
+## How are two strands wound together?
 
 In a cell, DNA is almost never alone. It is wound around itself
 in the shape called the double helix, and the two strands run
@@ -83,7 +81,7 @@ and the two strands separate into a wide groove and a narrow one, and the
 grooves are where the proteins that read DNA reach in to touch the
 bases.
 
-### The calculation for the human genome
+### How do you calculate the human genome's size?
 
 You can put a number on how much of it there is. A human body
 cell holds a nucleus with 23 pairs of chromosomes in it, and 22 of those
@@ -97,7 +95,7 @@ about the height of a person. Every one of those cells holds two
 meters of DNA, packed into a nucleus you cannot see without a
 microscope.
 
-## How the shape was found
+## How was the shape discovered?
 
 This part of the story is worth telling, because it is a good example
 of how science actually works.
@@ -121,7 +119,7 @@ is worth saying plainly that the X-ray work was Franklin's and Gosling's
 and Wilkins's, that Watson and Crick did not do it, and that the credit
 they received for a while was not shared the way it should have been.
 
-## DNA and RNA: the same idea, slightly different machine
+## How are DNA and RNA similar but different?
 
 RNA is built the same way, with the same three parts, and it comes
 in three kinds, and they do three different jobs. Messenger RNA

@@ -10,10 +10,7 @@ video: null
 duration: null
 cover: "A pulse is a mixture of frequencies, and the mixture does not always travel at the speed of any one of its parts."
 ---
-A single wave with a single frequency is an idealization that nature almost
-never produces. A pulse of sound, a flash of light, a click of a
-mouse and a burst of radio signal are all real signals, and all of them are
-made of many frequencies mixed together.
+Why does nature almost never produce a single wave with a single frequency? That is an idealization: a pulse of sound, a flash of light, a click of a mouse and a burst of radio signal are all real signals, and all of them are made of many frequencies mixed together.
 
 When you mix many frequencies, the mixture does not always travel at
 the speed of one of its parts. That fact, which took a century and a
@@ -21,7 +18,7 @@ half to understand, is called dispersion, and it explains why a prism
 splits light, why a rainbow forms, and why a pulse in an optical fiber
 spreads out as it travels.
 
-## What a wave packet is
+## What is a wave packet?
 
 **A wave packet is a short burst of localized wave action that travels as
 a unit, outlined by an envelope.**
@@ -41,7 +38,7 @@ time or space requires many frequency components clustered around a center
 frequency, with a bandwidth inversely proportional to that width. A
 single pure tone could not deliver a sharp pulse.
 
-## Two speeds
+## What are the two speeds of a wave packet?
 
 To describe a wave packet you need two velocities, not one.
 
@@ -66,7 +63,7 @@ if $\omega$ is not even linear in $k$, the envelope distorts as it
 travels, because each frequency component moves at its own group
 velocity.
 
-### Where the group velocity comes from
+### Where does the group velocity come from?
 
 The derivation is short. Write the packet at time zero as
 $\alpha(x,0) = \int A(k) e^{ikx} dk$, where $A(k)$ is the spectral
@@ -83,7 +80,7 @@ separates, and the part that remains depends on position and time only
 through the combination $x - \omega_0' t$. That combination says the
 envelope moves at $\omega_0' = \partial\omega/\partial k|_{k_0}$.
 
-## Worked calculation: a dispersive medium
+## How do you calculate in a dispersive medium?
 
 The simplest example of a dispersive wave is a deep-water gravity wave,
 where the dispersion relation is
@@ -110,7 +107,7 @@ travel at an angle of $\arcsin(1/3) = 19.47°$, and this holds for every
 speed, which is why the wake angle behind a slow dinghy and behind a fast
 container ship is the same.
 
-### The numbers
+### What are the numbers for a deep-water wave?
 
 Consider a deep-water wave with a wavelength of 20 m.
 
@@ -125,7 +122,7 @@ The group velocity is half of that, at 2.79 m/s. A group of these
 waves, launched together, spreads out as it travels, because each
 component has a slightly different speed.
 
-## Light in a medium
+## How does light behave in a medium?
 
 Light is dispersive in glass, which is why a prism splits white light
 into a spectrum and why lenses suffer from chromatic aberration. The
@@ -154,7 +151,7 @@ destroyed. One of the great practical uses of the theory is the
 zero-dispersion wavelength, a particular color of light for which the
 material dispersion and the waveguide dispersion very nearly cancel.
 
-## Where it turns up in matter
+## Where does dispersion turn up in matter?
 
 Quantum mechanics needed the same idea before it was needed for
 engineering. Erwin Schrödinger solved his wave equation for a quantum

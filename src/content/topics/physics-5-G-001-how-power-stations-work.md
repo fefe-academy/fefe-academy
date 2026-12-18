@@ -10,11 +10,7 @@ video: null
 duration: null
 cover: "Most of the world's electricity is made by boiling water, and every step of the chain is limited by the same law."
 ---
-Most of the electricity in the world is made by boiling water. The
-machine that does the boiling is a heat engine, and the machine that
-catches the steam is a turbine, and the machine that turns the turbine is
-a generator, and the efficiency of every one of those steps is limited by
-the same law of thermodynamics.
+How do power stations work? Most of the electricity in the world is made by boiling water. The machine that does the boiling is a heat engine, and the machine that catches the steam is a turbine, and the machine that turns the turbine is a generator, and the efficiency of every one of those steps is limited by the same law of thermodynamics.
 
 The numbers are worth knowing. A modern supercritical coal plant
 reaches about 40% thermal efficiency, and the best combined-cycle gas
@@ -22,7 +18,7 @@ turbine ever certified reached 63.62%, and the theoretical ceiling for
 any heat engine working between a 600 °C boiler and a 40 °C condenser is
 about 67%.
 
-## The Rankine cycle
+## What is the Rankine cycle?
 
 **The Rankine cycle is an idealized thermodynamic cycle describing the
 process by which certain heat engines, such as steam turbines or
@@ -57,7 +53,7 @@ This low steam turbine entry temperature, compared with a gas turbine,
 is why the Rankine cycle is often used as a bottoming cycle, with a gas
 turbine in front of it.
 
-## The turbine
+## What is a steam turbine?
 
 **A steam turbine is a machine that extracts thermal energy from pressurized
 steam and uses it to do mechanical work through a rotating output shaft.**
@@ -77,7 +73,7 @@ was by the use of steam turbines. The practical difficulties are rotor
 imbalance, vibration, bearing wear and uneven expansion, various forms of
 thermal shock.
 
-## The generator
+## What is a generator?
 
 **A generator is an electromechanical device that converts mechanical
 energy to electrical energy for use in an external circuit.**
@@ -103,7 +99,7 @@ again at the other end, and the higher the voltage the smaller the
 current for the same power, and the smaller the current the smaller the
 $I^2R$ loss in the transmission wires.
 
-## The other sources
+## What are the other sources?
 
 Not all electricity comes from steam.
 
@@ -122,7 +118,7 @@ A solar cell is not subject to the Carnot limit in the way a heat
 engine is, because it converts light into electricity rather than heat
 into work.
 
-### Worked calculation: the efficiency of a power station
+### How do you calculate a power station's efficiency?
 
 A coal power station burns coal with an energy content of 24 MJ/kg and
 converts the energy into electricity at a net efficiency of 38%.

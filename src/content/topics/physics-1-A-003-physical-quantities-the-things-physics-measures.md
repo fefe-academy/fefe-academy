@@ -11,7 +11,7 @@ duration: "4 min 53 s"
 exerciseSheet: "/exercises/episode-003-physical-quantities-the-things-physics-measures.pdf"
 cover: "The quantities physics measures, what each one means, and the units that go with them."
 ---
-Here is a completely true fact about a pencil. The pencil is 15.
+Why does a number need a unit? The unit is part of the answer. Here is a completely true fact about a pencil: the pencil is 15.
 
 Fifteen. That is the whole sentence, which is obviously wrong.
 Fifteen what? Fifteen centimeters? Fifteen millimeters? Fifteen of
@@ -24,7 +24,7 @@ what kind of fifteen we meant.
 That is the whole idea of this lesson. The unit is not extra information
 you tack on at the end. The unit is part of the answer.
 
-## What physics measures
+## What does physics measure?
 
 Physics has a name for the things it measures. We call them **physical
 quantities**. A physical quantity is any property of something that you
@@ -46,7 +46,7 @@ which way. When direction matters as well, the quantity is a **vector**,
 and a vector needs a magnitude and a direction. Mass and temperature are
 **scalars** — a single number describes them completely.
 
-## The base units
+## What are the base units?
 
 There are a great many physical quantities, and you do not need to learn
 a hundred of them to get started, because physicists picked a small set
@@ -70,7 +70,7 @@ trader and a scientist all need to mean the same thing when they say
 one. If each of us invented our own units, we could never check each
 other's work.
 
-### The three big ones in the wild
+### How are length, mass and time defined?
 
 **Length.** The meter. That is the unit on a ruler, and it is a bit wider
 than a standard doorway. Since 2019 the meter has not been defined by
@@ -93,7 +93,7 @@ Length, mass, time. Almost every formula you will ever meet is built
 out of these three, plus whatever else the problem happens to need. Which
 is why we start here.
 
-## Checking a number against what you know
+## How do you check numbers against what you know?
 
 Before you trust a number, look at it. Here are five objects. Rank them
 from lightest to heaviest. You have got ten seconds.

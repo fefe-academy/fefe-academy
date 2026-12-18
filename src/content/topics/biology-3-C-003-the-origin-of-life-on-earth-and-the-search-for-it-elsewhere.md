@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Life appeared on Earth within a few hundred million years of its formation, and the question of whether it happened elsewhere is now being answered by looking rather than guessing."
 ---
-Earth formed 4.54 billion years ago, and the oldest clear evidence of life dates from 3.8 billion years ago, from Western Australia. That gap of about 700 million years sounds long and is actually astonishingly short, because it means life appeared almost as soon as the conditions allowed it.
+How did life begin on Earth, and did it begin elsewhere? Earth formed 4.54 billion years ago, and the oldest clear evidence of life dates from 3.8 billion years ago, from Western Australia. That gap of about 700 million years sounds long and is actually astonishingly short, because it means life appeared almost as soon as the conditions allowed it.
 
 The question has two halves, and the first is how life began on Earth, and the second is whether it began anywhere else, and both are open questions with real evidence behind them.
 
-## The problem with spontaneous generation
+## What was the problem with spontaneous generation?
 
 For most of history the answer was spontaneous generation, and the idea ran from Aristotle to the 19th century and said that life simply arises from non-living matter, and that meat left in a jar makes maggots.
 
@@ -22,7 +22,7 @@ The first serious attack came in 1668, when Francesco Redi showed that no maggot
 
 By the middle of the 19th century spontaneous generation was considered disproven, and yet life did appear in the laboratory anyway, and that apparent contradiction is exactly what Pasteur settled.
 
-## The Miller-Urey experiment
+## What did the Miller-Urey experiment show?
 
 The first serious attempt at the chemistry was published in 1953, and Stanley Miller and Harold Urey took a simulation of the early atmosphere, which they assumed contained methane, ammonia, hydrogen and water vapor, and they put an electric discharge through it, representing lightning.
 
@@ -32,7 +32,7 @@ The assumptions were wrong, and that turned out to matter. The early atmosphere 
 
 The experiment still stands as a demonstration of the principle, that organic chemistry can start from simple precursors given energy, and in fact later work with more realistic gas mixtures still produced organics, just fewer and more diverse.
 
-## The other candidates
+## What alternative explanations for the origin of life exist?
 
 Miller and Urey were not the only idea, and there are three serious alternatives.
 
@@ -44,7 +44,7 @@ There is real evidence for the RNA world, because ribozymes, which are catalytic
 
 There is also the possibility that life arrived from elsewhere, which is panspermia, and it has the virtue of dodging the whole question of how chemistry becomes biology.
 
-## What the evidence says about the earliest life
+## What does the evidence say about the earliest life?
 
 The last universal common ancestor, the LUCA, lived about 4 billion years ago, and the analysis of its genes suggests it was anaerobic, that it derived energy by chemiosmosis using the Wood-Ljungdahl pathway, and that it already had DNA, the genetic code and ribosomes.
 
@@ -52,7 +52,7 @@ The earliest fossil evidence is of microbial mats, and some of the oldest rocks 
 
 NASA defines life as a self-sustaining chemical system capable of Darwinian evolution, and that definition is interesting because it puts the emphasis on evolution rather than on chemistry.
 
-## The search elsewhere
+## How are we searching for life beyond Earth?
 
 The field that does this is called **astrobiology**, and it sits deliberately between two others. It is biology, because the question is about living things. It is astronomy, because the evidence has to come from very far away. The search for life elsewhere has changed character completely, and it is now an astronomical question rather than a chemical one.
 
@@ -62,7 +62,7 @@ The reasoning goes like this. A star that is Sun-like has a habitable zone at a 
 
 About 1 in 5 Sun-like stars is estimated to have an Earth-sized planet in the habitable zone, and with 200 billion stars in the Milky Way that projects to a very large number of candidates.
 
-### Worked calculation
+### How do you calculate the gap before life appeared?
 
 The standard way to date a sample is the isochron method, and the idea is that when a rock forms, all the isotopes of a given element start with the same ratio of parent to daughter, and then they diverge.
 

@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Five mass extinctions, one great oxidation, and the arrival of every body plan there is. Here is what happened, and how we know."
 ---
-The history of life is a history of the biosphere, and the biosphere has changed the physical Earth as much as the physical Earth has changed the biosphere. The oxygen that breathes today is a product of life, and the climate of the last 500 million years is a product of life.
+How have the biosphere and the physical Earth changed each other over the history of life? The history of life is a history of the biosphere, and the biosphere has changed the physical Earth as much as the physical Earth has changed the biosphere. The oxygen that breathes today is a product of life, and the climate of the last 500 million years is a product of life.
 
 The evidence is in the rock, and it comes in four kinds.
 
-## The four kinds of evidence
+## What are the four kinds of evidence?
 
 **Fossils** are the first, and they are the most direct. They are preserved in many ways: as body fossils in hard parts, as molds and casts in soft sediments, as carbon films, as replacements by minerals, and as the chemical residue of the organic material itself.
 
@@ -26,7 +26,7 @@ The evidence is in the rock, and it comes in four kinds.
 
 The fourth kind is **the rock itself**, because organisms have made and changed the sediment: shell beds, reefs, coal, chalk and the organic-rich shales that are the source rock for petroleum.
 
-## The Great Oxidation
+## What was the Great Oxidation Event?
 
 The first major event is the **Great Oxidation Event**, between about 2.4 and 2.0 billion years ago, caused by cyanobacteria releasing oxygen as a waste product of photosynthesis.
 
@@ -34,7 +34,7 @@ It was preceded by a mass extinction of microbial life, and it may have triggere
 
 The consequences were enormous. Atmospheric oxygen allows aerobic metabolism, which is far more efficient than anaerobic metabolism, and it allows the ozone layer to form, which allows life on land at all, and it allows iron to oxidize and precipitate, which created the banded iron formations.
 
-## The Cambrian explosion and the colonization of the land
+## What were the Cambrian explosion and colonization of land?
 
 The **Cambrian explosion**, starting around 538.8 Ma, is the appearance of most of the major animal body plans in a geologically short interval. It was preceded by the Ediacaran biota, the first large complex organisms, and possibly by a Proterozoic extinction event.
 
@@ -42,7 +42,7 @@ The Great Ordovician Biodiversification Event followed, and then life moved onto
 
 The colonization of the land by plants changed the ground itself, because deep-rooted plants began making soils on a scale that had never happened before, and that fed the Devonian forests and the coal seams.
 
-## The Big Five
+## What were the Big Five mass extinctions?
 
 Then the mass extinctions. Estimates of the number of major mass extinctions in the last 540 million years range from as few as five to more than twenty, depending on what counts as major and which data are used.
 
@@ -58,11 +58,11 @@ The Big Five are not a set of separate catastrophes but the largest points on a 
 
 The Permian extinction is the one to know best. It was driven by the Siberian Traps, the eruption of about 2 million cubic kilometers of basalt, which released enormous volumes of carbon dioxide and sulfur dioxide, and which warmed the planet by perhaps 8 to 10 degrees and acidified the oceans.
 
-## Worked calculation: the magnitude of an extinction
+## How do you calculate the magnitude of an extinction?
 
 Here is the calculation that makes the numbers meaningful.
 
-### Worked calculation
+### How many major mass extinctions have there been?
 
 The Permian extinction lost about 90 percent of marine species. The Cretaceous-Paleogene extinction lost about 75 percent of species, including all the non-avian dinosaurs.
 
@@ -72,7 +72,7 @@ Now the Cretaceous-Paleogene event. 100 species become 25, and they recover over
 
 Now the interesting comparison: what if the Permian event had been 90 percent rather than 75 percent? At 90 percent loss, the recovery rate of 9 species per million years is exactly the same as the Permian recovery rate computed above.
 
-### Worked calculation: the tempo of the Phanerozoic
+### How do you calculate the tempo of the Phanerozoic?
 
 Now the comparison that puts the whole subject in scale.
 

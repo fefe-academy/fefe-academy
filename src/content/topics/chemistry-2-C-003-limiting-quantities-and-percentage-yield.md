@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "In a reaction, one ingredient runs out before the others do, and the one that runs out is the one that decides how much product you actually get."
 ---
-Mixing two ingredients does not guarantee that both of them get used up.
-In almost every reaction you run, one of them runs out first, and
-the reaction stops there, with the other one still sitting in the flask
-unreacted.
+What happens when two ingredients are mixed? Mixing them does not guarantee that both get used up. In almost every reaction you run, one runs out first, the reaction stops there, and the other is still sitting in the flask unreacted.
 
 That fact has a name, and it explains a great deal of the arithmetic
 in chemistry.
 
-## The reagent that runs out
+## Which reagent runs out first?
 
 **The limiting reagent is the reactant that is completely consumed first,
 and it is the one that limits how much product can form.**
@@ -35,7 +32,7 @@ reagent is limiting by looking at the masses. You have to convert
 both masses into moles first, because the reaction cares about
 particles and not about grams.
 
-### The calculation with iron and sulfur
+### How do you calculate with iron and sulfur?
 
 Iron and sulfur react to make iron(II) sulfide, and the equation is
 one to one:
@@ -71,7 +68,7 @@ $$
 m = 0.1791 \times 87.905 = 15.74 \ \text{g}
 $$
 
-## A quicker way to spot the limiting reagent
+## How can you quickly spot the limiting reagent?
 
 There is a second method, and it is the one to use when you want to
 avoid dividing by molar masses twice.
@@ -91,7 +88,7 @@ one of its molecules goes into a reaction that consumes two of the other
 reagent, so a small amount of it can soak up a large amount of the
 other, and the raw mole counts would then mislead you.
 
-### The calculation with a coefficient that matters
+### How do you calculate with a coefficient that matters?
 
 Consider making calcium oxide from calcium and oxygen, where the
 equation is $2\text{Ca} + \text{O}_2 \rightarrow 2\text{CaO}$. 
@@ -108,7 +105,7 @@ grams.
 Note that the oxygen is more than three quarters unused, and that is
 the sort of waste that a well-planned process avoids.
 
-## Theoretical yield and percentage yield
+## What are theoretical yield and percentage yield?
 
 That 15.74 grams is the **theoretical yield**: the amount you would
 get if the reaction went perfectly and every molecule found a partner.
@@ -126,7 +123,7 @@ $$
 \%\text{ yield} = \frac{\text{actual yield}}{\text{theoretical yield}} \times 100
 $$
 
-### The calculation with a percentage yield
+### How do you calculate a percentage yield?
 
 If a reaction has a theoretical yield of 15.74 grams and you
 actually recover 11.02 grams, then:
@@ -140,7 +137,7 @@ reaction, and a percentage yield of 95 percent is excellent, and a
 percentage yield over 100 percent is not good news at all: it means
 there is an error somewhere, or the product was wet, or it was not pure.
 
-## Why this matters beyond the textbook
+## Why does this matter beyond the textbook?
 
 The limiting reagent is not only an arithmetic problem, and it is
 the reason a reaction has to be planned and not just mixed.

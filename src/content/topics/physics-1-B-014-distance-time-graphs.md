@@ -11,12 +11,9 @@ duration: null
 exerciseSheet: "/exercises/episode-014-distance-time-graphs.pdf"
 cover: "How to draw a journey on a graph, and how to read a speed straight off the gradient of the line."
 ---
-A graph of a journey against time is not decoration. It is a measuring
-instrument. Take a ruler, lay it along the line, and the steepness of
-that line tells you the speed. That is what a distance–time graph is
-for.
+What is a distance–time graph for? A graph of a journey against time is not decoration. It is a measuring instrument. Take a ruler, lay it along the line, and the steepness of that line tells you the speed. That is what a distance–time graph is for.
 
-## Drawing one
+## How do you draw a distance–time graph?
 
 There are two axes. Time across the bottom, distance up the side.
 The rule for drawing one is simple: every so often, ask where the
@@ -29,7 +26,7 @@ five meters at one second, ten at two, fifteen at three.
 Join those points with a smooth line, and you have the graph of the
 whole journey. Because the speed was constant, the line is straight.
 
-## The three shapes
+## What are the three distance–time graph shapes?
 
 A graph like that tells you three things at a glance.
 
@@ -46,7 +43,7 @@ speed is changing.
 Of course a steeper line means a faster journey. That single fact
 is the key to everything else.
 
-## Reading the speed off
+## How do you read speed off the graph?
 
 You take the gradient, and the gradient of a straight line is the
 rise over the run.
@@ -75,7 +72,7 @@ One refinement, because it is worth knowing. The gradient of a
 average speed over that stretch of journey. The gradient of a
 **tangent**, touching the curve at one point, is the speed at that moment.
 
-### Worked example
+### What are the car's speeds and graph shape?
 
 A car travels 300 meters in its first 20 seconds and 300 meters in the
 next 40 seconds. What is its speed in each part, and what would the
@@ -100,7 +97,7 @@ should be.
 The graph is two straight lines, and the first is steeper than the
 second, because the car was going faster at the start.
 
-## What the shape of the line tells you
+## What does the shape of the line tell you?
 
 The shape of the line is the whole story of the journey, and once you
 can read it you can read any distance–time graph at a glance.
@@ -116,7 +113,7 @@ bending upward is an accelerating journey, one bending downward is a
 slowing one, and a straight line is a journey where the speed never
 changes.
 
-## The area under this graph means nothing
+## What does the area under the graph mean?
 
 Here is the trap, and it is the single most common mistake with
 these graphs.
@@ -135,7 +132,7 @@ If you are asked for the distance traveled and all you have is a
 distance–time graph, you read it off the vertical axis, and you do not
 measure the area.
 
-## A real journey
+## What does a real journey graph look like?
 
 You leave home, walk at a steady pace, stop at a junction, and then
 carry on.
@@ -154,7 +151,7 @@ accelerating journey.
 
 Here is the whole thing in one sentence: **the gradient of a
 distance–time graph is the speed, and the shape of the line tells you
-what the speed is doing.** And flat means not moving, a straight sloping
+what the speed is doing.** Flat means not moving, a straight sloping
 line means constant speed, and getting steeper means speeding up while
 getting flatter means slowing down.
 

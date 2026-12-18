@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Two points fix a line, and the slope says how fast it climbs. And that single number is the beginning of nearly all of the mathematics of change."
+cover: "Two points fix a line, and the slope says how fast it climbs. That single number is the beginning of nearly all of the mathematics of change."
 ---
-A **function** is a rule that takes one number in and gives one number out, and the set of numbers it accepts is called its **domain**. The straight line is the simplest useful function there is, because the rule turns out to be a single multiplication and a single addition.
+What is a **function**? A **function** is a rule that takes one number in and gives one number out, and the set of numbers it accepts is called its **domain**. The straight line is the simplest useful function there is, because the rule turns out to be a single multiplication and a single addition.
 
 The number that measures the line is called the **gradient**, or the slope, and it answers one question: how many units up does the line climb for every unit you move along? That question is the heart of everything that follows, because a gradient is a rate of change, and a rate of change is what physics is made of.
 
-## Two points and one number
+## How do two points give one gradient?
 
 A straight line through two points, $(x_1, y_1)$ and $(x_2, y_2)$, has a gradient that you find by dividing the vertical change by the horizontal change:
 
@@ -24,13 +24,13 @@ $$
 
 The vertical change is called the **rise** and the horizontal change is the **run**, and the mnemonic is rise over run. A gradient has no units, because it is a change in one quantity divided by a change in another and the units cancel, which is exactly what makes it comparable between two completely different situations.
 
-### Worked calculation: the gradient of a line
+### How do you calculate the gradient of a line?
 
 Two points on a line are $(2, 5)$ and $(7, 11)$. The rise is $11 - 5 = 6$ and the run is $7 - 2 = 5$, so the gradient is 6 over 5, which is 1.2.
 
 If the points had been given the other way round, $(7, 11)$ and $(2, 5)$, the rise would be $5 - 11 = -6$ and the run $2 - 7 = -5$, and the answer would be the same, because dividing two negatives gives a positive. That is a useful check: a gradient does not depend on the order you take the points in.
 
-## The equation of the line
+## How do you write the equation of a line?
 
 The gradient and one point are enough to write the line down, and the standard form is:
 
@@ -50,7 +50,7 @@ $$
 Ax + By + C = 0
 $$
 
-### Worked calculation: the equation of a line
+### How do you find the equation of a line?
 
 You want the line through $(1, 4)$ and $(4, 13)$. The gradient is $(13 - 4)/(4 - 1) = 9/3 = 3$. The intercept comes from the point-gradient form with $x_1 = 1$ and $y_1 = 4$:
 
@@ -60,17 +60,17 @@ $$
 
 You can check by putting the other point in: $3 \times 4 + 1 = 13$, which is right.
 
-## Vertical, horizontal, and the two special gradients
+## What are vertical, horizontal, and the two special gradients?
 
 Two gradients get special names because they turn up everywhere. A **vertical** line has $x$ the same for every point, so the run is zero and the gradient is undefined, and its equation is $x = a$. A **horizontal** line has $y$ the same for every point, so the rise is zero and the gradient is 0, and its equation is $y = b$.
 
 A gradient of $0$ means nothing changes as $x$ changes, and a large gradient means a great deal changes. In a graph of temperature against time, a gradient of 0 is a plateau and a gradient of 2 degrees per minute is a warming of 2 degrees every minute.
 
-## Parallel and perpendicular
+## What are parallel and perpendicular lines?
 
 Two lines are **parallel** when they have the same gradient and never meet, and two lines are **perpendicular** when they meet at a right angle, and their gradients multiply to $-1$. That is a lovely fact, because the perpendicular to a gradient $m$ has gradient $-\frac{1}{m}$, and the perpendicular to a horizontal line is a vertical line, whose gradient is indeed the negative reciprocal of zero in the only sense that makes sense.
 
-### Worked calculation: a perpendicular through a point
+### How do you find a perpendicular through a point?
 
 You want the line through $(2, 1)$ that is perpendicular to the line $y = 3x + 7$. The original gradient is 3, so the perpendicular gradient is $-\frac{1}{3}$. The point-gradient form gives:
 
@@ -78,7 +78,7 @@ $$
 y - 1 = -\frac{1}{3}(x - 2) \quad \Rightarrow \quad y = -\frac{1}{3}x + \frac{5}{3}
 $$
 
-## The distance between two points
+## How do you find the distance between two points?
 
 The gradient uses the same two numbers as the distance between the points, and the distance itself is the hypotenuse of a right triangle whose legs are the run and the rise:
 
@@ -88,11 +88,11 @@ $$
 
 That is the Pythagorean theorem with the gradient's own ingredients, and it is worth seeing the two formulas together because they use the same two differences in different combinations.
 
-### Worked calculation: distance and gradient together
+### How do you calculate distance and gradient together?
 
 The points are $(1, 2)$ and $(4, 8)$. The gradient is $(8 - 2)/(4 - 1) = 6/3 = 2$, and the distance is $\sqrt{3^2 + 6^2} = \sqrt{45} = 6.7$ units.
 
-## The gradient as a rate of change
+## How is the gradient a rate of change?
 
 This is where the line earns its place. If a car's position along a road is measured in kilometers and its time in hours, then the gradient of the position against time graph is the speed in kilometers per hour. A car that covers 60 km in 1.5 hours has a gradient of $60/1.5 = 40$ km/h.
 

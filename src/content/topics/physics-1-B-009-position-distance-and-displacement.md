@@ -11,13 +11,12 @@ duration: null
 exerciseSheet: "/exercises/episode-009-position-distance-and-displacement.pdf"
 cover: "Three words that sound like the same thing, and are not: where you are, how far you walked, and how far you ended up."
 ---
-Take three steps forward. Two steps back. One step forward. How far have
-you traveled? How far are you from where you started?
+What is the difference between distance and displacement? Take three steps forward. Two steps back. One step forward. Distance is the total path length; displacement is how far and which way from your start. How far have you traveled? How far are you from where you started?
 
 Those are two different questions, and they have two different answers.
 The gap between them is one of the most useful ideas in all of physics.
 
-## Position
+## What does position mean?
 
 Position means where something is. Where only means something relative
 to something else. If I say "the library", that does not tell you much.
@@ -32,7 +31,7 @@ point.** There is no special spot on the ground. Physicists pick whatever
 makes the numbers easiest, and then they say out loud which point they
 picked.
 
-## Distance
+## What is distance?
 
 Distance is simpler. It is the total length of the path you actually
 traveled. All of it. Every step, every detour, every wrong turn.
@@ -44,7 +43,7 @@ Notice what a distance is not. It is just a number. Six meters. No
 direction. Six meters in any direction is still six meters. In physics we
 call that a **scalar quantity**.
 
-## Displacement
+## What is displacement?
 
 Displacement is the other question. Not how much ground you covered. How
 far are you now from where you started, and which way?
@@ -58,7 +57,7 @@ not. A displacement has a size and a direction. We call that a **vector
 quantity**. Two meters forwards is a complete answer. Two meters on its
 own is not.
 
-## A worked example
+## How do you work the distance and displacement example?
 
 Every square on this grid is one meter. You start at the origin. You go
 three squares right, two squares up, one square right, and two squares
@@ -74,7 +73,7 @@ Four meters of displacement. Eight meters of distance. Same walk, two
 different answers, and both of them are correct. The trick is always
 asking which question you are answering.
 
-## Where the difference is dramatic
+## When is the difference between distance and displacement dramatic?
 
 You run one full lap of a circular running track, four hundred meters
 around.
@@ -88,7 +87,7 @@ step counter adds up all the ground you covered. The map draws one
 straight line from your start to your finish. Different questions,
 different answers, and both of them right.
 
-## Writing down a direction
+## How do you write down a direction?
 
 Two ways. Along a straight line, left or right, often written as plus and
 minus. Or out in the world: north, south, east, west.
@@ -102,13 +101,13 @@ Your distance is five plus three. Eight meters.
 **Add for distance, subtract for displacement.** That is the whole rule on
 a straight line.
 
-## Units
+## What units are distance and displacement measured in?
 
 Distance and displacement are both lengths, so both are measured in
 meters, and both can be written in kilometers or centimeters. The unit is
 the same either way.
 
-## Adding a displacement in two dimensions
+## How do you add a displacement in two dimensions?
 
 A displacement on a grid has two parts, one along each axis, and the
 size of it comes out of Pythagoras:
@@ -136,7 +135,7 @@ about 53 degrees north of east.
 700 m walked and longer than the 400 m of the longer leg, and 500 m is both,
 which is where a straight line across the corner of the walk has to land.
 
-## What the formula cannot tell you
+## What can the displacement formula not tell you?
 
 The square root hands back a size and nothing else. Two walks of
 500 m, one to the north-east and one to the south-west, give the same number
@@ -145,7 +144,7 @@ and end in different places.
 The path is missing from the equation as well, so a hiker who dawdles and
 a hiker who runs the same two legs finish with exactly the same displacement.
 
-## The mistake people make with the components
+## What mistake do people make with the components?
 
 The commonest slip is adding the two legs together and calling that the
 displacement, which works on a straight line and fails the moment the walk

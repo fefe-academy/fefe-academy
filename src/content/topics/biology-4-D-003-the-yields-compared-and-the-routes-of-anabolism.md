@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The same carbon skeleton can be burned for energy or built into fat, and the price of each choice is a number you can calculate."
 ---
-Every molecule of glucose that enters a cell goes down one of two routes, and it is either oxidized for energy or diverted into a building material, and the choice between them is made by the state of the cell.
+Is glucose oxidized for energy or diverted into building material? Every molecule of glucose that enters a cell goes down one of two routes, and it is either oxidized for energy or diverted into a building material, and the choice between them is made by the state of the cell.
 
 This lesson takes the two sides and puts them side by side, and then follows the anabolic routes in detail, because the chemistry of building is harder than the chemistry of burning.
 
-## The two routes compared
+## How do the two routes compare?
 
 The energy yield of the two routes is not close. Complete aerobic oxidation of one mole of glucose releases about 2,870 kilojoules, and the cell captures about 1,000 of that in ATP, and the rest leaves as heat.
 
@@ -26,7 +26,7 @@ The carbon is the other comparison, and the aerobic route sends all six carbons 
 
 The size of the prize is what makes the aerobic route worth the complexity of mitochondria, and that is the reason life on Earth is aerobic.
 
-## The routes of anabolism
+## What are the routes of anabolism?
 
 Anabolism is where the carbon skeletons go when they are not burned, and the routes are few.
 
@@ -44,7 +44,7 @@ The fourth is nucleotide synthesis, and the purines and pyrimidines are built ri
 
 The fifth is the synthesis of the complex polymers, and the ribosome is not a template for a protein, it is a machine for making one, and the folding happens afterwards.
 
-## The control of the choice
+## What controls the choice between burning and building?
 
 The switch between burning and building is set by the hormones, and insulin is the signal that says the surplus should be stored, and glucagon is the signal that says the stores should be mobilized.
 
@@ -54,7 +54,7 @@ This is called the futile cycle, and it is a real thing, and the enzyme that opp
 
 The same logic runs in the liver, where the fed state activates the glycolytic enzymes and the fasting state activates the gluconeogenic ones, and the two are reciprocally regulated so that they cannot both run at full speed.
 
-## Storage, and what it costs
+## What storage forms exist and what do they cost?
 
 The storage forms are worth comparing, because they differ in how much energy they hold per gram and in how quickly they can be released.
 
@@ -64,7 +64,7 @@ Fat holds about 9 kilocalories per gram, and it is stored without water, and a h
 
 Protein holds about 4 kilocalories per gram, but it is not really a storage form at all, because it is structural, and using it for energy means dismantling something you need.
 
-### Worked calculation
+### How do you calculate energy stored per gram?
 
 The comparison of the two yields is worth doing as an efficiency calculation, because efficiency is what makes the aerobic route worth the complexity.
 

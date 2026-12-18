@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "How fast you must go to get away, why the Moon makes the tides when the Sun pulls 10,000 times harder, and the distance inside which orbits break."
 ---
-Three questions in this area share a single theme: how do you get away
-from something? How does one body pull on another unevenly? What
-happens when the pull is uneven enough to tear something apart?
+How do you get away from something, how does one body pull on another unevenly, and what happens when the pull is uneven enough to tear something apart? Three questions in this area share a single theme: the answers are all about how fast you have to go and about how the pull changes from one end of a body to the other.
 
 The answers are all about how fast you have to go, and about how
 the pull changes from one end of a body to the other.
 
-## Escape velocity
+## What is escape velocity?
 
 **Escape velocity is the speed an object must be given, at a given
 distance from a massive body, to reach infinitely far away with nothing
@@ -51,7 +49,7 @@ v_{esc} = \sqrt{\frac{2 \times 3.986 \times 10^{14}}{(6.371 \times 10^6)}} = 111
 $$
 
 
-**That is 11.19 km/s, which is about 40,270 km/h.** And it is about
+**That is 11.19 km/s, which is about 40,270 km/h.** It is about
 33 times the speed of sound at sea level, and the aerodynamic heating at
 that speed is why nothing has ever been lifted off the Earth by a
 conventional launch vehicle.
@@ -75,18 +73,18 @@ first.
 missions were possible at all: a small nudge from the lunar surface
 was enough to leave.
 
-## Tidal forces
+## What are tidal forces?
 
 Now the second question, and it is the one that produces the
 ocean tides.
 
 **The tidal force is the difference in the gravitational attraction
-between different points in a gravitational field.** And it causes
+between different points in a gravitational field.** It causes
 different parts of a body to be pulled unevenly.
 
 Here is the key numerical fact, and it is counterintuitive. **A
 tidal force falls off as the inverse cube of the distance, not the
-inverse square.** And it is proportional to the size of the body being
+inverse square.** It is proportional to the size of the body being
 stretched:
 
 
@@ -130,7 +128,7 @@ moon**, when the Sun's tidal pull and the Moon's tidal pull point the
 same way and add together. At the quarter moons they partly
 cancel, which is why the neap tides are much smaller.
 
-## The Roche limit
+## What is the Roche limit?
 
 The third question is the most dramatic, because the answer is that
 some orbits are not survivable.

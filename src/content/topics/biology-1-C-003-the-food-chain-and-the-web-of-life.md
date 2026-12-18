@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Follow the energy from a blade of grass to a hawk and you will find that nature is a set of linked chains, not a single ladder. Here is how the web is built."
 ---
-A food chain is a very simple idea. It is also a picture that has done more harm than good, because it makes ecosystems look like ladders with one species on each rung.
+What is a food chain, and why is it misleading? It is a very simple idea, but also a picture that has done more harm than good, because it makes ecosystems look like ladders with one species on each rung.
 
 In a real place, the ladder is a mesh, and the mesh is what actually matters.
 
-## The basic structure
+## What is the basic structure of a food chain?
 
 A food chain always starts with a **producer**, and ends with something at the top.
 
@@ -32,7 +32,7 @@ At the bottom, running through the whole structure, are the **decomposers**, whi
 
 The position an organism occupies in this structure is its **trophic level**, and it is a genuinely useful number, because it tells you how much energy an organism is working with.
 
-## Why energy decides the shape
+## Why does energy decide the shape?
 
 The reason food chains are short, and the reason they are usually drawn with a wide base and a narrow top, is the **ten percent law** again. At each step up, only about a tenth of the energy makes it.
 
@@ -44,7 +44,7 @@ The practical consequence is that big animals are rare. A 200 kilogram polar bea
 
 There is a second pyramid that is nearly always confused with the energy one, and it is the **biomass pyramid**, and it is the mass of living tissue at each level rather than the flow of energy. In most ecosystems the two look the same, and in the sea they do not, because phytoplankton reproduce so fast and get eaten so fast that the standing crop of algae at the base is smaller than the mass of zooplankton above it. When that happens the biomass pyramid is inverted, and the energy pyramid still points the right way.
 
-### Worked calculation: the ten percent law
+### How do you calculate with the ten percent law?
 
 The ten percent law is the number that shapes every food web, and it is worth doing properly.
 
@@ -64,7 +64,7 @@ $$
 
 For the hawk, four steps above the grass, that is $20{,}000 \times 0.0001 = 2$ kilojoules per square meter per year. Here is the consequence that matters. A hawk needs about **1,000 kilojoules** a year to live, and so each hawk needs the grass in about **500 square meters**, and that is why a good hunting territory for one bird of prey is a big piece of land, and it is why there are never many top predators in a meadow.
 
-## From chain to web
+## How does a food chain become a web?
 
 A real ecosystem does not have one chain. It has hundreds, interlocking.
 
@@ -78,7 +78,7 @@ This matters because it changes what happens when you remove something. If you r
 
 The concept was pioneered by **Charles Elton**, who wrote *Animal Ecology* in 1927, and Elton sorted species into functional groups rather than naming every link, and that simplification is still what ecologists use to model food webs quantitatively.
 
-## The links that hold it together
+## What links hold the food web together?
 
 A web has more in it than feeding relationships.
 
@@ -90,7 +90,7 @@ There are **trophic cascades**, which are the chains of indirect effects that ru
 
 There is **species richness**, which is simply the number of species in a given place, and it turns out that a web with more species tends to be more stable, because when one link fails there are others to carry the flow.
 
-## Why the web matters to you
+## Why does the food web matter to you?
 
 This is not just a naturalist's concern.
 

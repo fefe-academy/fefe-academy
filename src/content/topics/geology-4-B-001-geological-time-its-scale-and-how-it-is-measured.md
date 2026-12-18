@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Four and a half billion years, and the last 538 million of them are the only part with a good fossil record. Here is the scale, and the machinery for measuring it."
 ---
-Geological time is not slow. It is not fast either. It is not like time at all, because the units we use for it are chosen to make the numbers readable.
+What is geological time like? It is not slow, not fast either, and not like time at all, because the units we use for it are chosen to make the numbers readable.
 
 The standard division runs like this: a million years, a billion years, and then the whole of human history as a rounding error.
 
-## The scale
+## What is the scale of geological time?
 
 The Earth's history spans about 4.54 plus or minus 0.05 billion years.
 
@@ -28,7 +28,7 @@ There are ten defined **eras**: the Eoarchean, Paleoarchean, Mesoarchean, Neoarc
 
 The names of the Phanerozoic eras were chosen to reflect major changes in the history of life: Paleozoic for old life, Mesozoic for middle life, and Cenozoic for new life.
 
-## The units
+## What units are used for geological time?
 
 The units are worth learning precisely, because they are the difference between an understandable sentence and an unreadable one.
 
@@ -44,7 +44,7 @@ The convention is worth knowing: **Ma means million years ago**, and **a** means
 
 That distinction matters more than it sounds, because the whole of the Phanerozoic is 538.8 Ma long, and the Cenozoic, which is the era we are in, is only about 66 Ma long, and the Holocene, which is the epoch we are in, is only about 11,700 years.
 
-## How the scale is measured
+## How is the geological time scale measured?
 
 The measurement comes from three directions.
 
@@ -56,11 +56,11 @@ The measurement comes from three directions.
 
 The practical workflow is standard. You date the volcanic rock above and below a sedimentary layer, and you date the layer indirectly, and the layer is bracketed between the two.
 
-## Worked calculation: placing a human on the scale
+## How do you place a human on the scale?
 
 Here is the calculation that makes the scale visceral.
 
-### Worked calculation
+### How does human history compare with the Earth's history?
 
 The whole of human history, from about 300,000 years ago to now, is 300,000 years, or $3 \times 10^5$ years.
 
@@ -82,7 +82,7 @@ Take the thickness of the rock record, about 6 kilometers of sedimentary strata 
 
 In that compressed record, the last 11,700 years of the Holocene occupy $0.1 \times (11700/4.54 \times 10^9)$ millimeters, which is about 0.0000003 millimeters, which is a third of a nanometer, which is the thickness of a single atom layer.
 
-### Worked calculation: dating with the brackets
+### How do you date a layer with brackets?
 
 Here is the practical calculation that real geologists do all the time.
 
@@ -94,7 +94,7 @@ Now suppose the same ash gave 260 Ma on a second laboratory. That is outside the
 
 That is the whole point of bracketing. It is a consistency check that costs nothing and catches a great deal.
 
-## What the scale is for
+## What is the geological time scale for?
 
 Geological time is not just a curiosity. It is what makes geology a quantitative science, and it is what allows a process measured today to be extrapolated over millions of years.
 

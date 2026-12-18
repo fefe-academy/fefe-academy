@@ -10,15 +10,14 @@ video: null
 duration: null
 cover: "Sound cannot travel through a vacuum, and that single fact tells you most of what a sound wave is."
 ---
-Put a bell inside a jar, pump the air out, and ring it. The bell is
-still being struck, and the metal is still ringing, but the sound stops.
+What is sound? Put a bell inside a jar, pump the air out, and ring it: the bell is still being struck, and the metal is still ringing, but the sound stops, because a sound wave needs a material medium to carry it.
 
 That is not a trick. It is the whole idea of a sound wave in one
 experiment.
 
 This lesson is about what sound actually is.
 
-## The definition
+## What is the definition of sound?
 
 **Sound is a phenomenon in which pressure disturbances propagate through
 an elastic material medium.**
@@ -47,7 +46,7 @@ touching it, that air pushes the air next to it, and so on.
 itself.** The air particles near the bell move a little and come back.
 They do not travel to you.
 
-## What travels and what does not
+## What travels, and what does not?
 
 This distinction is worth being precise about, because it is the
 thing students get wrong most often.
@@ -64,7 +63,7 @@ air does not.
 drift, the slow net movement of fluid in a wave. That is a small
 effect on top of the wave, not the wave itself.
 
-## Longitudinal and transverse
+## What are longitudinal and transverse waves?
 
 There is a classification that decides a lot.
 
@@ -86,7 +85,7 @@ longitudinal.
 merely quiet.** A longitudinal wave needs the particles to be able to be
 pushed back and forth. With no air there are no particles to push.
 
-## Compressions and rarefactions
+## What are compressions and rarefactions?
 
 Here is what a sound wave looks like in the air.
 
@@ -107,7 +106,7 @@ handclap that started it.** The visual signal travels at the speed of
 light. The sound travels much more slowly. The gap between them is the
 distance divided by 343.
 
-## What your ear can hear
+## What sounds can your ear hear?
 
 There is a range, and it is a range of the ear rather than of the
 sound.
@@ -127,7 +126,7 @@ ultrasound at a frequency well above 20 kHz, and it listens for the
 echoes. **The echo delay gives it the distance, because it knows the
 speed of sound.** That is the same arithmetic you would use.
 
-## The science of it
+## What is the science behind sound?
 
 **Acoustics is the interdisciplinary scientific study of mechanical
 waves, vibrations, sound, ultrasound, and infrasound in gaseous, liquid,

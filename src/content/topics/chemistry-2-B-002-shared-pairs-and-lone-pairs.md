@@ -10,12 +10,11 @@ video: null
 duration: null
 cover: "Count the electron regions around the central atom and the shape of the molecule stops being a guess."
 ---
-Water has a shape. Carbon dioxide does not. The shape decides what the
-molecule does when it meets water.
+Why does a molecule's shape matter? Water has a shape. Carbon dioxide does not. The shape decides what the molecule does when it meets water.
 
 This lesson is about the arithmetic behind that.
 
-## The shared pair, and what it is made of
+## What is a shared pair made of?
 
 **A covalent bond is a chemical bond that involves the sharing of electrons
 to form electron pairs between atoms. These electron pairs are known as
@@ -39,7 +38,7 @@ alkane runs between 347 and 377 kJ/mol, a C=C bond is about 710 kJ/mol,
 a C≡C bond is about 960 kJ/mol, and the triple bond in carbon monoxide,
 C≡O, is 1077 kJ/mol, the strongest bond in any neutral molecule.
 
-## Counting the regions
+## How do you count the regions?
 
 **The prediction of shape starts from one idea: valence shell electron
 pair repulsion.** The pairs around an atom repel each other, and the
@@ -93,7 +92,7 @@ $$
 
 
 **A steric number of 4 means the electron pairs sit tetrahedrally, and
-one of those four regions is a lone pair.** So the shape is trigonal
+one of those four regions is a lone pair.** The shape is trigonal
 pyramidal, and the bond angle is 106.7°, measured, rather than the 109.5°
 of a perfect tetrahedron.
 
@@ -102,7 +101,7 @@ electrons and 4 fluorines, so $\text{SN} = (6 + 4)/2 = 5$, and five
 regions means a trigonal bipyramidal electron arrangement with one lone
 pair left over.
 
-## Where the lone pair goes
+## Where does the lone pair go?
 
 **A lone pair is not a bond, and it does not behave like one.** The
 bonding pair shared in a sigma bond lies further from the central atom
@@ -137,7 +136,7 @@ pair in an equatorial position gives a seesaw, as in SF₄; two equatorial
 lone pairs give an T-shape, as in ClF₃; and one lone pair in an
 octahedron gives a square pyramid, as in BrF₅.
 
-## Resonance and bond order
+## What are resonance and bond order?
 
 **There is a case where one Lewis structure is not enough to explain
 the molecule, and then you average.** A single Lewis structure is
@@ -197,6 +196,6 @@ density surround the central atom, and the steric number formula
 $\text{SN} = (V + M + A - C)/2$ gives you that number without drawing
 anything. **Lone pairs are not bonds: they sit closer to the nucleus,
 repel harder, and change the angles, which is why water is bent at 104.5°
-and sulfur tetrafluoride is a seesaw.** And when one drawing will not
+and sulfur tetrafluoride is a seesaw.** When one drawing will not
 describe the molecule, the average of several does, which is what gives
 the nitrate ion its identical oxygen bonds.

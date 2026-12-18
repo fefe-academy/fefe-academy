@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Most triangles in the world are not right triangles. And two rules, one built on the sine and one built on the cosine, will solve almost any of them."
+cover: "Most triangles in the world are not right triangles. Two rules, one built on the sine and one built on the cosine, will solve almost any of them."
 ---
-The trigonometry so far has been about right triangles, and right triangles are a small and privileged minority. The triangle you get when you measure a coastline, or the triangle a surveyor draws across a river, has no right angle in it at all, and there is no way to split it into two right triangles.
+How do you find missing sides and angles in a triangle with no right angle? The trigonometry so far has been about right triangles, and right triangles are a small and privileged minority; the triangle you get when you measure a coastline, or the triangle a surveyor draws across a river, has no right angle in it at all, and there is no way to split it into two right triangles, so the sine rule and cosine rule are needed.
 
 The subject grew two more rules. The **sine rule** uses the sine of the angles, and the **cosine rule** uses the cosine of one angle, and between them they find any missing side or any missing angle of any triangle.
 
-## The sine rule
+## What does the sine rule say?
 
 The sine rule says that in any triangle, the ratio of a side to the sine of the angle opposite it is the same for all three sides. If the sides opposite the angles $A$, $B$ and $C$ are $a$, $b$ and $c$, then:
 
@@ -26,7 +26,7 @@ Where $R$ is the **circumradius**, the radius of the circle that passes through 
 
 The rule is most useful when you know **two angles and one side**, because then one ratio has everything known and the others give you the sides.
 
-### Worked calculation: the sine rule
+### How do you calculate with the sine rule?
 
 A lighthouse is 2.4 km from a point on a straight shore, and a boat sits 3.1 km out from that point along the shore, and the distance from the boat to the top of the lighthouse is 3.6 km. We want the distance from the boat to the base of the lighthouse.
 
@@ -44,13 +44,13 @@ $$
 
 This is the moment to notice the **ambiguous case**.
 
-## The ambiguous case
+## What is the ambiguous case?
 
 Here is the trap that catches everybody. If you know a side $a$, a side $c$ and the angle $A$ opposite $a$, then $\sin C$ has a single value but there are two possible angles $C$ and $180 - C$ with that sine. Both may produce a valid triangle, and the two triangles have the same three side lengths in a different arrangement, and one is the mirror image of the other in the line $a$.
 
 The conditions for the ambiguity are all four of the following: the angle $A$ is acute, the side $a$ is shorter than the side $c$, the side $a$ is longer than the altitude $h = c\sin A$, and you know nothing else. When they all hold you get two triangles, and you must decide between them with the extra physical information you have, and in most real situations the flatter of the two is the right one.
 
-## The cosine rule
+## What does the cosine rule say?
 
 The cosine rule handles the other half of the problems, and it works with **two sides and the angle between them**, or with **three sides and no angle at all**. For a triangle with sides $a$, $b$, $c$ opposite angles $A$, $B$, $C$:
 
@@ -62,7 +62,7 @@ The minus sign is the whole story. When $C$ is a right angle, $\cos C$ is zero a
 
 The reason for the minus sign is geometric. Drop the altitude from the far vertex onto the base, and the Pythagorean theorem applied to the two smaller right triangles and then subtracted gives the formula. When the angle is obtuse the cosine is negative and the term becomes an addition, and the far side gets longer, which is exactly what should happen when you open an angle.
 
-### Worked calculation: the cosine rule
+### How do you calculate with the cosine rule?
 
 Two roads leave a village at an angle of 70 degrees between them, and one is 4.0 km long and the other is 6.0 km long. We want the distance straight between the two ends of the roads.
 
@@ -78,7 +78,7 @@ $$
 
 The answer is pleasingly close to 6.0 km, and that makes sense, because the two roads are 4 and 6 km and the third side cannot be longer than their sum of 10 km.
 
-## The area of a triangle from one angle
+## How do you find triangle area from one angle?
 
 The sine rule hands you a bonus. The area of a triangle with two sides $a$ and $b$ and the angle $C$ between them is:
 
@@ -88,7 +88,7 @@ $$
 
 The reason is that the formula $\frac{1}{2} \times \text{base} \times \text{height}$ works as soon as you replace the height with $b\sin C$, the height of one of the right triangles hidden inside.
 
-### Worked calculation: the area of a field
+### How do you calculate the area of a field?
 
 A triangular field has sides of 40 m and 55 m with an angle of 65 degrees between them. The area is:
 
@@ -98,7 +98,7 @@ $$
 
 The field is just under 1000 square meters, which is about a quarter of a hectare.
 
-## Choosing between the two rules
+## How do you choose between the two rules?
 
 The choice comes down to what you have been given. If you know two angles and one side, use the sine rule. If you know three sides, use the cosine rule, because it needs no angle at all. If you know two sides and the included angle, use the cosine rule. If you know two sides and a non-included angle, you are in the ambiguous case, and the sine rule finds the angle and then you check for the second solution.
 

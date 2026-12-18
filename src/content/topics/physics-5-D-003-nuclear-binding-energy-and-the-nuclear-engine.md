@@ -10,17 +10,12 @@ video: null
 duration: null
 cover: "One curve of binding energy per nucleon explains why iron is common in planet cores, why uranium splits, and why the Sun has been burning for 4.6 billion years."
 ---
-The nucleus holds together a force that defeats the electric repulsion
-between protons, and it does so with an efficiency that can be plotted on
-one graph. That graph, the curve of binding energy per nucleon, explains
-why iron is common in the cores of planets, why splitting uranium releases
-energy, and why fusing hydrogen in the Sun has been running for 4.6 billion
-years.
+What holds the nucleus together against the electric repulsion between protons, and how is that efficiency plotted on one graph? A force defeats that repulsion, and the efficiency can be plotted on one graph, the curve of binding energy per nucleon, which explains why iron is common in the cores of planets, why splitting uranium releases energy, and why fusing hydrogen in the Sun has been running for 4.6 billion years.
 
 It is the bridge between the quantum physics of the nucleus and the
 energy that the world runs on.
 
-## Binding energy and mass defect
+## What are binding energy and mass defect?
 
 **Nuclear binding energy is the minimum energy that is required to fully
 disassemble the nucleus of one atom into its constituent protons and
@@ -41,7 +36,7 @@ experimental view and negative in the theoretical one.
 Nuclear binding energies and forces are on the order of one million
 times greater than the electron binding energies of light atoms.
 
-## The curve
+## What does the binding energy curve show?
 
 The binding energy per nucleon, plotted against mass number, is the
 whole story of nuclear energetics in one picture.
@@ -63,7 +58,7 @@ followed by iron-58 and iron-56. That is why iron and nickel are
 common metals in planetary cores: they are produced profusely as end
 products in supernovae.
 
-### Worked calculation: the energy of a fission
+### How do you calculate the energy of a fission?
 
 Uranium-235 has a mass of 235.0439 u and the fission products plus
 free neutrons come to a total mass of about 234.8285 u, so the mass
@@ -92,7 +87,7 @@ split into the immediate fission products. That is why a fuel cycle
 that goes all the way to the end releases much more than the single
 fission step.
 
-### Worked calculation: fusion in the Sun
+### How do you calculate fusion in the Sun?
 
 Four protons fuse into one helium-4 nucleus in the Sun's core, and the
 mass difference is about 0.7% of the mass involved.
@@ -113,7 +108,7 @@ liquid water, and the core temperature is close to 15.7 million kelvin.
 This is where the nuclear binding curve stops being a graph and starts
 being an energy source that has been running for 4.6 billion years.
 
-## Fission and fusion side by side
+## How do fission and fusion compare?
 
 The rule is simple and it comes straight off the curve. Energy is
 released when the products of a reaction are more tightly bound than the
@@ -132,7 +127,7 @@ The Sun manages it because gravity does the confining. A star
 fuses hydrogen at 15.7 million kelvin only because the enormous mass above
 the core presses in.
 
-## The tools: particle accelerators
+## What are particle accelerators used for?
 
 The experimental side of nuclear physics needed machines that could
 make nuclei collide at controlled energies.
@@ -150,7 +145,7 @@ reduced the size and cost of the bending magnets. The Stanford Linear
 Accelerator Center became operational in 1966, accelerating electrons to
 30 GeV in a 3 km long waveguide.
 
-## The proton and the neutron
+## What are the proton and the neutron?
 
 The two particles that build the nucleus have their own story, and it
 is a story about the strong force.

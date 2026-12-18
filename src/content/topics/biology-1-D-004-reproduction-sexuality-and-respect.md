@@ -10,16 +10,13 @@ video: null
 duration: null
 cover: "The third of the body's big functions, what it actually involves, and the two ideas about it that everybody gets wrong."
 ---
-Your body does a small number of large things, and you have met three of
-them already. It takes in fuel and builds itself up, and it senses
-the world and coordinates a response, and it defends itself against
-infection.
+What is the fourth large thing your body does? Your body does a small number of large things, and you have met three already: it takes in fuel and builds itself up, senses the world and coordinates a response, defends itself against infection, and reproduces.
 
 The fourth is reproduction, and it is the one that most courses
 either skip or handle badly, and it is worth doing properly, because
 three separate misunderstandings hang off it.
 
-## What reproduction is for
+## What is reproduction for?
 
 Reproduction makes new individuals from existing ones, and there are
 two ways of it.
@@ -37,7 +34,7 @@ vulnerable, because one thing that gets past the defenses of one of them
 gets past the defenses of all of them. A population with variation
 has some individuals that will survive whatever it is that comes.
 
-## The mechanics of it
+## How does sexual reproduction work?
 
 Sexual reproduction works through gametes, and a gamete is a sex cell,
 and it is haploid, which means it carries one set of chromosomes instead
@@ -48,7 +45,7 @@ total. Meiosis, the division that makes gametes, halves that number
 to 23, and then the two gametes join at fertilization and the count goes
 back to 46.
 
-### The calculation through meiosis and fertilization
+### How do you calculate chromosomes through meiosis and fertilization?
 
 The arithmetic is worth doing once, because it explains where the
 variation comes from.
@@ -70,7 +67,7 @@ woman are not identical to each other the way the other pairs are.
 that is why the sex of a child is decided by a coin that only has two
 faces, and why it is a boy or a girl and not something in between.
 
-## The cycle, and the hormones behind it
+## How do the cycle and its hormones work?
 
 In the female body the whole thing runs on a cycle, and it is worth
 knowing how it works, because it explains a great deal that people find
@@ -87,7 +84,7 @@ what a period is.
 The cycles normally last between 21 and 35 days, with a median of
 about 28, and the first period usually arrives around the age of 12.
 
-## Two ideas that get in the way
+## Which two ideas get in the way?
 
 Here is the first of the two misunderstandings, and it is the more
 common one.
@@ -124,7 +121,7 @@ not to make people ill or strange. It exists because a child cannot
 give meaningful consent to an adult, and the law exists to protect
 children from adults who take advantage of that.
 
-## The body is not as simple as the picture
+## Why is the body not as simple as pictured?
 
 The second thing that gets in the way is the assumption that there
 are only two possible configurations of a human body, and that the

@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Whether a precipitate forms is decided by one comparison, and getting that comparison right is worth more than memorizing ten solubility rules."
 ---
-Pour a solution of silver nitrate into a solution of sodium chloride and
-white curdles appear immediately.
+When does a precipitate form? Pour a solution of silver nitrate into a solution of sodium chloride and white curdles appear immediately, because the ion product is greater than the solubility product.
 
 Pour the same two solutions together, but much more dilute, and
 nothing at all happens. The difference between those two outcomes is a
 single number compared against a single number.
 
-## The equilibrium at the bottom of it
+## What is a solubility equilibrium and Ksp?
 
 **A solubility equilibrium exists when a chemical compound in the solid state is in contact with a saturated solution of the same compound, and the rate of dissolution equals the rate of crystallization.**
 
@@ -37,7 +36,7 @@ solution.
 
 **There is one detail in that definition that carries a lot of weight, and it is easy to miss.** The activity of a pure solid is, by definition, equal to one, so it is omitted from the defining expression. **That is why Ksp does not depend on how much solid you have.**
 
-## Worked calculation: the solubility of silver chloride
+## How do you calculate the solubility of silver chloride?
 
 **Silver chloride is the classic, because its numbers are small and
 clean.**
@@ -99,7 +98,7 @@ $$
 
 **That is a reduction by a factor of about 750, from 1.33 × 10⁻⁵ to 1.77 × 10⁻⁸,** and this is the common-ion effect in action: the chloride already in the solution suppresses the dissociation of the solid.
 
-## Will a precipitate form? The comparison that decides it
+## How do you decide whether a precipitate forms?
 
 **The practical question is not "what is the solubility" but "does a precipitate form when I mix these two solutions".**
 
@@ -144,7 +143,7 @@ $$
 
 **That comparison is the whole mechanism of qualitative analysis.** Adding dilute hydrochloric acid to a solution of silver nitrate gives a white precipitate of silver chloride, while adding dilute sulfuric acid gives white barium sulfate, and every one of those is the same comparison done in a different order.
 
-## The forms the solubility product takes
+## What forms can the solubility product take?
 
 **The stoichiometry of the salt decides the shape of the expression,
 and it is worth having all three cases in one place.**
@@ -166,12 +165,12 @@ $$
 **For A₃B it is [A] = 3S and [B] = S, so $K_{sp} = 27S^4$, giving
 $S = \sqrt[4]{K_{sp}/27}$.**
 
-## The other things that change the solubility
+## What other things can change the solubility?
 
 **Temperature is the biggest one, and it is the one that has an
 industrial use.**
 
-**Solubility is sensitive to changes in temperature. It occurs because solubility products generally increase with temperature for most solids.** And the effect is much larger than most other temperature dependences in chemistry, because a change in temperature shifts the position of the dissolution equilibrium, and the enthalpy of solution is not zero.
+**Solubility is sensitive to changes in temperature. It occurs because solubility products generally increase with temperature for most solids.** The effect is much larger than most other temperature dependences in chemistry, because a change in temperature shifts the position of the dissolution equilibrium, and the enthalpy of solution is not zero.
 
 **The classic demonstration of it is sugar.** Sugar is more soluble in hot water than cold, and tea leaves are brewed with hot water partly for that reason.
 

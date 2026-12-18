@@ -10,14 +10,11 @@ video: null
 duration: null
 cover: "Light scattered off an electron comes out with a longer wavelength, and the amount tells you how much energy the electron took."
 ---
-In 1923, Arthur Compton fired X-rays at graphite and found that the
-scattered X-rays came out with a longer wavelength than went in. 
-the shift depended on the angle of scattering, in exactly the way a
-collision between two particles would.
+What did Arthur Compton discover when he fired X-rays at graphite in 1923? He found that the scattered X-rays came out with a longer wavelength than went in, and that the shift depended on the angle of scattering, in exactly the way a collision between two particles would.
 
 That was the second great blow to the wave picture of light.
 
-## The experiment
+## What was the Compton scattering experiment?
 
 **Compton scattering is the quantum theory of scattering of a
 high-frequency photon through an interaction with a charged particle,
@@ -54,7 +51,7 @@ scattering**, where $\theta = 0$, which is exactly right. **It is
 largest for backscattering**, at $\theta = 180$ degrees, where the
 shift is twice the Compton wavelength.
 
-## A worked calculation
+## How do you calculate a Compton scattering example?
 
 Now some numbers. X-rays with a wavelength of 100 pm are
 scattered through 90 degrees by free electrons.
@@ -68,7 +65,7 @@ $$
 $$
 
 
-**Step two, find the photon energy before and after.** And
+**Step two, find the photon energy before and after.** 
 $E = hc/\lambda$:
 
 
@@ -85,7 +82,7 @@ E' = \frac{6.62607015 \times 10^{-34} \times 2.998 \times 10^8}{102.426 \times 1
 $$
 
 
-**Step three, find the energy the electron picked up.** And energy is
+**Step three, find the energy the electron picked up.** Energy is
 conserved, so the difference goes into the electron:
 
 
@@ -99,16 +96,16 @@ The electron has picked up the energy the photon lost, and it has
 picked up momentum too, and the momentum has to balance in all three
 directions.
 
-**That is what makes the Compton effect a collision.** And it took
+**That is what makes the Compton effect a collision.** It took
 Compton two years of algebra to work it out, and Einstein's photon
 hypothesis was what made it tractable.
 
-## What the shift depends on
+## What does the Compton shift depend on?
 
 One more fact about the shift is worth having.
 
 **The shift depends on the Compton wavelength of whatever particle you
-scatter from, and that scales as $1/m$.** And so an X-ray scattered by
+scatter from, and that scales as $1/m$.** An X-ray scattered by
 an electron shifts by $2.43$ pm, while the same X-ray scattered by a
 proton shifts by only $0.0013$ pm.
 
@@ -119,7 +116,7 @@ explanation is that the shift came from a single outer-shell electron,
 while coherent scattering off the whole atom is 10,000 times
 smaller.**
 
-## Relativistic mechanics and the nucleus
+## How does relativistic mechanics apply to the nucleus?
 
 The Compton effect is where the quantum theory of light runs
 directly into special relativity, because a photon always travels at
@@ -138,13 +135,13 @@ That set of relations, $E = pc$ for photons and
 $E^2 = p^2c^2 + m^2c^4$ for particles with mass, is what allows the
 nucleus to be understood quantitatively.
 
-**Here is the connection.** And the binding energy of a nucleus is
+**Here is the connection.** The binding energy of a nucleus is
 the energy needed to pull its nucleons apart, and it comes from the
 mass defect. A nucleus has less mass than its separate protons and
 neutrons, and that difference, converted by $E = mc^2$, is the binding
 energy.
 
-**A worked example.** And a helium-4 nucleus has a mass of
+**A worked example.** A helium-4 nucleus has a mass of
 $4.002603$ u, and a free proton has a mass of $1.007276$ u and a free
 neutron $1.008665$ u. The mass defect is:
 
@@ -170,12 +167,12 @@ most important curve in nuclear physics. The binding energy per nucleon
 rises steeply from light nuclei, peaks at about 8.8 MeV per nucleon for
 iron-56, and then falls slowly toward heavy nuclei.
 
-**That curve is the whole story of nuclear energy.** And splitting
+**That curve is the whole story of nuclear energy.** Splitting
 a heavy nucleus moves you down the curve toward the peak and releases
 energy, and fusing two light nuclei moves you up the curve and
 releases even more per nucleon.
 
-## The double-slit experiment
+## What does the double-slit experiment show?
 
 The last piece is the experiment that refuses to be classified.
 

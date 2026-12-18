@@ -10,15 +10,14 @@ video: null
 duration: null
 cover: "A pencil in a glass of water looks broken. Nothing is broken, and the explanation is the speed of light changing."
 ---
-Put a pencil in a glass of water and look at it from the side. The part
-in the water appears bent, and offset from where it should be.
+What happens at a boundary? Put a pencil in a glass of water and look at it from the side: the part in the water appears bent, and offset from where it should be.
 
 The pencil is straight. The glass is straight. What has changed is the
 **speed** of the light.
 
 This lesson is about what happens when a wave meets a boundary.
 
-## Reflection
+## What is reflection?
 
 The first thing that happens at a boundary is that some of the wave
 bounces back.
@@ -36,7 +35,7 @@ matters, and it is the thing people get wrong: a ray hitting a mirror
 normally reflects straight back along the same line, and its angle to
 the normal is 0°.
 
-## The history of the law
+## What is the history of the law?
 
 It is one of the oldest laws we have.
 
@@ -52,7 +51,7 @@ reflecting plane.**
 for the law to be fully stated.** Hero described it in the first century.
 Alhazen completed it in the eleventh.
 
-## Mirror-like and scattered
+## What are specular and diffuse reflection?
 
 Not all reflection is the same kind.
 
@@ -79,7 +78,7 @@ scatter.
 The wall scatters, so the light from your face reaches your eyes from
 every direction, and nothing forms an image.
 
-## Refraction
+## What is refraction?
 
 The other thing that happens at a boundary is that some of the wave
 carries on into the new medium.
@@ -113,7 +112,7 @@ from the submerged part of the pencil travels more slowly on its way
 upwards through the water, so your eye traces it back to a position that
 is not where the pencil is.
 
-## Snell's law
+## What is Snell's law?
 
 The amount of bending has a formula.
 
@@ -141,7 +140,7 @@ $$
 **For air, $n \approx 1.00$, for water $n \approx 1.33$, and for
 glass $n \approx 1.5$.**
 
-## Worked example
+## How do you use Snell's law in an example?
 
 **Light travels from air into water. The angle of incidence is 30°.
 What is the angle of refraction?**

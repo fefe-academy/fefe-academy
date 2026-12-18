@@ -11,17 +11,14 @@ duration: null
 exerciseSheet: "/exercises/episode-005-measuring-instruments-precision-and-mistakes.pdf"
 cover: "Which instrument to use, the difference between accuracy and precision, and how to report a measurement honestly."
 ---
-Here is a target, and three sets of shots on it. One shooter put three
-shots in a tight little cluster, but off to one side. One shooter spread
-their shots out, but scattered them right around the bullseye. One
-shooter put shots all over the place.
+Which shooter is the best? It depends what you mean by best. Here is a target, and three sets of shots on it. One shooter put three shots in a tight little cluster, but off to one side. One shooter spread their shots out, but scattered them right around the bullseye. One shooter put shots all over the place.
 
 Which shooter is the best?
 
 It depends what you mean by best. That turns out to be one of the
 most useful ideas in the whole of measurement.
 
-## Which instrument for what
+## Which instrument should you use for what?
 
 Length, you measure with a ruler. Mass, with a balance. Time, with a
 stopwatch. Temperature, with a thermometer.
@@ -34,7 +31,7 @@ hundredth of a millimeter.
 The comparison is simple. Smaller least count, more precise
 instrument.
 
-## Accuracy and precision
+## What do accuracy and precision mean?
 
 **Accuracy** is how close your measurement is to the true value.
 **Precision** is how close your measurements are to each other.
@@ -53,7 +50,7 @@ precise and completely wrong, because it has been knocked out of
 calibration. Every reading it gives is consistently wrong in the same
 direction.
 
-## The two kinds of error
+## What are the two kinds of error?
 
 Errors come in two kinds, and they behave in completely different ways.
 
@@ -85,7 +82,7 @@ Remember this pair. **Random error: repeat and average. Systematic
 error: calibrate and correct.** Get that the wrong way round and you will
 average your mistake and call it a result.
 
-## Two reading habits
+## What are the two reading habits?
 
 Both of them trip people up.
 
@@ -117,7 +114,7 @@ two digits.
 The honest way to write it is one hundred and fourteen millimeters, or
 eleven point four centimeters, and to say which instrument you used.
 
-## Reporting a measurement
+## How should you report a measurement?
 
 Let's put it together. You measure a pencil with a millimeter ruler and
 you get one hundred and seventy-eight millimeters. What is the honest way

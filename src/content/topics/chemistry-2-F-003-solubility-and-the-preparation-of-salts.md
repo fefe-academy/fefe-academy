@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "How much dissolves, why some things will not dissolve at all, and the four ways to make the solid you need."
 ---
-A spoonful of salt goes into a glass of water and disappears. A spoonful
-of sand does not.
+What is solubility? Solubility is why a spoonful of salt goes into a glass of water and disappears, while a spoonful of sand does not.
 
 Both of those are described by a number, and the number decides
 which route you take to make the salt.
 
-## What solubility means
+## What does solubility mean?
 
 **The extent of the solubility of a substance in a specific solvent is
 generally measured as the concentration of the solute in a saturated
@@ -47,7 +46,7 @@ of solvent, written g/100 ml, or per liter, or per 100 grams of solvent.
 | Very slightly soluble | 1000 to 10,000 | dicalcium phosphate |
 | Practically insoluble | 10,000 and above | barium sulfate |
 
-## The solubility product
+## What is the solubility product?
 
 **For a salt that dissolves only slightly, the useful number is the
 solubility product**, an equilibrium constant for the dissolution.
@@ -99,7 +98,7 @@ ignored, giving x = 1.77×10⁻⁸ mol dm⁻³.** That is a reduction by about
 750, and adding a salt that shares an ion with the one you want to
 precipitate makes the precipitation complete.
 
-## The solubility rules
+## What are the solubility rules?
 
 **For the common salts there are rules that tell you whether
 something will dissolve at all**, and they are worth having in one place:
@@ -128,7 +127,7 @@ which is how a compound is purified.** You dissolve the impure solid in hot
 solvent, filter out what will not dissolve, and let the solution cool, so
 the pure compound crystallizes out and the impurities stay behind.
 
-## Making the salt
+## How do you make a salt?
 
 **There are four routes to a salt, and which one you use depends on
 what you are starting from and what you want.**
@@ -201,6 +200,6 @@ Solubility is an equilibrium, not a one-way dissolution, and for a
 slightly soluble salt the equilibrium constant Ksp lets you calculate
 how much is in solution. **For silver chloride, Ksp = 1.77×10⁻¹⁰ gives a
 solubility of 1.33×10⁻⁵ mol/dm³, and adding a common ion drops that by a
-factor of 750.** And the rules for which salts dissolve, together with the
+factor of 750.** The rules for which salts dissolve, together with the
 routes for making them, decide whether a reaction in the beaker gives
 you a solution or a solid.

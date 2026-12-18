@@ -10,12 +10,11 @@ video: null
 duration: null
 cover: "The measurement that finds the concentration of something you cannot weigh, to four significant figures."
 ---
-A pH tells you how acidic a solution is right now. It does not tell you
-how much acid was in the bottle.
+How much acid was in the bottle? A pH tells you how acidic a solution is right now, not how much acid was in the bottle; titration measures it.
 
 This lesson is about the measurement that does.
 
-## What neutralization is
+## What is neutralization?
 
 **In chemistry, neutralization or neutralization is a chemical reaction
 in which acid and a base react with an equivalent quantity of each
@@ -52,7 +51,7 @@ and the point where it is reached is the equivalence point.
 with sulfuric acid is a neutralization reaction too, and an important
 one in soil chemistry.
 
-## The apparatus, and why a burette
+## What apparatus is used, and why a burette?
 
 **The technique is called volumetric analysis**, and the word
 "titration" comes from the French word tiltre, meaning the proportion
@@ -80,7 +79,7 @@ the minimum and three is better, and you discard the first rough
 titration, which is done only to locate the endpoint so that you do not
 overshoot it in the real runs.
 
-## Choosing the indicator
+## How do you choose an indicator?
 
 **The choice of indicator is not arbitrary.** The color change has to
 fall inside the steep part of the pH curve at the equivalence point.
@@ -113,7 +112,7 @@ orange or bromothymol blue are most appropriate.
 and no definite indicator may be appropriate**, so a pH meter is used to
 monitor the reaction instead.
 
-## Worked example: finding an unknown
+## How do you find an unknown concentration?
 
 **Here is the calculation, and it is mostly bookkeeping once you
 know the shape of it.**

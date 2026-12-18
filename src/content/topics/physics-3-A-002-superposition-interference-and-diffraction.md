@@ -10,17 +10,14 @@ video: null
 duration: null
 cover: "Two waves crossing in a pond do not bounce off each other. They pass through, and where they overlap they add."
 ---
-Drop two stones into a pond a meter apart. The ripples cross, and for a
-moment there is a region where the water is pushed up harder than either
-stone alone could push it, and a region where the water is pulled down
-harder than either stone alone could pull it.
+What happens when waves overlap? Drop two stones into a pond a meter apart: the ripples cross, and for a moment there is a region where the water is pushed up harder than either stone alone could push it, and a region where the water is pulled down harder than either stone alone could pull it.
 
 The stones did not collide. The ripples passed through each other.
 
 This lesson is about what happens when waves overlap, and about the two
 effects — interference and diffraction — that follow from it.
 
-## Superposition
+## What is superposition?
 
 **The principle of superposition states that when two or more
 propagating waves act on the same point, the amplitude of the resulting
@@ -46,7 +43,7 @@ somewhere else. That is why the dark bands in an interference pattern
 are genuinely dark and why the bright bands are brighter than either
 wave alone.
 
-## Path difference
+## What is path difference?
 
 **The whole pattern is decided by one number: the difference in
 distance traveled by the two waves.**
@@ -68,7 +65,7 @@ $$
 a wavelength, or one and a half wavelengths, and so on, the two waves
 cancel and the summed intensity is zero. Those are the dark fringes.**
 
-## Young's experiment, and why it mattered
+## What was Young's experiment and why did it matter?
 
 **The experiment that turned light from a stream of particles into a
 wave was done in 1801 by Thomas Young, using two slits.**
@@ -92,7 +89,7 @@ sound — superposition, and the interference that follows from it — that
 he carried across to light. **That is the connection that makes the
 whole thing a single subject.** Sound and light obey the same rule.
 
-## Diffraction
+## What is diffraction?
 
 **Interference needs two waves. Diffraction makes them for you.**
 
@@ -107,7 +104,7 @@ wavelength.** A doorway a meter wide diffracts visible light by a
 fraction of a millimeter, and you do not notice. A slit a micron wide
 sends light around corners.
 
-## Two worked examples
+## What are the two worked examples?
 
 **A double-slit arrangement has slits 0.40 mm apart, and is illuminated
 with light of wavelength 550 nm. What is the angular spacing between

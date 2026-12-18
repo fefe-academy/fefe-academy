@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Two bean-shaped filters clean your blood 180 times a day. Here is how the nephron works, and the arithmetic behind it."
 ---
-Your kidneys filter your entire blood volume about 180 times a day, and they reclaim almost all of what they filter, and the whole design is a masterpiece of controlled waste removal.
+How do your kidneys remove waste? They filter your entire blood volume about 180 times a day, reclaim almost all of what they filter, and the whole design is a masterpiece of controlled waste removal.
 
 This lesson is about how it works and about the numbers, which are astonishing when you work them out.
 
-## What has to be removed
+## What waste products have to be removed?
 
 Excretion is not the same as egestion, and the distinction matters. **Egestion** is getting rid of undigested material, which is what the gut does, and **excretion** is removing the waste products of your own metabolism from the blood, and that is the kidneys' job.
 
@@ -24,11 +24,11 @@ The waste has four groups.
 
 **Carbon dioxide**, which is breathed out, and **uric acid**, which is the less soluble form of nitrogen waste that birds, reptiles and fish excrete, and **excess water and salts**. The daily quantities. A typical adult excretes around **500 milliliters of urine a day**, and that urine carries out roughly **25 grams of urea**, and without the kidneys you would accumulate urea to toxic levels within a day or two.
 
-## The organ
+## What is the kidney like and where is it?
 
 There are two kidneys, and each is about **12 centimeters** long, and each weighs around 150 grams, and they sit in the retroperitoneal space on either side of the spine, and the right one sits slightly lower because the liver is in the way. The external anatomy is simple. Each kidney has a concave inner border called the **hilum**, and the renal artery enters there and the renal vein and ureter leave, and the ureter is the tube that carries urine down to the bladder, and it does that by waves of smooth muscle contraction, not by gravity. The internal structure. The outer **cortex** is where the blood vessels and the renal corpuscles are, and the inner **medulla** contains the loops of Henle and the collecting ducts, and the medulla is arranged in pyramids, and it has a natural osmotic gradient running from the cortex to the inner edge, and that gradient is what lets the kidney make urine that is saltier than blood.
 
-## The nephron
+## What is a nephron and what does it do?
 
 The **nephron** is the functional unit, and each kidney contains about **1 million** of them, and a mouse kidney has about 12,500.
 
@@ -36,7 +36,7 @@ Each nephron has two parts with completely different jobs.
 
 The **renal corpuscle**, which is the glomerulus and Bowman's capsule, does the filtering, and the **tubule**, which does the adjusting.
 
-### Worked calculation: the filtering rate
+### How do you calculate the filtering rate?
 
 The whole design is built around a counter-intuitive idea, which is that the kidney filters enormously and then reclaims almost everything.
 
@@ -54,7 +54,7 @@ That is 180 liters of filtrate, against a total blood volume of about 5 liters, 
 
 **Secretion** goes the other way, and it actively pushes waste from the blood into the tubule, and it handles hydrogen ions, potassium, ammonium, creatinine and drugs, and it is the mechanism that lets the body get rid of a drug like penicillin, which is why the dose has to be adjusted in kidney failure.
 
-### Worked calculation: how much is reabsorbed
+### How do you calculate how much is reabsorbed?
 
 Out of 180 liters of filtrate, and with about 1.5 liters leaving as urine:
 
@@ -64,7 +64,7 @@ $$
 
 **99 percent** of the filtrate is reclaimed, and the 1 percent that is not, about 1.5 liters a day, is what leaves as urine. The work implied. Reclaiming 178 liters of water a day against a gradient means the tubule is doing an enormous amount of active transport, and the kidneys together are among the most metabolically expensive organs in the body, and they consume a large share of the oxygen you take in, which is why the renal arteries carry such a high proportion of the cardiac output.
 
-## Making the urine
+## How does the kidney make urine?
 
 The composition of the urine changes along the tubule, and that is where the control happens.
 
@@ -74,7 +74,7 @@ Then the **distal tubule and collecting duct** do the fine adjustment, under the
 
 **Aldosterone**, from the adrenal cortex, controls sodium, and it makes the tubule reabsorb sodium and dump potassium, and that is how the body holds its blood pressure up when you lose salt. The daily volumes. Urine is about **95 percent water**, and the rest is urea, sodium, potassium, chloride, creatinine and various acids, and the **pH of urine** runs between about 4.5 and 8, and the body uses the kidney's ability to excrete hydrogen ions to keep blood pH at 7.4.
 
-## What the kidneys do besides
+## What else do the kidneys do?
 
 The kidneys are not only filters.
 

@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Every right triangle gives you three ratios and one rule about squares. And with those you can find a hidden length, a hidden angle, and the reach of a shadow at noon."
+cover: "Every right triangle gives you three ratios and one rule about squares. With those you can find a hidden length, a hidden angle, and the reach of a shadow at noon."
 ---
-The last lesson introduced the three ratios and where they come from. This one is about the craft of using them, because the mathematics of trigonometry is easy and the skill lies in knowing which ratio to reach for, which angle you have been handed, and what to do when the answer looks wrong.
+With the last lesson having introduced the three ratios and where they come from, how do you use them with skill? This one is about the craft of using them, because the mathematics of trigonometry is easy and the skill lies in knowing which ratio to reach for, which angle you have been handed, and what to do when the answer looks wrong.
 
 A right triangle is the workhorse of the subject, and not only in trigonometry. It has one angle of exactly 90 degrees, and the side across from it is the hypotenuse, and the other two sides are called the legs. There are two things you can do with it: you can find a missing side, or you can find a missing angle, and the two tasks need different ratios.
 
-## Naming the sides so you never guess
+## How do you name the sides without guessing?
 
 The first discipline is naming the sides **relative to the angle you are working with**, not relative to the picture. The side opposite the angle of interest is the **opposite**, the side touching it and the right angle is the **adjacent**, and the hypotenuse is the hypotenuse. The mnemonic that has survived four centuries is SOH-CAH-TOA:
 
@@ -22,7 +22,7 @@ The first discipline is naming the sides **relative to the angle you are working
 
 The reason this matters is that saying "opposite" without saying "opposite *to what*" gets a third of the answers wrong with no way to see why.
 
-## The special angles
+## What are the special angles and their ratios?
 
 There is a small collection of angles whose ratios you can write down exactly, and they are worth knowing by heart because they let you check any calculator answer. They come from the isosceles right triangle with angles 45, 45 and 90 degrees, and the 30, 60, 90 triangle, whose sides are in the ratio 1, $\sqrt{3}$ and 2.
 
@@ -36,17 +36,17 @@ There is a small collection of angles whose ratios you can write down exactly, a
 
 The tangent is undefined at 90 degrees because the opposite side would have to be infinitely long, and the sine and cosine are undefined nowhere.
 
-### Worked calculation: using a special angle
+### How do you use a special angle?
 
 A right triangle has an angle of 30 degrees and a hypotenuse of 20 cm. The side opposite the 30 degree angle is half the hypotenuse, because the 30, 60, 90 triangle has sides in the ratio 1, $\sqrt{3}$, 2 and the hypotenuse is the 2. The opposite side is 10 cm, and the adjacent side is $20 \times \frac{\sqrt{3}}{2} = 17.3$ cm.
 
 You can check that with the Pythagorean theorem: $10^2 + 17.3^2 = 399$, and $20^2 = 400$, and the small difference is rounding.
 
-## Finding a missing side
+## How do you find a missing side?
 
 When you know the angle and one side and need another, the ratio tells you directly. The pattern is the same for all three: write the ratio as a fraction, put in what you know, and solve for what you do not.
 
-### Worked calculation: the height of a tower
+### How do you calculate the height of a tower?
 
 A tower casts a shadow 25 m long, and the sun sits 40 degrees above the horizon, and we want the height of the tower. The shadow and the tower are perpendicular to the ground, so they and the line from the top of the tower to the tip of the shadow make a right triangle. The angle of 40 degrees is at the tip of the shadow, the height is opposite, and the shadow is adjacent.
 
@@ -56,11 +56,11 @@ $$
 
 The arithmetic says 25 times 0.839, which is 20.98, and that rounds to 21 m. The check is to imagine a person 21 m tall at the end of a 25 m shadow, which does look like a sun a little over 40 degrees up.
 
-## Finding a missing angle
+## How do you find a missing angle?
 
 When you know two sides and need the angle, the ratio has the unknown angle in the denominator of the fraction, so you invert it and then feed the result to the inverse function. The word "inverse" here means "undo the function", not "take the reciprocal".
 
-### Worked calculation: the angle of a ladder
+### How do you calculate the angle of a ladder?
 
 A ladder 5.0 m long leans against a wall with its foot 3.0 m out from the base of the wall. We want the angle it makes with the ground. The ladder is the hypotenuse at 5.0 m and the ground distance is the adjacent side at 3.0 m, so the cosine of the angle is the ratio of adjacent to hypotenuse:
 
@@ -70,13 +70,13 @@ $$
 
 Notice what happened: we started with cosine as adjacent over hypotenuse and had both of those numbers, so we computed the ratio and then used the inverse cosine to get the angle back. A student who instead reaches for the tangent will find themselves needing the height, which nobody has given them.
 
-## The Pythagorean theorem joins in
+## How does the Pythagorean theorem join in?
 
 The three ratios answer questions about angles, and the Pythagorean theorem answers questions about lengths when the angle is 90 degrees. The two are joined by the identity $\sin^2\theta + \cos^2\theta = 1$, which is the Pythagorean theorem divided through by the square of the hypotenuse.
 
 There is a beautiful consequence. If you know the sine of an angle you can get the cosine without touching the calculator, by taking the square root of one minus the square of the sine. If $\sin\theta = 0.6$, then $\cos\theta = \sqrt{1 - 0.36} = \sqrt{0.64} = 0.8$. The triple 3, 4, 5 reappears, because 0.6 and 0.8 are the legs of that triangle with the hypotenuse scaled to 1.
 
-## Where the craft shows: angles of elevation and depression
+## Where do elevation and depression angles show the craft?
 
 A surveyor's problem is the standard test. You stand 30 m from the base of a building and look up at the top of it, and the angle your line of sight makes with the horizontal is 35 degrees. The building is 30 m away horizontally and the line of sight is the hypotenuse, so:
 

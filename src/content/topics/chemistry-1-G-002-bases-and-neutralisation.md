@@ -10,28 +10,27 @@ video: null
 duration: null
 cover: "The opposite of an acid, and the reaction that undoes it."
 ---
-Bitter, slippery, and it turns red litmus blue. That is a base, and the
-description has not changed in three hundred years.
+What is a base, and what reaction cancels an acid? A base is bitter, slippery, and turns red litmus blue, and that description has not changed in three hundred years.
 
 This lesson is about bases and the reaction that cancels an acid.
 
-## The definitions, and the properties
+## What definitions and properties do bases have?
 
 **In chemistry, there are three definitions in common use of the word
-"base": Arrhenius bases, Brønsted bases, and Lewis bases.** And **all
+"base": Arrhenius bases, Brønsted bases, and Lewis bases.** **All
 definitions agree that bases are substances that react with acids**, as
 originally proposed by G.-F. Rouelle in the mid-18th century.
 
 **Arrhenius, in 1884, proposed that a base is a substance which
-dissociates in aqueous solution to form hydroxide ions OH⁻.** And **these
+dissociates in aqueous solution to form hydroxide ions OH⁻.** **These
 ions can react with hydrogen ions from the dissociation of acids to form
-water in an acid–base reaction.** So an Arrhenius base was a metal
+water in an acid–base reaction.** An Arrhenius base was a metal
 hydroxide such as NaOH or Ca(OH)₂.
 
 **A soluble base is called an alkali** if it contains and releases
 OH⁻ ions quantitatively.
 
-**Brønsted–Lowry: a base is a proton acceptor.** And it is the mirror
+**Brønsted–Lowry: a base is a proton acceptor.** It is the mirror
 image of the acid definition.
 
 **Lewis: a base is an electron pair donor.**
@@ -49,7 +48,7 @@ water** — so the water has a pH higher than 7.0 at standard conditions.
 of an acid is to increase the hydronium ion concentration in water,
 whereas bases reduce this concentration.
 
-## Neutralization
+## What is neutralization and why does it matter?
 
 Here is the reaction that cancels one out.
 
@@ -88,7 +87,7 @@ the duodenum. **When that second one fails, you get acid reflux** —
 because there is not enough bicarbonate to neutralize the acid coming
 out of the stomach.
 
-## Titration
+## How does a titration work?
 
 The titration is worth understanding properly, because it is one of
 the most useful techniques in chemistry.
@@ -105,7 +104,7 @@ indicator.
 
 **The quality point: you repeat the titration until you get two consistent results within about 0.1 cm³ of each other.** Two consistent results is the minimum; three is better. **You do the first rough titration to find the approximate endpoint, and then you do the careful ones** — doing four careful titrations from the start wastes a lot of solution.
 
-## The titration calculation
+## How do you calculate concentration from a titration?
 
 **The calculation has an equation, which is what the method was
 building towards:**
@@ -116,7 +115,7 @@ c_a V_a = c_b V_b
 $$
 
 
-**That is for a one-to-one reaction.** And sulfuric acid is
+**That is for a one-to-one reaction.** Sulfuric acid is
 two-to-one, so its side is halved.
 
 **A flask holds 25.0 cm³ of hydrochloric acid, and 22.5 cm³ of
@@ -135,17 +134,17 @@ mol/dm³.
 *Step five, the check:* and the base volume was 90% of the acid volume, so
 the acid must be 90% as concentrated.
 
-## What the titration cannot tell you
+## What can a titration not tell you?
 
-**A titration tells you how much acid there was and nothing else.** And
+**A titration tells you how much acid there was and nothing else.** 
 it says nothing about which acid it was, because every strong acid gives
 the same endpoint at the same moles.
 
 **The mistake people make is reading the burette to the top of the
-meniscus.** And a 0.1 cm³ error on 22.5 cm³ is 0.4%, and on 5 cm³ it is
+meniscus.** A 0.1 cm³ error on 22.5 cm³ is 0.4%, and on 5 cm³ it is
 2%.
 
-## The types of neutralization, and the strength question
+## What neutralization types exist, and does strength matter?
 
 There are three, with different products.
 
@@ -158,7 +157,7 @@ an acid.
 **Acid + metal hydroxide → salt + water.** The commonest one, and the
 titration reaction.
 
-**Acid + carbonate → salt + water + carbon dioxide.** And this one has
+**Acid + carbonate → salt + water + carbon dioxide.** This one has
 the fizz.
 
 **The same distinction as for acids applies to bases.**

@@ -11,11 +11,10 @@ duration: null
 cover: "Getting a head and then a tail is one event with two parts, and combining the parts is what probability is mostly made of."
 ---
 
-Roll a die twice. That is one experiment with two stages, and you can ask about the two stages separately or together. When you ask about them together, you are dealing with a **compound event**, and the arithmetic has to account for the fact that the two stages are not independent.
 
-This lesson is about the two rules that handle this, and about the binomial distribution, which is the case where the same trial is repeated.
+How do you find the probability of a compound event? Roll a die twice. That is one experiment with two stages, and you can ask about the two stages separately or together. When you ask about them together, you are dealing with a **compound event**, and the arithmetic has to account for the fact that the two stages are not independent.
 
-## The two rules
+## What are the two rules?
 
 There are only two rules, and they are used constantly.
 
@@ -33,7 +32,7 @@ $$
 
 The second rule is the one people get wrong, and the subtlety is in the conditioning: the probability of the second stage is usually **not** what it was before the first stage happened.
 
-### Worked calculation: two stages that are not independent
+### How do you calculate two non-independent stages?
 
 A factory makes 60 percent good parts and 40 percent defective ones, and a good part passes inspection with probability 0.9, while a defective part passes with probability 0.1. You want the probability that a randomly chosen part passes.
 
@@ -47,11 +46,11 @@ $$
 
 That structure is the whole of compound probability: multiply along the branches, add across the branches. If the inspection were perfect for good parts and hopeless for defective ones, the answer would be 0.6, which is the fraction of parts that are worth anything.
 
-## Independent events
+## What happens when events are independent?
 
 When the second stage is unaffected by the first, the events are **independent**, and then the multiplication rule simplifies, because $P(B \mid A) = P(B)$.
 
-### Worked calculation: independent stages
+### How do you calculate independent stages?
 
 A spinner has three equal sectors colored red, white and blue, and you spin it twice. You want both spins to be the same color. The second spin is unaffected by the first, so the events are independent.
 
@@ -63,7 +62,7 @@ $$
 
 The answer is obvious once you see it: with three colors, one in three of all the pairs will match.
 
-## The binomial distribution
+## What is the binomial distribution?
 
 Now the case that comes up most often in practice. You repeat the same trial $n$ times, each time with the same chance $p$ of success, and the trials are independent, and you want the probability of getting exactly $k$ successes. That is the **binomial distribution**, and it has this formula:
 
@@ -77,7 +76,7 @@ $$
 \binom{n}{k} = \frac{n!}{k!(n-k)!}
 $$
 
-### Worked calculation: exactly three heads
+### How do you calculate exactly three heads?
 
 You toss a fair coin 5 times, and you want exactly 3 heads. $n = 5$, $k = 3$ and $p = 0.5$. The binomial coefficient is $\binom{5}{3} = 10$, because there are 10 ways to choose which 3 of the 5 tosses are heads. $p^3 = 0.125$, and $(1-p)^2 = 0.25$, and so the probability is 10 times 0.125 times 0.25, which is 0.3125.
 
@@ -87,29 +86,29 @@ $$
 
 The binomial coefficients are the entries of **Pascal's triangle**, where each number is the sum of the two above it: 1, then 1 1, then 1 2 1, then 1 3 3 1, then 1 4 6 4 1.
 
-## Tree diagrams
+## What are tree diagrams used for?
 
 The general tool for compound events is the **tree diagram**, and it shows both rules at once. The branches of the first stage carry the probabilities of what can happen first, and the branches of the second stage carry the conditional probabilities given what happened first. You multiply along a path and add across the paths, and the tree makes it obvious why those are the two operations.
 
 A tree is also the right tool when there are more than two stages, because it unrolls the calculation instead of nesting it, and nesting is where mistakes get made.
 
-## The complement, and the union of many events
+## How do complements and unions of many events work?
 
 There are two more rules worth having alongside these. The first is the complement rule, $P(A^c) = 1 - P(A)$, which is often the fastest way to get an answer, because it is easier to calculate the probability of what you want to avoid.
 
 The second is the **general addition rule** for more than two events, the inclusion-exclusion formula. For three events it is $P(A \cup B \cup C) = P(A) + P(B) + P(C) - P(A \cap B) - P(A \cap C) - P(B \cap C) + P(A \cap B \cap C)$, where each pairwise overlap is subtracted because it was counted twice, and the triple overlap added back.
 
-### Worked calculation: three events
+### How do you calculate three events?
 
 You roll a die and want the probability of rolling a number that is prime or even or greater than 4. The primes below 6 are 2, 3 and 5, the even numbers are 2, 4 and 6, and the numbers greater than 4 are 5 and 6. The union is 2, 3, 4, 5, 6, which is 5 outcomes out of 6.
 
 The formula gives the same answer: 3 over 6 plus 3 over 6 plus 2 over 6, minus three pairwise overlaps of 1 over 6, plus a triple overlap of 0, which is 8 over 6 minus 3 over 6, which is 5 over 6.
 
-## The expected value
+## What is the expected value?
 
 The last piece of machinery is the **expected value**, the long-run average of a random variable, found by multiplying each outcome by its probability and adding.
 
-### Worked calculation: an expected value
+### How do you calculate an expected value?
 
 A game pays 10 dollars with probability 0.2 and nothing otherwise. The expected value is 10 times 0.2 plus 0 times 0.8, which is 2 dollars. Over many repetitions the average payout converges on 2 dollars a game, which is the number to use when deciding whether the game is worth playing.
 

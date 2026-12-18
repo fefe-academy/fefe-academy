@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "Where the energy comes from, how oxygen gets to the mitochondria, and what happens when the chemistry runs without enough oxygen."
 ---
-Two things happen in your body that are both called respiration, and they are not the same process at all. Confusing them is the single most common misunderstanding in this area of biology.
+Are the two things called respiration the same process? Two things happen in your body that are both called respiration, and they are not the same process at all. Confusing them is the single most common misunderstanding in this area of biology.
 
-## Two different respirations
+## What are the two different respirations?
 
 **Breathing** is the mechanical movement of air in and out of the lungs, and it exists to deliver oxygen and remove carbon dioxide, and it is a function of the respiratory system.
 
@@ -32,7 +32,7 @@ $$
 
 The **Krebs cycle**, or citric acid cycle, happens in the **mitochondrial matrix**, and it oxidizes the acetyl groups, and it produces 2 ATP per glucose directly, and 6 NADH and 2 FADH₂, and 6 carbon dioxide. The **electron transport chain** happens in the **inner mitochondrial membrane**, and it is where almost all the ATP is made.
 
-### Worked calculation: where the 30 ATP come from
+### How do you calculate where 30 ATP come from?
 
 The reduced carriers **NADH** and **FADH₂** deliver their electrons to the chain, and the energy released pumps **protons** across the inner membrane, and the protons then flow back through **ATP synthase**, and that flow is what makes the ATP. This whole mechanism is called **chemiosmosis**, and Peter Mitchell won the Nobel Prize for it in 1978.
 
@@ -56,13 +56,13 @@ $$
 
 A third of the energy is captured and two thirds is released as heat, and that is why a working muscle is hot, and why you sweat.
 
-## What sets the rate
+## What sets the rate?
 
 The rate at which your cells respire is not set by how much oxygen you can get, and it is worth being clear about that, because it is the opposite of the intuition.
 
 The rate is set by **demand**. The signals that raise it are the hormones **adrenaline** and **thyroxine**, and they act on the mitochondria to increase the rate at which the electron transport chain runs, and they are released when the body needs energy quickly. This is why the measurements behave as they do. At rest your body uses about **250 milliliters of oxygen a minute**, and during hard exercise it can use **4 liters a minute**, a rise of sixteen times, and the extra oxygen is not delivered by breathing harder alone, it is delivered by the heart and the blood as well, and the extraction of oxygen from the blood goes up too. The consequence for the blood gases. The carbon dioxide partial pressure in the arterial blood is held remarkably steady at about **40 mmHg**, and it is the most tightly regulated number in the body, and the brain's respiratory center reads it and adjusts the breathing rate to match the metabolic rate, and when the carbon dioxide rises by as little as 2 mmHg, the breathing rate roughly doubles.
 
-## Gas exchange in the lungs
+## How does gas exchange happen in the lungs?
 
 The lungs are designed around one number, and the number is the **partial pressure**.
 
@@ -72,7 +72,7 @@ The **alveoli** are the exchange surface, and there are about **300 million** of
 
 Oxygen moves from 100 down to 45 and carbon dioxide moves from 40 down to 45, and both move in the right direction.
 
-## The transport of gases
+## How are gases transported?
 
 Oxygen is carried on **hemoglobin**, and each hemoglobin molecule has four heme groups, each with an iron atom, and each holds one oxygen molecule, and so one hemoglobin carries up to four. The numbers. The blood hemoglobin concentration is about **15 grams per deciliter**, and each gram of hemoglobin binds about **1.34 milliliters** of oxygen, and so the oxygen carrying capacity of the blood is:
 
@@ -82,7 +82,7 @@ $$
 
 That is the theoretical maximum, and at normal saturation the blood actually carries about **20 milliliters of oxygen per 100 milliliters of blood**.
 
-## What happens at altitude and in acidosis
+## What happens at altitude and in acidosis?
 
 The **oxygen dissociation curve** is the graph of how much oxygen hemoglobin holds against the partial pressure, and it is **sigmoidal**, and the shape is functional, because it means hemoglobin loads oxygen efficiently in the lungs at high partial pressure and releases it efficiently in the tissues at low partial pressure. The curve **shifts right** when the conditions call for more oxygen to be unloaded, and the three things that do that are **more carbon dioxide**, **more hydrogen ions**, and **more 2,3-bisphosphoglycerate**, and this is the **Bohr effect**, and it is what happens in a working muscle and it is how carbon dioxide gets the oxygen off the hemoglobin. The acid-base side of it. The pH of the blood is tightly held at about **7.4**, and the main buffer system is the bicarbonate one, and it works like this.
 
@@ -98,7 +98,7 @@ $$
 
 If the carbon dioxide partial pressure rises, as it does in the tissues or in poor ventilation, the equation shifts to produce more hydrogen ions, and the pH falls, and that is **respiratory acidosis**.
 
-### Worked calculation: reading the pH from the bicarbonate and the carbon dioxide
+### How is pH calculated from bicarbonate and carbon dioxide?
 
 Take an arterial blood sample with a bicarbonate concentration of **24 millimoles per liter** and a carbon dioxide partial pressure of **40 mmHg**.
 

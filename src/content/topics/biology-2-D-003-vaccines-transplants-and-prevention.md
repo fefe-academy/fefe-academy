@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Two of the great medical interventions, and the arithmetic behind both of them. How immunization works, how a body accepts a foreign organ, and what prevents disease in the first place."
 ---
-A vaccine and a transplant are opposite ideas. A vaccine teaches your own immune system to recognize an enemy, and a transplant asks your immune system to tolerate an alien, and both work only if you understand the machinery underneath.
+How do vaccines and transplants both work? A vaccine and a transplant are opposite ideas: a vaccine teaches your own immune system to recognize an enemy, and a transplant asks your immune system to tolerate an alien, and both work only if you understand the machinery underneath.
 
 This lesson is about both, and about prevention, which is the part that never gets the headlines and saves the most lives.
 
-## How a vaccine works
+## How does a vaccine work?
 
 A vaccine is a **controlled infection**, and that is literally what it is.
 
@@ -37,7 +37,7 @@ There are several ways of making that version.
 
 The response. The primary response takes **one to two weeks** to produce high levels of antibody, and the secondary response, on re-exposure, is **days** and produces far more antibody, and that difference is the entire reason a booster works. The numbers. The World Health Organization estimates that vaccination prevents **3.5 to 5 million deaths every year**, and a WHO-funded study published in *The Lancet* estimated that over the fifty years from 1974, vaccination prevented **154 million deaths**, of which 146 million were in children under five. Smallpox. It killed 20 to 60 percent of infected adults and over 80 percent of infected children, and it was eradicated in 1979, and it had killed an estimated **300 to 500 million people** in the twentieth century alone, and the only other human disease ever eradicated is **rhesus disease**, and both were achieved by vaccination.
 
-### Worked calculation: the herd immunity threshold
+### How do you calculate the herd immunity threshold?
 
 This is the number that explains vaccination policy, and it comes from the reproduction number, $R_0$, which is the average number of people one infected person infects in a completely susceptible population.
 
@@ -69,7 +69,7 @@ $
 
 That is over 100 percent, and it means that with a 90 percent effective measles vaccine and an $R_0$ of 15, no amount of vaccination coverage alone is quite enough, and you need both the vaccine and better case detection and isolation.
 
-## How a transplant is accepted
+## How is a transplant accepted?
 
 A transplant is the opposite problem, and it is harder.
 
@@ -81,7 +81,7 @@ When an organ is transplanted, the recipient's immune system sees it as foreign,
 
 **Chronic rejection** happens over years, and it is a slow scarring of the graft's blood vessels, and it is the form that eventually ends most transplants. The treatment. The standard is **immunosuppressive drugs**, and the main ones are the calcineurin inhibitors **cyclosporine** and **tacrolimus**, plus corticosteroids and **antimetabolites**, and they work by disabling the T cells that do the rejecting, and they leave the patient vulnerable to infection and to cancer for the rest of their lives. The numbers. More than **100,000 people** are on the organ transplant waiting list in the United States at any time, and about **20 to 30 organs** are transplanted every day in the United States, and about 90 percent of the kidneys offered are taken. The alternatives. **Dialysis** does the job of the nephron when the kidneys fail, and it takes 12 hours a week, and it is what keeps people alive while they wait. **Xenotransplantation** and **3D-printed organs** and **organoids** are all being worked on, and the shortage is the reason.
 
-## How a program is judged
+## How is a program judged?
 
 A vaccine is only useful if it is given to enough people, on schedule, and if its effect is measured, and that is a whole discipline in itself.
 
@@ -93,7 +93,7 @@ $
 
 A vaccine that is 90 percent effective against a disease with an $R_0$ of 15 needs more than complete coverage, and that is a genuinely difficult situation, and it is why measles programs also chase the last few percent, and why rapid case detection and isolation matter as much as the injections. The target. The Global Immunization Agenda set a target of **90 percent coverage for every vaccine in every district**, and the World Health Organization's own assessment is that reaching it would prevent about **50 million deaths** over the next decade, and that more than half of the unvaccinated children in the world live in just a handful of countries with conflict or weak health systems, and so the reason a child is not vaccinated is nearly always a reason of logistics and politics rather than of refusal.
 
-## Prevention
+## What does prevention mean?
 
 Prevention is the part that is unglamorous and effective. The **water and sanitation** story. Cholera was the great killer of the nineteenth century, and it was carried by contaminated water, and the discovery that John Snow made in 1854, when he mapped cholera cases in Soho and traced them to the Broad Street pump, was one of the founding acts of epidemiology, and the fix was not a cure but a water supply. **Vector control**. For malaria, the interventions that work are insecticide-treated bed nets, indoor residual spraying, and clearing standing water where mosquitoes breed, and the mosquito is a vector, and the pathogen is the parasite, and controlling the vector breaks the chain. **Antibiotics and resistance**. Antibiotics work against bacteria, and they do nothing at all against viruses, and using them when they are not needed is what drives resistance, and resistance is now a serious global problem.
 

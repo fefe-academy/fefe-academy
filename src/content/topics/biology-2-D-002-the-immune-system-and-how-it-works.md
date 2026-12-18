@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "An army that learns the shape of its enemies, remembers them, and can raise a specific response in days. How the immune system actually works."
 ---
-The immune system has a problem that no other system has. It has to recognize an enemy it has never seen before, kill it, and then remember its shape so it can do it faster next time.
+What problem does the immune system face that no other system has? It must recognize an enemy it has never seen before, kill it, and then remember its shape so it can do it faster next time.
 
 The solution it arrived at is one of the strangest arrangements of cells and molecules in biology, and this lesson works through it.
 
-## Two systems, two speeds
+## What are the two systems and their speeds?
 
 The **innate** system is the older one, and it acts within minutes, and it recognizes general patterns rather than specific molecules, and it works the same way in every person and against every invader.
 
@@ -24,7 +24,7 @@ The division is not quite as clean as that, and the two talk constantly. Innate 
 
 The key mechanism of the adaptive system is **clonal selection**, and it was proposed by **Frank Macfarlane Burnet** and later given its molecular explanation by **Niels Jerne** and **Georges Köhler**, and it works like this.
 
-## Clonal selection
+## How does clonal selection work?
 
 Each lymphocyte carries receptors of a single specificity. There are around **10^11** different B cell specificities in a person, and the diversity comes from a remarkable piece of genetics.
 
@@ -38,7 +38,7 @@ $$
 
 That is only the heavy chain, and it is only the combinatorial part. When you add the light chain, and the junctional diversity which adds a factor of about 10^3 or more, you get into the range of 10^11 possible specificities. The consequence. The receptors are generated **before** the body ever sees a pathogen, and so a person is born with a repertoire that includes receptors for pathogens that have not existed yet, and the price of that is that they also include receptors for your own molecules, and about **10 percent** of your B cells and T cells react against self, and they are deleted or controlled in the thymus and bone marrow, and the ones that escape cause autoimmune disease. Then the selection itself. When a pathogen arrives, the ones whose receptor happens to match are activated, and they divide, and they make more of themselves, and the whole population is called a **clone**, and the name "clonal selection" says it all. The body is full of lymphocytes that will never meet their match, and they die within weeks.
 
-### Worked calculation: the size of a clonal response
+### How do you calculate a clonal response's size?
 
 The expansion is dramatic. A naive B cell that meets its antigen typically divides about **10 to 17 times** before differentiating into a plasma cell, and the standard figure for the multiplier is around **10^5**.
 
@@ -56,7 +56,7 @@ $$
 
 That is about 200 million antibody molecules every second, and it is the reason a viral infection can be beaten inside a week. The memory. About **10 percent** of the plasma cells become long-lived **memory B cells**, and these are the point of the whole system, because they persist for **decades**, and they are what makes the second response faster and stronger.
 
-## The two halves of the adaptive response
+## What are the two halves of the adaptive response?
 
 There are two types of lymphocyte and they do different jobs.
 
@@ -68,7 +68,7 @@ There are five antibody classes, and they have different jobs. **IgM** is the fi
 
 There are three kinds. **Cytotoxic T cells** kill infected cells directly, and they detect viral peptides on the surface of infected cells and trigger apoptosis. **Helper T cells** coordinate everything, and they release cytokines that activate B cells, macrophages and other T cells, and without helper T cells the whole adaptive response collapses, which is exactly what happens in HIV. **Regulatory T cells** damp the response down, and without them the immune system attacks itself. The response has a shape. It is **primary** at first, and slow, and produces mainly IgM, and it lasts one to two weeks. It is **secondary** on re-exposure, and fast, and produces mainly IgG, and it is stronger by orders of magnitude, and that is the entire immunological basis of vaccination.
 
-## The handover
+## How do innate and adaptive responses hand over?
 
 The sequence in a lymph node is worth describing because it explains the design.
 
@@ -78,7 +78,7 @@ In the node, the dendritic cell meets a **naive T cell** whose receptor matches,
 
 That is why the system works. The diversity is generated in advance, and the selection happens later, and the two are separated.
 
-## When it goes wrong
+## What happens when the immune system goes wrong?
 
 The failure modes are as interesting as the successes.
 

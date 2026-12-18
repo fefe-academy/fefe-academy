@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Soil is made by the slow meeting of rock, water, air, climate and life. Here is how a barren surface becomes the thinnest and most productive layer on Earth."
 ---
-Soil is the thin skin of the Earth, and on a global scale it is very thin indeed. It is made of everything: broken rock, broken organisms, broken minerals, and the air and water that fill the spaces between.
+What is soil? Soil is the thin skin of the Earth, and on a global scale it is very thin indeed. It is made of everything: broken rock, broken organisms, broken minerals, and the air and water that fill the spaces between.
 
 It is also the most biologically active layer on the planet, and the only place where geology, chemistry, biology and climate all operate at once.
 
-## The factors of soil formation
+## What are the factors of soil formation?
 
 **Pedogenesis** is the name for the formation of soil, and it is controlled by five factors, and Jenny's equation is the way of writing them down.
 
@@ -30,7 +30,7 @@ The **climate** does the most work, because it supplies the water and the heat t
 
 The **parent material** sets the starting chemistry, and the **time** sets how far the process has got.
 
-## The soil profile
+## What is a soil profile?
 
 Given sufficient time, an undifferentiated parent material evolves into a **soil profile** with distinguishable layers, called **horizons**.
 
@@ -48,7 +48,7 @@ The **R horizon** is bedrock.
 
 The **solum** is the A and B horizons together, and it is the part of the profile that is soil proper, and the living component of the soil is largely confined to it.
 
-## The processes at work
+## What soil processes are at work?
 
 The processes are the ones you already know, running in a particular combination.
 
@@ -62,11 +62,11 @@ The processes are the ones you already know, running in a particular combination
 
 **Aggregation** is the process by which mineral particles and organic matter clump into the stable aggregates that give a healthy soil its structure, and the aggregates are what create the pore space that lets air and water move.
 
-## Worked calculation: the mass of a soil profile
+## How do you calculate a soil profile's mass?
 
 Here is the calculation that makes the soil quantitative.
 
-### Worked calculation
+### How do you work through this calculation?
 
 Suppose a soil profile has an O horizon 5 centimeters thick, an A horizon 20 centimeters thick, a B horizon 60 centimeters thick and a C horizon 100 centimeters thick, and the bulk density of the mineral soil is 1.35 megagrams per cubic meter, which is a typical value for a loam.
 
@@ -86,7 +86,7 @@ For the C horizon at 1.00 meters: $M = 10000 \times 1.00 \times 1.35 = 13,500$ t
 
 The total to 1.85 meters, the depth of the C horizon plus the others, is $2700 + 8100 + 13500 = 24,300$ tonnes per hectare.
 
-### Worked calculation: the organic carbon stock
+### How do you calculate the organic carbon stock?
 
 The number that matters for climate is the **organic carbon stock**, and it is calculated the same way.
 

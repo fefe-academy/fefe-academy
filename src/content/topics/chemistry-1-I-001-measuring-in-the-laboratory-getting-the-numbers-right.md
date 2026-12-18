@@ -10,14 +10,11 @@ video: null
 duration: null
 cover: "The difference between a measuring cylinder and a volumetric flask is the difference between a guess and a measurement."
 ---
-A chemist's result is only as good as the measurement underneath it. Every
-number in this course that came out of a laboratory was measured by
-somebody, and the equipment they chose decided how many significant
-figures the answer could have.
+How does laboratory equipment affect the numbers you get? A chemist's result is only as good as the measurement underneath it. Every number in this course that came out of a laboratory was measured by somebody, and the equipment they chose decided how many significant figures the answer could have.
 
 This lesson is about that equipment.
 
-## The two kinds of glassware
+## What are the two kinds of glassware?
 
 This is the distinction to start with, because it catches everybody
 once.
@@ -45,7 +42,7 @@ single etched ring.** The narrow neck is the clever part — a small change
 in height is a very small change in volume, so the mark is far more
 precise than a wide vessel could give.
 
-## The burette
+## What is a burette?
 
 The other piece you will meet immediately.
 
@@ -57,33 +54,33 @@ and a tapered capillary tube at the stopcock's outlet.** The flow of
 liquid is controlled by the stopcock valve.
 
 **The crucial detail is that its graduations measure from top to
-bottom.** So **the difference between the starting and the final volume
+bottom.** **The difference between the starting and the final volume
 is equal to the amount dispensed.** That is the opposite of a measuring
 cylinder, where you read a single level.
 
 **Compared to a volumetric pipette, a burette has similar precision if
 used to its full capacity**, but **as it is usually used to deliver less
 than its full capacity, a burette is slightly less precise than a
-pipette.** So you fill the burette and use as much of it as you can.
+pipette.** You fill the burette and use as much of it as you can.
 
 **Burettes are manufactured for specific tolerances, designated as class
 A or B, and this is etched on the glass.** Class A is for accurate work.
 **Class B is for qualitative or educational work.**
 
-## The pipette
+## What is a pipette?
 
 **A volumetric pipette delivers one fixed volume.** You fill it to the
 mark and let it drain, and it delivers exactly what it says.
 
 **The rule that matters is that it is calibrated to deliver, not to
-contain.** So you do not blow out the last drop — the calibration already
+contain.** You do not blow out the last drop — the calibration already
 accounts for the film left in the bore.
 
 **A pipette is more precise than a burette for a single fixed
 volume**, which is why the standard solution in a titration is made up
 with a pipette and the titrant is delivered from a burette.
 
-## Making a standard solution
+## How do you make a standard solution?
 
 This is where all of it comes together, and it is the procedure the
 whole of analytical chemistry rests on.
@@ -94,7 +91,7 @@ whole of analytical chemistry rests on.
 substance that will give the volume and concentration you want.
 
 **Step two: dissolve it in some distilled water, in less than the final
-volume.** And this is the step people get wrong. **Dissolve in a beaker
+volume.** This is the step people get wrong. **Dissolve in a beaker
 first, and only transfer to the volumetric flask once it is fully
 dissolved.** If you put a solid straight into the flask and fill it to
 the mark, the solid takes up space and the final volume is wrong.
@@ -105,14 +102,14 @@ distilled water. **Quantitative means every last drop goes in.**
 
 **Step four: fill to the mark.** Add distilled water until the bottom of
 the meniscus sits on the line — **for a solution, the bottom of the
-meniscus; for a dark solution, the top.** And **the temperature matters,
+meniscus; for a dark solution, the top.** **The temperature matters,
 because the flask is calibrated at 20 °C**, so you fill it at that
 temperature or you correct for it.
 
 **Step five: invert and mix.** Stopper it and invert it several times.
 **You do not shake a volumetric flask**, because shaking leaves some solution on the walls above the mark, which then runs down later and changes the concentration.
 
-## Weighing
+## How do you weigh out a substance?
 
 The other half of the measurement.
 
@@ -133,11 +130,11 @@ transferred.**
 them in a container — a weighing boat for a solid, a beaker for a
 liquid — and you weigh the container first.
 
-## Significant figures
+## What are significant figures?
 
 Then the rule that turns all of this into an answer.
 
-**Significant figures are the digits in a number that carry meaning.** And
+**Significant figures are the digits in a number that carry meaning.** 
 in a measurement, **the precision of the answer is limited by the
 least precise measurement that went into it.**
 
@@ -159,7 +156,7 @@ half of the rule, and it is how you report a result.
 
 **Why do you dissolve the solid in a beaker first?** Because the solid takes up space, so filling the flask directly to the mark with solid in it gives the wrong final volume.
 
-**Why is the neck of a volumetric flask so narrow?** So a small change in height is a very small change in volume, which makes the mark precise.
+**Why is the neck of a volumetric flask so narrow?** A small change in height is a very small change in volume, which makes the mark precise.
 
 **Your burette readings are 23.40 and 46.85 cm³. What volume was delivered?** 23.45 cm³, to 0.01 cm³.
 

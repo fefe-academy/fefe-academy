@@ -10,15 +10,15 @@ video: null
 duration: null
 cover: "One variable is a table. Two variables is a grid, and the grid carries information that neither table has on its own."
 ---
-When you record one thing about each subject, you end up with a list, and the statistics of that list are easy. The moment you record **two** things about each subject, you get a table with two columns, and the relationship between the columns becomes visible, and that relationship is information you did not have before.
+What changes when you record two things about each subject? When you record one thing about each subject, you end up with a list, and the statistics of that list are easy. The moment you record **two** things about each subject, you get a table with two columns, and the relationship between the columns becomes visible, and that relationship is information you did not have before.
 
 The tool for describing two variables at once is the **joint distribution**, and it is built out of the conditional and the marginal probabilities you already know.
 
-## From a table of counts to probabilities
+## How do you turn counts into probabilities?
 
 You start with a two-way table of **frequencies**, and you turn it into a table of probabilities by dividing every cell by the total.
 
-### Worked calculation: the joint distribution
+### How do you calculate the joint distribution?
 
 100 students are asked two things, whether they study chemistry and whether they study physics. 30 study both, 25 study chemistry only, 20 study physics only, and 25 study neither. The joint distribution of "studies chemistry" and "studies physics" is:
 
@@ -32,13 +32,13 @@ The **marginal probabilities** are the row and column totals, and the entry in t
 
 The **conditional probability** is read off a row or a column, and the choice of which one tells you which variable you are treating as the given one.
 
-### Worked calculation: conditional probabilities from the table
+### How do you calculate conditional probabilities from the table?
 
 The probability that a student studies physics given that they study chemistry is the top right entry of the top row divided by the row total, which is $\frac{0.30}{0.55} = 0.545$. The probability that a student studies chemistry given that they study physics is $\frac{0.30}{0.50} = 0.60$.
 
 The two are different numbers, and the difference between them is exactly the information that two variables carry and one variable does not.
 
-## Independence
+## What does independence mean for two variables?
 
 The two variables are **independent** when knowing one tells you nothing about the other, and the test is that the joint probability equals the product of the marginals:
 
@@ -48,31 +48,31 @@ $$
 
 Here $0.30$ is not $0.55 \times 0.50 = 0.275$, so the events are not independent, and students who study chemistry are somewhat more likely to study physics.
 
-### Worked calculation: testing independence
+### How do you test whether variables are independent?
 
 With the numbers above the expected count in the top left cell, if the two were independent, would be $100 \times 0.55 \times 0.50 = 27.5$, and the observed count is 30, so the association is real.
 
 The general rule for a table with $r$ rows and $c$ columns is that the expected count in a cell is the row total times the column total divided by the grand total, and comparing observed with expected counts across the whole table is the **chi-squared test**.
 
-## Reading the table in the other direction
+## How do you read the table the other way?
 
 The same table answers questions in both directions, and the choice of direction is the whole skill.
 
 The **joint probability** of two events is one cell of the table. A **marginal probability** is a row or column total, and it is the probability of one variable with the other ignored. A **conditional probability** divides a cell by the total of the row or the column, and the row gives you "given" the row variable.
 
-### Worked calculation: reading the same table four ways
+### How do you read the same table four ways?
 
 With the table above, the probability that a student studies chemistry is the row total, $0.55$. The probability that a student studies physics given that they study chemistry is $\frac{0.30}{0.55} = 0.545$. The probability that a student studies chemistry given that they do not study physics is $\frac{0.25}{0.50} = 0.50$. The probability that a student studies neither is the single cell, $0.25$.
 
 Four different numbers, all from one table, and the only thing that changed was which total you divided by. That is why the notation matters, because $P(A \mid B)$ and $P(B \mid A)$ look almost the same and mean different things.
 
-## The general rule for independence
+## What is the general rule for independence?
 
 There is a second way to test independence, and it is more convenient when you have a table of counts rather than probabilities.
 
 If $A$ and $B$ are independent then the probability of $A$ given $B$ equals the probability of $A$ on its own, and that means that within the row for $B$ the relative frequencies are the same as they are in the whole table. The expected count in each cell is the row total times the column total divided by the grand total, and the cells that agree with their expected counts are exactly the independent case.
 
-## From counts to a measure of association
+## How do you measure association from counts?
 
 When both variables are numerical rather than categorical, the table is not the right tool and the **scatter plot** is. The summary of the association is the **covariance**, which is the average of the products of the deviations:
 
@@ -82,13 +82,13 @@ $$
 
 The covariance has units, and it depends on the units you happened to measure in, and that is why the **correlation coefficient** is more useful.
 
-## Conditional distributions
+## What are conditional distributions?
 
 One more idea belongs here, and it is the one that connects this lesson to the next. A **conditional distribution** is the whole shape of one variable, but computed only over the cases where the other variable took a particular value.
 
 If you ask for the distribution of exam scores among the students who studied physics, and the distribution among the students who did not, and the two look different, then studying physics is associated with a different score distribution, and you can quantify that with the conditional mean.
 
-## Where this is used
+## Where is this joint distribution used?
 
 In genetics the joint distribution of a parent's and a child's trait is how inheritance ratios are measured. In manufacturing the joint distribution of two measurements on a part is how you spot a machine that has drifted out of alignment.
 

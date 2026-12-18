@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "The shape of a magnetic field, the rules for drawing it, and why the lines close."
 ---
-Put a bar magnet under a sheet of paper, sprinkle iron filings on top,
-and tap the paper gently. The filings line up in curves, and those
-curves are the shape of the field.
+How do you draw a magnetic field? Put a bar magnet under a sheet of paper, sprinkle iron filings on top, and tap the paper gently. The filings line up in curves, and those curves are the shape of the field.
 
 The field itself is the subject here, and how to draw it.
 
-## The field lines
+## What are the field lines?
 
 A magnetic field is the region around a magnet where another magnet
 feels a force. You can draw it.
@@ -42,7 +40,7 @@ spread out it is weak.
 move**. That last one is worth unpacking, because it is how you
 work out whether two magnets attract or repel without touching.
 
-## The field of a bar magnet
+## What is the field of a bar magnet?
 
 Here is the picture that starts everything.
 
@@ -58,7 +56,7 @@ a point in the exact middle where the field is zero, and it is called
 the **neutral point**. A small compass there points nowhere, because
 there is no field to point along.
 
-## Two magnets, four cases
+## How do two magnets interact in four cases?
 
 Now you can work out the interaction without touching anything.
 
@@ -80,7 +78,7 @@ This is a much better way to think about the interaction than
 memorizing the rule. **Look at the field lines**. If they join
 up between the magnets they attract, and if they bow away they repel.
 
-## The right-hand rule
+## What is the right-hand rule?
 
 Here is the link back to electricity, and it is the most important
 idea here.
@@ -107,7 +105,7 @@ $F$ is the force on the wire, $B$ is the strength of the field, $I$
 is the current, and $L$ is the length of wire in the field — and those
 three are what you change.
 
-### Worked example
+### How do you calculate the force on a wire?
 
 A wire carrying a current of 2.0 A lies in a magnetic field of
 strength 0.50 T, and the part of the wire inside the field is 0.30 m
@@ -127,7 +125,7 @@ centimeters of wire gives a push of three tenths of a newton.
 *Step five, the check:* 0.30 N is a small push, which is right for one
 wire, and a motor puts many wires into a coil to get a useful force.
 
-## The field around a straight current
+## What is the field around a straight current?
 
 The shape of the field around a straight wire is worth drawing,
 because it explains a lot.
@@ -153,7 +151,7 @@ one end and a south pole at the other.
 That is why a solenoid can pick things up, and why an electromagnet
 works.
 
-## The strength of the field
+## What is the strength of the field?
 
 Three things make a magnetic field stronger.
 

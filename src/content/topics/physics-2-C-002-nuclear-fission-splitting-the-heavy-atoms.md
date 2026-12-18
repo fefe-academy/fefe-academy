@@ -10,12 +10,11 @@ video: null
 duration: null
 cover: "Splitting one uranium atom releases about a hundred million times the energy of burning one carbon atom."
 ---
-A coal fire is chemistry. A nuclear reactor is also chemistry — but the
-energy per event is about a hundred million times larger.
+How does a nuclear reactor’s energy per event compare with a coal fire’s? A coal fire is chemistry. A nuclear reactor is also chemistry — but the energy per event is about a hundred million times larger.
 
 This lesson is about fission.
 
-## What fission is
+## What is nuclear fission?
 
 **Nuclear fission is a reaction in which the nucleus of an atom splits
 into two or more smaller nuclei. The fission process often produces
@@ -34,11 +33,11 @@ barrier must also be overcome.**
 
 **This is the key idea for the whole subject. The curve of nuclear
 binding energy per nucleon rises as you climb from iron towards
-nickel, and falls as you climb back up the heavy elements.** So splitting
+nickel, and falls as you climb back up the heavy elements.** Splitting
 a very heavy nucleus moves the products towards the peak, and the
 difference in binding energy is released as energy.
 
-## How it was found
+## How was nuclear fission discovered?
 
 The story is remarkable, because the physics was worked out by
 someone who had never seen the physics.
@@ -66,7 +65,7 @@ neutrons, and those neutrons can cause further fissions. **That is a
 chain reaction, and it is either a controlled way of making heat or an
 explosion.**
 
-## Fissile and fissionable
+## What is the difference between fissile and fissionable?
 
 There is a distinction that is easy to get wrong.
 
@@ -85,7 +84,7 @@ neutrons down, so that uranium-235 can use them. **Water, graphite and
 heavy water are the common choices, and this is a piece of physics with a
 very specific requirement behind it.**
 
-## Critical mass and the two states
+## What does critical mass mean for the two states?
 
 **The ability of three isotopes (U-233, U-235, and Pu-239) to sustain a
 nuclear chain reaction allows nuclear power plants to operate in a
@@ -109,7 +108,7 @@ energy release is completely uncontrolled.** That is supercritical.
 Strassmann used, and it is the threshold at which the chain reaction
 becomes self-sustaining on its own.**
 
-## The products
+## What are the products of nuclear fission?
 
 **The products are not tidy, and this is a real practical problem.**
 

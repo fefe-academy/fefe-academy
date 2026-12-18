@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "Six thousand minerals, sorted into a handful of chemical families and seven crystal systems. Here is the system that makes the catalog usable."
 ---
-There are 6,228 officially recognized mineral species, and the number is growing every year. A list that long is useless without a system for navigating it, and there are two dominant ones.
+How are the 6,228 officially recognized mineral species classified? The number is growing every year, and a list that long is useless without a system for navigating it, and there are two dominant systems.
 
-## The chemical families
+## What are the chemical families of minerals?
 
 The chemical classification is based on the anion, the negatively charged part of the formula, and the groups are set by the chemistry of that anion.
 
@@ -34,7 +34,7 @@ The chemical classification is based on the anion, the negatively charged part o
 
 The **two dominant systems** named by the International Mineralogical Association are the **Dana classification**, developed by James Dwight Dana and later Edward Salisbury Dana, which is organized on the anion, and the **Strunz classification**, developed by Hugo Strunz, which adds the crystal structure and the chemical formula.
 
-## The crystal systems
+## What are the seven crystal systems?
 
 The **structural** classification is by crystal symmetry, and there are seven crystal systems.
 
@@ -54,17 +54,17 @@ The **cubic** system has four threefold axes, and the examples are **halite**, *
 
 The crystal system is not a piece of trivia.
 
-## The IMA rules
+## What are the IMA rules for minerals?
 
 The **International Mineralogical Association** is the recognized authority for defining and naming mineral species, and it requires that a substance be naturally occurring, inorganic, solid, have a definite chemical composition, and have an ordered internal structure.
 
 The naming convention has three parts. The **chemical name** comes from the composition, and the **mineral name** is the traditional one, and the **variety name** describes a particular appearance or habit, so amethyst is a variety of quartz and hematite is a species with its own varieties.
 
-## Worked calculation: the density of a mineral from its cell
+## How do you calculate density from a unit cell?
 
 Here is the calculation that connects the structure to the physical properties.
 
-### Worked calculation
+### How do you calculate a crystal's density?
 
 The density of a crystal can be calculated from the dimensions of its unit cell and the mass of the atoms inside it.
 
@@ -90,7 +90,7 @@ $$
 
 The measured specific gravity of halite is 2.17, so the calculation and the measurement agree exactly.
 
-### Worked calculation: identifying from the cell
+### How do you identify a mineral from its cell?
 
 Now the same calculation used in reverse, to identify an unknown.
 

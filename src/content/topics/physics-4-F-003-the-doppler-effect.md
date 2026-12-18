@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "The siren rises as the fire engine comes and falls as it goes. The sound has not changed; the rate at which the crests reach you has."
 ---
-A fire engine comes toward you and its siren rises in pitch. It passes
-you and the pitch drops. An ambulance coming the other way drops
-in pitch as it approaches and rises as it recedes.
+Why does a passing siren's pitch change? A fire engine comes toward you and its siren rises in pitch. It passes you and the pitch drops. An ambulance coming the other way drops in pitch as it approaches and rises as it recedes. The sound itself has not changed; what has changed is the number of wave crests reaching your ear per second.
 
 The sound itself has not changed. What has changed is the number of
 wave crests reaching your ear per second.
 
-## The effect
+## What is the Doppler effect?
 
 **The Doppler effect is the change in the frequency of a wave in
 relation to an observer who is moving relative to the source of the
@@ -35,17 +33,17 @@ rate, and the crests are emitted at regular time intervals. If the
 source is moving toward you, it emits each crest from a position
 closer to you than the last one, so the crests are spaced more
 closely together, and you receive more of them per second, and the
-pitch rises.** And if the source is moving away, the crests are
+pitch rises.** If the source is moving away, the crests are
 spaced further apart, and the pitch falls.
 
 The important detail is that **the effect happens even if the
-source is moving well below the speed of sound.** And that surprises
+source is moving well below the speed of sound.** That surprises
 people, because they imagine a wave as a moving thing that gets
 stretched. In fact the wave crests are not being stretched in
 flight at all; the spacing between them on the wavefront is set by the
 emission process.
 
-## The formulas
+## What are the Doppler effect formulas?
 
 The standard result, for a source moving at speed $v_s$ and an
 observer moving at speed $v_o$, both measured relative to the medium,
@@ -89,7 +87,7 @@ $$
 $$
 
 
-**A worked example.** And here is the one everybody hears. A
+**A worked example.** Here is the one everybody hears. A
 car's horn sounds at 440 Hz, and the car is coming toward a stationary
 observer at 30 m/s, and the speed of sound is 343 m/s.
 
@@ -110,12 +108,12 @@ f' = \frac{v}{v + v_s} f = \frac{343}{373} \times 440 = 405 \text{ Hz}
 $$
 
 
-**The pitch drops to 405 Hz as it goes away.** And the drop of
+**The pitch drops to 405 Hz as it goes away.** The drop of
 77 Hz is bigger than the rise of 42 Hz, and that asymmetry is worth
 noticing, because it is a direct consequence of the sound taking time
 to travel.
 
-**A second worked example.** And the police radar. A police
+**A second worked example.** The police radar. A police
 radar operates at 24.15 GHz in the K band, and it detects a vehicle
 traveling at 30 m/s. The Doppler shift is:
 
@@ -129,7 +127,7 @@ $$
 reported for exactly this case. The shift is a change in
 frequency, and the radar computes the speed from it.
 
-## Doppler with light
+## How does the Doppler effect work for light?
 
 For light the story changes in an important way, because light does
 not need a medium, and so there is nothing to measure the speeds
@@ -149,7 +147,7 @@ universe stretches every wavelength in the light from a distant galaxy,
 and the further away the galaxy, the larger the stretch, and that is
 how the Hubble constant is measured.
 
-**A worked example.** And a galaxy is receding at 3.00 × 10⁵ m/s,
+**A worked example.** A galaxy is receding at 3.00 × 10⁵ m/s,
 which is about 0.001 of the speed of light. A line in its spectrum
 at 500.0 nm is observed at:
 
@@ -168,11 +166,11 @@ near the event horizon approach the speed of light. That is how
 the mass of the supermassive black hole at the center of the Milky Way
 was measured, from the orbits of stars around it.
 
-## Doppler everywhere
+## Where does the Doppler effect appear?
 
 The effect is not restricted to sound and light.
 
-**It is the basis of ultrasound diagnosis.** And an ultrasound
+**It is the basis of ultrasound diagnosis.** An ultrasound
 probe sends out a pulse and receives the echo from the boundary
 between tissues, and the frequency shift tells you whether the blood
 is flowing toward or away from the probe, and how fast. That is

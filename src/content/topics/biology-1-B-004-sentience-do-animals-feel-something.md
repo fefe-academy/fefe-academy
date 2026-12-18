@@ -11,21 +11,21 @@ duration: null
 cover: "Sorting living things into kingdoms is the easy part. Deciding which of them have an experience of their own is much harder, and the answer matters more than it first appears."
 ---
 
-## What sentience means
+## What does sentience mean?
 
-Sentience is the capacity to have an experience that feels like something from the inside. A hungry animal that is no longer hungry, and knows it, has something going for it. A machine that reports its battery level does not, however precise the report.
+What is sentience? Sentience is the capacity to have an experience that feels like something from the inside. A hungry animal that is no longer hungry, and knows it, has something going for it. A machine that reports its battery level does not, however precise the report.
 
 The philosopher Thomas Nagel made the point in 1974 in an essay called *What Is It Like to Be a Bat?* He argued that an organism is conscious "if and only if there is something that it is like to be that organism — something it is like for the organism". That no amount of reading an animal's brain or watching its behavior can settle the matter, because the inside of the experience is exactly what you cannot get at from the outside. That is the problem of other minds, and animals make it much harder than other people do: a human being can tell you they are in pain, and an animal cannot use human language, so it cannot tell you anything at all.
 
-## Three things people confuse
+## What three things do people confuse?
 
 **Sentience is not intelligence.** A dog can be a genius at reading your face and a bat can echolocate in the dark, and neither fact tells you whether the dog suffers.
 
 **Sentience is not self-awareness.** The mirror test — an animal marks its own body with a hidden dye, sees the mark in a mirror and investigates it — measures self-recognition, and only a handful of species pass it. It is not a test of whether the animal feels anything.
 
-**Sentience is not reflex.** And that is the distinction that matters most in biology.
+**Sentience is not reflex.** That is the distinction that matters most in biology.
 
-## Nociception and pain
+## What is the difference between nociception and pain?
 
 Every animal with a nervous system has **nociceptors**: sensory endings that detect damage and send a signal toward the brain. Heat that would hurt, pressure that would crush, chemicals that would irritate. The signal itself is a fact of the wiring, and it can be measured.
 
@@ -33,7 +33,7 @@ Nociception is a signal, and pain is an experience. A reflex arc that withdraws 
 
 The biological question is narrow and sharp: when the brain receives the damage signal, does it do something with it that produces an experience? You cannot put a hand on that from the outside. You have to read the behavior.
 
-## What the behavior shows
+## What does the behavior show?
 
 A reflex alone proves nothing. What suggests something more is behavior that goes past the reflex, because it carries a cost or a trade-off:
 
@@ -44,7 +44,7 @@ A reflex alone proves nothing. What suggests something more is behavior that goe
 
 None of that proves sentience on its own. Together, a large body of evidence of this kind is what the science rests on.
 
-## Where the science actually stands
+## Where does the science actually stand?
 
 In 2012 a group of neuroscientists signed the **Cambridge Declaration on Consciousness**, which stated that "humans are not unique in possessing the neurological substrates that generate consciousness", and that non-human animals "including all mammals and birds, and many other creatures, including octopuses, also possess these neural substrates".
 
@@ -54,7 +54,7 @@ Where the line sits below that is genuinely unsettled. The evidence for octopuse
 
 The honest position about plants: a plant responds to being cut, and it signals chemically to its neighbors and to its own tissues. Plants have no nervous tissue and no nociceptors, and the response is a chemical cascade rather than a signal arriving somewhere that could feel it. That is not evidence of feeling. It is a different kind of system.
 
-## Why the uncertainty is not an excuse
+## Why is the uncertainty not an excuse?
 
 There is a practical reason to care about where the boundary is rather than just drawing it neatly.
 

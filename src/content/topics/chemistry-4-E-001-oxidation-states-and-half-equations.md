@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Oxidation state is a bookkeeping trick. Half-equations are where the bookkeeping turns into real chemistry."
 ---
-Every redox reaction can be cut in half, and each half is written as an
-equation describing what happens at one electrode.
+What happens when a redox reaction is cut in half? Every redox reaction can be cut in half, and each half is written as an equation describing what happens at one electrode.
 
 Those halves are what a battery is made of, what an electrolytic cell is
 made of, and what an electrode potential is a number for.
 
-## The oxidation state
+## What is the oxidation state?
 
 **The oxidation state, or oxidation number, is the hypothetical charge
 of an atom assuming all of its bonds to other atoms are fully ionic.** It
@@ -49,7 +48,7 @@ The extremes are worth knowing: the highest known oxidation state is
 +9, displayed by iridium in the tetroxoiridium(IX) cation, and the lowest
 is −5, as for boron in $Al_3BC$.
 
-## Worked calculation: assigning oxidation states
+## How do you assign oxidation states?
 
 **Here are some real assignments, worked.**
 
@@ -95,13 +94,13 @@ $$
 of −1 is what makes hydrogen peroxide a reducing agent as well as an
 oxidizing agent.**
 
-## The half-equation
+## What is a half-equation?
 
 **Once the oxidation states are assigned, you can write the reaction
 as two half-equations, and the rule for finding them is simple.** **An
 atom that gains electrons is being reduced, and its half-equation is
 written as a reduction. An atom that loses electrons is being oxidized, and
-its half-equation is written as an oxidation.** And electrons always
+its half-equation is written as an oxidation.** Electrons always
 appear on the side where the atom is losing them.
 
 **Here is the reaction of zinc with copper(II) sulfate:**
@@ -127,7 +126,7 @@ $$
 
 
 **Notice that the electrons already balance, because the same number
-of electrons is lost and gained.** And that is not a coincidence: in any
+of electrons is lost and gained.** That is not a coincidence: in any
 redox reaction the number of electrons lost must equal the number gained,
 because the electrons are conserved.
 
@@ -150,7 +149,7 @@ $$
 two, and adding them gives the balanced overall equation** with the
 electrons canceling exactly as they must.
 
-## The standard electrode potential
+## What is the standard electrode potential?
 
 **Every half-equation has a number attached to it, and the number is
 the standard electrode potential.** In electrochemistry, standard electrode
@@ -161,7 +160,7 @@ hydrogen under standard pressure is oxidized to solvated protons at the
 left-hand electrode.
 
 **The reference point is the standard hydrogen electrode, whose
-potential is defined as 0.00 V.** And the potentials are conventionally
+potential is defined as 0.00 V.** The potentials are conventionally
 written as reduction potentials, which means every half-equation is
 written with the reduction on the right.
 

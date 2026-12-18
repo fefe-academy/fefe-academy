@@ -10,12 +10,11 @@ video: null
 duration: null
 cover: "How to get from grams to molecules to liters of gas, and back again, without losing your place."
 ---
-Almost every quantitative question in chemistry comes down to the same
-few steps: get the amount in moles, use the mole ratio, convert back.
+How do you answer quantitative chemistry questions? Almost every one comes down to the same few steps: get the amount in moles, use the mole ratio, convert back.
 
 Get that routine right and most of the course becomes arithmetic.
 
-## The two equations
+## What are the two equations?
 
 **They are the only two you need for almost everything.**
 
@@ -37,7 +36,7 @@ mass of water is 18 g/mol, and 18 grams of water is one mole.
 **The molar mass is found by adding the atomic masses in the formula.**
 Water: 2 × 1 for hydrogen + 16 for oxygen = 18.
 
-## Three forms of one formula
+## What are the three forms of one formula?
 
 $n = m/M$, $n = cV$ and $c = n/V$ are the same relationship seen from
 three directions, and you pick the one that has two of the three quantities
@@ -57,7 +56,7 @@ three quantities you already know. If you have a mass and a molar
 mass, use $n = m/M$. If you have a concentration and a volume, use
 $n = cV$. If you have moles and a volume, use $c = n/V$.
 
-### Worked example
+### How do you calculate concentration from mass and volume?
 
 The task is to find the concentration, in mol/dm³, of a solution made
 by dissolving 5.85 g of sodium chloride in enough water to make 250 cm³
@@ -78,7 +77,7 @@ $c = 0.100/0.250 = 0.400$ mol/dm³.
 0.4 moles per liter, and 5.85 g is exactly 0.100 mol because the numbers
 were built that way, which is how you spot a right answer.
 
-## The routine
+## What is the five-step routine for mole calculations?
 
 Here is the routine that works every time. Five steps.
 
@@ -97,7 +96,7 @@ volume, concentration.
 **Step five: check.** Does the answer make sense? A mass of 200 grams
 from 20 grams of reactant is plausible, and 2000 is not.
 
-### Worked example one
+### How many grams of water form when methane burns?
 
 **How many grams of water are produced when 16 grams of methane burn
 completely?**
@@ -117,7 +116,7 @@ of H₂O, so 1 mole of CH₄ gives 2 moles of water.
 **Step five, check.** We burned 16 g of methane and got 36 g of water,
 and the extra mass comes from the oxygen, which is correct. **36 grams.**
 
-### Worked example three
+### What volume of sodium hydroxide reacts with hydrochloric acid?
 
 One with a solution, because that is where the molar concentration
 comes in.
@@ -138,7 +137,7 @@ n ÷ c = 0.25 ÷ 0.5 = 0.5 dm³.
 **Step five, check.** Half a liter of a half-molar solution contains a
 quarter of a mole. Correct.
 
-## Moles on both sides of an equation
+## How do you compare moles on both sides?
 
 An equation is a recipe, and a recipe can be read in moles just as
 well as in grams, because the coefficients are the mole ratios.
@@ -155,7 +154,7 @@ It is also how you check your working afterwards, because if the
 numbers of moles on the two sides are not in the ratio of the
 coefficients then something has gone wrong.
 
-## Limiting reactants
+## What are limiting reactants?
 
 Here is the idea that catches people out, and it is a genuinely
 important one.
@@ -166,7 +165,7 @@ sets how much product you get.**
 
 **The other reactant is in excess**, and some of it will be left over.
 
-Here is the trap: **you do not simply use both amounts.** And you have
+Here is the trap: **you do not simply use both amounts.** You have
 to work out which one runs out first.
 
 **Worked example.** 10 g of hydrogen and 10 g of oxygen, with the

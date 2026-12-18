@@ -10,17 +10,14 @@ video: null
 duration: null
 cover: "Einstein built special relativity on two sentences. Both of them had been under attack for a quarter of a century."
 ---
-Two sentences, published in September 1905, changed the relationship
-between space and time. One says the laws of physics are the same in
-every inertial frame. The other says light travels at the same speed
-for everyone.
+What did two sentences published in September 1905 change? They changed the relationship between space and time: one says the laws of physics are the same in every inertial frame, and the other says light travels at the same speed for everyone.
 
 Both had been under attack from experiments for a quarter of a century.
 
 This lesson is about the two postulates, and about the experiments that
 either broke them or confirmed them.
 
-## The postulates
+## What are the postulates?
 
 **In Albert Einstein's 1905 paper, "On the Electrodynamics of Moving
 Bodies", the theory is presented as being based on just two postulates:**
@@ -42,7 +39,7 @@ carriage.
 
 **The second is the strange one, and it is the one that broke
 classical physics.** **The speed of light in vacuum is the same for all
-observers, regardless of the motion of light source or observer.** And
+observers, regardless of the motion of light source or observer.** 
 anybody taught physics before Einstein assumed this was false: if you
 chase a light beam in a moving train, the beam should slow down.
 
@@ -50,7 +47,7 @@ chase a light beam in a moving train, the beam should slow down.
 to state, and together they replace every intuitive idea you have about
 space, time and speed.
 
-## The aether and the problem
+## What problem did the aether pose?
 
 **The reason this was so contested is that the physics of the day
 required a medium.** In the second half of the 17th century, and well
@@ -68,18 +65,18 @@ medium would define a preferred frame.
 contemporaries did not. He took it as the definition of the measurement
 of space and time, and let everything else follow.**
 
-## The experiments
+## What experiments tested the two postulates?
 
 **The Fizeau experiment, 1851.** **The Fizeau experiment was carried
 out by Hippolyte Fizeau in 1851 to measure the relative speeds of light
 in moving water.** Light going with the flow was measured as faster
 than light going against it, so the water was dragging the aether
 somehow. **The amount of dragging was far lower than expected: only
-a fraction of the water speed.** **And when he repeated the experiment
+a fraction of the water speed.** **When he repeated the experiment
 with air in place of water he observed no effect at all.** **The
 experiment was inconsonent with the mainstream physics of the time and
 seemingly supported the partial aether-drag hypothesis of Augustin-Jean
-Fresnel.** **And over half a century passed before a satisfactory
+Fresnel.** **Over half a century passed before a satisfactory
 explanation of Fizeau's unexpected measurement was developed with the
 advent of Albert Einstein's theory of special relativity.**
 
@@ -94,7 +91,7 @@ wind" as it was sometimes called.** **The result was negative: Michelson
 and Morley found no significant difference between the speed of light in
 the direction of movement through the presumed aether, and the speed at
 right angles.** **This result is generally considered to be the first
-strong evidence against some aether theories.** And there is a lovely
+strong evidence against some aether theories.** There is a lovely
 footnote: **after the "failed" experiment, Michelson and Morley ceased
 their aether drift measurements and started to use their newly
 developed technique to establish the wavelength of light as a standard
@@ -116,7 +113,7 @@ first direct, quantitative confirmation of the time dilation factor.**
 **Together with the Michelson–Morley and Kennedy–Thorndike experiments it
 forms one of the fundamental tests of special relativity theory.**
 
-## What a null result means
+## What does a null result mean?
 
 **A null result is not a failed experiment. It is a measurement that
 found exactly what the theory predicted, and the theory happened to

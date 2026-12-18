@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A good experiment is built so that it could have failed, and the two kinds of control are the two ways of making sure it really tested what you meant it to test."
 ---
-An experiment that cannot fail teaches you nothing, and the whole art of designing one is arranging for the possibility of failure and then being able to interpret the failure.
+What is the art of designing an experiment? An experiment that cannot fail teaches you nothing, and the whole art of designing one is arranging for the possibility of failure and then being able to interpret the failure.
 
 The word control covers two different jobs, and confusing them is one of the most common ways a bad experiment gets mistaken for a good one.
 
-## What a control is for
+## What purpose does a control serve?
 
 A control is a piece of the experiment you deliberately hold in a known state, so that when you compare it with the part you changed, the difference tells you something.
 
@@ -22,7 +22,7 @@ The comparison is the whole point, and without a comparison you have an observat
 
 There is a second job that is less often named, and that is ruling out the things you did not think about, and that is where the two kinds of control come in.
 
-## The negative control
+## What is a negative control?
 
 A negative control is a run in which you expect to see nothing happen, and it is the control for the background.
 
@@ -32,7 +32,7 @@ A vehicle control does the same job in a pill experiment, where the "nothing" is
 
 The negative control also catches contamination, and it catches the effect of the procedure itself, since if your treatment requires you to inject a cell, and the injection alone changes the behavior, the sham control reveals that.
 
-## The positive control
+## What is a positive control?
 
 A positive control is a run in which you expect the effect to appear, and it is the control for the setup.
 
@@ -42,7 +42,7 @@ The example that makes this obvious is a drug assay, where you include a known a
 
 In a teaching laboratory, a positive control for a photosynthetic pigment experiment is a known pigment that is certain to work, and for a temperature effect it is a treatment at a temperature known to be optimal.
 
-## Randomization, replication and blinding
+## What are randomization, replication and blinding?
 
 Controls answer the question of what to compare against, and three other design features answer the question of whether the comparison is trustworthy.
 
@@ -56,7 +56,7 @@ Ronald Fisher set out the principles of this kind of design in his books The Arr
 
 Charles Peirce had argued a century earlier that randomization is the basis of inference in the sciences, and he had designed the first systematic randomization experiment in the nineteenth century.
 
-### Worked calculation
+### How do you calculate results in a fertilizer experiment?
 
 Suppose you are testing whether a fertilizer increases the growth of a plant, and you have 30 identical seedlings, and you split them into three groups of 10, and the group A gets fertilizer, the group B gets plain water, and the group C gets fertilizer plus a known growth-promoting compound.
 

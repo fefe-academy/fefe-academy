@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Three relationships between pressure, volume and temperature, each found by experiment long before anyone knew why it worked."
 ---
-Squash a sealed bottle of air by squeezing it and it fights back. Put it
-in a fridge and it shrinks. Put it in a warm car and it bulges.
+What happens to a sealed gas when you squeeze, cool or warm it? Squash a sealed bottle of air by squeezing it and it fights back. Put it in a fridge and it shrinks. Put it in a warm car and it bulges.
 
 Three relationships, three laws, and one equation that combines them.
 
 This lesson is about the gas laws and what they say.
 
-## The shape of the problem
+## How many gas quantities can vary at once?
 
 **The first thing to know is that you can only vary so much at a
 time.**
@@ -45,7 +44,7 @@ $$
 **Every one of these laws needs the temperature on a scale with a true
 zero.**
 
-## Boyle's law
+## What does Boyle's law state?
 
 **Boyle's law was the first of them, and it came out of a
 question about elasticity.**
@@ -74,7 +73,7 @@ high pressure.** **The particles are much smaller than their average
 distance apart** in the ideal model, and at high pressure that assumption
 fails. The gas is then no longer ideal, and the deviations can be large.
 
-## Charles's law
+## What does Charles's law state?
 
 **Charles's law needed something Boyle's did not: a thermometer with
 a real zero.**
@@ -100,10 +99,10 @@ kelvin in it. On a Celsius scale the ratio is not constant, because
 Celsius zero is not the point where the gas runs out.
 
 **The everyday version is the balloon.** **A balloon left in a car
-in summer expands, and in winter it shrinks.** And that is why a
+in summer expands, and in winter it shrinks.** That is why a
 football at a cold match feels harder than the same ball in a warm one.
 
-## Avogadro's law
+## What does Avogadro's law state?
 
 **The third law is Avogadro's, and it is the one that turns a
 measurement into a counting.**
@@ -128,7 +127,7 @@ intensity measures the concentration, and it does not change, because the
 extra gas was made by letting some of it out and the pressure went back
 to the same value.**
 
-## Partial pressure
+## What is partial pressure?
 
 **There is one more idea, and it is the one that turns a mixture of
 gases into something you can reason about.**
@@ -162,7 +161,7 @@ of a gas in a liquid is said to be driven by differences in partial
 pressure (not concentration).**
 
 **That is why the oxygen in your blood is measured in millimeters of
-mercury and not in moles per liter.** **And in chemistry and
+mercury and not in moles per liter.** **In chemistry and
 thermodynamics, this concept is generalized to non-ideal gases and
 instead called fugacity. The partial pressure of a real gas is a measure
 of its thermodynamic activity.**

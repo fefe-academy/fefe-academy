@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "The three kinds of bond are a convenience, not a law. Here is what happens when you look closely at where the boundaries actually fall."
 ---
-Sodium chloride is ionic. Sodium chloride is also, if you look closely
-enough, slightly covalent.
+Is sodium chloride ionic or covalent? Sodium chloride is ionic. Sodium chloride is also, if you look closely enough, slightly covalent.
 
 The difference between those two statements is not pedantry. It decides
 whether a compound melts at 801 °C or at 100 °C, whether it dissolves in
 water, and whether it reacts with water at all.
 
-## The real picture is a gradient
+## Is the real picture a gradient?
 
 **A chemical bond is the association of atoms or ions to form molecules, and in general there is no such thing as an isolated atom.**
 
@@ -30,7 +29,7 @@ two ends of a spectrum, and every real bond sits somewhere along it.
 formed, while if the degree of polarization is large, a covalent bond
 results.**
 
-## Fajans' rules: predicting which end you get
+## How do Fajans' rules predict which end you get?
 
 **In 1923 a chemist named Kazimierz Fajans set out the rules for predicting which end of the spectrum a compound lands at,** and the rules are short enough to memorize.
 
@@ -55,7 +54,7 @@ worth taking them one at a time.**
 
 **The same pair of rules explains the halides of the alkaline earth metals.** Calcium chloride is ionic, but mercury(II) chloride is covalent, and the reason is the exception. Mercury(II) has a non-noble-gas configuration, so despite having a lesser charge density it is more polarizing than calcium, whose cation does have a noble gas configuration.
 
-## Coordinate bonds: where both electrons come from one atom
+## Do both coordinate bond electrons come from one atom?
 
 **There is a third way for a bond to form, and it is the way that
 builds every metal complex you will ever meet.**
@@ -75,7 +74,7 @@ $$
 
 **The reason the arrow notation is worth keeping is that it makes the chemistry honest.** Writing D: + []A as D → A avoids the formal charges the alternative would require, and it tells you which atom is the electron-pair donor and which is the acceptor.
 
-## Worked calculation: lattice energy from the Born–Landé equation
+## How is lattice energy calculated with the Born–Landé equation?
 
 **All of this polarization has to show up somewhere in the numbers, and
 the place it shows up is the lattice energy.**

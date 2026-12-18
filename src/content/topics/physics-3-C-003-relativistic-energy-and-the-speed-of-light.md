@@ -10,9 +10,7 @@ video: null
 duration: null
 cover: "A kilogram of matter contains about 90 trillion joules. Turning that into a useful number took Einstein a paper."
 ---
-Ordinary mechanics says an object's energy is $\frac{1}{2}mv^2$, and
-that it gets very hard to make anything go faster than a few kilometers
-per second.
+How does special relativity change energy, mass, and speed? Ordinary mechanics says an object's energy is $\frac{1}{2}mv^2$, and that it gets very hard to make anything go faster than a few kilometers per second; special relativity says energy and mass are different things, with a wall at the speed of light that nothing gets through.
 
 Special relativity says energy is a different thing, mass is a different
 thing, and there is a wall at the speed of light that nothing gets
@@ -20,7 +18,7 @@ through.
 
 This lesson is about that.
 
-## Mass is energy
+## How are mass and energy equivalent?
 
 **The central equation is the most famous in physics.**
 
@@ -33,7 +31,7 @@ described by Albert Einstein's formula: $E = mc^2$.**
 formula implies that a small amount of mass corresponds to an enormous
 amount of energy.** **One kilogram of mass, converted entirely to
 energy, gives $E = 1 \times (3.00 \times 10^8)^2 = 9.0 \times 10^{16}$
-J.** And $c$ is exactly 299,792,458 m/s, because the meter is defined
+J.** $c$ is exactly 299,792,458 m/s, because the meter is defined
 as the distance light travels in $1/299\,792\,458$ of a second.
 
 **In nuclear physics the effect is the engine.** **The nuclear
@@ -44,7 +42,7 @@ of the strong nuclear force.** That missing mass, multiplied by $c^2$,
 is the binding energy, and it is what makes both fission and fusion
 work.
 
-## Two kinds of mass
+## What are the two kinds of mass?
 
 **Invariant mass (also called rest mass) is an invariant quantity which
 is the same for all observers in all reference frames, while the
@@ -77,7 +75,7 @@ $$
 **Both reduce to the familiar Newtonian results when $v \ll c$,
 because then $\gamma$ is almost exactly 1.**
 
-## The energy–momentum relation
+## How are energy and momentum related?
 
 **The two are not independent, and the relation between them is one
 of the cleanest results in the subject.** Read it as a right triangle:
@@ -97,7 +95,7 @@ $$
 $m = 0$ it follows that $E = pc$.** A photon has no rest mass, and it
 still carries energy and momentum.
 
-## Why the speed of light is a wall
+## Why is the speed of light a wall?
 
 **This is where everything comes together.**
 
@@ -134,13 +132,13 @@ about $8 \times 10^{13}$ J.
 
 **For fusion the efficiency is even better.** **Via the
 mass–energy equivalence, fusion yields a 0.7% efficiency of reactant
-mass into energy.** **And in theory it should be possible to convert all
+mass into energy.** **In theory it should be possible to convert all
 of the rest-energy associated with matter into heat and light, but none
 of the theoretically known methods are practical. One way to harness all
 of the energy associated with mass is to annihilate matter with
 antimatter.**
 
-## Worked example
+## How do you calculate relativistic energy?
 
 **A proton is accelerated to $0.999c$. What is the total energy of a
 proton of rest mass $1.673 \times 10^{-27}$ kg?**

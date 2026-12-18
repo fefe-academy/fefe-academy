@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Putting a region back together is a detective story with a fixed method. Here is the sequence, and the reasoning that goes with each step."
 ---
-Reconstructing the history of a region is the synthesis that geology exists to do, and it has a fixed method that has not changed much in a century.
+What does reconstructing the history of a region involve? It is the synthesis that geology exists to do, and it has a fixed method that has not changed much in a century.
 
 The method is not "interpret the rocks". It is: establish the stratigraphic framework, establish the structure, establish the age, and then explain it all with a mechanism.
 
-## Step one: the stratigraphic framework
+## How do you build the stratigraphic framework?
 
 The first job is to work out what is there. That means going to the map, and identifying the units, and working out their order, and working out their distribution.
 
@@ -24,7 +24,7 @@ That table is the skeleton of the reconstruction, and it is built entirely from 
 
 Then the **stratigraphic column**, a standard diagram showing the units in order with their thicknesses and their fossil content, is drawn for the area, and it is the object on which the rest of the work is done.
 
-## Step two: the structure
+## How do you work out the structure?
 
 The second job is the geometry.
 
@@ -34,7 +34,7 @@ Then the **cross-sections** are constructed, and the structures are projected in
 
 The key is the **structural depth**, or the level at which the units become flat or inverted, and it is where the deformation dies out, and it is the single most useful number in a structural interpretation.
 
-## Step three: the age
+## How do absolute dates constrain the age?
 
 Only now do the absolute dates come in, and their role is to constrain.
 
@@ -44,21 +44,21 @@ They can **test** the structural interpretation, because a structure that requir
 
 The **magnetic polarity** deserves a mention here, because it is a very powerful correlation tool in the younger record.
 
-## Step four: the mechanism
+## What process produced this?
 
 The last step is the hardest, and it is where the reconstruction becomes a scientific argument rather than a description.
 
-The question is: **what process produced this?** And the answer has to be consistent with the timing, the structure and the geochemistry all at once.
+The question is: **what process produced this?** The answer has to be consistent with the timing, the structure and the geochemistry all at once.
 
 The competing hypotheses for a particular belt of metamorphic rock might be: a collision between two continents, a hot spot passing, or a large intrusion.
 
 There are two errors to avoid. The first is **uniqueness**, and the mistake of believing that one interpretation has been found when the evidence does not discriminate between two.
 
-## Worked calculation: the construction of a balanced section
+## How do you construct a balanced section?
 
 Here is the calculation that is at the heart of the structural reconstruction.
 
-### Worked calculation
+### How do you calculate a fold's structural depth?
 
 Take a fold with a wavelength of 8,000 meters and an amplitude of 2,000 meters, and the beds are of constant thickness.
 
@@ -72,7 +72,7 @@ For a wavelength of 8,000 meters, that gives a structural depth between $8000/12
 
 That is the scale over which the deformation dies out, and it is the depth below which the beds are effectively undeformed.
 
-### Worked calculation: the thickness of a folded bed
+### How do you calculate a folded bed's thickness?
 
 Now the check that a real cross-section demands.
 

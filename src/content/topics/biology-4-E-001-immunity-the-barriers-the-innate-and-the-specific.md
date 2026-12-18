@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The immune system is a series of layers of decreasing generality, and the work it does is not to keep you sterile but to find and destroy what got in."
 ---
-The immune system is usually described as a single thing, and it is much better understood as a series of layers of decreasing generality, and each layer is faster than the one below it and less precise.
+What is the immune system? The immune system is usually described as a single thing, and it is much better understood as a series of layers of decreasing generality, and each layer is faster than the one below it and less precise.
 
 The layers are the barriers, the innate response and the adaptive response, and the cheap general defenses come first and the expensive specific ones only if those fail.
 
-## The barriers
+## What are the barriers?
 
 The first line is chemistry and physics, and it works remarkably well.
 
@@ -24,7 +24,7 @@ If a microbe gets through the skin, the tears and saliva and breast milk contain
 
 The acid of the stomach is another barrier, and so is the normal flora of the gut, which occupy the niches a pathogen would need.
 
-## The innate response
+## What is the innate response?
 
 When something gets past the barriers, the innate response meets it, and this is the part that is not specific to any one pathogen.
 
@@ -42,7 +42,7 @@ The membrane attack complex works by making a pore that lets ions through, and t
 
 The hallmark of the innate response is its speed, and it is there within minutes to hours.
 
-## The adaptive response
+## What is the adaptive response?
 
 The adaptive response is the one that is specific to a particular pathogen, and it is the one that has memory.
 
@@ -56,7 +56,7 @@ Only 2% of them are in the bloodstream at any moment, and the other 98% move thr
 
 The recognition event is what everything turns on, and a T cell recognizes a peptide presented on a major histocompatibility complex molecule, and class I presents endogenous antigens from inside the cell and activates CD8 killer T cells, and class II presents exogenous antigens taken up from outside and activates CD4 helper T cells.
 
-## The cost of a specific response
+## What is the cost of a specific response?
 
 The adaptive system is expensive, and it is worth the cost because the receptor repertoire is enormous.
 
@@ -64,7 +64,7 @@ A B cell carries between 50,000 and 100,000 antibodies on its surface, and each 
 
 The clonal selection model says that a lymphocyte with a matching receptor is selected to multiply, and the clone that results is the effector population and the memory population.
 
-### Worked calculation
+### What calculation does the lesson work through?
 
 The numbers of the lymphocyte pool are worth putting on a scale, because the ratio of 2 trillion cells to a body of 30 trillion cells changes how you think about an organ.
 
@@ -92,7 +92,7 @@ $$
 
 **What is opsonization?** It is the coating of a pathogen by C3b or by an antibody so that phagocytes bind it more easily and engulf it, and it is one of the ways the innate and adaptive systems cooperate.
 
-**Why do only 1 to 2% of lymphocytes recirculate each hour?** So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.
+**Why do only 1 to 2% of lymphocytes recirculate each hour?** That each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.
 
 ## What to take away
 

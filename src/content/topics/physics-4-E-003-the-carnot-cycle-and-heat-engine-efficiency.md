@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Every power station throws most of its energy away, and that is not bad engineering. It is the second law, and the ceiling has a formula."
 ---
-Every power station in the world throws away most of the energy it
-burns. That is not a failure of engineering. It is arithmetic.
+Why does every power station in the world throw away most of the energy it burns? It is not a failure of engineering; it is arithmetic.
 
 The arithmetic was worked out by Sadi Carnot in 1824, and it says
 there is a limit, and that the limit depends only on two temperatures.
 
-## The ideal engine
+## What is the ideal engine?
 
 **A Carnot cycle is an idealized thermodynamic cycle consisting of two
 isothermal processes and two adiabatic processes, and it is the cycle
@@ -48,7 +47,7 @@ The striking thing is that the working fluid does not matter at
 all. Any substance that can be cycled through those four stages gives
 the same efficiency.
 
-## The efficiency
+## What is the efficiency of a heat engine?
 
 The efficiency of a heat engine is the fraction of the heat taken
 from the hot reservoir that comes out as work:
@@ -77,11 +76,11 @@ $$
 $$
 
 
-**That formula is the whole subject.** And note that the
+**That formula is the whole subject.** Note that the
 temperatures are absolute, in kelvin, and that they are the temperatures
 of the reservoirs, not of the working fluid.
 
-**A worked example.** And consider a steam turbine whose boiler
+**A worked example.** Consider a steam turbine whose boiler
 delivers steam at 600 K and whose condenser works at 300 K. The
 best possible efficiency is:
 
@@ -94,7 +93,7 @@ $$
 A real plant does considerably worse. The numbers are worth
 knowing. **Coal power plants in the United States average about 32%
 efficiency, and German coal plants average about 40%, and
-ultra-supercritical plants can reach 49%.** And a modern combined-cycle
+ultra-supercritical plants can reach 49%.** A modern combined-cycle
 gas turbine reaches around 60%.
 
 Here is the reason those numbers are what they are. **A steam
@@ -114,12 +113,12 @@ $$
 
 
 **The real plant achieves 40% against a theoretical ceiling of
-66%.** And that gap is not all engineering sloppiness. Part of it is
+66%.** That gap is not all engineering sloppiness. Part of it is
 the fact that the working fluid has to be brought back up to the
 boiler temperature every cycle, and that costs energy that never
 appears as useful work.
 
-## The refrigerator
+## What is the coefficient of performance of a refrigerator?
 
 Everything reverses for a refrigerator, and the number that matters
 there is the coefficient of performance.
@@ -146,7 +145,7 @@ $$
 
 
 **That means the refrigerator can move 13.7 joules of heat out of
-the cold compartment for every joule of electricity it consumes.** And
+the cold compartment for every joule of electricity it consumes.** 
 that is not magic, and it is not a violation of the second law: the
 room receives 14.7 joules for every joule of work put in, and the
 room's entropy increases, so the second law is satisfied.
@@ -155,7 +154,7 @@ That is the general shape of it. **A heat pump is more efficient
 than electric heating for the simple reason that it delivers the heat
 it takes from the air plus the heat it makes from the electricity.**
 
-## Carnot's theorem
+## What is Carnot's theorem?
 
 Finally the theorem that ties it together.
 

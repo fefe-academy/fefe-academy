@@ -10,9 +10,7 @@ video: null
 duration: null
 cover: "Oersted and Faraday, the two experiments that joined electricity and magnetism for good."
 ---
-In 1820, Hans Christian Ørsted was doing something utterly routine:
-lecturing to a class. He noticed that a compass needle on the bench
-twitched every time he switched a current on.
+How does electricity create magnetism? In 1820, Hans Christian Ørsted was doing something utterly routine—lecturing to a class—when he noticed a compass needle on the bench twitch every time he switched a current on; **an electric current produces a magnetic field**.
 
 He stopped the lecture and investigated. He had found that **an
 electric current produces a magnetic field**.
@@ -20,7 +18,7 @@ electric current produces a magnetic field**.
 This lesson is about the two experiments that joined electricity and
 magnetism for good.
 
-## The first: Ørsted, 1819–1820
+## What was Ørsted's first experiment in 1819–1820?
 
 **The discovery.** The current was flowing in a wire, and the compass
 needle moved. Not because the wire was magnetized — but because the
@@ -36,7 +34,7 @@ current — the French *intensité du courant* — in formulating his force
 law of 1820. The notation traveled from France to Britain, where it
 became standard.
 
-## The rules
+## What are the rules for currents and magnetic fields?
 
 **The right-hand grip rule.** Point your right thumb along the current.
 Your curled fingers show the direction of the magnetic field.
@@ -56,7 +54,7 @@ This is the principle behind **the electric motor** — the forces between
 the current in the coils and the current in the field windings are what
 produce the turning.
 
-## The second: Faraday, 1831
+## What was Faraday's second experiment in 1831?
 
 Then Michael Faraday did the reverse experiment.
 
@@ -78,7 +76,7 @@ the effect, he found that the induced current was proportional to the
 **It is the change that matters, not the field.** That is a genuinely
 counter-intuitive idea, and it is the whole of induction.
 
-## The two together
+## How do the two discoveries fit together?
 
 Now you have the two halves.
 
@@ -104,7 +102,7 @@ combine into molecules.
 **Which means that without electromagnetism there would be no chemistry,
 no materials, and no you.**
 
-## The generator
+## How does a generator work?
 
 Now the practical payoff, which is a machine you already know.
 
@@ -122,7 +120,7 @@ turning force produces current.
 That is the second great symmetry in electricity: **every motor has a
 generator inside it, and every generator has a motor inside it.**
 
-## The law behind the generator
+## What law is behind the generator?
 
 Faraday's discovery has an equation:
 
@@ -152,7 +150,7 @@ $\mathcal{E} = 200 \times 5.00 \times 10^{-3} / 0.050 = 20$ V.
 *Step five, the check:* the same coil with the field switched off in
 0.025 s gives 40 V, so the answer doubles when the time halves.
 
-## What the minus sign is doing
+## What is the minus sign doing?
 
 That minus sign is the part people skip, and it is the whole of
 Lenz's law. The induced current flows in whichever direction opposes
@@ -163,7 +161,7 @@ That is why a generator resists the hand that turns it. The
 mechanical work you put in at the crank is what the electrical energy
 comes out as.
 
-## What the equation cannot tell you
+## What can the equation not tell you?
 
 The equation gives a voltage and nothing else. The current
 depends on the resistance of the circuit, so the same 20 V drives a

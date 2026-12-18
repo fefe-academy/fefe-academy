@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Three systems that keep the inside of your body steady: bringing in oxygen, moving it around, and taking out the waste. Here is how they fit together."
 ---
-Your cells need oxygen and glucose continuously, and they produce carbon dioxide and urea continuously, and every second of every day your body is running three linked logistics systems to make that work.
+How does your body keep your cells supplied and remove their waste? Your cells need oxygen and glucose continuously, and they produce carbon dioxide and urea continuously, and every second of every day your body is running three linked logistics systems to make that work.
 
 The link between them is the blood, and that is the key idea.
 
-## Breathing: getting air in and out
+## How does breathing get air in and out?
 
 The mechanics of breathing are mostly the work of one muscle, and the muscle is the **diaphragm**.
 
@@ -26,7 +26,7 @@ Here is the thing that makes the numbers work, and it is not obvious. The lungs 
 
 The composition of the air in the alveoli barely changes from breath to breath, which is a very good design, because it means the gas exchange surface sees a nearly constant set of conditions.
 
-## The exchange itself
+## How does gas exchange happen in the alveoli?
 
 Gas exchange happens in the **alveoli**, and there are about 300 million of them, and if you unfolded them all they would cover roughly **70 square meters**, which is about the floor of a two-bedroom apartment.
 
@@ -38,7 +38,7 @@ In the alveoli the oxygen partial pressure is about **100 mmHg**, and in the blo
 
 This is a mechanism that works in one direction only, and it works because the blood keeps arriving with a fresh deficit of oxygen and a fresh excess of carbon dioxide.
 
-## Carrying the oxygen
+## How is oxygen carried in the blood?
 
 Oxygen does not dissolve well in blood, and it has to be carried, and the carrier is **hemoglobin**, the iron-containing protein in the red blood cells.
 
@@ -48,7 +48,7 @@ About **98 percent** of your oxygen rides on hemoglobin, and the rest is dissolv
 
 Carbon dioxide travels the other way, and mostly as **bicarbonate**, and the reaction is catalyzed by **carbonic anhydrase**, an enzyme inside the red blood cell that makes the conversion fast enough to keep up.
 
-## Circulation: the delivery system
+## How does circulation work as a delivery system?
 
 The heart is a muscular pump with four chambers, and it is about the size of your fist and it weighs **250 to 350 grams**, and it beats about **72 times a minute** when you are resting.
 
@@ -56,7 +56,7 @@ The **right side** of the heart handles blood that has come back from the body, 
 
 The valves make it one-directional, and the beating is triggered by the **sinoatrial node**, a patch of pacemaker cells in the right atrium that set the rhythm, and the signal spreads through the atria, then through the atrioventricular node and the bundle of His down to the ventricles, which then contract.
 
-### Worked calculation: cardiac output
+### How do you calculate cardiac output?
 
 The amount of blood the heart pumps per minute is the **cardiac output**, and it is the single most useful number in circulation, and it is simply the heart rate multiplied by the stroke volume.
 
@@ -82,7 +82,7 @@ Your heart pumps about 7,260 liters of blood every day, which is about **200,000
 
 When you exercise, the output rises, and it does so by increasing both terms. The heart rate can go from 72 to 180 beats a minute in a trained athlete, and the stroke volume can roughly double, and so the maximum output is several times the resting output.
 
-## Excretion: getting rid of the waste
+## How does excretion remove waste from the body?
 
 The waste products of metabolism are **urea** from broken-down protein, **carbon dioxide** from respiration, and excess water and salts, plus a whole list of toxins and drugs.
 
@@ -94,7 +94,7 @@ Out of 180 liters of filtrate, the kidneys make roughly **1 to 2 liters of urine
 
 The kidneys also do things that are not about waste at all. They control the pH of the blood, they control blood pressure by releasing renin, they make the hormone erythropoietin that tells the bone marrow to make red blood cells, and they activate vitamin D.
 
-### Worked calculation: the filtering efficiency
+### How do you calculate the filtering efficiency?
 
 Of the 180 liters that pass through, if 1.5 liters leaves as urine, then the fraction reabsorbed is:
 

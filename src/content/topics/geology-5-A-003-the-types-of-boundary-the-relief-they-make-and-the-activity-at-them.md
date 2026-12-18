@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Three boundary types, and from each one a predictable relief, a predictable set of earthquakes, and a predictable kind of volcano."
 ---
-Every active mountain belt, every deep ocean trench, every volcanic island arc, every transform valley and every earthquake belt on Earth sits on one of three kinds of plate boundary. Each boundary type produces its own relief and its own activity, and the mapping between them is close to deterministic.
+What do Earth's active mountain belts, deep ocean trenches, volcanic island arcs, transform valleys and earthquake belts have in common? Every active mountain belt, every deep ocean trench, every volcanic island arc, every transform valley and every earthquake belt on Earth sits on one of three kinds of plate boundary. Each boundary type produces its own relief and its own activity, and the mapping between them is close to deterministic.
 
 This lesson puts the three together in one framework, because at this level the boundary is the organizing principle of the whole of geomorphology and hazard.
 
-## The three types, and their geometry
+## What are the three types and their geometry?
 
 The classification rests on the relative motion of the plates, and the geometry that follows from it is what sets everything else.
 
@@ -24,7 +24,7 @@ A **convergent boundary** has plates coming together, and it has a **trench** on
 
 A **transform boundary** has plates sliding past each other, and it has a **linear valley** along the fault because the fault zone is crushed and fractured and the streams preferentially cut into it.
 
-## The relief each one makes
+## What relief does each boundary type make?
 
 The numbers are worth having.
 
@@ -36,7 +36,7 @@ The volcanic arc on the overriding side stands 1,000 to 4,000 meters, and behind
 
 The transform valley is the smallest of the three in relief terms, because a transform boundary makes almost no relief directly. The San Andreas valley is only a few kilometers wide and about a kilometer deep, and the mountains on either side of it are made by the folding and uplift associated with the restraining bends in the fault.
 
-## The activity at each one
+## What activity happens at each boundary type?
 
 The activity divides into three kinds: earthquakes, volcanoes and deformation.
 
@@ -46,11 +46,11 @@ The **volcanoes** are the sharpest discriminator. **Basaltic** volcanism happens
 
 **Deformation** differs too. Divergent boundaries extend, convergent boundaries shorten, and transform boundaries neither, and the shortening at convergent boundaries is what thickens the crust and builds the orogen.
 
-## Worked calculation: the geometry of a convergent boundary
+## How do you calculate a convergent boundary's geometry?
 
 Here is the calculation that ties the boundary geometry to the relief.
 
-### Worked calculation
+### How deep is the slab beneath the volcanic arc?
 
 Take a subduction zone where the oceanic plate descends at 30 degrees. The trench is at 7,000 meters depth, and the volcanic arc is 400 kilometers from the trench.
 
@@ -68,7 +68,7 @@ That is the standard result: the slab is at about 100 to 200 kilometers depth be
 
 The same calculation with a 45 degree dip gives $d = 400 \times 0.707 = 283$ kilometers, which puts the slab deeper beneath the arc, and the melting zone is correspondingly farther back.
 
-### Worked calculation: the slip rate of a megathrust
+### How do you calculate a megathrust's slip rate?
 
 Now the earthquake calculation, which is the one that matters for hazard.
 

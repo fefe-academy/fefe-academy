@@ -11,17 +11,16 @@ duration: null
 cover: "Before there is any other mathematics, there is counting. This lesson builds the first number system from nothing and shows why ten symbols are enough to name every number there is."
 ---
 
-Numbers are the first tool. Long before there was a theorem to prove or a curve to draw, somebody was counting things: sheep, days, people, and the goods they traded. Counting is where mathematics begins, because counting gives away two things at once, a way to say how many there are and a way to keep track of where you are.
 
-This lesson builds that starting point properly. You will meet the natural numbers, see how they are written down with just ten symbols, look at the single idea of place value that lets those ten symbols name every number that will ever exist, and finish with the primes, the numbers that all the others are built from.
+Where does mathematics begin, and with what tool? Numbers are the first tool. Long before there was a theorem to prove or a curve to draw, somebody was counting things: sheep, days, people, and the goods they traded. Counting is where mathematics begins, because counting gives away two things at once, a way to say how many there are and a way to keep track of where you are.
 
-## What a natural number is
+## What is a natural number?
 
 A natural number is simply a number used for counting: one, two, three, four, and on. The set of all of them together is written with a capital N, or $\mathbb{N}$, and the set has no largest member, because whatever number you have, the number one greater than it is also in the set.
 
 Mathematicians disagree about exactly where the set starts. Some take it to begin at 1, so the smallest natural number is one, and some take it to begin at 0, so the smallest is zero and zero is a natural number. Both conventions are in common use, and when it matters, the text will say which one it means. What nobody disputes is that the natural numbers are the counting numbers, and that they are the foundation every other number system is built on top of.
 
-## Two ways of using a number
+## What are the two ways of using a number?
 
 There is a second idea hiding inside the natural numbers, and it is worth separating out because it comes up constantly.
 
@@ -29,13 +28,13 @@ A number can be used to say how many, and a number can be used to say which one 
 
 The difference matters more than it looks. The counting numbers are the natural numbers, and the positions are the natural numbers too, but the positions carry order information that a plain count does not. Once you start working with sequences, positions will matter a great deal.
 
-## The digits, and why there are ten
+## What are digits, and why are there ten?
 
 To write the natural numbers down you need symbols, and the symbols you use are called **digits**. There are ten of them, 0 through 9, and each one is named after the number of fingers on one hand, which is almost certainly where the whole business started. A written number such as 4,507 is called a numeral, and the value it stands for is called a number.
 
 That distinction is not pedantry. The same number can be written many ways: the number five is the digit 5, the word five, the Roman numeral V, and the binary 101. The number is the same in all four cases, and the numeral is just the outfit it happens to be wearing.
 
-## Place value: the trick that makes ten symbols enough
+## How does place value make ten symbols enough?
 
 Here is the idea that makes the whole system work. The value of a digit does not live in the digit itself, it lives in the **place** the digit occupies. The place on the far right is the ones place, and the next place to the left is the tens place, and then the hundreds, and the thousands, and so on.
 
@@ -43,7 +42,7 @@ In the numeral 4,507, the 4 is worth four thousand, because it stands in the tho
 
 It is also why the system can grow without limit. When you run out of places, you simply invent a new one on the left, and the value of a place always stays ten times the value of the place to its right.
 
-### Worked calculation: taking a number apart
+### How do you take a number apart?
 
 Take the numeral 2,846 and pull it into its place values one at a time. The 2 is in the thousands place, so it contributes two thousand. The 8 is in the hundreds place, so it contributes eight hundred. The 4 is in the tens place, so it contributes forty. The 6 is in the ones place, so it contributes six.
 
@@ -55,7 +54,7 @@ Adding those four pieces gives the number back: two thousand plus eight hundred 
 
 The trick runs backwards too. If you know a number is in the thousands, you can find the digit without knowing the rest, which is exactly what you do when you round.
 
-## The building blocks: prime numbers
+## What are the building blocks, the prime numbers?
 
 Some natural numbers are more fundamental than the rest. A **prime** number is a natural number greater than 1 that has exactly two different factors counting itself and one, and 2, 3, 5, 7, 11 and 13 are prime, while 4 is not, because 4 is two times two, and 1 is not, because one times one is just one factor.
 

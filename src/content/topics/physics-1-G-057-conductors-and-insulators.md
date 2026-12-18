@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Why metals conduct and plastics do not, what a semiconductor is for, and where the boundary actually sits."
 ---
-A copper wire carries current. A plastic sheath around it does not. Both
-are in the same cable, touching each other, and one carries current
-while the other refuses to.
+What decides whether a material carries current? A copper wire carries current and a plastic sheath around it does not; both are in the same cable, touching each other, and one carries current while the other refuses to—because of delocalized electrons.
 
 This lesson is about what decides.
 
-## The rule
+## What rule decides whether a material conducts?
 
 It comes straight back to the atomic model from the first lesson of this
 unit.
@@ -27,7 +25,7 @@ is bound to its own atom.
 
 That is the whole rule. Everything else is detail.
 
-## Metals
+## Why do metals conduct so well?
 
 Metals conduct, and they conduct well.
 
@@ -48,7 +46,7 @@ light, and the weight of the cable matters over long spans.
 carry thermal energy. That is why a metal spoon heats up and a wooden one
 does not, and why a metal pot spreads a flame around its base.
 
-## Insulators
+## What are insulators, and why do they resist charge?
 
 Insulators have no free electrons.
 
@@ -65,7 +63,7 @@ dissolves into it. Water — with dissolved salts — conducts. Damp
 wood conducts, and that is why the wooden handle of a hammer is a
 disaster rather than a safety feature.
 
-## Semiconductors
+## What is a semiconductor and how does it work?
 
 Then there is the class that made the modern world.
 
@@ -93,7 +91,7 @@ A diode is the simplest example of a non-ohmic component. It lets current
 flow one way and blocks it the other. That is not a limitation — that is
 what it is for.
 
-## Where the boundary sits
+## Where is the boundary between conductors and insulators?
 
 Here is the practical part, because in real life "conductor" and
 "insulator" are not clean categories.
@@ -103,7 +101,7 @@ pure — it has dissolved salts and minerals in it. Salt water
 conducts well, because the salt separates into **ions** that are free to
 move.
 
-**That is why you never put electricity and water together.** And it is
+**That is why you never put electricity and water together.** It is
 why the bathroom is the most dangerous room in the house: tap water is a
 good conductor, and your body is mostly water.
 
@@ -116,7 +114,7 @@ the molecules in the air ionize and it becomes a conductor — and that is
 a spark. That is lightning. The same threshold is what a lightning
 rod is designed to reach deliberately, and bleed off.
 
-## The number that replaces the two categories
+## What number replaces the two categories?
 
 The boundary is not a line, and the useful thing is a number for how well
 a material conducts.
@@ -146,7 +144,7 @@ $1.7 \times 10^{-8}$ ohm-meters.
 tenths of an ohm, and at 10 amps it drops $10 \times 0.34 = 3.4$ volts, which
 is the loss that decides how thick a cable has to be.
 
-## How fast the electrons actually move
+## How fast do electrons actually move?
 
 The drift speed is the number that surprises people, and it comes from
 counting the electrons.

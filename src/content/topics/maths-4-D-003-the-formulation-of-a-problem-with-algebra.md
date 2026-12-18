@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Most of the hard work in a word problem happens before any algebra starts. And it happens in deciding what the letters mean."
+cover: "Most of the hard work in a word problem happens before any algebra starts. It happens in deciding what the letters mean."
 ---
-A word problem looks like a puzzle and it is really a translation job. The hard part is not the algebra, the algebra is the easy part. The hard part is deciding what the unknowns are, what they mean, and what the sentence is actually telling you.
+How do you set up a word problem in algebra? A word problem looks like a puzzle and it is really a translation job. The hard part is not the algebra, the algebra is the easy part. The hard part is deciding what the unknowns are, what they mean, and what the sentence is actually telling you.
 
 The good news is that there is a repeatable procedure, and if you follow it you will not get stuck.
 
-## The five steps
+## What are the five steps?
 
 The first step is to **read the whole thing twice** before writing anything, and the second is to **name the unknowns**, and to do it with letters that mean something. Not $x$ and $y$, but $t$ for the time and $m$ for the mass and $v$ for the speed, because a letter that reminds you of what it stands for saves you from reading the equation back four times.
 
@@ -22,13 +22,13 @@ The third step is to **translate each sentence into an equation**, and the fourt
 
 The check in step five is the step everybody skips and it is the step that catches most of the mistakes, because the algebra can be perfect and the setup can still be wrong.
 
-## The four jobs a sentence can do
+## What four jobs can a sentence do?
 
 Almost every sentence in a word problem does one of four jobs, and once you recognize them the translation becomes mechanical.
 
 A sentence can define a **quantity**, and it can state a **relationship**, and it can state a **constraint**, and it can ask a **question**. The question sentence tells you which of your unknowns is the answer, and the relationship sentences give you the equations.
 
-### Worked calculation: a mixture problem
+### How do you solve a mixture problem?
 
 A chemist has a 20% salt solution and a 50% salt solution, and wants to make 30 liters of a 35% solution. Let $x$ be the liters of the weak solution and $y$ the liters of the strong one.
 
@@ -48,11 +48,11 @@ Multiplying the first equation by 0.2 gives $0.2x + 0.2y = 6$, and subtracting t
 
 The check is the important part. 15 liters of weak solution has 3 liters of salt, and 15 of strong has 7.5, and the total is 10.5 liters of salt in 30 liters, which is 35%. Both answers are positive and both are less than 30, which is what the story requires.
 
-## Choosing what to call the unknown
+## How do you choose what to call the unknown?
 
 A good choice of unknown saves work, and sometimes it halves it.
 
-### Worked calculation: choosing the unknown
+### How do you choose the unknown in this calculation?
 
 Two workers together dig a ditch in 4 hours, and the faster one alone would do it in 6 hours. The rates add, so the rate of the slower one is $\frac{1}{4} - \frac{1}{6}$ ditch per hour, and $\frac{1}{4} - \frac{1}{6} = \frac{3}{12} - \frac{2}{12} = \frac{1}{12}$, so the slower one alone would take 12 hours.
 
@@ -66,17 +66,17 @@ Solving it gives $\frac{1}{t} = \frac{1}{4} - \frac{1}{6} = \frac{1}{12}$, so $t
 
 The check is the story again. Two workers who would take 6 hours and 12 hours alone should together take less than 6 hours, and 4 hours is less than 6, and the arithmetic $\frac{1}{6} + \frac{1}{12} = \frac{1}{4}$ confirms it.
 
-## The units
+## Why must every quantity carry its unit?
 
 Every quantity in the equation must carry its unit, and that is how dimensional analysis catches an error before you have computed anything.
 
 If the equation is $\frac{d}{t} = v$ and $d$ is in kilometers while $v$ comes out in meters per second, the units will not cancel and you know something is wrong.
 
-### Worked calculation: a unit error caught by checking
+### How does checking catch a unit error?
 
 A car travels 120 km in 2 hours, and the speed is $\frac{120}{2} = 60$ km/h, and converting to meters per second gives $60 \times \frac{1000}{3600} = 16.7$ m/s. If your equation had produced 60 and you were expecting meters per second, the number 60 with the wrong units tells you the conversion was missed.
 
-## The habits that make it work
+## What habits make this method work?
 
 There are four habits that separate the people who are good at this from the people who are not.
 
@@ -84,7 +84,7 @@ You **draw a picture**, even a rough one, and it catches a surprising number of 
 
 There is one more, and it is the most valuable. You **solve the problem twice, in two different ways**, if you can, and if the two answers agree you have good reason to trust both.
 
-## Where this is used
+## Where is this method used?
 
 This is the daily work of the physical sciences. The projectile problem, the circuit problem, the titration problem, the radioactive decay problem and the collision problem are all translations of English into algebra followed by a calculation.
 

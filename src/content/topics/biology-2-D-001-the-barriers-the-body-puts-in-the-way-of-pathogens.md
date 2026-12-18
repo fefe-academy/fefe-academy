@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Most infections never start, because the body is a hard place for a microbe to live. Here is the architecture of that defense, and how it fails."
 ---
-Every infection begins with a microbe getting past your defenses, and the remarkable thing is how rarely it succeeds. The defenses that stop it are mostly not immunological at all, and they are not even clever, and they work every second of every day without you noticing.
+How does the body stop microbes from causing infection? Every infection begins with a microbe getting past your defenses, and the remarkable thing is how rarely it succeeds. The defenses that stop it are mostly not immunological at all, and they are not even clever, and they work every second of every day without you noticing.
 
 This lesson is about the first line of defense, which is architecture.
 
-## The skin
+## How does the skin block pathogens?
 
 **Skin** is the largest organ you have, and it covers roughly **2 square meters**, and it is between 1 and 3 millimeters thick depending on the site, and it does at least six jobs at once.
 
@@ -24,7 +24,7 @@ The surface chemistry is hostile. The **sebaceous glands** secrete **sebum**, an
 
 A wound is the failure mode. A cut through to the living tissue below the dead layers is what turns a harmless skin bacterium into a systemic infection, and that is why cleaning a wound matters so much more than it looks like it should.
 
-## Mucus and the escalator
+## How does the mucociliary escalator work?
 
 The second big barrier is the **mucus** that lines your airways and your gut, and it is a sticky gel that traps particles and microbes.
 
@@ -32,7 +32,7 @@ The lining of the trachea and bronchi is covered in **cilia**, and they beat in 
 
 The numbers, and they are worth working out.
 
-### Worked calculation: how long the escalator takes
+### How do you calculate how long the escalator takes?
 
 The trachea is about **10 to 12 centimeters** long, and the escalator moves mucus at about 1 centimeter a minute, so the time for a trapped particle to be carried out of the trachea is:
 
@@ -42,19 +42,19 @@ $$
 
 A particle inhaled into the trachea is normally out again within about a quarter of an hour, and it never gets the chance to reach the alveoli where the damage would be permanent. This is why smoking is so destructive here. Cigarette smoke paralyzes the cilia, and it thickens the mucus, and it increases the volume of mucus produced, and the three effects together mean the escalator stops working, and what was cleared in twelve minutes now stays for hours, and chronic bronchitis is the result. Coughing is the backup. It is a different mechanism, and it is a ballistic one, and a cough can move air at about **50 miles per hour** in the large airways, and it clears material that the escalator cannot.
 
-## The chemical barriers
+## What chemical barriers does the body have?
 
 There are chemical defenses everywhere, and they are mostly made of small proteins.
 
 **Lysozyme** is the classic, and it is an enzyme that breaks the peptidoglycan cell wall of bacteria, and it is found in **tears**, in **saliva**, in **nasal mucus** and in breast milk, and the reason you cry when a pepper hits your eye is partly mechanical and partly because lysozyme is being deployed. **Defensins** are antimicrobial peptides made by epithelial cells, and they punch holes in microbial membranes, and they are made in the hundreds of different varieties, and they act fast because they do not depend on any specific recognition, unlike antibodies. The stomach. The stomach acid at **pH 1.5 to 3.5** is a chemical barrier of the first order, and most of the bacteria that arrive in a meal do not survive it. The eyes and the genitourinary tract. Tears wash the eye mechanically and chemically at once, and the **lacrimal fluid** contains lysozyme and lactoferrin, which binds iron that bacteria need. Urine is mildly acidic and it flushes the urinary tract, and in a healthy person the vagina is kept at a pH of about 3.8 to 4.5 by lactic acid from resident lactobacilli, and that acidity is what keeps most pathogens out.
 
-## The gut
+## How does the gut block pathogens?
 
 The gut is a special case, because it is a **tube open to the outside**, and the body has had to solve the problem of a warm, wet, food-rich environment that pathogens also want.
 
 The answer is a resident population. The **gut microbiota** contains on the order of **10^14** bacteria, at least ten times the number of human cells, and they occupy the niches, and they produce short-chain fatty acids that lower the pH, and they produce bacteriocins that kill competitors, and they train the immune system against them rather than against everything. The other answer is the digestive chemistry itself. Stomach acid kills most of what arrives, and then the transit time is fast enough that many organisms do not get established.
 
-## When the barriers fail
+## What happens when the barriers fail?
 
 It is worth being clear that these defenses are not absolute, and they work by attrition, and they are why most exposures do nothing.
 

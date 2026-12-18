@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Landscape evolution models are the attempt to explain the shape of a landscape from the processes acting on it, and there have been three that everybody knows."
 ---
-Landscape modeling is the attempt to explain why a landscape has the shape it has, given the processes acting on it and the time available. The history of the subject is a history of three models, each of which got something right and each of which got something badly wrong.
+Why does a landscape have the shape it has, given the processes acting on it and the time available? Landscape modeling is the attempt to explain this, and the history of the subject is a history of three models, each of which got something right and each of which got something badly wrong.
 
 The models are the cycle of erosion, the slope replacement model and the process-based models that replaced them.
 
-## The cycle of erosion
+## What is the cycle of erosion?
 
 The **cycle of erosion** was proposed by William Morris Davis in the 1890s, and it is the first real attempt.
 
@@ -24,7 +24,7 @@ Davis tied the cycle to the concept of **gradation**, the tendency of rivers to 
 
 The model's problem is that it assumes a stable sea level and a stable base level, and it assumes the landscape is a closed system evolving toward an endpoint. In a world with changing climate, changing sea level and continuing tectonic uplift, there is no endpoint. Davis himself eventually accepted that uplift and eustasy have to be woven in.
 
-## The slope replacement model
+## What is the slope replacement model?
 
 The **slope replacement model** was proposed by E. H. L. Schwartz, and it treats the landscape as a set of convex-up slopes that retreat parallel to themselves as they are lowered.
 
@@ -34,7 +34,7 @@ The model's contribution is the recognition that **slope angle is inherited from
 
 Its problem is that it ignores the transport of material and the role of the streams in doing the work, and it treats the slope as the only unit of erosion.
 
-## The process-based models
+## What are the process-based models?
 
 The modern approach is the **process-based model**, of which the classic is the **stream power law** of Stanley Schumm, and its companion the **transport capacity** model.
 
@@ -50,11 +50,11 @@ The important consequence is that erosion is strongly area-dependent. The values
 
 That is the empirical explanation of why big rivers do so much more work than small ones, and why headward erosion propagates into a landscape at a predictable rate.
 
-## Worked calculation: the stream power law
+## How do you calculate the stream power law?
 
 Here is the calculation that makes the model quantitative.
 
-### Worked calculation
+### How do you calculate K from one basin?
 
 Take a basin with a drainage area of 100 square kilometers, a mean gradient of 0.01, and an erosion rate of 50 millimeters per thousand years.
 
@@ -74,7 +74,7 @@ $E = 50 \times 10.85 \times 0.172 = 93.3$ millimeters per thousand years.
 
 Doubling both the drainage area and the gradient nearly doubles the erosion rate, and that is the point of the model, because it says that erosion is a **nonlinear** function of the two things that control it, and therefore small changes in uplift or climate produce disproportionately large changes in the rate of landscape change.
 
-### Worked calculation: the timescale of the response
+### How do you calculate the timescale of the response?
 
 The second calculation is about how quickly a landscape can respond, and it uses the concept of the **response time**.
 

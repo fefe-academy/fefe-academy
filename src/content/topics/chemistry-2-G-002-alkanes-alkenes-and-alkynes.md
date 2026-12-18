@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Saturated means the carbon already holds every hydrogen it can. Everything else about hydrocarbons follows from where the spare bonds are."
 ---
-Three families, one element, and a single difference between them: how many
-bonds the carbons have left over.
+What is the single difference between alkanes, alkenes, and alkynes? Three families, one element, and a single difference between them: how many bonds the carbons have left over.
 
 That difference decides what a molecule will do, whether it adds things to
 itself or swaps them for something else.
 
-## What saturated means
+## What does saturated mean?
 
 **A saturated compound is a chemical compound that resists addition
 reactions, such as hydrogenation, oxidative addition, and the binding of a
@@ -38,7 +37,7 @@ to go.
 The alkenes are usually called olefins, and the alkynes are usually
 called acetylenes.
 
-## The extra bond
+## What is the extra bond in multiple bonds?
 
 **A carbon–carbon double bond is one sigma bond and one pi bond, and a
 triple bond is one sigma bond and two pi bonds.** The sigma bond is the
@@ -62,7 +61,7 @@ cis-but-2-ene, and on opposite sides is trans-but-2-ene, and the two are
 different substances that interconvert so slowly that they can be handled
 separately at room temperature.
 
-## What each family does
+## What does each family do?
 
 **An alkane has no room for addition, so it swaps instead.** Methane and
 chlorine under ultraviolet light give chloromethane and hydrogen chloride, and
@@ -97,7 +96,7 @@ pKa near 25 against about 40 for an alkene and about 50 for an alkane,
 because the negative charge sits in an orbital with more s-character, held
 closer to the nucleus.
 
-## Worked calculation: the heat of hydrogenating ethene
+## How do you calculate the heat of hydrogenating ethene?
 
 **The energy in a reaction can be calculated from the bonds**, which is
 the same idea as Hess's law. Ethene plus hydrogen gives ethane:

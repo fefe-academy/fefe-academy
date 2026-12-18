@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Diffusion, facilitated diffusion, active transport and bulk transport are four different answers to one question, and the cell uses all four at once."
 ---
-A cell membrane is a wall that molecules cannot simply walk through, and every substance that enters or leaves the cell has taken one of four routes, and telling them apart is the single most useful piece of vocabulary in cell biology.
+How does a cell move substances across its membrane? A cell membrane is a wall that molecules cannot simply walk through, and every substance that enters or leaves the cell has taken one of four routes, and telling them apart is the single most useful piece of vocabulary in cell biology.
 
 The four are diffusion, facilitated diffusion, active transport and the bulk transport processes, and the distinction between the first two and the last two is simply whether energy is spent.
 
-## Diffusion: no protein, no energy
+## How does diffusion occur without protein or energy?
 
 Simple diffusion is the movement of molecules down their own concentration gradient, and it needs neither a protein nor ATP.
 
@@ -26,7 +26,7 @@ The random jostling that produces diffusion was described by Robert Brown in 182
 
 The rate of diffusion falls off with the square root of the molecular weight, and it is faster for small molecules and for nonpolar ones, and that is why oxygen and carbon dioxide cross membranes easily while glucose does not.
 
-## Facilitated diffusion: a protein, still no energy
+## How does facilitated diffusion use a protein without energy?
 
 When a molecule is too big or too polar to cross the bilayer, a channel or a carrier can help it across, and if the movement is still down the concentration gradient then no ATP is spent and the process is facilitated diffusion.
 
@@ -36,7 +36,7 @@ The important property of facilitated diffusion is that it saturates, and the re
 
 That saturation is the experimental signature that distinguishes facilitated diffusion from simple diffusion, and it is the same kind of reasoning that led to the identification of the sodium-potassium pump as a carrier.
 
-## Active transport: a protein and energy
+## How does active transport use a protein and energy?
 
 When a molecule has to move against its gradient, the cell has to spend energy, and the enzyme that does it is a pump.
 
@@ -50,7 +50,7 @@ The cost of that is large, and cells typically spend 30% of their ATP on the pum
 
 That figure is the reason that a quarter of your body weight is brain, because the brain runs on the pump.
 
-## Bulk transport: vesicles
+## How does bulk transport use vesicles?
 
 The fourth route handles material that is too big for any channel, and it does it by making a bubble of membrane and moving the bubble.
 
@@ -66,7 +66,7 @@ Caveolae are flask-shaped pits of about 50 nanometers, and they are enriched in 
 
 Exocytosis is the outward version, and there are two kinds, and constitutive exocytosis runs all the time to replace membrane and to secrete, and regulated exocytosis waits for a signal, and in a synapse it is triggered by calcium, and the sensor is synaptotagmin, and the fusion machinery is the SNARE complex, with syntaxin-1 and SNAP25 on the membrane and VAMP2 on the vesicle.
 
-### Worked calculation
+### How do you calculate the rate of diffusion?
 
 The cost of the sodium-potassium pump is worth putting a number on, because it explains the energy budget of a nervous system.
 

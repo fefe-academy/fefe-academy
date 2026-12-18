@@ -8,29 +8,29 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "You see a pattern, you guess it holds, and then you have to prove it. And the difference between guessing and proving is where mathematics actually lives."
+cover: "You see a pattern, you guess it holds, and then you have to prove it. The difference between guessing and proving is where mathematics actually lives."
 ---
-Mathematics runs on a simple cycle. You notice something, and you write down what you think is going on, and you call it a **conjecture**, and then you try to prove it, and either you succeed or you find the case where it fails.
+What simple cycle does mathematics run on? Mathematics runs on a simple cycle: you notice something, you write down what you think is going on and call it a **conjecture**, and then you try to prove it; either you succeed or you find the case where it fails.
 
 A conjecture is a statement put forward on a tentative basis, without proof. Some of them stayed conjectures for centuries, and the most famous was Fermat's last theorem, which Fermat wrote down in 1637 and which Andrew Wiles proved in 1995.
 
 The cycle is worth understanding, because the step from "it seems to be true" to "it is true" is the whole subject.
 
-## From pattern to conjecture
+## How do you go from pattern to conjecture?
 
 You form a conjecture by looking at cases and spotting the pattern, and the discipline is to state it in words precisely enough that it could be wrong.
 
-### Worked calculation: from a pattern to a statement
+### How do you turn a pattern into a statement?
 
 You add up the first few positive odd numbers and you get 1, 4, 9, 16, and the pattern is that the sum of the first $n$ odd numbers is $n^2$. The conjecture is: "the sum of the first $n$ odd numbers is $n^2$ for every positive integer $n$".
 
 You check it for $n = 1, 2, 3, 4, 5$ and it holds every time. That is evidence, and it is not proof, because there might be a case further along where it breaks.
 
-## Counterexamples
+## What is a counterexample?
 
 The fastest way to kill a conjecture is to find one case where it fails. A single **counterexample** is enough to disprove a universal statement, because one false case destroys the "for all" claim.
 
-### Worked calculation: finding a counterexample
+### How do you find a counterexample?
 
 The conjecture is "every prime number is odd". The counterexample is 2, which is prime and even. That is a complete refutation, and no further argument is needed.
 
@@ -38,13 +38,13 @@ A subtler example is the assertion that the polynomial $n^2 + n + 41$ is prime f
 
 The number of cases you can check is never enough on its own. The Collatz conjecture has been verified for every integer up to $1.2 \times 10^{12}$ and still is not proved, because the counterexample, if there is one, could be far beyond anything checked.
 
-## The methods of proof
+## What are the methods of proof?
 
 There are a few standard shapes that a proof takes.
 
 A **direct proof** starts from what you know and works forward to what you want to show. A proof **by contradiction** assumes the opposite of what you want and shows that it leads to something impossible. A proof by **induction** handles statements about all positive integers by proving the first case and then showing that if it holds for $n$ then it holds for $n+1$.
 
-### Worked calculation: a proof by induction
+### How do you prove something by induction?
 
 You want to prove that $1 + 2 + 3 + \cdots + n = \frac{n(n+1)}{2}$ for every positive integer $n$.
 
@@ -60,17 +60,17 @@ That is exactly the formula with $n$ replaced by $n+1$. The statement holds for 
 
 The pattern of the argument is general. You prove the first case, and you prove that the truth of the $n$th case forces the truth of the $(n+1)$th, and the whole thing follows.
 
-### Worked calculation: a proof by contradiction
+### How do you prove something by contradiction?
 
 You want to prove that $\sqrt{2}$ is irrational. You suppose it is rational, so $\sqrt{2} = \frac{p}{q}$ in lowest terms, and squaring gives $2q^2 = p^2$, so $p$ is even, say $p = 2k$, and then $2q^2 = 4k^2$ gives $q^2 = 2k^2$, so $q$ is also even. That contradicts the fraction being in lowest terms, and so $\sqrt{2}$ is irrational.
 
-## What makes a proof a proof
+## What makes a proof a proof?
 
 A proof is not just a convincing argument. Every step must follow from the previous steps or from something already established, and no step may depend on the thing being proved.
 
 This is where the difference between mathematics and argument shows. In physics you can have overwhelming evidence without a proof, and that is fine, because physics is about the world. In mathematics the proof is the whole thing, because a statement that has not been proved is a conjecture and nothing more.
 
-## The cycle in practice
+## How does the cycle work in practice?
 
 The cycle is not decorative, it is how the subject grows. The four color theorem was proved in 1976 by checking every case with a computer, and the proof of the four color theorem was published with the checking program, and that was the first time a major theorem was settled that way.
 

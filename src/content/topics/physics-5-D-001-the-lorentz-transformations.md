@@ -10,10 +10,7 @@ video: null
 duration: null
 cover: "Two postulates, one transformation, and a geometry in which time and space cannot be separated."
 ---
-Everything you have measured about space and time so far was measured at
-speeds utterly negligible compared with the speed of light. For those
-speeds, Galilean mechanics works perfectly: time passes the same for
-everyone, and velocities add.
+What are the Lorentz transformations? They are the high-speed alternative. Everything you have measured about space and time so far was measured at speeds utterly negligible compared with the speed of light, and for those speeds Galilean mechanics works perfectly: time passes the same for everyone, and velocities add.
 
 At high speeds that whole framework breaks. It does not break by a
 little. The reason it breaks is one experimental fact, measured by
@@ -24,12 +21,12 @@ Taking that fact seriously, rather than treating it as a property of
 some hypothetical aether, is what Einstein did in 1905. It forces
 time and space themselves to change shape.
 
-## The two postulates
+## What are the two postulates?
 
 The whole theory rests on two statements.
 
 The first is the principle of relativity: **the laws of physics are the
-same in every inertial reference frame.** And an inertial frame is one in
+same in every inertial reference frame.** An inertial frame is one in
 which no net force acts, so a space station coasting in deep space and a
 train running at constant speed on a level track are both inertial, and
 the laws of physics must be identical in both.
@@ -44,7 +41,7 @@ constant speed of light in vacuum, and that prediction did not obey
 Galilean relativity, and the resulting tension is what a hundred years of
 experiments resolved in favor of Einstein.
 
-## From Galilean to Lorentz
+## How do Galilean transformations become Lorentz transformations?
 
 Galilean transformations relate the coordinates of an event in one
 frame to its coordinates in another moving at velocity $v$:
@@ -83,7 +80,7 @@ relative velocity. This is not a small correction. The time
 coordinate is mixed into the space coordinate and vice versa, in both
 transformations.
 
-### Where it came from
+### Where did the Lorentz transformations come from?
 
 Lorentz did not get these from Einstein. In the 1890s he developed
 the transformations as mathematical aids for his ether-based
@@ -98,7 +95,7 @@ named it after Lorentz. In that same year Einstein published
 "On the Electrodynamics of Moving Bodies", deriving the transformations
 from the two postulates and abandoning the aether as unnecessary.
 
-## Time dilation
+## What is time dilation?
 
 The direct consequence for a moving clock is this: a clock at rest in a
 frame, ticked by a light pulse bouncing between two mirrors separated by
@@ -137,7 +134,7 @@ It matters practically. The navigation satellites in the GPS
 constellation must correct for both the motion of the satellite and the
 weaker gravity at altitude, or they would drift by kilometers.
 
-## Length contraction and relativity of simultaneity
+## What are length contraction and the relativity of simultaneity?
 
 An object moving at speed $v$ has its length measured along the
 direction of motion shortened by the factor $1/\gamma$:
@@ -162,7 +159,7 @@ two people seeing each other as smaller: perspective handles it. It is
 also the resolution of the twin paradox, because the traveler changes
 inertial frames while the one at home does not.
 
-## The velocity transformation
+## How do velocities transform between reference frames?
 
 The last piece of the puzzle follows directly. If a particle
 travels at speed $u$ in frame $F$, then in frame $F'$ its speed is

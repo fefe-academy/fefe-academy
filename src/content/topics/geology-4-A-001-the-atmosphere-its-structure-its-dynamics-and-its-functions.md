@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The air is not a lid but a layered machine, and every layer does a different job for the planet below it."
 ---
-The atmosphere is the layer of gas that surrounds the Earth, and it has no sharp upper edge. Its density falls off continuously with altitude, and it simply fades into space somewhere around 100 kilometers up.
+What is the atmosphere, and where does it fade into space? It is the layer of gas that surrounds the Earth, and it has no sharp upper edge; its density falls off continuously with altitude, and it simply fades into space somewhere around 100 kilometers up.
 
 It is usually described as if it were a set of shells, and for most purposes that is exactly right.
 
-## The layers
+## What are the layers of the atmosphere?
 
 The layers are defined by how the temperature behaves with height, because that is what sets the dynamics.
 
@@ -32,7 +32,7 @@ Above the thermosphere is the **exosphere**, where the atoms are so sparse and s
 
 All of this together, from the ground through the thermosphere, is called the **barosphere**, because the barometric law, which says that pressure falls exponentially with height, holds throughout it.
 
-## The pressure of the air
+## How does air pressure depend on height?
 
 The barometric law is the equation behind the structure.
 
@@ -42,11 +42,11 @@ $$
 
 $p$ is the pressure at height $h$, $p_0$ is the sea-level pressure, $M$ is the molar mass of air in kilograms per mole, $g$ is 9.81 meters per second squared, $R$ is the gas constant, and $T$ is the absolute temperature.
 
-## Worked calculation: the pressure on a mountain
+## How do you calculate the pressure on a mountain?
 
 Here is the calculation, and it is the reason altitude sickness and the design of aircraft cabins both come back to it.
 
-### Worked calculation
+### How do you calculate pressure at 5,500 meters?
 
 Take sea-level pressure as 101,325 pascals, molar mass of air $M = 0.029$ kilograms per mole, $R = 8.314$ jouples per mole per kelvin, and a constant temperature of $T = 250$ kelvin, which is a reasonable average for the troposphere.
 
@@ -64,7 +64,7 @@ The pressure is $101325 \times e^{-0.753} = 101325 \times 0.471$, which is about
 
 That is the number behind the rule that aircraft cabins are pressurized to the equivalent of about 1,800 to 2,400 meters, where passengers feel comfortable, and it is also why the cabin is sealed: the pressure outside at cruising altitude is around a quarter of sea-level pressure.
 
-### Worked calculation: the scale height of the atmosphere
+### How do you calculate the atmosphere's scale height?
 
 There is a useful single number here, and it is the **scale height**, which is the altitude at which the pressure falls by a factor of $e$, or about 2.7.
 
@@ -78,7 +78,7 @@ The scale height of the Earth's atmosphere is about 7.3 kilometers, and the rule
 
 The same formula at the surface of Mars, where the temperature is lower and the gravity is weaker and the molar mass is smaller, gives a scale height of about 11 kilometers, and that is why Mars has a much larger atmosphere relative to its surface gravity than Earth does.
 
-## The functions
+## What are the atmosphere's functions?
 
 The atmosphere does four jobs for the planet, and all four are geological.
 

@@ -8,15 +8,15 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Three ratios turn an angle into a length and a length into an angle. And once you know them, you can work out how tall a tower is from the length of its shadow."
+cover: "Three ratios turn an angle into a length and a length into an angle. Once you know them, you can work out how tall a tower is from the length of its shadow."
 ---
-A single number does not describe an angle, and an angle is not a length either, so you cannot compare an angle with a length until you have found a rule that bridges the two. The bridge is a **ratio of two sides of a triangle**, and only three of those ratios matter, and they carry the names sine, cosine and tangent.
+How can you compare an angle with a length? A single number does not describe an angle, and an angle is not a length either, so you cannot compare an angle with a length until you have found a rule that bridges the two. The bridge is a **ratio of two sides of a triangle**, and only three of those ratios matter, and they carry the names sine, cosine and tangent.
 
 An engineer who needs the height of a mast uses it, and an astronomer who needs the position of a star uses it. The functions are old, because trigonometry grew out of Greek astronomy in the third century BC, and Indian mathematicians built the first tables of the ratios we now call sine.
 
 What makes the subject elegant is that the three ratios are not three unrelated facts. They are built out of one right triangle, and they are tied to each other by algebra, and they extend beyond the triangle to every angle you can imagine.
 
-## The right triangle that starts it all
+## What is the right triangle that starts it all?
 
 The starting point is a **right triangle**, a triangle with one angle of exactly 90 degrees. The side opposite that right angle is the longest one and is called the **hypotenuse**. The other two sides are named by where they sit relative to whichever angle you are interested in: the side across from your angle is the **opposite** side, and the side touching your angle and the right angle is the **adjacent** side.
 
@@ -40,7 +40,7 @@ $$
 
 That equation is why you can always recover one ratio from the other two, and it saves a great deal of arithmetic.
 
-## The unit circle, and what happens beyond the right triangle
+## How does the unit circle extend beyond right triangles?
 
 There is a problem with the triangle definition. It only covers angles between 0 and 90 degrees, and a scientist needs the sine of 220 degrees.
 
@@ -54,7 +54,7 @@ Because the point is always on the unit circle, $x^2 + y^2 = 1$ is automatic, an
 
 In the second quadrant the $x$ coordinate is negative and the $y$ coordinate is positive, so the cosine is negative and the sine is positive, and in the third quadrant both are negative.
 
-## Degrees and radians
+## What are degrees and radians?
 
 There are two ways to measure an angle, and mixing them up is the single most common source of wrong answers.
 
@@ -68,7 +68,7 @@ $$
 
 Every computer language expects radians, and so a scientific calculator has a mode switch, and if the answer you get is nonsense the first thing to check is that switch.
 
-## The inverse functions
+## What are the inverse functions?
 
 Each of the three functions has an inverse, and the inverse answers a different question. The sine answers "what is the ratio for this angle", and its inverse, written $\arcsin$, answers "what angle gives this ratio".
 
@@ -76,7 +76,7 @@ These are different from the reciprocal, so $\frac{1}{\sin\theta}$ is the coseca
 
 When you use an inverse function you have to name the branch you are on, because the sine goes up and comes back down and there are two angles in a full turn with the same sine. The convention is that $\arcsin$ returns an angle between $-90$ and $90$ degrees, and $\arccos$ returns one between 0 and 180 degrees.
 
-### Worked calculation: reading a triangle and finding an angle
+### How do you find an angle in a triangle?
 
 A ladder 6.0 m long leans against a vertical wall and makes an angle of 40 degrees with the horizontal ground. We want the height its top reaches, and how far its foot is from the wall.
 
@@ -92,7 +92,7 @@ $$
 d = 6.0 \cos 40^\circ = 6.0 \times 0.766 = 4.6 \text{ m}
 $$
 
-## Where this shows up in the sciences
+## Where does this show up in the sciences?
 
 In physics the same three ratios appear every time a quantity is split into parts. A force of 50 N pointing 30 degrees above the horizontal pushes with a horizontal component of $50\cos 30^\circ = 43$ N and a vertical component of $50\sin 30^\circ = 25$ N, and the vertical part is what holds a satellite in orbit.
 

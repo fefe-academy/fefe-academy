@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Meiosis is the reason every child is different from its parents, and it works by halving the chromosome number twice over while shuffling the deck on the way."
 ---
-A human body cell holds 46 chromosomes, and a human gamete holds 23, and the arithmetic of that halving is the whole reason meiosis exists. If the number were not halved, then every generation would double the chromosome count, and the third generation would be in trouble and the tenth would be impossible.
+Why does meiosis exist? A human body cell holds 46 chromosomes, and a human gamete holds 23; the arithmetic of that halving is the whole reason meiosis exists. If the number were not halved, every generation would double the chromosome count, and the third generation would be in trouble and the tenth impossible.
 
 Meiosis is not one division. It is two divisions with nothing in between, and it is the only division in biology that produces four cells from one, and it produces cells that are genetically different from each other.
 
-## Two divisions, two things
+## What do the two divisions each separate?
 
 The first division, meiosis I, separates homologous chromosomes. It does this in a way that is unlike mitosis, because in mitosis the sisters separate and in meiosis I the homologues separate, and the sisters stay welded together at the centromere.
 
@@ -24,7 +24,7 @@ The counts work out like this. A cell that starts with 23 homologous pairs ends 
 
 The shorthand is the letter n, for the number of chromosome sets. A body cell is diploid, $2n$, and a gamete is haploid, $n$.
 
-## Prophase I: the long stage
+## Why is prophase I so long?
 
 Prophase I is by far the longest phase of meiosis, and in mice it takes 13 days out of the 14 that the whole process takes.
 
@@ -36,7 +36,7 @@ Then, and this is the part that makes every child different, the machine that re
 
 That is crossing over, and it is not an error at all, it is a designed exchange, and it happens between two non-sister chromatids.
 
-## Metaphase I and the random orientation
+## Why is orientation random at metaphase I?
 
 The pairs of homologues, now called tetrads because four chromatids sit together, line up on the metaphase plate, and then the crucial randomness happens, and each pair lines up with either its maternal homologue or its paternal homologue pointing toward a given pole.
 
@@ -44,7 +44,7 @@ The orientation of each pair is independent of the orientation of every other pa
 
 Meiosis I is then finished by anaphase I, where the homologues separate and move to opposite poles, and by telophase I and cytokinesis, which give two haploid cells.
 
-## The numbers of possible gametes
+## How many possible gamete combinations are there?
 
 The arithmetic of this is worth doing, because it explains why no two children of the same parents are identical.
 
@@ -54,11 +54,11 @@ $2^{23}$ is 8,388,608, which is just under 8.4 million.
 
 That is without crossing over. Crossing over adds a great deal more, because in human females the maternal chromosomes recombine on average about 42 times in a meiosis, and the paternal ones about 27 times, and each crossover point creates a new mosaic of maternal and paternal segments along the chromosome.
 
-## Meiosis II and the finished gamete
+## What happens in meiosis II to finish a gamete?
 
 In the second division the cells have no DNA replication in between, the spindle forms, the chromosomes line up again, and the metaphase plate is rotated 90 degrees relative to the first division, and the sisters separate in anaphase II.
 
-## When it goes wrong
+## What happens when meiosis goes wrong?
 
 The number of chromosomes can go wrong, and when it does the result is aneuploidy, where a cell has an extra or a missing chromosome rather than the right set.
 
@@ -66,7 +66,7 @@ Most monosomic and trisomic human embryos are not viable, but some are tolerated
 
 Aneuploidy happens because the separation of the homologues in meiosis I or the sisters in meiosis II can go wrong, and it happens more often as the mother gets older, because the machinery that holds the bivalent together is built on proteins made on the cell's own ribosomes.
 
-### Worked calculation
+### How do you calculate the number of possible gametes?
 
 A human cell has 23 pairs of chromosomes and each pair orients independently at metaphase I, so the number of possible combinations is
 

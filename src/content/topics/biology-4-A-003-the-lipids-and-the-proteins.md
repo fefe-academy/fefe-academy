@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Lipids are the hydrophobic half of life and proteins are the working half, and between them they build every membrane, every enzyme and every signal."
 ---
-The four great classes of biomolecule divide cleanly by a single question, and the question is whether the molecule is polar or not, and that single property decides where it can go and what it can do.
+What single question cleanly divides the four great classes of biomolecule? The question is whether the molecule is polar or not, and that single property decides where it can go and what it can do.
 
 Lipids are the non-polar class, and they clump together, and they form membranes and store energy, and proteins are the polar class, and they fold into precise three-dimensional shapes and do the work of the cell.
 
-## What makes a lipid a lipid
+## What makes a lipid a lipid?
 
 Lipids are not polymers, and that is the key structural difference from carbohydrates and proteins, and they are not built from a repeating unit.
 
@@ -24,7 +24,7 @@ The chain may be saturated, with every carbon carrying the maximum number of hyd
 
 The word comes from the Greek lipos, fat, and the name was coined by Gabriel Bertrand in 1923.
 
-## Triglycerides: the storage form
+## What makes triglycerides the storage form?
 
 The most common fat in the human diet and in most living things is a triglyceride, and it is an ester of the three-carbon alcohol glycerol with three fatty acids, and the esterification is a condensation that releases a molecule of water for each of the three bonds.
 
@@ -36,7 +36,7 @@ The reason the brain cannot run on fatty acids directly, and needs the ketone bo
 
 Two fatty acids are essential in the human diet, and they are linoleic acid, an omega-6, and alpha-linolenic acid, an omega-3, and the body cannot make either from scratch, and the recommendation is under 10% of calories from saturated fat, or 7% for high-risk groups.
 
-## Phospholipids and the membrane
+## How do phospholipids form a membrane?
 
 The phospholipid is the one that makes a cell possible, and it is a glycerol with two fatty acids and a phosphate group, and the phosphate carries a charge.
 
@@ -44,13 +44,13 @@ That gives the molecule a hydrophilic head and two hydrophobic tails, and it mea
 
 The idea is older than that, because in 1925 Gorter and Grendel spread extracted lipid on water as a monolayer and found it covered twice the surface area of the cells they came from, and they concluded the membrane must be a bilayer.
 
-## Steroids and the signals
+## How do steroids act as signals?
 
 The fourth group of lipids is the steroids, built from four fused rings rather than from a chain, and they include cholesterol and the steroid hormones.
 
 Cholesterol is a component of animal cell membranes, and it is the precursor of the steroid hormones, and it is the molecule the whole cardiovascular debate turns on.
 
-## Proteins: the working molecules
+## What makes proteins the working molecules?
 
 Proteins are polymers of amino acids, and there are 22 alpha-amino acids that appear in proteins, and only those 22 appear in the genetic code.
 
@@ -64,7 +64,7 @@ The secondary structure comes from hydrogen bonds between the carbonyl oxygen of
 
 The tertiary structure is the overall fold, and the fold determines the function, and it is driven by the hydrophobic effect, with the hydrophobic residues buried inside and the polar ones facing the water.
 
-### Worked calculation
+### How do you calculate energy from fat and carbohydrate?
 
 The energy density of fat against carbohydrate is the number that matters for nutrition, and it is worth computing from first principles rather than quoting.
 

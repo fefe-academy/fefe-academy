@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "Burn a pinch of an unknown substance and weigh the ash. From two masses and one molar mass you can rebuild the whole molecule."
 ---
-You are handed 0.600 g of an unknown white solid. You burn it in excess
-oxygen, and the combustion products are 0.880 g of carbon dioxide and
-0.360 g of water.
+How do combustion data give a molecular formula? You are handed 0.600 g of an unknown white solid, burn it in excess oxygen, and obtain 0.880 g of carbon dioxide and 0.360 g of water, which reveal what the molecule contains and how much of each thing.
 
 From those three numbers you can write down exactly what the
 molecule is, because burning a compound tells you what is in it and how
 much of each thing.
 
-## What combustion analysis actually does
+## What does combustion analysis actually do?
 
 **Combustion analysis is a method used in both organic chemistry and
 analytical chemistry to determine the elemental composition (more precisely
@@ -35,11 +33,11 @@ could be used as standard procedure for organic analysis.**
 
 **The apparatus is called a combustion train, and it is a sequence of traps that catch the products one at a time.** The train allows the determination of carbon and hydrogen in a succession of steps: combustion of the sample at high temperatures with Copper(II) oxide as the oxidizing agent, collection of the resulting gas in a hygroscopic agent (magnesium perchlorate or calcium chloride) to trap generated water, and collection of the remainder gas in a strong base (for instance potassium hydroxide) to trap generated carbon dioxide.
 
-**The reason the traps are in that order is that water comes off first and the carbon dioxide has to be dried before it is absorbed.** And the key sentence for the calculation is this: analytical determination of the amounts of water and carbon dioxide produced from a known amount of sample gives the empirical formula. For every hydrogen atom in the compound 1/2 equivalent of water is produced, and for every carbon atom 1 equivalent of carbon dioxide is produced.
+**The reason the traps are in that order is that water comes off first and the carbon dioxide has to be dried before it is absorbed.** The key sentence for the calculation is this: analytical determination of the amounts of water and carbon dioxide produced from a known amount of sample gives the empirical formula. For every hydrogen atom in the compound 1/2 equivalent of water is produced, and for every carbon atom 1 equivalent of carbon dioxide is produced.
 
 **Nowadays, modern instruments are sufficiently automated to run this determination routinely, and the samples required are extremely small: 0.5 mg of sample can be sufficient to give satisfactory CHN analysis.** The instrument calculates the percentages of elemental concentrations based on the Dumas method, using flash combustion of the sample to cause an instantaneous oxidation into simple compounds which are then detected with thermal conductivity detection or infrared spectroscopy.
 
-## Worked calculation: the whole chain
+## How do you work through the whole calculation?
 
 **Here is the calculation, done properly, with every step.**
 
@@ -105,7 +103,7 @@ $$
 $$
 
 
-**That is CH₂O.** And here is the thing that is worth pausing on:
+**That is CH₂O.** Here is the thing that is worth pausing on:
 the empirical formula is the simplest whole number ratio of atoms present
 in a compound, and glucose, ribose, acetic acid and formaldehyde all have
 different molecular formulas but the same empirical formula, CH₂O.
@@ -140,7 +138,7 @@ that nobody skips.** Recompute the molar mass from the molecular formula:
 6 × 12.011 + 12 × 1.008 + 6 × 16.00 = 180.16 g/mol, which matches the
 180.2 that was given, and the analysis is consistent.
 
-## Why the empirical formula is enough for ionic compounds
+## Why is the empirical formula enough for ionic compounds?
 
 **There is one important case where you can stop at the empirical
 formula, and it is a large one.**
@@ -155,11 +153,11 @@ a real distinction and not a technicality.** Acetic acid is C₂H₄O₂ and
 formaldehyde is CH₂O, and they are not the same substance, even though
 both reduce to the empirical formula CH₂O.
 
-## Purity, again, and the reason combustion analysis is trusted
+## Why is combustion analysis trusted for purity again?
 
 **The method is trusted because the carbon and hydrogen are measured directly rather than inferred, and that makes it a good check on a sample's purity.** If you burn a compound and account for its carbon and hydrogen exactly and the oxygen falls out by difference, then any material left over that is neither carbon, hydrogen nor oxygen was already in the sample as an impurity, and you can measure how much.
 
-**There is also a structural detail that combustion analysis settles on its own, which is the distinction between a molecular formula and a formula that describes a whole network.** And in the early days of chemistry, information regarding the composition of compounds came from elemental analysis, which gives the relative amounts of elements present, written as percentages or mole ratios, and chemists were not able to determine the exact amounts of these elements and were only able to know their ratios, hence the name empirical formula.
+**There is also a structural detail that combustion analysis settles on its own, which is the distinction between a molecular formula and a formula that describes a whole network.** In the early days of chemistry, information regarding the composition of compounds came from elemental analysis, which gives the relative amounts of elements present, written as percentages or mole ratios, and chemists were not able to determine the exact amounts of these elements and were only able to know their ratios, hence the name empirical formula.
 
 ## Your turn
 

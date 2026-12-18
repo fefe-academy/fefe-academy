@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A plant is a plumbing system that also makes its own food, and every tissue in it is a solution to the problem of getting water up and sugar down."
 ---
-A plant is built the opposite way round from an animal, and understanding why changes the whole of plant anatomy.
+How is a plant built differently from an animal? A plant is built the opposite way round from an animal, and understanding why changes the whole of plant anatomy.
 
 An animal builds its body around the need to eat, and a plant builds its body around the need not to, and the plant therefore grows at the tips, in structures called meristems, and the tissues it makes are tubes and sheets designed to move things.
 
-## The meristems
+## What are the meristems and where does growth happen?
 
 The meristems are where the growth happens, and there are two kinds.
 
@@ -24,7 +24,7 @@ The lateral meristems, the vascular cambium and the cork cambium, are cylinders 
 
 The meristem itself is kept small and controlled, and in the shoot apex of Arabidopsis the CLAVATA genes regulate the size of the stem cell reservoir, with CLV1 and CLV2 forming a receptor complex for the ligand CLV3, and the WUSCHEL gene working in opposition to keep the stem cells and the differentiated tissue in balance.
 
-## The three tissue systems
+## What are the three tissue systems?
 
 The primary tissues are grouped into three systems, and every organ of a plant is built from all three.
 
@@ -38,7 +38,7 @@ The collenchyma has unevenly thickened walls and gives flexible support to growi
 
 The vascular tissue system is the plumbing, and it is xylem and phloem, and it is the third system.
 
-## The plumbing
+## How does the plant's plumbing work?
 
 The xylem carries water and mineral ions up, by two mechanisms, the older being root pressure and the more important the transpiration pull.
 
@@ -50,7 +50,7 @@ The xylem is dead tissue, and its cells are hollow tubes with lignified walls, a
 
 The flow is fast, at about 0.5 to 1 meter per hour, and different sieve tubes carry different compounds at the same moment.
 
-## Roots and leaves
+## How are roots and leaves built for their jobs?
 
 The root has the architecture of an absorption system, and it has a root cap protecting the growing tip, a zone of elongation, and a zone of root hairs where the uptake happens, and the root hairs increase the absorbing area enormously.
 
@@ -62,7 +62,7 @@ Their behavior is remarkable, and they respond to light, and blue light is almos
 
 The abscisic acid does that closing, and it binds to receptors in the guard cells and raises the cytosolic calcium and the pH, and the guard cells lose water and go flaccid, and the pore closes.
 
-### Worked calculation
+### What does the worked calculation show?
 
 The water economy of a plant is the calculation worth doing, because the numbers are astonishing.
 

@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Plants cannot move, so they answer everything with chemistry, and the five hormones they use turn out to run every decision a plant makes."
 ---
-A plant cannot run away, and it cannot shout for help, and so it has to solve every problem by changing its chemistry, and the small number of signaling molecules it uses for that is astonishingly economical.
+How does a plant respond to its surroundings? A plant cannot run away, and it cannot shout for help, so it has to solve every problem by changing its chemistry, and the small number of signaling molecules it uses for that is astonishingly economical.
 
 There are five classic classes of plant hormone, and between them they run growth, dormancy, flowering, fruit ripening, defense and the response to water shortage.
 
-## Moving toward the light
+## How does a plant move toward light?
 
 Phototropism was the first plant response to be worked out, and the experiments go back to Charles Darwin and his son Francis in 1881, working on the coleoptiles, the sheaths enclosing the young leaves of germinating grass seedlings.
 
@@ -26,7 +26,7 @@ In the 1920s Frits Warmolt Went and Nikolai Cholodny independently identified th
 
 The mechanism is a concentration gradient, and auxin accumulates on the shaded side of the shoot, and those cells elongate more and the shoot bends toward the light.
 
-## The five hormones
+## What are the five plant hormones?
 
 Auxin is the generalist, and it does almost everything, and it is used for apical dominance, for root initiation in cuttings, and for the parthenocarpy of seedless fruit.
 
@@ -36,7 +36,7 @@ Abscisic acid is the stress hormone, and it was first identified and characteriz
 
 The signal cascade is worked out, and abscisic acid is perceived by the PYR1 receptor, which binds and inhibits ABI1, and that releases the SnRK2 kinases, which activate the transcription factors of the drought response.
 
-## Sensing the season
+## How do plants sense the season?
 
 The two ways a plant measures time are photoperiodism and vernalization, and they are behind the whole of agriculture.
 
@@ -52,7 +52,7 @@ In winter wheat both are needed, and the three interacting genes are VRN1, VRN2 
 
 The molecular mechanism is the repression of the FLC gene by the VERNALIZATION2 polycomb-like complex, a chromatin-remodeling mechanism, so vernalization is in the end epigenetic.
 
-## Defending and enduring
+## How do plants defend themselves and endure?
 
 A plant cannot run away from a herbivore, and so it defends itself chemically, and the secondary metabolites are a whole branch of plant chemistry.
 
@@ -60,7 +60,7 @@ The survival strategy in the face of drought is a different set, and the combina
 
 The water content of a xerophyte falls to 60 to 70% of its fresh weight, and that is what lets it survive a long drought.
 
-### Worked calculation
+### How do you work through a calculation?
 
 The water budget of a leaf is the calculation worth doing, because it explains why stomatal control is the whole game.
 

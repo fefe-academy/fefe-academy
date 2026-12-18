@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "The two energies of a swinging pendulum, and the equation that ties them together."
 ---
-A pendulum swings. At the bottom it is moving fast, and at the top
-it is moving slowly but it is higher up. At every point in between
-there is a trade — and the trade is exact.
+How do kinetic and gravitational potential energy trade as a pendulum swings? A pendulum swings: at the bottom it is moving fast, and at the top it is moving slowly but it is higher up. At every point in between there is a trade — and the trade is exact.
 
 This is about the two kinds of mechanical energy and the equation that ties
 them together.
 
-## The two energies
+## What are the two kinds of mechanical energy?
 
 **Kinetic energy** is the energy of motion.
 
@@ -40,7 +38,7 @@ field strength, and $m$ is the mass.
 
 One detail worth knowing. The zero of gravitational potential energy
 is your choice: the ground, the center of the Earth, anywhere. That is
-fine, because **only differences matter.** And the potential energy at the
+fine, because **only differences matter.** The potential energy at the
 top of a swing minus that at the bottom is the same whatever zero you
 picked, and the number changes and the physics does not.
 
@@ -56,7 +54,7 @@ of its journey**, as long as no energy has been lost to friction.
 That is not an approximation and it is not a rule of thumb. It is
 the conservation of energy, applied to the two mechanical forms.
 
-## The pendulum
+## What happens to energy as a pendulum swings?
 
 Let's watch it work.
 
@@ -75,7 +73,7 @@ The shape of the two curves against time is the same shape, upside down.
 Where one goes up, the other goes down, and they cross where the
 energies are equal.
 
-## The maths of the exchange
+## How do you calculate the energy exchange?
 
 Here is the arithmetic. Suppose a pendulum of mass $m$ is released
 from a height $h$ above the lowest point.
@@ -95,13 +93,13 @@ $$
 The mass cancels, and $v = \sqrt{2gh}$.
 
 The speed at the bottom depends only on the height fallen and the
-field strength. **Not on the mass.** And a heavy pendulum and a light
+field strength. **Not on the mass.** A heavy pendulum and a light
 one released from the same height hit the same speed.
 
 That is the pendulum and the falling object being the same physics —
 the same cancellation that made everything fall at the same rate.
 
-### Worked example
+### How do you calculate kinetic energy and required height?
 
 A ball of mass 2.0 kg is thrown at 10 m/s. What is its kinetic
 energy, and how high would it have to be lifted to store the same energy
@@ -119,7 +117,7 @@ $g = 9.81$ m/s².
 
 *Step five, the check:* a 5.1 m fall and a 10 m/s speed are about right for each other, since $v^2 = 2gh$ gives $100 = 2 \times 9.81 \times 5.1$, which is 100.
 
-## The swing: energy trading places
+## How does a playground swing trade energy?
 
 A playground swing is the same idea with a chain instead of a rod, and it
 makes the trade obvious. At the bottom of the arc the swing moves
@@ -135,7 +133,7 @@ each swing is a little shorter than the last, until it stops. Nobody
 took any energy away: it is still in the swing, in the ropes and in the air,
 as warmth.
 
-## The braking distance, and the squaring again
+## What does braking distance have to do with squaring?
 
 The squaring in the kinetic energy comes back where it matters most:
 braking.
@@ -152,7 +150,7 @@ the same, so the stopping distance is four times bigger too.
 Braking distance goes as the square of the speed: a car doing 60 km/h
 takes nine times the distance to stop as the same car at 20 km/h.
 
-## Where it breaks
+## When does conservation of mechanical energy break down?
 
 Now the honest part. **The total is only constant if nothing is
 lost.**

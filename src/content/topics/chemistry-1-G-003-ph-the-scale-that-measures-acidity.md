@@ -10,14 +10,14 @@ video: null
 duration: null
 cover: "A logarithmic scale that runs backwards, and the number that decides the strength of an acid."
 ---
-pH 7 is neutral. pH 4 is acidic. pH 12 is basic.
+What is pH? It measures acidity or basicity: pH 7 is neutral, pH 4 is acidic, and pH 12 is basic.
 
 The difference between pH 4 and pH 5 is not one unit of acidity. It
 is **ten**.
 
 This lesson is about pH, and about why the scale runs the way it does.
 
-## The scale
+## What is the pH scale?
 
 **pH is a logarithmic scale used to specify the acidity or basicity of
 aqueous solutions.**
@@ -41,7 +41,7 @@ lower than 7 if the temperature increases above 25 °C.** That is a detail
 that catches people out, and it is why a neutral solution at 50 °C has a
 pH of about 6.7.
 
-## Why it runs backwards
+## Why does the pH scale run backwards?
 
 Here is the key idea, and it is the one worth getting right.
 
@@ -55,12 +55,12 @@ tenfold change in the hydrogen ion concentration.**
 **That is exactly why the scale is built this way.** Because acid
 concentrations span an enormous range. **Lemon juice is about pH 2.**
 **The acid in your stomach is about pH 1.5.** **A solution of a strong
-acid can be pH −1.** And **a solution of a strong base can be pH 15.**
+acid can be pH −1.** **A solution of a strong base can be pH 15.**
 
 **A linear scale could not show that.** On a linear scale from 0 to 14,
 all the interesting acids would be crushed into the first fraction of it.
 
-## The range, and beyond it
+## What is the pH range and are there limits?
 
 **The pH range is commonly given as 0 to 14, but a pH value can be less
 than 0 for very concentrated strong acids or greater than 14 for very
@@ -69,7 +69,7 @@ concentrated strong bases.**
 That is worth knowing, because it stops the numbers being treated as
 hard limits.
 
-## The history
+## What is the history of pH?
 
 PH is a surprisingly young idea.
 
@@ -88,7 +88,7 @@ Sørensen introduced it because he was working on beer. **He wanted a
 number for the acidity that his brewers could use**, and the enormous
 range of possible acidities made a logarithmic scale the obvious choice.
 
-## Measuring pH
+## How do you measure pH?
 
 There are two ways, and one of them is better.
 
@@ -101,7 +101,7 @@ glass electrode has a membrane that responds to the hydrogen ion
 concentration, and the meter measures the potential across it.
 
 **The pH scale is traceable to a set of standard solutions whose pH
-is established by international agreement.** So a pH meter is calibrated
+is established by international agreement.** A pH meter is calibrated
 against buffers of known pH, and the number means the same thing in
 every laboratory in the world.
 
@@ -110,12 +110,12 @@ with transference by measuring the potential difference between a
 hydrogen electrode and a standard electrode such as the silver chloride
 electrode.**
 
-## Where pH matters
+## Where does pH matter?
 
 This is why it is worth learning.
 
 **In agriculture**, the pH of the soil decides which nutrients a plant
-can take up. **Most plants do best between pH 6 and 7.** And **lime is
+can take up. **Most plants do best between pH 6 and 7.** **Lime is
 added to acid soils** — and lime is a base, so it neutralizes.
 
 **In medicine**, the pH of the blood must stay between about 7.35 and
@@ -131,7 +131,7 @@ did to thousands of lakes in the 1970s and 80s.
 **In industry**, the pH of a reaction mixture decides the product. 
 **in your stomach, the pH decides whether the digestive enzymes work.**
 
-## Indicators
+## What are pH indicators and how do they work?
 
 The colored substances that let you see pH.
 
@@ -147,7 +147,7 @@ it is used for strong acid to weak acid titrations.
 the color change to fall inside the steep part of the pH curve at the
 equivalence point.
 
-## The concentration behind the number
+## How does hydrogen ion concentration relate to pH?
 
 The pH equation rearranges into the form you use when the pH is given.
 
@@ -169,7 +169,7 @@ acid.
 and pH 2, which is 0.01 mol/L, so the answer should be the geometric mean of
 the two, and $\sqrt{0.1 \times 0.01} = 0.0316$.
 
-## The water that is always there
+## What role does water play in pH?
 
 Every aqueous solution has both ions in it, because water itself splits a
 little.

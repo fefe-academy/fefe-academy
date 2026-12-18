@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "A dropped book that never stops changing form, and the rule that governs every change it makes."
 ---
-Drop a book from a height. It falls, it hits the floor, it
-bounces, it falls again, it bounces lower, and eventually it stops.
+What happens to energy when a book is dropped from a height? It falls, hits the floor, bounces, falls again, bounces lower, and eventually stops; at every stage, its energy changes form.
 
 Every one of those stages is the energy changing form. The thing
 worth noticing is that the energy never stops changing form — it just runs
 out of forms worth changing into.
 
-## The rule
+## What is the rule for energy?
 
 **Energy can be transferred and transformed, but it can never be
 created or destroyed.**
@@ -29,35 +28,35 @@ total stays exactly the same.
 That gives you a way of thinking about any process: **follow the
 energy.**
 
-## Following a falling book
+## What happens to energy as a book falls?
 
 Let's follow the book all the way down.
 
-**At the top.** And it has gravitational potential energy. It has
+**At the top.** It has gravitational potential energy. It has
 no kinetic energy — it is not moving. It may have a tiny amount of
 thermal energy from the molecules jiggling, but that is the same in every
 case and does not change the story.
 
-**During the fall.** And the potential energy decreases. The
+**During the fall.** The potential energy decreases. The
 kinetic energy increases by exactly the same amount. At any point in
 the fall, the total is the same.
 
-**At the impact.** And here is the interesting moment. The kinetic
+**At the impact.** Here is the interesting moment. The kinetic
 energy does not disappear. It is *transformed*: into sound — which is
 why the drop makes a noise — and into thermal energy in the book and the
 floor, which is why both are warm afterwards, and into deformation energy
 as the book squashes and the floor compresses, and into a little bit of
 potential energy again, which is what makes it bounce back up.
 
-**During the bounce.** And kinetic energy converts back to potential
+**During the bounce.** Kinetic energy converts back to potential
 energy. The bounce is lower than the drop, because most of the
 energy went into heat and sound.
 
-**After a few bounces.** And each bounce is lower, and each one is
+**After a few bounces.** Each bounce is lower, and each one is
 quieter, and the book gets slightly warmer. The energy is still
 there. It is just in a form that does not move the book any more.
 
-## Friction is not the enemy
+## Why is friction not the enemy?
 
 This is the point that trips people up, so let us say it plainly.
 
@@ -76,11 +75,11 @@ energy. Mechanical energy is organized — all the motion is in one
 direction, in one object. Thermal energy is disordered — the same
 total of motion, spread over trillions of atoms going in every direction.
 
-**That is why you cannot get it back.** And not because it has been
+**That is why you cannot get it back.** Not because it has been
 destroyed, but because you cannot collect the random motion of a warm
 book and turn it into a book that rolls.
 
-## What efficiency means
+## What does efficiency mean?
 
 That gives us the word **efficiency**: the fraction of the energy you
 put in that comes out in the form you wanted.
@@ -93,7 +92,7 @@ An LED puts in the same 60 watts and gives you much more light and
 much less heat. It is more efficient because it transforms less of the
 energy into the form you did not want.
 
-## Putting a number on it
+## How do you write efficiency as a number?
 
 "The fraction you wanted" is only useful once it is written down as a
 number, and there is a standard way of doing that:
@@ -105,7 +104,7 @@ $$
 The energy input is the power multiplied by the time, because that is
 what power means: an amount of energy per second.
 
-### Worked example
+### How do you calculate a lamp's efficiency?
 
 An electric lamp takes 60 W and runs for 10 s. It gives out 120 J
 of light. What is its efficiency?
@@ -125,7 +124,7 @@ efficiency is $120/600 \times 100\% = 20\%$.
 and its surroundings, and that has to happen, because light is the part
 you wanted and heat is the part you did not.
 
-## Conservation is not the same as usefulness
+## Is energy conservation the same as usefulness?
 
 The total energy never changes, so the question of efficiency is not
 about how much energy there is but about how much of it ends up where you

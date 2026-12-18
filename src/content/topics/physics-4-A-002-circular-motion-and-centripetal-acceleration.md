@@ -10,16 +10,14 @@ video: null
 duration: null
 cover: "Constant speed is not constant velocity. That single fact is why a stone on a string, a car on a roundabout and a space station are all accelerating."
 ---
-A stone on a string, a car going round a roundabout, and a satellite
-overhead are all doing the same thing: moving at a steady speed around
-a circle.
+What do a stone on a string, a car going round a roundabout, and a satellite overhead all have in common? They are all doing the same thing: moving at a steady speed around a circle.
 
 That last word is the problem. The speed is constant, but the
 velocity is not, because velocity is a vector and a direction that keeps
 changing is a changing velocity. A changing velocity means an
 acceleration.
 
-## Constant speed is not constant velocity
+## Why is constant speed not constant velocity?
 
 **In uniform circular motion the speed is constant but the velocity
 changes direction continuously, so the object is accelerating toward
@@ -37,7 +35,7 @@ car. Gravity supplies it for a satellite. The inward component of the
 normal reaction supplies it on a banked road. That is the whole
 list.
 
-## The inward acceleration
+## What is the inward acceleration?
 
 The size of the acceleration follows from a single piece of
 reasoning. If the object travels around a circle of radius $r$ at
@@ -69,7 +67,7 @@ F_c = \frac{m v^2}{r}
 $$
 
 
-## A worked example: the roundabout
+## How do you work through the roundabout example?
 
 Now some numbers. A 1200 kg car goes round a roundabout of radius
 40 m at a steady 15 m/s.
@@ -111,7 +109,7 @@ F = m a_c = 1200 \text{ kg} \times 5.625 \text{ m/s}^2 = 6750 \text{ N}
 $$
 
 
-## A second worked example: the space station
+## How do you work through the space station example?
 
 Now a case where the inward force is supplied by something you
 cannot see. The International Space Station orbits 400 km above the
@@ -143,7 +141,7 @@ $$
 $$
 
 
-**They are the same to three significant figures.** And that is not
+**They are the same to three significant figures.** That is not
 a coincidence, and it is not an accident of rounding. The station is
 falling, continuously, around the Earth. Gravity is supplying the
 centripetal force, and the station never hits the ground only because
@@ -151,7 +149,7 @@ it keeps missing sideways. That is exactly why the astronauts
 inside float, and why a falling elevator on Earth would feel the same
 way if it fell long enough.
 
-## Where the inward force comes from
+## Where does the inward force come from?
 
 On a flat road the inward force has to come from friction, and
 friction has a limit. On a banked road the geometry does the work
@@ -181,7 +179,7 @@ $$
 curve like that. Drive it faster than that and the tires have to make
 up the difference.
 
-## The fastest speed a flat bend allows
+## What is the fastest speed a flat bend allows?
 
 The friction limit turns the same equation into a speed limit:
 
@@ -189,7 +187,7 @@ $$
 v_{\max} = \sqrt{\mu g r}
 $$
 
-### Worked calculation
+### How do you calculate the fastest flat-bend speed?
 
 A car park bend has a radius of 30 m, and wet tarmac gives
 $\mu = 0.70$.
@@ -208,7 +206,7 @@ which is 51.7 km/h.
 inside the 6.9 m/s² the tires can supply, and at 15 m/s it is 7.5 m/s²,
 outside it.
 
-## What the equation cannot tell you
+## What can the equation not tell you?
 
 The acceleration $v^2/r$ has no mass in it, so a loaded truck and a
 small car need the same grip at the same speed. It does not promise

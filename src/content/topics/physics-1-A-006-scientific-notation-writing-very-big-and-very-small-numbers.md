@@ -11,8 +11,7 @@ duration: null
 exerciseSheet: "/exercises/episode-006-scientific-notation-writing-very-big-and-very-small-numbers.pdf"
 cover: "One way to write any number so that you can see how big it is, and check your answers against."
 ---
-Two numbers. Three hundred million. A hundred trillion. Both of them
-matter in physics. Now try writing them without counting the zeroes.
+How do you write two numbers that both matter in physics, three hundred million and a hundred trillion, without counting the zeroes? Scientific notation writes them without counting the zeroes.
 
 Three hundred million is three times ten to the eight. A hundred trillion
 is one times ten to the fourteen. Two short pieces of writing, and now
@@ -22,7 +21,7 @@ That is **standard form**, and it is the single most useful habit in
 working with physics numbers. Every time you write a big or a small
 number this way, you can see how big it is at a glance.
 
-## The rule
+## What is the rule for standard form?
 
 You write the number as $a \times 10^n$, where the $a$ is always at
 least one and less than ten. Four thousand five hundred becomes four
@@ -38,7 +37,7 @@ The $n$ can be negative. Zero point zero five is five times ten to
 the minus one. Minus one means divide by ten, so five times ten to the
 minus one is just five over ten. That is all a negative power means.
 
-## Getting into standard form
+## How do you get a number into standard form?
 
 Move the decimal point until there is exactly one digit in front of it,
 and count how many places you moved.
@@ -56,7 +55,7 @@ Here is the check you can do in your head. A positive exponent means
 a big number. A negative exponent means a small one. Before you write the
 answer, look at the sign and you already know its size.
 
-## Multiplying and dividing
+## How do you multiply and divide in standard form?
 
 Let's multiply two of them.
 
@@ -83,7 +82,7 @@ $$
 $$
 
 
-## The scale of the world
+## What is the scale of the world?
 
 Here are some real physics numbers, in standard form, so you can see the
 scale of the world.
@@ -107,7 +106,7 @@ The speed of sound in air, on a warm day, is about three hundred and
 forty meters every second, which is why you see the flash of a distant
 explosion before you hear it.
 
-## The order of magnitude
+## What is an order of magnitude?
 
 One more tool, and it is the one you will use most: the **order of
 magnitude**. Two numbers are within an order of magnitude of each other
@@ -122,7 +121,7 @@ sound in air, and your answer comes out as three point four times ten to
 the eight meters per second, then you have mixed it up with the speed of
 light. The order of magnitude caught it before anyone else did.
 
-## Three mistakes to catch
+## What are the three mistakes to catch?
 
 **Thinking the power is the number.** In three times ten to the eight,
 the eight is not the answer. It is the power, and the power is what
@@ -136,7 +135,7 @@ is smaller than a grain of rice.
 three times ten to the five is three hundred thousand. The coefficient is
 not optional.
 
-## Worked example
+## How do you work through a scientific notation example?
 
 The Earth's diameter is about twelve thousand seven hundred kilometers.
 Write it in standard form, and give its order of magnitude.

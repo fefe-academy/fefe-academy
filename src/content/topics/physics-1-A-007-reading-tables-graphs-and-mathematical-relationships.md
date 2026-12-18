@@ -11,15 +11,12 @@ duration: null
 exerciseSheet: "/exercises/episode-007-reading-tables-graphs-and-mathematical-relationships.pdf"
 cover: "How to read a table, choose sensible axes, and get a rate off the gradient of a line."
 ---
-Here are some measurements of a walk. The time it took, and how far you
-got. Now watch. As each number moves into position, this table turns
-into a picture. The picture tells you something the table on its own
-never could.
+What can a table become when its numbers move into position? Here are some measurements of a walk: the time it took and how far you got. Now watch: as each number moves into position, this table turns into a picture that tells you something the table on its own never could—a pattern you could not see.
 
 That is the whole trick. A graph is not decoration. It is the table,
 rearranged so that a pattern you could not see becomes impossible to miss.
 
-## Reading a table
+## How do you read a table?
 
 A table is information arranged in rows and columns. Before you use
 one, you have to find two things: what each column measures, and what
@@ -35,7 +32,7 @@ Here is the classic trap. A table measured in meters, and a formula
 that wants centimeters. Mix those up and your answer is wrong by a factor
 of a hundred. Convert before you calculate, not after.
 
-## Plotting it
+## How do you plot data on a graph?
 
 Two axes, one for each quantity. The horizontal axis is usually the thing
 you measured as you went along — time. The vertical axis is what you
@@ -53,7 +50,7 @@ Notice where the line starts. At zero seconds, the distance is zero.
 This line goes through the origin, and that turns out to mean something
 very specific.
 
-## The gradient
+## What is the gradient of a line?
 
 The steepness of that line is a **rate**. It is called the gradient, and
 it is the rise over the run: the change in $y$ divided by the change in
@@ -73,7 +70,7 @@ Here is the important bit. **A gradient only means something if you
 say what the axes are.** Distance per time is a speed. Distance per
 distance is nothing at all. Always say what your gradient is.
 
-## Direct proportion
+## What is direct proportion?
 
 Now the pattern that straight line made. When distance is directly
 proportional to time, the graph is a straight line through the origin. We
@@ -88,7 +85,7 @@ That gives you a test you can run on any data set. Calculate $y/x$
 for a couple of points. If the answers come out the same, it is directly
 proportional. If they do not, it is not.
 
-## Inverse proportion
+## What is inverse proportion?
 
 The other kind you will meet is **inverse proportion**. Two quantities are
 inversely proportional when their product stays the same — when $y$ is
@@ -112,7 +109,7 @@ down steeply, then flattens off.
 You can spot it from the table as well. Double one column and the
 other one halves. The product of the two columns never changes.
 
-## Three mistakes to catch
+## What are three mistakes to catch?
 
 **That a steeper graph always means a bigger quantity.** It does not. The
 gradient depends on the axes you chose. Plot centimeters instead of meters
@@ -125,7 +122,7 @@ You want the best-fit line, not a zig-zag through every single point.
 line itself, well apart. Take the very top and the very bottom of a
 curve and you will get a number that means nothing.
 
-## Worked example
+## How do you calculate a gradient?
 
 A sprinter. At two seconds she has run ten meters. At four seconds,
 twenty meters. At six seconds, thirty meters. Plot it, and find the

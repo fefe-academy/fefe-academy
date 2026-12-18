@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Geology and biology share a record. Here is how life is classified, how much of it we have named, and why the gap between the two is a geological problem."
 ---
-Geology and biology are not separate subjects. They share a single archive, and the record of the rocks is also the record of the life, and the classification of that life is the tool that makes the record readable.
+How are geology and biology connected in the case for conservation? They are not separate subjects: they share a single archive, the record of the rocks is also the record of the life, and the classification of that life is the tool that makes the record readable.
 
 This lesson joins the two, because the case for conservation has a geological dimension that is usually left out.
 
-## The ranks
+## What are the main taxonomic ranks?
 
 **Taxonomy** is the science of naming, defining and classifying groups of organisms, and the principal ranks in modern use are domain, kingdom, phylum, class, order, family, genus and species.
 
@@ -26,7 +26,7 @@ The **species** is the real unit of conservation, and the definition that matter
 
 That definition has real limits, and the limits are where the conservation arguments get difficult.
 
-## How much of life has been named
+## How much of life has been named?
 
 The number is the one that makes the case.
 
@@ -36,7 +36,7 @@ For fungi the estimates run from 1.5 to 3 million, against about 75,000 describe
 
 The named fraction is small, and it is smallest exactly where the diversity is largest.
 
-## The state of the populations
+## What is the state of the populations?
 
 The measurements of decline come from the **IUCN Red List**, and about 40 percent of the 40,177 species assessed with its criteria are listed as threatened with extinction, which is a total of 16,119.
 
@@ -44,7 +44,7 @@ The **Living Planet Index** tracks average abundance of monitored vertebrate pop
 
 The projections are stark.
 
-## The geological dimension
+## What is the geological dimension of conservation?
 
 This is where the geology comes back in, and the connection is stronger than most people realize.
 
@@ -60,7 +60,7 @@ The **rock record** is the archive of the previous five mass extinctions, and ea
 
 **Freshwater** is the second pivot. Only 0.3 percent of the Earth's water is in rivers, lakes and reservoirs, and rivers are the habitat of a large fraction of the species, and a river is a geological system with a channel, a gradient and a sediment load.
 
-## Worked calculation: the species-area relationship
+## How do you calculate with the species-area relationship?
 
 Here is the calculation that ties conservation back to geography.
 
@@ -74,7 +74,7 @@ $S$ is the number of species, $A$ is the area, $c$ is a constant and $z$ is the 
 
 The exponent $z$ is the interesting parameter, and it is typically between 0.15 and 0.35 for different groups and different regions, and it is larger for more isolated regions and for more mobile groups.
 
-### Worked calculation
+### How do you apply the species-area equation?
 
 Take a region where a 100 square kilometer reserve holds 200 species, with $z = 0.25$.
 
@@ -92,7 +92,7 @@ $S = 238 \times 1.1 = 262$, and $262 = 63.2 A^{0.25}$, and so $A^{0.25} = 4.146$
 
 A 10 percent gain in species needed a further 95 square kilometers, and the returns diminish sharply.
 
-### Worked calculation: the extinction debt
+### How do you calculate extinction debt?
 
 Now the calculation that makes the conservation case quantitative.
 

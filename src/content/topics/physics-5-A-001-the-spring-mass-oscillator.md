@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "A mass on a spring is the simplest oscillator there is, and its period depends on the mass and the spring, and on nothing else."
 ---
-A spring, a mass and a wall are the three ingredients of the most-studied
-oscillator in physics. What comes out of it is a formula you can hold
-in your head: the period of a mass on a spring depends on the mass and the
-spring constant, and on nothing else at all.
+What determines the period of a mass on a spring? A spring, a mass and a wall are the three ingredients of the most-studied oscillator in physics, and the formula that comes out is one you can hold in your head: the period depends on the mass and the spring constant, and on nothing else at all.
 
 A car suspension and a tuning fork and every molecule in a solid are
 all versions of the same machine.
 
-## The restoring force
+## What does the restoring force mean?
 
 **Simple harmonic motion is the motion of a particle whose acceleration is
 always directed toward a fixed point and whose magnitude is proportional
@@ -53,7 +50,7 @@ $$
 
 For a 0.50 kg mass on a 200 N/m spring it comes out at 2.45 cm.
 
-## Getting the period
+## How can you find the period?
 
 Newton's second law says the net force equals the mass times the
 acceleration. Putting the two together:
@@ -81,7 +78,7 @@ That result is remarkable for what it does not contain. **The period of
 a spring-mass oscillator does not depend on the amplitude.** Push the mass
 twice as far and it takes exactly the same time to come back.
 
-### Worked calculation
+### How is the oscillator's energy calculated?
 
 A 0.50 kg mass hangs from a spring with a spring constant of 200 N/m.
 
@@ -105,7 +102,7 @@ This is why a spring is a poor clock and a good sensor. It is why
 the bathroom scale is a spring, and it works because $k$ is known
 precisely.
 
-## The energy of the oscillator
+## How much energy does the oscillator have?
 
 The energy of a mass on a spring is easy to write down and easy to
 picture. The kinetic energy is
@@ -133,7 +130,7 @@ ever reaches. The total energy of the oscillator is fixed at
 $\frac{1}{2}kA^2$, and it is all kinetic at the equilibrium point and all
 potential at the turning points.
 
-### Worked calculation
+### How do you calculate the oscillator's total energy?
 
 With the same 0.50 kg mass on the same 200 N/m spring, released from
 0.10 m:
@@ -152,7 +149,7 @@ $$
 It also follows that $v_{max} = \omega A = 20 \times 0.10 = 2.0$ m/s,
 which is the same number arrived at in a different way.
 
-## The energy at any point
+## How much energy is present at any point?
 
 The two energies can be worked out anywhere in the swing, and they
 always add back to 1.0 J. At 0.06 m from equilibrium the speed is
@@ -165,14 +162,14 @@ The kinetic energy there is $\frac{1}{2}(0.50)(1.6)^2 = 0.64$ J, and
 the elastic energy is $\frac{1}{2}(200)(0.06)^2 = 0.36$ J, and the two add
 to 1.00 J.
 
-## What the formula cannot tell you
+## What is missing from the formula?
 
 The equation of motion has no friction in it, and a real spring does,
 so a real oscillator loses amplitude and stops. The frequency hardly
 changes while it dies away, which is why a struck tuning fork stays on the
 same note as it fades.
 
-## Resonance: pushing at the right frequency
+## What happens if you push at the right frequency?
 
 If you drive the mass with a periodic force at a frequency close to
 the natural frequency $\omega$, the amplitude of the motion grows

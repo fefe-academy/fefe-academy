@@ -10,15 +10,13 @@ video: null
 duration: null
 cover: "The pull that everybody imagines as a one-way thing, and what happens when you look at both ends of it."
 ---
-Drop a ball, and the Earth pulls it down. The Earth moves too.
-It moves a little. If you could watch closely enough, you would
-see that the ball pulls the Earth towards it by exactly the same amount.
+What happens when you drop a ball? The Earth pulls it down, and the Earth moves too. It moves a little. If you could watch closely enough, you would see that the ball pulls the Earth towards it by exactly the same amount.
 
 That sounds like a small detail. It is not. This is about
 gravity being a two-way interaction, and why that makes it a different
 kind of force from the contact forces.
 
-## The rule
+## What is the rule for gravity?
 
 
 $$
@@ -31,9 +29,9 @@ the universe attracts every other one.
 
 The "two-way" part is not optional. **The force that mass A
 exerts on mass B is exactly equal to the force that mass B exerts on
-mass A.** And same size, opposite direction.
+mass A.** Same size, opposite direction.
 
-## Why the Earth barely moves
+## Why does the Earth barely move?
 
 Here is the puzzle. If the ball pulls the Earth as hard as the
 Earth pulls the ball, why does one fall and the other not?
@@ -67,9 +65,9 @@ The Earth gets $2.0 \times 10^{13} / 6.0 \times 10^{24} = 3.3 \times
 10^{-12}$ m/s², the change in the Earth's speed in that instant, and it is
 unimaginably small.
 
-## The same law, both directions
+## Is the law the same in both directions?
 
-Here is the point. **The law is the same in both directions.** And
+Here is the point. **The law is the same in both directions.** 
 $F = Gm_1m_2/r^2$ is symmetric in $m_1$ and $m_2$. You cannot tell
 from the equation which mass is doing the pulling.
 
@@ -78,7 +76,7 @@ kilograms, and the ball pulls the Earth up with a force of exactly two
 trillion kilograms. Both are true. The Earth moves about ten
 million times less, because it is that much more massive.
 
-### Worked example
+### How do you calculate the reaction force and acceleration?
 
 The Earth pulls on a person of mass seventy kilograms with a force of
 about 686 N. With what force does that person pull on the Earth, and
@@ -100,12 +98,12 @@ $a = 686/(6.0 \times 10^{24}) = 1.1 \times 10^{-22}$ m/s².
 would take about four thousand years to move one meter under it, and it
 moves the other way anyway, because it is going round the Sun.
 
-## Why this is different from the contact forces
+## How is gravity different from contact forces?
 
 Here is the distinction that makes gravity special.
 
 Friction, tension, the normal force — **all of them need the two
-objects to touch.** And they are contact forces, and contact forces are
+objects to touch.** They are contact forces, and contact forces are
 usually much stronger than gravity is at the scales we live at.
 
 Gravity is different in kind. It acts across empty space, with
@@ -117,7 +115,7 @@ It is a **fundamental interaction**: one of the four forces in
 physics, alongside the electromagnetic force and the two nuclear forces.
 The other three are not fundamental, and emerge from deeper physics.
 
-## The strength of the weakest force
+## How strong is the weakest force?
 
 Here is a number worth sitting with. Take two electrons. The
 electrical repulsion between them is enormous next to their gravitational
@@ -134,7 +132,7 @@ Gravity becomes the dominant force only at the scale of astronomical
 bodies. It is what holds the planets in orbit, the stars together,
 and the galaxies together.
 
-## The Earth moves around the Sun, not the other way round
+## Why does Earth orbit the Sun, not vice versa?
 
 Here is the thing that the two-way idea settles, and it is worth
 being careful with, because the usual picture gets it backwards.

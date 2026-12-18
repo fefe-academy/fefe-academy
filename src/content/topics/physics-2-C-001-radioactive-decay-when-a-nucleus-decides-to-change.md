@@ -10,27 +10,26 @@ video: null
 duration: null
 cover: "You can never predict when a single atom will decay. You can predict, exactly, how long it takes for half of them to go."
 ---
-Here is a strange fact, and it is worth sitting with before any
-arithmetic.
+What makes radioactive decay random yet predictable? **You cannot predict when any particular atom will decay.** You can predict, precisely, how long it takes for half of a large number of them to decay—a strange fact worth sitting with before any arithmetic.
 
-**You cannot predict when any particular atom will decay.** And you
+**You cannot predict when any particular atom will decay.** You
 can predict, precisely, how long it takes for half of a large number of
 them to decay.
 
 This is about radioactive decay, and what it means for something
 random to be predictable.
 
-## What decay is
+## What is radioactive decay?
 
 **Radioactive decay is the process by which an unstable atomic
-nucleus loses energy by radiation.** And a material full of unstable
+nucleus loses energy by radiation.** A material full of unstable
 nuclei is considered radioactive.
 
 **Three of the most common types of decay are alpha, beta, and gamma
-decay.** And the weak force is responsible for beta decay, and the other
+decay.** The weak force is responsible for beta decay, and the other
 two are governed by the electromagnetic and nuclear forces.
 
-**There are names for the two ends of the process.** And **the
+**There are names for the two ends of the process.** **The
 decaying nucleus is the parent radionuclide (or parent radioisotope)**,
 and the process produces at least one daughter nuclide. Except for
 gamma decay or internal conversion from a nuclear excited state, the
@@ -38,18 +37,18 @@ decay is a nuclear transmutation resulting in a daughter with a
 different number of protons or neutrons (or both). When the protons
 change, a different element is created.
 
-**Radioactive decay is chemistry in disguise.** And a uranium atom
+**Radioactive decay is chemistry in disguise.** A uranium atom
 decays and the daughter is thorium, and the element has changed.
 
-## The randomness
+## Why is radioactive decay random?
 
 Now the strange part.
 
 **Radioactive decay is a random process at the level of single
-atoms.** And according to quantum theory, it is impossible to predict
+atoms.** According to quantum theory, it is impossible to predict
 when a particular atom will decay, however long it has existed.
 
-**This is not a failure of measurement.** And it is not that we do
+**This is not a failure of measurement.** It is not that we do
 not know enough. The nucleus simply has no clock inside it that says
 when.
 
@@ -57,26 +56,26 @@ when.
 can be expressed as a decay constant or a half-life.**
 
 **Here is the resolution: the randomness is in the individual case
-and the law is in the collective.** And you cannot say which half decays
+and the law is in the collective.** You cannot say which half decays
 first, and you can say with great precision how many will have decayed
 by a given time.
 
-## Half-life
+## What is a half-life?
 
 The half-life makes this usable.
 
 **The half-life is the time it takes for half of the nuclei in a
-sample to decay.** And after one half-life half remain, after two a
+sample to decay.** After one half-life half remain, after two a
 quarter, after three an eighth.
 
 **The half-lives of radioactive isotopes have a huge range: from
 nearly instantaneous to far longer than the age of the universe.**
 
 **The arithmetic is always the same, and it always starts from a
-half.** And wait one half-life and you have half left, wait a second and
+half.** Wait one half-life and you have half left, wait a second and
 you have a quarter.
 
-**This is how you date things.** And you measure how much is left,
+**This is how you date things.** You measure how much is left,
 work back through the half-lives, and that is the age. **Carbon-14
 has a half-life of about 5,730 years, which is why it dates wood a few
 thousand years old but not an oil well.**
@@ -99,7 +98,7 @@ $$
 $A$ is the activity, the number of decays each second, so a short
 half-life means a large $\lambda$.
 
-### Worked example
+### How do you work through a half-life example?
 
 A sample contains 800 atoms of a radioactive isotope whose half-life
 is 10 days. How many are left after 30 days, and what is the activity
@@ -122,7 +121,7 @@ per day, so $A = 0.0693 \times 100 = 6.93$ decays a day.
 start, because it fell by the same factor as the number of atoms, and
 800 atoms at 0.0693 per day is 55 decays a day at the start.
 
-## The half-life says nothing about any single atom
+## Does half-life say anything about a single atom?
 
 It does not, because each nucleus decays on its own schedule, and
 the half-life is a statement about the crowd and not about any member
@@ -130,7 +129,7 @@ of it. You cannot tell from outside which atoms are about to go.
 It describes a large sample well and a single atom badly, and
 the way to measure it is to watch a lot of atoms at once.
 
-## Where the radioactivity comes from
+## Where does radioactivity come from?
 
 There is a second reason to know about this, with nothing to do with
 dating.
@@ -138,7 +137,7 @@ dating.
 **There are 28 naturally occurring chemical elements on Earth that
 are radioactive, consisting of 35 radionuclides (seven elements have two
 different radionuclides each) that date from before the formation of the
-Solar System.** And these 35 are the primordial radionuclides.
+Solar System.** These 35 are the primordial radionuclides.
 
 **Well-known examples are uranium and thorium, and also naturally
 occurring long-lived radioisotopes such as potassium-40.**
@@ -153,7 +152,7 @@ decay chains**, so a uranium atom is not the end of the story: it decays
 into a chain of daughters, each with its own half-life, ending in stable
 lead.
 
-## Background radiation and dose
+## What are background radiation and dose?
 
 Every living thing is being irradiated all the time, by cosmic rays,
 by radon gas coming out of the ground, and by the potassium in its own

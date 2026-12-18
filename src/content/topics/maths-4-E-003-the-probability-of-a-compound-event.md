@@ -8,19 +8,19 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Some events happen in stages and some stages depend on each other. And the difference decides whether you multiply probabilities or add them."
+cover: "Some events happen in stages and some stages depend on each other. The difference decides whether you multiply probabilities or add them."
 ---
-A **compound event** is any event made of two or more simpler events happening together or in sequence, and getting the probability right means being careful about one thing. It is whether the stages are independent of each other or whether what happens at one stage changes the chances at the next.
+What must you be careful about when calculating the probability of a **compound event**? It is any event made of two or more simpler events happening together or in sequence, and getting the probability right means being careful about one thing: whether the stages are independent of each other or whether what happens at one stage changes the chances at the next.
 
 This is the single distinction that separates the right answer from the plausible one, and the two mistakes it generates are the two most common errors in applied probability.
 
-## Independent and dependent
+## What makes events independent or dependent?
 
 Two events are **independent** when the probability of one is unaffected by whether the other happens, and **dependent** otherwise. The test is not something you argue about, it is something you check.
 
 A fair coin and a fair die are independent because the die cannot see the coin. Two draws from a bag without replacement are dependent because the first draw changes what is in the bag.
 
-### Worked calculation: the same question, two ways
+### How can you calculate the same question two ways?
 
 A bag holds 4 red and 6 blue counters, and two are drawn at random without replacement. We want the probability of drawing one of each.
 
@@ -30,7 +30,7 @@ The second way is to use combinations. There are $\binom{10}{2} = 45$ pairs of c
 
 The mistake would be to write $\frac{4}{10} \times \frac{6}{10} = 0.24$, which treats the draws as independent when they are not.
 
-## The general rule for a sequence
+## What is the general rule for a sequence?
 
 For a sequence of stages $A$, $B$, $C$, the multiplication rule is:
 
@@ -40,17 +40,17 @@ $$
 
 When the stages are independent every conditional probability collapses to the plain one, and the product of the individual probabilities is the answer. When they are dependent you must work out the conditional probability at each step.
 
-## Events that are not independent
+## What happens when events are not independent?
 
 Sometimes the dependence goes the other way, and the first event changes the probability of the second by a mechanism you can write down. A shelf has three good batteries and one faulty one, and you take two at random. The probability the second is good depends on what the first was.
 
-### Worked calculation: without replacement, done properly
+### How do you calculate without replacement properly?
 
 A bag holds 3 good and 1 faulty battery. You want the probability that both of the two you take are good. The first draw is good with probability $\frac{3}{4}$, and then, given that, the second is good with probability $\frac{2}{3}$, and the product is $\frac{3}{4} \times \frac{2}{3} = \frac{1}{2}$.
 
 The wrong answer, treating the draws as independent, would be $\left(\frac{3}{4}\right)^2 = 0.5625$, and it is too big, because the chance of a good second draw is worse after a good first draw than the average.
 
-## The laws of the alternatives
+## What are the laws for at least one?
 
 There are two laws for "at least one" that save a lot of work.
 
@@ -62,17 +62,17 @@ $$
 
 The second is often much easier, and it is the standard technique for reliability questions.
 
-### Worked calculation: reliability
+### How do you calculate reliability?
 
 A system has two components in series, and the first works 90% of the time and the second 95% of the time, and the system works only if both work. The probability that the system fails is the probability that at least one fails, and the probability that neither fails is $0.9 \times 0.95 = 0.855$ if the two failures are independent. The probability the system works is 85.5%.
 
 If the components are in parallel, so the system works if either one works, then the probability it fails is $0.1 \times 0.05 = 0.005$, and the system works 99.5% of the time. The comparison is the whole point: series systems are limited by their weakest part and parallel systems by their best.
 
-## Conditional probability in reverse
+## What is conditional probability in reverse?
 
 There is a third kind of compound question, the one where you are given the outcome and asked about the cause. That is the subject of the next unit, because it needs the total probability theorem and Bayes' theorem.
 
-## Where this is used
+## Where are compound event probabilities used?
 
 Reliability engineering is built on this. A car with an engine and a transmission in series is only as reliable as the worse of the two, and a car with two braking circuits in parallel is far safer, and the design of aircraft systems is a long argument about which arrangement to use where.
 

@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A good experiment is a machine for eliminating explanations other than yours. Here is how to build one, and the mistakes that ruin it."
 ---
-An experiment is not a demonstration. A demonstration shows you that something happens, and an experiment shows you that this specific thing, and not something else, is what is going on.
+What is the difference between an experiment and a demonstration? An experiment is not a demonstration: a demonstration shows you that something happens, and an experiment shows you that this specific thing, and not something else, is what is going on.
 
 The difference between the two is entirely in the controls.
 
-## Variables: what you change, what you measure, what you keep the same
+## What do you change, measure, and keep the same?
 
 Every experiment has three kinds of variable, and getting them straight is most of the work.
 
@@ -36,7 +36,7 @@ A classroom experiment on plant growth might have these variables.
 
 Every entry in the controlled row is there for a reason, and if you cannot say what a variable is doing there, it does not belong there.
 
-## The control group
+## What is a control group?
 
 The **control group** is the group that receives no treatment, and it gives you a baseline to compare against, and without it you have no way of knowing whether your result means anything.
 
@@ -48,7 +48,7 @@ A **positive control** is a group given something known to work, and it tells yo
 
 This is the part people leave out, and it is the part that makes an experiment trustworthy.
 
-## Repeats, randomizing and blinding
+## What are replication, randomization, and blinding?
 
 Three more design decisions separate a good experiment from a bad one.
 
@@ -60,7 +60,7 @@ Three more design decisions separate a good experiment from a bad one.
 
 A **double-blind** design blinds both the person setting up the experiment and the person measuring it.
 
-### Worked calculation: the size of the effect you need to detect
+### How do you calculate the effect size to detect?
 
 Here is where the design and the statistics meet, and it is worth doing once to see why sample sizes are so often frustratingly large.
 
@@ -90,7 +90,7 @@ A 1 centimeter effect needs 36 plants per group, four times as many, and a half 
 
 The lesson is that **halving the effect you hope to detect quadruples the work**. This is why a study that finds nothing may have simply been too small, and it is the reason that the same experiment done twice with different sample sizes can give different answers.
 
-## What counts as a fair test
+## What makes an experiment a fair test?
 
 There are a few more rules that make the difference between a fair test and an unfair one.
 
@@ -104,7 +104,7 @@ You should **randomize the order** as well as the assignment, and if you measure
 
 You must **record everything**, including the things that went wrong, and a lab notebook that records the tube that cracked is more useful than one that does not.
 
-## The result and the honesty
+## How should you report the result honestly?
 
 Then there is the moment of reporting, and this is where the design pays off or does not.
 
@@ -112,7 +112,7 @@ The result is not just the number, it is the number **with its uncertainty attac
 
 You must be honest about what the experiment can and cannot support, and the classic errors are claiming causation from a comparison that did not control something, and generalizing from 12 plants in one classroom to all plants everywhere, and stopping when the numbers look good.
 
-The honest sentence sounds like this. "Adding fertilizer increased mean height in this class of plants from 14.2 to 16.8 centimeters, and the difference is larger than the variation within the groups." And it does not say that fertilizer always works, because 12 plants in one room cannot tell you that.
+The honest sentence sounds like this. "Adding fertilizer increased mean height in this class of plants from 14.2 to 16.8 centimeters, and the difference is larger than the variation within the groups." It does not say that fertilizer always works, because 12 plants in one room cannot tell you that.
 
 ## Your turn
 

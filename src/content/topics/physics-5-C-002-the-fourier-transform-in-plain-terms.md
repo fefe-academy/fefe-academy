@@ -10,18 +10,14 @@ video: null
 duration: null
 cover: "The mathematical prism that takes a chord apart into its pitches, and turns a stubborn integral into a multiplication."
 ---
-Every musical chord played on a piano is a mixture of frequencies, and your ear
-takes that mixture apart without being told how. The mathematics that
-describes the taking-apart is the Fourier transform, and it is the same
-tool that lets a radio engineer find one station in a crowded band, and
-that lets a chemist identify a molecule from the light it emits.
+What is the Fourier transform? Every musical chord played on a piano is a mixture of frequencies, and your ear takes that mixture apart without being told how. The mathematics that describes the taking-apart is the Fourier transform, and it is the same tool that lets a radio engineer find one station in a crowded band and that lets a chemist identify a molecule from the light it emits.
 
 The transform was invented to solve a practical problem. In 1822
 Joseph Fourier claimed that any function, whether continuous or
 discontinuous, can be expanded into a series of sines. The claim was
 scoffed at by the mathematicians of his day, and he was right.
 
-## The idea
+## What is the Fourier transform?
 
 **The Fourier transform is an integral transform that takes a function as
 input and outputs another function describing the extent to which various
@@ -54,13 +50,13 @@ $$
 The two together say that every function can be reconstructed exactly
 from its components, provided the transform converges.
 
-## Why it is useful
+## Why is the Fourier transform useful?
 
 The reason engineers love it is that arithmetic in one domain becomes
 something different in the other.
 
 **The convolution theorem says that the Fourier transform of the
-convolution of two functions is the product of their transforms.** And the
+convolution of two functions is the product of their transforms.** The
 convolution is defined by
 
 $$
@@ -87,7 +83,7 @@ $$
 In the sciences that has a plain meaning: the Fourier transform
 preserves the energy of the original quantity.
 
-## Worked calculation: the spectrum of a pulse
+## How do you calculate the spectrum of a pulse?
 
 Take the simplest possible signal, a rectangular pulse of height 1 and
 width $\tau$, so that $f(x) = 1$ for $|x| < \tau/2$ and zero elsewhere.
@@ -101,7 +97,7 @@ $$
 That has the recognizable shape of the sinc function, and its zeros
 fall at $\xi = 1/\tau$, $2/\tau$, $3/\tau$, and so on.
 
-### What the numbers say
+### What do the numbers say about pulse width?
 
 For a pulse of width 1 millisecond, the first zero in the spectrum is
 at
@@ -119,7 +115,7 @@ needs a wide bandwidth, and a wide bandwidth is what lets a system carry
 a lot of information, and it is also what limits how fast a signal can
 change.
 
-### An energy check
+### Does the Fourier transform preserve energy?
 
 A rectangular pulse of height 1 and width $\tau$ has energy
 $\int |f|^2 dx = \tau$. Parseval says the same number must come out of
@@ -132,7 +128,7 @@ $$
 That identity is a standard result, and it is the conservation of
 energy written in two languages.
 
-## The uncertainty principle hiding inside
+## Where is the uncertainty principle hiding inside?
 
 There is a deep reason the transform is so powerful, and it is a limit
 rather than a formula.
@@ -157,7 +153,7 @@ that constant taken into account, the same inequality becomes the
 Heisenberg uncertainty principle. It is the same statement: sharp
 position means broad momentum, always.
 
-## The discrete version
+## What is the discrete version of the Fourier transform?
 
 Real data does not come as continuous functions. A sampled signal
 of $N$ points has a discrete Fourier transform, computed by the fast

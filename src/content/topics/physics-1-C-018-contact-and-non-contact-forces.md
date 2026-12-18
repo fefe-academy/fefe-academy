@@ -11,11 +11,9 @@ duration: null
 exerciseSheet: "/exercises/episode-018-contact-and-non-contact-forces.pdf"
 cover: "The one question that sorts every force into one of two kinds, and why a magnet can pull across a gap."
 ---
-Put a magnet on a table and slide a paperclip towards it. Keep
-going. Keep going — until the paperclip lifts off the table and jumps
-to the magnet. Nothing ever touched it. Yet it moved.
+Does something have to touch for this to work? No. Put a magnet on a table and slide a paperclip towards it. Keep going, keep going until the paperclip lifts off the table and jumps to the magnet. Nothing ever touched it, yet it moved.
 
-## The one question
+## Does something have to touch for this to work?
 
 A force is a push or a pull. Now we sort forces using one
 question: **does something have to touch for this to work?**
@@ -32,7 +30,7 @@ That is the whole distinction — and there is a very good reason it
 matters. **You can only feel a contact force with your hand**, because
 your hand has to be part of the contact.
 
-## The contact forces
+## What are the contact forces?
 
 **Friction** is a force that opposes the sliding motion of two
 surfaces in contact. It acts exactly opposite to the movement, and it
@@ -47,20 +45,20 @@ moving through it. It always points perpendicular — straight out at
 right angles to the surface. Your feet push down on the floor, and the
 floor pushes straight back up.
 
-## The non-contact forces
+## What are the non-contact forces?
 
 **Gravity** is the attraction between masses. The one that keeps
 the planets in orbit and your coffee in its cup.
 
-**Magnetism.** And a magnetic field runs out from a magnet, and it
+**Magnetism.** A magnetic field runs out from a magnet, and it
 lets objects attract or repel each other across a gap. Opposite poles
 attract; like poles repel.
 
-**Static electricity.** And rub a ruler on your hair and it picks up
+**Static electricity.** Rub a ruler on your hair and it picks up
 bits of paper. Charges with the same sign push each other apart;
 charges with opposite signs pull each other together.
 
-### The pull, in numbers
+### How do you write gravity's pull in numbers?
 
 Gravity is the non-contact force you meet first, and it is worth
 putting numbers on it. There are two ways to write it, and which one
@@ -87,7 +85,7 @@ kilograms, $r$ is the distance between their centers in meters, and $G$
 is the gravitational constant. The $r^2$ in the bottom is the part to
 remember: double the distance and the pull drops to a quarter.
 
-### Worked example
+### How do you calculate a person's weight on Earth?
 
 What is the weight of a person of mass 60 kg on Earth, where
 $g = 9.8$ m/s²?
@@ -104,7 +102,7 @@ $g = 9.8$ m/s²?
 which is what a bathroom scale would show them, and it is a force, so it
 belongs in newtons.
 
-## Why the paperclip jumps
+## Why does the paperclip jump?
 
 Let's go back to that paperclip, because it deserves a proper
 explanation.
@@ -119,7 +117,7 @@ smaller — so as the clip slides in, it speeds up. It jumps.
 No contact at any point in that story. This is the first force in
 the course that clearly acts across empty space.
 
-## Fields: the forces that reach across a distance
+## How do fields carry forces across a distance?
 
 Gravity and the electrostatic force do not need to touch, and the way
 they manage it is with a field. A gravitational field is the region
@@ -138,11 +136,11 @@ magnet there is a magnetic field, and the paperclip above reaches into it
 and finds a pull waiting for it. Around a charged ruler there is an
 electric field, and that is what lifts your hair.
 
-Fields also let you ask a sharper question than "does it touch?" And
+Fields also let you ask a sharper question than "does it touch?" 
 how strong is the field here? How does it change as you move? The
 answer is a number, measured in newtons per kilogram for gravity.
 
-## The two lists
+## Which forces are contact and which are non-contact?
 
 **Contact:** friction, tension in a rope, the normal force, buoyancy,
 air resistance, and the grip between a tire and the road.

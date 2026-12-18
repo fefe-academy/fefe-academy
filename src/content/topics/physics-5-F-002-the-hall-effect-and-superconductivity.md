@@ -10,16 +10,11 @@ video: null
 duration: null
 cover: "A voltage that appears across a conductor for no reason other than a magnetic field, and the matter that loses its resistance entirely below 4.2 kelvin."
 ---
-Run a current along a piece of metal and put a magnetic field across it, and a
-voltage appears across the metal in the direction perpendicular to both. 
-that voltage was found in 1879 by a graduate student named Edwin Hall, who
-was working on the electromagnetic theory of James Clerk Maxwell, and his
-measurements were an experimental tour de force, published under the name
-"On a New Action of the Magnet on Electric Currents".
+What happens when you run a current along a piece of metal and put a magnetic field across it? A voltage appears across the metal in the direction perpendicular to both. That voltage was found in 1879 by a graduate student named Edwin Hall, who was working on the electromagnetic theory of James Clerk Maxwell, and his measurements were an experimental tour de force, published under the name "On a New Action of the Magnet on Electric Currents".
 
 Eighteen years before the electron was discovered.
 
-## The effect
+## What is the Hall effect?
 
 **The Hall effect is the production of a potential difference across an
 electrical conductor that is transverse to an electric current in the
@@ -43,7 +38,7 @@ That separated charge establishes an electric field that opposes
 further migration, so a steady potential is established as long as the
 charge flows.
 
-## The derivation
+## What is the derivation of the Hall effect?
 
 The charges feel the Lorentz force
 
@@ -83,7 +78,7 @@ The sign of the Hall coefficient tells you the sign of the charge
 carriers: negative means electrons carry the current, positive means
 holes.
 
-### Worked calculation: the carrier density
+### How do you calculate the carrier density?
 
 A copper sample carries 5.0 A in a magnetic field of 0.80 T, and the
 Hall voltage across it is 0.62 mV, and the sample is 1.0 mm thick.
@@ -111,7 +106,7 @@ current sensing in power distribution, and as switches in keyboards.
 the sign of the Hall voltage in a semiconductor tells you which type of
 doping you have.
 
-## Superconductivity
+## What is meant by superconductivity?
 
 There is a state of matter in which the resistance simply vanishes.
 
@@ -129,7 +124,7 @@ at 2.2 K, without recognizing its significance.
 In subsequent decades it was observed in several other materials: tin
 and lead at 3.8 K and 7 K in 1913, and niobium nitride at 16 K in 1941.
 
-## The Meissner effect and the critical temperature
+## What are the Meissner effect and critical temperature?
 
 Formulating a theory of superconductivity was one of the hardest
 problems in physics during the 20th century. The breakthrough came
@@ -150,7 +145,7 @@ transition when cooled using liquid nitrogen, at only $T_c > 77$ K.
 that 77 K matters commercially, because liquid nitrogen boils at 77 K and
 is far cheaper and easier to handle than liquid helium.
 
-## What it is used for
+## What is the Hall effect used for?
 
 Superconducting magnets are some of the most powerful electromagnets
 known. They are used in MRI and NMR machines, in mass spectrometers, in

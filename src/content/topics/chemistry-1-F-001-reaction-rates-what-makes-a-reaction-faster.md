@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "Why a reaction speeds up when you warm it, and what a catalyst actually does."
 ---
-Left in a warm cupboard, the same reaction finishes in three hours. Left
-in a fridge, it takes three days.
+What makes a reaction faster? Temperature: left in a warm cupboard, the same reaction finishes in three hours; left in a fridge, it takes three days.
 
 Temperature does not change what the reaction produces. It changes how
 fast it gets there.
 
-## Measuring a rate
+## How do you measure a reaction rate?
 
 First, how you measure one.
 
@@ -43,11 +42,11 @@ the moment the thiosulfate is used up.
 **For most reactions, the rate decreases as the reaction proceeds**,
 because the reactants are being used up.
 
-## The four things that change a rate
+## What four things change a reaction rate?
 
 There are four levers, and every one of them is worth knowing.
 
-**Temperature.** And this one is the big one.
+**Temperature.** This one is the big one.
 
 **Concentration.** More concentrated reactants, faster reaction. The
 reason is collisions: more particles per unit volume means more
@@ -56,9 +55,9 @@ collisions per second.
 **Pressure**, for gases. This is really the same as concentration —
 squeezing a gas increases the concentration of the reacting particles.
 
-**Catalysts.** And that is the fourth.
+**Catalysts.** That is the fourth.
 
-## Temperature, and the barrier
+## How does temperature relate to the energy barrier?
 
 Here is why temperature matters so much, and it comes down to one
 idea.
@@ -78,17 +77,17 @@ Here is the picture. Picture the molecules as people trying to get over a
 fence to reach the products. The activation energy is the height of the
 fence.
 
-**At low temperature, almost nobody has enough energy to get over.** So
+**At low temperature, almost nobody has enough energy to get over.** 
 the reaction is slow.
 
 **At high temperature, more molecules have enough energy to get over, and
-more of them get over per second.** So the reaction is fast.
+more of them get over per second.** The reaction is fast.
 
 **That is the whole reason reaction rates increase with increasing
 temperature — because there is more thermal energy available to reach the
 activation energy necessary for breaking bonds between atoms.**
 
-## The Arrhenius equation
+## What does the Arrhenius equation show?
 
 There is a formula for it.
 
@@ -118,21 +117,21 @@ even without knowing $A$, the equation is enough to compare reactions.
 A reaction with a lower activation energy is more sensitive to
 temperature.
 
-## Catalysts
+## How do catalysts speed up reactions?
 
 Now the fourth lever, and the most misunderstood.
 
-**A catalyst speeds up a reaction without being used up.** And it does it
+**A catalyst speeds up a reaction without being used up.** It does it
 by **providing an alternative route with a lower activation energy.**
 
 **Here is the crucial detail: the catalyst lowers the barrier for the
-forward reaction AND the reverse reaction equally.** So the equilibrium
+forward reaction AND the reverse reaction equally.** The equilibrium
 position does not change at all. The reaction just gets there faster.
 
 **A catalyst cannot make an impossible reaction possible, and it cannot
 change the yield.** It can only change how quickly you get there.
 
-## The everyday examples
+## What everyday examples show reaction rates changing?
 
 **Enzymes in the body.** At body temperature, with the concentrations
 inside a cell, most reactions would be far too slow. Enzymes fix that by
@@ -145,7 +144,7 @@ nitrogen oxides and unburned hydrocarbons. **Platinum, palladium and
 rhodium catalyze their conversion into carbon dioxide, nitrogen and
 water**, which are far less harmful.
 
-**The iron in the Haber process.** **And the specific details of the Haber process are a good illustration:** finely divided iron is used because it has a large surface area, and the conditions are a high pressure of about 200 atmospheres, a temperature of about 450 °C, and a continuously removed product — because the equilibrium is not infinite.
+**The iron in the Haber process.** **The specific details of the Haber process are a good illustration:** finely divided iron is used because it has a large surface area, and the conditions are a high pressure of about 200 atmospheres, a temperature of about 450 °C, and a continuously removed product — because the equilibrium is not infinite.
 
 **Enzymes in washing powder.** The biological ones work at lower
 temperatures, so the wash uses less energy.

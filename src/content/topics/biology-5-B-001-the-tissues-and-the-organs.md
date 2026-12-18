@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "Four kinds of tissue build every animal that has ever lived, and the whole of histology is the study of how those four are arranged."
 ---
-Every animal body ever built, from a sponge to a human, is made of four kinds of tissue, and that is the deepest division in biology and the one that makes anatomy into histology.
+What four kinds of tissue make up an animal body? Every animal body ever built, from a sponge to a human, is made of four kinds of tissue, and that is the deepest division in biology and the one that makes anatomy into histology.
 
 The word "tissue" was introduced into anatomy by Xavier Bichat in 1801, and he distinguished 21 types of elementary tissue without a microscope, and later authors reduced that number to four.
 
 The four are epithelial, connective, muscle and nervous, and each of them is defined by how the cells are arranged and by what the cells are attached to.
 
-## Epithelial tissue
+## What is epithelial tissue?
 
 Epithelial tissue is the tissue of surfaces and linings, and it is made of cells that are packed shoulder to shoulder with very little extracellular material between them.
 
@@ -28,7 +28,7 @@ There are three basic shapes, and squamous, which is flat and thin and lines the
 
 The naming convention for a stratified epithelium, which is one in several layers, combines the shape of the cells at the free surface with the number of layers, and "stratified squamous keratinized" is the skin and "transitional" is the bladder, and the bladder one can stretch without tearing because it changes shape.
 
-## Connective tissue
+## What is connective tissue?
 
 Connective tissue is the odd one out, and its defining feature is that the cells are sparse and the extracellular matrix is abundant.
 
@@ -40,7 +40,7 @@ Bone is remarkable, and the hydroxyapatite gives it its hardness and the collage
 
 Adipose tissue is connective tissue too, and it stores 9 kilocalories per gram against 4 for carbohydrate, and that is what makes it the long-term energy store of the body.
 
-## Muscle tissue
+## What is muscle tissue?
 
 Muscle tissue is the tissue that contracts, and it comes in three kinds.
 
@@ -50,7 +50,7 @@ Cardiac muscle is also striated, but it is involuntary, and it has one or two nu
 
 Smooth muscle is not striated, and it is involuntary, and it is found in the walls of the gut, the blood vessels and the uterus, and it has a single nucleus and it works slowly and without fatigue.
 
-## Nervous tissue
+## What is nervous tissue?
 
 Nervous tissue is the tissue of communication, and it is made of neurons and glia.
 
@@ -60,7 +60,7 @@ The glia are more numerous than the neurons, and they do the work of supporting,
 
 The tissues combine into organs, and an organ is a structure with a specific shape made of several tissues working together, and the heart has all four, and the wall of the small intestine has all four.
 
-### Worked calculation
+### What does this worked calculation show?
 
 The geometry of an epithelium is worth doing, because it explains why diffusion alone can feed it.
 

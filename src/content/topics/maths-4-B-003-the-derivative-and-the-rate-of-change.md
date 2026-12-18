@@ -8,9 +8,9 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "The derivative is the slope of the tangent line, and it is also the speedometer of mathematics. And once you can do one, you can do them all."
+cover: "The derivative is the slope of the tangent line, and it is also the speedometer of mathematics. Once you can do one, you can do them all."
 ---
-If a straight line has a gradient, then a curve has a **tangent**, a line that just touches it at one point and stays on the same side. The derivative of a function at a point is the slope of that tangent line, and it is also the **instantaneous rate of change** of the function at that point.
+What is the derivative at a point? If a straight line has a gradient, a curve has a **tangent**, a line that just touches it at one point and stays on the same side; the derivative of a function at a point is the slope of that tangent line, and it is also the **instantaneous rate of change** of the function at that point.
 
 The two definitions are the same thing seen from two directions. The definition that makes it computable comes from the idea of a limit: take the slope of the secant line through two points on the curve, and let the second point slide towards the first:
 
@@ -20,13 +20,13 @@ $$
 
 This is the limit idea doing exactly what it was invented for.
 
-## The idea in ordinary words
+## What does the derivative mean in ordinary words?
 
 The derivative measures how much the output changes for a small change in the input, and the smaller the change you make in the input, the more precisely the answer describes the behavior right at that point.
 
 If you have ever driven a car, then you know the difference between your speedometer and your average speed. The speedometer is the derivative, because at every instant it reports the rate of change of your position with respect to time. The average speed over the whole journey is a secant slope, and the speedometer is the limit of those secant slopes.
 
-### Worked calculation: the derivative of a square
+### How do you calculate the derivative of a square?
 
 $f(x) = x^2$, and you want the derivative at $x = 3$. The difference quotient is:
 
@@ -36,7 +36,7 @@ $$
 
 Letting $h$ approach zero leaves 6. $f'(3) = 6$, and the general result is $f'(x) = 2x$.
 
-## The rules that make it routine
+## What rules make differentiation routine?
 
 You will never do the limit calculation in practice, because there are rules.
 
@@ -52,7 +52,7 @@ $$
 \frac{d}{dx} f(g(x)) = f'(g(x)) \cdot g'(x)
 $$
 
-### Worked calculation: the chain rule
+### How do you calculate with the chain rule?
 
 You want the derivative of $f(x) = (3x + 1)^4$. The chain rule says take the derivative of the outside and multiply by the derivative of the inside. The outside is $u^4$, whose derivative is $4u^3$, and the inside is $3x + 1$, whose derivative is 3.
 
@@ -60,15 +60,15 @@ $$
 f'(x) = 4(3x + 1)^3 \times 3 = 12(3x + 1)^3
 $$
 
-### Worked calculation: the product rule
+### How do you calculate with the product rule?
 
 $f(x) = x^2(3x + 1)$. $f'(x) = 2x(3x + 1) + x^2(3) = 6x^2 + 2x + 3x^2 = 9x^2 + 2x$.
 
-## Differentiating from first principles
+## How do you differentiate from first principles?
 
 The limit definition is the definition, and it is worth doing once completely so that the rules have something to rest on.
 
-### Worked calculation: from first principles
+### How do you differentiate x cubed from first principles?
 
 $f(x) = x^3$, and you want $f'(a)$. The difference quotient is:
 
@@ -80,7 +80,7 @@ Letting $h$ approach zero leaves $3a^2$, and so $f'(x) = 3x^2$.
 
 The pattern is worth noticing. The $h$ in the denominator is there to cancel one factor of $h$ in the difference, and everything that still contains an $h$ vanishes in the limit, and what is left is the derivative.
 
-## The derivative as a physical quantity
+## What does the derivative mean as a physical quantity?
 
 This is where the subject earns its place.
 
@@ -88,11 +88,11 @@ If $s$ is the position of an object along a line, then $\frac{ds}{dt}$ is its ve
 
 In chemistry, the rate of a reaction is $\frac{d\text{concentration}}{dt}$, and the whole of the rate equations is about derivatives. In electricity, $\frac{dV}{dt}$ is the current, because current is the rate of flow of charge. In biology, the rate of growth of a population is its derivative, and the logistic curve is the shape that growth takes when the population runs out of food.
 
-### Worked calculation: velocity from position
+### How do you calculate velocity from position?
 
 An object's position is $s(t) = 4t^2 + 3t$ meters. The velocity is $v(t) = 8t + 3$ m/s, and the acceleration is $a(t) = 8$ m/s². At $t = 2$ s the object is at $s = 22$ m and moving at 19 m/s.
 
-## Higher derivatives and curvature
+## How are higher derivatives related to curvature?
 
 Differentiating again gives the **second derivative**, and that measures how the slope itself is changing. A large positive second derivative means the graph is curving upward, and a large negative one means it is curving downward.
 
@@ -100,11 +100,11 @@ The second derivative also has a geometric meaning, because the radius of curvat
 
 The third derivative has a name too, the **jerk**, and it is the rate of change of acceleration, and it is why the transition at the end of a roller coaster ride can feel violent even when the acceleration itself is modest.
 
-## The chain rule and the physics of motion
+## How does the chain rule describe motion in physics?
 
 The chain rule is not just an algebraic trick, and the clearest demonstration is a change of units. If a car's speed is given in kilometers per hour and you differentiate with respect to time in hours, you get kilometers per hour, and if you change to meters per second the answer changes by a factor, and the chain rule is what keeps you straight.
 
-### Worked calculation: the chain rule with units
+### How do you use the chain rule with units?
 
 A projectile's height is $h(t) = 100 - 5t^2$ meters, and the velocity is $h'(t) = -10t$ m/s. At $t = 4$ s the projectile is falling at 40 m/s, which is 144 km/h.
 
@@ -116,7 +116,7 @@ $$
 
 The answer is 1 m/s per meter, which makes sense, because on the way down the speed and the height fallen are the same number.
 
-## The gradient of a curve in the sciences
+## How is a curve's gradient used in the sciences?
 
 The derivative is also how you find the fastest or the slowest point of a curve, by setting the derivative to zero. That is how you find the point of maximum efficiency of a solar panel, and the angle that maximizes the range of a projectile, and the temperature at which a reaction rate is greatest.
 

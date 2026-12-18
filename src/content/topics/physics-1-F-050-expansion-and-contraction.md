@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Why things get bigger when you heat them, and the three everyday jobs that depend on it."
 ---
-Take a metal ring. Put it over a metal ball. Now heat the ring. It gets
-bigger — and you can lift the ball straight out.
+What happens when you heat a metal ring? Take a metal ring. Put it over a metal ball. Now heat the ring. It gets bigger — and you can lift the ball straight out.
 
 That is not a party trick. It is a way of measuring temperature that
 worked for two thousand years, and it depends on exactly the same physics
 as a bridge expanding in the summer.
 
-## The definition
+## What are thermal expansion and contraction?
 
 **Thermal expansion is the tendency of matter to increase in size with
 increasing temperature.**
@@ -29,7 +28,7 @@ usually excluding phase transitions.
 In the other direction: substances usually contract as they cool, and
 that is called **thermal contraction**.
 
-## Why it happens
+## Why does thermal expansion happen?
 
 This is the part from the last lesson, applied.
 
@@ -45,7 +44,7 @@ expansion typically **increases** with temperature, because the higher
 thermal energy reduces the intermolecular forces further and allows
 greater atomic displacement.
 
-## The three coefficients
+## What are the three expansion coefficients?
 
 There are three ways a thing can get bigger, and each has its own
 coefficient.
@@ -71,7 +70,7 @@ $$
 
 The SI unit of thermal expansion is the **inverse kelvin**, K⁻¹.
 
-## Solids, liquids, gases
+## How do solids, liquids and gases expand?
 
 The differences between the three states are large.
 
@@ -100,7 +99,7 @@ temperature during a long freeze.
 extended periods of sub-zero weather.** Lakes do not freeze solid all the
 way through, and that is the reason.
 
-## A worked calculation: a bridge deck in summer
+## How do you calculate a bridge deck's summer expansion?
 
 A steel bridge deck is 100 m long on a 10 °C morning, and the
 coefficient of linear expansion of steel is $12 \times 10^{-6}$ K⁻¹.
@@ -120,7 +119,7 @@ which is 3.6 cm.
 a real expansion joint is a few centimeters wide. Doubling the
 temperature rise to 60 K would double the expansion to 7.2 cm.
 
-## What the equation cannot tell you
+## What can the equation not tell you?
 
 The equation uses one coefficient for the whole range, and the
 coefficient itself climbs as the metal gets hotter, so a very large
@@ -130,14 +129,14 @@ wants to lengthen by 3.6 cm and cannot builds a stress of
 $E \alpha \Delta T = 72$ MPa instead, and that is what cracks a pavement
 slab in July.
 
-## The hole gets bigger too
+## Does the hole get bigger too?
 
 The mistake that catches people is the hole. A plate with a hole
 cut in it expands exactly as if the hole were filled with more of the
 same metal, because the hole is part of the plate's shape. That is
 why a heated ring can clear a ball it would not clear when cold.
 
-## Why engineers care
+## Why do engineers care?
 
 Because a small expansion over a long distance is a large expansion.
 

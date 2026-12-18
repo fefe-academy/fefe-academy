@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The hydrosphere is the whole of the Earth's water, in every form and every place, and it is a closed system with a very fast turnover in some parts and an extremely slow one in others."
 ---
-The hydrosphere is the combined body of water on, under and above the surface of the planet, and it is the part of the Earth system that geology is most closely tied to, because water is the agent that does most of the work.
+What is the hydrosphere, and why is it the part of the Earth system most closely tied to geology? The hydrosphere is the combined body of water on, under and above the surface of the planet, and it is the part of the Earth system that geology is most closely tied to, because water is the agent that does most of the work.
 
 It is worth starting with the size of it, because the number is bigger than most people expect.
 
-## The inventory
+## How much water is there, and where is it?
 
 There are an estimated 1.386 billion cubic kilometers of water on Earth.
 
@@ -28,7 +28,7 @@ About $2 \times 10^{13}$ tonnes of the total is water vapor in the atmosphere at
 
 The oceans cover about 71 percent of the Earth's surface, an area of some 361 million square kilometers, and the average salinity is about 35 grams of salt per kilogram of seawater, or 3.5 percent.
 
-## The water cycle
+## How does the water cycle work?
 
 The hydrosphere is a closed system in the sense that the same water goes round and round, and the **water cycle**, or hydrologic cycle, is the description of that circulation.
 
@@ -38,7 +38,7 @@ The striking thing about the cycle is that it is fast at one end and slow at the
 
 The residence time is the number that matters for geology, because it sets how quickly a rock can affect the chemistry of the water passing through it, and how long a contaminant stays in the system.
 
-## Water and the rock
+## How does water interact with rock?
 
 Water is not a passive part of the system. It is the main agent of chemical weathering, and it dissolves rock.
 
@@ -52,7 +52,7 @@ Water also creates landforms, and it does it by three mechanisms: it dissolves r
 
 It transports everything soluble in the crust, and it is the mechanism that brings the dissolved components of the rock into the ocean, and it is what makes the ocean's salt content, which is the accumulated residue of billions of years of continental weathering.
 
-## Worked calculation: the residence time of a reservoir
+## How is a reservoir's residence time calculated?
 
 Here is the calculation that turns the inventory into a rate.
 
@@ -62,7 +62,7 @@ $$
 
 $\tau$ is the residence time, $V$ is the volume of the reservoir and $Q$ is the rate at which water passes through it.
 
-### Worked calculation
+### How do you calculate the ocean's residence time?
 
 Take the oceans: $V = 1.34 \times 10^9$ cubic kilometers, and the global annual discharge of water to the ocean from runoff, evaporation and groundwater together is about 46,000 cubic kilometers per year.
 
@@ -78,7 +78,7 @@ $\tau = 1.3 \times 10^{16} / 5 \times 10^{17} = 0.026$ years, which is about 9.5
 
 That contrast is the point: the same water does 30,000 years of ocean work and 9 days of atmospheric work, and the geological consequences of that difference are enormous.
 
-### Worked calculation: the salt in the sea
+### How is the salt in the sea calculated?
 
 Here is a check on the whole system.
 

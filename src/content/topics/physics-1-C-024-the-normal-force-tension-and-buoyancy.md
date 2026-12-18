@@ -11,15 +11,12 @@ duration: null
 exerciseSheet: "/exercises/episode-024-the-normal-force-tension-and-buoyancy.pdf"
 cover: "Three contact forces you meet every day and almost never think about, each doing something you would not expect."
 ---
-Stand on a bathroom scale and the scale pushes up on you. Put a
-book on a table and the table pushes up on the book. Put a ship in the
-sea and the sea pushes up on the ship. Three very different things — and
-the same force.
+What do a bathroom scale, a table and the sea have in common? Stand on a bathroom scale and the scale pushes up on you. Put a book on a table and the table pushes up on the book. Put a ship in the sea and the sea pushes up on the ship. Three very different things — and the same force.
 
 The subject here is three contact forces you meet every day and almost
 never think about: the normal force, tension and buoyancy.
 
-## The normal force
+## What is the normal force?
 
 It is the push from a surface that stops an object moving through it.
 
@@ -43,7 +40,7 @@ that is what it takes to hold it up. On a slope it is smaller, because
 part of the weight is pulling the book down the slope instead of into the
 floor.
 
-## Tension
+## What is tension?
 
 Tension has a rule just as strange as the normal force.
 
@@ -68,7 +65,7 @@ A spring is the same idea with a stretch in it. Pull a spring and it
 pulls back on you — harder the more you stretch it. That pull-back is
 the tension.
 
-## Buoyancy
+## What is buoyancy?
 
 This one surprises people most.
 
@@ -94,7 +91,7 @@ displaced, and $g$ is the field strength. The upthrust depends on
 the fluid and on how much of it you have pushed out of the way, and on
 nothing else about the shape of the object.
 
-### Worked example
+### How do you calculate upthrust and whether it floats?
 
 An object of mass 0.40 kg is lowered into water and displaces 0.00050
 m³. Water has a density of 1000 kg/m³ and $g = 9.8$ m/s². What is
@@ -113,7 +110,7 @@ The weight of the object is $0.40 \times 9.8 = 3.9$ N.
 *Step five, the check:* 4.9 N of upthrust against 3.9 N of weight, so there
 is 1 N of net force upward and the object floats.
 
-## The upthrust is the weight of the fluid you push out
+## Is upthrust the weight of the fluid displaced?
 
 That is exactly what it is: the upthrust on a submerged object equals
 the weight of the water it displaces. That is Archimedes' principle, and
@@ -132,7 +129,7 @@ volume of water of $m/\rho$ cubic meters, and for a 20 000 kg ship in
 seawater that is about 20 cubic meters — a small pond's worth of seawater
 lifted by nothing but Archimedes' principle.
 
-## Sink, float, or hang there
+## When does an object sink, float, or hang there?
 
 What happens when you drop something into a fluid? There are only
 three answers.
@@ -145,7 +142,7 @@ rises until it floats. Once it is floating, the upthrust is exactly
 equal to the weight — which is why a floating ship pushes exactly as much
 water as it weighs.
 
-**The third case is the interesting one.** And an object with exactly the
+**The third case is the interesting one.** An object with exactly the
 same density as the fluid neither sinks nor rises — it just hangs there. 
 a submarine can do that on purpose.
 

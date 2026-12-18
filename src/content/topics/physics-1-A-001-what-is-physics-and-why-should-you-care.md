@@ -11,16 +11,13 @@ duration: "4 min 38 s"
 exerciseSheet: "/exercises/episode-001-what-is-physics-and-why-should-you-care.pdf"
 cover: "What physics is, why it is worth your time, and what you are allowed to expect from the course."
 ---
-Physics is the science of how the universe behaves. It is not a list of
-formulas to memorize, and it is not a pile of facts to memorize either.
-It is a way of finding out what the world does, by making a guess and
-then going to check it.
+What is physics? Physics is the science of how the universe behaves. It is not a list of formulas to memorize, and it is not a pile of facts to memorize either. It is a way of finding out what the world does, by making a guess and then going to check it.
 
 Here is a question that sounds trivial and is not. You can
 answer it before you read a single page of physics, which is exactly
 what makes it worth starting with.
 
-## The two balls
+## What happens when two balls are dropped?
 
 Put two balls side by side, one heavy and one light, and drop them
 into the air from the same height at the same moment.
@@ -30,7 +27,7 @@ heavy one lands first, because it is heavier, and weight ought to
 matter. That answer has been the standard answer for about two
 thousand years, and it is wrong.
 
-## What Aristotle said, and why it felt right
+## What did Aristotle say, and why?
 
 The reason the answer feels right is that it is what happens to
 everything you have ever dropped in air.
@@ -47,7 +44,7 @@ less, and the pull is what sets the speed. On his picture the two
 balls should land at noticeably different times, and a big one more
 noticeably than a small one.
 
-## Removing the air, and the answer changing
+## How does removing the air change the answer?
 
 The way to test a claim like that is to take away everything that
 could be muddling it, and the thing muddling this one is the air.
@@ -72,7 +69,7 @@ a force you could measure in horses.
 With the air gone, the two balls land together. Galileo had
 predicted that, and the prediction was the whole point.
 
-### The calculation for a falling ball
+### How do you calculate the fall of a ball?
 
 The prediction is easy to write down. If the distance fallen is
 $h$ and the acceleration is $g$, then:
@@ -97,7 +94,7 @@ $$
 That is the same for both balls, however heavy, because mass does
 not appear in the formula at all.
 
-## The drop on the Moon
+## What did the Moon drop show?
 
 There is a piece of it that has been carried out, in a place where
 there is no air to muddy the answer.
@@ -114,7 +111,7 @@ This is what a good prediction feels like. It was not just
 earlier, and it held on a world sixty times further from the Sun than
 you are.
 
-## The objection that survives
+## What is the objection that survives?
 
 Here is the honest part, and it matters more than the story.
 
@@ -133,7 +130,7 @@ observation. It explains when it holds and when it does not, and it
 tells you which of the two effects is doing the work in any situation
 you meet.
 
-## What physics is actually about
+## What is physics actually about?
 
 What is in this course? Four things, which is not many.
 
@@ -151,7 +148,7 @@ falls down, and why the sky is blue, and how a phone knows your
 location, and why a star shines, are all the same four questions asked
 in different clothes.
 
-## What you can expect
+## What can you expect?
 
 This course is free, and it is in five levels, and it goes from
 here to the quantum picture and the chemistry of carbon. You are not

@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Light ejects electrons from a metal. The wave picture of light cannot explain that, and the explanation that can gave us photons."
 ---
-Light shines on a metal and electrons come out of it. That seems
-unremarkable until you ask two questions: why does a faint light knock
-electrons out at all, and why does a bright light not knock them out
-harder?
+Why does a faint light knock electrons out at all, and why does a bright light not knock them out harder? Light shines on a metal and electrons come out of it; that seems unremarkable until you ask those two questions. The answer is that light is not a continuous wave but a stream of discrete packets of energy.
 
 Neither answer fits the wave picture of light, and the failure of the
 wave picture is what produced modern physics.
 
-## The experiment that did not work
+## Why did the experiment not fit the wave picture?
 
 The setup is simple. A vacuum tube contains a metal surface,
 the cathode, and a collector plate, the anode, with a variable
@@ -40,7 +37,7 @@ it is in the ultraviolet.
 
 **Second, above the threshold, the maximum kinetic energy of the
 emitted electrons depends only on the frequency of the light and not at
-all on its intensity.** And a brighter light produces more electrons,
+all on its intensity.** A brighter light produces more electrons,
 not faster ones.
 
 **Third, the electrons are emitted essentially instantaneously, even
@@ -49,7 +46,7 @@ build up.
 
 Each of those three results breaks the wave picture of light.
 
-## Einstein's explanation
+## How did Einstein explain the photoelectric effect?
 
 In 1905 Albert Einstein found the answer, and it was the step that
 won him the Nobel Prize.
@@ -70,7 +67,7 @@ an exact value by the definition of the SI system.
 With that one assumption everything falls into place.
 
 **The reason there is a threshold is that a single photon must carry
-at least enough energy to free the electron from the metal.** And the
+at least enough energy to free the electron from the metal.** The
 minimum energy needed to remove an electron from a surface is called the
 work function, and it is written $\Phi$ or $W$.
 
@@ -91,7 +88,7 @@ K_{max} = h\nu - \Phi
 $$
 
 
-## A worked calculation
+## How do you work through a photoelectric calculation?
 
 Now some numbers. Ultraviolet light of wavelength 300 nm falls
 on a cesium surface, whose work function is 2.14 eV.
@@ -104,7 +101,7 @@ $$
 $$
 
 
-**Step two, find the energy of one photon.** And it is easier in
+**Step two, find the energy of one photon.** It is easier in
 electronvolts, because 1 eV is $1.602 \times 10^{-19}$ J:
 
 
@@ -147,7 +144,7 @@ $$
 
 
 **The stopping potential is directly measurable, and it is a
-straight line against frequency.** And Robert Millikan spent ten years
+straight line against frequency.** Robert Millikan spent ten years
 from 1916 building the apparatus to do this experiment properly, and he
 confirmed Einstein's prediction to within a few percent, and he won the
 Nobel Prize in 1921 for it.
@@ -168,16 +165,16 @@ wavelength of 580 nm. That is why cesium is used in
 photoelectric devices: it is the most photosensitive of the common
 metals.
 
-## Where this left the physics
+## Where did this leave the physics?
 
 The photoelectric effect was the sharpest evidence that light
 behaves in two different ways depending on what you do with it.
 
-**The wave behavior is real.** And light interferes with itself, it
+**The wave behavior is real.** Light interferes with itself, it
 diffracts, and it refracts, and the wave equation describes all of
 that exactly.
 
-**The particle behavior is also real.** And light carries momentum,
+**The particle behavior is also real.** Light carries momentum,
 it exerts pressure, and in the photoelectric effect it delivers its
 energy in discrete lumps.
 
@@ -189,7 +186,7 @@ out.
 
 The practical consequences are everywhere. **Photoelectric cells
 turn light into current, and that is how a burglar alarm, a light
-meter and a solar cell work.** And the quantum description of light is
+meter and a solar cell work.** The quantum description of light is
 what makes the laser possible, and what makes the LED, and what makes
 the phosphors in an X-ray screen.
 

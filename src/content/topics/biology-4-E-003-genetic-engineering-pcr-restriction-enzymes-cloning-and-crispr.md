@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Four tools that let you read, cut, copy and rewrite DNA, and the fourth one changed what biology is allowed to ask."
 ---
-Modern molecular biology is four tools, and they are the tools for reading a sequence, cutting one, copying one and editing one, and the fourth of them is the reason the other three still matter.
+What are the four tools of modern molecular biology, and why is the fourth the reason the other three still matter? They are tools for reading a sequence, cutting one, copying one and editing one, and the fourth is the reason the other three still matter.
 
 The four are the polymerase chain reaction, the restriction enzymes, molecular cloning and CRISPR.
 
-## Reading: the polymerase chain reaction
+## How does the polymerase chain reaction read a sequence?
 
 PCR was invented in 1983 by Kary Mullis at Cetus Corporation, and he and Michael Smith shared the Nobel Prize in Chemistry in 1993.
 
@@ -32,7 +32,7 @@ The extension step holds it at 72 degrees Celsius, which is close to the optimum
 
 The math of it is simple, and every cycle doubles the product, so after $n$ cycles the number of copies is $2^n$ from a single starting molecule.
 
-## Cutting: restriction enzymes
+## How do restriction enzymes cut DNA?
 
 The restriction enzymes are the scissors, and they were found because bacteria were defending themselves.
 
@@ -44,7 +44,7 @@ The frequency of a site follows from its length, and a 4-base recognition sequen
 
 EcoRI makes sticky ends and SmaI makes blunt ends, and the difference matters because a sticky end pairs with a complementary one, which is how a fragment from one piece of DNA is joined to a fragment from another.
 
-## Copying: cloning
+## How does cloning copy a fragment of DNA?
 
 Molecular cloning is the use of that pairing to put a fragment into a vector and to reproduce it.
 
@@ -52,7 +52,7 @@ The selectable marker is what makes it work, and an antibiotic resistance gene l
 
 The screening step is what distinguishes it from cloning in the strict sense, and it is how you know the insert is in the plasmid rather than the empty vector.
 
-## Editing: CRISPR
+## How does CRISPR edit DNA?
 
 CRISPR is the newest of the four, and it comes from the bacterial immune system, and the story is remarkable.
 
@@ -70,7 +70,7 @@ The guide needs a PAM, a short sequence next to the target that Cas9 requires, w
 
 Doudna and Charpentier won the Nobel Prize in Chemistry in 2020 for the technique, and the applications run from gene therapy to the editing of crops and to the treatment of blood disorders.
 
-### Worked calculation
+### How many copies does PCR make after n cycles?
 
 The PCR amplification is the calculation to do by hand, and it also shows the practical problem with the method.
 

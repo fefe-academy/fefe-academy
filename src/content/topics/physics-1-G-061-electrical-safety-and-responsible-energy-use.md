@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Electrical safety, and the responsible use of the power you have been given."
 ---
-Two hundred and thirty volts from the mains is enough to kill you. The
-same voltage from a laboratory supply usually is not, because a bench
-supply limits the current it will give. The voltage matters because
-it pushes the current, and the current does the damage.
+Why is two hundred and thirty volts from the mains enough to kill you, while the same voltage from a laboratory supply usually is not? A bench supply limits the current it will give; the voltage matters because it pushes the current, and the current does the damage.
 
 This lesson is about electrical safety, and about using electricity
 responsibly.
 
-## What actually does the harm
+## What actually does the harm?
 
 This is the part that matters, and it is where most people's understanding
 is wrong.
@@ -44,7 +41,7 @@ relatively resistant — thousands of ohms. **Wet skin drops to a few
 hundred ohms**, and damaged skin to a few dozen. Standing in water
 drops it further still.
 
-## The numbers
+## What numbers do you need to know?
 
 Here are the figures worth knowing, and they are the reason for every
 rule.
@@ -73,7 +70,7 @@ dangerous than the mains, because the same wet skin lets a far higher
 voltage push a far larger current through you. **The higher the voltage,
 the larger the current it can push.**
 
-## The safety rules
+## What are the safety rules?
 
 The rules exist because of those numbers.
 
@@ -104,7 +101,7 @@ the fitting is still live — which is dangerous when you change a bulb.
 Modern circuits use **ring circuits** with a **double-pole switch**, which
 disconnects both wires.
 
-## Electricity and responsible use
+## How should electricity be used responsibly?
 
 Then there is the part that is not about safety at all.
 
@@ -128,7 +125,7 @@ it uses, and no more.
 water, then a gas boiler, then an electric resistive heater. Because the
 heat pump adds the heat it collects to the work it does.
 
-## The current through a body
+## What determines the current through a body?
 
 The current through a body is set by the voltage and the resistance
 of the path:
@@ -152,14 +149,14 @@ the path through the body is 500 ohms.
 is about nine times that, while the same 230 V through 10,000 ohms of dry
 skin gives 23 mA, a twentieth of it.
 
-## What the number cannot tell you
+## What can the number not tell you?
 
 The size of the current is only half the story, because the path matters
 as much as the size. 460 mA across a fingertip is a burn, while the same
 current across the chest stops the heart, and the equation cannot see the
 difference.
 
-## The mistake people make with a fuse
+## What mistake do people make with a fuse?
 
 A fuse is rated for the wiring, and it will not save you. 0.46 A is
 far below the 13 A a household fuse carries, so the fuse stays cold while

@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Food is fuel, building material, and a set of instructions, and your body has to take it apart to get at any of it. Here is how the journey works."
 ---
-A sandwich is a piece of wheat and some cheese and butter, and none of that is a molecule your body can use. Yet every cell in you is built from materials that came from exactly that sandwich.
+How does a sandwich become your cells? A sandwich is a piece of wheat and some cheese and butter, and none of that is a molecule your body can use, yet every cell in you is built from materials that came from exactly that sandwich.
 
 Between the sandwich and the cell there is a disassembly line about seven meters long, and this lesson follows it.
 
-## What food is for
+## What is food for?
 
 Nutrition has three jobs, and it is worth separating them clearly.
 
@@ -28,7 +28,7 @@ The macronutrients are the big three, and they are **carbohydrates**, **fats** a
 
 The energy densities are different, and the numbers matter. Carbohydrates and proteins each give about **17 kilojoules per gram**, and fats give about **37 kilojoules per gram**, so a gram of fat carries more than twice the energy of a gram of carbohydrate, which is why fats are the efficient way to store energy and why they are also the easiest to overeat.
 
-## The journey of a meal
+## What happens to a meal on its journey?
 
 The process runs from mouth to anus, and it alternates between physical breakdown and chemical breakdown.
 
@@ -42,7 +42,7 @@ In the **small intestine**, which is about **6.5 meters** long, almost all of th
 
 In the **large intestine**, water and salts are recovered, and the bacteria there ferment the fiber that your own enzymes cannot digest, and they make vitamin K and some B vitamins for you, and what is left leaves the body.
 
-## The surface area problem
+## Why is surface area a problem for absorption?
 
 Here is the design problem that makes the small intestine brilliant.
 
@@ -54,7 +54,7 @@ The result is staggering. The surface area of the small intestinal mucosa is abo
 
 This is why the small intestine is called "small". It is about 6.5 meters long, which is longer than the large intestine, and it is called small because it is narrower, about 2.5 to 3 centimeters across against the large intestine's 6 or 7.
 
-## The enzymes and their jobs
+## What are the enzymes and what are their jobs?
 
 Chemical digestion is done by enzymes, and enzymes are proteins that speed up a reaction without being used up.
 
@@ -71,7 +71,7 @@ The main ones are worth a table, because the names follow the pattern.
 
 **Bile** is not an enzyme, and this is a common confusion, and it is made by the liver and stored in the gallbladder. Its job is **emulsification**, which is breaking large fat droplets into small ones so that lipase can get at them, and it is a physical change like chopping rather than a chemical one, and that is why no enzyme is involved.
 
-### Worked calculation: where the energy comes from
+### How do you calculate where the energy comes from?
 
 Take a day's food and work out where the energy came from. Say you eat 250 grams of carbohydrate, 80 grams of protein and 90 grams of fat.
 

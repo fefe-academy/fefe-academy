@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "A crystal you can build out of a metal and an acid, and what its shape tells you about it."
 ---
-Sodium chloride. It is the white stuff on your chips, and it is a
-compound of two charged spheres sitting next to each other in a rigid
-grid.
+What is a salt? Sodium chloride is the white stuff on your chips, and it is a compound of two charged spheres sitting next to each other in a rigid grid.
 
 This lesson is about salts: what they are, how they form, and what their
 properties tell you about their structure.
 
-## What a salt is
+## What is a salt?
 
 **A salt or ionic compound is a chemical compound consisting of an
 assembly of positively charged ions (cations) and negatively charged
@@ -35,7 +33,7 @@ carbonate (CO₃²⁻) ions in ammonium carbonate.**
 **Salts containing basic ions hydroxide (OH⁻) or oxide (O²⁻) are
 classified as bases**, such as sodium hydroxide and potassium oxide.
 
-## The structure, and why it explains the properties
+## How does salt's structure explain its properties?
 
 Here is the part worth slowing down on.
 
@@ -70,25 +68,25 @@ to move and carry the charge.
 is**, and it is the reason molten salt is used to electrolyze aluminum
 rather than solid.
 
-## The properties that follow from the ion
+## How do ions affect the properties of salts?
 
 Then there are the properties that come from which ions you have.
 
-**Solubility.** And it is not random. **Most nitrates are soluble.**
+**Solubility.** It is not random. **Most nitrates are soluble.**
 **Most sulfates are soluble, with a few exceptions like barium sulfate.**
 **Most chlorides are soluble, with silver chloride, lead chloride and
-mercury(I) chloride as exceptions.** And **most carbonates are insoluble,
+mercury(I) chloride as exceptions.** **Most carbonates are insoluble,
 except those of sodium, potassium, ammonium and calcium.**
 
 **That pattern is worth learning as a set, because solubility is what
 decides whether a precipitation reaction happens at all.**
 
-**Color.** And this one surprises people: **a salt is white or
+**Color.** This one surprises people: **a salt is white or
 colorless unless one of its ions is colored.** Sodium chloride is
 white. Copper sulfate is blue. It is the copper ion, not the sulfate,
 that gives the color.
 
-## How salts are made
+## How are salts made?
 
 There are three ways, and they map onto the three types of
 neutralization.
@@ -101,11 +99,11 @@ hydrogen.
 sulfuric acid give copper sulfate and water. **This is the method for
 the metals below hydrogen**, which do not react with acids directly.
 
-**Acid + carbonate → salt + water + carbon dioxide.** And this is how
+**Acid + carbonate → salt + water + carbon dioxide.** This is how
 you make a salt from an acid when you want it pure — the carbon dioxide
 comes off and leaves nothing behind.
 
-## The chemistry industry
+## What roles do salts play in the chemistry industry?
 
 Here is where salts matter at the scale of economies.
 
@@ -122,12 +120,12 @@ hydroxide is used for making soap and paper.**
 **Of the annual global production of around three hundred million
 tonnes, only a small percentage is used for human consumption.**
 
-## Salt and life
+## What role does salt play in life?
 
 The biology, which is more interesting than it sounds.
 
 **Salt is essential for life in general, being the source of the essential
-dietary minerals sodium and chlorine.** And **saltiness is one of the
+dietary minerals sodium and chlorine.** **Saltiness is one of the
 basic human tastes.**
 
 **Sodium is an essential element for human health via its role as an
@@ -136,7 +134,7 @@ membranes, and it controls the balance of water inside and outside the
 cells.
 
 **Excessive salt consumption increases the risk of cardiovascular
-diseases such as hypertension.** And **the World Health Organization
+diseases such as hypertension.** **The World Health Organization
 recommends that adults consume less than 2,000 mg of sodium, equivalent
 to 5 grams of salt, per day.**
 
@@ -146,7 +144,7 @@ and herds do not eat salt with their food, but agriculturalists, feeding
 mainly on cereals and vegetable matter, need to supplement their diet
 with salt.**
 
-## Salt in history
+## What role has salt played in history?
 
 One last thing, because it is a good illustration of how much a
 simple substance matters.

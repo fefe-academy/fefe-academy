@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Giving a living thing a universal name and working out what it is are two different jobs. Here is how the naming works and how a biologist actually identifies an unknown."
 ---
-There is a moment in every field trip when someone points at a plant and asks what it is. The honest answer takes twenty minutes, a book, and a lot of squinting at the leaves.
+How do you identify a species? There is a moment in every field trip when someone points at a plant and asks what it is, and the honest answer takes twenty minutes, a book, and a lot of squinting at the leaves.
 
 It is worth understanding why, because the difficulty is not incompetence. It is because the naming system and the identifying system solve two different problems, and neither one alone tells you what is in front of you.
 
-## Two names, one species
+## Why does one species have two names?
 
 **Binomial nomenclature** is the formal system for naming, and it was formalized by Linnaeus in the 1753 first edition of *Species Plantarum*.
 
@@ -28,7 +28,7 @@ The English names for *Tussilago farfara* include coltsfoot, coughwort, fairy ho
 
 Behind every species name sits a **type specimen**, a single physical example kept in a museum collection, and that specimen, not the description, is the legal definition of the name.
 
-## The ranks above species
+## What are the ranks above species?
 
 A species sits inside a hierarchy, and the hierarchy tells you how close it is to everything else. The full sequence, from broadest to narrowest, is **domain**, **kingdom**, **phylum** (called a division in botany), **class**, **order**, **family**, **genus**, and **species**.
 
@@ -40,7 +40,7 @@ You work out where an organism sits by noticing features that change slowly as y
 
 A quick example. The red fox is *Vulpes vulpes*, and its genus *Vulpes* contains foxes, and its family Canidae contains dogs, wolves and jackals, and its order Carnivora contains cats and bears and weasels, and its class Mammalia contains everything with hair and milk.
 
-## Dichotomous keys
+## How do dichotomous keys identify an unknown?
 
 A **dichotomous key** is the working tool for identifying an unknown, and it is a decision tree in which every step offers two alternatives.
 
@@ -57,7 +57,7 @@ The reader starts at the top, follows the couplet that fits, and keeps going unt
 
 The skill is in choosing the right couplet. A good key uses features that are easy to see, present in every specimen, and unchanging with the season, and a bad key asks about color, which fades, or height, which depends on where the plant grew.
 
-### Worked calculation: how many species can a key handle?
+### How many species can one key handle?
 
 A key is a series of binary choices, and if it has $n$ pairs of alternatives then it has $2^n$ possible endpoints, so it can identify at most that many species.
 
@@ -83,7 +83,7 @@ $$
 
 That is a good argument for using the key properly rather than guessing.
 
-## Field guides and what comes next
+## How do field guides work, and what comes next?
 
 A **field guide** works differently from a key. Instead of asking yes-or-no questions, it presents pages of pictures side by side and lets you match by eye, and it works far better for beginners.
 

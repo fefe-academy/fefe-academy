@@ -11,7 +11,7 @@ duration: "4 min 29 s"
 exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"
 cover: "The seven base units, the metric prefix ladder, and how to convert between them without a calculator."
 ---
-Two numbers. One thousand millimeters. One meter. Which is longer?
+Which is longer, one thousand millimeters or one meter? They are exactly the same.
 
 They are exactly the same. One meter is one thousand millimeters. The
 digits did not change at all. Only the unit did.
@@ -20,7 +20,7 @@ Here is what makes this easy. Every prefix in the metric system is a
 power of ten. Kilo means a thousand. Milli means a thousandth. Converting
 is not arithmetic; it is moving a decimal point.
 
-## The seven base units
+## What are the seven base units?
 
 The meter, m. The kilogram, kg. The second, s. The kelvin, K. The
 ampere, A. The mole, mol. The candela, cd.
@@ -34,7 +34,7 @@ Why does the whole world use these seven? That a number means the
 same thing everywhere. An engineer in Seoul and a scientist in São Paulo
 can read the same figure and agree on what it says.
 
-## The prefix ladder
+## How does the prefix ladder work?
 
 This is the whole of the metric prefix system, as far as you will need
 it. Every step is a factor of ten.
@@ -77,7 +77,7 @@ Check it. Eleven thousand five hundred seconds is a bit more than
 eleven and a half thousand, which is a bit more than three hours. Three
 point two hours. That is right.
 
-## When it is not a power of ten
+## When is a conversion not a power of ten?
 
 Not everything is a power of ten.
 
@@ -96,7 +96,7 @@ Which is exactly why physicists like powers of ten so much. Every step of
 ten multiplies the whole answer by ten, so you can carry the maths in
 your head.
 
-## A chain, which is where conversions get fun
+## How do you solve a chain of unit conversions?
 
 A car is doing thirty meters per second. What is that in kilometers per
 hour?
@@ -119,7 +119,7 @@ Two habits stop this going wrong. **Convert before you calculate**, not
 after. **Write the unit at every single step**, so you can always see
 which quantity you are converting.
 
-## Three mistakes to catch
+## What are three mistakes to catch?
 
 **That a prefix changes how much of something there is.** It does not. A
 millisecond is not a shorter second. It is a smaller unit of time.

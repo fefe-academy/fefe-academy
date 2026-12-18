@@ -10,10 +10,7 @@ video: null
 duration: null
 cover: "The ideal gas law works almost everywhere. Two corrections to it explain liquefaction, the critical point and how to cool a gas with no machinery at all."
 ---
-The ideal gas law is one of the most successful pieces of mathematics in
-physics. For most gases at most temperatures and most pressures, it
-works almost perfectly, which is why it gets used so much and taught so
-early.
+How well does the ideal gas law work? The ideal gas law is one of the most successful pieces of mathematics in physics: for most gases at most temperatures and most pressures, it works almost perfectly, which is why it gets used so much and taught so early.
 
 There are two things it cannot do. It cannot explain why a gas
 liquefies when you squeeze it, and it cannot explain why a real gas has a
@@ -22,7 +19,7 @@ temperature at which its behavior changes in a way no ideal gas can have.
 The fix is to add two corrections, one for the size of the molecules
 and one for their attraction to each other.
 
-## Where the ideal gas law fails
+## Where does the ideal gas law fail?
 
 The failures are easy to see. At high pressure the volume of the
 molecules themselves becomes significant, because the particles are not
@@ -35,7 +32,7 @@ The second failure is the dramatic one. Above a certain
 temperature there is no liquid phase at all, and the isotherms of a real
 gas develop an S-shaped wiggle that the ideal gas can never produce.
 
-## The van der Waals equation
+## What is the van der Waals equation?
 
 Johannes van der Waals wrote the correction in 1873, and the equation
 is
@@ -63,7 +60,7 @@ In the limit where the molar volume is much larger than $b$, and the
 density is low enough that $a/v^2$ is negligible, the equation reduces
 exactly to the ideal gas law $pv = RT$.
 
-## The critical point
+## What is the critical point?
 
 The critical point is where the liquid and the gas become the same
 thing. It can be found analytically by setting both the first and
@@ -81,7 +78,7 @@ decreasing as you compress the material, and Maxwell's construction of a
 horizontal line across the wiggle replaces it and gives the liquid-vapor
 transition.
 
-### Worked calculation: the critical point of a real gas
+### How do you calculate a real gas's critical point?
 
 Take nitrogen, for which $a = 0.137$ Pa·m⁶/mol² and
 $b = 3.87\times10^{-5}$ m³/mol.
@@ -103,7 +100,7 @@ That is 3.39 MPa, or 33.9 bar.
 The measured critical temperature of nitrogen is 126.2 K, so the
 equation gets this right to better than a degree.
 
-### The compressibility factor
+### What is the compressibility factor?
 
 A convenient way to measure how far a real gas is from ideal is the
 compressibility factor
@@ -125,7 +122,7 @@ $$
 The real measured value for nitrogen is about 0.318, so the equation
 predicts the right behavior and gets the number roughly right.
 
-## The Joule-Thomson effect
+## What is the Joule-Thomson effect?
 
 There is a way to cool a gas without any machinery at all, and it is
 one of the strangest results in thermodynamics. If you force a real
@@ -152,7 +149,7 @@ reduces to the useful rule of thumb that a gas cools on throttling when
 $T < \frac{27}{4}T_c$, which for nitrogen with $T_c = 126$ K is about
 850 K.
 
-## The other side of the coin: real engines
+## What is the other side of the real-engine coin?
 
 The apparatus of real-gas thermodynamics exists because engineering
 places enormous demands on it. A power station cannot simply burn gas

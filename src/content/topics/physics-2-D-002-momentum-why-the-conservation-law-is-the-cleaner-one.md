@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "Momentum is conserved; acceleration is not. That is why collisions are solved with momentum and not with Newton's second law."
 ---
-Here is a strange fact about mechanics.
+Why is momentum conservation the cleaner way to think about mechanics? Here is a strange fact about mechanics: **A moving object's acceleration can change for all sorts of reasons. its momentum, in a closed system, cannot.**
 
 **A moving object's acceleration can change for all sorts of reasons. 
 its momentum, in a closed system, cannot.**
@@ -18,7 +18,7 @@ its momentum, in a closed system, cannot.**
 This lesson is about momentum, and about why it is often the better way
 to think about a problem.
 
-## What momentum is
+## What is momentum?
 
 **In Newtonian mechanics, momentum is the product of the mass and
 velocity of an object. It is a vector quantity, possessing a magnitude
@@ -41,7 +41,7 @@ moving right at 10 m/s and the same object moving left at 10 m/s have
 the same momentum magnitude and opposite momentum. **That single
 fact is what makes a collision calculation work.**
 
-## Why it is conserved
+## Why is momentum conserved?
 
 **Newton's second law of motion states that the rate of change of a body's
 momentum is equal to the net force acting on it.**
@@ -72,7 +72,7 @@ bookkeeping device that lets you skip the integration entirely.**
 look at the system before and the system after, and require the totals to
 match.**
 
-## The deeper reason
+## What is the deeper reason for momentum conservation?
 
 **The reason momentum is conserved is not that Newton said so. It is
 symmetry.**
@@ -98,7 +98,7 @@ energy.**
 **That is why the same three laws of physics hold everywhere and
 always, and why energy is conserved too.**
 
-## The distinction that matters
+## What is the distinction that matters?
 
 **There is a subtlety at this level that is worth knowing.**
 
@@ -119,7 +119,7 @@ operators are related by the Heisenberg uncertainty principle.**
 $m v$ becomes, at the smallest scale, an operator that cannot even be
 measured at the same time as position.**
 
-## A worked collision
+## How do you work through a collision?
 
 **Two identical carts, each 2 kg, roll towards each other. One moves
 right at 3 m/s and the other left at 1 m/s. They stick together. What
@@ -156,7 +156,7 @@ $$
 collision took, or how strong the forces inside the carts were.** That is
 the payoff of momentum.
 
-## A worked recoil
+## How do you work through a recoil?
 
 The same bookkeeping settles a recoil, and it starts from a total of
 zero.
@@ -175,7 +175,7 @@ way at a speed that momentum fixes.
 
 *Step five, the check:* the boat is a little more than twice the mass of the student, so it should move at a little under half the speed, and 1.4 m/s against 3.0 m/s is exactly that ratio. That is a walking pace, which is a plausible drift for a boat.
 
-## What the law cannot tell you
+## What can the law not tell you?
 
 The conservation law fixes the total, and it says nothing about how that
 total was shared out. It cannot tell you how much energy was lost, and

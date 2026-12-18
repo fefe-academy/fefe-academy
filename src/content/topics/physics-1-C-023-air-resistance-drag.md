@@ -11,15 +11,13 @@ duration: null
 exerciseSheet: "/exercises/episode-023-air-resistance-drag.pdf"
 cover: "The force you cannot see, why a falling object eventually stops speeding up, and why almost every shape is a negotiation with the air."
 ---
-Drop a feather and a coin together, in the air. The coin lands
-first — every time. Now do it in a vacuum, a tube with the air pumped
-out, and they land together. The feather did not change. The air did.
+Why does a coin land first in air but not in a vacuum? Drop a feather and a coin together in air: the coin lands first every time. In a vacuum, a tube with the air pumped out, they land together. The feather did not change; the air did.
 
 That invisible push from the air is **drag**, and it is the reason a
 falling object eventually stops speeding up. It is the force you cannot
 see.
 
-## The definition
+## What is the definition of drag?
 
 Drag is a force acting **opposite to the direction of motion** of an
 object moving through a **fluid**. Air is a fluid. Is water.
@@ -28,7 +26,7 @@ Notice the word fluid. Drag is a contact force — of the fluid
 against the object. The air has to rub against the surface in order to
 push back.
 
-## What makes it bigger
+## What makes drag bigger?
 
 Drag depends on three things about the object: its **size**, its
 **shape**, and — most of all — its **speed**.
@@ -64,7 +62,7 @@ Notice what is *not* in the formula: the mass of the object. A heavy
 object and a light one of the same shape suffer the same drag, and what
 differs is the weight they are pulling down with.
 
-### Worked example
+### How do you calculate drag when speed doubles?
 
 A cyclist rides at 10 m/s and the drag on them is some force $F$. 
 what is the drag if they double their speed to 20 m/s?
@@ -87,7 +85,7 @@ That is why the power a rider needs grows faster still. Power is
 force times speed, so at twice the speed and four times the drag, the power
 is eight times as big. That is the number that makes racing expensive.
 
-## Why a parachutist falls at a steady speed
+## Why does a parachutist fall at a steady speed?
 
 A parachutist is the clearest case of all. The weight pulls down and
 the drag pushes up, and the drag grows with the square of the speed, so it
@@ -110,7 +108,7 @@ traveling at 100 km/h has to push a great deal of air out of the way, and
 the engine has to supply all of that, and that is why motorways have speed
 limits on them and why cars are shaped the way they are.
 
-## Why a parachute works
+## Why does a parachute work?
 
 That is exactly why a parachute works. A parachute has a huge area
 facing the flow and very little weight, so it reaches its terminal velocity
@@ -130,7 +128,7 @@ Two parachutes, one twice as big as the other. The bigger one has
 more drag and the same weight, so it settles at a lower speed. **The
 bigger the parachute, the slower you come down.**
 
-## When you want more, and when you want less
+## When do you want more drag and when less?
 
 Now the interesting part. Drag is always slowing you down — and
 sometimes you want it, and sometimes you do not.

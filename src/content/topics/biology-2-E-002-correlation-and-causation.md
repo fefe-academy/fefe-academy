@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Two things moving together is not the same as one causing the other. The statistics of association and the ways it lies to you."
 ---
-There is a famous story, probably apocryphal, about a hospital that noticed that patients who arrived by ambulance died more often than patients who walked in, and concluded that the ambulance was killing people.
+Does correlation mean causation? No: a famous story, probably apocryphal, tells of a hospital that noticed patients who arrived by ambulance died more often than patients who walked in, and concluded that the ambulance was killing people.
 
 It is funny, and it is also the whole subject of this lesson.
 
-## What a correlation says
+## What does a correlation tell us?
 
 A **correlation** is a statistical relationship between two variables, and it says that they vary together, and it does not say why. The standard measure is the **Pearson correlation coefficient**, $r$, and it runs from **-1** to **+1**, and zero means no linear relationship at all. The calculation. The formula is:
 
@@ -24,7 +24,7 @@ $$
 
 What it does is measure how tightly the points cluster around a straight line, and the sign tells you the direction and the size tells you the tightness.
 
-### Worked calculation: r from a small data set
+### How is r calculated from a small data set?
 
 Here is a set of measurements, and it is small enough to do by hand.
 
@@ -65,13 +65,13 @@ $$
 
 The same underlying relationship, with one point moved, has fallen from 1.00 to 0.78. $r^2$, and this is the number people quote and often misuse. $r^2$ is the **coefficient of determination**, and in a simple linear regression it is the fraction of the variation in $y$ that is accounted for by the linear relationship with $x$. An $r$ of 0.78 gives an $r^2$ of 0.61, and 61 percent of the variation in leaf count is accounted for by height. The crucial warning. $r^2$ is only the fraction explained by a **linear** relationship, and two variables can be perfectly related by a curve and still have an $r$ near zero, and that is why the pear-shaped data set in the classic example has an $r$ of zero despite being unmistakably linked.
 
-## The three ways a correlation lies
+## What are three ways a correlation lies?
 
 The first is the **confounder**, and it is the most common. There is a third variable that causes both of the ones you are looking at.
 
 The classic example is **ice cream and drowning**. Ice cream sales correlate with drownings, and the reason is that both are driven by hot weather, and the heat is the confounder. Nobody sensible thinks eating ice cream causes drowning. The second is **reverse causation**. The correlation is real and the direction is backwards, and the classic case is the "crown prince of Denmark" study, in which a striking finding was that a large head circumference in Danish male infants predicted a later marriage, and the explanation was that tall, handsome men with big heads were more likely to marry Danish women, and those women would give birth to sons with big heads, and so the head size was inherited from the mother and was associated with the father's marriage by that route. The third is **coincidence**, and with a large enough number of variables, spurious correlations appear everywhere. There are famous examples, like the strong correlation between the number of unmarried women over 40 in a country and the consumption of margarine, and between the number of physicians and the divorce rate, and these are real correlations in the data and complete nonsense as causal claims.
 
-## How to tell
+## How can you tell if a correlation is causal?
 
 There are checks.
 
@@ -83,7 +83,7 @@ There are checks.
 
 **Biological plausibility** matters, and a mechanism makes a causal claim credible, and that is why the discovery that Helicobacter pylori causes stomach ulcers was a breakthrough, because there was a plausible mechanism. The gold standard. The **randomized controlled trial** is the design that settles it, because randomization balances confounders between the groups by chance, and if the trial is well run and adequately large, a difference between the groups can only be caused by the intervention. When a trial is impossible. You cannot randomly assign people to smoke, or to be exposed to a toxin, or to have a particular disease, and so for many questions about causes of harm the evidence has to come from observational studies, and that is where the confounding problem bites hardest. **Mendelian randomization** is a clever modern answer to some of this. If a gene is associated with a risk factor for sure, and the gene is not associated with the outcome except through that risk factor, then the gene can be used as a natural experiment, because the randomization happened at fertilization.
 
-## The base rate problem
+## What is the base rate problem?
 
 There is one more way data misleads that deserves its own section, and it is the one that breaks screening tests.
 

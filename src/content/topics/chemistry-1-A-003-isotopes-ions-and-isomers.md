@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Three ways atoms that look alike are not the same, and why carbon-14 is a clock that dates the dead."
 ---
-Three atoms of the same element, and each pair is different in a way
-that matters. The same proton count with different neutrons —
-isotopes. The same element with a different electron count — ions. 
-the same formula with a different arrangement — isomers.
+What are the three ways something can be the same but different? Three atoms of the same element, each pair different in a way that matters: the same proton count with different neutrons — isotopes; the same element with a different electron count — ions; the same formula with a different arrangement — isomers.
 
 This is about the three ways something can be "the same but
 different".
 
-## Isotopes
+## What are isotopes?
 
 **Atoms of the same element can have different numbers of neutrons
 in their nuclei, known as isotopes of the element.**
@@ -41,7 +38,7 @@ carbon-12 has 6 and 6, carbon-13 has 6 and 7, carbon-14 has 6 and 8.
 
 Carbon-14 is radioactive, which is the point of the next section.
 
-## Radioactive isotopes and the clock that works
+## How do radioactive isotopes work as clocks?
 
 **Unstable radioactive elements (radioelements) decay quickly** — that
 is the unstable ones, and the stable ones never decay. A radioactive
@@ -55,14 +52,14 @@ half-life of about 5,730 years. Half is gone after 5,730 years, half
 of the rest after another 5,730.
 
 **Measure how much carbon-14 is left, and you know how long it has
-been dead.** And that is how archaeologists date things made of
+been dead.** That is how archaeologists date things made of
 once-living material: wood, bone, charcoal, cloth.
 
 The same idea works with other isotopes. Uranium-238 and
 potassium-40 date rocks, and uranium-235's fission is what makes nuclear
 reactors and nuclear weapons work.
 
-## Why the average is not a whole number
+## Why is the average not a whole number?
 
 A chemist who weighs a sample of chlorine gets 35.45, which is
 neither a whole number nor the mass of any one chlorine atom, because
@@ -83,7 +80,7 @@ nearer 35.
 It is still a good number to calculate with, and you use it every
 time you work out how many moles are in a mass of an element.
 
-### Worked example
+### How do you calculate the percentage of chlorine-37?
 
 Chlorine's relative atomic mass is 35.45. If 75.77% of its atoms
 are chlorine-35, what percentage are chlorine-37?
@@ -105,7 +102,7 @@ the 35.45 given.
 35.45 is much nearer 35, so most of the atoms must be the lighter
 isotope, which is what the 75.77% says.
 
-## Where isotopes earn their keep
+## Where do isotopes earn their keep?
 
 Isotopes are not a curiosity, and they earn their place in three
 ways.
@@ -126,7 +123,7 @@ traces where something goes. You can follow a single atom of
 tritium through a plant, or a drop of labeled water through a body, and
 see where it ends up, because the radiation is easy to detect.
 
-## Ions
+## What are ions?
 
 **A charged atom is called an ion.**
 
@@ -152,7 +149,7 @@ give it to a chlorine atom, and now:
 Both are now ions, both are stable, and the two attract enormously,
 which is why sodium chloride is a hard crystal, not a gas.
 
-## Isomers
+## What are isomers?
 
 The third kind of "same but different" is not about the atom at all.
 

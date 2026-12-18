@@ -10,16 +10,14 @@ video: null
 duration: null
 cover: "The filling order of the periodic table has one exception, and the exception is the most interesting part."
 ---
-Every chemistry student learns the order in which subshells fill. Most
-never learn why it is the order it is, and that is a shame, because the
-order is strange enough to need explaining.
+Why does 4s fill before 3d? Every chemistry student learns the order in which subshells fill; most never learn why it is the order it is, and that is a shame, because the order is strange enough to need explaining. The answer is the Madelung rule and the close energies of 4s and 3d.
 
-## The rule
+## What is the rule for filling subshells?
 
 **In atomic physics and quantum chemistry, the Aufbau principle
 states that in the ground state of an atom or ion, electrons first fill
 subshells of the lowest available energy, then fill subshells of higher
-energy.** And the practical version of that principle, the one you can
+energy.** The practical version of that principle, the one you can
 actually apply, is the Madelung rule.
 **The Madelung rule says two things, and you need both.**
 
@@ -30,7 +28,7 @@ actually apply, is the Madelung rule.
 
 **Here $n$ is the principal quantum number and $\ell$ the azimuthal
 quantum number, with the values $\ell = 0, 1, 2, 3$ corresponding to the s,
-p, d and f subshells.** And the resulting filling order is:
+p, d and f subshells.** The resulting filling order is:
 
 
 $$
@@ -43,7 +41,7 @@ filled before the 3d subshell, even though 3d comes before 4s in the
 alphabetical naming. The 4f subshell is filled before the 5d. The
 rule fills subshells in order of $n + \ell$, not shells in order.
 
-## Why 4s comes before 3d
+## Why does 4s fill before 3d?
 
 **Here is the honest answer, and it is not the one usually given.**
 The 4s and 3d subshells are close in energy, and the ordering is a
@@ -64,11 +62,11 @@ neutral atom and Fe²⁺ is [Ar] 3d⁶. When the atom is ionized the
 ordering changes, which is why the Madelung rule applies only to neutral
 atoms in their ground state.
 
-## The exceptions
+## What are the exceptions to the Madelung rule?
 
 **There are twenty elements, eleven in the d-block and nine in the
 f-block, for which the Madelung rule predicts an electron configuration
-that differs from that determined experimentally.** And the pattern in the
+that differs from that determined experimentally.** The pattern in the
 d-block is consistent.
 
 **The valence d-subshell "borrows" one electron, in the case of
@@ -76,17 +74,17 @@ palladium two electrons, from the valence s-subshell.** The example that
 appears in every textbook is copper.
 
 **The Madelung rule predicts [Ar] 3d⁹ 4s² for copper, because 4s has
-$n + \ell = 4$ while 3d has $n + \ell = 5$.** And the measured
+$n + \ell = 4$ while 3d has $n + \ell = 5$.** The measured
 configuration of the copper atom is [Ar] 3d¹⁰ 4s¹. By filling the 3d
 subshell, copper can be in a lower energy state. The same thing
 happens with chromium, which is [Ar] 3d⁵ 4s¹ rather than [Ar] 3d⁴ 4s².
 
 **All these exceptions are not very relevant for chemistry, as the
 energy differences are quite small and the presence of a nearby atom can
-change the preferred configuration.** And they occur as the result of
+change the preferred configuration.** They occur as the result of
 interelectronic repulsion effects.
 
-## Shielding and effective nuclear charge
+## What are shielding and effective nuclear charge?
 
 **This is the part that connects the filling order to the properties
 of the elements, and it is the part that explains the trends in the
@@ -120,7 +118,7 @@ increases from left to right within a given period, and generally
 decreases from top to bottom in a given group, because the outermost
 electron is held more tightly when $Z_{eff}$ is larger.
 
-## Worked calculation
+## What does the worked calculation show?
 
 **Here is the arithmetic of the trend, using a simple approximation
 of shielding.** Take the two electrons in the 1s shell of lithium, atomic

@@ -10,16 +10,13 @@ video: null
 duration: null
 cover: "What a drug does to a body, why some of them are so hard to stop, and why the people around you are part of the story."
 ---
-A drug is any substance that changes how a body works. That
-definition is deliberately wide, because it covers the medicine a doctor
-prescribes, the caffeine in a coffee, the nicotine in a cigarette and the
-heroin in a bag.
+What is a drug? A drug is any substance that changes how a body works. That definition is deliberately wide, because it covers the medicine a doctor prescribes, the caffeine in a coffee, the nicotine in a cigarette and the heroin in a bag.
 
 All four of those change a body in a way that can be measured, and
 all four of them can be taken in a way that leaves a trace on the people
 around the person who took them.
 
-## How a drug actually gets in
+## How does a drug actually get in?
 
 Every drug has to get to the machinery, and the route it takes
 decides a lot about what it does.
@@ -43,7 +40,7 @@ and very thin surface built for exactly this, and then it is delivered
 to the brain within seconds. That is why a cigarette works faster
 than a drink, and why an inhaled drug is so much harder to dose.
 
-### The calculation for a drink
+### How do you calculate the alcohol in a drink?
 
 Here is the arithmetic of a single drink, because it makes the
 concentration concrete.
@@ -59,7 +56,7 @@ label tells you the percentage and the size tells you the milliliters,
 and the mass of pure alcohol is what every medical guideline is written
 against.
 
-## The three things that make a drug dangerous
+## What three things make a drug dangerous?
 
 A drug becomes dangerous in three separate ways, and it is worth
 keeping them apart.
@@ -101,7 +98,7 @@ epidemic is partly a history of a painkiller prescribed too freely, and
 the medicines and the recreations are the same molecules with different
 relationships to the person taking them.
 
-## The people in the next room
+## How do drugs affect people in the next room?
 
 Here is the part that is usually left out, and it is the part that
 makes this a biology lesson rather than a chemistry one.
@@ -124,7 +121,7 @@ fit to work.
 The effect of a drug is not confined to the person who takes it,
 and that is a biological fact with a social cost attached to it.
 
-## Where the line is drawn
+## Where is the line drawn between medicine and drug?
 
 Different countries draw the line in different places, and alcohol
 and tobacco are legal in most of the world and cannabis is legal in a

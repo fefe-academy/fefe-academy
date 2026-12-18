@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "The everyday word that means something much narrower in physics, and why pushing a wall is not work."
 ---
-You push a wall. It does not move. You have been pushing for a
-minute and your arms are tired. You have certainly done something.
+What is work? You push a wall for a minute; it does not move and your arms are tired. You have certainly done something, but in physics you have done **no work at all**.
 
 In physics, you have done **no work at all**.
 
 That is the first surprise here, and there are several more.
 
-## The definition
+## What is the definition of work?
 
 **Work is the energy transferred to or from an object via the application
 of force along a displacement.**
@@ -40,7 +39,7 @@ The SI unit of work is the **joule** — the same unit as energy, and that
 is not a coincidence, because work is the transfer of energy. One joule
 is one newton acting through one meter.
 
-## Pushing the wall
+## Why is pushing a wall not work?
 
 Why is pushing a wall not work?
 
@@ -53,9 +52,9 @@ Your muscles are doing work — on your own arms, converting chemical
 energy into thermal energy, which is why they get tired and warm. No
 work is done on the wall. The wall does not move at all.
 
-**Work needs a displacement.** And that is the whole condition.
+**Work needs a displacement.** That is the whole condition.
 
-## The sign, and why it matters
+## Why does the sign of work matter?
 
 Here is the second surprise, and it is the one that catches people.
 
@@ -75,26 +74,26 @@ the upwards displacement.
 Same force, opposite sign. That is exactly right: gravity took
 energy out of the ball on the way up, and put energy into it on the way down.
 
-## Where the work goes
+## Where does the energy go when work is done?
 
 Every time energy changes form, some force did work.
 
-**Lifting a book.** And your force acts upwards, the displacement is
+**Lifting a book.** Your force acts upwards, the displacement is
 upwards. Positive work. The work done equals the book's weight times
 the height — which is exactly the gravitational potential energy the book now
 has.
 
-**A falling book.** And gravity does positive work. The gravitational
+**A falling book.** Gravity does positive work. The gravitational
 potential energy decreases by exactly the work gravity does.
 
-**A book sliding to a halt.** And friction does negative work. The
+**A book sliding to a halt.** Friction does negative work. The
 kinetic energy falls by exactly the magnitude of the work friction does.
 
-**Braking a car.** And the brakes do negative work on the car, and the
+**Braking a car.** The brakes do negative work on the car, and the
 brakes themselves heat up. The energy went from the car's motion into
 the brake discs.
 
-## The vector catch
+## Why does the angle between force and displacement matter?
 
 Force and displacement are both vectors, and the work is their **dot
 product** — which means the angle between them matters, and the result is
@@ -110,7 +109,7 @@ the weight pulls straight down, the displacement is sideways, the angle is
 ninety degrees, and the work done by the weight is zero. You are doing
 work against friction, but the weight does none.
 
-### Worked example
+### How do you calculate work in an example?
 
 A person pushes a trolley with a steady force of 200 newtons over 5
 meters, in the direction of the push. How much work is done on the
@@ -134,7 +133,7 @@ energy that a kilowatt of power moves in a second, so the trolley has gained
 zero is right too, because the cosine of ninety degrees is zero and the push
 is doing nothing at all to the speed of the trolley.
 
-## Work needs a movement
+## Why does work need a movement?
 
 That is the part people find hardest: a force can be enormous and still
 do no work at all.

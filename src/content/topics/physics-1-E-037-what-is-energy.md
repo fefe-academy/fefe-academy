@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "What energy is, and why it is the most useful idea in physics."
 ---
-Lift a book onto a high shelf. Now let it fall. As it falls, it gets
-faster. Where did the speed come from?
+Where did the speed come from when a book, lifted onto a high shelf, falls and gets faster? It came from the energy you put in when you lifted it.
 
 The energy you put in when you lifted it. That answer only works if
 you know what energy is. "Energy" is one of those words that everybody
 uses and almost nobody defines.
 
-## The definition, and the unit
+## What is the definition of energy and its unit?
 
 The word comes from the ancient Greek *energeia*, which meant activity or
 operation. Aristotle used it, in the fourth century BC, and meant
@@ -43,7 +42,7 @@ meter off the ground. A human being at rest uses roughly a hundred joules
 every second just to stay alive and upright. A lit light bulb uses about
 sixty watts, which means sixty joules of energy every second.
 
-## Why physicists wanted a single word, and what it does
+## Why use one word, and what does it do?
 
 Here is the problem energy solves. Before it, physics had a list of
 separate things: motion, heat, light, electricity, chemical power. They
@@ -71,7 +70,7 @@ and that energy becomes the kinetic energy of the pieces, the heat, the
 sound and the light. Add them all up and you get exactly the decrease in
 the chemical energy.
 
-## The bookkeeping that makes physics work
+## How does this bookkeeping make physics work?
 
 Here is the deepest reason energy matters. Energy is a **conserved
 quantity** — the law of conservation of energy says the total energy of
@@ -85,7 +84,7 @@ It works even when the problem is too hard to solve directly. If you
 cannot work out the details of a collision, you can still work out the
 energies before and after, and that constrains the answer enormously.
 
-## The two forms a lifted book has
+## What two energy forms does a lifted book have?
 
 The energy it has because of where it is:
 
@@ -101,7 +100,7 @@ $$
 
 $m$ is the mass in kilograms and $h$ is the height in meters. $g$ is the field strength, about 9.8 N/kg, and $v$ is the speed. That half is the half Leibniz got wrong, and both come out in joules, which is why you can set one equal to the other.
 
-### Worked example
+### How do you calculate a book's energy and speed?
 
 A 1.5 kg book goes onto a shelf 1.2 m up, and then it falls off.
 
@@ -115,7 +114,7 @@ A 1.5 kg book goes onto a shelf 1.2 m up, and then it falls off.
 
 *Step five, the check:* And putting 4.85 m/s back in gives $\frac{1}{2} \times 1.5 \times 4.85^2 = 17.6$ J, the same 17.6 J the book had on the shelf. 4.85 m/s is about 17 km/h, which is what a meter of falling gives you.
 
-## What the number cannot tell you
+## What can the number not tell you?
 
 A joule tells you how much, and nothing about how fast the transfer happens. The 17.6 J in that book is about 0.29 s of a 60 W bulb's output, and the two feel nothing alike.
 
@@ -123,7 +122,7 @@ The formula cannot tell you whether the energy comes back out either. A lifted b
 
 The mistake people make is to expect a heavier book to fall faster. The mass cancels out of the speed calculation, which is why a 1.5 kg book and a 15 kg box land together.
 
-## The history, briefly
+## What is the brief history of energy?
 
 **Leibniz, late 1600s.** Proposed *vis viva* — living force — as the
 product of mass and velocity squared, and believed it was conserved. He

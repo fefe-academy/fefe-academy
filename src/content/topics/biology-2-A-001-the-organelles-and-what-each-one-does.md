@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A cell is a factory with departments, and each department has one job. Here is the full staff list, with the evidence for what each one does."
 ---
-A cell does not have parts for decoration. Every structure inside it is there because a job needs doing, and if you ask what the job is, the structure stops being a list and starts being an explanation.
+What does each part of a cell do? A cell does not have parts for decoration; every structure inside it is there because a job needs doing, and if you ask what the job is, the structure stops being a list and starts being an explanation.
 
 This lesson works through the staff of a eukaryotic cell, one department at a time.
 
-## The nucleus: the office of records
+## What does the nucleus do as the record office?
 
 The **nucleus** holds the cell's DNA, and it does so inside a double membrane called the **nuclear envelope**, which is studded with **nuclear pores**.
 
@@ -24,7 +24,7 @@ The folding is not decoration either, because it is **regulated**. The cell read
 
 The **nucleolus** is a dense region inside the nucleus where the cell assembles ribosome components, and it disappears and reappears depending on how busy the cell is making proteins.
 
-## Mitochondria: the power station
+## What do mitochondria do as the power station?
 
 **Mitochondria** are the organelles that release energy from food, and they earn the nickname "powerhouse of the cell", which was popularized by Philip Siekevitz in a 1957 *Scientific American* article.
 
@@ -34,7 +34,7 @@ The numbers are worth knowing. A mitochondrion is typically **0.75 to 3 micromet
 
 Mitochondria have their own DNA, and it is a circular molecule much like a bacterial chromosome, and that is not a coincidence, and it is the evidence for the **endosymbiotic theory**, which holds that mitochondria descend from free-living bacteria that were engulfed by an ancestral cell and became permanent residents.
 
-### Worked calculation: where the ATP comes from
+### How do you calculate where the ATP comes from?
 
 Aerobic respiration breaks one glucose molecule down into carbon dioxide and water and captures the released energy as **ATP**, adenosine triphosphate, which is the cell's usable energy currency.
 
@@ -60,7 +60,7 @@ One more number, and it is the one people find satisfying. A single glucose mole
 
 About half of the carbon dioxide produced by respiration on Earth comes from plant respiration, not from animals and not from burning fossil fuels, and that surprises people every time.
 
-## Ribosomes: the assembly line
+## What do ribosomes do as the assembly line?
 
 **Ribosomes** are where proteins are made, and they were the first organelles to be seen, by George Emil Palade in 1955, and he won the Nobel Prize for it in 1974.
 
@@ -72,7 +72,7 @@ A ribosome is about **20 nanometers** across, which is below the resolution limi
 
 Ribosomes come in two flavors. **Free** ribosomes in the cytoplasm make proteins that stay in the cell, and **bound** ribosomes attached to the rough endoplasmic reticulum make proteins that will be exported or used in membranes.
 
-## The endomembrane system: the logistics
+## What does the endomembrane system do for logistics?
 
 The **endoplasmic reticulum** is a network of folded membranes, and the rough ER has ribosomes stuck all over it, and its job is to fold, modify and check proteins, and to make membranes.
 
@@ -82,7 +82,7 @@ The **Golgi apparatus** is a stack of flattened sacs, and it takes the proteins 
 
 The vesicles then travel along **cytoskeletal tracks**, and they are moved by motor proteins that burn ATP to walk along the microtubules, and the whole thing is a postal system.
 
-## Lysosomes and peroxisomes: the cleanup crew
+## What do lysosomes and peroxisomes do as cleanup crew?
 
 **Lysosomes** are acidic bags of digestive enzymes, and the interior is kept at about pH 5 by proton pumps, and the enzymes inside only work at that acidity, so the cell can store a destructive chemical safely.
 
@@ -92,7 +92,7 @@ Lysosomes are the reason a neutrophil can destroy a bacterium it has engulfed, a
 
 **Lysosomes** are absent from plant cells in the same form animals have them, and plants have lytic vacuoles instead, which do the same job.
 
-## The cytoskeleton: the shape and the movers
+## What does the cytoskeleton do for shape and movers?
 
 The **cytoskeleton** is a network of fibers that gives the cell its shape, moves things inside it, and is the machinery of cell division.
 
@@ -108,7 +108,7 @@ The whole thing is dynamic. These fibers are constantly built and taken down, an
 
 **What is the evidence that mitochondria descend from bacteria?** They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.
 
-**Why are lysosomes kept at a low pH?** So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.
+**Why are lysosomes kept at a low pH?** That the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.
 
 **What is the difference between free and bound ribosomes?** Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes.
 

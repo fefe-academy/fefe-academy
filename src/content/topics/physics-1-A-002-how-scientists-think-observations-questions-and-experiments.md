@@ -11,15 +11,14 @@ duration: "3 min 48 s"
 exerciseSheet: "/exercises/episode-002-how-scientists-think-observations-questions-and-experiments.pdf"
 cover: "How scientists actually think: what you observed, what you concluded, and how to tell the two apart."
 ---
-Two sheets of the same paper. One is flat and the other is crumpled,
-and when you drop them together the crumpled one hits the floor first.
+What can you observe when you drop two sheets of the same paper, one flat and one crumpled, together? The crumpled one hits the floor first.
 
 Almost everybody concludes that the crumpled sheet must be heavier.
 Both sheets weigh exactly the same, because they are the same sheet
 before you crumpled it. What changed was the shape, and the shape
 changed how much air each sheet had to push through on the way down.
 
-## The gap you just walked into
+## What is the gap you just walked into?
 
 That gap, between what you saw and what you concluded, is the
 problem science exists to close.
@@ -33,7 +32,7 @@ mistake was in the explanation, not the seeing.
 Everything in science is built around the discipline of noticing
 that gap and refusing to guess your way across it.
 
-## The loop
+## What are the five parts of the loop?
 
 The loop has five parts, and it is worth learning them by name,
 because they are the same in a school laboratory and in a research
@@ -51,7 +50,7 @@ That last part is the one people get wrong about. The loop is
 not a way of proving things. It is a way of making mistakes
 visible, cheaply, before you build anything on them.
 
-## The loop goes wrong: two things change at once
+## What happens when two things change at once?
 
 Here is the commonest way it goes wrong, and it goes wrong so
 quietly that it survives for decades.
@@ -73,7 +72,7 @@ The general rule is worth stating plainly, because it is the single
 most useful thing in this lesson: **one thing at a time**. Every
 other difficulty in the experimental sciences comes from not doing it.
 
-## The loop goes wrong: the world refuses
+## What happens when the world refuses the hypothesis?
 
 The second way it goes wrong is more interesting, because here the
 experiment is perfect and the answer is still not the one you wanted.
@@ -100,7 +99,7 @@ Notice what did not happen. Nobody walked away. The loop
 did not break. The hypothesis simply lost, and the losing was the
 information.
 
-## Why the loop is worth the trouble
+## Why is the loop worth the trouble?
 
 Here is what the loop buys you, and it is not certainty.
 
@@ -119,7 +118,7 @@ is the test that showed it" is doing something that almost nobody does
 in any other line of work, and it is the single reason that science has
 been able to build anything at all.
 
-## The everyday version
+## What is the everyday version?
 
 None of this is reserved for laboratories.
 

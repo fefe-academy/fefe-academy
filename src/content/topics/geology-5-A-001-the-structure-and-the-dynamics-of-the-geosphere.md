@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The geosphere as a whole: how it is built, what it is made of, and how the heat from its own interior keeps everything moving."
 ---
-At this level the geology stops being a set of topics and becomes a single machine. The geosphere is the solid part of that machine, and it has three properties that everything else depends on: a structure that is layered by density, a composition that is the product of that layering, and a dynamics that convert heat into motion.
+What are the structure, composition, and dynamics of the solid geosphere? At this level geology stops being a set of topics and becomes a single machine. The geosphere is its solid part, with three properties everything else depends on: a structure layered by density, a composition that is the product of that layering, and a dynamics that convert heat into motion.
 
 The motion is what has built every landscape and every hazard in this course.
 
-## The structure, taken as a whole
+## What is the structure when taken as a whole?
 
 The Earth is not a set of separate shells. It is one body, and each layer is in mechanical and chemical contact with the ones above and below, and the transitions between them are where most of the interesting physics happens.
 
@@ -28,7 +28,7 @@ The **outer core** is the liquid layer, 2,890 to 5,100 kilometers, and the **inn
 
 The whole system is in a state of **chemical differentiation** that is still incomplete.
 
-## The composition, taken as a whole
+## What is the composition when taken as a whole?
 
 The bulk composition is iron 32.1 percent, oxygen 30.1 percent, silicon 15.1 percent, magnesium 13.9 percent, sulfur 2.9 percent, nickel 1.8 percent, calcium 1.5 percent and aluminum 1.4 percent, with 1.2 percent in trace elements.
 
@@ -38,7 +38,7 @@ The **mantle** is peridotitic, dominated by olivine and the pyroxenes, and it is
 
 The **core** is the iron-nickel-sulfur alloy, and it is the source of the magnetic field.
 
-## The dynamics, taken as a whole
+## What is the dynamics when taken as a whole?
 
 The dynamics of the geosphere is heat flow, and everything else is a consequence of it.
 
@@ -54,11 +54,11 @@ The geosphere raises the land, and the atmosphere and hydrosphere then take it a
 
 The geosphere makes the oxygen, because the carbon that is buried in the sediments and organic carbon that is buried with it leave the atmosphere oxygen-rich, and the oxygen is what makes the ozone layer, and the ozone is what makes the surface habitable, and the surface is where the biology is, and the biology makes the soils, and the soils hold the carbon, and the carbon holds the geosphere together.
 
-## Worked calculation: the heat production and the lifetime
+## How do you calculate heat production and the lifetime?
 
 Here is the calculation that puts the geosphere in a physical, quantitative shape.
 
-### Worked calculation
+### How do you calculate the mantle's volume?
 
 The mantle volume is the volume of the Earth less the volume of the core and the crust.
 
@@ -74,7 +74,7 @@ The heat flux at the core-mantle boundary is $4.42 \times 10^{13} / 1.52 \times 
 
 That is a low number for a fluid, and it is low because most of the heat does not come from the mantle at all, and it comes from the radiogenic elements concentrated in the crust, and it goes out through the thin plates rather than through the mantle.
 
-### Worked calculation: the heat flow of a plate
+### How do you calculate a plate's heat flow?
 
 Now the contrast, and this is the number that makes the argument.
 

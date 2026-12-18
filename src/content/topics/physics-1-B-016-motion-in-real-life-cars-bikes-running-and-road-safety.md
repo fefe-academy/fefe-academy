@@ -11,16 +11,13 @@ duration: null
 exerciseSheet: "/exercises/episode-016-motion-in-real-life-cars-bikes-running-and-road-safety.pdf"
 cover: "Stopping distances, why they grow so quickly with speed, and what three good drivers do differently."
 ---
-Two markers on a road. The first is the moment something happens ahead of
-you. The second is the moment you have stopped. Everything between those
-two markers is your **stopping distance**. The more you know about it,
-the more it changes how you drive.
+What is stopping distance? Two markers on a road mark the first moment, when something happens ahead of you, and the second, when you have stopped. Everything between those two markers is your **stopping distance**, and the more you know about it, the more it changes how you drive.
 
 This is the application lesson for the whole of Unit B. We take speed,
 acceleration and reaction time and put them on a real road, where the
 numbers actually matter.
 
-## The two halves, and the thinking distance
+## How do the two halves and thinking distance work?
 
 You are driving along the road at thirty-six kilometers per hour, which is
 ten meters per second. Something happens ahead of you. You see it — and
@@ -60,7 +57,7 @@ Reaction time is personal. Fatigue, distraction, a bad night — all of
 them lengthen it. Which is why the thinking distance is the part you
 control, and the part most people get wrong.
 
-## The braking distance, and the two halves together
+## How do braking distance and thinking distance add up?
 
 Here is the surprise: it does not grow in direct proportion to speed.
 **It grows much, much faster.**
@@ -90,7 +87,7 @@ sight distance** is the stretch of clear road a driver needs to be able to
 see, so that they can stop within what they can see. That is how speed
 limits get set.
 
-## The stopping distance in one equation
+## How do you express stopping distance in one equation?
 
 The two halves can be written as one equation, and it shows at a
 glance which part grows fastest:
@@ -115,14 +112,14 @@ $400 / 10 = 40$ m of braking. $30 + 40 = 70$ m.
 *Step five, the check:* and the official 0.67 s gives 13.4 m of thinking
 and 53.4 m in total, so a realistic reaction time adds 16.6 m.
 
-## What the equation cannot tell you
+## What can the equation not tell you?
 
 The equation assumes a constant deceleration and a driver who is
 already looking at the road. It knows nothing about the surface. 
 at 2.5 m/s² on a wet road the braking distance doubles to 80 m, and the
 total goes from 70 m to 110 m.
 
-## The same physics on a bike
+## How does the same physics apply to a bike?
 
 Your tires grip the road. When the road is wet, or when you are on gravel,
 or on leaves, there is much less grip. Less grip means the brakes cannot
@@ -139,7 +136,7 @@ approach their top speed. We are going to look properly at friction in a
 later lesson. For now, the takeaway: grip is a resource, and on a slippery
 road you have less of it.
 
-## What to actually do
+## What should you actually do on the road?
 
 **Leave a gap.** The gap you need depends on your speed, and on your
 reaction time. The faster you go, the further ahead the car in front needs

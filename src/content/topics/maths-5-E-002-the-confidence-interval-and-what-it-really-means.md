@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "A range of plausible values instead of one number. And what it means is subtler than most people think, and getting it right is the point."
+cover: "A range of plausible values instead of one number. What it means is subtler than most people think, and getting it right is the point."
 ---
-When you estimate a mean from a sample, you should not report the estimate alone, because the estimate is never exact. What you report instead is an interval, and the interval is the honest form of the answer.
+What should you report when you estimate a mean from a sample, and why? Because the estimate is never exact, you should not report the estimate alone; what you report instead is an interval, and the interval is the honest form of the answer.
 
 A **confidence interval** is a range of values that is calculated from the sample and that contains the true value with a stated degree of confidence. The degree of confidence is called the **confidence level**, and 95% is the usual choice.
 
-## Building the interval
+## How do you build the interval?
 
 For a large enough sample the confidence interval for a population mean is:
 
@@ -26,7 +26,7 @@ $z$ is the number you get from the standard normal distribution for your confide
 
 The quantity $z\frac{s}{\sqrt{n}}$ is called the **margin of error**, and it is the half-width of the interval.
 
-### Worked calculation: a confidence interval
+### How do you calculate a confidence interval?
 
 You want the mean height of 64 students, and the sample mean is 168 cm and the sample standard deviation is 8 cm.
 
@@ -36,7 +36,7 @@ The confidence interval is $168 \pm 1.96$, which is from 166.0 cm to 170.0 cm.
 
 The check is sensible. A sample of 64 students pins the mean down to about 2 cm, and a sample of 6400 would pin it down to about 0.2 cm.
 
-## What the confidence level really means
+## What does the confidence level really mean?
 
 Here is the part that most people get wrong, and it is worth being precise about.
 
@@ -46,41 +46,41 @@ What 95% confidence means is this: **if you repeated the whole sampling procedur
 
 It is a statement about the procedure, not about this one interval. That is why the method is called a confidence procedure and why the interval itself is best written as "we are 95% confident that the true mean lies between 166 and 170 cm".
 
-### Worked calculation: seeing the long-run meaning
+### How can you see the long-run meaning?
 
 You take 100 samples of 64 students and compute a 95% interval for each one. The true mean is 168 cm. If the method is right, about 95 of those 100 intervals will contain 168 and about 5 will miss it entirely.
 
 The 5 that miss are not failures of the method. They are the price of being wrong 5% of the time, and that is the trade you have accepted by choosing 95% rather than 99.9%.
 
-## Changing the confidence level
+## What happens when you change the confidence level?
 
 There is a trade-off, and it is worth seeing it in numbers.
 
 With the sample above, a 90% interval has margin of error $1.645 \times 1 = 1.65$ cm, and a 99% interval has margin of error $2.58 \times 1 = 2.58$ cm. A higher confidence level gives a wider interval, and a narrower one requires more data.
 
-### Worked calculation: the width trade-off
+### How do you calculate the width trade-off?
 
 You want a margin of error of 1 cm on a quantity with standard deviation 8 cm. The sample size needed for 95% confidence is $n = \left(\frac{1.96 \times 8}{1}\right)^2 = 246$, and for 99% it is $\left(\frac{2.58 \times 8}{1}\right)^2 = 426$.
 
 Going from 95% to 99% confidence nearly doubles the number of measurements you need, which is why 95% is the default.
 
-## The interpretation, one more time
+## What is the wrong way to interpret the interval?
 
 It is worth saying the wrong interpretation out loud, because hearing it is the best way to recognize it.
 
-The wrong version goes like this: "there is a 95% probability that the true mean is between 166 and 170 cm." And that is not what the method delivers, and there is a reason.
+The wrong version goes like this: "there is a 95% probability that the true mean is between 166 and 170 cm." That is not what the method delivers, and there is a reason.
 
 The reason is that the method is a rule for making intervals, and the rule has a long-run behavior. The particular interval in front of you is one draw from that rule, and it either contains the true value or it does not, and there is no probability about that once the interval is fixed.
 
 This distinction is not pedantry. It matters because the wrong version encourages you to update your belief about a particular interval after the fact, which the method does not license, and the right version tells you what you can actually rely on: that the procedure is right 95% of the time.
 
-## Intervals for other quantities
+## How do you make intervals for other quantities?
 
 The same idea works for other things, and the formula changes a little.
 
 A confidence interval for a **proportion** is $\hat{p} \pm z\sqrt{\frac{\hat{p}(1 - \hat{p})}{n}}$, and it uses the same margin-of-error structure with a different standard error.
 
-### Worked calculation: an interval for a proportion
+### How do you calculate an interval for a proportion?
 
 In a survey of 400 people, 236 say they would accept a treatment. The proportion is $\frac{236}{400} = 0.59$, and the standard error is $\sqrt{\frac{0.59 \times 0.41}{400}} = \sqrt{0.000605} = 0.0246$, and the margin of error is $1.96 \times 0.0246 = 0.048$.
 
@@ -88,13 +88,13 @@ The 95% confidence interval for the true proportion is from 0.542 to 0.638, and 
 
 The proportion of a binomial has mean $p$ and variance $\frac{p(1-p)}{n}$, and that is the same formula appearing again.
 
-## When the sample is small
+## What happens when the sample is small?
 
 The formula above assumes a large sample. For small samples the $z$ value is replaced by a value from Student's **t-distribution**, which has fatter tails, and the number of degrees of freedom is $n - 1$.
 
 The t-value depends on both the confidence level and the sample size, and for $n = 10$ and 95% confidence the t-value is 2.26 rather than 1.96, and the interval is correspondingly wider.
 
-## Where the sciences need this
+## Where do the sciences need this?
 
 In medicine a clinical trial reports a confidence interval for the difference between treatments, and whether that interval excludes zero is what decides whether the treatment worked.
 

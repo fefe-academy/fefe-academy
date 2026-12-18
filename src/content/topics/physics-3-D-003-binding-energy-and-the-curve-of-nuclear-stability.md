@@ -10,8 +10,7 @@ video: null
 duration: null
 cover: "Every nucleus has an energy per nucleon, and the shape of that curve decides whether fusion or fission releases energy."
 ---
-Every nucleus has a mass. Every nucleus has a mass that is smaller
-than the sum of the masses of the protons and neutrons it is made of.
+Why is a nucleus less massive than its parts? Every nucleus has a mass, and that mass is smaller than the sum of the masses of the protons and neutrons it is made of.
 
 The difference is called the mass defect, and multiplied by $c^2$ it is
 the binding energy: the energy it would take to pull the nucleus apart
@@ -24,7 +23,7 @@ works.
 This lesson is about the binding energy, the curve, and the two
 processes that exploit it.
 
-## Mass defect
+## What is the mass defect?
 
 **The nuclear binding energy is the minimum energy that is required to
 disassemble the nucleus of an atom into its constituent protons and
@@ -52,10 +51,10 @@ $$
 **Here are the constants to use, from the nuclear data tables. One
 dalton equals 931.494028 MeV/c². The proton mass is 938.2720813 MeV/c²,
 the electron mass is 0.5109989461 MeV/c², and the neutron mass is
-939.5654133 MeV/c².** **And the electron is counted because you work
+939.5654133 MeV/c².** **The electron is counted because you work
 with atomic masses, and the atom brings its own electrons.**
 
-## Worked example: iron-56
+## How do you calculate the binding energy of iron-56?
 
 **Here is the calculation done properly, from the measured atomic
 mass of iron-56, 55.934937 Da.**
@@ -86,7 +85,7 @@ total and 8.7906 MeV per nucleon. **The calculation reproduces the
 measured number from the measured mass, which is the test that the
 formula is right.**
 
-## The curve
+## What does the curve of binding energy show?
 
 **The curve is the payoff.**
 
@@ -111,7 +110,7 @@ higher average binding energy per nucleon, energy is emitted. Also, if
 two atoms of lower average binding energy fuse into one of higher
 average binding energy, energy is emitted.**
 
-## Fission
+## What is nuclear fission?
 
 **Fission is the heavy end of the curve.**
 
@@ -127,7 +126,7 @@ CO2.**
 fission events release about two hundred million eV (200 MeV) of energy
 for each fission event. The average binding energy of the actinide
 nuclides beginning with uranium is around 7.6 MeV per nucleon, while
-the fission products tend to center around 8.5 MeV per nucleon.** So
+the fission products tend to center around 8.5 MeV per nucleon.** 
 roughly 0.9 MeV is released per nucleon.
 
 **Here is one actual event, with the numbers balanced:**
@@ -143,7 +142,7 @@ everything here. For fission to produce energy, the total binding energy
 of the products must exceed that of the starting element, and the
 fission barrier must also be overcome.**
 
-## Fusion
+## What is nuclear fusion?
 
 **Fusion is the light end of the curve, and it is the mirror image
 of fission.**
@@ -157,7 +156,7 @@ after the fusion reaction.**
 
 **The numbers are extreme.** **The ionization energy gained by adding
 an electron to a hydrogen nucleus is 13.6 eV — less than one-millionth
-of the 17.6 MeV released in the deuterium–tritium reaction.** **And via
+of the 17.6 MeV released in the deuterium–tritium reaction.** **Via
 mass–energy equivalence, fusion yields a 0.7% efficiency of reactant mass
 into energy.**
 

@@ -10,15 +10,14 @@ video: null
 duration: null
 cover: "Strong bonds and weak bonds, and why the weak ones decide the shape of everything around you."
 ---
-A covalent bond in a diamond is one of the strongest bonds in chemistry.
-A hydrogen bond in a sheet of paper is one of the weakest.
+Which bonds are strong and which are weak? A covalent bond in a diamond is one of the strongest bonds in chemistry; a hydrogen bond in a sheet of paper is one of the weakest.
 
 Yet the paper tears, the diamond does not, and both are made of atoms
 held together by the electromagnetic force.
 
 This lesson is about bond strength and direction.
 
-## What a bond is
+## What is a chemical bond?
 
 **A chemical bond is the association of atoms or ions to form molecules,
 crystals, and other structures.**
@@ -39,7 +38,7 @@ repulsive effects.**
 That is the same idea as a covalent bond in a molecule, and it is why
 molecules have fixed shapes and fixed lengths.
 
-## Strong and weak
+## Which bonds are strong and which are weak?
 
 **Chemical bonds are described as having different strengths: there are
 "strong bonds" or "primary bonds" such as covalent, ionic, and metallic
@@ -56,7 +55,7 @@ heating.
 Here is the point that surprises people: **the weak bonds are what
 decide the properties of the everyday world.**
 
-## The three weak bonds
+## What are the three weak bonds?
 
 **Dipole-dipole interactions.** A polar molecule has a positive end and a
 negative end. The negative end of one attracts the positive end of the
@@ -75,7 +74,7 @@ They form when hydrogen is bonded to nitrogen, oxygen or fluorine — three
 small atoms that hold on to their electrons very tightly — and that
 hydrogen then attracts the lone pair on a neighboring molecule.
 
-## The consequences
+## What are the consequences of these weak bonds?
 
 Now the payoff, which is a set of everyday facts that all fall out
 of this.
@@ -101,7 +100,7 @@ protein — the alpha helix and the beta sheet — is held together by
 hydrogen bonds between the backbone. The fold depends on which
 bonds form.
 
-## The bond length
+## What determines the optimal bond length?
 
 Then there is a consequence of the balance we opened with.
 
@@ -112,7 +111,7 @@ two balance.
 
 That gives you a way to measure bonds:
 
-**The bond enthalpy of a bond is the energy needed to break it.** And
+**The bond enthalpy of a bond is the energy needed to break it.** 
 because the bond length and the bond enthalpy go together — a shorter
 bond is a stronger bond — you can compare them.
 
@@ -121,7 +120,7 @@ Which is exactly what Pauling did to build his electronegativity scale in
 what you would expect if the two atoms were identical, and that
 difference is a measure of how unevenly the electrons are shared.**
 
-## The shape of what you build
+## How do bonds determine the shape you build?
 
 There is a consequence of all this that sets up the next unit.
 

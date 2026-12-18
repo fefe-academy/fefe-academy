@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Some diseases come from a pathogen and pass between people, and some come from how a body lives. Here is how the two kinds differ and what they have in common."
 ---
-The flu and type 2 diabetes are both diseases, and they are so different in cause, transmission and treatment that lumping them together is not much use. The distinction matters, because what you do about a disease depends entirely on which kind it is.
+Why does the kind of disease matter? The flu and type 2 diabetes are both diseases, and they are so different in cause, transmission and treatment that lumping them together is not much use. The distinction matters, because what you do about a disease depends entirely on which kind it is.
 
 The dividing line is not sharp, and there are diseases that sit across it, and the exceptions are where the interesting biology is.
 
-## What disease actually is
+## What is a disease, actually?
 
 A disease is not a thing, and this is worth saying plainly. It is a **disruption of normal function**, and the same pathogen can be harmless in one person and fatal in another, and the difference is the host, not the microbe.
 
@@ -22,7 +22,7 @@ The state of being diseased is called **morbidity**, and the state of being dead
 
 Those two last ones are worth distinguishing, because they behave differently. Incidence tells you how fast a disease is spreading, and prevalence tells you how much of the population is affected, and a long-lasting disease with low mortality can have a high prevalence and a low incidence, which is exactly what happens with diabetes.
 
-## The pathogens
+## What are the pathogens?
 
 Infectious diseases are caused by organisms, and there are five important groups.
 
@@ -36,7 +36,7 @@ Infectious diseases are caused by organisms, and there are five important groups
 
 **Prions** are the strange case, and they are not organisms at all, and they are misfolded proteins, and a prion converts normal proteins into the misfolded shape, and they cause Creutzfeldt-Jakob disease and scrapie, and they are unusually resistant to heat and to the usual disinfectants.
 
-## How pathogens spread
+## How do pathogens spread?
 
 The route of transmission determines almost everything about how a disease behaves.
 
@@ -50,7 +50,7 @@ The route of transmission determines almost everything about how a disease behav
 
 **Vertical** transmission passes from mother to child, and it happens for rubella, HIV and syphilis, and it is one of the strongest arguments for vaccination in pregnancy.
 
-## The patterns of an outbreak
+## What are the patterns of an outbreak?
 
 Epidemics have a shape, and describing that shape is a whole sub-discipline.
 
@@ -58,7 +58,7 @@ The **basic reproduction number**, $R_0$, is the average number of people one in
 
 The classic example is measles, with an $R_0$ somewhere around 12 to 18, which is why it needs an extraordinary level of vaccination coverage to stay under control.
 
-### Worked calculation: herd immunity
+### How do you calculate herd immunity?
 
 This leads to one of the most useful numbers in public health, and it is called the **herd immunity threshold**, and it is the fraction of the population that needs to be immune for the disease to stop spreading.
 
@@ -84,7 +84,7 @@ $$
 
 This is also why **herd immunity protects the people who cannot be vaccinated**, and why the threshold has to be calculated for the *effective* reproduction number, which accounts for the imperfect protection of some vaccines.
 
-## Non-infectious diseases
+## What are non-infectious diseases?
 
 The other half of the picture is diseases that are not caught from anybody.
 

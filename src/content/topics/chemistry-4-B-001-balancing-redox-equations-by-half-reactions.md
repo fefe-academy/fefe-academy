@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "A redox equation balances itself if you split it in two, give each half its electrons, and put them back together."
 ---
-Balancing a chemical equation is arithmetic. Balancing a redox equation
-is arithmetic with a hidden constraint: the electrons on both sides have to
-match.
+How do you balance a redox equation? Balancing a chemical equation is arithmetic. Balancing a redox equation is arithmetic with a hidden constraint: the electrons on both sides have to match.
 
 The method that makes that constraint manageable is to write the
 equation as two separate pieces, each with its own electrons.
 
-## Oxidation states
+## What is an oxidation state?
 
 **The tool you need first is the oxidation state, which is the fastest
 way to see that a reaction is a redox reaction at all.**
@@ -47,14 +45,14 @@ and the rules for assigning it are short.
 **The increase in an atom's oxidation state is oxidation, and a
 decrease is reduction; the two always occur as pairs.**
 
-## The half-equation
+## What is a half-equation?
 
 **Once you have the oxidation states, you split the equation into two
 halves, called half-equations, one for the oxidation and one for the
 reduction.**
 
 **Oxidation is a process in which a substance loses electrons. Reduction is
-a process in which a substance gains electrons.** And the two occur
+a process in which a substance gains electrons.** The two occur
 simultaneously and cannot occur independently. The reductant transfers
 electrons to the oxidant, so the reducing agent is oxidized while the
 oxidizing agent is reduced.
@@ -72,7 +70,7 @@ electrons lost. Each half-equation balances in the same fixed order.
 - **Then multiply the half-equations so the electrons cancel, and add
   them.**
 
-## Worked example one
+## How do you balance permanganate and iron(II) in acid?
 
 **Here is the classic.** Permanganate ions react with iron(II) ions in
 acidic solution:
@@ -125,7 +123,7 @@ $$
 **Always check.** The atoms: 1 Mn, 8 O, 8 H and 5 Fe on each side. The
 charge: $-1 + 8 + 10 = +17$ on the left and $+2 + 15 = +17$ on the right.
 
-## Worked example two, in neutral or alkaline solution
+## How do you work a neutral or alkaline example?
 
 **The same method works when there are no hydrogen ions to be had, and
 it is worth knowing how because so much real chemistry happens in neutral
@@ -142,7 +140,7 @@ is −1 and in the hydroxide ion is −2, so oxygen is reduced, while iodine
 goes from −1 to 0 and is oxidized.
 
 **The reduction half, done the acid way, would be
-$H_2O_2 + 2H^+ + 2e^- \rightarrow 2H_2O$.** And the oxidation half is
+$H_2O_2 + 2H^+ + 2e^- \rightarrow 2H_2O$.** The oxidation half is
 $2I^- \rightarrow I_2 + 2e^-$.
 
 **The trick for alkaline conditions is to add hydroxide ions to both
@@ -172,7 +170,7 @@ and 2 I on each side.
 hydrogen ions and water in acid, hydroxide ions and water in neutral or
 alkaline solution, and if you are not told, try the acid form first.
 
-## Worked example three, a decomposition
+## How do you work a decomposition example?
 
 **Here is a real decomposition.** Heating potassium chlorate gives
 potassium chloride and oxygen:
@@ -185,7 +183,7 @@ $$
 
 **The oxidation states are +5 for chlorine in the chlorate and −1 in
 the chloride, so chlorine gains six electrons, while oxygen goes from −2 to
-0 and loses two electrons per atom.** And the half-equation method needs
+0 and loses two electrons per atom.** The half-equation method needs
 ions here, and the real reaction has none, because a solid is being heated
 with nothing dissolved. That is the point worth making: for a
 reaction with no ions in it, the bookkeeping is done with oxidation

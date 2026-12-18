@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Every time a cut heals and every time a child grows, cells are dividing on schedule, and the schedule is run by checkpoints, chemical clocks and brakes."
 ---
-A cell that divides at the wrong moment is the whole difference between a healthy body and a tumor. Every cell in every organism runs its division through a fixed program of stages, with inspection points built into it, and with a molecular clock that decides when the next stage may begin.
+What are the phases of the cell cycle, and how is it regulated? Every cell in every organism runs its division through a fixed program of stages, with inspection points built into it, and with a molecular clock that decides when the next stage may begin. A cell that divides at the wrong moment is the whole difference between a healthy body and a tumor.
 
 The surprising thing is how similar that program is across the living world. A bacterium and a human liver cell both copy their DNA before they divide, and both pause at a checkpoint to check that the copy is sound, even though a bacterium has no nucleus and no mitotic spindle.
 
-## The two great halves
+## What are the two halves of the cell cycle?
 
 The cell cycle divides into two halves. The first half is interphase, and the second is the M phase, and interphase is the long one, taking at least 91% of the whole cycle.
 
@@ -24,7 +24,7 @@ The M phase is the short, dramatic half, made of two processes that normally run
 
 The naming is old. Walther Flemming coined the word "mitosis" in 1882, from the Greek word for a warp thread, because the separated chromosomes look like threads pulled apart on a loom.
 
-## G1: the decision to divide
+## What decision does a cell make in G1?
 
 The first stage of interphase is G1, the first gap. The word "gap" is misleading if you take it to mean empty, because G1 is the busiest part of the cycle in most cells, and it is where the cell manufactures proteins at a high rate.
 
@@ -32,13 +32,13 @@ At the end of G1 the cell faces a decision, and there are three answers availabl
 
 The place where that decision is taken is called the restriction point, and it is the point of no return.
 
-## S: copying the instructions
+## What does the cell copy in S phase?
 
 The second stage is S phase, for synthesis, and this is where the DNA is copied. By the end of S phase every chromosome consists of two sister chromatids joined at the centromere.
 
 The amount of DNA in the cell has doubled and the number of chromosomes has not, and that distinction is worth holding on to, because it is the difference between printing a second copy of a book and printing a second book with twice as many pages.
 
-## G2: preparing for the split
+## What happens in G2 before the split?
 
 The third stage is G2, the second gap, and here the cell finishes growing and loads up with the proteins it will need.
 
@@ -46,13 +46,13 @@ G2 is also the last chance to repair damage, and the checkpoint here is largely 
 
 When p53 is broken, cells with damaged DNA sail on into the division, and that is one of the central failures that turn into cancer.
 
-## The checkpoints and the brakes
+## What are the checkpoints and the brakes?
 
 There are three checkpoints that matter most, and they sit at the end of G1, at the end of G2, and at the metaphase plate in M phase.
 
 P21 is switched on by p53, so the damage signal and the brake are wired together.
 
-## The molecular clock
+## How does the molecular clock work?
 
 All of this is run by two kinds of protein, cyclins and cyclin-dependent kinases. The kinases are the workers, and they are always present in the cell, and they are inactive on their own.
 
@@ -64,7 +64,7 @@ The destruction matters as much as the construction. The anaphase-promoting comp
 
 Leland Hartwell, Tim Hunt and Paul Nurse shared the Nobel Prize in 2001 for finding these molecules, and most of the early work was done in yeast, where the genes were named cdc for cell division cycle.
 
-### Worked calculation
+### How do you calculate the length of interphase?
 
 A cultured human cell completes one cycle in 24 hours, and 91% of that is interphase, so the M phase takes
 

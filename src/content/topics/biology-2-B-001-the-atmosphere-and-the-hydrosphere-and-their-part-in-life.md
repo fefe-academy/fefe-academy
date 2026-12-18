@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Air and water are the two systems life cannot do without, and the numbers behind them are astonishing. Here is how they work and why they matter."
 ---
-Take away air and water from a world and it stops being a world where life is possible. These two systems sit on top of each other and trade continuously, and the trading is what makes the planet habitable.
+What part do air and water play in making a world habitable? Take away air and water, and a world stops being a place where life is possible; these two systems sit on top of each other and trade continuously, and the trading is what makes the planet habitable.
 
 This lesson is about those two systems, and about the numbers that make them work.
 
-## The atmosphere
+## What is the atmosphere made of?
 
 Dry air is remarkably unmixed, and the proportions have barely changed for millions of years, and they are:
 
@@ -34,7 +34,7 @@ The carbon dioxide is there because respiration, decomposition and volcanic outg
 
 The atmosphere is not a setting for life, it is a **product** of life, and this is the strongest argument for the Gaia idea, the idea that the Earth is a self-regulating system.
 
-## Why the atmosphere is the right gas
+## Why is the atmosphere the right gas?
 
 The properties of the atmosphere are not accidental either.
 
@@ -46,7 +46,7 @@ The properties of the atmosphere are not accidental either.
 
 The other key property is that **oxygen is a strong oxidizer**, and the reason there is 21 percent of it rather than 30 percent is that any higher and wildfires would be unstoppable, and this is one of the hypotheses for what limits atmospheric oxygen.
 
-### Worked calculation: the mass of a gas in the atmosphere
+### How do you calculate atmospheric gas mass?
 
 Here is an arithmetic that makes the carbon dioxide problem concrete.
 
@@ -72,7 +72,7 @@ $$
 
 The atmosphere now holds about **50 percent more carbon dioxide** than it did before industrialization.
 
-## The hydrosphere
+## What is the hydrosphere?
 
 Now the water, and the hydrosphere is bigger than most people realize.
 
@@ -90,7 +90,7 @@ That is **0.0075 percent**, or one part in thirteen thousand.
 
 The ocean covers about **71 percent** of the surface, an area of 361 million square kilometers, and has an average salinity of about **35 grams of salt per kilogram of seawater**, or 3.5 percent, which is why it is salty and why the salt has to come from somewhere, and rivers have been washing minerals off the land for billions of years and the ocean has no way to lose them.
 
-## The water cycle
+## How does the water cycle work?
 
 The water moves around, and the movement is driven by the sun, and it is a closed loop on a large scale.
 
@@ -102,7 +102,7 @@ Water runs downhill into rivers and groundwater, and back to the sea, and the wh
 
 The biological part of the cycle is the **transpiration**, and it is the reason forests affect local rainfall, and the reason deforestation dries out the region around it.
 
-### Worked calculation: how much water a person uses
+### How much water does a person use?
 
 Here is a calculation that makes the water budget concrete.
 

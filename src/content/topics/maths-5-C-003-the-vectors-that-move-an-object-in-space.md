@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "A vector in three dimensions does the same job as a vector in two, and it does it with one more number. And that is enough to describe any motion in the universe."
+cover: "A vector in three dimensions does the same job as a vector in two, and it does it with one more number. That is enough to describe any motion in the universe."
 ---
-A vector in three dimensions has three components instead of two, and everything else follows the same rules. The extra component is exactly what you need to describe rotation, because a rotation in the plane is one angle while a rotation in space is three.
+How does a vector in three dimensions differ from one in two dimensions? A vector in three dimensions has three components instead of two, and everything else follows the same rules. The extra component is exactly what you need to describe rotation, because a rotation in the plane is one angle while a rotation in space is three.
 
 The reason vectors matter more here than in the plane is that three dimensions is where the physics actually lives. Every force, every velocity and every acceleration in the world has three components.
 
-## The three-dimensional vector
+## What is a three-dimensional vector?
 
 A vector $\mathbf{v} = (v_x, v_y, v_z)$ has magnitude:
 
@@ -26,13 +26,13 @@ A **unit vector** has magnitude 1, and there are three special ones, and they ar
 
 The **direction cosines** of a vector are the cosines of the angles it makes with each axis, and they satisfy $\cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1$, because the direction cosines are the components of the unit vector along the same direction.
 
-### Worked calculation: magnitude and direction
+### How do you calculate magnitude and direction?
 
 The vector is $\mathbf{v} = (2, 3, 6)$. The magnitude is $\sqrt{4 + 9 + 36} = \sqrt{49} = 7$. The unit vector is $\frac{1}{7}(2, 3, 6) = (0.286, 0.429, 0.857)$, and the direction cosines are those three numbers.
 
 The check is Pythagoras in the unit vector: $0.082 + 0.184 + 0.735 = 1.001$, which is 1 to within rounding.
 
-## The dot product and the angle
+## How does the dot product give an angle?
 
 The **dot product** in three dimensions is the sum of the products of corresponding components, and it equals the product of the magnitudes times the cosine of the angle between them:
 
@@ -42,13 +42,13 @@ $$
 
 In three dimensions the dot product is the tool for finding the angle between two directions and for testing perpendicularity.
 
-### Worked calculation: the angle between two vectors
+### How do you calculate the angle between two vectors?
 
 $\mathbf{a} = (1, 2, 3)$ and $\mathbf{b} = (2, 0, -1)$. The dot product is $2 + 0 - 3 = -1$. The magnitudes are $\sqrt{14} = 3.74$ and $\sqrt{5} = 2.24$. $\cos\theta = \frac{-1}{3.74 \times 2.24} = -0.119$, and $\theta = 96.8$ degrees.
 
 The angle is slightly more than a right angle, and the negative dot product says so.
 
-## The cross product
+## What is the cross product?
 
 The **cross product** is a vector, and it is perpendicular to both vectors you multiplied, and its magnitude is the area of the parallelogram they span:
 
@@ -58,13 +58,13 @@ $$
 
 It has the special property that it is **anticommutative**, so $\mathbf{a} \times \mathbf{b} = -(\mathbf{b} \times \mathbf{a})$, which is the algebraic signature of a rotation.
 
-### Worked calculation: the cross product
+### How do you calculate the cross product?
 
 $\mathbf{a} = (1, 0, 0)$ and $\mathbf{b} = (0, 1, 0)$. The cross product is $(0 \times 0 - 0 \times 1,\\; 0 \times 0 - 1 \times 0,\\; 1 \times 1 - 0 \times 0) = (0, 0, 1)$. The magnitude is 1, the area of the unit square they span, and the direction is up out of the plane by the right-hand rule.
 
 With $\mathbf{a} = (1, 2, 3)$ and $\mathbf{b} = (4, 5, 6)$ the cross product is $(12 - 15,\\; 12 - 6,\\; 5 - 8) = (-3, 6, -3)$, and its magnitude is $\sqrt{9 + 36 + 9} = \sqrt{54} = 7.35$, and the area of the parallelogram is 7.35 square units.
 
-## The equation of a line in space
+## What is the equation of a line in space?
 
 A line in space needs a point and a direction, and the **vector equation** is:
 
@@ -74,13 +74,13 @@ $$
 
 $t$ is a parameter that runs along the line, and $\mathbf{a}$ is a point on it and $\mathbf{d}$ is its direction. The same equation describes a particle moving, with $t$ as time and $\mathbf{r}$ as position, and then $\mathbf{d}$ is the velocity.
 
-### Worked calculation: a line and a moving particle
+### How do you calculate particle motion along a line?
 
 The line is $\mathbf{r} = (1, 2, 3) + t(0, 0, 2)$. At $t = 0$ the point is $(1, 2, 3)$, and at $t = 4$ it is $(1, 2, 11)$, and the particle moves straight up at 2 units per second.
 
 The distance between two points on the line is $|t_2 - t_1| |\mathbf{d}|$, which is $2|t_2 - t_1|$, and that is the speed times the time.
 
-## Rotations in three dimensions
+## How do rotations work in three dimensions?
 
 The three basic rotations are about each of the three axes, and each is a rotation of a single angle in a coordinate plane with the third coordinate left alone.
 
@@ -94,7 +94,7 @@ The general rotation in space is three such rotations in sequence, one about eac
 
 There is a reason this is worth doing with matrices rather than with trigonometry. Three rotations in sequence is a product of three matrices, and the product is one matrix, and that single matrix is the whole rotation. A graphics engine applies one matrix to a vertex rather than three sets of trigonometry, and that is the difference between a program that runs and one that does not.
 
-## Where the sciences need this
+## Where do the sciences need this?
 
 In physics a torque is a cross product, $\boldsymbol{\tau} = \mathbf{r} \times \mathbf{F}$, and that is why the torque of a force is zero when the force acts along the line to the pivot.
 

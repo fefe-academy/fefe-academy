@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "The compass, the fridge magnet, the card reader, the speaker, and the Earth itself."
 ---
-The Earth's magnetic field. A fridge magnet. The chip on your credit
-card. The magnet in a loudspeaker. The brake on a train.
+Where does magnetism turn up in ordinary life? In the Earth's magnetic field, a fridge magnet, the chip on your credit card, the magnet in a loudspeaker, and the brake on a train.
 
 This lesson is the last of the magnetism unit, and it is about where all
 of this turns up in ordinary life.
 
-## The Earth's magnetic field
+## What is the Earth's magnetic field?
 
 First, the biggest magnet of all — and it is not a magnet in the
 ordinary sense at all.
@@ -38,7 +37,7 @@ Which is why a compass does not point exactly at true north. The
 difference is the **magnetic declination**, and it varies from place to
 place and over time.
 
-## The compass
+## How does a compass work?
 
 A compass is a tiny magnet, and it works because of everything in the
 last two lessons.
@@ -60,7 +59,7 @@ pole that points towards the geographic north.
 
 The north-seeking pole of the compass is attracted to it.
 
-## The fridge magnet
+## How does a fridge magnet work?
 
 **A fridge magnet is a piece of magnetized material with a pattern of
 north and south poles printed on it.** That is why it can hold a piece
@@ -70,7 +69,7 @@ alternating poles grip the steel across a wide area.
 The reason it sticks to the fridge and not the wooden cabinet is
 ferromagnetism: the fridge door is steel, and the cabinet is not.
 
-## The things you do not think about
+## What are the things you do not think about?
 
 **The card reader.** Every contactless payment card and every travel
 ticket has a small coil of wire in it, and the reader sends a magnetic
@@ -108,7 +107,7 @@ are facing. It is the same instrument as a ship's compass.
 reader's field induces a current in it. That current powers the chip,
 and the chip's response is picked up as a change in the field.
 
-## The law behind all of it
+## What is the law behind all of it?
 
 Every one of those devices runs on the same equation, and it says that
 the voltage induced in a coil is the number of turns times how fast the
@@ -130,14 +129,14 @@ $$
 
 *Step five, the check:* a card's chip runs on a couple of volts, so 2.0 V is the right order, and the same change over 0.020 s gives 1.0 V, because the equation depends on the rate.
 
-## What the law cannot tell you
+## What can the law not tell you?
 
 The equation gives a voltage and not a current, and the current depends
 on the resistance of the coil it is driving. It says nothing about
 direction, which is Lenz's law: the induced current opposes the change that
 made it. That opposition is why the train brake works.
 
-## The compass and the camera
+## How is a compass like a camera?
 
 One last one, which is a nice illustration of the physics.
 

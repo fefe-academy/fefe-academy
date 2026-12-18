@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Some things you can touch and some you can only infer, and the geologist's skill is knowing which is which before the drilling starts."
 ---
-There are two kinds of geological investigation, and the difference between them runs through everything.
+What are the two kinds of geological investigation? They are direct and indirect methods, and their difference runs through everything.
 
 A **direct** method samples the material and measures it. An **indirect** method infers the material from a physical signal that the material produces.
 
-## The direct methods
+## What are the direct methods?
 
 There are four of them, and they get more expensive as they go down.
 
@@ -26,7 +26,7 @@ There are four of them, and they get more expensive as they go down.
 
 **Trenching and excavation** is the fourth, and it is the method of last resort for archaeology and the first resort for mining, and it is the only direct method that exposes a horizontal surface over an area.
 
-## The indirect methods
+## What are the indirect methods?
 
 The indirect methods are the ones that make modern exploration possible, and they all work by measuring a field.
 
@@ -40,7 +40,7 @@ The indirect methods are the ones that make modern exploration possible, and the
 
 **Remote sensing** is the broadest of all.
 
-## Choosing between them
+## How do you choose between the methods?
 
 The choice is governed by a simple triangle of cost, resolution and invasiveness, and you cannot have all three.
 
@@ -50,11 +50,11 @@ The **indirect** methods give coverage at low cost, and they are non-invasive, a
 
 The resolution and the depth are linked. The shallow methods, the auger, the soil survey and the trench, give the highest resolution and reach only tens of meters, and the deep methods, the seismic and the drilling, give the lowest resolution and reach kilometers.
 
-## Worked calculation: the seismic velocity and the depth to a reflector
+## How do you calculate seismic velocity and reflector depth?
 
 Here is the calculation that underlies every seismic survey.
 
-### Worked calculation
+### How do you work through the two-layer case?
 
 Take a two-layer case: a layer of weathered material 30 meters thick with a seismic velocity of 600 meters per second, over bedrock with a velocity of 3,000 meters per second.
 
@@ -90,7 +90,7 @@ The refracted ray first appears at about 49 meters, and beyond that distance it 
 
 The depth comes from the slope of the refracted branch, which is $1/v_2 = 1/3000$ seconds per meter, and the intercept time is then read off the straight line at zero distance.
 
-### Worked calculation: the magnetic anomaly of a buried body
+### How do you calculate a buried body's magnetic anomaly?
 
 The second calculation is the gravity one, and it shows the non-uniqueness directly.
 

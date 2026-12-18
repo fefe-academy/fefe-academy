@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "How a piece of matter turned out to be mostly empty space with a tiny swarm of electrons in it."
 ---
-A piece of graphite. A copper wire. The rubber on a tire. The salt in
-water. These look nothing alike, and they have one thing in common: they
-are built from atoms, and atoms are mostly nothing.
+What is matter made of electrically? A piece of graphite. A copper wire. The rubber on a tire. The salt in water. These look nothing alike, and they have one thing in common: they are built from atoms, and atoms are mostly nothing.
 
 This lesson is about what matter is made of electrically, and why that
 explains almost everything electricity does.
 
-## The whole story of electricity
+## What is the whole story of electricity?
 
 Electricity is the set of physical phenomena associated with the presence
 and motion of matter possessing an electric charge.
@@ -44,7 +42,7 @@ sky with a metal key on the end of a dampened string. Sparks jumped from
 the key to his hand.
 
 **That experiment settled a question that had been open for millennia:
-lightning is electrical.** And Franklin explained the Leyden jar — the
+lightning is electrical.** Franklin explained the Leyden jar — the
 device that made electricity storable — in terms of electricity consisting
 of both positive and negative charges.
 
@@ -57,7 +55,7 @@ source* of electrical energy, rather than rubbing.
 **Then Maxwell**, in 1861 and 1862, tied electricity, magnetism and
 light together.
 
-## What matter is actually made of
+## What is matter actually made of?
 
 Now the physics, and it is genuinely strange.
 
@@ -79,7 +77,7 @@ That is the whole of the electrical story of matter. **A conductor is
 a material with delocalized electrons. An insulator is a material whose
 electrons are stuck to their atoms.**
 
-## Charge
+## What is charge?
 
 Charge is the property that makes it all work.
 
@@ -91,7 +89,7 @@ Charge makes a field, moving charge makes a current, and moving
 current makes a magnetic field. That chain is the whole subject, and
 we will follow it through the next ten lessons.
 
-## Why the electrons matter more than the nuclei
+## Why do the electrons matter more than the nuclei?
 
 Here is a subtlety that catches people out.
 
@@ -108,7 +106,7 @@ In a plasma — an ionized gas — they are ions *and* electrons.
 The charge carriers are not always electrons. What they always are is
 **mobile charged particles**.
 
-## Counting the charge
+## How do you count the charge?
 
 Every charged object carries a whole number of electron charges, because
 charge comes in packets and there is no half packet anywhere.
@@ -138,7 +136,7 @@ $2.5 \times 10^{11}$ electrons, and the question is how much charge that is.
 
 *Step five, the check:* dividing back gives $-4.0 \times 10^{-8} / -1.602 \times 10^{-19} = 2.5 \times 10^{11}$ electrons, and 40 nanocoulombs sits inside the range a rubbed balloon really carries, which runs from about one nanocoulomb to about a hundred.
 
-## What the counting cannot tell you
+## What can counting the charge not tell you?
 
 The equation hands you a number of electrons, and the same 40
 nanocoulombs sits on a copper sphere and on a rubber balloon without the

@@ -11,15 +11,13 @@ duration: null
 exerciseSheet: "/exercises/episode-017-what-is-a-force.pdf"
 cover: "The careful definition of a force, the three things it can do, and the two kinds there are."
 ---
-You push a door and it opens. You push it back and it closes. 
-the door itself has not changed — it was already a door. What changed
-was its motion. Something did that. Something made it move.
+What is a force? It is what made the door move: you push a door and it opens. You push it back and it closes. The door itself has not changed — it was already a door. What changed was its motion. Something did that. Something made it move.
 
 This is where Unit C begins. Forces. A force is anything that
 can change how something moves, or change its shape — and once you see
 that, you start seeing forces everywhere.
 
-## The careful definition
+## What is the careful definition of a force?
 
 In physics, a force is an action that can cause an object to change
 its **velocity**, or to change its **shape**.
@@ -33,23 +31,23 @@ force that accelerates a one-kilogram mass at one meter per second
 squared. The unit is named after Isaac Newton, who worked out the
 rules forces obey.
 
-## The three things a force can do
+## What three things can a force do?
 
 A force can do three things to an object, and this is the heart of
 the whole unit.
 
-**It can change how fast the object is moving.** And push a shopping
+**It can change how fast the object is moving.** Push a shopping
 trolley and it speeds up. Hit the brakes and it slows down.
 
-**It can change which way the object is moving.** And hit a ball
+**It can change which way the object is moving.** Hit a ball
 off-center and it veers off in a new direction, even though it might be
 just as fast.
 
 **It can change the object's shape without changing its motion at
-all.** And squeeze a sponge and it flattens — it has not gone anywhere,
+all.** Squeeze a sponge and it flattens — it has not gone anywhere,
 but the force has done something to it.
 
-## A force does not belong to an object
+## Does a force belong to an object?
 
 Now the part that trips people up. A force does not belong to an
 object. It happens to one.
@@ -66,7 +64,7 @@ When someone asks what force is acting on this object, the honest
 answer names the source. Gravity. Friction. The floor. A
 magnet. A rope.
 
-## The two kinds of force
+## What are the two kinds of force?
 
 Forces come in two kinds, and the difference between them is the
 simplest thing in all of physics.
@@ -79,7 +77,7 @@ the two objects to touch.
 pulls without touching. A magnet drags a paperclip across a table.
 A charged ruler lifts your hair.
 
-## One force doing all three jobs
+## Can one force do all three jobs?
 
 A footballer kicks a ball. The boot is in contact with the ball,
 so this is a contact force.
@@ -93,7 +91,7 @@ One force, three effects. Every kick, every catch, every punch
 does the same three things at once. That is why forces are the right
 place to start.
 
-## The newton, and what it means
+## What is the newton, and what does it mean?
 
 One newton is the force that gives a mass of one kilogram an
 acceleration of one meter per second squared. That is the whole
@@ -118,7 +116,7 @@ the net force is what is left when you add them up and take account of
 which way each one points. When they cancel out exactly, the net
 force is zero and nothing about the motion changes.
 
-### Worked example
+### How does F = ma give net force?
 
 A 5.0 kg mass is acted on by a net force of 10 N. What is its
 acceleration, and what does that mean for its speed?

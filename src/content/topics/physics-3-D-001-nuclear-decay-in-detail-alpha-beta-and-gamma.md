@@ -10,16 +10,14 @@ video: null
 duration: null
 cover: "Every decay moves the nucleus along a chain, and the chain has a name, a start and an end."
 ---
-A uranium-238 nucleus does not decay once. It decays into thorium-234,
-which decays into protactinium-234, which decays into uranium-234, and
-so on, through fourteen steps, until it reaches lead-206 and stops.
+How does a uranium-238 nucleus decay to lead-206? A uranium-238 nucleus does not decay once: it decays into thorium-234, which decays into protactinium-234, which decays into uranium-234, and so on, through fourteen steps, until it reaches lead-206 and stops.
 
 Fourteen steps, each with its own probability and its own half-life.
 
 This lesson is about the individual decays, with their equations, and
 about the chains they build.
 
-## The four modes
+## What are the four modes of decay?
 
 **There are four ways a nucleus changes, and each one has a
 signature in the numbers.**
@@ -40,7 +38,7 @@ emission of an α or β particle, and the daughter nucleus that results is
 usually left in an excited state. It can then decay to a lower energy
 state by emitting a gamma ray photon, in a process called gamma decay.**
 
-## Alpha decay
+## What is alpha decay?
 
 **An alpha particle is a helium-4 nucleus: two protons and two
 neutrons, with a charge of +2e.** **Alpha particles have a typical
@@ -62,7 +60,7 @@ $$
 number of protons changes — that is nuclear transmutation, and it is why
 a daughter is a different chemical element.**
 
-## Beta decay
+## What is beta decay?
 
 **Beta decay is where the weak force shows up, and it is the most
 subtle of the four.**
@@ -104,7 +102,7 @@ $$
 
 **Two things are worth being careful about here. Neither the beta
 particle nor its associated (anti-)neutrino exists within the nucleus
-prior to beta decay: they are created in the decay process.** And the
+prior to beta decay: they are created in the decay process.** The
 neutrino is what makes the energy balance work.
 
 **There is a related mode.** **In electron capture, an inner atomic
@@ -112,7 +110,7 @@ electron is captured by the nucleus**, and it is sometimes included as
 a type of beta decay, because the basic nuclear process, mediated by the
 weak force, is the same.
 
-## Gamma decay
+## What is gamma decay?
 
 **Gamma decay changes neither the mass number nor the atomic
 number.** It is not a transmutation. **The daughter nucleus is the same
@@ -128,7 +126,7 @@ electromagnetic repulsion that stops an alpha or a beta.** That is why
 a gamma source needs lead around it and an alpha source needs a sheet
 of paper.
 
-## Decay chains
+## What are decay chains?
 
 **Now the chains, and the reason they exist.**
 
@@ -152,7 +150,7 @@ neptunium-237 is only 2.144 million years.
 **Here is the uranium series in detail.** **The series terminates with
 lead-206, 8 alpha decays and 6 beta decays from uranium. The total
 energy released from uranium-238 to lead-206, including the energy lost
-to neutrinos, is 51.69 MeV.** And the actinium series of uranium-235
+to neutrinos, is 51.69 MeV.** The actinium series of uranium-235
 terminates with lead-207, after 7 alpha decays and 4 beta decays,
 releasing 46.40 MeV in total.
 

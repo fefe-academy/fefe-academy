@@ -8,29 +8,29 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "Optimize something subject to limits, with everything in straight lines. And the answer is always at a corner of the region, which makes it findable by hand."
+cover: "Optimize something subject to limits, with everything in straight lines. The answer is always at a corner of the region, which makes it findable by hand."
 ---
-**Linear programming** is the technique of optimizing a linear objective function subject to linear equality and linear inequality constraints. In plain words it is the mathematics of getting the best possible result out of a situation where several things have to be balanced and none of them can be bent.
+What does linear programming do? **Linear programming** is the technique of optimizing a linear objective function subject to linear equality and linear inequality constraints. In plain words it is the mathematics of getting the best possible result out of a situation where several things have to be balanced and none of them can be bent.
 
 A factory that makes two products, with limited labor, limited material and a limited market, is the standard example. The surprising and very useful fact is that the answer is always at a **corner** of the feasible region.
 
-## Setting up the model
+## How do you set up the model?
 
 A linear program has three parts, and getting them right is most of the work.
 
 The **decision variables** are the quantities you choose, one for each thing you can change. The **objective function** is the quantity you want to maximize or minimize, written in terms of the decision variables. The **constraints** are the limits, each one written as a linear inequality.
 
-### Worked calculation: setting up a problem
+### How do you set up a problem?
 
 A workshop makes chairs and tables. A chair gives a profit of $20 and a table gives $40. A chair takes 3 hours of labor and a table takes 6, and there are 60 labor hours available. A chair uses 2 units of material and a table uses 5, and there are 25 units available.
 
 The decision variables are $c$ for the number of chairs and $t$ for the number of tables. The objective is to maximize $P = 20c + 40t$. The constraints are $3c + 6t \le 60$ for labor, $2c + 5t \le 25$ for material, and $c, t \ge 0$ for non-negativity.
 
-## Finding the answer
+## How do you find the answer?
 
 The **feasible region** is the set of all points satisfying every constraint, and it is a convex polygon, and the objective function is a straight line, and the best value of a straight line over a polygon is always reached at a **corner**.
 
-### Worked calculation: the corner points
+### How do you find the corner points?
 
 The feasible region has corners where the constraint lines meet and at the intercepts.
 
@@ -44,7 +44,7 @@ The two lines do not meet inside the first quadrant, and the feasible region is 
 
 The profit at each of those corners is $0$, $20(12.5) = 250$ and $40(5) = 200$. The maximum is 250 at $(12.5, 0)$, which is 12.5 chairs and no tables, and the labor constraint is the one that binds while the material constraint is slack.
 
-### Worked calculation: the simplex method
+### How does the simplex method work?
 
 The **simplex method** is the algorithm that finds the corner without drawing anything, and it works by moving along the edges of the feasible region from one corner to a better one until no better one is available.
 
@@ -52,7 +52,7 @@ It starts from the origin and, at each step, picks the variable that most improv
 
 The practical version is a table of coefficients that gets rewritten at each step, and any spreadsheet or programming language can run it.
 
-## The special cases
+## What are the special cases?
 
 There are three outcomes and it is worth knowing all three.
 
@@ -60,11 +60,11 @@ If the objective line touches a corner, the optimum is **unique**. If it lies al
 
 In a well-posed physical problem the third case is a sign that a constraint has been forgotten.
 
-## The special case of the transportation problem
+## What is the special case for transportation?
 
 One classic form deserves its own mention, because it is so common. The **transportation problem** is about moving goods from several warehouses to several shops at minimum cost, and the constraints are that each warehouse ships exactly what it has and each shop receives exactly what it needs, and the solution is again at a corner.
 
-## Where the sciences need this
+## Where do the sciences need this?
 
 In engineering the allocation of production between products is a linear program, and so is the scheduling of a project with limited crews.
 

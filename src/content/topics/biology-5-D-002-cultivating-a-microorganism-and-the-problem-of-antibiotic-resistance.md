@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Growing a bacterium in the laboratory is a chain of procedures, and every one of them can fail in a way that looks like success."
 ---
-Culturing a microorganism is one of the most useful and most easily botched techniques in biology, and the reason it is easily botched is that a contaminated plate looks exactly like a successful plate.
+Why is culturing a microorganism one of the most useful and most easily botched techniques in biology? It is one of the most useful techniques in biology, and it is easily botched because a contaminated plate looks exactly like a successful plate.
 
 The whole of modern microbiology exists because of one constraint, and the constraint is that most microorganisms will not grow on a laboratory medium, and the ones that will grow on top of each other unless you separate them.
 
-## The plate and the medium
+## What are the plate and the medium?
 
 The medium has to be a defined set of nutrients, and there are four kinds of thing it must supply, and a carbon and energy source, and nitrogen and sulfur, and minerals including phosphorus, and growth factors, which are the organic compounds some organisms cannot make for themselves.
 
@@ -22,7 +22,7 @@ The difference between a minimal medium and a rich one is the growth factors, an
 
 MacConkey agar has bile salts and crystal violet to inhibit the gram-positive bacteria and neutral red to make lactose-fermenting colonies pink.
 
-## The streak plate
+## How does the streak plate work?
 
 The streak plate is the technique for separating individual colonies, and it is older than the Petri dish.
 
@@ -30,13 +30,13 @@ The principle is that if you drag a sterile loop across an agar surface in overl
 
 Those single cells divide into a visible colony, and a colony is a clone, and a clone is a pure culture, and every identification after that point depends on the purity of that plate.
 
-## Counting and the dilution
+## How do counting and dilution work?
 
 The count of a culture is done by plating, and by serial dilution, and by counting the colonies that grow.
 
 The procedure is to make a dilution series, and to plate a known volume from one of the dilutions on replicate plates, and to incubate, and to count the colonies of one dilution, and to calculate back.
 
-## Koch's postulates and what replaced them
+## What were Koch's postulates and what replaced them?
 
 The attempt to link a microbe to a disease was formalized by Robert Koch and Friedrich Loeffler in 1884 and refined by Koch in 1890, and the four postulates are that the organism must be present in every case of the disease and absent from healthy animals, that it must be isolated from a diseased host and grown in pure culture, that the cultured organism must cause the disease when introduced into a healthy susceptible host, and that the same organism must then be re-isolated from the experimentally diseased host.
 
@@ -48,7 +48,7 @@ Asymptomatic carriers break the first postulate, and that is common in poliomyel
 
 The modern replacement is the molecular version, and Stanley Falkow proposed three molecular Koch's postulates in 1988, and they identify the virulence genes rather than the organism.
 
-## Antibiotic resistance
+## How is antibiotic resistance measured and spread?
 
 The same techniques are what measures resistance, and the world Health Organization calls antimicrobial resistance one of the top global public health and development threats, and it estimates that resistance was directly responsible for 1.27 million global deaths in 2019 and contributed to over 4 million deaths in 2021, and in 2024 nearly 5 million deaths were associated with resistance.
 
@@ -58,7 +58,7 @@ The reason resistance spreads is horizontal gene transfer, and a plasmid carryin
 
 The policy response is to reduce the pressure, and as many as 1 in 3 antibiotic prescriptions are unnecessary, and about 154 million are written a year.
 
-### Worked calculation
+### How do you calculate a culture count?
 
 The serial dilution is the calculation to do, because it is the one that decides whether the count is right.
 

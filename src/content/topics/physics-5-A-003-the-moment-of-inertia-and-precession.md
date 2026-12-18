@@ -10,16 +10,13 @@ video: null
 duration: null
 cover: "Why a hoop is harder to spin than a disc of the same mass, and why a spinning wheel walks its axis around instead of falling over."
 ---
-Rotating objects need more than mass to describe them. A solid
-cylinder and a hoop of the same mass and the same radius behave very
-differently when you try to spin them, and the number that captures the
-difference is called the moment of inertia.
+Why is mass not enough to describe rotation, and what number captures the difference? Mass alone cannot describe rotating objects: a solid cylinder and a hoop of the same mass and the same radius behave very differently when you try to spin them, and the number that captures the difference is called the moment of inertia.
 
 The gyroscope, built on the same mathematics, does something that looks
 impossible: it refuses to fall over, and instead walks its axis around in a
 slow circle.
 
-## Why mass is not enough
+## Why is mass not enough for rotation?
 
 Imagine a rigid body as a set of point masses $m_i$, each at a
 perpendicular distance $r_i$ from the axis about which it turns. Each
@@ -42,7 +39,7 @@ dV$. The moment of inertia plays the role for rotation that mass plays
 for translation, and it is the second moment of mass, weighted by
 distance.
 
-### The standard shapes
+### Which standard shapes have known moments of inertia?
 
 Three results cover most practical work. A uniform rod of mass $M$
 and length $L$ pivoted about one end has
@@ -67,7 +64,7 @@ $$
 A solid sphere about a diameter has $I = \frac{2}{5}MR^2$, and a thin
 hoop about its axis has $I = MR^2$.
 
-## The parallel axis theorem
+## What does the parallel axis theorem tell us?
 
 The moment of inertia depends on where you put the axis, and there is a
 rule for shifting it sideways. If the axis is displaced by a distance
@@ -81,7 +78,7 @@ This is easy to see, because moving the axis adds $d^2$ to every
 particle's distance squared. The theorem is why a figure skater's spin
 rate roughly doubles when she pulls her arms in.
 
-### Worked calculation
+### How do you find a gyroscope's precession rate?
 
 A uniform rod of mass 2.0 kg and length 1.20 m is pivoted about one
 end. Its moment of inertia about the pivot is
@@ -99,7 +96,7 @@ $$
 The parallel axis theorem gives the same answer for the pivot:
 $0.24 + 2.0 \times (0.60)^2 = 0.24 + 0.72 = 0.96$ kg·m².
 
-## Angular momentum
+## How is angular momentum defined for rotation?
 
 The angular momentum of a rigid body rotating about a fixed axis is
 
@@ -121,7 +118,7 @@ For a body that is not symmetric about its axis of rotation, the
 angular momentum and the angular velocity point in different directions,
 and that mismatch is the source of the next phenomenon.
 
-## The gyroscope and precession
+## What are gyroscopes, and what does precession mean?
 
 A gyroscope is a wheel on an axis that is free to turn, and when you
 spin the wheel it holds its direction stubbornly, whatever you do to the
@@ -145,7 +142,7 @@ The striking thing about this formula is that a faster spin gives a
 slower precession. Spin the gyroscope harder and its axis wanders more
 slowly.
 
-### Worked calculation
+### How do you calculate a rod's moment of inertia?
 
 A gyroscope wheel has a moment of inertia of 0.010 kg·m² about its spin
 axis and is spinning at 300 rad/s, and a torque of 0.060 N·m acts on it.
@@ -189,7 +186,7 @@ the zodiac is the precession of the equinoxes.
 A top that is not spinning fast enough will nutate as well as precess,
 meaning the axis nods up and down as it circles.
 
-## The skater's equation
+## Why do skaters spin faster with arms in?
 
 Conservation is easier to use with both states on one line.
 
@@ -201,7 +198,7 @@ The subscripts are the moment of inertia and the spin rate before and
 after the change. The equation says nothing about how long the change
 takes, and it only holds while no external torque acts.
 
-## Why the axis circles
+## Why does a gyroscope's axis move in a circle?
 
 The torque from gravity acts at right angles to the angular momentum,
 because the weight pulls down at a point displaced along the axis. A

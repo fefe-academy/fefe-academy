@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "The second law charges a tax on every conversion of heat into work, and the formula for the tax is the most useful number in engine design."
 ---
-The second law of thermodynamics imposes a tax on every conversion of heat into
-work. The tax has a name and a formula, and the formula is the most
-useful single number in the design of any engine, heater or refrigerator.
+What does the second law of thermodynamics impose on every conversion of heat into work? It imposes a tax; the tax has a name and a formula, and the formula is the most useful single number in the design of any engine, heater or refrigerator.
 
 The tax is paid in the temperature difference you have to work with.
 
-## What a heat engine is
+## What is a heat engine?
 
 **A heat engine is a device that converts heat energy into work, by
 working between a high-temperature source and a low-temperature sink.**
@@ -35,7 +33,7 @@ $$
 
 It is always less than 1. The reason is the second law.
 
-## Carnot's argument
+## What was Carnot's argument?
 
 Sadi Carnot published his reasoning in 1824 in "Reflections on the
 Motive Power of Fire". His first proposition was that heat, without a
@@ -56,10 +54,10 @@ develops real power, but it is no longer a true Carnot engine.
 
 Carnot's theorem follows: **no engine operating between two heat
 reservoirs can be more efficient than a Carnot engine operating between
-the same reservoirs.** And a corollary is that all reversible engines
+the same reservoirs.** A corollary is that all reversible engines
 operating between the same heat reservoirs are equally efficient.
 
-## The formula
+## What is the formula for maximum efficiency?
 
 Carnot himself did not give the explicit formula, because his theory
 did not embrace the first law of thermodynamics, which was not then known.
@@ -77,7 +75,7 @@ that the theoretical maximum efficiency equals the difference in
 temperature between the hot and cold reservoir divided by the absolute
 temperature of the hot reservoir.
 
-### Worked calculation: the tax on a steam engine
+### How is the tax on a steam engine calculated?
 
 A steam engine takes heat from a boiler at 400 °C and rejects it to a
 condenser at 100 °C.
@@ -107,7 +105,7 @@ of a heat engine than raising the temperature of the hot reservoir by the
 same amount. In the real world the cold reservoir is often the
 ambient air or a river, so it is hard to move.
 
-## Real engines
+## What happens in real heat engines?
 
 The second law does not care about how clever the machine is. For
 a real heat engine, the total thermodynamic process is generally
@@ -129,7 +127,7 @@ temperature can rarely be made very low. The highest thermal efficiency
 ever certified was 63.62%, achieved at the Joetsu Thermal Power Station
 No 1 in Japan in 2022.
 
-## Running the engine backwards
+## What happens when an engine runs backwards?
 
 A refrigerator and a heat pump are the same machine running in reverse,
 and they are judged by a different number. The coefficient of
@@ -150,7 +148,7 @@ $$
 COP_{Carnot} = \frac{T_C}{T_H - T_C}
 $$
 
-### Worked calculation: a heat pump
+### How do you work through a heat pump calculation?
 
 A heat pump extracts heat from outdoor air at 5 °C and delivers it to
 a room at 20 °C.

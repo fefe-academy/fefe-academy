@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Nobody has ever seen the inside of the Earth. Here is how seismologists worked it out from sound, gravity and a single crucial absence."
 ---
-There is a remarkable fact about the interior of the Earth. Every geologist who has ever lived has known it, and it is this: **we know more about the inside of the Earth than we know about the surface of Mars.**
+How much do we know about the inside of the Earth? Every geologist who has ever lived has known this remarkable fact about its interior: **we know more about the inside of the Earth than we know about the surface of Mars.**
 
 That is true because the Earth talks, and we have learned how to listen.
 
-## The simplest evidence: gravity and density
+## What is the simplest evidence from gravity and density?
 
 Before any wave was recorded, the first evidence was arithmetic.
 
@@ -26,7 +26,7 @@ The surface rocks cannot possibly be the whole Earth, because the whole Earth is
 
 The Earth is not a uniform ball: if it were, a mountain of rock would sit on top of it and the local gravity would read high, and if it were a shell of rock over nothing, the gravity would read low.
 
-## The evidence that did the work: earthquake waves
+## What evidence did the work: earthquake waves?
 
 Then in 1889, a German physicist named Ernst von Rebeur-Paschwitz installed the first horizontal seismographs, and within a decade the method had produced the first map of the Earth's interior.
 
@@ -40,7 +40,7 @@ The **surface waves** are the slow ones that roll along the surface, and they ar
 
 The speed of the P wave is about 1.7 times the speed of the S wave, and the S wave is about 60 percent of the P wave velocity, and those ratios are the same in every material, which is what makes the interpretation possible.
 
-## The absence that revealed the core
+## What absence revealed the core?
 
 Here is the beautiful part.
 
@@ -58,7 +58,7 @@ The P waves tell a complementary story.
 
 The radius of the liquid outer core comes out of the geometry of the shadow zones, at about 2,260 kilometers, and the inner core begins at about 5,150 kilometers from the center.
 
-## Reading the density from the waves
+## How do we read density from the waves?
 
 Once the geometry is known, the velocities give the density, because the seismic velocity in a solid depends on its elasticity and its density.
 
@@ -68,11 +68,11 @@ The pattern is a rise through the mantle, a drop at the core-mantle boundary, an
 
 This is why the picture is robust.
 
-## Worked calculation: locating an earthquake from the S-P interval
+## How does the S-P interval locate an earthquake?
 
 Here is the calculation that every seismologist does.
 
-### Worked calculation
+### How do you calculate distance from the S-P interval?
 
 Suppose a seismograph station records the P wave at 12:00:00 and the S wave at 12:01:12, so the S-P interval is 72 seconds.
 
@@ -86,7 +86,7 @@ $$
 
 The epicenter is 180 kilometers from that station.
 
-### Worked calculation: finding the depth from three stations
+### How do you calculate depth from three stations?
 
 With three stations you can do better, and the method is the same as any triangulation.
 
@@ -100,7 +100,7 @@ $$
 
 The earthquake was 357 kilometers deep, which is in the subducting slab of a subduction zone, and that is the first indication that the region is a subduction zone at all.
 
-## The other lines of evidence
+## What are the other lines of evidence?
 
 The seismic waves are not the only evidence, and the other lines confirm them.
 

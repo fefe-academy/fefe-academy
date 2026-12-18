@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "A buffer does not refuse to change pH. It resists, and it runs out."
 ---
-A buffer is often described as something that "maintains a constant pH".
-That is not quite right, and the difference matters.
+How does a buffer hold its pH? A buffer is often described as something that "maintains a constant pH", but that is not quite right, and the difference matters.
 
 A buffer does change pH when you add acid or base to it. What it does is
 resist the change, and the way it does that is by spending itself.
 
-## How the resistance works
+## How does a buffer resist pH change?
 
 **The mechanism is Le Chatelier's principle, applied to the acid
 equilibrium.** The equilibrium in a buffer is:
@@ -35,7 +34,7 @@ amount expected for the quantity of strong acid added.
 
 **Similarly, if strong alkali is added to the mixture, the hydrogen
 ion concentration decreases by less than the amount expected for the
-quantity of alkali added.** And the reason is that most of the added
+quantity of alkali added.** The reason is that most of the added
 hydroxide ion is consumed in the reaction that shifts the buffer
 equilibrium, and only a little is left over to raise the pH directly.
 
@@ -45,10 +44,10 @@ base. **The buffer stops working when one of them runs out**, and
 because the two are in a fixed ratio, that moment arrives sooner for
 whichever one is scarcer.
 
-## Buffer capacity
+## What is buffer capacity?
 
 **Buffer capacity is used to measure the resistance to pH change of a
-buffer solution.** And the formal definition is the amount, in moles, of a
+buffer solution.** The formal definition is the amount, in moles, of a
 strong acid or base added to a given volume of solution required to change
 its pH by a given amount:
 
@@ -77,9 +76,9 @@ $$
 
 
 **The pH changes by one unit when the ratio of base to acid changes by
-a factor of ten.** And that is the number behind the whole thing.
+a factor of ten.** That is the number behind the whole thing.
 
-## Worked calculation: adding acid to a buffer
+## How do you calculate acid addition to a buffer?
 
 **Here is the calculation that shows the resistance and the limit at
 the same time.** Take a buffer of 100 cm³ containing 0.0200 mol of acetic
@@ -147,7 +146,7 @@ more than 95% deprotonated, the pH rises rapidly because most of the added
 alkali is consumed in the neutralization reaction.
 
 **The same buffer moves down 0.09 units for a small acid addition
-and up 0.48 units for a larger base addition.** And the reason is visible
+and up 0.48 units for a larger base addition.** The reason is visible
 in the numbers: the acid addition used up a tenth of the acetate, while
 the base addition used up half of the acetic acid.
 
@@ -164,7 +163,7 @@ and to 1% at $pK_a \pm 2$, and the pH changes relatively slowly only
 within about one unit of the pKa, centered on pH = pKa, where
 $[HA] = [A^-]$.
 
-## Choosing the right buffer
+## How do you choose the right buffer?
 
 **The numbers for common weak acids are worth having.**
 
@@ -183,7 +182,7 @@ right there.
 dependent on the pKa values of the many acids and bases present in the
 cell and in the body.**
 
-## A buffer that is not a buffer
+## When is a buffer not a buffer?
 
 **One last case is worth knowing.** The Henderson-Hasselbalch equation
 assumes the acid is weak. **A solution of a strong acid alone is not a

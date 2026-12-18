@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "DNA is a shape and a language at once, and almost everything modern biology does comes from the fact that it can carry instructions and be copied."
 ---
-A single human nucleus holds about 6.4 billion base pairs of DNA, and if you stretched it out it would be around 2 meters long, and it is packed into a sphere about 6 micrometers across. That packing is not a convenience, it is the reason a cell can hold a library and still live.
+How is so much DNA packed into a single human nucleus? A single human nucleus holds about 6.4 billion base pairs of DNA, and if you stretched it out it would be around 2 meters long, and it is packed into a sphere about 6 micrometers across. That packing is not a convenience, it is the reason a cell can hold a library and still live.
 
 The molecule itself was not understood until 1953, and the understanding came out of two lines of work that had nothing to do with each other, and the joining of them is one of the great moments of the subject.
 
-## The evidence that forced the answer
+## What evidence forced the answer about DNA's structure?
 
 The first line of work was X-ray diffraction. In 1952 Rosalind Franklin and Raymond Gosling produced photograph 51 at King's College London, and it showed a clear X shape, and that X shape is the signature of a helix, and nobody who looked at it seriously could afterwards pretend the structure was not a double helix.
 
@@ -24,7 +24,7 @@ The ratio that made the double helix fit was Chargaff's observation, and it is t
 
 That only makes sense if A pairs with T and G pairs with C, and if every base pair is one of each.
 
-## The shape of the molecule
+## What is the shape of the molecule?
 
 The double helix is a right-handed spiral, and the two strands run in opposite directions, which is called antiparallel, and each turn of the helix rises 3.4 nanometers and contains about 10.5 base pairs.
 
@@ -34,7 +34,7 @@ The grooves between the turns are named major and minor, and they are about 2.2 
 
 The whole thing is remarkably uniform, and the buoyant density of most DNA is 1.7 grams per cubic centimeter, and the diameter is about 2 nanometers.
 
-## The direction of the strands
+## What is the direction of the DNA strands?
 
 Each strand has a direction, and the two ends are named after the carbon in the sugar, and one end carries a free phosphate on the 5' carbon and the other carries a free hydroxyl on the 3' carbon.
 
@@ -42,7 +42,7 @@ The direction matters because DNA polymerase can only add nucleotides to a 3' en
 
 The chemistry of the backbone is a phosphodiester bond, and it connects the 5' carbon of one nucleotide to the 3' hydroxyl of the next, and that is what makes DNA a direction-bearing molecule rather than a ring.
 
-## RNA and the four kinds of it
+## What are the four kinds of RNA?
 
 RNA is the same idea with two changes, and the first change is the sugar, and the 2' carbon of deoxyribose loses its hydroxyl and becomes a hydrogen in DNA, while in RNA it keeps the hydroxyl.
 
@@ -52,7 +52,7 @@ The second change is the base, and RNA uses uracil in place of thymine.
 
 There are several kinds of RNA and they do quite different jobs. Messenger RNA carries the message from gene to ribosome. Transfer RNA is about 80 nucleotides long and carries one specific amino acid to a growing protein chain. Ribosomal RNA is the structural and catalytic part of the ribosome, and the eukaryotic version comes in four pieces, 18S, 5.8S, 28S and 5S. There is also a large family of small regulatory RNAs, and microRNA, which pairs with messenger RNA to control how much of it gets translated, earned a Nobel Prize in 2006.
 
-## The information and the copy
+## What is the information, and what is the copy?
 
 DNA carries information because the order of the bases can be anything, and the sequence is what a ribosome reads. The sequence is copied by the base-pairing rule, and the copy is faithful because of the proofreading built into DNA polymerase.
 
@@ -60,7 +60,7 @@ The human genome project began in 1990 and produced its first draft in 2001, and
 
 The striking number is that in a human cell, about 1.5% of the DNA codes for protein, and the rest does something else, and some of it is transcribed into RNA that does not code for anything, and about 97% of the transcriptional output of a human cell is non-protein-coding.
 
-### Worked calculation
+### What does the worked calculation show?
 
 A sample of double-stranded DNA is 40% guanine and 30% cytosine, and by Chargaff's rule the total of G and C is 70%, so the total of A and T is 30%, and since A equals T, each is 15%.
 

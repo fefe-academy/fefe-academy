@@ -11,11 +11,10 @@ duration: null
 cover: "Numbers do not arrive in a neat pile. This lesson is about how to gather them honestly and how to arrange them so that the shape of the answer starts to show."
 ---
 
-Every science starts with numbers that somebody had to go and get. A thermometer reading is a number, and the number of colonies on a plate is a number, and the voltage across a component is a number. The first job is not to analyze them but to collect them properly, because no amount of clever analysis rescues a badly gathered set.
 
-This lesson is about that first job: designing the collection, keeping records honestly, and arranging the result so that patterns become visible.
+What is the first job in any science, and why does it matter? Every science starts with numbers that somebody had to go and get. A thermometer reading is a number, and the number of colonies on a plate is a number, and the voltage across a component is a number. The first job is not to analyze them but to collect them properly, because no amount of clever analysis rescues a badly gathered set.
 
-## Data and variables
+## What are data and variables?
 
 **Data** is the collection of information you gathered, and each piece of it is a **data point**. The thing you are measuring in each data point is called a **variable**, and the variable has a **type**.
 
@@ -23,17 +22,17 @@ A **categorical** variable puts each observation into one of a set of groups, li
 
 A variable can also be **discrete** or **continuous**. A discrete variable can only take certain values, like the number of children in a family, which cannot be 2.5. A continuous variable can take any value in a range, like a length or a mass, and that is why you can measure it to more and more decimal places.
 
-## Designing the collection
+## How do you design the collection?
 
 The first question in gathering data is what you are trying to find out, because that determines everything else. A **population** is the whole group you care about, and a **sample** is the part of it you actually measure. When you survey 50 students out of 900, you have sampled, and the sample is meant to represent the population.
 
 The number of observations is the **sample size**, and bigger is generally better, but only up to a point, because time and money run out. There is a subtle trap here, and it is worth naming. A large sample gathered badly is still bad, because if the people you asked were all from one part of the school then your sample is not representative no matter how many of them there are.
 
-## Making a frequency table
+## How do you make a frequency table?
 
 Once you have the data, you arrange it. The simplest arrangement is a **frequency table**, which lists each possible value and how many times it occurred.
 
-### Worked calculation: building a frequency table
+### How do you build a frequency table?
 
 You record the number of goals scored by each of 20 players in a season, and the list is 0, 1, 2, 0, 3, 1, 0, 2, 4, 1, 1, 0, 2, 3, 0, 1, 2, 5, 1, 0.
 
@@ -50,11 +49,11 @@ You go through the list once and tally each value. 0 appears 7 times, 1 appears 
 
 The frequencies add to 21, which is one more than the 20 players, so a mistake has been made. You go back and find it: the count for 0 is 6, not 7, because the 16th entry in the list was counted twice.
 
-## Relative frequency
+## What is relative frequency?
 
 The raw counts are not always the most useful form. The **relative frequency** is the frequency divided by the total, and it tells you the share rather than the count, and it is the form you need when you are comparing two different-sized groups.
 
-### Worked calculation: relative frequency
+### How do you calculate relative frequency?
 
 In the corrected table, the total is 20, and 0 goals was scored by 6 players, so the relative frequency is 6 divided by 20, which is 0.30, or 30 percent.
 
@@ -64,22 +63,22 @@ $$
 
 Relative frequencies are also the raw material of the pie chart, because a pie chart is nothing more than a circle cut into slices whose areas are the relative frequencies.
 
-## Grouping the data
+## How do you group the data?
 
 When the values are spread over a wide range, tables get long, so you **group** them into intervals, called **classes**. A class like "10 to 19 goals" is written 10 up to 20, and you must be careful about where the boundaries go so that no observation is counted twice.
 
 The number of classes is a matter of judgment, and the rule of thumb is that you want enough classes to show the shape and few enough that most have a reasonable number of observations. Too few classes and you lose the detail, and too many and every class has one or two members and you have learned nothing.
 
-## Keeping the record honest
+## How do you keep records honest?
 
 Two habits keep a data set trustworthy. The first is to decide the method before you collect, and write it down, so that you cannot afterwards change the method to suit the answer you wanted. The second is to record every observation you take, including the awkward ones, and to record failures and missing readings rather than quietly leaving them out.
 
 There is a reason beyond honesty. A missing value changes the shape of the distribution, and if you do not know how many are missing you cannot correct for it. A data set with a known number of gaps is better than one with unknown gaps, because you can at least say what the result does not cover.
-## Summary statistics from a table
+## How do you find summary statistics from a table?
 
 Once the data is in a table, three numbers summarize it, and you already know them. The **mode** is the class with the highest frequency, the **median** is the class where the cumulative frequency reaches half the total, and the **mean** is the total of value times frequency divided by the total frequency.
 
-### Worked calculation: a grouped mean
+### How do you calculate a grouped mean?
 
 The goals table had frequencies of 6, 6, 4, 2, 1, 1 for the values 0, 1, 2, 3, 4, 5. The total of all the goals is 0 times 6 plus 1 times 6 plus 2 times 4 plus 3 times 2 plus 4 times 1 plus 5 times 1, which is 29 goals. The mean is 29 divided by 20, which is 1.45 goals per player.
 

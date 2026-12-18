@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "From the first division of the germ cell to the milk in the mammary gland, animal reproduction is a sequence of hormonal cycles layered on top of cell division."
 ---
-Reproduction in an animal is a cycle of cycles, and the outermost cycle is the reproductive cycle of the whole animal and the innermost is the cell cycle of the germ cell, and the hormonal system runs both at once.
+In what sense is reproduction in an animal a cycle of cycles? The outermost cycle is the reproductive cycle of the whole animal and the innermost is the cell cycle of the germ cell, and the hormonal system runs both at once.
 
 It is worth following it from the bottom up, because the control is easiest to see at the cellular level and hardest at the level of the whole animal.
 
-## Making the gametes
+## How are the gametes made?
 
 The germ cells are set aside early, and in the male the primordial germ cells migrate to the testis and become spermatogonia, and in the female they become oogonia in the ovary.
 
@@ -26,7 +26,7 @@ A female has a fixed number of gametes, and a human female is born with about 1 
 
 The meiosis in the female is not completed until fertilization, and the oocyte is arrested in metaphase II and held there, and the hormone signal that holds it there works through cyclic guanosine monophosphate and the enzyme phosphodiesterase, and blocking that enzyme releases the oocyte.
 
-## The cycle that drives it
+## What drives the reproductive cycle?
 
 The control is a hypothalamic-pituitary-ovarian axis, and it runs on negative feedback with two positive feedback loops in it, and that is what makes it cyclical.
 
@@ -40,7 +40,7 @@ The corpus luteum that forms from the ruptured follicle makes progesterone, and 
 
 That is the menstrual cycle, and the whole of it is 28 days on average in a human, and the phases are named for what is happening in the ovary and in the uterus at the same time, which is why the follicular phase and the proliferative phase are different names for the same weeks.
 
-## Fertilization and implantation
+## What happens during fertilization and implantation?
 
 Fertilization happens in the fallopian tube, and the sperm has to get there, and the journey is a matter of hours, and the sperm undergoes capacitation, a change in its membrane that makes it able to fuse with the oocyte.
 
@@ -50,7 +50,7 @@ The two nuclei fuse, and the zygote is diploid again, and it carries the mitocho
 
 The embryo divides as it travels, reaches the uterus in about a week and implants, and the trophoblast invades the uterine wall and the placenta begins to form.
 
-## Birth and after
+## What happens at birth and after?
 
 The timing of the birth is set by the fetus and the placenta together, and the classic model is a competition between the fetal cortisol, which pushes the placenta to make more estrogen, and the progesterone, which holds the uterus quiet.
 
@@ -58,7 +58,7 @@ The fetus is usually in the head-down position by the end, and the cervix is hel
 
 After birth, the mammary glands make milk, and that is also under hormonal control, with prolactin making the milk and oxytocin making it come out, and the colostrum, the first milk, is the most antibody-rich of all.
 
-### Worked calculation
+### What does the worked calculation demonstrate?
 
 The hormonal timeline is the calculation worth doing, because the whole thing is a matter of when.
 

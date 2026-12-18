@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "A vector is a quantity with a size and a direction, and once you can add and multiply them, forces, velocities and fields all become simple."
 ---
-A **vector** is a quantity that has both a **magnitude** and a **direction**. A force of 20 N pulling north and a force of 20 N pulling east are different quantities, and a plain number cannot tell them apart, and that is exactly the problem vectors solve.
+What is a vector, and what problem do vectors solve? A **vector** is a quantity that has both a **magnitude** and a **direction**. A force of 20 N pulling north and a force of 20 N pulling east are different quantities, and a plain number cannot tell them apart, and that is exactly the problem vectors solve.
 
 The idea is old. It was introduced in geometry and in mechanics for displacements, forces and velocities, and it took a long time before mathematicians noticed that the same rules apply to ordinary tuples of numbers like $(3, 4)$ and to arrows in the plane.
 
 The payoff is large. The moment you can add two forces you can find the resultant, and the moment you can multiply two vectors you can ask whether they are perpendicular, and how much of one lies along the other.
 
-## What makes a vector a vector
+## What makes a vector a vector?
 
 Two operations are what distinguish vector arithmetic from ordinary arithmetic, and they come with rules of their own.
 
@@ -26,13 +26,13 @@ The second is **scalar multiplication**, where you multiply a vector by a plain 
 
 The rules that follow from these two operations are the ones you actually need, and they are exactly the rules you would want a number to obey.
 
-### Worked calculation: adding forces
+### How do you add forces using vectors?
 
 Two people push a box. One pushes with 30 N at 30 degrees north of east, and the other pushes with 40 N at 60 degrees north of east. The components of the first are $30\cos 30^\circ = 26.0$ N east and $30\sin 30^\circ = 15.0$ N north, and the components of the second are $40\cos 60^\circ = 20.0$ N east and $40\sin 60^\circ = 34.6$ N north.
 
 Adding component by component gives $46.0$ N east and $49.6$ N north. The magnitude of the resultant is $\sqrt{46.0^2 + 49.6^2} = \sqrt{2116 + 2460} = \sqrt{4576} = 67.6$ N, and its direction is $\arctan(49.6/46.0) = 47.1$ degrees north of east.
 
-## The dot product
+## What is the dot product?
 
 The **dot product** of two vectors is the sum of the products of corresponding components:
 
@@ -48,13 +48,13 @@ $$
 
 That gives the dot product its power. A dot product of zero means the two vectors are perpendicular, and that is a test you can apply to any pair of vectors without ever finding the angle between them.
 
-### Worked calculation: the dot product and the angle
+### How does the dot product give the angle?
 
 $\mathbf{a} = (3, 4)$ and $\mathbf{b} = (-2, 5)$. The dot product is $3(-2) + 4(5) = -6 + 20 = 14$. The magnitudes are $|\mathbf{a}| = 5$ and $|\mathbf{b}| = \sqrt{29} = 5.39$, and so $\cos\theta = \frac{14}{5 \times 5.39} = 0.520$, which is an angle of 58.7 degrees.
 
 A dot product of zero means the two vectors are perpendicular, and that is a test you can apply to any pair of vectors without ever finding the angle between them.
 
-## The cross product
+## What is the cross product?
 
 The **cross product** only makes sense in three dimensions, and it is a vector again rather than a number. It is perpendicular to both of the vectors you multiplied, and its magnitude is the area of the parallelogram they span.
 
@@ -64,17 +64,17 @@ $$
 
 Its magnitude is $|\mathbf{a}||\mathbf{b}|\sin\theta$, and so the cross product is zero exactly when the vectors are parallel, which is the parallel test.
 
-### Worked calculation: the cross product
+### How do you calculate a cross product?
 
 $\mathbf{a} = (1, 0, 0)$ and $\mathbf{b} = (0, 1, 0)$. The cross product is $(0 \times 0 - 0 \times 1,\\; 0 \times 0 - 1 \times 0,\\; 1 \times 1 - 0 \times 0) = (0, 0, 1)$. The magnitude is 1, which is the area of the unit square the two vectors span, and the direction is straight up out of the plane, and by the right-hand rule the fingers curl from the first vector to the second and the thumb points up.
 
-## The geometry of vectors
+## What is the geometry of vectors?
 
 Three facts tie the algebra to the picture. The dot product gives the **projection**, the component of one vector along another, because $\mathbf{a}\cdot\hat{\mathbf{b}}$ is the length of the shadow $\mathbf{a}$ casts in the direction of $\mathbf{b}$. The cross product gives a **normal**, a vector perpendicular to the plane containing two others, which is what you need to find the area of a triangle from two sides.
 
 The angle between two vectors is always taken to be the smaller one, between 0 and 180 degrees, and that is why the dot product can be negative.
 
-## Where vectors are unavoidable
+## Where are vectors unavoidable?
 
 In mechanics every force is a vector and every acceleration is a vector, and Newton's second law $\mathbf{F} = m\mathbf{a}$ is a vector equation that is really three equations in three dimensions.
 

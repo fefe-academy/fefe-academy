@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Divergent, convergent and transform: three kinds of boundary, and each one builds a different landscape and a different set of hazards."
 ---
-Every earthquake, every volcano and every mountain belt on Earth is accounted for by one of three kinds of plate boundary. There are only three, and they are defined by what the plates are doing relative to each other.
+What accounts for earthquakes, volcanoes and mountain belts? Every earthquake, every volcano and every mountain belt on Earth is accounted for by one of three kinds of plate boundary; there are only three, defined by what the plates are doing relative to each other.
 
 The boundaries are where the plates are, and they are where nearly all of the tectonic activity happens.
 
-## Divergent boundaries
+## What happens at divergent plate boundaries?
 
 At a **divergent boundary** the plates move apart, and the gap is filled by magma rising from the mantle.
 
@@ -30,7 +30,7 @@ The rate of spreading varies enormously along a ridge, from about 1 centimeter p
 
 The landscape of a ridge is distinctive: a central rift valley where magma reaches the surface, flanked by normal faults, and beyond that, the abyssal hills.
 
-## Convergent boundaries
+## What happens at convergent plate boundaries?
 
 At a **convergent boundary** the plates come together, and the result depends on what they are made of.
 
@@ -42,7 +42,7 @@ At a **convergent boundary** the plates come together, and the result depends on
 
 The subduction process itself is dramatic. The slab descends at an angle of 30 to 60 degrees, and it can reach the core-mantle boundary at 2,890 kilometers, and the deepest slabs go 670 kilometers down before they dissolve into the mantle.
 
-## Transform boundaries
+## What happens at transform plate boundaries?
 
 At a **transform boundary** the plates slide past each other horizontally, and neither is created nor destroyed.
 
@@ -52,11 +52,11 @@ Other transform boundaries run along the Aleutian Islands, through the Gulf of C
 
 The surface expression of a transform fault is distinctive: it is a valley, because the fault zone is fractured and weak and the streams cut into it, and the San Andreas valley is a classic example.
 
-## Worked calculation: the rate of a transform fault
+## How do you calculate a transform fault's rate?
 
 This calculation is the one that made the San Andreas Fault famous, and it is worth doing properly.
 
-### Worked calculation
+### How do you work through a plate boundary calculation?
 
 Suppose you want to know how much the Pacific plate moves relative to North America using the offset of a river channel across the fault.
 
@@ -74,7 +74,7 @@ That is a number in the middle of the range geologists expected, and it is a nic
 
 The same method works for the offset of fence lines, roads and beach terraces, and it is how most of the historical slip rate was worked out before GPS.
 
-### Worked calculation: the length of a subducting slab
+### How do you calculate a subducting slab's length?
 
 A slab descends at an angle $\theta$ from the horizontal, and it reaches a depth $d$, so its length $L$ along the slab is $d / \sin\theta$.
 

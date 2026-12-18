@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "From lions and antelope to the bacteria in your gut, organisms are locked into relationships that help or harm or both. Here is the whole vocabulary."
 ---
-A lion and an antelope are in the same place at the same time, and one of them is going to eat the other. A fig tree and a fig wasp spend their lives together in a partnership so tight that neither can reproduce without the other.
+How do organisms affect each other? A lion and an antelope are in the same place at the same time, and one will eat the other; a fig tree and a fig wasp spend their lives together in a partnership so tight that neither can reproduce without the other.
 
 These are just two points on a spectrum of ways that organisms affect each other, and the vocabulary for describing them is precise and worth learning.
 
-## The vocabulary of interaction
+## What is the vocabulary of interaction?
 
 Ecologists classify these relationships by asking two questions. The first is what happens to the **+** sign and the second is what happens to the **−** sign. The sign for each organism says whether the relationship helps it or hurts it.
 
@@ -22,7 +22,7 @@ There are six combinations, and they have names.
 
 **Mutualism** is **+/+**, and both species benefit. **Competition** is **−/−**, and both are hurt. **Predation** is **+/−**, where the predator benefits and the prey is harmed. **Parasitism** is also **+/−**, and the difference is that the parasite benefits while living on or in the host and usually does not kill it. **Commensalism** is **+/0**, where one benefits and the other is unaffected. **Amensalism** is **−/0**, where one is harmed and the other is unaffected.
 
-## Mutualism: both sides win
+## What is mutualism where both sides win?
 
 Mutualism is everywhere, and some of it is extraordinarily intimate.
 
@@ -36,7 +36,7 @@ The **fig and the fig wasp** is the classic. A fig is not a fruit in the way an 
 
 The **oxpecker and the large mammals** is often described as commensalism, and it is argued over, because the birds also eat ticks, which makes it mutualism, or at least a mixture.
 
-## Competition: fighting over the same thing
+## What is competition over the same thing?
 
 Competition happens whenever two organisms need the same limited resource.
 
@@ -48,7 +48,7 @@ The way species avoid excluding each other is by **niche partitioning**, and the
 
 Plants compete too, and aggressively, and a classic demonstration puts two species of oats and one of wild oats in a pot, and the wild oats outgrow both and take over, because it invests more in vertical growth and shades the others out.
 
-## Predation and parasitism: the winners and the losers
+## Who wins and who loses in predation and parasitism?
 
 **Predation** is the case where one organism kills and eats another.
 
@@ -60,7 +60,7 @@ This creates the strange situation where removing a predator can damage the ecos
 
 Parasitism is enormously important in ecosystems even though it gets less attention than predation. Parasites regulate populations, and they are a huge part of the food web, because parasites are eaten by other animals, and most of the animals in a forest are parasites of something.
 
-## When the population is too small
+## What happens when a population is too small?
 
 There is one more effect that is worth knowing, and it is called the **Allee effect**, after the ecologist Warder Clyde Allee who first described it in the 1930s.
 
@@ -70,7 +70,7 @@ The reasons are practical. It is harder to find a mate when there are few of you
 
 A population of twenty is in more trouble than a population of two hundred, and this matters enormously for conservation, because it means that the last few individuals of a species are not just a smaller version of a big population, they are in a genuinely different and more precarious situation.
 
-### Worked calculation: the minimum viable population
+### How do you calculate the minimum viable population?
 
 Conservation biologists work with the idea of **minimum viable population**, the smallest population size likely to survive over a long period despite environmental, demographic and genetic accidents.
 

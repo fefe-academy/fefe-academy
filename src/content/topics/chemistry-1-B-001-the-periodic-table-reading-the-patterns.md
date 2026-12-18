@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "The table is not a list. It is a map of the elements, and it tells you things you have not been told."
 ---
-Pick an element you have never heard of. Look at where it sits in the
-periodic table, and you can predict roughly what it will do: how it will
-bond, whether it will conduct, what its compounds will look like.
+What can the periodic table tell you? Pick an element you have never heard of, look at where it sits in the periodic table, and you can predict roughly what it will do: how it will bond, whether it will conduct, what its compounds will look like.
 
 That is the whole point of the table, and it works because of how it is
 arranged.
 
-## The arrangement
+## How is the periodic table arranged?
 
 **The periodic table is an ordered arrangement of the chemical elements
 into rows ("periods") and columns ("groups").**
@@ -32,7 +30,7 @@ evident.**
 Note the word "approximate". The pattern is real but not perfect, and the
 exceptions are where the interesting chemistry is.
 
-## Three directions
+## What are the three directions in the periodic table?
 
 **Vertical, down a group.** The elements in a group have the same number
 of outer electrons, and that is why they behave alike.
@@ -48,7 +46,7 @@ because they are where the compromises are. The diagonal relationship
 between lithium and oxygen, or between beryllium and aluminum, is not a
 coincidence of layout.
 
-## The three trends that explain almost everything
+## What are the three trends that explain almost everything?
 
 Here is the part worth learning properly, because three trends
 between them explain the bonding of nearly every compound you will meet.
@@ -70,7 +68,7 @@ reason.
 electrons. It **increases across a period** and **decreases down a
 group**, again following the radius.
 
-## Electronegativity in detail
+## What is electronegativity in detail?
 
 **Electronegativity, symbolized as χ, is the tendency for an atom of a
 given chemical element to attract shared electrons (or electron density)
@@ -92,7 +90,7 @@ ionic bonding.**
 electronegativity: it characterizes an element's tendency to donate
 valence electrons.**
 
-### The scale
+### What is the electronegativity scale?
 
 **The term was introduced by Jöns Jacob Berzelius in 1811**, though the
 concept was known before that.
@@ -129,7 +127,7 @@ Here are the values you will use most:
 | Potassium | 0.82 |
 | Cesium | 0.79 |
 
-## What the trends tell you
+## What do the trends tell you?
 
 Now the payoff, which is that the table predicts the bonding.
 
@@ -143,7 +141,7 @@ electrons are transferred.
 the bond energy, is the basis of Pauling's scale.** That is where the
 numbers came from in the first place.
 
-## The difference, and what it decides
+## What is the difference, and what does it decide?
 
 The difference in electronegativity is what the scale is built on:
 
@@ -169,7 +167,7 @@ C–O, $3.44 - 2.55 = 0.89$.
 bond is the more ionic. The largest difference on the table is 3.19,
 for cesium fluoride, so 1.65 sits mid-scale.
 
-## What the number cannot tell you
+## What can the electronegativity number not tell you?
 
 The difference is a rough guide and nothing more. It says nothing
 about the bond energy, and nothing about how the compound behaves in

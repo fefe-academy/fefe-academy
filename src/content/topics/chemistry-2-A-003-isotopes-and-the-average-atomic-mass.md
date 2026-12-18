@@ -10,17 +10,14 @@ video: null
 duration: null
 cover: "The number on the periodic table is a weighted average, and the reason it has decimals is that the element is a mixture of atoms that differ by a single neutron."
 ---
-Every atom of an element has the same number of protons, and that is what
-makes it that element. Change the proton count and you change the
-substance entirely, from sodium to magnesium to aluminum, with a
-completely different set of properties at each step.
+What makes an element what it is? Every atom of an element has the same number of protons, and that is what makes it that element. Change the proton count and you change the substance entirely, from sodium to magnesium to aluminum, with a completely different set of properties at each step.
 
 Yet the atomic mass on the periodic table has decimals in it.
 Chlorine reads 35.45, and no single chlorine atom weighs 35.45 daltons.
 That is not a fudge. It is because a sample of chlorine is a mixture
 of two different kinds of atom, and each kind weighs a different amount.
 
-## Two atoms of the same element
+## What are isotopes of the same element?
 
 **Isotopes are atoms of the same element that have the same number of
 protons but a different number of neutrons.**
@@ -37,13 +34,13 @@ percent of the chlorine atoms have 35 nucleons, which is 17 protons and
 17 protons and 20 neutrons. Those are the two isotopes, chlorine-35
 and chlorine-37.
 
-## Why the average has decimals in it
+## Why does the average atomic mass have decimals?
 
 The atomic mass on the table is the average of those two masses,
 weighted by how common each one is. That is a weighted average, not
 a simple one, because the two isotopes are not equally common.
 
-### The calculation for chlorine
+### How do you calculate chlorine's average atomic mass?
 
 Here is the working, using the actual masses of the two isotopes.
 Chlorine-35 weighs 34.969 daltons and chlorine-37 weighs 36.966
@@ -70,7 +67,7 @@ the answer is NOT. It is not the midpoint between 34.969 and 36.966,
 which would be 35.968, because the light isotope is nearly three times
 as common as the heavy one, so the average is dragged down towards it.
 
-## The dalton, and the standard it hangs on
+## What is the dalton, and what defines it?
 
 To talk about masses this small, you need a unit. The unit is
 the dalton, named after John Dalton, and one dalton is defined as one
@@ -90,7 +87,7 @@ molar mass of an element in grams per mole is numerically equal to its
 atomic mass, so the mass of one mole of carbon-12 is very close to
 exactly 12 grams.
 
-## How you actually find the isotopes
+## How do you actually find isotopes?
 
 You do not get to choose your sample and hope for a nice number.
 The instrument that sorts atoms by mass is the mass spectrometer,
@@ -110,7 +107,7 @@ out that chlorine is 75.8 percent chlorine-35, and how you find out that
 lead is 20 percent lead-204, 27 percent lead-206, 52 percent lead-207
 and 1 percent lead-208.
 
-## Why anybody cares
+## Why does average atomic mass matter?
 
 Isotopes are not just a curiosity for the periodic table, because
 they behave differently in a few important ways.

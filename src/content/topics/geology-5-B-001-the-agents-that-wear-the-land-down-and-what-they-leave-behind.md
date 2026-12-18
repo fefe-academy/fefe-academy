@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Water, ice, wind and gravity each work in their own way and leave their own signature. Here is how to tell them apart in the field."
 ---
-Every landform that has ever been examined is the work of one or more of four agents. At this level the object is not to learn the agents but to read their signatures, because the signature is what tells you what happened.
+What wears the land down, and what does it leave behind? Every landform that has ever been examined is the work of one or more of four agents, and at this level the object is not to learn the agents but to read their signatures, because the signature is what tells you what happened.
 
 The four are running water, ice, wind and gravity, and they are not interchangeable, because each moves material by a different mechanism and leaves a different deposit.
 
-## The transport mechanism decides everything
+## Why does the transport mechanism decide everything?
 
 The first thing to establish is how the material is being carried, because that decides the sorting and the shape.
 
@@ -30,7 +30,7 @@ The first thing to establish is how the material is being carried, because that 
 
 That selectivity is why wind deposits are so uniform: a dune sand is almost entirely one grain size, which makes it easy to work and easy to blow.
 
-## The signatures
+## What field signatures do the four agents leave?
 
 Now the field signatures, and these are what the practical skill consists of.
 
@@ -42,7 +42,7 @@ Now the field signatures, and these are what the practical skill consists of.
 
 **Gravity** makes anything that is a mass movement: creep, solifluction, rockfall, debris flow and landslide, and it leaves a **scar** and a **debris pile** at the foot.
 
-## Worked calculation: the competence and the capacity
+## How do you calculate competence and capacity?
 
 Here is the vocabulary that lets you talk about the numbers.
 
@@ -52,7 +52,7 @@ Here is the vocabulary that lets you talk about the numbers.
 
 There is the classic sorting result: the **Hjulström diagram**, which plots grain size on one axis and transport condition on the other, and it shows that there is a size that is harder to transport than either the coarser or the finer material.
 
-### Worked calculation: the settling velocity
+### How do you calculate the settling velocity?
 
 The settling law I used before is the tool for this.
 
@@ -74,7 +74,7 @@ The ratio is $0.895/0.114 = 7.9$, so the sand grain settles nearly eight times f
 
 That number is the whole of the sorting mechanism.
 
-### Worked calculation: the load of a flood
+### How do you calculate the load of a flood?
 
 Now the practical version, with the numbers that go into a risk assessment.
 
@@ -88,7 +88,7 @@ Now the same flood in a different catchment. If the sediment concentration were 
 
 A fivefold difference in the sediment concentration, which comes from the catchment, produces a fivefold difference in the load, and that is the sediment behind a single storm.
 
-## The tools for telling them apart
+## What tools help you tell the agents apart?
 
 The practical tools are worth naming.
 

@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Every model of the atom has been wrong. Each one was wrong in a way that told the next scientist exactly what to fix."
 ---
-Every model of the atom so far has been wrong. The solid sphere, the
-plum pudding, the solar system.
+How did we reach the working model of the atom? Every model of the atom so far has been wrong: the solid sphere, the plum pudding, the solar system.
 
 Each one was wrong in a way that pointed at the next one.
 
 This lesson is about how we got to the model that works.
 
-## The models, in order
+## What were the atomic models in order?
 
 The story is best told as a sequence of failures, because each
 failure was an answer.
@@ -49,7 +48,7 @@ one electron.
 published his eigenfunction equation, and the quantum description of
 the atom replaced Bohr's.
 
-## What the modern model says
+## What does the modern model say?
 
 Here is the modern picture, which is the one you will use.
 
@@ -72,7 +71,7 @@ quantum numbers n, ℓ, and mℓ, which respectively correspond to an
 electron's energy, its orbital angular momentum, and its orbital angular
 momentum projected along a chosen axis.**
 
-## The four quantum numbers
+## What are the four quantum numbers?
 
 **A fourth is needed for the electron itself.**
 
@@ -101,7 +100,7 @@ descriptions of spectral lines that turned out to be the right ones.
 j, because some languages do not distinguish between the letters "i" and
 "j".**
 
-## The Pauli principle
+## What is the Pauli principle?
 
 **There is one rule that decides how everything fills up.**
 
@@ -119,7 +118,7 @@ quantum numbers would be the same electron.** If they had the same four
 numbers, they would be indistinguishable, and then there would be no
 difference between one and two, which is nonsense.
 
-## Configuration
+## What is an electron configuration?
 
 **This is how you write down where the electrons are.**
 
@@ -140,7 +139,7 @@ then 2s, then 2p, then 3s, then 3p, then 4s, and then 3d — **which is
 the first place where the order stops being obvious, because 4s fills
 before 3d even though 3d comes first when you count shells.**
 
-## The energy levels
+## What are the energy levels?
 
 **One more piece of the picture, because it explains why transitions
 emit light.**

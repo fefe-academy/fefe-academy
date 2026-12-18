@@ -11,9 +11,9 @@ duration: null
 cover: "A transplant is an extraordinary thing: an organ taken out of one body and made to work inside another, while an immune system watches for it the whole time."
 ---
 
-## Four kinds of graft
+## What are the four kinds of graft?
 
-The vocabulary is worth having, because each word says something about how the tissue got there.
+Why is the vocabulary worth having? The vocabulary is worth having, because each word says something about how the tissue got there.
 
 An **autograft** is tissue moved within the same person — a vein taken from the leg to bypass a blocked artery in the heart, or skin taken from a thigh to cover a burn. There is no immune problem at all, because the immune system already recognizes it as its own.
 
@@ -23,7 +23,7 @@ An **allograft** is tissue between two members of the same species who are not i
 
 An **xenograft** is tissue from a different species. It is the hardest, because the immune system sees the whole foreign tissue as alien.
 
-## What gets transplanted
+## Which organs and tissues are transplanted?
 
 Worldwide, kidneys are the most commonly transplanted organs, followed by the liver and then the heart. The lungs, pancreas, small intestine and uterus have all been successfully transplanted.
 
@@ -31,7 +31,7 @@ The tissues matter as much as the organs, because there are far more of them. Co
 
 Some of it can be given by a living person: a kidney, because two kidneys do more than is needed for one body, and a lobe of the liver, because it regenerates. A person can live a normal life with one kidney.
 
-## A short history
+## What is the history of transplantation?
 
 In **1954** the first kidney transplant was performed, in Boston, between identical twins. The recipient's immune system raised no objection, which is exactly why it worked, and also why it proved nothing about transplantation in general.
 
@@ -39,7 +39,7 @@ Then the difficult part began: doing it between people who were not identical. T
 
 The reason these dates bunch up in the 1960s and then stop is the immune system. Until **1978**, when ciclosporin entered clinical use, the drugs available to suppress rejection were too weak to let a patient survive the operation. Its clinical use from 1978 turned transplantation from an experiment into a routine. The framework came later: the **National Organ Transplant Act of 1984** in the United States created the Organ Procurement and Transplantation Network, which keeps the national registry and runs the allocation system.
 
-## Why the immune system is the problem
+## Why is the immune system the problem?
 
 Every cell carries markers on its surface, and the most important are the human leukocyte antigens. Your immune system learns the markers of your own cells early in life and treats anything with a different set as an invader.
 
@@ -47,7 +47,7 @@ A transplanted organ comes with a different set of markers. The recipient's T ce
 
 Two things fight it. The first is **matching**: blood group, tissue typing, and cross-matching, where the recipient's antibodies are tested against the donor's cells to see if any of them react. Good matching reduces rejection without any drugs at all. The second is **suppressing**: corticosteroids, the calcineurin inhibitors tacrolimus and ciclosporin, and mycophenolate. Acute rejection can be treated with a monoclonal antibody that kills the activated lymphocytes. These drugs suppress the whole system, and that is why transplant recipients have to be careful with infections for the rest of their lives.
 
-## The shortage
+## Why is there a shortage of organs?
 
 There are far more people who could be helped by a transplant than there are organs to help them. Globally, only 10 to 20 percent of the need is met.
 
@@ -55,13 +55,13 @@ The United States reached one million cumulative transplants on 9 September 2022
 
 Consent is settled in two ways. Under an **opt-in** system only people who have explicitly agreed are donors. Under an **opt-out** system, or presumed consent, anyone who has not refused is a donor. Wales adopted a "soft opt-out" model, where a citizen who has not clearly opted out is treated as registered. In 2019 Spain had the highest donor rate in the world at 46.91 per million people, ahead of the United States at 36.88.
 
-## Who gets the organ
+## Who gets the organ?
 
 The hard question, and one that every system has to answer openly. Two principles compete. **Utility** asks who will benefit most, and **equity** asks who has an equal claim. A system built only on utility gives organs to the patients with the best prognosis; a system built only on equity gives them by lottery, which can put an organ into a patient who will not survive the operation.
 
 In the United States, liver allocation is partly determined by the MELD score, an evidence-based measure derived from laboratory values that reflect how severe a patient's liver disease is. The answer there is a mixture: urgency measured on a scale, and then rules about matching and about position on the list.
 
-## The ethical questions
+## What are the ethical questions about transplantation?
 
 - **Informed consent.** The donor, or the family, has to understand what is being taken, and they must be free to say no without any consequence.
 - **The definition of death.** Which criterion applies is a legal question as much as a medical one, and it is the foundation on which the whole donation system rests.

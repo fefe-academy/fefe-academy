@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Mountains are made from below. The forces that raise the land come from the heat inside the Earth, and they act on a scale of millions of years."
 ---
-Every mountain range on Earth is the product of a collision, or of the heating and expansion of rock from below, and both are internal processes with a common root: the heat.
+What internal processes build Earth's relief? Every mountain range on Earth is the product of a collision, or of the heating and expansion of rock from below, and both are internal processes with a common root: the heat.
 
 The heat comes from two sources, the primordial heat left over from the Earth's formation and radiogenic heat from the decay of potassium-40, uranium-238 and thorium-232. The Earth loses this heat at 87 milliwatts per square meter, a global total of $4.42 \times 10^{13}$ watts, and the circulation of that heat is what moves the plates.
 
-## Isostasy: the ground floating on the mantle
+## How does isostasy explain ground floating on the mantle?
 
 The first thing to understand is that the crust is not glued to the mantle. It **floats**, and the principle is called **isostasy**, from the Greek for equal standing.
 
@@ -26,7 +26,7 @@ The measurement that settled this was made in the Himalayas. George Everest, sur
 
 There are three classical models. The **Airy-Heiskanen** model says different topographic heights are accommodated by changes in crustal thickness at constant density. The **Pratt-Hayford** model says they are accommodated by lateral changes in rock density at constant thickness. The third accommodates both.
 
-## Orogeny: making mountains
+## What is orogeny and how does it make mountains?
 
 **Orogeny** is the mountain-building process that happens at a convergent plate margin where plate motion compresses the margin.
 
@@ -38,7 +38,7 @@ A **collisional orogen** forms where two continents meet. The Himalaya are the s
 
 During an orogeny the crust is shortened and thickened, and it is also heated, and the heat drives metamorphism and the melting that produces granite. The cores of major mountain ranges consist of intrusive igneous rocks, and when erosion eventually strips the cover, those cores are exposed.
 
-## Rift and hotspot
+## How do rifting and hotspots build relief?
 
 Not all relief comes from collision.
 
@@ -50,7 +50,7 @@ The Hawaiian chain is the classic case, and the Emperor Seamount chain running n
 
 The thing to notice is that hotspot chains record the direction and rate of plate motion over tens of millions of years, which makes them one of the best geometers on Earth.
 
-## Worked calculation: the depth of a mountain root
+## How is the depth of a mountain root calculated?
 
 The isostasy calculation is short and it makes the idea concrete.
 
@@ -62,7 +62,7 @@ $$
 
 $h_m$ is the height of the mountain above the surrounding surface, $h_c$ is the depth of the crustal root below it, $\rho_c$ is the crustal density and $\rho_m$ is the mantle density.
 
-### Worked calculation
+### How does the isostasy calculation work?
 
 Take a mountain 6,000 meters high, with a crustal density of 2,700 kilograms per cubic meter and a mantle density of 3,300 kilograms per cubic meter.
 

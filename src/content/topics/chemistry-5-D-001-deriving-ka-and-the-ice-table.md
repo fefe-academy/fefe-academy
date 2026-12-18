@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "Ka is not a matter of opinion. It is a free energy in disguise, and the ICE table is the bridge between that number and a pH you can measure."
 ---
-The number that decides how acidic a solution is is not a matter of opinion, and it is not even a matter of chemistry in the strict sense: it is a thermodynamic quantity, and it can be derived from the same free energy that every other equilibrium constant comes from.
+How is the number that decides how acidic a solution is derived? That number is not a matter of opinion, and it is not even a matter of chemistry in the strict sense: it is a thermodynamic quantity, and it can be derived from the same free energy that every other equilibrium constant comes from.
 
-## What an acid does, and what Ka records
+## What do acids do, and what does Ka record?
 
 **In the Brønsted and Lowry picture, an acid is a proton donor and a base is a proton acceptor, and the reaction between them is a proton transfer:**
 
@@ -20,13 +20,13 @@ $$
 \text{acid} + \text{base} \rightleftharpoons \text{conjugate base} + \text{conjugate acid}
 $$
 
-**For an acid $HA$ in water, the base is the water itself, and the conjugate acid is the hydronium ion $H_3O^+$, because a naked proton does not exist in solution.** And the equilibrium constant for that proton transfer is the acid dissociation constant:
+**For an acid $HA$ in water, the base is the water itself, and the conjugate acid is the hydronium ion $H_3O^+$, because a naked proton does not exist in solution.** The equilibrium constant for that proton transfer is the acid dissociation constant:
 
 $$
 K_a = \frac{[A^-][H^+]}{[HA]}
 $$
 
-**Where does that expression come from?** And it comes from the chemical potential of each species, which is its standard chemical potential plus $RT$ times the logarithm of its activity. At equilibrium the sum of the stoichiometric coefficients times the chemical potentials of the products equals the same sum for the reactants, and rearranging that condition gives
+**Where does that expression come from?** It comes from the chemical potential of each species, which is its standard chemical potential plus $RT$ times the logarithm of its activity. At equilibrium the sum of the stoichiometric coefficients times the chemical potentials of the products equals the same sum for the reactants, and rearranging that condition gives
 
 $$
 \Delta G^{\circ} = -RT \ln K
@@ -38,13 +38,13 @@ $$
 \Delta G^{\circ} = -(8.314\ \text{J mol}^{-1}\text{K}^{-1})(298.15\ \text{K})\ln(1.8 \times 10^{-5}) = +27.1\ \text{kJ/mol}
 $$
 
-**The dissociation costs 27 kJ/mol of free energy, and that number is why acetic acid is only partly dissociated.** And the familiar shorthand is $\text{p}K_a = -\log_{10} K_a$, which for acetic acid gives 4.74.
+**The dissociation costs 27 kJ/mol of free energy, and that number is why acetic acid is only partly dissociated.** The familiar shorthand is $\text{p}K_a = -\log_{10} K_a$, which for acetic acid gives 4.74.
 
-**A small $K_a$ means a weak acid, and a large one means a strong acid, and any acid with a $\text{p}K_a$ below zero is so strong that water cannot tell the difference between it and any other.** And that is the leveling effect: nitric acid, with a $\text{p}K_a$ of about −1.7, is fully dissociated in water, and the strongest acid you can actually work with is the hydronium ion itself.
+**A small $K_a$ means a weak acid, and a large one means a strong acid, and any acid with a $\text{p}K_a$ below zero is so strong that water cannot tell the difference between it and any other.** That is the leveling effect: nitric acid, with a $\text{p}K_a$ of about −1.7, is fully dissociated in water, and the strongest acid you can actually work with is the hydronium ion itself.
 
-## The ICE table
+## How does an ICE table connect equilibrium to numbers?
 
-**The equilibrium expression on its own tells you nothing about the numbers, and the tool that connects them is the ICE table: Initial, Change, Equilibrium.** And the method is to write the balanced dissociation, fill in what you know at the start, let a symbol stand for what changes, and use the fact that the stoichiometry fixes the size of every change.
+**The equilibrium expression on its own tells you nothing about the numbers, and the tool that connects them is the ICE table: Initial, Change, Equilibrium.** The method is to write the balanced dissociation, fill in what you know at the start, let a symbol stand for what changes, and use the fact that the stoichiometry fixes the size of every change.
 
 **Here is 0.100 mol/L of acetic acid, with $K_a = 1.8 \times 10^{-5}$:**
 
@@ -60,13 +60,13 @@ $$
 1.8 \times 10^{-5} = \frac{x \times x}{0.100 - x} \approx \frac{x^2}{0.100}
 $$
 
-**That last step is the approximation that saves the arithmetic, and it is only allowed when $x$ is small compared with 0.100.** And solving gives
+**That last step is the approximation that saves the arithmetic, and it is only allowed when $x$ is small compared with 0.100.** Solving gives
 
 $$
 x = \sqrt{(1.8 \times 10^{-5})(0.100)} = \sqrt{1.8 \times 10^{-6}} = 1.34 \times 10^{-3}\ \text{mol/L}
 $$
 
-**$\text{pH} = -\log_{10}(1.34 \times 10^{-3}) = 2.87$.** And the check on the approximation is the percentage of the acid that dissociated, which is $(1.34 \times 10^{-3}/0.100) \times 100 = 1.3\%$, and anything under about 5% is safe.
+**$\text{pH} = -\log_{10}(1.34 \times 10^{-3}) = 2.87$.** The check on the approximation is the percentage of the acid that dissociated, which is $(1.34 \times 10^{-3}/0.100) \times 100 = 1.3\%$, and anything under about 5% is safe.
 
 **When it is not safe, you go back to the quadratic $x^2 + K_a x - K_a C_0 = 0$, whose physical root is:**
 
@@ -74,15 +74,15 @@ $$
 x = \frac{-K_a + \sqrt{K_a^2 + 4K_a C_0}}{2}
 $$
 
-## When the answer is not small: phosphoric acid
+## What happens when phosphoric acid's answer is not small?
 
-**Phosphoric acid is the acid every gardener and every biochemistry student meets first, and it is polyprotic: it can lose three protons in three separate steps.** And the three dissociation constants are
+**Phosphoric acid is the acid every gardener and every biochemistry student meets first, and it is polyprotic: it can lose three protons in three separate steps.** The three dissociation constants are
 
 $$
 \text{p}K_{a1} = 2.14 \qquad \text{p}K_{a2} = 7.20 \qquad \text{p}K_{a3} = 12.37
 $$
 
-**The constants differ by about five units, and that difference is what makes the problem manageable.** And it means the second and third dissociations contribute almost nothing to the hydrogen ion concentration in an acidic solution, because there is already so much hydrogen about. The ratio of the first two constants is $7.24 \times 10^{-3}/6.31 \times 10^{-8} = 1.15 \times 10^{5}$, so the first dissociation dominates completely.
+**The constants differ by about five units, and that difference is what makes the problem manageable.** It means the second and third dissociations contribute almost nothing to the hydrogen ion concentration in an acidic solution, because there is already so much hydrogen about. The ratio of the first two constants is $7.24 \times 10^{-3}/6.31 \times 10^{-8} = 1.15 \times 10^{5}$, so the first dissociation dominates completely.
 
 **For 0.100 mol/L of phosphoric acid, the calculation is exactly the acetic acid calculation with a different constant:**
 
@@ -90,7 +90,7 @@ $$
 K_{a1} = 1.0 \times 10^{-2.14} = 7.24 \times 10^{-3} = \frac{x^2}{0.100 - x}
 $$
 
-**Here the approximation fails, because the naive answer $x = \sqrt{(7.24 \times 10^{-3})(0.100)} = 0.0269$ is 27% of the acid.** And the quadratic gives the honest number:
+**Here the approximation fails, because the naive answer $x = \sqrt{(7.24 \times 10^{-3})(0.100)} = 0.0269$ is 27% of the acid.** The quadratic gives the honest number:
 
 $$
 x = \frac{-0.00724 + \sqrt{(0.00724)^2 + 4(0.00724)(0.100)}}{2} = \frac{-0.00724 + 0.05430}{2} = 0.02353\ \text{mol/L}
@@ -98,9 +98,9 @@ $$
 
 **$\text{pH} = -\log_{10}(0.02353) = 1.63$, and not the 1.57 the approximation would have given.**
 
-**The pattern of the three constants is worth understanding.** And according to Pauling's rule, the $\text{p}K_a$ of an oxyacid rises by about five units for each successive proton removed from the same atom, and phosphoric acid follows that almost exactly, with 2.14, 7.20 and 12.37. The reason is charge: the second proton has to be pulled off an anion, which costs energy, and the third has to be pulled off a dianion, which costs more. The rule has an exception whenever a major structural change happens, and an exception is a warning that the structure is more interesting than the number.
+**The pattern of the three constants is worth understanding.** According to Pauling's rule, the $\text{p}K_a$ of an oxyacid rises by about five units for each successive proton removed from the same atom, and phosphoric acid follows that almost exactly, with 2.14, 7.20 and 12.37. The reason is charge: the second proton has to be pulled off an anion, which costs energy, and the third has to be pulled off a dianion, which costs more. The rule has an exception whenever a major structural change happens, and an exception is a warning that the structure is more interesting than the number.
 
-**The practical consequence of a gap of four or more units is that you can treat each species as an acid in its own right.** And salts of $H_2PO_4^-$ can be crystallized out at pH about 5.5, and salts of $HPO_4^{2-}$ at pH about 10, and those two pH values are where the species distribution diagram peaks.
+**The practical consequence of a gap of four or more units is that you can treat each species as an acid in its own right.** Salts of $H_2PO_4^-$ can be crystallized out at pH about 5.5, and salts of $HPO_4^{2-}$ at pH about 10, and those two pH values are where the species distribution diagram peaks.
 
 ## Your turn
 

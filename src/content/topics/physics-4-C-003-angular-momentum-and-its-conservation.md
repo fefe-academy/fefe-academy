@@ -10,13 +10,11 @@ video: null
 duration: null
 cover: "Pull your arms in while spinning and you speed up. A conserved quantity most people never meet, and the reason the Moon is drifting away."
 ---
-A spinning ice skater pulls her arms in and speeds up. A spinning
-wheel slows down when a brake is applied. A gyroscope in an aircraft
-holds its orientation against a turn that would flip anything else.
+What do angular momentum and its conservation explain? They explain these motions: a spinning ice skater pulls her arms in and speeds up, a spinning wheel slows down when a brake is applied, and a gyroscope in an aircraft holds its orientation against a turn that would flip anything else.
 
 None of that involves a force in the ordinary sense.
 
-## The spin analog of momentum
+## What is the spin analog of momentum?
 
 **Angular momentum is the rotational counterpart of linear momentum. It
 is the product of a body's moment of inertia and its angular
@@ -62,7 +60,7 @@ with angular momentum is rotational invariance.** The physics of a
 system is unchanged if you rotate it by any angle about any axis, and
 that symmetry is what forces angular momentum to be conserved.
 
-## A worked example: the ice skater
+## How do you work through the ice skater example?
 
 Now the classic, and it is worth doing properly because the
 arithmetic is so clean.
@@ -101,7 +99,7 @@ $$
 $$
 
 
-**She has tripled her spin rate.** And the reason is worth
+**She has tripled her spin rate.** The reason is worth
 spelling out, because it is not that she has somehow created energy.
 She has pulled mass inward, and the moment of inertia went down by a
 factor of three, and the angular momentum had to stay the same, so
@@ -109,7 +107,7 @@ the angular velocity had to go up by a factor of three. The
 kinetic energy went up as well, and that energy came from her muscles
 doing work against the centrifugal tendency.
 
-**The same argument runs the other way.** And that is what happens
+**The same argument runs the other way.** That is what happens
 when a spinning body sheds mass. A spinning wheel with a hole in the
 rim slows down as the hole is drilled out, because the moment of
 inertia goes down while the angular momentum has to stay constant. 
@@ -118,11 +116,11 @@ on the Earth, and by Newton's third law the Earth raises tides on the
 Moon, and the torque from those tides transfers angular momentum from
 the Earth's rotation to the Moon's orbit. **As a result the Earth's
 day lengthens by about 65.7 nanoseconds per day, and the Moon's orbit
-grows by about 3.82 centimeters per year.** And that is a real,
+grows by about 3.82 centimeters per year.** That is a real,
 measured effect, and it is why the Moon will eventually stop receding
 and the rotation will stop slowing.
 
-## Angular momentum in collisions
+## What happens to angular momentum in collisions?
 
 The reason angular momentum is worth keeping as a separate quantity
 is that it is often conserved when energy is not, and it is conserved
@@ -138,18 +136,18 @@ momentum along the vertical axis is unchanged, and as the radius
 shrinks the ball must speed up to compensate.
 
 **The same thing happens with a spinning person and a mass on a
-rope.** And there is a famous demonstration in which a student stands
+rope.** There is a famous demonstration in which a student stands
 on a platform holding a spinning wheel, and the platform turns the
 other way when the wheel is turned. The total angular momentum of
 the system stays at zero.
 
 In collisions, the same pattern holds. **A spinning ball can
 transfer spin to another object, and the total angular momentum about
-any axis with no external torque stays the same.** And that is why a
+any axis with no external torque stays the same.** That is why a
 cue ball striking an object ball off-center imparts spin to the
 object ball, which is why a masse shot curves.
 
-## The conservation laws together
+## How do the conservation laws work together?
 
 It is worth putting the three conservation laws side by side,
 because the pattern is the same in each case.
@@ -163,7 +161,7 @@ built. They are consequences of the fact that the laws of physics are
 the same everywhere, in every direction, and at every moment.
 
 The practical consequence is enormous. **When a problem has more
-unknowns than equations, you look for another conservation law.** And
+unknowns than equations, you look for another conservation law.** 
 in a collision problem you almost always find one, because the forces
 during the collision are enormous and last an incredibly short time,
 and working out what those forces are would be hopeless.

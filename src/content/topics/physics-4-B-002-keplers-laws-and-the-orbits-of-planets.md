@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "Three patterns in the planetary data, and all three turn out to be one force law seen from three angles. One of them predicted Neptune before anyone saw it."
 ---
-Before Newton, the motions of the planets were described by rules that
-worked. They were not, however, rules that explained anything.
+What was missing from the rules before Newton? Before Newton, the motions of the planets were described by rules that worked. They were not, however, rules that explained anything.
 
 Kepler found three patterns in the data. Newton then showed that
 all three fall out of a single force law, and that the force law
 predicts orbits that nobody had ever observed.
 
-## What Kepler had, and what was missing
+## What did Kepler have, and what was missing?
 
 **Kepler's first law states that the orbit of a planet is an ellipse
 with the Sun at one of the two foci.**
@@ -42,13 +41,13 @@ Mars to a circle, which is what eventually pushed him to the ellipse.
 The second law is the one that looks most mysterious. It is
 the easiest to understand once you know what came later.
 
-## Where the second law comes from
+## Where does Kepler's second law come from?
 
 Here is the argument, and it uses nothing but Newton's second law
 and the fact that gravity is a central force.
 
 **A force that always points at the center of an orbit exerts no
-torque about that center.** And angular momentum is conserved when
+torque about that center.** Angular momentum is conserved when
 the torque is zero. For a body in a central field, angular
 momentum is:
 
@@ -77,7 +76,7 @@ out equal areas in equal times, which means it must move faster when
 it is close to the Sun and slower when it is far away. That is
 exactly what you see.
 
-## Deriving the third law
+## How is Kepler's third law derived?
 
 Now the derivation that matters. It starts with the simplest
 case, a circular orbit, because there the algebra is short.
@@ -127,7 +126,7 @@ T^2 = \frac{4\pi^2 a^3}{GM}
 $$
 
 
-## A worked example: the mass of the Sun
+## How do you calculate the mass of the Sun?
 
 This derivation has a spectacular consequence, because it lets you
 weigh the Sun from the outside.
@@ -153,7 +152,7 @@ $$
 
 
 **That is the mass of the Sun, worked out from a single planetary
-orbit.** And nobody had to go to the Sun to weigh it.
+orbit.** Nobody had to go to the Sun to weigh it.
 
 **Now do the same with Mars, an independent check.** Mars has a
 semi-major axis of $2.279 \times 10^{11}$ m and a period of 686.98
@@ -169,7 +168,7 @@ The same number comes out. That is the proof that the law is
 right: two different planets, with different distances and different
 periods, and the same constant.
 
-## The orbits in numbers
+## What are the orbits in numbers?
 
 Here is what the third law actually tells you, in a table.
 

@@ -8,19 +8,19 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "You cannot measure everybody, so you measure some. And how you pick that some determines whether the answer means anything."
+cover: "You cannot measure everybody, so you measure some. How you pick that some determines whether the answer means anything."
 ---
-Most of the numbers that get reported about the world come from a **sample** rather than from a complete census. A poll of a thousand people tells you something about a hundred million, and the whole of statistics is about how to make that leap honestly.
+How can sampling tell you about a whole population? Most of the numbers reported about the world come from a **sample** rather than a complete census: a poll of a thousand people tells you something about a hundred million, and the whole of statistics is about how to make that leap honestly.
 
 The leap has two halves, and they are the **sampling method** and the **sample size**. A beautiful sample of the wrong size gives you a wrong answer, and a big sample of the wrong kind gives you a wrong answer too.
 
-## The population and the sample
+## What are the population and the sample?
 
 The **population** is the whole group you want to know about, and the **sample** is the group you actually measured. The **parameter** is the number about the population, like its mean, and the **statistic** is the number you computed from the sample, and the whole of inference is about how well the statistic estimates the parameter.
 
 A **census** measures everyone, and it is the most accurate thing available and it is often too expensive or too slow, and that is why sampling exists.
 
-## The ways of sampling
+## What are the different ways of sampling?
 
 There are several **sampling methods**, and they differ in one crucial respect: whether the members of the sample were chosen in a way that could have produced a biased result.
 
@@ -34,13 +34,13 @@ There are several **sampling methods**, and they differ in one crucial respect: 
 
 **Voluntary response sampling**, where people choose whether to respond, is the one that is almost always biased, and that is why opinion polls are the most unreliable numbers in the news.
 
-### Worked calculation: stratified sampling
+### How do you calculate stratified sampling?
 
 A school has 600 students, of whom 480 are in the sciences and 120 in the arts, and it wants a sample of 100. The proportional allocation gives $\frac{480}{600} \times 100 = 80$ from the sciences and $\frac{120}{600} \times 100 = 20$ from the arts.
 
 That guarantees the sample has the same mix as the population, and if you sampled at random instead you might get 70 and 30, and then the average score of the sample would be biased toward whichever group is larger.
 
-## The sources of bias
+## What are the sources of bias?
 
 **Bias** is a systematic error that does not average away as the sample grows, and it is far more dangerous than random error.
 
@@ -48,11 +48,11 @@ The sources are worth listing. **Selection bias** happens when the method of cho
 
 The important thing about bias is that a bigger sample does not fix it. A thousand biased answers are exactly as wrong as ten.
 
-### Worked calculation: non-response bias
+### How do you calculate non-response bias?
 
 A survey of 1000 people on their weekly hours of sleep finds an average of 6.2 hours, and then a follow-up of the 100 who did not reply finds that they sleep 8.1 hours on average. If the non-responders are included the true average is closer to $\frac{900 \times 6.2 + 100 \times 8.1}{1000} = 6.39$ hours, and the survey as it stands is understating by nearly a fifth of an hour.
 
-## How big should the sample be?
+## How large should the sample be?
 
 The size is governed by how precise you want to be and how much the population varies, and the two enter through the **standard error**.
 
@@ -64,13 +64,13 @@ $$
 
 Where $s$ is the sample standard deviation and $n$ is the sample size. The important consequence is that the error falls as the **square root** of the sample size, and so to halve the error you need four times as many samples.
 
-### Worked calculation: the sample size needed
+### How do you work out the sample size needed?
 
 You want the standard error of a mean to be 0.5 hours, and the population standard deviation is about 1.5 hours. The standard error is $\frac{1.5}{\sqrt{n}}$, and setting that to 0.5 gives $\sqrt{n} = 3$, so $n = 9$. That is a surprisingly small number, and it is a sign of how hard it is to estimate a mean accurately.
 
 If you wanted the error to be 0.25 hours then $n = 36$.
 
-## Where the sciences need this
+## Where do the sciences need this?
 
 In medicine every drug trial is a sampling problem, and the sample size is decided before the trial starts by a power calculation.
 

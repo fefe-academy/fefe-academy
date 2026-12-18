@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "The same radiation balance gives −18 °C for a bare Earth and +14 °C with an atmosphere, and the difference is 159 watts per square meter."
 ---
-Without the greenhouse effect the Earth's average surface temperature would be
-as cold as −18 °C. With it, it is about 14 °C. The whole
-difference is made by a layer of air that is mostly nitrogen and oxygen
-and does almost nothing.
+What does the greenhouse effect do to Earth's temperature? Without the greenhouse effect, the Earth's average surface temperature would be as cold as −18 °C. With it, it is about 14 °C. The whole difference is made by a layer of air that is mostly nitrogen and oxygen and does almost nothing.
 
 That is a strange enough result to be worth understanding from the
 physics up.
 
-## The energy balance
+## What is the energy balance?
 
 The temperature of a planet is set by a balance between the radiation
 it absorbs and the radiation it emits. If incoming radiation exceeds
@@ -46,7 +43,7 @@ $$
 
 The Stefan-Boltzmann constant is $\sigma = 5.67\times10^{-8}$ W/m²/K⁴.
 
-### Worked calculation: the temperature of a bare Earth
+### How do you calculate a bare Earth's temperature?
 
 Take $MSI = 1361$ W/m², the mean solar irradiance, and an albedo of
 0.30.
@@ -69,7 +66,7 @@ $$
 planet with no atmosphere, and it is the number the greenhouse effect has
 to be measured against.
 
-## What the atmosphere does
+## What does the atmosphere do?
 
 The crucial asymmetry is this. The Sun's surface temperature is
 5,500 °C, so it emits most of its energy as shortwave radiation in the
@@ -96,7 +93,7 @@ made the first quantitative prediction of global warming from a
 hypothetical doubling of carbon dioxide in 1896. The term greenhouse
 was first applied to the phenomenon by Nils Gustaf Ekholm in 1901.
 
-## The greenhouse effect measured
+## How is the greenhouse effect measured?
 
 The effect can be measured in three ways, and all three agree.
 
@@ -135,7 +132,7 @@ It is not a blanket. It is a set of specific absorption bands in
 specific gases, and the greenhouse effect with water vapor and carbon
 dioxide is different from the greenhouse effect without them.
 
-## The energy imbalance
+## What is the energy imbalance?
 
 Earth's energy imbalance is the amount by which the absorbed sunlight
 exceeds the outgoing longwave radiation emitted to space, and it is the
@@ -150,7 +147,7 @@ At 2023, global warming of about 1.2 °C had occurred since the
 Industrial Revolution, with the global average surface temperature
 increasing at a rate of 0.18 °C per decade since 1981.
 
-## Feedbacks and the run-away case
+## What are feedbacks and the run-away case?
 
 The physics of a changing greenhouse gas is not linear, because the
 system has feedbacks. The most important is water vapor. Warmer

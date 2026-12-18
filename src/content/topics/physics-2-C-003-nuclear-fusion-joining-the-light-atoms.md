@@ -10,8 +10,7 @@ video: null
 duration: null
 cover: "The Sun is running the same reaction that a hydrogen bomb runs. The difference is where it happens and how much of it there is."
 ---
-Every second, the Sun converts about four million tonnes of its own mass
-into energy.
+How does the Sun produce energy? Every second, the Sun converts about four million tonnes of its own mass into energy.
 
 It does it by fusing hydrogen into helium. Does a hydrogen bomb.
 The difference is not the physics. The difference is where it happens,
@@ -19,7 +18,7 @@ and how much of it there is.
 
 This lesson is about fusion.
 
-## What fusion is
+## What is nuclear fusion?
 
 **Nuclear fusion is a reaction in which two or more atomic nuclei combine
 to form a larger nucleus. The difference in mass between the reactants
@@ -38,7 +37,7 @@ about 30 million joules.** About 21 million times less.
 elements.** Hydrogen becomes helium. The chemistry stops and the nuclear
 physics starts.
 
-## Where it happens naturally
+## Where does fusion happen naturally?
 
 **Active stellar cores are powered by fusion. Nucleosynthesis via
 fusion, in the Big Bang and in stars, creates all elements lighter than
@@ -54,7 +53,7 @@ stars.**
 **That is the whole reason the Sun is the right place to look. It is
 a fusion reactor, and it has been running for about 4.6 billion years.**
 
-## The curve, again
+## Why does the binding energy curve matter?
 
 **The direction of the curve is what decides whether a fusion
 reaction helps or hurts.**
@@ -75,7 +74,7 @@ radioactive waste. **Fusion of light nuclei produces a small, predictable
 set of products — mostly helium, which is inert, plus a neutron and
 energy.**
 
-## The hard part
+## What makes fusion power so difficult?
 
 **Here is why fusion power is not in your kitchen yet.**
 
@@ -88,7 +87,7 @@ confinement time.**
 all three at once, and all three are hard.
 
 **The temperature is the famous one: a hundred million kelvin, hotter
-than the core of the Sun.** And the fuel has to be kept together while
+than the core of the Sun.** The fuel has to be kept together while
 it is heated to that. **The difficulty is that the hotter it gets,
 the faster it flies apart.**
 
@@ -101,7 +100,7 @@ temperature and density needed for fusion, and that is how a
 thermonuclear weapon works: a fission primary compresses a fusion fuel
 pellet.
 
-## How people are trying
+## How are people trying to make fusion power?
 
 **Fusion power seeks to use fusion for energy development; tokamaks and
 stellarators are the dominant designs in magnetic confinement fusion
@@ -123,7 +122,7 @@ first wall of a reactor takes a colossal radiation dose, and no current
 material survives that. **That is a materials problem as much as a
 plasma physics problem.**
 
-## One reaction, measured
+## What does one measured fusion reaction show?
 
 The energy of a single reaction follows from the mass that goes
 missing:
@@ -132,7 +131,7 @@ $$
 E = \Delta m c^2
 $$
 
-### Worked calculation
+### How is the worked calculation done?
 
 One deuterium nucleus meets one tritium nucleus.
 
@@ -151,7 +150,7 @@ u, and $E = 17.6$ MeV.
 *Step five, the check:* the alpha particle takes 3.5 MeV and the neutron
 takes 14.1 MeV, and 3.5 + 14.1 = 17.6 MeV.
 
-## Why the neutron is the problem
+## Why is the neutron a problem for fusion?
 
 14.1 MeV out of 17.6 MeV is 80% of the energy, and it goes into the
 neutron. A neutron carries no charge, so the field that holds the

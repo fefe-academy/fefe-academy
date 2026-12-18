@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Sorting living things into big groups is the oldest science there is, and it is also the one most often got wrong. Here is how the sorting has changed and what we use now."
 ---
-Ask someone to sort a drawer of objects into groups and they will do it without thinking. Ask them to sort living things and they will start with plants and animals, and that instinct is two thousand years old.
+How is life sorted? Ask someone to sort a drawer of objects into groups and they will do it without thinking, and ask them to sort living things and they will start with plants and animals, an instinct two thousand years old.
 
 It is also wrong in an interesting way.
 
-## The oldest scheme: two kingdoms
+## What was the oldest two-kingdom scheme?
 
 **Aristotle** did the first systematic sorting, and in the fourth century before the common era he divided living things into those with blood and those without, which in practice meant animals and plants.
 
@@ -22,7 +22,7 @@ It is also wrong in an interesting way.
 
 Linnaeus was also the one who fixed the naming system, and that turned out to be his more durable contribution.
 
-## Adding kingdoms as discovery demanded
+## Why were new kingdoms added as discoveries were made?
 
 Each time somebody discovered something that fitted nowhere, the kingdoms grew.
 
@@ -40,7 +40,7 @@ Then microscopy showed that some of those single-celled organisms had a nucleus 
 
 The kingdoms are not equal in size, and it is worth noticing that one of them, Protista, is a holding pen. It holds everything eukaryotic that is not a plant, animal, or fungus, and it is not a natural group, and it was invented to catch leftovers.
 
-## Domains: the level above kingdoms
+## What is a domain, the level above kingdoms?
 
 In the 1970s and 1990s, a completely different method of sorting was developed, and it changed things.
 
@@ -56,13 +56,13 @@ Archaea turned out to be a genuinely deep split, and not just a slightly odd kin
 
 In this scheme the kingdoms sit **inside** the domains, and there are no universal rules about how many kingdoms each domain should contain, because the kingdoms are partly a human convenience.
 
-## How many kinds of life are there?
+## How many different kinds of life are there?
 
 This is where the whole exercise becomes humbling, because nobody knows.
 
 About **1.2 million species have been formally described**, and the best estimates of the true total sit somewhere between 8 and 14 million, and the overwhelming majority of the undescribed species are animals, and most of those are insects and other small invertebrates.
 
-### Worked calculation: how much of life is still unnamed?
+### How do you calculate how much life remains unnamed?
 
 Take the commonly quoted estimate of 10 million species in total and 1.2 million described, and ask what fraction has been cataloged:
 
@@ -80,7 +80,7 @@ $$
 
 About 17 million years. At a far more optimistic rate of ten species a year it would still take nearly a million years. Taxonomy is permanently behind, and this is not a scandal, it is just the size of the job.
 
-## What the sorting is for
+## What is the purpose of sorting living things?
 
 None of this is decoration. The reason to sort life is that the sorting is a hypothesis about how living things are related, and that hypothesis is what lets you predict things you have never observed.
 

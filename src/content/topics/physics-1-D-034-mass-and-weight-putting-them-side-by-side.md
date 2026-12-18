@@ -10,14 +10,13 @@ video: null
 duration: null
 cover: "The two words everybody uses interchangeably, and the table that finally separates them."
 ---
-Two people step on the same bathroom scale. One weighs
-seventy-two kilograms. The other is stepped on by a large dog.
+How do mass and weight differ? Two people step on the same bathroom scale: one weighs seventy-two kilograms, and the other is stepped on by a large dog, yet the scale cannot tell them apart because mass and weight mean genuinely different things.
 
 The scale cannot tell them apart. That is exactly the confusion
 worth picking apart, because the two words we use for this — mass and
 weight — mean genuinely different things.
 
-## The table
+## How do mass and weight compare in the table?
 
 | | Mass | Weight |
 |---|---|---|
@@ -33,7 +32,7 @@ Read that table across and the difference is plain: **mass is a
 property of the object. Weight is a property of the object and where
 it is.**
 
-## Mass
+## What is mass?
 
 Mass is the amount of matter in an object. It is measured in
 kilograms.
@@ -54,7 +53,7 @@ almost nothing, and a steel ball is tiny and heavy. Size and mass are
 unrelated: mass depends on what the thing is made of and how much of it
 there is, not on its dimensions.
 
-## Weight
+## What is weight?
 
 Weight is the gravitational force acting on an object. It is
 measured in newtons, and it is calculated with:
@@ -75,7 +74,7 @@ $60 \times 1.6 = 96$ newtons.
 Weight is not size either. A hot-air balloon is enormous and
 weighs almost nothing, and a gold nugget is small and heavy.
 
-### Worked example
+### How do weight and mass compare on three worlds?
 
 Put the same 70 kg person on three worlds and set the three numbers
 side by side. On Earth, with $g = 9.81$, the weight is 687 N. On
@@ -96,7 +95,7 @@ formula at all, because the mass is not what changes.
 *Step five, the check:* the mass is unchanged in all three cases, and
 that is the whole point of keeping the two ideas apart.
 
-## The scale, and what it really measures
+## What does a bathroom scale really measure?
 
 Here is where it gets interesting, and where the scale is a bit of a
 liar.
@@ -117,7 +116,7 @@ hard, so it would read about a sixth of your mass. The scale is not
 broken. It is measuring a different force and applying an
 Earth-specific constant to it.
 
-## What an airline charges you for
+## What does an airline charge you for?
 
 An airline charges you by mass, not by weight, and it has to, because
 a weight depends on where you are and a mass does not.
@@ -133,7 +132,7 @@ read a different number on the Moon for the same person. The airline
 has no such dressing-up to do, because the mass it charges for is the
 mass it gets.
 
-## Two forces, one object
+## What are the two forces on one object?
 
 Here is the deep reason the distinction matters: **weight is a force,
 and forces are what change motion.**

@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "Lodestone to fridge magnet, and the strange rule that a magnetic field cannot exist on its own."
 ---
-A lodestone is a piece of magnetite that has become magnetized by
-itself. It was the first magnet there ever was, and people have been
-using it for navigation for two thousand years.
+What is a lodestone, and how long have people used it for navigation? A lodestone is a piece of magnetite that has become magnetized by itself. It was the first magnet there ever was, and people have been using it for navigation for two thousand years.
 
 This lesson is about magnets themselves, and about the rule that makes
 magnetic fields different from every other field in physics.
 
-## Magnetism, and where it comes from
+## What is magnetism, and where does it come from?
 
 **Magnetism is the class of physical attributes that occur through a
 magnetic field**, which allows objects to attract or repel each other.
@@ -35,7 +33,7 @@ the Earth, a fridge magnet, a neutron star — comes from one of those two.
 Every material responds to a magnetic field, in one of several ways.
 Most of the responses are far too weak to feel.
 
-## The types
+## What are the types of magnetism?
 
 **Ferromagnetism** is responsible for most of the effects of magnetism
 encountered in everyday life. A ferromagnetic material is strongly
@@ -58,7 +56,7 @@ laboratory instruments. **In everyday life these substances are often
 described as non-magnetic** — which is why people say a fridge magnet
 sticks to the fridge and not to the wooden door.
 
-## The poles, and the rule
+## What are magnetic poles, and what is the rule?
 
 Here is the rule that makes magnetic fields different from every
 other field.
@@ -87,7 +85,7 @@ field with no sources — a genuine monopole — would require the equations
 to be rewritten.** Electricity has its charges; magnetism has none. Its
 field lines are loops.
 
-## How quickly the pull falls away
+## How quickly does the pull fall away?
 
 The force between two poles follows an inverse-square law:
 
@@ -98,7 +96,7 @@ $$
 $F$ is the force in newtons and $r$ is the distance between the poles,
 so doubling the distance divides the force by four.
 
-### Worked calculation
+### How do you calculate the force between two poles?
 
 Two bar magnets have their north poles 2.0 cm apart and repel with
 0.40 N.
@@ -114,14 +112,14 @@ Two bar magnets have their north poles 2.0 cm apart and repel with
 *Step five, the check:* the distance doubled, so the force should fall to
 a quarter, and 0.10 N is a quarter of 0.40 N.
 
-## What the formula cannot tell you
+## What does the formula not tell you?
 
 The inverse square is written for two isolated poles, and there is no
 such thing as an isolated pole. A real bar magnet has its south pole a
 few centimeters behind its north pole, so the two poles partly cancel and
 the force falls off faster than the square.
 
-## The history
+## What is the history of the first magnet?
 
 The history of magnetism is the history of navigation.
 

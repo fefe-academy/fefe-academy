@@ -8,17 +8,14 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "A wave carries energy across a medium and leaves the medium where it found it. And because waves add rather than collide, much follows from one rule."
+cover: "A wave carries energy across a medium and leaves the medium where it found it. Because waves add rather than collide, much follows from one rule."
 ---
-Drop a stone in a pond and the ripple spreads outward in a circle. 
-it spreads at a speed you can time with a stopwatch. If you could
-see the water itself moving, you would find that the water is not
-traveling outward at all. It is going up and down.
+How does a ripple spread through a pond? Drop a stone in a pond and the ripple spreads outward in a circle. It spreads at a speed you can time with a stopwatch. If you could see the water itself moving, you would find that the water is not traveling outward at all. It is going up and down.
 
 That distinction is the whole subject. A wave carries energy and
 information across a medium, and the medium itself goes nowhere.
 
-## What a wave is
+## What is a wave?
 
 **A wave is a disturbance that propagates through a medium, carrying
 energy with it but not carrying the medium with it.**
@@ -69,7 +66,7 @@ v = f\lambda = \frac{\omega}{k}
 $$
 
 
-**That equation is the wave equation made concrete.** And it is
+**That equation is the wave equation made concrete.** It is
 worth being clear that it is not a general truth about waves. **Light
 in a vacuum has a speed of $2.998 \times 10^8$ m/s and a frequency
 that is set by the source, and the wavelength follows.** Sound in air
@@ -77,7 +74,7 @@ at 20 °C travels at 343 m/s, and it travels at 1481 m/s in water and
 5120 m/s in iron, because the speed depends on how easily the medium
 can be compressed.
 
-## Superposition
+## What is superposition?
 
 Here is the property that makes waves worth a lifetime of study.
 
@@ -98,7 +95,7 @@ $$
 That is the definition of a linear system, and the wave equation
 is linear, so superposition applies to it without qualification.
 
-**Here is what that means in practice.** And two waves crossing
+**Here is what that means in practice.** Two waves crossing
 each other pass straight through. They do not bounce off each other.
 They do not merge and stay merged. Each goes on its way exactly as if
 the other had not been there. Where they overlap, the displacement
@@ -127,7 +124,7 @@ adding waves, and the reason a sound engineer mixes tracks, and the
 reason a physicist can work out what happens in a complicated
 acoustical room by treating it as a sum of many simple reflections.
 
-## Standing waves and resonance
+## What are standing waves and resonance?
 
 The special case where two waves of equal frequency and amplitude
 travel in opposite directions is worth its own treatment, because it
@@ -170,7 +167,7 @@ $$
 where $T$ is the tension in the string and $\mu$ is its mass per unit
 length.
 
-**A worked example.** And a guitar string of length 0.64 m has a
+**A worked example.** A guitar string of length 0.64 m has a
 mass per unit length of 0.0060 kg/m and is under a tension of 60 N.
 The wave speed on it is:
 
@@ -188,13 +185,13 @@ f_1 = \frac{v}{2L} = \frac{100 \text{ m/s}}{2 \times 0.64 \text{ m}} = 78.1 \tex
 $$
 
 
-**78 Hz is the low E of a guitar.** And that is a good check: the
+**78 Hz is the low E of a guitar.** That is a good check: the
 formula works.
 
 That is also the basis of resonance. **When the driving
 frequency matches one of the allowed frequencies, the string builds up
 a large amplitude, because energy is fed in at exactly the rate it is
-lost.** And that is why a violin sounds different from a piano, and why
+lost.** That is why a violin sounds different from a piano, and why
 a wine glass shatters when a singer hits the right note, and why you
 have to tune an instrument before you play it.
 

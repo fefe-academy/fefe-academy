@@ -11,11 +11,10 @@ duration: null
 cover: "Move a shape, turn it, or flip it, and there are only three ways to do it. Knowing them turns a pile of coordinates into a short calculation."
 ---
 
-Put a shape on a piece of paper. Then pick it up and put it down again somewhere else. There are only three ways that can happen, and they are the three **rigid transformations**: you can slide it, you can turn it, or you can flip it over. Nothing else is possible, because a rigid transformation has to preserve every length and every angle.
 
-This lesson is about the three of them, about how to describe each one, and about how to work out where a point ends up.
+What are the only three ways to pick up a shape and put it down somewhere else? Put a shape on a piece of paper, then pick it up and put it down again somewhere else: there are only three ways that can happen, and they are the three **rigid transformations**: you can slide it, you can turn it, or you can flip it over. Nothing else is possible, because a rigid transformation has to preserve every length and every angle.
 
-## Rigid transformations
+## What are the rigid transformations?
 
 A **rigid transformation**, also called an **isometry**, moves every point of the plane by the same rules and preserves distances and angles. That means the shape after the move is **congruent** to the shape before it. The three of them are:
 
@@ -25,11 +24,11 @@ A **rigid transformation**, also called an **isometry**, moves every point of th
 
 There is a fourth that is a combination, and it turns up often enough to name. A **glide reflection** is a reflection across a line followed by a translation along that line. A reflection across the $x$-axis followed by a reflection across the $y$-axis is a rotation of 180 degrees about the origin, and that is worth knowing because it is a common test question.
 
-## Translations
+## How does a translation move a shape?
 
 A translation is described by a **vector**, which is a directed arrow from one point to another. The vector $(a, b)$ means move $a$ units to the right and $b$ units up, and the same vector is applied to every point.
 
-### Worked calculation: translating a point
+### How do you translate a point?
 
 The point $P = (3, 1)$ is translated by the vector $(4, -2)$. You add the components: the new $x$ is 3 plus 4, which is 7, and the new $y$ is 1 plus 2 minus 2, which is 1. The image is $(7, -1)$.
 
@@ -39,7 +38,7 @@ $$
 
 Because the same vector is added to every point, a translation preserves every length and every angle, and so the image of a shape is congruent to the original.
 
-## Rotations
+## How does a rotation turn a shape?
 
 A rotation is described by a center and an angle, and the angle is measured in degrees, and a rotation of 90 degrees is a quarter turn. There are two directions, **clockwise** and **anticlockwise**, and by convention a positive angle means anticlockwise.
 
@@ -51,7 +50,7 @@ There is a table worth memorizing, and it is the quarter-turn rotations about th
 | 180 degrees | $(-x, -y)$ |
 | 270 degrees anticlockwise | $(y, -x)$ |
 
-### Worked calculation: a quarter turn
+### How do you calculate a quarter turn?
 
 The point $A = (2, 5)$ is rotated 90 degrees anticlockwise about the origin. The rule gives the new point as $(-5, 2)$. You can check it with the distance from the origin, which is unchanged: the original has $\sqrt{4 + 25} = \sqrt{29}$ and so does the new one.
 
@@ -61,7 +60,7 @@ $$
 
 A rotation about a point that is not the origin is done in two stages: move the center to the origin, rotate, and move back.
 
-## Reflections
+## How does a reflection flip a shape?
 
 A reflection flips the shape across a line. The two easiest cases are the coordinate axes.
 
@@ -69,7 +68,7 @@ Reflection across the **$x$-axis** changes the sign of the $y$ coordinate and le
 
 Reflection across the line $y = x$ swaps the coordinates, so $(x, y)$ becomes $(y, x)$. Reflection across the line $y = -x$ gives $(-y, -x)$.
 
-### Worked calculation: reflecting a point
+### How do you reflect a point?
 
 The point $B = (4, -1)$ is reflected in the $y$-axis, and the new point is $(-4, -1)$. Its distance from the origin is unchanged, which it must be, because the origin lies on the mirror line and so stays fixed.
 
@@ -77,15 +76,15 @@ $$
 B' = (-4,\; -1)
 $$
 
-## Compositions
+## What happens when transformations are combined?
 
 Transformations compose, and the order matters. A translation followed by a translation is a translation. Two reflections in lines that meet at an angle give a rotation by twice that angle about the point where the lines meet. Two reflections in parallel lines give a translation. A rotation by 90 degrees followed by a rotation by 90 degrees is a rotation by 180 degrees.
 
-### Worked calculation: two reflections
+### How do you calculate two reflections?
 
 The point $C = (1, 0)$ is reflected in the $x$-axis and then in the $y$-axis. The first reflection gives $(1, 0)$ again, since $y = 0$ is unchanged. The second gives $(-1, 0)$. The two reflections together have produced a rotation of 180 degrees about the origin, exactly as the rule predicts.
 
-## Transformations and matrices
+## How do transformations relate to matrices?
 
 There is a compact way to write all three of these down, and it is worth knowing because it is the same machinery that later handles every linear change of coordinates. A transformation can be written as a 2 by 2 array of numbers, called a **matrix**, and you apply it to a point by multiplying.
 
@@ -99,7 +98,7 @@ Multiplying that by the column vector $(x, y)$ gives $(-y, x)$, which is exactly
 
 The important fact is that these matrices are **orthogonal**, which means that multiplying by them preserves lengths, and that is the algebraic form of the statement that a rigid transformation does not distort anything.
 
-## Symmetry as a transformation
+## How is symmetry a transformation?
 
 A **symmetry** of a shape is a rigid transformation that maps the shape onto itself. A shape's symmetries are what classify it. A square has eight: four rotations, by 90, 180 and 270 degrees and the identity, and four reflections, in the four lines of symmetry. An equilateral triangle has six, and a circle has infinitely many.
 

@@ -8,13 +8,13 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "One more axis and the plane becomes a space. And then every distance, every angle and every surface gets an equation."
+cover: "One more axis and the plane becomes a space. Then every distance, every angle and every surface gets an equation."
 ---
-The plane gets two coordinates because it has two directions you can move in, and space gets three because you can also move up. A point in space is written $(x, y, z)$, and the three axes are perpendicular to each other and meet at the origin.
+How do coordinates describe points in space? The plane gets two coordinates because it has two directions you can move in, and space gets three because you can also move up. A point in space is written $(x, y, z)$, and the three axes are perpendicular to each other and meet at the origin.
 
 The distance formula generalizes without any change in its shape at all, and that is the striking thing about it.
 
-## Distance, midpoint and section
+## How do distance, midpoint and section formulas work?
 
 The distance between two points in three dimensions is:
 
@@ -28,13 +28,13 @@ $$
 P = \frac{nA + mB}{m + n}
 $$
 
-### Worked calculation: distance and midpoint
+### How do you calculate distance and midpoint?
 
 $A = (1, 2, 3)$ and $B = (4, 6, 3)$. The distance is $\sqrt{9 + 16 + 0} = 5$ units, and the midpoint is $\left(\frac{5}{2}, 4, 3\right) = (2.5, 4, 3)$.
 
 A point one third of the way from $A$ to $B$ is $A + \frac{1}{3}(B - A) = (1, 2, 3) + (1, \frac{4}{3}, 0) = (2, 3.33, 3)$.
 
-## Planes
+## What is a plane in three dimensions?
 
 A **plane** in three dimensions is a flat surface extending infinitely, and it needs three points to fix it, or one point and two directions in it. The general equation is:
 
@@ -50,13 +50,13 @@ $$
 d = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}
 $$
 
-### Worked calculation: the distance from a point to a plane
+### How do you calculate point-to-plane distance?
 
 The plane is $2x - y + 3z = 6$ and the point is $(1, 1, 1)$. The numerator is $|2 - 1 + 3 - 6| = 2$, and the denominator is $\sqrt{4 + 1 + 9} = \sqrt{14} = 3.74$, and so the distance is $2/3.74 = 0.53$ units.
 
 The plane $z = 0$ is the $xy$-plane, and $x = 0$ is the $yz$-plane, and $y = 0$ is the $xz$-plane, and the coordinate planes divide space into eight **octants**.
 
-## Spheres and cylinders
+## What are spheres and cylinders?
 
 A **sphere** with center $(h, k, l)$ and radius $r$ has the equation:
 
@@ -66,17 +66,17 @@ $$
 
 A circular **cylinder** with its axis along the $z$-axis has the equation $x^2 + y^2 = r^2$, with no $z$ term at all, because the cylinder extends infinitely in that direction.
 
-### Worked calculation: the center of a sphere
+### How do you find the center of a sphere?
 
 The sphere is $x^2 + y^2 + z^2 - 6x + 8y + 2z + 25 = 0$. Completing the square three times gives $(x-3)^2 + (y+4)^2 + (z+1)^2 = 1$, so the center is $(3, -4, -1)$ and the radius is 1. The three squares have to add to a positive number, and if the constant were any larger the sphere would have no real points at all.
 
-## The angle between a line and a plane
+## What angle does a line make with a plane?
 
 The angle a line makes with a plane is the complement of the angle it makes with the plane's normal, and that gives a way to find it.
 
 The **direction ratios** of a line are the components of its direction vector, and the **direction cosines** are those components divided by the magnitude of the direction vector, and they satisfy $\cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1$.
 
-### Worked calculation: the angle between a line and a plane
+### How do you calculate a line-plane angle?
 
 The line has direction $(1, 2, 2)$ and the plane is $2x - y + z = 5$. The normal to the plane is $(2, -1, 1)$, whose magnitude is $\sqrt{6}$. The magnitude of the line's direction is $\sqrt{9} = 3$.
 
@@ -84,11 +84,11 @@ The angle $\phi$ between the line and the normal satisfies $\cos\phi = \frac{(1)
 
 The angle between the line and the plane is the complement, $90 - 74.2 = 15.8$ degrees.
 
-## The angle between two planes
+## What is the angle between two planes?
 
 The angle between two planes is the angle between their normals, and that gives a quick test for whether two planes are perpendicular, which is when their direction cosines along the common line multiply to zero.
 
-## The cross-section idea
+## What does a plane cutting a solid produce?
 
 A plane cutting a solid produces a cross-section, and in three dimensions the shape of that section depends on the angle of the cut, and that is a geometric fact with real consequences.
 
@@ -98,7 +98,7 @@ There is one more object worth meeting here, and it is the **ellipsoid**, the ge
 
 That last fact has a consequence worth knowing, and it is that a plane at distance $d$ from the center of a sphere of radius $r$ cuts a circle of radius $\sqrt{r^2 - d^2}$, and the circle has the same center as the sphere projected onto the plane. The volume of the spherical cap that is cut off then follows from integrating those circles.
 
-## Where the sciences need this
+## Where do the sciences need this?
 
 In physics the equipotential surfaces of a charge are spheres, and the equipotential surfaces of two charges are not, and the shape of those surfaces tells you about the field.
 

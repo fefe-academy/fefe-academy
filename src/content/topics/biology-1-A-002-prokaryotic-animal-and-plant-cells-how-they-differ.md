@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Every cell looks different from the next, and yet they all run on the same basic plan. This lesson sorts the three great kinds of cell and shows what each one is for."
 ---
-All cells are built from the same small set of parts, and the differences between them are differences of emphasis. A bacterium, a muscle cell and a leaf cell are three arrangements of the same chemistry.
+How do prokaryotic, animal and plant cells differ? All cells are built from the same small set of parts, and the differences between them are differences of emphasis; a bacterium, a muscle cell and a leaf cell are three arrangements of the same chemistry.
 
 To sort them, you only need to ask two questions. The first is whether the DNA is walled off inside a nucleus. The second is what the cell is surrounded by.
 
-## The first split: is there a nucleus?
+## Is the first split about having a nucleus?
 
 **Prokaryotic** cells have no nucleus. Their DNA sits in a region of the cytoplasm called the **nucleoid**, where it is not enclosed by a membrane, and it is usually a single circular loop.
 
@@ -22,7 +22,7 @@ To sort them, you only need to ask two questions. The first is whether the DNA i
 
 Prokaryotes are always single-celled, and eukaryotes can be single-celled, and you and a mushroom and a blade of grass are all made of them. The size difference is dramatic, because a typical bacterium is one to ten micrometers across while an average human cell is roughly twenty.
 
-### Worked calculation: how much bigger is a eukaryotic cell?
+### How much bigger is a eukaryotic cell?
 
 Take a bacterium that is 2 micrometers across and a human cell that is 20 micrometers across, and treat both as spheres, and compare their volumes rather than their lengths.
 
@@ -44,7 +44,7 @@ $$
 
 The human cell has about a thousand times the volume of the bacterium. That extra room is what pays for the nucleus, and for all the membrane-bound organelles, and a eukaryotic cell can hold roughly ten thousand times as much genetic material as a prokaryotic one.
 
-## The prokaryotic cell
+## What are the features of a prokaryotic cell?
 
 A prokaryote is the simplest kind of cell there is, and the kind that got there first.
 
@@ -58,13 +58,13 @@ What a prokaryote does have is a **plasmid**, a small ring of DNA separate from 
 
 Bacteria come in a memorable set of shapes. **Cocci** are spherical, like the streptococci that cause sore throats. **Bacilli** are rod-shaped, like the *E. coli* that lives in your gut. **Spirilla** are spiral, like the *Helicobacter* that is linked to stomach ulcers.
 
-## The animal cell
+## What are the features of an animal cell?
 
 An animal cell is the simplest eukaryote to describe, and its outer boundary is just the **cell membrane**, with no wall at all, and that gives animal cells their shape-changing ability, because a cell with a membrane but no wall can squeeze through a gap and a cell with a wall cannot.
 
 Inside, the nucleus holds the DNA, the **mitochondria** do the respiration, and there are two of them in a red blood cell and around two thousand in a liver cell. The endoplasmic reticulum is a folded membrane network covered in ribosomes, the **Golgi apparatus** is a stack of flattened sacs that finishes and packages proteins, and **lysosomes** are membrane bags of enzymes that chew up worn-out parts and invading bacteria.
 
-## The plant cell
+## What are the features of a plant cell?
 
 A plant cell is an animal cell with three important additions.
 
@@ -76,7 +76,7 @@ The third is the **large central vacuole**. In a mature plant cell it fills most
 
 Plant cells also have **plasmodesmata**, little channels through the walls that join one cell's cytoplasm to its neighbor's, and they are how a plant moves sugars and signals around without a circulatory system. A plant cell divides by building a flat **cell plate** across the middle from which the new wall grows outward.
 
-## Side by side
+## How do the three cell types compare?
 
 Here is the comparison in one place.
 

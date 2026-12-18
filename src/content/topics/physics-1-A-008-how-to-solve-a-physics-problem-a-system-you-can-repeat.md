@@ -11,8 +11,7 @@ duration: null
 exerciseSheet: "/exercises/episode-008-how-to-solve-a-physics-problem-a-system-you-can-repeat.pdf"
 cover: "A five-step method for every calculation in this course, how to rearrange a formula, and how to catch a wrong answer."
 ---
-Here is a physics problem. A car travels 120 kilometers in 2 hours. Find
-its average speed. Go on, try it.
+How do you solve a physics problem? Use a repeatable system. Example: a car travels 120 kilometers in 2 hours; find its average speed. Go on, try it.
 
 The hard part is not the arithmetic. The hard part is knowing what to
 write down, and in what order.
@@ -20,7 +19,7 @@ write down, and in what order.
 That is why good physicists do not solve problems by inspiration.
 They use a system. Five steps. The same five steps, every single time.
 
-## The five steps
+## What are the five steps?
 
 **Step one: what is the question?** Not what is given, what is *asked*.
 Write it down. *Find the average speed.* That is what you are hunting.
@@ -41,7 +40,7 @@ Write the units in as you go, not at the end.
 kilometers per hour is a perfectly normal road speed, so yes. That last
 step is the one people skip, and it is the one that saves you.
 
-## A worked example
+## How do you work through an example?
 
 Let's do it properly, with the units that actually matter. A car travels
 120 kilometers in 2 hours. Find its average speed in meters per second.
@@ -71,7 +70,7 @@ Notice something. We converted before we calculated. That was step
 two, not step four. If you wait until the end to convert, you will be
 doing sums with numbers that are in the wrong units.
 
-## Rearranging a formula
+## How do you rearrange a formula?
 
 Sometimes the formula is not in the shape you need, and step three means
 rearranging it.
@@ -96,7 +95,7 @@ Check it. 20 meters per second times 5 seconds is 100 meters. Now
 look at the units: meters per second times seconds, the seconds cancel,
 and you are left with meters. Which is exactly what a distance should be.
 
-## Catching a wrong answer
+## How do you catch a wrong answer?
 
 Here is one that looks perfectly reasonable and is not.
 
@@ -114,7 +113,7 @@ four seconds is slower than a stroll. Something traveling at 30 meters per
 second should cover a long way. The number itself was telling you
 something was wrong.
 
-## Three failure modes
+## What are the three failure modes?
 
 **Using the wrong formula.**
 
@@ -126,7 +125,7 @@ answer is 12 or 12 000. Convert first.
 asked for, something has gone wrong. The units are not decoration. They
 are the quickest check you have got.
 
-## A formula with two speeds in it
+## What is a formula with two speeds in it?
 
 The speed formula has a sibling, and it is the one to reach for when the
 speed itself is changing.
@@ -140,7 +139,7 @@ is the time $t$ it took. The units come out as meters per second divided
 by seconds, which is the unit of acceleration that caught the wrong answer
 earlier.
 
-## The five steps on a second question
+## How do the five steps work on another question?
 
 A car is traveling at 10 meters per second, and 8 seconds later it is
 traveling at 30 meters per second.
@@ -159,7 +158,7 @@ accelerating at 2.5 m/s² reaches it from rest in 11.1 s, which is a normal
 figure for a family car. The units came out in meters per second squared,
 which is what the question asked for.
 
-## What the method cannot do for you
+## What can the method not do for you?
 
 The five steps will not rescue a wrong model, because every formula
 carries its assumptions with it. This one assumes the acceleration stays

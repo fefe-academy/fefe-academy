@@ -8,9 +8,9 @@ status: "available"
 updated: "2026-11-29"
 video: null
 duration: null
-cover: "The two halves of calculus turn out to be two halves of one idea. And the sentence that joins them is the most important theorem in the subject."
+cover: "The two halves of calculus turn out to be two halves of one idea. The sentence that joins them is the most important theorem in the subject."
 ---
-For most of the history of mathematics these were two separate subjects. Isaac Newton and Gottfried Leibniz developed them in the 1680s for different purposes, and it was not until the nineteenth century that the connection was made rigorous and it became clear that they are inverse operations.
+How are the derivative and the integral opposites? For most of the history of mathematics these were two separate subjects. Isaac Newton and Gottfried Leibniz developed them in the 1680s for different purposes, and it was not until the nineteenth century that the connection was made rigorous and it became clear that they are inverse operations.
 
 That connection is the **fundamental theorem of calculus**, and it has two halves that are worth stating separately.
 
@@ -22,21 +22,21 @@ $$
 
 The first theorem says that the derivative of an area is the height, and the second says that an area is the difference of two antiderivatives. Together they mean that differentiation and integration undo each other.
 
-## The function of the upper limit
+## What is the function of the upper limit?
 
 The first theorem is easier to feel than to state, and the best way to feel it is to watch a moving boundary.
 
-### Worked calculation: the area function
+### How do you calculate the area function?
 
 $F(x) = \int_0^x t^2\, dt$, so $F(x) = \frac{x^3}{3}$, and $F'(x) = x^2$. The general statement is that if you add a thin strip of width $dx$ at the top of the accumulated area, the extra area is $f(x)\, dx$, and so the rate of growth of the area is $f(x)$.
 
 That is the whole idea. The area grows faster exactly when the curve is taller.
 
-## Evaluating a definite integral
+## How do you evaluate a definite integral?
 
 The second theorem is the one you use constantly, and it turns an area into arithmetic.
 
-### Worked calculation: evaluating an integral
+### How do you evaluate an integral step by step?
 
 $\int_1^3 (2x + 1)\, dx$. The antiderivative is $F(x) = x^2 + x$, and then:
 
@@ -46,7 +46,7 @@ $$
 
 The check is by a rectangle approximation. The function rises from 3 to 7 over a width of 2, and the area is about 10, which is right.
 
-## The net change theorem
+## What does the net change theorem say?
 
 There is a third form of the connection, and it is the one that matters most in physics. If $s(t)$ is the position of an object and $v(t)$ its velocity, then $s'(t) = v(t)$, and so:
 
@@ -56,7 +56,7 @@ $$
 
 This is the **net change theorem**, and it says that the integral of a velocity over a time interval is the net displacement. The same holds for every rate and its total: the integral of acceleration is the change in velocity, and the integral of a rate of chemical consumption is the amount consumed.
 
-### Worked calculation: displacement from velocity
+### How do you calculate displacement from velocity?
 
 A car has velocity $v(t) = 20 - 2t$ m/s for 10 seconds. The displacement is:
 
@@ -66,13 +66,13 @@ $$
 
 The check is the graph. The velocity starts at 20 and ends at 0, and it is a straight line, so the area is a triangle of base 10 and height 20, which is $\frac{1}{2} \times 10 \times 20 = 100$ m. The two methods agree.
 
-## The acceleration of the machinery
+## What makes the machinery of calculus work?
 
 The theorem is also what makes the derivative rules work. The chain rule and the product rule look arbitrary until you see that they come from differentiating an integral.
 
 $\int_a^b f(g(x))g'(x)\, dx = F(g(b)) - F(g(a))$ is exactly the chain rule in disguise, and the integration by parts formula comes from differentiating $uv$ under the integral sign.
 
-## Why it took so long
+## Why did the connection take so long?
 
 There is a reason the connection was not obvious. Until the nineteenth century the calculus was built on the idea of infinitesimals, which are quantities smaller than any positive number, and which turn out to be logically awkward.
 
@@ -80,7 +80,7 @@ The modern treatment replaces them with limits, and the fundamental theorem is w
 
 The history is a reminder that the mathematics was right long before the reasoning was, and that the argument for the rigor came from Cauchy and Weierstrass in the nineteenth century.
 
-## The two theorems in one line
+## How can both theorems be put in one line?
 
 It is worth putting the two halves side by side, because the symmetry is the point.
 
@@ -94,7 +94,7 @@ The second of those is the same as the net change theorem with $f$ replaced by a
 
 There is a third form worth knowing, the **accumulation function** $F(x) = \int_a^x f(t)\,dt$, which turns any continuous function into a differentiable one with a prescribed derivative. That is how you solve a differential equation when you have been given the initial value.
 
-## Where the sciences live
+## Where is calculus used in the sciences?
 
 In physics the net change theorem is used constantly, and so is the first theorem, because the whole of mechanics is a statement about rates and their integrals.
 

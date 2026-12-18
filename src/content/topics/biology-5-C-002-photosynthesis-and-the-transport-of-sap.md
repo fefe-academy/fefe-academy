@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "The conversion of light into sugar happens in two linked systems separated by a membrane, and every milligram of wood on Earth was made by that arrangement."
 ---
-Photosynthesis is not one reaction but two, and they run in two different places inside the chloroplast, and the reason for the separation is the chemistry of the reaction that connects them.
+Why does photosynthesis occur in two different places? Photosynthesis is not one reaction but two, and they run in two different places inside the chloroplast, and the reason for the separation is the chemistry of the reaction that connects them.
 
 The light reactions happen in the thylakoid membrane, and the carbon-fixing reactions happen in the stroma, and the proton gradient across that membrane is what links them.
 
-## Capturing the light
+## How do the light reactions capture energy?
 
 There are two reaction centers, photosystem II with P680 absorbing at 680 nanometers and photosystem I with P700 absorbing at 700.
 
@@ -26,7 +26,7 @@ The electrons go via plastocyanin to photosystem I, and from there to ferredoxin
 
 The whole light reaction is the transfer of electrons from water to NADP+, and the ATP and NADPH it produces are the currency that pays for the carbon fixing.
 
-## Fixing the carbon
+## How is carbon fixed in the Calvin cycle?
 
 The light-independent reactions are the Calvin cycle, and it was discovered in 1950 by Melvin Calvin, James Bassham and Andrew Benson at Berkeley, using the radioactive isotope carbon-14, and the way they did it was to feed a photosynthetic organism carbon-14 and follow where the radioactivity went.
 
@@ -44,7 +44,7 @@ $$
 
 The stoichiometry is what the whole of the efficiency argument rests on, because 3 ATP and 2 NADPH are needed for every carbon dioxide fixed.
 
-## The problem of the trade-off
+## What is the trade-off between water and carbon dioxide?
 
 The leaf is a compromise between getting carbon dioxide in and losing water out.
 
@@ -58,7 +58,7 @@ The C4 plants solve it by concentrating carbon dioxide, and they do it by fixing
 
 The CAM plants solve it differently, opening their stomata at night and fixing carbon dioxide into malic acid, which is released by day, and that is the same trick as the C4 pathway on a 24-hour cycle rather than a spatial one.
 
-## The transport of the products
+## How are sugars transported in the phloem?
 
 The sugars leave the leaf by the phloem, and the loading into the sieve tubes is active.
 
@@ -68,7 +68,7 @@ The water comes from the xylem by osmosis, and the pressure difference between t
 
 The direction is not fixed, and a single phloem system can carry different sugars in opposite directions in different sieve tubes at the same time, and the maple tree that runs sap in spring is running a solution of sucrose and amino acids from the stored starch up to the developing buds.
 
-### Worked calculation
+### How do you calculate the Calvin cycle stoichiometry?
 
 The carbon fixation rate is the calculation that turns the biology into a number, and it is the number that matters for a crop.
 

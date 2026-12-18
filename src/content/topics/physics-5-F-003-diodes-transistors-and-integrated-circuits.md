@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "One-way valves, control valves, and the printing press that put billions of them on a piece of silicon the size of a fingernail."
 ---
-Every electronic device you own is built from three things: something that
-blocks current in one direction, something that lets a small signal
-control a large one, and a way of putting millions of the second thing on
-a piece of silicon the size of a fingernail.
+What three things is every electronic device you own built from? Every electronic device you own is built from three things: something that blocks current in one direction, something that lets a small signal control a large one, and a way of putting millions of the second thing on a piece of silicon the size of a fingernail.
 
 The transistor that makes the third thing possible was invented in
 1947. It is considered one of the 20th century's greatest inventions.
 
-## The diode
+## What is a diode?
 
 **A diode is a two-terminal electronic component that conducts electric
 current primarily in one direction, with low resistance in one direction
@@ -56,7 +53,7 @@ when a current passes through the junction, the recombination of electrons
 and holes releases energy as photons, and in gallium phosphide the band
 gap puts that energy in the visible.
 
-## The transistor
+## What is a transistor?
 
 **A transistor is a semiconductor device used to amplify or switch electrical
 signals and power, and a voltage or current applied to one pair of the
@@ -78,7 +75,7 @@ at Bell Labs between 1955 and 1960.
 Transistors revolutionized electronics and paved the way for smaller and
 cheaper radios, calculators and computers.
 
-## The two kinds of transistor
+## What are the two kinds of transistor?
 
 There are two families, and the difference is how the control works.
 
@@ -94,7 +91,7 @@ that is because it scales. It is the transistor that made the
 integrated circuit practical, because thousands of them can be fabricated
 on one wafer at once, and the same design can be printed millions of times.
 
-## The integrated circuit
+## What is an integrated circuit?
 
 **An integrated circuit is a compact assembly of electronic circuits formed
 from various electronic components, such as transistors, resistors and
@@ -120,7 +117,7 @@ A modern chip may have many billions of transistors in an area the
 size of a human fingernail, and these advances roughly follow Moore's
 law.
 
-### Worked calculation: a resistor and a diode
+### How do you calculate using a resistor and diode?
 
 A 5.0 V supply drives a 1.0 kΩ resistor in series with a silicon
 diode whose forward drop is 0.7 V.
@@ -142,7 +139,7 @@ The power in the diode is $(4.3\times10^{-3})(0.7) = 3.0$ mW. A
 quarter-watt resistor is more than adequate, and this is the kind of
 calculation that decides whether a design works before you build it.
 
-### Worked calculation: a transistor as a switch
+### How do you calculate a transistor as a switch?
 
 A MOSFET in the on state behaves like a resistor of a few tens of
 milliohms, and in the off state like an open circuit.

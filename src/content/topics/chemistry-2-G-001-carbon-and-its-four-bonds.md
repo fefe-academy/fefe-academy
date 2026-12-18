@@ -10,8 +10,7 @@ video: null
 duration: null
 cover: "One element builds more molecules than all the others put together, and the reason is a single number: four."
 ---
-More than a hundred million carbon compounds have been described and indexed,
-and about two hundred million appear in the published chemical literature.
+Why does carbon form so many compounds? Carbon has four bonds, and more than a hundred million carbon compounds have been described and indexed, and about two hundred million appear in the published chemical literature.
 
 Carbon is the only one of them that builds the machinery of life. The
 reason is not how common carbon is, because silicon is nearly as abundant in
@@ -19,7 +18,7 @@ the rocks around us and it builds nothing like the same list.
 
 The reason is a number on the periodic table.
 
-## Four bonds and what they allow
+## What do carbon's four bonds allow?
 
 **Carbon is the only element with four valence electrons in its second
 shell**, with the configuration 1s²2s²2p². Because four valence electrons
@@ -36,9 +35,9 @@ one spare can reach for a double bond instead, pulling the two carbons to
 **The covalent radius of carbon shrinks as the bond order rises:** 77.2 pm
 for a single bond, 66.7 pm for a double, and 60.3 pm for a triple.
 
-## Catenation: carbon bonding to itself
+## What is catenation in carbon?
 
-**Catenation is the ability of an atom to bond to itself in chains.** And
+**Catenation is the ability of an atom to bond to itself in chains.** 
 carbon does it better than any other element, because a carbon–carbon bond is
 strong enough to hold a chain of thousands of them together, and because the
 carbon atom is small enough that the bonds do not strain.
@@ -53,7 +52,7 @@ and three hundred and fifty-five at twelve.
 **That count is why "C₈H₁₈" is useless as a name for a molecule**, and
 why a fuel is nearly always a mixture.
 
-## Why silicon does not do this
+## Why does silicon not form chains like carbon?
 
 Silicon has the same four valence electrons and nearly the same
 abundance in the rocks, and it still builds nothing like the same list.
@@ -63,7 +62,7 @@ averages about 226 kJ/mol where the C–C bond averages 356, so the link
 holding a silicon chain together carries only about 63% of the energy,
 and that is why silicon builds chains of Si–O into rock instead.
 
-## Branches and boiling points
+## How do branches affect boiling points?
 
 **The shape of the skeleton decides how the molecules fit past each
 other, and that decides the boiling point.** n-Butane and isobutane have the
@@ -77,7 +76,7 @@ rises by 20 to 30 °C for every carbon added to the chain. Methane through
 butane are gases, pentane through heptadecane are liquids, and everything
 from octadecane upward is a waxy solid.
 
-## Rings
+## How do carbon chains form rings?
 
 **A chain can close on itself into a ring, and the cycloalkanes are the
 saturated hydrocarbons with one ring.** A ring costs exactly two hydrogens,
@@ -90,7 +89,7 @@ strained ones, and cyclopentane and cyclohexane are the comfortable ones.
 Rings bring strain to multiple bonds too, and benzyne, with a triple bond
 inside a six-membered ring, cannot be isolated at all.
 
-## Worked calculation: what a formula tells you
+## How do you calculate what a formula tells you?
 
 **A molecular formula carries more information than it looks like, and
 there is a way to read it.** The first thing is the molar mass. For C₆H₁₄:
@@ -126,7 +125,7 @@ behave differently.
 12(1.008) = 84.162 g/mol, which is exactly 2.016 g/mol less than hexane —
 the mass of two hydrogen atoms.
 
-## A formula you can smell
+## Which formula can you recognize by smell?
 
 Every molecule that falls short of the saturated chain has rings or π
 bonds to account for:
@@ -135,7 +134,7 @@ $$
 \text{C}_n\text{H}_{2n+2}
 $$
 
-### Worked calculation
+### How do you carry out this worked calculation?
 
 The molecule that gives an orange peel its smell is limonene, C₁₀H₁₆.
 

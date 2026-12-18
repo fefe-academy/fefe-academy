@@ -11,14 +11,12 @@ duration: null
 exerciseSheet: "/exercises/episode-010-speed-and-average-speed.pdf"
 cover: "How fast something is moving, and the trap that catches almost everybody: your average speed is not the average of your speeds."
 ---
-You drive ten kilometers at sixty kilometers per hour. Then another ten
-kilometers, at thirty kilometers per hour. What is your average speed for
-the whole trip?
+What is your average speed for the whole trip if you drive ten kilometers at sixty kilometers per hour, then another ten kilometers at thirty kilometers per hour? It is forty kilometers per hour.
 
 Most people say forty-five. The honest answer is forty. The reason
 why is the whole point of this lesson.
 
-## The formula
+## What is the formula for speed?
 
 Speed tells you how fast something is moving. It tells you by dividing
 the distance traveled by the time it took.
@@ -37,7 +35,7 @@ meters per second. If the distance is in kilometers and the time is in
 hours, the speed is in kilometers per hour. Write the units in as you go,
 and they tell you whether your answer makes sense.
 
-## A worked example
+## How do you work through an average speed example?
 
 A train travels 150 kilometers in 2 hours 30 minutes. Find its average
 speed in kilometers per hour, and then in meters per second.
@@ -67,7 +65,7 @@ $
 That gives you a shortcut you will use for the rest of the course: to go
 from kilometers per hour to meters per second, divide by 3.6.
 
-## The trap
+## Why is the average speed not 45?
 
 Ten kilometers at 60 kilometers per hour. Then ten kilometers at 30
 kilometers per hour. What is the average speed over the whole journey?
@@ -98,7 +96,7 @@ Here is why. The slow part took longer, so it counts for more of the
 journey. **Average speed does not average your speeds evenly. It weights
 each part by the time you spent on it.**
 
-## The trap in five steps
+## How do you solve the trap in five steps?
 
 *Step one, find the question:* the average speed over the whole journey,
 in kilometers per hour.
@@ -116,7 +114,7 @@ average of 45, because the slow leg took twice as long. The time
 weighting says the same thing, since a third of the time at 60 and two
 thirds at 30 gives $60/3 + 2 \times 30/3 = 40$ km/h.
 
-## What a stop does to the number
+## What does a stop do to the average speed?
 
 A stop is part of the journey. A van covers 180 km at 80 km/h,
 which takes 2.25 h, and then waits 45 minutes at a depot, which is
@@ -124,7 +122,7 @@ which takes 2.25 h, and then waits 45 minutes at a depot, which is
 that was never slower than 80 while it was moving. That is the same
 arithmetic again, with the second leg running at zero.
 
-## What an average speed does not tell you
+## What does an average speed not tell you?
 
 Here is the same idea with a real example. A sprinter runs 100 meters in
 9.6 seconds. Their average speed over the whole race is 100 divided by
@@ -149,7 +147,7 @@ always sits between the slowest part of the journey and the fastest part.**
 It can never be higher than your fastest, and it can never be lower than
 your slowest.
 
-## Units
+## Why do units matter for speed?
 
 Speed is measured in meters per second, or kilometers per hour. To go
 from kilometers per hour to meters per second, divide by 3.6. To go the

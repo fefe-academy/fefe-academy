@@ -10,14 +10,12 @@ video: null
 duration: null
 cover: "An equilibrium constant is a number that does not depend on how much you put in. That makes it the most useful quantity in equilibrium chemistry."
 ---
-When a reaction reaches equilibrium, nothing about the mixture looks
-finished. The concentrations are still there, and the reaction is still
-running.
+What number describes where a reaction has stopped when it reaches equilibrium? The equilibrium constant is that number. At equilibrium, nothing about the mixture looks finished: the concentrations are still there, and the reaction is still running. What has stopped is the net change.
 
 What has stopped is the net change. The number that describes where
 the reaction has stopped is the equilibrium constant.
 
-## What the constant is
+## What is the equilibrium constant?
 
 **The equilibrium constant of a chemical reaction is the value of its
 reaction quotient at chemical equilibrium, a state approached by a dynamic
@@ -40,7 +38,7 @@ $$
 
 
 **Reaction parameters like temperature, solvent, and ionic strength may
-all affect the value of the equilibrium constant.** So $K_c$ is fixed for
+all affect the value of the equilibrium constant.** $K_c$ is fixed for
 a given temperature, and it changes with temperature.
 
 **There is a second way to write it that connects the equilibrium to
@@ -70,7 +68,7 @@ $$
 **This expression implies that $K$ must be a pure number and cannot
 have a dimension, since logarithms can only be taken of pure numbers.**
 
-## Worked calculation
+## How do you calculate equilibrium concentrations from K?
 
 **Here is a real equilibrium.** For the reaction of hydrogen and iodine
 to form hydrogen iodide:
@@ -82,7 +80,7 @@ $$
 
 
 **The equilibrium constant at a particular temperature is
-$K_c = 50$.** And here is the mixture that was set up: 1.00 dm³ of
+$K_c = 50$.** Here is the mixture that was set up: 1.00 dm³ of
 container, with 0.100 mol dm⁻³ of hydrogen, 0.100 mol dm⁻³ of iodine and
 no hydrogen iodide at all.
 
@@ -159,7 +157,7 @@ product.** Starting from no hydrogen iodide at all, you finish with
 equilibrium lies over towards the products.** A $K_c$ of 50 is a reaction
 that goes most of the way.
 
-## Le Chatelier, quantitatively
+## How is Le Chatelier's principle used quantitatively?
 
 **Le Chatelier's principle says that if the equilibrium of a system is
 disturbed by a change in one or more of the determining conditions, the
@@ -185,7 +183,7 @@ $$
 
 
 **$Q = 5.5$ is much less than $K_c = 50$, so the reaction goes
-forwards, consuming the extra hydrogen.** And you can go further and
+forwards, consuming the extra hydrogen.** You can go further and
 solve for the new equilibrium:
 
 
@@ -195,7 +193,7 @@ $$
 
 
 **That quadratic gives $y = 0.0180$ mol dm⁻³, so the new equilibrium
-has $[H_2] = 0.182$, $[I_2] = 0.0041$ and $[HI] = 0.192$ mol dm⁻³.** And
+has $[H_2] = 0.182$, $[I_2] = 0.0041$ and $[HI] = 0.192$ mol dm⁻³.** 
 the extra iodine has been almost entirely consumed.
 
 **The other levers work the same way.** Raising the pressure of a

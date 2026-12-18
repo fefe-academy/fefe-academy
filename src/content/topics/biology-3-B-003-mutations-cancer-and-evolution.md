@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "A change to a single letter of DNA is the raw material of both cancer and evolution, and the difference between the two is mostly about who reproduces."
 ---
-Every cell in your body is copying about 6 billion base pairs of DNA several times a week, and copying is not perfect, and the mistakes are called mutations, and they are the raw material of every genetic difference that has ever existed.
+What are mutations and why do they matter? Every cell in your body is copying about 6 billion base pairs of DNA several times a week, and copying is not perfect, and the mistakes are called mutations, and they are the raw material of every genetic difference that has ever existed.
 
 A mutation is a change in the DNA sequence, and it is permanent, and it is inherited by the daughter cell, and that last fact is what separates a mutation from a chemical accident that gets repaired.
 
 The same raw material produces the two most important stories in biology, and they are cancer, where a mutation lets a cell ignore the rules of division, and evolution, where a mutation that helps an individual survive and reproduce spreads through a population.
 
-## Where mutations come from
+## Where do mutations come from?
 
 There are four classes, and they are worth separating because they have very different rates.
 
@@ -26,7 +26,7 @@ The everyday rate is remarkable. Naturally occurring oxidative DNA damage is est
 
 The number that survives to be inherited is much smaller, and a human accumulates about 50 to 90 new mutations per genome per generation, and a father passes roughly two more for every extra year of age, because the machinery that copies DNA in the sperm is not as proofread as the machinery in the egg.
 
-## What a mutation does
+## What does a mutation do?
 
 The effect depends entirely on where it lands. A substitution, where one base is swapped for another, may be silent, may change one amino acid, or may change a stop codon and truncate the protein.
 
@@ -36,7 +36,7 @@ The useful-sounding fact is that most mutations are harmful, and the estimate fo
 
 A rare and famous example is a 32-base-pair deletion in the CCR5 gene, which confers resistance to HIV in homozygotes and delays the onset of AIDS in heterozygotes, and it is one of the very few examples of a human mutation under strong positive selection in the recent past.
 
-## Cancer is a mutation problem
+## How is cancer a mutation problem?
 
 Cancer is the disease of the cell cycle, and it begins when a cell acquires a set of mutations that let it ignore the checkpoint system described in the cell cycle lesson.
 
@@ -48,13 +48,13 @@ The environmental factors with the biggest effect are tobacco at 25 to 30% of ca
 
 The scale is large, and in 2019 there were 23.6 million new cases of cancer worldwide and 10 million deaths, and about 90.5 million people were living with a diagnosis.
 
-## Evolution is the same chemistry at a different scale
+## Is evolution the same chemistry at a different scale?
 
 Evolution by natural selection was published by Darwin and Wallace together in 1858, and it was elaborated in Darwin's book in 1859, and the idea came out of Malthus's observation in 1798 that populations grow exponentially while food grows arithmetically.
 
 All life on Earth, including us, descends from a last universal common ancestor that lived about 3.5 to 3.8 billion years ago.
 
-### Worked calculation
+### How do you calculate mutations in a human genome?
 
 A human genome is about 3.2 billion base pairs, and the rate of mutation per base pair per generation is roughly 1 in 100 million, which is $10^{-8}$.
 

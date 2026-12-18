@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Radiometric dating turns a rock into a clock. Here is the physics of the clock, and how the number is calculated from a measurement."
 ---
-Relative dating tells you which of two rocks is older. It does not tell you whether that rock is 50 million years old or 500 million, and for a long time that was the limit of what geology could do.
+How is the age of a rock worked out? Relative dating tells which of two rocks is older, but it does not tell whether that rock is 50 million years old or 500 million, and for a long time that was the limit of what geology could do.
 
 Then somebody worked out that the rock itself is the clock.
 
-## The idea
+## What is the idea behind radioactive dating?
 
 Radioactive decay is a random process, and every radioactive isotope has a characteristic **half-life**, the time it takes for half the atoms in a sample to decay.
 
@@ -26,7 +26,7 @@ The second crucial point is that the clock starts when the system is **closed**,
 
 This is why dating a metamorphosed rock is hard: metamorphism opens the system and resets the clock, often partially.
 
-## The age equation
+## What is the age equation for radioactive decay?
 
 The mathematics is exponential decay, and it comes from the fact that the rate of decay is proportional to the number of parent atoms left.
 
@@ -50,11 +50,11 @@ $$
 
 $N_0$ is the tricky one. For a simple system you know it: a mineral crystallizes with a certain amount of radium in it and none of the daughter radon, and you can work out how much radium there should be for the amount of uranium present.
 
-## Worked calculation: the age of a rock
+## How do you calculate the age of a rock?
 
 Here is the calculation in full.
 
-### Worked calculation
+### How do you work through the uranium-lead calculation?
 
 Suppose you analyze a sample and find 300 milligrams of uranium-238 remaining and 100 milligrams of lead-206, the daughter product.
 
@@ -78,7 +78,7 @@ $$
 
 The rock is about 1.9 billion years old.
 
-### Worked calculation: the carbon-14 case
+### How do you calculate the carbon-14 age?
 
 Now the case people actually meet, and it is the same arithmetic with different numbers.
 
@@ -92,7 +92,7 @@ That is about 11,470 years.
 
 The shortcut is simpler: 25 percent remaining means one quarter, and one quarter is two half-lives, so the age is two times 5,730, which is 11,460 years. The two methods agree.
 
-## Choosing the method
+## How do you choose the dating method?
 
 The choice of isotope is a matter of the time scale you are working on.
 

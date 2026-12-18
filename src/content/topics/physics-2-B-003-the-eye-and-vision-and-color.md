@@ -10,15 +10,12 @@ video: null
 duration: null
 cover: "Your eye is a living optical instrument with a hundred and twenty million light detectors in it, and the reason it does not show color in the dark is that the color detectors are switched off."
 ---
-Light falls on your eye all day, and most of what you see is simply
-where it ended up. The strange thing about a camera is that it
-records what arrived, and the strange thing about an eye is that it
-records what the brain decided to make of it.
+How does what you see differ from what a camera records? Light falls on your eye all day, and most of what you see is simply where it ended up. A camera records what arrived, while an eye records what the brain decided to make of it.
 
 The first step of that is physical, and it is optics, and it is worth
 understanding because everything else about sight is built on top of it.
 
-## The eye is a camera with a lens in it
+## What makes the eye a camera with a lens?
 
 The eye works like this. Light enters through the cornea, which
 is the transparent front of the eyeball, and it passes through a hole
@@ -35,7 +32,7 @@ direction.
 The near and far muscles change the shape of the lens, and that is
 what you are doing when you rub your eyes after reading for an hour.
 
-## Two kinds of detector, and why you have both
+## Why does the retina have two kinds of detector?
 
 The retina is not a smooth sheet of one kind of sensor. It holds
 two completely different kinds of light detector, and the numbers are
@@ -55,7 +52,7 @@ this with, because in the fovea, the small pit at the center of the
 retina that you are looking straight at, there are cones and essentially
 no rods.
 
-### Why the world turns gray at night
+### Why does the world turn gray at night?
 
 Here is a prediction the model makes and you can check. If the
 cones need bright light to work, then in dim light only the rods are
@@ -68,7 +65,7 @@ looks black rather than red. That is the Purkinje effect, and it is
 why a red bicycle is much harder to spot at night than a white one, and
 why road markings are white and not yellow.
 
-## Three types of cone, and the whole of color
+## How do three types of cone make all color?
 
 Humans have three kinds of cone, each with a different photopsin
 pigment and a different response curve, and they peak at roughly 420
@@ -91,7 +88,7 @@ the same three cones differently. Roughly 8 percent of men and
 0.5 percent of women have some form of it, and most of them do not
 know they have it.
 
-## The blind spot, and what your eye is not telling you
+## What does the blind spot hide from you?
 
 The retina has a place where there are no receptors at all, because
 that is where the optic nerve leaves the eye. It is not a spot you
@@ -113,7 +110,7 @@ send completely different signals to the brain, and the brain has to
 decide which one it is, and it uses assumptions about the light and the
 surroundings, and two people can genuinely disagree.
 
-## Where the image lands, and how sharp it is
+## How sharp is the image where it lands?
 
 The retina does not have a flat image on it, because the eye is a
 sphere and the retina is a sphere inside it, and a flat screen inside a
@@ -126,7 +123,7 @@ That is what a lens in a pair of glasses is for: it changes the
 focal power of the eye so that what you want to look at lands on the
 retina in focus.
 
-## Where the colors come from
+## Where do the colors come from?
 
 The visible spectrum runs from about 390 nanometres to about 700
 nanometres, and that is the whole range your eye can respond to.

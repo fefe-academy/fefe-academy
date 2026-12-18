@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "One star, eight planets, a belt of leftovers and a vast halo of icy debris: the solar system is mostly empty space, and the empty space is the point."
 ---
-The solar system is a very lopsided thing, and the lopsidedness is worth understanding before anything else, because it explains how the Earth ended up with liquid water instead of a frozen surface or a runaway greenhouse.
+Why does the solar system's lopsidedness matter? The solar system is a very lopsided thing, and the lopsidedness is worth understanding before anything else, because it explains how the Earth ended up with liquid water instead of a frozen surface or a runaway greenhouse.
 
 The Sun holds 99.86% of the total mass of the solar system. Everything else, every planet, moon, asteroid and comet together, is 0.14% of it.
 
-## The star at the center
+## What is the star at the center?
 
 The Sun is a G-type main sequence star, and it is composed of roughly 98% hydrogen and helium, and it is so large that if it were a door, the Earth would be a marble.
 
@@ -24,7 +24,7 @@ The surface temperature is about 5,500 degrees Celsius, and the energy comes fro
 
 It is getting brighter as it does, and early in its main-sequence life its brightness was 70% of what it is today, which means the Earth was dimmer and cooler than it is now, and when the Sun runs out of core hydrogen it will expand into a red giant about 260 times its current diameter.
 
-## The planets
+## What are the solar system's planets?
 
 There are eight planets, and they sort into two families with very different temperaments.
 
@@ -36,7 +36,7 @@ Jupiter and Saturn alone hold more than 90% of the non-stellar mass of the solar
 
 The distances are worth keeping in mind, and Jupiter is 5.2 astronomical units from the Sun and Neptune is 30, and Neptune's orbit takes 165 years.
 
-## What else is there
+## What else is there in the solar system?
 
 Between Mars and Jupiter is the asteroid belt, and it is not a crowded scene, because the asteroids are separated by millions of kilometers, and there is a similar ring of icy bodies beyond Neptune called the Kuiper belt, and the dwarf planet Pluto is the largest member of it.
 
@@ -46,7 +46,7 @@ Closer in, the solar wind is stopped by the interstellar medium at around 70 to 
 
 All of this debris is what was left over, and the leftover is the record of the formation, and the Oort cloud in particular is a snapshot of the conditions in the disc before the planets finished growing.
 
-## The neighborhood
+## What is in our cosmic neighborhood?
 
 The nearest star beyond the Sun is Proxima Centauri, at 4.25 light years, or 269,000 astronomical units, and Proxima is a red dwarf with planets of its own, and the nearest large planet outside the solar system, in the habitable zone of a Sun-like star, was found in 1995.
 
@@ -54,7 +54,7 @@ As of late 2026 there are more than 6,400 confirmed exoplanets in nearly 4,900 s
 
 The Milky Way itself contains around 200 billion stars, and our solar system sits about 26,000 light years from the galactic center, in a region called the Local Bubble, a cavity in the interstellar medium about 1,000 light years across.
 
-### Worked calculation
+### How does orbit size relate to orbital period?
 
 The planets orbit the Sun in near-perfect circles, and the relation between the size of the orbit and the time to go round it is Kepler's third law, which says the square of the period is proportional to the cube of the semi-major axis.
 

@@ -10,9 +10,7 @@ video: null
 duration: null
 cover: "What heat actually is at the smallest scale, and the two things a higher temperature changes."
 ---
-Put a drop of ink into a glass of water and watch it spread. The ink
-particles were in one place and now they are everywhere. They have not
-changed. They have spread.
+Why does ink spread? Put a drop of ink into a glass of water and watch it spread: the ink particles were in one place and now are everywhere because they were moving. They have not changed; they have spread.
 
 They have spread because they were moving. They are moving faster
 now, because the water is warmer.
@@ -20,7 +18,7 @@ now, because the water is warmer.
 This lesson is about thermal energy at the smallest scale — what heat
 actually is when you get down to the particles.
 
-## The picture
+## How are particles arranged in solids, liquids and gases?
 
 In the classical picture, a solid, a liquid and a gas are the same
 thing arranged differently.
@@ -40,7 +38,7 @@ In all three, the particles are moving. That motion is what we call
 **Temperature is a measure of the average kinetic energy of the
 particles.** The faster they move, the higher the temperature.
 
-## What heating actually does, and the three things it changes
+## What does heating do, and what three things change?
 
 Here is the detail that makes the model work, and it is worth being
 precise about it.
@@ -71,7 +69,7 @@ That third one is why a hot object feels different from a cold one, and
 why a cold object melts ice faster than lukewarm water does — the
 larger temperature difference means a faster transfer.
 
-## Why temperature is an average, and why it stops rising
+## Why is temperature an average and why stop rising?
 
 Here is a point that catches people. **Temperature is an average.**
 
@@ -99,7 +97,7 @@ energy now going in is exactly matching the energy going out.
 That is **thermal equilibrium**, and it is the same equilibrium from the
 last lesson, seen from the particle side.
 
-## The kinetic model in a formula
+## How does a formula show the kinetic model?
 
 The model gives a formula that ties temperature straight to energy.
 
@@ -115,7 +113,7 @@ That factor of three halves is because a molecule can move in three dimensions �
 
 Notice: **it must be kelvin.** The formula is directly proportional to $T$, so it only makes sense with the absolute scale. Plug in Celsius and the answer is nonsense.
 
-## How fast the particles actually move
+## How fast do the particles actually move?
 
 The same formula gives a speed, because a molecule of mass $m$ must move at a particular speed to have that energy:
 
@@ -125,7 +123,7 @@ $$
 
 $v_{rms}$ is the root-mean-square speed, and $m$ is the mass of one molecule in kilograms.
 
-### Worked example
+### How do you use the formula in an example?
 
 A nitrogen molecule in a room at 20 °C.
 
@@ -139,7 +137,7 @@ A nitrogen molecule in a room at 20 °C.
 
 *Step five, the check:* And putting 511 m/s back into the kinetic energy gives $\frac{1}{2} \times 4.65 \times 10^{-26} \times 511^2 = 6.07 \times 10^{-21}$ J, the same energy the first formula produced. 511 m/s is about 1,840 km/h, which is one and a half times the speed of sound.
 
-## What the model cannot tell you
+## What can the model not tell you?
 
 The formula gives an average, and says nothing about any one molecule, which is why a liquid can evaporate below its boiling point. It says nothing about the forces between the particles, so it cannot tell you whether the substance is a solid, a liquid or a gas.
 

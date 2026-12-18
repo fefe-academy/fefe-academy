@@ -10,13 +10,12 @@ video: null
 duration: null
 cover: "The law that explains why you cannot walk, and why the forces on two objects never cancel out."
 ---
-Walk across the room. Push a heavy wardrobe on wheels. That
-is easier, and the reason why is the whole of the third law.
+What does Newton's third law explain? Walk across the room. Push a heavy wardrobe on wheels. That is easier, and the reason why is the whole of the third law.
 
 Walking looks effortless. To walk forwards, you have to push
 something backwards. There is no way around it.
 
-## The law
+## What does Newton's third law say?
 
 **If two bodies exert forces on each other, those forces are equal
 in magnitude and opposite in direction.**
@@ -38,13 +37,13 @@ that B exerts on A, and the minus sign says that the two point in
 opposite directions. Because the sizes are equal, the force on one
 side is the negative of the force on the other.
 
-## The detail that resolves everything
+## Which detail resolves everything about the third law?
 
 Take a book on a desk again. Gravity pulls the book down, and
 the desk pushes the book up. Balanced.
 
 Gravity acts on the book, and the normal force acts on the book. 
-**both forces are on the same object.** And they can cancel. That is
+**both forces are on the same object.** They can cancel. That is
 equilibrium.
 
 The third law is about a different pairing. The book pushes down
@@ -61,7 +60,7 @@ it is worth drawing them separately:
 
 They look similar on paper and they are not the same thing at all.
 
-## Walking and swimming
+## How does the third law explain walking and swimming?
 
 Now the walker. Your foot pushes backwards on the ground. By
 the third law, the ground pushes your foot forwards.
@@ -78,7 +77,7 @@ backwards, and the water pushes the swimmer forwards. Fins work by
 exactly the same principle, and it is the only way to move through a
 fluid.
 
-### Worked example
+### How do you solve the swimmer worked example?
 
 A swimmer of mass sixty kilograms pushes the wall of a pool with a
 force of three hundred newtons. What force does the wall push back,
@@ -100,7 +99,7 @@ different objects, so they do not cancel, and the swimmer accelerates
 away from the wall. Five meters per second squared is a hard push
 off the bottom of a pool.
 
-## Momentum, and the gun
+## How does momentum explain the recoil of a gun?
 
 That connects the third law to the second one, and gives us
 conservation of momentum. Momentum is mass multiplied by velocity:
@@ -116,7 +115,7 @@ only force on the first is the force from the second, and vice versa.
 Those forces are equal and opposite by the third law, so they cancel
 when the two momenta are added together.
 
-**The total momentum of the pair stays constant.** And push one
+**The total momentum of the pair stays constant.** Push one
 way, and the other goes the other way. Swimmers, rockets and
 recoiling firearms all obey it.
 
@@ -128,7 +127,7 @@ It is also why a rifle has a heavy barrel and a pistol does not.
 a heavier gun has more mass, so the same momentum change gives it a
 smaller velocity change — it moves back less.
 
-## The trap
+## Why don't action and reaction forces cancel?
 
 Here is the one that catches people, so let us name it: **action and
 reaction never cancel out.**
@@ -144,7 +143,7 @@ The book on the desk and the desk on the book: equal and opposite,
 on different objects, and they never cancel, because there is no single
 object for them to cancel on.
 
-## How to tell an action-reaction pair from a balanced pair
+## How can you tell action-reaction pairs from balanced pairs?
 
 Here is the test, and it is a simple one: take one of the two forces
 away and see whether the other one still exists.

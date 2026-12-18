@@ -10,13 +10,13 @@ video: null
 duration: null
 cover: "One number says how easily an atom loses an electron, and another says how eagerly it takes one. Together they explain most of the table."
 ---
-Ionization energy tells you how reluctant an atom is to lose an electron.
+What do electron affinity and electronegativity measure? Ionization energy tells you how reluctant an atom is to lose an electron, while electron affinity asks how willing an atom is to pick one up and electronegativity describes how strongly it pulls on shared electrons.
 
 There is a second number that asks the opposite question: how willing
 is this atom to pick one up? Because a reaction between two atoms is
 usually decided by which of the two is hungrier for the shared pair.
 
-## Electron affinity: the price of grabbing an electron
+## What is the energy price of grabbing an electron?
 
 **The electron affinity (Eea) of an atom or molecule is defined as the
 amount of energy released when an electron attaches to a neutral atom or
@@ -40,7 +40,7 @@ $$
 measure the electron affinity of an atom sitting in a crystal, because its
 energy levels have been changed by contact with its neighbors.
 
-## The trend, and the exceptions worth explaining
+## What is the electron affinity trend and its exceptions?
 
 **Across the table the pattern is strong: Eea generally increases across a period,** because a smaller atom with a higher nuclear charge pulls an incoming electron in more tightly and releases more energy when it arrives.
 
@@ -50,7 +50,7 @@ energy levels have been changed by contact with its neighbors.
 
 **The reason is that these atoms are stubbornly keeping their full s subshell.** A group 2 atom has an s² configuration, and adding an electron means putting it into a higher-energy p orbital while leaving a half-filled s² shell behind. The effect grows as the atom gets bigger, because the p orbital sits further out and there is less to lose by staying as it is.
 
-## Electronegativity: borrowing rather than taking
+## How does electronegativity differ from electron affinity?
 
 **Electron affinity is a property of an isolated atom, but the chemistry that happens in a bond is about sharing.** Electronegativity is the word for that, and it describes how strongly an atom pulls on shared electrons.
 
@@ -66,7 +66,7 @@ almost every table you meet uses it.
 means it broadly tracks ionization energy across the table, and broadly
 runs the opposite way to electron affinity down the columns.
 
-## Worked calculation: a Pauling difference from bond energies
+## How is a Pauling difference calculated from bond energies?
 
 **Here is where the scale actually comes from, and it is a beautiful
 piece of reasoning.** Pauling noticed that the bond between two different
@@ -116,7 +116,7 @@ $$
 
 
 **That is exactly the figure Pauling published for hydrogen and
-bromine.** And notice what has just happened: two bond energies that you
+bromine.** Notice what has just happened: two bond energies that you
 could measure in a calorimeter have produced a number that says how
 strongly bromine pulls on a shared pair relative to hydrogen.
 
@@ -132,7 +132,7 @@ $$
 **That is genuinely useful, because it means you can estimate the
 strength of a bond you have never made from two you have.**
 
-## Mulliken: the same idea, made absolute
+## How does the Mulliken scale make the idea absolute?
 
 **There is a second scale worth knowing, because it comes out of the
 two numbers this lesson is about and it needs no reference substance at

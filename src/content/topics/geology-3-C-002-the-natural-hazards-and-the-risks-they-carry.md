@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "A hazard is a geological condition. A disaster is what happens when that condition meets people who are not ready for it."
 ---
-The distinction between a hazard and a disaster is the most useful single idea in this whole subject, and it is one that the literature has been arguing about since at least 1976.
+What is the distinction between a hazard and a disaster? It is the most useful single idea in this whole subject, and it is one that the literature has been arguing about since at least 1976.
 
-The current consensus is the sharp one: **a disaster happens when a hazard impacts a vulnerable community.** And there is no such thing as a natural disaster, because the naturalness of the event is not what determines the outcome.
+The current consensus is the sharp one: **a disaster happens when a hazard impacts a vulnerable community.** There is no such thing as a natural disaster, because the naturalness of the event is not what determines the outcome.
 
-## The vocabulary
+## What do the key terms mean?
 
 A **geohazard** is an adverse geologic condition capable of causing widespread damage or loss of property and life, and it involves long-term or short-term geological processes.
 
@@ -26,7 +26,7 @@ A **risk** is the probability of the hazard occurring multiplied by the conseque
 
 The word **disaster** is best reserved for the outcome, because it describes what has happened to people and not what the Earth did.
 
-## The catalog of geohazards
+## What geohazards are there, in order of damage?
 
 The geological hazards fall into a rough order of how often they do damage.
 
@@ -46,7 +46,7 @@ Then **subsidence**, which is the sinking of the ground, and it is caused by the
 
 **Coastal hazards** include coastal erosion, which removes land from the bottom of cliffs and takes houses with it, and **ground settlement** from consolidation of compressible soils.
 
-## Worked calculation: the risk equation
+## How do you calculate risk with the risk equation?
 
 The risk calculation is the practical core of the whole discipline, and it is where the effort goes.
 
@@ -58,7 +58,7 @@ $$
 
 $R$ is the risk, $H$ is the probability of the hazard, $E$ is the exposure, which is the number of people or the value of assets at risk, and $V$ is the vulnerability, which is the fraction of that exposure that will actually be harmed.
 
-### Worked calculation
+### How do you work through the earthquake risk example?
 
 Suppose a region has an annual probability of a damaging earthquake of 0.01, and 20,000 people live in the zone, and the vulnerability is 0.05, meaning that 5 percent of the exposed population would be harmed in a typical event.
 
@@ -74,7 +74,7 @@ Now the same place with better building codes, and the vulnerability falls to 0.
 
 Note that nothing about the earthquake changed. The probability was identical, and the exposure was identical, and the only thing that changed was how the buildings were built, and that is the entire point of the exercise.
 
-### Worked calculation: the return period of a flood
+### How do you calculate a flood's return period?
 
 Flood risk is usually expressed the other way round, as the **return period**, which is the reciprocal of the annual exceedance probability.
 

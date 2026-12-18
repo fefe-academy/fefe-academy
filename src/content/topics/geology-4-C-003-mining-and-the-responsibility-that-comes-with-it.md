@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Mining moves more rock than any other industry on Earth. Here is the geology of it, and the arithmetic of what it costs and what it leaves behind."
 ---
-Mining is the extraction of minerals and rocks from the Earth for economic use, and it is the only large-scale industry that moves material out of the ground and does not put it back.
+What is mining, and what makes it different? Mining is the extraction of minerals and rocks from the Earth for economic use, and it is the only large-scale industry that moves material out of the ground and does not put it back.
 
 The scale is worth understanding before anything else.
 
-## The scale of the industry
+## What is the scale of the mining industry?
 
 Sand and gravel are the most mined materials on Earth by volume, and they are mined in almost every country, and most of that mining is for construction aggregate in quarries that are often within a few kilometers of where it is used.
 
@@ -24,7 +24,7 @@ Mining has a history that runs right through human history.
 
 The technology that answered it was the mechanically driven pump, which allowed mines to be drained and worked at much greater depths and lower cost than manual drainage.
 
-## The stages
+## What are the stages of mining?
 
 Mining has a fixed sequence of stages.
 
@@ -38,13 +38,13 @@ Mining has a fixed sequence of stages.
 
 **Beneficiation** processes the ore, and the **recovery** is the percentage of the contained metal that ends up in the saleable product.
 
-## The waste problem
+## What is the waste problem in mining?
 
 The waste problem is the central geological fact about mining.
 
 **Overburden** is the rock and soil above the ore body, and it has to be moved to reach the ore. **Tailings** are the fine waste left after processing, and they are often a wet paste that is stored behind a dam.
 
-The general rule is that **more waste than ore is usually mined over the life of a mine.** And in a large open-pit operation, the ratio of waste to ore is commonly between 1 and 3 to 1, and in a low-grade bulk operation it can be far worse.
+The general rule is that **more waste than ore is usually mined over the life of a mine.** In a large open-pit operation, the ratio of waste to ore is commonly between 1 and 3 to 1, and in a low-grade bulk operation it can be far worse.
 
 There are three specific geological hazards that come with this.
 
@@ -54,11 +54,11 @@ There are three specific geological hazards that come with this.
 
 **Tailings dam failure** is the sudden release of the stored waste, and it has happened repeatedly, and when it does the loss of life and the contamination can be severe.
 
-## Worked calculation: the stripping ratio and the value
+## How do you calculate the stripping ratio and value?
 
 Here is the calculation that decides whether a mine happens at all.
 
-### Worked calculation
+### How do you work through the stripping ratio calculation?
 
 Suppose a deposit contains 10 million tonnes of ore at a grade of 1.2 percent metal, and the overburden to be moved is 30 million tonnes.
 
@@ -72,7 +72,7 @@ Now the decisive number. If the metal sells for 2,000 dollars a tonne, the gross
 
 The mining and processing costs have to be paid out of that, and the waste has to be stored, and the site has to be rehabilitated, and the profit margin on a 192 million dollar revenue is not generous at all.
 
-### Worked calculation: the lifetime of a tailings problem
+### How long does a tailings problem last?
 
 Here is the calculation that shows why closure is a geological problem and not just an administrative one.
 
@@ -84,7 +84,7 @@ The sulfuric acid that can be generated from that sulfur is enough to neutralize
 
 The practical consequence is that closure plans for sulfide mines have to include an oxidation and neutralization test and a long-term monitoring commitment, often for decades, and that cost belongs in the reserve estimate from the start.
 
-## The responsibility
+## What responsibility comes with mining?
 
 The responsibility that comes with mining has four parts, and they are recognized in the professional codes.
 

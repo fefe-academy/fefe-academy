@@ -11,11 +11,9 @@ duration: null
 cover: "Length, area and volume are three different questions about the same object, and each has its own unit and its own formulas. Getting the question right is most of the battle."
 ---
 
-Ask how big a box is, and there are three reasonable answers depending on what you want. You might want the length of its edge, which is one dimension. You might want how much paper it would take to wrap it, which is two dimensions. You might want how much water it would hold, which is three dimensions. Those three questions have three different units, three different formulas, and three different names.
+How big is a box? There are three reasonable answers depending on what you want. You might want the length of its edge, which is one dimension. You might want how much paper it would take to wrap it, which is two dimensions. You might want how much water it would hold, which is three dimensions. Those three questions have three different units, three different formulas, and three different names.
 
-This lesson goes through them one at a time, because confusing them is one of the most common sources of wrong answers in the whole of practical mathematics.
-
-## Length, and what goes with it
+## What is length, and what goes with it?
 
 **Length** measures distance, and along a straight line it is just the length of a line segment. In everyday use it takes several names depending on which direction you are measuring: the **height** is the vertical extent, the **width** and **breadth** are the shorter horizontal dimensions, and the **depth** is the third dimension of a solid. The **perimeter** of a shape is the total length of all its edges added together, and it tells you how much trim you need to go around it.
 
@@ -23,7 +21,7 @@ The SI unit of length is the meter, and the meter was redefined in 1960 in terms
 
 The same ruler serves for everything, but the choice of unit changes what the number means. The height of Mount Everest is about 8,849 meters, and that is a length, and it is also 8.849 kilometers, and it is also 8,849,000 millimeters, and all three numbers are equally true and none is more right than the others.
 
-## Area: two dimensions
+## What is area in two dimensions?
 
 **Area** measures how much flat surface there is, and it is measured in square units, because the area of a shape is the number of unit squares that would tile it. The standard unit is the square meter, and the unit square is defined to have area one.
 
@@ -31,7 +29,7 @@ The formulas for the common shapes follow directly from that tiling. A rectangle
 
 A square of side $s$ has area $s^2$, and the power of 2 is a reminder that two lengths were multiplied. The **surface area** of a solid is the total area of its outer faces, and it is what you need when you are painting a box or cladding a cylinder.
 
-### Worked calculation: area of a floor
+### How do you calculate the area of a floor?
 
 A rectangular room is 4.2 meters by 3.6 meters, and you want to lay carpet on it. The area is length times width.
 
@@ -41,7 +39,7 @@ $$
 
 The unit tells you the answer is a floor area, because square meters are exactly what floor areas are measured in. If you want the number of carpet tiles, and each tile is 0.5 meters by 0.5 meters, then each tile covers 0.25 square meters, and you divide: 15.12 divided by 0.25 is 60.48 tiles, so you need 61.
 
-### Worked calculation: area of a triangle
+### How do you calculate the area of a triangle?
 
 A triangular flag has a base of 30 centimeters and a height of 22 centimeters. The area is half the base times the height.
 
@@ -51,13 +49,13 @@ $$
 
 Notice that the height here is the perpendicular height, not a slanted side, and that is the detail people trip over most often.
 
-## Volume: three dimensions
+## What is volume in three dimensions?
 
 **Volume** measures the space a solid occupies, and it is measured in cubic units, because it counts the unit cubes that would fill it. The cubic meter is the standard unit, and a liter is one cubic decimeter, so 1 liter equals 1,000 cubic centimeters.
 
 The formulas extend the same idea. A cuboid of dimensions $l$, $w$ and $h$ holds $l \times w \times h$ unit cubes. A cylinder of radius $r$ and height $h$ holds $\pi r^2 h$, which is its circular base area times its height. A cone has one third of the volume of the cylinder with the same base and height, and a sphere of radius $r$ has volume $\frac{4}{3}\pi r^3$.
 
-### Worked calculation: volume of a tank
+### How do you calculate the volume of a tank?
 
 A cylindrical water tank has a radius of 0.5 meters and a height of 1.2 meters. The volume is the area of the circular base times the height.
 
@@ -67,7 +65,7 @@ $$
 
 0.94 cubic meters is 940 liters, because a cubic meter is 1,000 liters. The units were worth writing down, because they let you do that conversion in your head.
 
-## The three questions side by side
+## How do length, area and volume compare?
 
 Here is the summary worth remembering. **Length** is one dimension and is measured in meters. **Area** is two dimensions and is measured in square meters. **Volume** is three dimensions and is measured in cubic meters. The square and the cube are not decoration: they are the record of how many dimensions were multiplied together.
 

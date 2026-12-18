@@ -10,9 +10,9 @@ video: null
 duration: null
 cover: "The three quantities every circuit is about, the law that relates them, and what actually flows down the wire."
 ---
-A circuit has three quantities in it: the current, the voltage across the battery, and the resistance of the components. One law relates all three, and it is the most used equation in electrical engineering.
+What relates the current, the voltage across the battery, and the resistance of the components? A circuit has three quantities in it: the current, the voltage across the battery, and the resistance of the components. One law relates all three, and it is the most used equation in electrical engineering.
 
-## Current
+## What is an electric current?
 
 **An electric current is a flow of charged particles** — electrons or ions — through an electrical conductor or space.
 
@@ -33,7 +33,7 @@ The moving particles are called **charge carriers**, and they depend on the cond
 
 The symbol $I$ comes from the French *intensité du courant*, and was used by André-Marie Ampère — after whom the unit is named — in his force law of 1820.
 
-## The conventional direction
+## What is the conventional direction of current?
 
 Here is a convention worth knowing, because it will confuse you if you meet it.
 
@@ -43,7 +43,7 @@ In a metal wire, the electrons actually move the other way. The conventional cur
 
 In a simple circuit: electrons flow from the negative terminal of the battery, round the circuit, and into the positive terminal. **The conventional current goes the other way.**
 
-## Voltage
+## What is voltage?
 
 **Electric potential is the work done to move an electric charge from one
 position to another within an electric field**, typically measured in
@@ -55,7 +55,7 @@ coulomb of charge** as it moves through something.
 That framing is the useful one. A 12-volt car battery gives each coulomb
 of charge 12 joules of energy.
 
-## Resistance
+## What is resistance?
 
 **Resistance** is how much a component opposes the flow of charge.
 
@@ -65,7 +65,7 @@ Here is the practical thing: **a resistor turns electrical energy into
 thermal energy.** That is what a resistor in a light bulb or a heater
 does, and it is why they get hot.
 
-## Ohm's law
+## What is Ohm's law?
 
 Here is the law that ties the three together:
 
@@ -88,7 +88,7 @@ current.** If the resistance is not constant, the previous equation cannot
 be called Ohm's law, though it can still be used as a definition of
 static resistance.
 
-## The empirical part
+## What makes Ohm's law an empirical relation?
 
 This is the detail that makes it a law rather than a definition.
 
@@ -105,7 +105,7 @@ The law was named after **Georg Ohm**, who in a treatise published in
 1827 described measurements of applied voltage and current through simple
 circuits containing various lengths of wire.
 
-## A worked example
+## How do you calculate resistance in a worked example?
 
 A lamp is connected to a 12-volt supply and takes a current of 2 amps.
 Find its resistance.
@@ -123,11 +123,11 @@ Find its resistance.
 The power? $P = VI = 12 \times 2 = 24$ watts. Which is a
 twenty-four-watt lamp — the bulb size.
 
-## What Ohm's law is actually for
+## What is Ohm's law actually used for?
 
 Here is the thing that makes it useful rather than just familiar.
 
-**It lets you find the third quantity when you know the other two.** But
+**It lets you find the third quantity when you know the other two.** 
 more importantly, it connects a circuit to something you can see.
 
 That lamp takes 2 amps because the voltage across it is 12 volts and its
@@ -139,7 +139,7 @@ match.** A 240-volt lamp on a 120-volt supply gets half the voltage, half
 the current, and about a quarter of the power. It glows dimly and its
 filament does not reach its working temperature.
 
-## The energy a battery gives
+## How much energy does a battery give each coulomb?
 
 The energy given to each coulomb can be written down:
 
@@ -162,13 +162,13 @@ $E = 120 \times 6.0 = 720$ J.
 *Step five, the check:* the power is $6.0 \times 0.50 = 3.0$ W, and 3.0 W
 for 240 s is 720 J, so the two routes agree.
 
-## The mistake people make with the volt
+## What mistake do people make with the volt?
 
 A volt is a ratio, and it is easy to read it as an amount of charge. 
 a battery holds chemical energy, and the volts tell you how many joules each
 coulomb is given on the way round.
 
-## What the equations cannot tell you
+## What can the equations not tell you?
 
 None of these equations says how fast the energy arrives, because that is
 the power. The same 720 J delivered in half the time is twice the power.

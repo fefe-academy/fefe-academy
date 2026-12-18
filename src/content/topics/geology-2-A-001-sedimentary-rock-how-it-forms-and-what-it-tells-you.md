@@ -10,11 +10,11 @@ video: null
 duration: null
 cover: "Every layer of sedimentary rock is a page in a diary, and the diary records weather, water, and life across millions of years."
 ---
-Sedimentary rock is the most common rock on the Earth's surface, and it is the only rock type that keeps a readable diary. The diary is written in layers, and the layers are the whole point.
+What makes sedimentary rock a readable diary? Sedimentary rock is the most common rock on the Earth's surface, and it is the only rock type that keeps a readable diary. The diary is written in layers, and the layers are the whole point.
 
 Because sediment settles, and because it settles in order, the oldest layer is at the bottom. A single cliff face can therefore be read like a book, from the bottom up.
 
-## Where the sediment comes from
+## Where does the sediment come from?
 
 There are three routes by which material reaches the surface to become sediment.
 
@@ -26,7 +26,7 @@ There are three routes by which material reaches the surface to become sediment.
 
 That sorting is the single most useful thing sedimentary rock tells you, because the grain size of a bed tells you the speed of the water that laid it down.
 
-## The three families of sedimentary rock
+## What are the three families of sedimentary rock?
 
 The three families again, now with the mechanism spelled out.
 
@@ -38,7 +38,7 @@ The three families again, now with the mechanism spelled out.
 
 There is also a fourth, miscellaneous family: rocks formed by impacts, volcanism and other minor processes, such as the impact breccias.
 
-## From loose sediment to rock
+## How does loose sediment become rock?
 
 Loose sediment becomes rock by **lithification**, and lithification has two stages.
 
@@ -48,7 +48,7 @@ Loose sediment becomes rock by **lithification**, and lithification has two stag
 
 This is the moment when the diary begins to be written, because the layers accumulate one on top of another, and each layer records a slice of time.
 
-## Worked calculation: reading the environment from grain size
+## How do you read the environment from grain size?
 
 Here is the calculation that turns a rock into evidence.
 
@@ -67,7 +67,7 @@ $$
 
 $v_d$ is the settling velocity in centimeters per second, $D$ is the particle diameter in millimeters, and $d$ is the diameter of the sphere of the same density, which for quartz in water is about 0.22 mm.
 
-### Worked calculation
+### How do you calculate settling velocity from grain size?
 
 Suppose you drop a quartz grain of diameter $D = 0.5$ mm into still water and time how long it takes to settle through 30 cm.
 
@@ -79,7 +79,7 @@ Now do the same for a fine sand grain of $D = 0.1$ mm. $D/d = 0.1/0.22 = 0.455$,
 
 A sand grain takes two and a half times as long to settle as a half-millimeter grain, and a mudstone takes weeks. That difference in settling time is exactly why the sea floor is stratified by grain size and why a river lays down a graded bed.
 
-## What the layers tell you
+## What do the layers tell you?
 
 This is where sedimentary rock earns its place.
 
