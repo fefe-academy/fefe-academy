@@ -180,7 +180,7 @@ ohms, and the value has to be written beside it.
 
 ## Your turn
 
-**Why do circuit symbols have rules at all?** That a circuit diagram says the same thing in every country. A symbol is a shared language, and the alternative would be drawing the actual components.
+**Why do circuit symbols have rules at all?** So that a circuit diagram says the same thing in every country. A symbol is a shared language, and the alternative would be drawing the actual components.
 
 **What does a battery or cell do?** It stores chemical energy and converts it into electrical energy. The voltage between its terminals is the push that drives the current round the circuit.
 

@@ -32,8 +32,8 @@ Drag depends on three things about the object: its **size**, its
 **shape**, and — most of all — its **speed**.
 
 The speed one is the big surprise. At low speeds the drag grows
-gently, but at high speeds it grows with the **square of the speed**. 
-double the speed and the drag becomes four times as strong.
+gently, but at high speeds it grows with the **square of the speed**.
+Double the speed and the drag becomes four times as strong.
 
 Now use that, and something falls out.
 
@@ -64,8 +64,8 @@ differs is the weight they are pulling down with.
 
 ### How do you calculate drag when speed doubles?
 
-A cyclist rides at 10 m/s and the drag on them is some force $F$. 
-what is the drag if they double their speed to 20 m/s?
+A cyclist rides at 10 m/s and the drag on them is some force $F$.
+What is the drag if they double their speed to 20 m/s?
 
 *Step one, find the question:* the new drag, as a multiple of the old.
 

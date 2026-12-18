@@ -112,8 +112,8 @@ It buys you **reproducibility**. When a result is written down
 properly, another person can repeat it, and if they cannot, that is
 itself a finding worth chasing.
 
-It buys you **a way of being wrong that does not damage you**. 
-that is the real change. The person who says "I was wrong, and here
+It buys you **a way of being wrong that does not damage you**.
+That is the real change. The person who says "I was wrong, and here
 is the test that showed it" is doing something that almost nobody does
 in any other line of work, and it is the single reason that science has
 been able to build anything at all.

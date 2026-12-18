@@ -82,7 +82,7 @@ The general rule is the one from the very first data lesson. The axes must be la
 
 **What does $r = 0$ mean?** That there is no linear relationship between the variables. It does not rule out a curved one.
 
-**Why does the method of least squares square the residuals?** That points above the line and points below it both pull the line toward themselves rather than canceling.
+**Why does the method of least squares square the residuals?** So that points above the line and points below it both pull the line toward themselves rather than canceling.
 
 **A study finds that people who drink more coffee report more happiness. What is one plausible confounding variable?** Sleep quality, income, or social activity: any of these might affect both coffee consumption and reported happiness.
 

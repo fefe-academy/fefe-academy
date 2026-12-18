@@ -30,7 +30,7 @@ is case sensitive. Millisecond is m s. Megapascal is M P a. The capital
 letter means something completely different, because mega is a million and
 milli is a thousandth.
 
-Why does the whole world use these seven? That a number means the
+Why does the whole world use these seven? So that a number means the
 same thing everywhere. An engineer in Seoul and a scientist in São Paulo
 can read the same figure and agree on what it says.
 

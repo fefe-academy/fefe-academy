@@ -48,7 +48,7 @@ Now look at what that says. **For planets made of similar material,
 bigger planets have stronger surface gravity.** Because the mass grows as
 $r^3$ and the distance as $r^2$, and the extra power of $r$ wins.
 
-— This is the catch — **only for planets of similar density.**
+The catch: **only for planets of similar density.**
 
 ## Why is Saturn not the heaviest planet?
 

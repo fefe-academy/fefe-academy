@@ -78,7 +78,7 @@ $\frac{37.5\ \text{tonnes}}{39.7\ \text{tonnes}} \times 100\% = 94.4\%$
 
 **What mass of hydrogen is left in the vessel at the end?** The hydrogen is limiting, so none is left. The excess is nitrogen: $3.33 \times 10^4$ mol, which is about $6.7 \times 10^4$ g.
 
-**Why is the hydrogen supplied in excess rather than in exact stoichiometric ratio?** That the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.
+**Why is the hydrogen supplied in excess rather than in exact stoichiometric ratio?** So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.
 
 **What is the theoretical mass of ammonia if the feed were exactly stoichiometric at $1.20 \times 10^6$ mol of nitrogen?** $2.40 \times 10^6$ mol of ammonia, which is $4.09 \times 10^7$ g, or 40.9 tonnes.
 

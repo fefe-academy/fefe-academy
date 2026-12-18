@@ -91,8 +91,8 @@ other, and the raw mole counts would then mislead you.
 ### How do you calculate with a coefficient that matters?
 
 Consider making calcium oxide from calcium and oxygen, where the
-equation is $2\text{Ca} + \text{O}_2 \rightarrow 2\text{CaO}$. 
-suppose you have 10.0 grams of calcium and 10.0 grams of oxygen.
+equation is $2\text{Ca} + \text{O}_2 \rightarrow 2\text{CaO}$.
+Suppose you have 10.0 grams of calcium and 10.0 grams of oxygen.
 
 The molar masses are 40.078 for calcium and 32.00 for oxygen, so
 there are $10.0 / 40.078 = 0.2495$ moles of calcium and $10.0 / 32.00

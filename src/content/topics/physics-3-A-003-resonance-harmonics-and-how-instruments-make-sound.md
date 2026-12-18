@@ -172,7 +172,7 @@ resonance is narrow, and 1% off the peak the amplitude has fallen well
 below its maximum.
 
 **Why does pushing a swing work only if you push in step with it?**
-That your push does positive work at the moment the swing is moving
+So that your push does positive work at the moment the swing is moving
 most, adding energy to the system instead of taking it out.
 
 ## What to take away

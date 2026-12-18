@@ -108,7 +108,7 @@ The whole thing is dynamic. These fibers are constantly built and taken down, an
 
 **What is the evidence that mitochondria descend from bacteria?** They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.
 
-**Why are lysosomes kept at a low pH?** That the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.
+**Why are lysosomes kept at a low pH?** So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.
 
 **What is the difference between free and bound ribosomes?** Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes.
 

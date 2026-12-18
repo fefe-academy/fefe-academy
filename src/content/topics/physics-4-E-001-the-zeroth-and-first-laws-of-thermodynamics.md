@@ -64,8 +64,8 @@ $$
 
 
 where $f$ is the number of degrees of freedom per molecule, $n$ is the
-number of moles and $R$ is the gas constant of 8.314 J/(mol·K). 
-for a monatomic gas, $f = 3$, so $U = \frac{3}{2}nRT$. For a
+number of moles and $R$ is the gas constant of 8.314 J/(mol·K).
+For a monatomic gas, $f = 3$, so $U = \frac{3}{2}nRT$. For a
 diatomic gas like nitrogen at ordinary temperatures, $f = 5$, because
 there are three for translation and two for rotation.
 

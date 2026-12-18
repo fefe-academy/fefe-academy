@@ -89,8 +89,8 @@
     "q": "What is the difference between nociception and pain?",
     "options": [
      "behavior that goes past a reflex: learning a painful association at a cost, guarding a wounded part, accepting a limp to reach food, and a change in that behavior when an analgesic rather than a muscle relaxant is given.",
-     "Because plants have no nervous tissue and no nociceptors, and their response to damage is a chemical cascade rather than a signal arriving somewhere that could feel it. And so it is a different argument, not a harder version of the same one.",
-     "Nociception is the detection of a damaging stimulus and the signal it sends; pain is the conscious experience that may or may not go with it. And an animal can show a complete nociceptive reflex and no pain.",
+     "Because plants have no nervous tissue and no nociceptors, and their response to damage is a chemical cascade rather than a signal arriving somewhere that could feel it. It is a different argument, not a harder version of the same one.",
+     "Nociception is the detection of a damaging stimulus and the signal it sends; pain is the conscious experience that may or may not go with it. An animal can show a complete nociceptive reflex and no pain.",
      "It is present in every cell, it carries out the same essential job everywhere, and it changes slowly enough that distant relatives still show a detectable similarity."
     ],
     "from": "biology-1-B-004-sentience-do-animals-feel-something"
@@ -318,7 +318,7 @@
    {
     "q": "Why does a red blood cell have no mitochondria?",
     "options": [
-     "So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.",
+     "That the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.",
      "Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin.",
      "They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.",
      "Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes."
@@ -351,17 +351,17 @@
      "They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.",
      "Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes.",
      "Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin.",
-     "So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them."
+     "That the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them."
     ],
     "from": "biology-2-A-001-the-organelles-and-what-each-one-does"
    },
    {
     "q": "Why are lysosomes kept at a low pH?",
     "options": [
-     "So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.",
+     "That the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.",
      "Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes.",
      "They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.",
-     "Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin."
+     "It is sent back for more folding and, if it still fails, it is destroyed and the components recycled."
     ],
     "from": "biology-2-A-001-the-organelles-and-what-each-one-does"
    }
@@ -402,8 +402,8 @@
     "options": [
      "Because the same drug selects for the same resistance, and resistance genes move between bacteria and between species, so the resistant strain can arrive in a hospital through the food chain.",
      "From the 2004 \"One World, One Health\" conference that the Wildlife Conservation Society held at Rockefeller University in New York.",
-     "A disease that passes from animals to people. And the direction tells you where to look for the source and who needs protection first.",
-     "The Food and Agriculture Organization, the World Health Organization, the World Organisation for Animal Health and the United Nations Environment Programme. And the change was marked by a memorandum of understanding in March 2022."
+     "A disease that passes from animals to people. The direction tells you where to look for the source and who needs protection first.",
+     "The Food and Agriculture Organization, the World Health Organization, the World Organisation for Animal Health and the United Nations Environment Programme. The change was marked by a memorandum of understanding in March 2022."
     ],
     "from": "biology-2-B-004-one-health-people-animals-and-the-environment"
    },
@@ -504,10 +504,10 @@
    {
     "q": "What is the difference between an autograft and an allograft?",
     "options": [
-     "Under opt-in only people who explicitly agreed are donors; under opt-out anyone who has not refused is a donor. And the effect is large, with Spain reaching 46.91 donors per million in 2019 under its opt-out system.",
-     "It is the recipient's immune system attacking the donor organ because the HLA markers are different. And it is prevented by matching the tissue beforehand and by suppressing the immune system with drugs.",
-     "An autograft is tissue moved within one person, so there is no immune problem. And an allograft is tissue between two members of the same species who are not genetically identical, and that is where rejection comes in.",
-     "It is an evidence-based measure, derived from laboratory values, that reflects how severe a patient's liver disease is. And it is used in liver allocation as a way of weighing urgency against the chance of a good outcome."
+     "Under opt-in only people who explicitly agreed are donors; under opt-out anyone who has not refused is a donor. The effect is large, with Spain reaching 46.91 donors per million in 2019 under its opt-out system.",
+     "It is the recipient's immune system attacking the donor organ because the HLA markers are different. It is prevented by matching the tissue beforehand and by suppressing the immune system with drugs.",
+     "An autograft is tissue moved within one person, so there is no immune problem. An allograft is tissue between two members of the same species who are not genetically identical, and that is where rejection comes in.",
+     "It is an evidence-based measure, derived from laboratory values, that reflects how severe a patient's liver disease is. It is used in liver allocation as a way of weighing urgency against the chance of a good outcome."
     ],
     "from": "biology-2-D-004-transplants-and-the-gift-of-an-organ"
    },
@@ -661,9 +661,9 @@
     "q": "What are the four steps of a DNA extraction?",
     "options": [
      "Because the DNA is inside a nucleus and wrapped around histone proteins, because the cell also carries mitochondrial and chloroplast DNA you may not want, and because the nucleases that destroy DNA become active the moment you break the cell open.",
-     "Lysis, removing the proteins, precipitation, and then purification and resuspension. And a fifth job follows: establishing what you actually extracted.",
-     "It binds the metal ions that nucleases need as cofactors, which inactivates them. And that is what stops the DNA being digested while you are busy trying to extract it.",
-     "That the extract still contains protein, because clean DNA gives a ratio of about 1.8. And so the extract is not fit for PCR until it is cleaned up further."
+     "Lysis, removing the proteins, precipitation, and then purification and resuspension. A fifth job follows: establishing what you actually extracted.",
+     "It binds the metal ions that nucleases need as cofactors, which inactivates them. That is what stops the DNA being digested while you are busy trying to extract it.",
+     "That the extract still contains protein, because clean DNA gives a ratio of about 1.8. The extract is not fit for PCR until it is cleaned up further."
     ],
     "from": "biology-3-B-004-extracting-dna-from-a-eukaryotic-cell"
    },
@@ -996,7 +996,7 @@
     "options": [
      "Class I presents peptides made inside the cell, such as viral proteins, and activates CD8 killer T cells, while class II presents peptides taken up from outside the cell and activates CD4 helper T cells.",
      "Because the innate response uses receptors that recognize general patterns and needs no clonal expansion, so it acts within minutes to hours, while the adaptive response needs days because it requires the rare matching lymphocyte to multiply first.",
-     "So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.",
+     "That each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.",
      "The pathways converge on C3, and C3b opsonizes the target and joins the membrane attack complex from C5b to C9, which forms a pore that lets ions in and the cell swells and lyses."
     ],
     "from": "biology-4-E-001-immunity-the-barriers-the-innate-and-the-specific"
@@ -1027,7 +1027,7 @@
      "Because the innate response uses receptors that recognize general patterns and needs no clonal expansion, so it acts within minutes to hours, while the adaptive response needs days because it requires the rare matching lymphocyte to multiply first.",
      "The pathways converge on C3, and C3b opsonizes the target and joins the membrane attack complex from C5b to C9, which forms a pore that lets ions in and the cell swells and lyses.",
      "Class I presents peptides made inside the cell, such as viral proteins, and activates CD8 killer T cells, while class II presents peptides taken up from outside the cell and activates CD4 helper T cells.",
-     "So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response."
+     "That each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response."
     ],
     "from": "biology-4-E-001-immunity-the-barriers-the-innate-and-the-specific"
    },
@@ -1036,7 +1036,7 @@
     "options": [
      "The pathways converge on C3, and C3b opsonizes the target and joins the membrane attack complex from C5b to C9, which forms a pore that lets ions in and the cell swells and lyses.",
      "Class I presents peptides made inside the cell, such as viral proteins, and activates CD8 killer T cells, while class II presents peptides taken up from outside the cell and activates CD4 helper T cells.",
-     "So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.",
+     "That each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.",
      "Because the innate response uses receptors that recognize general patterns and needs no clonal expansion, so it acts within minutes to hours, while the adaptive response needs days because it requires the rare matching lymphocyte to multiply first."
     ],
     "from": "biology-4-E-001-immunity-the-barriers-the-innate-and-the-specific"
@@ -1412,7 +1412,7 @@
     "options": [
      "Six hydrogen and three oxygen. Three molecules, each with two hydrogens.",
      "Because it has no molecules. The formula describes the lattice ratio, not a molecule count.",
-     "Al³⁺ and O²⁻. For the charges to cancel, you need two aluminum ions for every three oxide ions. So the formula is Al₂O₃.",
+     "Al³⁺ and O²⁻. For the charges to cancel, you need two aluminum ions for every three oxide ions. The formula is Al₂O₃.",
      "Because the formula gives the simplest ratio, and 1:1 is already the simplest."
     ],
     "from": "chemistry-1-D-001-chemical-formulas-and-how-to-read-them"
@@ -1421,7 +1421,7 @@
     "q": "What is wrong with H₂ + O₂ → H₂O₂?",
     "options": [
      "Nothing is wrong with it as a formula balance — the atoms balance. It is just the wrong product, and no amount of balancing will fix that.",
-     "Which state the substance is in during that reaction. And (aq) tells you it is dissolved in water, which is the one that changes what the reaction can be.",
+     "Which state the substance is in during that reaction. (Aq) tells you it is dissolved in water, which is the one that changes what the reaction can be.",
      "Because the formula gives the simplest ratio, and 1:1 is already the simplest.",
      "Because it has no molecules. The formula describes the lattice ratio, not a molecule count."
     ],
@@ -1432,8 +1432,8 @@
     "options": [
      "Because you cannot count atoms. You can weigh them, and the mole converts between the count and the mass.",
      "$0.5 \\times 6.022 \\times 10^{23} = 3.011 \\times 10^{23}$.",
-     "The molar mass of CO₂ is 12 + 32 = 44. So $n = 44/44 = 1$ mole.",
-     "CaCO₃ → CaO + CO₂. The ratio is 1:1. So 0.25 moles of CaO, and its molar mass is 56, so 14 grams."
+     "The molar mass of CO₂ is 12 + 32 = 44. $n = 44/44 = 1$ mole.",
+     "CaCO₃ → CaO + CO₂. The ratio is 1:1. 0.25 moles of CaO, and its molar mass is 56, so 14 grams."
     ],
     "from": "chemistry-1-D-003-the-mole-counting-atoms-you-cannot-see"
    },
@@ -1441,7 +1441,7 @@
     "q": "How many moles in 25 grams of calcium carbonate?",
     "options": [
      "Because the product is set by whichever runs out first, and using both amounts gives more product than the reaction can actually make.",
-     "The molar mass is 40 + 12 + 48 = 100. So 25/100 = 0.25 moles.",
+     "The molar mass is 40 + 12 + 48 = 100. 25/100 = 0.25 moles.",
      "It is the reactant that is used up first, and so it alone decides how much product can form. Whatever is left over at the end is the other reactant, in excess.",
      "Because you cannot count atoms. You can weigh them, and the mole converts between the count and the mass."
     ],
@@ -1450,7 +1450,7 @@
    {
     "q": "The empirical formula of C₂H₄O₂?",
     "options": [
-     "Al³⁺ and O²⁻. For the charges to cancel, you need two aluminum ions for every three oxide ions. So the formula is Al₂O₃.",
+     "Al³⁺ and O²⁻. For the charges to cancel, you need two aluminum ions for every three oxide ions. The formula is Al₂O₃.",
      "Because the formula gives the simplest ratio, and 1:1 is already the simplest.",
      "Because it has no molecules. The formula describes the lattice ratio, not a molecule count.",
      "CH₂O. Divide by the greatest common factor of 2."
@@ -1514,7 +1514,7 @@
    {
     "q": "Why does a pressure cooker cook faster?",
     "options": [
-     "It offers a different route with a lower activation energy. And it is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.",
+     "It offers a different route with a lower activation energy. It is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.",
      "Because it lowers the activation energy of the forward and the reverse reaction by the same amount. The equilibrium position depends only on the temperature.",
      "A larger surface area means more collisions per second between the reactant molecules and the catalyst.",
      "Higher pressure means higher temperature, and the temperature means more molecules with enough energy to get over the activation energy."
@@ -1534,7 +1534,7 @@
    {
     "q": "Why does a catalyst change the rate of a reaction but not the equilibrium it settles at?",
     "options": [
-     "It offers a different route with a lower activation energy. And it is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.",
+     "It offers a different route with a lower activation energy. It is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.",
      "Higher pressure means higher temperature, and the temperature means more molecules with enough energy to get over the activation energy.",
      "Because it lowers the activation energy of the forward and the reverse reaction by the same amount. The equilibrium position depends only on the temperature.",
      "A larger surface area means more collisions per second between the reactant molecules and the catalyst."
@@ -1555,7 +1555,7 @@
     "q": "Why does an enzyme work on one substrate and not others?",
     "options": [
      "A larger surface area means more collisions per second between the reactant molecules and the catalyst.",
-     "It offers a different route with a lower activation energy. And it is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.",
+     "It offers a different route with a lower activation energy. It is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.",
      "Higher pressure means higher temperature, and the temperature means more molecules with enough energy to get over the activation energy.",
      "Its active site has a specific shape that fits the substrate, and the alternative route it provides only works for that fit."
     ],
@@ -1586,9 +1586,9 @@
    {
     "q": "How much more acidic is a solution at pH 3 than one at pH 5?",
     "options": [
-     "The pH goes down by exactly one. And that is the whole point of the logarithmic scale: a change of one unit on the pH scale is a tenfold change in how acidic the solution is.",
+     "The pH goes down by exactly one. That is the whole point of the logarithmic scale: a change of one unit on the pH scale is a tenfold change in how acidic the solution is.",
      "A hundred times, because each unit is a factor of ten and there are two units between them.",
-     "To kill bacteria, and to activate the digestive enzymes properly. And the stomach protects itself with a layer of mucus and bicarbonate.",
+     "To kill bacteria, and to activate the digestive enzymes properly. The stomach protects itself with a layer of mucus and bicarbonate.",
      "Because the value of $K_w$ changes with temperature, so the neutral point moves. At 50 °C it is about 6.7."
     ],
     "from": "chemistry-1-G-003-ph-the-scale-that-measures-acidity"
@@ -1606,7 +1606,7 @@
    {
     "q": "Why does the stomach not dissolve itself?",
     "options": [
-     "To kill bacteria, and to activate the digestive enzymes properly. And the stomach protects itself with a layer of mucus and bicarbonate.",
+     "To kill bacteria, and to activate the digestive enzymes properly. The stomach protects itself with a layer of mucus and bicarbonate.",
      "Because it is weak — it only partly ionizes, so it is a gentler acid, and it is not corrosive in the same way.",
      "Acetic acid and the carbonate ion react, and the carbon dioxide gas comes off. It is an acid-carbonate reaction.",
      "Because the acid is secreted in a way that keeps it away from the stomach wall until it is needed, and the cells are protected by a layer of mucus and bicarbonate."
@@ -1620,8 +1620,8 @@
     "options": [
      "Covalent bonds between carbon atoms are exceptionally strong, and the network is rigid in every direction.",
      "Diamond is a rigid three-dimensional network with no free molecules. Graphite has sheets of carbon held to each other by weak London forces, and those sheets slide apart — which is also why graphite is used as a lubricant.",
-     "Both have hydrogen, but oxygen is smaller and holds its electrons more tightly, so water's hydrogen bonds are stronger. And water has two of them per molecule; ammonia has one.",
-     "It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. So pulling all of them apart takes proportionally more energy."
+     "Both have hydrogen, but oxygen is smaller and holds its electrons more tightly, so water's hydrogen bonds are stronger. Water has two of them per molecule; ammonia has one.",
+     "It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. Pulling all of them apart takes proportionally more energy."
     ],
     "from": "chemistry-1-H-001-bond-strength-strong-bonds-and-weak-forces"
    },
@@ -1629,7 +1629,7 @@
     "q": "Why is iodine a solid while chlorine is a gas?",
     "options": [
      "It is bigger than chlorine, so its forces are stronger — enough to hold it together at room temperature, but not enough to make it solid.",
-     "Both are group 7 and both are diatomic. But iodine molecules are much bigger, so their London forces are much stronger, and more energy is needed to separate them.",
+     "Both are group 7 and both are diatomic. Iodine molecules are much bigger, so their London forces are much stronger, and more energy is needed to separate them.",
      "At atmospheric pressure the solid turns straight to gas, because the point where the intermolecular forces are overcome is below the pressure needed for the liquid to exist. The triple point of carbon dioxide is at 5.1 atmospheres.",
      "The longer molecule has more surface to make contact with its neighbors, so there is more of the weak force to overcome before the molecules can pull apart. That costs more energy, so the boiling point is higher."
     ],
@@ -1649,8 +1649,8 @@
     "q": "Why does water have a higher boiling point than ammonia?",
     "options": [
      "Covalent bonds between carbon atoms are exceptionally strong, and the network is rigid in every direction.",
-     "It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. So pulling all of them apart takes proportionally more energy.",
-     "Both have hydrogen, but oxygen is smaller and holds its electrons more tightly, so water's hydrogen bonds are stronger. And water has two of them per molecule; ammonia has one.",
+     "It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. Pulling all of them apart takes proportionally more energy.",
+     "Both have hydrogen, but oxygen is smaller and holds its electrons more tightly, so water's hydrogen bonds are stronger. Water has two of them per molecule; ammonia has one.",
      "Diamond is a rigid three-dimensional network with no free molecules. Graphite has sheets of carbon held to each other by weak London forces, and those sheets slide apart — which is also why graphite is used as a lubricant."
     ],
     "from": "chemistry-1-H-001-bond-strength-strong-bonds-and-weak-forces"
@@ -1658,9 +1658,9 @@
    {
     "q": "Why does a diamond sink in water while graphite floats?",
     "options": [
-     "Both have hydrogen, but oxygen is smaller and holds its electrons more tightly, so water's hydrogen bonds are stronger. And water has two of them per molecule; ammonia has one.",
+     "Both have hydrogen, but oxygen is smaller and holds its electrons more tightly, so water's hydrogen bonds are stronger. Water has two of them per molecule; ammonia has one.",
      "Covalent bonds between carbon atoms are exceptionally strong, and the network is rigid in every direction.",
-     "It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. So pulling all of them apart takes proportionally more energy.",
+     "It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. Pulling all of them apart takes proportionally more energy.",
      "Diamond is a rigid three-dimensional network with no free molecules. Graphite has sheets of carbon held to each other by weak London forces, and those sheets slide apart — which is also why graphite is used as a lubricant."
     ],
     "from": "chemistry-1-H-001-bond-strength-strong-bonds-and-weak-forces"
@@ -1673,7 +1673,7 @@
      "Because the solid takes up space, so filling the flask directly to the mark with solid in it gives the wrong final volume.",
      "Because shaking leaves solution on the walls above the mark, and that runs down later and changes the concentration.",
      "Because it absorbs moisture from the air, so its mass changes between weighings. The difference gives the mass that actually went into the flask.",
-     "So a small change in height is a very small change in volume, which makes the mark precise."
+     "A small change in height is a very small change in volume, which makes the mark precise."
     ],
     "from": "chemistry-1-I-001-measuring-in-the-laboratory-getting-the-numbers-right"
    },
@@ -1692,7 +1692,7 @@
     "options": [
      "Because it absorbs moisture from the air, so its mass changes between weighings. The difference gives the mass that actually went into the flask.",
      "Because the solid takes up space, so filling the flask directly to the mark with solid in it gives the wrong final volume.",
-     "So a small change in height is a very small change in volume, which makes the mark precise.",
+     "A small change in height is a very small change in volume, which makes the mark precise.",
      "Because shaking leaves solution on the walls above the mark, and that runs down later and changes the concentration."
     ],
     "from": "chemistry-1-I-001-measuring-in-the-laboratory-getting-the-numbers-right"
@@ -1702,7 +1702,7 @@
     "options": [
      "Because shaking leaves solution on the walls above the mark, and that runs down later and changes the concentration.",
      "Because the solid takes up space, so filling the flask directly to the mark with solid in it gives the wrong final volume.",
-     "So a small change in height is a very small change in volume, which makes the mark precise.",
+     "A small change in height is a very small change in volume, which makes the mark precise.",
      "Because it absorbs moisture from the air, so its mass changes between weighings. The difference gives the mass that actually went into the flask."
     ],
     "from": "chemistry-1-I-001-measuring-in-the-laboratory-getting-the-numbers-right"
@@ -1713,7 +1713,7 @@
      "Because shaking leaves solution on the walls above the mark, and that runs down later and changes the concentration.",
      "Because the solid takes up space, so filling the flask directly to the mark with solid in it gives the wrong final volume.",
      "Because it absorbs moisture from the air, so its mass changes between weighings. The difference gives the mass that actually went into the flask.",
-     "So a small change in height is a very small change in volume, which makes the mark precise."
+     "A small change in height is a very small change in volume, which makes the mark precise."
     ],
     "from": "chemistry-1-I-001-measuring-in-the-laboratory-getting-the-numbers-right"
    }
@@ -2190,7 +2190,7 @@
    {
     "q": "Why can the rate law not be deduced from the balanced equation?",
     "options": [
-     "$t_{1/2} = 1/(k[A]_0) = 1/(0.25 \\times 0.10) = 40$ s. And what is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all.",
+     "$t_{1/2} = 1/(k[A]_0) = 1/(0.25 \\times 0.10) = 40$ s. What is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all.",
      "For a zero-order reaction the rate is constant, so the time to consume half of a large amount is longer than of a small one.",
      "2 + 0.5 = 2.5, and the units of k are dm⁴·⁵ mol⁻¹·⁵ s⁻¹.",
      "Because the overall equation is a sum of elementary steps, and only for a single-step reaction does the rate law follow the stoichiometry."
@@ -2223,7 +2223,7 @@
      "For a zero-order reaction the rate is constant, so the time to consume half of a large amount is longer than of a small one.",
      "Because the overall equation is a sum of elementary steps, and only for a single-step reaction does the rate law follow the stoichiometry.",
      "2 + 0.5 = 2.5, and the units of k are dm⁴·⁵ mol⁻¹·⁵ s⁻¹.",
-     "$t_{1/2} = 1/(k[A]_0) = 1/(0.25 \\times 0.10) = 40$ s. And what is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all."
+     "$t_{1/2} = 1/(k[A]_0) = 1/(0.25 \\times 0.10) = 40$ s. What is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all."
     ],
     "from": "chemistry-3-C-001-the-rate-equation-orders-and-half-lives"
    },
@@ -2233,7 +2233,7 @@
      "2 + 0.5 = 2.5, and the units of k are dm⁴·⁵ mol⁻¹·⁵ s⁻¹.",
      "For a zero-order reaction the rate is constant, so the time to consume half of a large amount is longer than of a small one.",
      "Because the overall equation is a sum of elementary steps, and only for a single-step reaction does the rate law follow the stoichiometry.",
-     "$t_{1/2} = 1/(k[A]_0) = 1/(0.25 \\times 0.10) = 40$ s. And what is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all."
+     "$t_{1/2} = 1/(k[A]_0) = 1/(0.25 \\times 0.10) = 40$ s. What is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all."
     ],
     "from": "chemistry-3-C-001-the-rate-equation-orders-and-half-lives"
    }
@@ -2369,7 +2369,7 @@
      "$Z_{eff} = Z - S$: the atomic number minus the shielding constant. It is the charge an electron actually feels.",
      "Electrons fill subshells in order of $n + \\ell$, and where two subshells have the same $n + \\ell$, the one with the lower $n$ fills first.",
      "[Ar] 3d¹⁰ 4s¹, where the Madelung rule predicts [Ar] 3d⁹ 4s². A filled d subshell is more stable than a filled s subshell, so the atom borrows an electron.",
-     "Because the 4s electrons penetrate closer to the nucleus and are held more tightly, so 4s really is lower in energy than 3d in a neutral atom. And it stops being true once the atom is ionized."
+     "Because the 4s electrons penetrate closer to the nucleus and are held more tightly, so 4s really is lower in energy than 3d in a neutral atom. It stops being true once the atom is ionized."
     ],
     "from": "chemistry-4-A-003-the-madelung-rule-and-why-4s-fills-first"
    },
@@ -2712,7 +2712,7 @@
     "options": [
      "$5.85/58.443 = 0.1001$ mol, so $c = 0.1001/0.1000 = 1.001$ mol/L.",
      "$2.40 \\times 10^6$ mol of ammonia, which is $4.09 \\times 10^7$ g, or 40.9 tonnes.",
-     "So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
+     "That the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
      "The nitrogen consumed is $1.167 \\times 10^6$ mol out of $1.20 \\times 10^6$ mol, so about 97.2%."
     ],
     "from": "chemistry-5-B-001-the-limiting-reagent-in-a-real-plant"
@@ -2742,7 +2742,7 @@
     "options": [
      "The hydrogen is limiting, so none is left. The excess is nitrogen: $3.33 \\times 10^4$ mol, which is about $6.7 \\times 10^4$ g.",
      "$2.40 \\times 10^6$ mol of ammonia, which is $4.09 \\times 10^7$ g, or 40.9 tonnes.",
-     "So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
+     "That the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
      "The molar mass of water is 18.015 g/mol and the reactants total 2(2.016) + 31.999 = 36.031 g/mol, so the atom economy is $36.031/36.031 \\times 100\\% = 100\\%$."
     ],
     "from": "chemistry-5-B-001-the-limiting-reagent-in-a-real-plant"
@@ -2751,7 +2751,7 @@
     "q": "Why is the hydrogen supplied in excess rather than in exact stoichiometric ratio?",
     "options": [
      "The hydrogen is limiting, so none is left. The excess is nitrogen: $3.33 \\times 10^4$ mol, which is about $6.7 \\times 10^4$ g.",
-     "So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
+     "That the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
      "The nitrogen consumed is $1.167 \\times 10^6$ mol out of $1.20 \\times 10^6$ mol, so about 97.2%.",
      "$2.40 \\times 10^6$ mol of ammonia, which is $4.09 \\times 10^7$ g, or 40.9 tonnes."
     ],
@@ -4602,7 +4602,7 @@
    {
     "q": "What does a scatter plot with points falling from upper left to lower right show?",
     "options": [
-     "So that points above the line and points below it both pull the line toward themselves rather than canceling.",
+     "That points above the line and points below it both pull the line toward themselves rather than canceling.",
      "A negative correlation, where one variable increases as the other decreases.",
      "Because the position of the second axis can be chosen freely, so the picture can be made to show almost any relationship.",
      "That there is no linear relationship between the variables. It does not rule out a curved one."
@@ -5375,37 +5375,37 @@
      "Something kept the same on purpose, so that any difference you find is down to the one thing you changed.",
      "It weighs the same as the flat one, because it is the same sheet. What changed was the shape, and the shape changed how much air the sheet had to push out of the way.",
      "Because it is information. The experiment was sound and the effect was not there, and that rules the hypothesis out just as a positive result rules it in.",
-     "Change one thing at a time. And keep everything else the same, because otherwise the result cannot tell you which change did the work."
+     "Change one thing at a time. Keep everything else the same, because otherwise the result cannot tell you which change did the work."
     ],
     "from": "physics-1-A-002-how-scientists-think-observations-questions-and-experiments"
    },
    {
     "q": "Why is \"the pencil is 15\" not a real fact about a pencil?",
     "options": [
-     "Seven. And they are few because physicists chose them so that every other quantity can be built out of them, rather than making you learn a hundred separate units and the conversions between them.",
-     "Because the number only means something together with what it is measuring. And 15 what? 15 centimeters is a length you could put a ruler against, and 15 of something nobody has measured yet is not a fact at all.",
-     "Because a number on its own says nothing at all. And the second version, the pencil is 15 centimeters long, is a real fact, and the number did not change. And what changed is that we said what kind of fifteen we meant.",
-     "Any property of something that you can measure: length, mass, time, temperature, how fast it is moving, how much charge it is carrying. And a physical quantity always has a value that is a number and a unit together."
+     "Seven. They are few because physicists chose them so that every other quantity can be built out of them, rather than making you learn a hundred separate units and the conversions between them.",
+     "Because the number only means something together with what it is measuring. 15 what? 15 centimeters is a length you could put a ruler against, and 15 of something nobody has measured yet is not a fact at all.",
+     "Because a number on its own says nothing at all. The second version, the pencil is 15 centimeters long, is a real fact, and the number did not change. What changed is that we said what kind of fifteen we meant.",
+     "Any property of something that you can measure: length, mass, time, temperature, how fast it is moving, how much charge it is carrying. A physical quantity always has a value that is a number and a unit together."
     ],
     "from": "physics-1-A-003-physical-quantities-the-things-physics-measures"
    },
    {
     "q": "What are the seven base units?",
     "options": [
-     "Because it is the one base unit whose name already contains a prefix. And that is why you never write a kilogram with a prefix in front of it, and why the kilogram is a bit of an exception to the pattern of the other six.",
-     "The meter, the kilogram, the second, the ampere, the kelvin, the mole and the candela. And every other unit in the system is built out of those seven.",
-     "It changes the unit, not the amount. And 5 kilometers and 5000 meters are the same distance written two ways, and if a prefix did change the amount then the number would have to change with it, and it does not.",
-     "It scales it by a power of ten. And kilo means a thousand, centi means a hundredth, milli means a thousandth, and the whole ladder runs from yocto up to yotta in steps of a thousand."
+     "Because it is the one base unit whose name already contains a prefix. That is why you never write a kilogram with a prefix in front of it, and why the kilogram is a bit of an exception to the pattern of the other six.",
+     "The meter, the kilogram, the second, the ampere, the kelvin, the mole and the candela. Every other unit in the system is built out of those seven.",
+     "It changes the unit, not the amount. 5 kilometers and 5000 meters are the same distance written two ways, and if a prefix did change the amount then the number would have to change with it, and it does not.",
+     "It scales it by a power of ten. Kilo means a thousand, centi means a hundredth, milli means a thousandth, and the whole ladder runs from yocto up to yotta in steps of a thousand."
     ],
     "from": "physics-1-A-004-si-units-and-unit-conversions"
    },
    {
     "q": "What is the difference between accuracy and precision?",
     "options": [
-     "With the right number of significant figures, which means no more precision than the instrument really has. And the uncertainty tells you which digit is the uncertain one, and the digits before it are the ones you can trust.",
-     "Systematic error, which is a bias that pushes every reading the same way in the same direction, and random error, which is scatter that lands either side of the true value. And they behave completely differently when you repeat the measurement.",
-     "A micrometer screw gauge, which reads to a hundredth of a millimeter. And a ruler cannot, because the paper is far thinner than the smallest division on the ruler, and what the ruler would show you is mostly its own error.",
-     "Accuracy is how close your measurement is to the true value, and precision is how close your repeated readings are to each other. And a badly adjusted ruler can be very precise and completely wrong, because it repeats the same mistake every time."
+     "With the right number of significant figures, which means no more precision than the instrument really has. The uncertainty tells you which digit is the uncertain one, and the digits before it are the ones you can trust.",
+     "Systematic error, which is a bias that pushes every reading the same way in the same direction, and random error, which is scatter that lands either side of the true value. They behave completely differently when you repeat the measurement.",
+     "A micrometer screw gauge, which reads to a hundredth of a millimeter. A ruler cannot, because the paper is far thinner than the smallest division on the ruler, and what the ruler would show you is mostly its own error.",
+     "Accuracy is how close your measurement is to the true value, and precision is how close your repeated readings are to each other. A badly adjusted ruler can be very precise and completely wrong, because it repeats the same mistake every time."
     ],
     "from": "physics-1-A-005-measuring-instruments-precision-and-mistakes"
    }
@@ -5414,20 +5414,20 @@
    {
     "q": "What is the difference between distance and displacement?",
     "options": [
-     "Your distance is 400 meters, and your displacement is zero, because you finished exactly where you started. And the same lap in a straight line of 400 meters would give you a distance of 400 and a displacement of 400.",
-     "Because displacement has a direction, so it can be positive or negative depending on which way you have chosen to call positive. And distance is a length, and a length is never negative.",
-     "Distance is the total length of the path you actually took, and displacement is the straight line from the start to the finish, with a direction attached. And one of them has no direction and the other cannot do without one.",
-     "Two ways: as a distance with a direction attached to it, or as separate components along each axis. And the second way is the one that lets you add a displacement to another one, and you will want that as soon as you are doing anything in two dimensions."
+     "Your distance is 400 meters, and your displacement is zero, because you finished exactly where you started. The same lap in a straight line of 400 meters would give you a distance of 400 and a displacement of 400.",
+     "Because displacement has a direction, so it can be positive or negative depending on which way you have chosen to call positive. Distance is a length, and a length is never negative.",
+     "Distance is the total length of the path you actually took, and displacement is the straight line from the start to the finish, with a direction attached. One of them has no direction and the other cannot do without one.",
+     "Two ways: as a distance with a direction attached to it, or as separate components along each axis. The second way is the one that lets you add a displacement to another one, and you will want that as soon as you are doing anything in two dimensions."
     ],
     "from": "physics-1-B-009-position-distance-and-displacement"
    },
    {
     "q": "How is average speed calculated, and what is its weakness as a single number?",
     "options": [
-     "The total distance divided by the total time. And it is a single number that summarizes the whole journey, and that is exactly its strength and its weakness.",
-     "60 kilometers per hour, because 2 hours 30 minutes is 2.5 hours, and 150 divided by 2.5 is 60. And putting the time into hours first is the step that makes it come out right.",
-     "The speed at any particular moment. And it does not tell you whether you were speeding up or slowing down, and it does not tell you whether there was a long wait, because a stopped hour counts the same as a fast hour.",
-     "Meters per second, or kilometers per hour. And the units have to be written down, because the number on its own does not say whether you were doing 60 or 0.06, and those are very different speeds."
+     "The total distance divided by the total time. It is a single number that summarizes the whole journey, and that is exactly its strength and its weakness.",
+     "60 kilometers per hour, because 2 hours 30 minutes is 2.5 hours, and 150 divided by 2.5 is 60. Putting the time into hours first is the step that makes it come out right.",
+     "The speed at any particular moment. It does not tell you whether you were speeding up or slowing down, and it does not tell you whether there was a long wait, because a stopped hour counts the same as a fast hour.",
+     "Meters per second, or kilometers per hour. The units have to be written down, because the number on its own does not say whether you were doing 60 or 0.06, and those are very different speeds."
     ],
     "from": "physics-1-B-010-speed-and-average-speed"
    },
@@ -5435,29 +5435,29 @@
     "q": "What does uniform motion require?",
     "options": [
      "A straight line on a distance-time graph, because the distance goes up by the same amount every second, and a horizontal line on a speed-time graph, because the speed is not changing.",
-     "Because the direction might be changing. And a car going round a bend at a steady 60 kilometers per hour has a constant speed and is still accelerating, because its velocity is changing direction.",
-     "200 kilometers, because 80 times 2.5 is 200. And that multiplication is the whole of uniform motion, because the speed never changes and so you can multiply it by the time and be done.",
-     "That the speed stays exactly the same AND the direction stays exactly the same, all the way through. And both halves matter, because changing direction at a steady speed is still an acceleration."
+     "Because the direction might be changing. A car going round a bend at a steady 60 kilometers per hour has a constant speed and is still accelerating, because its velocity is changing direction.",
+     "200 kilometers, because 80 times 2.5 is 200. That multiplication is the whole of uniform motion, because the speed never changes and so you can multiply it by the time and be done.",
+     "That the speed stays exactly the same AND the direction stays exactly the same, all the way through. Both halves matter, because changing direction at a steady speed is still an acceleration."
     ],
     "from": "physics-1-B-011-uniform-motion-when-speed-stays-the-same"
    },
    {
     "q": "What does acceleration measure, and how is it different from speed?",
     "options": [
-     "5 meters per second squared, because 20 divided by 4 is 5. And the units are meters per second divided by seconds, which is meters per second squared.",
-     "You can speed up, you can slow down, and you can change direction. And all three of them are accelerations, and that is why a car going round a bend at a steady speed is still accelerating.",
-     "Because an acceleration is a change in velocity, and velocity is measured in meters per second, divided by the time it took to change. And a unit of meters per second per second, written meters per second squared, is what comes out of that.",
-     "How fast something's velocity is changing. And it is not the same as speed, because speed is how fast you are going and acceleration is how fast that is changing."
+     "5 meters per second squared, because 20 divided by 4 is 5. The units are meters per second divided by seconds, which is meters per second squared.",
+     "You can speed up, you can slow down, and you can change direction. All three of them are accelerations, and that is why a car going round a bend at a steady speed is still accelerating.",
+     "Because an acceleration is a change in velocity, and velocity is measured in meters per second, divided by the time it took to change. A unit of meters per second per second, written meters per second squared, is what comes out of that.",
+     "How fast something's velocity is changing. It is not the same as speed, because speed is how fast you are going and acceleration is how fast that is changing."
     ],
     "from": "physics-1-B-012-acceleration-a-change-in-velocity"
    },
    {
     "q": "What are the three ways motion can change?",
     "options": [
-     "You read the spacing between them, because the spacing is how far it went in a fixed time. And even spacing means constant speed, growing spacing means it is speeding up, and shrinking spacing means it is slowing down.",
-     "Because the engine's push and the resistance both act on it, and at some speed they balance. And then the net force is zero, so the acceleration is zero, and the car is simply moving.",
-     "You can speed up, you can slow down, and you can change direction. And an acceleration is a change of velocity, so all three of them count.",
-     "The steady speed a falling object settles at, where the weight pulling it down is balanced by the air resistance pushing up. And from then on it stops accelerating, however long it falls."
+     "You read the spacing between them, because the spacing is how far it went in a fixed time. Even spacing means constant speed, growing spacing means it is speeding up, and shrinking spacing means it is slowing down.",
+     "Because the engine's push and the resistance both act on it, and at some speed they balance. Then the net force is zero, so the acceleration is zero, and the car is simply moving.",
+     "You can speed up, you can slow down, and you can change direction. An acceleration is a change of velocity, so all three of them count.",
+     "The steady speed a falling object settles at, where the weight pulling it down is balanced by the air resistance pushing up. From then on it stops accelerating, however long it falls."
     ],
     "from": "physics-1-B-013-describing-accelerated-motion-falling-objects-and-everyday-examples"
    }
@@ -5466,19 +5466,19 @@
    {
     "q": "What is the careful definition of a force?",
     "options": [
-     "Speed it up, slow it down, and change its direction. And that list is the heart of the whole subject, because every question about motion comes down to which of the three is happening and how much.",
-     "Because a force is an interaction, not a possession. And there is no such thing as a force on its own: whenever there is a force there is something else there as well, and the force belongs to the pair.",
-     "An action that can cause an object to change its velocity, or to change its shape. And it is the word action that does the work, because a force is always something happening between two things.",
-     "That a force can deform something, and not only move it. And that is the link to the next lesson, where we find out what happens to the energy when you squash or stretch something."
+     "Speed it up, slow it down, and change its direction. That list is the heart of the whole subject, because every question about motion comes down to which of the three is happening and how much.",
+     "Because a force is an interaction, not a possession. There is no such thing as a force on its own: whenever there is a force there is something else there as well, and the force belongs to the pair.",
+     "An action that can cause an object to change its velocity, or to change its shape. It is the word action that does the work, because a force is always something happening between two things.",
+     "That a force can deform something, and not only move it. That is the link to the next lesson, where we find out what happens to the energy when you squash or stretch something."
     ],
     "from": "physics-1-C-017-what-is-a-force"
    },
    {
     "q": "What is the one question that sorts every force into one of two lists?",
     "options": [
-     "Because it tells you what to look for in a situation. And if you are working out whether something can push a thing, the first question is whether anything is in contact with it at all.",
-     "Whether the two objects have to be touching. And that is the whole test, and it is easy to apply once you know it.",
-     "Because the magnet's field acts on it at a distance, with nothing touching. And that is a non-contact force, and the clip is not being pushed by anything you can see.",
+     "Because it tells you what to look for in a situation. If you are working out whether something can push a thing, the first question is whether anything is in contact with it at all.",
+     "Whether the two objects have to be touching. That is the whole test, and it is easy to apply once you know it.",
+     "Because the magnet's field acts on it at a distance, with nothing touching. That is a non-contact force, and the clip is not being pushed by anything you can see.",
      "Contact: friction, the tension in a rope, the normal force, buoyancy, air resistance, and the grip between a tire and the road. Non-contact: gravity, magnetism, and the electrostatic force."
     ],
     "from": "physics-1-C-018-contact-and-non-contact-forces"
@@ -5486,30 +5486,30 @@
    {
     "q": "What is deformation, and what are the other two jobs a force can do?",
     "options": [
-     "It stores energy in its shape. And it is elastic, which means it goes back to its original shape when you let go, and gives the energy back as it does.",
-     "A change of shape caused by a force. And it is the third job a force can do, after speeding something up and slowing it down, and it is the one that is easiest to forget.",
-     "That energy is not used up when something is deformed. And it is stored, in one form or another, and the question is whether it comes back.",
-     "Into the elastic energy stored in the stretched shape. And it comes back out when the spring returns, which is why a spring can throw a ball further than the hand that threw it."
+     "It stores energy in its shape. It is elastic, which means it goes back to its original shape when you let go, and gives the energy back as it does.",
+     "A change of shape caused by a force. It is the third job a force can do, after speeding something up and slowing it down, and it is the one that is easiest to forget.",
+     "That energy is not used up when something is deformed. It is stored, in one form or another, and the question is whether it comes back.",
+     "Into the elastic energy stored in the stretched shape. It comes back out when the spring returns, which is why a spring can throw a ball further than the hand that threw it."
     ],
     "from": "physics-1-C-019-force-motion-and-deformation"
    },
    {
     "q": "What is mass, and what does it not depend on?",
     "options": [
-     "Weight, because the field strength out there is about a sixth of the Earth's, so the same mass weighs about a sixth as much. And mass stays exactly the same, because it is the same amount of stuff.",
-     "The amount of stuff in an object. And it is a property of the object itself, and it does not change where you take it.",
-     "The force on the scale, which is your weight. And it shows it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.",
-     "Because the scale is measuring the push on it, and with a weaker field there is less push. And the mass reading would be unchanged, and it is the mass that a spacecraft has to push and accelerate."
+     "Weight, because the field strength out there is about a sixth of the Earth's, so the same mass weighs about a sixth as much. Mass stays exactly the same, because it is the same amount of stuff.",
+     "The amount of stuff in an object. It is a property of the object itself, and it does not change where you take it.",
+     "The force on the scale, which is your weight. It shows it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.",
+     "Because the scale is measuring the push on it, and with a weaker field there is less push. The mass reading would be unchanged, and it is the mass that a spacecraft has to push and accelerate."
     ],
     "from": "physics-1-C-020-mass-and-weight-what-they-mean-and-why-they-differ"
    },
    {
     "q": "What is Newton's rule for gravitational attraction?",
     "options": [
-     "Because the force between ordinary masses is extremely small, and it took a hundred years before anybody managed to measure it at all. And Cavendish did it with a torsion balance, measuring the twist of a thin fiber under the attraction of a small weight.",
-     "The force between two masses is proportional to the product of the masses and inversely proportional to the square of the distance between them. And Newton worked it out in 1687, and it is startlingly simple for something so universal.",
-     "That gravity falls off very fast with distance. And doubling the distance makes the force a quarter of what it was, which is why a spacecraft in low orbit feels gravity strongly and the same spacecraft near the Moon feels almost none.",
-     "Because the Earth is so much more massive than the objects around it that its pull on them is by far the biggest of all the forces acting on them. And the pull of a brick on you is real, and it is utterly negligible next to the Earth's."
+     "Because the force between ordinary masses is extremely small, and it took a hundred years before anybody managed to measure it at all. Cavendish did it with a torsion balance, measuring the twist of a thin fiber under the attraction of a small weight.",
+     "The force between two masses is proportional to the product of the masses and inversely proportional to the square of the distance between them. Newton worked it out in 1687, and it is startlingly simple for something so universal.",
+     "That gravity falls off very fast with distance. Doubling the distance makes the force a quarter of what it was, which is why a spacecraft in low orbit feels gravity strongly and the same spacecraft near the Moon feels almost none.",
+     "Because the Earth is so much more massive than the objects around it that its pull on them is by far the biggest of all the forces acting on them. The pull of a brick on you is real, and it is utterly negligible next to the Earth's."
     ],
     "from": "physics-1-C-021-gravity-and-gravitational-attraction"
    }
@@ -5518,50 +5518,50 @@
    {
     "q": "Write the rule for gravitational attraction, and what does each symbol stand for?",
     "options": [
-     "How weak the weakest gravitational force is. And between two small masses in a laboratory the attraction is so tiny that it takes extraordinary care to detect it at all.",
-     "F equals G times m one times m two, divided by r squared. And the constant G is remarkably small, which is why this force is so hard to see in a laboratory.",
-     "Because the force on you and the force on the Earth are equal and opposite, exactly as the third law says. And the Earth has vastly more mass, so its acceleration is vastly smaller, and you are the one who moves.",
-     "In three ways: it acts without any contact, it is always attractive and never repulsive, and it is very much weaker than the contact forces at everyday sizes."
+     "How weak the weakest gravitational force is. Between two small masses in a laboratory the attraction is so tiny that it takes extraordinary care to detect it at all.",
+     "F equals G times m one times m two, divided by r squared. The constant G is remarkably small, which is why this force is so hard to see in a laboratory.",
+     "Because the force on you and the force on the Earth are equal and opposite, exactly as the third law says. The Earth has vastly more mass, so its acceleration is vastly smaller, and you are the one who moves.",
+     "That gravity is symmetric. The pull of the Earth on a pebble and the pull of the pebble on the Earth are the same size, and neither of them is the real one."
     ],
     "from": "physics-1-D-031-gravity-is-a-two-way-interaction"
    },
    {
     "q": "What was Aristotle's answer, and why was it wrong?",
     "options": [
-     "That a heavier body falls faster because it has more weight pulling it down. And it was wrong because the weight and the mass grow together, so the heavier object also has more mass to accelerate, and the two cancel.",
-     "Because the air has to be pushed aside, and for a feather the drag is comparable with its tiny weight. And on the Moon there is no air to speak of, and so the feather falls as fast as the ball.",
-     "It comes straight from Newton's second law. And the acceleration is F over m, and the force is the weight, which is m g, so the mass cancels and what is left is g for every object.",
-     "Experiments, starting in the mid-sixteenth century. And they broke it by timing the fall of bodies of different weights carefully enough to see the difference that was supposed to be there."
+     "That a heavier body falls faster because it has more weight pulling it down. It was wrong because the weight and the mass grow together, so the heavier object also has more mass to accelerate, and the two cancel.",
+     "Because the air has to be pushed aside, and for a feather the drag is comparable with its tiny weight. On the Moon there is no air to speak of, and so the feather falls as fast as the ball.",
+     "It comes straight from Newton's second law. The acceleration is F over m, and the force is the weight, which is m g, so the mass cancels and what is left is g for every object.",
+     "Experiments, starting in the mid-sixteenth century. They broke it by timing the fall of bodies of different weights carefully enough to see the difference that was supposed to be there."
     ],
     "from": "physics-1-D-032-why-do-objects-fall"
    },
    {
     "q": "Why is weight not a property of you?",
     "options": [
-     "At the poles, because the Earth is bulged at the equator and so you are standing closer to its center there. And the difference is small, but it is measurable.",
-     "About a sixth of it. And the mass is exactly the same, because the mass is the amount of stuff and the weight is the force on that stuff.",
-     "Because weight is the gravitational force on you, and that force depends on where you are standing. And the same mass gives a different weight on the Moon, on Mars, and on the top of a mountain.",
-     "Confusing one sixth gravity with one sixth mass. And they are completely different things: the weight goes down by a factor of six and the mass does not change by a single gram."
+     "At the poles, because the Earth is bulged at the equator and so you are standing closer to its center there. The difference is small, but it is measurable.",
+     "About a sixth of it. The mass is exactly the same, because the mass is the amount of stuff and the weight is the force on that stuff.",
+     "Because weight is the gravitational force on you, and that force depends on where you are standing. The same mass gives a different weight on the Moon, on Mars, and on the top of a mountain.",
+     "Confusing one sixth gravity with one sixth mass. They are completely different things: the weight goes down by a factor of six and the mass does not change by a single gram."
     ],
     "from": "physics-1-D-033-why-weight-depends-on-where-you-are"
    },
    {
     "q": "What is the difference between mass and weight?",
     "options": [
-     "Because weight is a force, and forces are what change motion. And mass, by contrast, appears in Newton's second law as the thing that resists being accelerated.",
-     "Mass is the amount of matter in an object, and weight is the gravitational force acting on it. And one is a property of the object and the other is a property of where the object is.",
-     "The force on the scale, which is your weight. And it reports it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.",
-     "Mass in kilograms, and weight in newtons. And the two are linked by the field strength, so on Earth a 70 kilogram person weighs about 686 newtons."
+     "Because weight is a force, and forces are what change motion. Mass, by contrast, appears in Newton's second law as the thing that resists being accelerated.",
+     "Mass is the amount of matter in an object, and weight is the gravitational force acting on it. One is a property of the object and the other is a property of where the object is.",
+     "The force on the scale, which is your weight. It reports it to you as a number of kilograms, which is a mass, and that only works because the field strength is very nearly the same everywhere on Earth.",
+     "Mass in kilograms, and weight in newtons. The two are linked by the field strength, so on Earth a 70 kilogram person weighs about 686 newtons."
     ],
     "from": "physics-1-D-034-mass-and-weight-putting-them-side-by-side"
    },
    {
     "q": "What two things decide your weight on a planet?",
     "options": [
-     "The football, because at the same density the surface gravity grows with the size of the planet. And that is worth holding on to, because it is the opposite of what you might guess from the word marble.",
-     "The rotation of the planet, which throws you outward a little, and your altitude above the surface. And both of them are small effects compared with the mass and the radius.",
-     "How strong the surface gravity is. And a dense planet packs a great deal of mass into a small radius, so its surface gravity is stronger than its size alone would suggest.",
-     "The mass of the planet, which pulls harder the more mass there is, and your distance from its center, which weakens the pull the further out you are. And a big distant planet can easily beat a small nearby one."
+     "The football, because at the same density the surface gravity grows with the size of the planet. That is worth holding on to, because it is the opposite of what you might guess from the word marble.",
+     "The rotation of the planet, which throws you outward a little, and your altitude above the surface. Both of them are small effects compared with the mass and the radius.",
+     "How strong the surface gravity is. A dense planet packs a great deal of mass into a small radius, so its surface gravity is stronger than its size alone would suggest.",
+     "The mass of the planet, which pulls harder the more mass there is, and your distance from its center, which weakens the pull the further out you are. A big distant planet can easily beat a small nearby one."
     ],
     "from": "physics-1-D-035-gravity-on-earth-and-other-worlds"
    }
@@ -5570,50 +5570,50 @@
    {
     "q": "Where does the word energy come from?",
     "options": [
-     "The joule, written J. And it is named after James Prescott Joule, who spent years of his life measuring heat and finding out how much work it could do.",
-     "That it can do work. And if you can get energy out of it by pushing something else, then it had energy to give.",
-     "That there are many different kinds of transfer going on at once, and physicists wanted a single thing they could measure them all with. And energy is that thing.",
-     "From the ancient Greek energeia, which meant activity or operation. And it was Leibniz who proposed it as a quantity, in the late 1600s, and who believed it was conserved."
+     "The joule, written J. It is named after James Prescott Joule, who spent years of his life measuring heat and finding out how much work it could do.",
+     "That it can do work. If you can get energy out of it by pushing something else, then it had energy to give.",
+     "That there are many different kinds of transfer going on at once, and physicists wanted a single thing they could measure them all with. Energy is that thing.",
+     "From the ancient Greek energeia, which meant activity or operation. It was Leibniz who proposed it as a quantity, in the late 1600s, and who believed it was conserved."
     ],
     "from": "physics-1-E-037-what-is-energy"
    },
    {
     "q": "What are the two families of energy?",
     "options": [
-     "Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. And they are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.",
-     "Kinetic and potential. And the kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.",
-     "Because the conservation of energy only works if all the forms can be converted into one another. And a heat that could not be turned into work would break the whole scheme.",
-     "Whether heat is a substance or a process. And for most of the nineteenth century the caloric theory of heat was taken seriously, and the argument that settled it is the argument about conservation."
+     "Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. They are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.",
+     "Kinetic and potential. The kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.",
+     "Because the conservation of energy only works if all the forms can be converted into one another. A heat that could not be turned into work would break the whole scheme.",
+     "Whether heat is a substance or a process. For most of the nineteenth century the caloric theory of heat was taken seriously, and the argument that settled it is the argument about conservation."
     ],
     "from": "physics-1-E-038-the-forms-of-energy"
    },
    {
     "q": "State the law that says energy cannot be created or destroyed?",
     "options": [
-     "Energy can be transferred and transformed, but it can never be created or destroyed. And that is the whole content of it.",
-     "Because the thermal energy it produces is still energy. And it has been transformed from something you wanted into something you did not, and that is a transformation and not a destruction.",
+     "Energy can be transferred and transformed, but it can never be created or destroyed. That is the whole content of it.",
+     "Because the thermal energy it produces is still energy. It has been transformed from something you wanted into something you did not, and that is a transformation and not a destruction.",
      "It starts as gravitational potential energy, becomes kinetic energy on the way down, and then at the impact most of it ends up as thermal energy in the book, the air and the floor.",
-     "The fraction of the energy you put in that comes out in the form you wanted. And it is always less than one, because in any real process something goes to heat."
+     "The fraction of the energy you put in that comes out in the form you wanted. It is always less than one, because in any real process something goes to heat."
     ],
     "from": "physics-1-E-039-energy-transformations"
    },
    {
     "q": "State the law of conservation of energy, and what does it say the total energy of an isolated system does?",
     "options": [
-     "Very. And the earliest thinkers had it in some form, long before anyone could state it as a law, and Leibniz believed it was conserved.",
-     "The total energy of an isolated system remains constant. And energy can neither be created nor destroyed, only moved and transformed.",
-     "That no perpetual motion machine is possible, of either kind. And not a machine that keeps going forever, and not a machine that produces more energy than you put in.",
-     "Because it lets you skip the hard part. And you can work out the energy at one end of a process from what you know at the other end, without working out the details in between."
+     "Very. The earliest thinkers had it in some form, long before anyone could state it as a law, and Leibniz believed it was conserved.",
+     "The total energy of an isolated system remains constant. Energy can neither be created nor destroyed, only moved and transformed.",
+     "That no perpetual motion machine is possible, of either kind. Not a machine that keeps going forever, and not a machine that produces more energy than you put in.",
+     "Because it lets you skip the hard part. You can work out the energy at one end of a process from what you know at the other end, without working out the details in between."
     ],
     "from": "physics-1-E-040-the-conservation-of-energy"
    },
    {
     "q": "What are the two kinds of energy a moving object can have, and what does each one depend on?",
     "options": [
-     "Because only the difference in potential energy ever matters. And you can choose any level as your zero and the arithmetic will come out the same.",
+     "Because only the difference in potential energy ever matters. You can choose any level as your zero and the arithmetic will come out the same.",
      "Kinetic energy, which is the energy of motion, and gravitational potential energy, which is the energy an object has because of where it is.",
-     "It trades back and forth. And the potential energy at the top becomes kinetic energy at the bottom, and back again, and the total stays the same all the way down and back up.",
-     "That the kinetic energy grows with the square of the speed. And so double the speed and you have four times the energy, and that is the same squaring you meet in the braking distance."
+     "It trades back and forth. The potential energy at the top becomes kinetic energy at the bottom, and back again, and the total stays the same all the way down and back up.",
+     "That the kinetic energy grows with the square of the speed. Double the speed and you have four times the energy, and that is the same squaring you meet in the braking distance."
     ],
     "from": "physics-1-E-041-mechanical-energy-kinetic-and-gravitational-potential"
    }
@@ -5622,39 +5622,39 @@
    {
     "q": "What is heat, and how is it different from the energy a body carries?",
     "options": [
-     "Conduction, convection and radiation. And they are three different mechanisms rather than three names for one, and which one is doing the work depends entirely on the situation.",
-     "Energy in transfer between a body and its surroundings, other than through work or through the transfer of matter. And the phrase in transfer is doing all the work: heat is a process, not a thing you can have.",
-     "The joule. And heat is energy being transferred, so it is measured in exactly the same unit as every other form of energy.",
-     "A macroscopic state variable that reflects the average kinetic energy of the particles in a system. And it gives a quantitative measure of how hot something is, and it is a property of the collection and not of any one particle."
+     "Conduction, convection and radiation. They are three different mechanisms rather than three names for one, and which one is doing the work depends entirely on the situation.",
+     "Energy in transfer between a body and its surroundings, other than through work or through the transfer of matter. The phrase in transfer is doing all the work: heat is a process, not a thing you can have.",
+     "The joule. Heat is energy being transferred, so it is measured in exactly the same unit as every other form of energy.",
+     "A macroscopic state variable that reflects the average kinetic energy of the particles in a system. It gives a quantitative measure of how hot something is, and it is a property of the collection and not of any one particle."
     ],
     "from": "physics-1-F-046-heat-and-temperature-the-difference-that-confuses-everyone"
    },
    {
     "q": "What two things does a temperature scale have to choose?",
     "options": [
-     "A specific purpose, and it shows. And Fahrenheit built his scale around the coldest temperatures he could measure in his own body and the freezing of water, which is not a general-purpose choice.",
-     "Because its zero is absolute zero, the temperature at which the particles stop moving altogether. And so a degree of Kelvin is the same size everywhere and it never runs out at the bottom.",
-     "By two fixed points of water: zero at the freezing point and 100 at the boiling point, at standard pressure. And it is the one most of the world uses for everyday measurement.",
-     "The point chosen as zero degrees, and the size of one degree. And because of that freedom, two scales can measure the same thing and give completely different numbers."
+     "A specific purpose, and it shows. Fahrenheit built his scale around the coldest temperatures he could measure in his own body and the freezing of water, which is not a general-purpose choice.",
+     "Because its zero is absolute zero, the temperature at which the particles stop moving altogether. A degree of Kelvin is the same size everywhere and it never runs out at the bottom.",
+     "By two fixed points of water: zero at the freezing point and 100 at the boiling point, at standard pressure. It is the one most of the world uses for everyday measurement.",
+     "The point chosen as zero degrees, and the size of one degree. Because of that freedom, two scales can measure the same thing and give completely different numbers."
     ],
     "from": "physics-1-F-047-how-we-measure-temperature"
    },
    {
     "q": "What is the classical picture of the three states?",
     "options": [
-     "The average kinetic energy goes up, so the particles move faster. And the average separation goes up as well. And the pressure goes up too, if the volume is held fixed.",
-     "Because the energy is going into breaking the bonds between particles rather than into kinetic energy. And that is what a latent heat is: energy absorbed with no change in temperature at all.",
-     "That a solid, a liquid and a gas are the same thing arranged differently. And the particles are the same particles; only the closeness and the freedom of movement change.",
-     "Because no single particle has a temperature. And one particle might be moving far faster than average while its neighbor is barely moving, and temperature is a statement about the collection."
+     "The average kinetic energy goes up, so the particles move faster. The average separation goes up as well. The pressure goes up too, if the volume is held fixed.",
+     "Because the energy is going into breaking the bonds between particles rather than into kinetic energy. That is what a latent heat is: energy absorbed with no change in temperature at all.",
+     "That a solid, a liquid and a gas are the same thing arranged differently. The particles are the same particles; only the closeness and the freedom of movement change.",
+     "Because no single particle has a temperature. One particle might be moving far faster than average while its neighbor is barely moving, and temperature is a statement about the collection."
     ],
     "from": "physics-1-F-048-thermal-energy-and-particle-motion"
    },
    {
     "q": "What are the three mechanisms by which heat moves?",
     "options": [
-     "Radiation, and only radiation. And that is why a fire in a room can warm you through a closed window, and why the Sun can warm the Earth across 150 million kilometers of empty space.",
-     "Conduction in a solid, convection in a liquid or a gas, and radiation across a vacuum. And in practice they overlap, often in the same system at once.",
-     "Because the amount of heat transferred depends on how you did it, and not only on the initial and the final states. And that is different from energy, which is a state quantity.",
+     "Radiation, and only radiation. That is why a fire in a room can warm you through a closed window, and why the Sun can warm the Earth across 150 million kilometers of empty space.",
+     "Conduction in a solid, convection in a liquid or a gas, and radiation across a vacuum. In practice they overlap, often in the same system at once.",
+     "Because the amount of heat transferred depends on how you did it, and not only on the initial and the final states. That is different from energy, which is a state quantity.",
      "Conduction, which is the direct microscopic exchange of kinetic energy between particles through the material; convection, which is the movement of the fluid itself carrying energy with it; and radiation, which is electromagnetic waves crossing any gap."
     ],
     "from": "physics-1-F-049-how-heat-moves-conduction-convection-and-radiation"
@@ -5662,10 +5662,10 @@
    {
     "q": "What is thermal expansion, and in which three ways does it happen?",
     "options": [
-     "The tendency of matter to increase in size with increasing temperature. And it happens in three ways at once: in length, in area, and in volume.",
-     "The linear one, for length; the area one, for area; and the volumetric one, for volume. And each one has its own number, and they are related to each other.",
-     "Because a small expansion per unit length over a long distance is a large total expansion. And bridges, railway lines and pavements all have gaps and joints in them for exactly this reason.",
-     "Gases expand the most for the same temperature rise, and liquids more than solids. And the differences are large, which is why a liquid thermometer works at all and a solid one is awkward."
+     "The tendency of matter to increase in size with increasing temperature. It happens in three ways at once: in length, in area, and in volume.",
+     "The linear one, for length; the area one, for area; and the volumetric one, for volume. Each one has its own number, and they are related to each other.",
+     "Because a small expansion per unit length over a long distance is a large total expansion. Bridges, railway lines and pavements all have gaps and joints in them for exactly this reason.",
+     "Gases expand the most for the same temperature rise, and liquids more than solids. The differences are large, which is why a liquid thermometer works at all and a solid one is awkward."
     ],
     "from": "physics-1-F-050-expansion-and-contraction"
    }
@@ -5674,20 +5674,20 @@
    {
     "q": "What is electricity, in the formal definition?",
     "options": [
-     "The property that makes it all work. And there is a positive kind and a negative kind, and every charged thing in the universe has one or the other.",
-     "Because the electrons are the ones that move. And they can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.",
+     "The property that makes it all work. There is a positive kind and a negative kind, and every charged thing in the universe has one or the other.",
+     "Because the electrons are the ones that move. They can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.",
      "Atoms, which are very nearly empty space: a tiny dense nucleus with electrons around it, and almost all of the volume of the atom is nothing at all.",
-     "The set of physical phenomena associated with the presence and motion of matter possessing an electric charge. And it is worth noticing that the definition is about charge, and not about wires."
+     "The set of physical phenomena associated with the presence and motion of matter possessing an electric charge. It is worth noticing that the definition is about charge, and not about wires."
     ],
     "from": "physics-1-G-052-the-electrical-nature-of-matter"
    },
    {
     "q": "How many kinds of electric charge are there?",
     "options": [
-     "That you can add charges together and get the total. And two positive charges give a bigger positive charge, and a positive and a negative give the difference between them.",
-     "Exactly two, and they are called positive and negative. And there is no third kind, and there is no such thing as a small amount of either.",
-     "The region around a charge where another charge would feel a force. And it is a real thing that exists whether or not anything is there to feel it.",
-     "That the force between two charges is k times q one times q two divided by r squared. And the constant k, the Coulomb constant, is about 8.99 times ten to the nine newton meters squared per coulomb squared."
+     "That you can add charges together and get the total. Two positive charges give a bigger positive charge, and a positive and a negative give the difference between them.",
+     "Exactly two, and they are called positive and negative. There is no third kind, and there is no such thing as a small amount of either.",
+     "The region around a charge where another charge would feel a force. It is a real thing that exists whether or not anything is there to feel it.",
+     "That the force between two charges is k times q one times q two divided by r squared. The constant k, the Coulomb constant, is about 8.99 times ten to the nine newton meters squared per coulomb squared."
     ],
     "from": "physics-1-G-053-electric-charge-positive-and-negative"
    },
@@ -5695,8 +5695,8 @@
     "q": "What are the three ways of electrifying an object?",
     "options": [
      "The crackle of a jumper, the shock from a metal door handle, the way a nylon shirt clings to you, and the crackle of a comb through dry hair.",
-     "Because the object is a poor conductor. And the charge has nowhere to go, so it sits on the surface until something comes along to take it.",
-     "Because the charge on the balloon polarizes the wall, so the wall's near side ends up opposite. And the attraction to that near side beats the repulsion from the far side, and the balloon sticks.",
+     "Because the object is a poor conductor. The charge has nowhere to go, so it sits on the surface until something comes along to take it.",
+     "Because the charge on the balloon polarizes the wall, so the wall's near side ends up opposite. The attraction to that near side beats the repulsion from the far side, and the balloon sticks.",
      "By friction, which transfers electrons between two objects; by contact, where you touch it and the charge comes across; and by induction, where a nearby charge shifts the charges in a neutral object without touching it at all."
     ],
     "from": "physics-1-G-054-electrification-and-static-electricity"
@@ -5704,20 +5704,20 @@
    {
     "q": "What is an electric field, and how is it defined?",
     "options": [
-     "The region around a charge where another charge would feel a force. And it is defined by what would happen, not by what is there.",
-     "Multiply the field strength by the charge. And that is the useful way to put it, because it lets you find the force from a field map without measuring the separation at all.",
-     "It points away from both of them, and the field lines spread out and bend around the space in between. And between two unlike charges the lines run from one to the other instead.",
-     "Zero, everywhere inside. And that is exactly why any excess charge on a metal ends up on its outside surface and not in the middle."
+     "The region around a charge where another charge would feel a force. It is defined by what would happen, not by what is there.",
+     "Multiply the field strength by the charge. That is the useful way to put it, because it lets you find the force from a field map without measuring the separation at all.",
+     "It points away from both of them, and the field lines spread out and bend around the space in between. Between two unlike charges the lines run from one to the other instead.",
+     "Zero, everywhere inside. That is exactly why any excess charge on a metal ends up on its outside surface and not in the middle."
     ],
     "from": "physics-1-G-055-attraction-and-repulsion-between-charges"
    },
    {
     "q": "What is an electric current?",
     "options": [
-     "How much a component opposes the flow of charge. And it is what turns a voltage into a current, and what stops a circuit from being a short circuit.",
-     "A flow of charged particles, electrons or ions, through an electrical conductor or through space. And it is the movement of charge that counts, not the movement of the wire.",
-     "The work done to move an electric charge from one position to another within an electric field, typically measured in volts. And it is a difference, not an amount: between two points.",
-     "From positive to negative, and it is the opposite of the way the electrons actually move. And it is a convention, and it will confuse you if you meet it without being told."
+     "How much a component opposes the flow of charge. It is what turns a voltage into a current, and what stops a circuit from being a short circuit.",
+     "A flow of charged particles, electrons or ions, through an electrical conductor or through space. It is the movement of charge that counts, not the movement of the wire.",
+     "The work done to move an electric charge from one position to another within an electric field, typically measured in volts. It is a difference, not an amount: between two points.",
+     "From positive to negative, and it is the opposite of the way the electrons actually move. It is a convention, and it will confuse you if you meet it without being told."
     ],
     "from": "physics-1-G-056-electric-current-voltage-and-resistance"
    }
@@ -5726,50 +5726,50 @@
    {
     "q": "What is magnetism, in the formal definition?",
     "options": [
-     "The type responsible for most of the effects of magnetism encountered in everyday life. And a ferromagnet is strongly attracted to a magnet and can be magnetized permanently, and that is why iron and nickel and cobalt behave the way they do.",
-     "You get two smaller magnets, each with its own north and south pole. And you never end up with a magnet that is north at one end and nothing at the other, and that is exactly what makes a magnetic field different.",
-     "Because a compass is how you found your way across the ocean. And the magnetic compass was the first instrument that let somebody who could not see the stars still know where north was.",
-     "The class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other. And it is a field, and that is what makes it different from most forces you have met."
+     "The type responsible for most of the effects of magnetism encountered in everyday life. A ferromagnet is strongly attracted to a magnet and can be magnetized permanently, and that is why iron and nickel and cobalt behave the way they do.",
+     "You get two smaller magnets, each with its own north and south pole. You never end up with a magnet that is north at one end and nothing at the other, and that is exactly what makes a magnetic field different.",
+     "Because a compass is how you found your way across the ocean. The magnetic compass was the first instrument that let somebody who could not see the stars still know where north was.",
+     "The class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other. It is a field, and that is what makes it different from most forces you have met."
     ],
     "from": "physics-1-H-063-magnets-and-magnetic-poles"
    },
    {
     "q": "What is a magnetic field?",
     "options": [
-     "They come out of the north pole and go into the south pole, and they never cross each other. And the number of lines is a convention, but the shape of them is not.",
-     "That a current-carrying wire has a magnetic field around it. And a coil of wire has one much stronger, and it looks exactly like the field of a bar magnet.",
-     "Four cases, and you can work them out without touching anything. And like poles repel, unlike poles attract, and the field in between bends accordingly.",
-     "The region around a magnet where another magnet feels a force. And it is defined by what would happen, in the same way that an electric field is."
+     "They come out of the north pole and go into the south pole, and they never cross each other. The number of lines is a convention, but the shape of them is not.",
+     "That a current-carrying wire has a magnetic field around it. A coil of wire has one much stronger, and it looks exactly like the field of a bar magnet.",
+     "Four cases, and you can work them out without touching anything. Like poles repel, unlike poles attract, and the field in between bends accordingly.",
+     "The region around a magnet where another magnet feels a force. It is defined by what would happen, in the same way that an electric field is."
     ],
     "from": "physics-1-H-064-magnetic-fields-and-how-to-draw-them"
    },
    {
     "q": "What did Ørsted discover in 1819?",
     "options": [
-     "Electromagnetism. And a current makes a magnetic field, and a changing magnetic field makes a current, and that pair of facts is the whole of the subject.",
-     "That a current flowing in a wire deflects a compass needle. And the discovery was an accident, and it opened the whole subject of electromagnetism.",
-     "Point your right thumb along the current, and your fingers curl in the direction of the magnetic field around the wire. And it is the way to get the direction right without guessing.",
-     "The reverse experiment. And a changing magnetic field induces a current in a circuit, so that the field makes the current rather than the other way round."
+     "Electromagnetism. A current makes a magnetic field, and a changing magnetic field makes a current, and that pair of facts is the whole of the subject.",
+     "That a current flowing in a wire deflects a compass needle. The discovery was an accident, and it opened the whole subject of electromagnetism.",
+     "Point your right thumb along the current, and your fingers curl in the direction of the magnetic field around the wire. It is the way to get the direction right without guessing.",
+     "The reverse experiment. A changing magnetic field induces a current in a circuit, so that the field makes the current rather than the other way round."
     ],
     "from": "physics-1-H-065-how-electricity-creates-magnetism"
    },
    {
     "q": "What is an electromagnet, and what is it made of?",
     "options": [
-     "Because they switch on when you want them on and off when you want them off, and you can make them stronger by turning the current up. And a permanent magnet cannot do either.",
-     "Because soft iron is easily magnetized and just as easily demagnetized. And so the field is strong while the current flows and gone the moment it stops.",
-     "An electrically operated switch. And a small current through its coil moves the contacts, so a tiny current can control a much larger one, and that is the idea that made electronics possible.",
-     "A coil of wire around a soft iron core, carrying a current. And the current makes the core magnetic, and the core makes the field far stronger than the bare coil would."
+     "Because they switch on when you want them on and off when you want them off, and you can make them stronger by turning the current up. A permanent magnet cannot do either.",
+     "Because soft iron is easily magnetized and just as easily demagnetized. The field is strong while the current flows and gone the moment it stops.",
+     "An electrically operated switch. A small current through its coil moves the contacts, so a tiny current can control a much larger one, and that is the idea that made electronics possible.",
+     "A coil of wire around a soft iron core, carrying a current. The current makes the core magnetic, and the core makes the field far stronger than the bare coil would."
     ],
     "from": "physics-1-H-066-electromagnets-and-their-uses"
    },
    {
     "q": "What is a motor, and which way does the energy flow through it?",
     "options": [
-     "The same thing run backwards. And a coil turned in a magnetic field pushes charge along the wire, and that is where the electricity comes from.",
-     "A machine that turns electrical energy into mechanical energy. And it works from the force between a current-carrying conductor and a magnetic field.",
-     "A DC motor uses a commutator to keep the turning force on the right side, and an AC generator produces alternating current naturally, without any commutator at all. And that is why big power stations use AC and small motors often use DC.",
-     "Electric motors in everything from a toothbrush head to a train, and generators in every power station and in the dynamo of a bicycle. And they are the same machine."
+     "The same thing run backwards. A coil turned in a magnetic field pushes charge along the wire, and that is where the electricity comes from.",
+     "A machine that turns electrical energy into mechanical energy. It works from the force between a current-carrying conductor and a magnetic field.",
+     "A DC motor uses a commutator to keep the turning force on the right side, and an AC generator produces alternating current naturally, without any commutator at all. That is why big power stations use AC and small motors often use DC.",
+     "Electric motors in everything from a toothbrush head to a train, and generators in every power station and in the dynamo of a bicycle. They are the same machine."
     ],
     "from": "physics-1-H-067-motors-and-generators-the-same-idea-run-backwards"
    }
@@ -5778,10 +5778,10 @@
    {
     "q": "What is a physical change?",
     "options": [
-     "Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. And what does not change is the identity of the substance and its chemical composition.",
-     "A change affecting the form of a chemical substance but not its chemical composition. And that single phrase is the whole test: the substance is still the same substance.",
-     "Because a physical change leaves you with the same substance and a chemical change makes a new one. And you cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.",
-     "That the original substance can be recovered unchanged. And usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off."
+     "Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. What does not change is the identity of the substance and its chemical composition.",
+     "A change affecting the form of a chemical substance but not its chemical composition. That single phrase is the whole test: the substance is still the same substance.",
+     "Because a physical change leaves you with the same substance and a chemical change makes a new one. You cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.",
+     "That the original substance can be recovered unchanged. Usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off."
     ],
     "from": "physics-1-I-069-recognising-physical-changes"
    },
@@ -5789,39 +5789,39 @@
     "q": "A needle is magnetized by stroking it with a magnet, and then demagnetized by stroking it back the other way. Is the change reversible?",
     "options": [
      "Yes, and by physical means alone, and the needle is a needle again with no new substance involved.",
-     "It is reversible in principle, because enough pressure makes liquid carbon dioxide again. And what defeats it in an open room is that the gas escapes, not that the chemistry forbids it.",
-     "No, and that is the point of using it. And the flour, sugar and eggs have been broken down and built into a new structure, and no amount of cooling or heating gives the original mixture back.",
-     "That it can be run backwards with no loss of energy at all. And real processes fall short, because friction and resistance turn some of the energy into heat that cannot go back into the work."
+     "It is reversible in principle, because enough pressure makes liquid carbon dioxide again. What defeats it in an open room is that the gas escapes, not that the chemistry forbids it.",
+     "No, and that is the point of using it. The flour, sugar and eggs have been broken down and built into a new structure, and no amount of cooling or heating gives the original mixture back.",
+     "That it can be run backwards with no loss of energy at all. Real processes fall short, because friction and resistance turn some of the energy into heat that cannot go back into the work."
     ],
     "from": "physics-1-I-070-reversible-and-irreversible-changes"
    },
    {
     "q": "Why is a heated metal easier to bend?",
     "options": [
-     "That it can be run backwards with no loss of energy at all. And real processes fall short, because friction and resistance turn some of the energy into heat that cannot go back into the work.",
-     "A question, and not a topic. And does temperature affect the volume of a gas is a question, while gas volume is a topic, and you cannot test a topic.",
+     "That it can be run backwards with no loss of energy at all. Real processes fall short, because friction and resistance turn some of the energy into heat that cannot go back into the work.",
+     "A question, and not a topic. Does temperature affect the volume of a gas is a question, while gas volume is a topic, and you cannot test a topic.",
      "The heat weakens the forces between the atoms, so the atoms slide past each other more easily. The elastic limit drops with the temperature.",
-     "Melting, boiling, sublimation, and the reverses of all three. And dissolving a solid in a liquid is another one, and crushing a crystal is another."
+     "Melting, boiling, sublimation, and the reverses of all three. Dissolving a solid in a liquid is another one, and crushing a crystal is another."
     ],
     "from": "physics-1-I-071-how-temperature-and-forces-change-materials"
    },
    {
     "q": "What is the difference between an experiment and a demonstration?",
     "options": [
-     "To show you understand the limits of your own work. And the errors, the uncontrolled variables and the range over which the result holds are all part of it, and leaving them out is how an experiment turns into a claim.",
-     "That they change one thing, they measure it properly, and the result could have come out the other way. And that last one is the mark of a real experiment rather than a demonstration.",
-     "A question, and not a topic. And does temperature affect the volume of a gas is a question, while gas volume is a topic, and you cannot test a topic.",
-     "That an experiment is set up to answer a question, and set up so that it could come out the other way. And a demonstration shows something that was never in doubt."
+     "To show you understand the limits of your own work. The errors, the uncontrolled variables and the range over which the result holds are all part of it, and leaving them out is how an experiment turns into a claim.",
+     "That they change one thing, they measure it properly, and the result could have come out the other way. That last one is the mark of a real experiment rather than a demonstration.",
+     "A question, and not a topic. Does temperature affect the volume of a gas is a question, while gas volume is a topic, and you cannot test a topic.",
+     "That an experiment is set up to answer a question, and set up so that it could come out the other way. A demonstration shows something that was never in doubt."
     ],
     "from": "physics-1-I-072-experiments-seeing-physics-happen"
    },
    {
     "q": "What kinds of property change in a physical change?",
     "options": [
-     "Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. And what does not change is the identity of the substance and its chemical composition.",
-     "A change affecting the form of a chemical substance but not its chemical composition. And that single phrase is the whole test: the substance is still the same substance.",
-     "Because a physical change leaves you with the same substance and a chemical change makes a new one. And you cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.",
-     "That the original substance can be recovered unchanged. And usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off."
+     "Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. What does not change is the identity of the substance and its chemical composition.",
+     "A change affecting the form of a chemical substance but not its chemical composition. That single phrase is the whole test: the substance is still the same substance.",
+     "Because a physical change leaves you with the same substance and a chemical change makes a new one. You cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.",
+     "That the original substance can be recovered unchanged. Usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off."
     ],
     "from": "physics-1-I-069-recognising-physical-changes"
    }
@@ -6058,7 +6058,7 @@
    {
     "q": "Why does a clarinet sound different from a flute at the same pitch?",
     "options": [
-     "So that your push does positive work at the moment the swing is moving most, adding energy to the system instead of taking it out.",
+     "That your push does positive work at the moment the swing is moving most, adding energy to the system instead of taking it out.",
      "Lightly. A high Q means a low rate of energy loss relative to the stored energy.",
      "A closed pipe supports only odd harmonics, so the missing even harmonics change the timbre.",
      "The doorway is millions of wavelengths wide, so the diffraction angle is far too small to notice."
@@ -6162,7 +6162,7 @@
    {
     "q": "What is the total energy of an electron at rest, and what is that energy called?",
     "options": [
-     "$E = mc^2 = 9.11 \\times 10^{-31} \\times 8.99 \\times 10^{16} = 8.19 \\times 10^{-14}$ J, which is 0.511 MeV. And that energy is called the rest energy, because it is what the particle carries when it is not moving at all.",
+     "$E = mc^2 = 9.11 \\times 10^{-31} \\times 8.99 \\times 10^{16} = 8.19 \\times 10^{-14}$ J, which is 0.511 MeV. That energy is called the rest energy, because it is what the particle carries when it is not moving at all.",
      "Because $E = pc$ holds for massless particles too, so its energy and momentum are locked together even though it has no rest energy.",
      "Because the energy required grows as $\\gamma$, and $\\gamma$ goes to infinity as the speed approaches $c$.",
      "$E = \\gamma mc^2$ and $E = mc^2 + K = 4mc^2$, so $\\gamma = 4$."
@@ -6258,7 +6258,7 @@
     "options": [
      "Zero. The speeds are constant, so the velocities are constant, so the acceleration is zero however large the difference between them.",
      "Because the station is in free fall. Gravity is what supplies its centripetal acceleration, so everything inside falls at exactly the same rate as the walls.",
-     "The sideways component of the force the road exerts on the tires, which is friction. And that is why the lean has to match the speed.",
+     "The sideways component of the force the road exerts on the tires, which is friction. That is why the lean has to match the speed.",
      "Because gravity accelerates every object at the same rate, so the mass cancels out of every equation of motion."
     ],
     "from": "physics-4-A-002-circular-motion-and-centripetal-acceleration"
@@ -6466,7 +6466,7 @@
     "options": [
      "Because the entropy of a system depends only on its current state, so any path between two states gives the same change, whereas the heat transferred depends entirely on the path taken.",
      "It is positive. The final temperature is 40 °C, and the heat that flowed from the hot cup to the cold one across a finite temperature difference generated entropy.",
-     "It increases, and the increase is $nR\\ln(V_2/V_1)$ for an ideal gas. And the total entropy of the gas plus its surroundings increases too, because the expansion is irreversible.",
+     "It increases, and the increase is $nR\\ln(V_2/V_1)$ for an ideal gas. The total entropy of the gas plus its surroundings increases too, because the expansion is irreversible.",
      "$\\Delta S = nR\\ln 2 = 8.314 \\times 0.693 = 5.76$ J/K."
     ],
     "from": "physics-4-E-002-the-second-law-and-entropy"
@@ -6476,7 +6476,7 @@
     "options": [
      "Because the real cycle is not reversible. There is friction, there is heat loss, and there is finite temperature difference across which heat flows, and each of those generates entropy.",
      "The Carnot limit is $1 - 300/900 = 66.7\\%$, so the actual efficiency is $0.45 \\times 66.7\\% = 30\\%$.",
-     "$\\eta = 1 - 300/800 = 0.625$, and $W = 1000 - 400 = 600$ J, which is 60%. And $Q_C/T_C = 400/300 = 1.333$ while $Q_H/T_H = 1000/800 = 1.25$. The two do not match, so the cycle is not reversible and not possible as a Carnot engine.",
+     "$\\eta = 1 - 300/800 = 0.625$, and $W = 1000 - 400 = 600$ J, which is 60%. $Q_C/T_C = 400/300 = 1.333$ while $Q_H/T_H = 1000/800 = 1.25$. The two do not match, so the cycle is not reversible and not possible as a Carnot engine.",
      "Because the efficiency figure compares the heat removed to the work put in, and the heat removed is pumped rather than generated. The total heat delivered is the sum."
     ],
     "from": "physics-4-E-003-the-carnot-cycle-and-heat-engine-efficiency"
@@ -6715,7 +6715,7 @@
     "q": "A medium has $\\omega = ck^2$. What are the phase and group velocities?",
     "options": [
      "It spreads more, because the different frequency components accumulate more separation over a longer distance.",
-     "$\\sin(19.47°) = 1/3$, and since $v_g = v_p/2$ the ratio is 0.5. And the wake geometry involves $v_p/(2v_g)$, which gives $1/3$.",
+     "$\\sin(19.47°) = 1/3$, and since $v_g = v_p/2$ the ratio is 0.5. The wake geometry involves $v_p/(2v_g)$, which gives $1/3$.",
      "Because a finite-width signal needs a range of frequencies, and a range of frequencies means a range of group velocities.",
      "$v_p = \\omega/k = ck$, and $v_g = \\partial\\omega/\\partial k = 2ck$, so the group moves twice as fast as the crests."
     ],
@@ -6754,7 +6754,7 @@
    {
     "q": "The Kelvin wake angle is 19.47°. What is the ratio of group to phase velocity for deep water waves?",
     "options": [
-     "$\\sin(19.47°) = 1/3$, and since $v_g = v_p/2$ the ratio is 0.5. And the wake geometry involves $v_p/(2v_g)$, which gives $1/3$.",
+     "$\\sin(19.47°) = 1/3$, and since $v_g = v_p/2$ the ratio is 0.5. The wake geometry involves $v_p/(2v_g)$, which gives $1/3$.",
      "$v_p = \\omega/k = ck$, and $v_g = \\partial\\omega/\\partial k = 2ck$, so the group moves twice as fast as the crests.",
      "Because a finite-width signal needs a range of frequencies, and a range of frequencies means a range of group velocities.",
      "Because the Fourier transform of a narrow function is a wide one, and position and momentum wave functions are Fourier transform pairs."
@@ -6769,14 +6769,14 @@
      "It diverges to infinity, which is why no massive object can reach the speed of light.",
      "$\\gamma = 1/\\sqrt{1-0.9801} = 7.09$, so about seven times longer.",
      "Because light takes time to arrive, and the visible appearance combines contraction with light travel time, and the result does not look contracted.",
-     "$\\gamma = 1/\\sqrt{1-0.36} = 1/0.8 = 1.25$. And that one factor is what the time dilation and the length contraction are built from: a second on the moving clock is 1.25 s in the stationary frame, and the moving length is measured as 0.8 of its proper length."
+     "$\\gamma = 1/\\sqrt{1-0.36} = 1/0.8 = 1.25$. That one factor is what the time dilation and the length contraction are built from: a second on the moving clock is 1.25 s in the stationary frame, and the moving length is measured as 0.8 of its proper length."
     ],
     "from": "physics-5-D-001-the-lorentz-transformations"
    },
    {
     "q": "How much rest energy does an electron carry, and how does that compare with a proton's?",
     "options": [
-     "$m_0c^2 = 0.511$ MeV for the electron, and $938$ MeV for a proton, which is 1,836 times as much. And the ratio is just the ratio of the masses, because the same $c^2$ multiplies both.",
+     "$m_0c^2 = 0.511$ MeV for the electron, and $938$ MeV for a proton, which is 1,836 times as much. The ratio is just the ratio of the masses, because the same $c^2$ multiplies both.",
      "Because the energy cannot escape, and the total energy inside is unchanged, and the mass is just the total energy over $c^2$.",
      "$8.99\\times 10^{16}$ J, which is $8.99\\times10^{10}$ MJ.",
      "$\\gamma = 1/\\sqrt{1-0.64} = 1/0.6 = 1.667$."
@@ -6797,7 +6797,7 @@
     "q": "How much longer does a muon live at 0.99c than at rest?",
     "options": [
      "$\\gamma = 1/\\sqrt{1-0.9801} = 7.09$, so about seven times longer.",
-     "$\\gamma = 1/\\sqrt{1-0.36} = 1/0.8 = 1.25$. And that one factor is what the time dilation and the length contraction are built from: a second on the moving clock is 1.25 s in the stationary frame, and the moving length is measured as 0.8 of its proper length.",
+     "$\\gamma = 1/\\sqrt{1-0.36} = 1/0.8 = 1.25$. That one factor is what the time dilation and the length contraction are built from: a second on the moving clock is 1.25 s in the stationary frame, and the moving length is measured as 0.8 of its proper length.",
      "It diverges to infinity, which is why no massive object can reach the speed of light.",
      "Because light takes time to arrive, and the visible appearance combines contraction with light travel time, and the result does not look contracted."
     ],
@@ -6808,7 +6808,7 @@
     "options": [
      "It diverges to infinity, which is why no massive object can reach the speed of light.",
      "Because light takes time to arrive, and the visible appearance combines contraction with light travel time, and the result does not look contracted.",
-     "$\\gamma = 1/\\sqrt{1-0.36} = 1/0.8 = 1.25$. And that one factor is what the time dilation and the length contraction are built from: a second on the moving clock is 1.25 s in the stationary frame, and the moving length is measured as 0.8 of its proper length.",
+     "$\\gamma = 1/\\sqrt{1-0.36} = 1/0.8 = 1.25$. That one factor is what the time dilation and the length contraction are built from: a second on the moving clock is 1.25 s in the stationary frame, and the moving length is measured as 0.8 of its proper length.",
      "$\\gamma = 1/\\sqrt{1-0.9801} = 7.09$, so about seven times longer."
     ],
     "from": "physics-5-D-001-the-lorentz-transformations"

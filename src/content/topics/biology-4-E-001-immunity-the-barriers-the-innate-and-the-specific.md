@@ -92,7 +92,7 @@ $$
 
 **What is opsonization?** It is the coating of a pathogen by C3b or by an antibody so that phagocytes bind it more easily and engulf it, and it is one of the ways the innate and adaptive systems cooperate.
 
-**Why do only 1 to 2% of lymphocytes recirculate each hour?** That each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.
+**Why do only 1 to 2% of lymphocytes recirculate each hour?** So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.
 
 ## What to take away
 

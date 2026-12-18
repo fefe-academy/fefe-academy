@@ -43,8 +43,8 @@ is one newton acting through one meter.
 
 Why is pushing a wall not work?
 
-Look at the definition carefully. Force **along a displacement**. 
-the wall does not move, so the displacement of the wall is zero. The
+Look at the definition carefully. Force **along a displacement**.
+The wall does not move, so the displacement of the wall is zero. The
 work done on the wall is the force multiplied by the displacement, which is
 zero.
 
