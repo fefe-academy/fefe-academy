@@ -11,8 +11,9 @@ duration: null
 cover: "Every shape you can draw on a piece of paper is built from a handful of families. Learn the families and you can name almost any outline you meet."
 ---
 
-
 How do you tell plane shapes apart? Look at a stop sign, a window pane, a slice of pizza, and a coin: you have four different shapes, and each one belongs to a family that has been studied for thousands of years. The strange thing, and the key to telling them apart, is how few families there really are.
+
+This lesson walks through the plane shapes, that is, the flat ones, in the order that makes them easiest to learn. It gives you the vocabulary to describe a shape precisely, which is the thing that turns "it looks like a wonky square" into a statement that another person can act on.
 
 ## What are points, lines and angles?
 

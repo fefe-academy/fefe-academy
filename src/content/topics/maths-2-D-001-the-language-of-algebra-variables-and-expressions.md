@@ -11,8 +11,9 @@ duration: null
 cover: "Algebra is a language with rules about what you may write down and what you may do to it. Learn those rules and a page of symbols becomes a set of instructions."
 ---
 
-
 What is algebra, and how is it different from arithmetic? Algebra is not arithmetic with letters in it. That is the mistake almost everybody makes at the start. Arithmetic is about specific numbers, and algebra is about **expressions** that hold for a whole family of numbers at once, and the rules of algebra are the rules for changing one expression into another without changing what it means.
+
+This lesson is about that language at the level where it becomes a working vocabulary: what the symbols mean, what you are allowed to do with them, and how to keep track of what a piece of notation is telling you.
 
 ## What are the parts of an expression?
 

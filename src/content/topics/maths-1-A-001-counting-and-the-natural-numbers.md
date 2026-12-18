@@ -11,8 +11,9 @@ duration: null
 cover: "Before there is any other mathematics, there is counting. This lesson builds the first number system from nothing and shows why ten symbols are enough to name every number there is."
 ---
 
-
 Where does mathematics begin, and with what tool? Numbers are the first tool. Long before there was a theorem to prove or a curve to draw, somebody was counting things: sheep, days, people, and the goods they traded. Counting is where mathematics begins, because counting gives away two things at once, a way to say how many there are and a way to keep track of where you are.
+
+This lesson builds that starting point properly. You will meet the natural numbers, see how they are written down with just ten symbols, look at the single idea of place value that lets those ten symbols name every number that will ever exist, and finish with the primes, the numbers that all the others are built from.
 
 ## What is a natural number?
 

@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "Why a bus jolt throws you forward, and why nothing keeps a puck moving except friction."
 ---
-Why do you lurch forwards when the bus brakes? The bus brakes, you lurch forwards, and nobody pushed you — the bus pushed itself, and you went on.
+Why do you fall forwards when the bus brakes? The bus brakes, you lurch forwards, and nobody pushed you — the bus pushed itself, and you went on.
 
 Yet the law that explains it says you should have stayed exactly where
 you were. This is the first of Newton's three laws, and the one that

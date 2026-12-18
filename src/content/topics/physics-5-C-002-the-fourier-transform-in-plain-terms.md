@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "The mathematical prism that takes a chord apart into its pitches, and turns a stubborn integral into a multiplication."
 ---
-What is the Fourier transform? Every musical chord played on a piano is a mixture of frequencies, and your ear takes that mixture apart without being told how. The mathematics that describes the taking-apart is the Fourier transform, and it is the same tool that lets a radio engineer find one station in a crowded band and that lets a chemist identify a molecule from the light it emits.
+How does your ear take a chord apart into its notes? Every musical chord played on a piano is a mixture of frequencies, and your ear takes that mixture apart without being told how. The mathematics that describes the taking-apart is the Fourier transform, and it is the same tool that lets a radio engineer find one station in a crowded band and that lets a chemist identify a molecule from the light it emits.
 
 The transform was invented to solve a practical problem. In 1822
 Joseph Fourier claimed that any function, whether continuous or

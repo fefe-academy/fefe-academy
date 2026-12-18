@@ -99,6 +99,8 @@ The **natural logarithm**, written $\ln x$, is the inverse of $e^x$. If you know
 
 **What is the difference between $f(x) = 2^x$ and $g(x) = 2x$?** The first grows by a factor of 2 each time, so the increments double; the second grows by a constant 2, so the increments stay the same.
 
+This lesson is about that family, about how to model with it, and about how to tell exponential growth apart from the ordinary linear growth that it is easily mistaken for.
+
 **A drug has a half-life of 6 hours and you inject 40 mg. How much remains after 12 hours?** Two half-lives, so $40 \times (1/2)^2 = 10$ mg.
 
 **What does $a$ represent in $f(x) = ab^x$?** The starting value at $x = 0$, while $b$ is the growth factor per step.

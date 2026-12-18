@@ -11,8 +11,9 @@ duration: null
 cover: "Two questions, two unknowns, and one answer that satisfies both at once. This lesson is about finding it, and about knowing when there is no answer at all."
 ---
 
-
 What is a system of equations, and what makes its solution different? Some problems have two unknowns and two conditions, and the conditions have to hold at the same time. A **system of equations** is that situation written down. The point of a system is that the solution is a single pair that satisfies every equation simultaneously, and finding it is a different kind of problem from solving one equation.
+
+This lesson is about the two methods that work, and about the three possible outcomes.
 
 ## What does a system look like?
 

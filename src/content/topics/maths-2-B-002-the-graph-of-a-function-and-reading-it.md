@@ -11,8 +11,9 @@ duration: null
 cover: "A graph of a function is a picture of everything the rule does at once. This lesson is about reading it: where it starts, where it crosses, and how fast it climbs."
 ---
 
-
 What can a graph show you about a function? Plot the points for $y = x^2$ and you get a curve, and plot the points for $y = 2x + 1$ and you get a straight line. In both cases the picture shows you, in one glance, everything the function does: where it is zero, what it does at the ends, and whether it is going up or coming down.
+
+This lesson is about reading a graph the way you would read a map, and about the vocabulary that goes with that.
 
 ## What are the axes and the graph?
 

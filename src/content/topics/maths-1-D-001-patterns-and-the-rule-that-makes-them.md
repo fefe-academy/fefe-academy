@@ -11,8 +11,9 @@ duration: null
 cover: "Every pattern you have ever noticed in numbers was made by a rule. This lesson is about finding that rule, and about the ones that never stop."
 ---
 
-
 What is a pattern, and what does finding its rule let you do? Look at a row of dots, and then a row of dots with one more, and then a row with one more again. You can see the rule without being told it, and that is what this lesson is about. A pattern is not decoration. In mathematics a pattern is the visible surface of a rule, and if you find the rule you can predict what comes next, and if you can predict what comes next you can use the pattern to work backwards too.
+
+This lesson also looks at two patterns that run forever, because they are the ones that turn up in nature and in technology.
 
 ## How do you find the rule behind a sequence?
 

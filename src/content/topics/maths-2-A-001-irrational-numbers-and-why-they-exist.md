@@ -11,8 +11,9 @@ duration: null
 cover: "The square root of 2 cannot be written as a fraction. That fact cost the ancient Greeks a voyage, and it created a whole family of numbers."
 ---
 
-
 Why do irrational numbers exist? Ask for the side of a square whose area is 2 square units, and you get the square root of 2. Ask what that number actually is, as a decimal, and the answer runs on forever without repeating: 1.41421356237... There is no fraction that equals it exactly.
+
+This is not an oddity. It is the first crack in the idea that all numbers are ratios, and once you see it you cannot unsee it. This lesson is about the numbers that cannot be written as fractions, about the proof that they exist, and about why mathematics was forced to accept them.
 
 ## What two kinds of number make one family?
 

@@ -13,6 +13,8 @@ cover: "Rationals and irrationals together make one complete system, with no gap
 
 What does it mean that the number line does not have holes in it, and why does that matter? That sounds obvious until you ask what would happen if it did, and the answer is that half of calculus stops existing. The fact that the real numbers fill the line completely is called **completeness**, and it is the property that separates them from the rationals.
 
+This lesson puts the rationals and the irrationals together as one system and looks at what that system is like.
+
 ## What are the real numbers?
 
 The **real numbers**, written $\mathbb{R}$, are all the numbers that can be placed on a number line: every rational number and every irrational number together. They include the integers, the fractions, the decimals that go on forever, and the negative numbers, and zero.

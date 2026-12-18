@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "Strong bonds and weak bonds, and why the weak ones decide the shape of everything around you."
 ---
-Which bonds are strong and which are weak? A covalent bond in a diamond is one of the strongest bonds in chemistry; a hydrogen bond in a sheet of paper is one of the weakest.
+How strong is a chemical bond, and why is the range so wide? A covalent bond in a diamond is one of the strongest bonds in chemistry; a hydrogen bond in a sheet of paper is one of the weakest.
 
 Yet the paper tears, the diamond does not, and both are made of atoms
 held together by the electromagnetic force.

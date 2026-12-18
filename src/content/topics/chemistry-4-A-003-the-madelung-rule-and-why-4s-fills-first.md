@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "The filling order of the periodic table has one exception, and the exception is the most interesting part."
 ---
-Why does 4s fill before 3d? Every chemistry student learns the order in which subshells fill; most never learn why it is the order it is, and that is a shame, because the order is strange enough to need explaining. The answer is the Madelung rule and the close energies of 4s and 3d.
+Why does the 4s subshell fill before the 3d? Every chemistry student learns the order in which subshells fill; most never learn why it is the order it is, and that is a shame, because the order is strange enough to need explaining. The answer is the Madelung rule and the close energies of 4s and 3d.
 
 ## What is the rule for filling subshells?
 

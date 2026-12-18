@@ -13,6 +13,8 @@ cover: "Length, area and volume are three different questions about the same obj
 
 How big is a box? There are three reasonable answers depending on what you want. You might want the length of its edge, which is one dimension. You might want how much paper it would take to wrap it, which is two dimensions. You might want how much water it would hold, which is three dimensions. Those three questions have three different units, three different formulas, and three different names.
 
+This lesson goes through them one at a time, because confusing them is one of the most common sources of wrong answers in the whole of practical mathematics.
+
 ## What is length, and what goes with it?
 
 **Length** measures distance, and along a straight line it is just the length of a line segment. In everyday use it takes several names depending on which direction you are measuring: the **height** is the vertical extent, the **width** and **breadth** are the shorter horizontal dimensions, and the **depth** is the third dimension of a solid. The **perimeter** of a shape is the total length of all its edges added together, and it tells you how much trim you need to go around it.

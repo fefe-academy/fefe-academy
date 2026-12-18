@@ -11,8 +11,9 @@ duration: null
 cover: "A scatter plot puts two measurements against each other and shows you at a glance whether they move together. Here is how to read one and how to build one."
 ---
 
-
 How can a chart show whether two quantities move together? Measure the height of twenty people and their weight, and put each person on a chart as a single point, with their height along the bottom and their weight up the side. You will see something immediately, and that something is the whole reason the chart exists: whether the two quantities move together.
+
+This lesson is about the **scatter plot**, about the measure of how strongly two variables are linked, and about the line you draw through the points.
 
 ## What is a scatter plot?
 

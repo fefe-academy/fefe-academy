@@ -15,6 +15,8 @@ cover: "A disease in a battery farm, an antibiotic in a river and a drought that
 
 Why can't health problems stay in one category? A virus in a poultry flock is a veterinary problem until a farm worker gets it, then a public health problem, and if it reaches enough people a pandemic. An antibiotic sprayed on a field is an agricultural practice until the resistance gene it selects for turns up in a bacterium in a hospital ward.
 
+Consider a virus in a poultry flock: a veterinary problem until a farm worker gets it, then a public health problem, and if it reaches enough people a pandemic. Consider an antibiotic sprayed on a field: an agricultural practice, until the resistance gene it selects for turns up in a bacterium in a hospital ward.
+
 Health is usually taught in departments: animals in one, people in another, the environment in a third. One Health is the idea that this division describes how we organize ourselves, not how the world works.
 
 ## What is a zoonosis?

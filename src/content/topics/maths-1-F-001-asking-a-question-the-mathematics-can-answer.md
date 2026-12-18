@@ -13,6 +13,8 @@ cover: "Half of all bad mathematics starts with a vague question. This lesson is
 
 "Is coffee bad for you?" It is a perfectly reasonable question, and it cannot be answered by mathematics, because it does not say what to measure or what the answer would look like. The trouble is not that the question is uninteresting. The trouble is that mathematics cannot get to work on it until it is sharpened.
 
+This lesson is about the sharpening. It is about the three things every answerable question needs: something to measure, something to compare it against, and a way of deciding.
+
 How can mathematics get to work on the question "Is coffee bad for you?" It is a perfectly reasonable question, and it cannot be answered by mathematics, because it does not say what to measure or what the answer would look like; the question must be sharpened first. The trouble is not that the question is uninteresting. The trouble is that mathematics cannot get to work on it until it is sharpened.
 
 ## What are the three parts of an answerable question?

@@ -11,8 +11,9 @@ duration: null
 cover: "A cube, a cylinder and a pyramid are built from the same handful of numbers: faces, edges, vertices, surface area and volume. Here is how they work."
 ---
 
-
 How are the numbers of faces, edges and vertices of a solid related? A cube has 6 faces, 12 edges and 8 vertices, while a square-based pyramid has 5 faces, 5 vertices and 8 edges. You can work out one of those numbers from the others, and that is because the counting is constrained in a very specific way.
+
+This lesson is about the solids: how they are named, how many faces, edges and vertices they have, and the formulas for their volume and surface area.
 
 ## How are solids and their parts named?
 

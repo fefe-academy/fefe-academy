@@ -11,8 +11,9 @@ duration: null
 cover: "A pair of numbers can name an exact spot on a flat surface, and a grid on a map turns that spot into something you can find. This lesson is about locating things precisely."
 ---
 
-
 How do you describe where something is? Describing where something is takes two pieces of information, not one: you need to say how far along and how far up, and the numbers that do that are called **coordinates**. A road map is nothing more than a coordinate system laid over the world, and once you know how to read one, you can describe any place on Earth with two numbers.
+
+This lesson introduces the **Cartesian coordinate system**, named for the French philosopher and mathematician Rene Descartes, who published the idea in 1637 and who thereby turned geometry, which had been a picture-based subject, into something you could do arithmetic on.
 
 ## What are the axes of a coordinate system?
 

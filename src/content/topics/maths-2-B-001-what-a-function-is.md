@@ -11,8 +11,9 @@ duration: null
 cover: "A function is a machine with one input and exactly one output. That single idea turns a pile of numbers into a rule you can reason about."
 ---
 
-
 What is a function? Take a machine into which you drop a number and out of which comes a number. Every time you drop in the same number, the same number comes out. The machine might be "multiply by 3", or "square it", or "add 1 and divide by 2". That machine is a **function**, and it is one of the most useful ideas in mathematics.
+
+This lesson is about what functions are, what they can and cannot do, and how to write them down.
 
 ## What is the definition of a function?
 

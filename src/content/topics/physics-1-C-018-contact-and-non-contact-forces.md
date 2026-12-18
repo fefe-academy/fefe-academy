@@ -11,7 +11,7 @@ duration: null
 exerciseSheet: "/exercises/episode-018-contact-and-non-contact-forces.pdf"
 cover: "The one question that sorts every force into one of two kinds, and why a magnet can pull across a gap."
 ---
-Does something have to touch for this to work? No. Put a magnet on a table and slide a paperclip towards it. Keep going, keep going until the paperclip lifts off the table and jumps to the magnet. Nothing ever touched it, yet it moved.
+Can a force act across empty space? Yes. Put a magnet on a table and slide a paperclip towards it. Keep going, keep going until the paperclip lifts off the table and jumps to the magnet. Nothing ever touched it, yet it moved.
 
 ## Does something have to touch for this to work?
 

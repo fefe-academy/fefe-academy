@@ -11,8 +11,9 @@ duration: null
 cover: "A model is a set of assumptions written down so that you can predict. This lesson is about building one, and about the moment it stops being useful."
 ---
 
-
 When should you use a model, and when should you not? The Earth is not a ball, is not a perfect ball, and is not even a very round ball: if you want to know how far it is from London to Sydney, modeling it as a sphere is a good idea, but if you want to know what time it is in Sydney, modeling it as a sphere is a terrible idea.
+
+That difference is the whole subject of this lesson. A **model** is a deliberate simplification of something real, made for a purpose, and the skill is knowing which simplifications you can afford.
 
 ## What makes a model a model?
 

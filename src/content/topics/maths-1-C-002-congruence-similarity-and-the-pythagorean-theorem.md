@@ -13,6 +13,8 @@ cover: "Two triangles can match exactly, or match after being stretched, and tho
 
 What are the three cases when you take two triangles? They might be the same size and shape, or they might be the same shape but one is a bigger version of the other, or they might be neither. Those three cases have three names, and the names are the beginning of almost all of the geometry you will ever need.
 
+Then there is one special kind of triangle, the one with a right angle, and for that one there is a formula so reliable that it has been used unchanged for more than two thousand years. That formula is the Pythagorean theorem.
+
 ## What does congruent mean for two shapes?
 
 Two shapes are **congruent** when one can be moved, turned or flipped onto the other so that they match exactly. Congruent shapes have identical lengths and identical angles, and the one transformation that changes them is scaling. A scale factor of 1 means congruent, and that is the link between this section and the next.

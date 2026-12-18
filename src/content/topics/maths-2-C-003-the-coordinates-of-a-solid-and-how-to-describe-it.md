@@ -11,8 +11,9 @@ duration: null
 cover: "Three numbers name a point in space, and three numbers can also describe a whole solid. This lesson is about coordinates in three dimensions."
 ---
 
-
 How do coordinates work in three dimensions? In two dimensions you needed two numbers to name a point; in three dimensions you need three, and the coordinate system works exactly as before except that there is a third axis, usually drawn pointing upward and usually called $z$.
+
+This lesson is about coordinates in space, and about the two ways of describing a solid with them: by its corners, and by the rules that say which points are inside it.
 
 ## What is the third axis?
 

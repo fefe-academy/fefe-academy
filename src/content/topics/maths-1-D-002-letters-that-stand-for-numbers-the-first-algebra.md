@@ -11,8 +11,9 @@ duration: null
 cover: "Sometimes you know a number is not known but is related to others, and then you need a symbol for it. This lesson is about that move, and it changes what mathematics can do."
 ---
 
-
 How do you write a rule when the value depends on how far you go? Try to write a rule for the following: "the cost of a taxi is 3 dollars, plus 2 dollars for every kilometer traveled." For a trip of 10 kilometers, you want the cost, and the rule is not a number you can write down; it is a rule that produces a number once you say how far you went.
+
+To write that rule down at all, you need a symbol for "how far you went". That symbol is a **variable**, and introducing it is the whole of the first step into **algebra**.
 
 ## What do variables stand for when values are unknown?
 

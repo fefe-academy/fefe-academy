@@ -11,8 +11,9 @@ duration: null
 cover: "Two molecules can have the same formula and the same bonds and still be different substances, and the difference is three-dimensional."
 ---
 
-
 How can one formula describe two substances? Molecular formula C₄H₁₀ describes two different substances: butane is a gas that condenses at about −0.5 °C, and isobutane condenses at about −11.7 °C.
+
+The same formula, with the same atoms, in a different arrangement, is a completely different chemical.
 
 **Isomers are molecules or polyatomic ions with an identical molecular
 formula, that is the same number of atoms of each element, but distinct

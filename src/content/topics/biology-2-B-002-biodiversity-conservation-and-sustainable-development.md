@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "How much life there is, how fast we are losing it, and what a reasonable answer looks like. The numbers here are the argument."
 ---
-How fast is biodiversity being lost? Every species that goes extinct is a unique set of chemistry that will never exist again, and the number of species going extinct is running far ahead of the number being discovered.
+At what rate is biodiversity being lost? Every species that goes extinct is a unique set of chemistry that will never exist again, and the number of species going extinct is running far ahead of the number being discovered.
 
 This lesson is about the measurement of that, and about what can actually be done.
 

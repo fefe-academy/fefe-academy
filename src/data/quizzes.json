@@ -318,7 +318,7 @@
    {
     "q": "Why does a red blood cell have no mitochondria?",
     "options": [
-     "That the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.",
+     "So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.",
      "Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin.",
      "They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.",
      "Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes."
@@ -351,17 +351,17 @@
      "They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.",
      "Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes.",
      "Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin.",
-     "That the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them."
+     "So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them."
     ],
     "from": "biology-2-A-001-the-organelles-and-what-each-one-does"
    },
    {
     "q": "Why are lysosomes kept at a low pH?",
     "options": [
-     "That the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.",
+     "So that the digestive enzymes inside them stay active inside the vesicle and are inactive everywhere else, which protects the rest of the cell from them.",
      "Free ribosomes make proteins that stay in the cytoplasm, and bound ribosomes on the rough ER make proteins destined for export or for membranes.",
      "They have their own circular DNA, they divide by splitting in two rather than being built from scratch, they have double membranes, and their ribosomes are the bacterial type.",
-     "It is sent back for more folding and, if it still fails, it is destroyed and the components recycled."
+     "Because it has no nucleus either and it is a carrier rather than a builder, and it gets its ATP by anaerobic glycolysis, and the absence of mitochondria is also what lets it use the space for hemoglobin."
     ],
     "from": "biology-2-A-001-the-organelles-and-what-each-one-does"
    }
@@ -996,7 +996,7 @@
     "options": [
      "Class I presents peptides made inside the cell, such as viral proteins, and activates CD8 killer T cells, while class II presents peptides taken up from outside the cell and activates CD4 helper T cells.",
      "Because the innate response uses receptors that recognize general patterns and needs no clonal expansion, so it acts within minutes to hours, while the adaptive response needs days because it requires the rare matching lymphocyte to multiply first.",
-     "That each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.",
+     "So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.",
      "The pathways converge on C3, and C3b opsonizes the target and joins the membrane attack complex from C5b to C9, which forms a pore that lets ions in and the cell swells and lyses."
     ],
     "from": "biology-4-E-001-immunity-the-barriers-the-innate-and-the-specific"
@@ -1027,7 +1027,7 @@
      "Because the innate response uses receptors that recognize general patterns and needs no clonal expansion, so it acts within minutes to hours, while the adaptive response needs days because it requires the rare matching lymphocyte to multiply first.",
      "The pathways converge on C3, and C3b opsonizes the target and joins the membrane attack complex from C5b to C9, which forms a pore that lets ions in and the cell swells and lyses.",
      "Class I presents peptides made inside the cell, such as viral proteins, and activates CD8 killer T cells, while class II presents peptides taken up from outside the cell and activates CD4 helper T cells.",
-     "That each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response."
+     "So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response."
     ],
     "from": "biology-4-E-001-immunity-the-barriers-the-innate-and-the-specific"
    },
@@ -1036,7 +1036,7 @@
     "options": [
      "The pathways converge on C3, and C3b opsonizes the target and joins the membrane attack complex from C5b to C9, which forms a pore that lets ions in and the cell swells and lyses.",
      "Class I presents peptides made inside the cell, such as viral proteins, and activates CD8 killer T cells, while class II presents peptides taken up from outside the cell and activates CD4 helper T cells.",
-     "That each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.",
+     "So that each one gets more chances to encounter the antigen it is specific for, since only a tiny fraction of the total pool will ever meet the right pathogen, and more encounters mean a faster and more complete response.",
      "Because the innate response uses receptors that recognize general patterns and needs no clonal expansion, so it acts within minutes to hours, while the adaptive response needs days because it requires the rare matching lymphocyte to multiply first."
     ],
     "from": "biology-4-E-001-immunity-the-barriers-the-innate-and-the-specific"
@@ -2712,7 +2712,7 @@
     "options": [
      "$5.85/58.443 = 0.1001$ mol, so $c = 0.1001/0.1000 = 1.001$ mol/L.",
      "$2.40 \\times 10^6$ mol of ammonia, which is $4.09 \\times 10^7$ g, or 40.9 tonnes.",
-     "That the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
+     "So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
      "The nitrogen consumed is $1.167 \\times 10^6$ mol out of $1.20 \\times 10^6$ mol, so about 97.2%."
     ],
     "from": "chemistry-5-B-001-the-limiting-reagent-in-a-real-plant"
@@ -2742,7 +2742,7 @@
     "options": [
      "The hydrogen is limiting, so none is left. The excess is nitrogen: $3.33 \\times 10^4$ mol, which is about $6.7 \\times 10^4$ g.",
      "$2.40 \\times 10^6$ mol of ammonia, which is $4.09 \\times 10^7$ g, or 40.9 tonnes.",
-     "That the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
+     "So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
      "The molar mass of water is 18.015 g/mol and the reactants total 2(2.016) + 31.999 = 36.031 g/mol, so the atom economy is $36.031/36.031 \\times 100\\% = 100\\%$."
     ],
     "from": "chemistry-5-B-001-the-limiting-reagent-in-a-real-plant"
@@ -2751,7 +2751,7 @@
     "q": "Why is the hydrogen supplied in excess rather than in exact stoichiometric ratio?",
     "options": [
      "The hydrogen is limiting, so none is left. The excess is nitrogen: $3.33 \\times 10^4$ mol, which is about $6.7 \\times 10^4$ g.",
-     "That the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
+     "So that the nitrogen is fully consumed, because hydrogen is cheaply recovered from the tail gas and nitrogen is not.",
      "The nitrogen consumed is $1.167 \\times 10^6$ mol out of $1.20 \\times 10^6$ mol, so about 97.2%.",
      "$2.40 \\times 10^6$ mol of ammonia, which is $4.09 \\times 10^7$ g, or 40.9 tonnes."
     ],
@@ -4602,7 +4602,7 @@
    {
     "q": "What does a scatter plot with points falling from upper left to lower right show?",
     "options": [
-     "That points above the line and points below it both pull the line toward themselves rather than canceling.",
+     "So that points above the line and points below it both pull the line toward themselves rather than canceling.",
      "A negative correlation, where one variable increases as the other decreases.",
      "Because the position of the second axis can be chosen freely, so the picture can be made to show almost any relationship.",
      "That there is no linear relationship between the variables. It does not rule out a curved one."
@@ -6058,7 +6058,7 @@
    {
     "q": "Why does a clarinet sound different from a flute at the same pitch?",
     "options": [
-     "That your push does positive work at the moment the swing is moving most, adding energy to the system instead of taking it out.",
+     "So that your push does positive work at the moment the swing is moving most, adding energy to the system instead of taking it out.",
      "Lightly. A high Q means a low rate of energy loss relative to the stored energy.",
      "A closed pipe supports only odd harmonics, so the missing even harmonics change the timbre.",
      "The doorway is millions of wavelengths wide, so the diffraction angle is far too small to notice."

@@ -11,8 +11,9 @@ duration: null
 cover: "Everything you can put a number on has a small list of basic properties, and once you know them you can measure any object in the world. Here they are."
 ---
 
-
 What is a measurement? Every measurement you will ever make is a number attached to a property of something: the mass of a sample is a number attached to how much matter is in it, the length of a wire is a number attached to how long it is, and the temperature of the air is a number attached to how hot it is.
+
+It turns out that a small list of basic properties covers everything. When you have measured those, everything else you might want to know can be worked out from them by arithmetic. This lesson introduces that list, and explains the two ideas that make measurement a science rather than a guess: a **unit**, which is the agreed yardstick the number is measured against, and an **uncertainty**, which is the honest statement of how much you can trust the number.
 
 ## What does a measurement really mean?
 

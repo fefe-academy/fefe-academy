@@ -11,8 +11,9 @@ duration: null
 cover: "A chart is a picture of data, and every chart hides something on purpose. This lesson is about reading them accurately and about what the average does and does not tell you."
 ---
 
-
 How do you turn a long list of data into something you can read? Data on its own is a list, and a list of forty numbers is almost impossible to take in, while a **chart** is the picture that makes it visible. The word chart covers several kinds of picture, each good at showing one thing, and each bad at showing others.
+
+This lesson is about how to read those pictures accurately, and about the single number that gets used more than any other to summarize a set of numbers: the average.
 
 ## What are the main types of chart?
 

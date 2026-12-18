@@ -13,6 +13,8 @@ cover: "Two sets of data can share the same average and still be nothing alike. 
 
 What distinguishes two classes with the same average? Their spread does: two classes both average 65 percent on a test, yet one had every score between 60 and 70 and the other had half of them at 95 and half at 35; their averages are identical and the classes are completely different.
 
+What distinguishes them is not the average but the **spread**. This lesson is about the three ways to measure it, and about what each one is good for.
+
 ## Why does the spread of data matter?
 
 A summary that gives you the center of a set of data and nothing else is half a summary. The spread tells you how much the individual values differ from each other, and that changes what the average means.

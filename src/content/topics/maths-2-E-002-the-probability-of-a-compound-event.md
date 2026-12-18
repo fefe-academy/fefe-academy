@@ -11,8 +11,9 @@ duration: null
 cover: "Getting a head and then a tail is one event with two parts, and combining the parts is what probability is mostly made of."
 ---
 
-
 How do you find the probability of a compound event? Roll a die twice. That is one experiment with two stages, and you can ask about the two stages separately or together. When you ask about them together, you are dealing with a **compound event**, and the arithmetic has to account for the fact that the two stages are not independent.
+
+This lesson is about the two rules that handle this, and about the binomial distribution, which is the case where the same trial is repeated.
 
 ## What are the two rules?
 

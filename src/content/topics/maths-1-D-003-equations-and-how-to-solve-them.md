@@ -11,8 +11,9 @@ duration: null
 cover: "An equation is a claim that two things are equal, and solving one means finding the values that make the claim true. Here is how to do that without guessing."
 ---
 
-
 How do you solve an equation? You find the value that makes its statement true. An expression is a rule written down. An **equation** is a claim that two expressions have the same value, and there is a symbol for that claim, the equals sign. $3x + 5 = 20$ is not a rule but a statement, and it is a statement that is true for exactly one value of $x$.
+
+Solving an equation means finding that value. The great thing about equations is that there is a systematic way to do it that never requires guessing, and this lesson is entirely about that method.
 
 ## What is the balance idea?
 

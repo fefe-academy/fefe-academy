@@ -11,8 +11,9 @@ duration: null
 cover: "A ruler with no end has numbers all the way along it, past zero and into the negative. This lesson uses one straight line to hold every kind of number you will meet."
 ---
 
-
 How do you build the number line? Put a mark on a piece of paper, call it zero, and draw a line through it. Then mark off equal steps to the right and to the left, and label them 1, 2, 3 and then minus 1, minus 2, minus 3, and you have built the most useful picture in mathematics.
+
+This lesson is about that line. It is about what happens when you allow the numbers between the integers, and how fractions and decimals are simply different ways of naming the very same places on it. By the end, adding and subtracting negative numbers will be something you do by moving along the line rather than by memorizing rules.
 
 ## What is the number line?
 

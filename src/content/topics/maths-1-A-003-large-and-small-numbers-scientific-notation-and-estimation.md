@@ -11,8 +11,9 @@ duration: null
 cover: "Some numbers are too big to write out and some are too small to see, so we learn two shortcuts: a way to write them compactly and a way to judge them roughly."
 ---
 
-
 How can we write, compare, and work with very large and very small numbers? The distance from the Earth to the Sun is about 149,600,000 kilometers. The width of a DNA molecule is about 2 nanometers. A single sheet of paper is about 0.0001 meters thick. Every one of those numbers is perfectly ordinary, and every one of them is awkward to write, compare, or work with, which is why this lesson uses scientific notation and estimation.
+
+This lesson gives you two tools for that problem. The first is scientific notation, a compact way of writing a number using powers of ten. The second is estimation, which is the habit of getting a rough answer quickly and honestly, and then deciding whether the rough answer is good enough to act on.
 
 ## Why does ordinary notation run out?
 

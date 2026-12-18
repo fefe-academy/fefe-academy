@@ -11,8 +11,9 @@ duration: null
 cover: "Numbers do not arrive in a neat pile. This lesson is about how to gather them honestly and how to arrange them so that the shape of the answer starts to show."
 ---
 
-
 What is the first job in any science, and why does it matter? Every science starts with numbers that somebody had to go and get. A thermometer reading is a number, and the number of colonies on a plate is a number, and the voltage across a component is a number. The first job is not to analyze them but to collect them properly, because no amount of clever analysis rescues a badly gathered set.
+
+This lesson is about that first job: designing the collection, keeping records honestly, and arranging the result so that patterns become visible.
 
 ## What are data and variables?
 

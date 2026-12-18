@@ -75,6 +75,8 @@ Here is one complete problem, done with every habit in turn, so that you can see
 
 The problem: "a tank holds 240 liters when it is three quarters full. How much does it hold when it is full?"
 
+This lesson is that set of habits, and it is the last lesson of the foundation level because everything in it applies to everything else.
+
 First, write down what is asked: the full capacity. Then note what is given: 240 liters at three quarters full. Then draw: a tank, three quarters shaded, labeled 240 liters. Then estimate: if three quarters is 240, then a full tank is a bit more than 240, so somewhere around 300 to 330 liters.
 
 Then find the relationship. Three quarters of the capacity is 240, so the capacity is 240 divided by three quarters.

@@ -11,8 +11,9 @@ duration: null
 cover: "Move a shape, turn it, or flip it, and there are only three ways to do it. Knowing them turns a pile of coordinates into a short calculation."
 ---
 
-
 What are the only three ways to pick up a shape and put it down somewhere else? Put a shape on a piece of paper, then pick it up and put it down again somewhere else: there are only three ways that can happen, and they are the three **rigid transformations**: you can slide it, you can turn it, or you can flip it over. Nothing else is possible, because a rigid transformation has to preserve every length and every angle.
+
+This lesson is about the three of them, about how to describe each one, and about how to work out where a point ends up.
 
 ## What are the rigid transformations?
 

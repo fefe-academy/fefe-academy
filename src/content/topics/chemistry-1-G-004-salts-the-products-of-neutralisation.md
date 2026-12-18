@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "A crystal you can build out of a metal and an acid, and what its shape tells you about it."
 ---
-What is a salt? Sodium chloride is the white stuff on your chips, and it is a compound of two charged spheres sitting next to each other in a rigid grid.
+What actually is the salt on your chips? Sodium chloride is the white stuff on your chips, and it is a compound of two charged spheres sitting next to each other in a rigid grid.
 
 This lesson is about salts: what they are, how they form, and what their
 properties tell you about their structure.
