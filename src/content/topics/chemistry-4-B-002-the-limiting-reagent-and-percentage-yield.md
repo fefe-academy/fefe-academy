@@ -18,22 +18,22 @@ exactly right.
 
 ## What limiting means
 
-**And the limiting reagent is the reactant that is totally consumed when
+**The limiting reagent is the reactant that is totally consumed when
 the chemical reaction is completed.** The amount of product formed is
 limited by this reagent, since the reaction cannot continue without it.
-And if one or more other reagents are present in excess of the quantities
+If one or more other reagents are present in excess of the quantities
 required to react with the limiting reagent, they are described as excess
 reagents, sometimes abbreviated as "xs".
 
-**And the reason this matters is that the theoretical yield is defined by
+**The reason this matters is that the theoretical yield is defined by
 the limiting reagent.** The theoretical yield is the amount of product you
 would get if the limiting reagent reacted completely and nothing was lost.
 
-**And the key idea is that you do not simply use both amounts.** You have
+**The key idea is that you do not simply use both amounts.** You have
 to work out which one runs out first, and use only that one to calculate
 the product.
 
-**And there are two standard methods, and the second one is the safer.**
+**There are two standard methods, and the second one is the safer.**
 
 **Method one is comparison of reactant amounts, and it works when there are
 only two reactants.** One reactant is chosen, and the balanced chemical
@@ -42,16 +42,16 @@ react with it. If the amount of the other reactant actually present
 exceeds the amount required, then it is in excess and the first one is
 limiting. If less, the other one is limiting.
 
-**And method two is comparison of the product amounts which can be formed
+**Method two is comparison of the product amounts which can be formed
 from each reactant.** The chemical equation is used to calculate the
 amount of one product which can be formed from each reactant in the amount
 present. The limiting reactant is the one which can form the smallest
-amount of the product considered. And this method extends to any number of
+amount of the product considered. This method extends to any number of
 reactants more easily than the first.
 
 ## Worked example: finding the limiting reagent
 
-**And here is a reaction you will meet in a lab: making copper sulfate
+**Here is a reaction you will meet in a lab: making copper sulfate
 from copper oxide and sulfuric acid.**
 
 
@@ -60,7 +60,7 @@ CuO + H_2SO_4 \rightarrow CuSO_4 + H_2O
 $$
 
 
-**And suppose you have 5.0 g of copper oxide and 2.0 g of sulfuric acid.**
+**Suppose you have 5.0 g of copper oxide and 2.0 g of sulfuric acid.**
 
 **Step one, convert everything to moles.** The molar mass of CuO is
 63.55 + 16.00 = 79.55 g/mol, and the molar mass of H₂SO₄ is
@@ -75,7 +75,7 @@ $$
 **Step two, use method two.** Work out how much CuSO₄ each reagent could
 make.
 
-**And from the copper oxide**, the ratio is 1:1, so:
+**From the copper oxide**, the ratio is 1:1, so:
 
 
 $$
@@ -83,7 +83,7 @@ n(CuSO_4) = 0.0629 \times 1 = 0.0629\ \text{mol}
 $$
 
 
-**And from the sulfuric acid**, the ratio is again 1:1, so:
+**From the sulfuric acid**, the ratio is again 1:1, so:
 
 
 $$
@@ -91,16 +91,16 @@ n(CuSO_4) = 0.0204 \times 1 = 0.0204\ \text{mol}
 $$
 
 
-**And the smaller number wins, so the sulfuric acid is the limiting
+**The smaller number wins, so the sulfuric acid is the limiting
 reagent.** And that means the copper oxide is in excess, and some of it
 will be left over at the end.
 
-**And here is the trap that catches people.** A student who uses all
+**Here is the trap that catches people.** A student who uses all
 5.0 g of copper oxide gets 0.0629 mol of CuSO₄, and that is wrong. There
 was not enough acid to react with it. The reaction stops when the acid is
 gone.
 
-**And you can check the answer the way you checked it before.** The
+**You can check the answer the way you checked it before.** The
 required mole ratio of H₂SO₄ to CuO is 1 to 1. The actual ratio present
 is $0.0204$ to $0.0629$, which is less than 1 to 1, so there is a
 shortfall of sulfuric acid. Confirmed.
@@ -115,43 +115,43 @@ m = 0.0204 \times 159.61 = 3.26\ \text{g}
 $$
 
 
-**And a check that takes two seconds: we put in 5.0 g of copper oxide and
+**A check that takes two seconds: we put in 5.0 g of copper oxide and
 2.0 g of sulfuric acid, a total of 7.0 g, and got 3.26 g of copper
-sulfate.** The rest is water and the leftover copper oxide. **And the
+sulfate.** The rest is water and the leftover copper oxide. **The
 copper came from the excess reagent**, which is why the product can weigh
 more than the limiting reagent that made it.
 
 ## The shortcut
 
-**And there is a shortcut worth knowing, and it comes straight from the
+**There is a shortcut worth knowing, and it comes straight from the
 definition.** The amount of product formed from each reagent is
 proportional to the quantity of reagent divided by its stoichiometric
 coefficient. That value is the extent of reaction required to deplete each
 reagent to zero, and the reagent that decreases to zero moles with the
 lowest extent of reaction is the limiting reagent.
 
-**And in this example it is the same arithmetic with one division
+**In this example it is the same arithmetic with one division
 removed.** For the copper oxide, $0.0629/1 = 0.0629$. For the sulfuric
-acid, $0.0204/1 = 0.0204$. And the smaller one is the limiting reagent.
+acid, $0.0204/1 = 0.0204$. The smaller one is the limiting reagent.
 
-**And that shortcut earns its keep when the coefficients are not all 1.**
+**That shortcut earns its keep when the coefficients are not all 1.**
 Take the thermite reaction, $Fe_2O_3 + 2Al \rightarrow 2Fe + Al_2O_3$,
 with 20.0 g of iron(III) oxide and 8.00 g of aluminum. The molar mass of
 Fe₂O₃ is 159.7 g/mol and of Al is 26.98 g/mol, so $n(Fe_2O_3) = 0.125$
 mol and $n(Al) = 0.297$ mol. Divide by the coefficients: $0.125/1 = 0.125$
-and $0.297/2 = 0.149$. **And 0.125 is smaller, so the iron(III) oxide is
+and $0.297/2 = 0.149$. **0.125 is smaller, so the iron(III) oxide is
 limiting**, which agrees with the calculation by product amounts: the oxide
 gives 0.125 × 2 = 0.250 mol of iron while the aluminum would give
 $0.297 \times 2/2 = 0.297$ mol.
 
 ## Percentage yield
 
-**And the limiting reagent gives you the theoretical yield, and real
+**The limiting reagent gives you the theoretical yield, and real
 chemistry does not deliver the theoretical yield.** Reactions are
 incomplete, some product is lost during isolation, and side reactions
 consume reagents.
 
-**And the percent yield is a comparison between the actual yield, which is
+**The percent yield is a comparison between the actual yield, which is
 the weight of the intended product of a chemical reaction in a laboratory
 setting, and the theoretical yield, which is the measurement of pure
 intended isolated product based on the chemical equation of a flawless
@@ -163,7 +163,7 @@ $$
 $$
 
 
-**And in the copper sulfate example, suppose you isolated 2.90 g of dry
+**In the copper sulfate example, suppose you isolated 2.90 g of dry
 CuSO₄ rather than the 3.26 g the equation predicts.** The percent yield is:
 
 
@@ -172,13 +172,13 @@ $$
 $$
 
 
-**And the textbook benchmarks are worth knowing.** Yields close to 100% are
+**The textbook benchmarks are worth knowing.** Yields close to 100% are
 called quantitative, above 90% excellent, above 80% very good, and
 anything below 50% low.
 
-**And there is a third quantity that gets confused with both yield and
+**There is a third quantity that gets confused with both yield and
 conversion.** Conversion is how much of a reactant has reacted. Yield is
-how much of the desired product was formed. And selectivity is how much
+how much of the desired product was formed. Selectivity is how much
 desired product was formed in ratio to the undesired product.
 
 ## Your turn

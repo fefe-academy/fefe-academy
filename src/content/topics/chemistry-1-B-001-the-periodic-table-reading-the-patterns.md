@@ -25,7 +25,7 @@ into rows ("periods") and columns ("groups").**
 **Elements in the same group tend to show similar chemical
 characteristics.**
 
-And the law it depicts: **when the elements are arranged in order of their
+The law it depicts: **when the elements are arranged in order of their
 atomic numbers, an approximate recurrence of their properties is
 evident.**
 
@@ -50,7 +50,7 @@ coincidence of layout.
 
 ## The three trends that explain almost everything
 
-And here is the part worth learning properly, because three trends
+Here is the part worth learning properly, because three trends
 between them explain the bonding of nearly every compound you will meet.
 
 **Atomic radius.** It **decreases across a period** and **increases down
@@ -76,7 +76,7 @@ group**, again following the radius.
 given chemical element to attract shared electrons (or electron density)
 when forming a chemical bond.**
 
-And it is determined by **both the nuclear charge and the distance at
+It is determined by **both the nuclear charge and the distance at
 which the valence electrons reside from the charged nucleus.** The more
 protons an atom has, the more pull it has on the electrons; the more
 electrons it has, the further out the valence electrons are, so they feel
@@ -109,7 +109,7 @@ methods show the same periodic trends.**
 dimensionless quantity on a relative scale running from **0.79 to 3.98,
 with hydrogen at 2.20.**
 
-And when other methods are used, it is conventional to quote the results
+When other methods are used, it is conventional to quote the results
 on a scale covering the same range — **electronegativity in Pauling
 units.**
 
@@ -131,7 +131,7 @@ Here are the values you will use most:
 
 ## What the trends tell you
 
-And now the payoff, which is that the table predicts the bonding.
+Now the payoff, which is that the table predicts the bonding.
 
 **A bond between two elements with a small electronegativity difference is
 covalent** — the electrons are shared more or less evenly.
@@ -139,19 +139,19 @@ covalent** — the electrons are shared more or less evenly.
 **A bond between two elements with a large difference is ionic** — the
 electrons are transferred.
 
-**And the difference between the two electronegativities, plotted against
+**The difference between the two electronegativities, plotted against
 the bond energy, is the basis of Pauling's scale.** That is where the
 numbers came from in the first place.
 
 ## The difference, and what it decides
 
-And the difference in electronegativity is what the scale is built on:
+The difference in electronegativity is what the scale is built on:
 
 $$
 \Delta\chi = \chi_A - \chi_B
 $$
 
-And a chemist has sodium sulfide and carbon monoxide on the bench, and
+A chemist has sodium sulfide and carbon monoxide on the bench, and
 wants to know which bond is the more ionic.
 
 *Step one, find the question:* the electronegativity difference for the
@@ -162,20 +162,20 @@ and carbon is 2.55.
 
 *Step three, the equation:* $\Delta\chi = \chi_A - \chi_B$.
 
-*Step four, the arithmetic:* and for Na–S, $2.58 - 0.93 = 1.65$. And for
+*Step four, the arithmetic:* and for Na–S, $2.58 - 0.93 = 1.65$. For
 C–O, $3.44 - 2.55 = 0.89$.
 
 *Step five, the check:* and 1.65 is about 1.85 times 0.89, so the Na–S
-bond is the more ionic. And the largest difference on the table is 3.19,
+bond is the more ionic. The largest difference on the table is 3.19,
 for cesium fluoride, so 1.65 sits mid-scale.
 
 ## What the number cannot tell you
 
-And the difference is a rough guide and nothing more. And it says nothing
+The difference is a rough guide and nothing more. It says nothing
 about the bond energy, and nothing about how the compound behaves in
 water.
 
-And the mistake people make is treating the difference as a switch. And
+The mistake people make is treating the difference as a switch. 
 1.7 is often quoted as the ionic threshold, and Na–S at 1.65 sits just
 under it, and yet sodium sulfide conducts when melted.
 

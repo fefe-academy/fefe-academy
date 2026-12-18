@@ -19,13 +19,13 @@ straight-line graph.
 
 ## The equation
 
-**And in physical chemistry, the Arrhenius equation is a formula for the
+**In physical chemistry, the Arrhenius equation is a formula for the
 temperature dependence of reaction rates.** In 1889, while working with
 Wilhelm Ostwald at Leipzig University, Svante Arrhenius proposed the
 equation on the basis of the work of Dutch chemist Jacobus Henricus van
 't Hoff.
 
-**And the equation describes the exponential dependence of the rate constant
+**The equation describes the exponential dependence of the rate constant
 of a chemical reaction on the absolute temperature:**
 
 
@@ -34,7 +34,7 @@ k = A e^{-E_a/RT} = A\exp\left(-\frac{E_a}{RT}\right)
 $$
 
 
-**And every piece of it means something.**
+**Every piece of it means something.**
 
 - **$k$ is the rate constant, the frequency of collisions resulting in a
   reaction.**
@@ -44,24 +44,24 @@ $$
 - **$E_a$ is the molar activation energy for the reaction.**
 - **$R$ is the universal gas constant, 8.314 J mol⁻¹ K⁻¹.**
 
-**And the $A$ factor is worth understanding, because it is the collision
+**The $A$ factor is worth understanding, because it is the collision
 count.** Most simply, $k$ is the number of collisions that result in a
 reaction per second, $A$ is the number of collisions occurring with the
 proper orientation to react, and $\exp(-E_a/RT)$ is the probability that
 any given collision will result in a reaction.
 
-**And the temperature dependence arises because a greater fraction of
+**The temperature dependence arises because a greater fraction of
 molecular collisions have sufficient energy to exceed the activation
 barrier as temperature increases.**
 
-**And the practical consequence is the rule every chemist quotes.** With
+**The practical consequence is the rule every chemist quotes.** With
 this equation it can be roughly estimated that the rate of reaction
 increases by a factor of about 2 to 3 for every 10 °C rise in temperature,
 for common values of activation energy.
 
 ## The straight line
 
-**And taking the natural logarithm of the Arrhenius equation turns the
+**Taking the natural logarithm of the Arrhenius equation turns the
 exponential into a line, and that is where the practical value is:**
 
 
@@ -70,20 +70,20 @@ $$
 $$
 
 
-**And so a plot of $\ln k$ against $1/T$ is a straight line, with a slope
+**A plot of $\ln k$ against $1/T$ is a straight line, with a slope
 of $-E_a/R$ and an intercept of $\ln A$.** And two rate constants at two
 temperatures give you the activation energy without any plotting at all.
 
-**And that is the two-point method, and it is the calculation worth
+**That is the two-point method, and it is the calculation worth
 having.**
 
 ## Worked calculation: the two-point method
 
-**And here is a real pair of numbers.** For the decomposition of hydrogen
+**Here is a real pair of numbers.** For the decomposition of hydrogen
 peroxide in solution, the rate constant is $1.6 \times 10^{-3}\ \text{s}^{-1}$
 at 300 K and $5.6 \times 10^{-3}\ \text{s}^{-1}$ at 320 K.
 
-**And the two-point form of the Arrhenius equation comes from subtracting
+**The two-point form of the Arrhenius equation comes from subtracting
 the two logarithmic equations:**
 
 
@@ -116,7 +116,7 @@ $$
 $$
 
 
-**And their difference is:**
+**Their difference is:**
 
 
 $$
@@ -138,11 +138,11 @@ E_a = \frac{10.42}{2.0833 \times 10^{-4}} = 5.00 \times 10^4\ \text{J mol}^{-1} 
 $$
 
 
-**And that is the activation energy of the reaction, and it is a sensible
+**That is the activation energy of the reaction, and it is a sensible
 number.** Typical activation energies for ordinary chemical reactions run
 from about 20 to 200 kJ/mol.
 
-**And now the prediction, which is where the equation earns its keep.**
+**Now the prediction, which is where the equation earns its keep.**
 What is the rate constant at 340 K?
 
 
@@ -163,20 +163,20 @@ k_3 = 5.6 \times 10^{-3} \times e^{1.105} = 5.6 \times 10^{-3} \times 3.02 = 1.6
 $$
 
 
-**And so the rate constant roughly triples over those 20 K, and that is the
+**The rate constant roughly triples over those 20 K, and that is the
 factor of 2 to 3 per 10 °C rule showing up in the numbers.**
 
-**And now the energetic picture.** A reaction happens in steps, and
+**Now the energetic picture.** A reaction happens in steps, and
 each step has its own barrier. The slowest step is the rate-determining
 one, and the energy you must put in to get over that barrier is the
 activation energy.
 
-**And in general, chemical reactions occur faster in the presence of a
+**In general, chemical reactions occur faster in the presence of a
 catalyst because the catalyst provides an alternative reaction mechanism,
 reaction pathway having a lower activation energy than the noncatalyzed
 mechanism.** And in catalyzed mechanisms, the catalyst is regenerated.
 
-**And the mechanism matters, and here is a worked example.** The reaction
+**The mechanism matters, and here is a worked example.** The reaction
 $2SO_2 + O_2 \rightarrow 2SO_3$ can be catalyzed by adding nitric oxide,
 and it happens in two steps:
 
@@ -191,26 +191,26 @@ NO_2 + SO_2 \rightarrow NO + SO_3 \quad \text{(fast)}
 $$
 
 
-**And the overall rate is the rate of the slow step, $v = 2k_1[NO]^2[O_2]$.**
-And the rate law contains the concentration of the catalyst, which is a
+**The overall rate is the rate of the slow step, $v = 2k_1[NO]^2[O_2]$.**
+The rate law contains the concentration of the catalyst, which is a
 clue that the catalyst is involved in the slow step.
 
-**And a catalyst does one more thing that matters.** Catalysts enable
+**A catalyst does one more thing that matters.** Catalysts enable
 pathways that differ from those of uncatalyzed reactions, and these
 pathways have lower activation energy. Consequently, more molecular
-collisions have the energy needed to reach the transition state. And
+collisions have the energy needed to reach the transition state. 
 crucially: **catalysts do not change the extent of a reaction.** They have
 no effect on the position of equilibrium. They get the reaction to
 equilibrium faster, and nothing more.
 
-**And the everyday examples are worth knowing.** Heterogeneous catalysis
+**The everyday examples are worth knowing.** Heterogeneous catalysis
 puts the reaction on a surface, as when hydrogen and oxygen react on a
 metal catalyst, and the catalytic converter in a car works on this
 principle, with platinum and palladium surfaces providing alternate
 pathways with lower barriers for the oxidation of carbon monoxide and
 nitrogen oxides.
 
-**And enzymes are the other great family.** They are biological
+**Enzymes are the other great family.** They are biological
 catalysts, enormously selective, and they work by stabilizing the
 transition state, which is the same thing as lowering the barrier.
 

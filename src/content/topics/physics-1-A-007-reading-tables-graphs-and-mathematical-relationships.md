@@ -13,7 +13,7 @@ cover: "How to read a table, choose sensible axes, and get a rate off the gradie
 ---
 Here are some measurements of a walk. The time it took, and how far you
 got. Now watch. As each number moves into position, this table turns
-into a picture. And the picture tells you something the table on its own
+into a picture. The picture tells you something the table on its own
 never could.
 
 That is the whole trick. A graph is not decoration. It is the table,
@@ -21,17 +21,17 @@ rearranged so that a pattern you could not see becomes impossible to miss.
 
 ## Reading a table
 
-A table is information arranged in rows and columns. And before you use
+A table is information arranged in rows and columns. Before you use
 one, you have to find two things: what each column measures, and what
 unit it is in.
 
 Look at the headings. Time, seconds. Distance, meters. Those headings
 are the key to the table. Without them the numbers are just numbers.
 
-And the units have to be there. Ten and a half what? Ten and a half
+The units have to be there. Ten and a half what? Ten and a half
 seconds is a completely different walk from ten and a half meters.
 
-And here is the classic trap. A table measured in meters, and a formula
+Here is the classic trap. A table measured in meters, and a formula
 that wants centimeters. Mix those up and your answer is wrong by a factor
 of a hundred. Convert before you calculate, not after.
 
@@ -41,7 +41,7 @@ Two axes, one for each quantity. The horizontal axis is usually the thing
 you measured as you went along — time. The vertical axis is what you
 measured.
 
-And the scales have to suit the data. If your times run from zero to ten
+The scales have to suit the data. If your times run from zero to ten
 seconds, do not draw the axis from zero to ten thousand. Make the data
 fill the graph, so you can actually see it.
 
@@ -49,7 +49,7 @@ Plot each point. One point for each measurement. Then draw the best-fit
 line: the straight line that runs closest to all of them, because your
 measurements always have a bit of wobble in them.
 
-And notice where the line starts. At zero seconds, the distance is zero.
+Notice where the line starts. At zero seconds, the distance is zero.
 This line goes through the origin, and that turns out to mean something
 very specific.
 
@@ -69,7 +69,7 @@ $$
 $$
 
 
-And here is the important bit. **A gradient only means something if you
+Here is the important bit. **A gradient only means something if you
 say what the axes are.** Distance per time is a speed. Distance per
 distance is nothing at all. Always say what your gradient is.
 
@@ -84,7 +84,7 @@ Twice the time, twice the distance. Three times the time, three times the
 distance. That is direct proportion, and the speed is the constant that
 links them.
 
-And that gives you a test you can run on any data set. Calculate $y/x$
+That gives you a test you can run on any data set. Calculate $y/x$
 for a couple of points. If the answers come out the same, it is directly
 proportional. If they do not, it is not.
 
@@ -97,7 +97,7 @@ proportional to $1/x$.
 Here is one from real life. You have to cover a hundred kilometers. At
 fifty kilometers an hour it takes two hours. At a hundred kilometers an
 hour it takes one hour. At twenty-five, it takes four hours. Double the
-speed, and the time halves. And speed times time is always the same: a
+speed, and the time halves. Speed times time is always the same: a
 hundred.
 
 
@@ -109,8 +109,8 @@ $$
 On a graph, inverse proportion is a curve, not a straight line. It comes
 down steeply, then flattens off.
 
-And you can spot it from the table as well. Double one column and the
-other one halves. But the product of the two columns never changes.
+You can spot it from the table as well. Double one column and the
+other one halves. The product of the two columns never changes.
 
 ## Three mistakes to catch
 
@@ -142,24 +142,24 @@ $$
 
 
 Five meters per second is about eighteen kilometers per hour. That is a
-fast sprint, and a six-second thirty-meter sprint is a good one. So the
+fast sprint, and a six-second thirty-meter sprint is a good one. The
 answer feels right, and you got it from the shape of the data.
 
 ## Your turn
 
-**What is the gradient of a graph?** The change in the quantity on the vertical axis per unit of the quantity on the horizontal one. And it is the slope of the line, and it is a rate, which means it tells you how fast something is changing rather than how big it is.
+**What is the gradient of a graph?** The change in the quantity on the vertical axis per unit of the quantity on the horizontal one. It is the slope of the line, and it is a rate, which means it tells you how fast something is changing rather than how big it is.
 
-**What does a straight line through the origin tell you?** That the two quantities are in direct proportion: one is a fixed multiple of the other however far along the line you go. And that is why the gradient of such a line is the constant of proportionality.
+**What does a straight line through the origin tell you?** That the two quantities are in direct proportion: one is a fixed multiple of the other however far along the line you go. That is why the gradient of such a line is the constant of proportionality.
 
-**What does a curve that falls away like one over x tell you?** That the two quantities are in inverse proportion, and the test is that their product stays the same. And a graph of one against the other looks like a falling hyperbola rather than a straight line.
+**What does a curve that falls away like one over x tell you?** That the two quantities are in inverse proportion, and the test is that their product stays the same. A graph of one against the other looks like a falling hyperbola rather than a straight line.
 
-**Why does a steeper graph not necessarily mean a bigger quantity?** Because the steepness is the rate of change and not the value. And a steep rise from a low start can finish below a gentle one, and what the graph tells you at a point is the value there and the slope there, and those are two different things.
+**Why does a steeper graph not necessarily mean a bigger quantity?** Because the steepness is the rate of change and not the value. A steep rise from a low start can finish below a gentle one, and what the graph tells you at a point is the value there and the slope there, and those are two different things.
 
-**How do you find a gradient off a graph?** Take two points on the line and divide the change in the vertical quantity by the change in the horizontal one. And read the axes carefully first, because a graph with distance in seconds on the bottom and speed in meters per second on the side is a different kind of graph from the one you imagine.
+**How do you find a gradient off a graph?** Take two points on the line and divide the change in the vertical quantity by the change in the horizontal one. Read the axes carefully first, because a graph with distance in seconds on the bottom and speed in meters per second on the side is a different kind of graph from the one you imagine.
 
 ## What to take away
 
 Always find the headings and the units in a table. Choose axes that make
 your data fill the graph. The gradient is rise over run, and it only
-means something when you say what the axes are. And a straight line
+means something when you say what the axes are. A straight line
 through the origin is direct proportion; a curve is inverse proportion.

@@ -36,7 +36,7 @@ lost them into a shared sea — which is why metals are actually a lattice
 of positive ions in a cloud of electrons, not atoms.
 
 When you connect a battery, the electric field pushes the free electrons
-along. And because they are in a shared cloud, they can move through the
+along. Because they are in a shared cloud, they can move through the
 whole length of the metal.
 
 **Copper, silver and gold** are the best conductors. Copper is used for
@@ -44,7 +44,7 @@ wiring because it is nearly as good as silver and a great deal cheaper.
 Aluminum is used for overhead power lines for the same reason: it is
 light, and the weight of the cable matters over long spans.
 
-And **why are metals good at carrying heat too?** The same free electrons
+**Why are metals good at carrying heat too?** The same free electrons
 carry thermal energy. That is why a metal spoon heats up and a wooden one
 does not, and why a metal pot spreads a flame around its base.
 
@@ -54,29 +54,29 @@ Insulators have no free electrons.
 
 **Rubber, plastic, glass, ceramics, dry wood, fabrics** — all insulators.
 
-And here is the interesting bit: **insulators are not just poor
+Here is the interesting bit: **insulators are not just poor
 conductors, they are good at one specific thing.** They resist the
 movement of charge. That is exactly what you want from the sheath on a
 cable, from the plastic around a plug, and from the glass of a bulb.
 
 **Dry wood and damp wood are different.** Wood is an insulator because
-the electrons are bound to the molecules. But wood is porous, and water
-dissolves into it. And water — with dissolved salts — conducts. So damp
+the electrons are bound to the molecules. Wood is porous, and water
+dissolves into it. Water — with dissolved salts — conducts. Damp
 wood conducts, and that is why the wooden handle of a hammer is a
 disaster rather than a safety feature.
 
 ## Semiconductors
 
-And then there is the class that made the modern world.
+Then there is the class that made the modern world.
 
 **A semiconductor conducts a little, and more importantly its
 conductivity can be controlled.**
 
-Pure silicon is a poor conductor. But add a tiny, carefully controlled
+Pure silicon is a poor conductor. Add a tiny, carefully controlled
 amount of another material — **doping** it — and its conductivity changes
 enormously.
 
-That is the whole basis of the transistor. And the transistor is the basis
+That is the whole basis of the transistor. The transistor is the basis
 of essentially every electronic device ever made.
 
 Why it works: in a pure semiconductor, the electrons are bound to their
@@ -86,7 +86,7 @@ number of electrons and you create charge carriers that can move.
 **N-type** semiconductors have an extra free electron. **P-type** have
 a missing one — a "hole" that behaves like a positive charge carrier.
 
-And putting the two together makes the **p-n junction**, which is the
+Putting the two together makes the **p-n junction**, which is the
 heart of every diode, every transistor, and every integrated circuit.
 
 A diode is the simplest example of a non-ohmic component. It lets current
@@ -95,11 +95,11 @@ what it is for.
 
 ## Where the boundary sits
 
-And here is the practical part, because in real life "conductor" and
+Here is the practical part, because in real life "conductor" and
 "insulator" are not clean categories.
 
-**Liquids.** Pure water is a poor conductor. But ordinary water is not
-pure — it has dissolved salts and minerals in it. And salt water
+**Liquids.** Pure water is a poor conductor. Ordinary water is not
+pure — it has dissolved salts and minerals in it. Salt water
 conducts well, because the salt separates into **ions** that are free to
 move.
 
@@ -111,22 +111,22 @@ good conductor, and your body is mostly water.
 how a defibrillator works — both send current through you, and both
 depend on you being conductive enough for the current to arrive.
 
-**Air** normally does not conduct. But when the field is strong enough,
+**Air** normally does not conduct. When the field is strong enough,
 the molecules in the air ionize and it becomes a conductor — and that is
-a spark. And that is lightning. The same threshold is what a lightning
+a spark. That is lightning. The same threshold is what a lightning
 rod is designed to reach deliberately, and bleed off.
 
 ## The number that replaces the two categories
 
-And the boundary is not a line, and the useful thing is a number for how well
+The boundary is not a line, and the useful thing is a number for how well
 a material conducts.
 
 $$
 R = \frac{\rho L}{A}
 $$
 
-And $\rho$ is the resistivity in ohm-meters, with $L$ the length in meters
-and $A$ the cross-section in square meters. And copper is about
+$\rho$ is the resistivity in ohm-meters, with $L$ the length in meters
+and $A$ the cross-section in square meters. Copper is about
 $1.7 \times 10^{-8}$ ohm-meters and glass about $10^{12}$, which is roughly
 twenty orders of magnitude apart, and that gap is why the two categories feel
 like a line.
@@ -148,41 +148,41 @@ is the loss that decides how thick a cable has to be.
 
 ## How fast the electrons actually move
 
-And the drift speed is the number that surprises people, and it comes from
+The drift speed is the number that surprises people, and it comes from
 counting the electrons.
 
 $$
 v = \frac{I}{nAq}
 $$
 
-And $n$ is the number of free electrons per cubic meter, which for copper is
-about $8.5 \times 10^{28}$. And a current of 5.0 amps in a wire of
+$n$ is the number of free electrons per cubic meter, which for copper is
+about $8.5 \times 10^{28}$. A current of 5.0 amps in a wire of
 cross-section 1.5 mm² gives
 
 $$
 v = \frac{5.0}{8.5 \times 10^{28} \times 1.5 \times 10^{-6} \times 1.6 \times 10^{-19}} = 2.45 \times 10^{-4} \ \text{m/s}
 $$
 
-And that is about a quarter of a millimeter per second, so an electron needs
-about 68 minutes to travel a meter. And a lamp still lights at once, because
+That is about a quarter of a millimeter per second, so an electron needs
+about 68 minutes to travel a meter. A lamp still lights at once, because
 the field reaches the whole wire.
 
 ## Your turn
 
-**Where does the rule about conductors come from?** Straight back to the atomic model. And a metal has electrons that are not tied to any particular atom, so they can move right through the material, and that is the whole reason it conducts.
+**Where does the rule about conductors come from?** Straight back to the atomic model. A metal has electrons that are not tied to any particular atom, so they can move right through the material, and that is the whole reason it conducts.
 
-**Why do metals conduct well?** Because they have free electrons that can move through the lattice. And there are an enormous number of them, so the same current can be carried by a very small drift speed.
+**Why do metals conduct well?** Because they have free electrons that can move through the lattice. There are an enormous number of them, so the same current can be carried by a very small drift speed.
 
-**Why do insulators not conduct?** Because they have no free electrons. And all of theirs are tied up in chemical bonds, so there is nothing free to carry the charge across.
+**Why do insulators not conduct?** Because they have no free electrons. All of theirs are tied up in chemical bonds, so there is nothing free to carry the charge across.
 
-**What are semiconductors, and why did they change the world?** A class that conducts a little, and much more when you add impurities or heat them. And that switchability is what let a whole computer be built out of them.
+**What are semiconductors, and why did they change the world?** A class that conducts a little, and much more when you add impurities or heat them. That switchability is what let a whole computer be built out of them.
 
-**Where does the boundary between conductor and insulator really sit?** Not cleanly. And in real life a material can sit anywhere between the two, and what matters is how well it conducts, not which side of the line it is on.
+**Where does the boundary between conductor and insulator really sit?** Not cleanly. In real life a material can sit anywhere between the two, and what matters is how well it conducts, not which side of the line it is on.
 
 ## What to take away
 
 Conductors have delocalized electrons and insulators have none.
 Semiconductors can be doped to control their conductivity, and that is
-what every transistor is. And in practice the boundary is not clean:
+what every transistor is. In practice the boundary is not clean:
 water conducts because of its dissolved salts, and air conducts once the
 field is strong enough to ionize it.

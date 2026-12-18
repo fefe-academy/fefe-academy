@@ -11,7 +11,7 @@ duration: null
 cover: "Fossil fuels, the renewables that do not run out, and what each one costs the environment."
 ---
 About eighty per cent of the world's energy still comes from burning
-something. Coal, oil, gas. And the physics of that is a problem with
+something. Coal, oil, gas. The physics of that is a problem with
 three separate parts: the carbon dioxide, the heat, and the fact that the
 fuel is finite.
 
@@ -27,7 +27,7 @@ Plants grew. They took carbon dioxide out of the air and, using sunlight,
 built sugars, then wood, then coal. Buried and compressed over
 geological time, that became coal. The same for oil and gas.
 
-So a tonne of coal is a store of sunlight that fell on plants
+A tonne of coal is a store of sunlight that fell on plants
 three hundred million years ago, and it is a store of sunlight with an
 astonishingly high energy density — a great deal of energy in a small
 volume, and it can be shipped anywhere.
@@ -50,7 +50,7 @@ problem that gets the most attention, and it is a physics problem —
 energy balance — before it is a political one.
 
 **Heat.** Every power station throws away more energy as heat than it
-delivers as electricity. A coal plant is roughly 40% efficient. And
+delivers as electricity. A coal plant is roughly 40% efficient. 
 every joule of that waste heat ends up in the atmosphere or the water.
 
 **Finite supply.** There is a set amount. Coal, oil and gas each have
@@ -64,7 +64,7 @@ is why the practical efficiency limit is much higher than for thermal
 generation. Solar panels also degrade — about half a percent a year —
 and they generate nothing at night, which is why storage matters.
 
-**Wind.** A turbine extracts energy from moving air. And there is a
+**Wind.** A turbine extracts energy from moving air. There is a
 limit: you cannot capture more than about 59% of the wind's energy, known
 as the **Betz limit**, because the air has to keep moving past the
 blades to get through. Wind also has a **cut-in speed** (below which
@@ -94,24 +94,24 @@ Here is the difficulty that stops renewable energy from simply taking
 over, and it is worth being honest about.
 
 The Sun shines. The wind blows. Neither cares what time it is or what
-the electricity demand is. But people need power at eight in the evening
+the electricity demand is. People need power at eight in the evening
 in December, when the sun has set and the wind may be still.
 
-So a grid running mostly on renewables needs **storage**, and it needs a
+A grid running mostly on renewables needs **storage**, and it needs a
 lot of it. The options are pumped hydro — pumping water uphill when
 there is surplus and releasing it through turbines when there is
 demand — grid-scale batteries, hydrogen made by electrolysis and used in
 fuel cells or turbines, or simply curtailment: generating and then
 throwing it away, which is wasteful but cheap.
 
-And the transition also depends on the grid itself, because it was built
+The transition also depends on the grid itself, because it was built
 for a system where a small number of large power stations generated
 predictably and sent the power in one direction. A grid with millions
 of small generators needs a different kind of network.
 
 ## Efficiency is the other half
 
-And this is the part that often gets lost in the argument, because it is
+This is the part that often gets lost in the argument, because it is
 not about where the energy comes from at all.
 
 **It is often cheaper and faster to use less energy than to generate
@@ -126,21 +126,21 @@ Any one of them alone is not enough.
 
 ## Your turn
 
-**Why did the fossil fuels win?** There is a reason, and it is not sentiment. And they were dense, portable and had far more energy per unit mass than anything else that could be dug out of the ground, and for a long time that mattered more than what happened when you burned them.
+**Why did the fossil fuels win?** There is a reason, and it is not sentiment. They were dense, portable and had far more energy per unit mass than anything else that could be dug out of the ground, and for a long time that mattered more than what happened when you burned them.
 
-**Why is carbon dioxide a problem?** Because burning fossil fuels releases it, and it is a greenhouse gas. And it traps heat that would otherwise have escaped, and that is the mechanism behind the warming.
+**Why is carbon dioxide a problem?** Because burning fossil fuels releases it, and it is a greenhouse gas. It traps heat that would otherwise have escaped, and that is the mechanism behind the warming.
 
-**How does solar energy become electricity?** Directly: photons hit a photovoltaic cell and are turned into electricity. And there is no moving part and no fuel burned, and that is the attraction of it.
+**How does solar energy become electricity?** Directly: photons hit a photovoltaic cell and are turned into electricity. There is no moving part and no fuel burned, and that is the attraction of it.
 
-**What is the hard part with renewable energy?** Storage. And the sun sets and the wind does not blow, and the demand does not stop, so you either store the energy or you have to have something else ready to take over.
+**What is the hard part with renewable energy?** Storage. The sun sets and the wind does not blow, and the demand does not stop, so you either store the energy or you have to have something else ready to take over.
 
-**What is the other half of the answer, that the argument often leaves out?** Efficiency. And it is not about where the energy comes from at all: it is about getting more out of what you already burn, and that is a much larger prize than most people expect.
+**What is the other half of the answer, that the argument often leaves out?** Efficiency. It is not about where the energy comes from at all: it is about getting more out of what you already burn, and that is a much larger prize than most people expect.
 
 ## What to take away
 
 Most of the world's energy comes from stores of sunlight that took
 hundreds of millions of years to form, and burning them releases carbon
 dioxide and waste heat. The renewables — solar, wind, hydro, geothermal,
-tidal — take energy from flows that are constantly renewed. And the
+tidal — take energy from flows that are constantly renewed. The
 transition needs all three levers at once: use less, waste less, and
 generate clean.

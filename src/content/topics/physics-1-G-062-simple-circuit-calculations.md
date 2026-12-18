@@ -27,7 +27,7 @@ $$
 **Always write down which quantity you want, and which two you have.**
 Then choose the form of Ohm's law that gives you what you want.
 
-And there are two more that you will need constantly:
+There are two more that you will need constantly:
 
 $$
 P = VI \qquad P = I^2 R \qquad P = \frac{V^2}{R}
@@ -38,7 +38,7 @@ watermark on an appliance tells you its power.
 
 ## The two rules
 
-And then the rules about combinations, which are where most marks are
+Then the rules about combinations, which are where most marks are
 lost.
 
 **Series:** the current is the same everywhere, and the voltages add.
@@ -58,7 +58,7 @@ arithmetic.
 
 ## The method
 
-And here is a routine that works every time.
+Here is a routine that works every time.
 
 **Step one: draw the circuit.** Draw it properly, with the battery, every
 component, and arrows for the current. Most mistakes are caught at this
@@ -104,13 +104,13 @@ current and the power.**
 
 *Total resistance:* $6 + 6 = 12$ ohms.
 
-*Current:* $I = 12 / 12 = 1$ amp. And because it is series, that 1 amp
+*Current:* $I = 12 / 12 = 1$ amp. Because it is series, that 1 amp
 flows through each resistor.
 
-*Voltage across each:* $V = IR = 1 \times 6 = 6$ volts. And $6 + 6 = 12$,
+*Voltage across each:* $V = IR = 1 \times 6 = 6$ volts. $6 + 6 = 12$,
 which matches the supply. It fits.
 
-*Power in each:* $P = I^2 R = 1^2 \times 6 = 6$ watts. So 12 watts
+*Power in each:* $P = I^2 R = 1^2 \times 6 = 6$ watts. 12 watts
 total, which is $VI = 12 \times 1 = 12$ watts. It fits.
 
 ## Worked example three
@@ -124,10 +124,10 @@ $R = 3$ ohms.
 
 *Current:* $I = 12 / 3 = 4$ amps.
 
-*Current through each:* $I = V / R = 12 / 6 = 2$ amps. And $2 + 2 = 4$,
+*Current through each:* $I = V / R = 12 / 6 = 2$ amps. $2 + 2 = 4$,
 which matches the total. It fits.
 
-*Power in each:* $P = VI = 12 \times 2 = 24$ watts. So 48 watts total.
+*Power in each:* $P = VI = 12 \times 2 = 24$ watts. 48 watts total.
 
 **Compare that with example two.** Same components, same supply. Series
 gives 12 watts; parallel gives 48. Four times the power, because the
@@ -145,22 +145,22 @@ across the lamp.**
 
 *Voltage across the lamp:* $V = IR = 1.33 \times 12 = 16$ volts.
 
-*Voltage across the resistor:* $1.33 \times 6 = 8$ volts. And $16 + 8 =
+*Voltage across the resistor:* $1.33 \times 6 = 8$ volts. $16 + 8 =
 24$, which matches the supply. It fits.
 
-And the power in the lamp: $P = VI = 16 \times 1.33 = 21.3$ watts. So
+The power in the lamp: $P = VI = 16 \times 1.33 = 21.3$ watts. 
 it is a 24-volt-ish lamp of about 21 watts.
 
 ## The energy the circuit uses
 
-And the power equations give a rate, and one more equation turns that rate
+The power equations give a rate, and one more equation turns that rate
 into a total.
 
 $$
 E = Pt
 $$
 
-And $E$ is the energy in joules, with $P$ in watts and $t$ in seconds. And
+$E$ is the energy in joules, with $P$ in watts and $t$ in seconds. 
 the unit on an electricity bill is the kilowatt-hour, which is a kilowatt
 held for an hour, and one kilowatt-hour is 3.6 million joules.
 
@@ -172,7 +172,7 @@ uses in two hours, in joules and in kilowatt-hours.
 *Step three, the equation:* $E = Pt$.
 
 *Step four, the arithmetic:* $E = 21.3 \times 7200 = 153\,360$ J, which is
-about 153 kJ. And 21.3 W is 0.0213 kW, so the same energy is
+about 153 kJ. 21.3 W is 0.0213 kW, so the same energy is
 $0.0213 \times 2 = 0.0426$ kWh, about 0.043 kWh.
 
 *Step five, the check:* 0.0426 kWh times 3.6 million joules is 153 360 J,
@@ -180,40 +180,40 @@ which is the figure the first route gave, so the two answers agree.
 
 ## What the equations cannot tell you
 
-And every number on this page belongs to an ideal component, and a real one
-has a tolerance and a temperature. And the resistance of a metal rises as it
+Every number on this page belongs to an ideal component, and a real one
+has a tolerance and a temperature. The resistance of a metal rises as it
 heats, so a lit filament is a bigger resistor than the same filament cold,
 and that is why a lamp takes its largest current in the first instant.
 
-And the supply has the same weakness, because a battery is never exactly
+The supply has the same weakness, because a battery is never exactly
 12 volts, and what it delivers falls as it discharges and as the current
 drawn from it rises.
 
 ## The mistakes that come up most often
 
-And the two combination rules get swapped, which is easy to do because the
-two sentences sound alike. And in parallel the voltage is the same across
+The two combination rules get swapped, which is easy to do because the
+two sentences sound alike. In parallel the voltage is the same across
 every branch and the currents add, and the total resistance comes out smaller
 than the smallest branch in the group.
 
-And the other mistake is using the total current inside a single branch,
+The other mistake is using the total current inside a single branch,
 which carries only its own share of the total.
 
 ## Your turn
 
-**What are the three equations?** V equals I R, I equals V over R, and R equals V over I. And they are the same equation rearranged, and you pick the one with the unknown on its own.
+**What are the three equations?** V equals I R, I equals V over R, and R equals V over I. They are the same equation rearranged, and you pick the one with the unknown on its own.
 
-**What are the rules about combinations?** In series the resistances add. And in parallel it is the reciprocals that add, and the total is always smaller than the smallest resistance in the group.
+**What are the rules about combinations?** In series the resistances add. In parallel it is the reciprocals that add, and the total is always smaller than the smallest resistance in the group.
 
-**What is the method for solving a simple circuit calculation?** Write down which quantity you want and which two you have, pick the equation that has the unknown on its own, substitute, and check the units. And doing it the same way every time is what stops you making random sign errors.
+**What is the method for solving a simple circuit calculation?** Write down which quantity you want and which two you have, pick the equation that has the unknown on its own, substitute, and check the units. Doing it the same way every time is what stops you making random sign errors.
 
-**A 12-volt battery is connected to a single 4-ohm resistor. What is the current?** 3 amps, because I equals V over R, and 12 divided by 4 is 3. And 3 amps through 4 ohms gives back 12 volts, so the answer checks.
+**A 12-volt battery is connected to a single 4-ohm resistor. What is the current?** 3 amps, because I equals V over R, and 12 divided by 4 is 3. 3 amps through 4 ohms gives back 12 volts, so the answer checks.
 
-**A lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. And the resistances add to 18 ohms, and 24 divided by 18 is 1.333, and the lamp gets 16 volts and the resistor 8, and the same 1.33 amps runs through both.
+**A lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. The resistances add to 18 ohms, and 24 divided by 18 is 1.333, and the lamp gets 16 volts and the resistor 8, and the same 1.33 amps runs through both.
 
 ## What to take away
 
 Know Ohm's law in all three forms and the three power formulas. Decide
 series or parallel from the drawing, then use the matching rule for the
-total resistance. And always check: in series the current is the same
+total resistance. Always check: in series the current is the same
 everywhere and the voltages add to the supply.

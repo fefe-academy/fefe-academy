@@ -10,63 +10,63 @@ video: null
 duration: null
 cover: "Where all of this shows up: the forces in a sprint, in a corner, in a bike, and in a crash."
 ---
-And a cyclist leans into a corner. And a sprinter drives their arms
-forward. And a car crash is over in a fraction of a second, and a plane
+A cyclist leans into a corner. A sprinter drives their arms
+forward. A car crash is over in a fraction of a second, and a plane
 takes off.
 
-And all of these are the same three laws, and this is where they come
+All of these are the same three laws, and this is where they come
 together, applied to the things you actually do.
 
 ## The sprinter
 
-And watch a sprinter at the start of a race. And the blocks push backwards
-on the track, and the track pushes forwards on the blocks. And by the
+Watch a sprinter at the start of a race. The blocks push backwards
+on the track, and the track pushes forwards on the blocks. By the
 third law, the sprinter goes forwards.
 
-And their arms drive forward and down, driving the blocks backwards
+Their arms drive forward and down, driving the blocks backwards
 harder and pulling the body forwards over them.
 
-And then the arms come through and swing back, and now the arms are the
-thing being pushed backwards, so the body is pushed forwards. And **the
+Then the arms come through and swing back, and now the arms are the
+thing being pushed backwards, so the body is pushed forwards. **The
 arms are a propulsion system.** And they change their own momentum, and
 the body's counter-momentum moves it.
 
-And the block does the same job for the legs: a fixed point to push
-against. And without the blocks a sprinter would have nothing solid to
+The block does the same job for the legs: a fixed point to push
+against. Without the blocks a sprinter would have nothing solid to
 push against, and would run much more slowly.
 
 ## The cyclist in a corner
 
-And now a cyclist going round a bend. And the speed may stay exactly the
+Now a cyclist going round a bend. The speed may stay exactly the
 same through the corner, but the direction changes, so the velocity
 changes, so there is an acceleration.
 
-And where does that acceleration come from? **From the lean.** And the
+Where does that acceleration come from? **From the lean.** And the
 cyclist leans inwards so that the resultant of the two forces on them —
 weight down, and the road's push up — points towards the center of the
 corner.
 
-And that road push is at an angle because the cyclist is tilted, and the
+That road push is at an angle because the cyclist is tilted, and the
 tilted push is what turns them.
 
-And lean too little and the bike washes out and you go over the outside.
-And lean too much and you tip inwards. And there is one correct lean
+Lean too little and the bike washes out and you go over the outside.
+Lean too much and you tip inwards. There is one correct lean
 angle, and it depends on your speed and the radius of the corner.
 
 ### The bike itself
 
-And the bicycle is a beautiful piece of mechanics. And the chain
-transfers force from the pedals to the back wheel. And the back wheel
+The bicycle is a beautiful piece of mechanics. The chain
+transfers force from the pedals to the back wheel. The back wheel
 pushes **backwards** on the ground, and that drives the bike forwards.
 
-And without that push, the wheel would just spin. And it is the
+Without that push, the wheel would just spin. It is the
 friction between tire and road, pointing backwards, that pushes the bike
-forwards. And the third law again, and the same principle as the
+forwards. The third law again, and the same principle as the
 sprinter's blocks.
 
 ## The car
 
-And a car driving in a straight line at a steady speed on a level road
+A car driving in a straight line at a steady speed on a level road
 has four forces on it, and they balance:
 
 - Weight down
@@ -74,16 +74,16 @@ has four forces on it, and they balance:
 - The engine's drive forwards, through the tires
 - Drag and rolling resistance backwards
 
-And when the car brakes, the balance breaks. And the brakes add a force
-backwards, and the car decelerates. And **the brakes do not slow the car
+When the car brakes, the balance breaks. The brakes add a force
+backwards, and the car decelerates. **The brakes do not slow the car
 down. They make the resultant force backwards, and that resultant force is
 what changes the velocity.**
 
-And that is a subtle point. And nothing about a force directly "slows"
-anything. And forces change velocity, and a backwards force changes it
+That is a subtle point. Nothing about a force directly "slows"
+anything. Forces change velocity, and a backwards force changes it
 backwards.
 
-And the size of that force comes from the second law: a force of a given
+The size of that force comes from the second law: a force of a given
 size on a given mass gives that acceleration:
 
 $$
@@ -92,8 +92,8 @@ $$
 
 ### Worked example
 
-And a car of mass one thousand five hundred kilograms brakes from
-twenty-five meters per second to rest in four seconds. And what force do
+A car of mass one thousand five hundred kilograms brakes from
+twenty-five meters per second to rest in four seconds. What force do
 the brakes produce?
 
 *Step one, find the question:* the braking force, in newtons.
@@ -110,71 +110,71 @@ $F = 1500 \times 6.25 = 9375$ N, acting backwards.
 
 *Step five, the check:* 9375 N is about 950 kilograms of force pushing
 back on the car, which is a reasonable number for the brakes of a
-one-and-a-half-tonne car. And the minus sign matters: the force acts
+one-and-a-half-tonne car. The minus sign matters: the force acts
 backwards, because the velocity is being reduced.
 
 ## The plane
 
-And a plane takes off because of lift, a force from the air upwards,
+A plane takes off because of lift, a force from the air upwards,
 generated by the shape of the wing and the speed of the airflow.
 
-And before liftoff, that lift is less than the weight, so the resultant
-force is downwards and the plane accelerates down the runway. And once
+Before liftoff, that lift is less than the weight, so the resultant
+force is downwards and the plane accelerates down the runway. Once
 the lift exceeds the weight, the resultant is upwards and it lifts off.
 
-And the wings push air downwards, and the air pushes the wings upwards.
-And the third law, in the air.
+The wings push air downwards, and the air pushes the wings upwards.
+The third law, in the air.
 
 ## The crash
 
-And a crash is where all of this becomes clear.
+A crash is where all of this becomes clear.
 
-And your body is traveling at thirteen meters per second, and the car
-comes to a stop in a fraction of a second. And **your body does not.**
-And it keeps going, at thirteen meters per second, until the seatbelt, the
+Your body is traveling at thirteen meters per second, and the car
+comes to a stop in a fraction of a second. **Your body does not.**
+It keeps going, at thirteen meters per second, until the seatbelt, the
 airbag or the dashboard stops it.
 
-And that is a force acting on you, a large one, over a very short
-distance. And which is exactly why it hurts: the same change in velocity,
+That is a force acting on you, a large one, over a very short
+distance. Which is exactly why it hurts: the same change in velocity,
 with much less time and distance to do it in.
 
 ## Why seat belts are about time, not distance
 
-And here is the arithmetic that decides whether a seat belt is worth
-wearing, and it surprises people. And the distance a car travels while
-stopping goes as the square of the time. And halving the time to stop
+Here is the arithmetic that decides whether a seat belt is worth
+wearing, and it surprises people. The distance a car travels while
+stopping goes as the square of the time. Halving the time to stop
 quarters the distance, and doubling it quadruples it.
 
-And the extra hundredths of a second do the damage. And a body still
+The extra hundredths of a second do the damage. A body still
 moving at thirteen meters per second covers one and a half meters in an
 extra tenth of a second, and nearly three meters in an extra fifth of a
-second. And the front of a car is not three meters long. And
+second. The front of a car is not three meters long. 
 so the difference between 0.1 s and 0.2 s of extra crash time is the
 difference between a graze and a fatality.
 
-And this is why the belt does not have to stop you. And it only has to
+This is why the belt does not have to stop you. It only has to
 slow you enough that the dashboard, the airbag or the door does the rest,
 which is easier.
 
-And the same square law is why the crumple zones of a modern car are
-built to squash. And a car that crumples over half a meter gives the
-people inside it half a meter to stop in. And the car that stops your
+The same square law is why the crumple zones of a modern car are
+built to squash. A car that crumples over half a meter gives the
+people inside it half a meter to stop in. The car that stops your
 body is the car that stops it.
 
 ## Your turn
 
-**What forces act on a sprinter at the start of a race?** The runner pushes the ground backwards and the ground pushes the runner forwards, and that is friction doing the work. And there is the weight downward and the normal force upward, and those two balance.
+**What forces act on a sprinter at the start of a race?** The runner pushes the ground backwards and the ground pushes the runner forwards, and that is friction doing the work. There is the weight downward and the normal force upward, and those two balance.
 
-**What extra force acts on a cyclist going round a bend?** The sideways friction from the tires. And that friction is what turns the cyclist's direction of travel, and without it the cyclist would carry on in a straight line and leave the road.
+**What extra force acts on a cyclist going round a bend?** The sideways friction from the tires. That friction is what turns the cyclist's direction of travel, and without it the cyclist would carry on in a straight line and leave the road.
 
-**What forces act on a car moving in a straight line at a steady speed on a level road?** Weight down, the road's push up, the engine's drive forward and the resistance back. And all four balance, which is exactly why the car is not accelerating.
+**What forces act on a car moving in a straight line at a steady speed on a level road?** Weight down, the road's push up, the engine's drive forward and the resistance back. All four balance, which is exactly why the car is not accelerating.
 
-**Why does a plane take off?** Because of lift: a force from the air, upward, generated by the shape of the wing and the speed of the airflow over it. And the wing pushes the air down and the air pushes the wing up.
+**Why does a plane take off?** Because of lift: a force from the air, upward, generated by the shape of the wing and the speed of the airflow over it. The wing pushes the air down and the air pushes the wing up.
 
-**Why is a car crash dangerous, if it is the stopping that hurts?** Because of how fast the velocity changes. And the damage comes from the change in velocity and not from the speed itself, and that is why a crash at a low speed does far less harm than the same crash at twice the speed.
+**Why is a car crash dangerous, if it is the stopping that hurts?** Because of how fast the velocity changes. The damage comes from the change in velocity and not from the speed itself, and that is why a crash at a low speed does far less harm than the same crash at twice the speed.
 
 ## What to take away
 
 Sport and transport are the three laws in the wild: propelling yourself by
 pushing something else, leaning to change a direction, and balancing four
-forces to keep going. And a crash is the second law with nowhere to go.
+forces to keep going. A crash is the second law with nowhere to go.

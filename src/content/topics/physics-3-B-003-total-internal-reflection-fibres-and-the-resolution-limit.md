@@ -32,7 +32,7 @@ the boundary. Beyond the critical angle, there is no refracted ray at
 all and the light is entirely reflected back: total internal
 reflection.**
 
-**And the critical angle is fixed by the two refractive indices, through
+**The critical angle is fixed by the two refractive indices, through
 Snell's law:**
 
 
@@ -44,18 +44,18 @@ $$
 **where $n_1$ is the index of the denser medium and $n_2$ the index of
 the less dense one.**
 
-**And the numbers are worth having.** For glass into air,
+**The numbers are worth having.** For glass into air,
 $\sin\theta_c = 1/1.50 = 0.667$ and $\theta_c = 41.8°$. For water into
-air, $\theta_c = 48.8°$. **And for diamond, with a refractive index of
+air, $\theta_c = 48.8°$. **For diamond, with a refractive index of
 about 2.42, the critical angle is about 24.5°** — which is why a cut
 diamond behaves so differently from a cut glass stone.
 
-**And it is a one-way street.** Light going from air into water can
+**It is a one-way street.** Light going from air into water can
 never be trapped, because the denser medium is the other way round.
 
 ## The brilliant cut
 
-**And the first application of that is the diamond.** **The round "brilliant" cut of a diamond is designed to refract light
+**The first application of that is the diamond.** **The round "brilliant" cut of a diamond is designed to refract light
 incident on the front facets, reflect it twice by total internal
 reflection off the back facets, and transmit it out again through the
 front facets, so that the stone looks bright.** **And diamond is
@@ -63,7 +63,7 @@ especially suitable for this treatment, because its high refractive index
 and consequently small critical angle yield the desired behavior over a
 wide range of viewing angles.**
 
-**And a fiber optic cable is the same physics at enormous scale.**
+**A fiber optic cable is the same physics at enormous scale.**
 **Optical fibers typically include a core surrounded by a transparent
 cladding material with a lower index of refraction. Light is kept in the
 core by the phenomenon of total internal reflection which causes the
@@ -71,18 +71,18 @@ fiber to act as a waveguide.** The light bounces back and forth off the
 boundary between the core and the cladding, zigzagging down the fiber,
 and none of it escapes sideways.
 
-**And the engineering problem is that you cannot make the fiber
+**The engineering problem is that you cannot make the fiber
 perfectly pure.** **Charles Kao and George Hockham of the British
 company Standard Telephones and Cables were the first to promote the
 idea that the attenuation in optical fibers could be reduced below 20
 decibels per kilometer, making fibers a practical communication
 medium, in 1965.** They proposed that the light-loss was caused by
 impurities rather than by fundamental physical effects such as
-scattering. **And they were right.**
+scattering. **They were right.**
 
 ## Single mode and multi mode
 
-**And fibers come in two kinds, and the difference is about how many
+**Fibers come in two kinds, and the difference is about how many
 paths the light can take down the core.**
 
 **Fibers that support many propagation paths or transverse modes are
@@ -91,14 +91,14 @@ called single-mode fibers. Multi-mode fibers generally have a wider core
 diameter and are used for short-distance communication links. Single-mode
 fiber has a small numerical aperture.**
 
-**And the size of the acceptance cone is set by the refractive index
+**The size of the acceptance cone is set by the refractive index
 difference.** **The sine of the maximum angle from the fiber axis at
 which light may enter is the numerical aperture of the fiber.** A high
 numerical aperture lets you couple light in from a wide range of
 angles, but it increases dispersion, because rays at different angles
 take different paths and therefore different times to get to the end.
 
-**And single-mode fiber wins on distance.** **Single-mode fibers are
+**Single-mode fiber wins on distance.** **Single-mode fibers are
 used for most communication links longer than 1,050 meters**, because
 there is only one path, so there is no dispersion penalty at all.
 
@@ -122,11 +122,11 @@ $$
 wavelength of the light, and $D$ is the diameter of the lens'
 aperture.**
 
-**And the factor 1.22 is derived from a calculation of the position of
+**The factor 1.22 is derived from a calculation of the position of
 the first dark circular ring surrounding the central Airy disc of the
 diffraction pattern.** The number is more precisely 1.21966989.
 
-**And there are two things to take from this.** Bigger aperture,
+**There are two things to take from this.** Bigger aperture,
 better resolution. Shorter wavelength, better resolution.
 
 ## Worked example
@@ -154,7 +154,7 @@ $$
 $$
 
 
-**And convert to something more useful.** One radian is
+**Convert to something more useful.** One radian is
 $206\,265$ arcseconds, so:
 
 
@@ -163,10 +163,10 @@ $$
 $$
 
 
-**And check it.** That is fine enough to separate the two components of
-a double star a few light years away. **And it is worth noticing what
+**Check it.** That is fine enough to separate the two components of
+a double star a few light years away. **It is worth noticing what
 the number depends on.** Double the aperture to 16 m and the resolution
-halves to about 0.0086 arcseconds. **And move to ultraviolet, at
+halves to about 0.0086 arcseconds. **Move to ultraviolet, at
 $\lambda = 100$ nm, and the same 8 m aperture resolves to about 0.0032
 arcseconds** — five times better, from nothing more than changing the
 wavelength of the light you use.
@@ -197,7 +197,7 @@ diffraction order available at 500 nm?** $m \leq d/\lambda =
 Light traveling in a dense medium hits a boundary at a steep enough
 angle and cannot escape at all; it is entirely reflected. That is total
 internal reflection, and it is what keeps light inside a fiber and what
-makes a cut diamond bright. And the same wave physics that produced
+makes a cut diamond bright. The same wave physics that produced
 interference puts a floor under how sharply any lens can focus: the
 Rayleigh criterion, $\theta \approx 1.22\lambda/D$, which no amount of
 clever lens design can beat.

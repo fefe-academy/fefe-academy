@@ -12,7 +12,7 @@ cover: "One number says how easily an atom loses an electron, and another says h
 ---
 Ionization energy tells you how reluctant an atom is to lose an electron.
 
-And there is a second number that asks the opposite question: how willing
+There is a second number that asks the opposite question: how willing
 is this atom to pick one up? Because a reaction between two atoms is
 usually decided by which of the two is hungrier for the shared pair.
 
@@ -27,54 +27,54 @@ $$
 \mathrm{X(g) + e^- \longrightarrow X^-(g) + energy}
 $$
 
- **And the sign convention here is the thing that catches everybody out, so it is worth being precise about it.** The definition says energy *released*, and for almost every atom the attachment really does release energy, so the positive values in tables are amounts of energy given out. The formal relation is:
+ **The sign convention here is the thing that catches everybody out, so it is worth being precise about it.** The definition says energy *released*, and for almost every atom the attachment really does release energy, so the positive values in tables are amounts of energy given out. The formal relation is:
 
 
 $$
 E_{ea} = -\Delta E(\text{attach})
 $$
 
- **And so a table entry of +349 kJ/mol for chlorine means that 349 kJ/mol comes out when a chlorine atom takes an electron, and it does not mean that the attachment costs 349 kJ/mol.** A negative entry means the attachment genuinely costs energy, and those negatives are not rare: nitrogen is −7 kJ/mol, and the noble gases are all negative too, because their shells are already full.
+ **A table entry of +349 kJ/mol for chlorine means that 349 kJ/mol comes out when a chlorine atom takes an electron, and it does not mean that the attachment costs 349 kJ/mol.** A negative entry means the attachment genuinely costs energy, and those negatives are not rare: nitrogen is −7 kJ/mol, and the noble gases are all negative too, because their shells are already full.
 
-**And like ionization energy, this is a gas-phase property.** You cannot
+**Like ionization energy, this is a gas-phase property.** You cannot
 measure the electron affinity of an atom sitting in a crystal, because its
 energy levels have been changed by contact with its neighbors.
 
 ## The trend, and the exceptions worth explaining
 
-**And across the table the pattern is strong: Eea generally increases across a period,** because a smaller atom with a higher nuclear charge pulls an incoming electron in more tightly and releases more energy when it arrives.
+**Across the table the pattern is strong: Eea generally increases across a period,** because a smaller atom with a higher nuclear charge pulls an incoming electron in more tightly and releases more energy when it arrives.
 
-**And then group 18 breaks it, completely.** A noble gas has a full outer shell and no room for another electron, so attachment costs energy rather than releasing it.
+**Then group 18 breaks it, completely.** A noble gas has a full outer shell and no room for another electron, so attachment costs energy rather than releasing it.
 
-**And the exception that surprises people is that the trend does not run down the columns.** It is natural to expect electron affinity to fall as you go down a group, since the atoms get bigger. But for group 2 the values actually rise: calcium is 2 kJ/mol, strontium 5, barium 14.
+**The exception that surprises people is that the trend does not run down the columns.** It is natural to expect electron affinity to fall as you go down a group, since the atoms get bigger. For group 2 the values actually rise: calcium is 2 kJ/mol, strontium 5, barium 14.
 
-**And the reason is that these atoms are stubbornly keeping their full s subshell.** A group 2 atom has an s² configuration, and adding an electron means putting it into a higher-energy p orbital while leaving a half-filled s² shell behind. The effect grows as the atom gets bigger, because the p orbital sits further out and there is less to lose by staying as it is.
+**The reason is that these atoms are stubbornly keeping their full s subshell.** A group 2 atom has an s² configuration, and adding an electron means putting it into a higher-energy p orbital while leaving a half-filled s² shell behind. The effect grows as the atom gets bigger, because the p orbital sits further out and there is less to lose by staying as it is.
 
 ## Electronegativity: borrowing rather than taking
 
-**And electron affinity is a property of an isolated atom, but the chemistry that happens in a bond is about sharing.** Electronegativity is the word for that, and it describes how strongly an atom pulls on shared electrons.
+**Electron affinity is a property of an isolated atom, but the chemistry that happens in a bond is about sharing.** Electronegativity is the word for that, and it describes how strongly an atom pulls on shared electrons.
 
-**And the term is old.** It was introduced by Jöns Jacob Berzelius in 1811, though the concept was known before that. And an accurate scale was not developed until 1932, when Linus Pauling proposed one that depends on bond energies.
+**The term is old.** It was introduced by Jöns Jacob Berzelius in 1811, though the concept was known before that. An accurate scale was not developed until 1932, when Linus Pauling proposed one that depends on bond energies.
 
-**And electronegativity cannot be measured directly.** It has to be calculated from other atomic or molecular properties, which is why there are several scales on the market, and why you must always say which one you are using.
+**Electronegativity cannot be measured directly.** It has to be calculated from other atomic or molecular properties, which is why there are several scales on the market, and why you must always say which one you are using.
 
-**And the most common one runs from 0.79 to 3.98, with hydrogen at 2.20.**
+**The most common one runs from 0.79 to 3.98, with hydrogen at 2.20.**
 Cesium sits at the bottom of that range and fluorine at the top, and
 almost every table you meet uses it.
 
-**And it increases along a period and decreases down a group,** which
+**It increases along a period and decreases down a group,** which
 means it broadly tracks ionization energy across the table, and broadly
 runs the opposite way to electron affinity down the columns.
 
 ## Worked calculation: a Pauling difference from bond energies
 
-**And here is where the scale actually comes from, and it is a beautiful
+**Here is where the scale actually comes from, and it is a beautiful
 piece of reasoning.** Pauling noticed that the bond between two different
 atoms is stronger than the average of the bonds between like atoms, and he
 attributed the extra stability to the contribution of ionic forms of the
 bond.
 
-**And so the difference in electronegativity between two atoms is
+**The difference in electronegativity between two atoms is
 proportional to the square root of that extra energy:**
 
 
@@ -83,15 +83,15 @@ $$
 $$
 
 
-**And the factor of $(\text{eV})^{-1/2}$ is there purely to make the
+**The factor of $(\text{eV})^{-1/2}$ is there purely to make the
 answer dimensionless**, since the bond energies inside the square root are
 in electronvolts.
 
-**And the worked example is hydrogen and bromine, because all three bond
+**The worked example is hydrogen and bromine, because all three bond
 energies are known: the dissociation energies of H–Br, H–H and Br–Br are
 3.79 eV, 4.52 eV and 2.00 eV respectively.**
 
-**And the average of the two homonuclear bonds is:**
+**The average of the two homonuclear bonds is:**
 
 
 $$
@@ -99,7 +99,7 @@ $$
 $$
 
 
-**And the extra stability of the H–Br bond over that average is:**
+**The extra stability of the H–Br bond over that average is:**
 
 
 $$
@@ -107,7 +107,7 @@ $$
 $$
 
 
-**And so the electronegativity difference is:**
+**The electronegativity difference is:**
 
 
 $$
@@ -115,12 +115,12 @@ $$
 $$
 
 
-**And that is exactly the figure Pauling published for hydrogen and
+**That is exactly the figure Pauling published for hydrogen and
 bromine.** And notice what has just happened: two bond energies that you
 could measure in a calorimeter have produced a number that says how
 strongly bromine pulls on a shared pair relative to hydrogen.
 
-**And the same idea can be turned around into a bond energy estimate.**
+**The same idea can be turned around into a bond energy estimate.**
 Rearranging the same relation gives:
 
 
@@ -129,12 +129,12 @@ E_d(\text{AB}) = \frac{E_d(\text{AA}) + E_d(\text{BB})}{2} + (\chi_A - \chi_B)^2
 $$
 
 
-**And that is genuinely useful, because it means you can estimate the
+**That is genuinely useful, because it means you can estimate the
 strength of a bond you have never made from two you have.**
 
 ## Mulliken: the same idea, made absolute
 
-**And there is a second scale worth knowing, because it comes out of the
+**There is a second scale worth knowing, because it comes out of the
 two numbers this lesson is about and it needs no reference substance at
 all.**
 
@@ -148,7 +148,7 @@ $$
 $$
 
 
-**And because that is an energy in real units, it is called an absolute
+**Because that is an energy in real units, it is called an absolute
 electronegativity, and it can be converted back onto something resembling
 the Pauling scale with a linear transformation.** For energies in
 kilojoules per mole:
@@ -159,7 +159,7 @@ $$
 $$
 
 
-**And a worked example is worth doing.** For chlorine, the first
+**A worked example is worth doing.** For chlorine, the first
 ionization energy is 1256 kJ/mol and the electron affinity is 349 kJ/mol,
 so the absolute value is:
 
@@ -169,7 +169,7 @@ $$
 $$
 
 
-**And converted:**
+**Converted:**
 
 
 $$
@@ -177,11 +177,11 @@ $$
 $$
 
 
-**And that lands right next to the Pauling value of 3.16 for chlorine,
+**That lands right next to the Pauling value of 3.16 for chlorine,
 which is the reassuring part, because the two scales are built from
 completely different data.**
 
-**And it also shows the weakness of the absolute scale.** You can only compute a Mulliken electronegativity for an element whose electron affinity has been measured, and that is 72 elements rather than all of them.
+**It also shows the weakness of the absolute scale.** You can only compute a Mulliken electronegativity for an element whose electron affinity has been measured, and that is 72 elements rather than all of them.
 
 ## Your turn
 

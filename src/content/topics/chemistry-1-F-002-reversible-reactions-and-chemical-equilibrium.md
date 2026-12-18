@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "The point where the forward and backward reactions run at the same speed, and how to move it deliberately."
 ---
-Seal a flask of hydrogen and iodine. Leave it. And over the course of a
+Seal a flask of hydrogen and iodine. Leave it. Over the course of a
 few minutes, HI appears — and then stops appearing.
 
 It has not stopped. The reverse reaction is running just as fast.
@@ -24,17 +24,17 @@ control it.
 reactants to products and the conversion of products to reactants occur
 simultaneously.**
 
-And the notation shows it: the double arrow, with a half arrow pointing
+The notation shows it: the double arrow, with a half arrow pointing
 each way.
 
-**And this is distinct from a reversible process in thermodynamics**,
+**This is distinct from a reversible process in thermodynamics**,
 where "reversible" means an idealized process that can be run backwards
 with no loss. In chemistry, "reversible" is about whether the products
 can react back.
 
 ## The history
 
-And it is worth knowing, because this idea was nearly two centuries old
+It is worth knowing, because this idea was nearly two centuries old
 before it arrived.
 
 **Until then, chemical reactions were thought to always proceed in one
@@ -49,7 +49,7 @@ limestone.
 "reverse" reaction towards the formation of sodium carbonate.** He was
 right, and it is the first real insight into chemical equilibrium.
 
-**And in 1864, Peter Waage and Cato Maximilian Guldberg formulated their
+**In 1864, Peter Waage and Cato Maximilian Guldberg formulated their
 law of mass action**, which quantified Berthollet's observation.
 
 **Between 1884 and 1888, Le Chatelier and Braun formulated Le Chatelier's
@@ -63,7 +63,7 @@ equilibrium.
 are determined by the analytical concentrations of the reagents and the
 equilibrium constant, K.**
 
-And **the magnitude of the equilibrium constant depends on the Gibbs free
+**The magnitude of the equilibrium constant depends on the Gibbs free
 energy change for the reaction.**
 
 **So, when the free energy change is large — more than about 30 kJ per
@@ -80,7 +80,7 @@ literally impossible.**
 
 ## What equilibrium actually is
 
-And this is the part that people get wrong most often.
+This is the part that people get wrong most often.
 
 **Equilibrium does not mean the reaction has stopped.** It means the
 forward and backward reactions are running **at the same rate**, so the
@@ -90,13 +90,13 @@ concentrations stay constant.
 amounts just stop changing because they are being made and unmade at the
 same rate.
 
-And that is why the equilibrium constant can be reached from either
+That is why the equilibrium constant can be reached from either
 direction, and why the position is the same whichever way you approach
 it.
 
 ## Le Chatelier's principle
 
-And now the useful part.
+Now the useful part.
 
 **If a system at equilibrium is disturbed by a change in concentration,
 pressure or temperature, the position of the equilibrium shifts to
@@ -118,13 +118,13 @@ equilibrium in the **endothermic** direction — the direction that
 absorbs heat. Lowering it shifts the equilibrium in the exothermic
 direction.
 
-And **the catalyst changes nothing at all.** It speeds up both
+**The catalyst changes nothing at all.** It speeds up both
 directions equally, so the equilibrium is reached sooner and is exactly
 the same.
 
 ## The industrial application
 
-And this is where the principle earns its keep.
+This is where the principle earns its keep.
 
 **The Haber process** makes ammonia from nitrogen and hydrogen:
 
@@ -134,7 +134,7 @@ $$
 $$
 
 
-And every condition in the industrial plant is Le Chatelier's principle
+Every condition in the industrial plant is Le Chatelier's principle
 put to work.
 
 **High pressure, about 200 atmospheres.** Fewer gas molecules on the
@@ -148,7 +148,7 @@ a slower reaction. **450 °C is where the economics work out.**
 the equilibrium, it only lets you get there faster — and in a continuous
 plant, faster means more ammonia per hour through the same vessel.
 
-**And the ammonia is continuously removed.** This is the cleverest part.
+**The ammonia is continuously removed.** This is the cleverest part.
 Removing a product shifts the equilibrium towards the products, so more
 nitrogen and hydrogen convert. **The same plant, run with a slow
 ammonia removal, would reach equilibrium and stop.**

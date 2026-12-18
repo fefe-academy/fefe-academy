@@ -35,7 +35,7 @@ temperature sensor.
 
 **The cell switch and the fuse** complete the set you will meet most.
 
-And one rule that catches everyone: **a circuit diagram shows the
+One rule that catches everyone: **a circuit diagram shows the
 components, not their shape.** A resistor is a rectangle whether it is a
 little carbon one the size of a grain of rice or a big ceramic one you
 can hold in your hand.
@@ -62,7 +62,7 @@ That is the whole job. A resistor is a deliberate energy heater, and
 that is why it gets hot. The heating is not a side effect — it is the
 purpose.
 
-And resistance depends on the material, the length, the cross-section
+Resistance depends on the material, the length, the cross-section
 and the temperature. Longer wire has more resistance, thicker wire less.
 Which is why a fuse is a very thin piece of wire: it has to heat up and
 melt before the wiring does.
@@ -72,7 +72,7 @@ melt before the wiring does.
 **Converts electrical energy into light and heat.**
 
 The filament is a fine wire of tungsten in a sealed glass bulb. The
-current heats it until it glows. And it is the classic **non-ohmic**
+current heats it until it glows. It is the classic **non-ohmic**
 component: the filament's resistance rises sharply as it gets hotter, so
 the current does not rise in proportion to the voltage.
 
@@ -98,7 +98,7 @@ they carry.
 A thin piece of metal in series with the circuit. If the current gets too
 large, the fuse heats up and melts, breaking the circuit.
 
-And the important detail: **a fuse protects the wire, not the
+The important detail: **a fuse protects the wire, not the
 appliance.** A blown fuse means something drew too much current. It is a
 symptom, not a fix.
 
@@ -111,7 +111,7 @@ light-emitting semiconductor chip. It needs a **resistor in series** to
 limit the current — without one, the LED draws too much and destroys
 itself.
 
-And it is non-ohmic in a very particular way: a diode has a forward
+It is non-ohmic in a very particular way: a diode has a forward
 voltage, typically about 2 volts for a red LED, and once past it the
 current rises very steeply. That steepness is exactly why the series
 resistor is not optional.
@@ -129,7 +129,7 @@ the sensors in a modern car engine.
 
 ## Why a circuit needs a complete path
 
-And one last thing, which is the reason the first thing you learn about
+One last thing, which is the reason the first thing you learn about
 circuits is the battery.
 
 **A current needs a complete path.** If there is a gap anywhere in the
@@ -137,21 +137,21 @@ loop, no current flows at all. Ever.
 
 That is why a switch works: opening it makes the path incomplete.
 
-And it is why a circuit diagram is drawn as a **loop**. Every component
+It is why a circuit diagram is drawn as a **loop**. Every component
 has to be connected to the next, and the last one back to the first.
 
 ## What the resistance of a wire depends on
 
-And the resistance of a length of wire can be written down:
+The resistance of a length of wire can be written down:
 
 $$
 R = \rho \frac{L}{A}
 $$
 
-And $\rho$ is the resistivity of the material in ohm meters, and $L$ and
+$\rho$ is the resistivity of the material in ohm meters, and $L$ and
 $A$ are the length and the cross-sectional area.
 
-And the flex on a lamp is 2.0 m of copper with a cross-section of 1.0 mm²,
+The flex on a lamp is 2.0 m of copper with a cross-section of 1.0 mm²,
 and copper has a resistivity of $1.7 \times 10^{-8}$ ohm meters.
 
 *Step one, find the question:* the resistance of the flex, in ohms.
@@ -170,31 +170,31 @@ the flex stays cool and the lamp does the heating.
 
 ## What the formula leaves out
 
-And there is no temperature in that equation, and yet the resistance of a
-metal rises as it gets hotter. And the formula holds at one temperature only,
+There is no temperature in that equation, and yet the resistance of a
+metal rises as it gets hotter. The formula holds at one temperature only,
 which is why a filament lamp is non-ohmic.
 
 ## What the symbols cannot tell you
 
-And a symbol names a component and says nothing about its value. And a
+A symbol names a component and says nothing about its value. A
 rectangle is every resistor from a fraction of an ohm to several million
 ohms, and the value has to be written beside it.
 
 ## Your turn
 
-**Why do circuit symbols have rules at all?** So that a circuit diagram says the same thing in every country. And a symbol is a shared language, and the alternative would be drawing the actual components.
+**Why do circuit symbols have rules at all?** So that a circuit diagram says the same thing in every country. A symbol is a shared language, and the alternative would be drawing the actual components.
 
-**What does a battery or cell do?** It stores chemical energy and converts it into electrical energy. And the voltage between its terminals is the push that drives the current round the circuit.
+**What does a battery or cell do?** It stores chemical energy and converts it into electrical energy. The voltage between its terminals is the push that drives the current round the circuit.
 
-**What does a resistor do?** It opposes the flow of charge. And so it turns the push from the battery into a controlled current, and it also is where the energy that is not wanted ends up as heat.
+**What does a resistor do?** It opposes the flow of charge. It turns the push from the battery into a controlled current, and it also is where the energy that is not wanted ends up as heat.
 
-**What does a switch do?** It opens or closes the path. And that is the whole of it, and it is why the switch is the component you reach for when you want to stop a circuit doing something.
+**What does a switch do?** It opens or closes the path. That is the whole of it, and it is why the switch is the component you reach for when you want to stop a circuit doing something.
 
-**Why does a circuit need a complete path?** Because a current needs somewhere to go. And a current cannot flow round an open circuit at all, which is why the battery is the first thing you learn about.
+**Why does a circuit need a complete path?** Because a current needs somewhere to go. A current cannot flow round an open circuit at all, which is why the battery is the first thing you learn about.
 
 ## What to take away
 
 A circuit is a loop of components: a source, a path, and something to
 use the energy. Each component has one job — the battery pushes, the
 resistor resists and heats, the lamp converts to light, the switch opens
-the path, the fuse protects the wiring. And the symbols are universal.
+the path, the fuse protects the wiring. The symbols are universal.

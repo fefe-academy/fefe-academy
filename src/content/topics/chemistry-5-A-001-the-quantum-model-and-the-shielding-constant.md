@@ -16,13 +16,13 @@ The hard half is the question the configuration does not answer on its own: how 
 
 ## What the orbital is
 
-**And in quantum mechanics, an atomic orbital is a function describing the location and wave-like behavior of an electron in an atom.** And that function is not a path. It is a probability distribution, and it gives you the shape of the electron cloud and the chance of finding the electron at any distance from the nucleus.
+**In quantum mechanics, an atomic orbital is a function describing the location and wave-like behavior of an electron in an atom.** And that function is not a path. It is a probability distribution, and it gives you the shape of the electron cloud and the chance of finding the electron at any distance from the nucleus.
 
-**And for a hydrogen atom that cloud is spherical, and the whole thing reduces to a single number per energy level.** And for every other atom the picture gets complicated, because the electron in question is no longer alone in the field of the nucleus.
+**For a hydrogen atom that cloud is spherical, and the whole thing reduces to a single number per energy level.** And for every other atom the picture gets complicated, because the electron in question is no longer alone in the field of the nucleus.
 
-**And here is the complication that matters: each electron repels the others, and it repels them in a way that pushes them outward.** And so an electron never feels the full nuclear charge. The inner electrons get in the way, and the outer electron feels a smaller charge than the atomic number.
+**Here is the complication that matters: each electron repels the others, and it repels them in a way that pushes them outward.** And so an electron never feels the full nuclear charge. The inner electrons get in the way, and the outer electron feels a smaller charge than the atomic number.
 
-**And that is the whole idea behind the shielding constant.** And the equation is short:
+**That is the whole idea behind the shielding constant.** And the equation is short:
 
 
 $$
@@ -30,13 +30,13 @@ Z_{eff} = Z - S
 $$
 
 
-**And $Z$ is the atomic number, the number of protons, and $S$ is the shielding constant, the total screening contributed by every other electron in the atom.** And the difference between the two is the charge the electron in question actually responds to.
+**$Z$ is the atomic number, the number of protons, and $S$ is the shielding constant, the total screening contributed by every other electron in the atom.** And the difference between the two is the charge the electron in question actually responds to.
 
 ## Slater's rules
 
-**And in quantum chemistry, Slater's rules provide numerical values for the effective nuclear charge in a many-electron atom.** And they were published in 1930 by John C. Slater, who was trying to build simple analytic expressions for atomic orbitals.
+**In quantum chemistry, Slater's rules provide numerical values for the effective nuclear charge in a many-electron atom.** And they were published in 1930 by John C. Slater, who was trying to build simple analytic expressions for atomic orbitals.
 
-**And the rules start with a rearrangement, because the shielding is not the same for every electron in the atom.** And Slater puts the electrons into groups ordered by increasing principal quantum number $n$, and for equal $n$ by increasing azimuthal quantum number $\ell$, except that s and p orbitals are kept together:
+**The rules start with a rearrangement, because the shielding is not the same for every electron in the atom.** And Slater puts the electrons into groups ordered by increasing principal quantum number $n$, and for equal $n$ by increasing azimuthal quantum number $\ell$, except that s and p orbitals are kept together:
 
 
 $$
@@ -44,21 +44,21 @@ $$
 $$
 
 
-**And each group then contributes to the shielding constant of the electron you are interested in, and there are three rules to apply.**
+**Each group then contributes to the shielding constant of the electron you are interested in, and there are three rules to apply.**
 
 - **For an electron in an s or p group, every other electron in the same group contributes 0.35.** And the 1s group is the exception, where the other electron contributes only 0.30.
 - **For an electron in an s or p group, every electron with principal quantum number $n-1$ contributes 0.85, and every electron with $n-2$ or less contributes 1.00.**
 - **For an electron in a d or f group, every electron closer to the nucleus contributes 1.00.** And that includes electrons in the same shell with a smaller $\ell$.
 
-**And the reason for the 0.85 rule is worth understanding, because it is the most used number in the scheme.** An electron in the $n-1$ shell is close to the nucleus and screens well but not perfectly. An electron in the $n-2$ shell or further in is tucked much closer to the nucleus and screens almost completely, so it counts as a full unit.
+**The reason for the 0.85 rule is worth understanding, because it is the most used number in the scheme.** An electron in the $n-1$ shell is close to the nucleus and screens well but not perfectly. An electron in the $n-2$ shell or further in is tucked much closer to the nucleus and screens almost completely, so it counts as a full unit.
 
-**And Slater also replaces $n$ with an effective quantum number $n^*$, where $n = 1, 2, 3, 4, 5, 6$ become $n^* = 1, 2, 3, 3.7, 4.0, 4.2$.** And the replacement is always a reduction, because the real electron is not sitting in the innermost part of its shell.
+**Slater also replaces $n$ with an effective quantum number $n^*$, where $n = 1, 2, 3, 4, 5, 6$ become $n^* = 1, 2, 3, 3.7, 4.0, 4.2$.** And the replacement is always a reduction, because the real electron is not sitting in the innermost part of its shell.
 
 ## Worked calculation
 
-**And here is the iron example from Slater's own paper.** And iron has $Z = 26$ and the configuration $1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,3d^6\,4s^2$.
+**Here is the iron example from Slater's own paper.** And iron has $Z = 26$ and the configuration $1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,3d^6\,4s^2$.
 
-**And the 4s electron is the one that comes off first when iron forms $Fe^{2+}$, so it is the one to calculate.** Its group is $[4s,4p]$, which contains two electrons, so the same-group contribution is $0.35 \times 1 = 0.35$. The electrons with $n = 3$ number fourteen, being the eight in $[3s,3p]$ plus the six in $[3d]$, each contributing 0.85. The electrons with $n = 2$ or less number ten, each contributing 1.00.
+**The 4s electron is the one that comes off first when iron forms $Fe^{2+}$, so it is the one to calculate.** Its group is $[4s,4p]$, which contains two electrons, so the same-group contribution is $0.35 \times 1 = 0.35$. The electrons with $n = 3$ number fourteen, being the eight in $[3s,3p]$ plus the six in $[3d]$, each contributing 0.85. The electrons with $n = 2$ or less number ten, each contributing 1.00.
 
 
 $$
@@ -72,7 +72,7 @@ Z_{eff}(4s) = 26.00 - 22.25 = 3.75
 $$
 
 
-**And now the 3d electron, which is the one that stays behind.** Its group is $[3d]$, containing six electrons, so the same-group contribution is $0.35 \times 5 = 1.75$. Every electron closer to the nucleus contributes a full unit, and there are eighteen of them: the two in $[1s]$, the eight in $[2s,2p]$ and the eight in $[3s,3p]$.
+**Now the 3d electron, which is the one that stays behind.** Its group is $[3d]$, containing six electrons, so the same-group contribution is $0.35 \times 5 = 1.75$. Every electron closer to the nucleus contributes a full unit, and there are eighteen of them: the two in $[1s]$, the eight in $[2s,2p]$ and the eight in $[3s,3p]$.
 
 
 $$
@@ -86,9 +86,9 @@ Z_{eff}(3d) = 26.00 - 19.75 = 6.25
 $$
 
 
-**And the difference between those two numbers is the whole reason iron behaves the way it does.** And the 3d electron feels 6.25 units of charge while the 4s electron feels 3.75, so the 3d electron is held much more tightly and stays in the ion.
+**The difference between those two numbers is the whole reason iron behaves the way it does.** And the 3d electron feels 6.25 units of charge while the 4s electron feels 3.75, so the 3d electron is held much more tightly and stays in the ion.
 
-**And the remaining electrons of iron, for completeness:**
+**The remaining electrons of iron, for completeness:**
 
 
 $$
@@ -108,13 +108,13 @@ Z_{eff}(1s) = 26.00 - (0.30 \times 1) = 25.70
 $$
 
 
-**And the trend in those numbers is the one you would hope for.** And the 1s electron feels almost the whole nuclear charge, because nothing is inside it. And the 4s electron, out at the edge of the atom, feels the least.
+**The trend in those numbers is the one you would hope for.** And the 1s electron feels almost the whole nuclear charge, because nothing is inside it. The 4s electron, out at the edge of the atom, feels the least.
 
 ## Where the model stops
 
-**And Slater's rules are not the quantum mechanics.** And they assume the outer electron sees a spherically averaged inner core, which is a good approximation for s and p electrons that spend a little time close to the nucleus, and a poor one for d and f electrons, whose angular nodes put them away from the nucleus.
+**Slater's rules are not the quantum mechanics.** And they assume the outer electron sees a spherically averaged inner core, which is a good approximation for s and p electrons that spend a little time close to the nucleus, and a poor one for d and f electrons, whose angular nodes put them away from the nucleus.
 
-**And Slater used the model to write a formula for the total energy of an atom:**
+**Slater used the model to write a formula for the total energy of an atom:**
 
 
 $$
@@ -122,7 +122,7 @@ E = -\sum_{i=1}^{N}\frac{(Z - s_i)^2}{(n^*_i)^2}
 $$
 
 
-**And for the iron above that expression gives a total energy of −2497.2 Ry, against an experimental absorption limit of −524.0 Ry for the ionized state.** And the difference is the energy released when the 4s electron is removed, which is the first ionization energy.
+**For the iron above that expression gives a total energy of −2497.2 Ry, against an experimental absorption limit of −524.0 Ry for the ionized state.** And the difference is the energy released when the 4s electron is removed, which is the first ionization energy.
 
 ## Your turn
 

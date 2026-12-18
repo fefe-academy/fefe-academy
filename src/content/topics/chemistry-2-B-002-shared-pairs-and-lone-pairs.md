@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "Count the electron regions around the central atom and the shape of the molecule stops being a guess."
 ---
-Water has a shape. Carbon dioxide does not. And the shape decides what the
+Water has a shape. Carbon dioxide does not. The shape decides what the
 molecule does when it meets water.
 
 This lesson is about the arithmetic behind that.
@@ -21,12 +21,12 @@ This lesson is about the arithmetic behind that.
 to form electron pairs between atoms. These electron pairs are known as
 shared pairs or bonding pairs.**
 
-**And for many molecules, the sharing of electrons allows each atom to
+**For many molecules, the sharing of electrons allows each atom to
 attain the equivalent of a full valence shell.** The stable balance of
 attractive and repulsive forces between atoms, when they share electrons,
 is what covalent bonding is.
 
-**And there are two kinds of overlap, and the distinction explains most
+**There are two kinds of overlap, and the distinction explains most
 of the differences in bond strength.** A sigma bond is the strongest kind
 of covalent bond and comes from head-on overlapping of orbitals on two
 different atoms, and a single bond is usually a sigma bond. A pi bond is
@@ -34,29 +34,29 @@ weaker and comes from lateral overlap between p or d orbitals. A double
 bond is one sigma bond and one pi bond, and a triple bond is one sigma
 bond and two pi bonds.
 
-**And the energies come out very clearly.** A single C–C bond in an
+**The energies come out very clearly.** A single C–C bond in an
 alkane runs between 347 and 377 kJ/mol, a C=C bond is about 710 kJ/mol,
 a C≡C bond is about 960 kJ/mol, and the triple bond in carbon monoxide,
 C≡O, is 1077 kJ/mol, the strongest bond in any neutral molecule.
 
 ## Counting the regions
 
-**And the prediction of shape starts from one idea: valence shell electron
+**The prediction of shape starts from one idea: valence shell electron
 pair repulsion.** The pairs around an atom repel each other, and the
 molecule that forms is the one with the least repulsion in it.
 
-**And the theory has a long pedigree.** The idea was proposed in 1939 by
+**The theory has a long pedigree.** The idea was proposed in 1939 by
 Ryutaro Tsuchida in Japan, and independently presented in a Bakerian
 Lecture in 1940 by Nevil Sidgwick and Herbert Powell of Oxford. In 1957,
 Ronald Gillespie and Ronald Sydney Nyholm refined it into a detailed
 theory capable of choosing between alternative geometries.
 
-**And the counting is done in units of regions.** The sum of the number of
+**The counting is done in units of regions.** The sum of the number of
 atoms bonded to a central atom and the number of lone pairs formed by its
 nonbonding valence electrons is the central atom's steric number, and a
 double bond or a triple bond counts as a single bonding group.
 
-**And there is a shortcut that gets you there without drawing anything,
+**There is a shortcut that gets you there without drawing anything,
 and the shortcut is arithmetic.** V is the number of valence electrons on
 the central atom, M is the number of atoms bonded to the central atom by
 single bonds, C is the charge of the cation, which is subtracted, and A
@@ -68,7 +68,7 @@ $$
 $$
 
 
-**And worked example one: xenon tetrafluoride.** Xenon is in group 18, so
+**Worked example one: xenon tetrafluoride.** Xenon is in group 18, so
 it has 8 valence electrons, and V = 8. There are 4 bonded fluorine
 atoms, so M = 4. The molecule is neutral, so C = 0 and A = 0.
 
@@ -78,12 +78,12 @@ $$
 $$
 
 
-**And a steric number of 6 corresponds to an octahedral electron
+**A steric number of 6 corresponds to an octahedral electron
 geometry.** Since there are 4 bonded atoms, the molecule contains 2 lone
 pairs, which is 6 − 4 = 2, and the result is a square planar molecular
 geometry.
 
-**And worked example two: ammonia.** Nitrogen has 5 valence electrons, so
+**Worked example two: ammonia.** Nitrogen has 5 valence electrons, so
 V = 5, and M = 3 for the three hydrogens.
 
 
@@ -92,37 +92,37 @@ $$
 $$
 
 
-**And a steric number of 4 means the electron pairs sit tetrahedrally, and
+**A steric number of 4 means the electron pairs sit tetrahedrally, and
 one of those four regions is a lone pair.** So the shape is trigonal
 pyramidal, and the bond angle is 106.7°, measured, rather than the 109.5°
 of a perfect tetrahedron.
 
-**And worked example three: sulfur tetrafluoride.** Sulfur has 6 valence
+**Worked example three: sulfur tetrafluoride.** Sulfur has 6 valence
 electrons and 4 fluorines, so $\text{SN} = (6 + 4)/2 = 5$, and five
 regions means a trigonal bipyramidal electron arrangement with one lone
 pair left over.
 
 ## Where the lone pair goes
 
-**And a lone pair is not a bond, and it does not behave like one.** The
+**A lone pair is not a bond, and it does not behave like one.** The
 bonding pair shared in a sigma bond lies further from the central atom
 than a nonbonding pair, which is held close to the positively charged
-nucleus. So lone pairs push harder.
+nucleus. Lone pairs push harder.
 
-**And the repulsion order is explicit:** lone pair–lone pair repulsions
+**The repulsion order is explicit:** lone pair–lone pair repulsions
 are stronger than lone pair–bonding pair repulsions, which in turn are
 stronger than bonding pair–bonding pair repulsions.
 
-**And in a trigonal bipyramid the geometry itself tells you where the
+**In a trigonal bipyramid the geometry itself tells you where the
 lone pair will sit.** An axial electron pair has three close equatorial
 neighbors only 90° away, while an equatorial pair has only two adjacent
 pairs at 90° and two at 120°. The repulsion from the close neighbors at
 90° matters more, so lone pairs occupy the equatorial positions.
 
-**And sulfur tetrafluoride is exactly that case.** Five regions, one lone
+**Sulfur tetrafluoride is exactly that case.** Five regions, one lone
 pair, equatorial, and the shape is a seesaw.
 
-**And the orderings for the common cases, so you can look them up:**
+**The orderings for the common cases, so you can look them up:**
 
 | Steric number | Shape | Examples |
 |---|---|---|
@@ -132,20 +132,20 @@ pair, equatorial, and the shape is a seesaw.
 | 5 | trigonal bipyramidal | PCl₅, PF₅ |
 | 6 | octahedral | SF₆, XeF₄ (square planar) |
 
-**And the axial and equatorial distinction gives you the rest.** A lone
+**The axial and equatorial distinction gives you the rest.** A lone
 pair in an equatorial position gives a seesaw, as in SF₄; two equatorial
 lone pairs give an T-shape, as in ClF₃; and one lone pair in an
 octahedron gives a square pyramid, as in BrF₅.
 
 ## Resonance and bond order
 
-**And there is a case where one Lewis structure is not enough to explain
+**There is a case where one Lewis structure is not enough to explain
 the molecule, and then you average.** A single Lewis structure is
 sometimes insufficient to explain the electron configuration and the
 experimentally-determined properties of a molecule, hence a
 superposition of structures is needed.
 
-**And the nitrate ion is the standard example.** The bond between the
+**The nitrate ion is the standard example.** The bond between the
 nitrogen and each oxygen is a double bond in one structure and a single
 bond in the other two, so the average bond order for each N–O interaction
 is:
@@ -156,11 +156,11 @@ $$
 $$
 
 
-**And that is why the three nitrogen-to-oxygen distances in a nitrate ion
+**That is why the three nitrogen-to-oxygen distances in a nitrate ion
 are identical**, and why a nitrate ion has no double bonds you can point
 at.
 
-**And there is an even more elegant case in benzene.** When a planar ring
+**There is an even more elegant case in benzene.** When a planar ring
 obeys Hückel's rule, where the number of pi electrons fit the formula
 4n + 2 with n an integer, it attains extra stability and symmetry. In
 benzene there are 6 pi bonding electrons, so n = 1, and the regular

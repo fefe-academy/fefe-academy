@@ -11,11 +11,11 @@ duration: null
 cover: "Light scattered off an electron comes out with a longer wavelength, and the amount tells you how much energy the electron took."
 ---
 In 1923, Arthur Compton fired X-rays at graphite and found that the
-scattered X-rays came out with a longer wavelength than went in. And
+scattered X-rays came out with a longer wavelength than went in. 
 the shift depended on the angle of scattering, in exactly the way a
 collision between two particles would.
 
-And that was the second great blow to the wave picture of light.
+That was the second great blow to the wave picture of light.
 
 ## The experiment
 
@@ -23,16 +23,16 @@ And that was the second great blow to the wave picture of light.
 high-frequency photon through an interaction with a charged particle,
 usually an electron.**
 
-And the setup is the same shape as the photoelectric experiment, but
-with X-rays and a target rather than light and a metal. And a narrow
+The setup is the same shape as the photoelectric experiment, but
+with X-rays and a target rather than light and a metal. A narrow
 beam of X-rays goes into a target, the scattered X-rays come off at
 various angles, and an analyzer measures their wavelengths.
 
-And the classical prediction was that scattering would leave the
+The classical prediction was that scattering would leave the
 wavelength unchanged, because a continuous wave spread out by
-scattering should keep its frequency. And the experiment said otherwise.
+scattering should keep its frequency. The experiment said otherwise.
 
-**And the wavelength shift is:**
+**The wavelength shift is:**
 
 
 $$
@@ -49,14 +49,14 @@ $$
 \lambda_C = \frac{h}{m_e c} = 2.426 \times 10^{-12} \text{ m}
 $$
 
-And the shift has two elegant features. **It is zero for forward
-scattering**, where $\theta = 0$, which is exactly right. **And it is
+The shift has two elegant features. **It is zero for forward
+scattering**, where $\theta = 0$, which is exactly right. **It is
 largest for backscattering**, at $\theta = 180$ degrees, where the
 shift is twice the Compton wavelength.
 
 ## A worked calculation
 
-And now some numbers. And X-rays with a wavelength of 100 pm are
+Now some numbers. X-rays with a wavelength of 100 pm are
 scattered through 90 degrees by free electrons.
 
 **Step one, find the wavelength of the scattered photon.** At 90
@@ -77,7 +77,7 @@ E = \frac{6.62607015 \times 10^{-34} \times 2.998 \times 10^8}{100 \times 10^{-1
 $$
 
 
-And after:
+After:
 
 
 $$
@@ -94,34 +94,34 @@ K_e = E - E' = 12.398 - 12.105 = 0.294 \text{ keV} = 294 \text{ eV}
 $$
 
 
-**And that is a check worth doing, because it confirms the picture.**
-And the electron has picked up the energy the photon lost, and it has
+**That is a check worth doing, because it confirms the picture.**
+The electron has picked up the energy the photon lost, and it has
 picked up momentum too, and the momentum has to balance in all three
 directions.
 
-**And that is what makes the Compton effect a collision.** And it took
+**That is what makes the Compton effect a collision.** And it took
 Compton two years of algebra to work it out, and Einstein's photon
 hypothesis was what made it tractable.
 
 ## What the shift depends on
 
-And one more fact about the shift is worth having.
+One more fact about the shift is worth having.
 
 **The shift depends on the Compton wavelength of whatever particle you
 scatter from, and that scales as $1/m$.** And so an X-ray scattered by
 an electron shifts by $2.43$ pm, while the same X-ray scattered by a
 proton shifts by only $0.0013$ pm.
 
-And Compton noticed this in his original experiments. Some X-rays
+Compton noticed this in his original experiments. Some X-rays
 showed no measurable shift even after large-angle scattering, and in
-those cases the photon had failed to eject an electron. **And the
+those cases the photon had failed to eject an electron. **The
 explanation is that the shift came from a single outer-shell electron,
 while coherent scattering off the whole atom is 10,000 times
 smaller.**
 
 ## Relativistic mechanics and the nucleus
 
-And the Compton effect is where the quantum theory of light runs
+The Compton effect is where the quantum theory of light runs
 directly into special relativity, because a photon always travels at
 the speed of light, and so its energy and momentum are related by:
 
@@ -131,22 +131,22 @@ E = pc
 $$
 
 
-**And for a slow particle the classical relation $E = p^2/(2m)$
+**For a slow particle the classical relation $E = p^2/(2m)$
 applies instead**, and the two agree in the limit of small velocity.
 
-And that set of relations, $E = pc$ for photons and
+That set of relations, $E = pc$ for photons and
 $E^2 = p^2c^2 + m^2c^4$ for particles with mass, is what allows the
 nucleus to be understood quantitatively.
 
-**And here is the connection.** And the binding energy of a nucleus is
+**Here is the connection.** And the binding energy of a nucleus is
 the energy needed to pull its nucleons apart, and it comes from the
-mass defect. And a nucleus has less mass than its separate protons and
+mass defect. A nucleus has less mass than its separate protons and
 neutrons, and that difference, converted by $E = mc^2$, is the binding
 energy.
 
-**And a worked example.** And a helium-4 nucleus has a mass of
+**A worked example.** And a helium-4 nucleus has a mass of
 $4.002603$ u, and a free proton has a mass of $1.007276$ u and a free
-neutron $1.008665$ u. So the mass defect is:
+neutron $1.008665$ u. The mass defect is:
 
 
 $$
@@ -154,7 +154,7 @@ $$
 $$
 
 
-**And converting that to energy**, using 1 u $c^2 = 931.5$ MeV:
+**Converting that to energy**, using 1 u $c^2 = 931.5$ MeV:
 
 
 $$
@@ -162,35 +162,35 @@ E = 0.029279 \times 931.5 = 27.3 \text{ MeV}
 $$
 
 
-**And that is the total binding energy of the helium-4 nucleus, and the
+**That is the total binding energy of the helium-4 nucleus, and the
 binding energy per nucleon is 6.82 MeV.**
 
-And do the same for every nucleus and a curve appears, and it is the
+Do the same for every nucleus and a curve appears, and it is the
 most important curve in nuclear physics. The binding energy per nucleon
 rises steeply from light nuclei, peaks at about 8.8 MeV per nucleon for
 iron-56, and then falls slowly toward heavy nuclei.
 
-**And that curve is the whole story of nuclear energy.** And splitting
+**That curve is the whole story of nuclear energy.** And splitting
 a heavy nucleus moves you down the curve toward the peak and releases
 energy, and fusing two light nuclei moves you up the curve and
 releases even more per nucleon.
 
 ## The double-slit experiment
 
-And the last piece is the experiment that refuses to be classified.
+The last piece is the experiment that refuses to be classified.
 
 **Thomas Young ran it with light in 1801**, and found that light
 through two slits made fringes, which is decisive evidence that light
 is a wave.
 
-**And in 1974** the same experiment was run with electrons, by a group
+**In 1974** the same experiment was run with electrons, by a group
 led by Tonomura, steering single electrons one at a time through a pair
-of electrostatic "lenses" that acted as the slits. And the screen
+of electrostatic "lenses" that acted as the slits. The screen
 registered a dot at a time, and the dots built up into a fringe
 pattern.
 
-**And in 1991 Carnal and Mlynek did it with helium atoms**, and in
-1999 with $C_{60}$ fullerene molecules. And measuring which slit the
+**In 1991 Carnal and Mlynek did it with helium atoms**, and in
+1999 with $C_{60}$ fullerene molecules. Measuring which slit the
 particle went through destroys the pattern.
 
 ## Your turn
@@ -218,8 +218,8 @@ that passes through both slits.
 
 The Compton effect is a collision between a photon and an electron, and
 the wavelength shift is $\lambda_C(1 - \cos\theta)$, with the Compton
-wavelength of the electron equal to 2.426 pm. And the same relativistic
+wavelength of the electron equal to 2.426 pm. The same relativistic
 relation $E = pc$ that governs photons lets the mass defect of a
 nucleus be read as binding energy, which is why the binding energy
 curve peaks at iron and why both fission and fusion release energy.
-And the double-slit experiment is the sharpest test there is.
+The double-slit experiment is the sharpest test there is.

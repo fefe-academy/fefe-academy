@@ -22,17 +22,17 @@ into two or more smaller nuclei. The fission process often produces
 neutrons and gamma rays, and releases a very large amount of energy
 even by the energetic standards of radioactive decay.**
 
-**And the scale of that energy is worth sitting with: the free energy
+**The scale of that energy is worth sitting with: the free energy
 released by the fission of one uranium-235 atom is about 100 million
 times the energy released by burning one carbon atom in air to produce
 CO2.**
 
-**And here is the condition that has to hold. Like nuclear fusion, for
+**Here is the condition that has to hold. Like nuclear fusion, for
 fission to produce energy, the total binding energy of the resulting
 elements must be greater than that of the starting element. The fission
 barrier must also be overcome.**
 
-**And this is the key idea for the whole subject. The curve of nuclear
+**This is the key idea for the whole subject. The curve of nuclear
 binding energy per nucleon rises as you climb from iron towards
 nickel, and falls as you climb back up the heavy elements.** So splitting
 a very heavy nucleus moves the products towards the peak, and the
@@ -40,7 +40,7 @@ difference in binding energy is released as energy.
 
 ## How it was found
 
-And the story is remarkable, because the physics was worked out by
+The story is remarkable, because the physics was worked out by
 someone who had never seen the physics.
 
 **Nuclear fission was discovered by chemists Otto Hahn and Fritz
@@ -49,33 +49,33 @@ Strassmann proved that a fission reaction had taken place on 19 December
 1938, and Meitner and her nephew Frisch explained it theoretically in
 January 1939.**
 
-**And the order of that sentence matters. The chemists found it first, by
+**The order of that sentence matters. The chemists found it first, by
 chemically identifying barium where there should have been uranium.
 Meitner and Frisch, working with the physics, explained what had
 happened — and named it. Frisch named the process "fission" by analogy
 with biological fission of living cells.**
 
-**And then: in their second publication on nuclear fission in February
+**Then: in their second publication on nuclear fission in February
 1939, Hahn and Strassmann predicted the existence and liberation of
 additional neutrons during the fission process, opening up the possibility
 of a nuclear chain reaction by assembling a critical mass of fissile
 material.**
 
-**And the neutrons are the whole trick.** Each fission releases more
+**The neutrons are the whole trick.** Each fission releases more
 neutrons, and those neutrons can cause further fissions. **That is a
 chain reaction, and it is either a controlled way of making heat or an
 explosion.**
 
 ## Fissile and fissionable
 
-And there is a distinction that is easy to get wrong.
+There is a distinction that is easy to get wrong.
 
 **Fissionable nuclides primarily split in interactions with fast
 neutrons, while fissile nuclides easily split in interactions with "slow"
 i.e. thermal neutrons, usually originating from moderation of fast
 neutrons.**
 
-**And the practical consequence is about what a reactor is made of.**
+**The practical consequence is about what a reactor is made of.**
 Uranium-235 is fissile: it will split with a slow neutron. **Uranium-238
 is fissionable but not fissile: it needs a fast neutron, and it also
 absorbs slow neutrons without splitting.**
@@ -93,7 +93,7 @@ delayed critical state for a controllable energy release, and also for
 nuclear weapons to operate at a prompt supercritical state for an
 uncontrolled energy release occurring in about a microsecond.**
 
-**And the difference between the two is entirely about timing.**
+**The difference between the two is entirely about timing.**
 
 **In a power plant, every fission's neutrons are slowed down and
 absorbed by control rods or by the fuel itself, and each one has on
@@ -105,13 +105,13 @@ neutrons are absorbed rather than by turning the reaction on and off.
 several descendants, the whole happens in about a microsecond, and the
 energy release is completely uncontrolled.** That is supercritical.
 
-**And "a critical mass of fissile material" is the phrase Hahn and
+**"A critical mass of fissile material" is the phrase Hahn and
 Strassmann used, and it is the threshold at which the chain reaction
 becomes self-sustaining on its own.**
 
 ## The products
 
-**And the products are not tidy, and this is a real practical problem.**
+**The products are not tidy, and this is a real practical problem.**
 
 **Fission is a form of nuclear transmutation because the resulting
 fragments (or daughter atoms) are not the same element as the original
@@ -123,16 +123,16 @@ products of about 3 to 2, for common fissile isotopes.**
 but occasionally (2 to 4 times per 1000 events), three positively
 charged fragments are produced, in a ternary fission.**
 
-**And the unpredictable composition of the products (which vary in a
+**The unpredictable composition of the products (which vary in a
 broad probabilistic and somewhat chaotic manner) distinguishes fission
 from purely quantum tunneling processes such as proton emission, alpha
 decay, and cluster decay, which give the same products each time.**
 
-**And that unpredictability is exactly what makes a waste problem.** You
+**That unpredictability is exactly what makes a waste problem.** You
 cannot say what a fuel assembly will become. You know the general mix,
 you know the half-lives, and you have to design for the whole range.
 
-**And the neutrons and gamma rays come out too, carrying most of the
+**The neutrons and gamma rays come out too, carrying most of the
 energy.** The fragments are hot; they are what actually heats the
 cooling water.
 

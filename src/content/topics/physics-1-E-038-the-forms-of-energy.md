@@ -11,14 +11,14 @@ duration: null
 cover: "Kinetic, potential, and everything else — and the fact that the labels are a convenience, not a law of nature."
 ---
 A rolling ball has energy. A raised ball has energy. A hot ball has
-energy. A charged ball has energy. And it is the *same* energy in all
+energy. A charged ball has energy. It is the *same* energy in all
 four cases, wearing different clothes.
 
 This lesson is about the forms it wears.
 
 ## The two families
 
-Energy comes in a huge variety of forms. But they all fall into two
+Energy comes in a huge variety of forms. They all fall into two
 families, and the division is simple.
 
 **Kinetic energy** is the energy of motion.
@@ -26,7 +26,7 @@ families, and the division is simple.
 **Potential energy** is the energy an object has because of where it is
 or what is stored within it.
 
-And every form of energy belongs to one or the other — or, usually, a
+Every form of energy belongs to one or the other — or, usually, a
 mixture of both.
 
 ## The long list
@@ -66,7 +66,7 @@ translational kinetic energy from moving, rotational kinetic energy from
 spinning, and it may have thermal energy from friction, and if it is on a
 slope it has gravitational potential energy too. All at once.
 
-And the physics convention is to talk about particular combinations as
+The physics convention is to talk about particular combinations as
 if they were their own form. The sum of translational and rotational
 kinetic and potential energy within a system is called **mechanical
 energy**. Nuclear energy refers to the combined potentials within an
@@ -77,7 +77,7 @@ separate things. They are bookkeeping entries.
 
 ## The deeper trouble
 
-And here is the thing that took physics two hundred years to sort out:
+Here is the thing that took physics two hundred years to sort out:
 **whether heat is a substance or a process.**
 
 For most of the nineteenth century, the argument ran like this. When
@@ -99,10 +99,10 @@ for one quantity.
 
 ## The mechanical equivalent of heat
 
-And Joule's result is an equation, and it is the moment two subjects
-became one. And the energy a falling weight starts with is its
+Joule's result is an equation, and it is the moment two subjects
+became one. The energy a falling weight starts with is its
 gravitational potential energy, $E_p = mgh$, and the heat a flask of
-water takes in is $mc\Delta T$. And Joule's claim is that those two
+water takes in is $mc\Delta T$. Joule's claim is that those two
 numbers are the same:
 
 $$
@@ -111,7 +111,7 @@ $$
 
 ### Worked calculation
 
-And a 5.0 kg weight falls 2.0 m, turning a paddle in 200 g of water.
+A 5.0 kg weight falls 2.0 m, turning a paddle in 200 g of water.
 
 *Step one, find the question:* the temperature rise of the water, in
 degrees Celsius.
@@ -129,26 +129,26 @@ $\Delta T = 98.1/836.8 = 0.117\ ^\circ\text{C}$.
 
 *Step five, the check:* 98 J over 200 g is under half a joule per gram,
 and a gram of water needs 4.184 J for a whole degree, so the rise has to
-land near a tenth of a degree. And it does, which is why Joule's weights
+land near a tenth of a degree. It does, which is why Joule's weights
 had to fall again and again before a thermometer moved.
 
 ## One unit for all of it
 
-And the forms can be traded because they are all counted in the same
+The forms can be traded because they are all counted in the same
 unit, the joule:
 
 $$
 1\ \text{J} = 1\ \text{N}\cdot\text{m} = 1\ \text{kg}\,\text{m}^2/\text{s}^2
 $$
 
-And a slice of bread at 80 Calories is about 335,000 J of chemical
-energy. And a kilowatt-hour on an electricity bill is 3.6 million J.
-And a phone battery at 2,000 mAh and 3.7 V holds 26,640 J.
+A slice of bread at 80 Calories is about 335,000 J of chemical
+energy. A kilowatt-hour on an electricity bill is 3.6 million J.
+A phone battery at 2,000 mAh and 3.7 V holds 26,640 J.
 
 ## Where the accounting seems to go wrong
 
-And a ball dropped on a hard floor bounces lower every time, and the
-tempting conclusion is that energy has been used up. And the books still
+A ball dropped on a hard floor bounces lower every time, and the
+tempting conclusion is that energy has been used up. The books still
 balance, because each bounce turns a share of the kinetic energy into
 heat in the ball and the floor, and into sound in the air.
 
@@ -163,21 +163,21 @@ electrical energy, which becomes kinetic energy of the turning shaft,
 which becomes kinetic energy of the car, which becomes thermal energy in
 the brakes, which heats the air and the road.
 
-At every step the total is the same. And the reason it can be the same is
+At every step the total is the same. The reason it can be the same is
 that **all of these are the same underlying thing**, expressed in
 different ways.
 
 ## Your turn
 
-**What are the two families of energy?** Kinetic and potential. And the kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.
+**What are the two families of energy?** Kinetic and potential. The kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.
 
-**Which forms of energy are there, and what do they have in common?** Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. And they are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.
+**Which forms of energy are there, and what do they have in common?** Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. They are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.
 
-**What is the caveat about the labels?** That they are a convenience and not a deep truth. And the same physical process can be described in more than one way, and the labels tell you which description is being used rather than what is going on.
+**What is the caveat about the labels?** That they are a convenience and not a deep truth. The same physical process can be described in more than one way, and the labels tell you which description is being used rather than what is going on.
 
-**What was the deep trouble physics took two hundred years to sort out?** Whether heat is a substance or a process. And for most of the nineteenth century the caloric theory of heat was taken seriously, and the argument that settled it is the argument about conservation.
+**What was the deep trouble physics took two hundred years to sort out?** Whether heat is a substance or a process. For most of the nineteenth century the caloric theory of heat was taken seriously, and the argument that settled it is the argument about conservation.
 
-**Why does it matter whether the forms are interchangeable?** Because the conservation of energy only works if all the forms can be converted into one another. And a heat that could not be turned into work would break the whole scheme.
+**Why does it matter whether the forms are interchangeable?** Because the conservation of energy only works if all the forms can be converted into one another. A heat that could not be turned into work would break the whole scheme.
 
 ## What to take away
 

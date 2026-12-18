@@ -24,12 +24,12 @@ ordinary sense at all.
 **The Earth is not permanently magnetized like a bar magnet.** It behaves
 more like a giant solenoid, and the source is inside it: the outer core
 is liquid iron, and its movement — convection, driven by the heat from
-the core — generates a current. **And a current makes a magnetic field.**
+the core — generates a current. **A current makes a magnetic field.**
 
 That is why the Earth's field reverses. Every few hundred thousand
 years the polarity flips, and the last one was about 780,000 years ago.
 
-**And the Earth's magnetic field is tilted.** The magnetic poles are not
+**The Earth's magnetic field is tilted.** The magnetic poles are not
 the same as the geographic poles. The magnetic north pole is currently
 somewhere in the Arctic, and it moves — it wanders, and it has
 accelerated in recent decades.
@@ -40,7 +40,7 @@ place and over time.
 
 ## The compass
 
-And a compass is a tiny magnet, and it works because of everything in the
+A compass is a tiny magnet, and it works because of everything in the
 last two lessons.
 
 **A magnetic compass consists of a magnetized needle pivoted on a
@@ -48,7 +48,7 @@ frictionless bearing.** The needle is a small magnet with its own north
 and south poles. The Earth's field exerts a torque on it, and it turns
 to align.
 
-And note the detail: it aligns because of the *torque*. The needle does
+Note the detail: it aligns because of the *torque*. The needle does
 not simply feel a push north — it feels a turning, because the field
 acts on both poles of the needle, and the two forces are in opposite
 directions at opposite ends.
@@ -58,7 +58,7 @@ that catches people. The Earth's magnetic **north** pole is actually a
 *magnetic south* pole, physically. It is called north because it is the
 pole that points towards the geographic north.
 
-So the north-seeking pole of the compass is attracted to it.
+The north-seeking pole of the compass is attracted to it.
 
 ## The fridge magnet
 
@@ -67,7 +67,7 @@ north and south poles printed on it.** That is why it can hold a piece
 of paper in the middle of the door rather than only at the edge — the
 alternating poles grip the steel across a wide area.
 
-And the reason it sticks to the fridge and not the wooden cabinet is
+The reason it sticks to the fridge and not the wooden cabinet is
 ferromagnetism: the fridge door is steel, and the cabinet is not.
 
 ## The things you do not think about
@@ -81,7 +81,7 @@ at work, and it is why you just have to hold the card near the machine.
 **The loudspeaker.** A permanent magnet with a gap in it, and a coil
 sitting in the gap. The current in the coil changes with the music, and
 the coil moves. The coil pushes the cone, and the cone moves the air.
-**And a microphone is the same thing backwards.**
+**A microphone is the same thing backwards.**
 
 **The hard drive.** The data is written as magnetized patterns on a
 spinning platter, and read back by a head that does the same job as the
@@ -110,7 +110,7 @@ and the chip's response is picked up as a change in the field.
 
 ## The law behind all of it
 
-And every one of those devices runs on the same equation, and it says that
+Every one of those devices runs on the same equation, and it says that
 the voltage induced in a coil is the number of turns times how fast the
 flux through each turn is changing:
 
@@ -132,14 +132,14 @@ $$
 
 ## What the law cannot tell you
 
-And the equation gives a voltage and not a current, and the current depends
-on the resistance of the coil it is driving. And it says nothing about
+The equation gives a voltage and not a current, and the current depends
+on the resistance of the coil it is driving. It says nothing about
 direction, which is Lenz's law: the induced current opposes the change that
-made it. And that opposition is why the train brake works.
+made it. That opposition is why the train brake works.
 
 ## The compass and the camera
 
-And one last one, which is a nice illustration of the physics.
+One last one, which is a nice illustration of the physics.
 
 **A compass needle is an electric current in disguise.** The needle's
 magnetism comes from the magnetic moments of its own electrons, which
@@ -160,8 +160,8 @@ field, and the steel body is magnetized by it. The local field overwhelms
 the Earth's, and the compass points at the car rather than at north.
 
 **A mobile phone's compass.** A magnetometer measures the Earth's
-field. But the phone also has a speaker with a magnet in it, and charging
-adds a current. So the compass needs calibrating.
+field. The phone also has a speaker with a magnet in it, and charging
+adds a current. The compass needs calibrating.
 
 **An induction hob and a pan.** The coil's changing field induces a
 current in the base of the pan. The pan heats. The hob does not, because
@@ -178,6 +178,6 @@ reader detects.
 The Earth's field comes from a current in the liquid iron core, and it
 tilts and reverses. A compass works because of the torque on a magnetized
 needle, and it points at a magnetic south pole that is called north.
-And the everyday applications — induction hobs, card readers, speakers,
+The everyday applications — induction hobs, card readers, speakers,
 train brakes — are all the same two ideas: a current makes a field, and
 a changing field makes a current.

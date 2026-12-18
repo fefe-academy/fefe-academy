@@ -22,7 +22,7 @@ This lesson is about that equation and what it means.
 
 ## What a lens actually does
 
-**And before the equation, the mechanism. A lens works because it
+**Before the equation, the mechanism. A lens works because it
 changes the direction of light rays as they cross a curved boundary, and
 it does it differently at the center than at the edge.**
 
@@ -32,20 +32,20 @@ collimated beam of light passing through the lens converges to a spot
 or converging lens. For a thin lens in air, the distance from the lens
 to the spot is the focal length of the lens.**
 
-**And for a biconcave or plano-concave lens the beam is diverged
+**For a biconcave or plano-concave lens the beam is diverged
 (spread); the lens is thus called a negative or diverging lens.** The
 beam, after passing through the lens, appears to emanate from a
 particular point on the axis in front of the lens. **Its focal length
 is negative with respect to the focal length of a converging lens.**
 
-**And that last point is the one that trips people up. The focal
+**That last point is the one that trips people up. The focal
 length is a signed quantity, and the sign is the whole of the sign
 convention.** A converging lens has $f > 0$; a diverging lens has
 $f < 0$.
 
 ## The three rays
 
-**And the equation comes from tracing three rays, and you only ever
+**The equation comes from tracing three rays, and you only ever
 need two of them plus the lens.**
 
 **Any ray that enters parallel to the axis on one side of the lens
@@ -54,13 +54,13 @@ arrives at the lens after passing through the focal point on the front
 side comes out parallel to the axis on the other side. Any ray that
 passes through the center of the lens will not change its direction.**
 
-**And the three of them meet at one place, and that place is the
+**The three of them meet at one place, and that place is the
 image.** Draw them from the top of an object and you have the whole
 construction.
 
 ## The lens equation
 
-**And here is the equation itself. By following the paths of these
+**Here is the equation itself. By following the paths of these
 rays, the relationship between the object distance $d_o$ and the image
 distance $d_i$ can be shown to be:**
 
@@ -70,7 +70,7 @@ $$
 $$
 
 
-**And the magnification is the ratio of image size to object size, and
+**The magnification is the ratio of image size to object size, and
 it comes with a minus sign that encodes the inversion:**
 
 
@@ -79,26 +79,26 @@ M = -\frac{d_i}{d_o}
 $$
 
 
-**And read the sign carefully.** If $d_i$ is positive the image is real,
+**Read the sign carefully.** If $d_i$ is positive the image is real,
 formed on the far side of the lens, and the minus sign makes $M$
 negative, so the image is inverted. If $d_i$ is negative the image is
 virtual, on the same side as the object, $M$ is positive, and the image
 is upright.
 
-**And that is the whole of the sign convention in one sentence.** Real
+**That is the whole of the sign convention in one sentence.** Real
 images are inverted, virtual images are upright, and the minus sign in
 the magnification formula is the bookkeeping for it.
 
 ## Where the focal length comes from
 
-**And the focal length is not a free choice. It is set by the shape of
+**The focal length is not a free choice. It is set by the shape of
 the glass and the index of refraction of the glass.**
 
 **The reciprocal of the focal length is the optical power of the lens.
 If the focal length is in meters, this gives the optical power in
 diopters (reciprocal meters).**
 
-**And the shape of the glass gives the focal length through the
+**The shape of the glass gives the focal length through the
 lensmaker's equation. For a lens in air, $f$ is given by:**
 
 
@@ -115,7 +115,7 @@ surface is convex and negative if it is concave, and the signs are
 reversed for the back surface: $R_2$ is positive if the surface is
 concave and negative if it is convex.**
 
-**And for a symmetric biconvex lens, the two radii have equal magnitude
+**For a symmetric biconvex lens, the two radii have equal magnitude
 and opposite signs, so the two terms add.**
 
 ## Worked example
@@ -155,19 +155,19 @@ M = -\frac{d_i}{d_o} = -\frac{0.600}{0.300} = -2.0
 $$
 
 
-**And read the answer.** The image is 0.600 m behind the lens, real, and
+**Read the answer.** The image is 0.600 m behind the lens, real, and
 twice the size of the object, and the negative magnification means it
 is inverted. **That is exactly the arrangement in a camera when the
 object is a little under twice the focal length away** — which is why
 a camera's image on the sensor is upside down, and why the camera
 flips it before you see it.
 
-**And note the special cases.** Put the object exactly at $f$ and the
+**Note the special cases.** Put the object exactly at $f$ and the
 image goes to infinity — that is the configuration of a searchlight.
 Put it at $2f$ and the image comes back at $2f$, the same size and
 inverted — that is how a simple camera obscura works.
 
-**And cameras and telescopes rarely use one lens, and the same
+**Cameras and telescopes rarely use one lens, and the same
 arithmetic handles a stack of them.**
 
 **A simplest case is where thin lenses are placed in contact. Then the
@@ -176,11 +176,11 @@ $\frac{1}{f} = \frac{1}{f_1} + \frac{1}{f_2}$. Since $\frac{1}{f}$ is
 the power of a lens with focal length $f$, it can be seen that the
 powers of thin lenses in contact are additive.**
 
-**And two thin lenses separated in air by a distance $d$ give a
+**Two thin lenses separated in air by a distance $d$ give a
 combined focal length of $\frac{1}{f} = \frac{1}{f_1} + \frac{1}{f_2} -
 \frac{d}{f_1 f_2}$.**
 
-**And this is why telephoto lenses are long.** Two positive lenses
+**This is why telephoto lenses are long.** Two positive lenses
 separated by more than the sum of their focal lengths produce a
 combined system with a long focal length and a short physical length —
 and a long focal length is what magnifies distant objects.

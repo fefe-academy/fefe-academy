@@ -28,7 +28,7 @@ ions can react with hydrogen ions from the dissociation of acids to form
 water in an acid–base reaction.** So an Arrhenius base was a metal
 hydroxide such as NaOH or Ca(OH)₂.
 
-**And a soluble base is called an alkali** if it contains and releases
+**A soluble base is called an alkali** if it contains and releases
 OH⁻ ions quantitatively.
 
 **Brønsted–Lowry: a base is a proton acceptor.** And it is the mirror
@@ -36,22 +36,22 @@ image of the acid definition.
 
 **Lewis: a base is an electron pair donor.**
 
-And what a base does that you can feel and see.
+What a base does that you can feel and see.
 
 **They are slippery to the touch, can taste bitter, and change the color
 of pH indicators** — red litmus paper turns blue.
 
-**And in water, by altering the autoionization equilibrium, bases yield
+**In water, by altering the autoionization equilibrium, bases yield
 solutions in which the hydrogen ion activity is lower than it is in pure
 water** — so the water has a pH higher than 7.0 at standard conditions.
 
-**And bases and acids are seen as chemical opposites** because the effect
+**Bases and acids are seen as chemical opposites** because the effect
 of an acid is to increase the hydronium ion concentration in water,
 whereas bases reduce this concentration.
 
 ## Neutralization
 
-And here is the reaction that cancels one out.
+Here is the reaction that cancels one out.
 
 **A reaction between aqueous solutions of an acid and a base is called
 neutralization, producing a solution of water and a salt in which the
@@ -65,7 +65,7 @@ $$
 $$
 
 
-**And the ionic version, which is the one that shows what is really
+**The ionic version, which is the one that shows what is really
 happening:**
 
 
@@ -78,36 +78,36 @@ $$
 chloride, the nitrate — is a spectator ion that sits in the solution
 doing nothing.
 
-**And that is why neutralization is the reaction used for two entirely
+**That is why neutralization is the reaction used for two entirely
 different jobs.** In the laboratory it is how you find out how much acid
 is in a solution, by titrating with a base of known concentration until the indicator changes color.
 
-**And in the body it is how you control your blood pH.** The stomach
+**In the body it is how you control your blood pH.** The stomach
 produces acid, and the pancreas produces bicarbonate to neutralize it in
-the duodenum. **And when that second one fails, you get acid reflux** —
+the duodenum. **When that second one fails, you get acid reflux** —
 because there is not enough bicarbonate to neutralize the acid coming
 out of the stomach.
 
 ## Titration
 
-And the titration is worth understanding properly, because it is one of
+The titration is worth understanding properly, because it is one of
 the most useful techniques in chemistry.
 
 **The set-up:** a burette holding the base of known concentration, and a
 flask holding the acid of unknown concentration, with a few drops of
 indicator.
 
-**The method:** run the base in from the burette, swirling the flask, until the indicator changes color permanently. That is the **endpoint**. And the volume of base used is the measurement.
+**The method:** run the base in from the burette, swirling the flask, until the indicator changes color permanently. That is the **endpoint**. The volume of base used is the measurement.
 
 **The calculation:** at the endpoint, the acid and the base have reacted exactly, so the moles of acid equal the moles of base, adjusted for the ratio in the equation.
 
-**And the result is a concentration.**
+**The result is a concentration.**
 
-**And the quality point: you repeat the titration until you get two consistent results within about 0.1 cm³ of each other.** Two consistent results is the minimum; three is better. And **you do the first rough titration to find the approximate endpoint, and then you do the careful ones** — doing four careful titrations from the start wastes a lot of solution.
+**The quality point: you repeat the titration until you get two consistent results within about 0.1 cm³ of each other.** Two consistent results is the minimum; three is better. **You do the first rough titration to find the approximate endpoint, and then you do the careful ones** — doing four careful titrations from the start wastes a lot of solution.
 
 ## The titration calculation
 
-**And the calculation has an equation, which is what the method was
+**The calculation has an equation, which is what the method was
 building towards:**
 
 
@@ -116,10 +116,10 @@ c_a V_a = c_b V_b
 $$
 
 
-**And that is for a one-to-one reaction.** And sulfuric acid is
+**That is for a one-to-one reaction.** And sulfuric acid is
 two-to-one, so its side is halved.
 
-**And a flask holds 25.0 cm³ of hydrochloric acid, and 22.5 cm³ of
+**A flask holds 25.0 cm³ of hydrochloric acid, and 22.5 cm³ of
 0.100 mol/dm³ sodium hydroxide reaches the endpoint.**
 
 *Step one, find the question:* the concentration of the acid.
@@ -137,17 +137,17 @@ the acid must be 90% as concentrated.
 
 ## What the titration cannot tell you
 
-**And a titration tells you how much acid there was and nothing else.** And
+**A titration tells you how much acid there was and nothing else.** And
 it says nothing about which acid it was, because every strong acid gives
 the same endpoint at the same moles.
 
-**And the mistake people make is reading the burette to the top of the
+**The mistake people make is reading the burette to the top of the
 meniscus.** And a 0.1 cm³ error on 22.5 cm³ is 0.4%, and on 5 cm³ it is
 2%.
 
 ## The types of neutralization, and the strength question
 
-And there are three, with different products.
+There are three, with different products.
 
 **Acid + metal oxide → salt + water.** Copper oxide and sulfuric acid
 give copper sulfate and water. **This is how you make a salt from a
@@ -161,7 +161,7 @@ titration reaction.
 **Acid + carbonate → salt + water + carbon dioxide.** And this one has
 the fizz.
 
-**And the same distinction as for acids applies to bases.**
+**The same distinction as for acids applies to bases.**
 
 **A strong base dissociates almost completely.** Sodium hydroxide is
 fully ionized in water.
@@ -170,7 +170,7 @@ fully ionized in water.
 1% ionized, which is why ammonia solution is a mild thing to smell rather
 than a caustic one.
 
-**And in every case, the neutralization of a strong acid with a strong
+**In every case, the neutralization of a strong acid with a strong
 base is the most complete**, because both are fully ionized and there is
 nothing left to react.
 
@@ -199,6 +199,6 @@ without overshooting.
 A base is a proton acceptor in the Brønsted–Lowry sense, and a
 hydroxide-forming substance in the Arrhenius one. Neutralization is acid
 plus base giving a salt and water, and the ionic equation shows that
-only H⁺ and OH⁻ actually take part. And the titration is the practical
+only H⁺ and OH⁻ actually take part. The titration is the practical
 use of that: a careful measurement of how much base it takes to cancel
 an acid, which gives you the concentration.

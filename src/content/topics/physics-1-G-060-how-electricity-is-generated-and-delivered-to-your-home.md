@@ -29,7 +29,7 @@ The generator is the mirror image of an electric motor: in a motor,
 current in a magnetic field produces a turning force. In a generator, a
 turning coil in a magnetic field produces current.
 
-And the turning comes from somewhere:
+The turning comes from somewhere:
 
 **A steam turbine** — burning gas, coal or nuclear fuel boils water, and
 the high-pressure steam pushes the blades. This is about two-thirds of
@@ -40,7 +40,7 @@ the world's electricity.
 
 **A wind turbine** — the wind turns the blades. With a cut-in speed
 below which it does nothing, and a cut-out speed above which it shuts
-down to protect itself. And a **Betz limit** of about 59%, because the
+down to protect itself. A **Betz limit** of about 59%, because the
 air has to keep moving past the blades.
 
 **A solar cell** — no turbine at all. Photons hit a semiconductor and
@@ -51,12 +51,12 @@ efficiency ceiling than thermal generation: the chain is far shorter.
 generator. Used for backup power and for places off the grid.
 
 **A nuclear station** — fission heat boils water, and after that it is
-exactly the same as a gas station. But the fuel contains an enormous
+exactly the same as a gas station. The fuel contains an enormous
 amount of energy in a small volume, and the efficiency is far higher.
 
 ## The problem with AC
 
-And here is the reason the whole system is the way it is.
+Here is the reason the whole system is the way it is.
 
 The output of a generator is **alternating current**. The voltage
 reverses direction many times a second.
@@ -66,18 +66,18 @@ Why alternating? Because it makes the next step possible.
 **A transformer can only work on alternating current.** And a transformer
 is the machine that makes electricity usable over distance.
 
-So the grid is AC from the generator all the way to the transformer, and
+The grid is AC from the generator all the way to the transformer, and
 then it becomes DC where it needs to be.
 
 ## The transformer
 
-And a transformer is a beautiful machine.
+A transformer is a beautiful machine.
 
 **A transformer has two coils wound on an iron core.** Alternating current
 in the primary coil creates a changing magnetic field in the core. That
 changing field induces a voltage in the secondary coil.
 
-And the voltage ratio is set by the ratio of the turns:
+The voltage ratio is set by the ratio of the turns:
 
 $$
 \frac{V_1}{V_2} = \frac{N_1}{N_2}
@@ -93,10 +93,10 @@ substation: 400,000 volts down to something a distribution cable can
 carry, and then down again to 230 volts at the last transformer near
 your street.
 
-And the reason for stepping up at all is the one that matters most:
+The reason for stepping up at all is the one that matters most:
 
 **Stepping the voltage up massively reduces the current for the same
-power**, because $P = VI$. And a lower current means less energy
+power**, because $P = VI$. A lower current means less energy
 wasted heating the transmission cables.
 
 **A cable's resistance causes a voltage drop proportional to the
@@ -108,7 +108,7 @@ alternative would be to burn most of the power in the wires.
 
 ## The grid
 
-And then there is the grid itself, which is the largest machine ever
+Then there is the grid itself, which is the largest machine ever
 built.
 
 **It has to balance supply and demand continuously**, second by second,
@@ -124,7 +124,7 @@ synchronized.
 is lost as heat in the transmission and distribution network. Older
 lines lose more; modern ones carry it at very high voltage to lose less.
 
-**And it has to keep the voltage right at the socket**, whatever is
+**It has to keep the voltage right at the socket**, whatever is
 happening on the grid. The 230 volts that comes out of your wall is
 maintained by transformers with **tapping** — adjustable connections
 that let the substation control the voltage it sends down the line.
@@ -141,15 +141,15 @@ generators**, which is why it is so hard to change.
 
 ## Your turn
 
-**What machine generates almost all the world's electricity?** The generator, and behind it a turbine. And it is the same machine every time: a coil turned in a magnetic field, or a magnet turned inside a coil.
+**What machine generates almost all the world's electricity?** The generator, and behind it a turbine. It is the same machine every time: a coil turned in a magnetic field, or a magnet turned inside a coil.
 
-**What is the problem with AC that shaped the whole system?** That it is hard to transform. And a transformer only works on alternating current, so the fact that AC is what the grid uses comes down to this one practical problem.
+**What is the problem with AC that shaped the whole system?** That it is hard to transform. A transformer only works on alternating current, so the fact that AC is what the grid uses comes down to this one practical problem.
 
-**What does a transformer do?** It steps the voltage up or down using changing magnetic fields, and it does it with no moving parts. And it is why the electricity arrives at your house at a safe voltage rather than at the voltage a power station produces.
+**What does a transformer do?** It steps the voltage up or down using changing magnetic fields, and it does it with no moving parts. It is why the electricity arrives at your house at a safe voltage rather than at the voltage a power station produces.
 
-**What is the grid, and what has to stay in step for it to work?** The largest machine ever built. And it is a network of generators, transformers and cables, and everything on it has to stay in step or the whole thing falls apart.
+**What is the grid, and what has to stay in step for it to work?** The largest machine ever built. It is a network of generators, transformers and cables, and everything on it has to stay in step or the whole thing falls apart.
 
-**What are the numbers you meet in most of the world?** 230 volts and 50 hertz at the socket. And the frequency is the one number that has to be exactly right, because it is set by the speed of the turbines and not by a switch.
+**What are the numbers you meet in most of the world?** 230 volts and 50 hertz at the socket. The frequency is the one number that has to be exactly right, because it is set by the speed of the turbines and not by a switch.
 
 ## What to take away
 

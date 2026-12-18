@@ -14,7 +14,7 @@ A ball leaves your foot and immediately stops being a projectile and
 starts being two separate problems: one going sideways at a constant
 speed, and one falling straight down at a constant acceleration.
 
-Put those two answers together and you get the whole curve. And this
+Put those two answers together and you get the whole curve. This
 is the first piece of physics where a two-dimensional problem turns
 out to be easier than the one-dimensional problems that came before it.
 
@@ -24,13 +24,13 @@ out to be easier than the one-dimensional problems that came before it.
 horizontal and vertical parts of a projectile's motion are independent,
 so each one can be solved on its own and the results combined.**
 
-And that independence is not an approximation. It follows from
+That independence is not an approximation. It follows from
 Newton's first law. Once the ball is in the air, the only force acting
-on it is gravity, and gravity acts straight down. And a force that acts
+on it is gravity, and gravity acts straight down. A force that acts
 straight down cannot change the horizontal velocity, because any change
 in momentum has to point along the force.
 
-So the horizontal motion is uniform motion, at constant speed:
+The horizontal motion is uniform motion, at constant speed:
 
 
 $$
@@ -38,7 +38,7 @@ v_x = v_0 \cos\theta
 $$
 
 
-And the vertical motion is uniformly accelerated motion, with
+The vertical motion is uniformly accelerated motion, with
 acceleration $g$ acting downward:
 
 
@@ -47,7 +47,7 @@ v_y = v_0 \sin\theta - gt
 $$
 
 
-And the position at any time $t$ is simply the sum of the two separate
+The position at any time $t$ is simply the sum of the two separate
 answers:
 
 
@@ -56,7 +56,7 @@ x = v_0 \cos\theta \ t \qquad y = v_0 \sin\theta \ t - \frac{1}{2}gt^2
 $$
 
 
-And eliminating $t$ between those two equations gives the shape of the
+Eliminating $t$ between those two equations gives the shape of the
 path:
 
 
@@ -65,14 +65,14 @@ y = x \tan\theta - \frac{g x^2}{2 v_0^2 \cos^2\theta}
 $$
 
 
-And that is the equation of a parabola with a vertical axis. Galileo
+That is the equation of a parabola with a vertical axis. Galileo
 showed that a projectile in a vacuum traces a parabola, and he also
 showed that the path is straight in the special case where the object
 is thrown directly upward or directly downward.
 
 ## A worked trajectory: the football kick
 
-And now some numbers. A footballer kicks a stationary ball with a speed
+Now some numbers. A footballer kicks a stationary ball with a speed
 of 20 m/s at an angle of 40 degrees above the horizontal, and we take
 $g = 9.81$ m/s².
 
@@ -127,7 +127,7 @@ R = v_{0x} \times T = 15.3 \text{ m/s} \times 2.62 \text{ s} = 40.1 \text{ m}
 $$
 
 
-And the same answer falls straight out of the closed-form expression:
+The same answer falls straight out of the closed-form expression:
 
 
 $$
@@ -137,11 +137,11 @@ $$
 
 ## Why 45 degrees is the best angle
 
-And the range formula contains $\sin 2\theta$, and a sine is at its
-largest when its argument is 90 degrees. So the range is greatest when
+The range formula contains $\sin 2\theta$, and a sine is at its
+largest when its argument is 90 degrees. The range is greatest when
 $2\theta = 90^\circ$, which means $\theta = 45^\circ$.
 
-And the maximum range is then a particularly clean formula:
+The maximum range is then a particularly clean formula:
 
 
 $$
@@ -157,7 +157,7 @@ R_{max} = \frac{(20 \text{ m/s})^2}{9.81 \text{ m/s}^2} = 40.8 \text{ m}
 $$
 
 
-And notice what is missing from every one of these equations: the mass
+Notice what is missing from every one of these equations: the mass
 of the ball. The range and the maximum height do not depend on mass at
 all, so a cricket ball and a ping-pong ball thrown with the same speed
 and angle would follow the same parabola, if the air did not get in the
@@ -165,7 +165,7 @@ way.
 
 ## What the model leaves out
 
-And two real effects break the parabola, and both are worth knowing
+Two real effects break the parabola, and both are worth knowing
 about.
 
 **The first is that $g$ is not quite constant.** Gravity weakens with
@@ -174,7 +174,7 @@ radius of the Earth. With that correction the true path is not a
 parabola but a very slightly elliptical arc, and it is a parabola only
 over the short distances that a human can throw.
 
-**And the second is air resistance.** And drag is not a simple force:
+**The second is air resistance.** And drag is not a simple force:
 at low speeds it grows in proportion to the speed, which is Stokes
 drag, and at high speeds it grows in proportion to the square of the
 speed, which is Newton drag. The transition between the two depends
@@ -186,14 +186,14 @@ as long as possible.
 
 ## The speed at any moment
 
-And the two components are separate, and the speed is the two of them
+The two components are separate, and the speed is the two of them
 put back together:
 
 $$
 v = \sqrt{v_x^2 + v_y^2}
 $$
 
-And this is the same kick, 2.0 s after the ball leaves the foot.
+This is the same kick, 2.0 s after the ball leaves the foot.
 
 *Step one, find the question:* the speed of the ball at that moment, in
 meters per second.
@@ -211,10 +211,10 @@ moment, so it has to be slower than the 20 m/s it left with, and 16.7 is.
 
 ## The mistake people make with the two motions
 
-And the launch speed is not the horizontal speed, and treating it as one
-gives a range the ball never reaches. And the vertical speed passes
+The launch speed is not the horizontal speed, and treating it as one
+gives a range the ball never reaches. The vertical speed passes
 through zero at the top and turns negative on the way down, while the
-horizontal speed never changes at all. And a ball at the top of its arc
+horizontal speed never changes at all. A ball at the top of its arc
 is still moving sideways at the full 15.3 m/s.
 
 ## Your turn
@@ -244,5 +244,5 @@ The motion of a projectile is two simple motions run at the same time,
 and because they are independent they can be solved separately and then
 added together. That gives a parabola, a range that depends only on the
 launch speed and angle, and a maximum range at 45 degrees, with mass
-playing no part at all. And the real path differs from the ideal one
+playing no part at all. The real path differs from the ideal one
 because gravity weakens with height and because the air pushes back.

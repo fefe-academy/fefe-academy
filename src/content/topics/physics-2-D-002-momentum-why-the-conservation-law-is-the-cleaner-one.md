@@ -12,7 +12,7 @@ cover: "Momentum is conserved; acceleration is not. That is why collisions are s
 ---
 Here is a strange fact about mechanics.
 
-**A moving object's acceleration can change for all sorts of reasons. But
+**A moving object's acceleration can change for all sorts of reasons. 
 its momentum, in a closed system, cannot.**
 
 This lesson is about momentum, and about why it is often the better way
@@ -30,15 +30,15 @@ p = m v
 $$
 
 
-**And the name comes from the Latin *pellere*, "push, drive".**
+**The name comes from the Latin *pellere*, "push, drive".**
 
-**And in the International System of Units (SI), the unit of measurement
+**In the International System of Units (SI), the unit of measurement
 of momentum is the kilogram meter per second (kg·m/s), which is
 dimensionally equivalent to the newton-second.**
 
-**And the vector nature is worth being careful about.** A 2 kg object
+**The vector nature is worth being careful about.** A 2 kg object
 moving right at 10 m/s and the same object moving left at 10 m/s have
-the same momentum magnitude and opposite momentum. **And that single
+the same momentum magnitude and opposite momentum. **That single
 fact is what makes a collision calculation work.**
 
 ## Why it is conserved
@@ -52,55 +52,55 @@ F = \frac{dp}{dt}
 $$
 
 
-**And that is the second law in the form it was written in, and the units
+**That is the second law in the form it was written in, and the units
 take care of themselves, because momentum in kilogram meters per second
 divided by time in seconds leaves newtons.**
 
-**So momentum is conserved exactly when the net force is zero.**
+**Momentum is conserved exactly when the net force is zero.**
 
 **Momentum depends on the frame of reference, but in any inertial frame
 of reference, it is a conserved quantity, meaning that if a closed system
 is not affected by external forces, its total momentum does not change.**
 
-**And this is where momentum is easier than force.**
+**This is where momentum is easier than force.**
 
 **The second law is about rates of change, which means it is about what
 happens over a moment — and integrating it is messy. Momentum is a
 bookkeeping device that lets you skip the integration entirely.**
 
-**So in a collision, you do not follow what each car did in detail. You
+**In a collision, you do not follow what each car did in detail. You
 look at the system before and the system after, and require the totals to
 match.**
 
 ## The deeper reason
 
-**And the reason momentum is conserved is not that Newton said so. It is
+**The reason momentum is conserved is not that Newton said so. It is
 symmetry.**
 
 **Momentum is also conserved in special relativity (with a modified
 formula) and, in a modified form, in electrodynamics, quantum mechanics,
 quantum field theory, and general relativity.**
 
-**And it is an expression of one of the fundamental symmetries of space
+**It is an expression of one of the fundamental symmetries of space
 and time: translational symmetry.**
 
-**And here is what that means. The laws of physics look the same wherever
+**Here is what that means. The laws of physics look the same wherever
 you do the experiment.** If you set up the same collision in a laboratory
 in Madrid and in one in Oslo, you get the same answer.
 
-**And that symmetry forces momentum conservation.** There is a theorem
+**That symmetry forces momentum conservation.** There is a theorem
 that connects the two: **Noether's theorem**, which says that every
 continuous symmetry of the laws of motion gives rise to a conserved
 quantity. **Translational symmetry gives linear momentum. Rotational
 symmetry gives angular momentum. Time-translation symmetry gives
 energy.**
 
-**And that is why the same three laws of physics hold everywhere and
+**That is why the same three laws of physics hold everywhere and
 always, and why energy is conserved too.**
 
 ## The distinction that matters
 
-**And there is a subtlety at this level that is worth knowing.**
+**There is a subtlety at this level that is worth knowing.**
 
 **Advanced formulations of classical mechanics, Lagrangian and
 Hamiltonian mechanics, allow one to choose coordinate systems that
@@ -108,9 +108,9 @@ incorporate symmetries and constraints. In these systems the conserved
 quantity is generalized momentum, and in general this is different from
 the kinetic momentum defined above.**
 
-**And the distinction matters in systems with constraints.** A ball
+**The distinction matters in systems with constraints.** A ball
 rolling down a track, or a pendulum, has a conserved quantity that
-combines the motion with the constraint. **And the concept of
+combines the motion with the constraint. **The concept of
 generalized momentum is carried over into quantum mechanics, where it
 becomes an operator on a wave function. The momentum and position
 operators are related by the Heisenberg uncertainty principle.**
@@ -150,18 +150,18 @@ $$
 $$
 
 
-**And they move to the right at 1 m/s.**
+**They move to the right at 1 m/s.**
 
-**And notice what did not happen: we never needed to know how long the
+**Notice what did not happen: we never needed to know how long the
 collision took, or how strong the forces inside the carts were.** That is
 the payoff of momentum.
 
 ## A worked recoil
 
-And the same bookkeeping settles a recoil, and it starts from a total of
+The same bookkeeping settles a recoil, and it starts from a total of
 zero.
 
-And a 70 kg student stands on a 150 kg boat, and both are at rest. And the
+A 70 kg student stands on a 150 kg boat, and both are at rest. The
 student jumps off horizontally at 3.0 m/s, and the boat moves the other
 way at a speed that momentum fixes.
 
@@ -173,14 +173,14 @@ way at a speed that momentum fixes.
 
 *Step four, the arithmetic:* $210 + 150v = 0$, so $150v = -210$, and $v = -1.4$ m/s.
 
-*Step five, the check:* the boat is a little more than twice the mass of the student, so it should move at a little under half the speed, and 1.4 m/s against 3.0 m/s is exactly that ratio. And that is a walking pace, which is a plausible drift for a boat.
+*Step five, the check:* the boat is a little more than twice the mass of the student, so it should move at a little under half the speed, and 1.4 m/s against 3.0 m/s is exactly that ratio. That is a walking pace, which is a plausible drift for a boat.
 
 ## What the law cannot tell you
 
-And the conservation law fixes the total, and it says nothing about how that
-total was shared out. And it cannot tell you how much energy was lost, and
+The conservation law fixes the total, and it says nothing about how that
+total was shared out. It cannot tell you how much energy was lost, and
 two carts that stick together keep every bit of their momentum and lose most
-of their kinetic energy. And a separate energy calculation is the only way
+of their kinetic energy. A separate energy calculation is the only way
 to find that loss.
 
 ## Your turn
@@ -207,6 +207,6 @@ the second law.
 Momentum is mass times velocity, a vector, and it is conserved in any
 closed system with no external force. It is conserved because the laws
 of physics do not depend on where you are — the translational symmetry
-that Noether's theorem ties to it. And because it is a total before and
+that Noether's theorem ties to it. Because it is a total before and
 after, it turns collisions into one equation instead of a difficult
 integration.

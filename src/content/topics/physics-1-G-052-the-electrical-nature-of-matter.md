@@ -22,7 +22,7 @@ explains almost everything electricity does.
 Electricity is the set of physical phenomena associated with the presence
 and motion of matter possessing an electric charge.
 
-And the history is extraordinary, because it took two thousand years and
+The history is extraordinary, because it took two thousand years and
 some of the strangest experiments in science.
 
 **Before 1600**, electricity was barely a curiosity. Ancient Egyptian
@@ -54,7 +54,7 @@ source* of electrical energy, rather than rubbing.
 
 **1827: Georg Ohm** analyzed the electrical circuit mathematically.
 
-**And then Maxwell**, in 1861 and 1862, tied electricity, magnetism and
+**Then Maxwell**, in 1861 and 1862, tied electricity, magnetism and
 light together.
 
 ## What matter is actually made of
@@ -63,31 +63,31 @@ Now the physics, and it is genuinely strange.
 
 An atom has a nucleus of protons and neutrons, with electrons around it.
 The nucleus is **about a hundred thousand times smaller across** than the
-whole atom. So if an atom were a stadium, the nucleus would be a pea at
+whole atom. If an atom were a stadium, the nucleus would be a pea at
 the center, and the electrons would be somewhere out in the upper tiers.
 
 **Matter is overwhelmingly empty space.**
 
-And the electrons are not in fixed orbits. Quantum mechanics says they
+The electrons are not in fixed orbits. Quantum mechanics says they
 occupy orbitals — regions where you have a high probability of finding
-them. But the picture that works for this unit is simpler:
+them. The picture that works for this unit is simpler:
 
 **The outer electrons are not tightly bound.** They are delocalized —
 free to move through the material.
 
-And that is the whole of the electrical story of matter. **A conductor is
+That is the whole of the electrical story of matter. **A conductor is
 a material with delocalized electrons. An insulator is a material whose
 electrons are stuck to their atoms.**
 
 ## Charge
 
-And charge is the property that makes it all work.
+Charge is the property that makes it all work.
 
 The presence of either a positive or negative electric charge produces an
-**electric field**. And the motion of electric charge carriers is an
+**electric field**. The motion of electric charge carriers is an
 **electric current**, which produces a magnetic field in turn.
 
-So: charge makes a field, moving charge makes a current, and moving
+Charge makes a field, moving charge makes a current, and moving
 current makes a magnetic field. That chain is the whole subject, and
 we will follow it through the next ten lessons.
 
@@ -103,14 +103,14 @@ In a semiconductor, the carriers can be positive or negative, depending
 on the dopant used. In an electrolyte, the carriers are **ions** — atoms
 that have gained or lost electrons and so carry a net charge.
 
-And in a plasma — an ionized gas — they are ions *and* electrons.
+In a plasma — an ionized gas — they are ions *and* electrons.
 
-So the charge carriers are not always electrons. What they always are is
+The charge carriers are not always electrons. What they always are is
 **mobile charged particles**.
 
 ## Counting the charge
 
-And every charged object carries a whole number of electron charges, because
+Every charged object carries a whole number of electron charges, because
 charge comes in packets and there is no half packet anywhere.
 
 
@@ -119,13 +119,13 @@ q = n e
 $$
 
 
-And $q$ is the charge in coulombs, and $n$ is the number of electrons that
-moved. And the constant $e$ is the charge on one electron, which is
+$q$ is the charge in coulombs, and $n$ is the number of electrons that
+moved. The constant $e$ is the charge on one electron, which is
 $-1.602 \times 10^{-19}$ C, and the minus sign is there because an electron
 is negative.
 
-And here is a calculation that turns a count of electrons into a number a
-meter could read. And a balloon rubbed on a woolen jumper picks up
+Here is a calculation that turns a count of electrons into a number a
+meter could read. A balloon rubbed on a woolen jumper picks up
 $2.5 \times 10^{11}$ electrons, and the question is how much charge that is.
 
 *Step one, find the question:* the charge on the balloon, in coulombs.
@@ -140,26 +140,26 @@ $2.5 \times 10^{11}$ electrons, and the question is how much charge that is.
 
 ## What the counting cannot tell you
 
-And the equation hands you a number of electrons, and the same 40
+The equation hands you a number of electrons, and the same 40
 nanocoulombs sits on a copper sphere and on a rubber balloon without the
 equation being able to say which one you meant, because a coulomb is a
 coulomb whatever it is sitting on.
 
-And nothing in it says how long the charge will last. And a balloon in damp
+Nothing in it says how long the charge will last. A balloon in damp
 air keeps its charge for minutes while a charged metal sphere leaks it away
 far sooner, and the count on the meter is the same in both cases.
 
 ## Your turn
 
-**What is electricity, in the formal definition?** The set of physical phenomena associated with the presence and motion of matter possessing an electric charge. And it is worth noticing that the definition is about charge, and not about wires.
+**What is electricity, in the formal definition?** The set of physical phenomena associated with the presence and motion of matter possessing an electric charge. It is worth noticing that the definition is about charge, and not about wires.
 
 **What is matter actually made of?** Atoms, which are very nearly empty space: a tiny dense nucleus with electrons around it, and almost all of the volume of the atom is nothing at all.
 
-**What is charge, and what are the two kinds of it?** The property that makes it all work. And there is a positive kind and a negative kind, and every charged thing in the universe has one or the other.
+**What is charge, and what are the two kinds of it?** The property that makes it all work. There is a positive kind and a negative kind, and every charged thing in the universe has one or the other.
 
-**Why do the electrons matter more than the protons?** Because the electrons are the ones that move. And they can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.
+**Why do the electrons matter more than the protons?** Because the electrons are the ones that move. They can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.
 
-**Where do the electrons come from when you rub a balloon against your jumper?** From one to the other. And the balloon ends up with an excess of electrons and the jumper with a deficit, and both are now charged.
+**Where do the electrons come from when you rub a balloon against your jumper?** From one to the other. The balloon ends up with an excess of electrons and the jumper with a deficit, and both are now charged.
 
 ## What to take away
 

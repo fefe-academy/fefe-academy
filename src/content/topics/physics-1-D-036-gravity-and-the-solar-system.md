@@ -33,17 +33,17 @@ F = G\frac{m_1 m_2}{r^2}
 $$
 
 
-And the most startling consequence, which Newton checked himself: **the
+The most startling consequence, which Newton checked himself: **the
 gravity of the Earth on the Moon is the same law as the gravity of the
 Earth on an apple.**
 
 The Moon is about 384,000 kilometers away, and the apple is in your hand.
-The force is fantastically different in size. But it is the *same law*,
+The force is fantastically different in size. It is the *same law*,
 and the same constant.
 
 Newton verified this with the numbers available at the time. He knew the
 Moon's distance and its orbital period, and the radius of the Earth and
-the period of a falling body. And they agreed.
+the period of a falling body. They agreed.
 
 ## Kepler's laws, and how Newton got there
 
@@ -60,7 +60,7 @@ cube of the orbital distance.
 
 The third law is the one that cracked it. Before Newton, Wren, Hooke and
 Halley had all worked out that if the orbits were circles, Kepler's third
-law would follow from an inverse-square law. But the orbits are ellipses.
+law would follow from an inverse-square law. The orbits are ellipses.
 
 At Halley's suggestion, Newton tackled the harder case — and proved that
 ellipses follow from the inverse square law too. He sent Halley a
@@ -70,7 +70,7 @@ it. Three years later, the Principia appeared.
 
 ## Hooke's part
 
-And it would be wrong to leave Hooke out. He published his ideas in
+It would be wrong to leave Hooke out. He published his ideas in
 *Micrographia* in 1657, including the idea that the Moon must have its
 own gravity. In a Royal Society paper in 1666 and his 1674 Gresham
 lecture, he set out the position that all heavenly bodies attract each
@@ -95,11 +95,11 @@ In 1821, the French astronomer Alexis Bouvard made a careful table of
 Uranus's orbit. The table did not fit. Uranus's actual trajectory
 differed significantly from what Newton's law predicted.
 
-So several astronomers speculated that there was a large unknown object
+Several astronomers speculated that there was a large unknown object
 beyond Uranus, disturbing its orbit.
 
 In 1846, John Couch Adams and Urbain Le Verrier independently calculated
-where that object must be, using Newton's law. **And the planet was found
+where that object must be, using Newton's law. **The planet was found
 there within a day of the prediction.**
 
 They had found Neptune without ever seeing it. They had calculated its
@@ -116,12 +116,12 @@ and measurable, and so is the Sun's. The two pull at different times of
 the month, which is why we have spring tides and neap tides.
 
 **It shapes the planets.** A planet with enough mass pulls itself into a
-sphere. A small one stays lumpy. And the reason the Earth has a core is
+sphere. A small one stays lumpy. The reason the Earth has a core is
 that the interior is under enormous pressure from the weight above.
 
 **It gives the stars their fuel.** A star is a ball of hydrogen in the
 middle of a balance. The gravity pulling it together is resisted by the
-pressure of the nuclear fusion in its core. And the light it gives out
+pressure of the nuclear fusion in its core. The light it gives out
 is what stops the whole thing collapsing.
 
 **It holds the galaxies together.** On the largest scales, gravity is the
@@ -145,22 +145,22 @@ Launch it harder still, and it falls for so long that the Earth's
 curvature catches up with it — and it misses the ground entirely. It is
 in orbit.
 
-Newton realized that if you launch it fast enough, it keeps missing. And
+Newton realized that if you launch it fast enough, it keeps missing. 
 the path it takes is an ellipse, with the Earth at one focus.
 
 That is Kepler's first law, falling out of Newton's third.
 
 ## Your turn
 
-**What did Newton achieve that nobody before him had?** He made the heavens and the Earth one subject. And before him they were separate, with the sky governed by perfect celestial circles and the ground by ordinary falling bodies.
+**What did Newton achieve that nobody before him had?** He made the heavens and the Earth one subject. Before him they were separate, with the sky governed by perfect celestial circles and the ground by ordinary falling bodies.
 
-**What did Newton build his work on?** On Kepler's laws, which were empirical, and on Hooke's work on orbital motion. And it would be wrong to leave Hooke out of the story.
+**What did Newton build his work on?** On Kepler's laws, which were empirical, and on Hooke's work on orbital motion. It would be wrong to leave Hooke out of the story.
 
-**What was the punchline of the proof that came later?** That the law of gravitation was not a separate fact but a consequence of a deeper theory. And the theory of the inverse square was shown to imply Kepler's laws exactly, with no special pleading.
+**What was the punchline of the proof that came later?** That the law of gravitation was not a separate fact but a consequence of a deeper theory. The theory of the inverse square was shown to imply Kepler's laws exactly, with no special pleading.
 
-**What does gravity do in the solar system?** It holds the planets in orbit. And a planet's orbital speed is the resultant of gravity pulling it inward and its own inertia carrying it straight on.
+**What does gravity do in the solar system?** It holds the planets in orbit. A planet's orbital speed is the resultant of gravity pulling it inward and its own inertia carrying it straight on.
 
-**Why are the orbits ellipses and not circles?** Because gravity falls off with the square of the distance, so a planet is pulled hardest when it is closest. And a circle would need the pull to be constant, and it is not.
+**Why are the orbits ellipses and not circles?** Because gravity falls off with the square of the distance, so a planet is pulled hardest when it is closest. A circle would need the pull to be constant, and it is not.
 
 ## What to take away
 

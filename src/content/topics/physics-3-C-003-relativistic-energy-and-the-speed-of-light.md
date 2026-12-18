@@ -22,21 +22,21 @@ This lesson is about that.
 
 ## Mass is energy
 
-**And the central equation is the most famous in physics.**
+**The central equation is the most famous in physics.**
 
 **The principle of mass–energy equivalence is the relationship between
 mass and energy in a system's rest frame. The two differ only by a
 multiplicative constant and the units of measurement. The principle is
 described by Albert Einstein's formula: $E = mc^2$.**
 
-**And because the speed of light is a large number and it is squared, the
+**Because the speed of light is a large number and it is squared, the
 formula implies that a small amount of mass corresponds to an enormous
 amount of energy.** **One kilogram of mass, converted entirely to
 energy, gives $E = 1 \times (3.00 \times 10^8)^2 = 9.0 \times 10^{16}$
 J.** And $c$ is exactly 299,792,458 m/s, because the meter is defined
 as the distance light travels in $1/299\,792\,458$ of a second.
 
-**And in nuclear physics the effect is the engine.** **The nuclear
+**In nuclear physics the effect is the engine.** **The nuclear
 binding energy is the minimum energy that is required to disassemble the
 nucleus of an atom into its component parts. The mass of an atom is
 less than the sum of the masses of its constituents due to the attraction
@@ -53,11 +53,11 @@ relativistic mass is dependent on the velocity of the observer.**
 equivalent to rest energy, while relativistic mass is equivalent to
 relativistic energy (also called total energy).**
 
-**And the term "relativistic mass" tends not to be used in particle and
+**The term "relativistic mass" tends not to be used in particle and
 nuclear physics and is often avoided by writers on special relativity,
 in favor of referring to the body's relativistic energy.**
 
-**And that is the sensible convention, because the total energy of a
+**That is the sensible convention, because the total energy of a
 moving body is:**
 
 
@@ -66,7 +66,7 @@ E = \gamma mc^2
 $$
 
 
-**And the momentum has the same shape:**
+**The momentum has the same shape:**
 
 
 $$
@@ -74,12 +74,12 @@ p = \gamma mv
 $$
 
 
-**And both reduce to the familiar Newtonian results when $v \ll c$,
+**Both reduce to the familiar Newtonian results when $v \ll c$,
 because then $\gamma$ is almost exactly 1.**
 
 ## The energy–momentum relation
 
-**And the two are not independent, and the relation between them is one
+**The two are not independent, and the relation between them is one
 of the cleanest results in the subject.** Read it as a right triangle:
 $E$ is the hypotenuse, $pc$ is the momentum part, and $mc^2$ is the rest
 energy.
@@ -93,33 +93,33 @@ E^2 = (pc)^2 + (mc^2)^2
 $$
 
 
-**And this holds even for massless particles such as photons; by setting
+**This holds even for massless particles such as photons; by setting
 $m = 0$ it follows that $E = pc$.** A photon has no rest mass, and it
 still carries energy and momentum.
 
 ## Why the speed of light is a wall
 
-**And this is where everything comes together.**
+**This is where everything comes together.**
 
-**And the first fact is that the speed of light in vacuum is a universal
+**The first fact is that the speed of light in vacuum is a universal
 physical constant denoted $c$, exactly equal to 299,792,458 m/s.** It
 is exact because, by international agreement, a meter is defined as the
 length of the path traveled by light in vacuum during a time interval
 of $1/299\,792\,458$ second.
 
-**And the second fact is that the Lorentz transformation replaces the
+**The second fact is that the Lorentz transformation replaces the
 Galilean rule for adding velocities.** **Interpreted as giving the
 resultant $u$ of the two velocities $v$ and $u'$, the forward and
 inverse transformations replace the formula $u = u' + v$, which is
 valid in Galilean relativity.**
 
-**And the third fact is the consequence, and it is airtight. Any two
+**The third fact is the consequence, and it is airtight. Any two
 velocities with magnitude less than $c$ always combine to a velocity
-with magnitude less than $c$. And if both are small with respect to $c$,
+with magnitude less than $c$. If both are small with respect to $c$,
 then the intuitive Galilean transformations are an excellent
 approximation.**
 
-**And that is the reason for the wall. The energy of a body goes as
+**That is the reason for the wall. The energy of a body goes as
 $\gamma mc^2$, and $\gamma$ goes to infinity as $v$ approaches $c$, so
 to accelerate a body closer and closer to the speed of light you need
 more and more energy, and at $v = c$ the energy would have to be
@@ -127,12 +127,12 @@ infinite.** Not a rule written down because it seemed tidy — it is what
 the mathematics of the Lorentz transformation does.
 
 **In the decay of uranium, about 0.1% of the mass of the original atom
-is lost**, and one uranium-235 fission releases about 200 MeV. **And
+is lost**, and one uranium-235 fission releases about 200 MeV. **
 1 eV is $1.602 \times 10^{-19}$ J**, so 200 MeV is $3.2 \times 10^{-11}$
 J, and a kilogram of uranium-235 undergoing complete fission releases
 about $8 \times 10^{13}$ J.
 
-**And for fusion the efficiency is even better.** **Via the
+**For fusion the efficiency is even better.** **Via the
 mass–energy equivalence, fusion yields a 0.7% efficiency of reactant
 mass into energy.** **And in theory it should be possible to convert all
 of the rest-energy associated with matter into heat and light, but none
@@ -167,23 +167,23 @@ E = 22.37 \times 1.673 \times 10^{-27} \times 8.99 \times 10^{16} = 3.36 \times 
 $$
 
 
-**And in electronvolts, which is how particle physicists say it.** The
+**In electronvolts, which is how particle physicists say it.** The
 rest energy of the proton alone is about 938 MeV, so the total is about
 21 GeV.
 
-**And the check that matters.** **How much of that is the rest energy?**
+**The check that matters.** **How much of that is the rest energy?**
 $mc^2 = 1.673 \times 10^{-27} \times 8.99 \times 10^{16} = 1.50 \times
-10^{-10}$ J, which is 4.5% of the total. **So 95% of the energy of
+10^{-10}$ J, which is 4.5% of the total. **95% of the energy of
 this proton is kinetic energy, and all of it came from the accelerator.**
 
-**And the second check, which is the interesting one.** **What if you
+**The second check, which is the interesting one.** **What if you
 tried to go to $0.9999c$?** $\gamma$ becomes 70.7, and the energy
 becomes 70.7 times the rest energy. **Four extra nines in the
 velocity, and three times the energy.** The wall is not a technicality.
 
 ## Your turn
 
-**What is the total energy of an electron at rest, and what is that energy called?** $E = mc^2 = 9.11 \times 10^{-31} \times 8.99 \times 10^{16} = 8.19 \times 10^{-14}$ J, which is 0.511 MeV. And that energy is called the rest energy, because it is what the particle carries when it is not moving at all.
+**What is the total energy of an electron at rest, and what is that energy called?** $E = mc^2 = 9.11 \times 10^{-31} \times 8.99 \times 10^{16} = 8.19 \times 10^{-14}$ J, which is 0.511 MeV. That energy is called the rest energy, because it is what the particle carries when it is not moving at all.
 
 **What is the Lorentz factor at $0.99c$?** $1/\sqrt{1 - 0.9801} = 1/\sqrt{0.0199} = 7.09$.
 
@@ -198,7 +198,7 @@ velocity, and three times the energy.** The wall is not a technicality.
 Mass is energy by the factor $c^2$, and for a moving body the total
 energy is $\gamma mc^2$ with $\gamma = 1/\sqrt{1 - v^2/c^2}$. The
 energy and the momentum are tied together by $E^2 = (pc)^2 + (mc^2)^2$,
-so a photon with no rest mass still carries both. And the speed of
+so a photon with no rest mass still carries both. The speed of
 light is a wall because the Lorentz transformation makes any two
 sub-light velocities combine to a sub-light velocity, while the energy
 needed to approach $c$ diverges.

@@ -11,26 +11,26 @@ duration: "4 min 29 s"
 exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"
 cover: "The seven base units, the metric prefix ladder, and how to convert between them without a calculator."
 ---
-Two numbers. One thousand millimeters. And one meter. Which is longer?
+Two numbers. One thousand millimeters. One meter. Which is longer?
 
 They are exactly the same. One meter is one thousand millimeters. The
 digits did not change at all. Only the unit did.
 
-And here is what makes this easy. Every prefix in the metric system is a
+Here is what makes this easy. Every prefix in the metric system is a
 power of ten. Kilo means a thousand. Milli means a thousandth. Converting
 is not arithmetic; it is moving a decimal point.
 
 ## The seven base units
 
 The meter, m. The kilogram, kg. The second, s. The kelvin, K. The
-ampere, A. The mole, mol. And the candela, cd.
+ampere, A. The mole, mol. The candela, cd.
 
 Look closely at the symbols. A unit symbol is one letter, or two, and it
 is case sensitive. Millisecond is m s. Megapascal is M P a. The capital
 letter means something completely different, because mega is a million and
 milli is a thousandth.
 
-And why does the whole world use these seven? So that a number means the
+Why does the whole world use these seven? That a number means the
 same thing everywhere. An engineer in Seoul and a scientist in São Paulo
 can read the same figure and agree on what it says.
 
@@ -58,12 +58,12 @@ Here is the trick that makes it stick. The prefix tells you how many
 places to move the decimal point. Kilo is three, so three places. Milli
 is minus three, so three places the other way. That is the whole rule.
 
-Two point five kilometers. Kilo is three places. So it is two point five
+Two point five kilometers. Kilo is three places. It is two point five
 thousand meters. Two thousand five hundred meters.
 
 Let's do a proper one. Convert two and a half kilometers into meters.
 
-One kilometer is one thousand meters, because kilo means a thousand. So
+One kilometer is one thousand meters, because kilo means a thousand. 
 two and a half kilometers is two and a half thousand meters. Two thousand
 five hundred.
 
@@ -73,7 +73,7 @@ three thousand six hundred seconds. Three point two hours is three point
 two times three thousand six hundred. Eleven thousand five hundred and
 twenty seconds.
 
-And check it. Eleven thousand five hundred seconds is a bit more than
+Check it. Eleven thousand five hundred seconds is a bit more than
 eleven and a half thousand, which is a bit more than three hours. Three
 point two hours. That is right.
 
@@ -85,10 +85,10 @@ One liter is one thousand cubic centimeters. That is because a liter is a
 cubic decimetre, and a decimetre is ten centimeters on each edge, so it
 is ten times ten times ten small cubes. A thousand of them fit.
 
-So one and a half liters is one and a half thousand cubic centimeters. One
+One and a half liters is one and a half thousand cubic centimeters. One
 thousand five hundred centimeters cubed.
 
-And a minute is sixty seconds, because that is how the clock was built.
+A minute is sixty seconds, because that is how the clock was built.
 Twenty-four hours to a day, sixty minutes to an hour, sixty seconds to a
 minute. Sixty is not a power of ten, so you have to learn those.
 
@@ -109,14 +109,14 @@ per second.
 thousand six hundred. Zero point zero three times three thousand six
 hundred is one hundred and eight.
 
-So the car is doing one hundred and eight kilometers per hour.
+The car is doing one hundred and eight kilometers per hour.
 
 Check it. One hundred and eight kilometers per hour is about sixty-seven
 miles an hour, which is a motorway speed. For a car doing thirty meters
 per second, that feels exactly right.
 
 Two habits stop this going wrong. **Convert before you calculate**, not
-after. And **write the unit at every single step**, so you can always see
+after. **Write the unit at every single step**, so you can always see
 which quantity you are converting.
 
 ## Three mistakes to catch
@@ -135,19 +135,19 @@ tonnes is heavier than most ships. The unit decides what a number means.
 
 ## Your turn
 
-**What are the seven base units?** The meter, the kilogram, the second, the ampere, the kelvin, the mole and the candela. And every other unit in the system is built out of those seven.
+**What are the seven base units?** The meter, the kilogram, the second, the ampere, the kelvin, the mole and the candela. Every other unit in the system is built out of those seven.
 
-**What does a prefix do to a unit?** It scales it by a power of ten. And kilo means a thousand, centi means a hundredth, milli means a thousandth, and the whole ladder runs from yocto up to yotta in steps of a thousand.
+**What does a prefix do to a unit?** It scales it by a power of ten. Kilo means a thousand, centi means a hundredth, milli means a thousandth, and the whole ladder runs from yocto up to yotta in steps of a thousand.
 
-**Why does the kilogram carry a prefix when it is itself a base unit?** Because it is the one base unit whose name already contains a prefix. And that is why you never write a kilogram with a prefix in front of it, and why the kilogram is a bit of an exception to the pattern of the other six.
+**Why does the kilogram carry a prefix when it is itself a base unit?** Because it is the one base unit whose name already contains a prefix. That is why you never write a kilogram with a prefix in front of it, and why the kilogram is a bit of an exception to the pattern of the other six.
 
-**What is a conversion chain, and why do it that way?** Multiplying by the conversion factor one step at a time, so that the units cancel as you go. And a car doing 30 meters per second becomes 30 times 100 centimeters, which is 3000 centimeters per second, and every step was easy because every step was a simple multiplying or dividing.
+**What is a conversion chain, and why do it that way?** Multiplying by the conversion factor one step at a time, so that the units cancel as you go. A car doing 30 meters per second becomes 30 times 100 centimeters, which is 3000 centimeters per second, and every step was easy because every step was a simple multiplying or dividing.
 
-**What is wrong with the idea that a prefix changes how much of something there is?** It changes the unit, not the amount. And 5 kilometers and 5000 meters are the same distance written two ways, and if a prefix did change the amount then the number would have to change with it, and it does not.
+**What is wrong with the idea that a prefix changes how much of something there is?** It changes the unit, not the amount. 5 kilometers and 5000 meters are the same distance written two ways, and if a prefix did change the amount then the number would have to change with it, and it does not.
 
 ## What to take away
 
 The seven base units and their symbols. Prefixes are powers of ten, and
 the prefix tells you how many places to move the decimal point. Not
-everything is a power of ten, so learn the liter and the minute. And
+everything is a power of ten, so learn the liter and the minute. 
 convert before you calculate.

@@ -27,7 +27,7 @@ An **xenograft** is tissue from a different species. It is the hardest, because 
 
 Worldwide, kidneys are the most commonly transplanted organs, followed by the liver and then the heart. The lungs, pancreas, small intestine and uterus have all been successfully transplanted.
 
-And the tissues matter as much as the organs, because there are far more of them. Cornea and musculoskeletal grafts outnumber organ transplants by more than tenfold. Bone, tendons, skin, heart valves and veins are all transplanted, and much of the reconstructive surgery after a burn uses donated tissue rather than synthetic material.
+The tissues matter as much as the organs, because there are far more of them. Cornea and musculoskeletal grafts outnumber organ transplants by more than tenfold. Bone, tendons, skin, heart valves and veins are all transplanted, and much of the reconstructive surgery after a burn uses donated tissue rather than synthetic material.
 
 Some of it can be given by a living person: a kidney, because two kidneys do more than is needed for one body, and a lobe of the liver, because it regenerates. A person can live a normal life with one kidney.
 
@@ -43,15 +43,15 @@ The reason these dates bunch up in the 1960s and then stop is the immune system.
 
 Every cell carries markers on its surface, and the most important are the human leukocyte antigens. Your immune system learns the markers of your own cells early in life and treats anything with a different set as an invader.
 
-A transplanted organ comes with a different set of markers. So the recipient's T cells see it, recognize it as foreign, and attack it. That is **rejection**, and it comes in three timings: hyperacute, within minutes, when pre-formed antibodies hit the graft; acute, in the days and weeks after; and chronic, over years, as the graft's blood vessels thicken and it slowly fails.
+A transplanted organ comes with a different set of markers. The recipient's T cells see it, recognize it as foreign, and attack it. That is **rejection**, and it comes in three timings: hyperacute, within minutes, when pre-formed antibodies hit the graft; acute, in the days and weeks after; and chronic, over years, as the graft's blood vessels thicken and it slowly fails.
 
-Two things fight it. The first is **matching**: blood group, tissue typing, and cross-matching, where the recipient's antibodies are tested against the donor's cells to see if any of them react. Good matching reduces rejection without any drugs at all. The second is **suppressing**: corticosteroids, the calcineurin inhibitors tacrolimus and ciclosporin, and mycophenolate. Acute rejection can be treated with a monoclonal antibody that kills the activated lymphocytes. But these drugs suppress the whole system, and that is why transplant recipients have to be careful with infections for the rest of their lives.
+Two things fight it. The first is **matching**: blood group, tissue typing, and cross-matching, where the recipient's antibodies are tested against the donor's cells to see if any of them react. Good matching reduces rejection without any drugs at all. The second is **suppressing**: corticosteroids, the calcineurin inhibitors tacrolimus and ciclosporin, and mycophenolate. Acute rejection can be treated with a monoclonal antibody that kills the activated lymphocytes. These drugs suppress the whole system, and that is why transplant recipients have to be careful with infections for the rest of their lives.
 
 ## The shortage
 
 There are far more people who could be helped by a transplant than there are organs to help them. Globally, only 10 to 20 percent of the need is met.
 
-The United States reached one million cumulative transplants on 9 September 2022, according to the national registry. And about a quarter of families refuse to donate a loved one's organs, which is the single largest source of lost organs in the system.
+The United States reached one million cumulative transplants on 9 September 2022, according to the national registry. About a quarter of families refuse to donate a loved one's organs, which is the single largest source of lost organs in the system.
 
 Consent is settled in two ways. Under an **opt-in** system only people who have explicitly agreed are donors. Under an **opt-out** system, or presumed consent, anyone who has not refused is a donor. Wales adopted a "soft opt-out" model, where a citizen who has not clearly opted out is treated as registered. In 2019 Spain had the highest donor rate in the world at 46.91 per million people, ahead of the United States at 36.88.
 
@@ -59,7 +59,7 @@ Consent is settled in two ways. Under an **opt-in** system only people who have 
 
 The hard question, and one that every system has to answer openly. Two principles compete. **Utility** asks who will benefit most, and **equity** asks who has an equal claim. A system built only on utility gives organs to the patients with the best prognosis; a system built only on equity gives them by lottery, which can put an organ into a patient who will not survive the operation.
 
-In the United States, liver allocation is partly determined by the MELD score, an evidence-based measure derived from laboratory values that reflect how severe a patient's liver disease is. So the answer there is a mixture: urgency measured on a scale, and then rules about matching and about position on the list.
+In the United States, liver allocation is partly determined by the MELD score, an evidence-based measure derived from laboratory values that reflect how severe a patient's liver disease is. The answer there is a mixture: urgency measured on a scale, and then rules about matching and about position on the list.
 
 ## The ethical questions
 
@@ -68,19 +68,19 @@ In the United States, liver allocation is partly determined by the MELD score, a
 - **Living donors.** The donor takes on risk for someone else, and what happens if the transplant fails and the donor has lost part of an organ is a question the law is still working through.
 - **Transplant tourism.** Where the law allows someone to buy an organ, the donors are usually the poorest.
 
-And the thing that makes donation worth doing is arithmetic: one person can give a kidney, a liver lobe, lung lobes, corneas, bone, skin and heart valves.
+The thing that makes donation worth doing is arithmetic: one person can give a kidney, a liver lobe, lung lobes, corneas, bone, skin and heart valves.
 
 ## Your turn
 
-**What is the difference between an autograft and an allograft?** An autograft is tissue moved within one person, so there is no immune problem. And an allograft is tissue between two members of the same species who are not genetically identical, and that is where rejection comes in.
+**What is the difference between an autograft and an allograft?** An autograft is tissue moved within one person, so there is no immune problem. An allograft is tissue between two members of the same species who are not genetically identical, and that is where rejection comes in.
 
-**Why did transplant surgery only become routine after 1978?** Because until then the immunosuppressive drugs available were too weak to let a patient survive the operation. And the arrival of ciclosporin in clinical use that year is what turned transplantation from an experiment into a routine.
+**Why did transplant surgery only become routine after 1978?** Because until then the immunosuppressive drugs available were too weak to let a patient survive the operation. The arrival of ciclosporin in clinical use that year is what turned transplantation from an experiment into a routine.
 
-**What is rejection, and what two things prevent it?** It is the recipient's immune system attacking the donor organ because the HLA markers are different. And it is prevented by matching the tissue beforehand and by suppressing the immune system with drugs.
+**What is rejection, and what two things prevent it?** It is the recipient's immune system attacking the donor organ because the HLA markers are different. It is prevented by matching the tissue beforehand and by suppressing the immune system with drugs.
 
-**How do opt-in and opt-out differ, and what difference does it make?** Under opt-in only people who explicitly agreed are donors; under opt-out anyone who has not refused is a donor. And the effect is large, with Spain reaching 46.91 donors per million in 2019 under its opt-out system.
+**How do opt-in and opt-out differ, and what difference does it make?** Under opt-in only people who explicitly agreed are donors; under opt-out anyone who has not refused is a donor. The effect is large, with Spain reaching 46.91 donors per million in 2019 under its opt-out system.
 
-**What is the MELD score and why is it used?** It is an evidence-based measure, derived from laboratory values, that reflects how severe a patient's liver disease is. And it is used in liver allocation as a way of weighing urgency against the chance of a good outcome.
+**What is the MELD score and why is it used?** It is an evidence-based measure, derived from laboratory values, that reflects how severe a patient's liver disease is. It is used in liver allocation as a way of weighing urgency against the chance of a good outcome.
 
 ## What to take away
 
@@ -88,4 +88,4 @@ A transplant is an organ from one body made to work inside another, and the two 
 
 Matching and immunosuppressants deal with the first, and the arrival of ciclosporin in 1978 is the date on which transplant surgery became a routine rather than an experiment. Consent, the definition of death and the rules for allocation deal with the second, and every system that works openly has to argue for its rules in public.
 
-And the reason donation is worth considering at all is arithmetic: one person can give a kidney, a liver lobe, lung lobes, corneas, bone, skin and heart valves, and the tissue can also be used for research and training.
+The reason donation is worth considering at all is arithmetic: one person can give a kidney, a liver lobe, lung lobes, corneas, bone, skin and heart valves, and the tissue can also be used for research and training.

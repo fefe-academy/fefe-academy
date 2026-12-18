@@ -26,11 +26,11 @@ effects — interference and diffraction — that follow from it.
 propagating waves act on the same point, the amplitude of the resulting
 wave is the vector sum of the amplitudes of the individual waves.**
 
-**And the word "linear" matters here.** For small amplitudes in
+**The word "linear" matters here.** For small amplitudes in
 ordinary media, the waves pass through each other and carry on
 unchanged. **Two sound waves cross and each is still there afterwards.**
 
-**And the sum is what produces the two behaviors worth naming.**
+**The sum is what produces the two behaviors worth naming.**
 **If a crest of a wave meets a crest of another wave of the same
 frequency at the same point, then the amplitude is the sum of the
 individual amplitudes — this is constructive interference. If a crest of
@@ -38,7 +38,7 @@ one wave meets a trough of another wave, then the amplitude is equal to
 the difference in the individual amplitudes — this is known as
 destructive interference.**
 
-**And a third thing follows, which is often forgotten.** **In ideal
+**A third thing follows, which is often forgotten.** **In ideal
 media, energy is always conserved. At points of destructive interference
 the wave amplitudes cancel each other out, and the energy is
 redistributed to other areas.** The energy does not vanish; it goes
@@ -48,15 +48,15 @@ wave alone.
 
 ## Path difference
 
-**And the whole pattern is decided by one number: the difference in
+**The whole pattern is decided by one number: the difference in
 distance traveled by the two waves.**
 
-**And the geometry of that is simple enough to draw.** For two slits
+**The geometry of that is simple enough to draw.** For two slits
 separated by a distance $d$, with the waves arriving at an angle
 $\theta$, the path difference is $d\sin\theta$ when the viewing distance
 is large compared with $d$.
 
-**And then the condition is a plain integer count:**
+**Then the condition is a plain integer count:**
 
 
 $$
@@ -70,10 +70,10 @@ cancel and the summed intensity is zero. Those are the dark fringes.**
 
 ## Young's experiment, and why it mattered
 
-**And the experiment that turned light from a stream of particles into a
+**The experiment that turned light from a stream of particles into a
 wave was done in 1801 by Thomas Young, using two slits.**
 
-**And the background is worth a paragraph, because the experiment was
+**The background is worth a paragraph, because the experiment was
 against the consensus.** **Robert Hooke and Christiaan Huygens
 advocated a wave theory of light, while Isaac Newton, who did many
 experimental investigations of light, developed his corpuscular theory
@@ -81,27 +81,27 @@ of light according to which light is emitted from a luminous body in the
 form of tiny particles.** By the end of the 18th century Newton's
 reputation gave the emission theory a wide lead.
 
-**And in 1800 Young presented a paper to the Royal Society, written in
+**In 1800 Young presented a paper to the Royal Society, written in
 1799, in which he argued that light was also a wave motion.** The
 double-slit experiment was his evidence, and it worked.
 
-**And here is the extraordinary part.** Young was not a physicist by
+**Here is the extraordinary part.** Young was not a physicist by
 training. **While studying medicine at Göttingen in the 1790s, Young
 wrote a thesis on the human voice**, and it was the mathematics of
 sound — superposition, and the interference that follows from it — that
-he carried across to light. **And that is the connection that makes the
+he carried across to light. **That is the connection that makes the
 whole thing a single subject.** Sound and light obey the same rule.
 
 ## Diffraction
 
-**And interference needs two waves. Diffraction makes them for you.**
+**Interference needs two waves. Diffraction makes them for you.**
 
 **In classical physics, diffraction is described by the Huygens–Fresnel
 principle that treats each point in a propagating wavefront as a
 collection of individual spherical wavelets.** Each wavelet travels a
 different distance to the screen, and they interfere.
 
-**And the rule of thumb that decides when you see it is simple: the
+**The rule of thumb that decides when you see it is simple: the
 diffraction pattern is pronounced when the aperture is comparable to the
 wavelength.** A doorway a meter wide diffracts visible light by a
 fraction of a millimeter, and you do not notice. A slit a micron wide
@@ -134,14 +134,14 @@ $$
 $$
 
 
-**And in degrees that is about $0.079°$.**
+**In degrees that is about $0.079°$.**
 
-**And check it.** That is a small angle, so the small-angle
-approximation is fine. And the number has the right sign: a larger
+**Check it.** That is a small angle, so the small-angle
+approximation is fine. The number has the right sign: a larger
 wavelength gives wider fringes, and wider-spaced slits give narrower
 fringes.
 
-**And a diffraction grating is many slits, evenly spaced, and it is the
+**A diffraction grating is many slits, evenly spaced, and it is the
 same mathematics with a sharper result.**
 
 **For light at normal incidence to the grating, the intensity maxima
@@ -166,7 +166,7 @@ $$
 $$
 
 
-**And that is impossible.** A sine cannot exceed 1, so the first order
+**That is impossible.** A sine cannot exceed 1, so the first order
 does not exist for this grating and wavelength. **The largest order that
 can appear is the largest $m$ for which $m\lambda/d \leq 1$, which here
 is $m \leq 0.33$ — so only the zero order comes out at all.**

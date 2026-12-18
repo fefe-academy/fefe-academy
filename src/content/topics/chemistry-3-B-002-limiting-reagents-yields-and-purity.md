@@ -13,7 +13,7 @@ cover: "The most common mistake in stoichiometry is assuming the amounts you wei
 You have 20.0 g of chalk and 100 mL of hydrochloric acid. The reaction
 runs. How much calcium chloride do you end up with?
 
-And the honest answer is that you have to work it out, because one of
+The honest answer is that you have to work it out, because one of
 those two amounts runs out first and the other is simply left over
 sitting in the flask.
 
@@ -26,12 +26,12 @@ reagent, since the reaction cannot continue without it. If one or more
 other reagents are present in excess of the quantities required to react
 with the limiting reagent, they are described as excess reagents.**
 
-**And the limiting reagent must be identified in order to calculate the
+**The limiting reagent must be identified in order to calculate the
 percentage yield of a reaction since the theoretical yield is defined as
 the amount of product obtained when the limiting reagent reacts
 completely.**
 
-**And there are two equivalent ways to find it, and the second one is
+**There are two equivalent ways to find it, and the second one is
 better, because it scales to any number of reactants.**
 
 **The first method compares reactant amounts.** Choose one reactant, and
@@ -43,9 +43,9 @@ required, that reactant is in excess and the other one is limiting.
 form, and it is the one to use.** The limiting reactant is the one which
 can form the smallest amount of the product considered.
 
-**And the reason the second method is better is that the ratio between the reactants is not the same as the ratio of their coefficients, so dividing masses by coefficients directly is a trap.**
+**The reason the second method is better is that the ratio between the reactants is not the same as the ratio of their coefficients, so dividing masses by coefficients directly is a trap.**
 
-**And there is a shortcut version of the same idea.** The amount of
+**There is a shortcut version of the same idea.** The amount of
 product formed from each reagent X is proportional to the quantity
 moles of reagent X divided by the stoichiometric coefficient of reagent X.
 The reagent that decreases to zero moles with the lowest value is the
@@ -53,7 +53,7 @@ limiting reagent.
 
 ## Worked calculation: chalk and acid, all the way through
 
-**And here is a problem with four parts, worked all the way through.**
+**Here is a problem with four parts, worked all the way through.**
 
 You are given 20.0 g of chalk, which is calcium carbonate at 85.0% purity
 by mass, and 100.0 cm³ of hydrochloric acid at 2.00 mol dm⁻³. The
@@ -65,7 +65,7 @@ $$
 $$
 
 
-**And the first thing is to deal with the purity, because 20.0 g of chalk
+**The first thing is to deal with the purity, because 20.0 g of chalk
 is not 20.0 g of calcium carbonate.** The chalk contributes:
 
 
@@ -80,7 +80,7 @@ n(\mathrm{CaCO_3}) = \frac{17.0}{100.09} = 0.1698\ \text{mol}
 $$
 
 
-**And the acid:**
+**The acid:**
 
 
 $$
@@ -88,10 +88,10 @@ n(\mathrm{HCl}) = 0.1000\ \text{dm}^3 \times 2.00\ \text{mol dm}^{-3} = 0.200\ \
 $$
 
 
-**And now the comparison, using the second method, which means asking how
+**Now the comparison, using the second method, which means asking how
 much calcium chloride each reactant could produce.**
 
-**And the calcium carbonate could make this much calcium chloride:**
+**The calcium carbonate could make this much calcium chloride:**
 
 
 $$
@@ -99,7 +99,7 @@ n(\mathrm{CaCl_2}) = 0.1698\ \text{mol} \times \frac{1}{1} = 0.1698\ \text{mol}
 $$
 
 
-**And the acid could make this much:**
+**The acid could make this much:**
 
 
 $$
@@ -107,13 +107,13 @@ n(\mathrm{CaCl_2}) = 0.200\ \text{mol} \times \frac{1}{2} = 0.1000\ \text{mol}
 $$
 
 
-**And the acid gives less, so the hydrochloric acid is the limiting
+**The acid gives less, so the hydrochloric acid is the limiting
 reagent, and the calcium carbonate is in excess.** And the check with the
 other method agrees: reacting all 0.1698 mol of calcium carbonate would
 need 0.3397 mol of HCl, and there is only 0.200 mol, so the acid runs out
 first.
 
-**And now the amount of calcium chloride, which is set by the acid:**
+**Now the amount of calcium chloride, which is set by the acid:**
 
 
 $$
@@ -127,24 +127,24 @@ m(\mathrm{CaCl_2}) = 0.1000 \times 110.98 = 11.10\ \text{g}
 $$
 
 
-**And the carbon dioxide comes off alongside it:**
+**The carbon dioxide comes off alongside it:**
 
 
 $$
 n(\mathrm{CO_2}) = 0.1000\ \text{mol} \quad\Rightarrow\quad m(\mathrm{CO_2}) = 0.1000 \times 44.01 = 4.40\ \text{g}
 $$
 
-**And the excess calcium carbonate is worth calculating, because it is often what is left in the flask.**
+**The excess calcium carbonate is worth calculating, because it is often what is left in the flask.**
 
 ## Percentage yield: where reality disagrees with the equation
 
-**And the number you have just calculated is a theoretical yield, and it
+**The number you have just calculated is a theoretical yield, and it
 is the most the reaction can possibly give you. The actual yield is what
 you actually collect, and it is almost always smaller.**
 
-**And in chemistry, yield, also known as reaction yield or chemical yield, refers to the amount of product obtained in a chemical reaction.** In chemical reaction engineering, yield, conversion and selectivity are terms used to describe how much of a reactant was consumed, how much desired product was formed, and how much went to undesired product instead.
+**In chemistry, yield, also known as reaction yield or chemical yield, refers to the amount of product obtained in a chemical reaction.** In chemical reaction engineering, yield, conversion and selectivity are terms used to describe how much of a reactant was consumed, how much desired product was formed, and how much went to undesired product instead.
 
-**And the percentage yield is a comparison between the actual yield and
+**The percentage yield is a comparison between the actual yield and
 the theoretical yield, and it is defined as:**
 
 
@@ -153,7 +153,7 @@ $$
 $$
 
 
-**And suppose you collect 3.00 g of calcium chloride from the reaction
+**Suppose you collect 3.00 g of calcium chloride from the reaction
 above, rather than the 11.10 g the equation predicts. Then:**
 
 
@@ -161,19 +161,19 @@ $$
 \text{percentage yield} = \frac{3.00}{11.10} \times 100 = 27.0\%
 $$
 
- **And that is a terrible yield, and the question worth asking is why.** And there are five standard reasons, and they are worth knowing because each one has a different fix.
+ **That is a terrible yield, and the question worth asking is why.** And there are five standard reasons, and they are worth knowing because each one has a different fix.
 
-**And the first is that the reaction did not go to completion.** Many reactions are incomplete and the reactants are not completely converted to products, and if a reverse reaction occurs, the final state contains both reactants and products in a state of chemical equilibrium.
+**The first is that the reaction did not go to completion.** Many reactions are incomplete and the reactants are not completely converted to products, and if a reverse reaction occurs, the final state contains both reactants and products in a state of chemical equilibrium.
 
-**And the second is that two or more reactions occurred simultaneously, so that some reactant was converted to undesired side products.** That is what the selectivity figure measures.
+**The second is that two or more reactions occurred simultaneously, so that some reactant was converted to undesired side products.** That is what the selectivity figure measures.
 
-**And the third is that losses occurred during the separation and purification of the desired product from the reaction mixture.** Purification steps always lower the yield, through losses incurred during the transfer of material between reaction vessels and purification apparatus or imperfect separation of the product from impurities.
+**The third is that losses occurred during the separation and purification of the desired product from the reaction mixture.** Purification steps always lower the yield, through losses incurred during the transfer of material between reaction vessels and purification apparatus or imperfect separation of the product from impurities.
 
-**And the fourth is that the starting material was impure.** And the fifth is that there was a mechanical loss, a spilled flask or a transfer down the sink.
+**The fourth is that the starting material was impure.** And the fifth is that there was a mechanical loss, a spilled flask or a transfer down the sink.
 
-**And the grading of a yield is a matter of laboratory convention.** Yields close to 100% are called quantitative, yields above 90% are excellent, yields above 80% are very good, yields above 70% are good, yields above 50% are fair, and yields below 40% are called poor.
+**The grading of a yield is a matter of laboratory convention.** Yields close to 100% are called quantitative, yields above 90% are excellent, yields above 80% are very good, yields above 70% are good, yields above 50% are fair, and yields below 40% are called poor.
 
-**And the last thing to watch is that a yield can appear to be 100% or above when the products are impure, because the measured weight of the product will include the weight of any impurities.** Which is exactly why the purity figure in the first step of the calculation is not optional.
+**The last thing to watch is that a yield can appear to be 100% or above when the products are impure, because the measured weight of the product will include the weight of any impurities.** Which is exactly why the purity figure in the first step of the calculation is not optional.
 
 ## Your turn
 
@@ -204,4 +204,4 @@ solvent or reagents were weighed in with it.
 
 ## What to take away
 
-The limiting reagent is the one that runs out first, and you find it by comparing how much product each reactant could make. Percentage yield is the actual yield divided by the theoretical yield, and it falls short for five standard reasons, each of which has a different fix. And purity has to enter the calculation at the start, because 20.0 g of chalk is not 20.0 g of calcium carbonate.
+The limiting reagent is the one that runs out first, and you find it by comparing how much product each reactant could make. Percentage yield is the actual yield divided by the theoretical yield, and it falls short for five standard reasons, each of which has a different fix. Purity has to enter the calculation at the start, because 20.0 g of chalk is not 20.0 g of calcium carbonate.

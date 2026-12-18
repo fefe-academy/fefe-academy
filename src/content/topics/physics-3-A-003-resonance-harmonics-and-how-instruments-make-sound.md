@@ -28,20 +28,20 @@ frequency of a dynamic system, the outside vibration will cause the
 system to oscillate at a higher amplitude than when the same force is
 applied at other, non-resonant frequencies.**
 
-**And the mechanism is energy transfer.** **When the driving force is in
+**The mechanism is energy transfer.** **When the driving force is in
 step with the motion, it does work at the moment the system is moving
 the most, and that work is accumulated as energy in the system.** Push
 against the swing at the wrong moment and you do negative work, taking
 energy out.
 
-**And the natural frequency is not quite the same thing as the
+**The natural frequency is not quite the same thing as the
 resonant frequency, and the difference is damping.** For a damped
 oscillator, the amplitude is maximal at
 $\omega_r = \omega_0\sqrt{1 - 2\zeta^2}$, where $\zeta$ is the
 damping ratio. **With no damping at all the two frequencies are the
 same.**
 
-**And the sharpness of the peak has a name.** **The Q factor, or
+**The sharpness of the peak has a name.** **The Q factor, or
 quality factor, is a dimensionless parameter that describes how
 under-damped an oscillator or resonator is, and characterizes the
 bandwidth of a resonator relative to its center frequency.** It is
@@ -51,7 +51,7 @@ frequencies that produce a big response.**
 
 ## Standing waves
 
-**And resonance in the form of standing waves underlies the sound
+**Resonance in the form of standing waves underlies the sound
 produced by musical instruments, and it is what a string or a column of
 air actually does.**
 
@@ -61,19 +61,19 @@ waves traveling in opposite directions makes a standing wave.** In a
 standing wave the amplitude of vibration has nulls at some positions
 where the wave amplitude appears smaller or even zero.
 
-**And those nulls are the nodes, and the places of maximum amplitude
+**Those nulls are the nodes, and the places of maximum amplitude
 are the antinodes.** **The locations at which the absolute value of the
 amplitude is minimum are called nodes, and the locations where the
 absolute value of the amplitude is maximum are called antinodes.**
 
-**And a standing wave is not a wave that travels. It is a pattern that
+**A standing wave is not a wave that travels. It is a pattern that
 stays put while the medium inside it oscillates in and out.** That is
 why the frequency of a standing wave is fixed by the boundary
 conditions, and why the pattern of nodes is what you see.
 
 ## Three instruments, three routes
 
-**And here is where the same physics produces three completely
+**Here is where the same physics produces three completely
 different sounds.**
 
 **A string fixed at both ends.** **The transverse vibration of a string
@@ -97,19 +97,19 @@ closed pipe supports only the odd harmonics — $f_1, 3f_1, 5f_1$ — and
 no even ones.** The missing second harmonic gives a clarinet its
 hollow, reedy tone.
 
-**And the numbers are checkable.** **A tube of about 40 cm will exhibit
+**The numbers are checkable.** **A tube of about 40 cm will exhibit
 resonances near the following points: for a reed or lip-reed instrument
 220 Hz (A3), 660 Hz (E5), 1100 Hz (C#6); for an air-reed instrument
 440 Hz (A4), 880 Hz (A5), 1320 Hz (E6).**
 
-**And the frequency of a vibrating string is set by its length, its
+**The frequency of a vibrating string is set by its length, its
 tension and its mass per unit length — $f_1 = \frac{1}{2L}\sqrt{T/\mu}$
 — so a violin changes pitch by pressing the string down against the
 fingerboard, which shortens the vibrating length.**
 
 ## Timbre
 
-**And this is where harmonics stop being physics and become music.**
+**This is where harmonics stop being physics and become music.**
 
 **A harmonic is a sinusoidal wave whose frequency is a positive integer
 multiple of the fundamental frequency in a periodic signal.** And a note
@@ -118,12 +118,12 @@ completely different collections of harmonics above it. **That
 collection is the timbre, and it is what lets you tell a flute from a
 clarinet playing the same pitch.**
 
-**And there is a practical version of this.** **An important difference
+**There is a practical version of this.** **An important difference
 between bowing and plucking a string is that in the former the
 phenomenon is periodic so that the overtones are kept in a strictly
 harmonic relationship to the fundamental.** Pluck a string and you get a
 harsh, bright spectrum full of non-harmonic content; bow it and the
-overtones settle into exact multiples. **And application of the bow
+overtones settle into exact multiples. **Application of the bow
 close to the bridge produces an intense sound that acoustically
 emphasizes the upper harmonics.**
 
@@ -150,7 +150,7 @@ f_1 = \frac{v}{2L} = \frac{313}{2 \times 0.320} = \frac{313}{0.640} \approx 489\
 $$
 
 
-**And check it.** 489 Hz is close to B4, a semitone above the A above
+**Check it.** 489 Hz is close to B4, a semitone above the A above
 middle C at 440 Hz, which is roughly where a violin's open A string
 sits.
 
@@ -173,7 +173,7 @@ resonance is narrow, and 1% off the peak the amplitude has fallen well
 below its maximum.
 
 **Why does pushing a swing work only if you push in step with it?**
-So that your push does positive work at the moment the swing is moving
+That your push does positive work at the moment the swing is moving
 most, adding energy to the system instead of taking it out.
 
 ## What to take away
@@ -183,6 +183,6 @@ violently, and how sharply it does so is measured by the Q factor.
 Resonance in the form of standing waves is what turns a string or a
 column of air into a musical instrument, and the allowed modes are set
 by the boundary conditions — half-wavelengths for a string or an open
-pipe, quarter-wavelengths for a closed one. And the mixture of
+pipe, quarter-wavelengths for a closed one. The mixture of
 harmonics above the fundamental is what makes a flute sound like a flute
 and not like a clarinet.

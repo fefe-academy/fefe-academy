@@ -11,10 +11,10 @@ duration: null
 cover: "How fast you must go to get away, why the Moon makes the tides when the Sun pulls 10,000 times harder, and the distance inside which orbits break."
 ---
 Three questions in this area share a single theme: how do you get away
-from something? How does one body pull on another unevenly? And what
+from something? How does one body pull on another unevenly? What
 happens when the pull is uneven enough to tear something apart?
 
-And the answers are all about how fast you have to go, and about how
+The answers are all about how fast you have to go, and about how
 the pull changes from one end of a body to the other.
 
 ## Escape velocity
@@ -23,7 +23,7 @@ the pull changes from one end of a body to the other.
 distance from a massive body, to reach infinitely far away with nothing
 left over.**
 
-And the derivation is the work-energy theorem, and it is short. And the
+The derivation is the work-energy theorem, and it is short. The
 object is launched with kinetic energy $K = \frac{1}{2}mv^2$, and it
 arrives at infinity with speed zero, having given up all of that energy
 to the gravitational potential energy it climbs out of:
@@ -34,7 +34,7 @@ $$
 $$
 
 
-And the mass cancels, which is a nice sanity check: a flea and a
+The mass cancels, which is a nice sanity check: a flea and a
 rhino need the same escape speed from the same place.
 
 
@@ -43,7 +43,7 @@ v_{esc} = \sqrt{\frac{2GM}{r}}
 $$
 
 
-**And for the surface of the Earth that gives:**
+**For the surface of the Earth that gives:**
 
 
 $$
@@ -51,12 +51,12 @@ v_{esc} = \sqrt{\frac{2 \times 3.986 \times 10^{14}}{(6.371 \times 10^6)}} = 111
 $$
 
 
-**And that is 11.19 km/s, which is about 40,270 km/h.** And it is about
+**That is 11.19 km/s, which is about 40,270 km/h.** And it is about
 33 times the speed of sound at sea level, and the aerodynamic heating at
 that speed is why nothing has ever been lifted off the Earth by a
 conventional launch vehicle.
 
-**And there is a useful relation between escape velocity and orbital
+**There is a useful relation between escape velocity and orbital
 velocity.** For a circular orbit at the same radius:
 
 
@@ -65,26 +65,26 @@ v_{orb} = \sqrt{\frac{GM}{r}} \qquad\quad v_{esc} = \sqrt{2}\, v_{orb}
 $$
 
 
-And in a low Earth orbit, about 400 km up, the orbital speed is
-7666 m/s and the escape speed is about 10.85 km/s. And a spacecraft
+In a low Earth orbit, about 400 km up, the orbital speed is
+7666 m/s and the escape speed is about 10.85 km/s. A spacecraft
 already in orbit has done most of the work of leaving, while a
 ballistic missile fired from the ground has to reach orbital speed
 first.
 
-**And the Moon's escape velocity is 2375 m/s**, which is why the Apollo
+**The Moon's escape velocity is 2375 m/s**, which is why the Apollo
 missions were possible at all: a small nudge from the lunar surface
 was enough to leave.
 
 ## Tidal forces
 
-And now the second question, and it is the one that produces the
+Now the second question, and it is the one that produces the
 ocean tides.
 
 **The tidal force is the difference in the gravitational attraction
 between different points in a gravitational field.** And it causes
 different parts of a body to be pulled unevenly.
 
-And here is the key numerical fact, and it is counterintuitive. **A
+Here is the key numerical fact, and it is counterintuitive. **A
 tidal force falls off as the inverse cube of the distance, not the
 inverse square.** And it is proportional to the size of the body being
 stretched:
@@ -97,7 +97,7 @@ $$
 
 where $D$ is the diameter of the body feeling the tide.
 
-And now the calculation that explains why the Moon rules the tides
+Now the calculation that explains why the Moon rules the tides
 even though the Sun pulls 10,000 times harder.
 
 **Step one, the tidal acceleration from the Moon on the Earth.** The
@@ -120,19 +120,19 @@ $$
 $$
 
 
-**And the Moon's tidal pull is about twice the Sun's**, even though the
-Sun's ordinary pull is 10,000 times stronger. And that is the inverse
+**The Moon's tidal pull is about twice the Sun's**, even though the
+Sun's ordinary pull is 10,000 times stronger. That is the inverse
 cube at work: the Sun is 390 times further away, and $390^3$ is about
 $6 \times 10^7$, which swamps the 10,000 advantage in raw strength.
 
-**And the largest tides of the year come at the new moon and the full
+**The largest tides of the year come at the new moon and the full
 moon**, when the Sun's tidal pull and the Moon's tidal pull point the
-same way and add together. And at the quarter moons they partly
+same way and add together. At the quarter moons they partly
 cancel, which is why the neap tides are much smaller.
 
 ## The Roche limit
 
-And the third question is the most dramatic, because the answer is that
+The third question is the most dramatic, because the answer is that
 some orbits are not survivable.
 
 **The Roche limit is the distance inside which a satellite held
@@ -140,7 +140,7 @@ together only by its own gravity will be pulled apart, because the
 primary's tidal forces exceed the satellite's self-gravity.** Inside
 that distance, orbiting material disperses into rings instead.
 
-And the classical calculation compares the tidal force across the
+The classical calculation compares the tidal force across the
 satellite with the gravitational force holding it together, and gives:
 
 
@@ -150,7 +150,7 @@ $$
 
 
 where $R_M$ is the radius of the primary, and $\rho_M$ and $\rho_m$
-are the densities of the primary and the satellite. And Édouard Roche
+are the densities of the primary and the satellite. Édouard Roche
 derived a more careful approximation for a fluid satellite in 1849:
 
 
@@ -159,7 +159,7 @@ d \approx 2.44 \ R_M \left(\frac{\rho_M}{\rho_m}\right)^{\frac{1}{3}}
 $$
 
 
-**And here is a real example with real numbers.** Jupiter has a radius
+**Here is a real example with real numbers.** Jupiter has a radius
 of $6.9911 \times 10^7$ m and a density of 1326 kg/m³, and Io has a
 density of 3528 kg/m³ and orbits at $4.217 \times 10^8$ m.
 
@@ -169,20 +169,20 @@ d \approx 2.44 \times 6.9911 \times 10^7 \times \left(\frac{1326}{3528}\right)^{
 $$
 
 
-And Io's orbit is at 421,700 km, well outside that 123,000 km limit.
-And Io survives, and it is being squeezed by Jupiter's gravity into an
+Io's orbit is at 421,700 km, well outside that 123,000 km limit.
+Io survives, and it is being squeezed by Jupiter's gravity into an
 oval shape and heated by the flexing, which is why it is the most
 volcanically active body in the solar system.
 
-**And comet Shoemaker-Levy 9 is the case where the limit was crossed.**
+**Comet Shoemaker-Levy 9 is the case where the limit was crossed.**
 Its orbit decayed and it passed inside Jupiter's Roche limit in July
-1992, and it broke into a string of fragments. And the fragments
+1992, and it broke into a string of fragments. The fragments
 crashed into Jupiter in July 1994, in impacts observed from Earth that
 left a dark scar the size of the Earth in the Jovian atmosphere for
 years afterwards.
 
-And almost all of the known planetary rings lie inside their Roche
-limit. And that is not a coincidence. It is the reason Saturn's rings
+Almost all of the known planetary rings lie inside their Roche
+limit. That is not a coincidence. It is the reason Saturn's rings
 are a ring and not another moon.
 
 ## Your turn
@@ -216,8 +216,8 @@ is weaker relative to the tide.
 
 Escape velocity comes from the same inverse-square law as everything
 else in gravity, and it works out at 11.19 km/s from the surface of
-the Earth. And tides are not about how hard a body pulls but about how
+the Earth. Tides are not about how hard a body pulls but about how
 differently it pulls across the length of another body, which is why
 they fall off as the inverse cube and why the Moon, not the Sun, makes
-the tides. And when the tide wins against a body's own gravity, the
+the tides. When the tide wins against a body's own gravity, the
 body tears apart, and that distance is the Roche limit.

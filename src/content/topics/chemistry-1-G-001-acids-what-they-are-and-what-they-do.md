@@ -23,7 +23,7 @@ definitions.
 (hydrogen cation, H⁺), known as a Brønsted–Lowry acid, or forming a
 covalent bond with an electron pair, known as a Lewis acid.**
 
-So there are three, and they are listed in increasing order of
+There are three, and they are listed in increasing order of
 generality.
 
 **The Arrhenius definition** is the one you met at school: an acid
@@ -38,18 +38,18 @@ the most general.
 
 ## Brønsted–Lowry: the proton donor
 
-And here is the definition that matters most.
+Here is the definition that matters most.
 
 **A Brønsted–Lowry acid is a proton donor.** It gives away an H⁺.
 
-**And the acid cannot do that alone.** Something has to receive the
+**The acid cannot do that alone.** Something has to receive the
 proton, and that something is the **Brønsted–Lowry base**, a proton
 acceptor.
 
-So acids and bases always come as a pair, and the acid and the base are
+Acids and bases always come as a pair, and the acid and the base are
 linked by the transfer.
 
-**And when the proton has moved, you have a new pair.** The acid has
+**When the proton has moved, you have a new pair.** The acid has
 become its conjugate base, and the base has become its conjugate acid.
 
 **HCl + H₂O → Cl⁻ + H₃O⁺**
@@ -58,42 +58,42 @@ Here the HCl is the acid and the water is the base. After the transfer,
 the Cl⁻ is the conjugate base of the HCl and the H₃O⁺ is the conjugate
 acid of the water.
 
-**And this is why the strength of an acid depends on what it is dissolved
+**This is why the strength of an acid depends on what it is dissolved
 in.** A conjugate pair is only as strong as the weakness of its partner.
 
 ## Lewis: the electron pair acceptor
 
-And the most general definition, which handles the cases the others
+The most general definition, which handles the cases the others
 miss.
 
 **A Lewis acid is a species that forms a covalent bond by accepting an
 electron pair.**
 
-**And it turns out that every Brønsted–Lowry acid is also a Lewis acid**,
+**It turns out that every Brønsted–Lowry acid is also a Lewis acid**,
 because a proton is the smallest possible acceptor of an electron pair.
 
-**But not every Lewis acid is a Brønsted–Lowry acid.** And the classic
+**Not every Lewis acid is a Brønsted–Lowry acid.** And the classic
 example is how BF₃ behaves with ammonia.
 
 **BF₃ has only six electrons around the boron** — it is short of an
-octet. **So the ammonia's lone pair is accepted by the boron, forming a
+octet. **The ammonia's lone pair is accepted by the boron, forming a
 coordinate bond.** No proton moves anywhere. BF₃ is a Lewis acid, and
 NH₃ is a Lewis base, and neither is a Brønsted acid or base.
 
-**And this is why the Lewis definition matters: it covers metal
+**This is why the Lewis definition matters: it covers metal
 complexes, and it is the framework the whole of coordination chemistry
 rests on.**
 
 ## The everyday properties
 
-And here is what an acid does that you can see.
+Here is what an acid does that you can see.
 
 **Aqueous Arrhenius acids have characteristic properties that provide a
 practical description of an acid.** They form aqueous solutions with a
 sour taste, **can turn blue litmus red**, and **react with bases and
 certain metals (like calcium) to form salts.**
 
-**And the word comes from the Latin *acidus*, meaning 'sour'.**
+**The word comes from the Latin *acidus*, meaning 'sour'.**
 
 **Strong acids and some concentrated weak acids are corrosive, but there
 are exceptions such as carboranes and boric acid.** That is worth knowing,
@@ -114,16 +114,16 @@ and it is used to make fertilizers.
 
 **Citric acid** — found in citrus fruits.
 
-**And here is the point the examples make: acids, in the colloquial
+**Here is the point the examples make: acids, in the colloquial
 sense, can be solutions or pure substances, and can be derived from
 acids, in the strict sense, that are solids, liquids or gases.**
 
 ## The reactions acids do
 
-And these are the four you need.
+These are the four you need.
 
 **With a metal: a salt and hydrogen.** Zinc and hydrochloric acid give
-zinc chloride and hydrogen gas. And this is the reaction that makes the
+zinc chloride and hydrogen gas. This is the reaction that makes the
 hydrogen for fuel cells.
 
 **With a carbonate: a salt, water and carbon dioxide.** And this is the
@@ -139,7 +139,7 @@ is the subject of the next lesson.
 
 ## Strong and weak
 
-And finally, the distinction that decides how much you need.
+Finally, the distinction that decides how much you need.
 
 **A strong acid dissociates almost completely in water.** Hydrochloric
 acid is one molecule in a million that stays as HCl; the rest is ions.
@@ -147,11 +147,11 @@ acid is one molecule in a million that stays as HCl; the rest is ions.
 **A weak acid dissociates only partially.** Acetic acid is about 1% ionized
 in water.
 
-**And the strength of an acid is not the same as its concentration.**
+**The strength of an acid is not the same as its concentration.**
 Concentration is how much you have dissolved; strength is how completely
 it ionizes when you do.
 
-**And strength matters because of the pH.** The pH of a strong acid
+**Strength matters because of the pH.** The pH of a strong acid
 depends on its concentration. The pH of a weak acid does not, because it
 is the ionization that sets it.
 
@@ -180,6 +180,6 @@ An acid is a proton donor in the Brønsted–Lowry sense, which is the most
 useful, and an electron pair acceptor in the Lewis sense, which is the
 most general and covers metal complexes. Acids come in strong and weak
 varieties, which is about how completely they ionize and not how
-concentrated they are. And the four reactions they do — with metals,
+concentrated they are. The four reactions they do — with metals,
 carbonates, oxides and bases — are the core of most of practical
 chemistry.

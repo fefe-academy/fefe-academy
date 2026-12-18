@@ -13,7 +13,7 @@ cover: "A metal is a lattice of positive ions in a cloud of free electrons, and 
 A copper wire carries current. A copper wire bends without snapping. A
 copper wire conducts heat away from a soldering iron.
 
-And one picture explains all three, and it is a picture of something you
+One picture explains all three, and it is a picture of something you
 cannot see.
 
 ## The picture
@@ -23,29 +23,29 @@ electrostatic attractive force between conduction electrons, in the form of
 an electron cloud of delocalized electrons, and positively charged metal
 ions.**
 
-**And the mechanism is simple to state.** Metal atoms lose their valence
+**The mechanism is simple to state.** Metal atoms lose their valence
 electrons to a large, delocalized orbital, which leaves the nucleus and
 the closer electrons as positive cations. The ions form a crystal
 lattice, held together by the negative charge of the orbital.
 
-**And the electrons in that orbital belong to nobody in particular.**
+**The electrons in that orbital belong to nobody in particular.**
 Metallic bonding may be described as the sharing of free electrons among
 a structure of positively charged ions, and as a more delocalized version
 of covalent bonding. One can say that a crystal of a metal represents a
 single molecule over which all conduction electrons are delocalized in all
 three dimensions.
 
-**And the bond is not polar.** Metallic bonding is mostly non-polar,
+**The bond is not polar.** Metallic bonding is mostly non-polar,
 because there is little to no difference, even in alloys, among the
 electronegativities of the atoms taking part in the bonding. It is an
 extremely delocalized communal form of covalent bonding.
 
 ## Conductivity, with numbers
 
-**And the electrons in the cloud are not decorations. They are the
+**The electrons in the cloud are not decorations. They are the
 charge carriers, and you can measure how well they do their job.**
 
-**And the table of resistivity at 20 °C is the interesting one:**
+**The table of resistivity at 20 °C is the interesting one:**
 
 | Material | Resistivity ρ (Ω·m) | Conductivity σ (S/m) |
 |---|---|---|
@@ -61,18 +61,18 @@ charge carriers, and you can measure how well they do their job.**
 | Deionized water | 1.8×10⁵ | 4.2×10⁻⁵ |
 | Diamond | 10¹² | about 10⁻¹³ |
 
-**And metals sit eleven orders of magnitude away from insulators, and
+**Metals sit eleven orders of magnitude away from insulators, and
 that gap is the whole story of the sea of electrons.** Graphite is the
 exception: its conductivity along the layers is 3000 times better than
 across them, so its electrons move along the sheets.
 
-**And the metal that conducts best is not the one you would pick.** Silver
+**The metal that conducts best is not the one you would pick.** Silver
 has the lowest resistivity of any material at 1.59×10⁻⁸ Ω·m, and it is
 the electrical resistivity of silver that characterizes metals. Copper is
 6% worse and is used instead, because it is far cheaper and far less
 reactive with the oxygen in the air.
 
-**And the description George Gamow gave in 1947 is still the clearest
+**The description George Gamow gave in 1947 is still the clearest
 statement of the mechanism.** The metallic substances differ from all
 other materials by the fact that the outer shells of their atoms are
 bound rather loosely, and often let one of their electrons go free.
@@ -83,9 +83,9 @@ rush along it, which is what we call an electric current.
 
 ## Worked example: a copper wire
 
-**And the numbers turn into a resistance you can design with.**
+**The numbers turn into a resistance you can design with.**
 
-**And take a copper cable 10.0 m long with a cross-sectional area of
+**Take a copper cable 10.0 m long with a cross-sectional area of
 2.00 mm², which is 2.00×10⁻⁶ m².** The resistance is:
 
 
@@ -94,7 +94,7 @@ R = \rho\frac{L}{A} = 1.68\times10^{-8}\times\frac{10.0}{2.00\times10^{-6}} = 0.
 $$
 
 
-**And now heat it, because metals get worse conductors as they get
+**Now heat it, because metals get worse conductors as they get
 hotter.** The resistivity of most materials changes with temperature, and
 for a metal it rises. The relation is:
 
@@ -104,7 +104,7 @@ $$
 $$
 
 
-**And for copper the temperature coefficient is 4.04×10⁻³ K⁻¹.** Taking
+**For copper the temperature coefficient is 4.04×10⁻³ K⁻¹.** Taking
 20 °C as the reference and heating the cable to 100 °C:
 
 
@@ -113,17 +113,17 @@ $$
 $$
 
 
-**And so the resistance of the same cable rises from 0.084 Ω to 0.111 Ω,
+**The resistance of the same cable rises from 0.084 Ω to 0.111 Ω,
 an increase of about 32%.**
 
-**And that is the opposite of what a semiconductor does.** Silicon has a
+**That is the opposite of what a semiconductor does.** Silicon has a
 temperature coefficient of −75.0×10⁻³ K⁻¹ and germanium −48.0×10⁻³
-K⁻¹, both negative, so they conduct better when hot. And that sign
+K⁻¹, both negative, so they conduct better when hot. That sign
 difference reads out the two mechanisms: in a metal the electrons are
 already free and more lattice vibration scatters them, while in a
 semiconductor heat shakes more electrons loose of their bonds.
 
-**And this is why heating elements are made of alloy rather than pure
+**This is why heating elements are made of alloy rather than pure
 metal.** Constantan has a resistivity of 49.0×10⁻⁸ Ω·m with a
 temperature coefficient of just 0.008×10⁻³ K⁻¹, and nichrome has
 110×10⁻⁸ Ω·m with 0.40×10⁻³ K⁻¹, so a heating element barely changes
@@ -131,10 +131,10 @@ resistance as it warms up.
 
 ## How many electrons are in there?
 
-**And the sea of electrons is countable, and counting it tells you how
+**The sea of electrons is countable, and counting it tells you how
 much charge a metal can carry.**
 
-**And for copper, the density is 8.935 g/cm³ and the molar mass is
+**For copper, the density is 8.935 g/cm³ and the molar mass is
 63.546 g/mol, so one cubic centimeter holds:**
 
 
@@ -143,27 +143,27 @@ n = \frac{8.935}{63.546}\times 6.022\times10^{23} = 8.47\times10^{22}\ \text{ato
 $$
 
 
-**And each copper atom contributes its single 4s electron to the sea, so
+**Each copper atom contributes its single 4s electron to the sea, so
 the conduction electron density is 8.47×10²⁸ electrons per cubic meter.**
 That is an enormous number of charge carriers in every cubic centimeter
 of metal you own.
 
 ## Beyond the simple picture
 
-**And the sea of electrons is the right picture for a first course, and
+**The sea of electrons is the right picture for a first course, and
 the real one is more complicated in an instructive way.**
 
-**And in the free electron model and its extension, the nearly free
+**In the free electron model and its extension, the nearly free
 electron model, the electrons are seen as a gas traveling through the
 solid.** In momentum space, the set of points of the highest filled
 levels, the Fermi surface, should therefore be a sphere.
 
-**And the free electron picture was then forced to change.** The
+**The free electron picture was then forced to change.** The
 nearly-free electron model adds box-like Brillouin zones in momentum
 space to account for the periodic potential experienced from the ionic
 structure, which mildly breaks the isotropy.
 
-**And alloys are the practical version of all of this.** In a solid
+**Alloys are the practical version of all of this.** In a solid
 solution the solute element can take the place of the matrix within the
 lattice, in a substitutional position, such as chromium in iron, or it
 can take a place in a space between the lattice points, in an

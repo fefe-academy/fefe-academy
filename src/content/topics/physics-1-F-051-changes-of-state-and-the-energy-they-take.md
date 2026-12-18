@@ -29,7 +29,7 @@ Weaker forces.
 **Gas.** Particles far apart, moving freely, colliding occasionally. Very
 weak forces.
 
-And the rule for changing state: **to go further apart, you have to
+The rule for changing state: **to go further apart, you have to
 break more of the forces between the particles.** That takes energy.
 
 ## The three changes, and what each one costs
@@ -61,7 +61,7 @@ steam, not into making it hotter.
 
 ## The heating curve
 
-And this is the picture that ties it all together. Plot temperature
+This is the picture that ties it all together. Plot temperature
 against time as you heat a substance steadily:
 
 **A rising slope.** The substance is in one state, and the energy is
@@ -72,10 +72,10 @@ into breaking forces, and the temperature does not change.
 
 **Another rising slope.** The new state is warming up.
 
-So the heating curve of any substance is a series of slopes joined by
+The heating curve of any substance is a series of slopes joined by
 flat plateaus, one plateau per state change.
 
-And the *length* of a plateau tells you something: the longer it is, the
+The *length* of a plateau tells you something: the longer it is, the
 more energy that change of state took, for that mass and that rate of
 heating.
 
@@ -94,7 +94,7 @@ Water has a specific heat capacity of about 4200 J/kg·K. Which means
 that of all the common substances, **water changes its temperature least
 for a given amount of energy**.
 
-And that is why water is such a good coolant, and why a hot pan of water
+That is why water is such a good coolant, and why a hot pan of water
 takes so long to boil, and why the sea takes so long to warm up in
 summer.
 
@@ -107,7 +107,7 @@ kilogram without changing its temperature. There is one for each change:
 Water's latent heat of fusion is about 334,000 J/kg, and its latent heat
 of vaporization about 2,260,000 J/kg.
 
-And that second number is the reason a camping gas stove is so effective
+That second number is the reason a camping gas stove is so effective
 at boiling water: **the energy goes into turning the water into steam
 rather than into raising its temperature.** The steam carries away a
 great deal of energy that never got to warm the water past boiling.
@@ -136,13 +136,13 @@ out with no change in temperature. Much more energy to remove.
 
 ## The energy a change of state takes
 
-And the amount is set by the mass and by the latent heat:
+The amount is set by the mass and by the latent heat:
 
 $$
 Q = mL
 $$
 
-And a cool box holds a 0.50 kg block of ice at 0 °C, and it melts completely.
+A cool box holds a 0.50 kg block of ice at 0 °C, and it melts completely.
 
 *Step one, find the question:* the energy the ice takes in while it melts,
 in joules.
@@ -160,29 +160,29 @@ warming, and 167,000 J would have warmed it by about 80 degrees instead.
 
 ## What the number cannot tell you
 
-And the energy says nothing about the time. And a kettle and a candle can
+The energy says nothing about the time. A kettle and a candle can
 deliver the same 167,000 J, and one of them does it in minutes while the
 other takes all day, because the rate is set by the power and the energy
 only says how much.
 
 ## The mistake people make with the two latent heats
 
-And the two numbers are easy to swap, and they are far apart. And melting a
+The two numbers are easy to swap, and they are far apart. Melting a
 kilogram of ice takes 334,000 J while boiling a kilogram of water takes
 2,260,000 J, about seven times as much, and a calculation that picks the
 wrong one is wrong by that factor.
 
 ## Your turn
 
-**What holds the states of matter together?** The arrangement of the particles and the attractions between them. And a solid holds its particles in fixed positions, a liquid lets them slide past each other, and a gas lets them fly apart.
+**What holds the states of matter together?** The arrangement of the particles and the attractions between them. A solid holds its particles in fixed positions, a liquid lets them slide past each other, and a gas lets them fly apart.
 
-**What are the three changes of state, and what does each one take?** Melting, where a solid becomes a liquid and takes energy; boiling or evaporation, where a liquid becomes a gas and takes more energy; and condensation, where a gas becomes a liquid and gives energy back. And there is also sublimation, where a solid goes straight to a gas.
+**What are the three changes of state, and what does each one take?** Melting, where a solid becomes a liquid and takes energy; boiling or evaporation, where a liquid becomes a gas and takes more energy; and condensation, where a gas becomes a liquid and gives energy back. There is also sublimation, where a solid goes straight to a gas.
 
 **What does the heating curve show?** The temperature rising, then a plateau at the melting point while the energy goes into breaking the bonds rather than into kinetic energy, and then the temperature rising again as the liquid warms up.
 
 **What are the two numbers that come out of this?** The specific heat capacity, which is the energy needed to raise the temperature of a kilogram by one degree, and the latent heat, which is the energy needed to change the state at a fixed temperature.
 
-**Why is a burn from steam worse than one from boiling water?** Because the steam is at 100 degrees Celsius but it also has to condense into water before it can cool your skin, and it gives up its latent heat as it does. And that is a far bigger amount of energy than the water alone.
+**Why is a burn from steam worse than one from boiling water?** Because the steam is at 100 degrees Celsius but it also has to condense into water before it can cool your skin, and it gives up its latent heat as it does. That is a far bigger amount of energy than the water alone.
 
 ## What to take away
 

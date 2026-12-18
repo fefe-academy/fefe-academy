@@ -20,13 +20,13 @@ This lesson is about how loudness is measured and how the ear works.
 
 ## The problem with ordinary numbers
 
-And the problem is worth understanding, because it drives everything
+The problem is worth understanding, because it drives everything
 else.
 
 **Sound intensity is the power carried per unit area by the sound wave,
 measured in watts per square meter.**
 
-**And intensity is not what people mean by "loud".** What people mean by
+**Intensity is not what people mean by "loud".** What people mean by
 loud is closer to how much the sound *feels*, and the ear's response is
 not linear.
 
@@ -34,7 +34,7 @@ not linear.
 $I_0 = 10^{-12}$ W/m²** — the threshold of hearing, corresponding to a
 pressure of 20 micropascals.
 
-**And the loudest sound it can bear is about $I = 10^0$ W/m²** — a
+**The loudest sound it can bear is about $I = 10^0$ W/m²** — a
 million million times more intense.
 
 **A scale that runs over twelve orders of magnitude is not a scale you
@@ -52,7 +52,7 @@ $$
 
 where $I_0 = 10^{-12}$ W/m².
 
-**And this gives the numbers we actually use:**
+**This gives the numbers we actually use:**
 
 - **The threshold of hearing** is 0 dB. That is the definition of 0 dB:
   the intensity $I_0$ that is just detectable.
@@ -61,21 +61,21 @@ where $I_0 = 10^{-12}$ W/m².
 - **A busy street** is about 80 dB.
 - **A jet engine at close range** is about 140 dB.
 
-**And the crucial thing: a 10 dB increase is a tenfold increase in
+**The crucial thing: a 10 dB increase is a tenfold increase in
 intensity, not a tenfold increase in loudness.** Because the scale is
 logarithmic.
 
-**So 60 dB is not twice as loud as 30 dB.** It is **a thousand times**
+**60 dB is not twice as loud as 30 dB.** It is **a thousand times**
 the intensity. Loudness rises much more slowly than intensity.
 
 ## Why that matters: hearing damage
 
-And here is where the numbers become urgent.
+Here is where the numbers become urgent.
 
 **Because the scale is logarithmic, a 10 dB rise is a tenfold increase in
 energy, and the ear's tolerance for that is limited.**
 
-**And the danger is that the ear's threshold of pain sits only about
+**The danger is that the ear's threshold of pain sits only about
 120 dB above the threshold of hearing** — a factor of a million million
 in intensity.
 
@@ -83,18 +83,18 @@ in intensity.
 **the damage is cumulative and permanent.** The tiny hairs in the cochlea
 that detect the vibration do not grow back.
 
-**And this is why the occupational limits exist.** And why the exposure
+**This is why the occupational limits exist.** And why the exposure
 limits are halved for every 3 dB of extra noise — because the energy
 arrives twice as fast.
 
-**And there is one more thing worth knowing: the hearing threshold
+**There is one more thing worth knowing: the hearing threshold
 rises with age, and it rises faster in people who have had more noise
 exposure.** Which is why the same club is unbearably loud to a
 seventeen-year-old and merely loud to their parents.
 
 ## Turning the scale back into watts
 
-**And the equation can be turned around, because a level in decibels is
+**The equation can be turned around, because a level in decibels is
 only useful if you can get back to the intensity:**
 
 
@@ -103,7 +103,7 @@ I = I_0 \times 10^{\beta / 10}
 $$
 
 
-**And a concrete drill measured at 102 dB makes the point.**
+**A concrete drill measured at 102 dB makes the point.**
 
 *Step one, find the question:* the intensity of that drill, in watts per
 square meter.
@@ -112,46 +112,46 @@ square meter.
 
 *Step three, the equation:* $I = I_0 \times 10^{\beta/10}$.
 
-*Step four, the arithmetic:* and $10^{10.2} = 1.58 \times 10^{10}$. And
+*Step four, the arithmetic:* and $10^{10.2} = 1.58 \times 10^{10}$. 
 $I = 10^{-12} \times 1.58 \times 10^{10} = 0.0158$ W/m².
 
 *Step five, the check:* and 100 dB would be exactly 0.01 W/m² and 110 dB
 exactly 0.1 W/m², so 102 dB has to land just above 0.01, and 0.0158 does.
-And 85 dB is 0.00032 W/m², so this drill is about 50 times more intense
+85 dB is 0.00032 W/m², so this drill is about 50 times more intense
 than the level at which damage begins.
 
 ## What the decibel cannot tell you
 
-**And a level in decibels says nothing about how long you stood in it.**
-And that is the whole reason the exposure limits are written as times and
-not as levels. And 17 dB above the 85 dB limit is about 50 times the
+**A level in decibels says nothing about how long you stood in it.**
+That is the whole reason the exposure limits are written as times and
+not as levels. 17 dB above the 85 dB limit is about 50 times the
 energy arriving per second, so a working day that is safe at 85 dB has to
 shrink by that same factor at 102 dB.
 
 ## The loudness level
 
-And there is a second, different scale, for a reason.
+There is a second, different scale, for a reason.
 
 **Loudness level is a measure of the perceived loudness of a sound, and
 it is not the same as the intensity level.**
 
-**And the reason is that the ear is far more sensitive to some
+**The reason is that the ear is far more sensitive to some
 frequencies than others.** A sound at 1000 Hz at 40 dB sounds much
 louder than a sound at 100 Hz at 40 dB, because the ear's sensitivity
 peaks in the middle of the range.
 
-**So the loudness level weights the measurement by the frequency.** A
+**The loudness level weights the measurement by the frequency.** A
 loudness level of 0 sone is defined as the intensity level at 1 kHz that
 sounds equally loud.
 
-**And this is why the "loudness" button on a television is not the same
+**This is why the "loudness" button on a television is not the same
 as the "volume" button.** The volume changes the actual intensity. The
 loudness control changes the balance between the frequencies, so that
 the result sounds the same at a lower setting.
 
 ## Pitch, loudness and timbre
 
-And there are three attributes of a sound, and they are worth keeping
+There are three attributes of a sound, and they are worth keeping
 apart.
 
 **Pitch** is the auditory attribute that allows sounds to be ordered on a
@@ -163,13 +163,13 @@ oscillation, and "low" pitch corresponds to slower oscillation.
 
 **Loudness** is the perception of the intensity.
 
-**And timbre** is what is left over: **why a violin and a flute playing
+**Timbre** is what is left over: **why a violin and a flute playing
 the same note sound different.** It comes from the harmonic content —
 the mixture of frequencies present. **A flute playing a note is very
 nearly a pure tone; a violin playing the same note has a rich set of
 overtones**, and the ear reads that mixture as the instrument's identity.
 
-**And that is why two notes at the same pitch and the same loudness can
+**That is why two notes at the same pitch and the same loudness can
 still sound completely different**, and why a synthesizer has to
 reproduce the overtones rather than just the fundamental to sound like a
 real instrument.

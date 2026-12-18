@@ -11,11 +11,11 @@ duration: null
 cover: "Light through two slits makes stripes. Electrons through two slits make the same stripes, and that single fact is the sharpest test in physics."
 ---
 Thomas Young ran a light beam through two narrow slits in 1801 and
-found that the screen behind them was striped. And a century later,
+found that the screen behind them was striped. A century later,
 Louis de Broglie fired electrons at a crystal and got the same stripes
 from matter.
 
-And that result is the sharpest test in all of physics, because waves
+That result is the sharpest test in all of physics, because waves
 add and particles do not.
 
 ## Interference
@@ -24,7 +24,7 @@ add and particles do not.
 resulting amplitude at a point depends on the difference in the
 distances from the source to that point.**
 
-And the path difference determines everything. And when the two waves
+The path difference determines everything. When the two waves
 have traveled distances $r_1$ and $r_2$, the path difference is
 $\delta = r_1 - r_2$, and the phase difference is:
 
@@ -34,12 +34,12 @@ $$
 $$
 
 
-And then:
+Then:
 
 - **Constructive interference**, a bright fringe, occurs when $\delta = n\lambda$ for integer $n$.
 - **Destructive interference**, a dark fringe, occurs when $\delta = (n + \tfrac{1}{2})\lambda$.
 
-**And for Young's double slit**, with slit separation $d$ and screen
+**For Young's double slit**, with slit separation $d$ and screen
 distance $L$, the fringe spacing is:
 
 
@@ -48,10 +48,10 @@ $$
 $$
 
 
-And that is a beautifully simple formula, and it is worth a worked
+That is a beautifully simple formula, and it is worth a worked
 example.
 
-**And here it is.** And a double slit is set up with slit separation
+**Here it is.** And a double slit is set up with slit separation
 0.20 mm, illuminated with light of wavelength 500 nm, and the screen is
 2.0 m away.
 
@@ -61,11 +61,11 @@ $$
 $$
 
 
-**And so the fringes are 5 mm apart.** And that number is small, and
+**The fringes are 5 mm apart.** And that number is small, and
 that is why you need a magnifying glass to see them, and why the
 experiment needs a dark room.
 
-**And a diffraction grating does the same job with many slits**, and
+**A diffraction grating does the same job with many slits**, and
 because many slits give much narrower peaks, a grating separates
 wavelengths far better than two slits. The condition for a principal
 maximum is:
@@ -76,10 +76,10 @@ d \sin\theta = n\lambda
 $$
 
 
-And with a grating of 600 lines per millimeter, so that $d = 1.667
+With a grating of 600 lines per millimeter, so that $d = 1.667
 \times 10^{-6}$ m, the first-order maximum for 500 nm light is at
 $\sin\theta = 500 \times 10^{-9} / 1.667 \times 10^{-6} = 0.30$, so
-$\theta = 17.5$ degrees. And a spectrometer built on that principle is
+$\theta = 17.5$ degrees. A spectrometer built on that principle is
 how we know the composition of stars.
 
 ## Diffraction
@@ -88,7 +88,7 @@ how we know the composition of stars.
 aperture or around an obstacle, and it is caused by the interference of
 many wavelets originating from the edges of the aperture.**
 
-And for a single slit of width $a$, the minima occur at:
+For a single slit of width $a$, the minima occur at:
 
 
 $$
@@ -96,7 +96,7 @@ a \sin\theta = n\lambda \qquad n = 1, 2, 3, \ldots
 $$
 
 
-And the width of the central bright maximum, from the first minimum on
+The width of the central bright maximum, from the first minimum on
 one side to the first on the other, is:
 
 
@@ -105,19 +105,19 @@ w = \frac{2\lambda L}{a}
 $$
 
 
-And note the trade. **A narrower slit gives a wider pattern, and a
+Note the trade. **A narrower slit gives a wider pattern, and a
 wider slit gives a narrower one.** And diffraction and interference are
 the same physics viewed from different ends: interference is between a
 few coherent sources, diffraction is the superposition of many.
 
-**And diffraction is why shadows are not perfectly sharp.** And a light
+**Diffraction is why shadows are not perfectly sharp.** And a light
 source that is not effectively a point blurs the shadow edges further,
-and that is the penumbra. And it is why the observation that light
+and that is the penumbra. It is why the observation that light
 bends into the shadow region defeated the corpuscular theory of light.
 
-**And here is the resolution limit.** And two points of light can only
+**Here is the resolution limit.** And two points of light can only
 be distinguished as separate if the diffraction pattern of one does
-not swamp the other. And the Rayleigh criterion for a circular aperture
+not swamp the other. The Rayleigh criterion for a circular aperture
 of diameter $D$ is:
 
 
@@ -126,7 +126,7 @@ $$
 $$
 
 
-And for the Hubble Space Telescope with a 2.4 m mirror observing at
+For the Hubble Space Telescope with a 2.4 m mirror observing at
 visible wavelengths, the smallest resolvable angle is about 0.05
 arcseconds, which is what resolved the Pillars of Creation in the
 Eagle Nebula.
@@ -137,14 +137,14 @@ Eagle Nebula.
 is a property that transverse waves have and longitudinal waves do
 not.**
 
-And the reason is simple. **A longitudinal wave, like sound, has
+The reason is simple. **A longitudinal wave, like sound, has
 molecules oscillating back and forth along the direction the wave
 travels, so there is no sideways direction to be perpendicular to, and
 so longitudinal waves cannot be polarized.** And a transverse wave has
 oscillations in a plane perpendicular to its direction, and there are
 many such planes to choose from.
 
-And the tool for producing and analyzing polarization is a polarizer,
+The tool for producing and analyzing polarization is a polarizer,
 and the law that governs it is Malus's law.
 
 **Malus's law states that when a perfect polarizer is placed in a
@@ -161,12 +161,12 @@ where $I_0$ is the incident intensity and $\theta$ is the angle
 between the polarization direction of the incident light and the
 transmission axis of the polarizer.
 
-And that law has a striking consequence. **The intensity of
+That law has a striking consequence. **The intensity of
 unpolarized light passing through a single polarizer is exactly half
 the incident intensity**, because the average of $\cos^2\theta$ over all
 angles is one half.
 
-**And a worked example.** And light of intensity $I_0$ passes through
+**A worked example.** And light of intensity $I_0$ passes through
 one polarizer and then through a second, with the angle between their
 axes at 60 degrees.
 
@@ -188,9 +188,9 @@ I_2 = I_1 \cos^2 60^\circ = \frac{I_0}{2} \times 0.25 = \frac{I_0}{8}
 $$
 
 
-**And so one eighth of the original light gets through.** And if the
+**One eighth of the original light gets through.** And if the
 two axes are at 90 degrees, the transmitted intensity is zero, and
-those polarizers are said to be crossed. And that is the principle
+those polarizers are said to be crossed. That is the principle
 behind every pair of sunglasses you own, and behind the polarizing
 filters on camera lenses.
 
@@ -199,10 +199,10 @@ transmit about 38% of unpolarized light and have an extinction ratio
 of around 1:500, while a Glan-Taylor prism has an extinction ratio of
 about 1:10⁶.**
 
-And one more piece of physics. **At a specific angle of incidence,
+One more piece of physics. **At a specific angle of incidence,
 called the Brewster angle, the reflected light is completely
 polarized**, and for light going from air into glass that angle is
-about 56 degrees. And that is why polarized sunglasses cut glare from
+about 56 degrees. That is why polarized sunglasses cut glare from
 roads and water.
 
 ## Your turn
@@ -232,8 +232,8 @@ maximum?** $w = 2\lambda L/a = 2 \times 500 \times 10^{-9} \times 1.0 /
 
 Interference and diffraction are the same physics, and the fringe
 spacing in a double slit is $\lambda L / d$, while a grating resolves
-wavelengths better because its peaks are narrower. And diffraction sets
+wavelengths better because its peaks are narrower. Diffraction sets
 a hard limit on how finely any instrument resolves two points, through
-the Rayleigh criterion. And polarization belongs to transverse waves
+the Rayleigh criterion. Polarization belongs to transverse waves
 only, and Malus's law governs what happens when polarized light passes
 through a polarizer.

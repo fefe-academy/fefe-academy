@@ -12,7 +12,7 @@ cover: "Electrical safety, and the responsible use of the power you have been gi
 ---
 Two hundred and thirty volts from the mains is enough to kill you. The
 same voltage from a laboratory supply usually is not, because a bench
-supply limits the current it will give. And the voltage matters because
+supply limits the current it will give. The voltage matters because
 it pushes the current, and the current does the damage.
 
 This lesson is about electrical safety, and about using electricity
@@ -26,7 +26,7 @@ is wrong.
 **It is the current that kills, not the voltage.** The voltage is just
 what pushes the current through you.
 
-So why is the mains dangerous? Three reasons.
+Why is the mains dangerous? Three reasons.
 
 **The current is forced through you.** A current only flows if there is a
 complete path. You do not have to touch both live and earth to be
@@ -39,8 +39,8 @@ involuntarily, so you cannot let go. You are locked onto the live
 conductor. That is why the standard advice is to *jump* rather than to
 try to pull yourself away.
 
-**And the body's resistance is not what you think.** Fresh skin is
-relatively resistant — thousands of ohms. But **wet skin drops to a few
+**The body's resistance is not what you think.** Fresh skin is
+relatively resistant — thousands of ohms. **Wet skin drops to a few
 hundred ohms**, and damaged skin to a few dozen. Standing in water
 drops it further still.
 
@@ -66,16 +66,16 @@ fatal if it passes through the heart.
 
 **The threshold of danger: about 50 milliamps through the heart.**
 
-And here is the alarming part: **the current through the body depends on
+Here is the alarming part: **the current through the body depends on
 the resistance.** If your skin is wet, a 230-volt supply can push well
-over 50 milliamps through you. And a high-voltage transmission line is more
+over 50 milliamps through you. A high-voltage transmission line is more
 dangerous than the mains, because the same wet skin lets a far higher
-voltage push a far larger current through you. **And the higher the voltage,
+voltage push a far larger current through you. **The higher the voltage,
 the larger the current it can push.**
 
 ## The safety rules
 
-And the rules exist because of those numbers.
+The rules exist because of those numbers.
 
 **Never touch a live wire. Treat every wire as live.**
 
@@ -106,14 +106,14 @@ disconnects both wires.
 
 ## Electricity and responsible use
 
-And then there is the part that is not about safety at all.
+Then there is the part that is not about safety at all.
 
 **Electricity is the most flexible form of energy we have.** It can be
 generated from almost anything, converted to almost anything, and moved
 almost anywhere. That flexibility is why electrification is at the center
 of the energy transition.
 
-**And it is the most wasteful form, in one important sense.** Generating
+**It is the most wasteful form, in one important sense.** Generating
 electricity from a fossil fuel wastes about 60% of the energy in the
 fuel as heat, and then the transmission network wastes about 6% more on
 the way to you.
@@ -130,14 +130,14 @@ heat pump adds the heat it collects to the work it does.
 
 ## The current through a body
 
-And the current through a body is set by the voltage and the resistance
+The current through a body is set by the voltage and the resistance
 of the path:
 
 $$
 I = \frac{V}{R}
 $$
 
-And someone touches a 230 V live wire with a wet hand, and the resistance of
+Someone touches a 230 V live wire with a wet hand, and the resistance of
 the path through the body is 500 ohms.
 
 *Step one, find the question:* the current through the body, in milliamps.
@@ -154,14 +154,14 @@ skin gives 23 mA, a twentieth of it.
 
 ## What the number cannot tell you
 
-And the size of the current is only half the story, because the path matters
-as much as the size. And 460 mA across a fingertip is a burn, while the same
+The size of the current is only half the story, because the path matters
+as much as the size. 460 mA across a fingertip is a burn, while the same
 current across the chest stops the heart, and the equation cannot see the
 difference.
 
 ## The mistake people make with a fuse
 
-And a fuse is rated for the wiring, and it will not save you. And 0.46 A is
+A fuse is rated for the wiring, and it will not save you. 0.46 A is
 far below the 13 A a household fuse carries, so the fuse stays cold while
 the current does its damage, and that is what an RCD is for.
 
@@ -176,17 +176,17 @@ current flows, and the amount depends on the resistance of the body.
 Wet skin means a dangerous current.
 
 **A lightning strike.** The current is enormous but the duration is
-tiny — a fraction of a second. And the flash is the air being heated
+tiny — a fraction of a second. The flash is the air being heated
 enormously.
 
 **Why is it safer to jump clear of a fallen live wire than to run?** Because running keeps you in contact, and the alternating current makes your muscles clamp onto the conductor. Jumping clears the contact in a fraction of a second.
 
-**Why is water so much more dangerous around electricity than you might expect?** Pure water barely conducts at all. But ordinary water dissolves salts and metals into ions, and it is the ions that carry the current, so a wet hand or a wet floor becomes a good conductor.
+**Why is water so much more dangerous around electricity than you might expect?** Pure water barely conducts at all. Ordinary water dissolves salts and metals into ions, and it is the ions that carry the current, so a wet hand or a wet floor becomes a good conductor.
 
 ## What to take away
 
 It is the current that does the harm, not the voltage — and the current
 depends on the body's resistance, which wet skin destroys. The threshold
 of danger is about 50 milliamps through the heart. Isolate, lock off and
-prove dead before working on mains. And electricity is flexible but
+prove dead before working on mains. Electricity is flexible but
 lossy, so using less of it often beats generating more.

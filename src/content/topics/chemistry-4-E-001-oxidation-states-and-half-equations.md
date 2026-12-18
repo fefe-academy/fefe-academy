@@ -18,18 +18,18 @@ made of, and what an electrode potential is a number for.
 
 ## The oxidation state
 
-**And the oxidation state, or oxidation number, is the hypothetical charge
+**The oxidation state, or oxidation number, is the hypothetical charge
 of an atom assuming all of its bonds to other atoms are fully ionic.** It
 describes the degree of oxidation, loss of electrons, of an atom in a
 chemical compound, and it may be positive, negative or zero.
 
-**And it is worth being precise about what it is not.** The IUPAC Gold
+**It is worth being precise about what it is not.** The IUPAC Gold
 Book puts it as the charge of an atom after ionic approximation of its
 heteronuclear bonds, and the oxidation state does not represent an atom's
 actual charge. It is a bookkeeping device, and it works beautifully for
 that purpose.
 
-**And the IUPAC postulates, in order of decreasing priority, are these.**
+**The IUPAC postulates, in order of decreasing priority, are these.**
 
 - **An element in a free form has oxidation state 0.**
 - **In a compound or ion, the sum of the oxidation states equals the total
@@ -43,22 +43,22 @@ that purpose.
 - **Oxygen in compounds has oxidation state −2 but only when not bonded to
   oxygen, as in peroxides, or to fluorine.**
 
-**And the increase in an atom's oxidation state is oxidation, and a
+**The increase in an atom's oxidation state is oxidation, and a
 decrease is reduction; the two always occur as pairs in redox reactions.**
-And the extremes are worth knowing: the highest known oxidation state is
+The extremes are worth knowing: the highest known oxidation state is
 +9, displayed by iridium in the tetroxoiridium(IX) cation, and the lowest
 is −5, as for boron in $Al_3BC$.
 
 ## Worked calculation: assigning oxidation states
 
-**And here are some real assignments, worked.**
+**Here are some real assignments, worked.**
 
-**And for potassium chloride, KCl.** Potassium is a group 1 metal, so it is
-+1, and the compound is neutral, so chlorine must be −1. **And in an ionic
+**For potassium chloride, KCl.** Potassium is a group 1 metal, so it is
++1, and the compound is neutral, so chlorine must be −1. **In an ionic
 compound the oxidation numbers are the same as the element's ionic
 charge.**
 
-**And for sulfuric acid, H₂SO₄.** Hydrogen is +1 and oxygen is −2, and the
+**For sulfuric acid, H₂SO₄.** Hydrogen is +1 and oxygen is −2, and the
 molecule is neutral, so:
 
 
@@ -67,7 +67,7 @@ $$
 $$
 
 
-**And for permanganate, $MnO_4^-$ and for the carbonate ion,
+**For permanganate, $MnO_4^-$ and for the carbonate ion,
 $CO_3^{2-}$:**
 
 
@@ -81,7 +81,7 @@ x + 3(-2) = -2 \qquad x = +4
 $$
 
 
-**And for hydrogen peroxide, H₂O₂.** Oxygen is −2 only when not bonded to
+**For hydrogen peroxide, H₂O₂.** Oxygen is −2 only when not bonded to
 oxygen, and in the peroxide the two oxygens are bonded to each other, so
 each is −1:
 
@@ -91,20 +91,20 @@ $$
 $$
 
 
-**And that case is the one to watch, because the peroxide oxidation state
+**That case is the one to watch, because the peroxide oxidation state
 of −1 is what makes hydrogen peroxide a reducing agent as well as an
 oxidizing agent.**
 
 ## The half-equation
 
-**And once the oxidation states are assigned, you can write the reaction
+**Once the oxidation states are assigned, you can write the reaction
 as two half-equations, and the rule for finding them is simple.** **An
 atom that gains electrons is being reduced, and its half-equation is
 written as a reduction. An atom that loses electrons is being oxidized, and
 its half-equation is written as an oxidation.** And electrons always
 appear on the side where the atom is losing them.
 
-**And here is the reaction of zinc with copper(II) sulfate:**
+**Here is the reaction of zinc with copper(II) sulfate:**
 
 
 $$
@@ -112,7 +112,7 @@ Zn(s) + Cu^{2+}(aq) \rightarrow Zn^{2+}(aq) + Cu(s)
 $$
 
 
-**And the oxidation states tell you what to write.** Zinc goes from 0 to
+**The oxidation states tell you what to write.** Zinc goes from 0 to
 +2, losing two electrons, and copper goes from +2 to 0, gaining two:
 
 
@@ -126,12 +126,12 @@ Cu^{2+}(aq) + 2e^- \rightarrow Cu(s) \qquad \text{(reduction)}
 $$
 
 
-**And notice that the electrons already balance, because the same number
+**Notice that the electrons already balance, because the same number
 of electrons is lost and gained.** And that is not a coincidence: in any
 redox reaction the number of electrons lost must equal the number gained,
 because the electrons are conserved.
 
-**And when the halves do not match, you multiply one of them.** Take the
+**When the halves do not match, you multiply one of them.** Take the
 reaction of iron(II) with acid,
 $Fe^{2+}(aq) + H^+(aq) \rightarrow Fe^{3+}(aq) + H_2(g)$, whose halves are:
 
@@ -146,13 +146,13 @@ $$
 $$
 
 
-**And here the electrons do not match, so the iron half is multiplied by
+**Here the electrons do not match, so the iron half is multiplied by
 two, and adding them gives the balanced overall equation** with the
 electrons canceling exactly as they must.
 
 ## The standard electrode potential
 
-**And every half-equation has a number attached to it, and the number is
+**Every half-equation has a number attached to it, and the number is
 the standard electrode potential.** In electrochemistry, standard electrode
 potential $E^{\ominus}$ is the electrode potential, a measure of the
 reducing power of any element or compound, which the IUPAC Gold Book
@@ -160,7 +160,7 @@ defines as the value of the standard emf of a cell in which molecular
 hydrogen under standard pressure is oxidized to solvated protons at the
 left-hand electrode.
 
-**And the reference point is the standard hydrogen electrode, whose
+**The reference point is the standard hydrogen electrode, whose
 potential is defined as 0.00 V.** And the potentials are conventionally
 written as reduction potentials, which means every half-equation is
 written with the reduction on the right.
@@ -174,17 +174,17 @@ written with the reduction on the right.
 | $Na^+(aq) + e^- \rightleftharpoons Na(s)$ | −2.71 |
 | $Li^+(aq) + e^- \rightleftharpoons Li(s)$ | −3.05 |
 
-**And the rule that reads off that table is short.** The larger the value
+**The rule that reads off that table is short.** The larger the value
 of the standard reduction potential, the easier it is for the element to be
-reduced, in other words they are better oxidizing agents. And so $F_2$ with
+reduced, in other words they are better oxidizing agents. $F_2$ with
 +2.87 V is reduced easily and is a good oxidizing agent, while the greatly
 negative value for $Li^+(aq)$ means $Li(s)$ would rather undergo oxidation
 and is a good reducing agent.
 
-**And the other way round works too.** $Zn(s)$ can be oxidized by any
+**The other way round works too.** $Zn(s)$ can be oxidized by any
 other electrode whose standard reduction potential is greater than
 −0.76 V, which is hydrogen at 0 V, copper at +0.34 V and fluorine at
-+2.87 V. **And that single comparison predicts every single-displacement
++2.87 V. **That single comparison predicts every single-displacement
 reaction you will ever be asked about.**
 
 ## Your turn

@@ -12,7 +12,7 @@ cover: "A logarithmic scale that runs backwards, and the number that decides the
 ---
 pH 7 is neutral. pH 4 is acidic. pH 12 is basic.
 
-And the difference between pH 4 and pH 5 is not one unit of acidity. It
+The difference between pH 4 and pH 5 is not one unit of acidity. It
 is **ten**.
 
 This lesson is about pH, and about why the scale runs the way it does.
@@ -31,30 +31,28 @@ $$
 **Acidic solutions, with higher concentrations of hydrogen cations, are
 measured to have lower pH values** than basic or alkaline solutions.
 
-**And at 25 °C, aqueous solutions with a pH less than 7 are acidic, and
+**At 25 °C, aqueous solutions with a pH less than 7 are acidic, and
 solutions with a pH greater than 7 are basic.** Solutions with a pH of 7
 at 25 °C are neutral — they have the same concentration of H⁺ ions as
 OH⁻ ions, the same as pure water.
 
-**And the neutral value of the pH depends on the temperature, and is
+**The neutral value of the pH depends on the temperature, and is
 lower than 7 if the temperature increases above 25 °C.** That is a detail
 that catches people out, and it is why a neutral solution at 50 °C has a
 pH of about 6.7.
 
 ## Why it runs backwards
 
-And here is the key idea, and it is the one worth getting right.
+Here is the key idea, and it is the one worth getting right.
 
 **Because the scale is logarithmic, each step of one pH unit is a
 tenfold change in the hydrogen ion concentration.**
-
-So:
 
 - pH 3 is 10⁻³ mol/L
 - pH 4 is 10⁻⁴ mol/L
 - pH 5 is 10⁻⁵ mol/L
 
-**And that is exactly why the scale is built this way.** Because acid
+**That is exactly why the scale is built this way.** Because acid
 concentrations span an enormous range. **Lemon juice is about pH 2.**
 **The acid in your stomach is about pH 1.5.** **A solution of a strong
 acid can be pH −1.** And **a solution of a strong base can be pH 15.**
@@ -73,7 +71,7 @@ hard limits.
 
 ## The history
 
-And pH is a surprisingly young idea.
+PH is a surprisingly young idea.
 
 **In 1909, the Danish chemist Søren Peter Lauritz Sørensen introduced
 the concept of pH at the Carlsberg Laboratory**, originally using the
@@ -82,7 +80,7 @@ notation "pH•", with H• as a subscript to the lowercase p.
 **The concept was later revised in 1924 to the modern pH** to accommodate
 definitions and measurements in terms of electrochemical cells.
 
-**And the exact original meaning of the letter "p" in pH is still
+**The exact original meaning of the letter "p" in pH is still
 disputed**, though the H refers clearly to hydrogen. It has since
 acquired a more general technical meaning used in other contexts.
 
@@ -92,7 +90,7 @@ range of possible acidities made a logarithmic scale the obvious choice.
 
 ## Measuring pH
 
-And there are two ways, and one of them is better.
+There are two ways, and one of them is better.
 
 **Universal indicator** — a mixture of indicators that changes color
 through the whole range. It gives you a rough reading, and it is the
@@ -102,7 +100,7 @@ one you use in the lab with test papers.
 glass electrode has a membrane that responds to the hydrogen ion
 concentration, and the meter measures the potential across it.
 
-**And the pH scale is traceable to a set of standard solutions whose pH
+**The pH scale is traceable to a set of standard solutions whose pH
 is established by international agreement.** So a pH meter is calibrated
 against buffers of known pH, and the number means the same thing in
 every laboratory in the world.
@@ -114,7 +112,7 @@ electrode.**
 
 ## Where pH matters
 
-And this is why it is worth learning.
+This is why it is worth learning.
 
 **In agriculture**, the pH of the soil decides which nutrients a plant
 can take up. **Most plants do best between pH 6 and 7.** And **lime is
@@ -126,16 +124,16 @@ the proteins in your body start to change shape** — and a protein that
 changes shape does not work.
 
 **In water treatment**, the pH decides what you can do with the water.
-**And in the environment, the pH of a lake decides what can live in it.**
+**In the environment, the pH of a lake decides what can live in it.**
 A lake that becomes too acidic kills the fish — which is what acid rain
 did to thousands of lakes in the 1970s and 80s.
 
-**In industry**, the pH of a reaction mixture decides the product. And
+**In industry**, the pH of a reaction mixture decides the product. 
 **in your stomach, the pH decides whether the digestive enzymes work.**
 
 ## Indicators
 
-And the colored substances that let you see pH.
+The colored substances that let you see pH.
 
 **Litmus** is the classic: red in acid, blue in base.
 
@@ -145,13 +143,13 @@ it is used for strong acid to weak acid titrations.
 **Phenolphthalein** changes from colorless to pink between pH 8.2 and
 10.0, so it is used for weak acid to strong base titrations.
 
-**And the choice of indicator in a titration is not arbitrary.** You need
+**The choice of indicator in a titration is not arbitrary.** You need
 the color change to fall inside the steep part of the pH curve at the
 equivalence point.
 
 ## The concentration behind the number
 
-And the pH equation rearranges into the form you use when the pH is given.
+The pH equation rearranges into the form you use when the pH is given.
 
 $$
 [\text{H}^+] = 10^{-\text{pH}}
@@ -173,15 +171,15 @@ the two, and $\sqrt{0.1 \times 0.01} = 0.0316$.
 
 ## The water that is always there
 
-And every aqueous solution has both ions in it, because water itself splits a
+Every aqueous solution has both ions in it, because water itself splits a
 little.
 
 $$
 K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14}
 $$
 
-And that value belongs to 25 °C, and in pure water the two concentrations are
-equal, so each is $1.0 \times 10^{-7}$ mol/L and the pH is 7. And the product
+That value belongs to 25 °C, and in pure water the two concentrations are
+equal, so each is $1.0 \times 10^{-7}$ mol/L and the pH is 7. The product
 holds when acid goes in, so the hydroxide concentration falls as the
 hydrogen concentration rises.
 
@@ -195,18 +193,18 @@ hundred times, because each unit is a factor of ten and there are two
 units between them.
 
 **Why does the stomach need such a low pH?** To kill bacteria, and
-to activate the digestive enzymes properly. And the stomach protects
+to activate the digestive enzymes properly. The stomach protects
 itself with a layer of mucus and bicarbonate.
 
 **Why is neutral at 50 °C not pH 7?** Because the value of $K_w$ changes
 with temperature, so the neutral point moves. At 50 °C it is about 6.7.
 
-**What happens to the pH when the number of hydrogen ions goes up by ten?** The pH goes down by exactly one. And that is the whole point of the logarithmic scale: a change of one unit on the pH scale is a tenfold change in how acidic the solution is.
+**What happens to the pH when the number of hydrogen ions goes up by ten?** The pH goes down by exactly one. That is the whole point of the logarithmic scale: a change of one unit on the pH scale is a tenfold change in how acidic the solution is.
 
 ## What to take away
 
 pH is a logarithmic scale of hydrogen ion concentration, and it runs
 backwards: lower pH means more acidic. Each unit is a factor of ten.
 It is measured with an indicator or, accurately, with a glass electrode
-and a meter calibrated against agreed standards. And the pH of soil, blood,
+and a meter calibrated against agreed standards. The pH of soil, blood,
 water and a reaction mixture decides what happens in all of them.

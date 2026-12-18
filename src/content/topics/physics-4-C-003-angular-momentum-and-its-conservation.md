@@ -14,7 +14,7 @@ A spinning ice skater pulls her arms in and speeds up. A spinning
 wheel slows down when a brake is applied. A gyroscope in an aircraft
 holds its orientation against a turn that would flip anything else.
 
-And none of that involves a force in the ordinary sense.
+None of that involves a force in the ordinary sense.
 
 ## The spin analog of momentum
 
@@ -28,7 +28,7 @@ $$
 $$
 
 
-And for a single particle moving in a circle, the angular momentum
+For a single particle moving in a circle, the angular momentum
 about the center is:
 
 
@@ -37,16 +37,16 @@ $$
 $$
 
 
-And the direction of $\vec{L}$ is set by the right-hand rule: curl the
+The direction of $\vec{L}$ is set by the right-hand rule: curl the
 fingers of your right hand in the direction of rotation and the thumb
-points along the angular momentum. And that direction is conserved
+points along the angular momentum. That direction is conserved
 too.
 
-**And the law of conservation of angular momentum is the statement
+**The law of conservation of angular momentum is the statement
 that when the net external torque on a system is zero, the total
 angular momentum of that system does not change.**
 
-And torque plays exactly the role that force plays in the linear
+Torque plays exactly the role that force plays in the linear
 case:
 
 
@@ -55,7 +55,7 @@ $$
 $$
 
 
-And like linear momentum, it is conserved because of a symmetry.
+Like linear momentum, it is conserved because of a symmetry.
 **Noether's theorem states that every conservation law is associated
 with a symmetry of the underlying physics, and the symmetry associated
 with angular momentum is rotational invariance.** The physics of a
@@ -64,12 +64,12 @@ that symmetry is what forces angular momentum to be conserved.
 
 ## A worked example: the ice skater
 
-And now the classic, and it is worth doing properly because the
+Now the classic, and it is worth doing properly because the
 arithmetic is so clean.
 
 A skater is spinning at 5.0 revolutions per second with her arms
-extended, and her moment of inertia is $1.2$ kg·m². And she pulls
-her arms in, and her moment of inertia becomes $0.40$ kg·m². And the
+extended, and her moment of inertia is $1.2$ kg·m². She pulls
+her arms in, and her moment of inertia becomes $0.40$ kg·m². The
 question is: how fast is she spinning now?
 
 **Step one, write the conservation law.** There is very little
@@ -101,22 +101,22 @@ $$
 $$
 
 
-**And she has tripled her spin rate.** And the reason is worth
+**She has tripled her spin rate.** And the reason is worth
 spelling out, because it is not that she has somehow created energy.
 She has pulled mass inward, and the moment of inertia went down by a
 factor of three, and the angular momentum had to stay the same, so
-the angular velocity had to go up by a factor of three. And the
+the angular velocity had to go up by a factor of three. The
 kinetic energy went up as well, and that energy came from her muscles
 doing work against the centrifugal tendency.
 
-**And the same argument runs the other way.** And that is what happens
+**The same argument runs the other way.** And that is what happens
 when a spinning body sheds mass. A spinning wheel with a hole in the
 rim slows down as the hole is drilled out, because the moment of
-inertia goes down while the angular momentum has to stay constant. And
+inertia goes down while the angular momentum has to stay constant. 
 the same thing happens to the Earth-Moon system: the Moon raises tides
 on the Earth, and by Newton's third law the Earth raises tides on the
 Moon, and the torque from those tides transfers angular momentum from
-the Earth's rotation to the Moon's orbit. **And as a result the Earth's
+the Earth's rotation to the Moon's orbit. **As a result the Earth's
 day lengthens by about 65.7 nanoseconds per day, and the Moon's orbit
 grows by about 3.82 centimeters per year.** And that is a real,
 measured effect, and it is why the Moon will eventually stop receding
@@ -124,26 +124,26 @@ and the rotation will stop slowing.
 
 ## Angular momentum in collisions
 
-And the reason angular momentum is worth keeping as a separate quantity
+The reason angular momentum is worth keeping as a separate quantity
 is that it is often conserved when energy is not, and it is conserved
 in a different set of situations.
 
-**And the classic demonstration is a ball on a string.** Take a heavy
+**The classic demonstration is a ball on a string.** Take a heavy
 ball on a string, set it swinging in a horizontal circle, and then let
 the string wind up onto the stick. The ball speeds up dramatically, and
 it does so because the tension force pulls inward, and the inward
 force exerts a torque about the axis of the stick, but that torque has
-no component along the vertical axis. And so the component of angular
+no component along the vertical axis. The component of angular
 momentum along the vertical axis is unchanged, and as the radius
 shrinks the ball must speed up to compensate.
 
-**And the same thing happens with a spinning person and a mass on a
+**The same thing happens with a spinning person and a mass on a
 rope.** And there is a famous demonstration in which a student stands
 on a platform holding a spinning wheel, and the platform turns the
-other way when the wheel is turned. And the total angular momentum of
+other way when the wheel is turned. The total angular momentum of
 the system stays at zero.
 
-And in collisions, the same pattern holds. **A spinning ball can
+In collisions, the same pattern holds. **A spinning ball can
 transfer spin to another object, and the total angular momentum about
 any axis with no external torque stays the same.** And that is why a
 cue ball striking an object ball off-center imparts spin to the
@@ -151,18 +151,18 @@ object ball, which is why a masse shot curves.
 
 ## The conservation laws together
 
-And it is worth putting the three conservation laws side by side,
+It is worth putting the three conservation laws side by side,
 because the pattern is the same in each case.
 
 - **Linear momentum** is conserved when the net external force is zero, and it comes from translational symmetry.
 - **Angular momentum** is conserved when the net external torque is zero, and it comes from rotational symmetry.
 - **Energy** is conserved in every closed system, and it comes from symmetry under time translation.
 
-And all three are not accidents of how the universe happens to be
+All three are not accidents of how the universe happens to be
 built. They are consequences of the fact that the laws of physics are
 the same everywhere, in every direction, and at every moment.
 
-And the practical consequence is enormous. **When a problem has more
+The practical consequence is enormous. **When a problem has more
 unknowns than equations, you look for another conservation law.** And
 in a collision problem you almost always find one, because the forces
 during the collision are enormous and last an incredibly short time,
@@ -200,7 +200,7 @@ was carried away by the ground.
 Angular momentum is the rotational counterpart of linear momentum, and
 it is conserved whenever the external torque is zero, for the same
 reason that linear momentum is conserved when the external force is
-zero. And that conservation is what lets a skater triple her spin rate
-and lets the Earth and Moon trade rotation for orbital size. And the
+zero. That conservation is what lets a skater triple her spin rate
+and lets the Earth and Moon trade rotation for orbital size. The
 three conservation laws together are the practical toolkit for
 collisions, where the forces are too large and too brief to calculate.

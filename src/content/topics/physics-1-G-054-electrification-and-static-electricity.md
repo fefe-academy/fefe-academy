@@ -25,7 +25,7 @@ Rubbing transfers electrons between two objects. The one that **loses**
 electrons becomes **positively** charged; the one that **gains** them
 becomes **negatively** charged.
 
-And only electrons move. The nuclei stay in their atoms. That is why the
+Only electrons move. The nuclei stay in their atoms. That is why the
 rubbed balloon becomes negative rather than positive — the balloon's
 rubbing partner took electrons away from it.
 
@@ -51,7 +51,7 @@ charged — and it was never touched by the rod.
 
 **Induction charges an object without touching it.**
 
-And the charge it ends up with is **opposite** to the rod's. Bring a
+The charge it ends up with is **opposite** to the rod's. Bring a
 negative rod near, and you leave a positive charge behind.
 
 ### By conduction
@@ -79,12 +79,12 @@ with the square of the distance.
 **The net force is an attraction.** The wall is still neutral. It has not
 been charged at all.
 
-And this is why the balloon works again and again: it never gave anything
+This is why the balloon works again and again: it never gave anything
 up to the wall, so nothing was used up.
 
 ## What you actually notice
 
-And here is the practical side, because the effects are more visible than
+Here is the practical side, because the effects are more visible than
 the theory suggests.
 
 **The crackle and the shock.** When you pull off a jumper, the charge on
@@ -93,7 +93,7 @@ once, in a spark. The spark is a miniature lightning bolt, and the crackle
 is it heating the air.
 
 **The hair.** Each hair carries the same charge, and like charges repel.
-So they push each other apart and stand on end.
+They push each other apart and stand on end.
 
 **The stream from a tap.** A fast-moving stream of water is a stream of
 charged drops. They repel each other and spread apart, so the stream
@@ -106,15 +106,15 @@ so it cannot build up enough to discharge through the aircraft.
 
 ## How strong the pull is
 
-And the law behind every one of those effects is Coulomb's law, and it
+The law behind every one of those effects is Coulomb's law, and it
 is worth writing down because it decides whether the balloon sticks:
 
 $$
 F = k \frac{|q_1 q_2|}{r^2}
 $$
 
-And $k$ is $8.99 \times 10^9$ N·m²/C², and $r$ is the distance between
-the two charges. And two balloons, each carrying 0.5 μC, hang 10 cm apart.
+$k$ is $8.99 \times 10^9$ N·m²/C², and $r$ is the distance between
+the two charges. Two balloons, each carrying 0.5 μC, hang 10 cm apart.
 
 *Step one, find the question:* the force pushing the two balloons apart,
 in newtons.
@@ -128,29 +128,29 @@ separation is 0.10 m.
 10^{-13} / 0.01 = 0.225$ N.
 
 *Step five, the check:* and a party balloon weighs about 1.5 g, which is
-0.0147 N, so this force is about 15 times the balloon's own weight. And
+0.0147 N, so this force is about 15 times the balloon's own weight. 
 that is the right order of magnitude for an effect visible across a room.
 
-And the inverse square is what makes the effect so sensitive to
-distance. And at 5 cm the same charges push with 0.90 N, four times as
+The inverse square is what makes the effect so sensitive to
+distance. At 5 cm the same charges push with 0.90 N, four times as
 hard.
 
 ## What the law cannot tell you
 
-And Coulomb's law gives you the force and nothing else. And it says
+Coulomb's law gives you the force and nothing else. It says
 nothing about whether the charges stay on the balloon, which depends on
-how well the rubber insulates and on the humidity. And it says nothing
+how well the rubber insulates and on the humidity. It says nothing
 about the wall, because the wall is neutral and the attraction works
 through polarization rather than through a net charge.
 
-And the mistake people make is forgetting that the balloon is not a point
-charge. And the law assumes two small charges far apart, and at 10 cm the
+The mistake people make is forgetting that the balloon is not a point
+charge. The law assumes two small charges far apart, and at 10 cm the
 balloon is a few centimeters across, so the real force is a little
-different. And it is close enough to be useful anyway.
+different. It is close enough to be useful anyway.
 
 ## The hazards
 
-And one thing worth knowing, because it is a genuine risk.
+One thing worth knowing, because it is a genuine risk.
 
 **Flammable atmospheres.** In a fuel tanker, a static charge igniting
 vapor is a serious hazard. That is why tanker trucks have bonding
@@ -169,13 +169,13 @@ mats give the charge a path away.
 
 **What are the three ways of electrifying an object?** By friction, which transfers electrons between two objects; by contact, where you touch it and the charge comes across; and by induction, where a nearby charge shifts the charges in a neutral object without touching it at all.
 
-**Why does the balloon keep working on the wall after you have rubbed it?** Because the charge on the balloon polarizes the wall, so the wall's near side ends up opposite. And the attraction to that near side beats the repulsion from the far side, and the balloon sticks.
+**Why does the balloon keep working on the wall after you have rubbed it?** Because the charge on the balloon polarizes the wall, so the wall's near side ends up opposite. The attraction to that near side beats the repulsion from the far side, and the balloon sticks.
 
 **What do you actually notice in daily life?** The crackle of a jumper, the shock from a metal door handle, the way a nylon shirt clings to you, and the crackle of a comb through dry hair.
 
-**What are the hazards of a static charge, and why are fuel pumps earthed?** A spark of static electricity can ignite a flammable vapor. And that is why fuel pumps are earthed and why tankers have straps, and why you are told not to get out of a car at the pump.
+**What are the hazards of a static charge, and why are fuel pumps earthed?** A spark of static electricity can ignite a flammable vapor. That is why fuel pumps are earthed and why tankers have straps, and why you are told not to get out of a car at the pump.
 
-**Why does the charge stay on the object rather than draining away?** Because the object is a poor conductor. And the charge has nowhere to go, so it sits on the surface until something comes along to take it.
+**Why does the charge stay on the object rather than draining away?** Because the object is a poor conductor. The charge has nowhere to go, so it sits on the surface until something comes along to take it.
 
 ## What to take away
 

@@ -31,25 +31,25 @@ each gets to count both.
 
 **H₂** is the simplest case: one shared pair, one single bond.
 
-**And the shared pair is drawn as a line.** That is the convention: a
+**The shared pair is drawn as a line.** That is the convention: a
 single line is a single bond, two lines are a double bond, three lines
 are a triple bond.
 
 ## The cases, one by one
 
 **Water, H₂O.** Oxygen has six outer electrons and needs two more. Each
-hydrogen brings one. So the oxygen shares a pair with each hydrogen: two
+hydrogen brings one. The oxygen shares a pair with each hydrogen: two
 covalent bonds, one single to each hydrogen.
 
 **Carbon dioxide, CO₂.** The carbon shares two pairs with each oxygen —
 two double bonds, and the molecule is a straight line.
 
 **Nitrogen, N₂.** Each nitrogen has five outer electrons and needs three
-more. Two nitrogens share three pairs — a triple bond. **And that is why
+more. Two nitrogens share three pairs — a triple bond. **That is why
 nitrogen gas is so unreactive.** It takes an enormous amount of energy to
 break a triple bond, and nitrogen is already exactly what it wants to be.
 
-**And that is also the origin of the phrase "nitrogen fixation".** Every
+**That is also the origin of the phrase "nitrogen fixation".** Every
 nitrogen atom in every protein you have ever made had to be pulled out of
 the air by something with an enormous amount of energy to spend. The
 lightning in the Haber process, and the bacteria in a root nodule, both
@@ -57,7 +57,7 @@ do it.
 
 ## Two kinds of covalent bond
 
-And there is a distinction worth making, because it explains a lot.
+There is a distinction worth making, because it explains a lot.
 
 **When two identical atoms share, the electron pair is shared equally**,
 and the bond is **non-polar**. The shared electrons are equally likely to
@@ -72,22 +72,22 @@ In water, the oxygen is more electronegative than the hydrogen, so the
 shared electrons spend more time near the oxygen. The oxygen end of the
 molecule is slightly negative and the hydrogen ends slightly positive.
 
-**And that is a dipole**, and it is why water behaves the way it does.
+**That is a dipole**, and it is why water behaves the way it does.
 
 ## The shapes
 
-And here is where covalent bonding stops being a list and becomes a
+Here is where covalent bonding stops being a list and becomes a
 predictive tool.
 
 **The shape of a molecule is determined by the way the electron pairs
 around the central atom repel each other and spread out as far as they
 can.** That is VSEPR theory — Valence Shell Electron Pair Repulsion.
 
-**And the important part: the repulsion between two bonding pairs is
+**The important part: the repulsion between two bonding pairs is
 stronger than between a bonding pair and a lone pair**, which is stronger
 than between two lone pairs.
 
-So the shape is worked out by counting the regions around the central
+The shape is worked out by counting the regions around the central
 atom and letting them spread out as far as possible:
 
 **Two regions: linear, 180° apart.**
@@ -96,22 +96,22 @@ atom and letting them spread out as far as possible:
 **Five regions: trigonal bipyramidal.**
 **Six regions: octahedral.**
 
-And then the lone pairs push the bonds around a little, which is where
+Then the lone pairs push the bonds around a little, which is where
 the interesting shapes come from.
 
 ## The shapes that matter
 
 **Methane, CH₄.** Four bonding pairs, no lone pairs, tetrahedral. Every
-H–C–H angle is 109.5°. And it is the same shape as the carbon atom's
+H–C–H angle is 109.5°. It is the same shape as the carbon atom's
 neighbors in diamond, which is why diamond is the hardest substance
 there is.
 
 **Water, H₂O.** Two bonding pairs and two lone pairs on the oxygen. Four
-regions, so the electron pairs spread out tetrahedrally. **But the
+regions, so the electron pairs spread out tetrahedrally. **The
 lone pairs take up more room**, so they push the two bonds together into
 a **bent shape** with an angle of about 104.5°.
 
-**And that bent shape is why water is polar.** If the molecule were
+**That bent shape is why water is polar.** If the molecule were
 linear, the two bond dipoles would point in opposite directions and
 cancel. Because it is bent, they do not cancel, and the molecule has a
 net dipole.
@@ -122,8 +122,8 @@ cancel. **CO₂ is non-polar**, despite having polar bonds.
 **Ammonia, NH₃.** Three bonding pairs and one lone pair. The lone pair
 pushes the three bonds down into a **pyramid**, with an angle of 107°.
 
-**And that is the difference between ammonia and water.** Both are bent
-or pyramidal, both are polar, and both have hydrogen bonds. But the
+**That is the difference between ammonia and water.** Both are bent
+or pyramidal, both are polar, and both have hydrogen bonds. The
 shapes are different, and so are the boiling points: ammonia boils at
 −33 °C and water at 100 °C.
 
@@ -133,7 +133,7 @@ hydrogens all in one plane, 120° apart.
 
 ## The size of a polar bond
 
-And a polar bond is a dipole, and a dipole has a size. And the size is the
+A polar bond is a dipole, and a dipole has a size. The size is the
 dipole moment, and it is the charge at one end multiplied by the distance
 between the ends:
 
@@ -155,10 +155,10 @@ $$
 
 ## What the number cannot tell you
 
-And a bond dipole says how polar that one bond is, and a molecule's dipole
-says whether the whole molecule is polar. And a molecule with polar bonds
+A bond dipole says how polar that one bond is, and a molecule's dipole
+says whether the whole molecule is polar. A molecule with polar bonds
 and a symmetric shape has a dipole moment of zero, because the bond dipoles
-cancel exactly. And the shape has to be worked out before the number means
+cancel exactly. The shape has to be worked out before the number means
 anything, and carbon dioxide is the case that shows it.
 
 ## Your turn

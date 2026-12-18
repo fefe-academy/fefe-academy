@@ -26,7 +26,7 @@ Matter generally increases in **length**, in **area**, and in **volume**,
 changing its size and its density, in response to a rise in temperature —
 usually excluding phase transitions.
 
-And in the other direction: substances usually contract as they cool, and
+In the other direction: substances usually contract as they cool, and
 that is called **thermal contraction**.
 
 ## Why it happens
@@ -40,7 +40,7 @@ therefore the substance expands.
 
 **The molecules do not grow. They move further apart.**
 
-And the expansion is not linear, either. The coefficient of thermal
+The expansion is not linear, either. The coefficient of thermal
 expansion typically **increases** with temperature, because the higher
 thermal energy reduces the intermolecular forces further and allows
 greater atomic displacement.
@@ -73,7 +73,7 @@ The SI unit of thermal expansion is the **inverse kelvin**, K⁻¹.
 
 ## Solids, liquids, gases
 
-And the differences between the three states are large.
+The differences between the three states are large.
 
 **Solids expand the least.** Their particles are locked in place and the
 forces between them are strong, so there is little room to change.
@@ -85,7 +85,7 @@ past each other.
 apart, and the forces between them are already very weak, so weakening
 them further allows a much bigger increase in the average separation.
 
-And there is one thing to watch out for: **water is the exception.**
+There is one thing to watch out for: **water is the exception.**
 Water's coefficient of expansion drops to zero as it is cooled to
 3.983 °C, and then becomes **negative** below that temperature. Water has
 a **maximum density at about 4 °C**.
@@ -93,7 +93,7 @@ a **maximum density at about 4 °C**.
 That is why a lake freezes from the top down rather than bottom up. Water
 at 4 °C is the densest and sinks to the bottom; water below 4 °C is less
 dense and stays above. The ice floats on top, because it is even less
-dense still. And because the cold water is on top, it stays at that
+dense still. Because the cold water is on top, it stays at that
 temperature during a long freeze.
 
 **A body of water maintains this temperature at its lower depths during
@@ -102,7 +102,7 @@ way through, and that is the reason.
 
 ## A worked calculation: a bridge deck in summer
 
-And a steel bridge deck is 100 m long on a 10 °C morning, and the
+A steel bridge deck is 100 m long on a 10 °C morning, and the
 coefficient of linear expansion of steel is $12 \times 10^{-6}$ K⁻¹.
 
 *Step one, find the question:* how much longer the deck is at 40 °C.
@@ -117,24 +117,24 @@ rise of 30 K.
 which is 3.6 cm.
 
 *Step five, the check:* 3.6 cm on a 100 m deck is one part in 2,778, and
-a real expansion joint is a few centimeters wide. And doubling the
+a real expansion joint is a few centimeters wide. Doubling the
 temperature rise to 60 K would double the expansion to 7.2 cm.
 
 ## What the equation cannot tell you
 
-And the equation uses one coefficient for the whole range, and the
+The equation uses one coefficient for the whole range, and the
 coefficient itself climbs as the metal gets hotter, so a very large
-temperature change comes out slightly low. And it says nothing about a
-bar that is not free to grow. And a steel bar clamped at both ends that
+temperature change comes out slightly low. It says nothing about a
+bar that is not free to grow. A steel bar clamped at both ends that
 wants to lengthen by 3.6 cm and cannot builds a stress of
 $E \alpha \Delta T = 72$ MPa instead, and that is what cracks a pavement
 slab in July.
 
 ## The hole gets bigger too
 
-And the mistake that catches people is the hole. And a plate with a hole
+The mistake that catches people is the hole. A plate with a hole
 cut in it expands exactly as if the hole were filled with more of the
-same metal, because the hole is part of the plate's shape. And that is
+same metal, because the hole is part of the plate's shape. That is
 why a heated ring can clear a ball it would not clear when cold.
 
 ## Why engineers care
@@ -164,15 +164,15 @@ mismatched, the reinforcement would crack the concrete.
 
 ## Your turn
 
-**What is thermal expansion, and in which three ways does it happen?** The tendency of matter to increase in size with increasing temperature. And it happens in three ways at once: in length, in area, and in volume.
+**What is thermal expansion, and in which three ways does it happen?** The tendency of matter to increase in size with increasing temperature. It happens in three ways at once: in length, in area, and in volume.
 
-**Why does thermal expansion happen, and what happens to the particles?** Because the particles move faster when you heat them, and on average they push each other slightly further apart. And so the whole thing gets bigger, and the gap grows more or less in proportion to the length.
+**Why does thermal expansion happen, and what happens to the particles?** Because the particles move faster when you heat them, and on average they push each other slightly further apart. The whole thing gets bigger, and the gap grows more or less in proportion to the length.
 
-**What are the three coefficients?** The linear one, for length; the area one, for area; and the volumetric one, for volume. And each one has its own number, and they are related to each other.
+**What are the three coefficients?** The linear one, for length; the area one, for area; and the volumetric one, for volume. Each one has its own number, and they are related to each other.
 
-**How do solids, liquids and gases compare?** Gases expand the most for the same temperature rise, and liquids more than solids. And the differences are large, which is why a liquid thermometer works at all and a solid one is awkward.
+**How do solids, liquids and gases compare?** Gases expand the most for the same temperature rise, and liquids more than solids. The differences are large, which is why a liquid thermometer works at all and a solid one is awkward.
 
-**Why do engineers care so much about it?** Because a small expansion per unit length over a long distance is a large total expansion. And bridges, railway lines and pavements all have gaps and joints in them for exactly this reason.
+**Why do engineers care so much about it?** Because a small expansion per unit length over a long distance is a large total expansion. Bridges, railway lines and pavements all have gaps and joints in them for exactly this reason.
 
 ## What to take away
 

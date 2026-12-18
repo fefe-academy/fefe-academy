@@ -13,7 +13,7 @@ cover: "The Sun is running the same reaction that a hydrogen bomb runs. The diff
 Every second, the Sun converts about four million tonnes of its own mass
 into energy.
 
-It does it by fusing hydrogen into helium. And so does a hydrogen bomb.
+It does it by fusing hydrogen into helium. Does a hydrogen bomb.
 The difference is not the physics. The difference is where it happens,
 and how much of it there is.
 
@@ -28,13 +28,13 @@ energy. This difference in mass arises as a result of the difference in
 nuclear binding energy between the atomic nuclei before and after the
 fusion reaction.**
 
-**And notice the word "difference in mass".** Fusion converts a little
+**Notice the word "difference in mass".** Fusion converts a little
 mass into energy, using $E = mc^2$. **A kilogram of hydrogen fused into
 helium releases about 640 trillion joules — a number that sounds wrong
 until you remember how much energy a kilogram of coal gives, which is
 about 30 million joules.** About 21 million times less.
 
-**And it is not a chemical reaction, so the products are different
+**It is not a chemical reaction, so the products are different
 elements.** Hydrogen becomes helium. The chemistry stops and the nuclear
 physics starts.
 
@@ -44,19 +44,19 @@ physics starts.
 fusion, in the Big Bang and in stars, creates all elements lighter than
 nickel (atomic number 28).**
 
-**And that last clause is the reason to care about fusion at all.** Every
+**That last clause is the reason to care about fusion at all.** Every
 element heavier than nickel — the iron in a bridge, the copper in a wire,
 the gold in a ring, the uranium in a reactor — was made by a process
 that does not release energy by fusion. **Those elements were made by
 capture and by fission, and they were made in the violent deaths of
 stars.**
 
-**And that is the whole reason the Sun is the right place to look. It is
+**That is the whole reason the Sun is the right place to look. It is
 a fusion reactor, and it has been running for about 4.6 billion years.**
 
 ## The curve, again
 
-**And the direction of the curve is what decides whether a fusion
+**The direction of the curve is what decides whether a fusion
 reaction helps or hurts.**
 
 **Typically, the nuclear fusion process that produces atomic nuclei
@@ -66,10 +66,10 @@ lightest, especially deuterium, tritium, and helium-3. The opposite
 process, nuclear fission, is most energetic for very heavy nuclei,
 especially the actinides.**
 
-**And the most fusible nuclei are among the lightest — which is the
+**The most fusible nuclei are among the lightest — which is the
 opposite of fission, where the most reactive nuclei are the heaviest.**
 
-**And this is why fusion is the cleaner of the two.** Fission of a heavy
+**This is why fusion is the cleaner of the two.** Fission of a heavy
 nucleus produces a wide spread of fragments including long-lived
 radioactive waste. **Fusion of light nuclei produces a small, predictable
 set of products — mostly helium, which is inert, plus a neutron and
@@ -77,25 +77,25 @@ energy.**
 
 ## The hard part
 
-**And here is why fusion power is not in your kitchen yet.**
+**Here is why fusion power is not in your kitchen yet.**
 
 **Fusion typically occurs via thermonuclear fusion, an isotropic process
 requiring a triple product of very high temperature (in the
 kiloelectronvolt or hundred million Kelvin range), density, and
 confinement time.**
 
-**And that triple product is the entire engineering problem.** You need
+**That triple product is the entire engineering problem.** You need
 all three at once, and all three are hard.
 
 **The temperature is the famous one: a hundred million kelvin, hotter
 than the core of the Sun.** And the fuel has to be kept together while
-it is heated to that. **And the difficulty is that the hotter it gets,
+it is heated to that. **The difficulty is that the hotter it gets,
 the faster it flies apart.**
 
 **On Earth, these conditions occur only in thermonuclear weapons and
 boosted fission weapons, and fusion power experiments.**
 
-**And the weapons point is not a rhetorical flourish — it is a genuine
+**The weapons point is not a rhetorical flourish — it is a genuine
 engineering fact.** A fission bomb is powerful enough to generate the
 temperature and density needed for fusion, and that is how a
 thermonuclear weapon works: a fission primary compresses a fusion fuel
@@ -108,24 +108,24 @@ stellarators are the dominant designs in magnetic confinement fusion
 research. Fusion devices can also be used as neutron sources and in
 superheavy element production.**
 
-**And the two designs differ in shape, not in principle.** A tokamak is a
+**The two designs differ in shape, not in principle.** A tokamak is a
 doughnut-shaped vacuum chamber with a magnetic field that holds the
 plasma in a ring. A stellarator twists the chamber into a shape that
 makes the field work without a large current through the plasma itself.
 
-**And the difficulty with both is the same. Hold a hundred million
+**The difficulty with both is the same. Hold a hundred million
 kelvin plasma together, keep it dense, and keep it there long enough for
 the fusion rate to matter, while the walls are being hammered by
 neutrons and the plasma keeps trying to escape.**
 
-**And the neutron damage is the part that is hardest to solve.** The
+**The neutron damage is the part that is hardest to solve.** The
 first wall of a reactor takes a colossal radiation dose, and no current
 material survives that. **That is a materials problem as much as a
 plasma physics problem.**
 
 ## One reaction, measured
 
-And the energy of a single reaction follows from the mass that goes
+The energy of a single reaction follows from the mass that goes
 missing:
 
 $$
@@ -134,7 +134,7 @@ $$
 
 ### Worked calculation
 
-And one deuterium nucleus meets one tritium nucleus.
+One deuterium nucleus meets one tritium nucleus.
 
 *Step one, find the question:* the energy released, in megaelectronvolts.
 
@@ -153,9 +153,9 @@ takes 14.1 MeV, and 3.5 + 14.1 = 17.6 MeV.
 
 ## Why the neutron is the problem
 
-And 14.1 MeV out of 17.6 MeV is 80% of the energy, and it goes into the
-neutron. And a neutron carries no charge, so the field that holds the
-plasma cannot hold it, and it leaves and hits the first wall. And that is
+14.1 MeV out of 17.6 MeV is 80% of the energy, and it goes into the
+neutron. A neutron carries no charge, so the field that holds the
+plasma cannot hold it, and it leaves and hits the first wall. That is
 where the energy has to be collected, which is why the wall is the hard
 part.
 

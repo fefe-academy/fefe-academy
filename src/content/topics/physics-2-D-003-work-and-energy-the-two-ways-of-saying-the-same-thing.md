@@ -24,13 +24,13 @@ application of force along a displacement. In its simplest form, for a
 constant force aligned with the direction of motion, the work equals the
 product of the force strength and the distance traveled.**
 
-**And the sign is not decoration. A force is said to do positive work if
+**The sign is not decoration. A force is said to do positive work if
 it has a component in the direction of the displacement of the point of
 application. A force does negative work if it has a component opposite to
 the direction of the displacement at the point of application of the
 force.**
 
-**And the example that makes this obvious is a ball.** **When a ball is
+**The example that makes this obvious is a ball.** **When a ball is
 held above the ground and then dropped, the work done by the gravitational
 force on the ball as it falls is positive, and is equal to the weight of
 the ball (a force) multiplied by the distance to the ground (a
@@ -42,7 +42,7 @@ the displacement in the upwards direction.**
 gravity gave the ball energy on the way down and took it back on the way
 up.**
 
-**And both force and displacement are vectors. The work done is given by
+**Both force and displacement are vectors. The work done is given by
 the dot product of the two vectors, where the result is a scalar. When
 the force F is constant and the angle θ between the force and the
 displacement s is also constant, then the work done is given by:**
@@ -53,12 +53,12 @@ W = \vec{F} \cdot \vec{s} = F s \cos\theta
 $$
 
 
-**And the cos θ is the whole reason for the sign rule.** Push at 90° and
+**The cos θ is the whole reason for the sign rule.** Push at 90° and
 you do no work at all, however hard you push.
 
 ## Kinetic energy
 
-**And kinetic energy is the energy an object has because it is moving.**
+**Kinetic energy is the energy an object has because it is moving.**
 
 **The kinetic energy of an object is equal to the work, or force (F) in
 the direction of motion times its displacement (s), needed to accelerate
@@ -75,14 +75,14 @@ E_k = \frac{1}{2} m v^2
 $$
 
 
-**And the adjective has a long pedigree. The adjective kinetic has its
+**The adjective has a long pedigree. The adjective kinetic has its
 roots in the Greek word *κίνησις* kinesis, meaning "motion". The
 dichotomy between kinetic energy and potential energy can be traced back
 to Aristotle's concepts of actuality and potentiality.**
 
 ## Why energy is the easier way
 
-**And here is the practical reason this lesson exists.**
+**Here is the practical reason this lesson exists.**
 
 **To find the final speed of an object, you can use Newton's second law
 and integrate the acceleration over the distance — which, as the momentum
@@ -94,12 +94,12 @@ the change in its kinetic energy, a problem that asks "how fast will it
 be at the bottom of the slope" becomes: work done by gravity minus work
 done against friction equals the final kinetic energy. Solve for $v$.**
 
-**And the reason this is easier is that you do not need to know how long
+**The reason this is easier is that you do not need to know how long
 anything took, or what the forces were at each instant.**
 
 ## The work-energy theorem
 
-**And the relationship between the two is worth writing down, because it
+**The relationship between the two is worth writing down, because it
 is the equation that makes the energy route the short one.**
 
 
@@ -108,12 +108,12 @@ W_{\text{net}} = \Delta E_k = \frac{1}{2} m v^2 - \frac{1}{2} m u^2
 $$
 
 
-**And the net work is the work done by every force added up, with the
-signs attached.** And a push along the motion adds to it. And friction
+**The net work is the work done by every force added up, with the
+signs attached.** And a push along the motion adds to it. Friction
 takes away from it.
 
-**And the trolley makes it concrete.** And a 12 kg trolley is pushed with
-30 N over 4 m, starting from rest, on a smooth floor. And the question is
+**The trolley makes it concrete.** And a 12 kg trolley is pushed with
+30 N over 4 m, starting from rest, on a smooth floor. The question is
 how fast it is going at the end.
 
 *Step one, find the question:* the speed after 4 m, in meters per second.
@@ -124,49 +124,49 @@ distance is 4 m, and the starting speed is zero.
 *Step three, the equation:* $W_{\text{net}} = \frac{1}{2}mv^2$, so
 $v = \sqrt{2W/m}$.
 
-*Step four, the arithmetic:* and $W = 30 \times 4 = 120$ J. And
-$2 \times 120 / 12 = 20$. And $\sqrt{20} = 4.47$ m/s.
+*Step four, the arithmetic:* and $W = 30 \times 4 = 120$ J. 
+$2 \times 120 / 12 = 20$. $\sqrt{20} = 4.47$ m/s.
 
 *Step five, the check:* and 4.47 m/s is 16 km/h, a brisk walking pace
-for a pushed trolley. And over 8 m the work would be 240 J and the speed
-6.32 m/s, which is 1.41 times as fast rather than twice. And 1.41 is
+for a pushed trolley. Over 8 m the work would be 240 J and the speed
+6.32 m/s, which is 1.41 times as fast rather than twice. 1.41 is
 $\sqrt{2}$.
 
 ## What the theorem leaves out
 
-**And the theorem is a shortcut with a price, and the price is worth
+**The theorem is a shortcut with a price, and the price is worth
 knowing.** And it gives you the speed and nothing else, because time
-never appears in it. And it cannot tell you the acceleration along the
+never appears in it. It cannot tell you the acceleration along the
 way either.
 
-**And the mistake people make is using the force you apply instead of the
+**The mistake people make is using the force you apply instead of the
 net force.** And with 10 N of friction on that trolley, the net force is
-20 N and the work is 80 J, which gives 3.65 m/s rather than 4.47 m/s. And
+20 N and the work is 80 J, which gives 3.65 m/s rather than 4.47 m/s. 
 the wrong number is about 22% too high, which is a big error to get from
 a small amount of friction.
 
 ## The history
 
-**And the formula was not Newton's, and that is worth knowing.**
+**The formula was not Newton's, and that is worth knowing.**
 
 **The principle of classical mechanics that $E \propto mv^2$ is conserved
 was developed by Gottfried Leibniz and Johann Bernoulli, who described
 kinetic energy as the living force or *vis viva*.**
 
-**And it took an experiment to settle it. Willem 's Gravesande of the
+**It took an experiment to settle it. Willem 's Gravesande of the
 Netherlands provided experimental evidence of this relationship in 1722.
 By dropping weights from different heights into a block of clay,
 Gravesande determined that their penetration depth was proportional to
 the square of their impact speed. Émilie du Châtelet recognized the
 implications of the experiment and published an explanation.**
 
-**And that last detail is the one I would keep. Émilie du Châtelet did
+**That last detail is the one I would keep. Émilie du Châtelet did
 the experiment herself, repeated it, and had the insight that the
 proportionality was to the square of the velocity — which Leibniz
 contested. She published the explanation under her own name, with
 Voltaire's encouragement, and was largely ignored for years.**
 
-**And the reason she could settle it is that she did the experiment. It
+**The reason she could settle it is that she did the experiment. It
 is a good reminder of how much of physics is decided by who bothers to
 measure.**
 
@@ -193,6 +193,6 @@ displacement, so it removes energy from the ball as it rises.
 Work is force times displacement, with the sign telling you whether
 energy is being transferred in or out, and the cosine of the angle
 deciding how much of the force counts. Kinetic energy is that work,
-stored: ½mv². And the work-energy theorem lets you find answers by
+stored: ½mv². The work-energy theorem lets you find answers by
 comparing totals rather than following the process step by step, which is
 usually the shorter road.

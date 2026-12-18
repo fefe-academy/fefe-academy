@@ -11,10 +11,10 @@ duration: null
 cover: "Pressure is not a property of a material. It is what the surrounding material does to a surface, and it grows by ρg for every meter you go down."
 ---
 Stand in a swimming pool 2 m down and feel the pressure on your ears.
-Fill a bucket, put it under a tap, and cover it with a board. And then
+Fill a bucket, put it under a tap, and cover it with a board. Then
 watch the water stay in the bucket when the tap is running.
 
-Those are the same phenomenon. And the reason water can stay in a
+Those are the same phenomenon. The reason water can stay in a
 bucked that is open at the top is that the atmosphere is pressing down
 on it with a force far larger than its weight.
 
@@ -29,20 +29,20 @@ P = \frac{F}{A}
 $$
 
 
-And the crucial point about pressure is that it is not a property of the
+The crucial point about pressure is that it is not a property of the
 material. Steel is not "under more pressure" than wood as a material.
 Pressure is something the surrounding material does to a surface, and
 the same steel experiences wildly different pressures in different
 places.
 
-And pressure acts in every direction at once, not just along the
-direction of the force. **And a pressure acting on a closed surface
+Pressure acts in every direction at once, not just along the
+direction of the force. **A pressure acting on a closed surface
 produces a net force of zero**, because the pushes from all sides
-cancel. And that is why a submerged object is not crushed by the
+cancel. That is why a submerged object is not crushed by the
 water pressing in on it: the pressure increases with depth, but it
 increases on all sides at once.
 
-**And the other key property is that pressure in a fluid at rest
+**The other key property is that pressure in a fluid at rest
 increases with depth, at a rate set by the density:**
 
 
@@ -51,7 +51,7 @@ $$
 $$
 
 
-And that is the whole hydrostatics. And integrating it from the
+That is the whole hydrostatics. Integrating it from the
 surface gives the gauge pressure at depth $h$:
 
 
@@ -60,7 +60,7 @@ P_{gauge} = \rho g h
 $$
 
 
-And the absolute pressure adds the atmospheric pressure on top:
+The absolute pressure adds the atmospheric pressure on top:
 
 
 $$
@@ -68,7 +68,7 @@ P_{absolute} = P_{atm} + \rho g h
 $$
 
 
-**And a worked example.** The average density of seawater is about
+**A worked example.** The average density of seawater is about
 1025 kg/m³, and the pressure at the bottom of the Mariana Trench, at a
 depth of about 10,900 m, is:
 
@@ -78,7 +78,7 @@ P = 101325 + 1025 \times 9.81 \times 10900 = 110 \text{ MPa}
 $$
 
 
-And that is about 1,083 atmospheres, or more than five times the peak
+That is about 1,083 atmospheres, or more than five times the peak
 pressure inside a diesel engine's cylinder at full load, and it explains
 why the submarine hulls that go there are designed as spheres, because a
 sphere has no corners to concentrate the stress.
@@ -90,11 +90,11 @@ fluid-pressure, states that a pressure change applied at any point of a
 confined incompressible fluid is transmitted undiminished throughout
 the fluid.**
 
-And this is the basis of every hydraulic machine, and it is why a
+This is the basis of every hydraulic machine, and it is why a
 hydraulic press can lift a car.
 
-**And the worked example.** A hydraulic lift has a small piston of
-area 2.0 cm² and a large piston of area 400 cm². And you push down on
+**The worked example.** A hydraulic lift has a small piston of
+area 2.0 cm² and a large piston of area 400 cm². You push down on
 the small piston with a force of 300 N.
 
 **Step one, convert the areas to square meters.**
@@ -127,52 +127,52 @@ F_{large} = P \times A_{large} = 1.5 \times 10^6 \text{ Pa} \times 4.0 \times 10
 $$
 
 
-**And 60,000 N, which is the weight of about 6 tonnes.** And the
+**60,000 N, which is the weight of about 6 tonnes.** And the
 distance moved by the large piston is 200 times less than the
-distance moved by the small one, because the volumes must match. And
+distance moved by the small one, because the volumes must match. 
 that is the trade: force multiplied, distance divided.
 
-And this is exactly how a workshop car jack works, and how hydraulic
+This is exactly how a workshop car jack works, and how hydraulic
 brakes work, and how the wing flaps of a modern airliner are moved.
 
-**And the important qualification to Pascal's law is that it holds for
+**The important qualification to Pascal's law is that it holds for
 an incompressible fluid.** And water and oil are very nearly
-incompressible, so they transmit pressure almost perfectly. And gases
+incompressible, so they transmit pressure almost perfectly. Gases
 are compressible, which is why pneumatic systems behave differently and
 why you cannot build a working pneumatic press on the same principle.
 
 ## The shape of a fluid at rest
 
-And because the pressure in a fluid at rest depends only on depth and
+Because the pressure in a fluid at rest depends only on depth and
 not on the shape of the container, all the containers in the world
 communicate at the same depth.
 
-**And the classic demonstration is the famous Magdeburg hemispheres.**
+**The classic demonstration is the famous Magdeburg hemispheres.**
 Sixteen horses could not pull two hemispheres apart, because the
 atmospheric pressure holding them together was about 100,000 N per
-square meter of contact area. And when the air was pumped out from
-inside, they came apart easily. And Otto von Guericke performed that
+square meter of contact area. When the air was pumped out from
+inside, they came apart easily. Otto von Guericke performed that
 demonstration in 1654, in front of the Holy Roman Emperor, and the
 Emperor is supposed to have been unimpressed.
 
-And the other thing that follows from the pressure rule is that a
+The other thing that follows from the pressure rule is that a
 fluid cannot sustain a shear stress. **A fluid at rest cannot hold a
 shape.** And that single fact is the difference between a liquid and a
 solid, and it is why liquids flow and solids do not.
 
 ## The trade the machine makes
 
-And the force is multiplied because the distance is divided:
+The force is multiplied because the distance is divided:
 
 $$
 A_{small} d_{small} = A_{large} d_{large}
 $$
 
-And that is just the volume of oil staying the same, and it is why a lift gives nothing for free.
+That is just the volume of oil staying the same, and it is why a lift gives nothing for free.
 
 ### Worked example
 
-And the same lift, raising the car 0.30 m.
+The same lift, raising the car 0.30 m.
 
 *Step one, find the question:* And the question is how far you push the small piston to raise the car 0.30 m.
 
@@ -186,9 +186,9 @@ And the same lift, raising the car 0.30 m.
 
 ## What the pressure rule cannot tell you
 
-And $\rho g h$ gives the pressure at a depth and nothing about the container's shape, which is why an eardrum and a hull at the same depth feel the same pressure and very different forces.
+$\rho g h$ gives the pressure at a depth and nothing about the container's shape, which is why an eardrum and a hull at the same depth feel the same pressure and very different forces.
 
-And the rule assumes the fluid is at rest, so moving water needs another argument.
+The rule assumes the fluid is at rest, so moving water needs another argument.
 
 ## Your turn
 
@@ -217,8 +217,8 @@ open bottom traps that air against the water.
 
 Pressure is force per unit area, and in a fluid at rest it increases
 with depth at a rate of $\rho g$, and the pressure acts equally in all
-directions. And Pascal's law says that a pressure change applied
+directions. Pascal's law says that a pressure change applied
 anywhere in a confined incompressible fluid is transmitted everywhere
 undiminished, which is what makes hydraulic lifts, jacks and brakes
-work. And the trade they make is always the same: force multiplied,
+work. The trade they make is always the same: force multiplied,
 distance divided.

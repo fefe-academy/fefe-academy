@@ -20,7 +20,7 @@ This lesson is about the families.
 
 **Elements in the same group tend to show similar chemical characteristics.**
 
-And the reason is a single number: **they have the same number of
+The reason is a single number: **they have the same number of
 electrons in their outer shell.**
 
 That is the whole explanation for the columnar behavior of the table.
@@ -59,7 +59,7 @@ that make the most bonds, because six is two short of a full shell.
 **Group 17: the halogens.** Fluorine, chlorine, bromine, iodine,
 astatine. **Seven outer electrons — one short of a full shell.**
 
-And that is why they are the most reactive non-metals. They need only one
+That is why they are the most reactive non-metals. They need only one
 more electron, and they are the most eager to take it.
 
 **They are the most reactive non-metals, and they react with almost
@@ -71,13 +71,13 @@ petrol.
 **Group 18: the noble gases.** Helium, neon, argon, krypton, xenon,
 radon. **Eight outer electrons — a full shell.**
 
-And this is the interesting one. **A full outer shell is stable.** These
+This is the interesting one. **A full outer shell is stable.** These
 atoms have no need to gain, lose or share anything.
 
-**So they do not react.** They are inert — the name "noble gas" comes
+**They do not react.** They are inert — the name "noble gas" comes
 from the idea that they would not stoop to common chemical company.
 
-But "inert" is not the same as "unreactive". Xenon forms compounds with
+"Inert" is not the same as "unreactive". Xenon forms compounds with
 fluorine and oxygen under the right conditions, and helium is used in
 liquid helium refrigerators precisely because of how weakly it bonds.
 
@@ -97,12 +97,12 @@ first shell holds only two electrons.
 electrons — and this is where the d-block starts, which is why that period
 is the longest.
 
-And each period ends with a noble gas, because that is where the shell
+Each period ends with a noble gas, because that is where the shell
 fills up.
 
 ## The blocks
 
-And the table is also divided into **four roughly rectangular areas
+The table is also divided into **four roughly rectangular areas
 called blocks**: s, p, d and f.
 
 **The s-block** is the two columns on the left. The outermost electrons
@@ -116,7 +116,7 @@ here, which is what gives them their variable oxidation states and
 their colored compounds.
 
 **The f-block** is the two rows at the bottom, the lanthanides and the
-actinides. **And a recognizably modern form of the table was reached in
+actinides. **A recognizably modern form of the table was reached in
 1945 with Glenn T. Seaborg's discovery that the actinides were in fact
 f-block rather than d-block elements.**
 
@@ -135,7 +135,7 @@ form cations.
 **Non-metals** are on the right: dull, brittle if solid, poor
 conductors, and they form anions or share electrons.
 
-**And the metalloids** sit on the staircase itself: silicon, germanium,
+**The metalloids** sit on the staircase itself: silicon, germanium,
 arsenic. They have one set of metal properties and one set of non-metal
 properties, and they are the ones that make the best semiconductors —
 which is why silicon is the material the whole electronics industry is
@@ -167,6 +167,6 @@ some of them — which is exactly how every chip works.
 
 A group is a family because the members have the same number of outer
 electrons, and that one number determines their chemistry. The periods
-count shells; the blocks count which orbital is filling. And the trends
+count shells; the blocks count which orbital is filling. The trends
 down a group and across a period all follow from one thing — how far the
 outer electrons are from the nucleus and how tightly they are held.

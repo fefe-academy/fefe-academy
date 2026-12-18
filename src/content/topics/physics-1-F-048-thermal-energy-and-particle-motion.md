@@ -14,7 +14,7 @@ Put a drop of ink into a glass of water and watch it spread. The ink
 particles were in one place and now they are everywhere. They have not
 changed. They have spread.
 
-And they have spread because they were moving. And they are moving faster
+They have spread because they were moving. They are moving faster
 now, because the water is warmer.
 
 This lesson is about thermal energy at the smallest scale — what heat
@@ -34,7 +34,7 @@ another. They can flow.
 **A gas.** The particles are far apart and move freely in straight lines
 between collisions.
 
-And in all three, the particles are moving. That motion is what we call
+In all three, the particles are moving. That motion is what we call
 **thermal energy**.
 
 **Temperature is a measure of the average kinetic energy of the
@@ -46,18 +46,18 @@ Here is the detail that makes the model work, and it is worth being
 precise about it.
 
 When you heat a substance, the energy in the particles increases, and
-they start moving faster. But that is not the whole story. The faster
+they start moving faster. That is not the whole story. The faster
 movement **weakens the intermolecular forces** between the particles —
 the forces that hold them together.
 
-And that is why a substance expands when it is heated.
+That is why a substance expands when it is heated.
 
 **As the energy in the particles increases, they move faster, the forces
 between them weaken, and the substance expands.**
 
 The molecules do not get bigger. They are further apart.
 
-So a higher temperature changes three things at once:
+A higher temperature changes three things at once:
 
 **The average kinetic energy goes up.** The particles move faster.
 
@@ -73,22 +73,22 @@ larger temperature difference means a faster transfer.
 
 ## Why temperature is an average, and why it stops rising
 
-And here is a point that catches people. **Temperature is an average.**
+Here is a point that catches people. **Temperature is an average.**
 
 Any individual particle might be moving very fast while its neighbor is
 almost still. In a liquid at room temperature, some molecules are moving
 much faster than the average and some much slower.
 
-So when a body is at a high temperature, that does **not** mean every
-particle is moving fast. It means the average is high. And there are
+When a body is at a high temperature, that does **not** mean every
+particle is moving fast. It means the average is high. There are
 always some particles moving fast enough to escape — which is exactly
 why a liquid evaporates at any temperature at all, and why the
 evaporation gets faster as the liquid gets hotter.
 
-And now the puzzle that ties back to the last lesson.
+Now the puzzle that ties back to the last lesson.
 
 If you heat a gas in a sealed container, its temperature rises. The
-particles move faster. But eventually the temperature stops rising even
+particles move faster. Eventually the temperature stops rising even
 though you are still supplying heat.
 
 Where did the energy go? Into the **walls of the container**. The
@@ -101,7 +101,7 @@ last lesson, seen from the particle side.
 
 ## The kinetic model in a formula
 
-And the model gives a formula that ties temperature straight to energy.
+The model gives a formula that ties temperature straight to energy.
 
 The average kinetic energy of a molecule is proportional to the absolute temperature:
 
@@ -113,21 +113,21 @@ where $k_B$ is the **Boltzmann constant**, $1.38 \times 10^{-23}$ J/K, and $T$ i
 
 That factor of three halves is because a molecule can move in three dimensions — one for each direction — and each contributes half of $k_B T$ to the average energy.
 
-And notice: **it must be kelvin.** The formula is directly proportional to $T$, so it only makes sense with the absolute scale. Plug in Celsius and the answer is nonsense.
+Notice: **it must be kelvin.** The formula is directly proportional to $T$, so it only makes sense with the absolute scale. Plug in Celsius and the answer is nonsense.
 
 ## How fast the particles actually move
 
-And the same formula gives a speed, because a molecule of mass $m$ must move at a particular speed to have that energy:
+The same formula gives a speed, because a molecule of mass $m$ must move at a particular speed to have that energy:
 
 $$
 v_{rms} = \sqrt{\frac{3 k_B T}{m}}
 $$
 
-And $v_{rms}$ is the root-mean-square speed, and $m$ is the mass of one molecule in kilograms.
+$v_{rms}$ is the root-mean-square speed, and $m$ is the mass of one molecule in kilograms.
 
 ### Worked example
 
-And a nitrogen molecule in a room at 20 °C.
+A nitrogen molecule in a room at 20 °C.
 
 *Step one, find the question:* And the question is the energy of one nitrogen molecule, and its speed.
 
@@ -135,32 +135,32 @@ And a nitrogen molecule in a room at 20 °C.
 
 *Step three, the equation:* And $E_k = \frac{3}{2}k_BT$, and then $v_{rms} = \sqrt{3k_BT/m}$.
 
-*Step four, the arithmetic:* And $E_k = 1.5 \times 1.38 \times 10^{-23} \times 293 = 6.07 \times 10^{-21}$ J. And $v_{rms} = \sqrt{3 \times 1.38 \times 10^{-23} \times 293 / 4.65 \times 10^{-26}} = 511$ m/s, to the nearest meter per second.
+*Step four, the arithmetic:* And $E_k = 1.5 \times 1.38 \times 10^{-23} \times 293 = 6.07 \times 10^{-21}$ J. $v_{rms} = \sqrt{3 \times 1.38 \times 10^{-23} \times 293 / 4.65 \times 10^{-26}} = 511$ m/s, to the nearest meter per second.
 
-*Step five, the check:* And putting 511 m/s back into the kinetic energy gives $\frac{1}{2} \times 4.65 \times 10^{-26} \times 511^2 = 6.07 \times 10^{-21}$ J, the same energy the first formula produced. And 511 m/s is about 1,840 km/h, which is one and a half times the speed of sound.
+*Step five, the check:* And putting 511 m/s back into the kinetic energy gives $\frac{1}{2} \times 4.65 \times 10^{-26} \times 511^2 = 6.07 \times 10^{-21}$ J, the same energy the first formula produced. 511 m/s is about 1,840 km/h, which is one and a half times the speed of sound.
 
 ## What the model cannot tell you
 
-And the formula gives an average, and says nothing about any one molecule, which is why a liquid can evaporate below its boiling point. And it says nothing about the forces between the particles, so it cannot tell you whether the substance is a solid, a liquid or a gas.
+The formula gives an average, and says nothing about any one molecule, which is why a liquid can evaporate below its boiling point. It says nothing about the forces between the particles, so it cannot tell you whether the substance is a solid, a liquid or a gas.
 
-And the mistake people make is to plug a Celsius number into it. And 20 °C is 293 K, and using 20 makes the answer about fifteen times too small.
+The mistake people make is to plug a Celsius number into it. 20 °C is 293 K, and using 20 makes the answer about fifteen times too small.
 
 ## Your turn
 
-**What is the classical picture of the three states?** That a solid, a liquid and a gas are the same thing arranged differently. And the particles are the same particles; only the closeness and the freedom of movement change.
+**What is the classical picture of the three states?** That a solid, a liquid and a gas are the same thing arranged differently. The particles are the same particles; only the closeness and the freedom of movement change.
 
-**What does heating actually do to the particles?** It raises the average kinetic energy of them, and so the average speed. And that is the honest description, and it is worth being precise about it because the common pictures of heating are not precise.
+**What does heating actually do to the particles?** It raises the average kinetic energy of them, and so the average speed. That is the honest description, and it is worth being precise about it because the common pictures of heating are not precise.
 
-**What three things does a higher temperature change at once?** The average kinetic energy goes up, so the particles move faster. And the average separation goes up as well. And the pressure goes up too, if the volume is held fixed.
+**What three things does a higher temperature change at once?** The average kinetic energy goes up, so the particles move faster. The average separation goes up as well. The pressure goes up too, if the volume is held fixed.
 
-**Why is temperature an average rather than a property of one particle?** Because no single particle has a temperature. And one particle might be moving far faster than average while its neighbor is barely moving, and temperature is a statement about the collection.
+**Why is temperature an average rather than a property of one particle?** Because no single particle has a temperature. One particle might be moving far faster than average while its neighbor is barely moving, and temperature is a statement about the collection.
 
-**Why does the temperature stop rising while a solid is melting?** Because the energy is going into breaking the bonds between particles rather than into kinetic energy. And that is what a latent heat is: energy absorbed with no change in temperature at all.
+**Why does the temperature stop rising while a solid is melting?** Because the energy is going into breaking the bonds between particles rather than into kinetic energy. That is what a latent heat is: energy absorbed with no change in temperature at all.
 
 ## What to take away
 
 Thermal energy is the motion of particles. Temperature is the average
 kinetic energy of those particles. Heating makes them move faster, which
-weakens the forces between them, which is why substances expand. And the
+weakens the forces between them, which is why substances expand. The
 average kinetic energy of a molecule is proportional to the absolute
 temperature.

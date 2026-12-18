@@ -13,17 +13,17 @@ cover: "The order of a reaction is not written in the equation, and only an expe
 Hydrogen and chlorine react explosively. Hydrogen and nitrogen react so
 slowly that a factory has to push hard to make anything at all.
 
-And in both cases the equation is simple, and in neither case does the
+In both cases the equation is simple, and in neither case does the
 equation tell you the speed.
 
 ## The rate equation
 
-**And the way to describe a speed quantitatively is a rate equation.**
+**The way to describe a speed quantitatively is a rate equation.**
 The rate equation is an empirical mathematical expression for the reaction
 rate in terms of concentrations of chemical species and constant
 parameters, normally rate coefficients and partial orders of reaction.
 
-**And the usual form is a power law:**
+**The usual form is a power law:**
 
 
 $$
@@ -31,30 +31,30 @@ $$
 $$
 
 
-**And the exponents x and y are the partial orders of reaction for A and
+**The exponents x and y are the partial orders of reaction for A and
 B, and the overall order is the sum of the exponents.** These are often
 positive integers, but they may also be zero, fractional, or negative.
 
-**And the constant k is the reaction rate constant, and it is the number
+**The constant k is the reaction rate constant, and it is the number
 that belongs to the reaction.** Its value may depend on temperature, ionic
 strength, surface area, or light irradiation.
 
-**And here is the sentence that separates this from arithmetic.** The
+**Here is the sentence that separates this from arithmetic.** The
 order of reaction is the exponent to which the concentration of a
 particular reactant is raised, and it quantifies the degree to which the
 rate depends on that concentration.
 
-**And the crucial point: for an elementary, single-step reaction the
+**The crucial point: for an elementary, single-step reaction the
 orders equal the stoichiometric coefficients, and for anything else they
 usually do not.** Multi-step reactions may or may not match their
 stoichiometric coefficients, so the order must be measured.
 
-**And that is the whole reason the order has to be measured.** The
+**That is the whole reason the order has to be measured.** The
 equation tells you what is consumed, not what governs how fast.
 
 ## The rate itself
 
-**And the formal definition of reaction rate handles a subtlety that
+**The formal definition of reaction rate handles a subtlety that
 matters when the coefficients differ.** For a reaction
 aA + bB → pP + qQ in a closed system at constant volume:
 
@@ -64,21 +64,21 @@ $$
 $$
 
 
-**And the stoichiometric numbers are included so that the defined rate is
+**The stoichiometric numbers are included so that the defined rate is
 independent of which species is chosen for measurement.** If a = 1 and
 b = 3, then B is consumed three times more rapidly than A, but the rate
 as defined is the same number either way.
 
-**And the units of the rate are mol dm⁻³ s⁻¹, and the IUPAC recommends
+**The units of the rate are mol dm⁻³ s⁻¹, and the IUPAC recommends
 that the unit of time should always be the second.**
 
 ## Worked example: finding the order
 
-**And here is the experimental method, and it is simple.** You run the
+**Here is the experimental method, and it is simple.** You run the
 reaction several times, changing one concentration at a time, and measure
 the initial rate each time.
 
-**And suppose the results are these:**
+**Suppose the results are these:**
 
 | Experiment | [A] (mol dm⁻³) | [B] (mol dm⁻³) | Rate (mol dm⁻³ s⁻¹) |
 |---|---|---|---|
@@ -86,30 +86,28 @@ the initial rate each time.
 | 2 | 0.200 | 0.100 | 4.00×10⁻³ |
 | 3 | 0.200 | 0.200 | 8.00×10⁻³ |
 
-**And compare experiments 1 and 2.** The concentration of A has doubled
+**Compare experiments 1 and 2.** The concentration of A has doubled
 and the concentration of B has not changed, and the rate has gone up by a
-factor of four. So:
-
+factor of four.
 
 $$
 2^x = 4 \quad \Rightarrow \quad x = 2
 $$
 
 
-**And compare experiments 2 and 3.** The concentration of B has doubled
-and the concentration of A has not changed, and the rate has doubled. So:
-
+**Compare experiments 2 and 3.** The concentration of B has doubled
+and the concentration of A has not changed, and the rate has doubled.
 
 $$
 2^y = 2 \quad \Rightarrow \quad y = 1
 $$
 
 
-**And so the rate equation for this reaction is rate = k[A]²[B], and the
+**The rate equation for this reaction is rate = k[A]²[B], and the
 overall order is 2 + 1 = 3, and that is what matters for predicting what
 happens when you change the concentrations.**
 
-**And now get k, using experiment 1:**
+**Now get k, using experiment 1:**
 
 
 $$
@@ -117,7 +115,7 @@ k = \frac{1.00\times10^{-3}}{(0.100)^2(0.100)} = \frac{1.00\times10^{-3}}{1.00\t
 $$
 
 
-**And check it against experiment 3, because a rate constant that only
+**Check it against experiment 3, because a rate constant that only
 fits one experiment is not a rate constant:**
 
 
@@ -126,12 +124,12 @@ k = \frac{8.00\times10^{-3}}{(0.200)^2(0.200)} = \frac{8.00\times10^{-3}}{8.00\t
 $$
 
 
-**And it agrees, and the units of k follow from the order.** For a
+**It agrees, and the units of k follow from the order.** For a
 third-order reaction k carries units of dm⁶ mol⁻² s⁻¹, and you can
 check that in the equation: mol dm⁻³ s⁻¹ divided by (mol dm⁻³)³ gives
 dm⁶ mol⁻² s⁻¹.
 
-**And there is a logarithmic way to do the same job, and it is more
+**There is a logarithmic way to do the same job, and it is more
 honest about the uncertainty.** Taking the natural logarithm of the
 power-law rate equation gives:
 
@@ -141,15 +139,15 @@ $$
 $$
 
 
-**And so a plot of ln v against ln[A] is a straight line whose slope is
+**A plot of ln v against ln[A] is a straight line whose slope is
 the order x.** The same trick works for the other reactant.
 
 ## Zero order, first order, and half-lives
 
-**And the orders that come up most often have shapes you can recognize at
+**The orders that come up most often have shapes you can recognize at
 a glance.**
 
-**And a zero-order reaction has a rate that does not depend on the
+**A zero-order reaction has a rate that does not depend on the
 concentration of the reactant at all:**
 
 
@@ -158,7 +156,7 @@ $$
 $$
 
 
-**And the concentration then falls off linearly with time, and the unit
+**The concentration then falls off linearly with time, and the unit
 of k is mol dm⁻³ s⁻¹.** This may occur when there is a bottleneck which
 limits the number of reactant molecules that can react at the same time,
 for example if the reaction requires contact with an enzyme or a
@@ -167,7 +165,7 @@ provided that the reactant concentration is much greater than the enzyme
 concentration, so that the enzyme is saturated. The oxidation of ethanol
 to acetaldehyde by liver alcohol dehydrogenase is zero order in ethanol.
 
-**And a first-order reaction has a rate that depends only on the
+**A first-order reaction has a rate that depends only on the
 concentration of the reactant to the first power**, and the integrated
 rate law is:
 
@@ -177,12 +175,12 @@ $$
 $$
 
 
-**And the plot of ln[A] against time is a straight line, and the first
+**The plot of ln[A] against time is a straight line, and the first
 order rate law is confirmed if ln[A] is in fact a linear function of
 time, in which case the rate constant k is equal to the slope with sign
 reversed.**
 
-**And the half-life of a first-order reaction is fixed, and that is the
+**The half-life of a first-order reaction is fixed, and that is the
 useful property.** The half-life is independent of the starting
 concentration and is given by:
 
@@ -192,15 +190,15 @@ t_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{k}
 $$
 
 
-**And so a radioactive-looking decay curve and a first-order chemical
+**A radioactive-looking decay curve and a first-order chemical
 reaction have the same mathematics, and that is no coincidence.**
 
-**And the other orders have their own half-life formulas, and they are
+**The other orders have their own half-life formulas, and they are
 not fixed.** For a zero-order reaction t₁/₂ = [A]₀/2k, for a second
 order reaction t₁/₂ = 1/(k[A]₀), and for a third order reaction
 t₁/₂ = 1/(k[A]₀²).
 
-**And fractional orders happen, and they usually mean something special.**
+**Fractional orders happen, and they usually mean something special.**
 The pyrolysis of acetaldehyde, CH₃CHO, into methane and carbon monoxide
 proceeds with an order of 1.5, and a fractional order often indicates a
 chain reaction or some other complex mechanism.

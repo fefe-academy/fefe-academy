@@ -10,97 +10,97 @@ video: null
 duration: null
 cover: "The same carbon skeleton can be burned for energy or built into fat, and the price of each choice is a number you can calculate."
 ---
-And every molecule of glucose that enters a cell goes down one of two routes, and it is either oxidized for energy or diverted into a building material, and the choice between them is made by the state of the cell.
+Every molecule of glucose that enters a cell goes down one of two routes, and it is either oxidized for energy or diverted into a building material, and the choice between them is made by the state of the cell.
 
-And this lesson takes the two sides and puts them side by side, and then follows the anabolic routes in detail, because the chemistry of building is harder than the chemistry of burning.
+This lesson takes the two sides and puts them side by side, and then follows the anabolic routes in detail, because the chemistry of building is harder than the chemistry of burning.
 
 ## The two routes compared
 
-And the energy yield of the two routes is not close. And complete aerobic oxidation of one mole of glucose releases about 2,870 kilojoules, and the cell captures about 1,000 of that in ATP, and the rest leaves as heat.
+The energy yield of the two routes is not close. Complete aerobic oxidation of one mole of glucose releases about 2,870 kilojoules, and the cell captures about 1,000 of that in ATP, and the rest leaves as heat.
 
-And fermentation releases only about 196 kilojoules, and captures about 61, and the rest leaves as heat.
+Fermentation releases only about 196 kilojoules, and captures about 61, and the rest leaves as heat.
 
-And so the aerobic route captures about 35% of the available energy and the anaerobic route about 31%, and the difference is in the size of the prize rather than in the efficiency.
+The aerobic route captures about 35% of the available energy and the anaerobic route about 31%, and the difference is in the size of the prize rather than in the efficiency.
 
-And the carbon is the other comparison, and the aerobic route sends all six carbons out as carbon dioxide, and the anaerobic route keeps three of them in the lactate or the ethanol and sends only three out.
+The carbon is the other comparison, and the aerobic route sends all six carbons out as carbon dioxide, and the anaerobic route keeps three of them in the lactate or the ethanol and sends only three out.
 
-And the size of the prize is what makes the aerobic route worth the complexity of mitochondria, and that is the reason life on Earth is aerobic.
+The size of the prize is what makes the aerobic route worth the complexity of mitochondria, and that is the reason life on Earth is aerobic.
 
 ## The routes of anabolism
 
-And anabolism is where the carbon skeletons go when they are not burned, and the routes are few.
+Anabolism is where the carbon skeletons go when they are not burned, and the routes are few.
 
-And glycolysis is the entry point for all of them, and it produces pyruvate, and from pyruvate the cell can make amino acids, and it can make acetyl-CoA and then fatty acids, and it can make glucose.
+Glycolysis is the entry point for all of them, and it produces pyruvate, and from pyruvate the cell can make amino acids, and it can make acetyl-CoA and then fatty acids, and it can make glucose.
 
-And the first route is gluconeogenesis, and it is the reverse of glycolysis with two irreversible steps bypassed by different enzymes, and it happens mainly in the liver and the kidney, and it is what keeps the blood glucose up during a fast.
+The first route is gluconeogenesis, and it is the reverse of glycolysis with two irreversible steps bypassed by different enzymes, and it happens mainly in the liver and the kidney, and it is what keeps the blood glucose up during a fast.
 
-And the cost is expensive, and making one glucose from two pyruvate costs 4 ATP and 2 GTP and 2 NADH, which is 6 high-energy bonds plus reducing power.
+The cost is expensive, and making one glucose from two pyruvate costs 4 ATP and 2 GTP and 2 NADH, which is 6 high-energy bonds plus reducing power.
 
-And the second route is fatty acid synthesis, and it is the reverse of the beta-oxidation pathway, and it happens in the cytoplasm, and it is the route that turns a carbohydrate surplus into stored fat.
+The second route is fatty acid synthesis, and it is the reverse of the beta-oxidation pathway, and it happens in the cytoplasm, and it is the route that turns a carbohydrate surplus into stored fat.
 
-And the third route is amino acid synthesis, and it is the most complex of the three, because there are 20 amino acids and each needs its own pathway, and most of them require nitrogen, and the nitrogen comes from glutamate and glutamine.
+The third route is amino acid synthesis, and it is the most complex of the three, because there are 20 amino acids and each needs its own pathway, and most of them require nitrogen, and the nitrogen comes from glutamate and glutamine.
 
-And the fourth is nucleotide synthesis, and the purines and pyrimidines are built ring by ring on the ribose phosphate scaffold, and the folate and vitamin B12 coenzymes are essential to that.
+The fourth is nucleotide synthesis, and the purines and pyrimidines are built ring by ring on the ribose phosphate scaffold, and the folate and vitamin B12 coenzymes are essential to that.
 
-And the fifth is the synthesis of the complex polymers, and the ribosome is not a template for a protein, it is a machine for making one, and the folding happens afterwards.
+The fifth is the synthesis of the complex polymers, and the ribosome is not a template for a protein, it is a machine for making one, and the folding happens afterwards.
 
 ## The control of the choice
 
-And the switch between burning and building is set by the hormones, and insulin is the signal that says the surplus should be stored, and glucagon is the signal that says the stores should be mobilized.
+The switch between burning and building is set by the hormones, and insulin is the signal that says the surplus should be stored, and glucagon is the signal that says the stores should be mobilized.
 
-And the mechanism is the phosphorylation state of the key enzymes, and the enzyme that carries out the decisive branch is the fructose-1,6-bisphosphatase, and it is inhibited by fructose-2,6-bisphosphate, which is the molecule that integrates all the signals.
+The mechanism is the phosphorylation state of the key enzymes, and the enzyme that carries out the decisive branch is the fructose-1,6-bisphosphatase, and it is inhibited by fructose-2,6-bisphosphate, which is the molecule that integrates all the signals.
 
-And this is called the futile cycle, and it is a real thing, and the enzyme that opposes it is the PFK-2/FBPase-2 bifunctional enzyme, and it is a beautiful piece of metabolic control because one protein with two active sites does two opposite jobs in response to phosphorylation.
+This is called the futile cycle, and it is a real thing, and the enzyme that opposes it is the PFK-2/FBPase-2 bifunctional enzyme, and it is a beautiful piece of metabolic control because one protein with two active sites does two opposite jobs in response to phosphorylation.
 
-And the same logic runs in the liver, where the fed state activates the glycolytic enzymes and the fasting state activates the gluconeogenic ones, and the two are reciprocally regulated so that they cannot both run at full speed.
+The same logic runs in the liver, where the fed state activates the glycolytic enzymes and the fasting state activates the gluconeogenic ones, and the two are reciprocally regulated so that they cannot both run at full speed.
 
 ## Storage, and what it costs
 
-And the storage forms are worth comparing, because they differ in how much energy they hold per gram and in how quickly they can be released.
+The storage forms are worth comparing, because they differ in how much energy they hold per gram and in how quickly they can be released.
 
-And glycogen holds about 4 kilocalories per gram, and it is stored with water, and the liver holds about 100 to 120 grams of it, which is 8% of the liver's fresh weight.
+Glycogen holds about 4 kilocalories per gram, and it is stored with water, and the liver holds about 100 to 120 grams of it, which is 8% of the liver's fresh weight.
 
-And fat holds about 9 kilocalories per gram, and it is stored without water, and a human carries tens of kilograms of it.
+Fat holds about 9 kilocalories per gram, and it is stored without water, and a human carries tens of kilograms of it.
 
-And protein holds about 4 kilocalories per gram, but it is not really a storage form at all, because it is structural, and using it for energy means dismantling something you need.
+Protein holds about 4 kilocalories per gram, but it is not really a storage form at all, because it is structural, and using it for energy means dismantling something you need.
 
 ### Worked calculation
 
-And the comparison of the two yields is worth doing as an efficiency calculation, because efficiency is what makes the aerobic route worth the complexity.
+The comparison of the two yields is worth doing as an efficiency calculation, because efficiency is what makes the aerobic route worth the complexity.
 
-And take the combustion of one mole of glucose, which releases about 2,870 kilojoules, and the aerobic capture of 32 ATP at 30.5 kilojoules per mole is
+Take the combustion of one mole of glucose, which releases about 2,870 kilojoules, and the aerobic capture of 32 ATP at 30.5 kilojoules per mole is
 
 $$
 32 \times 30.5 = 976 \text{ kJ}
 $$
 
-And so the efficiency is
+The efficiency is
 
 $$
 \frac{976}{2870} \times 100 = 34\%
 $$
 
-And the anaerobic route captures 2 ATP, which is
+The anaerobic route captures 2 ATP, which is
 
 $$
 2 \times 30.5 = 61 \text{ kJ}
 $$
 
-And against the 196 kilojoules released in fermentation, that is
+Against the 196 kilojoules released in fermentation, that is
 
 $$
 \frac{61}{196} \times 100 = 31\%
 $$
 
-And so the two efficiencies are close, and the aerobic route wins on the size of the prize, not on the efficiency.
+The two efficiencies are close, and the aerobic route wins on the size of the prize, not on the efficiency.
 
-And now the anabolic side, and the cost of making glucose. And the liver making one glucose from two pyruvate costs 4 ATP and 2 GTP, and if you count a GTP as an ATP equivalent that is 6, and at 30.5 kilojoules each that is
+Now the anabolic side, and the cost of making glucose. The liver making one glucose from two pyruvate costs 4 ATP and 2 GTP, and if you count a GTP as an ATP equivalent that is 6, and at 30.5 kilojoules each that is
 
 $$
 6 \times 30.5 = 183 \text{ kJ}
 $$
 
-And so one mole of glucose costs 183 kilojoules to rebuild, against the 976 the cell gets back for burning it, and the ratio of about 5 to 1 is the price of storing carbohydrate rather than using it, and it is why fat is the better long-term store, at 9 kilocalories per gram against 4.
+One mole of glucose costs 183 kilojoules to rebuild, against the 976 the cell gets back for burning it, and the ratio of about 5 to 1 is the price of storing carbohydrate rather than using it, and it is why fat is the better long-term store, at 9 kilocalories per gram against 4.
 
 ## Your turn
 
@@ -118,6 +118,6 @@ And so one mole of glucose costs 183 kilojoules to rebuild, against the 976 the 
 
 The aerobic route and the fermentation route have similar efficiencies but wildly different prizes, and the aerobic route wins on the size of the prize, which is why life is aerobic.
 
-And anabolism takes the same carbon skeletons and builds five kinds of thing with them, and every one of those routes costs high-energy bonds that were paid for by catabolism.
+Anabolism takes the same carbon skeletons and builds five kinds of thing with them, and every one of those routes costs high-energy bonds that were paid for by catabolism.
 
-And the choice between the two is set by the hormones and by the phosphorylation state of a handful of key enzymes, and the integration of all those signals is concentrated in the bifunctional enzyme that carries out opposite reactions in opposite directions.
+The choice between the two is set by the hormones and by the phosphorylation state of a handful of key enzymes, and the integration of all those signals is concentrated in the bifunctional enzyme that carries out opposite reactions in opposite directions.

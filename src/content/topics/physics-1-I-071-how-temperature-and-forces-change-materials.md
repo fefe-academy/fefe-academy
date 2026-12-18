@@ -22,14 +22,14 @@ is made of.
 **Physical changes are changes affecting the form of a chemical
 substance, but not its chemical composition.**
 
-And this lesson is about a whole family of physical changes that do not
+This lesson is about a whole family of physical changes that do not
 even change the substance's *form* in the ordinary sense. They change how
 the atoms are arranged.
 
 **Many physical changes also involve the rearrangement of atoms, most
 noticeably in the formation of crystals.**
 
-And the reason it matters: **the arrangement of the atoms in a material
+The reason it matters: **the arrangement of the atoms in a material
 determines its properties, as strongly as — sometimes far more strongly
 than — what the atoms are.**
 
@@ -47,7 +47,7 @@ steel blank is repeatedly heated and hammered, which changes its
 hardness, its flexibility, and its ability to maintain a sharp edge. The
 composition is unchanged.
 
-**And the pattern is general: heat makes a metal softer and more
+**The pattern is general: heat makes a metal softer and more
 workable.** That is why blacksmiths heat metal before hammering it. It
 is also why a metal that has been overheated becomes brittle — at a
 critical temperature the crystal structure changes, and the metal loses
@@ -78,7 +78,7 @@ structure. **That is how synthetic diamonds are made.** The composition
 never changed. It is still pure carbon. It is a physical change, and it
 is one of the most valuable physical changes there is.
 
-**And pressure in the other direction does the reverse.** Graphite is
+**Pressure in the other direction does the reverse.** Graphite is
 stable at low pressure, so if you heat diamond enough, it converts to
 graphite. Which is why a diamond in a hot fire eventually turns into
 graphite — and why a diamond left in a hearth can survive while one
@@ -86,30 +86,30 @@ dropped in a pan of hot cooking fat does not.
 
 ## Stress and strain
 
-And there is a third way, which is the one that shapes things.
+There is a third way, which is the one that shapes things.
 
 **Stress** is force applied to a material. **Strain** is the resulting
-deformation. And the relationship between them is what engineers
+deformation. The relationship between them is what engineers
 measure.
 
 **Elastic deformation** — the object is deformed, and when you remove
 the force it returns to its original shape. A spring, a stretched rubber
-band. And the energy goes into the shape, as we saw in the forces unit.
+band. The energy goes into the shape, as we saw in the forces unit.
 
 **Plastic deformation** — the object is deformed and stays deformed. A
 bent spoon, a crumpled paper ball, a sheet of metal pressed into a pan.
 
-And the dividing line between them is the **elastic limit**. Below it,
+The dividing line between them is the **elastic limit**. Below it,
 the material springs back. Above it, it does not.
 
-**And here is the crucial detail: a material's elastic limit depends on
+**Here is the crucial detail: a material's elastic limit depends on
 its temperature.** Heat it and the limit drops. Which is why a
 manufacturer can shape a hot plastic by pressing it, and why the same
 plastic is brittle when cold.
 
 ## The numbers behind stress and strain
 
-And stress is force over area, and strain is extension over original
+Stress is force over area, and strain is extension over original
 length, and their ratio is Young's modulus:
 
 $$
@@ -118,7 +118,7 @@ $$
 
 ### Worked calculation
 
-And a steel tie rod 2.0 m long with a 1.0 cm² cross-section carries
+A steel tie rod 2.0 m long with a 1.0 cm² cross-section carries
 20,000 N, and steel's Young's modulus is 200 GPa.
 
 *Step one, find the question:* how far the rod stretches, in millimeters.
@@ -139,32 +139,32 @@ which is the straight-line behavior below the elastic limit.
 
 ## What the modulus cannot tell you
 
-And a big Young's modulus means stiff, and it says nothing about hardness
-or about how much punishment the material takes before it snaps. And the
+A big Young's modulus means stiff, and it says nothing about hardness
+or about how much punishment the material takes before it snaps. The
 straight line only holds below the elastic limit, and past it the strain
-runs away while the stress barely rises. And heat moves that limit, which
+runs away while the stress barely rises. Heat moves that limit, which
 is why the same steel is soft hot and brittle cold.
 
 ## The pressure that makes a diamond
 
-And the pressure in the diamond story is force over area:
+The pressure in the diamond story is force over area:
 
 $$
 p = \frac{F}{A}
 $$
 
-And 10 GPa on a 1 cm² anvil face is $10^{10} \times 10^{-4} = 10^{6}$ N,
+10 GPa on a 1 cm² anvil face is $10^{10} \times 10^{-4} = 10^{6}$ N,
 about 102,000 tonnes-force on one square centimeter.
 
 ## What does not change
 
-And it is worth being clear about what all of this leaves alone.
+It is worth being clear about what all of this leaves alone.
 
 **The composition.** Same atoms, same proportions. The mass does not
 change. The chemical properties do not change — if it was gold, it is
 still gold.
 
-**And the mass.** Annealing a piece of steel does not change its mass by
+**The mass.** Annealing a piece of steel does not change its mass by
 even a millionth of a gram. You have rearranged atoms, not added or
 removed any.
 

@@ -13,7 +13,7 @@ cover: "DNA is a chemical, and like any chemical it can be taken out of a mixtur
 
 ## Why you would want the DNA
 
-Every technique in molecular biology starts with the same requirement: DNA that is free of everything else. PCR needs it clean, because a polymerase will happily copy a template that has other nucleic acid mixed into it. Sequencing needs it clean, because a fragment of foreign DNA becomes a line in the output that a reader has to interpret. And DNA extraction is also how the material for a vaccine is made. All of them begin with the same physical act of taking DNA out of a cell and getting rid of everything else that was in there.
+Every technique in molecular biology starts with the same requirement: DNA that is free of everything else. PCR needs it clean, because a polymerase will happily copy a template that has other nucleic acid mixed into it. Sequencing needs it clean, because a fragment of foreign DNA becomes a line in the output that a reader has to interpret. DNA extraction is also how the material for a vaccine is made. All of them begin with the same physical act of taking DNA out of a cell and getting rid of everything else that was in there.
 
 ## The first isolation
 
@@ -23,7 +23,7 @@ The first isolation of DNA was done in 1869 by Friedrich Miescher. The molecule 
 
 A bacterium is a straightforward source of DNA: one membrane, no nucleus, one circular chromosome. Break the membrane and the DNA comes out. A eukaryotic cell is harder, in three specific ways.
 
-First, the DNA is **inside a nucleus**, wrapped around histone proteins into chromatin, and the nucleus is itself a membrane-bound compartment. So you have to get through two membranes and undo the packaging to reach it.
+First, the DNA is **inside a nucleus**, wrapped around histone proteins into chromatin, and the nucleus is itself a membrane-bound compartment. You have to get through two membranes and undo the packaging to reach it.
 
 Second, the cell contains **other DNA** that you may not want: every mitochondrion carries its own small genome, and a plant cell carries chloroplast genomes besides.
 
@@ -58,7 +58,7 @@ The reagents have been simplified for school laboratories, and the simplificatio
 
 A small amount of a cell sample — onion, strawberry, or a cheek swab — is mashed up with the detergent and salt. The mashing does what an enzyme would do to a cell wall in a plant, and the detergent does the rest to the membrane. The mixture is warmed briefly, which helps release the DNA from its proteins. Then the cold alcohol is layered on top and the tube is left alone.
 
-The DNA comes out at the interface, as a white stringy precipitate. And the reason it comes out at all is a change in solubility. The DNA is held in solution partly by the salt. Alcohol at that concentration, and cold alcohol especially, does not dissolve it, so it is driven out of the solution and gathers at the boundary.
+The DNA comes out at the interface, as a white stringy precipitate. The reason it comes out at all is a change in solubility. The DNA is held in solution partly by the salt. Alcohol at that concentration, and cold alcohol especially, does not dissolve it, so it is driven out of the solution and gathers at the boundary.
 
 One detail is worth more than it looks: the alcohol must be **cold**. Warm alcohol is a better solvent for DNA, and at room temperature some of it stays dissolved. The demonstration fails for a physical reason, not because the idea is wrong.
 
@@ -82,19 +82,19 @@ A contaminated extract does not just give a messy result. It gives a **wrong** r
 
 ## The rules of the bench
 
-Working with these reagents has real hazards and they are not optional. Nothing from the laboratory goes into your mouth: no eating, no drinking, no pipetting by mouth, ever. Gloves on, and change them between samples. The ethanol is highly flammable and stays away from any flame. The tubes and the alcohol layer are chemical waste, never the sink. And the extracted DNA is itself potentially infectious.
+Working with these reagents has real hazards and they are not optional. Nothing from the laboratory goes into your mouth: no eating, no drinking, no pipetting by mouth, ever. Gloves on, and change them between samples. The ethanol is highly flammable and stays away from any flame. The tubes and the alcohol layer are chemical waste, never the sink. The extracted DNA is itself potentially infectious.
 
 ## Your turn
 
-**What are the four steps of a DNA extraction?** Lysis, removing the proteins, precipitation, and then purification and resuspension. And a fifth job follows: establishing what you actually extracted.
+**What are the four steps of a DNA extraction?** Lysis, removing the proteins, precipitation, and then purification and resuspension. A fifth job follows: establishing what you actually extracted.
 
 **Why does a eukaryotic cell give a harder extraction than a bacterium?** Because the DNA is inside a nucleus and wrapped around histone proteins, because the cell also carries mitochondrial and chloroplast DNA you may not want, and because the nucleases that destroy DNA become active the moment you break the cell open.
 
-**What does EDTA do, and why is it in the mixture?** It binds the metal ions that nucleases need as cofactors, which inactivates them. And that is what stops the DNA being digested while you are busy trying to extract it.
+**What does EDTA do, and why is it in the mixture?** It binds the metal ions that nucleases need as cofactors, which inactivates them. That is what stops the DNA being digested while you are busy trying to extract it.
 
-**Why must the alcohol be cold?** Because warm alcohol dissolves DNA better, so some of it stays in solution and never precipitates out. And the demonstration fails for a physical reason rather than because the idea is wrong.
+**Why must the alcohol be cold?** Because warm alcohol dissolves DNA better, so some of it stays in solution and never precipitates out. The demonstration fails for a physical reason rather than because the idea is wrong.
 
-**A sample gives an absorbance ratio of 1.4 at 260 and 280 nanometres. What does that tell you?** That the extract still contains protein, because clean DNA gives a ratio of about 1.8. And so the extract is not fit for PCR until it is cleaned up further.
+**A sample gives an absorbance ratio of 1.4 at 260 and 280 nanometres. What does that tell you?** That the extract still contains protein, because clean DNA gives a ratio of about 1.8. The extract is not fit for PCR until it is cleaned up further.
 
 ## What to take away
 
@@ -102,4 +102,4 @@ DNA extraction is the same four moves every time — open the cell, strip the pr
 
 The eukaryotic cell is the harder case because the DNA is in a nucleus and packaged around histone proteins, because the cell carries other genomes you may not want, and because the enzymes that destroy DNA become active the instant you break the cell open.
 
-And a precipitate is not a result. The purity check and the band on the gel are what turn a white stringy thread into evidence you can act on.
+A precipitate is not a result. The purity check and the band on the gel are what turn a white stringy thread into evidence you can act on.

@@ -33,12 +33,12 @@ their container.
 between collisions. **They have neither a fixed shape nor a fixed
 volume**, and they fill whatever container they are put in.
 
-And the difference between them is not the particles. **It is the
+The difference between them is not the particles. **It is the
 intermolecular forces.**
 
 ## The four categories
 
-And this is the useful part, because it lets you predict the state from
+This is the useful part, because it lets you predict the state from
 the formula.
 
 **London dispersion forces.** Present in every atom and molecule.
@@ -52,14 +52,14 @@ molecule — has attractions between its positive and negative ends.
 **Hydrogen bonds.** A special, stronger dipole-dipole attraction when
 hydrogen is bonded to nitrogen, oxygen or fluorine.
 
-**And ionic bonds**, in ionic compounds, where the attraction is between
+**Ionic bonds**, in ionic compounds, where the attraction is between
 full positive and negative ions. Those are far stronger than anything
 else here, and an ionic solid has a high melting point for exactly that
 reason.
 
 ## How the forces decide the state
 
-And here is the reasoning that connects them.
+Here is the reasoning that connects them.
 
 **A substance with only weak forces is a gas.** London forces are the only
 force in methane, and methane is a gas at room temperature.
@@ -71,7 +71,7 @@ temperature but not strong enough to fix them in place.
 **A substance with strong forces is a solid.** Sodium chloride has ionic
 bonds, and it is solid.
 
-And the detail that catches people: **the strength of the intermolecular
+The detail that catches people: **the strength of the intermolecular
 forces depends on the size of the molecule.** Bigger molecules have
 stronger London forces, because they have more electrons to be unevenly
 distributed.
@@ -82,7 +82,7 @@ neon, because it is bigger and its dispersion forces are stronger.
 
 ## Boiling and melting points
 
-And this gives you a way to read a data table.
+This gives you a way to read a data table.
 
 **Boiling point is when the intermolecular forces are overcome
 completely**, and the molecules escape as a gas.
@@ -90,9 +90,9 @@ completely**, and the molecules escape as a gas.
 **Melting point is when the forces are overcome just enough** that the
 particles can move past each other.
 
-So a higher boiling point means stronger intermolecular forces.
+A higher boiling point means stronger intermolecular forces.
 
-And the energy that overcomes them has a formula:
+The energy that overcomes them has a formula:
 
 $$
 Q = n\,\Delta H_{\text{vap}}
@@ -125,7 +125,7 @@ than the largest of them.
 
 ## The shape of a molecule decides the polarities
 
-And there is one more connection that ties this unit together, and it is
+There is one more connection that ties this unit together, and it is
 the reason the shapes matter.
 
 **A molecule can have polar bonds and still be non-polar overall** — if
@@ -138,10 +138,10 @@ non-polar.**
 **Water has two polar O–H bonds**, but the molecule is bent, so the
 dipoles do not cancel. **Water is polar.**
 
-And that is why carbon dioxide is a gas that does not dissolve in water,
+That is why carbon dioxide is a gas that does not dissolve in water,
 while water is polar and dissolves everything ionic and polar.
 
-**And why the shape of a molecule decides its boiling point.** A
+**Why the shape of a molecule decides its boiling point.** A
 non-polar molecule only has London forces, and a polar one has more than
 that. Water is bent, so it has hydrogen bonds, so it boils at 100 °C.
 Carbon dioxide is linear, so it has only dispersion forces, so it
@@ -149,21 +149,21 @@ sublimes at −78 °C — which is the dry ice effect.
 
 ## What the enthalpy cannot tell you
 
-And a large enthalpy of vaporization says the forces are strong, and it
-does not fix the boiling point on its own. And the outside pressure
+A large enthalpy of vaporization says the forces are strong, and it
+does not fix the boiling point on its own. The outside pressure
 decides where the liquid gives up, which is why water boils lower on a
 mountain.
 
 ## Where it shows up in daily life
 
-And this is why steam burns worse than boiling water, and why a runner
-cools down by sweating. And the 40.7 kJ per mole is paid when the sweat
+This is why steam burns worse than boiling water, and why a runner
+cools down by sweating. The 40.7 kJ per mole is paid when the sweat
 evaporates, and it comes out of the skin.
 
 ## Your turn
 
 **Why is iodine a solid while chlorine is a gas?** Both are group 7
-and both are diatomic. But iodine molecules are much bigger, so their
+and both are diatomic. Iodine molecules are much bigger, so their
 London forces are much stronger, and more energy is needed to separate
 them.
 

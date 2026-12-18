@@ -22,16 +22,16 @@ formula HA, to dissociate into a proton, H+, and an anion, A−. The
 dissociation or ionization of a strong acid in solution is effectively
 complete, except in its most concentrated solutions.**
 
-**And a weak acid is only partially dissociated**, or is partly ionized
+**A weak acid is only partially dissociated**, or is partly ionized
 in water with both the undissociated acid and its dissociation products
 being present, in solution, in equilibrium with each other.
 
-**And the usual measure of the strength of an acid is its acid
+**The usual measure of the strength of an acid is its acid
 dissociation constant, Ka, which can be determined experimentally by
 titration methods.** Stronger acids have a larger Ka and a smaller
 logarithmic constant, pKa, than weaker acids.
 
-**And the strong acids are a short list.** Examples of strong acids are
+**The strong acids are a short list.** Examples of strong acids are
 hydrochloric acid, perchloric acid, nitric acid and sulfuric acid.
 
 | Acid | Formula | pKa |
@@ -49,20 +49,20 @@ hydrochloric acid, perchloric acid, nitric acid and sulfuric acid.
 | Hydrocyanic acid | HCN | 9.21 |
 | Phenol | C₆H₅OH | 9.99 |
 
-**And anything with a pKa below about −2 behaves as a strong acid in
+**Anything with a pKa below about −2 behaves as a strong acid in
 water**, because the dissociation is so complete that the undissociated
 acid cannot be measured. That is the leveling effect, and it is why
 water cannot tell you the difference between perchloric acid and
 hydroiodic acid: both of them arrive in water as fully dissociated
 solutions of H+.
 
-**And one caution that catches people out.** Acid strength depends on the
+**One caution that catches people out.** Acid strength depends on the
 solvent. Hydrogen chloride is a strong acid in aqueous solution, but it
 is a weak acid when dissolved in glacial acetic acid.
 
 ## The acid dissociation constant
 
-**And the definition is short, and it is the number that does the work.**
+**The definition is short, and it is the number that does the work.**
 
 
 $$
@@ -70,7 +70,7 @@ K_a = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]}
 $$
 
 
-**And the logarithmic form is the one that gets tabulated**, because
+**The logarithmic form is the one that gets tabulated**, because
 acid strengths span an enormous range:
 
 
@@ -79,16 +79,16 @@ pK_a = -\log_{10} K_a
 $$
 
 
-**And for acetic acid, Ka = 1.75×10⁻⁵, so pKa is 4.76.** A lower Ka
+**For acetic acid, Ka = 1.75×10⁻⁵, so pKa is 4.76.** A lower Ka
 corresponds to a weaker acid, and a lower pKa to a stronger one.
 
-**And the conjugate of a weak acid is a weak base.** It is sometimes
+**The conjugate of a weak acid is a weak base.** It is sometimes
 stated that the conjugate of a weak acid is a strong base, and that
 statement is incorrect. Acetic acid has Ka = 1.75×10⁻⁵, and its
 conjugate base, the acetate ion, has Kb = 10⁻¹⁴/Ka = 5.7×10⁻¹⁰, which
 certainly does not correspond to a strong base.
 
-**And Ka and Kb are tied together by the self-ionization of water**, and
+**Ka and Kb are tied together by the self-ionization of water**, and
 the self-ionization constant is worth knowing by heart at 25 °C:
 
 
@@ -97,15 +97,15 @@ K_w = [\text{H}^+][\text{OH}^-] = 1.0\times10^{-14}
 $$
 
 
-**And at 25 °C the pKw is 13.9965, and the pH of a neutral solution is
+**At 25 °C the pKw is 13.9965, and the pH of a neutral solution is
 half of it**, which is 6.998.
 
 ## Worked example: a strong acid
 
-**And the first calculation is the easy one, and it is worth doing
+**The first calculation is the easy one, and it is worth doing
 properly because it shows what a strong acid actually does.**
 
-**And take 0.100 mol/dm³ of hydrochloric acid.** Because the acid is
+**Take 0.100 mol/dm³ of hydrochloric acid.** Because the acid is
 fully dissociated, every molecule has given its proton to the water, so
 the hydrogen ion concentration is simply the concentration of the acid:
 
@@ -115,7 +115,7 @@ $$
 $$
 
 
-**And the pH follows:**
+**The pH follows:**
 
 
 $$
@@ -123,20 +123,20 @@ $$
 $$
 
 
-**And the same calculation for a base goes the other way round.** A
+**The same calculation for a base goes the other way round.** A
 0.100 mol/dm³ solution of sodium hydroxide gives
 [OH⁻] = 0.100 mol dm⁻³, so pOH = 1.00 and pH = 13.00.
 
-**And the key thing a strong acid does is make the arithmetic trivial,
+**The key thing a strong acid does is make the arithmetic trivial,
 because there is no equilibrium to solve.** That is the whole difference
 between a strong acid and a weak one.
 
 ## Worked example: a weak acid
 
-**And now the interesting one.** Take 0.100 mol/dm³ of ethanoic acid,
+**Now the interesting one.** Take 0.100 mol/dm³ of ethanoic acid,
 with Ka = 1.75×10⁻⁵, and work out how much of it actually dissociates.
 
-**And let x be the concentration of hydrogen ions formed.** At the start
+**Let x be the concentration of hydrogen ions formed.** At the start
 the acid is 0.100 mol/dm³ with no hydrogen ions from it, and at
 equilibrium the acid has lost x, so the concentrations are:
 
@@ -144,7 +144,7 @@ equilibrium the acid has lost x, so the concentrations are:
 - [CH₃COO⁻] = x
 - [CH₃COOH] = 0.100 − x
 
-**And the dissociation constant expression becomes:**
+**The dissociation constant expression becomes:**
 
 
 $$
@@ -152,7 +152,7 @@ K_a = \frac{x \times x}{0.100 - x} = 1.75\times10^{-5}
 $$
 
 
-**And multiplying out and rearranging gives a quadratic:**
+**Multiplying out and rearranging gives a quadratic:**
 
 
 $$
@@ -160,7 +160,7 @@ x^2 + 1.75\times10^{-5}x - 1.75\times10^{-6} = 0
 $$
 
 
-**And the positive root of that is x = 1.314×10⁻³ mol dm⁻³**, so:
+**The positive root of that is x = 1.314×10⁻³ mol dm⁻³**, so:
 
 
 $$
@@ -168,7 +168,7 @@ $$
 $$
 
 
-**And there is a shortcut, and it is worth knowing because the quadratic
+**There is a shortcut, and it is worth knowing because the quadratic
 is tiresome.** If the acid dissociates only a little, then x is much
 smaller than 0.100, and the term 0.100 − x is very nearly 0.100, so:
 
@@ -178,18 +178,18 @@ x \approx \sqrt{K_a \times c} = \sqrt{1.75\times10^{-5}\times 0.100} = 1.32\time
 $$
 
 
-**And the shortcut gives pH = 2.88 as well**, which is the check that the
+**The shortcut gives pH = 2.88 as well**, which is the check that the
 approximation is safe. The rule of thumb is that the approximation holds
 when the dissociation is under about 5%, and here it is 1.31%.
 
-**And now put the two side by side, because the comparison is the point.**
+**Now put the two side by side, because the comparison is the point.**
 
 | Solution | [H⁺] | pH |
 |---|---|---|
 | 0.100 mol/dm³ hydrochloric acid | 0.100 mol dm⁻³ | 1.00 |
 | 0.100 mol/dm³ ethanoic acid | 1.31×10⁻³ mol dm⁻³ | 2.88 |
 
-**And the same concentration of a weak acid is nearly 80 times less
+**The same concentration of a weak acid is nearly 80 times less
 acidic than the same concentration of a strong acid.** The pH is only
 1.88 units apart, and that gap is a factor of ten to the power 1.88.
 
@@ -222,5 +222,5 @@ difference between a strong acid and a weak one is not a matter of taste
 or concentration. **A strong acid at 0.100 mol/dm³ has a pH of 1.00
 because it is fully dissociated, and a weak acid at the same
 concentration has a pH of 2.88 because only 1.3% of it dissociates.**
-And once you have the pKa, the pH of any solution follows from
+Once you have the pKa, the pH of any solution follows from
 arithmetic.

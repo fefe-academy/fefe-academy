@@ -19,7 +19,7 @@ This lesson is about that equipment.
 
 ## The two kinds of glassware
 
-And this is the distinction to start with, because it catches everybody
+This is the distinction to start with, because it catches everybody
 once.
 
 **Graduated glassware** measures approximately. A measuring cylinder has
@@ -39,7 +39,7 @@ solutions.**
 at 20 °C**, and the label also indicates the nominal volume, the
 tolerance, the precision class and the manufacturer's standard.
 
-And the shape tells you what it is for: **a volumetric flask is
+The shape tells you what it is for: **a volumetric flask is
 pear-shaped with a flat bottom and an elongated, narrow neck with a
 single etched ring.** The narrow neck is the clever part — a small change
 in height is a very small change in volume, so the mark is far more
@@ -47,7 +47,7 @@ precise than a wide vessel could give.
 
 ## The burette
 
-And the other piece you will meet immediately.
+The other piece you will meet immediately.
 
 **A burette is a graduated glass tube with a tap at one end, for
 delivering known volumes of a liquid, especially in titrations.**
@@ -56,7 +56,7 @@ delivering known volumes of a liquid, especially in titrations.**
 and a tapered capillary tube at the stopcock's outlet.** The flow of
 liquid is controlled by the stopcock valve.
 
-**And the crucial detail is that its graduations measure from top to
+**The crucial detail is that its graduations measure from top to
 bottom.** So **the difference between the starting and the final volume
 is equal to the amount dispensed.** That is the opposite of a measuring
 cylinder, where you read a single level.
@@ -75,17 +75,17 @@ A or B, and this is etched on the glass.** Class A is for accurate work.
 **A volumetric pipette delivers one fixed volume.** You fill it to the
 mark and let it drain, and it delivers exactly what it says.
 
-**And the rule that matters is that it is calibrated to deliver, not to
+**The rule that matters is that it is calibrated to deliver, not to
 contain.** So you do not blow out the last drop — the calibration already
 accounts for the film left in the bore.
 
-**And a pipette is more precise than a burette for a single fixed
+**A pipette is more precise than a burette for a single fixed
 volume**, which is why the standard solution in a titration is made up
 with a pipette and the titrant is delivered from a burette.
 
 ## Making a standard solution
 
-And this is where all of it comes together, and it is the procedure the
+This is where all of it comes together, and it is the procedure the
 whole of analytical chemistry rests on.
 
 **The aim: make a solution of known concentration, to a known accuracy.**
@@ -114,28 +114,28 @@ temperature or you correct for it.
 
 ## Weighing
 
-And the other half of the measurement.
+The other half of the measurement.
 
 **A top-pan balance** is for general work, to about 0.01 g. **An analytical
 balance** is a different instrument entirely, and it sits on a heavy
 stone bench in a draught shield, and it measures to 0.0001 g.
 
-**And the reason for the draught shield is that the balance measures the
+**The reason for the draught shield is that the balance measures the
 weight of the sample, and air currents push on that sample.** The shield
 stops that.
 
-**And you always weigh by difference for a solid that absorbs moisture:
+**You always weigh by difference for a solid that absorbs moisture:
 weigh the container with the solid, then weigh the container with what is
 left after you transfer some, and the difference is the mass you
 transferred.**
 
-**And you never weigh chemicals directly on the balance pan.** You weigh
+**You never weigh chemicals directly on the balance pan.** You weigh
 them in a container — a weighing boat for a solid, a beaker for a
 liquid — and you weigh the container first.
 
 ## Significant figures
 
-And then the rule that turns all of this into an answer.
+Then the rule that turns all of this into an answer.
 
 **Significant figures are the digits in a number that carry meaning.** And
 in a measurement, **the precision of the answer is limited by the
@@ -145,11 +145,11 @@ least precise measurement that went into it.**
 input.** If your mass is to 4 significant figures and your volume is to
 3, the answer is to 3.
 
-And in a titration, **the burette reading is to 0.05 cm³** — you read
+In a titration, **the burette reading is to 0.05 cm³** — you read
 between the marks and estimate — so a volume delivered as the difference
 of two readings has two decimal places.
 
-**And the number of decimal places in the answer matches the number of
+**The number of decimal places in the answer matches the number of
 decimal places in the least precise measurement.** That is the other
 half of the rule, and it is how you report a result.
 
@@ -170,6 +170,6 @@ half of the rule, and it is how you report a result.
 Volumetric glassware is calibrated to one exact volume at 20 °C, and it
 is the narrow neck that makes it precise. A burette measures the
 difference between two readings, a pipette delivers one fixed volume,
-and neither of them is calibrated to be blown out. And the significant
+and neither of them is calibrated to be blown out. The significant
 figures in your answer are set by the least precise measurement that
 went into it.

@@ -14,7 +14,7 @@ Here is a problem that cannot be solved by working out the details: a
 pendulum swings, a ball bounces, two cars crash. Track every detail of
 the motion and the calculation is hopeless.
 
-But you do not have to. If you know the total energy before and after,
+You do not have to. If you know the total energy before and after,
 you know a great deal about what happened in between, without knowing
 any of it.
 
@@ -52,7 +52,7 @@ such as it is now, and such it will ever remain."*
 
 They had the shape of the idea. They did not have the mathematics.
 
-And the argument that made energy a conserved quantity was the argument
+The argument that made energy a conserved quantity was the argument
 about heat.
 
 Was heat a substance — a fluid called caloric that flowed from hot things
@@ -72,7 +72,7 @@ them are measured in, and conservation follows.
 
 ## The mathematical proof
 
-And then there is the deepest reason of all, which is much later and much
+Then there is the deepest reason of all, which is much later and much
 harder.
 
 In 1918, the mathematician Emmy Noether showed that **every continuous
@@ -85,19 +85,19 @@ It is a consequence of the universe being the same today as it was
 yesterday.
 
 The conservation of momentum, likewise, follows from the symmetry of
-space. And angular momentum from rotational symmetry.
+space. Angular momentum from rotational symmetry.
 
 ## The equation, and a worked example
 
-And the law is a sentence you can also write down and put numbers
+The law is a sentence you can also write down and put numbers
 into:
 
 $$
 m g h_{\text{before}} = m g h_{\text{after}} + E_{\text{lost}}
 $$
 
-And a 0.50 kg ball is dropped from 1.8 m onto a trampoline and bounces
-back up to 1.1 m. And the question is how much energy went into heat and
+A 0.50 kg ball is dropped from 1.8 m onto a trampoline and bounces
+back up to 1.1 m. The question is how much energy went into heat and
 sound on the way.
 
 *Step one, find the question:* the energy lost between the drop and the
@@ -110,36 +110,36 @@ the rebound height is 1.1 m, and $g = 9.8$ m/s².
 m g h_{\text{after}}$.
 
 *Step four, the arithmetic:* and $0.50 \times 9.8 \times 1.8 = 8.82$ J
-going in. And $0.50 \times 9.8 \times 1.1 = 5.39$ J coming back. And
+going in. $0.50 \times 9.8 \times 1.1 = 5.39$ J coming back. 
 $8.82 - 5.39 = 3.43$ J.
 
 *Step five, the check:* and the rebound height is 61% of the drop height,
 so the energy that came back should be 61% of the energy that went in,
-because for one ball both are proportional to height. And 3.43 J out of
+because for one ball both are proportional to height. 3.43 J out of
 8.82 J is 39%, which leaves the other 61% behind.
 
 ## What the law cannot tell you
 
-And a constraint on a total is silent about everything else. And it says
+A constraint on a total is silent about everything else. It says
 nothing about how long the ball took to fall, and nothing about how hard
 the trampoline pushed back while the ball was on the mat.
 
-And two bounces that start at the same height and end at the same height
+Two bounces that start at the same height and end at the same height
 give the same answer, even when one of them took twice as long and made
-twice the noise. And the law is doing the job it was built for, which is
-settling the account without asking for the details. And a question about
+twice the noise. The law is doing the job it was built for, which is
+settling the account without asking for the details. A question about
 the time needs a different tool, and a question about the force does too.
 
 ## The consequence: no perpetual motion machines
 
-And this is the practical payoff, and it is absolute.
+This is the practical payoff, and it is absolute.
 
 **No system without an external energy supply can deliver an unlimited
 amount of energy to its surroundings.** A perpetual motion machine of the
 first kind cannot exist. Not "has not been built yet" — cannot exist.
 
 Because if it could, it would take energy from nowhere and give it back,
-and the total would change. And the total cannot change.
+and the total would change. The total cannot change.
 
 Which is why every one of these, which have been tried and which are
 still being tried today, must fail:
@@ -150,23 +150,23 @@ still being tried today, must fail:
 
 Every one of them needs something to be perfect. The magnets decay. The
 balls lose energy to the air and the table. The bearing has friction.
-And "perfect" is not available.
+"Perfect" is not available.
 
 ## Your turn
 
-**State the law of conservation of energy, and what does it say the total energy of an isolated system does?** The total energy of an isolated system remains constant. And energy can neither be created nor destroyed, only moved and transformed.
+**State the law of conservation of energy, and what does it say the total energy of an isolated system does?** The total energy of an isolated system remains constant. Energy can neither be created nor destroyed, only moved and transformed.
 
-**Why is the law so useful?** Because it lets you skip the hard part. And you can work out the energy at one end of a process from what you know at the other end, without working out the details in between.
+**Why is the law so useful?** Because it lets you skip the hard part. You can work out the energy at one end of a process from what you know at the other end, without working out the details in between.
 
-**How old is the idea?** Very. And the earliest thinkers had it in some form, long before anyone could state it as a law, and Leibniz believed it was conserved.
+**How old is the idea?** Very. The earliest thinkers had it in some form, long before anyone could state it as a law, and Leibniz believed it was conserved.
 
-**What was the decisive argument?** The argument about heat, and the fact that heat could be turned into work and work into heat, and that no machine could produce work from nothing. And that is what made energy a conserved quantity rather than a useful idea.
+**What was the decisive argument?** The argument about heat, and the fact that heat could be turned into work and work into heat, and that no machine could produce work from nothing. That is what made energy a conserved quantity rather than a useful idea.
 
-**What is the practical consequence of the law?** That no perpetual motion machine is possible, of either kind. And not a machine that keeps going forever, and not a machine that produces more energy than you put in.
+**What is the practical consequence of the law?** That no perpetual motion machine is possible, of either kind. Not a machine that keeps going forever, and not a machine that produces more energy than you put in.
 
 ## What to take away
 
 The total energy of an isolated system is constant. It is a constraint
 that solves problems you cannot solve in detail. It follows from the fact
-that the laws of physics do not change over time. And it means a
+that the laws of physics do not change over time. It means a
 perpetual motion machine cannot exist.

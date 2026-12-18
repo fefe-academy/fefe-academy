@@ -29,7 +29,7 @@ $$
 That is 3.6 million joules. A typical household in a temperate country
 uses somewhere between 2,000 and 5,000 kilowatt-hours a year.
 
-And here is the thing that makes the unit worth understanding: a
+Here is the thing that makes the unit worth understanding: a
 kilowatt-hour is an **energy**, not a power. The kilowatt is the rate and
 the hour is how long you ran at it. It is exactly the same confusion as
 kilometers per hour versus kilometers.
@@ -47,7 +47,7 @@ in the fuel ends up as electricity. The rest is heat.
 world's electricity is generated from oil.
 
 **Nuclear.** Fission heat boils water, and the rest of the chain is
-identical. But the efficiency of the reactor itself is much higher — a
+identical. The efficiency of the reactor itself is much higher — a
 nuclear power station typically achieves about a third of the theoretical
 maximum, and the fuel contains an enormous amount of energy in a small
 volume.
@@ -66,7 +66,7 @@ efficiency than thermal generation.
 
 ## Using it at home
 
-And this is where the energy accounting gets interesting, because
+This is where the energy accounting gets interesting, because
 different appliances are wildly different.
 
 **Lighting** is the clearest case of progress. An incandescent bulb
@@ -75,7 +75,7 @@ not a flaw in the bulb; that is what an incandescent bulb is. A
 compact fluorescent does better, and an LED better still — around 40%
 of the energy becomes light.
 
-So replacing a 60-watt incandescent with a 6-watt LED leaves the room
+Replacing a 60-watt incandescent with a 6-watt LED leaves the room
 just as bright and cuts the electricity bill by a tenth.
 
 **Heating water** is the biggest energy user in most homes, because
@@ -132,21 +132,21 @@ from most to least efficient:
 7. Petrol car
 8. Airplane
 
-And the reason the list looks like that is not fashion. It is
+The reason the list looks like that is not fashion. It is
 thermodynamics. Every step up the list has fewer conversions, less
 friction, and less energy lost as heat.
 
 ## Your turn
 
-**What is a kilowatt-hour, and why is it a unit of energy rather than of power?** A unit of energy, and not of power: a power of one kilowatt sustained for one hour. And it works out at about 3.6 million joules, which is why it is the unit on your electricity bill.
+**What is a kilowatt-hour, and why is it a unit of energy rather than of power?** A unit of energy, and not of power: a power of one kilowatt sustained for one hour. It works out at about 3.6 million joules, which is why it is the unit on your electricity bill.
 
-**Where does most of the energy in the world come from?** From burning something, historically. And almost all of it comes from a handful of fuels, and the energy in them is stored chemical energy that came originally from the Sun.
+**Where does most of the energy in the world come from?** From burning something, historically. Almost all of it comes from a handful of fuels, and the energy in them is stored chemical energy that came originally from the Sun.
 
-**Why is the energy accounting in the home interesting?** Because different appliances are wildly different for the same job. And the same water can be heated on a gas hob or in an electric kettle, and the costs are not remotely comparable.
+**Why is the energy accounting in the home interesting?** Because different appliances are wildly different for the same job. The same water can be heated on a gas hob or in an electric kettle, and the costs are not remotely comparable.
 
-**Why are the efficiency differences in transport so enormous?** Because a car turns most of its fuel into heat rather than motion. And a train, a bus or a bicycle do far better with the same energy, and that is why one lane of motorway carries so much more than one rail line of the same width.
+**Why are the efficiency differences in transport so enormous?** Because a car turns most of its fuel into heat rather than motion. A train, a bus or a bicycle do far better with the same energy, and that is why one lane of motorway carries so much more than one rail line of the same width.
 
-**What is the efficiency ladder?** The list in this lesson, from the most efficient at the top to the least at the bottom. And it is worth knowing the order, because it tells you where the biggest savings are.
+**What is the efficiency ladder?** The list in this lesson, from the most efficient at the top to the least at the bottom. It is worth knowing the order, because it tells you where the biggest savings are.
 
 ## What to take away
 

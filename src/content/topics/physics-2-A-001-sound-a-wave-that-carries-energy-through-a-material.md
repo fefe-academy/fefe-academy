@@ -26,7 +26,7 @@ an elastic material medium.**
 **In the context of physics, it is characterized as a mechanical wave of
 pressure or related quantities (such as displacement).**
 
-And there are two halves to that, and both matter.
+There are two halves to that, and both matter.
 
 **The first half is that sound is a wave.** A wave is **a propagating
 dynamic disturbance (change from equilibrium) of one or more quantities.**
@@ -37,7 +37,7 @@ some frequency.
 the sense of "the middle of something" — a medium in the sense of a
 material the wave travels through.
 
-**And that is what the bell in the jar shows.** A sound wave is a
+**That is what the bell in the jar shows.** A sound wave is a
 **local deformation (strain) in some physical medium that propagates from
 particle to particle by creating local stresses that cause strain in
 neighboring particles too.** The bell's vibration is passed to the air
@@ -49,24 +49,24 @@ They do not travel to you.
 
 ## What travels and what does not
 
-And this distinction is worth being precise about, because it is the
+This distinction is worth being precise about, because it is the
 thing students get wrong most often.
 
 **Mechanical waves transfer energy, momentum and information.** They do
 not transfer matter.
 
-**So when you hear a sound, the air in the room is not being carried to
+**When you hear a sound, the air in the room is not being carried to
 your ear.** The air next to the sound source is pushed, that push is
 passed along, and the air at your ear is pushed. The energy travels. The
 air does not.
 
-**And in a liquid, matter can also be transferred** — that is Stokes
-drift, the slow net movement of fluid in a wave. But that is a small
+**In a liquid, matter can also be transferred** — that is Stokes
+drift, the slow net movement of fluid in a wave. That is a small
 effect on top of the wave, not the wave itself.
 
 ## Longitudinal and transverse
 
-And there is a classification that decides a lot.
+There is a classification that decides a lot.
 
 **A plane wave is classified as a transverse wave if the field
 disturbance at each point is described by a vector perpendicular to the
@@ -82,22 +82,22 @@ sound travels.
 a rope is transverse. A wave in a spring, pushed along its length, is
 longitudinal.
 
-**And this is why the bell in the vacuum jar is silent rather than
+**This is why the bell in the vacuum jar is silent rather than
 merely quiet.** A longitudinal wave needs the particles to be able to be
 pushed back and forth. With no air there are no particles to push.
 
 ## Compressions and rarefactions
 
-And here is what a sound wave looks like in the air.
+Here is what a sound wave looks like in the air.
 
 **The variations in the medium are compressions and rarefactions.** When
 the particles are pushed together, that is a compression. When they are
 pulled apart, that is a rarefaction.
 
-**And they alternate.** Compression, rarefaction, compression. That
+**They alternate.** Compression, rarefaction, compression. That
 alternation, passing along at a fixed speed, is the wave.
 
-**And here is the part that matters for how sound behaves: the speed of
+**Here is the part that matters for how sound behaves: the speed of
 sound in a medium depends on the medium.** Sound travels at about **343
 meters per second in air at 20 °C**, about **1,480 m/s in water** and
 about **5,100 m/s in steel**.
@@ -109,7 +109,7 @@ distance divided by 343.
 
 ## What your ear can hear
 
-And there is a range, and it is a range of the ear rather than of the
+There is a range, and it is a range of the ear rather than of the
 sound.
 
 **The human ear is sensitive to audio frequencies ranging from 20 Hz to
@@ -122,7 +122,7 @@ people find a bus's low-frequency rumble uncomfortable.
 **Above 20 kHz is ultrasound.** Dogs hear it, and so do bats and
 dolphins, which is how echolocation works.
 
-**And a bat's echolocation is worth a moment's thought.** It emits
+**A bat's echolocation is worth a moment's thought.** It emits
 ultrasound at a frequency well above 20 kHz, and it listens for the
 echoes. **The echo delay gives it the distance, because it knows the
 speed of sound.** That is the same arithmetic you would use.
@@ -133,13 +133,13 @@ speed of sound.** That is the same arithmetic you would use.
 waves, vibrations, sound, ultrasound, and infrasound in gaseous, liquid,
 or solid media.**
 
-**And a scientist who works in the field of acoustics is called an
+**A scientist who works in the field of acoustics is called an
 acoustician**, while an individual specializing in acoustical engineering
 may be referred to as an acoustical engineer. **An audio engineer, by
 contrast, is concerned with the recording, manipulation, mixing, and
 reproduction of sound.**
 
-**And the practical applications are everywhere.** Medical imaging
+**The practical applications are everywhere.** Medical imaging
 techniques, oral language, and parts of science — the list from the
 definition is not decorative.
 

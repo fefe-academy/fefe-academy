@@ -30,7 +30,7 @@ emitted in this manner are called photoelectrons.** And the experiments
 that reveal it are simple: a clean metal surface in an evacuated tube, a
 light source, a collector electrode, and a variable voltage between them.
 
-**And the results disagree with classical electromagnetism, which predicts
+**The results disagree with classical electromagnetism, which predicts
 that continuous light waves transfer energy to electrons, which would then
 be emitted when they accumulate enough energy.** A classical account
 predicts three things that do not happen.
@@ -44,7 +44,7 @@ predicts three things that do not happen.
   a threshold, and it depends on the frequency of the light and on
   nothing else.
 
-**And the last point is the killer. Electrons are dislodged only when the
+**The last point is the killer. Electrons are dislodged only when the
 light exceeds a certain frequency — regardless of the light's intensity or
 duration of exposure.** A low-frequency beam at a high intensity does not
 build up the energy required to produce photoelectrons, as would be the
@@ -52,22 +52,22 @@ case if light's energy accumulated over time from a continuous wave.
 
 ## Planck's quanta
 
-**And the story starts in 1900, with a problem that had nothing to do with
+**The story starts in 1900, with a problem that had nothing to do with
 chemistry.** Max Planck was trying to explain the radiation from a hot
 object, the so-called black body, and the classical prediction failed
 badly at short wavelengths. Planck's fix was radical: the energy stored
 within a material object should be regarded as composed of an integer
-number of discrete, equal-sized parts. And the size of one of those
+number of discrete, equal-sized parts. The size of one of those
 elements turned out to be proportional to the frequency of the radiation.
 The constant $h$ is called the Planck constant, and it has the exact value
 $6.62607015 \times 10^{-34}$ J·s when expressed in SI units.
 
-**And then Albert Einstein took the idea one step further, in 1905.** He
+**Then Albert Einstein took the idea one step further, in 1905.** He
 proposed that light itself is made of discrete units of energy, rather
 than waves that spread their energy continuously through space. In 1926
 Gilbert N. Lewis gave these packets their name: photons.
 
-**And the photon energy is proportional to frequency**, which is the whole
+**The photon energy is proportional to frequency**, which is the whole
 content of the idea in one line:
 
 
@@ -78,13 +78,13 @@ $$
 
 ## Einstein's explanation
 
-**And Einstein applied the photon idea to the photoelectric effect, and
+**Einstein applied the photon idea to the photoelectric effect, and
 the results fell out exactly.** If light is a stream of photons, and each
 photon carries energy $h\nu$, then an electron absorbs one photon — all of
 it or none of it — and if that energy exceeds the binding that holds the
 electron in the metal, the electron is ejected.
 
-**And the kinetic energy of the fastest photoelectrons comes out as a
+**The kinetic energy of the fastest photoelectrons comes out as a
 straight subtraction:**
 
 
@@ -93,27 +93,27 @@ K_{max} = h\nu - W
 $$
 
 
-**And $W$ is the work function of the surface, the minimum energy required
+**$W$ is the work function of the surface, the minimum energy required
 to remove an electron from the material.** It is sometimes denoted $\Phi$.
-And the subtraction is the whole story of the effect, because it says the
+The subtraction is the whole story of the effect, because it says the
 energy of the outgoing electron is set by the energy of the incoming
 photon and by nothing else.
 
-**And if the work function is written as $W = h\nu_0$, the formula becomes
+**If the work function is written as $W = h\nu_0$, the formula becomes
 $K_{max} = h(\nu - \nu_0)$, where $\nu_0$ is the threshold frequency for
 the given material.** Kinetic energy is positive, and $\nu > \nu_0$ is
-required for the photoelectric effect to occur at all. And above that
+required for the photoelectric effect to occur at all. Above that
 frequency, the maximum kinetic energy of the photoelectrons and the
 stopping voltage both rise linearly with frequency.
 
-**And the intensity of the light is a completely separate question.** It
+**The intensity of the light is a completely separate question.** It
 controls how many photons arrive per second, and so it controls how many
 electrons leave. It does not change how fast they are going.
 
-**And the experiment that measures this is short.** A negative voltage on
+**The experiment that measures this is short.** A negative voltage on
 the collector prevents all but the highest-energy electrons from reaching
 it. When no current is observed, the retarding voltage has stopped the
-most energetic photoelectrons, of kinetic energy $K_{max}$. And since the
+most energetic photoelectrons, of kinetic energy $K_{max}$. Since the
 work done by the retarding potential in stopping an electron of charge $e$
 is $eV_0$:
 
@@ -123,13 +123,13 @@ eV_0 = K_{max} = h\nu - W
 $$
 
 
-**And the units are worth pausing on.** The energy of one photon is
+**The units are worth pausing on.** The energy of one photon is
 utterly tiny, so chemists measure it per mole, using $1\ \text{eV} =
 96.485$ kJ/mol.
 
 ## Worked calculation
 
-**And here is a real number to work with.** Sodium street lamps emit
+**Here is a real number to work with.** Sodium street lamps emit
 light dominated by a single yellow line at 589 nm, and that line is
 measured in countless chemistry laboratories.
 
@@ -156,7 +156,7 @@ $$
 
 
 **Step three, compare with the work function.** The work function of 2.00 eV
-is $(2.00)(96.485) = 193$ kJ/mol. And 203 kJ/mol is larger than
+is $(2.00)(96.485) = 193$ kJ/mol. 203 kJ/mol is larger than
 193 kJ/mol, so **the photons do carry enough energy to eject electrons**.
 
 **Step four, the maximum kinetic energy.**
@@ -167,10 +167,10 @@ K_{max} = 203 - 193 = 10.0\ \text{kJ mol}^{-1}
 $$
 
 
-**And in electronvolts that is $203/96.485 = 2.10$ eV, so $K_{max} = 2.10 - 2.00 = 0.10$ eV.**
-And the stopping potential would be $V_0 = K_{max}/e = 0.10$ V.
+**In electronvolts that is $203/96.485 = 2.10$ eV, so $K_{max} = 2.10 - 2.00 = 0.10$ eV.**
+The stopping potential would be $V_0 = K_{max}/e = 0.10$ V.
 
-**And notice what the answer does and does not depend on.** Turn the lamp
+**Notice what the answer does and does not depend on.** Turn the lamp
 up to twice the brightness and nothing in that answer changes: same
 maximum kinetic energy, twice as many electrons per second.
 

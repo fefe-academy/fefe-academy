@@ -13,7 +13,7 @@ cover: "Stopping distances, why they grow so quickly with speed, and what three 
 ---
 Two markers on a road. The first is the moment something happens ahead of
 you. The second is the moment you have stopped. Everything between those
-two markers is your **stopping distance**. And the more you know about it,
+two markers is your **stopping distance**. The more you know about it,
 the more it changes how you drive.
 
 This is the application lesson for the whole of Unit B. We take speed,
@@ -27,7 +27,7 @@ ten meters per second. Something happens ahead of you. You see it — and
 then you stop.
 
 The distance your car travels between those two moments is the stopping
-distance. And it has two parts.
+distance. It has two parts.
 
 **The thinking distance:** the distance you travel while your brain
 decides what to do about it.
@@ -35,7 +35,7 @@ decides what to do about it.
 **The braking distance:** the distance you travel while the brakes slow
 the car down.
 
-Add the two together and you get the stopping distance. And here is the
+Add the two together and you get the stopping distance. Here is the
 important part: the two parts do not grow in the same way at all.
 
 This one is easy. It is your speed multiplied by your **reaction time** —
@@ -46,23 +46,23 @@ time of one second gives a thinking distance of ten meters. At
 seventy-two kilometers per hour, that same second of reaction carries you
 twenty meters.
 
-So the thinking distance grows in direct proportion to speed. Double the
+The thinking distance grows in direct proportion to speed. Double the
 speed, double the thinking distance.
 
-But what reaction time should you use? The Highway Code, the book of rules
+What reaction time should you use? The Highway Code, the book of rules
 for drivers in Britain, uses zero point six seven seconds. That is the
 best case — it assumes a driver who is alert, concentrating, and not
 impaired. When the road safety charity Brake asked the Transport Research
 Laboratory to measure how long drivers actually take, they found an
 average of one and a half seconds. More than double the official figure.
 
-And reaction time is personal. Fatigue, distraction, a bad night — all of
+Reaction time is personal. Fatigue, distraction, a bad night — all of
 them lengthen it. Which is why the thinking distance is the part you
 control, and the part most people get wrong.
 
 ## The braking distance, and the two halves together
 
-And here is the surprise: it does not grow in direct proportion to speed.
+Here is the surprise: it does not grow in direct proportion to speed.
 **It grows much, much faster.**
 
 Let's use the graph from the last lesson. A car doing ten meters per
@@ -74,15 +74,15 @@ The braking distance is the area under that triangle. Half of two times
 ten, which is ten meters.
 
 Now the same car doing twenty meters per second. It takes four seconds to
-stop — twice as long. And the triangle is twice as tall as well. So the
+stop — twice as long. The triangle is twice as tall as well. The
 area is four times bigger: half of four times twenty, which is forty
 meters.
 
 Double the speed. The thinking distance doubles, from ten meters to
 twenty. The braking distance quadruples, from ten meters to forty.
 
-So the total stopping distance goes from twenty meters to sixty meters.
-Three times as far, for twice the speed. And that is not a special rule —
+The total stopping distance goes from twenty meters to sixty meters.
+Three times as far, for twice the speed. That is not a special rule —
 it is just the arithmetic of a triangle, twice as tall and twice as wide.
 
 Road engineers know this, and they have a word for it. The **stopping
@@ -92,14 +92,14 @@ limits get set.
 
 ## The stopping distance in one equation
 
-And the two halves can be written as one equation, and it shows at a
+The two halves can be written as one equation, and it shows at a
 glance which part grows fastest:
 
 $$
 d = v t_r + \frac{v^2}{2a}
 $$
 
-And a car is doing 20 m/s, its driver takes 1.5 s to react, and the brakes
+A car is doing 20 m/s, its driver takes 1.5 s to react, and the brakes
 give 5 m/s².
 
 *Step one, find the question:* the total stopping distance, in meters.
@@ -110,15 +110,15 @@ and the deceleration is 5 m/s².
 *Step three, the equation:* $d = v t_r + v^2/(2a)$.
 
 *Step four, the arithmetic:* and $20 \times 1.5 = 30$ m of thinking, and
-$400 / 10 = 40$ m of braking. And $30 + 40 = 70$ m.
+$400 / 10 = 40$ m of braking. $30 + 40 = 70$ m.
 
 *Step five, the check:* and the official 0.67 s gives 13.4 m of thinking
 and 53.4 m in total, so a realistic reaction time adds 16.6 m.
 
 ## What the equation cannot tell you
 
-And the equation assumes a constant deceleration and a driver who is
-already looking at the road. And it knows nothing about the surface. And
+The equation assumes a constant deceleration and a driver who is
+already looking at the road. It knows nothing about the surface. 
 at 2.5 m/s² on a wet road the braking distance doubles to 80 m, and the
 total goes from 70 m to 110 m.
 
@@ -132,7 +132,7 @@ Which means the braking distance is longer. On a wet road, the Highway
 Code says it can double. The maths has not changed — what changed is how
 hard the road can push back on the tires.
 
-And the same thing happens on foot. A sprinter pushes hard off the blocks,
+The same thing happens on foot. A sprinter pushes hard off the blocks,
 and covers their first few meters faster than they cover their last few —
 the acceleration is biggest right at the start, and then falls away as they
 approach their top speed. We are going to look properly at friction in a
@@ -154,15 +154,15 @@ suggestion.
 
 ## Your turn
 
-**Thirty-six kilometers per hour is how many meters per second?** Ten meters per second, because 36 divided by 3.6 is 10. And the 3.6 is worth remembering, because it is the conversion that turns the speedometer reading into the units the physics wants.
+**Thirty-six kilometers per hour is how many meters per second?** Ten meters per second, because 36 divided by 3.6 is 10. The 3.6 is worth remembering, because it is the conversion that turns the speedometer reading into the units the physics wants.
 
-**What is the thinking distance?** The distance you travel between the moment you need to stop and the moment your foot actually reaches the brake. And it is entirely about your reaction time, and nothing to do with the brakes or the road.
+**What is the thinking distance?** The distance you travel between the moment you need to stop and the moment your foot actually reaches the brake. It is entirely about your reaction time, and nothing to do with the brakes or the road.
 
-**Why does the braking distance not grow in direct proportion to speed?** Because it grows with the square of the speed. And the reason is that the energy you have to shed is the kinetic energy, and that goes as the speed squared, and the brakes have to take all of it out.
+**Why does the braking distance not grow in direct proportion to speed?** Because it grows with the square of the speed. The reason is that the energy you have to shed is the kinetic energy, and that goes as the speed squared, and the brakes have to take all of it out.
 
-**What happens to the total stopping distance when you double your speed?** It grows by more than double. And the thinking distance doubles, because it depends on speed, but the braking distance quadruples, because it depends on the square of the speed, and the braking part is usually the bigger of the two.
+**What happens to the total stopping distance when you double your speed?** It grows by more than double. The thinking distance doubles, because it depends on speed, but the braking distance quadruples, because it depends on the square of the speed, and the braking part is usually the bigger of the two.
 
-**What should you actually do about it?** Leave a gap, and make the gap depend on your speed and on your reaction time. And the law sets a minimum, but a minimum written for a dry road and an alert driver is not a gap you want to rely on in the rain.
+**What should you actually do about it?** Leave a gap, and make the gap depend on your speed and on your reaction time. The law sets a minimum, but a minimum written for a dry road and an alert driver is not a gap you want to rely on in the rain.
 
 ## What to take away
 

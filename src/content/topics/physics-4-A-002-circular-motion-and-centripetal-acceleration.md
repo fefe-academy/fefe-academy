@@ -14,9 +14,9 @@ A stone on a string, a car going round a roundabout, and a satellite
 overhead are all doing the same thing: moving at a steady speed around
 a circle.
 
-And that last word is the problem. The speed is constant, but the
+That last word is the problem. The speed is constant, but the
 velocity is not, because velocity is a vector and a direction that keeps
-changing is a changing velocity. And a changing velocity means an
+changing is a changing velocity. A changing velocity means an
 acceleration.
 
 ## Constant speed is not constant velocity
@@ -25,21 +25,21 @@ acceleration.
 changes direction continuously, so the object is accelerating toward
 the center of the circle at every instant.**
 
-And the acceleration points inward, along the radius, and it is called
-the centripetal acceleration. And the force that produces it is called
+The acceleration points inward, along the radius, and it is called
+the centripetal acceleration. The force that produces it is called
 the centripetal force.
 
-**And here is the trap worth naming: there is no new kind of force
+**Here is the trap worth naming: there is no new kind of force
 called "centripetal force".** It is a name for the net force on the
 object, whatever happens to supply it. A string pulling on a stone
 supplies it. Friction between the tires and the road supplies it for a
 car. Gravity supplies it for a satellite. The inward component of the
-normal reaction supplies it on a banked road. And that is the whole
+normal reaction supplies it on a banked road. That is the whole
 list.
 
 ## The inward acceleration
 
-And the size of the acceleration follows from a single piece of
+The size of the acceleration follows from a single piece of
 reasoning. If the object travels around a circle of radius $r$ at
 speed $v$, then in a time $\Delta t$ it has moved along a chord of
 length $v \Delta t$, and the chord cuts inside the circle by roughly
@@ -51,7 +51,7 @@ a_c = \frac{v^2}{r}
 $$
 
 
-And the same thing can be written using the angular velocity
+The same thing can be written using the angular velocity
 $\omega = 2\pi f = 2\pi / T$, which is the rate at which the angle
 sweeps round:
 
@@ -61,7 +61,7 @@ a_c = \omega^2 r
 $$
 
 
-And Newton's second law then gives the force needed:
+Newton's second law then gives the force needed:
 
 
 $$
@@ -71,7 +71,7 @@ $$
 
 ## A worked example: the roundabout
 
-And now some numbers. A 1200 kg car goes round a roundabout of radius
+Now some numbers. A 1200 kg car goes round a roundabout of radius
 40 m at a steady 15 m/s.
 
 **Step one, the inward acceleration.**
@@ -82,7 +82,7 @@ a_c = \frac{v^2}{r} = \frac{(15 \text{ m/s})^2}{40 \text{ m}} = \frac{225 \text{
 $$
 
 
-And that is worth converting into something familiar. It is:
+That is worth converting into something familiar. It is:
 
 
 $$
@@ -90,17 +90,16 @@ $$
 $$
 
 
-**And so the tires must supply a sideways force equal to 0.57 of the
+**The tires must supply a sideways force equal to 0.57 of the
 car's weight.** The maximum sideways friction force is $\mu N$, and
-the normal force on a flat road is just the weight, $N = mg$. So:
-
+the normal force on a flat road is just the weight, $N = mg$.
 
 $$
 \mu \geq \frac{a_c}{g} = 0.57
 $$
 
 
-And that is why you slow down for a roundabout, and why a rally car on
+That is why you slow down for a roundabout, and why a rally car on
 a gravel hairpin loses so much speed. It is not the corner that is
 dangerous. It is the speed.
 
@@ -114,7 +113,7 @@ $$
 
 ## A second worked example: the space station
 
-And now a case where the inward force is supplied by something you
+Now a case where the inward force is supplied by something you
 cannot see. The International Space Station orbits 400 km above the
 Earth, so the radius of its circular path is $6.771 \times 10^6$ m, and
 it goes round once every 92.5 minutes, which is 5550 s.
@@ -135,7 +134,7 @@ a_c = \frac{v^2}{r} = \frac{(7665 \text{ m/s})^2}{6.771 \times 10^6 \text{ m}} =
 $$
 
 
-**And now compare that with the gravitational acceleration at that
+**Now compare that with the gravitational acceleration at that
 altitude.**
 
 
@@ -144,23 +143,23 @@ $$
 $$
 
 
-**And they are the same to three significant figures.** And that is not
+**They are the same to three significant figures.** And that is not
 a coincidence, and it is not an accident of rounding. The station is
 falling, continuously, around the Earth. Gravity is supplying the
 centripetal force, and the station never hits the ground only because
-it keeps missing sideways. And that is exactly why the astronauts
+it keeps missing sideways. That is exactly why the astronauts
 inside float, and why a falling elevator on Earth would feel the same
 way if it fell long enough.
 
 ## Where the inward force comes from
 
-And on a flat road the inward force has to come from friction, and
+On a flat road the inward force has to come from friction, and
 friction has a limit. On a banked road the geometry does the work
 instead. If the road is banked at an angle $\phi$, then the inward
 component of the normal reaction alone can supply the centripetal
 force, with no friction at all.
 
-**And the condition for that is:**
+**The condition for that is:**
 
 
 $$
@@ -168,7 +167,7 @@ $$
 $$
 
 
-And here is a real number. A motorway curve of radius 200 m is banked
+Here is a real number. A motorway curve of radius 200 m is banked
 at 15 degrees. The design speed for which no sideways friction is
 needed is:
 
@@ -178,13 +177,13 @@ v = \sqrt{rg\tan\phi} = \sqrt{200 \text{ m} \times 9.81 \text{ m/s}^2 \times \ta
 $$
 
 
-And 22.9 m/s is 82.5 km/h, which is a sensible design speed for a
+22.9 m/s is 82.5 km/h, which is a sensible design speed for a
 curve like that. Drive it faster than that and the tires have to make
 up the difference.
 
 ## The fastest speed a flat bend allows
 
-And the friction limit turns the same equation into a speed limit:
+The friction limit turns the same equation into a speed limit:
 
 $$
 v_{\max} = \sqrt{\mu g r}
@@ -192,7 +191,7 @@ $$
 
 ### Worked calculation
 
-And a car park bend has a radius of 30 m, and wet tarmac gives
+A car park bend has a radius of 30 m, and wet tarmac gives
 $\mu = 0.70$.
 
 *Step one, find the question:* the fastest speed that holds the line, in
@@ -211,8 +210,8 @@ outside it.
 
 ## What the equation cannot tell you
 
-And the acceleration $v^2/r$ has no mass in it, so a loaded truck and a
-small car need the same grip at the same speed. And it does not promise
+The acceleration $v^2/r$ has no mass in it, so a loaded truck and a
+small car need the same grip at the same speed. It does not promise
 the tires can supply the force, and that is the whole reason a bend has a
 speed limit.
 
@@ -228,7 +227,7 @@ toward the center of the circle.
 
 **A cyclist leans into a corner. What supplies the centripetal
 force?** The sideways component of the force the road exerts on the
-tires, which is friction. And that is why the lean has to match the
+tires, which is friction. That is why the lean has to match the
 speed.
 
 **The space station is 400 km up and feels weightless. If gravity
@@ -247,6 +246,6 @@ A body moving round a circle at constant speed is accelerating
 continuously, inward, at $v^2/r$, and the inward net force is called
 the centripetal force. There is nothing mysterious about it: it is
 whatever force happens to point inward, and it does no work, because
-it never changes the speed. And the International Space Station is the
+it never changes the speed. The International Space Station is the
 cleanest demonstration of all, because gravity there supplies almost
 exactly the acceleration the geometry requires.

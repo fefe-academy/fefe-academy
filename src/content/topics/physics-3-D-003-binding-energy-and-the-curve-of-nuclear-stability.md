@@ -10,14 +10,14 @@ video: null
 duration: null
 cover: "Every nucleus has an energy per nucleon, and the shape of that curve decides whether fusion or fission releases energy."
 ---
-Every nucleus has a mass. And every nucleus has a mass that is smaller
+Every nucleus has a mass. Every nucleus has a mass that is smaller
 than the sum of the masses of the protons and neutrons it is made of.
 
 The difference is called the mass defect, and multiplied by $c^2$ it is
 the binding energy: the energy it would take to pull the nucleus apart
 into its pieces.
 
-And the shape of that number as you go up the periodic table is a curve
+The shape of that number as you go up the periodic table is a curve
 with a peak near iron, and that curve is the whole of why nuclear power
 works.
 
@@ -32,7 +32,7 @@ neutrons, known collectively as nucleons.** The binding energy for
 stable nuclei is always a positive number, as the nucleus must gain
 energy for the nucleons to move apart from each other.
 
-**And the mass defect is the difference between the sum of the parts and
+**The mass defect is the difference between the sum of the parts and
 the whole:**
 
 
@@ -41,7 +41,7 @@ $$
 $$
 
 
-**And then, from mass–energy equivalence:**
+**Then, from mass–energy equivalence:**
 
 
 $$
@@ -49,7 +49,7 @@ E_b = \Delta m\,c^2
 $$
 
 
-**And here are the constants to use, from the nuclear data tables. One
+**Here are the constants to use, from the nuclear data tables. One
 dalton equals 931.494028 MeV/c². The proton mass is 938.2720813 MeV/c²,
 the electron mass is 0.5109989461 MeV/c², and the neutron mass is
 939.5654133 MeV/c².** **And the electron is counted because you work
@@ -57,7 +57,7 @@ with atomic masses, and the atom brings its own electrons.**
 
 ## Worked example: iron-56
 
-**And here is the calculation done properly, from the measured atomic
+**Here is the calculation done properly, from the measured atomic
 mass of iron-56, 55.934937 Da.**
 
 **Iron-56 has $Z = 26$ protons and $N = 30$ neutrons, so $A = 56$.**
@@ -81,14 +81,14 @@ $$
 $$
 
 
-**And check it against the table.** The measured value is 492.275 MeV
+**Check it against the table.** The measured value is 492.275 MeV
 total and 8.7906 MeV per nucleon. **The calculation reproduces the
 measured number from the measured mass, which is the test that the
 formula is right.**
 
 ## The curve
 
-**And the curve is the payoff.**
+**The curve is the payoff.**
 
 **As nuclei get heavier than helium, their net binding energy per
 nucleon grows more and more slowly, reaching its peak at iron. As
@@ -97,15 +97,15 @@ nucleons are added, the total nuclear binding energy always increases
 repelling other protons) also increases, and past iron, the second
 increase outweighs the first.**
 
-**And iron-56 is the most efficiently bound nucleus, meaning that it has
+**Iron-56 is the most efficiently bound nucleus, meaning that it has
 the least average mass per nucleon. However, nickel-62 is the most
 tightly bound nucleus in terms of binding energy per nucleon.**
 
-**And the numbers at the top are worth having side by side: iron-56 has
+**The numbers at the top are worth having side by side: iron-56 has
 492.275 MeV total and 8.7906 MeV per nucleon, and nickel-62 has 545.281
 MeV total and 8.7948 MeV per nucleon.**
 
-**And the rule that follows is the whole of the subject.** **If an atom
+**The rule that follows is the whole of the subject.** **If an atom
 of lower average binding energy per nucleon is changed into two atoms of
 higher average binding energy per nucleon, energy is emitted. Also, if
 two atoms of lower average binding energy fuse into one of higher
@@ -113,7 +113,7 @@ average binding energy, energy is emitted.**
 
 ## Fission
 
-**And fission is the heavy end of the curve.**
+**Fission is the heavy end of the curve.**
 
 **Nuclear fission is a reaction in which the nucleus of an atom splits
 into two or more smaller nuclei. The fission process often produces
@@ -123,14 +123,14 @@ released by the fission of one uranium-235 atom is about 100 million
 times the energy released by burning one carbon atom in air to produce
 CO2.**
 
-**And the arithmetic of the energy is just the curve.** **Typical
+**The arithmetic of the energy is just the curve.** **Typical
 fission events release about two hundred million eV (200 MeV) of energy
 for each fission event. The average binding energy of the actinide
 nuclides beginning with uranium is around 7.6 MeV per nucleon, while
 the fission products tend to center around 8.5 MeV per nucleon.** So
 roughly 0.9 MeV is released per nucleon.
 
-**And here is one actual event, with the numbers balanced:**
+**Here is one actual event, with the numbers balanced:**
 
 
 $$
@@ -138,14 +138,14 @@ $$
 $$
 
 
-**And the condition that must be met is the same condition for
+**The condition that must be met is the same condition for
 everything here. For fission to produce energy, the total binding energy
 of the products must exceed that of the starting element, and the
 fission barrier must also be overcome.**
 
 ## Fusion
 
-**And fusion is the light end of the curve, and it is the mirror image
+**Fusion is the light end of the curve, and it is the mirror image
 of fission.**
 
 **Nuclear fusion is a reaction in which two or more atomic nuclei
@@ -155,20 +155,20 @@ absorption of energy. This difference in mass arises as a result of the
 difference in nuclear binding energy between the atomic nuclei before and
 after the fusion reaction.**
 
-**And the numbers are extreme.** **The ionization energy gained by adding
+**The numbers are extreme.** **The ionization energy gained by adding
 an electron to a hydrogen nucleus is 13.6 eV — less than one-millionth
 of the 17.6 MeV released in the deuterium–tritium reaction.** **And via
 mass–energy equivalence, fusion yields a 0.7% efficiency of reactant mass
 into energy.**
 
-**And the conditions fusion needs are the hardest thing in the subject,
+**The conditions fusion needs are the hardest thing in the subject,
 and they are three at once.** **Fusion typically occurs via
 thermonuclear fusion, an isotropic process requiring a triple product of
 very high temperature (in the kiloelectronvolt or hundred million Kelvin
 range), density, and confinement time.** All three have to be high at
 once, and the hotter it gets, the faster it flies apart.
 
-**And the elements that fusion makes are limited by the same curve.**
+**The elements that fusion makes are limited by the same curve.**
 **Nucleosynthesis via fusion, in the Big Bang and in stars, creates all
 elements lighter than nickel (atomic number 28).** Everything heavier was
 made by capture and fission.

@@ -16,12 +16,12 @@ ions and chloride ions.
 Acetic acid in water is not gone. Most of the molecules are still intact,
 and a small fraction have given up a proton.
 
-And that difference is the whole subject, and it has a number attached
+That difference is the whole subject, and it has a number attached
 to it.
 
 ## The equilibrium
 
-**And the equilibrium of a weak acid in water is written like this:**
+**The equilibrium of a weak acid in water is written like this:**
 
 
 $$
@@ -29,12 +29,12 @@ HA \rightleftharpoons A^- + H^+
 $$
 
 
-**And the acid dissociation constant is the equilibrium constant for this
+**The acid dissociation constant is the equilibrium constant for this
 reaction.** In chemistry, an acid dissociation constant, also known as
 acidity constant or acid-ionization constant, denoted $K_a$, is a
 quantitative measure of the strength of an acid in solution.
 
-**And the definition is:**
+**The definition is:**
 
 
 $$
@@ -42,22 +42,22 @@ K_a = \frac{[A^-][H^+]}{[HA]}
 $$
 
 
-**And the quantities in square brackets are the molar concentrations of the
+**The quantities in square brackets are the molar concentrations of the
 species at equilibrium.** And the system is said to be in equilibrium when
 the concentrations of its components do not change over time, because both
 forward and backward reactions are occurring at the same rate.
 
-**And the key point about a weak acid is that it is a reversible process
+**The key point about a weak acid is that it is a reversible process
 that reaches an equilibrium, not a one-way reaction.** The acid molecules
 that dissociate are constantly being re-formed by the reverse reaction, and
 at equilibrium the two rates are equal.
 
-**And a lower $K_a$ corresponds to a weaker acid, an acid that is less
+**A lower $K_a$ corresponds to a weaker acid, an acid that is less
 dissociated at equilibrium.**
 
 ## pKa, and why chemists use it
 
-**And the logarithmic form is the one you will actually use:**
+**The logarithmic form is the one you will actually use:**
 
 
 $$
@@ -65,38 +65,38 @@ pK_a = -\log_{10}K_a = \log_{10}\frac{[HA]}{[A^-][H^+]}
 $$
 
 
-**And the form of $pK_a$ is often used because it provides a convenient
+**The form of $pK_a$ is often used because it provides a convenient
 logarithmic scale, and a lower $pK_a$ corresponds to a stronger acid.**
 
-**And here are the numbers you should know.**
+**Here are the numbers you should know.**
 
-**And for acetic acid, $K_a = 1.8 \times 10^{-5}$, so $pK_a = 4.7$.** And
+**For acetic acid, $K_a = 1.8 \times 10^{-5}$, so $pK_a = 4.7$.** And
 the carboxylic acid article gives the slightly different figure of 4.76
-for acetic acid, and 3.75 for formic acid. And trifluoroacetic acid, with
+for acetic acid, and 3.75 for formic acid. Trifluoroacetic acid, with
 a trifluoromethyl substituent, has a $pK_a$ of 0.23.
 
-**And those numbers show the structural trend at once.** Electron-withdrawing
+**Those numbers show the structural trend at once.** Electron-withdrawing
 substituents give stronger acids, and electron-donating substituents give
 weaker ones. Formic acid has no substituent at all and sits between acetic
 acid and the fluorinated one.
 
-**And there is an important number for how weak weak acids actually are.**
+**There is an important number for how weak weak acids actually are.**
 At room temperature, in a 1-molar solution of acetic acid, only 0.001% of
 the acid are dissociated, which is $10^{-5}$ moles out of 1 mol.
 
-**And the pKa also depends on molecular structure of the acid in many
+**The pKa also depends on molecular structure of the acid in many
 ways.** Other structural factors that influence the magnitude of the acid
 dissociation constant include inductive effects, mesomeric effects, and
-hydrogen bonding. And Pauling proposed rules for estimating pKa values
+hydrogen bonding. Pauling proposed rules for estimating pKa values
 based on the number of =O and −OH groups in oxyacids.
 
-**And the pKa changes with temperature, and the direction is predictable.**
+**The pKa changes with temperature, and the direction is predictable.**
 When the reaction is endothermic, $K_a$ increases and $pK_a$ decreases
 with increasing temperature; the opposite is true for exothermic reactions.
 
 ## Worked calculation
 
-**And here is the calculation that shows what a weak acid actually does.**
+**Here is the calculation that shows what a weak acid actually does.**
 
 **Question: what is the pH of a 0.100 mol dm⁻³ solution of acetic acid,
 for which $K_a = 1.8 \times 10^{-5}$?**
@@ -119,7 +119,7 @@ dissociates.
 | change / mol dm⁻³ | $-x$ | $+x$ | $+x$ |
 | equilibrium / mol dm⁻³ | $0.100 - x$ | $x$ | $x$ |
 
-**And note that the water is left out of the table**, because the amount
+**Note that the water is left out of the table**, because the amount
 of it that dissociates is negligible compared with the acid.
 
 **Step three, substitute into the expression for $K_a$:**
@@ -158,18 +158,18 @@ $$
 $$
 
 
-**And the answer is worth checking against what you already know.** A
-0.100 mol dm⁻³ solution of a strong acid would have a pH of 1.00. **And
+**The answer is worth checking against what you already know.** A
+0.100 mol dm⁻³ solution of a strong acid would have a pH of 1.00. **
 the weak acid is nearly two pH units less acidic than the strong one, even
 at the same concentration**, because only about one per cent of the acid
 has actually dissociated.
 
-**And if the approximation had not been justified, you would have had to
+**If the approximation had not been justified, you would have had to
 solve the quadratic.** Setting $x^2 = K_a(0.100 - x)$ gives
 $x^2 + 1.8 \times 10^{-5}x - 1.8 \times 10^{-6} = 0$, and the positive
 root is $x = 1.328 \times 10^{-3}$.
 
-**And the general result is worth stating, because it is the shape of
+**The general result is worth stating, because it is the shape of
 almost every weak acid calculation:**
 
 
@@ -178,24 +178,24 @@ $$
 $$
 
 
-**And you can see the two competing effects in that formula.** A bigger
+**You can see the two competing effects in that formula.** A bigger
 $K_a$ gives more dissociation, and a bigger concentration $c$ gives more
 dissociation too, because there is more acid to dissociate and the
 equilibrium shifts to the right.
 
 ## Where the constant comes from
 
-**And the acid dissociation constant for an acid is a direct consequence
+**The acid dissociation constant for an acid is a direct consequence
 of the underlying thermodynamics of the dissociation reaction, and the
 pKa value is directly proportional to the standard Gibbs free energy change
 for the reaction.** And that is why pKa is such a useful number: it is the
 free energy of ionization, compressed onto a scale you can read.
 
-**And experimentally, pKa values can be determined by potentiometric (pH)
+**Experimentally, pKa values can be determined by potentiometric (pH)
 titration**, although for values of pKa less than about 2 or more than
 about 11, spectrophotometric or NMR measurements may be required.
 
-**And the quantitative behavior of acids and bases in solution can be
+**The quantitative behavior of acids and bases in solution can be
 understood only if their pKa values are known.** The pH of a solution can
 be predicted when the analytical concentration and pKa values of all acids
 and bases are known, and conversely the equilibrium concentrations can be

@@ -24,7 +24,7 @@ makes them fail.
 surface may be either convex (bulging outward) or concave (recessed
 inward).**
 
-**And the two behave in opposite ways, and the difference is worth
+**The two behave in opposite ways, and the difference is worth
 stating plainly.**
 
 **A convex mirror or diverging mirror is a curved mirror in which the
@@ -38,7 +38,7 @@ can't be reached.**
 recessed inward, away from the incident light. Concave mirrors reflect
 light inward to one focal point.**
 
-**And the same sentence explains the two best-known uses.** **Convex
+**The same sentence explains the two best-known uses.** **Convex
 mirrors are often used for security and safety in shops and parking
 lots**, because a convex mirror gives a wider field of view. **Concave
 mirrors are used in reflecting telescopes**, and they are also used to
@@ -48,7 +48,7 @@ as in torches, headlamps and spotlights.
 
 ## The mirror equation
 
-**And the mathematics is almost the same as for a lens, with the signs
+**The mathematics is almost the same as for a lens, with the signs
 worked out differently.**
 
 **The Gaussian mirror equation, also known as the mirror and lens
@@ -61,12 +61,12 @@ $$
 $$
 
 
-**And the sign convention is that the focal length is positive for
+**The sign convention is that the focal length is positive for
 concave mirrors and negative for convex ones, and $d_o$ and $d_i$ are
 positive when the object and image are in front of the mirror
 respectively — that is, when they are real.**
 
-**And the magnification is the same shape as for a lens:**
+**The magnification is the same shape as for a lens:**
 
 
 $$
@@ -74,19 +74,19 @@ M = -\frac{d_i}{d_o}
 $$
 
 
-**And for a convex mirror the arithmetic settles immediately. If you
+**For a convex mirror the arithmetic settles immediately. If you
 move the $\frac{1}{d_o}$ term to the right side of the equation to solve
 for $\frac{1}{d_i}$, then the result is always a negative number,
 meaning that the image distance is negative — the image is virtual,
 located "behind" the mirror.**
 
-**And the image on a convex mirror is always virtual (rays haven't
+**The image on a convex mirror is always virtual (rays haven't
 actually passed through the image; their extensions do), diminished
 (smaller), and upright.**
 
 ## The cases for a concave mirror
 
-**And a concave mirror does something a lens rarely does: it produces
+**A concave mirror does something a lens rarely does: it produces
 several different kinds of image depending on where you put the
 object.** And it is the sign of $d_i$ that tells you which.
 
@@ -106,7 +106,7 @@ searchlight.
 behind the mirror. **This is the make-up mirror case**, and the reason
 it magnifies is that the image distance is negative and large.
 
-**And the scale of that magnification is not trivial.** A mirror with a
+**The scale of that magnification is not trivial.** A mirror with a
 focal length of 1.0 m used at 25 cm from the face gives
 $\frac{1}{d_i} = \frac{1}{1.0} - \frac{1}{0.25} = 1.00 - 4.00 = -3.00$, so
 $d_i = -0.333$ m and $M = -(-0.333)/0.25 = +1.33$. **A cheap make-up
@@ -115,7 +115,7 @@ length used at 10 cm gives $M = +2$.**
 
 ## Where the focal length comes from
 
-**And for a spherical mirror the focal length is half the radius of
+**For a spherical mirror the focal length is half the radius of
 curvature, because the geometry of reflection gives it.**
 
 **Take a ray parallel to the principal axis hitting a concave spherical
@@ -124,7 +124,7 @@ through the center of curvature. By the law of reflection the ray is
 deflected through twice the angle between the ray and the normal, and
 where it crosses the axis is the focus — at half the radius.**
 
-**And that gives the real-world trick.** **A spherical mirror has a
+**That gives the real-world trick.** **A spherical mirror has a
 center of curvature at twice its focal length.** If you want to know
 where the focus of a shaving mirror is, and you can just see the edge of
 the mirror, hold a pencil against the mirror and move your eye until
@@ -132,7 +132,7 @@ the pencil's reflection is just out of sight — that is the focal point.
 
 ## Spherical aberration
 
-**And here is the failure mode, and it is the reason professional
+**Here is the failure mode, and it is the reason professional
 telescopes do not use spherical mirrors.**
 
 **Spherical mirrors, however, suffer from spherical aberration — parallel
@@ -142,12 +142,12 @@ parabolic reflector can do a better job. Such a mirror can focus
 incoming parallel rays to a much smaller spot than a spherical mirror
 can.**
 
-**And the same is true of lenses.** A spherical lens gathers parallel
+**The same is true of lenses.** A spherical lens gathers parallel
 rays into a blur rather than a point, for exactly the same geometric
 reason: rays hitting further from the center are bent less than rays
 hitting near the center, because the surface normal tilts more.
 
-**And this is why the world's largest reflecting telescope, whose mirror
+**This is why the world's largest reflecting telescope, whose mirror
 is 6.5 m across, has a parabolic shape rather than a spherical one**,
 and why camera lenses are collections of several elements of different
 shapes, glued together precisely to cancel each other's aberrations.
@@ -180,6 +180,6 @@ $\frac{1}{f} = \frac{1}{d_o} + \frac{1}{d_i}$, with $f$ positive for
 concave and negative for convex. A concave mirror can give a real,
 inverted, magnified image or a virtual, upright, magnified one
 depending on where the object sits, and a convex mirror can only ever
-give the virtual, upright, diminished one. And a spherical mirror never
+give the virtual, upright, diminished one. A spherical mirror never
 focuses perfectly, which is why reflectors that need to be sharp are
 parabolic.

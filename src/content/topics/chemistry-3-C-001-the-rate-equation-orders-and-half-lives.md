@@ -11,14 +11,14 @@ duration: null
 cover: "The order of a reaction is not something you read off the equation. It is something you measure, and it decides how fast a reaction runs."
 ---
 Two reactions can have identical equations and completely different speeds.
-And the reason is not the chemistry of the bonds, it is the shape of the
+The reason is not the chemistry of the bonds, it is the shape of the
 rate law that sits underneath.
 
 ## What a rate equation actually says
 
 **In chemistry, the rate equation (also known as the rate law or empirical differential equations) is a function that relates the rate of the chemical reaction with respect to the concentrations of the reactants.**
 
-**And for many reactions, the initial rate is given by a power law such as:**
+**For many reactions, the initial rate is given by a power law such as:**
 
 
 $$
@@ -26,22 +26,22 @@ v_0 = k[\mathrm{A}]^x[\mathrm{B}]^y
 $$
 
 
-**And the exponents x and y are the partial orders of reaction for A and B
+**The exponents x and y are the partial orders of reaction for A and B
 respectively, and the overall reaction order is the sum of the exponents.
 These are often positive integers, but they may also be zero, fractional,
 or negative.**
 
-**And the single most important sentence in this lesson is the next one.** The rate law generally cannot be deduced from the chemical equation and must be determined by experiment.
+**The single most important sentence in this lesson is the next one.** The rate law generally cannot be deduced from the chemical equation and must be determined by experiment.
 
-**And that is worth sitting with, because it feels wrong.** You can look at 2H₂ + O₂ → 2H₂O and you would expect the rate to depend on the square of the hydrogen concentration. It does not. The rate law is a separate experimental fact about the mechanism.
+**That is worth sitting with, because it feels wrong.** You can look at 2H₂ + O₂ → 2H₂O and you would expect the rate to depend on the square of the hydrogen concentration. It does not. The rate law is a separate experimental fact about the mechanism.
 
-**And there is one special case where you can predict it.** In a dilute solution, an elementary reaction (one having a single step with a single transition state) is empirically found to obey the law of mass action, which predicts that the rate depends only on the concentrations of the reactants, raised to the powers of their stoichiometric coefficients.
+**There is one special case where you can predict it.** In a dilute solution, an elementary reaction (one having a single step with a single transition state) is empirically found to obey the law of mass action, which predicts that the rate depends only on the concentrations of the reactants, raised to the powers of their stoichiometric coefficients.
 
-**And that difference is what makes the study of mechanisms possible.** If the observed rate law does not match the stoichiometry, the reaction cannot be a single step, and you have found the first clue about what is really happening.
+**That difference is what makes the study of mechanisms possible.** If the observed rate law does not match the stoichiometry, the reaction cannot be a single step, and you have found the first clue about what is really happening.
 
 ## The rate itself, with the stoichiometry in it
 
-**And the definition of the rate needs the stoichiometric coefficients, because a reaction that produces two moles of product for every mole of reactant consumed has a rate of change of product that is twice the rate of change of reactant.**
+**The definition of the rate needs the stoichiometric coefficients, because a reaction that produces two moles of product for every mole of reactant consumed has a rate of change of product that is twice the rate of change of reactant.**
 
 For a reaction taking place in a closed system at constant temperature and volume, without the intervention of any other physical effects, the reaction rate can be defined as the rate of change of the extent of reaction:
 
@@ -54,11 +54,11 @@ $$
 where $\nu_i$ is the stoichiometric coefficient for chemical $X_i$, with a
 negative sign for a reactant.
 
-**And that definition is what makes the rate a single number rather than a collection of them.**
+**That definition is what makes the rate a single number rather than a collection of them.**
 
 ## The method of initial rates
 
-**And there are three standard ways to find the order, and the first one
+**There are three standard ways to find the order, and the first one
 is the one you will use most.**
 
 **The method of initial rates works by changing one concentration at a time and measuring the initial rate of the reaction.**
@@ -68,9 +68,9 @@ $$
 \ln v_0 = \ln k + x\ln[\mathrm{A}] + y\ln[\mathrm{B}] + \cdots
 $$
 
- **And so a plot of $\ln v_0$ against $\ln[\mathrm{A}]$ is a straight line whose slope is the order in A,** and if the line is straight then the power law assumption holds.
+ **A plot of $\ln v_0$ against $\ln[\mathrm{A}]$ is a straight line whose slope is the order in A,** and if the line is straight then the power law assumption holds.
 
-**And the alternative is the integral method, which verifies rather than discovers.** For a first-order reaction the integrated rate law is:
+**The alternative is the integral method, which verifies rather than discovers.** For a first-order reaction the integrated rate law is:
 
 
 $$
@@ -78,25 +78,25 @@ $$
 $$
 
 
-**And the first-order rate law is confirmed if $\ln[\mathrm{A}]$ is in
+**The first-order rate law is confirmed if $\ln[\mathrm{A}]$ is in
 fact a linear function of time, in which case the rate constant k is
 equal to the slope with sign reversed.**
 
-**And the third way is the method of flooding, or of isolation, of Ostwald.** In this method the concentration of one reactant is measured with all other reactants in large excess so that their concentration remains essentially constant, which reduces the rate law to:
+**The third way is the method of flooding, or of isolation, of Ostwald.** In this method the concentration of one reactant is measured with all other reactants in large excess so that their concentration remains essentially constant, which reduces the rate law to:
 
 
 $$
 v_0 = k' \cdot [\mathrm{A}]^x \quad \text{with} \quad k' = k \cdot [\mathrm{B}]^y
 $$
 
- **And it is the method of choice when the reaction is fast**, because it lets you isolate the reactant you care about.
+ **It is the method of choice when the reaction is fast**, because it lets you isolate the reactant you care about.
 
 ## Worked calculation: a fractional order
 
-**And here is a worked example with a twist, because the order is not an
+**Here is a worked example with a twist, because the order is not an
 integer and you have to find it with logarithms rather than by inspection.**
 
-**And the reaction is the decomposition of phosgene, and the measured rate
+**The reaction is the decomposition of phosgene, and the measured rate
 law is a genuinely strange one, with a half-power dependence on chlorine.**
 
 The data are:
@@ -107,27 +107,25 @@ The data are:
 | 2 | 0.200 | 0.400 | 4.00×10⁻⁵ |
 | 3 | 0.100 | 0.100 | 5.00×10⁻⁶ |
 
-**And the first comparison is the easy one.** Between experiments 1 and 2
+**The first comparison is the easy one.** Between experiments 1 and 2
 the chlorine concentration is unchanged and the phosgene concentration
-doubles, and the rate goes up by a factor of four. So:
-
+doubles, and the rate goes up by a factor of four.
 
 $$
 2^x = 4 \quad \Rightarrow \quad x = 2
 $$
 
 
-**And the second comparison is the awkward one.** Between experiments 1 and
+**The second comparison is the awkward one.** Between experiments 1 and
 3 the phosgene concentration is unchanged and the chlorine concentration
-drops by a factor of four, while the rate halves. So:
-
+drops by a factor of four, while the rate halves.
 
 $$
 \left(\frac{1}{4}\right)^y = \frac{1}{2}
 $$
 
 
-**And taking logarithms of both sides is the only clean way through it:**
+**Taking logarithms of both sides is the only clean way through it:**
 
 
 $$
@@ -141,7 +139,7 @@ y = \frac{\ln(1/2)}{\ln(1/4)} = \frac{-0.6931}{-1.3863} = 0.5
 $$
 
 
-**And so the rate law is:**
+**The rate law is:**
 
 
 $$
@@ -149,16 +147,16 @@ v_0 = k[\mathrm{COCl_2}]^2[\mathrm{Cl}_2]^{1/2}
 $$
 
 
-**And now the rate constant, using experiment 1:**
+**Now the rate constant, using experiment 1:**
 
 
 $$
 k = \frac{1.00\times10^{-5}}{(0.100)^2(0.400)^{1/2}} = \frac{1.00\times10^{-5}}{0.0100 \times 0.63246} = 1.58\times10^{-3}
 $$
 
-**And the units of k follow from the overall order, which is 2 + 0.5 = 2.5.** The rate has units of mol dm⁻³ s⁻¹ and the concentrations have units of mol dm⁻³, so k carries dm^(3/2) mol^(-1/2) s⁻¹.
+**The units of k follow from the overall order, which is 2 + 0.5 = 2.5.** The rate has units of mol dm⁻³ s⁻¹ and the concentrations have units of mol dm⁻³, so k carries dm^(3/2) mol^(-1/2) s⁻¹.
 
-**And it is worth checking the constant against a second experiment, because a rate constant that does not repeat is not a rate constant.**
+**It is worth checking the constant against a second experiment, because a rate constant that does not repeat is not a rate constant.**
 
 
 $$
@@ -166,26 +164,26 @@ k = \frac{4.00\times10^{-5}}{(0.200)^2(0.400)^{1/2}} = \frac{4.00\times10^{-5}}{
 $$
 
 
-**And it agrees.**
+**It agrees.**
 
-**And a fractional order is not a rounding error, it is a message.** A fractional order often indicates a chain reaction or some other complex mechanism, because a single elementary collision between two molecules cannot produce a half-power dependence.
+**A fractional order is not a rounding error, it is a message.** A fractional order often indicates a chain reaction or some other complex mechanism, because a single elementary collision between two molecules cannot produce a half-power dependence.
 
 ## Half-lives, and why they differ
 
-**And the integrated forms of the rate law are what you use when you want
+**The integrated forms of the rate law are what you use when you want
 to know how long something will take, and the half-life is the summary
 statistic.**
 
-**And the half-life of a first-order reaction is fixed, and that is the useful property.**
+**The half-life of a first-order reaction is fixed, and that is the useful property.**
 
 
 $$
 t_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{k}
 $$
 
- **And the other orders have their own half-life formulas, and they are not fixed.** For a zero-order reaction $t_{1/2} = [A]_0 / 2k$, for a second-order reaction $t_{1/2} = 1/(k[A]_0)$, and for a third-order reaction $t_{1/2} = 1/(k[A]_0^2)$.
+ **The other orders have their own half-life formulas, and they are not fixed.** For a zero-order reaction $t_{1/2} = [A]_0 / 2k$, for a second-order reaction $t_{1/2} = 1/(k[A]_0)$, and for a third-order reaction $t_{1/2} = 1/(k[A]_0^2)$.
 
-**And the units of k for each order follow from the rate equation**, and
+**The units of k for each order follow from the rate equation**, and
 that is worth writing out once:
 
 | Order | Rate law | Integrated law | Units of k |
@@ -195,7 +193,7 @@ that is worth writing out once:
 | Second | $-d[A]/dt = k[A]^2$ | $1/[A] = 1/[A]_0 + kt$ | dm³ mol⁻¹ s⁻¹ |
 | nth | $-d[A]/dt = k[A]^n$ | — | varies |
 
-**And a zero-order reaction is not a strange case, it is a common one.** This may occur when there is a bottleneck which limits the number of reactant molecules that can react at the same time, for example if the reaction requires contact with an enzyme or a catalytic surface. Many enzyme-catalyzed reactions are zero order, provided that the reactant concentration is much greater than the enzyme concentration, so that the enzyme is saturated.
+**A zero-order reaction is not a strange case, it is a common one.** This may occur when there is a bottleneck which limits the number of reactant molecules that can react at the same time, for example if the reaction requires contact with an enzyme or a catalytic surface. Many enzyme-catalyzed reactions are zero order, provided that the reactant concentration is much greater than the enzyme concentration, so that the enzyme is saturated.
 
 ## Your turn
 
@@ -205,7 +203,7 @@ that is worth writing out once:
 
 **In the phosgene example, what is the overall order of the reaction?** 2 + 0.5 = 2.5, and the units of k are dm⁴·⁵ mol⁻¹·⁵ s⁻¹.
 
-**A second-order reaction has a rate constant of $0.25\ \text{dm}^3\ \text{mol}^{-1}\ \text{s}^{-1}$ and starts at $0.10\ \text{mol dm}^{-3}$. What is its half-life, and what is different about it?** $t_{1/2} = 1/(k[A]_0) = 1/(0.25 \times 0.10) = 40$ s. And what is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all.
+**A second-order reaction has a rate constant of $0.25\ \text{dm}^3\ \text{mol}^{-1}\ \text{s}^{-1}$ and starts at $0.10\ \text{mol dm}^{-3}$. What is its half-life, and what is different about it?** $t_{1/2} = 1/(k[A]_0) = 1/(0.25 \times 0.10) = 40$ s. What is different is that it depends on the starting concentration: halve the concentration and the half-life doubles, where a first-order half-life would not move at all.
 
 **Why is the half-life of a first-order reaction independent of the starting concentration while a zero-order reaction's is not?** For a zero-order reaction the rate is constant, so the time to consume half of a large amount is longer than of a small one.
 

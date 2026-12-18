@@ -31,7 +31,7 @@ The moving particles are called **charge carriers**, and they depend on the cond
 - In an **electrolyte**, ions.
 - In a **plasma**, ions and electrons.
 
-And the symbol $I$ comes from the French *intensité du courant*, and was used by André-Marie Ampère — after whom the unit is named — in his force law of 1820.
+The symbol $I$ comes from the French *intensité du courant*, and was used by André-Marie Ampère — after whom the unit is named — in his force law of 1820.
 
 ## The conventional direction
 
@@ -39,9 +39,9 @@ Here is a convention worth knowing, because it will confuse you if you meet it.
 
 **The conventional direction of current is arbitrarily defined as the direction in which positive charges would flow.**
 
-In a metal wire, the electrons actually move the other way. And the conventional current goes with the electrons' absence — the electrons moving one way looks exactly like positive charges moving the other.
+In a metal wire, the electrons actually move the other way. The conventional current goes with the electrons' absence — the electrons moving one way looks exactly like positive charges moving the other.
 
-So in a simple circuit: electrons flow from the negative terminal of the battery, round the circuit, and into the positive terminal. **The conventional current goes the other way.**
+In a simple circuit: electrons flow from the negative terminal of the battery, round the circuit, and into the positive terminal. **The conventional current goes the other way.**
 
 ## Voltage
 
@@ -49,7 +49,7 @@ So in a simple circuit: electrons flow from the negative terminal of the battery
 position to another within an electric field**, typically measured in
 volts.
 
-A volt is a joule per coulomb. So voltage is the **energy given to each
+A volt is a joule per coulomb. Voltage is the **energy given to each
 coulomb of charge** as it moves through something.
 
 That framing is the useful one. A 12-volt car battery gives each coulomb
@@ -57,17 +57,17 @@ of charge 12 joules of energy.
 
 ## Resistance
 
-And **resistance** is how much a component opposes the flow of charge.
+**Resistance** is how much a component opposes the flow of charge.
 
 The unit is the **ohm**, symbol Ω. One ohm is a volt per ampere.
 
-And here is the practical thing: **a resistor turns electrical energy into
+Here is the practical thing: **a resistor turns electrical energy into
 thermal energy.** That is what a resistor in a light bulb or a heater
 does, and it is why they get hot.
 
 ## Ohm's law
 
-And here is the law that ties the three together:
+Here is the law that ties the three together:
 
 $$
 V = IR
@@ -90,7 +90,7 @@ static resistance.
 
 ## The empirical part
 
-And this is the detail that makes it a law rather than a definition.
+This is the detail that makes it a law rather than a definition.
 
 **Ohm's law is an empirical relation**, and it accurately describes the
 conductivity of the vast majority of electrically conductive materials,
@@ -120,7 +120,7 @@ Find its resistance.
 
 *Step five, the check:* $V = IR = 2 \times 6 = 12$ volts. It fits.
 
-And the power? $P = VI = 12 \times 2 = 24$ watts. Which is a
+The power? $P = VI = 12 \times 2 = 24$ watts. Which is a
 twenty-four-watt lamp — the bulb size.
 
 ## What Ohm's law is actually for
@@ -134,20 +134,20 @@ That lamp takes 2 amps because the voltage across it is 12 volts and its
 resistance is 6 ohms. Change the resistance and the current changes.
 Double the resistance and the current halves.
 
-**And it is the reason the mains voltage and the appliance rating have to
+**It is the reason the mains voltage and the appliance rating have to
 match.** A 240-volt lamp on a 120-volt supply gets half the voltage, half
 the current, and about a quarter of the power. It glows dimly and its
 filament does not reach its working temperature.
 
 ## The energy a battery gives
 
-And the energy given to each coulomb can be written down:
+The energy given to each coulomb can be written down:
 
 $$
 E = QV
 $$
 
-And a 6.0 V lantern battery drives 0.50 A through a lamp for 4.0 minutes.
+A 6.0 V lantern battery drives 0.50 A through a lamp for 4.0 minutes.
 
 *Step one, find the question:* the energy the battery gives the lamp, in
 joules.
@@ -164,30 +164,30 @@ for 240 s is 720 J, so the two routes agree.
 
 ## The mistake people make with the volt
 
-And a volt is a ratio, and it is easy to read it as an amount of charge. And
+A volt is a ratio, and it is easy to read it as an amount of charge. 
 a battery holds chemical energy, and the volts tell you how many joules each
 coulomb is given on the way round.
 
 ## What the equations cannot tell you
 
-And none of these equations says how fast the energy arrives, because that is
-the power. And the same 720 J delivered in half the time is twice the power.
+None of these equations says how fast the energy arrives, because that is
+the power. The same 720 J delivered in half the time is twice the power.
 
 ## Your turn
 
-**What is an electric current?** A flow of charged particles, electrons or ions, through an electrical conductor or through space. And it is the movement of charge that counts, not the movement of the wire.
+**What is an electric current?** A flow of charged particles, electrons or ions, through an electrical conductor or through space. It is the movement of charge that counts, not the movement of the wire.
 
-**What is the conventional direction of current, and why does it matter?** From positive to negative, and it is the opposite of the way the electrons actually move. And it is a convention, and it will confuse you if you meet it without being told.
+**What is the conventional direction of current, and why does it matter?** From positive to negative, and it is the opposite of the way the electrons actually move. It is a convention, and it will confuse you if you meet it without being told.
 
-**What is voltage, and why is it a difference rather than an amount?** The work done to move an electric charge from one position to another within an electric field, typically measured in volts. And it is a difference, not an amount: between two points.
+**What is voltage, and why is it a difference rather than an amount?** The work done to move an electric charge from one position to another within an electric field, typically measured in volts. It is a difference, not an amount: between two points.
 
-**What is resistance, and what does it do to a voltage in a circuit?** How much a component opposes the flow of charge. And it is what turns a voltage into a current, and what stops a circuit from being a short circuit.
+**What is resistance, and what does it do to a voltage in a circuit?** How much a component opposes the flow of charge. It is what turns a voltage into a current, and what stops a circuit from being a short circuit.
 
-**A lamp is connected to a 12-volt supply and takes a current of 2 amps. What is its resistance?** 6 ohms, because Ohm's law gives R equals V over I, and 12 divided by 2 is 6. And a real filament lamp's resistance rises as it warms up, which is why the lamp is non-ohmic and the law is an empirical relation rather than a definition.
+**A lamp is connected to a 12-volt supply and takes a current of 2 amps. What is its resistance?** 6 ohms, because Ohm's law gives R equals V over I, and 12 divided by 2 is 6. A real filament lamp's resistance rises as it warms up, which is why the lamp is non-ohmic and the law is an empirical relation rather than a definition.
 
 ## What to take away
 
 Current is the rate of flow of charge, in amps — one coulomb per second.
 Voltage is the energy given to each coulomb, in volts. Resistance opposes
-the flow, in ohms. And $V = IR$ ties them together, with the resistance
+the flow, in ohms. $V = IR$ ties them together, with the resistance
 constant only for ohmic materials.

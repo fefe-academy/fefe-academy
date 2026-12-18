@@ -11,7 +11,7 @@ duration: null
 cover: "Three ways heat crosses a boundary, and the one that works even through a vacuum."
 ---
 Heat is always on the move, from somewhere hotter to somewhere cooler.
-And it moves in three quite different ways, which is why a metal spoon,
+It moves in three quite different ways, which is why a metal spoon,
 a radiator and the Sun all heat you differently.
 
 ## The three mechanisms
@@ -40,7 +40,7 @@ well as a metal.
 ### Convection
 
 **Convection** is when the bulk flow of a fluid carries its heat through
-the fluid. And all convective processes also move heat partly by
+the fluid. All convective processes also move heat partly by
 diffusion.
 
 There are two kinds, and the difference matters.
@@ -52,7 +52,7 @@ pump, a fan, a car radiator. The fluid is forced to move.
 **buoyancy**. Here is how it works. The fluid near the hot source warms
 up. Warm fluid expands, so it becomes less dense. Less dense fluid rises.
 
-And the cooler, denser fluid moves in to take its place — and that fluid
+The cooler, denser fluid moves in to take its place — and that fluid
 warms up and rises too. You get a circulating loop.
 
 **This is how a radiator heats a room, and how a wood fire sends smoke
@@ -74,7 +74,7 @@ at all. Everything else needs something to pass the energy along.
 
 ## Which one dominates
 
-And in practice they overlap, often in the same system at once.
+In practice they overlap, often in the same system at once.
 
 **A pan of water on a gas hob.** Conduction from the flame to the base
 of the pan. Convection in the water — the hot water rises and circulates.
@@ -99,11 +99,11 @@ passes it on by conduction.
 temperature to a region of lower temperature**, as the second law of
 thermodynamics requires.
 
-And it continues until the two reach the same temperature, at which
+It continues until the two reach the same temperature, at which
 point they are in **thermal equilibrium** and no further heat flows.
 
 You can heat a cold spoon in a mug, and it will warm up — but it will
-never become warmer than the tea. And the tea will cool down until it
+never become warmer than the tea. The tea will cool down until it
 matches the spoon. They meet in the middle.
 
 ## Heat transfer is a path quantity
@@ -116,21 +116,21 @@ to a function of state. The amount of heat transferred in a process that
 changes the state of a system depends on **how that process occurs**,
 not only on the difference between the initial and final states.
 
-So two different routes between the same two states transfer different
+Two different routes between the same two states transfer different
 amounts of heat. That is the same idea as the work being path-dependent,
 and it is why heat and work are treated differently from internal energy.
 
 ## How fast the heat flows
 
-And conduction has an equation, and it is a rate:
+Conduction has an equation, and it is a rate:
 
 $$
 \frac{Q}{t} = \frac{kA\,\Delta T}{d}
 $$
 
-And $k$ is the thermal conductivity of the material, $A$ the area the
+$k$ is the thermal conductivity of the material, $A$ the area the
 heat crosses, $\Delta T$ the temperature difference across it and $d$ its
-thickness. And a brick wall 10 m² in area and 0.20 m thick, with 20 K
+thickness. A brick wall 10 m² in area and 0.20 m thick, with 20 K
 between its two sides, has $k = 0.6$ W/(m·K).
 
 *Step one, find the question:* the rate of heat flow through the wall, in
@@ -150,16 +150,16 @@ equation is for.
 
 ## What the equation cannot tell you
 
-And that equation is conduction only, and it has nothing to say about a
-flame heating your face across a gap. And radiation follows its own law,
+That equation is conduction only, and it has nothing to say about a
+flame heating your face across a gap. Radiation follows its own law,
 where the power goes as the fourth power of the temperature, so a surface
 at twice the absolute temperature radiates sixteen times as much.
 
 ## Where it shows up in daily life
 
-And this is the whole of insulation. And a vacuum flask removes the air
+This is the whole of insulation. A vacuum flask removes the air
 between two walls, which kills conduction and convection at once, and
-the silvered surfaces cut the radiation as well. And double glazing puts
+the silvered surfaces cut the radiation as well. Double glazing puts
 a still layer of air between two panes, and air conducts poorly, so the
 heat must cross a material that does not want to pass it on.
 
@@ -167,13 +167,13 @@ heat must cross a material that does not want to pass it on.
 
 **What are the three mechanisms by which heat moves?** Conduction, which is the direct microscopic exchange of kinetic energy between particles through the material; convection, which is the movement of the fluid itself carrying energy with it; and radiation, which is electromagnetic waves crossing any gap.
 
-**Which mechanism dominates in a solid, in a liquid, and across a vacuum?** Conduction in a solid, convection in a liquid or a gas, and radiation across a vacuum. And in practice they overlap, often in the same system at once.
+**Which mechanism dominates in a solid, in a liquid, and across a vacuum?** Conduction in a solid, convection in a liquid or a gas, and radiation across a vacuum. In practice they overlap, often in the same system at once.
 
-**Which way does heat flow spontaneously?** Always from a region of high temperature to a region of lower temperature, as the second law of thermodynamics requires. And heat will not flow the other way on its own, ever.
+**Which way does heat flow spontaneously?** Always from a region of high temperature to a region of lower temperature, as the second law of thermodynamics requires. Heat will not flow the other way on its own, ever.
 
-**Why is heat called a path quantity?** Because the amount of heat transferred depends on how you did it, and not only on the initial and the final states. And that is different from energy, which is a state quantity.
+**Why is heat called a path quantity?** Because the amount of heat transferred depends on how you did it, and not only on the initial and the final states. That is different from energy, which is a state quantity.
 
-**Which mechanism can cross a vacuum?** Radiation, and only radiation. And that is why a fire in a room can warm you through a closed window, and why the Sun can warm the Earth across 150 million kilometers of empty space.
+**Which mechanism can cross a vacuum?** Radiation, and only radiation. That is why a fire in a room can warm you through a closed window, and why the Sun can warm the Earth across 150 million kilometers of empty space.
 
 ## What to take away
 

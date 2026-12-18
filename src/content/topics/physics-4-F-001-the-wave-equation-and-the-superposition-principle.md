@@ -10,8 +10,8 @@ video: null
 duration: null
 cover: "A wave carries energy across a medium and leaves the medium where it found it. And because waves add rather than collide, much follows from one rule."
 ---
-Drop a stone in a pond and the ripple spreads outward in a circle. And
-it spreads at a speed you can time with a stopwatch. And if you could
+Drop a stone in a pond and the ripple spreads outward in a circle. 
+it spreads at a speed you can time with a stopwatch. If you could
 see the water itself moving, you would find that the water is not
 traveling outward at all. It is going up and down.
 
@@ -23,7 +23,7 @@ information across a medium, and the medium itself goes nowhere.
 **A wave is a disturbance that propagates through a medium, carrying
 energy with it but not carrying the medium with it.**
 
-And the most important mathematical fact about waves is that they are
+The most important mathematical fact about waves is that they are
 described by an equation, not by a picture.
 
 **The wave equation for a string or for sound in one dimension is:**
@@ -35,7 +35,7 @@ $$
 
 
 where $u$ is the displacement of the medium, $x$ is position, $t$ is
-time, and $v$ is the wave speed. And in three dimensions it generalizes
+time, and $v$ is the wave speed. In three dimensions it generalizes
 to:
 
 
@@ -44,7 +44,7 @@ $$
 $$
 
 
-**And the general solution of that equation is a function traveling at
+**The general solution of that equation is a function traveling at
 speed $v$ in some direction**, which can be written as:
 
 
@@ -53,14 +53,14 @@ u(x,t) = A \sin(kx - \omega t + \phi)
 $$
 
 
-And every quantity in that expression has a name and a meaning.
+Every quantity in that expression has a name and a meaning.
 
 - $A$ is the amplitude, the maximum displacement.
 - $k$ is the wave number, and it is $2\pi/\lambda$.
 - $\omega$ is the angular frequency, and it is $2\pi f$.
 - $\phi$ is the phase, which fixes where in the cycle the wave starts.
 
-And the wave speed is not independent. It is fixed by the medium and by
+The wave speed is not independent. It is fixed by the medium and by
 the frequency and wavelength together:
 
 
@@ -69,7 +69,7 @@ v = f\lambda = \frac{\omega}{k}
 $$
 
 
-**And that equation is the wave equation made concrete.** And it is
+**That equation is the wave equation made concrete.** And it is
 worth being clear that it is not a general truth about waves. **Light
 in a vacuum has a speed of $2.998 \times 10^8$ m/s and a frequency
 that is set by the source, and the wavelength follows.** Sound in air
@@ -79,14 +79,14 @@ can be compressed.
 
 ## Superposition
 
-And here is the property that makes waves worth a lifetime of study.
+Here is the property that makes waves worth a lifetime of study.
 
 **The superposition principle states that, for all linear systems, the
 net response caused by two or more stimuli is the sum of the responses
 that would have been caused by each stimulus individually.**
 
-So if input A produces response X, and input B produces response Y,
-then input (A + B) produces response (X + Y). And the mathematical
+If input A produces response X, and input B produces response Y,
+then input (A + B) produces response (X + Y). The mathematical
 form of it is additivity and homogeneity:
 
 
@@ -95,19 +95,19 @@ F(x_1 + x_2) = F(x_1) + F(x_2) \qquad\quad F(ax) = aF(x)
 $$
 
 
-And that is the definition of a linear system, and the wave equation
+That is the definition of a linear system, and the wave equation
 is linear, so superposition applies to it without qualification.
 
-**And here is what that means in practice.** And two waves crossing
+**Here is what that means in practice.** And two waves crossing
 each other pass straight through. They do not bounce off each other.
 They do not merge and stay merged. Each goes on its way exactly as if
-the other had not been there. And where they overlap, the displacement
+the other had not been there. Where they overlap, the displacement
 is simply the sum of the two displacements at that point and that
 instant.
 
-**And when two waves of the same frequency travel in the same
+**When two waves of the same frequency travel in the same
 direction, their sum is another wave of that frequency**, with an
-amplitude and a phase that depend on the two original waves. And for
+amplitude and a phase that depend on the two original waves. For
 two waves of equal amplitude $A$ and phase difference $\delta$, the
 resulting amplitude is:
 
@@ -117,11 +117,11 @@ A_{result} = \sqrt{A^2 + A^2 + 2A^2 \cos\delta}
 $$
 
 
-And at $\delta = 0$ that gives $2A$, complete constructive
+At $\delta = 0$ that gives $2A$, complete constructive
 interference, and at $\delta = 180$ degrees it gives zero, complete
 destructive interference.
 
-**And the general superposition result is the single most useful tool
+**The general superposition result is the single most useful tool
 in wave physics**, and it is the reason you can build a radio by
 adding waves, and the reason a sound engineer mixes tracks, and the
 reason a physicist can work out what happens in a complicated
@@ -129,7 +129,7 @@ acoustical room by treating it as a sum of many simple reflections.
 
 ## Standing waves and resonance
 
-And the special case where two waves of equal frequency and amplitude
+The special case where two waves of equal frequency and amplitude
 travel in opposite directions is worth its own treatment, because it
 produces something entirely new.
 
@@ -137,8 +137,8 @@ produces something entirely new.
 superpose to form a standing wave, in which the displacement varies
 with position but not with time at each point.**
 
-And the nodes, where the displacement is always zero, and the
-antinodes, where the displacement is largest, stay put. And the
+The nodes, where the displacement is always zero, and the
+antinodes, where the displacement is largest, stay put. The
 distance between adjacent nodes is half a wavelength:
 
 
@@ -147,10 +147,10 @@ d_{nodes} = \frac{\lambda}{2}
 $$
 
 
-And this is what happens in an organ pipe, in a violin string, in the
+This is what happens in an organ pipe, in a violin string, in the
 air column of a clarinet, and in the resonances of a concert hall.
 
-**And a string fixed at both ends can only oscillate in whole-number
+**A string fixed at both ends can only oscillate in whole-number
 half-wavelengths**, and that gives the fundamental and the harmonics:
 
 
@@ -159,7 +159,7 @@ $$
 $$
 
 
-And the frequencies of the allowed modes are therefore:
+The frequencies of the allowed modes are therefore:
 
 
 $$
@@ -170,9 +170,9 @@ $$
 where $T$ is the tension in the string and $\mu$ is its mass per unit
 length.
 
-**And a worked example.** And a guitar string of length 0.64 m has a
+**A worked example.** And a guitar string of length 0.64 m has a
 mass per unit length of 0.0060 kg/m and is under a tension of 60 N.
-And the wave speed on it is:
+The wave speed on it is:
 
 
 $$
@@ -180,7 +180,7 @@ v = \sqrt{\frac{T}{\mu}} = \sqrt{\frac{60 \text{ N}}{0.0060 \text{ kg/m}}} = \sq
 $$
 
 
-And the fundamental frequency is:
+The fundamental frequency is:
 
 
 $$
@@ -188,10 +188,10 @@ f_1 = \frac{v}{2L} = \frac{100 \text{ m/s}}{2 \times 0.64 \text{ m}} = 78.1 \tex
 $$
 
 
-**And 78 Hz is the low E of a guitar.** And that is a good check: the
+**78 Hz is the low E of a guitar.** And that is a good check: the
 formula works.
 
-And that is also the basis of resonance. **And when the driving
+That is also the basis of resonance. **When the driving
 frequency matches one of the allowed frequencies, the string builds up
 a large amplitude, because energy is fed in at exactly the rate it is
 lost.** And that is why a violin sounds different from a piano, and why
@@ -225,9 +225,9 @@ roughly in place.
 
 A wave is a disturbance that carries energy without carrying the
 medium, and it is described by the wave equation, whose solutions are
-sinusoids whose speed is $v = f\lambda$. And because the wave equation
+sinusoids whose speed is $v = f\lambda$. Because the wave equation
 is linear, waves obey the superposition principle and pass through
-each other unchanged, adding where they overlap. And the special case
+each other unchanged, adding where they overlap. The special case
 of two counterpropagating waves gives a standing wave, whose allowed
 frequencies are what make a string, an organ pipe and a concert hall
 resonate.

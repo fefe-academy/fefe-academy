@@ -17,7 +17,7 @@ That is an exothermic reaction, and you can put a number on it.
 
 ## Measuring it
 
-And this is the experiment, because it is the one that makes the idea
+This is the experiment, because it is the one that makes the idea
 concrete.
 
 **The set-up:** a polystyrene cup, a lid, and a thermometer through the
@@ -29,8 +29,7 @@ heat escapes to the air.
 reactant, stir, and record the highest temperature reached.
 
 **The calculation:** the heat given out goes into the water, and also
-partly into the cup and partly into the air. So:
-
+partly into the cup and partly into the air.
 
 $$
 q = mc\Delta T
@@ -41,26 +40,26 @@ where $q$ is the heat gained by the water, $m$ is its mass, $c$ is its
 specific heat capacity (4200 J/kg·K), and $\Delta T$ is the temperature
 rise.
 
-**And then divide by the moles of reactant used** to get the molar
+**Then divide by the moles of reactant used** to get the molar
 enthalpy change, in kJ/mol.
 
 ## Reading the signs
 
-And this is where the convention matters, and it is the single most
+This is where the convention matters, and it is the single most
 common thing to get wrong in an exam.
 
 **For an exothermic reaction, the temperature of the water RISES.** The
 reaction gave out heat, the water absorbed it, so $\Delta T$ is positive
 and $q$ is positive.
 
-**But the enthalpy change of the reaction, ΔH, is NEGATIVE.**
+**The enthalpy change of the reaction, ΔH, is NEGATIVE.**
 
 The reason is that the two are measuring opposite things. $q$ is the heat
 the *water* gained. $\Delta H$ is the heat change of the *reaction*. If
 the reaction gave out heat, the surroundings gained it and the reaction
 system lost it.
 
-**So the rule: ΔH = −q for an exothermic reaction, and ΔH = +q for an
+**The rule: ΔH = −q for an exothermic reaction, and ΔH = +q for an
 endothermic one.**
 
 **A neat way to remember it: the sign of ΔT and the sign of ΔH are
@@ -92,7 +91,7 @@ $$
 $$
 
 
-**And if we then divide by the moles of sodium hydroxide used**, we get
+**If we then divide by the moles of sodium hydroxide used**, we get
 the molar enthalpy change, in kJ/mol.
 
 **Step four, the check.** The water got warmer, so the reaction released
@@ -100,7 +99,7 @@ heat, so ΔH must be negative. **It is.** Consistent.
 
 ## The bond-energy route
 
-And there is a second way to get the same number, and it is worth
+There is a second way to get the same number, and it is worth
 knowing because it works for any reaction rather than only the ones you
 can do in a beaker.
 
@@ -110,23 +109,23 @@ E_{reaction} = \sum E_{bonds\ broken} - \sum E_{bonds\ made}
 $$
 
 
-**And you look up the average bond energies in a data table.**
+**You look up the average bond energies in a data table.**
 
 **The limitation is worth knowing: these are average bond energies, not
 exact ones.** The energy of a bond depends on its surroundings — a C–H
-bond in methane is not quite the same as a C–H bond in ethane. So this
+bond in methane is not quite the same as a C–H bond in ethane. This
 route gives a good estimate, not a precise figure.
 
-**And that is the honest reason the two methods can disagree by a few
+**That is the honest reason the two methods can disagree by a few
 per cent.** The experimental method measures what actually happened in
 your cup; the bond-energy method adds up averages.
 
 ## The calorimeter, and where the energy goes
 
-And in the laboratory, the same idea with better insulation.
+In the laboratory, the same idea with better insulation.
 
 **A simple calorimeter is a polystyrene cup with a lid.** That is
-genuinely all it is. And it works because polystyrene is a very good
+genuinely all it is. It works because polystyrene is a very good
 insulator, so almost all the heat goes into the water rather than into
 the air.
 
@@ -138,10 +137,10 @@ water giving the energy released per gram. **That is how the energy
 content of a fuel is measured**, and it is what the octane rating on a
 petrol pump ultimately comes from.
 
-And the last piece: the heat released does not all end up in the water.
+The last piece: the heat released does not all end up in the water.
 
 **Some goes into the cup.** Some escapes to the air. Some goes into
-stirring the mixture. And some goes into the products themselves, as
+stirring the mixture. Some goes into the products themselves, as
 their internal energy — **the products of an exothermic reaction are at a
 lower energy level than the reactants**, and the difference has to go
 somewhere.
@@ -151,19 +150,19 @@ products and the reactants.**
 
 ## The number the experiment is after
 
-And the cup gives the heat, and one more division turns it into the figure
+The cup gives the heat, and one more division turns it into the figure
 that belongs in a table.
 
 $$
 \Delta H = -\frac{q}{n}
 $$
 
-And $q$ is the heat the solution gained, in joules, and $n$ is the amount of
+$q$ is the heat the solution gained, in joules, and $n$ is the amount of
 reactant that took part, in moles.
 
 ### A worked calculation
 
-And 50.0 cm³ of 1.00 mol/L hydrochloric acid is mixed with 50.0 cm³ of
+50.0 cm³ of 1.00 mol/L hydrochloric acid is mixed with 50.0 cm³ of
 1.00 mol/L sodium hydroxide, and the temperature rises from 18.0 °C to
 24.8 °C.
 
@@ -183,7 +182,7 @@ base is about 57 kJ/mol, and the sign is negative because the cup got hotter.
 
 ### Why a school result is usually a little short
 
-And a polystyrene cup loses heat to the air and to itself, so the measured
+A polystyrene cup loses heat to the air and to itself, so the measured
 rise is smaller than the reaction would really give, and a smaller $q$
 divided by the same moles gives an enthalpy change too small in size.
 
@@ -194,7 +193,7 @@ of ΔH?** Positive. The reaction took heat in, so the surroundings got
 colder, so ΔT is negative, so ΔH is positive — opposite signs.
 
 **100 cm³ of water at 18 °C rises to 25 °C.** The heat gained is
-$0.100 \times 4200 \times 7 = 2940$ J. So ΔH = −2.94 kJ for the
+$0.100 \times 4200 \times 7 = 2940$ J. ΔH = −2.94 kJ for the
 reaction.
 
 **Why does the mass of the water matter in the calculation?** Because
@@ -214,5 +213,5 @@ bond — only an average over many different molecules.
 The calorimeter measures the temperature rise of a known mass of water,
 and $q = mc\Delta T$ gives the heat. **The sign of ΔH is opposite to
 the sign of ΔT** — an exothermic reaction heats the water up and has a
-negative ΔH. And the bond-energy route works for any reaction, using
+negative ΔH. The bond-energy route works for any reaction, using
 averages, so it is an estimate rather than an exact figure.

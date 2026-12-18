@@ -28,14 +28,14 @@ $$
 $$
 
 
-**And the arrow has a meaning.** A plain arrow means a reaction that goes
+**The arrow has a meaning.** A plain arrow means a reaction that goes
 one way. **A reversible arrow**, with a half arrow pointing each way,
 means the reaction can go both ways and reaches an equilibrium.
 
-**And the states are often written in.** (s) is a solid, (l) a liquid,
+**The states are often written in.** (s) is a solid, (l) a liquid,
 (g) a gas, (aq) dissolved in water.
 
-So the heating of calcium carbonate:
+The heating of calcium carbonate:
 
 
 $$
@@ -45,18 +45,18 @@ $$
 
 ## Why it must balance
 
-And here is the rule that governs everything.
+Here is the rule that governs everything.
 
 **An equation is only correct when the number of atoms of every element is
 the same on both sides.** And that is not a convention — it follows from
 the law of conservation of mass. If the atoms do not balance, you have
 mass appearing or disappearing, which does not happen.
 
-**So a balanced equation is a statement that the mass is conserved.**
+**A balanced equation is a statement that the mass is conserved.**
 
 ## Balancing, step by step
 
-And there is a method that works every time.
+There is a method that works every time.
 
 **Step one: write the formulas.** Correctly. This is where most marks are
 lost, and the rules are worth stating.
@@ -109,16 +109,16 @@ $$
 **Step five, check the charges.** Every substance here is neutral, so
 there is nothing left to balance.
 
-**And step six:** the coefficients 1, 2, 1, 2 have no common factor. Done.
+**Step six:** the coefficients 1, 2, 1, 2 have no common factor. Done.
 
 ## Worked example two
 
-And the one that catches everyone: **the formation of water from hydrogen
+The one that catches everyone: **the formation of water from hydrogen
 and oxygen.**
 
 H₂ + O₂ → H₂O
 
-Hydrogens: 2 left, 2 right. Fine. Oxygens: 2 left, 1 right. So put a 2
+Hydrogens: 2 left, 2 right. Fine. Oxygens: 2 left, 1 right. Put a 2
 before H₂O — but then the hydrogens are 2 and 4.
 
 **The fix is to go back and put a 2 before H₂**, then the oxygens need a
@@ -135,7 +135,7 @@ one side by only touching that side. You have to work back.
 
 ## Worked example three
 
-And one with brackets, because that is where the marks are.
+One with brackets, because that is where the marks are.
 
 **The reaction of sodium with water:**
 
@@ -145,19 +145,19 @@ And one with brackets, because that is where the marks are.
 equation too. **Ca(OH)₂** and **CaO·H₂O** are the same compound, and a
 balanced equation has to reflect that.
 
-**And the commonest bracket error is forgetting them.** Calcium
+**The commonest bracket error is forgetting them.** Calcium
 hydroxide is Ca(OH)₂, not CaOH₂. The 2 applies to the whole hydroxide.
 
 ## The types of reaction
 
-And it helps to know the four patterns, because most reactions are one of
+It helps to know the four patterns, because most reactions are one of
 them.
 
 **Combination (synthesis).** Two or more substances combine to give one
 product. 2H₂ + O₂ → 2H₂O. Also called a synthesis reaction.
 
 **Decomposition.** One compound breaks down into two or more. CaCO₃ →
-CaO + CO₂. And **this is the type that happens when you heat something**
+CaO + CO₂. **This is the type that happens when you heat something**
 — the Δ symbol above the arrow means "heat".
 
 **Single displacement (single replacement).** An element replaces another
@@ -166,7 +166,7 @@ in a compound. Zn + CuSO₄ → ZnSO₄ + Cu.
 **Double displacement (double replacement).** Two compounds exchange
 partners. NaCl + AgNO₃ → AgCl + NaNO₃.
 
-And then there are the ones that cut across all four: **oxidation and
+Then there are the ones that cut across all four: **oxidation and
 reduction, which always happen together.** The reaction in worked example
 three is a redox reaction — sodium is oxidized and hydrogen is reduced.
 They are called **redox** reactions, and they are what combustion,
@@ -174,7 +174,7 @@ corrosion and rusting are.
 
 ## What the coefficients are worth in grams
 
-And a balanced equation is also a recipe in amounts, and the amount of a
+A balanced equation is also a recipe in amounts, and the amount of a
 substance is its mass divided by its molar mass:
 
 $$
@@ -183,7 +183,7 @@ $$
 
 ### Worked calculation
 
-And 16 g of methane burns completely in oxygen, and the molar masses are
+16 g of methane burns completely in oxygen, and the molar masses are
 16 g/mol for CH₄, 32 g/mol for O₂, 44 g/mol for CO₂ and 18 g/mol for
 H₂O.
 
@@ -201,14 +201,14 @@ is $2 \times 32 = 64$ g, 1 mol of CO₂ is 44 g, and 2 mol of H₂O is
 $2 \times 18 = 36$ g.
 
 *Step five, the check:* 16 g of methane plus 64 g of oxygen is 80 g going
-in, and 44 g plus 36 g is 80 g coming out. And that is the conservation
+in, and 44 g plus 36 g is 80 g coming out. That is the conservation
 of mass, counted in grams.
 
 ## What a balanced equation cannot tell you
 
-And the equation fixes the proportions and says nothing about speed. And
+The equation fixes the proportions and says nothing about speed. 
 it does not say whether the reaction happens at all at room temperature,
-and it does not say how far it goes before it stops. And a real flask
+and it does not say how far it goes before it stops. A real flask
 rarely hands back every gram the arithmetic promises, because some of the
 product stays behind on the glass.
 
@@ -224,7 +224,7 @@ product stays behind on the glass.
 formula balance — the atoms balance. It is just the wrong product, and
 no amount of balancing will fix that.
 
-**What do the state symbols (s), (l), (g) and (aq) tell you?** Which state the substance is in during that reaction. And (aq) tells you it is dissolved in water, which is the one that changes what the reaction can be.
+**What do the state symbols (s), (l), (g) and (aq) tell you?** Which state the substance is in during that reaction. (Aq) tells you it is dissolved in water, which is the one that changes what the reaction can be.
 
 ## What to take away
 

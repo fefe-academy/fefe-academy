@@ -18,7 +18,7 @@ fast it gets there.
 
 ## Measuring a rate
 
-And first, how you measure one.
+First, how you measure one.
 
 **The reaction rate is the speed at which a chemical reaction takes
 place, defined as proportional to the increase in the concentration of a
@@ -28,7 +28,7 @@ reactant per unit time.**
 **A reaction's rate can be determined by measuring the changes in
 concentration over time.**
 
-And in the laboratory, that usually means one of three things:
+In the laboratory, that usually means one of three things:
 
 **Measuring a volume of gas produced per second.** The classic — hydrogen
 from magnesium and acid, collected over water and measured with a
@@ -40,27 +40,27 @@ acid, on a balance, losing mass as the gas escapes.
 **Timing a color change.** The iodine clock, where a starch turns blue
 the moment the thiosulfate is used up.
 
-And **for most reactions, the rate decreases as the reaction proceeds**,
+**For most reactions, the rate decreases as the reaction proceeds**,
 because the reactants are being used up.
 
 ## The four things that change a rate
 
-And there are four levers, and every one of them is worth knowing.
+There are four levers, and every one of them is worth knowing.
 
 **Temperature.** And this one is the big one.
 
-**Concentration.** More concentrated reactants, faster reaction. And the
+**Concentration.** More concentrated reactants, faster reaction. The
 reason is collisions: more particles per unit volume means more
 collisions per second.
 
-**Pressure**, for gases. And this is really the same as concentration —
+**Pressure**, for gases. This is really the same as concentration —
 squeezing a gas increases the concentration of the reacting particles.
 
 **Catalysts.** And that is the fourth.
 
 ## Temperature, and the barrier
 
-And here is why temperature matters so much, and it comes down to one
+Here is why temperature matters so much, and it comes down to one
 idea.
 
 **Activation energy is the minimum amount of energy that must be available
@@ -71,7 +71,7 @@ reactant molecules must overcome to transform into products.** A reaction
 occurs only if enough molecules have kinetic energy equal to or greater
 than this barrier.
 
-And **the term "activation energy" was introduced in 1889 by the Swedish
+**The term "activation energy" was introduced in 1889 by the Swedish
 scientist Svante Arrhenius.**
 
 Here is the picture. Picture the molecules as people trying to get over a
@@ -84,13 +84,13 @@ the reaction is slow.
 **At high temperature, more molecules have enough energy to get over, and
 more of them get over per second.** So the reaction is fast.
 
-**And that is the whole reason reaction rates increase with increasing
+**That is the whole reason reaction rates increase with increasing
 temperature — because there is more thermal energy available to reach the
 activation energy necessary for breaking bonds between atoms.**
 
 ## The Arrhenius equation
 
-And there is a formula for it.
+There is a formula for it.
 
 
 $$
@@ -105,27 +105,27 @@ and $T$ is the absolute temperature.
 **The Arrhenius equation gives the quantitative basis of the relationship
 between the activation energy and the rate at which a reaction proceeds.**
 
-And it shows something worth pausing on. **The temperature is in kelvin**,
+It shows something worth pausing on. **The temperature is in kelvin**,
 and it is in the *exponent*, divided by a small number. That is why a
 small temperature change makes a large difference to a rate.
 
-**And the activation energy can be evaluated from the variation in the
+**The activation energy can be evaluated from the variation in the
 reaction rate coefficient as a function of temperature**, without needing
 to know $A$.
 
-**And a detail that matters for the argument people make about it:**
+**A detail that matters for the argument people make about it:**
 even without knowing $A$, the equation is enough to compare reactions.
 A reaction with a lower activation energy is more sensitive to
 temperature.
 
 ## Catalysts
 
-And now the fourth lever, and the most misunderstood.
+Now the fourth lever, and the most misunderstood.
 
 **A catalyst speeds up a reaction without being used up.** And it does it
 by **providing an alternative route with a lower activation energy.**
 
-**And here is the crucial detail: the catalyst lowers the barrier for the
+**Here is the crucial detail: the catalyst lowers the barrier for the
 forward reaction AND the reverse reaction equally.** So the equilibrium
 position does not change at all. The reaction just gets there faster.
 
@@ -150,7 +150,7 @@ water**, which are far less harmful.
 **Enzymes in washing powder.** The biological ones work at lower
 temperatures, so the wash uses less energy.
 
-**And why food goes off faster in a warm kitchen.** Same reaction, higher
+**Why food goes off faster in a warm kitchen.** Same reaction, higher
 temperature, more molecules over the barrier.
 
 ## Your turn
@@ -163,7 +163,7 @@ temperature, more molecules over the barrier.
 
 **Why does an enzyme work on one substrate and not others?** Its active site has a specific shape that fits the substrate, and the alternative route it provides only works for that fit.
 
-**How does a catalyst speed up a reaction without being used up itself?** It offers a different route with a lower activation energy. And it is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.
+**How does a catalyst speed up a reaction without being used up itself?** It offers a different route with a lower activation energy. It is regenerated at the end of that route, so it comes out of the reaction exactly as it went in.
 
 ## What to take away
 

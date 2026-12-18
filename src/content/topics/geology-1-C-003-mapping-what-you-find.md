@@ -10,73 +10,73 @@ video: null
 duration: null
 cover: "A geological map is the compressed form of everything you saw in the field, and reading one is a skill you can learn in an afternoon."
 ---
-A geological map is a picture of what is under your feet, seen from above. And the whole discipline of geological mapping is the art of turning a day's observations in a place into that picture over a whole area.
+A geological map is a picture of what is under your feet, seen from above. The whole discipline of geological mapping is the art of turning a day's observations in a place into that picture over a whole area.
 
-And the payoff is large, because the map is what lets the next person, or the next generation, use your observations without going back to the field.
+The payoff is large, because the map is what lets the next person, or the next generation, use your observations without going back to the field.
 
 ## What a geological map shows
 
-And unlike an ordinary topographic map, a geological map shows **rock types and their ages** rather than just the shape of the ground.
+Unlike an ordinary topographic map, a geological map shows **rock types and their ages** rather than just the shape of the ground.
 
-And a geological map is built on a **base map**, which gives the topographic and geographic framework, and then colored areas are added for the rock units, and each unit has a color and a code that says what it is and how old it is.
+A geological map is built on a **base map**, which gives the topographic and geographic framework, and then colored areas are added for the rock units, and each unit has a color and a code that says what it is and how old it is.
 
-And the standard for the ages is the **geologic time scale**, and it works the same way everywhere, so a unit coded for the Upper Jurassic means the same thing in Spain as in Tanzania.
+The standard for the ages is the **geologic time scale**, and it works the same way everywhere, so a unit coded for the Upper Jurassic means the same thing in Spain as in Tanzania.
 
-And the map also carries **structural information**: the traces of faults, the strikes and dips of tilted beds, the trends and plunges of fold axes, and the outcrops of veins and dikes.
+The map also carries **structural information**: the traces of faults, the strikes and dips of tilted beds, the trends and plunges of fold axes, and the outcrops of veins and dikes.
 
-And the oldest preserved geological map is the Turin papyrus, from about 1150 BCE, which shows the location of building stone and gold deposits in Egypt. And the earliest geological map of the modern era is the 1771 *Map of Part of Auvergne*, which shows the lava flows of the extinct volcanoes there.
+The oldest preserved geological map is the Turin papyrus, from about 1150 BCE, which shows the location of building stone and gold deposits in Egypt. The earliest geological map of the modern era is the 1771 *Map of Part of Auvergne*, which shows the lava flows of the extinct volcanoes there.
 
 ## The two maps that go together
 
-And the topographic map and the geological map are read together, and each answers a question the other cannot.
+The topographic map and the geological map are read together, and each answers a question the other cannot.
 
-And the topographic map, drawn with **contour lines**, shows the shape of the surface. And a contour line joins points of equal elevation above a given level, and the **contour interval** is the elevation difference between successive contour lines.
+The topographic map, drawn with **contour lines**, shows the shape of the surface. A contour line joins points of equal elevation above a given level, and the **contour interval** is the elevation difference between successive contour lines.
 
-And the geological map shows the pattern of rocks across the surface. And where the two are read together, the shape of the ground and the pattern of rock often explain each other, and that is the moment when mapping stops being recording and starts being thinking.
+The geological map shows the pattern of rocks across the surface. Where the two are read together, the shape of the ground and the pattern of rock often explain each other, and that is the moment when mapping stops being recording and starts being thinking.
 
-And there is a third map that comes up constantly: the **isopach map**, which shows the thickness of each rock unit rather than its rock type, and it is what you use to reconstruct how the sediment was deposited.
+There is a third map that comes up constantly: the **isopach map**, which shows the thickness of each rock unit rather than its rock type, and it is what you use to reconstruct how the sediment was deposited.
 
 ## Reading a contour map
 
-And the rules for reading contours are simple and worth learning properly, because they are used on every kind of map.
+The rules for reading contours are simple and worth learning properly, because they are used on every kind of map.
 
-And **the gradient is always perpendicular to the contour lines.** And so where contours are close together the slope is steep, and where they are far apart the slope is gentle.
+**The gradient is always perpendicular to the contour lines.** And so where contours are close together the slope is steep, and where they are far apart the slope is gentle.
 
-And a contour line that forms a V shape pointing upslope points into a valley, and one that forms a V pointing downhill points into a ridge. And the V always points uphill, and that is the single most useful thing to remember about contours.
+A contour line that forms a V shape pointing upslope points into a valley, and one that forms a V pointing downhill points into a ridge. The V always points uphill, and that is the single most useful thing to remember about contours.
 
-And the spacing of the contours tells you the steepness, and the shape tells you the form, and the two together tell you the story of how the water got there.
+The spacing of the contours tells you the steepness, and the shape tells you the form, and the two together tell you the story of how the water got there.
 
-And the contours do not only describe the present. And they also record the past, because a contour map is a snapshot of a landscape that has been adjusting to water and rock for millions of years, and the flat surfaces, the terraces and the winding valleys that a contour map shows are all shapes that the ground remembers.
+The contours do not only describe the present. They also record the past, because a contour map is a snapshot of a landscape that has been adjusting to water and rock for millions of years, and the flat surfaces, the terraces and the winding valleys that a contour map shows are all shapes that the ground remembers.
 
-And that is the deeper point of mapping: the map is not only a description of what is there. And it is an argument about how it got there, drawn in colors, and it can be checked by going back out and looking.
+That is the deeper point of mapping: the map is not only a description of what is there. It is an argument about how it got there, drawn in colors, and it can be checked by going back out and looking.
 
 ## Worked calculation: slope from a contour map
 
-And here is the standard calculation.
+Here is the standard calculation.
 
-And suppose the contour interval is 20 meters, and two adjacent contour lines are 4 millimeters apart on a map whose scale is 1:50,000. And the horizontal distance on the ground is therefore 4 millimeters times 50,000, which is 200,000 millimeters, which is 200 meters.
+Suppose the contour interval is 20 meters, and two adjacent contour lines are 4 millimeters apart on a map whose scale is 1:50,000. The horizontal distance on the ground is therefore 4 millimeters times 50,000, which is 200,000 millimeters, which is 200 meters.
 
-And the vertical rise is one contour interval, which is 20 meters.
+The vertical rise is one contour interval, which is 20 meters.
 
-And so the slope is
+The slope is
 
 $$
 \text{slope} = \frac{\text{rise}}{\text{run}} = \frac{20}{200} = 0.10
 $$
 
-And that is a slope of 1 in 10, which is about 5.7 degrees. And you can convert it to an angle with the tangent: $\tan \theta = 0.10$, so $\theta \approx 5.7$ degrees.
+That is a slope of 1 in 10, which is about 5.7 degrees. You can convert it to an angle with the tangent: $\tan \theta = 0.10$, so $\theta \approx 5.7$ degrees.
 
 ### Worked calculation: the length of a slope on the ground
 
-And that same slope has a real length along the ground, which is what a hiker would walk. And the horizontal run is 200 meters and the rise is 20 meters, so the distance along the slope is
+That same slope has a real length along the ground, which is what a hiker would walk. The horizontal run is 200 meters and the rise is 20 meters, so the distance along the slope is
 
 $$
 d = \sqrt{200^2 + 20^2} = \sqrt{40000 + 400} = \sqrt{40400} \approx 201 \text{ m}
 $$
 
-And so walking across the slope takes almost the same distance as walking across the flat, because the slope is gentle. And now try a contour interval of 100 meters with the same 4-millimeter spacing: the rise is now 100 meters, the run is still 200 meters, and the distance along the ground is $\sqrt{200^2 + 100^2} = \sqrt{50000} \approx 224$ meters, which is 23 percent further.
+Walking across the slope takes almost the same distance as walking across the flat, because the slope is gentle. Now try a contour interval of 100 meters with the same 4-millimeter spacing: the rise is now 100 meters, the run is still 200 meters, and the distance along the ground is $\sqrt{200^2 + 100^2} = \sqrt{50000} \approx 224$ meters, which is 23 percent further.
 
-And that is why steep ground is expensive ground, and why the shape of the land decides where roads go.
+That is why steep ground is expensive ground, and why the shape of the land decides where roads go.
 
 ## Your turn
 

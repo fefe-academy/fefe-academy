@@ -20,7 +20,7 @@ This lesson is about what happens when a wave meets a boundary.
 
 ## Reflection
 
-And the first thing that happens at a boundary is that some of the wave
+The first thing that happens at a boundary is that some of the wave
 bounces back.
 
 **The law of reflection states that a reflected ray of light emerges
@@ -31,14 +31,14 @@ the incident ray, but on the opposing side of the surface normal.**
 incidence. The angles of the two rays to the normal are known as the
 angle of incidence and angle of reflection.**
 
-**And the angles are measured to the normal, not to the surface.** That
+**The angles are measured to the normal, not to the surface.** That
 matters, and it is the thing people get wrong: a ray hitting a mirror
 normally reflects straight back along the same line, and its angle to
 the normal is 0°.
 
 ## The history of the law
 
-And it is one of the oldest laws we have.
+It is one of the oldest laws we have.
 
 **The earliest known description of this behavior was recorded by Hero of
 Alexandria (AD c. 10–70).**
@@ -48,13 +48,13 @@ was first to state that the incident ray, the reflected ray, and the
 normal to the surface all lie in a same plane perpendicular to
 reflecting plane.**
 
-**And this is worth a moment, because it took about eight hundred years
+**This is worth a moment, because it took about eight hundred years
 for the law to be fully stated.** Hero described it in the first century.
 Alhazen completed it in the eleventh.
 
 ## Mirror-like and scattered
 
-And not all reflection is the same kind.
+Not all reflection is the same kind.
 
 **Reflection may occur as specular, or mirror-like, reflection and
 diffuse reflection. Specular reflection reflects all light which arrives
@@ -66,22 +66,22 @@ paint and matte paint. Matte paints exhibit essentially complete diffuse
 reflection, while glossy paints show a larger component of specular
 behavior.**
 
-**And a surface built from a non-absorbing powder, such as plaster, can
+**A surface built from a non-absorbing powder, such as plaster, can
 be a nearly perfect diffuser, whereas polished metallic objects can
 specularly reflect light very efficiently.**
 
-**And the reason is the shape of the surface.** A smooth surface has a
+**The reason is the shape of the surface.** A smooth surface has a
 normal that is the same everywhere, so parallel rays reflect parallel. A
 rough surface has normals pointing in every direction, so the rays
 scatter.
 
-**And this is why you can see your face in a mirror but not in a wall.**
+**This is why you can see your face in a mirror but not in a wall.**
 The wall scatters, so the light from your face reaches your eyes from
 every direction, and nothing forms an image.
 
 ## Refraction
 
-And the other thing that happens at a boundary is that some of the wave
+The other thing that happens at a boundary is that some of the wave
 carries on into the new medium.
 
 **Refraction is the redirection of a wave as it passes from one medium
@@ -94,17 +94,17 @@ refraction. How much a wave is refracted is determined by the change in
 wave speed and the initial direction of wave propagation relative to the
 direction of change in speed.**
 
-**And here is the mechanism.** **As described above, the speed of light
+**Here is the mechanism.** **As described above, the speed of light
 is slower in a medium other than vacuum. This slowing applies to any
 medium such as air, water, or glass, and is responsible for phenomena
 such as refraction. On the other side of the medium its speed will again
 be the speed of light in vacuum, c.**
 
-**And the way to see this is to draw the wavefronts.** A wavefront is a
+**The way to see this is to draw the wavefronts.** A wavefront is a
 line joining all the points where the wave is at the same point in its
 cycle. **When a wavefront reaches a boundary into a slower medium at an
 angle, the part that arrives first slows first and the part that arrives
-later keeps going.** The wavefront bends. **And a ray of light is
+later keeps going.** The wavefront bends. **A ray of light is
 characterized by the direction normal to the wave front, so the ray
 bends too — towards the normal.**
 
@@ -115,7 +115,7 @@ is not where the pencil is.
 
 ## Snell's law
 
-And the amount of bending has a formula.
+The amount of bending has a formula.
 
 **For light, refraction follows Snell's law, which states that, for a
 given pair of media, the ratio of the sines of the angle of incidence
@@ -129,7 +129,7 @@ n_1 \sin\theta_1 = n_2 \sin\theta_2
 $$
 
 
-**And the refractive index is the ratio of the speed of light in vacuum
+**The refractive index is the ratio of the speed of light in vacuum
 to its speed in the medium:**
 
 
@@ -138,7 +138,7 @@ n = \frac{c}{v}
 $$
 
 
-**So for air, $n \approx 1.00$, for water $n \approx 1.33$, and for
+**For air, $n \approx 1.00$, for water $n \approx 1.33$, and for
 glass $n \approx 1.5$.**
 
 ## Worked example
@@ -173,7 +173,7 @@ $$
 $$
 
 
-**And check it.** The ray has gone from air into water, which is slower,
+**Check it.** The ray has gone from air into water, which is slower,
 so it must bend towards the normal — and 22° is less than 30°. Correct.
 
 ## Your turn
@@ -205,5 +205,5 @@ constituent spectral colors.**
 At a boundary, some of the wave reflects and some refracts. Reflection
 obeys the law of reflection, with equal angles to the normal. Refraction
 happens because the wave changes speed, and the amount of bending is
-given by Snell's law. And the refractive index is what carries that
+given by Snell's law. The refractive index is what carries that
 information between the two media.

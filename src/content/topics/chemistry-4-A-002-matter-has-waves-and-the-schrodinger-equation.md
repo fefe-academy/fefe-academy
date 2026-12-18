@@ -18,11 +18,11 @@ a theory.
 
 ## The idea that started it
 
-**And it began with a symmetry argument, made by Louis de Broglie in
+**It began with a symmetry argument, made by Louis de Broglie in
 1924.** If light, which is a wave, can also behave as particles, why not
 the other way round? Why should a particle not have a wavelength?
 
-**And the de Broglie wavelength is the wavelength, $\lambda$, associated
+**The de Broglie wavelength is the wavelength, $\lambda$, associated
 with a particle with momentum $p$ through the Planck constant, $h$:**
 
 
@@ -31,7 +31,7 @@ $$
 $$
 
 
-**And wave-like behavior of matter has been experimentally demonstrated,
+**Wave-like behavior of matter has been experimentally demonstrated,
 first for electrons in 1927, independently by Davisson and Germer and by
 George Thomson.** Both groups showed that a beam of electrons scattered
 off a crystal produced a diffraction pattern, which is exactly what a
@@ -39,7 +39,7 @@ wave does and exactly what a stream of particles does not.
 
 ## The equation that replaced the orbit
 
-**And for a single particle in one dimension it looks like this:**
+**For a single particle in one dimension it looks like this:**
 
 
 $$
@@ -47,7 +47,7 @@ i\hbar\frac{\partial \Psi}{\partial t} = \left[-\frac{\hbar^2}{2m}\frac{\partial
 $$
 
 
-**And every symbol in that line means something.**
+**Every symbol in that line means something.**
 
 - **$\Psi(x,t)$ is the wave function, a function that assigns a complex
   number to each point $x$ at each time $t$.**
@@ -57,14 +57,14 @@ $$
 - **$i$ is the imaginary unit, and $\hbar$ is the reduced Planck
   constant, which has units of action, energy multiplied by time.**
 
-**And the equation was postulated by Schrödinger based on a postulate of
+**The equation was postulated by Schrödinger based on a postulate of
 Louis de Broglie that all matter has an associated matter wave.** And the
 payoff was immediate: the equation predicted bound states of the atom in
 agreement with experimental observations.
 
 ## What an orbital actually is
 
-**And here is where most people get it wrong, so it is worth being
+**Here is where most people get it wrong, so it is worth being
 precise.** An orbital is not a path. An electron does not whiz around the
 nucleus like a planet.
 
@@ -74,34 +74,34 @@ describes an electron's charge distribution around the atom's nucleus, and
 can be used to calculate the probability of finding an electron in a
 specific region around the nucleus.**
 
-**And the physical content of $\Psi$ is a probability, through the square
+**The physical content of $\Psi$ is a probability, through the square
 of its magnitude.** The Born rule says the probability of finding the
 electron in a small region of space is proportional to $|\Psi|^2$ times the
-size of that region. And the electron's charge acts like it is smeared out
+size of that region. The electron's charge acts like it is smeared out
 in space in a continuous distribution, proportional at any point to the
 squared magnitude of the electron's wave function.
 
 ## Why the levels are quantized
 
-**And here is the payoff of doing this with waves.** An electron bound to
+**Here is the payoff of doing this with waves.** An electron bound to
 a nucleus is a standing wave, like a vibrating string with fixed ends.
-And a string that is fixed at both ends can only vibrate at frequencies
+A string that is fixed at both ends can only vibrate at frequencies
 that are whole multiples of a fundamental, and no others. The lowest
 possible energy an electron can take is similar to the fundamental
 frequency of a wave on a string, and higher energy states are similar to
 harmonics of that fundamental frequency.
 
-**And that is where quantization comes from, and it comes from the wave
+**That is where quantization comes from, and it comes from the wave
 character rather than being imposed on it.** And it is why the hydrogen
 atom has a set of allowed energies rather than a continuum, and why the
 spectrum of hydrogen is a set of sharp lines rather than a smear.
 
-**And the levels are labeled by $n$, the principal quantum number, and
+**The levels are labeled by $n$, the principal quantum number, and
 the number of electrons a subshell can hold is $2(2\ell + 1)$, giving 2,
 6, 10 and 14 for the s, p, d and f subshells.** And the number of
 electrons in a whole shell is $2n^2$.
 
-**And the repeating periodicity of blocks of 2, 6, 10 and 14 elements
+**The repeating periodicity of blocks of 2, 6, 10 and 14 elements
 within sections of the periodic table arises naturally from the total
 number of electrons that occupy a complete set of s, p, d and f orbitals
 respectively.** The shape of the periodic table is not a convention. It is
@@ -109,7 +109,7 @@ the shape of the quantum states.
 
 ## Worked calculation
 
-**And here is a calculation that ties all of this together.** The energy of
+**Here is a calculation that ties all of this together.** The energy of
 the $n$th level of the hydrogen atom is:
 
 
@@ -139,7 +139,7 @@ $$
 
 **Step three, the wavelength.** Use $E = hc/\lambda$ with $E$ in joules:
 $1.889\ \text{eV} \times 1.602 \times 10^{-19}\ \text{J/eV} = 3.026 \times
-10^{-19}$ J. And $hc = 1.986 \times 10^{-25}$ J·m:
+10^{-19}$ J. $hc = 1.986 \times 10^{-25}$ J·m:
 
 
 $$
@@ -147,9 +147,9 @@ $$
 $$
 
 
-**And that is the red line at 656 nm, the famous H-alpha line of hydrogen's
+**That is the red line at 656 nm, the famous H-alpha line of hydrogen's
 visible spectrum.** And that line was known from the laboratory long
-before Schrödinger wrote the equation down. And the same arithmetic for
+before Schrödinger wrote the equation down. The same arithmetic for
 the $n = 2$ to $n = 1$ drop gives 121.6 nm, in the ultraviolet, which is
 exactly where the Lyman series sits.
 

@@ -13,7 +13,7 @@ cover: "Every element has a spectral fingerprint, and the reason two elements br
 Put a piece of sodium salt in a flame and it goes yellow. Put indium in the
 same flame and it goes blue.
 
-And no other element gives you either of those colors. That is not a
+No other element gives you either of those colors. That is not a
 coincidence of chemistry, it is the closest thing chemistry has to a
 fingerprint, and it is how we know what stars are made of.
 
@@ -21,24 +21,24 @@ fingerprint, and it is how we know what stars are made of.
 
 **The emission spectrum of a chemical element or chemical compound is the specific and unique set of frequencies of electromagnetic radiation that are emitted when the atoms of the element or compound are excited.**
 
-**And the photon energy is fixed by the energy of the light itself:**
+**The photon energy is fixed by the energy of the light itself:**
 
 
 $$
 E_{photon} = h\nu
 $$
 
- **And this is the key observation, and it is the experimental fact that rules out the old atomic models entirely.** When an element is excited, only certain frequencies come out. Not a continuous spread, as a hot solid would give, but a set of sharp lines. And that forces the conclusion that bound electrons have only certain, specific amounts of energy.
+ **This is the key observation, and it is the experimental fact that rules out the old atomic models entirely.** When an element is excited, only certain frequencies come out. Not a continuous spread, as a hot solid would give, but a set of sharp lines. That forces the conclusion that bound electrons have only certain, specific amounts of energy.
 
-**And that is why the Bohr model worked and the Rutherford model did not.** Rutherford had the nuclear atom right, but he had no rule for which energies the electrons were allowed. Bohr supplied the rule, and immediately predicted the hydrogen spectrum.
+**That is why the Bohr model worked and the Rutherford model did not.** Rutherford had the nuclear atom right, but he had no rule for which energies the electrons were allowed. Bohr supplied the rule, and immediately predicted the hydrogen spectrum.
 
-**And each element's emission spectrum is unique.** The same arrangement of electrons in a different nucleus gives different energy gaps, and therefore different wavelengths. And that is why spectroscopy can identify elements in matter of unknown composition.
+**Each element's emission spectrum is unique.** The same arrangement of electrons in a different nucleus gives different energy gaps, and therefore different wavelengths. That is why spectroscopy can identify elements in matter of unknown composition.
 
-**And the practical version of this is the flame test**, and it is exactly the same phenomenon as a neon sign, just differently arranged. When platinum wire dipped in a sodium nitrate solution is inserted into a flame, the sodium atoms emit an amber yellow color. When indium is inserted, the flame becomes blue.
+**The practical version of this is the flame test**, and it is exactly the same phenomenon as a neon sign, just differently arranged. When platinum wire dipped in a sodium nitrate solution is inserted into a flame, the sodium atoms emit an amber yellow color. When indium is inserted, the flame becomes blue.
 
 ## Worked calculation: the Rydberg formula
 
-**And in 1888 a Swedish physicist named Johannes Rydberg found the empirical formula that fits the wavelengths of the hydrogen lines,** and it is remarkable how many separate lines one simple expression gets right.
+**In 1888 a Swedish physicist named Johannes Rydberg found the empirical formula that fits the wavelengths of the hydrogen lines,** and it is remarkable how many separate lines one simple expression gets right.
 
 
 $$
@@ -47,7 +47,7 @@ $$
 
 where $R_H$ is the Rydberg constant for hydrogen, approximately 1.09677583 × 10⁷ m⁻¹, and $n_1$ and $n_2$ are the principal quantum numbers of the lower and upper levels.
 
-**And the worked example is the strongest line in the visible hydrogen spectrum,** the red line at 656.5 nm, which is the Balmer line with $n_1 = 2$ and $n_2 = 3$.
+**The worked example is the strongest line in the visible hydrogen spectrum,** the red line at 656.5 nm, which is the Balmer line with $n_1 = 2$ and $n_2 = 3$.
 
 
 $$
@@ -60,28 +60,24 @@ $$
 = 1.5233 \times 10^6\ \text{m}^{-1}
 $$
 
-
-**And so:**
-
-
 $$
 \lambda = \frac{1}{1.5233 \times 10^6} = 6.565 \times 10^{-7}\ \text{m} = 656.5\ \text{nm}
 $$
 
- **And that is the red line at 656.5 nm, and if you had never computed it you would still recognize it from any hydrogen discharge tube in any physics laboratory.
+ **That is the red line at 656.5 nm, and if you had never computed it you would still recognize it from any hydrogen discharge tube in any physics laboratory.
 
-**And the series are named after the man who first saw them.** Setting $n_1$ to 1, 2, 3, 4 gives the Lyman, Balmer, Paschen and Brackett series, and they run to ever shorter wavelengths as $n_2$ rises.
+**The series are named after the man who first saw them.** Setting $n_1$ to 1, 2, 3, 4 gives the Lyman, Balmer, Paschen and Brackett series, and they run to ever shorter wavelengths as $n_2$ rises.
 
-**And there is a nice limit inside the formula.** Let $n_2$ go to infinity, which means taking the electron infinitely far away, and for the Balmer series you get the shortest possible wavelength of that series:
+**There is a nice limit inside the formula.** Let $n_2$ go to infinity, which means taking the electron infinitely far away, and for the Balmer series you get the shortest possible wavelength of that series:
 
 
 $$
 \lambda_{limit} = \frac{1}{R_H / 4} = 364.7\ \text{nm}
 $$
 
- **And that limit is exactly the ionization energy of hydrogen seen from the other side**, because at the series limit the electron has been completely removed, and the energy needed to get there is 13.6 eV, the same 1312 kJ/mol you calculated from the Bohr energy levels.
+ **That limit is exactly the ionization energy of hydrogen seen from the other side**, because at the series limit the electron has been completely removed, and the energy needed to get there is 13.6 eV, the same 1312 kJ/mol you calculated from the Bohr energy levels.
 
-**And for a hydrogen-like ion the formula picks up the nuclear charge
+**For a hydrogen-like ion the formula picks up the nuclear charge
 squared:**
 
 
@@ -92,14 +88,14 @@ $$
 
 ## Shielding: why the outer electron is not feeling the whole nucleus
 
-**And the spectra say that the energies of the levels are quantized, but they do not by themselves tell you how the levels are arranged in multi-electron atoms.**
+**The spectra say that the energies of the levels are quantized, but they do not by themselves tell you how the levels are arranged in multi-electron atoms.**
 
-**And that idea is the effective nuclear charge.** In atomic physics, the
+**That idea is the effective nuclear charge.** In atomic physics, the
 effective nuclear charge of an electron in a multi-electron atom or ion
 is the number of elementary charges an electron experiences by the
 nucleus. It is denoted by $Z_{eff}$ or $Z^*$.
 
-**And the equation behind it is very simple:**
+**The equation behind it is very simple:**
 
 
 $$
@@ -110,23 +106,23 @@ $$
 where $Z$ is the number of protons in the nucleus, the atomic number,
 and $S$ is the shielding constant.
 
-**And $S$ is the accumulated screening of all the electrons between the one you are asking about and the nucleus.** And that is not a fudge: the inner electrons push back, and the outer electron feels a smaller charge than the atomic number suggests.
+**$S$ is the accumulated screening of all the electrons between the one you are asking about and the nucleus.** And that is not a fudge: the inner electrons push back, and the outer electron feels a smaller charge than the atomic number suggests.
 
-**And you can see the effect plainly in iron.** The nucleus of iron contains 26 protons. The 1s electron, the closest one to the nucleus, sees an effective atomic number of 25. And the 4s electrons, furthest from the nucleus, feel an effective atomic number of only 5.43.
+**You can see the effect plainly in iron.** The nucleus of iron contains 26 protons. The 1s electron, the closest one to the nucleus, sees an effective atomic number of 25. The 4s electrons, furthest from the nucleus, feel an effective atomic number of only 5.43.
 
-**And in the periodic table, effective nuclear charge decreases down a group and increases left to right across a period.** That single sentence explains the direction of almost every trend in the table.
+**In the periodic table, effective nuclear charge decreases down a group and increases left to right across a period.** That single sentence explains the direction of almost every trend in the table.
 
-**And there is a rule set for working out $S$ without a computer: the simplest method for determining the shielding constant for a given electron is the use of Slater's rules, devised by John C. Slater, and published in 1930.**
+**There is a rule set for working out $S$ without a computer: the simplest method for determining the shielding constant for a given electron is the use of Slater's rules, devised by John C. Slater, and published in 1930.**
 
 ## Worked calculation: reading the exceptions off the numbers
 
-**And now the payoff, because this is where the shielding and penetration numbers turn into the exceptions in the table.**
+**Now the payoff, because this is where the shielding and penetration numbers turn into the exceptions in the table.**
 
-**And the first exception is beryllium at 900 kJ/mol, dropping to boron at 8.3 eV.** Boron has its last electron in a 2p orbital, which has its electron density farther from the nucleus on average than the 2s electrons in the same shell, so it comes away more easily.
+**The first exception is beryllium at 900 kJ/mol, dropping to boron at 8.3 eV.** Boron has its last electron in a 2p orbital, which has its electron density farther from the nucleus on average than the 2s electrons in the same shell, so it comes away more easily.
 
-**And the second exception is nitrogen at 14.5 eV, dropping to oxygen at 13.6 eV.** Oxygen's last electron shares a doubly occupied p orbital with an electron of opposing spin, and two electrons in the same orbital are closer together on average than two electrons in different orbitals, so they shield each other from the nucleus more effectively.
+**The second exception is nitrogen at 14.5 eV, dropping to oxygen at 13.6 eV.** Oxygen's last electron shares a doubly occupied p orbital with an electron of opposing spin, and two electrons in the same orbital are closer together on average than two electrons in different orbitals, so they shield each other from the nucleus more effectively.
 
-**And you can see both of these directly in the effective nuclear charge values,** because the column for 2s is larger than the column for 2p in every row of the table.
+**You can see both of these directly in the effective nuclear charge values,** because the column for 2s is larger than the column for 2p in every row of the table.
 
 | Element | $Z_{eff}$ 1s | $Z_{eff}$ 2s | $Z_{eff}$ 2p |
 |---|---|---|---|
@@ -139,11 +135,11 @@ and $S$ is the shielding constant.
 | Fluorine | 8.650 | 5.128 | 5.100 |
 | Neon | 9.642 | 5.758 | 5.758 |
 
-**And now read down the 2s and 2p columns.** Every single element from beryllium upward has a 2s effective nuclear charge larger than its 2p effective nuclear charge, so the 2p electron is always the easier one to pull out.
+**Now read down the 2s and 2p columns.** Every single element from beryllium upward has a 2s effective nuclear charge larger than its 2p effective nuclear charge, so the 2p electron is always the easier one to pull out.
 
-**And that is penetration, and it is the whole explanation.** An s orbital points straight at the nucleus, so its electrons spend real time inside the inner shells and experience less shielding. A p orbital has a node at the nucleus and never goes there, so it feels more shielding and less effective nuclear charge.
+**That is penetration, and it is the whole explanation.** An s orbital points straight at the nucleus, so its electrons spend real time inside the inner shells and experience less shielding. A p orbital has a node at the nucleus and never goes there, so it feels more shielding and less effective nuclear charge.
 
-**And the same reasoning explains the drops within the third period.** The magnesium to aluminum drop is the 3p electron of aluminum appearing against the 3s electrons of magnesium.
+**The same reasoning explains the drops within the third period.** The magnesium to aluminum drop is the 3p electron of aluminum appearing against the 3s electrons of magnesium.
 
 ## Your turn
 

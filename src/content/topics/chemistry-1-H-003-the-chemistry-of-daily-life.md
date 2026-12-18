@@ -24,16 +24,16 @@ a solid, a liquid and a gas within a few degrees of each other. **Ice
 floats on water, which is almost unique** — most substances are denser
 in their solid form than their liquid form.
 
-**And that property is why lakes freeze from the top down**, which is
+**That property is why lakes freeze from the top down**, which is
 what keeps fish alive in a hard winter. **The forces that explain it
 are in the previous lesson.**
 
-**And sodium chloride is the table salt on your chips**: a cubic crystal
+**Sodium chloride is the table salt on your chips**: a cubic crystal
 of sodium cations and chloride anions in a regular lattice. **It does
 not melt easily** — the ionic bonds are strong, and the melting point is
 801 °C. It will glow orange before it gives way.
 
-**And it dissolves in water because the water molecules are polar.** The
+**It dissolves in water because the water molecules are polar.** The
 slightly negative oxygen end of each water molecule wraps around a
 sodium cation, and the slightly positive hydrogen end wraps around a
 chloride anion. **That is why salt dissolves in water and not in
@@ -43,8 +43,8 @@ petrol**, which is non-polar and cannot do that job.
 
 **Baking soda.** NaHCO₃.
 
-And it is a good example of a compound doing double duty. As a solid it
-is a mild base — it makes a weakly alkaline solution. And when it is
+It is a good example of a compound doing double duty. As a solid it
+is a mild base — it makes a weakly alkaline solution. When it is
 heated, it decomposes:
 
 
@@ -61,7 +61,7 @@ the batter, and the batter sets around it.
 Ethanoic acid is a **weak acid** — it only partly ionizes in water, which
 is what makes it safe to have in a kitchen.
 
-And when it meets sodium bicarbonate:
+When it meets sodium bicarbonate:
 
 
 $$
@@ -83,11 +83,11 @@ with the polar water molecules.
 The other end is **hydrophobic** — it hates water. It is a long chain of
 carbon and hydrogen, and it interacts with oils and grease.
 
-And that is how soap cleans. **The hydrophobic ends burrow into the grease
+That is how soap cleans. **The hydrophobic ends burrow into the grease
 and the hydrophilic ends stay in the water.** The grease gets lifted off
 and carried away in the water as a scum of micelles.
 
-**And that is also why soap does not work well in hard water.** Hard water
+**That is also why soap does not work well in hard water.** Hard water
 contains dissolved calcium and magnesium ions. They react with the soap
 to form an insoluble scum instead of useful micelles — which is the
 scum ring in a kettle, and the reason people use washing soda or a
@@ -95,10 +95,10 @@ biodegradable detergent.
 
 **Sodium hypochlorite, NaOCl.** A solution of it is bleach.
 
-And it works by **oxidation**. It breaks down the molecules of colored
+It works by **oxidation**. It breaks down the molecules of colored
 and odorous compounds — which is why it removes stains and smells.
 
-**And it is a strong oxidizing agent, which is why it must never be
+**It is a strong oxidizing agent, which is why it must never be
 mixed with anything acidic.** Bleach plus an acid produces **chlorine
 gas**, which is poisonous. This is not a theoretical warning: it is one
 of the commonest causes of accidental poisoning in the home, and it is
@@ -106,7 +106,7 @@ why the label says not to mix with acids or ammonia.
 
 ## The chemistry of cooking
 
-And a last one, because cooking is chemistry that most people do every
+A last one, because cooking is chemistry that most people do every
 day without noticing.
 
 **The Maillard reaction** is what happens when you brown meat or toast
@@ -118,27 +118,27 @@ but also the ones that smell like roast meat.
 down into smaller compounds and water comes off. Different temperatures
 give different sugars and different colors.
 
-**And neither is a chemical change in the sense of conservation of mass
+**Neither is a chemical change in the sense of conservation of mass
 failing** — both are perfectly ordinary chemical reactions with atoms
 rearranged and nothing lost.
 
 ## How much gas a spoonful makes
 
-And the reaction equations tell you what comes out, and the moles tell
-you how much. And a mole is a count, and for a solid the count is the
+The reaction equations tell you what comes out, and the moles tell
+you how much. A mole is a count, and for a solid the count is the
 mass divided by the molar mass:
 
 $$
 n = \frac{m}{M}
 $$
 
-And $n$ is the amount in moles, and $m$ is the mass in grams. And $M$ is
+$n$ is the amount in moles, and $m$ is the mass in grams. $M$ is
 the molar mass in grams per mole, which for sodium bicarbonate is 84.0.
-And one mole of any gas at room temperature fills about 24 liters.
+One mole of any gas at room temperature fills about 24 liters.
 
 ### Worked calculation
 
-And a cook tips 5.0 g of baking soda into a bowl and pours vinegar over
+A cook tips 5.0 g of baking soda into a bowl and pours vinegar over
 it.
 
 *Step one, find the question:* the volume of carbon dioxide that comes
@@ -160,12 +160,12 @@ predicts.
 
 ## Why the oven and the bowl do not match
 
-And the two equations in this lesson give different amounts of gas from
+The two equations in this lesson give different amounts of gas from
 the same spoonful, because the oven reaction makes one molecule of carbon
 dioxide for every two of bicarbonate, and the vinegar reaction makes one
-for every one. And so 5.0 g of baking soda in an oven gives
+for every one. 5.0 g of baking soda in an oven gives
 $0.0595/2 = 0.0298$ mol of carbon dioxide, which is 0.71 L, while the same
-5.0 g in a bowl of vinegar gives 1.43 L. And the oven figure is exactly
+5.0 g in a bowl of vinegar gives 1.43 L. The oven figure is exactly
 half, which is the ratio of the coefficients in the two equations.
 
 ## Your turn

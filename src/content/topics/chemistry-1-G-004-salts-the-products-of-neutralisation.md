@@ -28,7 +28,7 @@ ionic bonds.**
 **The component ions in a salt can be either inorganic, such as chloride
 (Cl⁻), or organic, such as acetate (CH₃COO⁻).**
 
-**And each ion can be either monatomic, such as sodium (Na⁺) and chloride
+**Each ion can be either monatomic, such as sodium (Na⁺) and chloride
 (Cl⁻) in sodium chloride, or polyatomic, such as ammonium (NH₄⁺) and
 carbonate (CO₃²⁻) ions in ammonium carbonate.**
 
@@ -37,7 +37,7 @@ classified as bases**, such as sodium hydroxide and potassium oxide.
 
 ## The structure, and why it explains the properties
 
-And here is the part worth slowing down on.
+Here is the part worth slowing down on.
 
 **Individual ions within a salt usually have multiple near neighbors,
 so they are not considered to be part of molecules, but instead part of a
@@ -45,7 +45,7 @@ continuous three-dimensional network.**
 
 **Salts usually form crystalline structures when solid.**
 
-**And salts composed of small ions typically have high melting and
+**Salts composed of small ions typically have high melting and
 boiling points, and are hard and brittle.** As solids they are almost
 always electrically insulating, **but when melted or dissolved they become
 highly conductive, because the ions become mobile.**
@@ -56,7 +56,7 @@ what makes ionic bonding worth understanding rather than memorizing.
 **High melting point** — because the electrostatic attraction between
 opposite charges is strong, and it takes a lot of energy to break it.
 
-**Hard and brittle** — because the lattice is rigid. **And brittle
+**Hard and brittle** — because the lattice is rigid. **Brittle
 because when a layer does slide, like charges end up next to like
 charges**, and they push apart, and the crystal shatters.
 
@@ -72,7 +72,7 @@ rather than solid.
 
 ## The properties that follow from the ion
 
-And then there are the properties that come from which ions you have.
+Then there are the properties that come from which ions you have.
 
 **Solubility.** And it is not random. **Most nitrates are soluble.**
 **Most sulfates are soluble, with a few exceptions like barium sulfate.**
@@ -83,14 +83,14 @@ except those of sodium, potassium, ammonium and calcium.**
 **That pattern is worth learning as a set, because solubility is what
 decides whether a precipitation reaction happens at all.**
 
-**And color.** And this one surprises people: **a salt is white or
+**Color.** And this one surprises people: **a salt is white or
 colorless unless one of its ions is colored.** Sodium chloride is
-white. Copper sulfate is blue. And it is the copper ion, not the sulfate,
+white. Copper sulfate is blue. It is the copper ion, not the sulfate,
 that gives the color.
 
 ## How salts are made
 
-And there are three ways, and they map onto the three types of
+There are three ways, and they map onto the three types of
 neutralization.
 
 **Acid + metal → salt + hydrogen.** For metals above hydrogen in the
@@ -107,7 +107,7 @@ comes off and leaves nothing behind.
 
 ## The chemistry industry
 
-And here is where salts matter at the scale of economies.
+Here is where salts matter at the scale of economies.
 
 **The greatest single use for salt (sodium chloride) is as a feedstock for
 the production of chemicals.** It is used to produce caustic soda and
@@ -115,16 +115,16 @@ chlorine, and in the manufacture of products such as polyvinyl chloride,
 plastics, and paper pulp.
 
 **The electrolysis of brine** — concentrated sodium chloride solution —
-gives three things: chlorine, hydrogen and sodium hydroxide. **And
+gives three things: chlorine, hydrogen and sodium hydroxide. **
 chlorine is used for water treatment and for making PVC, and sodium
 hydroxide is used for making soap and paper.**
 
-**And of the annual global production of around three hundred million
+**Of the annual global production of around three hundred million
 tonnes, only a small percentage is used for human consumption.**
 
 ## Salt and life
 
-And the biology, which is more interesting than it sounds.
+The biology, which is more interesting than it sounds.
 
 **Salt is essential for life in general, being the source of the essential
 dietary minerals sodium and chlorine.** And **saltiness is one of the
@@ -135,12 +135,12 @@ electrolyte and osmotic solute.** It carries charge across cell
 membranes, and it controls the balance of water inside and outside the
 cells.
 
-**But excessive salt consumption increases the risk of cardiovascular
+**Excessive salt consumption increases the risk of cardiovascular
 diseases such as hypertension.** And **the World Health Organization
 recommends that adults consume less than 2,000 mg of sodium, equivalent
 to 5 grams of salt, per day.**
 
-**And there is more salt in animal tissues, such as meat, blood and milk,
+**There is more salt in animal tissues, such as meat, blood and milk,
 than in plant tissues.** That is why **nomads who subsist on their flocks
 and herds do not eat salt with their food, but agriculturalists, feeding
 mainly on cereals and vegetable matter, need to supplement their diet
@@ -148,7 +148,7 @@ with salt.**
 
 ## Salt in history
 
-And one last thing, because it is a good illustration of how much a
+One last thing, because it is a good illustration of how much a
 simple substance matters.
 
 **Some of the earliest evidence of salt processing dates to around 6000
@@ -160,12 +160,12 @@ same period.
 Solnitsata, in Bulgaria, which was a salt mine**, providing the Balkans
 with salt since 5400 BC.
 
-**And salt was prized by the ancient Hebrews, Greeks, Romans, Byzantines,
+**Salt was prized by the ancient Hebrews, Greeks, Romans, Byzantines,
 Hittites, Egyptians and Indians.** It became an important article of
 trade, transported by boat across the Mediterranean, along specially
 built salt roads, and across the Sahara on camel caravans.
 
-**And the scarcity and universal need for salt have led nations to go to
+**The scarcity and universal need for salt have led nations to go to
 war over it and use it to raise tax revenues** — the El Paso Salt War
 of the late 1860s, for instance.
 
@@ -200,6 +200,6 @@ A salt is a lattice of cations and anions held together by electrostatic
 attraction, and every one of its properties — the high melting point,
 the brittleness, the conductivity when molten — follows from that
 structure. The solubility rules and the color rules tell you which ion
-is responsible for which behavior. And salt matters beyond the kitchen:
+is responsible for which behavior. Salt matters beyond the kitchen:
 it preserves food, it feeds the chemical industry, and it has been
 traded and taxed and fought over for six thousand years.

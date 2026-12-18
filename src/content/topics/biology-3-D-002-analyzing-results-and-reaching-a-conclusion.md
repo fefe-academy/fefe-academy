@@ -10,75 +10,75 @@ video: null
 duration: null
 cover: "The step from numbers to meaning is where most scientific mistakes are made, and it is a step that can be done well if you know what the numbers are allowed to say."
 ---
-And a table of numbers is not a conclusion, and the gap between the two is where most of the bad science in the world happens.
+A table of numbers is not a conclusion, and the gap between the two is where most of the bad science in the world happens.
 
-And the reason it is hard is that the temptation to over-read a result is strongest exactly when you have worked hardest to get it, and a good analysis is one that survives being told the disappointing answer.
+The reason it is hard is that the temptation to over-read a result is strongest exactly when you have worked hardest to get it, and a good analysis is one that survives being told the disappointing answer.
 
 ## Start with the uncertainty
 
-And the first thing to compute is not the difference between the groups but the spread within them, because a difference smaller than the noise is not a difference.
+The first thing to compute is not the difference between the groups but the spread within them, because a difference smaller than the noise is not a difference.
 
-And the most useful summary is the mean, which is the sum of the values divided by the number of values, and alongside it goes the standard deviation, which measures how far the individual values scatter around that mean.
+The most useful summary is the mean, which is the sum of the values divided by the number of values, and alongside it goes the standard deviation, which measures how far the individual values scatter around that mean.
 
-And a more honest approach for a small sample is the standard error of the mean, which is the standard deviation divided by the square root of the number of measurements, and it answers the question of how precisely you know the mean.
+A more honest approach for a small sample is the standard error of the mean, which is the standard deviation divided by the square root of the number of measurements, and it answers the question of how precisely you know the mean.
 
-And a useful rule of thumb in biology is that the variation between replicate samples of the same treatment is often smaller than the variation between treatments, and if that is not true, the experiment has not separated the treatments cleanly.
+A useful rule of thumb in biology is that the variation between replicate samples of the same treatment is often smaller than the variation between treatments, and if that is not true, the experiment has not separated the treatments cleanly.
 
 ## Significance and what it does not mean
 
-And the statistical test compares the observed difference with the difference you would expect by chance, and the p-value is the probability of getting a difference at least this large if there were in fact no real effect.
+The statistical test compares the observed difference with the difference you would expect by chance, and the p-value is the probability of getting a difference at least this large if there were in fact no real effect.
 
-And the conventional threshold is p less than 0.05, which means a 5% false positive rate, and some fields demand p less than 0.01 or p less than 0.001.
+The conventional threshold is p less than 0.05, which means a 5% false positive rate, and some fields demand p less than 0.01 or p less than 0.001.
 
-And the famous warning is that p less than 0.05 does not mean the result is likely to be true, and it does not mean the effect is important, and it does not mean it will replicate.
+The famous warning is that p less than 0.05 does not mean the result is likely to be true, and it does not mean the effect is important, and it does not mean it will replicate.
 
-And a p-value of 0.04 is not meaningfully different from a p-value of 0.06, and the number is a threshold applied to a continuous quantity.
+A p-value of 0.04 is not meaningfully different from a p-value of 0.06, and the number is a threshold applied to a continuous quantity.
 
-And the deeper problem is that with enough repetitions almost anything becomes significant, and a study with 20 comparisons and a 5% threshold will produce at least one result that looks significant by chance alone, and the probability of that is $1 - 0.95^{20}$, which is 64%.
+The deeper problem is that with enough repetitions almost anything becomes significant, and a study with 20 comparisons and a 5% threshold will produce at least one result that looks significant by chance alone, and the probability of that is $1 - 0.95^{20}$, which is 64%.
 
 ## The base rate problem
 
-And there is a second, subtler trap, and it is the one that catches medical screening hardest.
+There is a second, subtler trap, and it is the one that catches medical screening hardest.
 
-And the test is excellent, with a false positive rate of 5%, and the condition is rare, affecting 1 in 1,000 people, and the test is 100% sensitive, so every person with the condition tests positive.
+The test is excellent, with a false positive rate of 5%, and the condition is rare, affecting 1 in 1,000 people, and the test is 100% sensitive, so every person with the condition tests positive.
 
-And the question is what a positive result means, and the answer is not 95% and not even 50%, and it is about 2%.
+The question is what a positive result means, and the answer is not 95% and not even 50%, and it is about 2%.
 
-And the reason is that the true cases are rare, so most positives are false positives, and this is what Bayes' theorem is for, and the posterior probability is the prior probability multiplied by the likelihood ratio.
+The reason is that the true cases are rare, so most positives are false positives, and this is what Bayes' theorem is for, and the posterior probability is the prior probability multiplied by the likelihood ratio.
 
-And the general lesson is that the same test behaves differently in different populations, and a screening program that works where the condition is common can be nearly useless where it is rare, and the threshold has to be chosen with the base rate in mind.
+The general lesson is that the same test behaves differently in different populations, and a screening program that works where the condition is common can be nearly useless where it is rare, and the threshold has to be chosen with the base rate in mind.
 
 ## From numbers to claim
 
-And a conclusion has three parts, and they are worth separating deliberately.
+A conclusion has three parts, and they are worth separating deliberately.
 
-And the first is the measurement, and that is a number with an uncertainty attached. And the second is the inference, and that is what you think the number means. And the third is the scope, and that is what you are claiming it applies to.
+The first is the measurement, and that is a number with an uncertainty attached. The second is the inference, and that is what you think the number means. The third is the scope, and that is what you are claiming it applies to.
 
-And a good conclusion names all three, and says what would change it.
+A good conclusion names all three, and says what would change it.
 
-And the words that do damage are the ones that overreach, and a result supports a claim, it is consistent with a claim, and it suggests a claim, and it is the strongest single piece of evidence for a claim, and each of those is weaker than the one before.
+The words that do damage are the ones that overreach, and a result supports a claim, it is consistent with a claim, and it suggests a claim, and it is the strongest single piece of evidence for a claim, and each of those is weaker than the one before.
 
 ### Worked calculation
 
-And the arithmetic of screening is worth doing by hand, because the result is counter-intuitive enough to be worth the trouble.
+The arithmetic of screening is worth doing by hand, because the result is counter-intuitive enough to be worth the trouble.
 
-And take a population of 10,000 people, and a condition that affects 1 in 1,000 of them, so there are 10 cases. And take a test that is 100% sensitive, so all 10 cases test positive, and a test with a 5% false positive rate, so 5% of the 9,990 healthy people test positive too.
+Take a population of 10,000 people, and a condition that affects 1 in 1,000 of them, so there are 10 cases. Take a test that is 100% sensitive, so all 10 cases test positive, and a test with a 5% false positive rate, so 5% of the 9,990 healthy people test positive too.
 
-And the number of false positives is
+The number of false positives is
 
 $$
 0.05 \times 9{,}990 = 499.5 \approx 500
 $$
 
-And so the total number of positive results is 10 real plus about 500 false, which is about 510, and the probability that a positive result is a real case is therefore
+The total number of positive results is 10 real plus about 500 false, which is about 510, and the probability that a positive result is a real case is therefore
 
 $$
 \frac{10}{510} \approx 0.0196 \approx 2\%
 $$
 
-And the reason is that the true cases are so rare that the false positives swamp them, and the same calculation for a condition affecting 1 in 100 people would give a very different answer, because then there are 100 cases against about 495 false positives, and the probability jumps to about 17%.
+The reason is that the true cases are so rare that the false positives swamp them, and the same calculation for a condition affecting 1 in 100 people would give a very different answer, because then there are 100 cases against about 495 false positives, and the probability jumps to about 17%.
 
-And that is the whole lesson of the base rate, and it is why the same test has to be used with different thresholds in different populations.
+That is the whole lesson of the base rate, and it is why the same test has to be used with different thresholds in different populations.
 
 ## Your turn
 
@@ -96,8 +96,8 @@ And that is the whole lesson of the base rate, and it is why the same test has t
 
 The analysis starts with the spread, not with the difference, and the mean alone tells you nothing about whether two groups are actually different.
 
-And significance is a statement about the data, not about the claim, and a threshold like 0.05 is a convention that shifts with the number of comparisons, and a significant result can still be trivial or irreproducible.
+Significance is a statement about the data, not about the claim, and a threshold like 0.05 is a convention that shifts with the number of comparisons, and a significant result can still be trivial or irreproducible.
 
-And the base rate decides what a positive result means, and no result can be read properly without it, because the same test performs completely differently in a common condition and a rare one.
+The base rate decides what a positive result means, and no result can be read properly without it, because the same test performs completely differently in a common condition and a rare one.
 
-And a conclusion should separate the measurement from the inference from the scope, and it should say what would change it.
+A conclusion should separate the measurement from the inference from the scope, and it should say what would change it.

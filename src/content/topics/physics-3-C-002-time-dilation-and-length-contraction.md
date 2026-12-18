@@ -22,21 +22,21 @@ time dilation and length contraction.
 
 ## The clocks
 
-**And the first thing to say is what "proper time" means.**
+**The first thing to say is what "proper time" means.**
 **Minkowski introduced the concept of proper time, which clarified the
 meaning of time dilation.** **The proper time is the time measured by a
 clock that is present at both the start and the end of the event — the
 time on the clock of the person who is actually there.**
 
-**And the effect is this. Special relativity indicates that, for an
+**The effect is this. Special relativity indicates that, for an
 observer in an inertial frame of reference, a clock that is moving
 relative to the observer will be measured to tick more slowly than a
 clock at rest in the observer's frame of reference.** The faster the
 relative velocity, the greater the time dilation between them, with
 time slowing to a stop as one clock approaches the speed of light.
 
-**And here is the reciprocity, which Einstein was the first to point
-out.** Each observer sees the other's clock running slow. **And that is
+**Here is the reciprocity, which Einstein was the first to point
+out.** Each observer sees the other's clock running slow. **That is
 not a contradiction, because the two observers disagree about the
 distance between the two events, and the events are not simultaneous in
 either frame.** The resolution is that the two observers do not agree on
@@ -45,7 +45,7 @@ measure the same total elapsed time for a round trip.
 
 ## The Lorentz factor
 
-**And all of this is packaged into one number.**
+**All of this is packaged into one number.**
 
 **The Lorentz factor $\gamma$ is defined as:**
 
@@ -59,15 +59,15 @@ $$
 $c$ is the speed of light in vacuum, and $\beta$ is the ratio of $v$ to
 $c$.**
 
-**And the time dilation formula is then $\Delta t = \gamma \Delta \tau$,
+**The time dilation formula is then $\Delta t = \gamma \Delta \tau$,
 where $\Delta\tau$ is the proper time and $\Delta t$ is the coordinate
 time in the frame where the clock is moving.**
 
-**And the numbers are worth feeling.** At $0.5c$, $\gamma = 1.155$. At
+**The numbers are worth feeling.** At $0.5c$, $\gamma = 1.155$. At
 $0.9c$, $\gamma = 2.294$. At $0.99c$, $\gamma = 7.09$. **At $0.9999c$,
 $\gamma = 70.7$.**
 
-**And that last one is the whole reason a particle accelerator can be
+**That last one is the whole reason a particle accelerator can be
 built at all.** A proton in the Large Hadron Collider travels at
 $0.999999991c$, where $\gamma$ is about $7460$. Its clock runs
 7460 times slower than the clock in the control room. **That is not a
@@ -76,7 +76,7 @@ can keep a proton in a circle at all.**
 
 ## The evidence: muons and aeroplanes
 
-**And the first convincing evidence came from the sky.** **And the
+**The first convincing evidence came from the sky.** **And the
 classical prediction is what makes it dramatic:** a muon traveling at
 98% of light speed covers the 10 km from the top of the atmosphere to
 the ground in about 34 μs, which is less than a sixteenth of its own
@@ -88,16 +88,16 @@ with particles in the Earth's outer atmosphere and moving towards the
 surface is greater than the lifetime of slowly moving muons, created and
 decaying in a laboratory.**
 
-**And here are the numbers.** **Taking the muon lifetime at rest as the
+**Here are the numbers.** **Taking the muon lifetime at rest as the
 laboratory value of 2.197 μs, the lifetime of a cosmic-ray-produced
 muon traveling at 98% of the speed of light is about five times longer,
 in agreement with observations.** And $\gamma$ at $0.98c$ is
-$1/\sqrt{1 - 0.9604} = 5.03$. **So the prediction and the measurement
+$1/\sqrt{1 - 0.9604} = 5.03$. **The prediction and the measurement
 agree to within a percent or so.**
 
 ## Length contraction
 
-**And the companion effect is that a moving object is shorter.**
+**The companion effect is that a moving object is shorter.**
 
 **Length contraction is the phenomenon that a moving object's length is
 measured to be shorter than its proper length, which is the length as
@@ -105,7 +105,7 @@ measured in the object's own rest frame.** It is also known as Lorentz
 contraction or Lorentz–FitzGerald contraction, and **length contraction
 is only measured in the direction in which the body is traveling.**
 
-**And the formula is:**
+**The formula is:**
 
 
 $$
@@ -119,21 +119,21 @@ measured by subtracting the simultaneously measured distances of both
 ends of the object** — and "simultaneously" is exactly where the two
 observers disagree, and where the whole effect comes from.
 
-**And the second piece of hard evidence came from an aeroplane.**
+**The second piece of hard evidence came from an aeroplane.**
 
 **Hafele and Keating, in 1971, flew cesium atomic clocks east and west
 around the Earth in commercial airliners, to compare the elapsed time
 against that of a clock that remained at the U.S. Naval Observatory.**
 **Two opposite effects came into play.** The clocks were expected to age
 more quickly than the reference clock, since they were in a higher
-(weaker) gravitational potential for most of the trip. But also,
+(weaker) gravitational potential for most of the trip. Also,
 contrastingly, the moving clocks were expected to age more slowly,
-because of time dilation. **And the measured results showed both
+because of time dilation. **The measured results showed both
 effects, with the kinematic (motion) part and the gravitational part
 each contributing, and the two depending on whether the clock flew
 east or west.**
 
-**And that is the point.** The prediction was made before the flight,
+**That is the point.** The prediction was made before the flight,
 with a number attached to it, and the number came out.
 
 ## Worked example
@@ -157,12 +157,12 @@ $$
 $$
 
 
-**And check it.** The muon's own clock says it lives 2.197 μs. Yours
-says 7.03 μs. **And the muon still agrees that its life is 2.197 μs**,
+**Check it.** The muon's own clock says it lives 2.197 μs. Yours
+says 7.03 μs. **The muon still agrees that its life is 2.197 μs**,
 because for the muon its own clock is the one at both ends of its life,
 and that is the proper time.
 
-**And a second number, because the effect cuts both ways.** **How long
+**A second number, because the effect cuts both ways.** **How long
 is a 20 m spacecraft at $0.95c$, as measured by you?** $L = L_0/\gamma
 = 20/3.20 = 6.25$ m.
 
@@ -194,6 +194,6 @@ Time dilation and length contraction are not effects on objects; they
 are consequences of the two postulates about how space and time are
 measured. One number, the Lorentz factor $\gamma = 1/\sqrt{1 - v^2/c^2}$,
 carries both: $\Delta t = \gamma\Delta\tau$ for the clock, and $L =
-L_0/\gamma$ for the ruler. And the two are consistent, because the two
+L_0/\gamma$ for the ruler. The two are consistent, because the two
 observers disagree about simultaneity, which is the resolution of the
 twin paradox.

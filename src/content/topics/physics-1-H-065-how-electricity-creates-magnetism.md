@@ -14,7 +14,7 @@ In 1820, Hans Christian Ørsted was doing something utterly routine:
 lecturing to a class. He noticed that a compass needle on the bench
 twitched every time he switched a current on.
 
-He stopped the lecture and investigated. And he had found that **an
+He stopped the lecture and investigated. He had found that **an
 electric current produces a magnetic field**.
 
 This lesson is about the two experiments that joined electricity and
@@ -26,7 +26,7 @@ magnetism for good.
 needle moved. Not because the wire was magnetized — but because the
 current made a field.
 
-And the recognition of electromagnetism, the unity of electric and
+The recognition of electromagnetism, the unity of electric and
 magnetic phenomena, is due to **Ørsted and André-Marie Ampère in
 1819–1820**.
 
@@ -41,7 +41,7 @@ became standard.
 **The right-hand grip rule.** Point your right thumb along the current.
 Your curled fingers show the direction of the magnetic field.
 
-And a second rule, which is Ampère's:
+A second rule, which is Ampère's:
 
 **Two wires carrying current in the same direction attract each other.
 Wires carrying current in opposite directions repel.**
@@ -58,12 +58,12 @@ produce the turning.
 
 ## The second: Faraday, 1831
 
-And then Michael Faraday did the reverse experiment.
+Then Michael Faraday did the reverse experiment.
 
 **Faraday's discovery was electromagnetic induction**: a changing magnetic
 field produces an induced current in a circuit.
 
-And this is the more powerful of the two ideas, because **Faraday's law
+This is the more powerful of the two ideas, because **Faraday's law
 lets you generate electricity from motion**, and that is every generator
 ever built.
 
@@ -80,13 +80,13 @@ counter-intuitive idea, and it is the whole of induction.
 
 ## The two together
 
-So now you have the two halves.
+Now you have the two halves.
 
 **A current makes a magnetic field** (Ørsted, Ampère).
 
 **A changing magnetic field makes a current** (Faraday).
 
-And that is not a coincidence — it is one idea seen from two sides. The
+That is not a coincidence — it is one idea seen from two sides. The
 magnetic field is produced by moving charge, and a changing magnetic
 field is itself produced by moving charge. The two are aspects of the
 same thing.
@@ -96,7 +96,7 @@ electric charge via electromagnetic fields.** It is one of the four
 fundamental forces, and it is the **second strongest** of them, with
 unlimited range.
 
-And it is the **dominant force in the interactions of atoms and
+It is the **dominant force in the interactions of atoms and
 molecules.** The electrostatic attraction between atomic nuclei and their
 electrons holds atoms together. Electric forces allow different atoms to
 combine into molecules.
@@ -106,7 +106,7 @@ no materials, and no you.**
 
 ## The generator
 
-And now the practical payoff, which is a machine you already know.
+Now the practical payoff, which is a machine you already know.
 
 A coil turns in a magnetic field. The magnetic flux through the coil
 changes as it turns, and by Faraday's law that changing flux induces a
@@ -119,22 +119,22 @@ That is a generator, and it is the mirror image of a motor. In a motor,
 current in a magnetic field produces a turning force. In a generator, a
 turning force produces current.
 
-And that is the second great symmetry in electricity: **every motor has a
+That is the second great symmetry in electricity: **every motor has a
 generator inside it, and every generator has a motor inside it.**
 
 ## The law behind the generator
 
-And Faraday's discovery has an equation:
+Faraday's discovery has an equation:
 
 $$
 \mathcal{E} = -N\frac{\Delta\Phi}{\Delta t}
 $$
 
-And the flux through one turn is the field times the area it encloses,
-$\Phi = BA$, when the field is square-on to the coil. And the minus sign
+The flux through one turn is the field times the area it encloses,
+$\Phi = BA$, when the field is square-on to the coil. The minus sign
 is Lenz's law.
 
-And a coil of 200 turns, each of area 0.0100 m², sits in a field of
+A coil of 200 turns, each of area 0.0100 m², sits in a field of
 0.500 T.
 
 *Step one, find the question:* the voltage induced in the coil, in volts.
@@ -154,37 +154,37 @@ $\mathcal{E} = 200 \times 5.00 \times 10^{-3} / 0.050 = 20$ V.
 
 ## What the minus sign is doing
 
-And that minus sign is the part people skip, and it is the whole of
-Lenz's law. And the induced current flows in whichever direction opposes
+That minus sign is the part people skip, and it is the whole of
+Lenz's law. The induced current flows in whichever direction opposes
 the change in flux that produced it, so pushing a magnet into a coil
 makes the coil push back.
 
-And that is why a generator resists the hand that turns it. And the
+That is why a generator resists the hand that turns it. The
 mechanical work you put in at the crank is what the electrical energy
 comes out as.
 
 ## What the equation cannot tell you
 
-And the equation gives a voltage and nothing else. And the current
+The equation gives a voltage and nothing else. The current
 depends on the resistance of the circuit, so the same 20 V drives a
 large current through a thick wire and a small one through a thin one.
 
-And it says nothing about which way the current points in a drawing,
-because that needs the right-hand rule. And a coil turned in a field
+It says nothing about which way the current points in a drawing,
+because that needs the right-hand rule. A coil turned in a field
 gives an alternating voltage, and the equation gives its size while the
 rule gives its direction.
 
 ## Your turn
 
-**What did Ørsted discover in 1819?** That a current flowing in a wire deflects a compass needle. And the discovery was an accident, and it opened the whole subject of electromagnetism.
+**What did Ørsted discover in 1819?** That a current flowing in a wire deflects a compass needle. The discovery was an accident, and it opened the whole subject of electromagnetism.
 
-**What is the right-hand grip rule?** Point your right thumb along the current, and your fingers curl in the direction of the magnetic field around the wire. And it is the way to get the direction right without guessing.
+**What is the right-hand grip rule?** Point your right thumb along the current, and your fingers curl in the direction of the magnetic field around the wire. It is the way to get the direction right without guessing.
 
-**What did Faraday do in 1831?** The reverse experiment. And a changing magnetic field induces a current in a circuit, so that the field makes the current rather than the other way round.
+**What did Faraday do in 1831?** The reverse experiment. A changing magnetic field induces a current in a circuit, so that the field makes the current rather than the other way round.
 
-**What do the two together give you?** Electromagnetism. And a current makes a magnetic field, and a changing magnetic field makes a current, and that pair of facts is the whole of the subject.
+**What do the two together give you?** Electromagnetism. A current makes a magnetic field, and a changing magnetic field makes a current, and that pair of facts is the whole of the subject.
 
-**What is the practical payoff of the pair?** The generator. And turning a coil in a magnetic field makes electricity, and that is how nearly every watt in the world is made.
+**What is the practical payoff of the pair?** The generator. Turning a coil in a magnetic field makes electricity, and that is how nearly every watt in the world is made.
 
 ## What to take away
 

@@ -27,7 +27,7 @@ The zoonoses are not a marginal category. The great majority of new or emerging 
 
 Here is the part that makes this more than a slogan. Humans and other animals are built from broadly the same biochemistry: they get the same zoonotic diseases, and they can be treated with the same drugs, or with drugs that are structurally related to one another.
 
-So if you treat a zoonotic infection in an animal with the same antibiotic you would use in a person, you are not only treating the animal. You are putting pressure on the microbe, and the pressure selects for resistance. And resistance does not stay in the animal either: it moves between species of bacterium, and it moves into hospitals through the food chain. The choice of whether to treat, and with what, is a decision about the resistance that will turn up in a human being later.
+If you treat a zoonotic infection in an animal with the same antibiotic you would use in a person, you are not only treating the animal. You are putting pressure on the microbe, and the pressure selects for resistance. Resistance does not stay in the animal either: it moves between species of bacterium, and it moves into hospitals through the food chain. The choice of whether to treat, and with what, is a decision about the resistance that will turn up in a human being later.
 
 ## How the idea was named
 
@@ -43,7 +43,7 @@ The Quadripartite's own words are the best summary available:
 
 > One Health is an integrated, unifying approach that aims to sustainably balance and optimize the health of humans, animals, plants and ecosystems. It recognizes the health of humans, domestic and wild animals, plants and the wider environment (including ecosystems) are closely linked and interdependent.
 
-Every clause is doing work. "Unifying" says the sectors are not separate. "Balance and optimize" says this is not only about disease. "Plants and ecosystems" puts the whole living world in. And "mobilizes multiple sectors and disciplines" is the operational part: the veterinarian, the physician and the hydrologist have to be in the same conversation.
+Every clause is doing work. "Unifying" says the sectors are not separate. "Balance and optimize" says this is not only about disease. "Plants and ecosystems" puts the whole living world in. "Mobilizes multiple sectors and disciplines" is the operational part: the veterinarian, the physician and the hydrologist have to be in the same conversation.
 
 ## A worked example: antimicrobial resistance
 
@@ -51,9 +51,9 @@ Take the most concrete case, because the arithmetic is instructive.
 
 Suppose a farm treats a batch of animals with an antibiotic at a dose that kills most of the bacteria but leaves a few survivors. Those survivors carry resistance genes, and in a mixed population the resistant ones are the ones left to breed. The same antibiotic is used in hospitals. The resistant bacterium, if it reaches a person, meets a drug that no longer works.
 
-Now put a number to it. If 70 percent of the antibiotics used worldwide go into animals rather than people, then most of the selection pressure on resistance is applied outside human medicine. And resistance genes are transferable between bacteria, sometimes across species, on plasmids — small rings of DNA that can be picked up and passed on.
+Now put a number to it. If 70 percent of the antibiotics used worldwide go into animals rather than people, then most of the selection pressure on resistance is applied outside human medicine. Resistance genes are transferable between bacteria, sometimes across species, on plasmids — small rings of DNA that can be picked up and passed on.
 
-So the same molecule of antibiotic, used once in a shed, can produce a bacterium that will not be treatable in a ward. And the argument for waiting for a better drug stops working, because the patient is waiting for a drug that still exists, not for a better one.
+The same molecule of antibiotic, used once in a shed, can produce a bacterium that will not be treatable in a ward. The argument for waiting for a better drug stops working, because the patient is waiting for a drug that still exists, not for a better one.
 
 ## What it changes in practice
 
@@ -64,24 +64,24 @@ The point of a framework is that it changes what somebody does on a Thursday mor
 - A food chain is traced, because the bacteria in a hospital patient often came from food, and the antibiotic that selected for them came from somewhere else.
 - Environmental policy counts as health policy, because the wetland you drained and the antibiotic you put in the river are both upstream of somebody's illness.
 
-And it is not a claim that humans are animals, or that all species have equal moral worth, and it is not a license to treat every species identically. What it is, is a claim about causation: the health of a person, an animal and a place are produced by the same systems, and when you intervene in one of them you are intervening in all of them.
+It is not a claim that humans are animals, or that all species have equal moral worth, and it is not a license to treat every species identically. What it is, is a claim about causation: the health of a person, an animal and a place are produced by the same systems, and when you intervene in one of them you are intervening in all of them.
 
 ## Your turn
 
-**What is a zoonosis, and why does the direction of transmission matter?** A disease that passes from animals to people. And the direction tells you where to look for the source and who needs protection first.
+**What is a zoonosis, and why does the direction of transmission matter?** A disease that passes from animals to people. The direction tells you where to look for the source and who needs protection first.
 
 **Why does treating an animal with an antibiotic affect human medicine?** Because the same drug selects for the same resistance, and resistance genes move between bacteria and between species, so the resistant strain can arrive in a hospital through the food chain.
 
-**Which four organizations make up the Quadripartite, and when did that happen?** The Food and Agriculture Organization, the World Health Organization, the World Organisation for Animal Health and the United Nations Environment Programme. And the change was marked by a memorandum of understanding in March 2022.
+**Which four organizations make up the Quadripartite, and when did that happen?** The Food and Agriculture Organization, the World Health Organization, the World Organisation for Animal Health and the United Nations Environment Programme. The change was marked by a memorandum of understanding in March 2022.
 
 **Where do the Twelve Manhattan Principles come from?** From the 2004 "One World, One Health" conference that the Wildlife Conservation Society held at Rockefeller University in New York.
 
-**Name two things that One Health explicitly does not claim.** That humans and animals are the same, and that every species has equal moral worth. And it is also not a license to treat every species identically, since the physiology of a chicken and a human is similar but not identical.
+**Name two things that One Health explicitly does not claim.** That humans and animals are the same, and that every species has equal moral worth. It is also not a license to treat every species identically, since the physiology of a chicken and a human is similar but not identical.
 
 ## What to take away
 
 One Health is the observation that the health of people, animals and environments is produced by shared systems, and that dividing health into separate departments divides a single causal chain into pieces that can each be managed in isolation and each fail.
 
-The zoonoses make it concrete: most new and most persistent infectious diseases in people cross from animals, and the same drugs that treat the animal create the pressure that makes the microbe resistant in a ward. And the Quadripartite built their joint plan of action for 2022 to 2026 on exactly this reasoning.
+The zoonoses make it concrete: most new and most persistent infectious diseases in people cross from animals, and the same drugs that treat the animal create the pressure that makes the microbe resistant in a ward. The Quadripartite built their joint plan of action for 2022 to 2026 on exactly this reasoning.
 
-And the discipline it asks for is a change in behavior rather than a new fact: investigate the animal reservoir alongside the human patients, talk to the other profession, trace the food chain, and count the drained wetland as part of the health system.
+The discipline it asks for is a change in behavior rather than a new fact: investigate the animal reservoir alongside the human patients, talk to the other profession, trace the food chain, and count the drained wetland as part of the health system.

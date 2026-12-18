@@ -29,42 +29,42 @@ Bodies", the theory is presented as being based on just two postulates:**
 reference (that is, frames of reference with no acceleration). This is
 known as the principle of relativity.**
 
-**And the speed of light in vacuum is the same for all observers,
+**The speed of light in vacuum is the same for all observers,
 regardless of the motion of light source or observer. This is known as
 the principle of light constancy, or the principle of light speed
 invariance.**
 
-**And the first postulate was first formulated by Galileo Galilei, and
+**The first postulate was first formulated by Galileo Galilei, and
 it is the easy one.** **An observer on a train sees natural phenomena on
 that train that look the same whether the train is moving or not.** No
 experiment inside a closed railway carriage can reveal the speed of the
 carriage.
 
-**And the second is the strange one, and it is the one that broke
+**The second is the strange one, and it is the one that broke
 classical physics.** **The speed of light in vacuum is the same for all
 observers, regardless of the motion of light source or observer.** And
 anybody taught physics before Einstein assumed this was false: if you
 chase a light beam in a moving train, the beam should slow down.
 
-**And that is the whole of the problem.** The two postulates are simple
+**That is the whole of the problem.** The two postulates are simple
 to state, and together they replace every intuitive idea you have about
 space, time and speed.
 
 ## The aether and the problem
 
-**And the reason this was so contested is that the physics of the day
+**The reason this was so contested is that the physics of the day
 required a medium.** In the second half of the 17th century, and well
 into the 19th, a luminiferous aether, a supposed medium permeating
 space thought to be the carrier of light waves, was the standard
 picture. **If light is a wave, it needs something to wave in**, and the
 something was supposed to be aether.
 
-**And the second postulate says the speed of light in vacuum is the
+**The second postulate says the speed of light in vacuum is the
 same for all observers.** A medium would have made that false: a wave in
 aether would move faster for a swimmer than for a bystander, and the
 medium would define a preferred frame.
 
-**And Einstein took the second postulate seriously in a way his
+**Einstein took the second postulate seriously in a way his
 contemporaries did not. He took it as the definition of the measurement
 of space and time, and let everything else follow.**
 
@@ -74,7 +74,7 @@ of space and time, and let everything else follow.**
 out by Hippolyte Fizeau in 1851 to measure the relative speeds of light
 in moving water.** Light going with the flow was measured as faster
 than light going against it, so the water was dragging the aether
-somehow. **But the amount of dragging was far lower than expected: only
+somehow. **The amount of dragging was far lower than expected: only
 a fraction of the water speed.** **And when he repeated the experiment
 with air in place of water he observed no effect at all.** **The
 experiment was inconsonent with the mainstream physics of the time and
@@ -124,10 +124,10 @@ predict nothing.** Michelson and Morley expected to measure an aether
 wind. They measured no aether wind. **That is a successful measurement
 of a quantity that turned out to be zero.**
 
-**And the same thing happened to the theory of light itself.** The
+**The same thing happened to the theory of light itself.** The
 corpuscular theory could explain reflection and refraction. It could not
 explain the interference fringes Young produced, and it could not explain
-diffraction. **And the wave theory could explain both.** Light is a
+diffraction. **The wave theory could explain both.** Light is a
 wave; that is not a guess, it is what the null results and the fringe
 patterns add up to.
 

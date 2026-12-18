@@ -11,7 +11,7 @@ duration: null
 cover: "A gas is not a substance. It is a model of a substance: billions of particles, moving, bouncing, and behaving in a way you can write down exactly."
 ---
 You cannot see the particles in a gas. You cannot see them in a liquid
-either. But you can predict, to a few decimal places, how a gas will
+either. You can predict, to a few decimal places, how a gas will
 behave — and that prediction starts with a picture of a room full of
 billiard balls.
 
@@ -27,13 +27,13 @@ composed of numerous particles, too small to be seen with a microscope, in
 constant, random motion. These particles are now known to be the atoms
 or molecules of the gas.**
 
-**And it uses their collisions with each other and with the walls of
+**It uses their collisions with each other and with the walls of
 their container to explain the relationship between the macroscopic
 properties of gases, such as volume, pressure, and temperature, as well as
 transport properties such as viscosity, thermal conductivity and mass
 diffusivity.**
 
-**And notice what has just been said. Pressure is explained by
+**Notice what has just been said. Pressure is explained by
 collisions with the walls. Temperature is explained by the speed of the
 particles. Volume is the space the particles are in.** Every macroscopic
 quantity gets a microscopic explanation.
@@ -45,27 +45,27 @@ collisions as perfectly elastic and as the only interaction between the
 particles, which are additionally assumed to be much smaller than their
 average distance apart.**
 
-**And those are three assumptions, and each one is a simplification that
+**Those are three assumptions, and each one is a simplification that
 you should be able to name:**
 
 - **The particles are points.** They occupy a negligible fraction of the container's volume.
 - **There are no forces between them**, except when they collide.
 - **The collisions are perfectly elastic.** No kinetic energy is lost in a collision.
 
-**And "perfectly elastic" is worth pausing on.** It means that when two
+**"Perfectly elastic" is worth pausing on.** It means that when two
 particles collide and bounce, the total kinetic energy before the
 collision is exactly the total kinetic energy after. **Nothing is
 converted into heat, sound or internal energy in the collision. All the
 energy stays as kinetic energy.**
 
-**And that is why an ideal gas does not cool down by itself.** Real
+**That is why an ideal gas does not cool down by itself.** Real
 collisions in a real gas are not perfectly elastic, and the energy that
 is lost in the inelastic ones is what makes a real gas cool when it
 expands.
 
 ## Where pressure comes from
 
-**And here is the first payoff, and it is a good one because the
+**Here is the first payoff, and it is a good one because the
 explanation is so clean.**
 
 **Picture a single particle hitting a wall.** It arrives with momentum
@@ -83,38 +83,37 @@ P = \frac{1}{3}\frac{N}{V} m \overline{u^2}
 $$
 
 
-**And read that carefully, because every part of it means something:**
+**Read that carefully, because every part of it means something:**
 
 - **More particles** ($N$ up) means more collisions: higher pressure.
 - **More volume** for the same particles ($V$ up) means the same collisions spread over more wall: lower pressure.
 - **Greater mean square speed** means each collision transfers more momentum: higher pressure.
 
-**And the mean square speed is what temperature is.** So:
-
+**The mean square speed is what temperature is.**
 
 $$
 P = \frac{1}{3}\frac{N}{V} m \overline{u^2}
 $$
 
 
-**And this is the whole bridge between the microscopic and the
+**This is the whole bridge between the microscopic and the
 macroscopic in one line.**
 
 ## Temperature
 
-**And this is where the model does something slightly startling, because
+**This is where the model does something slightly startling, because
 it defines temperature rather than describing it.**
 
 **In the kinetic model, temperature is proportional to the average
 kinetic energy of the particles.** Not to their average speed — to their
 average kinetic energy, which goes as the square of the speed.
 
-**And that has a consequence worth checking: heavier particles at the
+**That has a consequence worth checking: heavier particles at the
 same temperature move more slowly.** A helium atom at room temperature
 moves about four times faster than a nitrogen molecule, because it has
 one quarter of the mass and the same kinetic energy.
 
-**And it also explains the strange behavior of liquid nitrogen and
+**It also explains the strange behavior of liquid nitrogen and
 liquid helium when they are poured.** A flask of liquid nitrogen boils
 off in minutes, because the nitrogen molecules are moving fast enough to
 escape into the room, and they carry away a lot of heat with them. **The
@@ -124,7 +123,7 @@ heat away per molecule.**
 
 ## The ideal gas law
 
-**And from the model, the ideal gas law falls out.**
+**From the model, the ideal gas law falls out.**
 
 
 $$
@@ -135,13 +134,13 @@ $$
 **where $n$ is the number of moles, $R$ is the gas constant, and $T$ is
 the absolute temperature in kelvin.**
 
-**And here is the thing that makes the law a law rather than a
+**Here is the thing that makes the law a law rather than a
 coincidence: $R$ comes out of the model.** The microphysics gives
 $P = \frac{1}{3}\frac{N}{V}m\overline{u^2}$, the equipartition theorem
 gives $\frac{1}{2}m\overline{u^2} = \frac{3}{2}kT$, and multiplying
 them out gives $PV = NkT$ — and with $n = N/N_A$, the familiar form.
 
-**And the gas laws were found empirically first, long before anyone
+**The gas laws were found empirically first, long before anyone
 had the model.** **The physical laws describing the behavior of gases
 under fixed pressure, volume, amount of gas, and absolute temperature
 conditions are called gas laws. The basic gas laws were discovered by
@@ -151,7 +150,7 @@ obtained which would hold to approximation for all gases. The
 combination of several empirical gas laws led to the development of the
 ideal gas law.**
 
-**And that history is worth a paragraph, because the empirical laws came
+**That history is worth a paragraph, because the empirical laws came
 first and the explanation came later.**
 
 **In 1643, the Italian physicist and mathematician, Evangelista
@@ -161,7 +160,7 @@ that a column of mercury in an inverted tube can be supported by the
 pressure of air outside of the tube, with the creation of a small section
 of vacuum above the mercury.**
 
-**And that experiment essentially paved the way towards the invention of
+**That experiment essentially paved the way towards the invention of
 the barometer, as well as drawing the attention of Robert Boyle, then a
 "skeptical" scientist working in England. Boyle was inspired by
 Torricelli's experiment to investigate how the elasticity of air responds
@@ -169,16 +168,16 @@ to varying pressure, and he did this through a series of experiments with
 a setup reminiscent of that used by Torricelli. Boyle published his
 results in 1662.**
 
-**And then: later on, in 1676, the French physicist Edme Mariotte,
+**Then: later on, in 1676, the French physicist Edme Mariotte,
 independently arrived at the same conclusions of Boyle, while also noting
 some dependency of air volume on temperature. However it took another
 century and a half for the development of thermometry and recognition of
 the absolute zero temperature scale, which eventually allowed the
 discovery of temperature-dependent gas laws.**
 
-**So the order was: pressure exists (Torricelli, 1643). Pressure and
+**The order was: pressure exists (Torricelli, 1643). Pressure and
 volume trade off (Boyle, 1662). Volume depends on temperature (Mariotte,
-1676). And the absolute zero scale that makes the temperature law work
+1676). The absolute zero scale that makes the temperature law work
 took another hundred and fifty years.**
 
 ## Your turn

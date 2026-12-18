@@ -13,7 +13,7 @@ cover: "The quantities physics measures, what each one means, and the units that
 ---
 Here is a completely true fact about a pencil. The pencil is 15.
 
-Fifteen. And that is the whole sentence, which is obviously wrong.
+Fifteen. That is the whole sentence, which is obviously wrong.
 Fifteen what? Fifteen centimeters? Fifteen millimeters? Fifteen of
 something nobody has measured yet?
 
@@ -37,7 +37,7 @@ Always. A number on its own is just a number. Pair it with a unit and it
 becomes a measurement — fifteen centimeters, two kilograms, nine point
 eight seconds.
 
-So the answer to a physics question always has two halves. If one of
+The answer to a physics question always has two halves. If one of
 them is missing, you have not finished answering. You have got halfway.
 
 Some quantities need a little more than a number and a unit. **Speed**
@@ -65,7 +65,7 @@ The other four you will meet as the course goes on: the kelvin for
 temperature, the ampere for electric current, the mole for amount of
 stuff, and the candela, which measures how bright a light is.
 
-But why do we all have to use the same ones? Because a doctor, a market
+Why do we all have to use the same ones? Because a doctor, a market
 trader and a scientist all need to mean the same thing when they say
 one. If each of us invented our own units, we could never check each
 other's work.
@@ -99,7 +99,7 @@ Before you trust a number, look at it. Here are five objects. Rank them
 from lightest to heaviest. You have got ten seconds.
 
 > A paperclip, about half a gram. A cat, about four kilos. A car, about
-> a thousand. A blue whale, up to two hundred thousand. And an oil
+> a thousand. A blue whale, up to two hundred thousand. An oil
 > tanker, up to a hundred million kilos.
 
 The whale is heavier than the car. The tanker beats the whale.
@@ -120,36 +120,36 @@ meters wide. Let's take the middle of both: 105 by 68.
 $105 \times 68 = 7{,}140 \text{ m}^2$.
 
 Now compare. Four and a half million divided by seven thousand one
-hundred and forty is about six hundred and thirty. So the number is six
+hundred and forty is about six hundred and thirty. The number is six
 hundred and thirty times too big.
 
-And here is another way to see it. If four and a half million square
+Here is another way to see it. If four and a half million square
 meters were a perfect square, each side would be about two thousand one
 hundred meters — over two kilometers. That is around twenty football
 pitches laid end to end.
 
-So no. That is not a football pitch. That is a park. And catching that
+No. That is not a football pitch. That is a park. Catching that
 took about five seconds, because you already know what a football pitch
 looks like. Your brain is a measuring instrument. Physics just teaches it
 to read carefully.
 
 ## Your turn
 
-**Why is "the pencil is 15" not a real fact about a pencil?** Because a number on its own says nothing at all. And the second version, the pencil is 15 centimeters long, is a real fact, and the number did not change. And what changed is that we said what kind of fifteen we meant.
+**Why is "the pencil is 15" not a real fact about a pencil?** Because a number on its own says nothing at all. The second version, the pencil is 15 centimeters long, is a real fact, and the number did not change. What changed is that we said what kind of fifteen we meant.
 
-**What makes something a physical quantity?** Any property of something that you can measure: length, mass, time, temperature, how fast it is moving, how much charge it is carrying. And a physical quantity always has a value that is a number and a unit together.
+**What makes something a physical quantity?** Any property of something that you can measure: length, mass, time, temperature, how fast it is moving, how much charge it is carrying. A physical quantity always has a value that is a number and a unit together.
 
-**How many base units are there, and why so few?** Seven. And they are few because physicists chose them so that every other quantity can be built out of them, rather than making you learn a hundred separate units and the conversions between them.
+**How many base units are there, and why so few?** Seven. They are few because physicists chose them so that every other quantity can be built out of them, rather than making you learn a hundred separate units and the conversions between them.
 
-**How do you check a number before you trust it?** Look at it. And check the magnitude against what you already know of the thing, and check the units, and check the order of magnitude. And a number whose magnitude is wildly out of line with what you know is telling you something went wrong, even if the arithmetic is perfect.
+**How do you check a number before you trust it?** Look at it. Check the magnitude against what you already know of the thing, and check the units, and check the order of magnitude. A number whose magnitude is wildly out of line with what you know is telling you something went wrong, even if the arithmetic is perfect.
 
-**Why does a quantity need a unit rather than a bare number?** Because the number only means something together with what it is measuring. And 15 what? 15 centimeters is a length you could put a ruler against, and 15 of something nobody has measured yet is not a fact at all.
+**Why does a quantity need a unit rather than a bare number?** Because the number only means something together with what it is measuring. 15 what? 15 centimeters is a length you could put a ruler against, and 15 of something nobody has measured yet is not a fact at all.
 
 ## What to take away
 
 A physical quantity is a property of something you can measure. Its
 value is a number and a unit together, and the unit is never optional.
-And before you trust a number, check it against what you already know.
+Before you trust a number, check it against what you already know.
 
 Your units have to be the world's units. The meter, the kilogram, the
 second. The same ones in every laboratory on Earth, so that anyone can

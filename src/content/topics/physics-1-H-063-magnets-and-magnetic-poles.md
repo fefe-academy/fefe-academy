@@ -22,16 +22,16 @@ magnetic fields different from every other field in physics.
 **Magnetism is the class of physical attributes that occur through a
 magnetic field**, which allows objects to attract or repel each other.
 
-And here is the fact that ties the last unit to this one: **because both
+Here is the fact that ties the last unit to this one: **because both
 electric currents and magnetic moments of elementary particles give rise
 to a magnetic field, magnetism is one of two aspects of
 electromagnetism.**
 
-So there are two sources of a magnetic field: a current, and the magnetic
+There are two sources of a magnetic field: a current, and the magnetic
 moment of a particle. That is it. Everything magnetic in the universe —
 the Earth, a fridge magnet, a neutron star — comes from one of those two.
 
-And **all substances exhibit some type of magnetism.** Not just iron.
+**All substances exhibit some type of magnetism.** Not just iron.
 Every material responds to a magnetic field, in one of several ways.
 Most of the responses are far too weak to feel.
 
@@ -54,13 +54,13 @@ relationship with a magnetic field.
 
 The force of a magnet on paramagnetic, diamagnetic and antiferromagnetic
 materials is usually too weak to be felt and can be detected only by
-laboratory instruments. **So in everyday life these substances are often
+laboratory instruments. **In everyday life these substances are often
 described as non-magnetic** — which is why people say a fridge magnet
 sticks to the fridge and not to the wooden door.
 
 ## The poles, and the rule
 
-And here is the rule that makes magnetic fields different from every
+Here is the rule that makes magnetic fields different from every
 other field.
 
 **Magnetic field lines always form closed loops.** They never begin or
@@ -71,7 +71,7 @@ Every magnet has two poles: **north and south**.
 
 **Like poles repel. Unlike poles attract.**
 
-And the remarkable consequence, which is worth stating plainly:
+The remarkable consequence, which is worth stating plainly:
 
 **You cannot have a magnet with only one pole.** Cut a bar magnet in
 half and you get two magnets, each with a north and a south pole. Keep
@@ -79,28 +79,28 @@ cutting and you get more magnets, each with two poles. **The single-pole
 magnet cannot be made.**
 
 That is not true of electric charge. A single charge — a single electron
-— is perfectly possible. But a single magnetic pole has never been
+— is perfectly possible. A single magnetic pole has never been
 observed.
 
-And there is a deep reason. **Maxwell's equations say that a magnetic
+There is a deep reason. **Maxwell's equations say that a magnetic
 field with no sources — a genuine monopole — would require the equations
 to be rewritten.** Electricity has its charges; magnetism has none. Its
 field lines are loops.
 
 ## How quickly the pull falls away
 
-And the force between two poles follows an inverse-square law:
+The force between two poles follows an inverse-square law:
 
 $$
 F \propto \frac{1}{r^2}
 $$
 
-And $F$ is the force in newtons and $r$ is the distance between the poles,
+$F$ is the force in newtons and $r$ is the distance between the poles,
 so doubling the distance divides the force by four.
 
 ### Worked calculation
 
-And two bar magnets have their north poles 2.0 cm apart and repel with
+Two bar magnets have their north poles 2.0 cm apart and repel with
 0.40 N.
 
 *Step one, find the question:* the force when the poles are 4.0 cm apart.
@@ -116,14 +116,14 @@ a quarter, and 0.10 N is a quarter of 0.40 N.
 
 ## What the formula cannot tell you
 
-And the inverse square is written for two isolated poles, and there is no
-such thing as an isolated pole. And a real bar magnet has its south pole a
+The inverse square is written for two isolated poles, and there is no
+such thing as an isolated pole. A real bar magnet has its south pole a
 few centimeters behind its north pole, so the two poles partly cancel and
 the force falls off faster than the square.
 
 ## The history
 
-And the history of magnetism is the history of navigation.
+The history of magnetism is the history of navigation.
 
 **The discovery.** People noticed that lodestones — naturally magnetized
 pieces of magnetite — could attract iron. The word *magnet* comes from
@@ -151,26 +151,26 @@ the handle always pointing south.
 In 1269 **Peter Peregrinus de Maricourt** wrote the *Epistola de magnete*,
 the first surviving treatise on the properties of magnets.
 
-**And then the compass changed the world.** It is not an exaggeration to
+**Then the compass changed the world.** It is not an exaggeration to
 say that the magnetic compass made the Age of Exploration possible. A
 ship that could find north in the open ocean could sail where it had
 never been before, and come back.
 
 ## Your turn
 
-**What is magnetism, in the formal definition?** The class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other. And it is a field, and that is what makes it different from most forces you have met.
+**What is magnetism, in the formal definition?** The class of physical attributes that occur through a magnetic field, which allows objects to attract or repel each other. It is a field, and that is what makes it different from most forces you have met.
 
-**What is ferromagnetism, and which three metals behave this way?** The type responsible for most of the effects of magnetism encountered in everyday life. And a ferromagnet is strongly attracted to a magnet and can be magnetized permanently, and that is why iron and nickel and cobalt behave the way they do.
+**What is ferromagnetism, and which three metals behave this way?** The type responsible for most of the effects of magnetism encountered in everyday life. A ferromagnet is strongly attracted to a magnet and can be magnetized permanently, and that is why iron and nickel and cobalt behave the way they do.
 
-**What is the rule about the poles?** Like poles repel and unlike poles attract. And that is what makes a magnetic field different from every other field, because you can never have just one pole on its own.
+**What is the rule about the poles?** Like poles repel and unlike poles attract. That is what makes a magnetic field different from every other field, because you can never have just one pole on its own.
 
-**Why is the history of magnetism the history of navigation?** Because a compass is how you found your way across the ocean. And the magnetic compass was the first instrument that let somebody who could not see the stars still know where north was.
+**Why is the history of magnetism the history of navigation?** Because a compass is how you found your way across the ocean. The magnetic compass was the first instrument that let somebody who could not see the stars still know where north was.
 
-**What happens if you cut a bar magnet in half?** You get two smaller magnets, each with its own north and south pole. And you never end up with a magnet that is north at one end and nothing at the other, and that is exactly what makes a magnetic field different.
+**What happens if you cut a bar magnet in half?** You get two smaller magnets, each with its own north and south pole. You never end up with a magnet that is north at one end and nothing at the other, and that is exactly what makes a magnetic field different.
 
 ## What to take away
 
 Every material responds to a magnetic field, but only iron, cobalt and
 nickel respond strongly enough to feel. Like poles repel and unlike
-poles attract. And a magnetic field always forms closed loops, so a
+poles attract. A magnetic field always forms closed loops, so a
 single magnetic pole cannot exist — unlike a single electric charge.

@@ -25,26 +25,26 @@ designated elementary entity, such as molecules, atoms, ions, or ion
 pairs. It is an SI defining constant with the exact value
 $6.02214076 \times 10^{23}$ mol⁻¹.**
 
-**And that is an exact number now, which is a relatively recent thing.**
+**That is an exact number now, which is a relatively recent thing.**
 **The numerical value of this constant when expressed in terms of the
 mole is known as the Avogadro number, commonly denoted $N_0$.**
 
-**And it was not always exact. The Avogadro number is an exact number
+**It was not always exact. The Avogadro number is an exact number
 equal to the number of constituent particles in one mole of any substance
 (by definition of the mole), historically derived from the experimental
 determination of the number of atoms in 12 grams of carbon-12 (¹²C)
 before the 2019 revision of the SI, i.e. the gram-to-dalton ratio, g/Da.**
 
-**So before 2019, the mole was defined as the number of atoms in exactly
+**Before 2019, the mole was defined as the number of atoms in exactly
 12 grams of carbon-12, and $N_A$ had to be measured. After the 2019
 revision, the mole is defined by the exact value of $N_A$, and the
 kilogram is defined in terms of it. The number of atoms in 12 grams of
 carbon-12 is now a measured quantity rather than a definition.**
 
-**And both the constant and the number are named after the Italian
+**Both the constant and the number are named after the Italian
 physicist and chemist Amedeo Avogadro.**
 
-**And the constant is used as a proportionality factor to define the
+**The constant is used as a proportionality factor to define the
 amount of substance $n(X)$, in a sample of a substance X, in terms of the
 number of elementary entities $N(X)$ in that sample:**
 
@@ -54,13 +54,13 @@ n(X) = \frac{N(X)}{N_A}
 $$
 
 
-**And it also converts a single particle's mass into a molar mass.**
+**It also converts a single particle's mass into a molar mass.**
 **The Avogadro constant $N_A$ is also the factor that converts the
 average mass $m(X)$ of one particle of a substance to its molar mass
 $M(X)$. That is, $M(X) = m(X) \cdot N_A$.**
 
-**And that is the equation that makes a chemistry calculation work.** You
-cannot weigh an atom. But you can weigh a mole of atoms, and the ratio
+**That is the equation that makes a chemistry calculation work.** You
+cannot weigh an atom. You can weigh a mole of atoms, and the ratio
 between the two is $N_A$.
 
 ## Two conversions, worked
@@ -86,7 +86,7 @@ n = \frac{1.204 \times 10^{23}}{6.022 \times 10^{23}} = 0.200 \text{ mol}
 $$
 
 
-**And that is clean, because the numbers are chosen to cancel.** A
+**That is clean, because the numbers are chosen to cancel.** A
 chemist doing this with a real sample would measure the mass and use the
 molar mass.
 
@@ -109,13 +109,13 @@ N = n N_A = 0.100 \times 6.022 \times 10^{23} = 6.022 	imes 10^{22}
 $$
 
 
-**And that is the whole conversion, in two steps.** Mass to moles to
-count. And the reason it works is that $M$ and $N_A$ are related by that
+**That is the whole conversion, in two steps.** Mass to moles to
+count. The reason it works is that $M$ and $N_A$ are related by that
 one equation.
 
 ## The molar volume
 
-And the gas law turns Avogadro's hypothesis into a number. And one mole of
+The gas law turns Avogadro's hypothesis into a number. One mole of
 any gas, at a given temperature and pressure, fills the same volume, and
 that volume is
 
@@ -137,19 +137,19 @@ $$
 
 ## What the mole cannot tell you
 
-And the mole counts particles, and it says nothing else. And it cannot tell
+The mole counts particles, and it says nothing else. It cannot tell
 you the mass, because a mole of lead and a mole of water hold the same
-number of particles and weigh 207 grams and 18 grams. And it cannot tell you
+number of particles and weigh 207 grams and 18 grams. It cannot tell you
 the volume either, because a mole of gas at room temperature fills about 24
 liters while a mole of water fills 18 milliliters.
 
-And it cannot tell you how the particles are joined. And one mole of
+It cannot tell you how the particles are joined. One mole of
 hydrogen atoms and one mole of hydrogen molecules are different amounts of
 the same element, and only the formula tells you which one you have.
 
 ## The mole in the gas law
 
-**And the mole is not only a way of counting. It is what makes the ideal
+**The mole is not only a way of counting. It is what makes the ideal
 gas law work.**
 
 
@@ -161,7 +161,7 @@ $$
 **The $n$ in there is the number of moles, and $R$ is the gas constant,
 8.314 J mol⁻¹ K⁻¹.**
 
-**And here is a beautiful consequence that falls straight out of
+**Here is a beautiful consequence that falls straight out of
 Avogadro's insight: equal volumes of gases, at the same temperature and
 pressure, contain equal numbers of molecules.**
 
@@ -171,20 +171,20 @@ of carbon dioxide in the same volume, at the same temperature and
 pressure, they occupy the same space — even though a carbon dioxide
 molecule is bigger and heavier than an oxygen molecule.
 
-**And the reason is the kinetic model.** **The particles are much smaller
+**The reason is the kinetic model.** **The particles are much smaller
 than their average distance apart**, so the size of the particle
 essentially does not matter; only the number of them does.
 
 ## The scale
 
-**And one more thing, because the number deserves to be felt rather than
+**One more thing, because the number deserves to be felt rather than
 just read.**
 
 **One mole of water is 18 grams, and it is about 18 milliliters — a
-tablespoonful.** **And it contains 6.022 × 10²³ molecules. And if you
+tablespoonful.** **And it contains 6.022 × 10²³ molecules. If you
 counted them at, say, one per second, it would take about 1.9 × 10¹⁶ years.**
 
-**And the reason that number is worth sitting with: the molecules in a
+**The reason that number is worth sitting with: the molecules in a
 tablespoon of water are not a special substance. Every cubic centimeter of
 ordinary air around you contains about 2.5 × 10¹⁹ molecules.** The number is
 just what a mole is.

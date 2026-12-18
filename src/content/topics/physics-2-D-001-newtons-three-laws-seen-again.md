@@ -31,12 +31,12 @@ paraphrased as follows:**
 *Philosophiæ Naturalis Principia Mathematica* (Mathematical Principles of
 Natural Philosophy), originally published in 1687.**
 
-**And Newton used them to investigate and explain the motion of many
+**Newton used them to investigate and explain the motion of many
 physical objects and systems.**
 
 ## What they assume
 
-**And this is the part that matters at this level, because it is where the
+**This is the part that matters at this level, because it is where the
 laws are limited.**
 
 **Newton's laws are often stated in terms of point or particle masses,
@@ -45,30 +45,30 @@ approximation for real bodies when the motion of internal parts can be
 neglected, and when the separation between bodies is much larger than the
 size of each.**
 
-**And the example given is the Earth and the Sun. For instance, the Earth
+**The example given is the Earth and the Sun. For instance, the Earth
 and the Sun can both be approximated as pointlike when considering the
 orbit of the former around the latter, but the Earth is not pointlike
 when considering activities on its surface.**
 
-**So the laws quietly assume three things:** that the bodies are small
+**The laws quietly assume three things:** that the bodies are small
 compared with the distance between them, that the internal motion of the
 bodies does not matter, and — this is the deep one — that there is a
 special kind of reference frame in which the laws hold.
 
 **That last assumption is what "inertial reference frame" means, and it
 is why the first law is not circular.** The first law says an object
-stays at rest or in constant motion if no net force acts. **But "at rest"
+stays at rest or in constant motion if no net force acts. **"At rest"
 and "constant motion" only mean something relative to something. The law
 is claiming that there are frames in which the first law holds — and
 those frames are the inertial frames.**
 
-**And in modern times, limitations to Newton's laws have been discovered;
+**In modern times, limitations to Newton's laws have been discovered;
 new theories were consequently developed, such as quantum mechanics and
 relativity to address the physics of objects in more extreme cases.**
 
 ## Where they break
 
-**And the limits are not vague. They are three, and each has a scale.**
+**The limits are not vague. They are three, and each has a scale.**
 
 **First: speed.** Classical mechanics assumes that time passes the same
 for everyone and that mass does not change with speed. **Both are false,
@@ -84,25 +84,25 @@ will never see a tennis ball diffract.
 
 **Third: gravity.** Newton's law of gravitation works beautifully for
 almost everything you will calculate, and it is still the law used to
-plan a spacecraft to Mars. **But it is not the real story at the scale
+plan a spacecraft to Mars. **It is not the real story at the scale
 of the universe, where general relativity is.**
 
 ## Why they are still worth learning
 
-**And the honest answer is: because they are almost always the right
+**The honest answer is: because they are almost always the right
 answer.**
 
 **For a rolling ball, a car, a swing, a bridge, a satellite, a
 satellite's orbit, a falling apple and a flicked hockey puck, Newton's
 laws are exactly what you want.**
 
-**And because there is something else in them. The three laws are a
+**Because there is something else in them. The three laws are a
 compressed statement of a much deeper idea: that the laws of physics do
 not depend on where you are or how fast you are moving.** **That is the
 principle of relativity, and it is the reason the laws can be written
 down at all.**
 
-**And in the time since Newton, new insights, especially around the
+**In the time since Newton, new insights, especially around the
 concept of energy, built the field of classical mechanics on his
 foundations.** Energy turned out to be a better organizing idea than
 force, and much of modern physics is written in terms of what is
@@ -110,13 +110,13 @@ conserved rather than what is pushed.
 
 ## The second law, and the wavelength that breaks it
 
-And the second law is one line, and every calculation in this unit comes back to it:
+The second law is one line, and every calculation in this unit comes back to it:
 
 $$
 \vec{F}_{net} = m\vec{a}
 $$
 
-And the quantum limit has an equation of its own, and a body behaves like a wave when that wavelength is comparable with its size:
+The quantum limit has an equation of its own, and a body behaves like a wave when that wavelength is comparable with its size:
 
 $$
 \lambda = \frac{h}{mv}
@@ -124,7 +124,7 @@ $$
 
 ### Worked example
 
-And an electron and a tennis ball, at ordinary speeds.
+An electron and a tennis ball, at ordinary speeds.
 
 *Step one, find the question:* And the question is the de Broglie wavelength of each, against its size.
 
@@ -134,13 +134,13 @@ And an electron and a tennis ball, at ordinary speeds.
 
 *Step four, the arithmetic:* And the electron gives $7.3 \times 10^{-10}$ m, and the ball gives $3.8 \times 10^{-34}$ m.
 
-*Step five, the check:* And an atom is about $10^{-10}$ m across, so the electron's wavelength is a few atomic diameters. And the ball is 0.067 m across, $1.8 \times 10^{32}$ times its wavelength, so it never diffracts.
+*Step five, the check:* And an atom is about $10^{-10}$ m across, so the electron's wavelength is a few atomic diameters. The ball is 0.067 m across, $1.8 \times 10^{32}$ times its wavelength, so it never diffracts.
 
 ## What the laws leave out
 
-And the equations tell you how a body responds, and nothing about what the force is made of, so $ma$ is the same for a hand as for a magnet.
+The equations tell you how a body responds, and nothing about what the force is made of, so $ma$ is the same for a hand as for a magnet.
 
-And the third law is the one people misuse most, because its two forces act on different bodies and never cancel.
+The third law is the one people misuse most, because its two forces act on different bodies and never cancel.
 
 ## Your turn
 

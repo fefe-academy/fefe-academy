@@ -18,7 +18,7 @@ The first is about efficiency. The second is about volume.
 
 ## Atom economy
 
-**And atom economy is a way of asking the first question before the
+**Atom economy is a way of asking the first question before the
 experiment is done.** The definition is short.
 
 **Atom economy is the conversion efficiency of a chemical process in terms
@@ -32,19 +32,19 @@ $$
 $$
 
 
-**And the concept of atom economy and the idea of making it a primary
+**The concept of atom economy and the idea of making it a primary
 criterion for improvement in chemistry is part of the green chemistry
 movement.** Good atom economy means most of the atoms of the reactants are
 incorporated in the desired products and only small amounts of unwanted
 byproducts are formed, reducing the economic and environmental impact of
 waste disposal.
 
-**And the number to remember is that optimal atom economy is 100%.** And
+**The number to remember is that optimal atom economy is 100%.** And
 that is achievable, whenever the reaction is an addition: if every atom
 of the reactants ends up in the product, the atom economy is exactly 100%,
 because mass is conserved.
 
-**And atom economy is a different concern than chemical yield, because a
+**Atom economy is a different concern than chemical yield, because a
 high-yielding process can still result in substantial byproducts.** That
 distinction is the whole point of the metric: yield asks how much product
 you got out of the material you had, and atom economy asks how much of the
@@ -52,7 +52,7 @@ material could ever have been product.
 
 ## Worked calculation
 
-**And here is a reaction with a poor atom economy, and the numbers are
+**Here is a reaction with a poor atom economy, and the numbers are
 worth computing.** Making chloroform by chlorinating methane:
 
 
@@ -61,7 +61,7 @@ CH_4 + 3Cl_2 \rightarrow CHCl_3 + 3HCl
 $$
 
 
-**And the desired product is the chloroform.** The molar masses are
+**The desired product is the chloroform.** The molar masses are
 $CH_4 = 16.04$ g/mol, $Cl_2 = 70.90$ g/mol and
 $CHCl_3 = 119.38$ g/mol.
 
@@ -83,30 +83,30 @@ $$
 $$
 
 
-**And so less than 53% of the mass that went in can ever be chloroform, no
+**Less than 53% of the mass that went in can ever be chloroform, no
 matter how well the reaction runs.** The other 47% is hydrogen chloride,
-and it is waste that has to be neutralized and disposed of. **And a reaction
+and it is waste that has to be neutralized and disposed of. **A reaction
 with a 100% atom economy, like catalytic hydrogenation, has no such
 problem at all.**
 
-**And the examples where atom economy is poor are instructive.** The
+**The examples where atom economy is poor are instructive.** The
 Cannizzaro reaction sends about 50% of the reactant aldehyde into the
 other oxidation state of the target. The Wittig and Suzuki reactions use
-high-mass reagents that ultimately become waste. And the Gabriel synthesis
+high-mass reagents that ultimately become waste. The Gabriel synthesis
 produces a stoichiometric quantity of phthalic acid salts.
 
-**And atom economy can also be adjusted if a pendant group is recoverable,
+**Atom economy can also be adjusted if a pendant group is recoverable,
 for example Evans auxiliary groups.** However, if this can be avoided it is
 more desirable, as recovery processes will never be 100%.
 
 ## The molar volume
 
-**And now the second question.** The molar volume is the quotient of the
+**Now the second question.** The molar volume is the quotient of the
 volume occupied by a substance to the amount of substance, and for an ideal
 gas the answer is the same for every gas, and it depends only on the
 temperature and the pressure.
 
-**And the ideal gas equation can be rearranged to give an expression for
+**The ideal gas equation can be rearranged to give an expression for
 the molar volume of an ideal gas:**
 
 
@@ -115,28 +115,28 @@ V_m = \frac{V}{n} = \frac{RT}{P}
 $$
 
 
-**And this is the practical reason gas volumes are quotable.** If you know
+**This is the practical reason gas volumes are quotable.** If you know
 the temperature and the pressure, one mole of any ideal gas occupies the
-same volume. So a gas volume ratio is just a mole ratio, and you can read
+same volume. A gas volume ratio is just a mole ratio, and you can read
 it straight off the equation.
 
-**And the numbers are these.** The molar volume of an ideal gas at 100 kPa,
+**The numbers are these.** The molar volume of an ideal gas at 100 kPa,
 which is one bar, is 0.02271 m³/mol at 0 °C and 0.02479 m³/mol at 25 °C.
 At one atmosphere it is 0.02241 m³/mol at 0 °C and 0.02447 m³/mol at
 25 °C. In the units you will use, that is 22.71 dm³/mol and 24.79 dm³/mol
 at 100 kPa, and 22.41 dm³/mol and 24.47 dm³/mol at one atmosphere.
 
-**And the convention matters, because there are two of them.** Until 1982,
+**The convention matters, because there are two of them.** Until 1982,
 STP meant 273.15 K and exactly one standard atmosphere, 101,325 Pa. Since
 1982, STP means 273.15 K and exactly one bar, 100,000 Pa. IUPAC also
 defines SATP as 298.15 K and one atmosphere, and NIST uses 293.15 K and
-one atmosphere. **And good practice always incorporates the reference
+one atmosphere. **Good practice always incorporates the reference
 conditions, because STP means two different things in two different
 decades.**
 
 ## Worked calculation
 
-**And here is a gas calculation that uses everything at once.** 5.00 g of
+**Here is a gas calculation that uses everything at once.** 5.00 g of
 calcium carbonate is treated with excess hydrochloric acid:
 
 
@@ -172,24 +172,24 @@ V = 0.04996 \times 22.71 = 1.134\ \text{dm}^3
 $$
 
 
-**And so the answer is 1.13 dm³ of carbon dioxide, and the check is easy.**
+**The answer is 1.13 dm³ of carbon dioxide, and the check is easy.**
 Five grams of marble gives a bit under a mole of carbon dioxide, and a bit
 under a mole of any gas at standard conditions is a bit under 22.7 liters.
 About 1.1 liters is right.
 
-**And the ratio version is faster and just as exact.** One mole of
+**The ratio version is faster and just as exact.** One mole of
 carbon dioxide comes from one mole of calcium carbonate, and one mole of
 gas is one molar volume, so the gas and the reacting solid are in a one to
-one ratio. And that is the Gay-Lussac's law of combining volumes in
+one ratio. That is the Gay-Lussac's law of combining volumes in
 action: for hydrogen and oxygen, $2H_2 + O_2 \rightarrow 2H_2O$, two
 volumes of hydrogen react with one of oxygen to give two of steam.
 
-**And that is the Gay-Lussac's law of combining volumes in action:** for
+**That is the Gay-Lussac's law of combining volumes in action:** for
 hydrogen and oxygen, $2H_2 + O_2 \rightarrow 2H_2O$, two volumes of
 hydrogen react with one of oxygen to give two of steam, and that
 relationship held long before anyone could explain why.
 
-**And the ideal gas law is the general tool, and it works at any
+**The ideal gas law is the general tool, and it works at any
 temperature and pressure:**
 
 
@@ -207,7 +207,7 @@ V = \frac{(0.04996)(8.314)(273.15)}{100000} = 1.134 \times 10^{-3}\ \text{m}^3 =
 $$
 
 
-**And the same answer, by a completely different route.**
+**The same answer, by a completely different route.**
 
 ## Your turn
 

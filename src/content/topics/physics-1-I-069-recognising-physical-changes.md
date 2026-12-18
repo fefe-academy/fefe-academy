@@ -28,13 +28,13 @@ compounds, but cannot usually be used to separate compounds into chemical
 elements or simpler compounds.** That is the practical consequence, and
 it is worth holding on to.
 
-And the general rule: **in general a physical change is reversible using
+The general rule: **in general a physical change is reversible using
 physical means.** Salt dissolved in water can be recovered by letting the
 water evaporate.
 
 ## What counts as a physical change
 
-A physical change involves a change in **physical properties**. And here
+A physical change involves a change in **physical properties**. Here
 is the list of the ones you need to recognize:
 
 - melting
@@ -54,7 +54,7 @@ composition did not, it was a physical change.**
 
 ## The tests
 
-And here are five ways to spot one, which is what you need in an exam.
+Here are five ways to spot one, which is what you need in an exam.
 
 **Test one: is it reversible?** Most physical changes are. Freeze the
 water back and you have the same water.
@@ -78,8 +78,8 @@ classification.** And **although chemical changes may be recognized by an
 indication such as odour, color change, or production of a gas, every
 one of these indicators can result from physical change.**
 
-So a fizzy tablet is a chemical change (new substances, and the gas is
-carbon dioxide). But a sealed bottle of warm water that fizzes is just
+A fizzy tablet is a chemical change (new substances, and the gas is
+carbon dioxide). A sealed bottle of warm water that fizzes is just
 dissolved gas coming out of solution — a physical change.
 
 ## The specific cases
@@ -108,7 +108,7 @@ iron — it has just been rearranged internally.
 
 ## Why the distinction matters
 
-And here is the reason this is worth a whole lesson rather than a
+Here is the reason this is worth a whole lesson rather than a
 paragraph.
 
 **Separating mixtures.** Physical changes are how you do it. Filtration,
@@ -120,26 +120,26 @@ identity.
 back out of a compound by physical means. To break water into hydrogen
 and oxygen, you need an electrolysis, which is a chemical change.
 
-**And in industry and in life, the distinction decides whether a process
+**In industry and in life, the distinction decides whether a process
 can be reversed at all.**
 
 ## Putting a number on the change
 
-And the checklist above includes density, and density is the one property
+The checklist above includes density, and density is the one property
 on it you can put a number on.
 
 $$
 \rho = \frac{m}{V}
 $$
 
-And $\rho$ is the density in kilograms per cubic meter, and $m$ is the
-mass in kilograms. And $V$ is the volume in cubic meters. And in a
+$\rho$ is the density in kilograms per cubic meter, and $m$ is the
+mass in kilograms. $V$ is the volume in cubic meters. In a
 physical change the mass stays where it was and the volume moves, so the
 density moves with it.
 
 ### Worked calculation
 
-And a 1.00 kg block of ice sits in a glass and melts.
+A 1.00 kg block of ice sits in a glass and melts.
 
 *Step one, find the question:* the volume of the ice, the volume of the
 water it turns into, and how much more room the ice took up.
@@ -160,28 +160,28 @@ expands by about a tenth when it freezes.
 
 ## What the number cannot tell you
 
-And a change in density on its own does not tell you which kind of change
-it was. And rust is a third less dense than the iron it came from, and
+A change in density on its own does not tell you which kind of change
+it was. Rust is a third less dense than the iron it came from, and
 that is a chemical change, because iron oxide is a different substance
-from iron. And 1.00 kg of graphite takes up 441 cm³ while 1.00 kg of
+from iron. 1.00 kg of graphite takes up 441 cm³ while 1.00 kg of
 diamond takes up 284 cm³, and that is a physical difference, because both
 are pure carbon and only the arrangement has moved.
 
 ## Your turn
 
-**What is a physical change?** A change affecting the form of a chemical substance but not its chemical composition. And that single phrase is the whole test: the substance is still the same substance.
+**What is a physical change?** A change affecting the form of a chemical substance but not its chemical composition. That single phrase is the whole test: the substance is still the same substance.
 
-**What kinds of property change in a physical change?** Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. And what does not change is the identity of the substance and its chemical composition.
+**What kinds of property change in a physical change?** Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. What does not change is the identity of the substance and its chemical composition.
 
-**What is the simplest test for a physical change?** That the original substance can be recovered unchanged. And usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off.
+**What is the simplest test for a physical change?** That the original substance can be recovered unchanged. Usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off.
 
-**Which specific cases count as physical changes?** Melting, boiling, sublimation, and the reverses of all three. And dissolving a solid in a liquid is another one, and crushing a crystal is another.
+**Which specific cases count as physical changes?** Melting, boiling, sublimation, and the reverses of all three. Dissolving a solid in a liquid is another one, and crushing a crystal is another.
 
-**Why is the distinction worth a whole lesson?** Because a physical change leaves you with the same substance and a chemical change makes a new one. And you cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.
+**Why is the distinction worth a whole lesson?** Because a physical change leaves you with the same substance and a chemical change makes a new one. You cannot undo a chemical change by any simple physical means, and that difference is what a lot of industrial chemistry turns on.
 
 ## What to take away
 
 A physical change alters the form of a substance, not its chemical
 composition. Look for changes in shape, size, state, density, color or
-crystal structure with no new substance. And remember that every sign
+crystal structure with no new substance. Remember that every sign
 that usually means a chemical change can also come from a physical one.

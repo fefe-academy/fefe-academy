@@ -13,7 +13,7 @@ cover: "Strong bonds and weak bonds, and why the weak ones decide the shape of e
 A covalent bond in a diamond is one of the strongest bonds in chemistry.
 A hydrogen bond in a sheet of paper is one of the weakest.
 
-And yet the paper tears, the diamond does not, and both are made of atoms
+Yet the paper tears, the diamond does not, and both are made of atoms
 held together by the electromagnetic force.
 
 This lesson is about bond strength and direction.
@@ -27,12 +27,12 @@ crystals, and other structures.**
 charged ions, as in ionic bonds; the sharing of electrons, as in covalent
 bonds; or some combination of these effects.**
 
-And the mechanism, in one line: **since opposite electric charges attract,
+The mechanism, in one line: **since opposite electric charges attract,
 the negatively charged electrons surrounding the nucleus and the
 positively charged protons within a nucleus attract each other. Electrons
 shared between two nuclei will be attracted to both of them.**
 
-And then the detail that makes it work: **bonded nuclei maintain an
+Then the detail that makes it work: **bonded nuclei maintain an
 optimal distance (the bond distance) that balances attractive and
 repulsive effects.**
 
@@ -53,7 +53,7 @@ heating.
 
 **Weak bonds** are the ones that hold molecules together in groups.
 
-And here is the point that surprises people: **the weak bonds are what
+Here is the point that surprises people: **the weak bonds are what
 decide the properties of the everyday world.**
 
 ## The three weak bonds
@@ -67,7 +67,7 @@ electrons in a molecule are not still — they are spread out, and some
 moment the distribution is uneven. That temporary dipole attracts the
 temporary dipoles nearby.
 
-**And London dispersion forces get stronger as the molecules get
+**London dispersion forces get stronger as the molecules get
 bigger.** This is the key to a whole family of physical properties.
 
 **Hydrogen bonds.** The strongest of the three weak bonds, and special.
@@ -77,7 +77,7 @@ hydrogen then attracts the lone pair on a neighboring molecule.
 
 ## The consequences
 
-And now the payoff, which is a set of everyday facts that all fall out
+Now the payoff, which is a set of everyday facts that all fall out
 of this.
 
 **Water's boiling point is far higher than its molecular mass would
@@ -90,7 +90,7 @@ hold the molecules in an open hexagonal lattice, with the water molecules
 sitting further apart than in the liquid. That is the same open structure
 that stops lakes freezing solid all the way through.
 
-**And it is why DNA holds itself together.** The two strands of the
+**It is why DNA holds itself together.** The two strands of the
 double helix are joined by hydrogen bonds between complementary bases.
 **Every base pair has a different number of hydrogen bonds** — adenine
 and thymine have two, guanine and cytosine have three. That is what makes
@@ -98,19 +98,19 @@ the helix stable but able to unzip, so it can be copied.
 
 **Proteins fold into specific shapes.** The secondary structure of a
 protein — the alpha helix and the beta sheet — is held together by
-hydrogen bonds between the backbone. And the fold depends on which
+hydrogen bonds between the backbone. The fold depends on which
 bonds form.
 
 ## The bond length
 
-And then there is a consequence of the balance we opened with.
+Then there is a consequence of the balance we opened with.
 
 **Bonded nuclei maintain an optimal distance that balances attractive and
 repulsive effects.** Attraction pulls the nuclei together; repulsion
 between the two nuclei pushes them apart. The bond length is where those
 two balance.
 
-And that gives you a way to measure bonds:
+That gives you a way to measure bonds:
 
 **The bond enthalpy of a bond is the energy needed to break it.** And
 because the bond length and the bond enthalpy go together — a shorter
@@ -123,7 +123,7 @@ difference is a measure of how unevenly the electrons are shared.**
 
 ## The shape of what you build
 
-And there is a consequence of all this that sets up the next unit.
+There is a consequence of all this that sets up the next unit.
 
 **Bonded nuclei maintain an optimal distance, and the angles between the
 bonds are set by the way the electron pairs around the central atom
@@ -133,7 +133,7 @@ repel each other and spread out as far as they can.**
 with a full outer shell** — eight electrons for most, two for hydrogen
 and helium.
 
-**And VSEPR theory — Valence Shell Electron Pair Repulsion — takes that
+**VSEPR theory — Valence Shell Electron Pair Repulsion — takes that
 further.** Two pairs: linear. Three pairs: triangular. Four pairs:
 tetrahedral. Five pairs: trigonal bipyramidal. Six pairs: octahedral.
 
@@ -143,7 +143,7 @@ the shape of a DNA base decides which base pairs with it; the shape of
 a water molecule makes it polar, which makes it the solvent that life
 depends on.
 
-**And working out those shapes, with a method you can apply to any
+**Working out those shapes, with a method you can apply to any
 molecule, is the last lesson of the bonding unit.**
 
 ## Your turn
@@ -154,7 +154,7 @@ direction.
 
 **Why does water have a higher boiling point than ammonia?** Both
 have hydrogen, but oxygen is smaller and holds its electrons more
-tightly, so water's hydrogen bonds are stronger. And water has two of
+tightly, so water's hydrogen bonds are stronger. Water has two of
 them per molecule; ammonia has one.
 
 **Why does a diamond sink in water while graphite floats?** Diamond
@@ -168,11 +168,11 @@ can — into a triangle — and the molecule has the shape of two of the
 corners. That is why water is polar and bent rather than straight. The
 method for working it out is in the last lesson of the bonding unit.
 
-**Why does a double bond take more energy to break than a single one?** It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. So pulling all of them apart takes proportionally more energy.
+**Why does a double bond take more energy to break than a single one?** It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. Pulling all of them apart takes proportionally more energy.
 
 ## What to take away
 
 Strong bonds build molecules; weak bonds decide what the everyday world
 is like. Hydrogen bonding explains water's boiling point, ice floating,
-and the double helix. And the shape of a molecule comes from the way its
+and the double helix. The shape of a molecule comes from the way its
 electron pairs spread out to minimize repulsion.

@@ -17,7 +17,7 @@ That is worth an equation, and the equation has a name.
 
 ## The equation
 
-**And in chemistry and biochemistry, the pH of weakly acidic chemical
+**In chemistry and biochemistry, the pH of weakly acidic chemical
 solutions can be estimated using the Henderson–Hasselbalch equation:**
 
 
@@ -26,12 +26,12 @@ $$
 $$
 
 
-**And the equation relates the pH of a weak acid and weak base buffer
+**The equation relates the pH of a weak acid and weak base buffer
 solution to the numerical value of the acid dissociation constant, $K_a$,
 of the acid, and the ratio of the concentrations of the acid and of its
 conjugate base.**
 
-**And the history is worth a paragraph, because the equation was assembled
+**The history is worth a paragraph, because the equation was assembled
 from two pieces by three people.** In 1908, Henderson derived an equation
 to calculate the hydrogen ion concentration of a bicarbonate buffer
 solution. In 1909, Sørensen introduced the pH terminology, which allowed
@@ -40,7 +40,7 @@ resulting in the Henderson–Hasselbalch equation.
 
 ## Where it comes from
 
-**And the derivation is short, because it is just the equilibrium expression
+**The derivation is short, because it is just the equilibrium expression
 with logarithms taken.** Starting from:
 
 
@@ -49,7 +49,7 @@ K_a = \frac{[H^+][A^-]}{[HA]}
 $$
 
 
-**And solving for the hydrogen ion concentration:**
+**Solving for the hydrogen ion concentration:**
 
 
 $$
@@ -57,7 +57,7 @@ $$
 $$
 
 
-**And then taking the negative logarithm of both sides:**
+**Then taking the negative logarithm of both sides:**
 
 
 $$
@@ -65,7 +65,7 @@ $$
 $$
 
 
-**And that is the whole derivation. And the assumptions it rests on are
+**That is the whole derivation. The assumptions it rests on are
 worth knowing, because they tell you when you can use it.**
 
 **Assumption one: the acid is monobasic and the salt is completely
@@ -81,20 +81,20 @@ $pK_w$, the constant for self-ionization of water.
 **Assumption three: the ratio of activity coefficients is constant under
 the experimental conditions covered by the calculations.**
 
-**And the equation can also be applied to bases by specifying the
+**The equation can also be applied to bases by specifying the
 protonated form of the base as the acid.** For example, with an amine,
 $RNH_3^+ \rightleftharpoons RNH_2 + H^+$.
 
-**And it can be applied to a polybasic acid only if its consecutive pK
+**It can be applied to a polybasic acid only if its consecutive pK
 values differ by at least 3. Phosphoric acid is such an acid.**
 
 ## Worked calculation
 
-**And here is the standard buffer calculation.** You have 20.0 cm³ of
+**Here is the standard buffer calculation.** You have 20.0 cm³ of
 0.100 mol dm⁻³ acetic acid, with $pK_a = 4.76$, and you add 6.0 cm³ of
 0.100 mol dm⁻³ sodium hydroxide.
 
-**And the first thing to notice is that the base and the acid react
+**The first thing to notice is that the base and the acid react
 completely with each other before anything else happens:**
 
 
@@ -147,37 +147,37 @@ $$
 $$
 
 
-**And that is the answer. And the arithmetic is forgiving**, because you
+**That is the answer. The arithmetic is forgiving**, because you
 work in moles and never have to worry about the total volume.
 
 ## The special case that makes the equation valuable
 
-**And here is where the equation earns its keep, and it is the case where
+**Here is where the equation earns its keep, and it is the case where
 a buffer is disturbed.**
 
-**And the best demonstration is dilution.** Take the buffer you just made:
+**The best demonstration is dilution.** Take the buffer you just made:
 0.00140 mol of acetic acid and 0.00060 mol of acetate. Now dilute it with
 pure water to ten times its volume.
 
-**And the concentrations both drop by a factor of ten, and the ratio
+**The concentrations both drop by a factor of ten, and the ratio
 between them does not change at all.** So the pH does not change at all.
-And that is exactly the property that defines a buffer solution: **a
+That is exactly the property that defines a buffer solution: **a
 solution whose pH does not change significantly on dilution or if a small
 amount of strong acid or base is added to it at constant temperature.**
 
-**And the equation also makes the other special case obvious.** When
-$[A^-] = [HA]$, the logarithm is zero and the pH equals the pKa. **And
+**The equation also makes the other special case obvious.** When
+$[A^-] = [HA]$, the logarithm is zero and the pH equals the pKa. **
 that is the pH at the half-equivalence point of a titration, and it is the
 pH at which the buffer has its greatest capacity.**
 
 ## The other use: finding how much to add
 
-**And the equation is also useful for determining the volumes of the
+**The equation is also useful for determining the volumes of the
 reagents needed before preparing buffer solutions, which prevents
 unnecessary waste of chemical reagents that may need to be further
 neutralized by even more reagents before they are safe to expose.**
 
-**And here is that calculation.** You want 100 cm³ of a buffer at pH 5.00
+**Here is that calculation.** You want 100 cm³ of a buffer at pH 5.00
 from 0.100 mol dm⁻³ acetic acid and 0.100 mol dm⁻³ sodium acetate, with
 $pK_a = 4.76$.
 
@@ -191,7 +191,7 @@ $$
 
 **Step two, use the total.** The total concentration of acid plus acetate
 must be 0.100 mol dm⁻³, because both stock solutions are 0.100 mol dm⁻³
-and the final volume is 100 cm³ whatever the split. So if
+and the final volume is 100 cm³ whatever the split. If
 $[A^-] = 1.74[HA]$:
 
 
@@ -213,7 +213,7 @@ V(\text{acetate}) = 63.5\ \text{cm}^3
 $$
 
 
-**And that is a buffer at pH 5.00, made from 36.5 cm³ of acid and 63.5
+**That is a buffer at pH 5.00, made from 36.5 cm³ of acid and 63.5
 cm³ of acetate.**
 
 ## Your turn

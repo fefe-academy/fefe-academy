@@ -11,7 +11,7 @@ duration: null
 cover: "The upward force on a submerged body equals the weight of the water pushed aside. It is not magic; it is an imbalance of pressures."
 ---
 Every ship ever built floats because of a force that pushes up on it
-from below. And the reason that force is exactly predictable, and
+from below. The reason that force is exactly predictable, and
 exactly equal to the weight of the water pushed aside, was worked out
 more than two thousand years ago by a man who was, according to the
 story, taking a bath.
@@ -28,15 +28,15 @@ F_b = \rho_{fluid} \, V_{displaced} \, g
 $$
 
 
-And the equivalent statement, which is the one you actually measure in
+The equivalent statement, which is the one you actually measure in
 a laboratory, is that the body appears to lose exactly that much
-weight when it is submerged. And that is called the upthrust.
+weight when it is submerged. That is called the upthrust.
 
-And the consequence is immediate and useful. **The body floats if the
+The consequence is immediate and useful. **The body floats if the
 buoyant force is greater than its weight, sinks if it is less, and
 stays where it is, neutrally buoyant, if they are equal.**
 
-And that comparison is really a comparison of densities. And since the
+That comparison is really a comparison of densities. Since the
 weights both scale with $g$, the $g$ cancels:
 
 
@@ -47,10 +47,10 @@ $$
 
 ## Deriving the principle
 
-And the derivation is the part that makes this satisfying, because it
+The derivation is the part that makes this satisfying, because it
 does not need any new physics at all.
 
-**And the derivation starts with hydrostatics.** Take a submerged body
+**The derivation starts with hydrostatics.** Take a submerged body
 and imagine replacing it with a block of fluid of exactly the same
 shape and size, occupying exactly the same position.
 
@@ -59,26 +59,26 @@ Its own weight is balanced by the pressure forces from the fluid
 around it: the pressure pushes down on its top face, up on its bottom
 face, and in every other direction on its sides.
 
-And the upward push on the bottom face is bigger than the downward push
+The upward push on the bottom face is bigger than the downward push
 on the top face, because the bottom face is deeper and the pressure
-there is higher. And the excess is exactly what balances the weight of
+there is higher. The excess is exactly what balances the weight of
 the block.
 
-And now swap the fluid block for the real body. **The pressure forces
+Now swap the fluid block for the real body. **The pressure forces
 on the body are exactly the same, because they depend only on the
 shape and the depth.** And so the net upward force on the body must be
 exactly equal to the weight of the fluid block, which is the weight of
 the displaced fluid.
 
-**And that is the whole derivation.** The buoyant force is nothing
+**That is the whole derivation.** The buoyant force is nothing
 mysterious. It is the imbalance of the pressure forces that the
 surrounding fluid exerts, and that imbalance is precisely the weight of
 the fluid that was in the way.
 
 ## A worked example: the floating block
 
-And now some numbers. A wooden block of dimensions 0.20 m by 0.10 m
-by 0.05 m floats in water. And the density of the wood is 600 kg/m³ and
+Now some numbers. A wooden block of dimensions 0.20 m by 0.10 m
+by 0.05 m floats in water. The density of the wood is 600 kg/m³ and
 the density of water is 1000 kg/m³.
 
 **Step one, the volume of the block.**
@@ -113,7 +113,7 @@ F_b = \rho_{water} V g = 1000 \times 1.0 \times 10^{-3} \times 9.81 = 9.81 \text
 $$
 
 
-And since 9.81 N is greater than 5.9 N, the block floats. And the
+Since 9.81 N is greater than 5.9 N, the block floats. The
 fraction submerged is:
 
 
@@ -122,8 +122,8 @@ $$
 $$
 
 
-**And so 60% of the block is below the surface.** And of course that
-is just the density ratio, 600 over 1000. And that is the general
+**60% of the block is below the surface.** And of course that
+is just the density ratio, 600 over 1000. That is the general
 result for a floating object:
 
 
@@ -134,7 +134,7 @@ $$
 
 ## A second worked example: the ship
 
-And now something on a larger scale. A cargo ship of mass
+Now something on a larger scale. A cargo ship of mass
 $2.0 \times 10^7$ kg floats in seawater of density 1025 kg/m³.
 
 **Step one, the displaced volume.** The buoyant force must equal the
@@ -146,36 +146,36 @@ V = \frac{2.0 \times 10^7}{1025} = 19512 \text{ m}^3
 $$
 
 
-**And that is about 19,500 cubic meters of seawater pushed aside.** And
+**That is about 19,500 cubic meters of seawater pushed aside.** And
 it does not matter how the ship is shaped, or how deep it sits, or
 what the weather is doing. The ship displaces its own weight in
 seawater, and it floats.
 
-And that is why an enormous ship floats so easily. **And it is also
+That is why an enormous ship floats so easily. **It is also
 why a submarine is hard to manage.** A submarine has to change its
 displaced volume to change its buoyancy, and it does that by taking
-water into and out of ballast tanks. And to dive, it takes water in.
+water into and out of ballast tanks. To dive, it takes water in.
 
 ## Surface tension
 
-And there is one more force that fluids exert, and it is easy to
+There is one more force that fluids exert, and it is easy to
 overlook because it acts over a surface rather than through a volume.
 
 **Surface tension is the tendency of a liquid surface to minimize its
 own area, and it arises because molecules at the surface have fewer
 neighbors than molecules inside the liquid.**
 
-And for water, the molecules attract each other through a network of
+For water, the molecules attract each other through a network of
 hydrogen bonds, and that gives water a surface tension of 72.8
 millinewtons per meter at 20 °C, which is higher than almost any other
 liquid.
 
-And that is why a water strider can stand on the surface of a pond, and
+That is why a water strider can stand on the surface of a pond, and
 why a razor blade can be floated on water, and why a needle will sit on
 the surface of a bowl of water.
 
-**And here is a worked example.** A steel needle of length 5.0 cm
-floats on water. And the surface tension force acts along the contact
+**Here is a worked example.** A steel needle of length 5.0 cm
+floats on water. The surface tension force acts along the contact
 line on both sides, so the total upward force is twice $\gamma$ times
 the contact length:
 
@@ -185,15 +185,15 @@ F = 2 \gamma L = 2 \times 0.0728 \text{ N/m} \times 0.050 \text{ m} = 7.3 \times
 $$
 
 
-And the weight of a typical needle is around $7.5 \times 10^{-3}$ N, so
-it just about balances, and the needle floats. And push it down gently
+The weight of a typical needle is around $7.5 \times 10^{-3}$ N, so
+it just about balances, and the needle floats. Push it down gently
 and it will sink, because the surface film breaks and the energy cost
 of making a hole in the surface is what was holding it up.
 
-**And the same argument explains why a water droplet is a sphere.** A
+**The same argument explains why a water droplet is a sphere.** A
 sphere has the smallest surface area for a given volume, so a drop
 forms as a sphere, and in free fall a drop is nearly spherical.
-And a soap bubble needs twice the surface of a water drop, because it
+A soap bubble needs twice the surface of a water drop, because it
 has two surfaces, an inner and an outer one, and that is why the
 pressure inside a soap bubble is $4\gamma/r$ while the pressure inside
 a water drop is only $2\gamma/r$.
@@ -223,8 +223,8 @@ at the edge weak enough that the drop is not pulled out flat.
 
 The buoyant force on a submerged body equals the weight of the fluid it
 displaces, and the derivation is just the imbalance of pressure forces
-between the deeper bottom face and the shallower top face. And because
+between the deeper bottom face and the shallower top face. Because
 it equals the weight of displaced fluid, whether a body floats is
-decided by a comparison of densities. And at the surface of the liquid
+decided by a comparison of densities. At the surface of the liquid
 there is an extra force altogether, the surface tension, and that is
 why water striders walk on ponds and droplets come out spherical.

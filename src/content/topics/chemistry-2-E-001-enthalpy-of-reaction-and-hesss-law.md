@@ -15,27 +15,27 @@ of them, some of them would take a furnace at 3000 °C to happen at all,
 and some of them happen so slowly that a calorimeter would outlive the
 experimenter.
 
-And yet you can calculate their heats.
+Yet you can calculate their heats.
 
 ## What an enthalpy change is
 
-**And the first thing to get straight is that enthalpy is a state
+**The first thing to get straight is that enthalpy is a state
 function, and that single fact is what makes the whole subject work.**
 
-**And enthalpy is defined as heat content: H = U + pV**, where U is the
+**Enthalpy is defined as heat content: H = U + pV**, where U is the
 internal energy and pV the pressure-volume term.
 
-**And at constant pressure the heat of the reaction is exactly the
+**At constant pressure the heat of the reaction is exactly the
 enthalpy change of the reacting system.** The volume changes during the
 reaction, so the system does work on its surroundings by expanding, and
 enthalpy is the accounting for that work.
 
-**And at constant volume there is no work of that kind**, because the
+**At constant volume there is no work of that kind**, because the
 container is rigid, so the heat of reaction at constant volume equals the
-change in the internal energy, ΔU. And the two are not the same number,
+change in the internal energy, ΔU. The two are not the same number,
 which is why calorimeters are careful about being sealed and rigid.
 
-**And the standard enthalpy of reaction is the working quantity.** It is
+**The standard enthalpy of reaction is the working quantity.** It is
 related to the standard enthalpies of formation by:
 
 
@@ -44,21 +44,21 @@ $$
 $$
 
 
-**And the formation enthalpy is the cleanest quantity in thermochemistry.**
+**The formation enthalpy is the cleanest quantity in thermochemistry.**
 It is the enthalpy change during the formation of 1 mole of the substance
 from its constituent elements in their standard states.
 
-**And the standard state is a pressure, not a place.** The standard
+**The standard state is a pressure, not a place.** The standard
 pressure value is 10⁵ Pa, which is 1 bar, and tabulated formation
 enthalpies are given at 298 K.
 
-**And the elements get a gift.** By convention, the enthalpy of each
+**The elements get a gift.** By convention, the enthalpy of each
 element in its standard state is assigned a value of zero, and that is
 why the sums above have no entries for O₂ or for graphite.
 
 ## Worked example: burning methane
 
-**And here is the calculation, using only tabulated numbers.** The
+**Here is the calculation, using only tabulated numbers.** The
 reaction is the combustion of methane:
 
 
@@ -67,10 +67,10 @@ $$
 $$
 
 
-**And the tabulated standard enthalpies of formation, in kJ/mol:**
+**The tabulated standard enthalpies of formation, in kJ/mol:**
 CH₄(g) −74.9, O₂(g) 0, CO₂(g) −393.509, H₂O(l) −285.8.
 
-**And the sums run over products minus reactants, with the coefficients
+**The sums run over products minus reactants, with the coefficients
 multiplied in:**
 
 
@@ -85,11 +85,11 @@ $$
 $$
 
 
-**And that is the answer, and it is negative because methane burns.**
+**That is the answer, and it is negative because methane burns.**
 Every bond broken costs energy and every bond made returns some, and
 here the making wins by 890 kJ/mol.
 
-**And the same reaction with steam instead of liquid water gives a
+**The same reaction with steam instead of liquid water gives a
 different number.** H₂O(g) has a formation enthalpy of −241.818 kJ/mol,
 so:
 
@@ -99,29 +99,29 @@ $$
 $$
 
 
-**And the gap between the two answers is 88 kJ/mol, and that gap is the
+**The gap between the two answers is 88 kJ/mol, and that gap is the
 enthalpy of vaporizing the two moles of water.** A small, satisfying
 check that the arithmetic is behaving.
 
 ## Hess's law
 
-**And the reason the calculation above works is a law with a name.**
+**The reason the calculation above works is a law with a name.**
 Hess's law of constant heat summation states that the total enthalpy
 change of a reaction is independent of the sequence of steps.
 
-**And Germain Hess, a Swiss-born Russian chemist and physician,
+**Germain Hess, a Swiss-born Russian chemist and physician,
 published it in 1840.** The law is now understood as an expression of
 the fact that the enthalpy of a process is independent of the path taken,
 that is, enthalpy is a state function.
 
-**And if it were not true, you could violate the first law of
+**If it were not true, you could violate the first law of
 thermodynamics.** That is the whole argument.
 
-**And enthalpy is an extensive property, meaning that its value is
+**Enthalpy is an extensive property, meaning that its value is
 proportional to the system size.** The enthalpy change is proportional to
 the number of moles, so double the equation and you double the ΔH.
 
-**And the two rules for combining equations follow directly, and they are
+**The two rules for combining equations follow directly, and they are
 the only two you need.**
 
 - **When a reaction is reversed, the magnitude of ΔH stays the same but
@@ -130,7 +130,7 @@ the only two you need.**
   integer, the corresponding value of ΔH is multiplied by that integer
   as well.**
 
-**And a worked example with three equations and one unknown.** Suppose:
+**A worked example with three equations and one unknown.** Suppose:
 
 | Equation | ΔH |
 |---|---|
@@ -138,14 +138,14 @@ the only two you need.**
 | C(graphite) + ½O₂ → CO(g) | −110.5 kJ/mol |
 | CO(g) + ½O₂ → CO₂(g) | −283.0 kJ/mol |
 
-**And then the first reaction is the sum of the second and the third, so
+**Then the first reaction is the sum of the second and the third, so
 −110.5 + (−283.0) = −393.5 kJ/mol.**
 
-**And that identity is Hess's law in its most usable form.** You build
+**That identity is Hess's law in its most usable form.** You build
 the reaction you want out of reactions you have measured, add the ΔH values
 as you go, and the answer falls out of the bookkeeping.
 
-**And the harder version, with boron oxide.** Suppose:
+**The harder version, with boron oxide.** Suppose:
 
 | Equation | ΔH |
 |---|---|
@@ -154,7 +154,7 @@ as you go, and the answer falls out of the bookkeeping.
 | H₂(g) + ½O₂(g) → H₂O(l) | −286 kJ/mol |
 | 2B(s) + 3H₂(g) → B₂H₆(g) | 36 kJ/mol |
 
-**And you want the enthalpy of formation of 2B(s) + 3/2O₂(g) →
+**You want the enthalpy of formation of 2B(s) + 3/2O₂(g) →
 B₂O₃(s).** Reverse the first equation, reverse the second and multiply
 it by 3, reverse the third and multiply it by 3, and add the fourth
 unchanged. The H₂, H₂O and B₂H₆ all cancel, and what is left is the
@@ -168,7 +168,7 @@ $$
 
 ## What Hess's law is good for
 
-**And Hess's law allows the enthalpy change for a reaction to be
+**Hess's law allows the enthalpy change for a reaction to be
 calculated even when it cannot be measured directly.** And it is
 specifically useful for the enthalpies of formation of unstable
 intermediates like CO(g) and NO(g), for heat changes in phase and
@@ -177,12 +177,12 @@ constructing Born-Haber cycles if the electron affinity is known, and for
 electron affinities using a Born-Haber cycle with a theoretical lattice
 energy.
 
-**And the same ideas reach beyond enthalpy.** Hess's law can be expanded
+**The same ideas reach beyond enthalpy.** Hess's law can be expanded
 to include entropy and Gibbs free energy, since these are also state
 functions, and combining ΔG° values can help determine entropy values
 that have not been measured directly.
 
-**And the temperature dependence has a law of its own.** Kirchhoff's law
+**The temperature dependence has a law of its own.** Kirchhoff's law
 states that the temperature derivative of ΔH for a reaction is the
 difference in heat capacity between products and reactants, which permits
 the heat of reaction at one temperature to be evaluated from measurements

@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "One rule for the whole universe: an inverse-square pull between every pair of masses, with a constant so small that a paperclip outweighs it."
 ---
-Every mass in the universe pulls on every other mass. And until 1687
+Every mass in the universe pulls on every other mass. Until 1687
 nobody had a rule for how strong that pull should be, or how it
 changes with distance, or how it relates to the falling objects and the
 orbits that everyone could see.
@@ -34,25 +34,25 @@ F = \frac{G m_1 m_2}{r^2}
 $$
 
 
-**And the constant $G$ is the Newtonian constant of gravitation, with
+**The constant $G$ is the Newtonian constant of gravitation, with
 the value $6.67430 \times 10^{-11}$ m³ kg⁻¹ s⁻².** And it is the
 smallest of the fundamental constants, which is why gravity is such a
 weak force compared with electricity or with the nuclear force.
 
-And the law has a remarkable property: it is exactly the same for
+The law has a remarkable property: it is exactly the same for
 every pair of masses in the universe. A laboratory experiment with two
 lead balls and a feather on a bench is governed by the same rule as
 the orbit of the Moon.
 
-**And the inverse square is the part that makes it distinctive.**
+**The inverse square is the part that makes it distinctive.**
 Double the distance and the force drops to a quarter. Triple the
-distance and it drops to a ninth. And this is not an arbitrary
+distance and it drops to a ninth. This is not an arbitrary
 choice: it is the only power law that keeps the field of a spherical
 body looking the same from every direction.
 
 ## A worked example: the force between two masses
 
-And now some numbers, because the scale of $G$ is hard to feel.
+Now some numbers, because the scale of $G$ is hard to feel.
 
 Two lead spheres, each of mass 1.0 kg, sit 1.0 m apart on a bench.
 
@@ -62,12 +62,12 @@ F = \frac{G m_1 m_2}{r^2} = \frac{6.67430 \times 10^{-11} \text{ m}^3\text{kg}^{
 $$
 
 
-**And that force is about a fifteen-billionth of the weight of a
+**That force is about a fifteen-billionth of the weight of a
 paperclip.** And yet Henry Cavendish managed to measure it in 1798,
 with a torsion balance, and that measurement is the origin of the
 modern value of $G$.
 
-And the same law on a larger scale gives the weight you feel. The
+The same law on a larger scale gives the weight you feel. The
 Earth has a mass of $5.9722 \times 10^{24}$ kg and a mean radius of
 $6.371 \times 10^6$ m, so a 70 kg person standing on the surface is
 being pulled by:
@@ -78,13 +78,13 @@ F = \frac{G M m}{R^2} = \frac{6.67430 \times 10^{-11} \times 5.9722 \times 10^{2
 $$
 
 
-And 687 N divided by 70 kg is 9.81 m/s², which is $g$. And that is
+687 N divided by 70 kg is 9.81 m/s², which is $g$. That is
 the whole story of the weight on your feet: it is Newton's law with
 the Earth's numbers plugged in.
 
 ## The field and the potential
 
-And it is worth introducing two ideas that make gravity much easier to
+It is worth introducing two ideas that make gravity much easier to
 think about.
 
 **The gravitational field strength $g$ at a point is the force per unit
@@ -97,10 +97,10 @@ g = \frac{GM}{r^2}
 $$
 
 
-And the field strength is a vector, pointing toward the body, and its
+The field strength is a vector, pointing toward the body, and its
 units are newtons per kilogram, which are the same as m/s².
 
-**And the gravitational potential energy of a mass $m$ at distance $r$
+**The gravitational potential energy of a mass $m$ at distance $r$
 from the center of a body of mass $M$ is:**
 
 
@@ -109,23 +109,23 @@ U = -\frac{GMm}{r}
 $$
 
 
-And the minus sign is not decoration. It says that the potential energy
+The minus sign is not decoration. It says that the potential energy
 is zero when the mass is infinitely far away, and it grows as the mass
-falls inward. And that choice of zero is arbitrary but harmless,
+falls inward. That choice of zero is arbitrary but harmless,
 because only differences in potential energy ever show up in a
 calculation.
 
-And the potential itself, per unit mass, is $\Phi = -GM/r$, and the
+The potential itself, per unit mass, is $\Phi = -GM/r$, and the
 work done by gravity in moving a mass from one radius to another is
 just the difference in potential energy.
 
 ## A second worked example: the Moon's pull on the Earth
 
-And here is a calculation that shows the asymmetry of the inverse
+Here is a calculation that shows the asymmetry of the inverse
 square in a way you can feel.
 
 The Moon orbits at a mean distance of $3.844 \times 10^8$ m and the
-Earth at $1.496 \times 10^{11}$ m. And the Sun pulls on the Earth
+Earth at $1.496 \times 10^{11}$ m. The Sun pulls on the Earth
 with:
 
 
@@ -134,7 +134,7 @@ F_{sun} = \frac{G M_{sun} m_{earth}}{r^2} = \frac{6.67430 \times 10^{-11} \times
 $$
 
 
-And the Moon pulls on the Earth with:
+The Moon pulls on the Earth with:
 
 
 $$
@@ -142,23 +142,23 @@ F_{moon} = \frac{G M_{moon} m_{earth}}{r^2} = \frac{6.67430 \times 10^{-11} \tim
 $$
 
 
-**And the Sun's pull is about 10,000 times stronger than the Moon's.**
-And yet the tides follow the Moon, not the Sun. And the reason is
+**The Sun's pull is about 10,000 times stronger than the Moon's.**
+Yet the tides follow the Moon, not the Sun. The reason is
 that a tide is not about the strength of the pull but about the
-difference in the pull across the Earth. And that difference falls off
+difference in the pull across the Earth. That difference falls off
 much faster than the pull itself, and it is the subject of a later
 lesson on escape velocity and tidal forces.
 
 ## The inverse square in one line
 
-And the scaling law has a compact form, and it is the one that makes the
+The scaling law has a compact form, and it is the one that makes the
 worked questions easy:
 
 $$
 \frac{F_2}{F_1} = \left(\frac{r_1}{r_2}\right)^2
 $$
 
-And a 70 kg person weighs 687 N at sea level, and the summit of Everest is
+A 70 kg person weighs 687 N at sea level, and the summit of Everest is
 8,849 m higher.
 
 *Step one, find the question:* the weight at the summit, in newtons.
@@ -169,21 +169,21 @@ $6.3798 \times 10^6$ m from the center.
 
 *Step three, the equation:* $F_2 = F_1 \left(r_1/r_2\right)^2$.
 
-*Step four, the arithmetic:* and $6.371/6.3798 = 0.99862$. And
-$0.99862^2 = 0.99724$. And $687 \times 0.99724 = 685.1$ N.
+*Step four, the arithmetic:* and $6.371/6.3798 = 0.99862$. 
+$0.99862^2 = 0.99724$. $687 \times 0.99724 = 685.1$ N.
 
 *Step five, the check:* and the radius grew by 0.138%, so the force should
 fall by about twice that, and 687 N down to 685.1 N is a fall of 0.276%.
-And the highest mountain on Earth changes your weight by under 2 N.
+The highest mountain on Earth changes your weight by under 2 N.
 
 ## What the law cannot tell you
 
-And the law tells you how hard two masses pull and nothing else. And it
+The law tells you how hard two masses pull and nothing else. It
 says nothing about why mass attracts mass, and nothing about how fast the
 pull travels.
 
-And the mistake people make is measuring $r$ from the surface instead of
-from the center. And a satellite 400 km up is 6,771 km from the center,
+The mistake people make is measuring $r$ from the surface instead of
+from the center. A satellite 400 km up is 6,771 km from the center,
 and that difference is the whole calculation.
 
 ## Your turn
@@ -214,8 +214,8 @@ increases by the same amount.
 
 Gravity is one rule for the whole universe: an inverse-square force
 proportional to the product of two masses, with a constant
-$G = 6.67430 \times 10^{-11}$ m³ kg⁻¹ s⁻². And the same equation,
+$G = 6.67430 \times 10^{-11}$ m³ kg⁻¹ s⁻². The same equation,
 with the Earth's mass and radius, gives your weight, and with the Sun's
-gives the orbit of the Earth. And the inverse-square falloff is what
+gives the orbit of the Earth. The inverse-square falloff is what
 makes gravity weak between small masses and dominant between large
 ones.

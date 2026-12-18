@@ -13,12 +13,12 @@ cover: "Which instrument to use, the difference between accuracy and precision, 
 ---
 Here is a target, and three sets of shots on it. One shooter put three
 shots in a tight little cluster, but off to one side. One shooter spread
-their shots out, but scattered them right around the bullseye. And one
+their shots out, but scattered them right around the bullseye. One
 shooter put shots all over the place.
 
 Which shooter is the best?
 
-It depends what you mean by best. And that turns out to be one of the
+It depends what you mean by best. That turns out to be one of the
 most useful ideas in the whole of measurement.
 
 ## Which instrument for what
@@ -26,12 +26,12 @@ most useful ideas in the whole of measurement.
 Length, you measure with a ruler. Mass, with a balance. Time, with a
 stopwatch. Temperature, with a thermometer.
 
-And every instrument has a smallest step it can show. That is called its
+Every instrument has a smallest step it can show. That is called its
 **least count**. A meter rule has millimeter divisions, so its least
 count is one millimeter. A micrometer screw gauge goes down to a
 hundredth of a millimeter.
 
-So the comparison is simple. Smaller least count, more precise
+The comparison is simple. Smaller least count, more precise
 instrument.
 
 ## Accuracy and precision
@@ -39,16 +39,16 @@ instrument.
 **Accuracy** is how close your measurement is to the true value.
 **Precision** is how close your measurements are to each other.
 
-So look at the target again. The tight cluster on the left is precise,
+Look at the target again. The tight cluster on the left is precise,
 but it is not accurate. The scattered shots around the middle are
-accurate on average, but they are not precise. And the group all over the
+accurate on average, but they are not precise. The group all over the
 place is neither — the worst of both worlds.
 
 Here is the useful part. Precision tells you how much to trust the
 repeatability. Accuracy tells you whether the instrument itself is right.
 A measurement needs both.
 
-And you can have one without the other. An instrument can be beautifully
+You can have one without the other. An instrument can be beautifully
 precise and completely wrong, because it has been knocked out of
 calibration. Every reading it gives is consistently wrong in the same
 direction.
@@ -62,7 +62,7 @@ time. Maybe the object is not quite still. Maybe you are not quite sure
 where the edge is. If you measured the same thing ten times, you would
 get ten numbers scattered around the right one.
 
-And here is the good news about random error: it shrinks when you
+Here is the good news about random error: it shrinks when you
 average. Take ten readings instead of one, add them up, divide by ten,
 and the wobble cancels out. **The fix for random error is repeat, and
 average.**
@@ -77,11 +77,11 @@ single time. Every object you weigh on it gives a number two grams too
 big. Measure it a hundred times, average it, and you still get the same
 wrong answer.
 
-So the fix for systematic error is completely different. You have to find
+The fix for systematic error is completely different. You have to find
 it and correct it. You check the instrument against a known standard and
 adjust it, or you work out the correction and apply it yourself.
 
-So remember this pair. **Random error: repeat and average. Systematic
+Remember this pair. **Random error: repeat and average. Systematic
 error: calibrate and correct.** Get that the wrong way round and you will
 average your mistake and call it a result.
 
@@ -93,7 +93,7 @@ First, **read at eye level**. Look at a measuring cylinder from above and
 the liquid surface appears higher than it really is. From the side, it is
 true. This mistake has a name: parallax.
 
-And for a liquid, read the bottom of the meniscus, that little curve
+For a liquid, read the bottom of the meniscus, that little curve
 where the liquid climbs up the glass. At eye level, the center of that
 curve is your reading.
 
@@ -109,12 +109,12 @@ With a millimeter ruler, a reading of one hundred and fourteen
 millimeters has three significant figures. The one, the one and the four
 are all certain.
 
-And a measurement must never claim more precision than the instrument
+A measurement must never claim more precision than the instrument
 has. If you write one hundred and fourteen point three two millimeters,
 from a millimeter ruler, you have not measured better. You have made up
 two digits.
 
-So the honest way to write it is one hundred and fourteen millimeters, or
+The honest way to write it is one hundred and fourteen millimeters, or
 eleven point four centimeters, and to say which instrument you used.
 
 ## Reporting a measurement
@@ -123,9 +123,9 @@ Let's put it together. You measure a pencil with a millimeter ruler and
 you get one hundred and seventy-eight millimeters. What is the honest way
 to report that?
 
-One hundred and seventy-eight millimeters. And because the least count is
+One hundred and seventy-eight millimeters. Because the least count is
 one millimeter, the reading could be up to half a millimeter either way.
-So really it is somewhere between one hundred and seventy-seven and a
+Really it is somewhere between one hundred and seventy-seven and a
 half, and one hundred and seventy-eight and a half.
 
 That range is your **uncertainty**. A measurement without an uncertainty
@@ -134,19 +134,19 @@ to trust it.
 
 ## Your turn
 
-**What is the difference between accuracy and precision?** Accuracy is how close your measurement is to the true value, and precision is how close your repeated readings are to each other. And a badly adjusted ruler can be very precise and completely wrong, because it repeats the same mistake every time.
+**What is the difference between accuracy and precision?** Accuracy is how close your measurement is to the true value, and precision is how close your repeated readings are to each other. A badly adjusted ruler can be very precise and completely wrong, because it repeats the same mistake every time.
 
-**What are the two kinds of error?** Systematic error, which is a bias that pushes every reading the same way in the same direction, and random error, which is scatter that lands either side of the true value. And they behave completely differently when you repeat the measurement.
+**What are the two kinds of error?** Systematic error, which is a bias that pushes every reading the same way in the same direction, and random error, which is scatter that lands either side of the true value. They behave completely differently when you repeat the measurement.
 
-**Why does averaging several readings reduce random error but not systematic error?** Because the random scatter cancels out: the errors fall some above and some below the true value, so the average moves toward the truth. And a systematic bias is the same wrong answer every time, so averaging it just gives you the same wrong answer more confidently.
+**Why does averaging several readings reduce random error but not systematic error?** Because the random scatter cancels out: the errors fall some above and some below the true value, so the average moves toward the truth. A systematic bias is the same wrong answer every time, so averaging it just gives you the same wrong answer more confidently.
 
-**What would you use to measure the thickness of a sheet of paper, and why not a ruler?** A micrometer screw gauge, which reads to a hundredth of a millimeter. And a ruler cannot, because the paper is far thinner than the smallest division on the ruler, and what the ruler would show you is mostly its own error.
+**What would you use to measure the thickness of a sheet of paper, and why not a ruler?** A micrometer screw gauge, which reads to a hundredth of a millimeter. A ruler cannot, because the paper is far thinner than the smallest division on the ruler, and what the ruler would show you is mostly its own error.
 
-**How should you report a measurement?** With the right number of significant figures, which means no more precision than the instrument really has. And the uncertainty tells you which digit is the uncertain one, and the digits before it are the ones you can trust.
+**How should you report a measurement?** With the right number of significant figures, which means no more precision than the instrument really has. The uncertainty tells you which digit is the uncertain one, and the digits before it are the ones you can trust.
 
 ## What to take away
 
 Match the instrument to the quantity, and know its least count. Accuracy
 is closeness to the truth; precision is closeness to each other. Random
-errors shrink when you average. Systematic errors need calibrating. And
+errors shrink when you average. Systematic errors need calibrating. 
 report only the digits your instrument can support, with an uncertainty.

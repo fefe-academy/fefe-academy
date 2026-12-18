@@ -14,12 +14,12 @@ Balancing a chemical equation is arithmetic. Balancing a redox equation
 is arithmetic with a hidden constraint: the electrons on both sides have to
 match.
 
-And the method that makes that constraint manageable is to write the
+The method that makes that constraint manageable is to write the
 equation as two separate pieces, each with its own electrons.
 
 ## Oxidation states
 
-**And the tool you need first is the oxidation state, which is the fastest
+**The tool you need first is the oxidation state, which is the fastest
 way to see that a reaction is a redox reaction at all.**
 
 **In chemistry, the oxidation state, or oxidation number, is the
@@ -28,7 +28,7 @@ fully ionic.** It describes the degree of oxidation, loss of electrons, of
 an atom in a chemical compound. Conceptually, the oxidation state may be
 positive, negative or zero.
 
-**And it is worth being careful, because the oxidation state does not
+**It is worth being careful, because the oxidation state does not
 represent an atom's actual charge.** It assumes every bond is fully ionic,
 and the rules for assigning it are short.
 
@@ -44,12 +44,12 @@ and the rules for assigning it are short.
 - **Oxygen in compounds has oxidation state −2, but only when not bonded to
   oxygen, as in peroxides, or to fluorine.**
 
-**And the increase in an atom's oxidation state is oxidation, and a
+**The increase in an atom's oxidation state is oxidation, and a
 decrease is reduction; the two always occur as pairs.**
 
 ## The half-equation
 
-**And once you have the oxidation states, you split the equation into two
+**Once you have the oxidation states, you split the equation into two
 halves, called half-equations, one for the oxidation and one for the
 reduction.**
 
@@ -59,11 +59,11 @@ simultaneously and cannot occur independently. The reductant transfers
 electrons to the oxidant, so the reducing agent is oxidized while the
 oxidizing agent is reduced.
 
-**And the whole method follows from one sentence.** Oxidation-reduction
+**The whole method follows from one sentence.** Oxidation-reduction
 equations may be balanced by determining the numbers of electrons gained in
 the reduction and lost in the oxidation, and then choosing coefficients
 which make the total number of electrons gained equal the number of
-electrons lost. And each half-equation balances in the same fixed order.
+electrons lost. Each half-equation balances in the same fixed order.
 
 - **Balance the atoms other than hydrogen and oxygen first.**
 - **Balance oxygen by adding water.**
@@ -74,7 +74,7 @@ electrons lost. And each half-equation balances in the same fixed order.
 
 ## Worked example one
 
-**And here is the classic.** Permanganate ions react with iron(II) ions in
+**Here is the classic.** Permanganate ions react with iron(II) ions in
 acidic solution:
 
 
@@ -83,7 +83,7 @@ MnO_4^- + Fe^{2+} \rightarrow Mn^{2+} + Fe^{3+}
 $$
 
 
-**And the oxidation states tell you what is happening.** Manganese goes
+**The oxidation states tell you what is happening.** Manganese goes
 from +7 to +2, gaining five electrons, and iron goes from +2 to +3, losing
 one electron.
 
@@ -122,12 +122,12 @@ MnO_4^- + 8H^+ + 5Fe^{2+} \rightarrow Mn^{2+} + 4H_2O + 5Fe^{3+}
 $$
 
 
-**And always check.** The atoms: 1 Mn, 8 O, 8 H and 5 Fe on each side. The
+**Always check.** The atoms: 1 Mn, 8 O, 8 H and 5 Fe on each side. The
 charge: $-1 + 8 + 10 = +17$ on the left and $+2 + 15 = +17$ on the right.
 
 ## Worked example two, in neutral or alkaline solution
 
-**And the same method works when there are no hydrogen ions to be had, and
+**The same method works when there are no hydrogen ions to be had, and
 it is worth knowing how because so much real chemistry happens in neutral
 solution.** Take the reaction of hydrogen peroxide with iodide ions:
 
@@ -137,15 +137,15 @@ H_2O_2 + I^- \rightarrow I_2 + OH^-
 $$
 
 
-**And here the oxidation states do the work.** Oxygen in hydrogen peroxide
+**Here the oxidation states do the work.** Oxygen in hydrogen peroxide
 is −1 and in the hydroxide ion is −2, so oxygen is reduced, while iodine
 goes from −1 to 0 and is oxidized.
 
-**And the reduction half, done the acid way, would be
+**The reduction half, done the acid way, would be
 $H_2O_2 + 2H^+ + 2e^- \rightarrow 2H_2O$.** And the oxidation half is
 $2I^- \rightarrow I_2 + 2e^-$.
 
-**And the trick for alkaline conditions is to add hydroxide ions to both
+**The trick for alkaline conditions is to add hydroxide ions to both
 sides to cancel the hydrogen ions.** Add two hydroxide ions to each side of
 the reduction half, and the $2H^+$ and $2OH^-$ combine to give $2H_2O$ on
 the left, and then one water cancels:
@@ -156,7 +156,7 @@ H_2O_2 + 2e^- \rightarrow 2H_2O + 2OH^-
 $$
 
 
-**And adding the two halves gives:**
+**Adding the two halves gives:**
 
 
 $$
@@ -164,17 +164,17 @@ H_2O_2 + 2I^- \rightarrow I_2 + 2OH^-
 $$
 
 
-**And that is the answer, in the form it actually occurs.** Check the
+**That is the answer, in the form it actually occurs.** Check the
 charges: $-2$ on the left, $-2$ on the right. Check the atoms: 2 H, 2 O
 and 2 I on each side.
 
-**And the rule for spotting which form you need is a simple one.** Use
+**The rule for spotting which form you need is a simple one.** Use
 hydrogen ions and water in acid, hydroxide ions and water in neutral or
 alkaline solution, and if you are not told, try the acid form first.
 
 ## Worked example three, a decomposition
 
-**And here is a real decomposition.** Heating potassium chlorate gives
+**Here is a real decomposition.** Heating potassium chlorate gives
 potassium chloride and oxygen:
 
 
@@ -183,15 +183,15 @@ KClO_3 \rightarrow KCl + O_2
 $$
 
 
-**And the oxidation states are +5 for chlorine in the chlorate and −1 in
+**The oxidation states are +5 for chlorine in the chlorate and −1 in
 the chloride, so chlorine gains six electrons, while oxygen goes from −2 to
 0 and loses two electrons per atom.** And the half-equation method needs
 ions here, and the real reaction has none, because a solid is being heated
-with nothing dissolved. And that is the point worth making: for a
+with nothing dissolved. That is the point worth making: for a
 reaction with no ions in it, the bookkeeping is done with oxidation
 states instead.
 
-**And the practical version is short.** Chlorine gains six electrons and
+**The practical version is short.** Chlorine gains six electrons and
 oxygen loses two per atom, so the oxygen needs three atoms for every two
 chlorine atoms:
 
