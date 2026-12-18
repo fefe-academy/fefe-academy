@@ -1,45 +1,50 @@
 {
-  "$comment": "The subject axis. It is data, not a branch in the code: adding a subject is a new entry here and a new set of topic files, and every page that lists subjects picks it up.",
-  "subjects": [
-    {
-      "id": "physics",
-      "name": "Physics",
-      "order": 1,
-      "status": "available",
-      "blurb": "How the universe behaves, and how you can test what you think it does.",
-      "accent": "blue"
-    },
-    {
-      "id": "chemistry",
-      "name": "Chemistry",
-      "order": 2,
-      "status": "in-production",
-      "blurb": "What matter is made of, how it rearranges itself, and how to work with it safely.",
-      "accent": "green"
-    },
-    {
-      "id": "biology",
-      "name": "Biology",
-      "order": 3,
-      "status": "in-production",
-      "blurb": "Life, from the cell to the ecosystem: how it works, how it changes, and how it is measured.",
-      "accent": "yellow"
-    },
-    {
-      "id": "geology",
-      "name": "Geology",
-      "order": 4,
-      "status": "in-production",
-      "blurb": "The Earth as a system: its materials, its interior, and the very long story of its surface.",
-      "accent": "pink"
-    },
-    {
-      "id": "maths",
-      "name": "Mathematics",
-      "order": 5,
-      "status": "in-production",
-      "blurb": "The tool that physics and chemistry assume: algebra, geometry, trigonometry, functions, calculus, statistics and probability.",
-      "accent": "blue"
-    }
-  ]
+ "$comment": "The subject axis. It is data, not a branch in the code: adding a subject is a new entry here and a new set of topic files, and every page that lists subjects picks it up.",
+ "subjects": [
+  {
+   "id": "physics",
+   "name": "Physics",
+   "order": 1,
+   "status": "available",
+   "blurb": "How the universe behaves, and how you can test what you think it does.",
+   "accent": "blue",
+   "long": "The subject runs from measurement and motion to general relativity and the standard model. Level 1 needs no algebra beyond arithmetic. Level 3 is where calculus first appears, and Level 5 assumes it."
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "order": 2,
+   "status": "in-production",
+   "blurb": "What matter is made of, how it rearranges itself, and how to work with it safely.",
+   "accent": "green",
+   "long": "From the atom and the periodic table to kinetics, equilibrium, electrochemistry and the chemistry of carbon. Counting is the thread: moles, stoichiometry and concentration come first, and everything after uses them."
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "order": 3,
+   "status": "in-production",
+   "blurb": "Life, from the cell to the ecosystem: how it works, how it changes, and how it is measured.",
+   "accent": "yellow",
+   "long": "From the cell to the ecosystem. The early levels are descriptive. Level 3 introduces genetics and evolution, and Level 4 goes down to the molecular detail."
+  },
+  {
+   "id": "geology",
+   "name": "Geology",
+   "order": 4,
+   "status": "in-production",
+   "blurb": "The Earth as a system: its materials, its interior, and the very long story of its surface.",
+   "accent": "pink",
+   "long": "The Earth as a system: minerals and rocks, the interior, plate tectonics, deep time, and the surface processes that shape a landscape. It is the most visual of the five subjects."
+  },
+  {
+   "id": "maths",
+   "name": "Mathematics",
+   "order": 5,
+   "status": "in-production",
+   "blurb": "The tool that physics and chemistry assume: algebra, geometry, trigonometry, functions, calculus, statistics and probability.",
+   "accent": "blue",
+   "long": "The algebra, geometry, trigonometry, functions, calculus, probability and statistics the other four subjects use. If a physics lesson assumes a technique, the lesson that teaches it is here."
+  }
+ ]
 }

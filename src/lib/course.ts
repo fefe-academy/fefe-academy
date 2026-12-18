@@ -8,6 +8,8 @@ export const LEVELS = levels.levels;
 export const SUBJECTS = subjects.subjects;
 export const UNITS = units.units;
 export const PATHS = units.paths;
+/** What one subject's version of a Level-5 pathway covers: key "subject-path". */
+export const PATH_DETAIL: Record<string, string> = (units as any).pathDetail ?? {};
 export const FORMULAS = formulas.formulas;
 export const ANIMATIONS = animations.animations;
 

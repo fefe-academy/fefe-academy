@@ -61,6 +61,9 @@ const levels = LEVELS.map((l) => {
       {subject.name} runs through the same five levels as every other subject. Each one
       assumes the level before it.
     </p>
+    <p class="mt-4 max-w-2xl leading-relaxed">
+      {subject.long ?? subject.blurb}
+    </p>
 
     <div class="mt-6 space-y-4">
       {

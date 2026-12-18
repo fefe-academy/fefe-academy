@@ -1,7 +1,7 @@
 ---
 import Base from "../../../../../layouts/Base.astro";
 import UnitBlock from "../../../../../components/UnitBlock.astro";
-import { SUBJECTS, subjectById, unitsFor, levelById, PATHS } from "../../../../../lib/course";
+import { SUBJECTS, subjectById, unitsFor, levelById, PATHS, PATH_DETAIL } from "../../../../../lib/course";
 import { getCollection } from "astro:content";
 
 /*
@@ -92,6 +92,12 @@ const lessonCount = units.reduce(
       {units.length} {units.length === 1 ? "unit" : "units"} · {lessonCount}{" "}
       {lessonCount === 1 ? "lesson" : "lessons"}
     </p>
+
+    {PATH_DETAIL[`${subject.id}-${pathId}`] && (
+      <p class="mt-4 max-w-2xl leading-relaxed">
+        {PATH_DETAIL[`${subject.id}-${pathId}`]}
+      </p>
+    )}
 
     <div class="mt-4">
       {

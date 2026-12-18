@@ -88,5 +88,23 @@ const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
       {topics.length} lessons across
       {LEVELS.reduce((n, l) => n + unitsFor(l.id).length, 0)} units.
     </p>
+
+    <div class="mt-10 max-w-2xl space-y-4 leading-relaxed">
+      <h2 class="text-2xl">How to read this page</h2>
+      <p>
+        Every column is a level and every row is a subject. The number in a cell is how
+        many units and lessons that subject has at that level. A subject is not one
+        course: physics at Foundation barely mentions the atom, while physics at
+        Pathways assumes the whole of classical mechanics. Each level assumes the one
+        before it, so the order in the table is the order you would work through.
+      </p>
+      <p>
+        If you are new to a subject, start at Level 1 and work down. If you already
+        know the basics, the level page for each subject says what it assumes and what
+        it covers, which is the quickest way to find your place. Nothing here is
+        locked, so there is no harm in opening a later level and seeing whether it is
+        too easy.
+      </p>
+    </div>
   </div>
 </Base>
