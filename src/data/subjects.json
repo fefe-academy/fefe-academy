@@ -8,7 +8,7 @@
    "status": "available",
    "blurb": "How the universe behaves, and how you can test what you think it does.",
    "accent": "blue",
-   "long": "The subject runs from measurement and motion to general relativity and the standard model. Level 1 needs no algebra beyond arithmetic. Level 3 is where calculus first appears, and Level 5 assumes it."
+   "long": "The subject runs from measurement and motion to general relativity and the standard model. Level 1 needs no algebra beyond arithmetic. Level 3 is where calculus first appears, and Level 5 assumes it. Along the way the same question comes up in a different form each time: what is the system, what acts on it, and what is conserved. The worked examples are chosen so that the arithmetic can be followed with a calculator, and every formula used in a lesson is collected on the formulas page."
   },
   {
    "id": "chemistry",
@@ -17,7 +17,7 @@
    "status": "in-production",
    "blurb": "What matter is made of, how it rearranges itself, and how to work with it safely.",
    "accent": "green",
-   "long": "From the atom and the periodic table to kinetics, equilibrium, electrochemistry and the chemistry of carbon. Counting is the thread: moles, stoichiometry and concentration come first, and everything after uses them."
+   "long": "From the atom and the periodic table to kinetics, equilibrium, electrochemistry and the chemistry of carbon. Counting is the thread: moles, stoichiometry and concentration come first, and everything after uses them. The subject is also the most practical of the five, with units on laboratory measurement, safety and the arithmetic of yields, so that the numbers in a problem mean what they say. If a later lesson assumes a reaction or a unit, the lesson that introduced it is earlier in the same level."
   },
   {
    "id": "biology",
@@ -26,7 +26,7 @@
    "status": "in-production",
    "blurb": "Life, from the cell to the ecosystem: how it works, how it changes, and how it is measured.",
    "accent": "yellow",
-   "long": "From the cell to the ecosystem. The early levels are descriptive. Level 3 introduces genetics and evolution, and Level 4 goes down to the molecular detail."
+   "long": "From the cell to the ecosystem. The early levels are descriptive. Level 3 introduces genetics and evolution, and Level 4 goes down to the molecular detail. The subject is built around a smaller number of large ideas than the others, and each level returns to them at a different scale: the cell at Level 1, the organ at Level 2, the population at Level 5. There are no prerequisites beyond reading a graph and following a ratio."
   },
   {
    "id": "geology",
@@ -35,7 +35,7 @@
    "status": "in-production",
    "blurb": "The Earth as a system: its materials, its interior, and the very long story of its surface.",
    "accent": "pink",
-   "long": "The Earth as a system: minerals and rocks, the interior, plate tectonics, deep time, and the surface processes that shape a landscape. It is the most visual of the five subjects."
+   "long": "The Earth as a system: minerals and rocks, the interior, plate tectonics, deep time, and the surface processes that shape a landscape. It is the most visual of the five subjects, and the one that most rewards looking at the world outdoors. The early levels teach you to identify what you are standing on; the later ones explain how it got there and how long it took."
   },
   {
    "id": "maths",
@@ -44,7 +44,7 @@
    "status": "in-production",
    "blurb": "The tool that physics and chemistry assume: algebra, geometry, trigonometry, functions, calculus, statistics and probability.",
    "accent": "blue",
-   "long": "The algebra, geometry, trigonometry, functions, calculus, probability and statistics the other four subjects use. If a physics lesson assumes a technique, the lesson that teaches it is here."
+   "long": "The algebra, geometry, trigonometry, functions, calculus, probability and statistics the other four subjects use. If a physics lesson assumes a technique, the lesson that teaches it is here. The subject runs in parallel with the science subjects rather than before them, so you can study a topic when you first need it. Every rule is worked through on numbers before it is stated in letters."
   }
  ]
 }
