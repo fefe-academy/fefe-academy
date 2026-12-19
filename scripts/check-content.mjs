@@ -107,6 +107,12 @@ for (const file of files) {
   if (fm.video !== null && fm.video !== undefined) {
     if (!/^[A-Za-z0-9_-]{11}$/.test(String(fm.video)))
       fail(`${file}: "${fm.video}" is not a YouTube video id`);
+    // A video needs the day it went up on YouTube. VideoObject.uploadDate
+    // is the video's publication date, not the day the page was edited:
+    // falling back to `updated` reports a page edit as an upload and is
+    // a factual error in the structured data.
+    if (!fm.videoPublished)
+      fail(`${file}: has a video but no videoPublished date for its uploadDate`);
   }
 
   // Every lesson asks the reader the same number of questions, so that

@@ -7,6 +7,7 @@ order: 3
 status: "available"
 updated: "2026-12-18"
 video: "rXnxpz_Mxak"
+videoPublished: "2026-12-12"
 duration: "4 min 53 s"
 exerciseSheet: "/exercises/episode-003-physical-quantities-the-things-physics-measures.pdf"
 cover: "The quantities physics measures, what each one means, and the units that go with them."

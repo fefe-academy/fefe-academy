@@ -20,7 +20,7 @@ $$
 
 $A$ is the matrix of **coefficients**, $\mathbf{x}$ is the column of unknowns, and $\mathbf{b}$ is the column of constants. Writing it this way is not a trick, it is the observation that lets you manipulate the whole system at once.
 
-### How do you write a system as a matrix?
+## How do you write a system as a matrix?
 
 The equations are $2x + y = 5$ and $x - 3y = -1$. The matrix equation is:
 

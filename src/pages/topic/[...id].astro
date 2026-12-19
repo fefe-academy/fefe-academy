@@ -53,6 +53,15 @@ const idx = subjectChain.findIndex((t) => t.id === topic.id);
 const prev = idx > 0 ? subjectChain[idx - 1] : null;
 const next = idx >= 0 && idx < subjectChain.length - 1 ? subjectChain[idx + 1] : null;
 
+// At Level 5 the pathway units (E onwards) live on their own pathway
+// page, not on the level page: the level page only holds the common
+// core. The breadcrumb has to point at the page that actually carries
+// the anchor, or the link lands on a page where #unit-E does not exist.
+const unitHref =
+  path && path.id !== "core"
+    ? `/subject/${d.subject}/level/5/${path.id}/#unit-${d.unit}`
+    : `/subject/${d.subject}/level/${d.level}/#unit-${d.unit}`;
+
 // Where this lesson sits in its subject at this level: "Lesson 4 of 72".
 // The chain above crosses levels, so the number is counted inside the
 // level the reader is actually in.
@@ -91,12 +100,18 @@ const quizUnitTitle = unit?.title ?? null;
   image={`/brand/og/subject-${d.subject}.png`}
   video={d.video ?? undefined}
   videoDuration={d.duration ? isoDuration(d.duration) : undefined}
+  videoPublished={d.videoPublished ?? undefined}
   updated={d.updated}
+  ogType={d.video ? "video.other" : "article"}
+  lesson={{ subject: subject.name, level: `${level.name} (Level ${d.level})` }}
   trail={[
     { href: "/", label: "Home" },
     { href: `/subject/${d.subject}/`, label: subject.name },
     { href: `/subject/${d.subject}/level/${d.level}/`, label: `Level ${d.level} · ${level.name}` },
-    { href: `/subject/${d.subject}/level/${d.level}/#unit-${d.unit}`, label: `Unit ${d.unit}` },
+    ...(path && path.id !== "core"
+      ? [{ href: `/subject/${d.subject}/level/5/${path.id}/`, label: path.name }]
+      : []),
+    { href: unitHref, label: `Unit ${d.unit}` },
   ]}
 >
   <div class="mx-auto max-w-6xl px-4 pt-8">

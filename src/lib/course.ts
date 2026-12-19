@@ -50,9 +50,9 @@ export const animationsFor = (topic: string) =>
  * sort on `order` alone interleaves the units, and "Sound 1" is
  * followed by "Light 1" instead of "Sound 2".
  */
-export const readingOrder = (
-  topics: { data: { level: number; subject: string; unit: string; order: number } }[],
-) => {
+export const readingOrder = <T extends { data: { level: number; subject: string; unit: string; order: number } }>(
+  topics: T[],
+): T[] => {
   const subjectRank = new Map(SUBJECTS.map((s) => [s.id, s.order ?? 0]));
   const unitRank = new Map(UNITS.map((u) => [`${u.subject}-${u.level}-${u.letter}`, u.order]));
   return [...topics].sort(

@@ -7,6 +7,7 @@ order: 4
 status: "available"
 updated: "2026-12-18"
 video: "oUbOs8MpBkk"
+videoPublished: "2026-12-12"
 duration: "4 min 29 s"
 exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"
 cover: "The seven base units, the metric prefix ladder, and how to convert between them without a calculator."

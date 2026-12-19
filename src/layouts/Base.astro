@@ -18,8 +18,14 @@ interface Props {
   /** a video lesson: its YouTube id, for VideoObject structured data */
   video?: string;
   videoDuration?: string;
+  /** the day the video went up on YouTube, as YYYY-MM-DD */
+  videoPublished?: string;
   /** the date the page's content last changed, as YYYY-MM-DD */
   updated?: string;
+  /** a lesson page: adds LearningResource structured data */
+  lesson?: { subject: string; level: string };
+  /** og:type; a lesson is an article, not a generic website */
+  ogType?: string;
   /** the course catalogue page: adds Course structured data once, site-wide */
   course?: { name: string; description: string; provider: string; lessonCount: number };
 }
@@ -33,7 +39,10 @@ const {
   image = "/brand/og/fefe-og.png",
   video,
   videoDuration,
+  videoPublished,
   updated,
+  lesson,
+  ogType = "website",
   course,
 } = Astro.props;
 
@@ -111,12 +120,41 @@ if (trail.length > 0) {
 if (video) {
   graph.push({
     "@type": "VideoObject",
+    "@id": `${canonical}#video`,
     name: title,
     description,
     thumbnailUrl: [`https://i.ytimg.com/vi/${video}/maxresdefault.jpg`],
-    uploadDate: updated ?? "2026-11-29",
+    // The day the video went up on YouTube, not the day this page was
+    // edited: a page edit does not move the video, and Google reads
+    // uploadDate as the video's publication date.
+    uploadDate: videoPublished ?? updated ?? "2026-11-29",
     ...(videoDuration ? { duration: videoDuration } : {}),
     embedUrl: `https://www.youtube-nocookie.com/embed/${video}`,
+    isPartOf: { "@id": `${canonical}#lesson` },
+  });
+}
+
+/* A lesson page is a LearningResource: the schema.org type for a
+   teach-yourself article, and the one a course site should be using
+   rather than a generic WebPage. `educationalLevel` and `about` are
+   what make it answerable to "what does this teach, at what level". */
+if (lesson) {
+  graph.push({
+    "@type": "LearningResource",
+    "@id": `${canonical}#lesson`,
+    name: title,
+    description: metaDescription,
+    url: canonical,
+    inLanguage: "en",
+    learningResourceType: "Lesson",
+    educationalLevel: lesson.level,
+    about: { "@type": "Thing", name: lesson.subject },
+    isAccessibleForFree: true,
+    ...(updated ? { dateModified: updated } : {}),
+    isPartOf: { "@id": `${SITE}/levels/#course` },
+    author: { "@id": `${SITE}/#organization` },
+    publisher: { "@id": `${SITE}/#organization` },
+    ...(video ? { video: { "@id": `${canonical}#video` } } : {}),
   });
 }
 
@@ -157,7 +195,7 @@ const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": grap
     {noindex && <meta name="robots" content="noindex, follow" />}
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={metaDescription} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content="FEFE Academy" />
     <meta property="og:locale" content="en_US" />

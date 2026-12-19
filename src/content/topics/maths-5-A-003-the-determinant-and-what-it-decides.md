@@ -24,7 +24,7 @@ $$
 \det A = a(ei - fh) - b(di - fg) + c(dh - eg)
 $$
 
-### How do you calculate a 3 by 3 determinant?
+## How do you calculate a 3 by 3 determinant?
 
 $A = \begin{pmatrix} 2 & 1 & 0 \\ 3 & -1 & 2 \\ 1 & 4 & 5 \end{pmatrix}$. Expanding along the first row gives $2((-1)(5) - (2)(4)) - 1((3)(5) - (2)(1)) + 0$, which is $2(-5 - 8) - 1(15 - 2) = -26 - 13 = -39$.
 
