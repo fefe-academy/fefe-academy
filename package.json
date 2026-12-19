@@ -35,5 +35,6 @@
     "pagefind": "^1.6.0"
   },
   "description": "The FEFE Academy website: a free five-level course in physics, chemistry, biology, geology and mathematics.",
-  "private": true
+  "private": true,
+  "license": "UNLICENSED"
 }

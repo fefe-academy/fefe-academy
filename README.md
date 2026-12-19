@@ -28,6 +28,8 @@ records to replace in Squarespace so `fefe.academy` points here.
 - **Everything is free and readable by anyone.** No accounts, no
   tracking, no third-party scripts except the search.
 - **Honest about what exists.** Every topic shows its state.
+- **Free to read, not free to take.** All rights reserved. See the
+  `LICENSE` file and `/license/` on the site.
 
 ## The layout
 

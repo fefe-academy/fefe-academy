@@ -166,6 +166,8 @@ ${body}
 <footer>
   Every lesson on <a href="https://fefe.academy">fefe.academy</a> is free. This sheet is the formula list only:
   the worked explanations and the problems are on the lesson pages.
+  © FEFE Academy. All rights reserved: free to read, not to copy or republish.
+  <a href="https://fefe.academy/license/">fefe.academy/license</a>
 </footer>
 </body>
 </html>`;

@@ -209,6 +209,10 @@ const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": grap
     {updated && <meta property="article:modified_time" content={updated} />}
     {lesson && <meta name="author" content="FEFE Academy" />}
     <meta name="theme-color" content="#011E63" />
+    <!-- Text and data mining is reserved (W3C TDM Reservation Protocol). -->
+    <meta name="tdm-reservation" content="1" />
+    <meta name="tdm-policy" content="https://fefe.academy/license/" />
+    <link rel="license" href="https://fefe.academy/license/" />
     <script type="application/ld+json" set:html={jsonLd} />
     <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml" />
 
@@ -352,12 +356,14 @@ const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": grap
               <li><a href="/exercises/">Exercise sheets</a></li>
               <li><a href="/search/">Search</a></li>
               <li><a href="/about/">About FEFE</a></li>
+              <li><a href="/license/">License</a></li>
             </ul>
           </div>
         </div>
         <p class="mt-10 text-xs" style="color: var(--faint)">
           Every lesson is free and can be read without an account. If you choose to log in,
           your progress and experience are stored so they follow you between devices.
+          © FEFE Academy. All rights reserved — free to read, not to copy.
         </p>
       </div>
     </footer>

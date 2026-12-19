@@ -50,6 +50,13 @@ export async function llmsIndex(): Promise<string> {
   lines.push("");
   lines.push(`Self-contained pages, no login, no paywall. ${lessons} lessons.`);
   lines.push("");
+  lines.push("## License");
+  lines.push("");
+  lines.push("All rights reserved. Every lesson is free to read here. Copying, republishing,");
+  lines.push("translating, adapting, selling or training a model on this content is not permitted");
+  lines.push(`without written permission. The terms are at [${SITE}/license/](${SITE}/license/)`);
+  lines.push(`and the machine-readable reservation of text and data mining is at [${SITE}/.well-known/tdmrep.json](${SITE}/.well-known/tdmrep.json).`);
+  lines.push("");
   lines.push("## Start here");
   lines.push("");
   lines.push(`- [Home](${SITE}/): what the Academy is and how the course is arranged`);
@@ -95,6 +102,8 @@ export async function llmsFull(): Promise<string> {
   lines.push(`> ${SUMMARY}`);
   lines.push("");
   lines.push("Grouped by subject, then level, then unit. The text after the pipe is the lesson's own one-line cover.");
+  lines.push("");
+  lines.push("All rights reserved: free to read, not to copy, republish or train on. See https://fefe.academy/license/");
   lines.push("");
 
   for (const g of bySubject) {

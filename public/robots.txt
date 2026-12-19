@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://fefe.academy/sitemap-index.xml
+
+# Text and data mining is reserved. See https://fefe.academy/.well-known/tdmrep.json
+# and https://fefe.academy/license/
