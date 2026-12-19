@@ -16,7 +16,10 @@ set -u
 
 SITE="/home/grf/PycharmProjects/fefe-academy"
 IMAGE="ghcr.io/github/github-mcp-server:v1.12.2"
-TOKEN_FILE="${FEFE_TOKEN_FILE:-/tmp/fefe_token_fefe.json}"
+# The token lives in the profile's secrets directory, not /tmp: /tmp is
+# cleared on reboot and this token never expires, so losing it would mean
+# walking the owner through the device flow again.
+TOKEN_FILE="${FEFE_TOKEN_FILE:-$HOME/.hermes/profiles/fefe-agent-profile/secrets/fefe_token_fefe.json}"
 
 if [ ! -f "$TOKEN_FILE" ]; then
   echo "the MCP server for fefe-academy did not start: no token file at ${TOKEN_FILE}." >&2
