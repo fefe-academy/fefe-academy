@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Every element has a spectral fingerprint, and the reason two elements break the ionization energy trend is hiding in the same quantum numbers."

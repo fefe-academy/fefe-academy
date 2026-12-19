@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Where the plates meet, the ground shakes, the mountains rise and the volcanoes erupt. Here is the global pattern and the numbers behind it."

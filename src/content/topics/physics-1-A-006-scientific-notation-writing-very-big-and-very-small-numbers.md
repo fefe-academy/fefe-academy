@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 6
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-006-scientific-notation-writing-very-big-and-very-small-numbers.pdf"

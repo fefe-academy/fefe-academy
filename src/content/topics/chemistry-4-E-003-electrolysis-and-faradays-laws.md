@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Push a current through a solution and you can make a metal, a gas, or a bleach. How much you get depends on one number: the charge."

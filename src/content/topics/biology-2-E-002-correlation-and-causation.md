@@ -5,7 +5,7 @@ subject: biology
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Two things moving together is not the same as one causing the other. The statistics of association and the ways it lies to you."

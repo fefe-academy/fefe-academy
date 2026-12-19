@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 30
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Where all of this shows up: the forces in a sprint, in a corner, in a bike, and in a crash."

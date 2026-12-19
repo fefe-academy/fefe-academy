@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The geosphere is the solid Earth, and it is the slowest, densest and most ancient of the four spheres, and it drives the other three."

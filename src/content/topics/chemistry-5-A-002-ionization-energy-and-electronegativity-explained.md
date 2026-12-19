@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Nitrogen has a higher ionization energy than oxygen, and boron a lower one than beryllium. Both surprises are the electron configuration talking."

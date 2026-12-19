@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A buffer does not refuse to change pH. It resists, and it runs out."

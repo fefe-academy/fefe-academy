@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Radiometric dating turns a rock into a clock. Here is the physics of the clock, and how the number is calculated from a measurement."

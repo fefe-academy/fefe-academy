@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Mining moves more rock than any other industry on Earth. Here is the geology of it, and the arithmetic of what it costs and what it leaves behind."

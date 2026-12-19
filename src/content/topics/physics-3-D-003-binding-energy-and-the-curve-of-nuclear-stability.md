@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Every nucleus has an energy per nucleon, and the shape of that curve decides whether fusion or fission releases energy."

@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The square root of minus one is not a contradiction, it is an extension. The complex numbers turn the whole of algebra into something cleaner and stranger."

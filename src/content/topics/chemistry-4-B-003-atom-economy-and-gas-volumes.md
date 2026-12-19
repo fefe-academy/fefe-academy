@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A reaction can be perfectly efficient and still wasteful. A mole of gas is always the same size, if you say where you are standing."

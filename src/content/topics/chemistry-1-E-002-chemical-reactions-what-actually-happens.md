@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Bonds breaking and bonds forming, and the two numbers that decide whether the reaction gives out heat or takes it in."

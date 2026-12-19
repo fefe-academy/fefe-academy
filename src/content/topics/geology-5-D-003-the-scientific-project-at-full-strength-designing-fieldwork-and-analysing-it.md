@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The last lesson is the whole method end to end, from a question that can be answered to a conclusion that can be defended."

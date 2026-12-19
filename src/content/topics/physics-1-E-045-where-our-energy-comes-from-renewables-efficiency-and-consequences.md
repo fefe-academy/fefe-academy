@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 45
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Fossil fuels, the renewables that do not run out, and what each one costs the environment."

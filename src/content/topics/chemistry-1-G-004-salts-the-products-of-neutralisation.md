@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 4
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A crystal you can build out of a metal and an acid, and what its shape tells you about it."

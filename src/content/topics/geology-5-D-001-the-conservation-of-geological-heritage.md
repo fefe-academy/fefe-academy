@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The final unit of the course is about responsibility, and this lesson is about the oldest responsibility: looking after the record itself."

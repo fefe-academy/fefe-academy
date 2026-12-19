@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 32
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The heaviest thing and the lightest thing fall at the same speed, and it took the world two thousand years to be sure."

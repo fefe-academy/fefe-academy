@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The point where the forward and backward reactions run at the same speed, and how to move it deliberately."

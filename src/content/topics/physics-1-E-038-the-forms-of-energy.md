@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 38
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Kinetic, potential, and everything else — and the fact that the labels are a convenience, not a law of nature."

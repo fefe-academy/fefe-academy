@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Food is fuel, building material, and a set of instructions, and your body has to take it apart to get at any of it. Here is how the journey works."

@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Five mass extinctions, one great oxidation, and the arrival of every body plan there is. Here is what happened, and how we know."

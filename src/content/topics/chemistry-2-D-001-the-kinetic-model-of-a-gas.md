@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A gas is not a substance. It is a model of a substance: billions of particles, moving, bouncing, and behaving in a way you can write down exactly."

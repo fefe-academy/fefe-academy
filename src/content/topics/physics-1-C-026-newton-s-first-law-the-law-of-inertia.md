@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 26
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Why a bus jolt throws you forward, and why nothing keeps a puck moving except friction."

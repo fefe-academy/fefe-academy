@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "You can never predict when a single atom will decay. You can predict, exactly, how long it takes for half of them to go."

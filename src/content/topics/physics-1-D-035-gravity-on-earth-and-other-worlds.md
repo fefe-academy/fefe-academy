@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 35
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "What decides how much you weigh on a planet, and why the biggest ones are not the heaviest."

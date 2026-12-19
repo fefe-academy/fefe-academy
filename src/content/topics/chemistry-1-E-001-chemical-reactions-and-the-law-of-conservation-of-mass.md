@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Why nothing is ever created or destroyed in a reaction, and the man who insisted on weighing it."

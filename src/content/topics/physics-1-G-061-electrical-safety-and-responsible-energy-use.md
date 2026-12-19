@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 61
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Electrical safety, and the responsible use of the power you have been given."

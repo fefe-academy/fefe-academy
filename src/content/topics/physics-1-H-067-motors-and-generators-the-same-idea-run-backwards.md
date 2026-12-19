@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 67
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Motors and generators: the same idea, run backwards."

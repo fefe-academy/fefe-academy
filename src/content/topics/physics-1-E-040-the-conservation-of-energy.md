@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 40
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The rule that lets you solve problems you cannot solve, and the reason no perpetual motion machine can exist."

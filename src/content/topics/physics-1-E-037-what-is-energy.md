@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 37
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "What energy is, and why it is the most useful idea in physics."

@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Two equations at once, two unknowns, and one point where the lines cross. The method you use is really just a picture of the algebra."

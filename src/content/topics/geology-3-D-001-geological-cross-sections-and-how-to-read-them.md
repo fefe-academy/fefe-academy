@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A map shows what is under your feet as seen from above. A cross-section cuts the ground open and shows what is under your feet as seen from the side."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A redox equation balances itself if you split it in two, give each half its electrons, and put them back together."

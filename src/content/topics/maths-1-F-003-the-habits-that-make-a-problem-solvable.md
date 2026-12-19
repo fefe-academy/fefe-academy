@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Hard problems are rarely hard because of the mathematics. They are hard because of the habits of reading, drawing, checking and estimating. Here they are."

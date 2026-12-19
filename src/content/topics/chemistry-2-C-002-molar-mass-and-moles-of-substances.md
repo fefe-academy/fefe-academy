@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The mole is the bridge between a number you can count and a mass you can weigh, and molar mass is how you cross it."

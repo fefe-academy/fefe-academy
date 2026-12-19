@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 65
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Oersted and Faraday, the two experiments that joined electricity and magnetism for good."

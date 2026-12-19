@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 63
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Lodestone to fridge magnet, and the strange rule that a magnetic field cannot exist on its own."

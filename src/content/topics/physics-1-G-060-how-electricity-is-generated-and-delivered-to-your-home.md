@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 60
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "How electricity is generated and delivered to your home, from the turbine to the socket."

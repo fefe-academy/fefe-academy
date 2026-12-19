@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 7
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-007-reading-tables-graphs-and-mathematical-relationships.pdf"

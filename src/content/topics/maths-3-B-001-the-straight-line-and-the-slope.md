@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Two points fix a line, and the slope says how fast it climbs. That single number is the beginning of nearly all of the mathematics of change."

@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Putting a region back together is a detective story with a fixed method. Here is the sequence, and the reasoning that goes with each step."

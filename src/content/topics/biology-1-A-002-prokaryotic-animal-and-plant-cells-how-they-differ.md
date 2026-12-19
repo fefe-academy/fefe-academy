@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Every cell looks different from the next, and yet they all run on the same basic plan. This lesson sorts the three great kinds of cell and shows what each one is for."

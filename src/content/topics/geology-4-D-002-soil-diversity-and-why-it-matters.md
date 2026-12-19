@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "There are thousands of soil types, and they are not variations on a theme. They are the product of climate, parent material and time, and they run the whole of human civilization."

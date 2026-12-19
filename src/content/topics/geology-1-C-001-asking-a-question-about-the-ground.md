@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A good geological question can be answered by something you can see, measure or dig up. Turning a vague wonder into that kind of question is the real skill."

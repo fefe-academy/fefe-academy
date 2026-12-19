@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Rocks are classified by how they formed and what they are made of, and a name is a summary of both."

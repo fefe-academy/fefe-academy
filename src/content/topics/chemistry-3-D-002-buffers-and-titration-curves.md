@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A buffer is a solution that refuses to change its pH, and the mathematics of why it works is the same mathematics as a half-neutralized acid."

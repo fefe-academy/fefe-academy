@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "How fast you must go to get away, why the Moon makes the tides when the Sun pulls 10,000 times harder, and the distance inside which orbits break."

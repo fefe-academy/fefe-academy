@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Why a metal conducts, why it bends instead of breaking, and why some metals are brittle."

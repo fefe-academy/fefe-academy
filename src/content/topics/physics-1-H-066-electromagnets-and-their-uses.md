@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 66
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A magnet you can switch on and off, and the machine that turns a crane into a pair of tongs."

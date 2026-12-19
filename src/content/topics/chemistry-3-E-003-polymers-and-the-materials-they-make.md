@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Every plastic bottle, every nylon rope and every Kevlar vest is the same idea repeated a few hundred thousand times, and that number is a choice."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "One of your reactants runs out first. Which one, and how much product do you actually have?"

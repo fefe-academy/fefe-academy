@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Some things you can touch and some you can only infer, and the geologist's skill is knowing which is which before the drilling starts."

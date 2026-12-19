@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Fire one electron at a time through a slit and the interference pattern still appears. It is the sharpest experiment in physics."

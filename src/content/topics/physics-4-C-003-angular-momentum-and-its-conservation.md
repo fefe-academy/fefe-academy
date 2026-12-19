@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Pull your arms in while spinning and you speed up. A conserved quantity most people never meet, and the reason the Moon is drifting away."

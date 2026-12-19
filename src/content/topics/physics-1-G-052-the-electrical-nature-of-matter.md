@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 52
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "How a piece of matter turned out to be mostly empty space with a tiny swarm of electrons in it."

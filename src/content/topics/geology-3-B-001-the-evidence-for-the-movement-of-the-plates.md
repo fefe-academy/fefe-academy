@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The continents move, and the proof is not a guess: it is fossils on two shores, sea floors that get younger outward, and GPS that measures the drift every day."

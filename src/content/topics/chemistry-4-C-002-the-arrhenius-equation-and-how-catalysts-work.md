@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Every rate constant depends on temperature in the same way, and that dependence is a straight line you can draw."

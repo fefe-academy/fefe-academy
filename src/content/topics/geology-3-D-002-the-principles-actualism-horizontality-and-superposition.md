@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Six rules govern how you read a stack of rocks, and they are what let a geologist order events in time without dating anything."

@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A cliff, a quarry, a mine and a footprint in stone are all evidence. Here is what geological heritage is, and how it is looked after."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A dim lamp and a bright lamp make the same electrons leave a metal at the same speed. Only the color changes the answer."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Why a reaction speeds up when you warm it, and what a catalyst actually does."

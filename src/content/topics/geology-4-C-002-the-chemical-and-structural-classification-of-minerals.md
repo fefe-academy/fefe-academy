@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Six thousand minerals, sorted into a handful of chemical families and seven crystal systems. Here is the system that makes the catalog usable."

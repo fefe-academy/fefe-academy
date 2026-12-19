@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "How much life there is, how fast we are losing it, and what a reasonable answer looks like. The numbers here are the argument."

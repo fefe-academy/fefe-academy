@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The oxidation state of an atom is the charge it would have if every bond were ionic. Get that number right and half of chemistry becomes arithmetic."

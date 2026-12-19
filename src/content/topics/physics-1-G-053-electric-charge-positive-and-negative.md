@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 53
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The two kinds of charge, the law that governs them, and why adding them together is not adding them up."

@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 31
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "The pull that everybody imagines as a one-way thing, and what happens when you look at both ends of it."

@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "Two astronomers plotted the same thing independently in 1911 and 1913, and the map they drew turned out to be the story of how stars live."

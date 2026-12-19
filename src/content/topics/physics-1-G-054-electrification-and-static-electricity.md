@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 54
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "How charging by friction, induction and conduction actually work, and why a rubber balloon keeps working."

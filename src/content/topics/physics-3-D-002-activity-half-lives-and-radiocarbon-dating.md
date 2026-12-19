@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A gram of carbon-14 decays at 165 billion decays per second. The number is the activity, and it is how you date a piece of wood."

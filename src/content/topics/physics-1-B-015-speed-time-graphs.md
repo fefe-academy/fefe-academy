@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 15
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-015-speed-time-graphs.pdf"

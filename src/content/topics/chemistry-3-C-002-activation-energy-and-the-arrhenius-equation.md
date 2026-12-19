@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-19"
 video: null
 duration: null
 cover: "A reaction that takes ten years in a cold flask can take ten minutes in a warm one. The reason is one number, and it sits inside an exponential."
