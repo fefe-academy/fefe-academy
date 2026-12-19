@@ -91,14 +91,7 @@ If the slit width $b$ is not negligible compared to the wavelength, the
 single-slit diffraction envelope has to be multiplied in as well.
 
 ## What happens in the quantum double slit?
-
-Now the remarkable part. Illuminating the double slit with a very
-weak source produces single particles, detected one at a time as white
-dots on the screen. The particle is measured as a single pulse at a
-single position. The modulus squared of the wave describes the
-probability of detecting the particle at a particular place, and that
-probability is an interference pattern. When the dots are allowed to
-build up one by one, the pattern emerges.
+Illuminating the double slit with a very weak source produces single particles, detected one at a time as white dots on the screen. The particle is measured as a single pulse at a single position. The modulus squared of the wave describes the probability of detecting the particle at a particular place, and that probability is an interference pattern. When the dots are allowed to build up one by one, the pattern emerges.
 
 This has been shown with photons, with electrons, with atoms, and with
 molecules: with buckminsterfullerene, the C60 buckyball, in 2002, and with

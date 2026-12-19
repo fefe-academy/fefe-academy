@@ -58,10 +58,6 @@ squeezing a gas increases the concentration of the reacting particles.
 **Catalysts.** That is the fourth.
 
 ## How does temperature relate to the energy barrier?
-
-Here is why temperature matters so much, and it comes down to one
-idea.
-
 **Activation energy is the minimum amount of energy that must be available
 to reactants for a chemical reaction to occur.**
 
@@ -118,9 +114,6 @@ A reaction with a lower activation energy is more sensitive to
 temperature.
 
 ## How do catalysts speed up reactions?
-
-Now the fourth lever, and the most misunderstood.
-
 **A catalyst speeds up a reaction without being used up.** It does it
 by **providing an alternative route with a lower activation energy.**
 

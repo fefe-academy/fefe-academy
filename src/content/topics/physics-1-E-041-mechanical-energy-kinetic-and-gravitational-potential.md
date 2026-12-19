@@ -74,9 +74,7 @@ Where one goes up, the other goes down, and they cross where the
 energies are equal.
 
 ## How do you calculate the energy exchange?
-
-Here is the arithmetic. Suppose a pendulum of mass $m$ is released
-from a height $h$ above the lowest point.
+Suppose a pendulum of mass $m$ is released from a height $h$ above the lowest point.
 
 At the top: kinetic energy zero, potential energy $mgh$, and a total
 of $mgh$.
@@ -151,9 +149,7 @@ Braking distance goes as the square of the speed: a car doing 60 km/h
 takes nine times the distance to stop as the same car at 20 km/h.
 
 ## When does conservation of mechanical energy break down?
-
-Now the honest part. **The total is only constant if nothing is
-lost.**
+**The total is only constant if nothing is lost.**
 
 A real pendulum loses energy to friction in the pivot and to the air, so
 the total mechanical energy *decreases*, and the swing gets lower until it

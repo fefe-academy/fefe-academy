@@ -48,8 +48,6 @@ The other key property is that **oxygen is a strong oxidizer**, and the reason t
 
 ### How do you calculate atmospheric gas mass?
 
-Here is an arithmetic that makes the carbon dioxide problem concrete.
-
 The mass of the whole atmosphere is about $5.15\times 10^{18}$ kilograms, and carbon dioxide makes up 420 parts per million by volume, and for gases the volume fraction and the mole fraction are the same, so the mass fraction is approximately the mole fraction times the ratio of molar masses, and $44/29 = 1.52$ for carbon dioxide against air.
 
 The mass fraction is about $420\times 10^{-6} \times 1.52 = 6.4\times 10^{-4}$.
@@ -73,9 +71,6 @@ $$
 The atmosphere now holds about **50 percent more carbon dioxide** than it did before industrialization.
 
 ## What is the hydrosphere?
-
-Now the water, and the hydrosphere is bigger than most people realize.
-
 There is about **1.386 billion cubic kilometers** of water on Earth, in every form, and the total mass is about $1.4\times 10^{18}$ tonnes.
 
 The split is astonishing. **97.5 percent** is salt water and only **2.5 percent** is fresh, and of that fresh water, **68.9 percent** is locked in ice and permanent snow, and **30.8 percent** is groundwater, and only **0.3 percent** is in the lakes, rivers and reservoirs that people can actually reach.
@@ -103,8 +98,6 @@ Water runs downhill into rivers and groundwater, and back to the sea, and the wh
 The biological part of the cycle is the **transpiration**, and it is the reason forests affect local rainfall, and the reason deforestation dries out the region around it.
 
 ### How much water does a person use?
-
-Here is a calculation that makes the water budget concrete.
 
 A person in a temperate climate uses about **2 liters of drinking water a day**, and about **7 liters** for washing, and a typical toilet flush uses about **9 liters**, and in a household the toilet is the biggest single use.
 

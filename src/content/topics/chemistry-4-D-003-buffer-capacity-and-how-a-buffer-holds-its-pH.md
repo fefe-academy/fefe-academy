@@ -79,10 +79,7 @@ $$
 a factor of ten.** That is the number behind the whole thing.
 
 ## How do you calculate acid addition to a buffer?
-
-**Here is the calculation that shows the resistance and the limit at
-the same time.** Take a buffer of 100 cm³ containing 0.0200 mol of acetic
-acid and 0.0200 mol of sodium acetate, with $pK_a = 4.76$.
+Take a buffer of 100 cm³ containing 0.0200 mol of acetic acid and 0.0200 mol of sodium acetate, with $pK_a = 4.76$.
 
 **Step one, the starting pH.** The two are in equal amounts, so:
 

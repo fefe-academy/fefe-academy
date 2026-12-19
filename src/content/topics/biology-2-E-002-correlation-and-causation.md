@@ -26,8 +26,6 @@ What it does is measure how tightly the points cluster around a straight line, a
 
 ### How is r calculated from a small data set?
 
-Here is a set of measurements, and it is small enough to do by hand.
-
 | Plant | Height (cm) | Leaf count |
 | --- | --- | --- |
 | 1 | 12 | 4 |

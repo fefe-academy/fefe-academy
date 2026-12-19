@@ -58,9 +58,7 @@ minus twenty over eight, which is minus two and a half meters per second
 squared. The negative sign says it is slowing down.
 
 ## What does the area under the line show?
-
-Now the surprising part. **The area under the speed–time graph is
-the distance traveled.**
+**The area under the speed–time graph is the distance traveled.**
 
 Here is why it works. Imagine the journey is one second long and
 you are doing ten meters per second. The distance is ten meters. 
@@ -119,9 +117,7 @@ of the first part is twenty divided by four, which is five meters per
 second squared — the acceleration, exactly as the line says.
 
 ## How is the same journey drawn another way?
-
-Now the lovely part. The same journey, drawn as a distance–time
-graph instead.
+The same journey, drawn as a distance–time graph instead.
 
 On the distance–time graph, the first part is a curve — because the
 speed is changing. The second part is a straight line — because the

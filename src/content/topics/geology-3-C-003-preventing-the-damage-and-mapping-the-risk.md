@@ -57,9 +57,6 @@ The building code is the single most effective measure, because it applies to ev
 **Nature-based mitigation** is the newer tool, and it works with the process rather than against it. A **wetland** absorbs storm surge and stores flood water, and a **mangrove** does the same and holds the sediment with its roots, and **vegetation on slopes** slows mass wasting, and these are often cheaper and more durable than concrete.
 
 ## How do you calculate a warning system's value?
-
-Here is the calculation that justifies warning systems.
-
 Suppose a tsunami takes 45 minutes to reach a coast from its source, and 200,000 people live on that coast.
 
 Suppose that with a warning system, 90 percent of the population evacuates in time, and without a warning system, 5 percent do.
@@ -77,8 +74,6 @@ The warning system reduces the expected deaths from about 57,000 to about 6,000,
 The number that matters most is not the one in the calculation. It is that the whole calculation is only valid if the people who receive the warning know what to do with it, which is why preparedness and education are not a secondary measure but the condition on which the warning system works.
 
 ### How do you calculate the benefit of a setback?
-
-Here is the simpler arithmetic of land use planning.
 
 Suppose a coastal strip 500 meters wide is zoned for building, and it lies within the 100-year flood zone.
 

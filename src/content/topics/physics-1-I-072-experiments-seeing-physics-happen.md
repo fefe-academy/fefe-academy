@@ -63,9 +63,6 @@ values you never measured.
 that shows whether you understood what you did.
 
 ## What are examples of good experiments?
-
-Here are four that teach the method by being good at it.
-
 **The falling ball.** Drop balls of different sizes and measure the
 time. The temptation is to change two things — the size and the mass —
 and then to be confused when the result does not match your prediction.
@@ -86,10 +83,6 @@ measure how far it goes. Then repeat with different masses and get
 the same answer, which is the point.
 
 ## How should you measure honestly?
-
-Here is the part that most separates a good experiment from a
-flawed one.
-
 **Repeat it.** Once is an accident. Five times is a measurement. If
 your five results are scattered, that scatter is information — it is the
 uncertainty in your answer, and you should report it.

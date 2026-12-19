@@ -85,10 +85,6 @@ The cycles normally last between 21 and 35 days, with a median of
 about 28, and the first period usually arrives around the age of 12.
 
 ## Which two ideas get in the way?
-
-Here is the first of the two misunderstandings, and it is the more
-common one.
-
 Contraception does not end a pregnancy. Contraception prevents a
 pregnancy from starting, and there is a world of difference between the
 two. The methods work in completely different places in the biology:
@@ -101,7 +97,7 @@ the hormone-based ones, then barriers like condoms and diaphragms and
 fertility awareness methods, and the least effective are spermicides and
 withdrawal.
 
-The second misunderstanding is about consent.
+The other misunderstanding is about consent.
 
 Consent has to be valid, and freely given, and specific, and
 informed, and active. Freely given means there is no pressure and

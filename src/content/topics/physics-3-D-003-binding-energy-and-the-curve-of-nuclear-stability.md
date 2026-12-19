@@ -55,10 +55,6 @@ the electron mass is 0.5109989461 MeV/c², and the neutron mass is
 with atomic masses, and the atom brings its own electrons.**
 
 ## How do you calculate the binding energy of iron-56?
-
-**Here is the calculation done properly, from the measured atomic
-mass of iron-56, 55.934937 Da.**
-
 **Iron-56 has $Z = 26$ protons and $N = 30$ neutrons, so $A = 56$.**
 
 **Step one, the mass of the separate pieces.** $26 \times (938.2720813 +

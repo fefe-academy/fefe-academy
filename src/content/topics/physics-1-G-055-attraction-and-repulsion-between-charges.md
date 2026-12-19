@@ -35,9 +35,6 @@ has energy stored in it, it can do work, and it can be stored deliberately in
 a capacitor.
 
 ## What is the field between charges?
-
-This is where the shapes become genuinely useful.
-
 **Two like charges.** The field lines bend away from each other. 
 there is a **neutral point** between them where the field is zero, and a
 charged object placed there feels no force at all.
@@ -100,9 +97,6 @@ is 0.50 m, and $k = 8.99 \times 10^9$.
 thread, and the charges attract because they are of opposite sign.
 
 ## How are the electric field and force related?
-
-Here is the useful way to put it.
-
 **The force on a charge in a field is** $F = qE$, where $E$ is the
 field strength and $q$ is the charge.
 

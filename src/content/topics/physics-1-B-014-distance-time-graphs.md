@@ -114,10 +114,6 @@ slowing one, and a straight line is a journey where the speed never
 changes.
 
 ## What does the area under the graph mean?
-
-Here is the trap, and it is the single most common mistake with
-these graphs.
-
 On a distance–time graph the area under the line is **not** the
 distance, and it is not the speed either, and it is not anything at all.
 

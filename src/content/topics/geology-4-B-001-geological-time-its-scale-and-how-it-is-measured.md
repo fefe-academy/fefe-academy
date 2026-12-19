@@ -58,7 +58,7 @@ The practical workflow is standard. You date the volcanic rock above and below a
 
 ## How do you place a human on the scale?
 
-Here is the calculation that makes the scale visceral.
+Human history is about one fifteen-thousandth of Earth's history.
 
 ### How does human history compare with the Earth's history?
 
@@ -83,8 +83,6 @@ Take the thickness of the rock record, about 6 kilometers of sedimentary strata 
 In that compressed record, the last 11,700 years of the Holocene occupy $0.1 \times (11700/4.54 \times 10^9)$ millimeters, which is about 0.0000003 millimeters, which is a third of a nanometer, which is the thickness of a single atom layer.
 
 ### How do you date a layer with brackets?
-
-Here is the practical calculation that real geologists do all the time.
 
 Suppose a layer of ash lies between a volcanic flow dated at 250 Ma and another dated at 240 Ma, and the ash itself gives 246 Ma on a potassium-argon analysis.
 

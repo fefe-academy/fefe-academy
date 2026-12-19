@@ -117,10 +117,6 @@ work done by gravity in moving a mass from one radius to another is
 just the difference in potential energy.
 
 ## How do you calculate the Moon's pull on Earth?
-
-Here is a calculation that shows the asymmetry of the inverse
-square in a way you can feel.
-
 The Moon orbits at a mean distance of $3.844 \times 10^8$ m and the
 Earth at $1.496 \times 10^{11}$ m. The Sun pulls on the Earth
 with:

@@ -34,9 +34,7 @@ A planet with more mass pulls harder, and a planet with a bigger
 radius pulls weaker. Which wins depends on the ratio.
 
 ## How does density decide surface gravity?
-
-Here is the neat part. Rewrite the equation with the planet's density
-$\rho$ instead of its mass, using $M = \frac{4}{3}\pi r^3 \rho$:
+Rewrite the equation with the planet's density $\rho$ instead of its mass, using $M = \frac{4}{3}\pi r^3 \rho$:
 
 
 $$
@@ -90,9 +88,7 @@ out at about 1.05**, barely more than the Earth, despite being nearly ten
 times bigger.
 
 ## How does the Moon's gravity compare with Earth's?
-
-Here is the case everyone knows. The Moon's mass is 1.2% of the
-Earth's, and its radius is 27%.
+The Moon's mass is 1.2% of the Earth's, and its radius is 27%.
 
 $g = 0.012 / 0.073 = 0.16$
 

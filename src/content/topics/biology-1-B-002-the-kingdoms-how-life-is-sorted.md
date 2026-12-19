@@ -57,9 +57,6 @@ Archaea turned out to be a genuinely deep split, and not just a slightly odd kin
 In this scheme the kingdoms sit **inside** the domains, and there are no universal rules about how many kingdoms each domain should contain, because the kingdoms are partly a human convenience.
 
 ## How many different kinds of life are there?
-
-This is where the whole exercise becomes humbling, because nobody knows.
-
 About **1.2 million species have been formally described**, and the best estimates of the true total sit somewhere between 8 and 14 million, and the overwhelming majority of the undescribed species are animals, and most of those are insects and other small invertebrates.
 
 ### How do you calculate how much life remains unnamed?

@@ -62,9 +62,6 @@ it down.** Pressing a string shortens the part that is vibrating. The
 frequency goes up, and the wavelength in the air goes down.
 
 ## How do you calculate a wavelength?
-
-Here is a calculation.
-
 **A tuning fork produces a sound of frequency 440 Hz in air, where the
 speed of sound is 343 m/s. What is the wavelength?**
 
@@ -94,9 +91,6 @@ roughly the size of a piano's soundboard. That is the right order of
 magnitude.
 
 ## What is the frequency range of hearing?
-
-Here is where the numbers meet the body.
-
 **The human ear is sensitive to audio frequencies ranging from 20 Hz to
 20 kHz.**
 

@@ -56,9 +56,6 @@ source* of electrical energy, rather than rubbing.
 light together.
 
 ## What is matter actually made of?
-
-Now the physics, and it is genuinely strange.
-
 An atom has a nucleus of protons and neutrons, with electrons around it.
 The nucleus is **about a hundred thousand times smaller across** than the
 whole atom. If an atom were a stadium, the nucleus would be a pea at
@@ -90,9 +87,6 @@ current makes a magnetic field. That chain is the whole subject, and
 we will follow it through the next ten lessons.
 
 ## Why do the electrons matter more than the nuclei?
-
-Here is a subtlety that catches people out.
-
 In a metal, the **positively charged atomic nuclei are fixed in place**,
 and the **negatively charged electrons are the charge carriers**, free to
 move about in the metal.

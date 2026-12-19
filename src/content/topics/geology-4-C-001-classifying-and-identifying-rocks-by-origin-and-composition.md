@@ -50,7 +50,7 @@ Texture is what makes the classification work at hand-specimen scale, and it is 
 
 ## How do you identify an unknown rock?
 
-Here is the method in practice.
+Plot the mineral proportions on the QAPF diagram and read the field name off it.
 
 ### How do you work out a QAPF plot?
 
@@ -65,8 +65,6 @@ The second step is the sum of the three light minerals, quartz plus alkali felds
 The color index is the 10 percent of ferromagnesian minerals, and the rock is pale, and so the rock is a **granite**.
 
 ### How do you check specific gravity?
-
-Here is the second check, and it uses density.
 
 Granite has a specific gravity of about 2.65 to 2.75, and the three common minerals that dominate it are quartz at 2.65, orthoclase feldspar at 2.56 and plagioclase feldspar at 2.67, and the mixture lands in the same range.
 

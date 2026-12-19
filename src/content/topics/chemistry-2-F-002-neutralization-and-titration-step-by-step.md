@@ -113,10 +113,6 @@ and no definite indicator may be appropriate**, so a pH meter is used to
 monitor the reaction instead.
 
 ## How do you find an unknown concentration?
-
-**Here is the calculation, and it is mostly bookkeeping once you
-know the shape of it.**
-
 **Suppose 25.00 cm³ of sodium hydroxide of unknown concentration is
 titrated with 0.100 mol/dm³ hydrochloric acid, and the endpoint is
 reached after 23.45 cm³ of acid has been added.**

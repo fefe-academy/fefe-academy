@@ -64,8 +64,7 @@ $$
 The answer is obvious once you see it: with three colors, one in three of all the pairs will match.
 
 ## What is the binomial distribution?
-
-Now the case that comes up most often in practice. You repeat the same trial $n$ times, each time with the same chance $p$ of success, and the trials are independent, and you want the probability of getting exactly $k$ successes. That is the **binomial distribution**, and it has this formula:
+You repeat the same trial $n$ times, each time with the same chance $p$ of success, and the trials are independent, and you want the probability of getting exactly $k$ successes. That is the **binomial distribution**, and it has this formula:
 
 $$
 P(X = k) = \binom{n}{k} p^k (1-p)^{n-k}

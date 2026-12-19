@@ -43,10 +43,6 @@ rise.
 enthalpy change, in kJ/mol.
 
 ## What do the signs of ΔT and ΔH mean?
-
-This is where the convention matters, and it is the single most
-common thing to get wrong in an exam.
-
 **For an exothermic reaction, the temperature of the water RISES.** The
 reaction gave out heat, the water absorbed it, so $\Delta T$ is positive
 and $q$ is positive.

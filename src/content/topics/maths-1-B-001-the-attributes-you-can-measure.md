@@ -44,8 +44,7 @@ $$
 The same reasoning works for anything you have never seen before, and that is the point of doing it. You do not need to memorize the unit of density, you derive it.
 
 ## How do units combine by the rules of indices?
-
-Here is a rule that saves an enormous number of mistakes. Units can be multiplied and divided freely, exactly as the numbers they accompany can be. A unit multiplied by itself gains an exponent, so meters times meters is meters squared. Units can only be added to other units of the same kind, because adding a length to a mass has no meaning at all.
+Units can be multiplied and divided freely, exactly as the numbers they accompany can be. A unit multiplied by itself gains an exponent, so meters times meters is meters squared. Units can only be added to other units of the same kind, because adding a length to a mass has no meaning at all.
 
 ### How do you check a calculated answer?
 

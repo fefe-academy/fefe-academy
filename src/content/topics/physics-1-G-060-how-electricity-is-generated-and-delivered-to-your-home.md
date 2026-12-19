@@ -52,9 +52,6 @@ exactly the same as a gas station. The fuel contains an enormous
 amount of energy in a small volume, and the efficiency is far higher.
 
 ## Why is AC a problem?
-
-Here is the reason the whole system is the way it is.
-
 The output of a generator is **alternating current**. The voltage
 reverses direction many times a second.
 
@@ -104,9 +101,7 @@ That is why transmission lines carry 400,000 volts rather than 230. The
 alternative would be to burn most of the power in the wires.
 
 ## What must the grid do?
-
-Then there is the grid itself, which is the largest machine ever
-built.
+**The grid itself is the largest machine ever built.**
 
 **It has to balance supply and demand continuously**, second by second,
 across a whole continent.

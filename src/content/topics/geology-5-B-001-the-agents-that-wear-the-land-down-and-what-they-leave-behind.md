@@ -31,9 +31,6 @@ The first thing to establish is how the material is being carried, because that 
 That selectivity is why wind deposits are so uniform: a dune sand is almost entirely one grain size, which makes it easy to work and easy to blow.
 
 ## What field signatures do the four agents leave?
-
-Now the field signatures, and these are what the practical skill consists of.
-
 **Running water** makes V-shaped valleys in the bed, terraces on the sides, meanders in the plan, and point bars and slip-off slopes where the flow decelerates on the inside of a bend.
 
 **Ice** makes U-shaped valleys with a flat floor, and it leaves till, drumlins, eskers, erratics and roche moutonnée, and it polishes and striates the bedrock.
@@ -43,9 +40,6 @@ Now the field signatures, and these are what the practical skill consists of.
 **Gravity** makes anything that is a mass movement: creep, solifluction, rockfall, debris flow and landslide, and it leaves a **scar** and a **debris pile** at the foot.
 
 ## How do you calculate competence and capacity?
-
-Here is the vocabulary that lets you talk about the numbers.
-
 **Competence** is the largest particle a transport medium can carry, and it is a function of the velocity and the density of the medium, and for a stream it rises with the square of the velocity.
 
 **Capacity** is the total load a medium can carry, and it also rises with velocity, and faster than competence does, which is why a flood can carry a vastly greater load than the base flow can.
@@ -75,8 +69,6 @@ The ratio is $0.895/0.114 = 7.9$, so the sand grain settles nearly eight times f
 That number is the whole of the sorting mechanism.
 
 ### How do you calculate the load of a flood?
-
-Now the practical version, with the numbers that go into a risk assessment.
 
 Take a stream in flood with a bankfull discharge of 7.2 cubic meters per second, flowing for 6 hours, carrying a suspended sediment concentration of 2 kilograms per cubic meter.
 

@@ -34,8 +34,7 @@ $$
 Every step stayed inside the real numbers, which is exactly what the field property guarantees.
 
 ## Where is the gap in the rationals?
-
-Here is the reason the real numbers had to be built the way they were. The rationals are **dense** on the number line, which means that between any two distinct rationals there is always another rational. Between 1 and 2 there is 1.5, and between 1.5 and 1.6 there is 1.55, and you can keep going forever.
+The rationals are **dense** on the number line, which means that between any two distinct rationals there is always another rational. Between 1 and 2 there is 1.5, and between 1.5 and 1.6 there is 1.55, and you can keep going forever.
 
 The rationals are not **complete**, and the way they fail is worth seeing. Consider the sequence $1, \sqrt{2}, \sqrt{3}, \sqrt{4}, \dots$, that is, the square roots of the counting numbers. Every term of this sequence is irrational except the perfect squares. The terms get closer and closer together, and the sequence is getting closer and closer to some limit, and that limit is $\sqrt{5}$, which is irrational.
 

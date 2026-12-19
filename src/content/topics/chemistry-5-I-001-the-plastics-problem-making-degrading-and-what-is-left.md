@@ -45,8 +45,7 @@ Why do some plastic objects rot away in a compost heap while others sit in a lan
 **What is called microplastic is defined by size and by origin.** Microplastics are solid particulate matter with a size ranging from 1 μm to 5 mm, insoluble in water, and primary microplastics are those already 5 mm or smaller before they enter the environment, such as fibers shed from clothing and plastic pellets, while secondary microplastics are the fragments larger objects break down into. In 2014 there were an estimated 15 to 51 trillion pieces of microplastic in the oceans, weighing 93,000 to 236,000 metric tons.
 
 ## What arithmetic links a chain to a waste stream?
-
-**Here is what a chain of polyethylene actually weighs.** The repeat unit $C_2H_4$ has a molar mass of $2(12.011) + 4(1.008) = 28.054$ g/mol, and a chain of 20,000 units has a molar mass of
+The repeat unit $C_2H_4$ has a molar mass of $2(12.011) + 4(1.008) = 28.054$ g/mol, and a chain of 20,000 units has a molar mass of
 
 $$
 M = 20000 \times 28.054 = 5.61 \times 10^{5}\ \text{g/mol}

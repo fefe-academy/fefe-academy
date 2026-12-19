@@ -67,12 +67,7 @@ means it broadly tracks ionization energy across the table, and broadly
 runs the opposite way to electron affinity down the columns.
 
 ## How is a Pauling difference calculated from bond energies?
-
-**Here is where the scale actually comes from, and it is a beautiful
-piece of reasoning.** Pauling noticed that the bond between two different
-atoms is stronger than the average of the bonds between like atoms, and he
-attributed the extra stability to the contribution of ionic forms of the
-bond.
+Pauling noticed that the bond between two different atoms is stronger than the average of the bonds between like atoms, and he attributed the extra stability to the contribution of ionic forms of the bond.
 
 **The difference in electronegativity between two atoms is
 proportional to the square root of that extra energy:**

@@ -83,10 +83,6 @@ $$
 
 
 ## What is the scale of the world?
-
-Here are some real physics numbers, in standard form, so you can see the
-scale of the world.
-
 | the quantity | the value |
 |---|---|
 | the speed of light | $3 \times 10^8 \ \text{m/s}$ |

@@ -44,9 +44,7 @@ $$
 **The exponential factor is the fraction of molecules with energy greater than or equal to $E_a$**, and this is where the extreme temperature sensitivity comes from, because $E_a$ sits in the exponent divided by a small number.
 
 ## How do two rate constants give activation energy?
-
-**Here is the practical form of the equation, and it is the one that
-comes up whenever you have two rate constants at two temperatures.**
+**Take logarithms of the Arrhenius equation:**
 
 **You get it by taking logarithms of the Arrhenius equation:**
 

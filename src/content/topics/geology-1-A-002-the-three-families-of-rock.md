@@ -53,8 +53,7 @@ The grade depends on the temperature and the pressure, and those two are not the
 Metamorphic rocks are divided by texture: the foliated ones have platy minerals aligned into bands, and the non-foliated ones do not, and the difference tells you which kind of pressure did the work.
 
 ## How do you name a clastic rock?
-
-Here is the grain-size scheme that geologists actually use, called the Udden-Wentworth scale, and it is the naming rule for every clastic rock.
+Geologists use the Udden-Wentworth scale, and it is the naming rule for every clastic rock:
 
 - **Gravel:** particles larger than 2 mm
 - **Sand:** from 0.0625 mm up to 2 mm

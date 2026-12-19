@@ -15,8 +15,7 @@ What makes something alive? Put a rock and a cat side by side and the question s
 Biology has spent a long time working out what the difference actually is, and the answer is not a single property but a list of them, and the interesting part is what happens when a thing meets most of the list but not all of it.
 
 ## What are the properties of living things?
-
-Here is the working list of the properties of living things.
+There is no single property that makes something alive. Biology keeps a working list of them.
 
 They **take in energy** and use it, mostly to build more of themselves. They **grow**, which means they increase in size by adding material from outside rather than by swelling with air. They **respond** to stimuli in ways that are not random, so that the response helps them survive.
 

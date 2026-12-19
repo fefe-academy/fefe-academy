@@ -51,9 +51,6 @@ The reagent that decreases to zero moles with the lowest value is the
 limiting reagent.
 
 ## How do you calculate chalk and acid in full?
-
-**Here is a problem with four parts, worked all the way through.**
-
 You are given 20.0 g of chalk, which is calcium carbonate at 85.0% purity
 by mass, and 100.0 cm³ of hydrochloric acid at 2.00 mol dm⁻³. The
 reaction is:

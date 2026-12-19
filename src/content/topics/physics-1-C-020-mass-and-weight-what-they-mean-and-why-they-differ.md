@@ -84,9 +84,7 @@ and 147 divided by 24.5 is six. The mass has not changed at all by the
 journey, which is the whole point.
 
 ## What does a bathroom scale actually measure?
-
-Here is where it gets confusing. Your bathroom scale — the one
-that says seventy-two point five. What is it actually measuring?
+Your bathroom scale — the one that says seventy-two point five. What is it actually measuring?
 
 It measures mass. How? A spring inside is being squashed
 by your weight, and the scale uses a fixed number — nine point eight — to

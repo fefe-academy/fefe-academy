@@ -44,8 +44,7 @@ $$
 $$
 
 ## What is the Pythagorean theorem?
-
-Now the right triangle. A **right triangle** has one angle of exactly 90 degrees, and the side opposite it, the longest one, is called the **hypotenuse**. The Pythagorean theorem states that the area of the square on the hypotenuse equals the sum of the areas of the squares on the other two sides, which in symbols means that the square of the hypotenuse equals the sum of the squares of the other two sides.
+A **right triangle** has one angle of exactly 90 degrees, and the side opposite it, the longest one, is called the **hypotenuse**. The Pythagorean theorem states that the area of the square on the hypotenuse equals the sum of the areas of the squares on the other two sides, which in symbols means that the square of the hypotenuse equals the sum of the squares of the other two sides.
 
 $$
 a^2 + b^2 = c^2

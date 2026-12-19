@@ -70,9 +70,6 @@ It is worth noticing where the difficulty sits in a hard problem. Almost never i
 Every habit in this lesson attacks one of those three. The diagram and the labels attack the first, and the diagram and the algebra setup attack the second, and the "ask what you do not know" habit attacks the third. None of them is about doing arithmetic faster.
 
 ## How is a worked example done end to end?
-
-Here is one complete problem, done with every habit in turn, so that you can see the whole shape of the method.
-
 The problem: "a tank holds 240 liters when it is three quarters full. How much does it hold when it is full?"
 
 This lesson is that set of habits, and it is the last lesson of the foundation level because everything in it applies to everything else.

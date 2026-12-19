@@ -41,9 +41,6 @@ The **surface waves** are the slow ones that roll along the surface, and they ar
 The speed of the P wave is about 1.7 times the speed of the S wave, and the S wave is about 60 percent of the P wave velocity, and those ratios are the same in every material, which is what makes the interpretation possible.
 
 ## What absence revealed the core?
-
-Here is the beautiful part.
-
 The P wave and the S wave both start at the same moment at the epicenter, and the S wave is slower, so the **S-P interval** grows steadily with distance, and by measuring that interval at a station you can calculate how far away the earthquake was, and that is the origin of the modern location method.
 
 Now the observation.
@@ -70,7 +67,7 @@ This is why the picture is robust.
 
 ## How does the S-P interval locate an earthquake?
 
-Here is the calculation that every seismologist does.
+The S-P interval times the difference in wave speed gives the distance to the epicenter.
 
 ### How do you calculate distance from the S-P interval?
 

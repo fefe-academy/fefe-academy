@@ -68,9 +68,6 @@ logarithmic.
 the intensity. Loudness rises much more slowly than intensity.
 
 ## How does the decibel scale relate to hearing damage?
-
-Here is where the numbers become urgent.
-
 **Because the scale is logarithmic, a 10 dB rise is a tenfold increase in
 energy, and the ear's tolerance for that is limited.**
 

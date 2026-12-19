@@ -36,14 +36,11 @@ The symmetry matters because it determines physical properties such as
 cleavage, band structure and optical transparency.
 
 ## Why do energy bands form?
-
-Here is the key idea, and it takes two complementary models to see it.
-
-The first is the nearly free electron model, in which the electrons
+Start from the nearly free electron model, in which the electrons
 move almost freely, so the states resemble free electron plane waves only
 slightly perturbed by the crystal lattice.
 
-The second starts from the opposite limit, in which the electrons are
+The other end starts from the opposite limit, in which the electrons are
 tightly bound to individual atoms and occupy atomic orbitals with discrete
 energy levels. When two atoms come close enough that their orbitals
 overlap, the electrons can tunnel between them, and this hybridizes the

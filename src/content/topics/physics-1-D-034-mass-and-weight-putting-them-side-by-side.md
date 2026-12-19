@@ -96,10 +96,6 @@ formula at all, because the mass is not what changes.
 that is the whole point of keeping the two ideas apart.
 
 ## What does a bathroom scale really measure?
-
-Here is where it gets interesting, and where the scale is a bit of a
-liar.
-
 A bathroom scale works by squashing a spring inside it. The
 harder you stand on it, the more the spring is compressed, and a moving
 pointer reads off the compression.
@@ -133,10 +129,6 @@ has no such dressing-up to do, because the mass it charges for is the
 mass it gets.
 
 ## What are the two forces on one object?
-
-Here is the deep reason the distinction matters: **weight is a force,
-and forces are what change motion.**
-
 Mass, by contrast, appears in Newton's second law as the thing that
 *resists* acceleration. Mass is the object; weight is one of the
 forces acting on it.

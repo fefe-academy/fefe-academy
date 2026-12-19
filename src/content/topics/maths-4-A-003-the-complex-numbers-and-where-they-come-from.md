@@ -51,8 +51,7 @@ $$
 The answer is $-0.5 + 1.5i$.
 
 ## What is the complex plane?
-
-Here is the part that makes the subject feel less strange. A complex number $a + bi$ corresponds exactly to the point $(a, b)$ in the plane, and the plane of these points is called the **complex plane**.
+A complex number $a + bi$ corresponds exactly to the point $(a, b)$ in the plane, and the plane of these points is called the **complex plane**.
 
 Addition then becomes addition of the points, and multiplication becomes a rotation combined with a scaling. Multiplying by $i$ turns the point 90 degrees, because $i(a + bi) = -b + ai$, and that is the coordinates of the original point turned a quarter turn.
 

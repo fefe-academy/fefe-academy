@@ -130,9 +130,7 @@ measurement he worked out a number for the strength of gravity itself —
 the gravitational constant.
 
 ## What question is left for later?
-
-Here is a thought experiment for later. If you found a planet ten
-times the radius of the Earth, would you weigh more, or less?
+If you found a planet ten times the radius of the Earth, would you weigh more, or less?
 
 It is not as obvious as it looks. A bigger planet has far more
 mass, which pulls harder. Its center is much further away, which

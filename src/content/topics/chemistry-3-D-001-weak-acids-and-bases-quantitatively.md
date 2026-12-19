@@ -73,10 +73,6 @@ $$
 
 
 ## How do you work through the ammonia calculation?
-
-**Here is a worked example of a weak base, and the point of it is that
-the base constant is not given, it is derived.**
-
 **Take ammonia, whose conjugate acid, the ammonium ion, has a pKa of
 9.245.**
 

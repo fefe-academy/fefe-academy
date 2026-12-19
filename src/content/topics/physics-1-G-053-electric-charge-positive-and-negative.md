@@ -57,9 +57,7 @@ repulsive — positive. If they have opposite signs, it is attractive —
 negative. The law handles both cases without a separate rule.
 
 ## What happens when you add charges?
-
-Here is the first law of electricity that surprises people, and it has
-a name: **charge is additive.**
+**Charge is additive.**
 
 Add two positive charges and you get a bigger positive charge. Add a
 positive and a negative and you get **less**, possibly nothing.
@@ -94,9 +92,6 @@ That is the same principle behind static electricity picking up your
 hair, and behind why a charged balloon sticks to a wall.
 
 ## What is an electric field?
-
-Now the idea that ties it together.
-
 **The presence of a charge produces an electric field.** The field is
 the region around the charge where another charge would feel a force.
 

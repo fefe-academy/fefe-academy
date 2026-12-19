@@ -53,9 +53,6 @@ The crucial rule is that the section must be consistent with the map. If the sec
 The alternative to a straight line is a **geological long section**, which follows a single traverse, and it is useful for showing a vertical sequence, and it is not the same thing at all, and the confusion between them is common.
 
 ## How do you find true depth from true thickness?
-
-Here is the calculation that comes up in every cross-section, and it is the correction for vertical exaggeration.
-
 A bed is 500 meters thick measured perpendicular to the bedding, and the beds dip at 30 degrees from horizontal. The section is drawn with a vertical exaggeration of 2, meaning that one meter on the page is 2 meters of real height.
 
 ### How do you correct a dip?
@@ -80,7 +77,7 @@ The vertical exaggeration then matters for the thickness. A bed whose true thick
 
 ### How do you calculate the scale of a section?
 
-Now the check that catches almost every error. A section drawn at 1:10,000 with a vertical exaggeration of 2 means that one centimeter on the page is 100 meters horizontally and 200 meters vertically.
+A section drawn at 1:10,000 with a vertical exaggeration of 2 means that one centimeter on the page is 100 meters horizontally and 200 meters vertically.
 
 A bed drawn 3 centimeters thick on the page is 600 meters of real vertical thickness, and if the dip is 30 degrees then the true thickness is $600 / \cos 30 = 693$ meters.
 

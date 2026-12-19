@@ -35,9 +35,6 @@ most useful one for most purposes.
 the most general.
 
 ## What is a Brønsted–Lowry proton donor?
-
-Here is the definition that matters most.
-
 **A Brønsted–Lowry acid is a proton donor.** It gives away an H⁺.
 
 **The acid cannot do that alone.** Something has to receive the
@@ -83,9 +80,6 @@ complexes, and it is the framework the whole of coordination chemistry
 rests on.**
 
 ## What everyday properties do acids have?
-
-Here is what an acid does that you can see.
-
 **Aqueous Arrhenius acids have characteristic properties that provide a
 practical description of an acid.** They form aqueous solutions with a
 sour taste, **can turn blue litmus red**, and **react with bases and

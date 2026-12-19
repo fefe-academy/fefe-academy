@@ -43,11 +43,7 @@ every second just to stay alive and upright. A lit light bulb uses about
 sixty watts, which means sixty joules of energy every second.
 
 ## Why use one word, and what does it do?
-
-Here is the problem energy solves. Before it, physics had a list of
-separate things: motion, heat, light, electricity, chemical power. They
-were studied separately, and the connections between them were not
-obvious.
+Before it, physics had a list of separate things: motion, heat, light, electricity, chemical power. They were studied separately, and the connections between them were not obvious.
 
 The word "energy" gave them one thing to talk about. A falling ball, a
 hot kettle, a charged battery and a stretched spring all have energy in
@@ -71,10 +67,7 @@ sound and the light. Add them all up and you get exactly the decrease in
 the chemical energy.
 
 ## How does this bookkeeping make physics work?
-
-Here is the deepest reason energy matters. Energy is a **conserved
-quantity** — the law of conservation of energy says the total energy of
-an isolated system remains constant.
+Energy is a **conserved quantity** — the law of conservation of energy says the total energy of an isolated system remains constant.
 
 This gives physicists something remarkable: a way of checking their
 answers. You calculate the energy before something happens, and the energy

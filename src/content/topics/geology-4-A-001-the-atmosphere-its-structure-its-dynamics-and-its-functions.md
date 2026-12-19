@@ -44,7 +44,7 @@ $p$ is the pressure at height $h$, $p_0$ is the sea-level pressure, $M$ is the m
 
 ## How do you calculate the pressure on a mountain?
 
-Here is the calculation, and it is the reason altitude sickness and the design of aircraft cabins both come back to it.
+The barometric law gives about 47,700 pascals at 5,500 meters, 47 percent of sea level.
 
 ### How do you calculate pressure at 5,500 meters?
 

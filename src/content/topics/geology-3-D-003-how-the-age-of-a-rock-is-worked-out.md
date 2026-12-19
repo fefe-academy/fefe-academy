@@ -52,7 +52,7 @@ $N_0$ is the tricky one. For a simple system you know it: a mineral crystallizes
 
 ## How do you calculate the age of a rock?
 
-Here is the calculation in full.
+The ratio of parent to daughter atoms, fed into the decay equation, gives the age.
 
 ### How do you work through the uranium-lead calculation?
 
@@ -79,8 +79,6 @@ $$
 The rock is about 1.9 billion years old.
 
 ### How do you calculate the carbon-14 age?
-
-Now the case people actually meet, and it is the same arithmetic with different numbers.
 
 Suppose a sample of charcoal contains 25 percent of the carbon-14 it had when the tree died. The half-life is 5,730 years, so $\lambda = 0.6931/5730 = 1.209 \times 10^{-4}$ per year.
 

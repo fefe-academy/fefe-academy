@@ -54,7 +54,7 @@ The hierarchy of these three is worth stating. The **fossil** is the primary cor
 
 ## How do you calculate the confidence of a date?
 
-Here is the calculation that has become standard in the literature, and it is called the **CITAGE** approach, and it works by propagating the uncertainty of every input.
+Propagate the laboratory error through the calibration curve's slope, in calendar years.
 
 ### How do you calculate uncertainty in a radiocarbon date?
 

@@ -90,10 +90,6 @@ $$
  **It is the method of choice when the reaction is fast**, because it lets you isolate the reactant you care about.
 
 ## How do you calculate a fractional order?
-
-**Here is a worked example with a twist, because the order is not an
-integer and you have to find it with logarithms rather than by inspection.**
-
 **The reaction is the decomposition of phosgene, and the measured rate
 law is a genuinely strange one, with a half-power dependence on chlorine.**
 

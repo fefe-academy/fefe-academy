@@ -35,8 +35,7 @@ $$
 **Lawrence Joseph Henderson derived the underlying relation in 1908 for a bicarbonate buffer, Sørensen introduced the pH notation in 1909, and Karl Albert Hasselbalch put the two together.** The equation rests on four assumptions: the acid is monobasic, the self-ionization of water can be ignored, the salt is fully dissociated, and the quotient of activity coefficients is constant.
 
 ## What does acetic acid's curve show point by point?
-
-**Here is a titration to work through in full.** 25.00 mL of 0.100 mol/L acetic acid is titrated with 0.100 mol/L sodium hydroxide, and acetic acid has $K_a = 1.8 \times 10^{-5}$, so $\text{p}K_a = 4.74$.
+25.00 mL of 0.100 mol/L acetic acid is titrated with 0.100 mol/L sodium hydroxide, and acetic acid has $K_a = 1.8 \times 10^{-5}$, so $\text{p}K_a = 4.74$.
 
 **The equivalence point arrives at 25.00 mL of titrant, because the molarities match and the reaction is one to one.** Four points are worth computing: the start, the half-equivalence point, a point in the buffer region, and the equivalence point.
 

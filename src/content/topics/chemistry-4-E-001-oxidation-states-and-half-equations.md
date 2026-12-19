@@ -49,9 +49,6 @@ The extremes are worth knowing: the highest known oxidation state is
 is −5, as for boron in $Al_3BC$.
 
 ## How do you assign oxidation states?
-
-**Here are some real assignments, worked.**
-
 **For potassium chloride, KCl.** Potassium is a group 1 metal, so it is
 +1, and the compound is neutral, so chlorine must be −1. **In an ionic
 compound the oxidation numbers are the same as the element's ionic

@@ -88,10 +88,7 @@ $RNH_3^+ \rightleftharpoons RNH_2 + H^+$.
 values differ by at least 3. Phosphoric acid is such an acid.**
 
 ## How do you work through the buffer calculation?
-
-**Here is the standard buffer calculation.** You have 20.0 cm³ of
-0.100 mol dm⁻³ acetic acid, with $pK_a = 4.76$, and you add 6.0 cm³ of
-0.100 mol dm⁻³ sodium hydroxide.
+You have 20.0 cm³ of 0.100 mol dm⁻³ acetic acid, with $pK_a = 4.76$, and you add 6.0 cm³ of 0.100 mol dm⁻³ sodium hydroxide.
 
 **The first thing to notice is that the base and the acid react
 completely with each other before anything else happens:**
@@ -150,10 +147,6 @@ $$
 work in moles and never have to worry about the total volume.
 
 ## What special case makes the equation valuable?
-
-**Here is where the equation earns its keep, and it is the case where
-a buffer is disturbed.**
-
 **The best demonstration is dilution.** Take the buffer you just made:
 0.00140 mol of acetic acid and 0.00060 mol of acetate. Now dilute it with
 pure water to ten times its volume.

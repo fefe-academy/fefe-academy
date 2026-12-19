@@ -42,10 +42,6 @@ The second law is the one that looks most mysterious. It is
 the easiest to understand once you know what came later.
 
 ## Where does Kepler's second law come from?
-
-Here is the argument, and it uses nothing but Newton's second law
-and the fact that gravity is a central force.
-
 **A force that always points at the center of an orbit exerts no
 torque about that center.** Angular momentum is conserved when
 the torque is zero. For a body in a central field, angular
@@ -77,9 +73,7 @@ it is close to the Sun and slower when it is far away. That is
 exactly what you see.
 
 ## How is Kepler's third law derived?
-
-Now the derivation that matters. It starts with the simplest
-case, a circular orbit, because there the algebra is short.
+It starts with the simplest case, a circular orbit, because there the algebra is short.
 
 For a circular orbit of radius $r$, gravity supplies the centripetal
 force:
@@ -169,8 +163,7 @@ right: two different planets, with different distances and different
 periods, and the same constant.
 
 ## What are the orbits in numbers?
-
-Here is what the third law actually tells you, in a table.
+Four planets, with their semi-major axes and periods:
 
 - **Mercury** has a semi-major axis of 0.387 AU and a period of 88.0 days.
 - **Earth** has 1.000 AU and 365.25 days.

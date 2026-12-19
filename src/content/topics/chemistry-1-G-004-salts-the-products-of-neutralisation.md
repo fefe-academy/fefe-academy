@@ -34,9 +34,6 @@ carbonate (CO₃²⁻) ions in ammonium carbonate.**
 classified as bases**, such as sodium hydroxide and potassium oxide.
 
 ## How does salt's structure explain its properties?
-
-Here is the part worth slowing down on.
-
 **Individual ions within a salt usually have multiple near neighbors,
 so they are not considered to be part of molecules, but instead part of a
 continuous three-dimensional network.**
@@ -104,9 +101,6 @@ you make a salt from an acid when you want it pure — the carbon dioxide
 comes off and leaves nothing behind.
 
 ## What roles do salts play in the chemistry industry?
-
-Here is where salts matter at the scale of economies.
-
 **The greatest single use for salt (sodium chloride) is as a feedstock for
 the production of chemicals.** It is used to produce caustic soda and
 chlorine, and in the manufacture of products such as polyvinyl chloride,

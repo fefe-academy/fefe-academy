@@ -54,7 +54,7 @@ The vertical zonation on a single mountain compresses the whole global sequence 
 
 ## How are soil formation rate and erosion tolerance calculated?
 
-Here is the calculation that governs land use.
+Formation rate from the soil age and thickness, tolerance as the loss the soil can take and still form over the same time.
 
 ### How do you compare erosion with soil formation?
 

@@ -127,9 +127,6 @@ a gamma source needs lead around it and an alpha source needs a sheet
 of paper.
 
 ## What are decay chains?
-
-**Now the chains, and the reason they exist.**
-
 **Only alpha decay (fission of a helium-4 nucleus) changes the atomic
 mass number (A) of the nucleus, and always decreases it by four.
 Because of this, almost any decay will result in a nucleus whose atomic

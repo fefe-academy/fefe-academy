@@ -54,9 +54,6 @@ A volcanic eruption is prepared by the ascent of magma, which takes days to year
 The preparation is where the science has the most to offer, because the preparation is slow enough to be measured and forecast, and it is the preparation that tells you where and how big.
 
 ## How do you calculate the speed of a process?
-
-Here is the calculation that separates the two families in practice, and it is a simple one about rates.
-
 The useful number is the **characteristic time**, which is the time for a process to change something by an amount comparable to the thing itself.
 
 ### What is the characteristic time of each process?

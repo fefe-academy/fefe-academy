@@ -109,10 +109,7 @@ $$
 
 
 ## How do you calculate the mass of deposited copper?
-
-**Here is a real one.** 2.00 A of current is passed through a copper
-sulfate solution for 30.0 minutes. What mass of copper is deposited on the
-cathode?
+2.00 A of current is passed through a copper sulfate solution for 30.0 minutes. What mass of copper is deposited on the cathode?
 
 **Step one, the cathode reaction.** Copper(II) ions are reduced:
 

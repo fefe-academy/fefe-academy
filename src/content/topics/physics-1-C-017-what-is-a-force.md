@@ -48,9 +48,7 @@ all.** Squeeze a sponge and it flattens — it has not gone anywhere,
 but the force has done something to it.
 
 ## Does a force belong to an object?
-
-Now the part that trips people up. A force does not belong to an
-object. It happens to one.
+A force does not belong to an object. It happens to one.
 
 Every force has a source and a target. Your hand pushes the wall:
 the force acts on the wall, and it comes from your hand. The wall

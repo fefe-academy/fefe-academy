@@ -56,7 +56,7 @@ The same feedback operates at continental scale. When a large area of continenta
 
 ## How do you calculate a mountain range's lifetime?
 
-Here is the calculation that closes the argument.
+Relief divided by the difference between the uplift rate and the erosion rate.
 
 ### What are the steps in the lifetime calculation?
 
@@ -71,8 +71,6 @@ The time for the range to be destroyed if the uplift stopped and the erosion con
 The range has a characteristic lifetime of a couple of million years, and it is currently about 50 million years old, which is consistent with a range that is in a late stage of its life.
 
 ### How do you calculate the isostatic response to unloading?
-
-Now the isostatic calculation, which is the one that surprises people.
 
 Take a mountain range 6,000 meters high, with a crustal root that isostatically balances it. The crustal root depth is $h_c = \frac{\rho_c}{\rho_m - \rho_c} h_m = \frac{2700}{600} \times 6000 = 27,000$ meters.
 

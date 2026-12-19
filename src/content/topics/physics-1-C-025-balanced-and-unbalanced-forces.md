@@ -119,10 +119,6 @@ It is not the engine alone that accelerates the car. It is the
 engine minus everything fighting it.
 
 ## What trap is worth naming?
-
-Here is the mistake that catches everybody: **thinking a force is
-needed to keep something moving.**
-
 Nothing pushes a hockey puck across the ice once it is going. If
 the ice were perfectly frictionless, the puck would go on forever, at the
 same speed, in the same direction. The first law says exactly that.

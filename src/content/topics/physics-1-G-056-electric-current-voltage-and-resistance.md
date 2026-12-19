@@ -34,9 +34,6 @@ The moving particles are called **charge carriers**, and they depend on the cond
 The symbol $I$ comes from the French *intensité du courant*, and was used by André-Marie Ampère — after whom the unit is named — in his force law of 1820.
 
 ## What is the conventional direction of current?
-
-Here is a convention worth knowing, because it will confuse you if you meet it.
-
 **The conventional direction of current is arbitrarily defined as the direction in which positive charges would flow.**
 
 In a metal wire, the electrons actually move the other way. The conventional current goes with the electrons' absence — the electrons moving one way looks exactly like positive charges moving the other.
@@ -66,8 +63,7 @@ thermal energy.** That is what a resistor in a light bulb or a heater
 does, and it is why they get hot.
 
 ## What is Ohm's law?
-
-Here is the law that ties the three together:
+**Ohm's law ties the three together:**
 
 $$
 V = IR
@@ -124,11 +120,8 @@ The power? $P = VI = 12 \times 2 = 24$ watts. Which is a
 twenty-four-watt lamp — the bulb size.
 
 ## What is Ohm's law actually used for?
-
-Here is the thing that makes it useful rather than just familiar.
-
 **It lets you find the third quantity when you know the other two.** 
-more importantly, it connects a circuit to something you can see.
+More importantly, it connects a circuit to something you can see.
 
 That lamp takes 2 amps because the voltage across it is 12 volts and its
 resistance is 6 ohms. Change the resistance and the current changes.

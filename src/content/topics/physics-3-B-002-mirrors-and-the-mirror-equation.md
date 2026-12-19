@@ -128,10 +128,6 @@ the mirror, hold a pencil against the mirror and move your eye until
 the pencil's reflection is just out of sight — that is the focal point.
 
 ## What is spherical aberration?
-
-**Here is the failure mode, and it is the reason professional
-telescopes do not use spherical mirrors.**
-
 **Spherical mirrors, however, suffer from spherical aberration — parallel
 rays reflected from such mirrors do not focus to a single point. For
 parallel rays, such as those coming from a very distant object, a

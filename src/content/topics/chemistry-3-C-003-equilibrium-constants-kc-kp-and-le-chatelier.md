@@ -62,11 +62,7 @@ $$
 explanation of why the Haber process runs at 200 atmospheres.**
 
 ## How do you use an ICE table?
-
-**Here is the standard way of solving an equilibrium problem, and the
-method has a name that makes it easy to remember.** Set up an initial
-row, a change row, and an equilibrium row, and the initials are what give
-it its name.
+Set up an initial row, a change row, and an equilibrium row, and the initials are what give it its name.
 
 **The problem is this.** A mixture of 0.100 mol dm⁻³ H₂ and 0.100
 mol dm⁻³ I₂ is sealed in a vessel at a temperature where $K_c = 16.0$ for
@@ -161,11 +157,7 @@ runs at a compromise temperature of about 450 °C rather than as hot as it
 could go.
 
 ## How does pressure affect the ammonia equilibrium?
-
-**Here is the calculation that ties the two halves of the lesson
-together.** Take the ammonia reaction at 450 K with $K_c = 0.50$ in
-concentration units, and convert it to the pressure form using R = 0.08206
-dm³ atm mol⁻¹ K⁻¹ and $\Delta n = -2$:
+Take the ammonia reaction at 450 K with $K_c = 0.50$ in concentration units, and convert it to the pressure form using R = 0.08206 dm³ atm mol⁻¹ K⁻¹ and $\Delta n = -2$:
 
 
 $$

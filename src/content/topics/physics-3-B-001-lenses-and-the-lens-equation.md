@@ -57,10 +57,7 @@ image.** Draw them from the top of an object and you have the whole
 construction.
 
 ## What is the lens equation?
-
-**Here is the equation itself. By following the paths of these
-rays, the relationship between the object distance $d_o$ and the image
-distance $d_i$ can be shown to be:**
+By following the paths of these rays, the relationship between the object distance $d_o$ and the image distance $d_i$ can be shown to be:**
 
 
 $$

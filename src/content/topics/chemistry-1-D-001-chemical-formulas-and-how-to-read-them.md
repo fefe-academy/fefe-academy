@@ -136,9 +136,6 @@ molar mass of 180 g/mol, then the multiplier is 180 divided by 30, which
 is six, and the molecular formula is C₆H₁₂O₆.
 
 ## How are ionic compound formulas different?
-
-Here is a trap worth naming.
-
 **Ionic compounds do not have molecules.** Sodium chloride is a crystal
 lattice, an endless arrangement of sodium cations and chloride anions.
 

@@ -60,7 +60,7 @@ The Permian extinction is the one to know best. It was driven by the Siberian Tr
 
 ## How do you calculate the magnitude of an extinction?
 
-Here is the calculation that makes the numbers meaningful.
+As the percentage of species lost, then the time to recover to the previous diversity.
 
 ### How many major mass extinctions have there been?
 
@@ -73,8 +73,6 @@ Now the Cretaceous-Paleogene event. 100 species become 25, and they recover over
 Now the interesting comparison: what if the Permian event had been 90 percent rather than 75 percent? At 90 percent loss, the recovery rate of 9 species per million years is exactly the same as the Permian recovery rate computed above.
 
 ### How do you calculate the tempo of the Phanerozoic?
-
-Now the comparison that puts the whole subject in scale.
 
 The Permian extinction and its recovery took about 10 million years. The Phanerozoic as a whole is 538.8 million years.
 

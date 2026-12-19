@@ -52,7 +52,7 @@ That is the empirical explanation of why big rivers do so much more work than sm
 
 ## How do you calculate the stream power law?
 
-Here is the calculation that makes the model quantitative.
+Erosion rate equals K times drainage area to the m times gradient to the n.
 
 ### How do you calculate K from one basin?
 

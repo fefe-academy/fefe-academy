@@ -51,8 +51,7 @@ Energy moves in one direction only, and it does not come back. Every ecosystem i
 There are exceptions. At deep-sea hydrothermal vents, where no sunlight reaches at all, the producers are bacteria that get their energy from hydrogen sulfide coming out of the vent, and they build a whole food web with no sun in it whatsoever.
 
 ## Where does matter in an ecosystem come from?
-
-Here is the beautiful contrast. Matter behaves completely differently from energy.
+Matter behaves completely differently from energy.
 
 The atoms in your body right now were once in a star, and then in a rock, and then in the soil, and then in a plant, and then in an animal, and then in you, and they will go on around.
 

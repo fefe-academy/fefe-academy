@@ -42,9 +42,6 @@ that catches people out, and it is why a neutral solution at 50 °C has a
 pH of about 6.7.
 
 ## Why does the pH scale run backwards?
-
-Here is the key idea, and it is the one worth getting right.
-
 **Because the scale is logarithmic, each step of one pH unit is a
 tenfold change in the hydrogen ion concentration.**
 

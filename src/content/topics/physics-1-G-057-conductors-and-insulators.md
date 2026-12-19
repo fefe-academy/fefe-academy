@@ -64,9 +64,6 @@ wood conducts, and that is why the wooden handle of a hammer is a
 disaster rather than a safety feature.
 
 ## What is a semiconductor and how does it work?
-
-Then there is the class that made the modern world.
-
 **A semiconductor conducts a little, and more importantly its
 conductivity can be controlled.**
 
@@ -92,10 +89,6 @@ flow one way and blocks it the other. That is not a limitation — that is
 what it is for.
 
 ## Where is the boundary between conductors and insulators?
-
-Here is the practical part, because in real life "conductor" and
-"insulator" are not clean categories.
-
 **Liquids.** Pure water is a poor conductor. Ordinary water is not
 pure — it has dissolved salts and minerals in it. Salt water
 conducts well, because the salt separates into **ions** that are free to

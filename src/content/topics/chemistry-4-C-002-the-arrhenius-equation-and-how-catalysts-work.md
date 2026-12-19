@@ -76,10 +76,7 @@ temperatures give you the activation energy without any plotting at all.
 having.**
 
 ## How do you use the two-point method?
-
-**Here is a real pair of numbers.** For the decomposition of hydrogen
-peroxide in solution, the rate constant is $1.6 \times 10^{-3}\ \text{s}^{-1}$
-at 300 K and $5.6 \times 10^{-3}\ \text{s}^{-1}$ at 320 K.
+For the decomposition of hydrogen peroxide in solution, the rate constant is $1.6 \times 10^{-3}\ \text{s}^{-1}$ at 300 K and $5.6 \times 10^{-3}\ \text{s}^{-1}$ at 320 K.
 
 **The two-point form of the Arrhenius equation comes from subtracting
 the two logarithmic equations:**

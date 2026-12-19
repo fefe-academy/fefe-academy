@@ -56,7 +56,7 @@ The geosphere makes the oxygen, because the carbon that is buried in the sedimen
 
 ## How do you calculate heat production and the lifetime?
 
-Here is the calculation that puts the geosphere in a physical, quantitative shape.
+From the volume of mantle rock, its heat production per kilogram, and the rate at which the heat leaves.
 
 ### How do you calculate the mantle's volume?
 
@@ -75,8 +75,6 @@ The heat flux at the core-mantle boundary is $4.42 \times 10^{13} / 1.52 \times 
 That is a low number for a fluid, and it is low because most of the heat does not come from the mantle at all, and it comes from the radiogenic elements concentrated in the crust, and it goes out through the thin plates rather than through the mantle.
 
 ### How do you calculate a plate's heat flow?
-
-Now the contrast, and this is the number that makes the argument.
 
 The heat flow through an old, thick, cold plate in the interior of a plate is about 50 milliwatts per square meter, and through a young, thin plate at a ridge it is about 200 milliwatts per square meter, and through a hot volcanic province it can be several hundred.
 

@@ -69,9 +69,7 @@ $$
 have a dimension, since logarithms can only be taken of pure numbers.**
 
 ## How do you calculate equilibrium concentrations from K?
-
-**Here is a real equilibrium.** For the reaction of hydrogen and iodine
-to form hydrogen iodide:
+For the reaction of hydrogen and iodine to form hydrogen iodide:
 
 
 $$

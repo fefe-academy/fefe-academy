@@ -81,10 +81,7 @@ electron transferred.** The two can be combined even if different
 numbers of electrons are involved in the two electrode reactions.
 
 ## How do you calculate a galvanic cell's potential?
-
-**Here is the classic cell.** A zinc electrode in zinc sulfate solution
-and a copper electrode in copper sulfate solution, with a salt bridge
-between them.
+A zinc electrode in zinc sulfate solution and a copper electrode in copper sulfate solution, with a salt bridge between them.
 
 **Step one, write the two half-equations and their potentials.**
 

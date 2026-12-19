@@ -30,10 +30,7 @@ point of it is not that you could ever count it. The point is that
 it lets you do arithmetic about particles that you cannot see.
 
 ## How is the periodic table number a bridge?
-
-Here is the useful part. The atomic mass of an element is the
-average mass of its atoms in daltons, and the molar mass of that element
-is that same number in grams per mole.
+The atomic mass of an element is the average mass of its atoms in daltons, and the molar mass of that element is that same number in grams per mole.
 
 The two are numerically equal, and that is not a coincidence, it is
 the whole point. It means you never have to look up a separate
@@ -109,10 +106,7 @@ mass of sodium hydroxide is sodium at 22.990 plus oxygen at 15.999 plus
 hydrogen at 1.008, which comes to 39.997, and rounds to 40.000.
 
 ## How is the mole used in an experiment?
-
-Here is where the mole earns its keep, because in a laboratory you
-almost never weigh out a mole. What you do instead is make a gas and
-measure its volume.
+In a laboratory you almost never weigh out a mole. What you do instead is make a gas and measure its volume.
 
 A nice example is the reaction between magnesium and hydrochloric
 acid, which makes hydrogen gas:
@@ -140,9 +134,6 @@ molecule, and you know the answer exactly. That is the mole doing
 its job.
 
 ## Why is the mole worth the trouble?
-
-Here is the thing that makes the mole earn its place.
-
 Consider two samples, one of water and one of hydrogen peroxide. 
 they have the same mass, say 36.0 grams each. The water is 2.00
 moles of $\text{H}_2\text{O}$ and the peroxide is 1.00 mole of

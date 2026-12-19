@@ -39,10 +39,6 @@ In all three, the particles are moving. That motion is what we call
 particles.** The faster they move, the higher the temperature.
 
 ## What does heating do, and what three things change?
-
-Here is the detail that makes the model work, and it is worth being
-precise about it.
-
 When you heat a substance, the energy in the particles increases, and
 they start moving faster. That is not the whole story. The faster
 movement **weakens the intermolecular forces** between the particles —
@@ -70,8 +66,7 @@ why a cold object melts ice faster than lukewarm water does — the
 larger temperature difference means a faster transfer.
 
 ## Why is temperature an average and why stop rising?
-
-Here is a point that catches people. **Temperature is an average.**
+**Temperature is an average.**
 
 Any individual particle might be moving very fast while its neighbor is
 almost still. In a liquid at room temperature, some molecules are moving

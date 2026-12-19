@@ -26,8 +26,7 @@ A **zoonosis** is a disease that passes from animals to people: rabies from mamm
 The zoonoses are not a marginal category. The great majority of new or emerging infectious diseases in people cross from animals, and so do most of the persistent ones. A virus that can only exist in a bat cave has a very small route into the world; a virus that can move through a pig, a person and a farm has a very large one.
 
 ## What does 'the same body, the same drug' mean?
-
-Here is the part that makes this more than a slogan. Humans and other animals are built from broadly the same biochemistry: they get the same zoonotic diseases, and they can be treated with the same drugs, or with drugs that are structurally related to one another.
+Humans and other animals are built from broadly the same biochemistry: they get the same zoonotic diseases, and they can be treated with the same drugs, or with drugs that are structurally related to one another.
 
 If you treat a zoonotic infection in an animal with the same antibiotic you would use in a person, you are not only treating the animal. You are putting pressure on the microbe, and the pressure selects for resistance. Resistance does not stay in the animal either: it moves between species of bacterium, and it moves into hospitals through the food chain. The choice of whether to treat, and with what, is a decision about the resistance that will turn up in a human being later.
 

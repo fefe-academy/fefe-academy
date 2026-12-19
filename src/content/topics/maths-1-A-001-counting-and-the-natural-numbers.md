@@ -36,8 +36,7 @@ To write the natural numbers down you need symbols, and the symbols you use are 
 That distinction is not pedantry. The same number can be written many ways: the number five is the digit 5, the word five, the Roman numeral V, and the binary 101. The number is the same in all four cases, and the numeral is just the outfit it happens to be wearing.
 
 ## How does place value make ten symbols enough?
-
-Here is the idea that makes the whole system work. The value of a digit does not live in the digit itself, it lives in the **place** the digit occupies. The place on the far right is the ones place, and the next place to the left is the tens place, and then the hundreds, and the thousands, and so on.
+The value of a digit does not live in the digit itself, it lives in the **place** the digit occupies. The place on the far right is the ones place, and the next place to the left is the tens place, and then the hundreds, and the thousands, and so on.
 
 In the numeral 4,507, the 4 is worth four thousand, because it stands in the thousands place, and the 5 is worth five hundred, and the 0 is worth nothing, and the 7 is worth seven. The same digit 5 means five, fifty, or five hundred depending only on where you put it. This is the whole of place value, and once you see it, large numbers stop being frightening.
 

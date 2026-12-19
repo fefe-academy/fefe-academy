@@ -86,10 +86,6 @@ renewable if you replant, though the carbon and land-use questions are
 real.
 
 ## Why is storage the hard part?
-
-Here is the difficulty that stops renewable energy from simply taking
-over, and it is worth being honest about.
-
 The Sun shines. The wind blows. Neither cares what time it is or what
 the electricity demand is. People need power at eight in the evening
 in December, when the sun has set and the wind may be still.

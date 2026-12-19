@@ -76,9 +76,7 @@ quadruples, $x = 2$. If it does not change at all, $x = 0$ and the
 reaction is independent of that reactant.
 
 ## How do you calculate orders from initial-rate data?
-
-**Here is a set of initial-rate data.** The reaction of iodine with
-acetone in acidic solution, one of the classic rate experiments:
+The reaction of iodine with acetone in acidic solution, one of the classic rate experiments:
 
 
 $$
@@ -150,8 +148,6 @@ that means this reaction might well be a single step**, which is not
 something the equation alone can tell you.
 
 ## How can a worked example have a different answer?
-
-**Here is a case where the order is not what the equation suggests.**
 The decomposition of hydrogen peroxide in solution:
 
 

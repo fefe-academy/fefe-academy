@@ -42,9 +42,6 @@ than a drink, and why an inhaled drug is so much harder to dose.
 
 ### How do you calculate the alcohol in a drink?
 
-Here is the arithmetic of a single drink, because it makes the
-concentration concrete.
-
 Spirits are labeled by the percentage of the liquid that is ethanol,
 and a 40 percent spirit is 40 milliliters of ethanol in every 100
 milliliters of liquid. A 25 mL measure of it holds 10 mL of pure
@@ -99,10 +96,6 @@ the medicines and the recreations are the same molecules with different
 relationships to the person taking them.
 
 ## How do drugs affect people in the next room?
-
-Here is the part that is usually left out, and it is the part that
-makes this a biology lesson rather than a chemistry one.
-
 The smoke from a cigarette does not stay in the smoker. It is
 called passive smoking, and it is the inhalation of tobacco smoke by
 people who are not smoking, and it happens in cars, in homes, in

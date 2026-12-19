@@ -73,10 +73,6 @@ molecule is slightly negative and the hydrogen ends slightly positive.
 **That is a dipole**, and it is why water behaves the way it does.
 
 ## What determines the shape of a molecule?
-
-Here is where covalent bonding stops being a list and becomes a
-predictive tool.
-
 **The shape of a molecule is determined by the way the electron pairs
 around the central atom repel each other and spread out as far as they
 can.** That is VSEPR theory — Valence Shell Electron Pair Repulsion.

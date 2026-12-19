@@ -85,9 +85,6 @@ argument has run for three hundred years. Hooke had the insight; Newton
 had the proof.
 
 ## How was Newton's law later proved right?
-
-Here is the part that makes this a story with a punchline.
-
 In 1821, the French astronomer Alexis Bouvard made a careful table of
 Uranus's orbit. The table did not fit. Uranus's actual trajectory
 differed significantly from what Newton's law predicted.

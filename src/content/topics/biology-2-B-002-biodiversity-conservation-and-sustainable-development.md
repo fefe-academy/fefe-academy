@@ -26,8 +26,6 @@ This lesson is about the measurement of that, and about what can actually be don
 
 ### How do you calculate evenness?
 
-Here is a way to compare two communities that have the same number of species.
-
 Community A has 10 species with 10 individuals each, so 100 individuals in total. Community B has 10 species too, but 91 individuals of one species, and 1 each of the other nine, so also 100 individuals.
 
 The simplest measure of evenness is **Simpson's index**, which is the probability that two individuals drawn at random from the community belong to different species. The formula is:
@@ -76,8 +74,6 @@ The main causes are in a rough order. **Habitat loss** is the biggest, and the d
 
 ### How do you calculate the rate of loss?
 
-Here is how the arithmetic behind a headline number works, and it is worth being able to do.
-
 Suppose we take the estimate of 1 million described species and assume the current extinction rate is 100 times the background rate of 0.1 to 1 per million species per year. At the conservative end, that is 10 extinctions per million species per year, so with 1 million species:
 
 $
@@ -119,8 +115,6 @@ The framework that follows from it is the **triple bottom line**, which says tha
 The **Rio Earth Summit** in 1992 put this on the international agenda, and the **Sustainable Development Goals** adopted in 2015 set 17 targets for 2030, and they cover poverty, climate, biodiversity and peace. The criticisms are real and worth stating. Some scholars argue the phrase is an **oxymoron**, because development as usually practiced is inherently unsustainable. Some argue it is so vague that it can be used to justify anything. The 2015 targets have been criticized for being unfunded and for using indicators that can be gamed, and the biodiversity target has been diluted in negotiation. The more fundamental tension is between the two halves of the word. Conservation asks you to stop using something. Development asks you to use it to improve people's lives now. Almost every hard case in conservation is that tension in a specific place, with specific people.
 
 ### How do you calculate a protected area's costs?
-
-Here is a way to make the trade-off concrete.
 
 Say a region of **1,000 square kilometers** is proposed as a protected area, and the people living there currently earn an average of **2,000 dollars a year per household** from the land, and there are **50 households**, and the proposal compensates them at **3,000 dollars a year each**.
 

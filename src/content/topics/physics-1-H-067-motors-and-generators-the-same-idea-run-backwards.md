@@ -66,9 +66,6 @@ Neither is more fundamental. They are the same relationship between
 charge, motion and field, read in opposite directions.
 
 ## What is the difference between AC and DC?
-
-Here is the practical difference that decides which you use where.
-
 **A generator produces alternating current.** The coil passes the
 magnet, the flux reverses, and the current reverses with it. This is
 true of every generator, whether it is a bicycle dynamo or a

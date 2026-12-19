@@ -43,8 +43,7 @@ $$
 **The careful point is that $K$ itself is dimensionless, because it is built from activities, while the $K_c$ computed from concentrations carries the dimension of concentration to the power $\Delta n$.**
 
 ## How do you work out an equilibrium composition?
-
-**Here is the ordinary problem: what is in the flask when the reaction has finished.** The reaction is $A + B \rightleftharpoons C + D$ with $K_c = 16.0$, starting with 0.500 mol/L each of $A$ and $B$ and nothing of $C$ or $D$.
+The reaction is $A + B \rightleftharpoons C + D$ with $K_c = 16.0$, starting with 0.500 mol/L each of $A$ and $B$ and nothing of $C$ or $D$.
 
 **The method is to let $x$ be the concentration of $C$ that forms, and to write the same $x$ against everything the stoichiometry connects.**
 

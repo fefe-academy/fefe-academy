@@ -61,10 +61,6 @@ system is unchanged if you rotate it by any angle about any axis, and
 that symmetry is what forces angular momentum to be conserved.
 
 ## How do you work through the ice skater example?
-
-Now the classic, and it is worth doing properly because the
-arithmetic is so clean.
-
 A skater is spinning at 5.0 revolutions per second with her arms
 extended, and her moment of inertia is $1.2$ kg·m². She pulls
 her arms in, and her moment of inertia becomes $0.40$ kg·m². The

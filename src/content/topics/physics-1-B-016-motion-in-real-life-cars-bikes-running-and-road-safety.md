@@ -58,9 +58,7 @@ them lengthen it. Which is why the thinking distance is the part you
 control, and the part most people get wrong.
 
 ## How do braking distance and thinking distance add up?
-
-Here is the surprise: it does not grow in direct proportion to speed.
-**It grows much, much faster.**
+**Braking distance does not grow in direct proportion to speed. It grows much, much faster.**
 
 Let's use the graph from the last lesson. A car doing ten meters per
 second brakes at five meters per second squared. On the speed–time graph,

@@ -72,9 +72,6 @@ $$
  **There are assumptions hiding in there, and they are worth stating because they tell you when the equation will not work.** The acid is assumed to be monobasic and to dissociate simply, and the self-ionization of water is ignored, which is not strictly speaking valid with pH values close to 7. The equation can be applied to a polybasic acid only if its consecutive pK values differ by at least 3.
 
 ## How do you calculate a buffer under acid attack?
-
-**Here is the worked example, and it is the kind of question that appears in every laboratory.**
-
 **The buffer is 1.00 dm³ of a solution containing 0.100 mol dm⁻³ of acetic acid and 0.300 mol dm⁻³ of sodium acetate.** Its pKa is 4.756, and 0.0100 mol of HCl is added to it.
 
 **The first step is the pH before anything is added:**

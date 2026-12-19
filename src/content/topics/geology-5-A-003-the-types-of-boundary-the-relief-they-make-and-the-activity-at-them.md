@@ -48,7 +48,7 @@ The **volcanoes** are the sharpest discriminator. **Basaltic** volcanism happens
 
 ## How do you calculate a convergent boundary's geometry?
 
-Here is the calculation that ties the boundary geometry to the relief.
+Arc-trench distance times the sine of the dip gives the slab depth beneath the arc.
 
 ### How deep is the slab beneath the volcanic arc?
 
@@ -69,8 +69,6 @@ That is the standard result: the slab is at about 100 to 200 kilometers depth be
 The same calculation with a 45 degree dip gives $d = 400 \times 0.707 = 283$ kilometers, which puts the slab deeper beneath the arc, and the melting zone is correspondingly farther back.
 
 ### How do you calculate a megathrust's slip rate?
-
-Now the earthquake calculation, which is the one that matters for hazard.
 
 Take a subduction zone where the plate convergence rate is 8 centimeters per year, and the megathrust is 500 kilometers long and dips at 20 degrees.
 

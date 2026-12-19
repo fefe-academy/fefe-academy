@@ -42,9 +42,7 @@ $$
 That equation is not linear, because $\sin\theta$ is not linear.
 
 ## What does the small-angle approximation state?
-
-Here is where the mathematics earns its keep. For small angles,
-measured in radians, $\sin\theta \approx \theta$, and the equation becomes
+For small angles, measured in radians, $\sin\theta \approx \theta$, and the equation becomes
 
 $$
 \frac{d^2\theta}{dt^2} = -\frac{g}{L}\theta

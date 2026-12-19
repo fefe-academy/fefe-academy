@@ -75,9 +75,6 @@ set of products — mostly helium, which is inert, plus a neutron and
 energy.**
 
 ## What makes fusion power so difficult?
-
-**Here is why fusion power is not in your kitchen yet.**
-
 **Fusion typically occurs via thermonuclear fusion, an isotropic process
 requiring a triple product of very high temperature (in the
 kiloelectronvolt or hundred million Kelvin range), density, and

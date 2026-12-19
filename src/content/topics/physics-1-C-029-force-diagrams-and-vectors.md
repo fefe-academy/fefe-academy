@@ -51,10 +51,7 @@ the air.
 **Applied forces.** A push or a pull, in the direction you are pushing.
 
 ## What rule applies when forces are vectors?
-
-Here is the part that makes the diagrams work. **Forces are
-vectors.** They have both a size and a direction, and they add as
-vectors.
+**Forces are vectors.** They have both a size and a direction, and they add as vectors.
 
 A vector is drawn as an arrow: the length of the arrow is the size of
 the force, and the direction the arrow points is the direction of the

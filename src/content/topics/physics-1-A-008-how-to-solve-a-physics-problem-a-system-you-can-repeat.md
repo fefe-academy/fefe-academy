@@ -96,9 +96,6 @@ look at the units: meters per second times seconds, the seconds cancel,
 and you are left with meters. Which is exactly what a distance should be.
 
 ## How do you catch a wrong answer?
-
-Here is one that looks perfectly reasonable and is not.
-
 A ball is traveling at 30 meters per second. How far does it go in 4
 seconds? Somebody uses the speed formula backwards. They divide: 30
 divided by 4. That is 7.5. They write 7.5 meters.

@@ -52,7 +52,7 @@ The resolution and the depth are linked. The shallow methods, the auger, the soi
 
 ## How do you calculate seismic velocity and reflector depth?
 
-Here is the calculation that underlies every seismic survey.
+From the refraction travel-time equation, solved for the depth of the interface.
 
 ### How do you work through the two-layer case?
 

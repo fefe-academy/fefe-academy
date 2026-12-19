@@ -68,7 +68,7 @@ The threats are consistent, and so are the responses.
 
 ## How do you calculate a site's value and loss?
 
-Here is the calculation that goes into the planning decision.
+Use value, annual visitor numbers and years of remaining life to price the loss.
 
 ### What does the worked calculation show?
 

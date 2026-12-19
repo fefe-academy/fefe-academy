@@ -33,9 +33,6 @@ copper. That number is the whole of the identity of an element, and
 nothing else changes what an element *is*.
 
 ## How small are atoms?
-
-Here is the scale, because it is genuinely hard to hold in your head.
-
 **Atoms are typically around 100 picometers across** — a picometer is
 a trillionth of a meter, and **a human hair is a million carbon atoms
 wide**.

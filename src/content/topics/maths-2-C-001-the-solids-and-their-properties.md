@@ -22,8 +22,7 @@ A **solid** is a three-dimensional shape, and it is built from flat **faces** jo
 Some solids have special names because they are so common. A **prism** is a solid with two identical parallel faces, called the bases, joined by parallelogram sides. A **cuboid** is a rectangular prism, and a **cube** is a prism whose faces are all squares. A **pyramid** has one polygonal base and triangular faces meeting at a single point above it, the **apex**. A **cylinder** has two circular bases and a curved side. A **cone** has one circular base and a curved surface meeting at an apex. A **sphere** has no faces at all, because its whole surface is curved.
 
 ## What is Euler's formula?
-
-Here is the constraint that governs all of them. For any polyhedron, the number of faces plus the number of vertices is always two more than the number of edges. This is **Euler's formula**:
+For any polyhedron, the number of faces plus the number of vertices is always two more than the number of edges. This is **Euler's formula**:
 
 $$
 F + V = E + 2

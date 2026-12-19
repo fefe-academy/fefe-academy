@@ -71,11 +71,7 @@ say what the axes are.** Distance per time is a speed. Distance per
 distance is nothing at all. Always say what your gradient is.
 
 ## What is direct proportion?
-
-Now the pattern that straight line made. When distance is directly
-proportional to time, the graph is a straight line through the origin. We
-write it as $y$ is directly proportional to $x$, and it means that
-$y/x$ is the same for every single point.
+When distance is directly proportional to time, the graph is a straight line through the origin. We write it as $y$ is directly proportional to $x$, and it means that $y/x$ is the same for every single point.
 
 Twice the time, twice the distance. Three times the time, three times the
 distance. That is direct proportion, and the speed is the constant that

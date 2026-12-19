@@ -53,9 +53,6 @@ That is the whole checklist. **If one of those changed and the
 composition did not, it was a physical change.**
 
 ## What tests can spot a physical change?
-
-Here are five ways to spot one, which is what you need in an exam.
-
 **Test one: is it reversible?** Most physical changes are. Freeze the
 water back and you have the same water.
 
@@ -107,10 +104,6 @@ The composition is unchanged. The structure is not.
 iron — it has just been rearranged internally.
 
 ## Why does this distinction matter?
-
-Here is the reason this is worth a whole lesson rather than a
-paragraph.
-
 **Separating mixtures.** Physical changes are how you do it. Filtration,
 evaporation, distillation, crystallization, chromatography — all of them
 work by physical changes, and none of them changes a single atom's

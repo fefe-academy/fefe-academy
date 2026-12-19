@@ -58,8 +58,6 @@ The fourth step is the **uncertainty**, and it must include the measurement unce
 
 ### How does precision determine the sample size?
 
-Here is the calculation that connects the design to the fieldwork.
-
 $$
 n = \left(\frac{z\sigma}{E}\right)^2
 $$

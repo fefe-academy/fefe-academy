@@ -52,10 +52,6 @@ not a way of proving things. It is a way of making mistakes
 visible, cheaply, before you build anything on them.
 
 ## What happens when two things change at once?
-
-Here is the commonest way it goes wrong, and it goes wrong so
-quietly that it survives for decades.
-
 You want to know whether a plant grows better in more light. 
 you set up two identical pots, and you put one in a bright window and
 one in a dim corner, and you water them differently, because you
@@ -101,9 +97,6 @@ did not break. The hypothesis simply lost, and the losing was the
 information.
 
 ## Why is the loop worth the trouble?
-
-Here is what the loop buys you, and it is not certainty.
-
 It buys you **error that is small and cheap**. A wrong idea
 caught by an experiment on Tuesday cost an afternoon. The same wrong
 idea believed for ten years and built into a product, a bridge or a

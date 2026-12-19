@@ -64,7 +64,7 @@ The processes are the ones you already know, running in a particular combination
 
 ## How do you calculate a soil profile's mass?
 
-Here is the calculation that makes the soil quantitative.
+Each horizon's thickness times its bulk density, summed over the profile.
 
 ### How do you work through this calculation?
 

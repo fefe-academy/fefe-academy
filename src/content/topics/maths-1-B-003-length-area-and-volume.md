@@ -68,8 +68,7 @@ $$
 0.94 cubic meters is 940 liters, because a cubic meter is 1,000 liters. The units were worth writing down, because they let you do that conversion in your head.
 
 ## How do length, area and volume compare?
-
-Here is the summary worth remembering. **Length** is one dimension and is measured in meters. **Area** is two dimensions and is measured in square meters. **Volume** is three dimensions and is measured in cubic meters. The square and the cube are not decoration: they are the record of how many dimensions were multiplied together.
+**Length** is one dimension and is measured in meters. **Area** is two dimensions and is measured in square meters. **Volume** is three dimensions and is measured in cubic meters. The square and the cube are not decoration: they are the record of how many dimensions were multiplied together.
 
 When you do the arithmetic, the units tell you whether you have answered the question that was asked. If the question was about how much water a container holds and your answer came out in square meters, then you have computed an area, and the answer is not wrong so much as answering the wrong question.
 

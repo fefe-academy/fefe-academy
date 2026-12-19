@@ -43,9 +43,6 @@ The Moon also does something for the Earth that nothing else does, and that is t
 That matters for geology, because tides slow the Earth's rotation, and they do it steadily, and the day gets a little shorter every century, and the tidal rhythm is written into the growth rings of corals and the shells of creatures with a daily growth cycle.
 
 ## How do you calculate the Earth's orbital speed?
-
-Here is a calculation that makes the orbit concrete.
-
 The circumference of a circular orbit is $2\pi r$, and the period is one year, which is about $365.25 \times 24 \times 3600 = 3.156 \times 10^7$ seconds.
 
 The orbital speed is

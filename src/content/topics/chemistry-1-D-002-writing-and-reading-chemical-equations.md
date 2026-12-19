@@ -42,9 +42,6 @@ $$
 
 
 ## Why must a chemical equation balance?
-
-Here is the rule that governs everything.
-
 **An equation is only correct when the number of atoms of every element is
 the same on both sides.** That is not a convention — it follows from
 the law of conservation of mass. If the atoms do not balance, you have

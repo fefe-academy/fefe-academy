@@ -96,9 +96,6 @@ $m = 0$ it follows that $E = pc$.** A photon has no rest mass, and it
 still carries energy and momentum.
 
 ## Why is the speed of light a wall?
-
-**This is where everything comes together.**
-
 **The first fact is that the speed of light in vacuum is a universal
 physical constant denoted $c$, exactly equal to 299,792,458 m/s.** It
 is exact because, by international agreement, a meter is defined as the

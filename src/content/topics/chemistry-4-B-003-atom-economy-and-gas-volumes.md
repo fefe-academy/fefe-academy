@@ -49,9 +49,7 @@ you got out of the material you had, and atom economy asks how much of the
 material could ever have been product.
 
 ## How can you calculate a gas's volume?
-
-**Here is a reaction with a poor atom economy, and the numbers are
-worth computing.** Making chloroform by chlorinating methane:
+Making chloroform by chlorinating methane:
 
 
 $$
@@ -98,11 +96,7 @@ for example Evans auxiliary groups.** However, if this can be avoided it is
 more desirable, as recovery processes will never be 100%.
 
 ## How is the molar volume of a gas defined?
-
-**Now the second question.** The molar volume is the quotient of the
-volume occupied by a substance to the amount of substance, and for an ideal
-gas the answer is the same for every gas, and it depends only on the
-temperature and the pressure.
+The molar volume is the quotient of the volume occupied by a substance to the amount of substance, and for an ideal gas the answer is the same for every gas, and it depends only on the temperature and the pressure.
 
 **The ideal gas equation can be rearranged to give an expression for
 the molar volume of an ideal gas:**
@@ -133,9 +127,7 @@ conditions, because STP means two different things in two different
 decades.**
 
 ## How do you calculate atom economy?
-
-**Here is a gas calculation that uses everything at once.** 5.00 g of
-calcium carbonate is treated with excess hydrochloric acid:
+5.00 g of calcium carbonate is treated with excess hydrochloric acid:
 
 
 $$

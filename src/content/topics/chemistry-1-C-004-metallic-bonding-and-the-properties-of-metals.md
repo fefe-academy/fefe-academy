@@ -94,9 +94,6 @@ blue and green and reflect the rest, so gold looks yellow. Copper's
 absorb blue, so copper looks red.
 
 ## What are the transition metals?
-
-Then there is a group with its own character.
-
 **The d-block metals — iron, copper, zinc, and the rest — have their d
 orbitals filling in**, and that is what gives them their distinctive
 properties.

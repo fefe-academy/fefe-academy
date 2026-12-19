@@ -47,10 +47,6 @@ between lithium and oxygen, or between beryllium and aluminum, is not a
 coincidence of layout.
 
 ## What are the three trends that explain almost everything?
-
-Here is the part worth learning properly, because three trends
-between them explain the bonding of nearly every compound you will meet.
-
 **Atomic radius.** It **decreases across a period** and **increases down
 a group**.
 
@@ -128,9 +124,6 @@ Here are the values you will use most:
 | Cesium | 0.79 |
 
 ## What do the trends tell you?
-
-Now the payoff, which is that the table predicts the bonding.
-
 **A bond between two elements with a small electronegativity difference is
 covalent** — the electrons are shared more or less evenly.
 

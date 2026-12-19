@@ -25,8 +25,7 @@ $$
 **What that expression looks like depends on how the compound dissolves.** A molecular solid such as sucrose dissolves without dissociating, and its solubility constant at 25 °C is 1.971 mol/L, so a saturated solution holds nearly 540 g/L. An ionic salt dissociates, and the constant is a solubility product. A weak acid or base dissolves with ionization, so its solubility then depends on the pH.
 
 ## How do you work out the solubility product?
-
-**Here is silver chloride, with $K_{sp} = 1.77 \times 10^{-10}\ \text{mol}^2/\text{L}^6$ at 25 °C.** The dissolution is
+The dissolution is
 
 $$
 AgCl(s) \rightleftharpoons Ag^+(aq) + Cl^-(aq)

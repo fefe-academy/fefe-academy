@@ -41,9 +41,6 @@ change, a different element is created.
 decays and the daughter is thorium, and the element has changed.
 
 ## Why is radioactive decay random?
-
-Now the strange part.
-
 **Radioactive decay is a random process at the level of single
 atoms.** According to quantum theory, it is impossible to predict
 when a particular atom will decay, however long it has existed.

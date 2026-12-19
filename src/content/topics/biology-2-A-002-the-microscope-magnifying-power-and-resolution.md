@@ -29,8 +29,7 @@ A typical eyepiece is 10x, and typical objectives are 4x, 10x, 40x and 100x, giv
 The 100x objective is the **oil immersion** lens, and it works because a drop of immersion oil between the lens and the slide has nearly the same refractive index as glass, and so far less light is bent away at the interface. Without oil, the same lens resolves noticeably worse, and it also gives a dimmer image, which is why the oil must be cleaned off after use, because it is corrosive to the seals.
 
 ## What is empty magnification?
-
-Here is the thing that frustrates everyone who pushes a school microscope to 1000x. The useful magnification of a light microscope runs out at about **1000x**, and beyond that you get **empty magnification**, which enlarges the image without adding any information.
+The useful magnification of a light microscope runs out at about **1000x**, and beyond that you get **empty magnification**, which enlarges the image without adding any information.
 
 The reason is the physics of light itself.
 

@@ -129,9 +129,7 @@ more drag and the same weight, so it settles at a lower speed. **The
 bigger the parachute, the slower you come down.**
 
 ## When do you want more drag and when less?
-
-Now the interesting part. Drag is always slowing you down — and
-sometimes you want it, and sometimes you do not.
+Drag is always slowing you down — and sometimes you want it, and sometimes you do not.
 
 In sport you usually want less. A cyclist in a smooth, tight suit
 meets less air, so goes faster for the same effort. A skier crouches to

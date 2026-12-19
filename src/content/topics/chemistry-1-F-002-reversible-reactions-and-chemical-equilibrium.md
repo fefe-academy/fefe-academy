@@ -94,9 +94,6 @@ direction, and why the position is the same whichever way you approach
 it.
 
 ## What is Le Chatelier's principle?
-
-Now the useful part.
-
 **If a system at equilibrium is disturbed by a change in concentration,
 pressure or temperature, the position of the equilibrium shifts to
 counteract that change.**
@@ -122,9 +119,6 @@ directions equally, so the equilibrium is reached sooner and is exactly
 the same.
 
 ## How is equilibrium used in industry?
-
-This is where the principle earns its keep.
-
 **The Haber process** makes ammonia from nitrogen and hydrogen:
 
 

@@ -96,10 +96,7 @@ back just as hard. Balanced, so the acceleration is zero, so it goes
 on at the same speed.
 
 ## Why is force not what keeps things moving?
-
-Here is the part that trips people up most often. A puck gliding
-across frictionless ice needs no force to keep going. It does not
-slow down, and it does not speed up, and nothing needs to be pushing it.
+A puck gliding across frictionless ice needs no force to keep going. It does not slow down, and it does not speed up, and nothing needs to be pushing it.
 
 A force changes the velocity, and that is all it does: it speeds a
 thing up, it slows it down, or it bends its path. The confusion is
@@ -158,9 +155,7 @@ kilometers an hour. That feels about right for a car with that much
 power.
 
 ## What is the difference between mass and weight?
-
-Here is where the second law connects to the idea of weight. From
-Newton's law of universal gravitation:
+From Newton's law of universal gravitation:
 
 
 $$

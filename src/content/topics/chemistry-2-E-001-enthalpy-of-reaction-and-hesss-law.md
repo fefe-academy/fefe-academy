@@ -54,9 +54,7 @@ element in its standard state is assigned a value of zero, and that is
 why the sums above have no entries for O₂ or for graphite.
 
 ## How do you calculate the enthalpy of burning methane?
-
-**Here is the calculation, using only tabulated numbers.** The
-reaction is the combustion of methane:
+The reaction is the combustion of methane:
 
 
 $$

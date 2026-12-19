@@ -113,9 +113,6 @@ earlier, and it held on a world sixty times further from the Sun than
 you are.
 
 ## What is the objection that survives?
-
-Here is the honest part, and it matters more than the story.
-
 The heavy ball still hits the ground first in ordinary air. It
 is not because Aristotle was right about the reason. It is because
 of air resistance, and drag depends on the shape of the object far more

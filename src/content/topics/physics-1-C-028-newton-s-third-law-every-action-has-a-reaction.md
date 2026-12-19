@@ -61,9 +61,7 @@ it is worth drawing them separately:
 They look similar on paper and they are not the same thing at all.
 
 ## How does the third law explain walking and swimming?
-
-Now the walker. Your foot pushes backwards on the ground. By
-the third law, the ground pushes your foot forwards.
+Your foot pushes backwards on the ground. By the third law, the ground pushes your foot forwards.
 
 There it is — the force that moves you forwards comes from the
 ground, not from your muscles. If there were no friction between
@@ -128,9 +126,7 @@ a heavier gun has more mass, so the same momentum change gives it a
 smaller velocity change — it moves back less.
 
 ## Why don't action and reaction forces cancel?
-
-Here is the one that catches people, so let us name it: **action and
-reaction never cancel out.**
+**Action and reaction never cancel out.**
 
 They cannot, because they act on different objects. If you want
 a set of forces that can balance, you have to look for the forces on a
@@ -144,9 +140,7 @@ on different objects, and they never cancel, because there is no single
 object for them to cancel on.
 
 ## How can you tell action-reaction pairs from balanced pairs?
-
-Here is the test, and it is a simple one: take one of the two forces
-away and see whether the other one still exists.
+**The test is simple: take one of the two forces away and see whether the other one still exists.**
 
 A book on a table has a weight pushing down and the table pushing
 up, and if you take the table away the weight does not vanish. The

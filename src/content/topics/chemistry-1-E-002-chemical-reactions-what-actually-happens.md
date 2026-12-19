@@ -36,9 +36,6 @@ reaction mechanism.** What looks like one reaction is often a chain of
 them, each with its own barrier.
 
 ## What happens when bonds break and form?
-
-Here is the part that explains the energy change.
-
 **Every reaction breaks some bonds and makes others.** That is the
 whole accounting.
 
@@ -113,10 +110,6 @@ heat from the water around it, and the water gets cold.
 breaks it down, and the energy goes into the bonds of the products.
 
 ## How fast do chemical reactions happen?
-
-Then there is the speed of the reaction, which is a separate question
-from whether it is exothermic.
-
 **Chemical reactions happen at a characteristic reaction rate at a given
 temperature and chemical concentration.**
 
@@ -151,9 +144,6 @@ Burning methane is a redox reaction: the carbon is oxidized, the
 oxygen is reduced.
 
 ## What are metabolic pathways?
-
-Here is where this all ends up in living things.
-
 **A consecutive series of chemical reactions, where the product of one
 reaction is the reactant of the next, form metabolic pathways.**
 

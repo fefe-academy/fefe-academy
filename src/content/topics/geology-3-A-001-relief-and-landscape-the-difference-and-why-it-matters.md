@@ -57,9 +57,6 @@ There are three numbers you should be able to define.
 There is a fourth, useful, measure: the **relief ratio**, which is the relative relief divided by the horizontal distance over which it occurs, and that ratio is a measure of how steep the landscape is overall, and it is what tells you whether a landscape looks mountainous or flat from a distance.
 
 ## How do you calculate relief and its energy?
-
-Here is the arithmetic, and it is the reason relief is the number that matters.
-
 Consider a hillslope with a vertical drop of 400 meters over a horizontal distance of 2 kilometers, and the horizontal distance is 2,000 meters.
 
 The **slope** is the drop over the run, which is 400 divided by 2,000, which is 0.20, or 20 percent, or a gradient of 1 in 5.

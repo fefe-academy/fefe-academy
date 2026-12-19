@@ -16,9 +16,6 @@ The difference between heat and temperature is what almost everybody
 gets wrong, and what everything after it depends on.
 
 ## Is heat a process, not a thing?
-
-Here is the definition that does the work:
-
 **Heat is energy in transfer between a body and its surroundings, other
 than through work or through transfer of matter.**
 
@@ -63,9 +60,6 @@ it is **not** a time derivative of a state function, because heat is not a
 state function.
 
 ## Why does the heat-temperature distinction matter?
-
-Here is the case that makes the difference concrete.
-
 Two pans of water. One holds a liter at twenty degrees, and the
 other holds two liters at twenty degrees.
 

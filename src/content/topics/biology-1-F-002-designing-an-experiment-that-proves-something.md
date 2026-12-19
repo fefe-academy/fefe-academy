@@ -62,8 +62,6 @@ A **double-blind** design blinds both the person setting up the experiment and t
 
 ### How do you calculate the effect size to detect?
 
-Here is where the design and the statistics meet, and it is worth doing once to see why sample sizes are so often frustratingly large.
-
 Suppose you are testing a fertilizer, and you expect it to increase mean height by **2 centimeters**, and you have measured heights in a previous class and found the standard deviation is **3 centimeters**.
 
 The rule of thumb for the number of plants per group is:
@@ -105,9 +103,6 @@ You should **randomize the order** as well as the assignment, and if you measure
 You must **record everything**, including the things that went wrong, and a lab notebook that records the tube that cracked is more useful than one that does not.
 
 ## How should you report the result honestly?
-
-Then there is the moment of reporting, and this is where the design pays off or does not.
-
 The result is not just the number, it is the number **with its uncertainty attached**, and a mean without a spread is not a result.
 
 You must be honest about what the experiment can and cannot support, and the classic errors are claiming causation from a comparison that did not control something, and generalizing from 12 plants in one classroom to all plants everywhere, and stopping when the numbers look good.

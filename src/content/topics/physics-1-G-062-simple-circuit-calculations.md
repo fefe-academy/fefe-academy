@@ -55,9 +55,6 @@ Those two are the whole of series and parallel. Everything else is
 arithmetic.
 
 ## What method should you follow every time?
-
-Here is a routine that works every time.
-
 **Step one: draw the circuit.** Draw it properly, with the battery, every
 component, and arrows for the current. Most mistakes are caught at this
 step, not at the arithmetic.

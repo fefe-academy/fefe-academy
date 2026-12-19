@@ -62,9 +62,6 @@ cannot weigh an atom. You can weigh a mole of atoms, and the ratio
 between the two is $N_A$.
 
 ## How do you work through two conversions?
-
-**Here is the calculation that shows why.**
-
 **A sample of a substance contains 1.204 × 10²³ molecules. How many moles
 is that?**
 

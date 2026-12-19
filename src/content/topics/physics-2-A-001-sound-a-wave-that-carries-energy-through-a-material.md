@@ -86,9 +86,6 @@ merely quiet.** A longitudinal wave needs the particles to be able to be
 pushed back and forth. With no air there are no particles to push.
 
 ## What are compressions and rarefactions?
-
-Here is what a sound wave looks like in the air.
-
 **The variations in the medium are compressions and rarefactions.** When
 the particles are pushed together, that is a compression. When they are
 pulled apart, that is a rarefaction.

@@ -57,9 +57,6 @@ Both belts are still active, and the Himalaya are still growing at about 5 to 10
 The Andes are the other great case, and they are unusual because they are a young range, only about 20 to 30 million years old, and they are still rising while the Himalaya are already in the stage of being taken apart.
 
 ## How do you calculate the energy in an earthquake?
-
-Here is the calculation that makes the magnitude scale concrete.
-
 The seismic moment is
 
 $$

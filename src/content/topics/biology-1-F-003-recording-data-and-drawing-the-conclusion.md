@@ -32,8 +32,6 @@ The two numbers you need from a set of repeats are the **mean** and the **spread
 
 ### How do you calculate a mean and a range?
 
-Here is a set of five measurements of the height of a plant, in centimeters: 12.4, 13.1, 11.8, 12.9, 12.6.
-
 The mean is the sum divided by the count:
 
 $$

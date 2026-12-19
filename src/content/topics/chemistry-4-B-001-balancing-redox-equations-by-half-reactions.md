@@ -71,9 +71,7 @@ electrons lost. Each half-equation balances in the same fixed order.
   them.**
 
 ## How do you balance permanganate and iron(II) in acid?
-
-**Here is the classic.** Permanganate ions react with iron(II) ions in
-acidic solution:
+Permanganate ions react with iron(II) ions in acidic solution:
 
 
 $$
@@ -171,9 +169,7 @@ hydrogen ions and water in acid, hydroxide ions and water in neutral or
 alkaline solution, and if you are not told, try the acid form first.
 
 ## How do you work a decomposition example?
-
-**Here is a real decomposition.** Heating potassium chlorate gives
-potassium chloride and oxygen:
+Heating potassium chlorate gives potassium chloride and oxygen:
 
 
 $$

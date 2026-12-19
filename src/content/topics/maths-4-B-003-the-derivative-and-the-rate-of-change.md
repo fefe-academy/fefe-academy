@@ -81,9 +81,6 @@ Letting $h$ approach zero leaves $3a^2$, and so $f'(x) = 3x^2$.
 The pattern is worth noticing. The $h$ in the denominator is there to cancel one factor of $h$ in the difference, and everything that still contains an $h$ vanishes in the limit, and what is left is the derivative.
 
 ## What does the derivative mean as a physical quantity?
-
-This is where the subject earns its place.
-
 If $s$ is the position of an object along a line, then $\frac{ds}{dt}$ is its velocity, and $\frac{dv}{dt}$ is its acceleration. The second derivative of position is therefore acceleration, and the second derivative of position with respect to distance is the curvature.
 
 In chemistry, the rate of a reaction is $\frac{d\text{concentration}}{dt}$, and the whole of the rate equations is about derivatives. In electricity, $\frac{dV}{dt}$ is the current, because current is the rate of flow of charge. In biology, the rate of growth of a population is its derivative, and the logistic curve is the shape that growth takes when the population runs out of food.

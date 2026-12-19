@@ -58,7 +58,7 @@ The **Cenozoic**, 66 Ma to the present, is the age of mammals and of the radiati
 
 ## How do you calculate the rates of change?
 
-Here is the calculation that shows how different the Phanerozoic is from the rest.
+Divide the length of a division of time by the length of the interval you compare it with.
 
 ### How long did each eon last?
 
@@ -75,8 +75,6 @@ Now the comparison that matters. The whole of human history, at 300,000 years, i
 The ratio for the Proterozoic is $1.9612 \times 10^9 / 3 \times 10^5 = 6,537$. The Proterozoic is about 6,500 times as long as human history.
 
 ### How is the Great Oxidation Event calculated in context?
-
-Now the oxygenation in context.
 
 If the Great Oxidation Event ran from 2.4 to 2.0 billion years ago, that is $4 \times 10^8$ years of transition. The human species has existed for $3 \times 10^5$ years. The oxygenation took about 1,300 times as long as human history.
 

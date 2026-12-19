@@ -51,9 +51,6 @@ The contours do not only describe the present. They also record the past, becaus
 That is the deeper point of mapping: the map is not only a description of what is there. It is an argument about how it got there, drawn in colors, and it can be checked by going back out and looking.
 
 ## How do you calculate slope from a contour map?
-
-Here is the standard calculation.
-
 Suppose the contour interval is 20 meters, and two adjacent contour lines are 4 millimeters apart on a map whose scale is 1:50,000. The horizontal distance on the ground is therefore 4 millimeters times 50,000, which is 200,000 millimeters, which is 200 meters.
 
 The vertical rise is one contour interval, which is 20 meters.

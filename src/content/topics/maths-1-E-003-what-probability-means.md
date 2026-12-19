@@ -94,8 +94,7 @@ $$
 You roll a die and want the probability of not rolling a 6. Calculating it directly is easy, since there are 5 favorable outcomes out of 6. The complement route is even quicker: the probability of rolling a 6 is 1 over 6, so the probability of not rolling a 6 is 1 minus 1 over 6, which is 5 over 6. The complement route wins when the event you want is complicated and the one you want to avoid is simple.
 
 ## What does a probability really predict in long runs?
-
-Here is the idea that ties this whole lesson together, and it is the reason probability is a science and not a way of guessing. A probability does not predict a single event at all. A probability of 0.25 for heads on a coin does not mean the next toss will be heads, and it does not mean it will be tails either, and anyone who says they can tell you which is coming is confusing a single result with the long run.
+A probability does not predict a single event at all. A probability of 0.25 for heads on a coin does not mean the next toss will be heads, and it does not mean it will be tails either, and anyone who says they can tell you which is coming is confusing a single result with the long run.
 
 What probability does predict is the **frequency** in the long run. If you toss a fair coin a thousand times, about 250 of the results will be heads, and the closer you get to a thousand the closer the actual fraction gets to the predicted one. This is called the **law of large numbers**.
 

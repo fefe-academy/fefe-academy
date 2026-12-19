@@ -77,9 +77,6 @@ The third is the **large central vacuole**. In a mature plant cell it fills most
 Plant cells also have **plasmodesmata**, little channels through the walls that join one cell's cytoplasm to its neighbor's, and they are how a plant moves sugars and signals around without a circulatory system. A plant cell divides by building a flat **cell plate** across the middle from which the new wall grows outward.
 
 ## How do the three cell types compare?
-
-Here is the comparison in one place.
-
 | Feature | Prokaryote | Animal cell | Plant cell |
 | --- | --- | --- | --- |
 | Nucleus | No, DNA in nucleoid | Yes | Yes |

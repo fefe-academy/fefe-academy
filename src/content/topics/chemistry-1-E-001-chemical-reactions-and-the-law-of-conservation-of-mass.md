@@ -33,9 +33,6 @@ change to the elements present, and that is what separates a chemical
 reaction from a nuclear one.
 
 ## What is the law of conservation of mass?
-
-Here is the law that Lavoisier established:
-
 **The law of conservation of mass states that the total mass of a
 closed system remains constant, regardless of the chemical reactions that
 take place.**
@@ -147,9 +144,6 @@ the balance falls, and the same reaction in a sealed flask with a balloon
 on top catches the gas, and then the mass does not change.
 
 ## Why is the law not exact yet still works?
-
-Here is the subtlety.
-
 **Strictly, mass is not conserved in a nuclear reaction.** A small
 amount of mass is converted into energy, and by $E = mc^2$ that energy
 has mass.

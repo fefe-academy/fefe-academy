@@ -49,11 +49,6 @@ amount of the product considered. This method extends to any number of
 reactants more easily than the first.
 
 ## How do you find the limiting reagent?
-
-**Here is a reaction you will meet in a lab: making copper sulfate
-from copper oxide and sulfuric acid.**
-
-
 $$
 CuO + H_2SO_4 \rightarrow CuSO_4 + H_2O
 $$

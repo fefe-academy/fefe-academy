@@ -42,10 +42,6 @@ hundred ohms**, and damaged skin to a few dozen. Standing in water
 drops it further still.
 
 ## What numbers do you need to know?
-
-Here are the figures worth knowing, and they are the reason for every
-rule.
-
 **Around 1 milliamp** — barely perceptible. This is the threshold of
 perception.
 
@@ -102,9 +98,6 @@ Modern circuits use **ring circuits** with a **double-pole switch**, which
 disconnects both wires.
 
 ## How should electricity be used responsibly?
-
-Then there is the part that is not about safety at all.
-
 **Electricity is the most flexible form of energy we have.** It can be
 generated from almost anything, converted to almost anything, and moved
 almost anywhere. That flexibility is why electrification is at the center

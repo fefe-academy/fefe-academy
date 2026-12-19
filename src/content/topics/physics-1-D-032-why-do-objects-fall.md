@@ -63,9 +63,6 @@ inclines established firmly that gravitational acceleration is the same
 for every object.
 
 ## What is the real reason?
-
-Now the physics, and it comes straight from Newton's second law.
-
 The Earth's pull on a falling body of mass $m$ is:
 
 $$

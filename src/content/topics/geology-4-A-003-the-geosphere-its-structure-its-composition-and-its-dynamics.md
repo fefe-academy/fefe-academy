@@ -49,9 +49,6 @@ The **second** is that the geosphere is a recycler. Oceanic crust is created at 
 The **third** is that the geosphere is a slow system coupled to fast ones. The mantle convects at centimeters per year, and the atmosphere circulates at meters per second, and the coupling between them is what makes both landscapes and climates.
 
 ## How do you calculate the heat flowing out?
-
-Here is the calculation that ties the geosphere to the others.
-
 $$
 Q = A \times q
 $$
@@ -77,8 +74,6 @@ Now the geothermal gradient, which is what a geologist actually measures undergr
 That is a comfortable estimate to check a real one against. In a normal continental area the gradient is 25 to 30 degrees Celsius per kilometer, and in an area of high heat flow, like the Yellowstone caldera or a young volcanic province, it can be 100 or more, and that is how geothermal prospectors find the hot rocks.
 
 ### How is the ocean floor's age calculated?
-
-Here is the other end of the recycling.
 
 The surface area of the Earth's ocean basins is about $3.61 \times 10^{14}$ square meters, and the total volume of oceanic crust created at the ridges is roughly the area times the average thickness of 7 kilometers, which is $2.5 \times 10^{18}$ cubic meters.
 

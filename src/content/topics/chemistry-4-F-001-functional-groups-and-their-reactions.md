@@ -64,9 +64,6 @@ IUPAC system the group with the highest precedence names the compound:
 carboxylic acid, and -oate for an ester.
 
 ## What are three groups and their reactions?
-
-**Here are three of the most important groups, with their reactions.**
-
 **The alcohol is a compound that carries at least one hydroxyl, −OH,
 functional group bound to a saturated carbon atom.** Alcohols are then
 classified into primary, secondary and tertiary, based upon the number of
@@ -122,10 +119,7 @@ pheromones. Esters often have a pleasant characteristic, fruity odor,
 which leads to their extensive use in the fragrance and flavor industry.
 
 ## How do you work through a calculation?
-
-**Here is the arithmetic of a preparation.** You react 4.6 g of ethanol
-with excess ethanoic acid, and you want to know how much ethyl ethanoate
-you could make.
+You react 4.6 g of ethanol with excess ethanoic acid, and you want to know how much ethyl ethanoate you could make.
 
 **Step one, the equation and the molar masses.**
 

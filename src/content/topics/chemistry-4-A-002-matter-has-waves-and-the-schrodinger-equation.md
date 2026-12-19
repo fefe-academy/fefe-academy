@@ -62,10 +62,7 @@ payoff was immediate: the equation predicted bound states of the atom in
 agreement with experimental observations.
 
 ## What is an orbital actually?
-
-**Here is where most people get it wrong, so it is worth being
-precise.** An orbital is not a path. An electron does not whiz around the
-nucleus like a planet.
+An orbital is not a path. An electron does not whiz around the nucleus like a planet.
 
 **In quantum mechanics, an atomic orbital is a function describing the
 location and wave-like behavior of an electron in an atom. This function
@@ -81,14 +78,7 @@ in space in a continuous distribution, proportional at any point to the
 squared magnitude of the electron's wave function.
 
 ## Why are energy levels quantized?
-
-**Here is the payoff of doing this with waves.** An electron bound to
-a nucleus is a standing wave, like a vibrating string with fixed ends.
-A string that is fixed at both ends can only vibrate at frequencies
-that are whole multiples of a fundamental, and no others. The lowest
-possible energy an electron can take is similar to the fundamental
-frequency of a wave on a string, and higher energy states are similar to
-harmonics of that fundamental frequency.
+An electron bound to a nucleus is a standing wave, like a vibrating string with fixed ends. A string that is fixed at both ends can only vibrate at frequencies that are whole multiples of a fundamental, and no others. The lowest possible energy an electron can take is similar to the fundamental frequency of a wave on a string, and higher energy states are similar to harmonics of that fundamental frequency.
 
 **That is where quantization comes from, and it comes from the wave
 character rather than being imposed on it.** It is why the hydrogen
@@ -107,9 +97,7 @@ respectively.** The shape of the periodic table is not a convention. It is
 the shape of the quantum states.
 
 ## How do you calculate a de Broglie wavelength?
-
-**Here is a calculation that ties all of this together.** The energy of
-the $n$th level of the hydrogen atom is:
+The energy of the $n$th level of the hydrogen atom is:
 
 
 $$

@@ -36,9 +36,6 @@ stops**. That is exactly what you want in an electromagnet — the magnet
 must disappear when you switch off.
 
 ## Why are electromagnets better than permanent magnets?
-
-Here is the comparison that decides it.
-
 **A permanent magnet has a fixed field.** It is always on. It can never
 be switched off.
 

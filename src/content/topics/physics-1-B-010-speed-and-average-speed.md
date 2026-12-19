@@ -123,10 +123,7 @@ that was never slower than 80 while it was moving. That is the same
 arithmetic again, with the second leg running at zero.
 
 ## What does an average speed not tell you?
-
-Here is the same idea with a real example. A sprinter runs 100 meters in
-9.6 seconds. Their average speed over the whole race is 100 divided by
-9.6, which is 10.4 meters per second.
+A sprinter runs 100 meters in 9.6 seconds. Their average speed over the whole race is 100 divided by 9.6, which is 10.4 meters per second.
 
 Their fastest moment is much quicker. The fastest a human has ever
 been recorded running is 44.72 kilometers per hour — about 12.4 meters

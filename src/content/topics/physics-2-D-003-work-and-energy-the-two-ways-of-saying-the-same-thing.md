@@ -79,9 +79,6 @@ dichotomy between kinetic energy and potential energy can be traced back
 to Aristotle's concepts of actuality and potentiality.**
 
 ## Why is energy the easier way?
-
-**Here is the practical reason this lesson exists.**
-
 **To find the final speed of an object, you can use Newton's second law
 and integrate the acceleration over the distance — which, as the momentum
 lesson said, is messy. Or you can use the work-energy theorem, which

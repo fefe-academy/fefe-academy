@@ -78,8 +78,7 @@ $c = 0.100/0.250 = 0.400$ mol/dm³.
 were built that way, which is how you spot a right answer.
 
 ## What is the five-step routine for mole calculations?
-
-Here is the routine that works every time. Five steps.
+Five steps.
 
 **Step one: write down what you are given and what you want.** In
 symbols, with units. This step alone catches most of the mistakes.
@@ -155,10 +154,6 @@ numbers of moles on the two sides are not in the ratio of the
 coefficients then something has gone wrong.
 
 ## What are limiting reactants?
-
-Here is the idea that catches people out, and it is a genuinely
-important one.
-
 **When the reactants are not in the exact ratio the equation requires,
 one of them runs out first. That one is the limiting reactant, and it
 sets how much product you get.**

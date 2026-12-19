@@ -58,7 +58,7 @@ A soil that is lost to erosion is not recovered in a human lifetime, or in sever
 
 ## How do you calculate water-holding capacity from texture?
 
-Here is the calculation that turns texture into a practical number.
+Read the texture class off the triangle, then take its available-water percentage.
 
 ### What calculation turns texture into a practical number?
 
@@ -75,8 +75,6 @@ Now the same calculation for the same hectare under pure sand at 15 percent: $10
 The clay loam holds a third more plant-available water than the sand does, and in a dry season that is the difference between a crop surviving and a crop failing.
 
 ### How do you calculate the rate of soil formation?
-
-Now the rate that should govern every land-use decision.
 
 Soil forms at about 0.025 to 0.05 millimeters per year. Take the optimistic end, 0.05 millimeters per year, and in 100 years that is 5 millimeters, or half a centimeter.
 

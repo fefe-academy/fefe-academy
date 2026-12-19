@@ -75,10 +75,6 @@ small atoms that hold on to their electrons very tightly — and that
 hydrogen then attracts the lone pair on a neighboring molecule.
 
 ## What are the consequences of these weak bonds?
-
-Now the payoff, which is a set of everyday facts that all fall out
-of this.
-
 **Water's boiling point is far higher than its molecular mass would
 suggest.** If water were a similar-sized molecule with only London
 forces, it would boil at around −80 °C, like ammonia. It boils at 100 °C,
@@ -101,9 +97,6 @@ hydrogen bonds between the backbone. The fold depends on which
 bonds form.
 
 ## What determines the optimal bond length?
-
-Then there is a consequence of the balance we opened with.
-
 **Bonded nuclei maintain an optimal distance that balances attractive and
 repulsive effects.** Attraction pulls the nuclei together; repulsion
 between the two nuclei pushes them apart. The bond length is where those
@@ -121,9 +114,6 @@ what you would expect if the two atoms were identical, and that
 difference is a measure of how unevenly the electrons are shared.**
 
 ## How do bonds determine the shape you build?
-
-There is a consequence of all this that sets up the next unit.
-
 **Bonded nuclei maintain an optimal distance, and the angles between the
 bonds are set by the way the electron pairs around the central atom
 repel each other and spread out as far as they can.**

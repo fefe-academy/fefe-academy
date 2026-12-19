@@ -60,8 +60,7 @@ speed, and time equals distance divided by speed. Three forms of the same
 equation, and in uniform motion they all work.
 
 ## What does a distance–time graph show?
-
-Here is the same journey three ways.
+Start with uniform motion. A car doing a steady 10 meters per second, with distance on the vertical axis and time on the horizontal one.
 
 First, uniform motion. A car doing a steady 10 meters per second, with
 distance on the vertical axis and time on the horizontal one. It starts at

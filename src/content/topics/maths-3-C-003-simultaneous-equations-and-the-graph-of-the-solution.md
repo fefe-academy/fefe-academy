@@ -47,9 +47,6 @@ $$
 Then $y = 5 - 2 = 3$.
 
 ## What does the graph tell you?
-
-Now the picture, because it explains the algebra rather than merely illustrating it.
-
 The equation $x + y = 5$ describes the set of all points whose coordinates add to 5, and that set is a straight line. The equation $2x - y = 1$ describes the set of all points where $2x - y$ equals 1, and that is another straight line.
 
 The solution is where the two lines meet. If they meet once there is one solution, and if they are parallel and different there is no solution, and if they are the same line there are infinitely many solutions.
@@ -95,8 +92,7 @@ $$
 Then $3(3.05) + 2y = 16$ gives $9.16 + 2y = 16$, so $2y = 6.84$ and $y = 3.42$. Rounding to two decimal places the solution is $(3.05, 3.42)$.
 
 ## How are systems of equations used in the sciences?
-
-This is where the method earns its place. Two chemicals reacting in a fixed ratio, or two masses on a spring, or a circuit with two loops, all produce systems of equations.
+Two chemicals reacting in a fixed ratio, or two masses on a spring, or a circuit with two loops, all produce systems of equations.
 
 A classic is the mixing problem. Suppose a chemist has a 20% salt solution and a 50% salt solution, and wants 30 liters of a 35% solution. Let $x$ be the liters of the weak solution and $y$ the liters of the strong one. The two equations are the volume balance $x + y = 30$ and the salt balance $0.2x + 0.5y = 0.35 \times 30 = 10.5$.
 

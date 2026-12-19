@@ -37,9 +37,6 @@ The confidence interval is $168 \pm 1.96$, which is from 166.0 cm to 170.0 cm.
 The check is sensible. A sample of 64 students pins the mean down to about 2 cm, and a sample of 6400 would pin it down to about 0.2 cm.
 
 ## What does the confidence level really mean?
-
-Here is the part that most people get wrong, and it is worth being precise about.
-
 A 95% confidence interval does **not** mean there is a 95% chance that the true mean lies in this particular interval. The interval you have computed is already fixed, and it either contains the true value or it does not.
 
 What 95% confidence means is this: **if you repeated the whole sampling procedure many times and computed an interval each time, about 95% of those intervals would contain the true value.**

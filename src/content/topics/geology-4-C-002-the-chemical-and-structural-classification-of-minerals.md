@@ -62,7 +62,7 @@ The naming convention has three parts. The **chemical name** comes from the comp
 
 ## How do you calculate density from a unit cell?
 
-Here is the calculation that connects the structure to the physical properties.
+From the cell volume, the mass of the atoms in it and Avogadro's number.
 
 ### How do you calculate a crystal's density?
 
@@ -91,8 +91,6 @@ $$
 The measured specific gravity of halite is 2.17, so the calculation and the measurement agree exactly.
 
 ### How do you identify a mineral from its cell?
-
-Now the same calculation used in reverse, to identify an unknown.
 
 Suppose a cubic mineral has a cell edge of 4.05 angstroms and contains 4 formula units, and its chemical analysis shows the composition is $\text{CaF}_2$, with a molar mass of 78.07 grams per mole.
 

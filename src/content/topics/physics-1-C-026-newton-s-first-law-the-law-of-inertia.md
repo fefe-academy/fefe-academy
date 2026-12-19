@@ -37,10 +37,7 @@ Read that as one sentence: when the acceleration is zero, the net force
 is zero. The whole of the first law follows from the second.
 
 ## Which part of the law is not intuitive?
-
-Here is the puzzle. A ball rolling on a table slows down and stops.
-The law says an object in motion stays in motion at a constant speed
-in a straight line. Both cannot be true.
+A ball rolling on a table slows down and stops. The law says an object in motion stays in motion at a constant speed in a straight line. Both cannot be true.
 
 They can, because the ball is not a lone object on a frictionless table.
 Friction is an unbalanced force acting on it, and friction is what slows

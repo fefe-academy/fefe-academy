@@ -72,10 +72,7 @@ as defined is the same number either way.
 that the unit of time should always be the second.**
 
 ## How is the order found in a worked example?
-
-**Here is the experimental method, and it is simple.** You run the
-reaction several times, changing one concentration at a time, and measure
-the initial rate each time.
+You run the reaction several times, changing one concentration at a time, and measure the initial rate each time.
 
 **Suppose the results are these:**
 

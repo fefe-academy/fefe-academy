@@ -49,9 +49,6 @@ Loose sediment becomes rock by **lithification**, and lithification has two stag
 This is the moment when the diary begins to be written, because the layers accumulate one on top of another, and each layer records a slice of time.
 
 ## How do you read the environment from grain size?
-
-Here is the calculation that turns a rock into evidence.
-
 The Udden-Wentworth scale, which is the standard, puts the boundaries where they are because they are where the physics changes.
 
 - **Gravel:** larger than 2 mm
@@ -80,9 +77,6 @@ Now do the same for a fine sand grain of $D = 0.1$ mm. $D/d = 0.1/0.22 = 0.455$,
 A sand grain takes two and a half times as long to settle as a half-millimeter grain, and a mudstone takes weeks. That difference in settling time is exactly why the sea floor is stratified by grain size and why a river lays down a graded bed.
 
 ## What do the layers tell you?
-
-This is where sedimentary rock earns its place.
-
 The **bed** is the smallest unit, and a bed usually represents one depositional event, and it may be a single flood or a single storm.
 
 The **formation** is a body of rock with a recognizable character and a mappable extent, and it is the working unit of the geological map.

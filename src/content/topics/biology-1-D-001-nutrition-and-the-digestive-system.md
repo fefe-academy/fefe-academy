@@ -43,9 +43,6 @@ In the **small intestine**, which is about **6.5 meters** long, almost all of th
 In the **large intestine**, water and salts are recovered, and the bacteria there ferment the fiber that your own enzymes cannot digest, and they make vitamin K and some B vitamins for you, and what is left leaves the body.
 
 ## Why is surface area a problem for absorption?
-
-Here is the design problem that makes the small intestine brilliant.
-
 Absorption works by diffusion across a membrane, and diffusion is slow, and the rate of diffusion across a surface is proportional to the area of that surface. A plain tube 6.5 meters long and 2.5 centimeters in diameter would have a surface area of about half a square meter, and half a square meter is nowhere near enough.
 
 The small intestine does not stay a tube. It has circular folds, and those folds carry **villi**, which are finger-like projections about a millimeter long, and the surface of each villus is covered in **microvilli**, which are even finer projections that form a brush border.

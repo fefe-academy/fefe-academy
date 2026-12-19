@@ -62,10 +62,6 @@ shorter chain, and it is why solar has a much higher practical limit on
 efficiency than thermal generation.
 
 ## How is energy used at home?
-
-This is where the energy accounting gets interesting, because
-different appliances are wildly different.
-
 **Lighting** is the clearest case of progress. An incandescent bulb
 converts about 5% of its energy into light and 95% into heat. That is
 not a flaw in the bulb; that is what an incandescent bulb is. A
@@ -89,10 +85,6 @@ always running, and they work against the natural direction of heat
 flow.
 
 ## How is energy used in transport?
-
-Now the other half of the energy in your life, and this is where the
-efficiency differences are enormous.
-
 **A car.** The engine burns fuel, and roughly 70% to 80% of the energy
 in the fuel becomes heat — straight out of the exhaust and out of the
 radiator. Only about 20% to 30% pushes the car along, and then friction
@@ -116,9 +108,7 @@ remove — and if the electricity comes from wind or solar, they are very
 small indeed.
 
 ## How do different energy uses compare in efficiency?
-
-Here is the whole lesson in one list. Energy per person per kilometer,
-from most to least efficient:
+Energy per person per kilometer, from most to least efficient:
 
 1. Walking
 2. Cycling

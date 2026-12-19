@@ -53,9 +53,6 @@ Water also creates landforms, and it does it by three mechanisms: it dissolves r
 It transports everything soluble in the crust, and it is the mechanism that brings the dissolved components of the rock into the ocean, and it is what makes the ocean's salt content, which is the accumulated residue of billions of years of continental weathering.
 
 ## How is a reservoir's residence time calculated?
-
-Here is the calculation that turns the inventory into a rate.
-
 $$
 \tau = \frac{V}{Q}
 $$
@@ -79,8 +76,6 @@ $\tau = 1.3 \times 10^{16} / 5 \times 10^{17} = 0.026$ years, which is about 9.5
 That contrast is the point: the same water does 30,000 years of ocean work and 9 days of atmospheric work, and the geological consequences of that difference are enormous.
 
 ### How is the salt in the sea calculated?
-
-Here is a check on the whole system.
 
 The oceans contain about $3.8 \times 10^{16}$ kilograms of salt, and rivers deliver roughly $4 \times 10^{11}$ kilograms of dissolved solids to the sea each year, mostly as calcium and bicarbonate, which then precipitate out as carbonate and gypsum.
 

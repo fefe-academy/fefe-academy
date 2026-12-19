@@ -93,8 +93,7 @@ That is the Pythagorean theorem with the gradient's own ingredients, and it is w
 The points are $(1, 2)$ and $(4, 8)$. The gradient is $(8 - 2)/(4 - 1) = 6/3 = 2$, and the distance is $\sqrt{3^2 + 6^2} = \sqrt{45} = 6.7$ units.
 
 ## How is the gradient a rate of change?
-
-This is where the line earns its place. If a car's position along a road is measured in kilometers and its time in hours, then the gradient of the position against time graph is the speed in kilometers per hour. A car that covers 60 km in 1.5 hours has a gradient of $60/1.5 = 40$ km/h.
+If a car's position along a road is measured in kilometers and its time in hours, then the gradient of the position against time graph is the speed in kilometers per hour. A car that covers 60 km in 1.5 hours has a gradient of $60/1.5 = 40$ km/h.
 
 The same idea handles a whole family of physics problems. The slope of a velocity against time graph is the acceleration, and the slope of a force against extension graph is the spring constant, and the slope of a titration curve near its steepest point is the rate at which pH changes when you add acid.
 

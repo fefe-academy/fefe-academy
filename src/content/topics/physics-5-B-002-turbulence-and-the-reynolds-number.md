@@ -113,11 +113,7 @@ difference between the hose and the needle was nothing but diameter.
 
 ### Does the same flow have the same Reynolds number?
 
-Here is the real payoff of the number. If you want to know how a
-model behaves in a wind tunnel, you need the model's Reynolds number to
-match the full-size one, and matching it is done by adjusting the speed or
-the fluid. For a submarine in water at 10 m/s with a characteristic
-length of 5 m,
+If you want to know how a model behaves in a wind tunnel, you need the model's Reynolds number to match the full-size one, and matching it is done by adjusting the speed or the fluid. For a submarine in water at 10 m/s with a characteristic length of 5 m,
 
 $$
 Re = \frac{(10)(5)}{1.00\times10^{-6}} = 5.0\times10^{7}

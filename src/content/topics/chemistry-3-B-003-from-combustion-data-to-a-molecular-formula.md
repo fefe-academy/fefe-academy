@@ -38,9 +38,6 @@ could be used as standard procedure for organic analysis.**
 **Nowadays, modern instruments are sufficiently automated to run this determination routinely, and the samples required are extremely small: 0.5 mg of sample can be sufficient to give satisfactory CHN analysis.** The instrument calculates the percentages of elemental concentrations based on the Dumas method, using flash combustion of the sample to cause an instantaneous oxidation into simple compounds which are then detected with thermal conductivity detection or infrared spectroscopy.
 
 ## How do you work through the whole calculation?
-
-**Here is the calculation, done properly, with every step.**
-
 **The first step is to get the moles of carbon.** Every mole of carbon
 dioxide contains exactly one mole of carbon, so:
 

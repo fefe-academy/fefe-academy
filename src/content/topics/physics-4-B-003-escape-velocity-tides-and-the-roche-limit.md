@@ -74,10 +74,6 @@ missions were possible at all: a small nudge from the lunar surface
 was enough to leave.
 
 ## What are tidal forces?
-
-Now the second question, and it is the one that produces the
-ocean tides.
-
 **The tidal force is the difference in the gravitational attraction
 between different points in a gravitational field.** It causes
 different parts of a body to be pulled unevenly.

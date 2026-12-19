@@ -103,9 +103,6 @@ combine into molecules.
 no materials, and no you.**
 
 ## How does a generator work?
-
-Now the practical payoff, which is a machine you already know.
-
 A coil turns in a magnetic field. The magnetic flux through the coil
 changes as it turns, and by Faraday's law that changing flux induces a
 current.

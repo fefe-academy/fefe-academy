@@ -59,8 +59,7 @@ $$
 
 
 ## How do you calculate electronegativity from bond energies?
-
-**Here are real bond energies.** The H–H bond in hydrogen has a dissociation energy of 436 kJ/mol, the Cl–Cl bond in chlorine has 243 kJ/mol, and H–Cl has 431 kJ/mol. It is convenient to work in electronvolts, and 1 eV per molecule is 96.485 kJ/mol.
+The H–H bond in hydrogen has a dissociation energy of 436 kJ/mol, the Cl–Cl bond in chlorine has 243 kJ/mol, and H–Cl has 431 kJ/mol. It is convenient to work in electronvolts, and 1 eV per molecule is 96.485 kJ/mol.
 
 
 $$

@@ -16,9 +16,6 @@ This lesson is about what the risks are and what protects you from
 them.
 
 ## What is actually dangerous?
-
-Here is the honest list.
-
 **Many laboratories contain significant risks**, and **the prevention of
 laboratory accidents requires great care and constant vigilance.**
 
@@ -44,9 +41,6 @@ why you never develop a lax attitude about a chemical you have handled
 many times.
 
 ## What measures prevent laboratory accidents?
-
-Here is what actually prevents accidents.
-
 **Safety training and enforcement of laboratory safety policies**, **safety
 review of experimental designs**, **the use of personal protective
 equipment**, and **the use of the buddy system for particularly risky

@@ -57,9 +57,6 @@ else here, and an ionic solid has a high melting point for exactly that
 reason.
 
 ## How do intermolecular forces decide the state?
-
-Here is the reasoning that connects them.
-
 **A substance with only weak forces is a gas.** London forces are the only
 force in methane, and methane is a gas at room temperature.
 

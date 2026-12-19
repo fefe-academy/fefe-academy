@@ -83,13 +83,7 @@ instability strip, and Cepheid variables also fall on the instability
 strip, at higher luminosities.
 
 ## How can the H-R diagram measure distance?
-
-Here is the practical payoff. The H-R diagram can be used to
-measure roughly how far away a star cluster is from Earth. The method
-compares the apparent magnitudes of the stars in the cluster to the
-absolute magnitudes of stars with known distances, shifting the observed
-group vertically until the two main sequences overlap. The difference
-in magnitude bridged is called the distance modulus.
+The H-R diagram can be used to measure roughly how far away a star cluster is from Earth. The method compares the apparent magnitudes of the stars in the cluster to the absolute magnitudes of stars with known distances, shifting the observed group vertically until the two main sequences overlap. The difference in magnitude bridged is called the distance modulus.
 
 This technique is known as main sequence fitting, and it is a type of
 spectroscopic parallax. The tip of the red giant branch can be used

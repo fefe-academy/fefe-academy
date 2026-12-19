@@ -62,7 +62,7 @@ The **lack of legal status** is the underlying problem. Geological sites are oft
 
 ## How is the cost of losing a site calculated?
 
-Here is the calculation that makes the case, and it is the standard argument used in the literature.
+As the cost of recording or protecting it against the value of what is lost with it.
 
 ### How is the cost calculation worked out?
 

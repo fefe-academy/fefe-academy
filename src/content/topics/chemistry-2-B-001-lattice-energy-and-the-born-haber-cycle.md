@@ -99,11 +99,6 @@ four energies from the net enthalpy of formation.
 for a cyclic process, starting and ending at the same solid, is zero.**
 
 ## How do you work through the sodium chloride example?
-
-**Here is the whole thing with the numbers in it, for the reaction
-Na(s) + ½Cl₂(g) → NaCl(s), whose enthalpy of formation is −411.12
-kJ/mol.**
-
 **Step one is sublimation, because the metal has to become a gas
 before it can ionize.** Na(s) → Na(g) costs **+107.5 kJ/mol**.
 

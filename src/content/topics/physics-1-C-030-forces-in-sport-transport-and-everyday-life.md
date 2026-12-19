@@ -137,11 +137,7 @@ distance. Which is exactly why it hurts: the same change in velocity,
 with much less time and distance to do it in.
 
 ## Why are seat belts about time, not distance?
-
-Here is the arithmetic that decides whether a seat belt is worth
-wearing, and it surprises people. The distance a car travels while
-stopping goes as the square of the time. Halving the time to stop
-quarters the distance, and doubling it quadruples it.
+The distance a car travels while stopping goes as the square of the time. Halving the time to stop quarters the distance, and doubling it quadruples it.
 
 The extra hundredths of a second do the damage. A body still
 moving at thirteen meters per second covers one and a half meters in an

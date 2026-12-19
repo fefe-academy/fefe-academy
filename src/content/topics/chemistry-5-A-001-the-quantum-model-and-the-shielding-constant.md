@@ -55,8 +55,7 @@ $$
 **Slater also replaces $n$ with an effective quantum number $n^*$, where $n = 1, 2, 3, 4, 5, 6$ become $n^* = 1, 2, 3, 3.7, 4.0, 4.2$.** The replacement is always a reduction, because the real electron is not sitting in the innermost part of its shell.
 
 ## How do you calculate iron's effective nuclear charge?
-
-**Here is the iron example from Slater's own paper.** Iron has $Z = 26$ and the configuration $1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,3d^6\,4s^2$.
+Iron has $Z = 26$ and the configuration $1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,3d^6\,4s^2$.
 
 **The 4s electron is the one that comes off first when iron forms $Fe^{2+}$, so it is the one to calculate.** Its group is $[4s,4p]$, which contains two electrons, so the same-group contribution is $0.35 \times 1 = 0.35$. The electrons with $n = 3$ number fourteen, being the eight in $[3s,3p]$ plus the six in $[3d]$, each contributing 0.85. The electrons with $n = 2$ or less number ten, each contributing 1.00.
 

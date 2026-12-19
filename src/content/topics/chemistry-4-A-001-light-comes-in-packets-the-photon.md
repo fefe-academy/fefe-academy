@@ -126,10 +126,7 @@ utterly tiny, so chemists measure it per mole, using $1\ \text{eV} =
 96.485$ kJ/mol.
 
 ## How do you calculate photon and photoelectron energy?
-
-**Here is a real number to work with.** Sodium street lamps emit
-light dominated by a single yellow line at 589 nm, and that line is
-measured in countless chemistry laboratories.
+Sodium street lamps emit light dominated by a single yellow line at 589 nm, and that line is measured in countless chemistry laboratories.
 
 **Question: what is the energy of one mole of photons at 589 nm, and would
 they eject photoelectrons from a metal whose work function is 2.00 eV?**

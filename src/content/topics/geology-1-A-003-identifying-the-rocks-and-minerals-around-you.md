@@ -53,7 +53,7 @@ The **reaction to acid** is the last quick test, and dilute hydrochloric acid fi
 
 ## How do you calculate the density of a sample?
 
-Here is a real example of using the scale, and it is the sort of thing you can do with a kitchen balance and a measuring cylinder.
+Specific gravity is the weight in air divided by the loss of weight in water.
 
 ### How do you calculate specific gravity from weight loss?
 

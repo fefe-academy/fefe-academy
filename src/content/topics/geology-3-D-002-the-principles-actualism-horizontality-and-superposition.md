@@ -57,9 +57,6 @@ That is the entire method, and it is how the geological column was built, one ov
 William Smith, the "Father of English geology", recognized the significance of the strata and the importance of fossil markers for correlating them, and he made the first geological map of England. Georges Cuvier and Alexandre Brongniart applied the same reasoning around Paris, and Giovanni Arduino had already divided the crust into four successive orders in 1759: Primary, Secondary, Tertiary and Quaternary.
 
 ## How do you work out the order of events?
-
-Here is the standard exercise, and it is worth doing slowly.
-
 Suppose you have, in order from the bottom: a folded sandstone, an unconformity, a horizontal limestone, a dike that cuts the limestone but not the sandstone, and a fault that cuts the dike.
 
 The **sandstone** was deposited, and then it was folded, because it is tilted and the unconformity truncates it.
@@ -75,8 +72,6 @@ The **fault** cuts the dike, so it is younger than the dike.
 The order of events is: deposition of the sandstone, folding, erosion, deposition of the limestone, emplacement of the dike, and the faulting. That is the answer, and it took no clock at all.
 
 ### How do you calculate the rate of sediment accumulation?
-
-Now the numerical anchor, and this is where relative dates become absolute ones.
 
 Suppose a section has a total thickness of 1,200 meters of sediment, and the fossils at the base are 300 million years old and the fossils at the top are 290 million years old.
 

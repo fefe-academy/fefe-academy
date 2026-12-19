@@ -114,9 +114,6 @@ and $S$ is the shielding constant.
 **There is a rule set for working out $S$ without a computer: the simplest method for determining the shielding constant for a given electron is the use of Slater's rules, devised by John C. Slater, and published in 1930.**
 
 ## How do you read the exceptions off the numbers?
-
-**Now the payoff, because this is where the shielding and penetration numbers turn into the exceptions in the table.**
-
 **The first exception is beryllium at 900 kJ/mol, dropping to boron at 8.3 eV.** Boron has its last electron in a 2p orbital, which has its electron density farther from the nucleus on average than the 2s electrons in the same shell, so it comes away more easily.
 
 **The second exception is nitrogen at 14.5 eV, dropping to oxygen at 13.6 eV.** Oxygen's last electron shares a doubly occupied p orbital with an electron of opposing spin, and two electrons in the same orbital are closer together on average than two electrons in different orbitals, so they shield each other from the nucleus more effectively.

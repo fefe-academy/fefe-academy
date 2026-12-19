@@ -81,10 +81,6 @@ volume**, which is why the standard solution in a titration is made up
 with a pipette and the titrant is delivered from a burette.
 
 ## How do you make a standard solution?
-
-This is where all of it comes together, and it is the procedure the
-whole of analytical chemistry rests on.
-
 **The aim: make a solution of known concentration, to a known accuracy.**
 
 **Step one: calculate the mass needed.** Weigh out the amount of the

@@ -56,7 +56,7 @@ The label also gives **percentages of your daily reference intake**, and those p
 
 ### How do you read labels and check a day?
 
-Here is a real exercise. Take a packet of cereal that says 450 kilojoules per 40 gram serving, and the label says 6 percent of your daily value for iron and 25 percent for calcium.
+Take a packet of cereal that says 450 kilojoules per 40 gram serving, and the label says 6 percent of your daily value for iron and 25 percent for calcium.
 
 First, the share of a day's energy in one bowl:
 

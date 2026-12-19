@@ -49,9 +49,6 @@ of an acid is to increase the hydronium ion concentration in water,
 whereas bases reduce this concentration.
 
 ## What is neutralization and why does it matter?
-
-Here is the reaction that cancels one out.
-
 **A reaction between aqueous solutions of an acid and a base is called
 neutralization, producing a solution of water and a salt in which the
 salt separates into its component ions.**

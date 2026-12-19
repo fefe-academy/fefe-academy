@@ -41,9 +41,6 @@ move**. That last one is worth unpacking, because it is how you
 work out whether two magnets attract or repel without touching.
 
 ## What is the field of a bar magnet?
-
-Here is the picture that starts everything.
-
 Outside the magnet, the field lines curve out of the north pole,
 round, and into the south pole. They bow out, and **never meet in
 the middle**.
@@ -79,10 +76,6 @@ memorizing the rule. **Look at the field lines**. If they join
 up between the magnets they attract, and if they bow away they repel.
 
 ## What is the right-hand rule?
-
-Here is the link back to electricity, and it is the most important
-idea here.
-
 **An electric current produces a magnetic field**.
 
 There is a rule for the direction, and it is the **right-hand grip

@@ -57,8 +57,8 @@ P = Fv
 $$
 
 
-Here is the useful one. The power of a force doing work on a body
-moving at velocity $v$ is the force multiplied by the velocity.
+The power of a force doing work on a body moving at velocity $v$ is the
+force multiplied by the velocity.
 
 This comes out of the definition. If a constant force acts through a
 distance, the work is $W = F \cdot x$, and the power is the rate of change
@@ -171,9 +171,6 @@ hard acceleration, and a lot more than the 15 kW it needs to crawl along a
 flat road.
 
 ## Why is power the number that matters?
-
-Here is why power, rather than energy, is the number people care about.
-
 Energy is a total. A battery holding 50,000 joules is a store, and
 stores are hard to compare. Power is a rate, and rates matter in
 practice.

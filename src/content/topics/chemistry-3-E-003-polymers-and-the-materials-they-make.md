@@ -58,9 +58,7 @@ leaves every time the chain grows.
 goes in.**
 
 ## How do you calculate repeat units and chain length?
-
-**Here is the calculation that ties the structure to the property.** The
-repeat unit of PET is C₁₀H₈O₄, and its molar mass is:
+The repeat unit of PET is C₁₀H₈O₄, and its molar mass is:
 
 $$
 10(12.011) + 8(1.008) + 4(15.999) = 120.110 + 8.064 + 63.996 = 192.17\ \text{g mol}^{-1}

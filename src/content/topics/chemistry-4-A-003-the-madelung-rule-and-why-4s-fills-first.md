@@ -42,10 +42,7 @@ alphabetical naming. The 4f subshell is filled before the 5d. The
 rule fills subshells in order of $n + \ell$, not shells in order.
 
 ## Why does 4s fill before 3d?
-
-**Here is the honest answer, and it is not the one usually given.**
-The 4s and 3d subshells are close in energy, and the ordering is a
-convenience that works for most atoms rather than a law of nature.
+The 4s and 3d subshells are close in energy, and the ordering is a convenience that works for most atoms rather than a law of nature.
 
 **There is a second effect that makes the 4s-first order more than a
 mnemonic: an s orbital is closer to the nucleus than a d orbital of the
@@ -119,11 +116,7 @@ decreases from top to bottom in a given group, because the outermost
 electron is held more tightly when $Z_{eff}$ is larger.
 
 ## What does the worked calculation show?
-
-**Here is the arithmetic of the trend, using a simple approximation
-of shielding.** Take the two electrons in the 1s shell of lithium, atomic
-number 3. Each one shields the other almost completely, so for the outer
-2s electron:
+Take the two electrons in the 1s shell of lithium, atomic number 3. Each one shields the other almost completely, so for the outer 2s electron:
 
 
 $$

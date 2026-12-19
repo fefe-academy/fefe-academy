@@ -131,9 +131,7 @@ because there is no equilibrium to solve.** That is the whole difference
 between a strong acid and a weak one.
 
 ## How do you calculate pH for a weak acid?
-
-**Now the interesting one.** Take 0.100 mol/dm³ of ethanoic acid,
-with Ka = 1.75×10⁻⁵, and work out how much of it actually dissociates.
+Take 0.100 mol/dm³ of ethanoic acid, with Ka = 1.75×10⁻⁵, and work out how much of it actually dissociates.
 
 **Let x be the concentration of hydrogen ions formed.** At the start
 the acid is 0.100 mol/dm³ with no hydrogen ions from it, and at

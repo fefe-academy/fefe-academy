@@ -54,7 +54,7 @@ That speed jump is how the Moho was found before anyone could drill it. The boun
 
 ## How do you calculate the whole Earth's density?
 
-Here is a calculation you can do with a pocket calculator, and it shows you why the layering works.
+Its mass divided by its volume gives 5.51 grams per cubic centimeter.
 
 ### How do you calculate Earth's density step by step?
 

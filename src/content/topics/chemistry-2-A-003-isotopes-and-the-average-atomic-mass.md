@@ -42,9 +42,7 @@ a simple one, because the two isotopes are not equally common.
 
 ### How do you calculate chlorine's average atomic mass?
 
-Here is the working, using the actual masses of the two isotopes.
-Chlorine-35 weighs 34.969 daltons and chlorine-37 weighs 36.966
-daltons.
+Chlorine-35 weighs 34.969 daltons and chlorine-37 weighs 36.966 daltons.
 
 The average is the fraction of each multiplied by its mass, and then
 added up:

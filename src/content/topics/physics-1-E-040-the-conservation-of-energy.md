@@ -69,10 +69,6 @@ Once work and heat are linked, "energy" becomes the quantity that both of
 them are measured in, and conservation follows.
 
 ## What is the mathematical proof?
-
-Then there is the deepest reason of all, which is much later and much
-harder.
-
 In 1918, the mathematician Emmy Noether showed that **every continuous
 symmetry of the laws of physics gives rise to a conservation law.** 
 the symmetry in question here is time translation symmetry: the laws of

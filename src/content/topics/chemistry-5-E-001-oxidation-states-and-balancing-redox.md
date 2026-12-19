@@ -34,9 +34,6 @@ What is oxidation state, and how does it help balance an equation? It is a piece
 **The priority order resolves the cases the list would otherwise contradict.** Hydrogen peroxide is decided by the oxygen rule before the hydrogen rule, which is why both oxygens are −1.
 
 ## How do the rules work in these compounds?
-
-**Here is a set of compounds with the reasoning shown.**
-
 | Species | Reasoning | Oxidation states |
 | --- | --- | --- |
 | $H_2SO_4$ | H is +1 (×2), O is −2 (×4), so S must balance the total | S = +6 |

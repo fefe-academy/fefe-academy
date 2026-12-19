@@ -81,10 +81,6 @@ This is why the balloon works again and again: it never gave anything
 up to the wall, so nothing was used up.
 
 ## What do you actually notice?
-
-Here is the practical side, because the effects are more visible than
-the theory suggests.
-
 **The crackle and the shock.** When you pull off a jumper, the charge on
 it has built up and there is no path for it to escape. It escapes all at
 once, in a spark. The spark is a miniature lightning bolt, and the crackle

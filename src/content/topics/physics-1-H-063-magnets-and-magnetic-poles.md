@@ -57,10 +57,6 @@ described as non-magnetic** — which is why people say a fridge magnet
 sticks to the fridge and not to the wooden door.
 
 ## What are magnetic poles, and what is the rule?
-
-Here is the rule that makes magnetic fields different from every
-other field.
-
 **Magnetic field lines always form closed loops.** They never begin or
 end. A field line leaves the north pole of a magnet and enters the south
 pole — and then continues *inside* the magnet, from south back to north.

@@ -19,10 +19,7 @@ This lesson is about activity, the decay constant, half-life, and how a
 piece of wood gets its age.
 
 ## What is the rate law for radioactive decay?
-
-**Here is the law, in its compact form.** **A quantity is subject to
-exponential decay if it decreases at a rate proportional to its current
-value:**
+**A quantity is subject to exponential decay if it decreases at a rate proportional to its current value:**
 
 
 $$
@@ -104,9 +101,6 @@ the age of the universe.**
 - **Potassium-40**: 1.248 billion years.
 
 ## How do you work through two decay examples?
-
-**Now the arithmetic, and there are two ways to do it.**
-
 **A sample has $N_0 = 8.0 \times 10^{20}$ nuclei of an isotope with a
 half-life of 4.0 days. How many are left after 12 days?**
 

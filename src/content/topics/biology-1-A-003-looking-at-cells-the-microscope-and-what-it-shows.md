@@ -40,7 +40,7 @@ A typical school microscope has a 10x eyepiece and objectives of 4x, 10x, 40x an
 
 ### How do you calculate how big it will look?
 
-Here is the standard question. You are looking at a specimen that is 0.5 millimeters long under the 40x objective with a 10x eyepiece, and you want to know how big the image will appear on the screen.
+You are looking at a specimen that is 0.5 millimeters long under the 40x objective with a 10x eyepiece, and you want to know how big the image will appear on the screen.
 
 The total magnification is:
 
@@ -77,8 +77,7 @@ There are two more tricks. You use a very thin slice so that light can get throu
 You mount the slide under a **coverslip**, and the coverslip does two jobs, and it flattens the specimen and it holds a fixed amount of water between the slide and the lens, which is what you want, because mounting medium has a defined refractive index and without it you get a blurry image.
 
 ## What is the limit of what you can see?
-
-Here is the honest boundary. A light microscope using visible light cannot usefully magnify beyond about 1000x, and beyond that you are just spreading the same light over a bigger picture, which is called **empty magnification**, and it reveals nothing new.
+A light microscope using visible light cannot usefully magnify beyond about 1000x, and beyond that you are just spreading the same light over a bigger picture, which is called **empty magnification**, and it reveals nothing new.
 
 The reason is a property of light itself, and it was worked out by Ernst Abbe in 1873, and it is that light bends as it passes through a tiny opening, and this spreading, called **diffraction**, blurs every point into a small disc rather than a sharp point. Two points closer together than the size of those discs blur into one blob and cannot be told apart.
 

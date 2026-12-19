@@ -61,9 +61,6 @@ Because the Earth's surface points are not perfectly fixed in the Earth's frame,
 The measurement agrees with the geology, and it does so to within a few millimeters per year, which is remarkable for a process occurring at speeds of a few centimeters per year.
 
 ## How do you calculate the rate of seafloor spreading?
-
-Here is the calculation that turns the tape into a rate.
-
 Suppose you measure the distance from the ridge axis to a point where the sea floor is 10 million years old, and it is 150 kilometers.
 
 ### How do you calculate plate motion?
@@ -83,9 +80,6 @@ The general figure for plate motion is worth holding on to: **the relative movem
 A sanity check: at 3 centimeters per year, the 150-kilometer half-width would take 50,000 years to form, and the full ocean width of about 6,000 kilometers would take 200 million years, which matches the age of the oldest ocean floor almost exactly.
 
 ## How does the evidence fit together?
-
-Here is the case, assembled.
-
 **The coasts fit.** **The fossils match across the break**, including the freshwater reptile and the identical polar wander curves.
 
 **The sea floor is a magnetic tape**, symmetrical about the ridges, with ages increasing outward from zero to about 180 million years.

@@ -39,9 +39,6 @@ Granite is a rock because it is a mass of stuff big enough to hold, and because 
 The practical difference is this: a mineral has an identity you can state in a formula, and a rock has a recipe you can only state in percentages.
 
 ## How can two minerals have the same formula?
-
-Here is the sharpest way to see that the crystal structure is doing real work.
-
 Quartz and stishovite are both pure silicon dioxide, $\text{SiO}_2$, and they have the same chemical formula, and they are two different mineral species. The reason is that their atoms are arranged in different lattices, and the name that goes with a given arrangement is the species.
 
 The same chemistry can appear under several names: diamond, graphite and lonsdaleite are all carbon, and they are three species of carbon, and they are all the same atoms doing three different things with each other.

@@ -56,9 +56,6 @@ waves, X-rays, infrared.
 of its mass.
 
 ## Are energy labels just a convenience?
-
-Here is the important caveat, and it is a subtle one.
-
 **These categories are not mutually exclusive.** A rolling ball has
 translational kinetic energy from moving, rotational kinetic energy from
 spinning, and it may have thermal energy from friction, and if it is on a
@@ -74,9 +71,7 @@ These are useful labels for handling a particular situation. They are not
 separate things. They are bookkeeping entries.
 
 ## Is heat a substance or a process?
-
-Here is the thing that took physics two hundred years to sort out:
-**whether heat is a substance or a process.**
+**Whether heat is a substance or a process** is a question that took physics two hundred years to sort out.
 
 For most of the nineteenth century, the argument ran like this. When
 something is heated, where does the heat go? Two schools of thought:

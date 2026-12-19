@@ -54,10 +54,7 @@ no rods.
 
 ### Why does the world turn gray at night?
 
-Here is a prediction the model makes and you can check. If the
-cones need bright light to work, then in dim light only the rods are
-operating, and the rods do not distinguish colors. At night
-everything goes gray. Not just dimly colored, gray.
+If the cones need bright light to work, then in dim light only the rods are operating, and the rods do not distinguish colors. At night everything goes gray. Not just dimly colored, gray.
 
 It goes further than that. If you look at a red object in very
 dim light, the rods are almost blind to long wavelengths, so the object

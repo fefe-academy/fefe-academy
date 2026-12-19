@@ -94,9 +94,6 @@ When the reaction is endothermic, $K_a$ increases and $pK_a$ decreases
 with increasing temperature; the opposite is true for exothermic reactions.
 
 ## How do you calculate the pH of acetic acid?
-
-**Here is the calculation that shows what a weak acid actually does.**
-
 **Question: what is the pH of a 0.100 mol dm⁻³ solution of acetic acid,
 for which $K_a = 1.8 \times 10^{-5}$?**
 

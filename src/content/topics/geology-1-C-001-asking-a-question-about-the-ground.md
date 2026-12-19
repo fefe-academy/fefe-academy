@@ -39,9 +39,6 @@ You could ask: *has the stream that runs through this valley cut its own valley,
 You could ask: *is the hill a volcano, a fold in the rock, or a block of ground pushed up by a fault?* Each of those has an observation that would tell them apart: a cone with a crater, a stack of folded layers seen in a quarry, or a straight fault scarp crossing the landscape.
 
 ## Why is prediction not just observation?
-
-This is where the scientific method earns its keep, and the key word is **prediction**.
-
 A prediction is a statement about what you would see if your idea is right, made before you look. The discipline of making it first is what stops you from seeing what you expected to see.
 
 Suppose you think the hill is a volcano because it is conical. You predict that you will find volcanic rock at the summit and that the layers around it will be tilted outward, because lava flows do that. Then you climb up and find flat-lying limestone, and your idea was wrong, and you have learned something.
@@ -59,8 +56,7 @@ A sample that is picked to be interesting is worthless for most purposes. A samp
 This is not a flaw in geology, it is the ordinary condition of working, and the whole discipline of sampling exists to manage it.
 
 ## How do you calculate how many samples you need?
-
-Here is the arithmetic that sits underneath good fieldwork. The idea is simple: if the spread of your measurements is $\sigma$, and you want your estimate of the mean to be good to within $E$, then the number of samples you need is
+The idea is simple: if the spread of your measurements is $\sigma$, and you want your estimate of the mean to be good to within $E$, then the number of samples you need is
 
 $$
 n = \left(\frac{z\sigma}{E}\right)^2

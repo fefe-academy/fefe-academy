@@ -55,9 +55,6 @@ work is done on the wall. The wall does not move at all.
 **Work needs a displacement.** That is the whole condition.
 
 ## Why does the sign of work matter?
-
-Here is the second surprise, and it is the one that catches people.
-
 A force does **positive work** if it has a component in the direction of
 the displacement. It does **negative work** if it has a component
 opposite to the displacement.

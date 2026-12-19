@@ -56,7 +56,7 @@ There are two errors to avoid. The first is **uniqueness**, and the mistake of b
 
 ## How do you construct a balanced section?
 
-Here is the calculation that is at the heart of the structural reconstruction.
+Draw the fold so that bed lengths and thicknesses are preserved across it.
 
 ### How do you calculate a fold's structural depth?
 
@@ -73,8 +73,6 @@ For a wavelength of 8,000 meters, that gives a structural depth between $8000/12
 That is the scale over which the deformation dies out, and it is the depth below which the beds are effectively undeformed.
 
 ### How do you calculate a folded bed's thickness?
-
-Now the check that a real cross-section demands.
 
 Take a bed of true thickness $t$ folded into a fold with a wavelength $\lambda$ and an amplitude $A$, and the beds are parallel.
 

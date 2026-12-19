@@ -71,9 +71,6 @@ Italian physicist and chemist Amedeo Avogadro.**
 
 ### What was the older definition of a mole?
 
-Here is the history, because the older definition is the one you will
-meet in textbooks and it is the more intuitive.
-
 **The current SI value of the mole is based on the historical definition
 of the mole as the amount of substance that corresponds to the number of
 atoms in 12 grams of ¹²C.**

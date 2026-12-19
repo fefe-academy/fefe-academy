@@ -56,7 +56,7 @@ There are three specific geological hazards that come with this.
 
 ## How do you calculate the stripping ratio and value?
 
-Here is the calculation that decides whether a mine happens at all.
+Waste divided by ore gives the ratio; ore, grade and price then give the value.
 
 ### How do you work through the stripping ratio calculation?
 
@@ -73,8 +73,6 @@ Now the decisive number. If the metal sells for 2,000 dollars a tonne, the gross
 The mining and processing costs have to be paid out of that, and the waste has to be stored, and the site has to be rehabilitated, and the profit margin on a 192 million dollar revenue is not generous at all.
 
 ### How long does a tailings problem last?
-
-Here is the calculation that shows why closure is a geological problem and not just an administrative one.
 
 Suppose the mine has 30 million tonnes of tailings containing 0.3 percent sulfide sulfur, and the tailings are exposed to rain and oxygen.
 

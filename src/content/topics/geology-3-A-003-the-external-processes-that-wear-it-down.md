@@ -51,9 +51,6 @@ The comparison that makes it startling is with human activity: **human activity 
 The erosion that took ten thousand years under natural conditions can now take a century or two.
 
 ## How do you calculate how long a mountain lasts?
-
-Here is the calculation that puts the whole of this lesson in one place.
-
 Suppose a mountain range has a mean elevation of 4,000 meters and it is being uplifted at 2 millimeters per year. Suppose the erosion rate averages 1 millimeter per year across the range.
 
 The **net rate of rise** is the uplift minus the erosion, which is 2 minus 1, which is 1 millimeter per year.

@@ -75,9 +75,6 @@ at 20 °C travels at 343 m/s, and it travels at 1481 m/s in water and
 can be compressed.
 
 ## What is superposition?
-
-Here is the property that makes waves worth a lifetime of study.
-
 **The superposition principle states that, for all linear systems, the
 net response caused by two or more stimuli is the sum of the responses
 that would have been caused by each stimulus individually.**

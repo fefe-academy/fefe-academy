@@ -45,8 +45,7 @@ $$
 This is the moment to notice the **ambiguous case**.
 
 ## What is the ambiguous case?
-
-Here is the trap that catches everybody. If you know a side $a$, a side $c$ and the angle $A$ opposite $a$, then $\sin C$ has a single value but there are two possible angles $C$ and $180 - C$ with that sine. Both may produce a valid triangle, and the two triangles have the same three side lengths in a different arrangement, and one is the mirror image of the other in the line $a$.
+If you know a side $a$, a side $c$ and the angle $A$ opposite $a$, then $\sin C$ has a single value but there are two possible angles $C$ and $180 - C$ with that sine. Both may produce a valid triangle, and the two triangles have the same three side lengths in a different arrangement, and one is the mirror image of the other in the line $a$.
 
 The conditions for the ambiguity are all four of the following: the angle $A$ is acute, the side $a$ is shorter than the side $c$, the side $a$ is longer than the altitude $h = c\sin A$, and you know nothing else. When they all hold you get two triangles, and you must decide between them with the extra physical information you have, and in most real situations the flatter of the two is the right one.
 

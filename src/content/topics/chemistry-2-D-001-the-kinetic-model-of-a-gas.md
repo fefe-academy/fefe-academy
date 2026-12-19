@@ -61,10 +61,6 @@ is lost in the inelastic ones is what makes a real gas cool when it
 expands.
 
 ## Where does pressure come from in the model?
-
-**Here is the first payoff, and it is a good one because the
-explanation is so clean.**
-
 **Picture a single particle hitting a wall.** It arrives with momentum
 $mv$ and leaves with momentum $-mv$. **It has transferred $2mv$ of
 momentum to the wall in the time it takes to travel back.**
@@ -97,10 +93,6 @@ $$
 macroscopic in one line.**
 
 ## How does the model define temperature?
-
-**This is where the model does something slightly startling, because
-it defines temperature rather than describing it.**
-
 **In the kinetic model, temperature is proportional to the average
 kinetic energy of the particles.** Not to their average speed — to their
 average kinetic energy, which goes as the square of the speed.

@@ -49,9 +49,6 @@ published his eigenfunction equation, and the quantum description of
 the atom replaced Bohr's.
 
 ## What does the modern model say?
-
-Here is the modern picture, which is the one you will use.
-
 **In quantum mechanics, an atomic orbital is a function describing the
 location and wave-like behavior of an electron in an atom. This function
 describes an electron's charge distribution around the atom's nucleus,

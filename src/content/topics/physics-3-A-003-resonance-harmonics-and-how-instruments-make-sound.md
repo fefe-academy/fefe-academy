@@ -71,10 +71,6 @@ why the frequency of a standing wave is fixed by the boundary
 conditions, and why the pattern of nodes is what you see.
 
 ## How do three instruments produce the same note differently?
-
-**Here is where the same physics produces three completely
-different sounds.**
-
 **A string fixed at both ends.** **The transverse vibration of a string
 is a function of tension and inertia, and is constrained by the length
 of the string as the ends are fixed.** This constraint limits the steady
@@ -107,9 +103,6 @@ tension and its mass per unit length — $f_1 = \frac{1}{2L}\sqrt{T/\mu}$
 fingerboard, which shortens the vibrating length.**
 
 ## What is timbre?
-
-**This is where harmonics stop being physics and become music.**
-
 **A harmonic is a sinusoidal wave whose frequency is a positive integer
 multiple of the fundamental frequency in a periodic signal.** A note
 on a piano and the same note on a violin have the same fundamental but

@@ -38,8 +38,6 @@ opposed to stereoisomerism, in which the atoms and bonding scheme are the
 same, but only the relative spatial arrangement of the atoms is different.
 
 ## What are the isomers of C4H10?
-
-**Here is the case in the title, and it is the simplest one there is.**
 The formula $C_4H_{10}$ allows exactly two structures.
 
 **The first is n-butane, $CH_3CH_2CH_2CH_3$, with the carbons in a
@@ -115,10 +113,6 @@ relatively similar infrared spectra, because of the hydroxyl group, which
 are fairly different from that of methyl ethyl ether.
 
 ## How do you count the isomers of an alkane?
-
-**Here is the arithmetic of isomers, which is a standard examination
-question and a genuinely useful skill.**
-
 **Question: how many structural isomers does $C_5H_{12}O$ have, and how
 are they classified?**
 

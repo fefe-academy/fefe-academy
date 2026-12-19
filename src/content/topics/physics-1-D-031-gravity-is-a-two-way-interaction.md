@@ -32,9 +32,7 @@ exerts on mass B is exactly equal to the force that mass B exerts on
 mass A.** Same size, opposite direction.
 
 ## Why does the Earth barely move?
-
-Here is the puzzle. If the ball pulls the Earth as hard as the
-Earth pulls the ball, why does one fall and the other not?
+If the ball pulls the Earth as hard as the Earth pulls the ball, why does one fall and the other not?
 
 Because of mass. The Earth's mass is about six thousand trillion
 times the ball's mass, and the same force on that much more mass produces
@@ -66,10 +64,7 @@ The Earth gets $2.0 \times 10^{13} / 6.0 \times 10^{24} = 3.3 \times
 unimaginably small.
 
 ## Is the law the same in both directions?
-
-Here is the point. **The law is the same in both directions.** 
-$F = Gm_1m_2/r^2$ is symmetric in $m_1$ and $m_2$. You cannot tell
-from the equation which mass is doing the pulling.
+**The law is the same in both directions.** $F = Gm_1m_2/r^2$ is symmetric in $m_1$ and $m_2$. You cannot tell from the equation which mass is doing the pulling.
 
 The Earth pulls the ball down with a force of two trillion
 kilograms, and the ball pulls the Earth up with a force of exactly two
@@ -99,9 +94,6 @@ would take about four thousand years to move one meter under it, and it
 moves the other way anyway, because it is going round the Sun.
 
 ## How is gravity different from contact forces?
-
-Here is the distinction that makes gravity special.
-
 Friction, tension, the normal force — **all of them need the two
 objects to touch.** They are contact forces, and contact forces are
 usually much stronger than gravity is at the scales we live at.
@@ -116,10 +108,7 @@ physics, alongside the electromagnetic force and the two nuclear forces.
 The other three are not fundamental, and emerge from deeper physics.
 
 ## How strong is the weakest force?
-
-Here is a number worth sitting with. Take two electrons. The
-electrical repulsion between them is enormous next to their gravitational
-attraction.
+Take two electrons. The electrical repulsion between them is enormous next to their gravitational attraction.
 
 The ratio is one to about four times ten to the forty-second.
 
@@ -133,10 +122,6 @@ bodies. It is what holds the planets in orbit, the stars together,
 and the galaxies together.
 
 ## Why does Earth orbit the Sun, not vice versa?
-
-Here is the thing that the two-way idea settles, and it is worth
-being careful with, because the usual picture gets it backwards.
-
 The Earth does not sit still and get pulled towards the Sun, and the
 reason is not that the Sun is heavier in some special way. The reason
 is that the Sun is so much more massive that the Earth travels a much

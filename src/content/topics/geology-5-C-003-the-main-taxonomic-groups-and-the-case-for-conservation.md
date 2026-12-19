@@ -45,9 +45,6 @@ The **Living Planet Index** tracks average abundance of monitored vertebrate pop
 The projections are stark.
 
 ## What is the geological dimension of conservation?
-
-This is where the geology comes back in, and the connection is stronger than most people realize.
-
 The **habitat** of a species is a geological entity.
 
 The **fossil record** shows that the rate of extinction in the background has been low, and that the present rate is not.
@@ -61,9 +58,6 @@ The **rock record** is the archive of the previous five mass extinctions, and ea
 **Freshwater** is the second pivot. Only 0.3 percent of the Earth's water is in rivers, lakes and reservoirs, and rivers are the habitat of a large fraction of the species, and a river is a geological system with a channel, a gradient and a sediment load.
 
 ## How do you calculate with the species-area relationship?
-
-Here is the calculation that ties conservation back to geography.
-
 The **species-area relationship** is
 
 $$
@@ -93,8 +87,6 @@ $S = 238 \times 1.1 = 262$, and $262 = 63.2 A^{0.25}$, and so $A^{0.25} = 4.146$
 A 10 percent gain in species needed a further 95 square kilometers, and the returns diminish sharply.
 
 ### How do you calculate extinction debt?
-
-Now the calculation that makes the conservation case quantitative.
 
 Take a population of 200 species in a habitat that is being lost at 1 percent per year, and assume the populations decline proportionally with the habitat.
 
