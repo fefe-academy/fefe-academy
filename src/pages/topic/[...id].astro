@@ -102,7 +102,7 @@ const quizUnitTitle = unit?.title ?? null;
   videoDuration={d.duration ? isoDuration(d.duration) : undefined}
   videoPublished={d.videoPublished ?? undefined}
   updated={d.updated}
-  ogType={d.video ? "video.other" : "article"}
+  ogType="article"
   lesson={{ subject: subject.name, level: `${level.name} (Level ${d.level})` }}
   trail={[
     { href: "/", label: "Home" },

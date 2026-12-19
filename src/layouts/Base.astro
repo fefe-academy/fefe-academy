@@ -207,6 +207,7 @@ const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": grap
     <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={ogImage} />
     {updated && <meta property="article:modified_time" content={updated} />}
+    {lesson && <meta name="author" content="FEFE Academy" />}
     <meta name="theme-color" content="#011E63" />
     <script type="application/ld+json" set:html={jsonLd} />
     <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml" />
