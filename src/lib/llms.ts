@@ -19,7 +19,7 @@ const SITE = "https://fefe.academy";
 
 const SUMMARY =
   "A complete, free course in science: physics, chemistry, biology, geology and mathematics, in five levels. " +
-  "Every lesson is written out as an explanation, with formulas, worked problems and exercises.";
+  "Every lesson is written out as an explanation with examples, followed by five questions with their answers.";
 
 const levelName = (id: number) => LEVELS.find((l) => l.id === id)?.name ?? `Level ${id}`;
 
@@ -60,9 +60,9 @@ export async function llmsIndex(): Promise<string> {
   lines.push("## Start here");
   lines.push("");
   lines.push(`- [Home](${SITE}/): what the Academy is and how the course is arranged`);
-  lines.push(`- [About](${SITE}/about/): who writes it, how it is checked, and what is free`);
+  lines.push(`- [About](${SITE}/about/): what the course is, who makes it, and why it is free`);
   lines.push(`- [Levels](${SITE}/levels/): the five levels, from Foundation to Pathways`);
-  lines.push(`- [All the formulas](${SITE}/formulas/): every formula, its units and when to use it`);
+  lines.push(`- [All the formulas](${SITE}/formulas/): the formulas from the lessons, their units and when to use them`);
   lines.push(`- [Exercises](${SITE}/exercises/): the printable exercise sheets`);
   lines.push("");
   lines.push("## Subjects");
@@ -83,9 +83,9 @@ export async function llmsIndex(): Promise<string> {
   lines.push("");
   lines.push("## How a lesson is written");
   lines.push("");
-  lines.push("Each lesson opens with a question and answers it; then the formulas it uses, any animations,");
-  lines.push("a set of problems with worked solutions, and a \"What to take away\" summary.");
-  lines.push("Pages are labelled with the level they belong to and the date they last changed.");
+  lines.push("Each lesson opens with a question and answers it, with examples along the way. Then come five");
+  lines.push("questions with their answers, a \"What to take away\" summary and, where the lesson uses them,");
+  lines.push("a table of formulas. Each page shows the level it belongs to and the date it last changed.");
   lines.push("");
   lines.push(`Every lesson link is in [llms-full.txt](${SITE}/llms-full.txt).`);
   lines.push(`The machine-readable site map is [sitemap.xml](${SITE}/sitemap-index.xml).`);
@@ -97,11 +97,11 @@ export async function llmsFull(): Promise<string> {
   const { bySubject } = await catalogue();
 
   const lines: string[] = [];
-  lines.push("# FEFE Academy — every lesson");
+  lines.push("# FEFE Academy: every lesson");
   lines.push("");
   lines.push(`> ${SUMMARY}`);
   lines.push("");
-  lines.push("Grouped by subject, then level, then unit. The text after the pipe is the lesson's own one-line cover.");
+  lines.push("Grouped by subject, then level, then unit. The text after the dash is the lesson's own one-line summary.");
   lines.push("");
   lines.push("All rights reserved: free to read, not to copy, republish or train on. See https://fefe.academy/license/");
   lines.push("");

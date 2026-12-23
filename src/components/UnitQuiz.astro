@@ -30,16 +30,17 @@ const { unit, unitTitle, questions } = Astro.props;
   class="card mt-10 p-6"
   id="unit-quiz"
   data-unit={unit}
+  data-pagefind-ignore
 >
   <p class="text-xs font-black uppercase tracking-widest" style="color: var(--faint)">
-    Unit quiz · {unit}
+    Unit {unit.split("-").at(-1)} · Quiz
   </p>
   <h2 class="mt-1 text-xl sm:text-2xl">
     {unitTitle ? `${unitTitle}: five questions` : "Five questions"}
   </h2>
   <p class="mt-2 max-w-2xl text-sm" style="color: var(--muted)">
-    One question for each part of the unit, drawn from the lessons you have just read. Get all
-    five right and it is worth 20 XP — once.
+    The questions are drawn from the lessons of this unit. Get all five right and you earn
+    20 XP, the first time you pass.
   </p>
 
   <p class="mt-4 text-sm font-semibold" style="color: var(--green)" id="quiz-passed-note" hidden>
@@ -49,13 +50,12 @@ const { unit, unitTitle, questions } = Astro.props;
   <ol class="mt-5 space-y-5" id="quiz-questions">
     {questions.map((item, qi) => (
       <li class="quiz-q" data-q={qi}>
-        <p class="font-semibold" set:html={renderMath(item.q)} />
-        <div class="mt-2 space-y-2">
+        <p class="font-semibold" id={`quiz-q-${qi}`}>
+          {qi + 1}. <Fragment set:html={renderMath(item.q)} />
+        </p>
+        <div class="mt-2 space-y-2" role="radiogroup" aria-labelledby={`quiz-q-${qi}`}>
           {item.options.map((opt, oi) => (
-            <label
-              class="quiz-opt flex cursor-pointer items-start gap-3 rounded-lg p-3"
-              style="background: var(--bg); border: 1px solid var(--border)"
-            >
+            <label class="quiz-opt flex cursor-pointer items-start gap-3 rounded-lg p-3">
               <input
                 type="radio"
                 name={`quiz-${qi}`}
@@ -82,6 +82,8 @@ const { unit, unitTitle, questions } = Astro.props;
 
 <style>
   .quiz-opt {
+    background: var(--bg);
+    border: 1px solid var(--border);
     transition: border-color 0.12s ease, background 0.12s ease;
   }
   /* the options are the page's only form control, so the radio is drawn
@@ -107,9 +109,17 @@ const { unit, unitTitle, questions } = Astro.props;
     border-color: var(--blue);
   }
   /* the chosen option must LOOK chosen in both themes before marking */
-  .quiz-opt:has(input:checked):not([data-marked]) {
+  .quiz-opt:has(input:checked):not([data-mark]) {
     border-color: var(--blue);
     background: color-mix(in srgb, var(--blue) 14%, var(--bg));
+  }
+  .quiz-opt[data-mark="right"] {
+    border-color: var(--green);
+    background: color-mix(in srgb, var(--green) 14%, var(--bg));
+  }
+  .quiz-opt[data-mark="wrong"] {
+    border-color: var(--pink);
+    background: color-mix(in srgb, var(--pink) 14%, var(--bg));
   }
   .quiz-opt:has(input:focus-visible) {
     outline: 2px solid var(--yellow);
@@ -148,29 +158,33 @@ const { unit, unitTitle, questions } = Astro.props;
      * question right?) and no key, so the wrong option is painted pink
      * and the right one is NOT revealed. A passed attempt still carries
      * the key, and every chosen option already is the key anyway.
+     *
+     * The marks go away again as soon as another option is chosen.
      */
     function markQuestion(qi: number, correct: boolean, key: number, chosen: number) {
       const li = root!.querySelector(`.quiz-q[data-q="${qi}"]`) as HTMLElement | null;
       if (!li) return;
-      const opts = li.querySelectorAll(".quiz-opt");
-      opts.forEach((o, i) => {
-        const el = o as HTMLElement;
-        el.dataset.marked = "1";
-        const isWrongPick = i === chosen && !correct;
-        el.style.borderColor =
-          i === key ? "var(--green)" : isWrongPick ? "var(--pink)" : "var(--border)";
-        el.style.opacity = i === key || i === chosen ? "1" : "0.65";
+      li.querySelectorAll<HTMLElement>(".quiz-opt").forEach((opt, i) => {
+        if (i === key || (i === chosen && correct)) opt.dataset.mark = "right";
+        else if (i === chosen) opt.dataset.mark = "wrong";
       });
       const fb = li.querySelector(".quiz-feedback") as HTMLElement | null;
       if (fb) {
         fb.textContent = correct
           ? "Correct."
           : key >= 0
-            ? "Not quite — the answer is marked in green."
-            : "Not quite. Try the others and check again.";
+            ? "Not quite. The answer is marked in green."
+            : "Not quite. Try another answer and check again.";
         fb.style.color = correct ? "var(--green)" : "var(--pink)";
       }
     }
+
+    root.addEventListener("change", (event) => {
+      const li = (event.target as HTMLElement).closest(".quiz-q");
+      li?.querySelectorAll<HTMLElement>(".quiz-opt").forEach((opt) => delete opt.dataset.mark);
+      const fb = li?.querySelector(".quiz-feedback");
+      if (fb) fb.textContent = "";
+    });
 
     async function start() {
       const sb = getSupabase();
@@ -216,7 +230,7 @@ const { unit, unitTitle, questions } = Astro.props;
         for (let i = 0; i < 5; i++) {
           const picked = root.querySelector(`input[name="quiz-${i}"]:checked`) as HTMLInputElement | null;
           if (!picked) {
-            say(`Answer all five questions first — question ${i + 1} is blank.`, "warn");
+            say(`Answer all five questions first. Question ${i + 1} is blank.`, "warn");
             return;
           }
           answers.push(Number(picked.value));
@@ -251,7 +265,7 @@ const { unit, unitTitle, questions } = Astro.props;
           const head =
             res.xp_awarded > 0
               ? `All five right. +${res.xp_awarded} XP` + (res.total_xp ? ` · ${res.total_xp} in total.` : ".")
-              : "All five right. You had already been paid for this one.";
+              : "All five right. You already have the XP for this quiz.";
           say(head, "ok");
           if (badgeList) {
             badgeList.innerHTML = "";
@@ -267,7 +281,7 @@ const { unit, unitTitle, questions } = Astro.props;
         } else {
           btn.disabled = false;
           btn.textContent = "Try again";
-          say(`${res.correct} of 5. All five are needed for the XP — try the ones marked again.`, "warn");
+          say(`${res.correct} of 5. All five are needed for the XP. Try the marked ones again.`, "warn");
         }
       });
     }

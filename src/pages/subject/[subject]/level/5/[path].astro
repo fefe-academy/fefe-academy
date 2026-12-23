@@ -45,6 +45,8 @@ const units = unitsFor(5, subject.id).filter((u) => u.path === pathId);
 const pathway = PATHS.find((p) => p.id === pathId);
 const pathName = pathway?.name ?? pathId!;
 const pathBlurb = pathway?.blurb ?? "";
+// The blurb covers both subjects that split. This is about the lessons here.
+const pathDetail = PATH_DETAIL[`${subject.id}-${pathId}`];
 
 const all = await getCollection("topics");
 const topics = all.filter((t) => t.data.subject === subject.id && t.data.level === 5);
@@ -62,11 +64,7 @@ const lessonCount = units.reduce(
 
 <Base
   title={`${subject.name} · Level 5 · ${pathName}`}
-  description={
-    `${subject.name} at Level 5, ${pathName}: ${lessonCount} lessons in order. ${pathBlurb}`.length > 160
-      ? `${subject.name} at Level 5, ${pathName}: ${lessonCount} lessons. ${pathBlurb}`
-      : `${subject.name} at Level 5, ${pathName}: ${lessonCount} lessons in order. ${pathBlurb}`
-  }
+  description={`${subject.name} at Level 5, ${pathName}. ${pathDetail ?? pathBlurb}`}
   currentSubject={subject.id}
   image={`/brand/og/subject-${subject.id}.png`}
   trail={[
@@ -86,18 +84,14 @@ const lessonCount = units.reduce(
     </p>
     <p class="mt-2 max-w-2xl" style="color: var(--muted)">
       After the common core, this is the direction you chose: the{" "}
-      {subject.name.toLowerCase()} units that go deeper into it.
+      {subject.name.toLowerCase()} lessons that go deeper into it.
     </p>
     <p class="mt-6 text-sm" style="color: var(--faint)">
       {units.length} {units.length === 1 ? "unit" : "units"} · {lessonCount}{" "}
       {lessonCount === 1 ? "lesson" : "lessons"}
     </p>
 
-    {PATH_DETAIL[`${subject.id}-${pathId}`] && (
-      <p class="mt-4 max-w-2xl leading-relaxed">
-        {PATH_DETAIL[`${subject.id}-${pathId}`]}
-      </p>
-    )}
+    {pathDetail && <p class="mt-4 max-w-2xl leading-relaxed">{pathDetail}</p>}
 
     <div class="mt-4">
       {

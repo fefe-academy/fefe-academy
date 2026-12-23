@@ -17,6 +17,7 @@
  *   - a problems file points at a topic that does not exist,
  *   - an exercise sheet has a question without an answer, or its PDF was
  *     not printed again after a correction,
+ *   - a formula does not render, or a displayed one stands on one line,
  *   - a public title, a data file or a page uses a term the course does
  *     not use.
  *
@@ -24,6 +25,7 @@
  */
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -619,11 +621,25 @@ for (const file of files) {
   for (const [expression, display] of blocks) {
     renderOrFail(expression.trim(), file, display);
   }
+  // $$ ... $$ on a single line is drawn inside the text, small and at the
+  // left. A displayed formula needs each $$ on a line of its own.
+  for (const match of body.matchAll(/^\$\$.+\$\$[ \t]*$/gm)) {
+    fail(`${file}: put each $$ on a line of its own - ${match[0].slice(0, 60)}`);
+  }
   // the inline maths
   const inline = body.replace(/\$\$[\s\S]+?\$\$/g, "");
   for (const match of inline.matchAll(/(?<![\\$])\$([^\$\n]+)\$(?![\\$])/g)) {
     renderOrFail(match[1].trim(), file, false);
   }
+}
+
+/* rehype-katex draws the formulas in the lessons, and the style sheet
+   comes from the katex package. KaTeX renamed its classes in version
+   0.18, so with two different versions the styles miss the formulas and
+   every exponent is drawn at full size. */
+const lessonKatex = createRequire(import.meta.resolve("rehype-katex"))("katex");
+if (lessonKatex.version !== katex.version) {
+  fail(`the lessons are drawn with KaTeX ${lessonKatex.version} and styled with ${katex.version}`);
 }
 
 /* The formula data is rendered on the level pages and in the cheatsheet,

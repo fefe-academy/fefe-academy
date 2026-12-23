@@ -21,6 +21,7 @@ const { slug, title, next } = Astro.props;
   class="mx-auto max-w-3xl px-4 my-10"
   data-lesson-slug={slug}
   id="lesson-progress"
+  data-pagefind-ignore
 >
   <div
     class="rounded-xl p-5"
@@ -223,7 +224,7 @@ const { slug, title, next } = Astro.props;
         a.style.color = "var(--blue)";
         a.style.textDecoration = "underline";
         reportStatus.appendChild(a);
-        reportStatus.append(" — or just keep reading, the lesson is free either way.");
+        reportStatus.append(", or just keep reading. The lesson is free either way.");
         return;
       }
       reportStatus.textContent = "Sending…";
@@ -232,7 +233,7 @@ const { slug, title, next } = Astro.props;
       if (res.ok) {
         reportStatus.textContent = res.recorded
           ? "Thank you. The report is in the list to be checked."
-          : "You have already reported this page. Thank you — it is in the list.";
+          : "You have already reported this page. Thank you, it is in the list.";
         reportStatus.style.color = "var(--green)";
         reportNote.value = "";
       } else {

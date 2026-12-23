@@ -6,6 +6,7 @@ import { getCollection } from "astro:content";
 const topics = await getCollection("topics");
 const published = topics.filter((t) => t.data.status === "available");
 const totalTopics = topics.length;
+const withVideo = topics.filter((t) => t.data.video).length;
 
 /**
  * The course is three steps: a subject, then a level, then the lessons.
@@ -20,7 +21,7 @@ const levelsIn = (id: string) => LEVELS.filter((l) => unitsFor(l.id, id).length 
 
 <Base
   title="Free science, in five subjects"
-  description="A complete, free course in science. Pick a subject, pick a level, and every lesson is there: the explanation, the formulas, the animations, the problems."
+  description="A complete, free course in science and mathematics. Pick a subject and a level, and every lesson is there: the explanation, the examples, five questions."
 >
   <!-- the hero -->
   <section class="relative overflow-hidden">
@@ -39,16 +40,19 @@ const levelsIn = (id: string) => LEVELS.filter((l) => unitsFor(l.id, id).length 
       </h1>
       <p class="mt-6 max-w-2xl text-lg leading-relaxed" style="color: var(--muted)">
         Five subjects, five levels each. Choose a subject, then a level, and every lesson is
-        there: the video, the theory, the formulas, the animations and the problems with their
-        solutions.
+        there: a written explanation with examples, the formulas it uses, and five questions
+        with their answers.
       </p>
       <!-- no buttons in the hero: the five subject tiles below are the
            one choice this page makes, and a "start with physics" button
            beside them is a sixth subject button that says the same
            thing. -->
       <p class="mt-8 text-sm" style="color: var(--faint)">
-        {published.length} of {totalTopics} lessons are published. The rest are mapped and
-        on their way.
+        {
+          published.length === totalTopics
+            ? `All ${totalTopics} lessons are published. ${withVideo} of them have a video so far, and the other videos are being made.`
+            : `${published.length} of ${totalTopics} lessons are published. The rest are mapped and on their way.`
+        }
       </p>
     </div>
   </section>
@@ -71,7 +75,7 @@ const levelsIn = (id: string) => LEVELS.filter((l) => unitsFor(l.id, id).length 
                 class={`pill ${s.status === "available" ? "available" : s.status === "in-production" ? "in-production" : "planned"}`}
               >
                 {s.status === "available"
-                  ? "running"
+                  ? "available"
                   : s.status === "in-production"
                     ? "in production"
                     : "planned"}
@@ -113,14 +117,14 @@ const levelsIn = (id: string) => LEVELS.filter((l) => unitsFor(l.id, id).length 
   <!-- the promise -->
   <section class="mx-auto max-w-6xl px-4 pt-16">
     <div class="card p-6 sm:p-8">
-      <h2 class="text-2xl">What every lesson gives you</h2>
+      <h2 class="text-2xl">What a lesson gives you</h2>
       <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {
           [
-            ["The video", "The lesson itself, at the top of the page, with the theory under it."],
-            ["The formulas", "Symbol, what it means, its units, and when you use it."],
-            ["The animations", "The ideas that are easier to see than to describe, shown."],
-            ["The problems", "Three to six, each with a worked solution you can open when you want it."],
+            ["The explanation", "Each lesson opens with a question and answers it in plain words, with examples along the way."],
+            ["The formulas", "Where a lesson uses formulas, a table gives each one with its meaning, its units and when to use it."],
+            ["The questions", "Five questions to try, each with its answer, and a short summary to take away."],
+            ["The video", `The lesson as a video, at the top of the page. ${withVideo} lessons have one so far, and the rest are being made.`],
           ].map(([h, p]) => (
             <div>
               <h3 class="font-bold" style="color: var(--green)">{h}</h3>

@@ -57,8 +57,8 @@ export function nextBadge(catalog, done, streak, earned) {
   // ---- breadth
   const subjectsDone = new Set(finished.map((l) => l.subject));
   const allSubjects = new Set(catalog.map((l) => l.subject));
-  add("both-sides", 2 - subjectsDone.size, "a lesson in one more subject");
-  add("five-fields", allSubjects.size - subjectsDone.size, "a lesson in each remaining subject");
+  add("now", "both-sides", 2 - subjectsDone.size, "a lesson in one more subject");
+  add("now", "five-fields", allSubjects.size - subjectsDone.size, "a lesson in each remaining subject");
 
   // ---- units: the nearest unfinished one, and the ladder above it
   const unitKey = (l) => l.subject + "|" + l.level + "|" + l.unit;
@@ -127,11 +127,12 @@ export function nextBadge(catalog, done, streak, earned) {
     .filter((x) => x.left > 0)
     .sort((a, b) => a.left - b.left)[0];
   if (nearestSubject) {
+    const name = nearestSubject.s === "maths" ? "mathematics" : nearestSubject.s;
     add(
       "now",
       "subject-" + nearestSubject.s,
       nearestSubject.left,
-      plural(nearestSubject.left, "more lesson") + " to finish " + nearestSubject.s,
+      plural(nearestSubject.left, "more lesson") + " to finish " + name,
     );
   }
 

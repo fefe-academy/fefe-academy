@@ -6,9 +6,9 @@ import { getCollection } from "astro:content";
 /**
  * The exercise sheets.
  *
- * Each published lesson has a printable sheet: the questions with room
- * to work, and the answer key at the back. The problems are also on the
- * lesson page, with a worked solution under each one.
+ * A sheet is a printable PDF: the questions with room to work, and the
+ * answer key at the back. Only the lessons that have one are listed, so
+ * every row on the page has something to download.
  *
  * The list is in reading order — subject, then level — and each row
  * says which subject it belongs to, because two subjects both start
@@ -27,17 +27,17 @@ const numberInLevel = (t: (typeof topics)[number]) => {
 
 <Base
   title="Exercise sheets"
-  description="The exercise sheets that go with the FEFE Academy lessons. Print them for a class, a study group or yourself, alongside the lesson they belong to."
+  description="The exercise sheets that go with the FEFE Academy lessons. Print one and work through it alongside the lesson it belongs to."
 >
   <div class="mx-auto max-w-4xl px-4 pt-12">
     <h1 class="text-3xl sm:text-4xl">Exercise sheets</h1>
     <p class="mt-3 max-w-2xl" style="color: var(--muted)">
-      Each published lesson comes with a printable sheet of problems and a separate answer key.
-      The problems are also on the lesson page, with a worked solution under each one.
+      The lessons below have a printable sheet: questions with room to work, and an answer key at
+      the back. Every lesson also has five questions, with their answers, on its own page.
     </p>
     <div class="mt-8 space-y-3">
       {
-        topics.map((t) => {
+        withSheet.map((t) => {
           const s = subjectById(t.data.subject);
           const l = levelById(t.data.level);
           return (
@@ -52,31 +52,30 @@ const numberInLevel = (t: (typeof topics)[number]) => {
                     {s.name} · Level {l.id} · Lesson {numberInLevel(t)} of {topics.filter((x) => x.data.subject === t.data.subject && x.data.level === t.data.level).length}
                   </p>
                 </div>
-                {t.data.exerciseSheet && (
-                  <a
-                    href={t.data.exerciseSheet}
-                    class="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-semibold"
-                    style="border-color: var(--border)"
-                    download
-                  >
-                    <span aria-hidden="true">↓</span>
-                    PDF
-                  </a>
-                )}
+                <a
+                  href={t.data.exerciseSheet}
+                  class="inline-flex min-h-[44px] shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-semibold"
+                  style="border-color: var(--border)"
+                  download
+                >
+                  <span aria-hidden="true">↓</span>
+                  PDF
+                  <span class="sr-only">of the exercises for {t.data.title}</span>
+                </a>
               </div>
             </div>
           );
         })
       }
-      {topics.length === 0 && (
+      {withSheet.length === 0 && (
         <p class="text-sm" style="color: var(--faint)">No sheets yet.</p>
       )}
     </div>
     {
       withSheet.length > 0 && (
         <p class="mt-8 text-sm" style="color: var(--faint)">
-          {withSheet.length} {withSheet.length === 1 ? "sheet" : "sheets"} so far. A sheet
-          appears here as soon as its lesson is written.
+          {withSheet.length} {withSheet.length === 1 ? "sheet" : "sheets"} so far. New sheets
+          appear here as soon as they are ready.
         </p>
       )
     }

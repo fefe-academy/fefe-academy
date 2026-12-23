@@ -16,6 +16,13 @@ const SUPABASE_URL = "https://jgxpqudfgbjetmcywebu.supabase.co";
 const SUPABASE_PUBLISHABLE_KEY =
   "sb_publishable_CUtmOl4KxF0_aeWudtZaWg_oIHNR-U8";
 
+/** A badge in the words of the site: its row in the table still says "maths". */
+const inSiteWords = (badge) => ({
+  ...badge,
+  name: badge.name?.replace("maths", "mathematics"),
+  description: badge.description?.replace("maths", "mathematics"),
+});
+
 let client = null;
 
 /**
@@ -147,7 +154,7 @@ export async function completeLesson(topicSlug) {
       p_topic_slug: topicSlug,
     });
     if (error) return { ok: false, reason: error.message };
-    return { ok: true, ...data };
+    return { ok: true, ...data, badges: (data.badges ?? []).map(inSiteWords) };
   } catch (err) {
     return { ok: false, reason: String(err) };
   }
@@ -181,7 +188,7 @@ export async function getBadgeCatalog() {
       .select("id, name, description, xp_bonus, sort, category")
       .order("sort", { ascending: true });
     if (error || !data) return [];
-    return data;
+    return data.map(inSiteWords);
   } catch {
     return [];
   }
@@ -233,18 +240,25 @@ export async function getLessonShapes() {
   }
 }
 
-/** Titles for a set of lesson slugs, from the lessons catalog. Never throws. */
+let _titleCache = null;
+
+/**
+ * Titles for a set of lesson slugs, from /titles.json. The site writes that
+ * file from its own content, so a renamed lesson never shows its old title
+ * here. Never throws.
+ */
 export async function getLessonTitles(slugs) {
-  const sb = getSupabase();
   const out = new Map();
-  if (!sb || !slugs?.size) return out;
+  if (!slugs?.size) return out;
   try {
-    const { data, error } = await sb
-      .from("lessons")
-      .select("slug, title, subject, level")
-      .in("slug", [...slugs]);
-    if (error || !data) return out;
-    for (const r of data) out.set(r.slug, r);
+    if (!_titleCache) {
+      const response = await fetch("/titles.json");
+      if (!response.ok) return out;
+      _titleCache = await response.json();
+    }
+    for (const slug of slugs) {
+      if (_titleCache[slug]) out.set(slug, _titleCache[slug]);
+    }
     return out;
   } catch {
     return out;

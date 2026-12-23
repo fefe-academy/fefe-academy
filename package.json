@@ -35,6 +35,11 @@
   "devDependencies": {
     "pagefind": "^1.6.0"
   },
+  "overrides": {
+    "rehype-katex": {
+      "katex": "$katex"
+    }
+  },
   "description": "The FEFE Academy website: a free five-level course in physics, chemistry, biology, geology and mathematics.",
   "private": true,
   "license": "UNLICENSED"

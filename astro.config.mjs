@@ -5,6 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 import sitemap from "@astrojs/sitemap";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
+import rehypeLessonText from "./scripts/rehype-lesson-text.mjs";
 import { topicDates } from "./scripts/sitemap-dates.mjs";
 
 // Read the topic dates once at config load rather than once per URL.
@@ -57,6 +58,6 @@ export default defineConfig({
     // client-side maths library, no flash of an unstyled formula, and
     // the formula text is in the page source for the search index.
     remarkPlugins: [remarkMath],
-    rehypePlugins: [rehypeKatex],
+    rehypePlugins: [rehypeKatex, rehypeLessonText],
   },
 });

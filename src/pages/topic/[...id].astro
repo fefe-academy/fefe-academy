@@ -30,6 +30,11 @@ function isoDuration(text: string): string | undefined {
   const s = m[3] ? `${m[3]}S` : "";
   return `PT${h}${mi}${s}`;
 }
+// "2026-12-23" -> "December 23, 2026"
+const updatedOn = new Date(`${d.updated}T00:00:00Z`).toLocaleDateString("en-US", {
+  dateStyle: "long",
+  timeZone: "UTC",
+});
 const level = levelById(d.level);
 const subject = subjectById(d.subject);
 const unit = unitById(`${d.subject}-${d.level}-${d.unit}`);
@@ -53,7 +58,7 @@ const idx = subjectChain.findIndex((t) => t.id === topic.id);
 const prev = idx > 0 ? subjectChain[idx - 1] : null;
 const next = idx >= 0 && idx < subjectChain.length - 1 ? subjectChain[idx + 1] : null;
 
-// At Level 5 the pathway units (E onwards) live on their own pathway
+// At Level 5 the pathway units (E onward) live on their own pathway
 // page, not on the level page: the level page only holds the common
 // core. The breadcrumb has to point at the page that actually carries
 // the anchor, or the link lands on a page where #unit-E does not exist.
@@ -115,9 +120,9 @@ const quizUnitTitle = unit?.title ?? null;
   ]}
 >
   <div class="mx-auto max-w-6xl px-4 pt-8">
-    <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem]">
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_18rem]">
       <div>
-        <div class="flex flex-wrap items-center gap-3">
+        <div class="flex flex-wrap items-center gap-3" data-pagefind-ignore>
           <span class="text-xs font-black tracking-widest" style="color: var(--faint)">
             {subject.name.toUpperCase()} · LEVEL {d.level} · {level.name.toUpperCase()} · UNIT{" "}
             {d.unit} · LESSON {lessonNumber} OF {lessonTotal}
@@ -128,7 +133,7 @@ const quizUnitTitle = unit?.title ?? null;
         {d.cover && <p class="mt-3 text-lg" style="color: var(--muted)">{d.cover}</p>}
 
         <!-- the video, first -->
-        <div class="mt-7">
+        <div class="mt-7" data-pagefind-ignore>
           <VideoBlock video={d.video} title={d.title} level={d.level} levelName={level.name} unit={d.unit} />
         </div>
 
@@ -201,7 +206,11 @@ const quizUnitTitle = unit?.title ?? null;
         }
 
         <!-- where it sits, and what comes next -->
-        <nav class="mt-12 grid gap-3 border-t pt-6 sm:grid-cols-2" style="border-color: var(--border)">
+        <nav
+          class="mt-12 grid gap-3 border-t pt-6 sm:grid-cols-2"
+          style="border-color: var(--border)"
+          aria-label="Previous and next lesson"
+        >
           {
             prev ? (
               <a href={`/topic/${prev.id}/`} class="tile">
@@ -226,7 +235,7 @@ const quizUnitTitle = unit?.title ?? null;
       </div>
 
       <!-- the sidebar: where this lesson sits -->
-      <aside class="lg:pt-16">
+      <aside class="lg:pt-16" data-pagefind-ignore>
         <div class="card p-5 text-sm">
           <p class="font-bold">This lesson</p>
           <dl class="mt-3 space-y-2">
@@ -287,9 +296,9 @@ const quizUnitTitle = unit?.title ?? null;
 
         <!-- who is responsible for this page, and when it last changed -->
         <p class="mt-4 px-1 text-xs leading-relaxed" style="color: var(--faint)">
-          Written and checked by
-          <a href="/about/" style="color: var(--accent)">FEFE Academy</a>. Last updated
-          <time datetime={d.updated}>{d.updated}</time>.
+          Written and checked by{" "}
+          <a href="/about/">FEFE Academy</a>. Last updated{" "}
+          <time datetime={d.updated}>{updatedOn}</time>.
         </p>
       </aside>
     </div>

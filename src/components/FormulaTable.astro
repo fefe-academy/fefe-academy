@@ -1,5 +1,5 @@
 ---
-import katex from "katex";
+import { renderFormula } from "../lib/mathtext.js";
 
 interface Formula {
   symbol: string;
@@ -25,20 +25,13 @@ const { formulas, heading = "The formulas", intro } = Astro.props;
  * This is the block a learner comes back to before an exercise, so it is
  * a table and not a paragraph: symbol | what it means | units | when to
  * use it. The maths is rendered at build time with KaTeX, so the page
- * ships HTML and CSS, and the formula text is in the page source for
- * the search index.
+ * ships HTML and CSS. Each formula is in the page twice: as the drawing,
+ * and as MathML for a screen reader and the search index.
  *
  * An empty heading means the table is being placed under a heading the
  * page already has, so no heading is rendered at all.
  */
-const rows = formulas.map((f) => ({
-  ...f,
-  html: katex.renderToString(f.latex, {
-    throwOnError: false,
-    displayMode: false,
-    output: "html",
-  }),
-}));
+const rows = formulas.map((f) => ({ ...f, html: renderFormula(f.latex) }));
 ---
 
 {
@@ -56,7 +49,7 @@ const rows = formulas.map((f) => ({
       )}
       <div class="mt-4 overflow-x-auto">
         <table class="formula-table">
-          <thead>
+          <thead data-pagefind-ignore>
             <tr>
               <th scope="col">Symbol</th>
               <th scope="col">What it means</th>
@@ -69,8 +62,8 @@ const rows = formulas.map((f) => ({
               <tr>
                 <td class="symbol" set:html={r.html} />
                 <td>{r.meaning}</td>
-                <td class="units">{r.units}</td>
-                <td style="color: var(--muted)">{r.when}</td>
+                <td class:list={["units", { note: r.units.length > 24 }]}>{r.units}</td>
+                <td class="when">{r.when}</td>
               </tr>
             ))}
           </tbody>
@@ -91,10 +84,8 @@ const rows = formulas.map((f) => ({
     padding: 0.55rem 0.8rem 0.55rem 0;
     border-bottom: 2px solid var(--border);
     color: var(--faint);
-    font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.09em;
-    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 700;
     white-space: nowrap;
   }
   .formula-table td {
@@ -115,5 +106,58 @@ const rows = formulas.map((f) => ({
     color: var(--faint);
     font-variant-numeric: tabular-nums;
     padding-right: 1.2rem;
+  }
+  /* a unit stays on one line, but a sentence about the units may wrap:
+     on one line it would leave no room for the columns beside it */
+  .formula-table .units.note {
+    white-space: normal;
+    min-width: 11rem;
+  }
+  .formula-table .when {
+    color: var(--muted);
+  }
+
+  /* On a phone four columns do not fit next to each other, so each
+     formula becomes a small block: the formula, what it means, its
+     units, and when to use it. The column names move in front of the
+     units and the use, and stay in the page for a screen reader. */
+  @media (max-width: 639px) {
+    .formula-table,
+    .formula-table tbody,
+    .formula-table tr,
+    .formula-table td {
+      display: block;
+    }
+    .formula-table thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .formula-table tr {
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .formula-table tr:last-child {
+      border-bottom: 0;
+    }
+    .formula-table td {
+      padding: 0.15rem 0;
+      border-bottom: 0;
+      white-space: normal;
+    }
+    .formula-table .symbol {
+      padding: 0.2rem 0 0.4rem;
+      overflow-x: auto;
+      overflow-y: hidden;
+      white-space: nowrap;
+    }
+    .formula-table .units:not(:empty)::before {
+      content: "Units: ";
+    }
+    .formula-table .when:not(:empty)::before {
+      content: "When to use it: ";
+    }
   }
 </style>

@@ -40,6 +40,9 @@
 
   --shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 12px 32px rgb(0 0 0 / 0.28);
   --radius: 14px;
+
+  --font-text: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
 }
 
 :root[data-theme="light"] {
@@ -63,7 +66,7 @@
 
   --text: #101828;
   --muted: #4a5568;
-  --faint: #6b7688;
+  --faint: #5f6b7d;
 
   --shadow: 0 1px 2px rgb(16 24 40 / 0.05), 0 12px 28px rgb(16 24 40 / 0.08);
 }
@@ -102,8 +105,7 @@ html {
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-text);
   font-synthesis-weight: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -119,6 +121,8 @@ p { text-wrap: pretty; }
 
 a { color: var(--blue); text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 2px; }
+/* Inside a sentence the color alone is not enough to show a link. */
+main p a { text-decoration-line: underline; }
 
 :focus-visible {
   outline: 3px solid var(--yellow);
@@ -149,6 +153,20 @@ a:hover { text-decoration-thickness: 2px; }
 :root[data-theme="light"] .wordmark .f3 { color: #b07f00; }
 :root[data-theme="light"] .wordmark .f4 { color: #b01c72; }
 
+/* The header has to fit next to the search, the login and the theme
+   buttons on a phone. The word gets smaller on a narrow screen and is
+   left out on a very narrow one. A signed-in learner's name and XP are
+   wider than "Log in", so there the four letters stand on their own. */
+@media (max-width: 379px) {
+  .wordmark { font-size: 1.15rem; }
+}
+@media (max-width: 359px) {
+  .wordmark .word, #account-name { display: none; }
+}
+@media (max-width: 639px) {
+  header:has(#account-chip:not([hidden])) .wordmark .word { display: none; }
+}
+
 /* ------------------------------------------------------------------
    The navigation bar: the subject switcher in the header, and the level
    tabs on a subject page. It scrolls sideways on a phone rather than
@@ -171,7 +189,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .levelpill {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.45rem;
   white-space: nowrap;
   padding: 0.42rem 0.85rem;
@@ -185,7 +203,8 @@ a:hover { text-decoration-thickness: 2px; }
   min-height: 44px;
 }
 .levelpill:hover { border-color: var(--wave); color: var(--text); }
-.levelpill[aria-current="page"] {
+.levelpill[aria-current="page"],
+.levelpill[aria-selected="true"] {
   border-color: var(--blue);
   color: var(--text);
   background: color-mix(in srgb, var(--blue) 14%, var(--card));
@@ -388,6 +407,10 @@ a:hover { text-decoration-thickness: 2px; }
    ------------------------------------------------------------------ */
 .katex { font-size: 1.06em; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.4rem 0; }
+/* The comma or full stop after a formula is drawn inside it, so that it
+   never starts a line on its own. It keeps the look of the text. */
+.katex .after-formula { font-family: var(--font-text); font-size: 0.943em; }
+strong .katex .after-formula { font-weight: 700; }
 
 .prose-fefe { color: var(--text); }
 .prose-fefe h2 {
@@ -399,7 +422,10 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .prose-fefe h3 { margin-top: 1.6rem; margin-bottom: 0.5rem; font-size: 1.1rem; }
 .prose-fefe p { margin: 0.85rem 0; line-height: 1.75; }
-.prose-fefe ul, .prose-fefe ol { margin: 0.85rem 0; padding-left: 1.3rem; }
+.prose-fefe ul, .prose-fefe ol { margin: 0.85rem 0; padding-left: 1.4rem; }
+.prose-fefe ul { list-style: disc; }
+.prose-fefe ol { list-style: decimal; }
+.prose-fefe li::marker { color: var(--faint); }
 .prose-fefe li { margin: 0.35rem 0; line-height: 1.7; }
 .prose-fefe blockquote {
   margin: 1.2rem 0;
@@ -424,15 +450,15 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.95rem;
   margin: 1.2rem 0;
 }
-.prose-fefe thead th {
+/* The headings are never set in capitals: that would turn g/cm³ into
+   G/CM³, pKa into PKA and x into X. */
+.prose-fefe thead :is(th, td) {
   text-align: left;
   padding: 0.55rem 0.8rem 0.55rem 0;
   border-bottom: 2px solid var(--border);
   color: var(--faint);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 700;
   white-space: nowrap;
 }
 .prose-fefe tbody td {
@@ -447,6 +473,10 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 600;
   white-space: nowrap;
   padding-right: 1.2rem;
+}
+/* On a phone the first column shares the width with the others. */
+@media (max-width: 639px) {
+  .prose-fefe thead th, .prose-fefe tbody td:first-child { white-space: normal; }
 }
 
 .prose-fefe details {
@@ -463,7 +493,7 @@ a:hover { text-decoration-thickness: 2px; }
   display: flex;
   gap: 0.6rem;
   min-height: 44px;
-  align-items: flex-start;
+  align-items: center;
 }
 .prose-fefe details > summary::-webkit-details-marker { display: none; }
 .prose-fefe details > summary::before {

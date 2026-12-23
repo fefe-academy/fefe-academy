@@ -1,0 +1,9 @@
+# The search index, which is built from the finished pages at the end of
+# `npm run build`. A block that does not belong in it carries the attribute
+# data-pagefind-ignore in the page itself.
+
+# KaTeX writes each formula three times: as MathML, as LaTeX and as the
+# drawing on the screen. One of them is enough for the index.
+exclude_selectors:
+  - .katex-html
+  - annotation

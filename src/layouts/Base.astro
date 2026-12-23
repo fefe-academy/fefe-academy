@@ -27,7 +27,7 @@ interface Props {
   /** og:type; a lesson is an article, not a generic website */
   ogType?: string;
   /** the course catalogue page: adds Course structured data once, site-wide */
-  course?: { name: string; description: string; provider: string; lessonCount: number };
+  course?: { name: string; description: string; provider: string; lessonCount: number; hours: number };
 }
 
 const {
@@ -174,7 +174,7 @@ if (course) {
     hasCourseInstance: {
       "@type": "CourseInstance",
       courseMode: "online",
-      courseWorkload: "PT1H",
+      courseWorkload: `PT${course.hours}H`,
       location: { "@type": "VirtualLocation", url: canonical },
     },
     numberOfLessons: course.lessonCount,
@@ -250,8 +250,8 @@ const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": grap
       <div class="mx-auto max-w-6xl px-4">
         <div class="flex items-center justify-between gap-3 py-3">
           <a href="/" class="wordmark" aria-label="FEFE Academy, home">
-            <span class="f1">F</span><span class="f2">E</span><span class="f3">F</span><span class="f4">E</span>
-            <span style="color: var(--muted); font-weight: 600; margin-left: 0.45rem">Academy</span>
+            <span class="f1">F</span><span class="f2">E</span><span class="f3">F</span><span class="f4">E</span>{" "}
+            <span class="word" style="color: var(--muted); font-weight: 600; margin-left: 0.45rem">Academy</span>
           </a>
 
           <div class="flex items-center gap-2">
@@ -350,20 +350,20 @@ const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": grap
           -->
           <div class="text-sm">
             <p class="font-semibold mb-2" style="color: var(--text)">More</p>
-            <ul class="space-y-1.5" style="color: var(--muted)">
-              <li><a href="/levels/">The whole course</a></li>
-              <li><a href="/formulas/">All the formulas</a></li>
-              <li><a href="/exercises/">Exercise sheets</a></li>
-              <li><a href="/search/">Search</a></li>
-              <li><a href="/about/">About FEFE</a></li>
-              <li><a href="/license/">License</a></li>
+            <ul style="color: var(--muted)">
+              <li><a class="inline-block py-1" href="/levels/">The whole course</a></li>
+              <li><a class="inline-block py-1" href="/formulas/">All the formulas</a></li>
+              <li><a class="inline-block py-1" href="/exercises/">Exercise sheets</a></li>
+              <li><a class="inline-block py-1" href="/search/">Search</a></li>
+              <li><a class="inline-block py-1" href="/about/">About FEFE</a></li>
+              <li><a class="inline-block py-1" href="/license/">License</a></li>
             </ul>
           </div>
         </div>
         <p class="mt-10 text-xs" style="color: var(--faint)">
           Every lesson is free and can be read without an account. If you choose to log in,
           your progress and experience are stored so they follow you between devices.
-          © FEFE Academy. All rights reserved — free to read, not to copy.
+          © FEFE Academy. All rights reserved: free to read, not to copy.
         </p>
       </div>
     </footer>
@@ -377,6 +377,25 @@ const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": grap
             document.documentElement.dataset.theme === "light" ? "dark" : "light";
           document.documentElement.dataset.theme = next;
           try { localStorage.setItem("fefe-theme", next); } catch (e) {}
+        });
+      })();
+
+      // A formula or a table that is too wide for the screen scrolls inside
+      // its own box. The keyboard has to reach such a box as well.
+      (function () {
+        if (!window.ResizeObserver) return;
+        var watch = new ResizeObserver(function (entries) {
+          entries.forEach(function (entry) {
+            var box = entry.target;
+            if (box.scrollWidth > box.clientWidth) box.tabIndex = 0;
+            else box.removeAttribute("tabindex");
+          });
+        });
+        // Not before the fonts are there: they decide how wide a formula is.
+        document.fonts.ready.then(function () {
+          document
+            .querySelectorAll("main .katex-display, main .overflow-x-auto, main .formula-table .symbol")
+            .forEach(function (box) { watch.observe(box); });
         });
       })();
     </script>

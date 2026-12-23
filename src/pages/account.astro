@@ -326,14 +326,14 @@ import Base from "../layouts/Base.astro";
     }
 
     // Earned is green (the positive state); unearned is the quiet border.
-    // Colour carries meaning here, it is not cycled for decoration.
+    // Color carries meaning here, it is not cycled for decoration.
     function badgeCard(b: any, earnedAt: string | null) {
       const li = document.createElement("li");
       const accent = earnedAt ? "var(--green)" : "var(--border)";
       li.style.cssText =
         "display:flex;gap:.85rem;align-items:flex-start;padding:1rem;border-radius:var(--radius);border:1px solid " +
         accent +
-        ";background:var(--bg);opacity:" + (earnedAt ? "1" : "0.55");
+        ";background:var(--bg)";
 
       const initial = document.createElement("span");
       initial.textContent = "✦";
@@ -372,7 +372,7 @@ import Base from "../layouts/Base.astro";
     const FAMILY = [
       ["start", "First steps"],
       ["streak", "Staying with it"],
-      ["progress", "How far you have got"],
+      ["progress", "How far you have come"],
       ["explore", "Wider and wider"],
       ["mastery", "Mastery"],
     ] as const;
@@ -423,7 +423,7 @@ import Base from "../layouts/Base.astro";
         const accent = earnedIt ? "var(--green)" : "var(--border)";
         li.style.cssText =
           "display:flex;gap:.85rem;align-items:center;padding:1rem;border-radius:var(--radius);" +
-          "border:1px solid " + accent + ";background:var(--bg);opacity:" + (earnedIt ? "1" : "0.7");
+          "border:1px solid " + accent + ";background:var(--bg)";
         const mark = document.createElement("span");
         mark.textContent = earnedIt ? "✦" : "○";
         mark.style.cssText =
@@ -509,7 +509,7 @@ import Base from "../layouts/Base.astro";
       if (streak) streak.textContent = String(profile?.streak_days ?? 0);
       if (levelNote)
         levelNote.textContent =
-          "Level " + lvl + " — " + xpToNextLevel(points) + " more XP to level " + (lvl + 1) + ".";
+          "Level " + lvl + ": " + xpToNextLevel(points) + " more XP to level " + (lvl + 1) + ".";
       if (levelBar) {
         // how far through the current level the learner is: 0 at the
         // level floor, 100 at the next level's threshold
@@ -524,11 +524,11 @@ import Base from "../layouts/Base.astro";
 
       const shapes = await getLessonShapes();
       lastShapes = shapes;
-      lastDone = doneSet;
 
       // ---- the daily ring, the recap, and where to go next ----------
       const rows = await getCompletedRows();
       const doneSet = new Set(rows.map((r) => r.slug));
+      lastDone = doneSet;
       const today = lessonsToday(rows);
       const goal = 1;
       const pct = Math.min(1, today / goal);
@@ -562,9 +562,11 @@ import Base from "../layouts/Base.astro";
           continueCard.href = `/topic/${nxt.lesson.slug}/`;
           continueCard.hidden = false;
           const titles = await getLessonTitles(new Set([nxt.lesson.slug]));
-          continueTitle.textContent = titles.get(nxt.lesson.slug)?.title ?? nxt.lesson.slug;
+          continueTitle.textContent = titles.get(nxt.lesson.slug) ?? nxt.lesson.slug;
+          const subjectName =
+            SUBJECTS.find(([id]) => id === nxt.lesson.subject)?.[1] ?? nxt.lesson.subject;
           continueMeta.textContent =
-            `${nxt.lesson.subject.charAt(0).toUpperCase() + nxt.lesson.subject.slice(1)} · ` +
+            `${subjectName} · ` +
             `Level ${nxt.lesson.level} · Unit ${nxt.lesson.unit} · ` +
             `lesson ${nxt.position} of ${nxt.total} in the course`;
         } else {
@@ -578,7 +580,7 @@ import Base from "../layouts/Base.astro";
         else if (!near) badgeNext.textContent = "Every badge earned. All " + catalog.length + " of them.";
         else {
           const b = catalog.find((x: any) => x.id === near.id);
-          badgeNext.textContent = b ? "Next badge: " + b.name + " — " + near.note : "";
+          badgeNext.textContent = b ? "Next badge: " + b.name + " (" + near.note + ")" : "";
         }
       }
       lastCatalog = catalog;
@@ -602,7 +604,7 @@ import Base from "../layouts/Base.astro";
             const li = document.createElement("li");
             const a = document.createElement("a");
             a.href = `/topic/${slug}/`;
-            a.textContent = titles.get(slug)?.title ?? slug.replace(/-/g, " ");
+            a.textContent = titles.get(slug) ?? slug.replace(/-/g, " ");
             li.appendChild(a);
             doneList.appendChild(li);
           }
@@ -684,8 +686,8 @@ import Base from "../layouts/Base.astro";
         }
 
         if (mode === "signup" && !res.data.session) {
+          setMode("signin"); // this clears the status line, so it comes first
           say(status, "Check your email for the confirmation link, then log in.", "ok");
-          setMode("signin");
           return;
         }
 

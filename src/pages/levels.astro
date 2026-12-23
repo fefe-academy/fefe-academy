@@ -14,6 +14,11 @@ const countIn = (subject: string, level: number) =>
  * five levels — and to jump straight to the cell they are in.
  */
 const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+
+// How long the whole course takes to read, for the Course structured
+// data: every word of every lesson at 200 words a minute.
+const words = topics.reduce((n, t) => n + (t.body ?? "").split(/\s+/).length, 0);
+const readingHours = Math.round(words / 200 / 60);
 ---
 
 <Base
@@ -25,6 +30,7 @@ const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
       "A complete free science course: physics, chemistry, biology, geology and mathematics, five levels each, every lesson written out and open to anyone.",
     provider: "FEFE Academy",
     lessonCount: topics.length,
+    hours: readingHours,
   }}
 >
   <div class="mx-auto max-w-6xl px-4 pt-12">
@@ -85,25 +91,25 @@ const subjects = [...SUBJECTS].sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
     </div>
 
     <p class="mt-6 text-sm" style="color: var(--faint)">
-      {topics.length} lessons across
+      {topics.length} lessons across{" "}
       {LEVELS.reduce((n, l) => n + unitsFor(l.id).length, 0)} units.
     </p>
 
     <div class="mt-10 max-w-2xl space-y-4 leading-relaxed">
       <h2 class="text-2xl">How to read this page</h2>
       <p>
-        Every column is a level and every row is a subject. The number in a cell is how
-        many units and lessons that subject has at that level. A subject is not one
-        course: physics at Foundation barely mentions the atom, while physics at
-        Pathways assumes the whole of classical mechanics. Each level assumes the one
-        before it, so the order in the table is the order you would work through.
+        Every column is a level and every row is a subject. The numbers in a cell say how
+        many units and lessons that subject has at that level. A subject changes a lot from
+        one end of the row to the other: physics at Foundation works with simple formulas
+        and arithmetic, while physics at Pathways uses calculus and assumes classical
+        mechanics. Each level assumes the one before it, so read a row from left to right.
       </p>
       <p>
-        If you are new to a subject, start at Level 1 and work down. If you already
+        If you are new to a subject, start at Level 1 and work up. If you already
         know the basics, the level page for each subject says what it assumes and what
         it covers, which is the quickest way to find your place. Nothing here is
-        locked, so there is no harm in opening a later level and seeing whether it is
-        too easy.
+        locked, so there is no harm in opening a later level to see whether you can
+        follow it.
       </p>
     </div>
   </div>
