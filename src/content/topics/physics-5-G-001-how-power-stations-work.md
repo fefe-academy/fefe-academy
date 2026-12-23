@@ -67,8 +67,8 @@ multiple stages in the expansion of the steam, which results in a closer
 approach to the ideal reversible expansion process.
 
 The largest steam turbine ever built is the 1,770 MW Arabelle steam
-turbine, two units of which are to be installed at Hinkley Point C
-Nuclear Power Station in England.
+turbine, and two of them were ordered for the Hinkley Point C Nuclear
+Power Station in England.
 
 About 42% of all electricity generation in the United States in 2022 was
 by the use of steam turbines. The practical difficulties are rotor

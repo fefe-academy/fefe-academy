@@ -134,11 +134,18 @@ for more than 350 years. Andrew Wiles finally published a proof in 1995,
 using elliptic curves and modular forms, which did not exist in Fermat's
 day.
 
-Other conjectures are still open. The **Riemann hypothesis** says where
-a certain function, closely tied to the prime numbers, is equal to zero.
-Computers have checked more than ten trillion of these zeros, and all of
-them are where the hypothesis says they should be. There is a prize of a
-million dollars for a proof, and nobody has claimed it yet.
+Settling a conjecture can take time even after a proof is announced. The
+**Riemann hypothesis**, which dates from 1859, says where a certain
+function, closely tied to the prime numbers, is equal to zero. Computers
+have checked more than ten trillion of these zeros, and all of them are
+where the hypothesis says they should be.
+
+In November 2026 the mathematician Levent Alpöge announced a proof that
+had been found with the help of an AI model and written so that a
+computer could check it line by line. It passed that check, and at the
+end of the year mathematicians were still working to understand why the
+argument holds. The Clay Mathematics Institute, which offers a million
+dollars for a proof, had not accepted it yet.
 
 ## Your turn
 

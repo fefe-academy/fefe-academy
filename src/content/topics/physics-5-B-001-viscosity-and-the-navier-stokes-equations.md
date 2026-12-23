@@ -94,9 +94,10 @@ viscous term, and usually an equation for the energy. The set is
 strictly harder.
 
 The deep question here is real and famous: if a flow in three dimensions
-starts out smooth, does it always stay smooth? A proof either way is one
-of the seven Millennium Prize Problems, each with a prize of a million
-dollars.
+starts out smooth, does it always stay smooth? It is one of the seven
+Millennium Prize Problems, and a proof either way is worth a million
+dollars. In 2026 two groups announced proofs that the answer is no, and
+at the end of the year neither of them had been accepted yet.
 
 ## How do you calculate flow through a pipe?
 
