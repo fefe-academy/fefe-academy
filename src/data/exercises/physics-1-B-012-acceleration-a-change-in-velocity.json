@@ -1,0 +1,128 @@
+{
+  "topic": "physics-1-B-012-acceleration-a-change-in-velocity",
+  "objectives": [
+    "Define acceleration as the change in velocity in each unit of time.",
+    "Calculate an acceleration from a change in speed and a time.",
+    "State the unit of acceleration and say what it means.",
+    "Give an example of something that is accelerating even though its speed stays the same."
+  ],
+  "note": "Acceleration is about velocity, which means speed and direction. Show your work, and write the unit with every answer.",
+  "questions": [
+    {
+      "ask": "A car speeds up steadily from rest to 20 m/s in 4 s.",
+      "parts": [
+        {
+          "ask": "Find its acceleration.",
+          "lines": 2,
+          "answer": "**5 m/s².** a = (20 − 0) ÷ 4 = 5."
+        },
+        {
+          "ask": "What is its speed after 1 s, 2 s and 3 s?",
+          "lines": 2,
+          "answer": "**5 m/s, 10 m/s and 15 m/s.** The speed goes up by 5 m/s every second."
+        }
+      ]
+    },
+    {
+      "ask": "A train moving at 30 m/s slows down to 10 m/s over 8 s.",
+      "parts": [
+        {
+          "ask": "Find its acceleration.",
+          "lines": 2,
+          "answer": "**−2.5 m/s².** a = (10 − 30) ÷ 8 = −20 ÷ 8 = −2.5."
+        },
+        {
+          "ask": "What does the minus sign in the answer mean?",
+          "lines": 2,
+          "answer": "**The train is slowing down.** The change in velocity points against the direction of travel, and the train loses 2.5 m/s every second."
+        }
+      ]
+    },
+    {
+      "ask": "A cyclist rides around a roundabout at a constant 20 km/h.",
+      "parts": [
+        {
+          "ask": "Is the speed changing?",
+          "lines": 1,
+          "answer": "**No.** It stays at 20 km/h."
+        },
+        {
+          "ask": "Is the cyclist accelerating? Explain your answer.",
+          "lines": 3,
+          "answer": "**Yes.** Velocity is speed with a direction, and the direction is changing all the way around, so the velocity is changing."
+        }
+      ]
+    },
+    {
+      "ask": "A motorcycle pulls away from rest and reaches 12 m/s in 3 s.",
+      "parts": [
+        {
+          "ask": "Find its acceleration.",
+          "lines": 2,
+          "answer": "**4 m/s².** 12 ÷ 3 = 4."
+        },
+        {
+          "ask": "A faster motorcycle reaches 12 m/s in half the time. Find its acceleration.",
+          "lines": 2,
+          "answer": "**8 m/s².** 12 ÷ 1.5 = 8. The same change in speed in half the time means twice the acceleration."
+        }
+      ]
+    },
+    {
+      "ask": "A car brakes steadily from 25 m/s to rest in 5 s.",
+      "parts": [
+        {
+          "ask": "Find its acceleration.",
+          "lines": 2,
+          "answer": "**−5 m/s².** (0 − 25) ÷ 5 = −5."
+        },
+        {
+          "ask": "How far does it travel while it brakes? (Hint: use its average speed.)",
+          "lines": 3,
+          "answer": "**62.5 m.** It slows down steadily, so its average speed is halfway between 25 and 0, which is 12.5 m/s, and 12.5 × 5 = 62.5."
+        }
+      ]
+    },
+    {
+      "ask": "Explain the difference between speed and acceleration, and give one example of something that accelerates while its speed stays the same.",
+      "lines": 5,
+      "answer": "**Speed is how fast something is moving. Acceleration is how fast its velocity is changing,** and velocity includes the direction. A car driving around a bend at a steady 50 km/h has a constant speed, but its direction is changing, so it is accelerating."
+    },
+    {
+      "ask": "A car accelerates from rest at 3 m/s².",
+      "parts": [
+        {
+          "ask": "How fast is it going after 5 s?",
+          "lines": 2,
+          "answer": "**15 m/s.** Change in speed = acceleration × time = 3 × 5 = 15."
+        },
+        {
+          "ask": "How fast is it going after 10 s?",
+          "lines": 2,
+          "answer": "**30 m/s.** 3 × 10 = 30. Twice the time gives twice the speed, because the acceleration is constant."
+        }
+      ]
+    },
+    {
+      "bonus": true,
+      "ask": "A cyclist accelerates from rest at 2 m/s² for 4 s, then rides at a constant speed for 10 s.",
+      "parts": [
+        {
+          "ask": "Find the cyclist's speed at the end of the first 4 s.",
+          "lines": 2,
+          "answer": "**8 m/s.** 2 × 4 = 8."
+        },
+        {
+          "ask": "Find the total distance traveled.",
+          "lines": 3,
+          "answer": "**96 m.** While speeding up, the average speed is 4 m/s, so the first part is 4 × 4 = 16 m. The second part is 8 × 10 = 80 m."
+        },
+        {
+          "ask": "Find the average speed for the whole ride.",
+          "lines": 2,
+          "answer": "**6.9 m/s.** 96 m in 14 s, and 96 ÷ 14 ≈ 6.9. It is close to 8 m/s because the cyclist spent most of the time at that speed."
+        }
+      ]
+    }
+  ]
+}

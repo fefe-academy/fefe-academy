@@ -1,0 +1,153 @@
+{
+  "topic": "physics-1-A-004-si-units-and-unit-conversions",
+  "objectives": [
+    "Name the seven SI base units and give the symbol for each.",
+    "Convert between units of the same quantity using metric prefixes.",
+    "Convert between related units, such as liters and cubic centimeters or minutes and seconds.",
+    "Explain why it is safer to convert before you calculate."
+  ],
+  "note": "Write the unit with every number, and show your work for questions 3 to 7.",
+  "questions": [
+    {
+      "ask": "Write the SI base unit and its symbol for each quantity.",
+      "parts": [
+        {
+          "ask": "length",
+          "lines": 1,
+          "answer": "**meter (m)**"
+        },
+        {
+          "ask": "mass",
+          "lines": 1,
+          "answer": "**kilogram (kg)**"
+        },
+        {
+          "ask": "time",
+          "lines": 1,
+          "answer": "**second (s)**"
+        },
+        {
+          "ask": "temperature",
+          "lines": 1,
+          "answer": "**kelvin (K)**"
+        },
+        {
+          "ask": "electric current",
+          "lines": 1,
+          "answer": "**ampere (A)**"
+        },
+        {
+          "ask": "amount of substance",
+          "lines": 1,
+          "answer": "**mole (mol)**"
+        },
+        {
+          "ask": "how bright a light is",
+          "lines": 1,
+          "answer": "**candela (cd).** Of the seven symbols, only K and A are capital letters, because those two units are named after people: Lord Kelvin and André-Marie Ampère."
+        }
+      ]
+    },
+    {
+      "ask": "For each prefix, write its symbol and its power of ten.",
+      "parts": [
+        {
+          "ask": "mega",
+          "lines": 1,
+          "answer": "**M, 10⁶**"
+        },
+        {
+          "ask": "centi",
+          "lines": 1,
+          "answer": "**c, 10⁻²**"
+        },
+        {
+          "ask": "micro",
+          "lines": 1,
+          "answer": "**μ, 10⁻⁶.** The symbol is the Greek letter mu (μ), not the letter u."
+        },
+        {
+          "ask": "nano",
+          "lines": 1,
+          "answer": "**n, 10⁻⁹**"
+        }
+      ]
+    },
+    {
+      "ask": "Convert each one, and show the conversion you used.",
+      "parts": [
+        {
+          "ask": "2.5 km to meters",
+          "lines": 2,
+          "answer": "**2,500 m.** Kilo means a thousand: 2.5 × 1,000 = 2,500."
+        },
+        {
+          "ask": "4,200 g to kilograms",
+          "lines": 2,
+          "answer": "**4.2 kg.** A kilogram is 1,000 grams: 4,200 ÷ 1,000 = 4.2."
+        },
+        {
+          "ask": "7 mm to meters",
+          "lines": 2,
+          "answer": "**0.007 m.** Milli means a thousandth: 7 ÷ 1,000 = 0.007."
+        },
+        {
+          "ask": "3.2 h to seconds",
+          "lines": 2,
+          "answer": "**11,520 s.** An hour is 3,600 seconds: 3.2 × 3,600 = 11,520. No prefix helps here, because time runs in sixties."
+        }
+      ]
+    },
+    {
+      "ask": "A car travels 120 km in 2 hours.",
+      "parts": [
+        {
+          "ask": "Convert the distance to meters and the time to seconds.",
+          "lines": 2,
+          "answer": "**120,000 m and 7,200 s.** 120 × 1,000 = 120,000 and 2 × 3,600 = 7,200."
+        },
+        {
+          "ask": "Find its average speed in meters per second.",
+          "lines": 3,
+          "answer": "**16.7 m/s.** 120,000 ÷ 7,200 ≈ 16.7. Check: 120 km in 2 h is 60 km/h, and 60 ÷ 3.6 ≈ 16.7."
+        }
+      ]
+    },
+    {
+      "ask": "A bottle holds 1.5 liters. How many cubic centimeters is that? Explain where the number comes from.",
+      "lines": 4,
+      "answer": "**1,500 cm³.** A liter is a cube 10 cm along each edge, so 1 L = 10 × 10 × 10 = 1,000 cm³, and 1.5 × 1,000 = 1,500."
+    },
+    {
+      "ask": "A sprinter runs 100 m in 9.6 s.",
+      "parts": [
+        {
+          "ask": "What is the average speed in meters per second?",
+          "lines": 2,
+          "answer": "**10.4 m/s.** 100 ÷ 9.6 ≈ 10.4."
+        },
+        {
+          "ask": "Convert your answer to kilometers per hour.",
+          "lines": 2,
+          "answer": "**37.5 km/h.** 10.417 × 3.6 ≈ 37.5. Check: Usain Bolt won the 2009 world final in 9.58 s, so this is about as fast as a person can run."
+        }
+      ]
+    },
+    {
+      "ask": "A car is traveling at 30 m/s. Convert that to km/h in two separate steps: first meters to kilometers, then seconds to hours.",
+      "lines": 5,
+      "answer": "**108 km/h.** Meters to kilometers: 30 ÷ 1,000 = 0.03 km/s. Seconds to hours: 0.03 × 3,600 = 108 km/h. Check: 108 km/h is about 67 miles per hour, which is a normal highway speed."
+    },
+    {
+      "ask": "Why is it safer to convert the units before you calculate than after? Give an example of an answer that could go wrong.",
+      "lines": 6,
+      "answer": "**Because it is easy to give the right number the wrong unit.** Take a car that covers 120 km in 2 hours, when the question asks for meters per second. Convert first and every number is already in meters and seconds: 120,000 ÷ 7,200 ≈ 16.7 m/s. Divide first and you get 60, and it is easy to write “60 m/s” and forget that the 60 was in kilometers per hour. That answer is 3.6 times too fast."
+    },
+    {
+      "bonus": true,
+      "ask": "A microchip is 3 mm across. A soccer field is 105 m long. How many chips would fit end to end along the field? Show the conversion.",
+      "lines": 5,
+      "answer": "**35,000 chips.** 3 mm = 0.003 m, and 105 ÷ 0.003 = 35,000."
+    }
+  ]
+}

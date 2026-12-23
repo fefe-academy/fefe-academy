@@ -1,0 +1,104 @@
+{
+  "topic": "physics-1-C-023-air-resistance-drag",
+  "objectives": [
+    "Define air resistance as the force of the air against something moving through it.",
+    "Explain that drag grows with the speed and with the area facing the flow.",
+    "Explain why a parachute brings a jumper down at a slow, steady speed.",
+    "Explain how sports and vehicles trade speed against drag."
+  ],
+  "note": "Drag is a force from a fluid that acts against the motion. It grows with the speed and with the area facing the flow. A falling object speeds up until the drag equals its weight, and then it falls at its terminal velocity.",
+  "questions": [
+    {
+      "ask": "What is drag, and why does it count as a contact force?",
+      "lines": 4,
+      "answer": "**Drag is the force of a fluid, such as air or water, acting against the motion of an object moving through it.** It is a contact force because the fluid has to touch the object to push on it."
+    },
+    {
+      "ask": "Name three things about an object that affect the drag on it.",
+      "lines": 3,
+      "answer": "**Its size, its shape and its speed.** Speed matters most: at high speeds the drag grows with the square of the speed."
+    },
+    {
+      "ask": "At high speeds, drag grows with the square of the speed. What happens to the drag in each case?",
+      "parts": [
+        {
+          "ask": "The speed doubles.",
+          "lines": 1,
+          "answer": "**It is four times as big.** 2² = 4."
+        },
+        {
+          "ask": "The speed triples.",
+          "lines": 1,
+          "answer": "**It is nine times as big.** 3² = 9."
+        },
+        {
+          "ask": "The speed is halved.",
+          "lines": 1,
+          "answer": "**It falls to a quarter.** (½)² = ¼."
+        }
+      ]
+    },
+    {
+      "ask": "Explain, step by step, why a falling object stops speeding up.",
+      "lines": 7,
+      "answer": "**1. Gravity pulls it down,** so it speeds up.\n**2. The faster it falls, the bigger the drag.**\n**3. In the end the drag is as big as the weight.**\n**4. The two forces cancel,** so the object stops accelerating. It carries on falling at a steady speed, its terminal velocity."
+    },
+    {
+      "ask": "Explain why a large parachute brings a skydiver down more slowly than a small one.",
+      "lines": 5,
+      "answer": "**The larger parachute has more area facing the air, so it has more drag at any given speed.** The weight is almost the same, so the drag matches it at a lower speed, and that lower speed is the terminal velocity."
+    },
+    {
+      "ask": "A feather and a coin are dropped together inside a tall jar of air. The air is then pumped out and they are dropped again. What happens each time, and why?",
+      "lines": 7,
+      "answer": "**In air, the coin lands first.** The feather weighs very little for its size, so even a small drag soon balances its weight and it drifts down slowly. The coin weighs much more for its size, so the drag hardly slows it. **With the air pumped out, they land together.** There is no drag, gravity is the only force, and everything falls at the same rate."
+    },
+    {
+      "ask": "Explain each of these.",
+      "parts": [
+        {
+          "ask": "A cyclist wears a tight, smooth jersey instead of a baggy one.",
+          "lines": 2,
+          "answer": "**It cuts the drag.** A tight jersey has less area facing the air and lets the air slip past, so the cyclist goes faster for the same effort."
+        },
+        {
+          "ask": "A skier crouches on a steep slope.",
+          "lines": 2,
+          "answer": "**It leaves less area facing the air,** so there is less drag holding the skier back."
+        },
+        {
+          "ask": "A bird spreads its wings wide when it wants to slow down and land.",
+          "lines": 2,
+          "answer": "**It puts more area in the way of the air.** More area means more drag, and the drag slows the bird down."
+        }
+      ]
+    },
+    {
+      "ask": "The shape of a car is a compromise. Explain what the designer has to balance.",
+      "lines": 5,
+      "answer": "**Low drag against everything else the car is for.** A long, low, smooth shape slips through the air and burns less fuel, but it leaves less room for the people inside and makes it harder to see out. A tall, square shape has plenty of room and wastes fuel pushing the air aside."
+    },
+    {
+      "bonus": true,
+      "ask": "Two skydivers of the same weight jump together. One has a parachute with four times the area of the other's.",
+      "parts": [
+        {
+          "ask": "Which one has the lower terminal velocity, and why?",
+          "lines": 3,
+          "answer": "**The one with the larger parachute.** It has four times the drag at any speed, so the drag reaches the weight at a lower speed. Drag goes with the square of the speed, so that speed is half the other one's."
+        },
+        {
+          "ask": "On one pair of axes, sketch drag against speed for both of them. Draw the weight as a horizontal line, and mark the two terminal velocities.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**Two curves that start at zero and get steeper, with the larger parachute's curve above the other.** Each terminal velocity is the speed at which a curve crosses the weight line, and the larger parachute's curve crosses it first."
+        },
+        {
+          "ask": "Where would the curve for a skydiver with no parachute go?",
+          "lines": 2,
+          "answer": "**Below both of them.** It crosses the weight line much farther to the right, at a much higher speed."
+        }
+      ]
+    }
+  ]
+}

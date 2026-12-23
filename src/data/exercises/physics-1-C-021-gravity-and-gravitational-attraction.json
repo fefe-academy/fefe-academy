@@ -1,0 +1,113 @@
+{
+  "topic": "physics-1-C-021-gravity-and-gravitational-attraction",
+  "objectives": [
+    "Describe gravity as an attraction between masses.",
+    "Say what makes gravity stronger: more mass and less distance.",
+    "Explain why two masses pull on each other equally hard.",
+    "Describe how the pull between two objects in a room was first measured."
+  ],
+  "note": "The pull between two masses grows with the product of the masses and falls with the square of the distance between their centers. Double one mass and the pull doubles. Double the distance and the pull falls to a quarter.",
+  "questions": [
+    {
+      "ask": "Write down, in words or as a formula, the rule that says how strongly two masses pull on each other.",
+      "lines": 4,
+      "answer": "**The pull grows with the product of the two masses and falls with the square of the distance between their centers.** As a formula, F = G × m₁ × m₂ ÷ r²."
+    },
+    {
+      "ask": "Two balls attract each other. What happens to the pull in each case?",
+      "parts": [
+        {
+          "ask": "You double the mass of one ball.",
+          "lines": 1,
+          "answer": "**It doubles.** The product of the masses doubles."
+        },
+        {
+          "ask": "You double the mass of both balls.",
+          "lines": 1,
+          "answer": "**It becomes four times as strong.** The product of the masses is 2 × 2 = 4 times as big."
+        },
+        {
+          "ask": "You double the distance between them.",
+          "lines": 1,
+          "answer": "**It falls to a quarter.** 1 ÷ 2² = ¼."
+        },
+        {
+          "ask": "You halve the distance between them.",
+          "lines": 1,
+          "answer": "**It becomes four times as strong.** 1 ÷ (½)² = 4."
+        }
+      ]
+    },
+    {
+      "ask": "A small ball and a large ball attract each other, far away from anything else.",
+      "parts": [
+        {
+          "ask": "Which one pulls harder?",
+          "lines": 2,
+          "answer": "**Neither.** The two pulls are exactly equal, and they point in opposite directions."
+        },
+        {
+          "ask": "They are let go. Which one moves more? Explain.",
+          "lines": 3,
+          "answer": "**The small ball.** The same force on a smaller mass gives a bigger acceleration."
+        }
+      ]
+    },
+    {
+      "ask": "A planet has twice the mass of the Earth and the same radius. How does its pull on a person standing on it compare with the Earth's? Explain your answer.",
+      "lines": 4,
+      "answer": "**It is twice as strong.** The distance to the center of the planet is the same and the mass has doubled, so the pull doubles."
+    },
+    {
+      "ask": "A spacecraft orbits a planet. Gravity pulls it toward the planet all the time, yet it never hits the ground. Explain why.",
+      "lines": 5,
+      "answer": "**Because it is also moving sideways very fast.** Gravity keeps bending its path toward the planet, but by the time it has fallen a little, the ground has curved away beneath it. It keeps falling around the planet without getting any closer, and that is what an orbit is."
+    },
+    {
+      "ask": "Describe the Cavendish experiment: what the apparatus was, what was measured, and why it was so difficult.",
+      "lines": 8,
+      "answer": "**The apparatus was a torsion balance:** a rod hanging from a very thin wire, with a small lead ball at each end and a large lead ball close to each of them. The large balls pulled on the small ones, the rod turned, and **the angle it turned through gave the size of the pull**. The pull was tiny, about one fifty-millionth of the weight of a small ball, so a draft or a little warmth could spoil the measurement. Cavendish watched the rod through a telescope from outside the room. He used the result, published in 1798, to work out the density of the Earth, and the gravitational constant G was calculated from it later."
+    },
+    {
+      "ask": "The pull between two masses is 36 N when they are 2 m apart. What is the pull at each of these distances?",
+      "parts": [
+        {
+          "ask": "4 m apart",
+          "lines": 2,
+          "answer": "**9 N.** Twice the distance, so 36 ÷ 4 = 9."
+        },
+        {
+          "ask": "1 m apart",
+          "lines": 2,
+          "answer": "**144 N.** Half the distance, so 36 × 4 = 144."
+        },
+        {
+          "ask": "6 m apart",
+          "lines": 2,
+          "answer": "**4 N.** Three times the distance, so 36 ÷ 9 = 4."
+        }
+      ]
+    },
+    {
+      "ask": "A planet has twice the radius of the Earth. Why is that not enough to tell you whether a person standing on it would weigh more or less than on the Earth? Name the two effects that compete.",
+      "lines": 6,
+      "answer": "**More mass pulls harder, and a greater distance to the center makes the pull weaker.** Which effect wins depends on what the planet is made of. With the same density as the Earth it would have 2 × 2 × 2 = 8 times the mass, and twice the distance would divide the pull by 4, so you would weigh twice as much. With only four times the mass of the Earth, you would weigh the same as you do here."
+    },
+    {
+      "bonus": true,
+      "ask": "The pull between two masses is 100 N. One of the masses is tripled, and the distance between them is halved.",
+      "parts": [
+        {
+          "ask": "How many times stronger is the pull?",
+          "lines": 2,
+          "answer": "**12 times.** Tripling one mass multiplies the pull by 3, halving the distance multiplies it by 4, and 3 × 4 = 12."
+        },
+        {
+          "ask": "What is the new pull?",
+          "lines": 1,
+          "answer": "**1,200 N.** 100 × 12 = 1,200."
+        }
+      ]
+    }
+  ]
+}

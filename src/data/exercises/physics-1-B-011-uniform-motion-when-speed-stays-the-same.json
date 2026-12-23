@@ -1,0 +1,150 @@
+{
+  "topic": "physics-1-B-011-uniform-motion-when-speed-stays-the-same",
+  "objectives": [
+    "Describe uniform motion: constant speed and constant direction.",
+    "Calculate the distance covered in uniform motion from the speed and the time.",
+    "Read a distance–time graph: a straight line, a curve and a horizontal line.",
+    "Explain why a constant speed is not always uniform motion."
+  ],
+  "note": "In uniform motion, distance = speed × time. Show your work for every calculation.",
+  "questions": [
+    {
+      "ask": "A train runs at a steady 80 km/h for 2.5 h.",
+      "parts": [
+        {
+          "ask": "How far does it go?",
+          "lines": 2,
+          "answer": "**200 km.** 80 × 2.5 = 200."
+        },
+        {
+          "ask": "How far does it go in the first 20 minutes?",
+          "lines": 2,
+          "answer": "**About 27 km.** 20 minutes is 1/3 h, and 80 × 1/3 ≈ 26.7."
+        }
+      ]
+    },
+    {
+      "ask": "A car covers 50 km in each of three hours, but its speed is not constant.",
+      "parts": [
+        {
+          "ask": "What is its average speed over the three hours?",
+          "lines": 2,
+          "answer": "**50 km/h.** 150 ÷ 3 = 50."
+        },
+        {
+          "ask": "Why can the average speed not tell you whether the speed was constant?",
+          "lines": 3,
+          "answer": "**It only compares the total distance with the total time.** Within each hour the car could have crawled through a town and then sped along an open road, and the totals would be the same as for a steady 50 km/h."
+        },
+        {
+          "ask": "Sketch a distance–time graph that fits the trip.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A line that climbs from (0, 0) to 150 km at 3 h, but not straight.** It passes through 50 km at 1 h and 100 km at 2 h, and it is steeper where the car was going faster."
+        }
+      ]
+    },
+    {
+      "ask": "What does each of these lines mean on a distance–time graph?",
+      "parts": [
+        {
+          "ask": "a straight line sloping upward",
+          "lines": 2,
+          "answer": "**A constant speed.** The slope is the speed, and a straight line has the same slope all the way along."
+        },
+        {
+          "ask": "a curve that starts flat, gets steeper and then flattens out",
+          "lines": 2,
+          "answer": "**A changing speed.** The object starts from rest, speeds up, then slows down and stops."
+        },
+        {
+          "ask": "a horizontal line",
+          "lines": 2,
+          "answer": "**The object is not moving.** The distance does not change, so the slope is zero, and so is the speed."
+        }
+      ]
+    },
+    {
+      "ask": "A cyclist rides along a straight road at a constant 18 km/h for 40 minutes, then at a constant 12 km/h for 20 minutes.",
+      "parts": [
+        {
+          "ask": "Is the whole ride uniform motion? Explain.",
+          "lines": 2,
+          "answer": "**No.** Each part is uniform, but the speed changes from 18 km/h to 12 km/h, so the ride as a whole is not."
+        },
+        {
+          "ask": "Find the total distance.",
+          "lines": 2,
+          "answer": "**16 km.** 18 × 2/3 = 12 km and 12 × 1/3 = 4 km."
+        },
+        {
+          "ask": "Find the average speed for the whole ride.",
+          "lines": 2,
+          "answer": "**16 km/h.** The cyclist covers 16 km in 1 hour."
+        }
+      ]
+    },
+    {
+      "ask": "A car drives around a roundabout at a constant 30 km/h.",
+      "parts": [
+        {
+          "ask": "Is its speed constant?",
+          "lines": 1,
+          "answer": "**Yes.** The speedometer stays at 30 km/h."
+        },
+        {
+          "ask": "Is this uniform motion? Explain your answer.",
+          "lines": 3,
+          "answer": "**No.** Uniform motion needs a constant direction as well as a constant speed, and on a roundabout the direction changes all the time. The velocity is changing, so the car is accelerating."
+        }
+      ]
+    },
+    {
+      "ask": "A truck travels at a steady 60 km/h for 1.5 h, then at a steady 40 km/h for 1 h.",
+      "parts": [
+        {
+          "ask": "Find the distance for each part.",
+          "lines": 2,
+          "answer": "**90 km and 40 km.** 60 × 1.5 = 90 and 40 × 1 = 40."
+        },
+        {
+          "ask": "Find the total distance and the average speed for the whole trip.",
+          "lines": 2,
+          "answer": "**130 km and 52 km/h.** The total time is 2.5 h, and 130 ÷ 2.5 = 52."
+        },
+        {
+          "ask": "Was the whole trip uniform motion?",
+          "lines": 1,
+          "answer": "**No.** The speed was 60 km/h for one part and 40 km/h for the other."
+        }
+      ]
+    },
+    {
+      "ask": "Explain in your own words why the slope of a straight line on a distance–time graph tells you the speed, and what a steeper slope means.",
+      "lines": 5,
+      "answer": "**The slope is the distance gained divided by the time it took, and that is what speed means.** A steeper line gains more distance in each second, so the object is moving faster."
+    },
+    {
+      "bonus": true,
+      "ask": "A car covers 60 km at a steady 60 km/h, stops for 30 minutes, then covers another 60 km at a steady 30 km/h.",
+      "parts": [
+        {
+          "ask": "Find the total distance and the total time.",
+          "lines": 2,
+          "answer": "**120 km and 3.5 h.** The first part takes 1 h, the stop 0.5 h and the last part 2 h."
+        },
+        {
+          "ask": "Find the average speed for the whole trip.",
+          "lines": 2,
+          "answer": "**34.3 km/h.** 120 ÷ 3.5 ≈ 34.3."
+        },
+        {
+          "ask": "Sketch the distance–time graph, and label its three parts.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A steep straight line up to 60 km at 1 h, a flat line until 1.5 h, then a less steep straight line up to 120 km at 3.5 h.** The second slope is half as steep as the first, because 30 km/h is half of 60 km/h."
+        }
+      ]
+    }
+  ]
+}

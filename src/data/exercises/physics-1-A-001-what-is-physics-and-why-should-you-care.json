@@ -1,0 +1,47 @@
+{
+  "topic": "physics-1-A-001-what-is-physics-and-why-should-you-care",
+  "objectives": [
+    "Describe what physics studies: matter, motion, energy and force, and the way the universe behaves.",
+    "Explain that physics is a method: find a rule, predict what should happen, test it, and be willing to be wrong.",
+    "Say why the laws of physics are the same everywhere, and why the speed of light is an exact number.",
+    "Explain in your own words how a microwave oven heats food, and why a bridge has expansion joints."
+  ],
+  "note": "Use your own words. A good answer gives the reason as well as the result.",
+  "questions": [
+    {
+      "ask": "You drop a steel ball and a wooden ball of the same size from the same height, inside a sealed box with no air in it. Which one hits the floor first, and why?",
+      "lines": 5,
+      "answer": "**They hit the floor at the same time.** With no air there is no air resistance, so the only force on each ball is its weight. The heavier ball has a bigger weight, but it is also harder to get moving, in exactly the same proportion, so the two effects cancel. Both balls speed up at the same rate, about 9.8 m/s², and fall the same distance in the same time. In air the lighter ball usually lands last, because the same air resistance holds it back more. Taking the air away removes that difference."
+    },
+    {
+      "ask": "Galileo is said to have dropped two balls made of the same material but with different masses. Why did it matter that the material was the same?",
+      "lines": 4,
+      "answer": "**So that only one thing changed: the mass.** If one ball had also been made of a different material, any difference in the result could have come from the material instead of the mass, and the test would have settled nothing. Keeping the material the same made it a fair test."
+    },
+    {
+      "ask": "A microwave oven heats a mug of water and a dry piece of cardboard at the same time. Explain why the water gets hot while the cardboard barely changes, and name the process that turns the energy of the microwaves into heat.",
+      "lines": 7,
+      "answer": "**The process is dielectric heating.** The oven fills the space inside it with an electric field that reverses direction billions of times a second. A water molecule is slightly positive at one end and slightly negative at the other, so it keeps turning to line up with the field. As the molecules turn they push and drag against their neighbors, and that jostling is heat. Dry cardboard has very little water in it, so there is almost nothing for the field to turn and almost no heat is made. The water does not resonate with the microwaves. It is simply being shaken."
+    },
+    {
+      "ask": "A bridge deck is built with no gaps in it. What happens to the deck on a hot day, and why?",
+      "lines": 5,
+      "answer": "**It buckles.** Almost every material gets longer when it is heated. With no gap to expand into, the deck pushes against whatever holds it at each end, and the push is large enough to bend the deck or crack the concrete. Expansion joints are the gaps that give the deck room to grow."
+    },
+    {
+      "ask": "The speed of light in a vacuum is written as exactly 299,792,458 m/s and not as a rounded number. Explain why.",
+      "lines": 4,
+      "answer": "**Because the meter is defined by it.** One meter is the distance light travels in a vacuum in 1/299,792,458 of a second. The number was fixed by international agreement in 1983, so it is exact, and a better measurement cannot change it."
+    },
+    {
+      "ask": "Give one thing physics can do for you that biology or chemistry alone cannot. Explain your answer.",
+      "lines": 5,
+      "answer": "**There is no single right answer.** A good one names a physics idea and says how it is used. For example: predicting the path of a ball or a satellite (motion and gravity), working out whether a structure will stay up (forces), calculating how much energy a light bulb uses and what it costs (energy and power), or explaining why the handle of a metal spoon in a pan of boiling water gets too hot to hold (heat conduction)."
+    },
+    {
+      "ask": "A friend says: “Physics is just memorizing formulas.” Give the best argument you can against this, using something from this lesson.",
+      "lines": 6,
+      "answer": "**The two falling balls are the argument.** Galileo predicted that a heavy ball and a light ball would land together, the prediction was tested, and the old rule that heavy things fall faster turned out to be wrong. A formula comes at the end of that process: it records a rule that has survived its tests. Knowing the formula by heart is not much use if you do not know what it predicts, when it applies and how to check it."
+    }
+  ]
+}

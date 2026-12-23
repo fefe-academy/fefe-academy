@@ -1,0 +1,119 @@
+{
+  "topic": "physics-1-C-022-friction",
+  "objectives": [
+    "Define friction as a force that opposes sliding.",
+    "Say where friction acts, and between which surfaces.",
+    "Explain why friction is useful in brakes, in tires and in walking.",
+    "Explain how friction can be reduced, and when you would want that.",
+    "Describe how friction changes with the force pressing the surfaces together."
+  ],
+  "note": "Friction opposes the relative motion of two surfaces in contact. It is proportional to the load pressing them together, and it does not depend on the size of the contact area.",
+  "questions": [
+    {
+      "ask": "Write down the definition of friction, and say what the words “surfaces” and “relative motion” in it tell you.",
+      "lines": 5,
+      "answer": "**Friction is a force that opposes the relative motion of two surfaces in contact.** “Surfaces” tells you that it needs two things touching, so it is a contact force. “Relative motion” tells you that what it opposes is one surface sliding past the other."
+    },
+    {
+      "ask": "Explain the difference between static friction and sliding friction. Give a situation where you notice each one.",
+      "lines": 6,
+      "answer": "**Static friction acts while the surfaces are not sliding, and it holds them still. Sliding friction acts once they are sliding, and it slows them down.** Push a heavy box gently and static friction keeps it where it is. Push harder until it moves, and the scraping you feel is sliding friction, which is usually a little smaller."
+    },
+    {
+      "ask": "Friction is proportional to the load pressing the surfaces together.",
+      "parts": [
+        {
+          "ask": "Say what that means in your own words.",
+          "lines": 2,
+          "answer": "**Press the surfaces together twice as hard and the friction is about twice as big.**"
+        },
+        {
+          "ask": "The load is tripled. What happens to the friction?",
+          "lines": 1,
+          "answer": "**It roughly triples.**"
+        },
+        {
+          "ask": "The contact area is tripled and nothing else changes. What happens to the friction?",
+          "lines": 2,
+          "answer": "**It does not change.** The surfaces really touch only at tiny high points, and how many of those touch depends on the load and not on the outline. Leonardo da Vinci found this rule in 1493, and Guillaume Amontons found it again in 1699."
+        }
+      ]
+    },
+    {
+      "ask": "How does friction act in each of these? Say whether it is static or sliding friction.",
+      "parts": [
+        {
+          "ask": "walking",
+          "lines": 2,
+          "answer": "**Static.** Your foot pushes the ground backward without slipping, and friction pushes you forward."
+        },
+        {
+          "ask": "a car tire rolling along the road",
+          "lines": 2,
+          "answer": "**Static.** The part of the tire that touches the road is not sliding. This grip lets the engine push the car forward and the brakes slow it down."
+        },
+        {
+          "ask": "brake pads",
+          "lines": 2,
+          "answer": "**Sliding.** The pads rub against a spinning disc and turn the car's motion into heat."
+        },
+        {
+          "ask": "a zipper that jams",
+          "lines": 2,
+          "answer": "**Static.** The slider is pressed so hard against the teeth or the cloth that friction holds it still. A little wax lets it slide again."
+        }
+      ]
+    },
+    {
+      "ask": "Explain how each of these reduces friction.",
+      "parts": [
+        {
+          "ask": "a lubricant, such as oil",
+          "lines": 2,
+          "answer": "**It keeps the two surfaces apart.** They slide on a thin film of oil instead of rubbing on each other."
+        },
+        {
+          "ask": "a ball bearing",
+          "lines": 2,
+          "answer": "**It replaces sliding with rolling,** and rolling friction is much smaller than sliding friction."
+        }
+      ]
+    },
+    {
+      "ask": "Explain why a car takes longer to stop on a wet road than on a dry one.",
+      "lines": 5,
+      "answer": "**Water gets between the tire and the road, so there is less friction.** It is friction with the road that slows the car. With less of it the car loses speed more slowly, so it travels farther before it stops. Braking distances can double in the wet."
+    },
+    {
+      "ask": "A brick lies flat on a table. You turn it onto its narrow side and slide it again. Does the friction change? Explain your answer.",
+      "lines": 4,
+      "answer": "**No.** The weight of the brick is the same, so the load pressing the surfaces together is the same, and so is the friction. The contact area is much smaller, but friction does not depend on that."
+    },
+    {
+      "ask": "Explain why a ladder on a wet tile floor is more likely to slip than the same ladder on a carpet.",
+      "lines": 5,
+      "answer": "**There is much less friction between the foot of the ladder and a wet tile floor.** The wall pushes the ladder outward, and friction at the foot is what stops it from sliding away. If that friction is too small, the foot slides and the ladder comes down."
+    },
+    {
+      "bonus": true,
+      "ask": "A skier wants to go fast down a slope and then stop at the bottom.",
+      "parts": [
+        {
+          "ask": "What kind of contact between the skis and the snow helps the skier go fast?",
+          "lines": 2,
+          "answer": "**Contact with very little friction:** smooth, waxed skis lying flat on the snow and pointing down the slope."
+        },
+        {
+          "ask": "What does the skier do to stop, and why does it work?",
+          "lines": 2,
+          "answer": "**Turn the skis sideways and dig their edges in.** The edges scrape against the snow, which makes a much bigger force against the motion."
+        },
+        {
+          "ask": "Is friction a help or a problem for a skier?",
+          "lines": 2,
+          "answer": "**Both.** The skier wants little of it to go and a lot of it to stop, and the skill is in choosing which."
+        }
+      ]
+    }
+  ]
+}

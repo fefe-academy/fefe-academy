@@ -1,0 +1,133 @@
+{
+  "topic": "physics-1-C-020-mass-and-weight-what-they-mean-and-why-they-differ",
+  "objectives": [
+    "Define mass as the amount of stuff in an object, measured in kilograms.",
+    "Define weight as the force of gravity on an object, measured in newtons.",
+    "Use the formula weight = mass × gravitational field strength.",
+    "Explain why your mass stays the same on the Moon but your weight does not."
+  ],
+  "note": "Weight = mass × gravitational field strength, or W = mg. Use g = 9.8 N/kg on the Earth and g = 1.6 N/kg on the Moon.",
+  "questions": [
+    {
+      "ask": "What is mass, and what unit is it measured in?",
+      "lines": 3,
+      "answer": "**Mass is the amount of stuff in an object, measured in kilograms (kg).** It belongs to the object itself. Squeeze it, warm it or take it to the Moon, and its mass stays the same."
+    },
+    {
+      "ask": "What is weight, and what unit is it measured in?",
+      "lines": 3,
+      "answer": "**Weight is the force of gravity on an object, measured in newtons (N).** It depends on the object and on where the object is."
+    },
+    {
+      "ask": "Write down the formula that links weight, mass and gravitational field strength, with the unit of each quantity.",
+      "lines": 3,
+      "answer": "**W = mg.** The weight W is in newtons (N), the mass m in kilograms (kg) and the field strength g in newtons per kilogram (N/kg)."
+    },
+    {
+      "ask": "Find the weight of each of these on the Earth.",
+      "parts": [
+        {
+          "ask": "a 3 kg book",
+          "lines": 1,
+          "answer": "**29.4 N.** 3 × 9.8 = 29.4."
+        },
+        {
+          "ask": "a 70 kg person",
+          "lines": 1,
+          "answer": "**686 N.** 70 × 9.8 = 686."
+        },
+        {
+          "ask": "a 1,500 kg car",
+          "lines": 1,
+          "answer": "**14,700 N.** 1,500 × 9.8 = 14,700."
+        }
+      ]
+    },
+    {
+      "ask": "An astronaut with a mass of 60 kg goes to the Moon.",
+      "parts": [
+        {
+          "ask": "Find the astronaut's weight on the Earth.",
+          "lines": 2,
+          "answer": "**588 N.** 60 × 9.8 = 588."
+        },
+        {
+          "ask": "Find the astronaut's weight on the Moon.",
+          "lines": 2,
+          "answer": "**96 N.** 60 × 1.6 = 96."
+        },
+        {
+          "ask": "What is the astronaut's mass in each place?",
+          "lines": 1,
+          "answer": "**60 kg in both places.** The amount of stuff has not changed."
+        },
+        {
+          "ask": "How many times smaller is the weight on the Moon?",
+          "lines": 1,
+          "answer": "**About 6 times.** 588 ÷ 96 ≈ 6.1."
+        }
+      ]
+    },
+    {
+      "ask": "A 5 kg mass hangs from a spring scale on the Earth, and the pointer reads 49 N. The scale and the mass are then taken to the Moon.",
+      "parts": [
+        {
+          "ask": "What does the pointer read on the Moon?",
+          "lines": 2,
+          "answer": "**8 N.** 5 × 1.6 = 8."
+        },
+        {
+          "ask": "Why has the reading changed, when the mass is still 5 kg?",
+          "lines": 3,
+          "answer": "**A spring scale measures a force.** Gravity on the Moon pulls less hard on the same 5 kg, so the spring stretches less."
+        }
+      ]
+    },
+    {
+      "ask": "A bathroom scale reads 72.5 kg. Explain how it really measures your weight and turns it into a mass, and work out what it would read on the Moon.",
+      "lines": 7,
+      "answer": "**Your weight squashes a spring inside the scale. The scale measures that force and divides it by 9.8 to show kilograms.** On the Moon your weight would be 72.5 × 1.6 = 116 N. The scale would still divide by 9.8, so it would show 116 ÷ 9.8 ≈ 12 kg. Your mass would still be 72.5 kg. The scale is only right where gravity is as strong as it is on the Earth."
+    },
+    {
+      "ask": "One person says “that bag is heavy” and another says “that bag is 20 kg”.",
+      "parts": [
+        {
+          "ask": "Which statement is about weight, and which is about mass?",
+          "lines": 2,
+          "answer": "**“Heavy” is about weight:** how hard gravity pulls on the bag. **“20 kg” is about mass:** how much stuff is in it."
+        },
+        {
+          "ask": "Take the bag to the Moon. Which of the two statements is still true? Explain.",
+          "lines": 4,
+          "answer": "**“20 kg” is still true.** The mass does not change, but the bag now weighs only 20 × 1.6 = 32 N, instead of 196 N on the Earth. It feels about as heavy as a 3 kg bag does here."
+        }
+      ]
+    },
+    {
+      "bonus": true,
+      "ask": "A space probe has a mass of 300 kg. On Mars, g = 3.7 N/kg.",
+      "parts": [
+        {
+          "ask": "Find its weight on the Earth.",
+          "lines": 2,
+          "answer": "**2,940 N.** 300 × 9.8 = 2,940."
+        },
+        {
+          "ask": "Find its weight on Mars.",
+          "lines": 2,
+          "answer": "**1,110 N.** 300 × 3.7 = 1,110."
+        },
+        {
+          "ask": "What is its mass on Mars?",
+          "lines": 1,
+          "answer": "**300 kg**"
+        },
+        {
+          "ask": "On Mars, the probe burns 20 kg of fuel. What are its mass and its weight now?",
+          "lines": 3,
+          "answer": "**280 kg and 1,036 N.** The burned fuel has left the probe, so there is less stuff in it: 300 − 20 = 280, and 280 × 3.7 = 1,036."
+        }
+      ]
+    }
+  ]
+}

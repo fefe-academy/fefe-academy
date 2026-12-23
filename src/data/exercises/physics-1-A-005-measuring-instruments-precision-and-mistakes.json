@@ -1,0 +1,159 @@
+{
+  "topic": "physics-1-A-005-measuring-instruments-precision-and-mistakes",
+  "objectives": [
+    "Name the instrument used to measure length, mass, time and temperature.",
+    "Tell accuracy from precision, using a set of repeated measurements.",
+    "Explain the difference between a random error and a systematic error, and how to deal with each.",
+    "Read a graduated cylinder at eye level, and report a measurement to the right number of significant figures.",
+    "State the uncertainty of a measurement, and explain why it belongs with the answer."
+  ],
+  "note": "Show your work for questions 3, 7 and 9. The least count of an instrument is the smallest step it can show.",
+  "questions": [
+    {
+      "ask": "Which instrument would you use for each quantity, and what unit would you read from it?",
+      "parts": [
+        {
+          "ask": "length",
+          "lines": 1,
+          "answer": "**A ruler or a meter stick,** in meters, centimeters or millimeters."
+        },
+        {
+          "ask": "mass",
+          "lines": 1,
+          "answer": "**A balance,** in grams or kilograms."
+        },
+        {
+          "ask": "time",
+          "lines": 1,
+          "answer": "**A stopwatch,** in seconds."
+        },
+        {
+          "ask": "temperature",
+          "lines": 1,
+          "answer": "**A thermometer,** in degrees Celsius. The SI base unit is the kelvin, but everyday thermometers are marked in degrees Celsius. A step of 1 °C is the same size as a step of 1 K."
+        }
+      ]
+    },
+    {
+      "ask": "Think about the least count of an instrument.",
+      "parts": [
+        {
+          "ask": "What is the least count of a meter stick marked in millimeters?",
+          "lines": 1,
+          "answer": "**1 mm**"
+        },
+        {
+          "ask": "What is the least count of a micrometer screw gauge?",
+          "lines": 1,
+          "answer": "**0.01 mm,** a hundredth of a millimeter."
+        },
+        {
+          "ask": "What does a smaller least count tell you about an instrument?",
+          "lines": 2,
+          "answer": "**That it is more precise.** It can show smaller differences."
+        }
+      ]
+    },
+    {
+      "ask": "The same block is measured five times, with these results in centimeters: 18.0, 17.9, 18.1, 17.9, 18.1.",
+      "parts": [
+        {
+          "ask": "Find the mean length.",
+          "lines": 2,
+          "answer": "**18.0 cm.** The five add up to 90.0 cm, and 90.0 ÷ 5 = 18.0."
+        },
+        {
+          "ask": "The true length is 18.0 cm. Are the measurements accurate? Are they precise? Explain both answers.",
+          "lines": 4,
+          "answer": "**They are both.** The mean matches the true length, so they are accurate. All five lie within 0.1 cm of the mean, so they are precise."
+        }
+      ]
+    },
+    {
+      "ask": "The end of a ruler has worn away, so every reading comes out 2 mm too large. Someone measures a block with it three times and averages the results.",
+      "parts": [
+        {
+          "ask": "Has averaging fixed the error? Explain.",
+          "lines": 3,
+          "answer": "**No.** Every reading is 2 mm too large, so their average is 2 mm too large as well."
+        },
+        {
+          "ask": "What is this kind of error called, and what should be done about it?",
+          "lines": 3,
+          "answer": "**A systematic error.** Check the ruler against one you trust, then replace it or take 2 mm off every reading."
+        }
+      ]
+    },
+    {
+      "ask": "Explain the difference between each pair, in one sentence each.",
+      "parts": [
+        {
+          "ask": "accuracy and precision",
+          "lines": 3,
+          "answer": "**Accuracy** is how close a measurement is to the true value, and **precision** is how close repeated measurements are to each other."
+        },
+        {
+          "ask": "a random error and a systematic error",
+          "lines": 3,
+          "answer": "A **random error** changes from one reading to the next, sometimes too high and sometimes too low, while a **systematic error** pushes every reading the same way."
+        }
+      ]
+    },
+    {
+      "ask": "You read the level of the water in a graduated cylinder.",
+      "parts": [
+        {
+          "ask": "Why must you read it at eye level?",
+          "lines": 2,
+          "answer": "**Because of parallax.** Seen from above, the surface looks higher than it is, and seen from below it looks lower."
+        },
+        {
+          "ask": "Which part of the water's surface do you read, and why?",
+          "lines": 2,
+          "answer": "**The bottom of the meniscus,** the lowest point of the curve. Water climbs a little way up the glass, so the edges are higher than the true level."
+        }
+      ]
+    },
+    {
+      "ask": "A length is measured with a ruler marked in millimeters, and the reading is 143 mm.",
+      "parts": [
+        {
+          "ask": "How many significant figures is that?",
+          "lines": 1,
+          "answer": "**Three:** the 1, the 4 and the 3."
+        },
+        {
+          "ask": "Write the reading in centimeters. How many significant figures does it have now?",
+          "lines": 2,
+          "answer": "**14.3 cm, and still three.** Changing the unit does not change how many digits you measured."
+        },
+        {
+          "ask": "The reading was taken to the nearest millimeter. What is its uncertainty?",
+          "lines": 2,
+          "answer": "**Half a millimeter either way,** so the true length is somewhere between 142.5 mm and 143.5 mm."
+        }
+      ]
+    },
+    {
+      "ask": "Someone writes: “The mass of the model is 0.0235 kg.” The balance they used has a least count of 1 g. What is wrong with this statement, and how should it be written?",
+      "lines": 5,
+      "answer": "**The balance cannot show tenths of a gram.** 0.0235 kg is 23.5 g, and a balance that reads to the nearest gram can only show 23 g or 24 g. Write exactly what the balance showed, which is 0.023 kg or 0.024 kg. The 5 at the end claims a precision the instrument does not have."
+    },
+    {
+      "bonus": true,
+      "ask": "A machine cuts rods that should all be 250 mm long. Five of them measure 250, 251, 249, 250 and 250 mm.",
+      "parts": [
+        {
+          "ask": "Find the mean length.",
+          "lines": 2,
+          "answer": "**250 mm.** The five add up to 1,250 mm, and 1,250 ÷ 5 = 250."
+        },
+        {
+          "ask": "Is the machine accurate? Is it precise? Explain both answers.",
+          "lines": 4,
+          "answer": "**It is both.** The mean matches the length the rods should have, so the machine is accurate. No rod is more than 1 mm away from the mean, so it is precise as well."
+        }
+      ]
+    }
+  ]
+}

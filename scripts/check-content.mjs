@@ -15,6 +15,8 @@
  *   - a formula or an animation points at a topic that does not exist,
  *   - a formula is missing a field, or an animation file is missing,
  *   - a problems file points at a topic that does not exist,
+ *   - an exercise sheet has a question without an answer, or its PDF was
+ *     not printed again after a correction,
  *   - a public title, a data file or a page uses a term the course does
  *     not use.
  *
@@ -30,6 +32,7 @@ const ROOT = join(HERE, "..");
 const TOPICS = join(ROOT, "src/content/topics");
 const PROBLEMS = join(ROOT, "src/content/problems");
 const ANIMATION_FILES = join(ROOT, "src/animations");
+const EXERCISES = join(ROOT, "src/data/exercises");
 
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
 const levels = read(join(ROOT, "src/data/levels.json")).levels;
@@ -166,6 +169,8 @@ for (const file of files) {
       fail(`${file}: the exercise sheet "${fm.exerciseSheet}" is not an absolute path`);
     else if (!existsSync(join(ROOT, "public", fm.exerciseSheet)))
       fail(`${file}: the exercise sheet public${fm.exerciseSheet} does not exist`);
+    else if (!existsSync(join(EXERCISES, file.replace(/\.md$/, ".json"))))
+      fail(`${file}: the exercise sheet has no questions in src/data/exercises`);
   }
 
   const status = fm.status;
@@ -266,6 +271,22 @@ for (const file of problemFiles) {
     fail(`problems/${file}: ${questions} questions but ${solutions} solutions`);
   if (questions === 0) fail(`problems/${file}: no problems`);
 }
+
+/* --- the exercise sheets ----------------------------------------------- */
+/* A sheet is printed from its data. A question without an answer leaves a
+   hole in the answer key, and a sheet that was not printed again after a
+   correction goes on showing the old text. */
+for (const file of readdirSync(EXERCISES).filter((f) => f.endsWith(".json"))) {
+  read(join(EXERCISES, file)).questions.forEach((q, i) => {
+    for (const part of q.parts ?? [q]) {
+      if (!part.ask?.trim() || !part.answer?.trim())
+        fail(`exercises/${file}: question ${i + 1} is missing its text or its answer`);
+    }
+  });
+}
+const { inputHash: exerciseHash } = await import("./build-exercise-sheets.mjs");
+if (read(join(ROOT, "public/exercises/manifest.json")).inputHash !== exerciseHash())
+  fail("the exercise sheets are out of date: run `npm run exercises` and commit the PDFs");
 
 /* --- a topic that has problems must be marked as available ----------- */
 for (const file of problemFiles) {

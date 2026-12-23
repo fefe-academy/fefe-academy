@@ -1,0 +1,155 @@
+{
+  "topic": "physics-1-B-016-motion-in-real-life-cars-bikes-running-and-road-safety",
+  "objectives": [
+    "Use speed, acceleration and reaction time on real trips.",
+    "Tell thinking distance from braking distance, and calculate both.",
+    "Explain why doubling the speed makes the braking distance four times as long.",
+    "Give two ways to travel more safely, and explain the physics behind each."
+  ],
+  "note": "Thinking distance = speed × reaction time. Braking distance = the area of the triangle under the speed–time graph. Stopping distance is the two added together.",
+  "questions": [
+    {
+      "ask": "A car is traveling at 36 km/h, which is 10 m/s. The driver reacts in 1 s, and the car brakes at 5 m/s².",
+      "parts": [
+        {
+          "ask": "Find the thinking distance.",
+          "lines": 2,
+          "answer": "**10 m.** 10 × 1 = 10."
+        },
+        {
+          "ask": "Find the braking distance.",
+          "lines": 3,
+          "answer": "**10 m.** The car takes 10 ÷ 5 = 2 s to stop, so the triangle is 2 s wide and 10 m/s high: ½ × 2 × 10 = 10."
+        },
+        {
+          "ask": "Find the stopping distance.",
+          "lines": 1,
+          "answer": "**20 m.** 10 + 10 = 20."
+        }
+      ]
+    },
+    {
+      "ask": "The same car, with the same driver, is now traveling at 72 km/h, which is 20 m/s.",
+      "parts": [
+        {
+          "ask": "Find the thinking distance.",
+          "lines": 2,
+          "answer": "**20 m.** 20 × 1 = 20."
+        },
+        {
+          "ask": "Find the braking distance.",
+          "lines": 3,
+          "answer": "**40 m.** The car takes 20 ÷ 5 = 4 s to stop, and ½ × 4 × 20 = 40."
+        },
+        {
+          "ask": "Find the stopping distance.",
+          "lines": 1,
+          "answer": "**60 m.** 20 + 40 = 60."
+        },
+        {
+          "ask": "How many times longer is the stopping distance than at 36 km/h? Which part grew the most?",
+          "lines": 2,
+          "answer": "**Three times.** The thinking distance doubled, from 10 m to 20 m. The braking distance grew the most: it went from 10 m to 40 m, which is four times as far."
+        }
+      ]
+    },
+    {
+      "ask": "Explain in your own words why the braking distance grows faster than the thinking distance when the speed increases.",
+      "lines": 5,
+      "answer": "**Doubling the speed makes the triangle twice as tall and twice as wide.** You start braking at twice the speed, and it also takes twice as long to stop, so the area is four times as big. The thinking distance only doubles, because the reaction time stays the same."
+    },
+    {
+      "ask": "A car traveling at 54 km/h (15 m/s) brakes at 5 m/s². The driver reacts in 1 s.",
+      "parts": [
+        {
+          "ask": "Sketch the speed–time graph of the braking.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line falling from (0, 15) to (3, 0).** The car takes 15 ÷ 5 = 3 s to stop."
+        },
+        {
+          "ask": "Find the braking distance.",
+          "lines": 2,
+          "answer": "**22.5 m.** ½ × 3 × 15 = 22.5."
+        },
+        {
+          "ask": "Find the stopping distance.",
+          "lines": 2,
+          "answer": "**37.5 m.** The thinking distance is 15 × 1 = 15 m, and 15 + 22.5 = 37.5."
+        }
+      ]
+    },
+    {
+      "ask": "Britain's Highway Code, the book of rules for drivers, works with a reaction time of 0.67 s. A study for the road safety charity Brake found that drivers take 1.5 s on average.",
+      "parts": [
+        {
+          "ask": "Find the thinking distance at 72 km/h for each of these reaction times.",
+          "lines": 3,
+          "answer": "**13.4 m and 30 m.** 72 km/h is 20 m/s, so 20 × 0.67 = 13.4 and 20 × 1.5 = 30."
+        },
+        {
+          "ask": "How much farther does the average driver travel before the brakes even start?",
+          "lines": 2,
+          "answer": "**16.6 m,** about the length of four small cars. 30 − 13.4 = 16.6."
+        }
+      ]
+    },
+    {
+      "ask": "On a wet road the braking distance can be twice as long as on a dry one. A car travels at 36 km/h (10 m/s), it can brake at 5 m/s² on a dry road, and the driver reacts in 1 s.",
+      "parts": [
+        {
+          "ask": "Find the braking distance on a dry road and on a wet road.",
+          "lines": 2,
+          "answer": "**10 m dry and 20 m wet.** ½ × 2 × 10 = 10, and twice that is 20."
+        },
+        {
+          "ask": "Find the stopping distance on the wet road.",
+          "lines": 3,
+          "answer": "**30 m.** The thinking distance is still 10 m, because the rain does not change how far the car goes while the driver reacts, and 10 + 20 = 30."
+        }
+      ]
+    },
+    {
+      "ask": "A car's speed doubles from 30 km/h to 60 km/h.",
+      "parts": [
+        {
+          "ask": "How many times longer is the braking distance? Use the speed–time graph to explain.",
+          "lines": 3,
+          "answer": "**Four times.** The triangle is twice as tall and twice as wide, so its area is 2 × 2 = 4 times as big."
+        },
+        {
+          "ask": "The driver reacts in 1 s, and the car brakes at 5 m/s². Find the stopping distance at each speed. How many times longer does it get?",
+          "lines": 6,
+          "answer": "**From 15.3 m to 44.4 m, about 2.9 times.** 30 km/h is 8.33 m/s, which gives 8.33 m of thinking and ½ × 1.667 × 8.33 = 6.94 m of braking. 60 km/h is 16.67 m/s, which gives 16.67 m of thinking and ½ × 3.333 × 16.67 = 27.78 m of braking. The total grows by less than four times because the thinking part only doubles."
+        }
+      ]
+    },
+    {
+      "ask": "It starts to rain. Give two things that a driver or a cyclist should do to stay safe, and explain the physics behind each.",
+      "lines": 7,
+      "answer": "**Slow down.** A wet road gives the tires less grip, so the braking distance can double. Going slower makes up for it, because half the speed needs only a quarter of the braking distance. **Leave a bigger gap.** The gap has to cover the thinking distance and the longer braking distance together. A cyclist needs even more room than a car, because wet brakes grip the wheel rims poorly, and a bike that skids falls over."
+    },
+    {
+      "bonus": true,
+      "ask": "A driver at 60 km/h sees a hazard and brakes hard. Once the brakes are on, the car stops in 4 s.",
+      "parts": [
+        {
+          "ask": "Sketch the speed–time graph of the braking.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line falling from (0, 16.7) to (4, 0).** 60 ÷ 3.6 ≈ 16.7 m/s."
+        },
+        {
+          "ask": "Find the acceleration, with its sign.",
+          "lines": 2,
+          "answer": "**−4.2 m/s².** (0 − 16.7) ÷ 4 ≈ −4.2."
+        },
+        {
+          "ask": "Find the braking distance, and then the stopping distance for a reaction time of 1.2 s.",
+          "lines": 3,
+          "answer": "**33.3 m and 53.3 m.** Braking: ½ × 4 × 16.67 = 33.3 m. Thinking: 16.67 × 1.2 = 20 m. Together they make 53.3 m."
+        }
+      ]
+    }
+  ]
+}

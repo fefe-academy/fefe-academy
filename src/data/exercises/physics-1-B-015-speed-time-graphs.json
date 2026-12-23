@@ -1,0 +1,168 @@
+{
+  "topic": "physics-1-B-015-speed-time-graphs",
+  "objectives": [
+    "Read a speed–time graph.",
+    "Calculate an acceleration from the slope of a speed–time graph.",
+    "Explain what the area under a speed–time graph means.",
+    "Use the area to find the distance traveled in each part of a trip."
+  ],
+  "note": "On a speed–time graph the height is the speed, the slope is the acceleration, and the area under the line is the distance traveled. Label the axes of every graph you draw.",
+  "questions": [
+    {
+      "ask": "A car accelerates steadily from rest to 20 m/s in 4 s, then stays at 20 m/s for 10 s.",
+      "parts": [
+        {
+          "ask": "Sketch the speed–time graph.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line from (0, 0) to (4, 20), then a flat line at 20 m/s until 14 s**"
+        },
+        {
+          "ask": "Find the acceleration from the slope of the first part.",
+          "lines": 2,
+          "answer": "**5 m/s².** The rise is 20 m/s, the run is 4 s, and 20 ÷ 4 = 5."
+        },
+        {
+          "ask": "Find the distance traveled in each part, and the total distance.",
+          "lines": 3,
+          "answer": "**40 m and 200 m, which makes 240 m.** The first part is a triangle, ½ × 4 × 20 = 40. The second part is a rectangle, 10 × 20 = 200."
+        }
+      ]
+    },
+    {
+      "ask": "A train slows down steadily from 30 m/s to 10 m/s over 8 s.",
+      "parts": [
+        {
+          "ask": "Sketch the speed–time graph.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line falling from (0, 30) to (8, 10)**"
+        },
+        {
+          "ask": "Find the slope of the line, with its sign.",
+          "lines": 2,
+          "answer": "**−2.5 m/s².** (10 − 30) ÷ 8 = −2.5."
+        },
+        {
+          "ask": "What does the sign tell you?",
+          "lines": 1,
+          "answer": "**The train is slowing down.** A line that falls has a negative slope."
+        }
+      ]
+    },
+    {
+      "ask": "Explain in your own words why the area under a speed–time graph gives the distance traveled. Use a trip that lasts one second in your explanation.",
+      "lines": 6,
+      "answer": "**Because the height is a speed and the width is a time, and speed × time is distance.** In one second at 10 m/s you cover 10 m. On the graph that second is a rectangle 1 s wide and 10 m/s high, and its area is 10 as well. A longer trip is many thin rectangles side by side, so adding up their areas adds up the distance. The units agree: (m/s) × s = m."
+    },
+    {
+      "ask": "A truck accelerates steadily from rest to 12 m/s in 6 s, then brakes steadily to a stop in 4 s.",
+      "parts": [
+        {
+          "ask": "Sketch the speed–time graph.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line rising from (0, 0) to (6, 12), then a straight line falling to (10, 0)**"
+        },
+        {
+          "ask": "Find the distance traveled in each part.",
+          "lines": 3,
+          "answer": "**36 m and 24 m.** ½ × 6 × 12 = 36 and ½ × 4 × 12 = 24."
+        },
+        {
+          "ask": "Find the total distance.",
+          "lines": 1,
+          "answer": "**60 m.** 36 + 24 = 60."
+        }
+      ]
+    },
+    {
+      "ask": "A car travels at a steady 25 m/s for 8 s, then brakes steadily to a stop in 5 s.",
+      "parts": [
+        {
+          "ask": "Sketch the speed–time graph.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A flat line at 25 m/s for 8 s, then a straight line falling to zero at 13 s**"
+        },
+        {
+          "ask": "Find the distance traveled in each part.",
+          "lines": 3,
+          "answer": "**200 m and 62.5 m.** 8 × 25 = 200 and ½ × 5 × 25 = 62.5."
+        },
+        {
+          "ask": "Find the total distance.",
+          "lines": 1,
+          "answer": "**262.5 m.** 200 + 62.5 = 262.5."
+        }
+      ]
+    },
+    {
+      "ask": "What does each of these speed–time graphs show?",
+      "parts": [
+        {
+          "ask": "a horizontal line above the axis",
+          "lines": 1,
+          "answer": "**A constant speed.** The height of the line is the speed."
+        },
+        {
+          "ask": "a line sloping up",
+          "lines": 1,
+          "answer": "**Speeding up.** The slope is positive, and so is the acceleration."
+        },
+        {
+          "ask": "a line sloping down",
+          "lines": 1,
+          "answer": "**Slowing down.** The slope is negative, and so is the acceleration."
+        },
+        {
+          "ask": "a line that goes up and then comes back down",
+          "lines": 1,
+          "answer": "**Speeding up, then slowing down.** The highest point is the top speed."
+        }
+      ]
+    },
+    {
+      "ask": "A motorcycle accelerates steadily from rest to 15 m/s in 5 s, then travels at a constant 15 m/s for 10 s.",
+      "parts": [
+        {
+          "ask": "Find the distance traveled in the first part.",
+          "lines": 2,
+          "answer": "**37.5 m.** It is a triangle: ½ × 5 × 15 = 37.5."
+        },
+        {
+          "ask": "Find the distance traveled in the second part.",
+          "lines": 2,
+          "answer": "**150 m.** It is a rectangle: 10 × 15 = 150."
+        },
+        {
+          "ask": "Find the total distance.",
+          "lines": 1,
+          "answer": "**187.5 m.** 37.5 + 150 = 187.5."
+        }
+      ]
+    },
+    {
+      "bonus": true,
+      "ask": "The speed–time graph of a car is a straight line from 0 to 30 m/s in 6 s, then a horizontal line at 30 m/s for 4 s.",
+      "parts": [
+        {
+          "ask": "Find the acceleration in the first part.",
+          "lines": 2,
+          "answer": "**5 m/s².** 30 ÷ 6 = 5."
+        },
+        {
+          "ask": "Find the total distance.",
+          "lines": 2,
+          "answer": "**210 m.** ½ × 6 × 30 = 90 and 4 × 30 = 120, and 90 + 120 = 210."
+        },
+        {
+          "ask": "Sketch the matching distance–time graph. What shape is its first part, and why?",
+          "lines": 2,
+          "graph": true,
+          "answer": "**A curve that gets steeper for 6 s, up to 90 m, then a straight line up to 210 m at 10 s.** The slope of a distance–time graph is the speed, so while the speed is rising the line keeps getting steeper."
+        }
+      ]
+    }
+  ]
+}

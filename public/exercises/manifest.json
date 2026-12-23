@@ -1,0 +1,28 @@
+{
+ "generatedFrom": "src/data/exercises/*.json + the lesson titles",
+ "sheets": [
+  "episode-001-what-is-physics-and-why-should-you-care.pdf",
+  "episode-002-how-scientists-think-observations-questions-and-experiments.pdf",
+  "episode-003-physical-quantities-the-things-physics-measures.pdf",
+  "episode-004-si-units-and-unit-conversions.pdf",
+  "episode-005-measuring-instruments-precision-and-mistakes.pdf",
+  "episode-006-scientific-notation-writing-very-big-and-very-small-numbers.pdf",
+  "episode-007-reading-tables-graphs-and-mathematical-relationships.pdf",
+  "episode-008-how-to-solve-a-physics-problem-a-system-you-can-repeat.pdf",
+  "episode-009-position-distance-and-displacement.pdf",
+  "episode-010-speed-and-average-speed.pdf",
+  "episode-011-uniform-motion-when-speed-stays-the-same.pdf",
+  "episode-012-acceleration-a-change-in-velocity.pdf",
+  "episode-014-distance-time-graphs.pdf",
+  "episode-015-speed-time-graphs.pdf",
+  "episode-016-motion-in-real-life-cars-bikes-running-and-road-safety.pdf",
+  "episode-017-what-is-a-force.pdf",
+  "episode-018-contact-and-non-contact-forces.pdf",
+  "episode-020-mass-and-weight-what-they-mean-and-why-they-differ.pdf",
+  "episode-021-gravity-and-gravitational-attraction.pdf",
+  "episode-022-friction.pdf",
+  "episode-023-air-resistance-drag.pdf",
+  "episode-024-the-normal-force-tension-and-buoyancy.pdf"
+ ],
+ "inputHash": "5c6e3a77453229c14462512d40a32b48"
+}

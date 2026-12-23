@@ -1,0 +1,230 @@
+{
+  "topic": "physics-1-A-007-reading-tables-graphs-and-mathematical-relationships",
+  "objectives": [
+    "Read a table of data, including its headings and units.",
+    "Plot a set of points on a labeled graph with sensible scales.",
+    "Recognize direct proportion and inverse proportion in a table and on a graph.",
+    "Find a slope, and say what it means.",
+    "Explain why the slope of a curve changes from place to place."
+  ],
+  "note": "Show your work for questions 1, 3, 4, 5 and 6. The slope is the rise divided by the run.",
+  "questions": [
+    {
+      "ask": "The table shows how far someone has jogged at a steady pace.",
+      "table": [
+        [
+          "time (s)",
+          "0",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        [
+          "distance (m)",
+          "0",
+          "6",
+          "12",
+          "18",
+          "24",
+          "30"
+        ]
+      ],
+      "parts": [
+        {
+          "ask": "If you plot this, which quantity goes on the horizontal axis?",
+          "lines": 1,
+          "answer": "**Time.** It is the quantity that runs on by itself while you measure the other one."
+        },
+        {
+          "ask": "What are the units of each axis?",
+          "lines": 1,
+          "answer": "**Seconds** on the horizontal axis and **meters** on the vertical one."
+        },
+        {
+          "ask": "Find the slope of the line. Show the rise and the run you used.",
+          "lines": 3,
+          "answer": "**3 m/s.** Pick two points on the line that are well apart, such as (0, 0) and (10, 30). The rise is 30 m, the run is 10 s, and 30 ÷ 10 = 3. The axes are distance and time, so this slope is a speed."
+        }
+      ]
+    },
+    {
+      "ask": "Explain each of these in one sentence.",
+      "parts": [
+        {
+          "ask": "what “directly proportional” means",
+          "lines": 2,
+          "answer": "One quantity divided by the other always gives the same number (y ÷ x is constant)."
+        },
+        {
+          "ask": "what “inversely proportional” means",
+          "lines": 2,
+          "answer": "One quantity multiplied by the other always gives the same number (x × y is constant)."
+        },
+        {
+          "ask": "how to tell the two apart in a table of measurements",
+          "lines": 3,
+          "answer": "Double one quantity and look at the other: if it doubles, that is direct proportion, and if it halves, that is inverse proportion."
+        }
+      ]
+    },
+    {
+      "ask": "For each pair of quantities, say whether they are directly proportional, inversely proportional or neither, and why.",
+      "parts": [
+        {
+          "ask": "distance traveled and time, at a constant speed",
+          "lines": 2,
+          "answer": "**Directly proportional.** Distance ÷ time is the speed, and the speed is constant."
+        },
+        {
+          "ask": "the time a trip takes and the speed, over a fixed distance",
+          "lines": 2,
+          "answer": "**Inversely proportional.** Time × speed is the distance, and the distance is fixed. Double the speed and the time halves."
+        },
+        {
+          "ask": "the volume of a box and its width, if the height and the depth stay the same",
+          "lines": 2,
+          "answer": "**Directly proportional.** Volume = width × height × depth, so twice the width gives twice the volume."
+        },
+        {
+          "ask": "a person's height and their age",
+          "lines": 2,
+          "answer": "**Neither.** A 40-year-old is not twice as tall as a 20-year-old, and not half as tall either."
+        }
+      ]
+    },
+    {
+      "ask": "A graph has distance in meters on the vertical axis and time in seconds on the horizontal axis. The best-fit line goes through (0, 0) and (8, 20).",
+      "parts": [
+        {
+          "ask": "Find the slope, with its unit.",
+          "lines": 2,
+          "answer": "**2.5 m/s.** The rise is 20 m, the run is 8 s, and 20 ÷ 8 = 2.5."
+        },
+        {
+          "ask": "Say in words what the slope represents.",
+          "lines": 2,
+          "answer": "**The speed:** the distance covered in each second."
+        },
+        {
+          "ask": "What would the slope be if the distance were plotted in centimeters instead?",
+          "lines": 2,
+          "answer": "**250 cm/s.** 20 m is 2,000 cm, and 2,000 ÷ 8 = 250. It is the same speed, written in a different unit."
+        }
+      ]
+    },
+    {
+      "ask": "A runner covers 10 m in 2 s, 20 m in 4 s and 30 m in 6 s.",
+      "parts": [
+        {
+          "ask": "Show that distance and time are directly proportional, by working out distance ÷ time for each point.",
+          "lines": 3,
+          "answer": "**10 ÷ 2 = 5, 20 ÷ 4 = 5 and 30 ÷ 6 = 5.** The ratio is the same every time, which is what direct proportion means."
+        },
+        {
+          "ask": "Find the speed.",
+          "lines": 1,
+          "answer": "**5 m/s.** It is the same number as the ratio, because the line goes through the origin."
+        },
+        {
+          "ask": "Convert the speed to km/h.",
+          "lines": 2,
+          "answer": "**18 km/h.** 5 × 3.6 = 18."
+        }
+      ]
+    },
+    {
+      "ask": "A car covers a fixed distance of 100 km. The table shows the time it takes at different speeds.",
+      "table": [
+        [
+          "speed (km/h)",
+          "20",
+          "25",
+          "50",
+          "100"
+        ],
+        [
+          "time (h)",
+          "5",
+          "4",
+          "2",
+          "1"
+        ]
+      ],
+      "parts": [
+        {
+          "ask": "Show that speed and time are inversely proportional.",
+          "lines": 2,
+          "answer": "**Speed × time is always 100:** 20 × 5, 25 × 4, 50 × 2 and 100 × 1. A constant product means inverse proportion."
+        },
+        {
+          "ask": "Sketch a graph of time against speed. What shape is it?",
+          "lines": 1,
+          "graph": true,
+          "answer": "**A curve that falls steeply at first and then flattens out.** This shape is called a hyperbola."
+        },
+        {
+          "ask": "What does speed × time stand for here?",
+          "lines": 1,
+          "answer": "**The distance, 100 km.** (km/h) × h = km."
+        }
+      ]
+    },
+    {
+      "ask": "Two people plot the same walk. One plots the distance in centimeters and gets a slope of 150 cm/s. The other plots it in meters and gets a slope of 1.5 m/s.",
+      "parts": [
+        {
+          "ask": "Why do they get different numbers for the same walk?",
+          "lines": 3,
+          "answer": "**Because the number depends on the units on the axes.** 1.5 m is 150 cm, so 1.5 m/s and 150 cm/s are the same speed."
+        },
+        {
+          "ask": "A third person draws a curved graph, takes its very first and very last points, and works out “the slope” from them. What is wrong with that?",
+          "lines": 4,
+          "answer": "**A curve does not have one slope.** Its steepness changes from place to place, so the first and last points give only an average over the whole curve, and not the slope at any one moment."
+        }
+      ]
+    },
+    {
+      "bonus": true,
+      "ask": "This table is for a different walk.",
+      "table": [
+        [
+          "time (s)",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "distance (m)",
+          "0",
+          "2.5",
+          "4.9",
+          "7.6",
+          "10.0"
+        ]
+      ],
+      "parts": [
+        {
+          "ask": "Plot the points and draw a best-fit line.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line from (0, 0) to about (4, 10).** The points lie close to it, some slightly above and some slightly below. Do not zigzag from point to point: the small wobbles are measurement error."
+        },
+        {
+          "ask": "Estimate the speed from the slope of your line.",
+          "lines": 2,
+          "answer": "**About 2.5 m/s.** 10 ÷ 4 = 2.5."
+        },
+        {
+          "ask": "Use your line to predict the distance at 6 s.",
+          "lines": 2,
+          "answer": "**About 15 m.** Carry the line on to 6 s: 2.5 × 6 = 15. This assumes that the person keeps going at the same speed."
+        }
+      ]
+    }
+  ]
+}

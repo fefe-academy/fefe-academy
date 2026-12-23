@@ -1,0 +1,144 @@
+{
+  "topic": "physics-1-B-009-position-distance-and-displacement",
+  "objectives": [
+    "Say what position, distance and displacement mean.",
+    "Explain why distance and displacement can be different for the same trip.",
+    "Follow a path on a grid, and find its length and its displacement.",
+    "Find the size of a displacement from its two parts."
+  ],
+  "note": "Distance is the whole path, added up. Displacement is the straight line from start to finish, with a direction.",
+  "questions": [
+    {
+      "ask": "You walk three steps forward, two steps back and one step forward. Each step is one meter long.",
+      "parts": [
+        {
+          "ask": "What distance have you traveled?",
+          "lines": 2,
+          "answer": "**6 m.** 3 + 2 + 1 = 6."
+        },
+        {
+          "ask": "What is your displacement, and in which direction?",
+          "lines": 2,
+          "answer": "**2 m forward.** 3 − 2 + 1 = 2."
+        }
+      ]
+    },
+    {
+      "ask": "Each square of the grid is 1 m wide. Start at a corner of any square. Go 3 squares right, 2 squares up, 1 square right and 2 squares down.",
+      "parts": [
+        {
+          "ask": "Draw the path on the grid.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**The path goes up and over, and ends level with the start.**"
+        },
+        {
+          "ask": "What distance did you travel?",
+          "lines": 1,
+          "answer": "**8 m.** 3 + 2 + 1 + 2 = 8."
+        },
+        {
+          "ask": "What is the displacement, and in which direction?",
+          "lines": 2,
+          "answer": "**4 m to the right.** You went 3 + 1 = 4 squares to the right, and the 2 squares up were undone by the 2 squares down."
+        }
+      ]
+    },
+    {
+      "ask": "You run one full lap of a 400 m track.",
+      "parts": [
+        {
+          "ask": "What distance have you traveled?",
+          "lines": 1,
+          "answer": "**400 m**"
+        },
+        {
+          "ask": "What is your displacement? Explain your answer.",
+          "lines": 3,
+          "answer": "**Zero.** You finish exactly where you started, so the straight line from start to finish has no length."
+        }
+      ]
+    },
+    {
+      "ask": "You walk 5 m in the positive direction, then 3 m in the negative direction.",
+      "parts": [
+        {
+          "ask": "What distance have you traveled?",
+          "lines": 1,
+          "answer": "**8 m.** 5 + 3 = 8."
+        },
+        {
+          "ask": "What is your displacement?",
+          "lines": 2,
+          "answer": "**2 m in the positive direction.** 5 − 3 = 2."
+        }
+      ]
+    },
+    {
+      "ask": "A cyclist rides 2 km east, then 3 km north, then 4 km east.",
+      "parts": [
+        {
+          "ask": "What is the total distance traveled?",
+          "lines": 1,
+          "answer": "**9 km.** 2 + 3 + 4 = 9."
+        },
+        {
+          "ask": "How far east of the start does the cyclist finish, and how far north?",
+          "lines": 2,
+          "answer": "**6 km east and 3 km north.** The two rides to the east add up: 2 + 4 = 6."
+        },
+        {
+          "ask": "How big is the displacement, in a straight line? (Hint: use Pythagoras.)",
+          "lines": 3,
+          "answer": "**About 6.7 km, roughly 27 degrees north of east.** √(6² + 3²) = √45 ≈ 6.7. It is shorter than the 9 km of the ride, as a straight line has to be."
+        }
+      ]
+    },
+    {
+      "ask": "Explain in your own words why a displacement needs a direction and a distance does not.",
+      "lines": 5,
+      "answer": "**A displacement says where you ended up.** “2 m” could be 2 m in any direction, so it is not complete until you say which way. A distance only says how much ground you covered, and that is the same whichever way you went. Displacement is a vector and distance is a scalar."
+    },
+    {
+      "ask": "Your phone says you walked 750 m to get to the library. In a straight line, the library is 250 m north of your house.",
+      "parts": [
+        {
+          "ask": "Is the phone's number a distance or a displacement?",
+          "lines": 1,
+          "answer": "**A distance.** The phone adds up all the ground you covered."
+        },
+        {
+          "ask": "What is your displacement when you arrive?",
+          "lines": 1,
+          "answer": "**250 m north.** Without the direction the answer is not complete."
+        },
+        {
+          "ask": "What would you draw on a map to show the displacement?",
+          "lines": 2,
+          "answer": "**One straight arrow** from your house to the library."
+        }
+      ]
+    },
+    {
+      "bonus": true,
+      "ask": "A soccer player runs 30 m east, 20 m north, 30 m west and then 20 m south.",
+      "parts": [
+        {
+          "ask": "What is the total distance traveled?",
+          "lines": 1,
+          "answer": "**100 m.** 30 + 20 + 30 + 20 = 100."
+        },
+        {
+          "ask": "What is the displacement?",
+          "lines": 1,
+          "answer": "**Zero.** The player is back at the starting point."
+        },
+        {
+          "ask": "How can one of these numbers be zero when the other is not?",
+          "lines": 3,
+          "answer": "**The displacement compares only the start and the finish.** The 30 m west undoes the 30 m east, and the 20 m south undoes the 20 m north. The distance counts every meter, whichever way it was run."
+        }
+      ]
+    }
+  ]
+}

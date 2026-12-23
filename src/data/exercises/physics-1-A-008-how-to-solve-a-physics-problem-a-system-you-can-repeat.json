@@ -1,0 +1,118 @@
+{
+  "topic": "physics-1-A-008-how-to-solve-a-physics-problem-a-system-you-can-repeat",
+  "objectives": [
+    "Use the same five steps on any physics problem.",
+    "Pick out what is being asked for and what is given.",
+    "Choose the right formula, rearrange it if you need to, and substitute carefully.",
+    "Check that an answer has the right unit and a sensible size."
+  ],
+  "note": "The five steps: (1) find the question, (2) list the givens, (3) choose the formula, (4) substitute carefully, (5) check the unit and the size.",
+  "questions": [
+    {
+      "ask": "A car travels 120 km in 2 hours.",
+      "parts": [
+        {
+          "ask": "Find its average speed in km/h.",
+          "lines": 2,
+          "answer": "**60 km/h.** 120 ÷ 2 = 60."
+        },
+        {
+          "ask": "Find its average speed in m/s. Show the five steps, and say which conversions you used.",
+          "lines": 7,
+          "answer": "**16.7 m/s.** (1) The average speed in m/s. (2) 120 km and 2 h. The answer has to be in m/s, so convert: 120 km = 120,000 m and 2 h = 7,200 s. (3) v = d/t. (4) v = 120,000 ÷ 7,200 ≈ 16.7. (5) The unit is m/s, as asked, and 16.7 × 3.6 is about 60 km/h, a normal road speed."
+        }
+      ]
+    },
+    {
+      "ask": "A cyclist rides 12 km in 40 minutes. Find the average speed in km/h. Show all five steps.",
+      "lines": 7,
+      "answer": "**18 km/h.** (1) The average speed in km/h. (2) 12 km and 40 min, and 40 min = 2/3 h. (3) v = d/t. (4) v = 12 ÷ (2/3) = 18. (5) The unit is km/h, as asked, and 18 km/h is a normal cycling speed."
+    },
+    {
+      "ask": "A ball travels at a steady 30 m/s for 4 s.",
+      "parts": [
+        {
+          "ask": "Find how far it travels.",
+          "lines": 3,
+          "answer": "**120 m.** d = v × t = 30 × 4 = 120. Unit check: (m/s) × s = m."
+        },
+        {
+          "ask": "Use the units to explain why dividing 30 by 4 would be a mistake.",
+          "lines": 3,
+          "answer": "**It would not give a distance.** (m/s) ÷ s = m/s², which is the unit of acceleration."
+        }
+      ]
+    },
+    {
+      "ask": "You know that the speed is 20 m/s and the time is 5 s, and you need the distance.",
+      "parts": [
+        {
+          "ask": "Write down the speed formula.",
+          "lines": 1,
+          "answer": "**v = d/t**"
+        },
+        {
+          "ask": "Rearrange it to give the distance.",
+          "lines": 2,
+          "answer": "**d = v × t.** Multiply both sides by t."
+        },
+        {
+          "ask": "Find the distance, and show that the units come out as meters.",
+          "lines": 3,
+          "answer": "**100 m.** 20 × 5 = 100, and (m/s) × s = m, because the seconds cancel."
+        }
+      ]
+    },
+    {
+      "ask": "A sprinter runs 100 m in 9.6 s. Find the average speed in m/s and then in km/h. Show all five steps and both checks.",
+      "lines": 8,
+      "answer": "**10.4 m/s, which is 37.5 km/h.** (1) The average speed, in m/s and in km/h. (2) 100 m and 9.6 s. (3) v = d/t. (4) v = 100 ÷ 9.6 ≈ 10.4 m/s. To turn m/s into km/h, multiply by 3.6: 10.417 × 3.6 ≈ 37.5 km/h. (5) The units are the ones asked for. 37.5 km/h is extremely fast, but believable for one of the best sprinters in the world."
+    },
+    {
+      "ask": "Explain why the units of an answer are a useful check. Give an example of a calculation whose units come out wrong, and say what they tell you.",
+      "lines": 6,
+      "answer": "**The units show what the calculation has really worked out.** If they do not match what was asked for, something has gone wrong. For example, dividing a speed by a time gives (m/s) ÷ s = m/s². Somebody who works out 30 ÷ 4 = 7.5 and writes “7.5 m” has not found a distance. The units say it is an acceleration, so the wrong formula was used."
+    },
+    {
+      "ask": "A car travels 90 km in 1 hour 30 minutes.",
+      "parts": [
+        {
+          "ask": "Convert the time to hours.",
+          "lines": 1,
+          "answer": "**1.5 h.** 30 minutes is half an hour."
+        },
+        {
+          "ask": "Find the average speed in km/h.",
+          "lines": 2,
+          "answer": "**60 km/h.** 90 ÷ 1.5 = 60."
+        },
+        {
+          "ask": "Find the average speed in m/s. Show all five steps.",
+          "lines": 6,
+          "answer": "**16.7 m/s.** (1) The average speed in m/s. (2) 90 km = 90,000 m and 1.5 h = 5,400 s. (3) v = d/t. (4) v = 90,000 ÷ 5,400 ≈ 16.7. (5) The unit is m/s, as asked, and 16.7 × 3.6 is about 60 km/h, which matches part (b)."
+        }
+      ]
+    },
+    {
+      "bonus": true,
+      "ask": "A train travels 240 m in 8 s at a steady speed.",
+      "parts": [
+        {
+          "ask": "Find its speed in m/s.",
+          "lines": 2,
+          "answer": "**30 m/s.** 240 ÷ 8 = 30."
+        },
+        {
+          "ask": "How far does it travel in 30 s?",
+          "lines": 2,
+          "answer": "**900 m.** d = v × t = 30 × 30 = 900."
+        },
+        {
+          "ask": "Which formula did you rearrange for part (b), and what did you multiply both sides by?",
+          "lines": 2,
+          "answer": "**v = d/t, multiplied on both sides by t.** On the right-hand side the t cancels, which leaves d on its own."
+        }
+      ]
+    }
+  ]
+}

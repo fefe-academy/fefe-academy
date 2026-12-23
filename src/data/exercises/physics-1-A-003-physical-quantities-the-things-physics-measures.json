@@ -1,0 +1,108 @@
+{
+  "topic": "physics-1-A-003-physical-quantities-the-things-physics-measures",
+  "objectives": [
+    "Explain what a physical quantity is, and why its value needs a number and a unit.",
+    "Name the SI base units for length, mass, time, temperature and electric current.",
+    "Check whether a number is sensible by comparing it with something you know.",
+    "Compare very different sizes using powers of ten."
+  ],
+  "note": "Write the unit with every number, and show your work for questions 4, 5, 6 and 9.",
+  "questions": [
+    {
+      "ask": "A physical quantity is a property of something that can be measured. Give four examples of physical quantities you could measure in your kitchen.",
+      "lines": 4,
+      "answer": "**Any four that a kitchen really offers.** For example: the length of a spoon, the mass of a loaf of bread, the time a pan of water takes to boil, the temperature of the oven, the volume of a glass of milk, the force needed to open a jar, or the electric current the toaster draws."
+    },
+    {
+      "ask": "What is missing from each of these? Write the full answer.",
+      "parts": [
+        {
+          "ask": "The height of the door is 2.",
+          "lines": 1,
+          "answer": "**2 m (meters).** A door is about 2 meters tall."
+        },
+        {
+          "ask": "The mass of the shopping bag is 5.",
+          "lines": 1,
+          "answer": "**5 kg (kilograms).** A full bag of groceries is about 5 kilograms."
+        },
+        {
+          "ask": "The walk took 40.",
+          "lines": 1,
+          "answer": "**40 min (minutes) or 40 s (seconds).** Both are possible, which shows how little the number says without its unit."
+        }
+      ]
+    },
+    {
+      "ask": "Write the SI base unit and its symbol for each quantity.",
+      "parts": [
+        {
+          "ask": "length",
+          "lines": 1,
+          "answer": "**meter (m)**"
+        },
+        {
+          "ask": "mass",
+          "lines": 1,
+          "answer": "**kilogram (kg)**"
+        },
+        {
+          "ask": "time",
+          "lines": 1,
+          "answer": "**second (s)**"
+        },
+        {
+          "ask": "temperature",
+          "lines": 1,
+          "answer": "**kelvin (K)**"
+        },
+        {
+          "ask": "electric current",
+          "lines": 1,
+          "answer": "**ampere (A).** These are five of the seven base units. The other two are the mole (mol), for amount of substance, and the candela (cd), for how bright a light is."
+        }
+      ]
+    },
+    {
+      "ask": "An international soccer field is 105 m long and 68 m wide. What is its area in square meters? Show the multiplication.",
+      "lines": 4,
+      "answer": "**7,140 m².** Area = length × width = 105 m × 68 m. One way to do it in your head is 105 × 70 = 7,350, then take away 105 × 2 = 210, which leaves 7,140. Without the unit, 7,140 would just be a number."
+    },
+    {
+      "ask": "Somebody writes that the area of a soccer field is 4,500,000 m². Is that sensible? Use your answer to question 4 to show how many times too big or too small it is.",
+      "lines": 5,
+      "answer": "**No. It is about 630 times too big.** 4,500,000 ÷ 7,140 ≈ 630. A square with that area would be more than 2 km along each side."
+    },
+    {
+      "ask": "Now picture 4,500,000 m² as a perfect square.",
+      "parts": [
+        {
+          "ask": "How long would each side be? (Hint: try 2,100 m first.)",
+          "lines": 3,
+          "answer": "**About 2,121 m.** 2,100 × 2,100 = 4,410,000, which is a little too small. 2,121 × 2,121 ≈ 4,500,000."
+        },
+        {
+          "ask": "How many soccer fields, each 105 m long, would fit end to end along one side?",
+          "lines": 2,
+          "answer": "**About 20.** 2,121 ÷ 105 ≈ 20.2."
+        }
+      ]
+    },
+    {
+      "ask": "Put these five in order from lightest to heaviest, and write each mass in kilograms: a blue whale (up to 200,000 kg), a paperclip (about half a gram), an oil tanker with its cargo (about 100,000,000 kg), a cat (about 4 kg), a car (about 1,000 kg).",
+      "lines": 6,
+      "answer": "**Paperclip (0.0005 kg), cat (4 kg), car (1,000 kg), blue whale (200,000 kg), oil tanker (100,000,000 kg).** In powers of ten the five masses are 5 × 10⁻⁴, 4 × 10⁰, 1 × 10³, 2 × 10⁵ and 1 × 10⁸ kg."
+    },
+    {
+      "ask": "You want to show all five of those masses on one line, with evenly spaced numbers like the ones on a ruler. Why does that not work?",
+      "lines": 4,
+      "answer": "**The paperclip would be far too small to see.** If the tanker filled a line 20 cm long, the paperclip would get 5 × 10⁻¹² of it, which is about a hundredth of the width of an atom. A scale in powers of ten gives every factor of ten the same amount of space, so all five can be read."
+    },
+    {
+      "bonus": true,
+      "ask": "A paperclip has a mass of about 0.5 g, and a blue whale up to 200,000 kg. How many times heavier is the whale? Write the answer in words as well.",
+      "lines": 6,
+      "answer": "**About 400,000,000 times, or four hundred million.** Paperclip: 0.5 g = 0.0005 kg = 5 × 10⁻⁴ kg. Whale: 200,000 kg = 2 × 10⁵ kg. (2 × 10⁵) ÷ (5 × 10⁻⁴) = 0.4 × 10⁹ = 4 × 10⁸. The two masses are between eight and nine orders of magnitude apart."
+    }
+  ]
+}

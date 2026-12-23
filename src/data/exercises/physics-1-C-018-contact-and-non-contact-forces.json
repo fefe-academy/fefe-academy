@@ -1,0 +1,173 @@
+{
+  "topic": "physics-1-C-018-contact-and-non-contact-forces",
+  "objectives": [
+    "Sort forces into contact and non-contact, and give a reason for each.",
+    "Describe three contact forces: friction, tension and the normal force.",
+    "Describe three non-contact forces: gravity, magnetism and the electrostatic force.",
+    "Explain how a magnet can pull something without touching it."
+  ],
+  "note": "The test is always the same: does something have to touch for this force to work?",
+  "questions": [
+    {
+      "ask": "What one question decides whether a force is a contact force or a non-contact force?",
+      "lines": 3,
+      "answer": "**Does something have to touch for this force to work?** If yes, it is a contact force, like a push from a surface, a pull from a rope, or a push from water or air. If no, it is a non-contact force: gravity, magnetism or static electricity."
+    },
+    {
+      "ask": "Is each of these a contact or a non-contact force? Give a one-line reason.",
+      "parts": [
+        {
+          "ask": "friction",
+          "lines": 1,
+          "answer": "**Contact.** Two surfaces have to be pressed together."
+        },
+        {
+          "ask": "gravity",
+          "lines": 1,
+          "answer": "**Non-contact.** The Earth pulls on the Moon across empty space."
+        },
+        {
+          "ask": "the tension in a rope",
+          "lines": 1,
+          "answer": "**Contact.** The rope has to be attached to whatever it pulls."
+        },
+        {
+          "ask": "magnetism",
+          "lines": 1,
+          "answer": "**Non-contact.** A magnet pulls on a paperclip before the two touch."
+        },
+        {
+          "ask": "the normal force from the floor",
+          "lines": 1,
+          "answer": "**Contact.** The floor has to be under your feet."
+        },
+        {
+          "ask": "static electricity",
+          "lines": 1,
+          "answer": "**Non-contact.** A charged ruler makes small pieces of paper jump up before it reaches them."
+        }
+      ]
+    },
+    {
+      "ask": "These questions are about friction.",
+      "parts": [
+        {
+          "ask": "What does friction do?",
+          "lines": 2,
+          "answer": "**It opposes the sliding of two surfaces that are in contact.**"
+        },
+        {
+          "ask": "In which direction does it act?",
+          "lines": 2,
+          "answer": "**Opposite to the sliding,** which is why it slows sliding things down."
+        },
+        {
+          "ask": "Where on the object does it act?",
+          "lines": 1,
+          "answer": "**At the surface,** where the two things touch."
+        }
+      ]
+    },
+    {
+      "ask": "These questions are about tension.",
+      "parts": [
+        {
+          "ask": "What is tension?",
+          "lines": 2,
+          "answer": "**A pulling force passed along a rope, a cable or a spring.** A pull at one end is felt at the other, which is how a crane lifts a load."
+        },
+        {
+          "ask": "Name three things that can have tension in them.",
+          "lines": 1,
+          "answer": "Any three of these: **a rope, a cable, a chain, a string, a rubber band, a stretched spring.**"
+        },
+        {
+          "ask": "Why can a rope not push?",
+          "lines": 2,
+          "answer": "**Because it bends.** Push on a rope and it goes slack instead of pushing back."
+        }
+      ]
+    },
+    {
+      "ask": "These questions are about the normal force.",
+      "parts": [
+        {
+          "ask": "What is it?",
+          "lines": 2,
+          "answer": "**The push from a surface that stops an object moving through it.**"
+        },
+        {
+          "ask": "In which direction does it act?",
+          "lines": 1,
+          "answer": "**Straight out from the surface, at right angles to it.** “Normal” is another word for perpendicular."
+        },
+        {
+          "ask": "Your feet push down on the floor with a force of 700 N. How hard does the floor push back, and in which direction?",
+          "lines": 2,
+          "answer": "**700 N, straight up.** The two pushes are equal in size and opposite in direction, and they act on different things: one on the floor, the other on you."
+        }
+      ]
+    },
+    {
+      "ask": "A magnet sits on a table. You slide a steel paperclip toward it until the clip jumps across the gap and sticks.",
+      "parts": [
+        {
+          "ask": "Is the magnetic force a contact or a non-contact force?",
+          "lines": 2,
+          "answer": "**Non-contact.** It pulls on the clip while there is still a gap between them."
+        },
+        {
+          "ask": "Why does the clip start to move by itself when it gets close?",
+          "lines": 2,
+          "answer": "**The magnet's field pulls on the iron in the steel.** Close to the magnet the pull is strong enough to beat the friction that was holding the clip in place."
+        },
+        {
+          "ask": "Why does it jump instead of creeping?",
+          "lines": 2,
+          "answer": "**The field gets stronger as the gap gets smaller.** The closer the clip comes, the harder it is pulled, so it speeds up all the way."
+        }
+      ]
+    },
+    {
+      "ask": "These questions are about static electricity.",
+      "parts": [
+        {
+          "ask": "How can you make a plastic ruler pick up small pieces of paper?",
+          "lines": 2,
+          "answer": "**Rub the ruler on your hair or on a piece of wool, then hold it just above the paper.** Rubbing moves electric charge from one surface to the other, and the charged ruler attracts the paper across the gap."
+        },
+        {
+          "ask": "What happens between two charges with the same sign? And between two with opposite signs?",
+          "lines": 2,
+          "answer": "**Charges with the same sign push each other apart. Charges with opposite signs pull each other together.**"
+        }
+      ]
+    },
+    {
+      "ask": "Explain why you can feel something pushing on your hand, but you cannot feel gravity pulling on your hand.",
+      "lines": 5,
+      "answer": "**Your skin feels things that press on it.** A push is a contact force: something touches the skin and squashes it a little. Gravity pulls on every part of your hand at once, across a gap, and nothing presses on the skin. What you feel when you stand up is the floor pushing on your feet, and not gravity itself."
+    },
+    {
+      "bonus": true,
+      "ask": "A skateboard rolls along a flat road.",
+      "parts": [
+        {
+          "ask": "Name three contact forces that act on it.",
+          "lines": 2,
+          "answer": "**The normal force from the road, friction and air resistance**"
+        },
+        {
+          "ask": "Name one non-contact force that acts on it.",
+          "lines": 1,
+          "answer": "**Gravity**"
+        },
+        {
+          "ask": "Why does it stop in the end?",
+          "lines": 2,
+          "answer": "**Friction and air resistance act against its motion.** They take away its speed, and nothing is pushing it forward."
+        }
+      ]
+    }
+  ]
+}

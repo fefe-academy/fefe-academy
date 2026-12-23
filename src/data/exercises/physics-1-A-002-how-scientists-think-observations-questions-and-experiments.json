@@ -1,0 +1,47 @@
+{
+  "topic": "physics-1-A-002-how-scientists-think-observations-questions-and-experiments",
+  "objectives": [
+    "Tell an observation (what you can see or measure) from an inference (what you think it means), and explain why mixing them up causes trouble.",
+    "Write a hypothesis as a specific, testable “if … then …” statement, and explain why a statement that could never be wrong is not science.",
+    "Pick out the independent variable, the dependent variable and the control variables in an experiment.",
+    "Say what a control group is for, and what to do when an experiment disagrees with your hypothesis."
+  ],
+  "note": "The rule behind all of these questions is to change one thing at a time and keep everything else the same.",
+  "questions": [
+    {
+      "ask": "A plant's leaves are pale green and its stem is thin. Write one observation and one inference that could be made from this.",
+      "lines": 4,
+      "answer": "**Observation:** “the leaves are pale green” or “the stem is thin”. You can see or measure it directly. **Inference:** “the plant is not getting enough light” or “the plant is short of nutrients”. It is a reasonable explanation, but it goes beyond what you saw, and it still has to be tested."
+    },
+    {
+      "ask": "Someone says: “Plants grow faster in the dark.” What does this statement leave out that a good hypothesis needs? Rewrite it so that it can be tested.",
+      "lines": 7,
+      "answer": "**It does not say which plants, faster than what, or how the growth is measured,** so nobody could say when it had been proved wrong. A better version: “If I grow one set of bean seedlings in the dark and another set in the light, with the same soil, water, pots and temperature, then the ones in the dark will be taller after two weeks.” That tells you what to change, what to keep the same, what to measure and which result would prove it wrong. (Seedlings in the dark often do grow taller at first, living off the food stored in the seed, but they are pale and weak, so it matters whether “grow” means height or weight.)"
+    },
+    {
+      "ask": "You are testing whether a thick rubber band stretches more than a thin one. Name the independent variable, the dependent variable and two control variables.",
+      "lines": 5,
+      "answer": "**Independent variable:** the thickness of the band, which you change on purpose. **Dependent variable:** how far the band stretches, which you measure. **Control variables:** any two of the length of the band before stretching, the pull on it, the material it is made of, the temperature, and the ruler you measure with."
+    },
+    {
+      "ask": "Someone tests whether a plant grows faster with more water. They give one plant plenty of water and leave it by the window, and give the other very little water and leave it in a dark closet. Explain why the result would prove nothing.",
+      "lines": 6,
+      "answer": "**Two things were changed at once: the water and the light.** If the plant by the window grows better, you cannot tell whether the water or the light did it, and a plant kept in the dark would do badly however much water it got. The pots, the soil and the temperature may have been different too. A fair test changes only the water and keeps everything else the same. It is also better to grow several plants of each kind, because any two plants differ a little by chance."
+    },
+    {
+      "ask": "What is a control group for? Give one specific example of something a control group protects you against.",
+      "lines": 5,
+      "answer": "**It shows you what happens without the thing you are testing.** A control group gets exactly the same treatment as the test group except for that one thing. Suppose the week turns cold and every plant slows down. The control group slows down as well, so you do not blame the cold on whatever you were testing. Any difference that is left between the two groups points to the one thing you changed."
+    },
+    {
+      "ask": "Your experiment gives a result that contradicts your hypothesis. Describe, step by step, what a scientist does next.",
+      "lines": 8,
+      "answer": "**1. Report the result.** A result that goes against the hypothesis is information, not a failure.\n**2. Check the method.** Did anything else change? Were the measurements reliable?\n**3. Question the hypothesis.** It may be wrong, or it may hold only in some conditions.\n**4. Change one thing and test again.**\n**5. Have someone else repeat it,** to tell a real effect from a chance one."
+    },
+    {
+      "ask": "A friend says: “Science just tells you the answer.” Explain why this is not how science works, using the idea of reproducibility.",
+      "lines": 6,
+      "answer": "**Science makes claims that can be tested, and keeps the ones that survive.** A claim is accepted only after other people have repeated the work and found the same thing, ideally in a different laboratory with different equipment. If nobody can repeat the result, something special was going on the first time, and the job is to find out what. That is why one striking experiment is not enough."
+    }
+  ]
+}

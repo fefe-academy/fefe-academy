@@ -1,0 +1,118 @@
+{
+  "topic": "physics-1-C-024-the-normal-force-tension-and-buoyancy",
+  "objectives": [
+    "Describe the normal force, and say that it acts at right angles to the surface.",
+    "Describe tension as a pull passed along a rope, a cable or a spring.",
+    "Explain buoyancy using the idea of displaced fluid.",
+    "Predict whether an object sinks, floats or hangs still in a fluid, and say why."
+  ],
+  "note": "The normal force points straight out from the surface. Tension is a pull along a rope, and a rope never pushes. The buoyant force, also called upthrust, is the push up from a fluid, and it equals the weight of the fluid pushed aside.",
+  "questions": [
+    {
+      "ask": "What is the normal force, and which rule decides its direction?",
+      "lines": 4,
+      "answer": "**It is the push of a surface on an object that touches it, and it always acts at right angles to the surface.** “Normal” is another word for perpendicular."
+    },
+    {
+      "ask": "A book lies on a table.",
+      "parts": [
+        {
+          "ask": "Which two forces act on the book?",
+          "lines": 2,
+          "answer": "**Its weight,** pulling it down, **and the normal force** from the table, pushing it up."
+        },
+        {
+          "ask": "Why does the table push up on the book?",
+          "lines": 2,
+          "answer": "**Because the book presses down on it.** The tabletop bends very slightly, like a stiff spring, and pushes back."
+        },
+        {
+          "ask": "What would happen to that push if the book were twice as heavy?",
+          "lines": 2,
+          "answer": "**It would double.** The normal force takes whatever value it needs to hold the book up, and on a flat table that is the weight of the book."
+        }
+      ]
+    },
+    {
+      "ask": "A ladder leans against a wall on a slippery floor. Use the direction of the push from the floor, and of the push from the wall, to explain why its foot can slide away.",
+      "lines": 6,
+      "answer": "**The floor can only push straight up, and the wall can only push straight out.** Nothing holds back the sideways push from the wall except friction between the foot of the ladder and the floor. On a slippery floor there is very little friction, so the foot slides away from the wall."
+    },
+    {
+      "ask": "What is tension, and in which direction does it act?",
+      "lines": 4,
+      "answer": "**A pulling force passed along a rope, a cable, a chain or a spring. It acts along the rope,** and pulls inward at both ends. That is how a single cable can lift a load."
+    },
+    {
+      "ask": "Explain why a rope can pull but cannot push.",
+      "lines": 4,
+      "answer": "**Because a rope bends.** Pull on it and it goes tight and passes the pull along. Push on it and it goes slack, so it has nothing to push back with."
+    },
+    {
+      "ask": "You stretch a spring and hold it.",
+      "parts": [
+        {
+          "ask": "In which direction does the spring pull on your hand?",
+          "lines": 2,
+          "answer": "**Back toward its natural length,** against the stretch."
+        },
+        {
+          "ask": "What happens to the size of the pull if you stretch it further?",
+          "lines": 2,
+          "answer": "**It gets bigger.** For most springs the pull is proportional to the stretch: twice the stretch, twice the pull."
+        }
+      ]
+    },
+    {
+      "ask": "What is buoyancy, and what causes it?",
+      "lines": 5,
+      "answer": "**It is the upward push of a fluid on an object in it.** Pressure in a fluid increases with depth, so the fluid pushes harder on the bottom of the object than on the top. The push equals the weight of the fluid that the object has moved out of the way."
+    },
+    {
+      "ask": "A steel bolt and a wooden block are dropped into water.",
+      "parts": [
+        {
+          "ask": "What happens to each one?",
+          "lines": 1,
+          "answer": "**The bolt sinks and the block floats.**"
+        },
+        {
+          "ask": "Explain the difference by comparing the buoyant force with the weight.",
+          "lines": 5,
+          "answer": "**Steel is denser than water,** so the bolt weighs more than the water it pushes aside. Its weight is bigger than the buoyant force, and it sinks. **Wood is less dense than water,** so the block only has to push aside part of its own volume before the buoyant force equals its weight, and then it floats."
+        },
+        {
+          "ask": "The block is pushed right under the surface and let go. What happens, and why?",
+          "lines": 3,
+          "answer": "**It shoots back up to the surface.** Under water it pushes aside more water than when it floats, so the buoyant force is bigger than its weight."
+        }
+      ]
+    },
+    {
+      "ask": "A large steel ship floats, even though steel is denser than water. Explain how this is possible.",
+      "lines": 5,
+      "answer": "**Because the ship is hollow.** Most of the space inside it is air, so its average density is lower than that of water. The hull pushes aside a huge volume of water, and the ship settles at the depth where that water weighs as much as the whole ship."
+    },
+    {
+      "bonus": true,
+      "ask": "A submarine hangs motionless under water.",
+      "parts": [
+        {
+          "ask": "What can you say about the buoyant force and the weight?",
+          "lines": 2,
+          "answer": "**They are equal.** Nothing else is holding the submarine up or down, so the two have to cancel."
+        },
+        {
+          "ask": "It lets water into its tanks. What happens, and why?",
+          "lines": 2,
+          "answer": "**It sinks.** Its volume has not changed, so the buoyant force is the same, but the extra water makes it heavier."
+        },
+        {
+          "ask": "It then blows out more water than it took in. What happens now?",
+          "lines": 2,
+          "answer": "**It rises.** It is now lighter than it was at the start, so the buoyant force is bigger than the weight."
+        }
+      ]
+    }
+  ]
+}

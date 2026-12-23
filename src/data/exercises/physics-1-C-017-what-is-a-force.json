@@ -1,0 +1,143 @@
+{
+  "topic": "physics-1-C-017-what-is-a-force",
+  "objectives": [
+    "Define a force as a push or a pull, measured in newtons.",
+    "Recognize that a force acts on one object and comes from another.",
+    "Tell contact forces from non-contact forces.",
+    "Name the three things a force can change: speed, direction and shape."
+  ],
+  "note": "A force is a push or a pull. Every force has a source and acts on a target.",
+  "questions": [
+    {
+      "ask": "In your own words, what is a force? Write down its unit as well.",
+      "lines": 4,
+      "answer": "**A push or a pull that can change how something moves or change its shape. The unit is the newton (N).** The careful version: a force is an action that can cause an object to change its velocity, which means its speed or its direction, or to change its shape."
+    },
+    {
+      "ask": "Name the three things a force can do to an object, and give an example of each.",
+      "lines": 5,
+      "answer": "**Change its speed:** push a shopping cart and it goes faster. **Change its direction:** the grip of the road turns a car around a bend, even at a steady speed. **Change its shape:** squeeze a sponge and it flattens."
+    },
+    {
+      "ask": "What is changing in each of these: the speed, the direction, the shape or nothing?",
+      "parts": [
+        {
+          "ask": "a ball rolling at a constant speed in a straight line",
+          "lines": 1,
+          "answer": "**Nothing.** The forces on the ball cancel, so its speed, its direction and its shape all stay the same."
+        },
+        {
+          "ask": "a cyclist turning a corner at a constant speed",
+          "lines": 1,
+          "answer": "**The direction**"
+        },
+        {
+          "ask": "a stretched rubber band going back to its normal length",
+          "lines": 1,
+          "answer": "**The shape**"
+        },
+        {
+          "ask": "a book sliding across a table and slowing down",
+          "lines": 1,
+          "answer": "**The speed**"
+        }
+      ]
+    },
+    {
+      "ask": "Sort these into contact forces and non-contact forces, and give the reason for each group: friction, gravity, the tension in a rope, magnetism, the push up from the floor, static electricity from a charged ruler.",
+      "lines": 5,
+      "answer": "**Contact:** friction, the tension in a rope and the push up from the floor. Each of them needs two things to be touching. **Non-contact:** gravity, magnetism and static electricity. Each of them acts across a gap."
+    },
+    {
+      "ask": "In each of these, what is doing the pushing or pulling?",
+      "parts": [
+        {
+          "ask": "a book falling off a shelf",
+          "lines": 1,
+          "answer": "**The Earth,** through gravity."
+        },
+        {
+          "ask": "a bicycle slowing down when you squeeze the brakes",
+          "lines": 2,
+          "answer": "**The brake pads,** which rub against the wheel, **and the road,** which pushes back on the tire. Both forces are friction."
+        },
+        {
+          "ask": "a soccer ball being kicked",
+          "lines": 1,
+          "answer": "**The foot** that kicks it."
+        },
+        {
+          "ask": "a paperclip lifting toward a magnet",
+          "lines": 1,
+          "answer": "**The magnet,** across the gap."
+        }
+      ]
+    },
+    {
+      "ask": "A soccer ball is kicked off-center, so it spins and its path curves.",
+      "parts": [
+        {
+          "ask": "What pushes the ball during the kick, and is it a contact or a non-contact force?",
+          "lines": 2,
+          "answer": "**The foot.** It is a contact force, because the foot has to touch the ball."
+        },
+        {
+          "ask": "What does the kick change about the ball? List everything.",
+          "lines": 3,
+          "answer": "**Its speed,** because it flies off fast. **Its direction,** if it was already moving. **Its shape,** because it flattens for an instant and springs back. An off-center kick also makes it spin."
+        },
+        {
+          "ask": "While the ball curves through the air, the foot is no longer touching it. What is pushing it sideways?",
+          "lines": 2,
+          "answer": "**The air.** The spinning ball pushes air to one side, and the air pushes back on the ball. That is a contact force too, because the air touches the ball."
+        }
+      ]
+    },
+    {
+      "ask": "A book is resting on a desk.",
+      "parts": [
+        {
+          "ask": "What forces act on it?",
+          "lines": 2,
+          "answer": "**Gravity** pulls it down, and **the desk** pushes it up."
+        },
+        {
+          "ask": "Why is it not accelerating?",
+          "lines": 2,
+          "answer": "**The two forces cancel.** They are equal in size and opposite in direction."
+        },
+        {
+          "ask": "What is the net force on it?",
+          "lines": 1,
+          "answer": "**Zero.** With no net force the velocity does not change, so a book at rest stays at rest."
+        }
+      ]
+    },
+    {
+      "ask": "One newton is the force that gives a mass of one kilogram an acceleration of one meter per second squared. What does that tell you about force, and why is the unit called the newton?",
+      "lines": 5,
+      "answer": "**A force is measured by what it does to a mass.** 1 N makes a 1 kg mass gain 1 m/s every second. This is Newton's second law, F = ma, with m = 1 kg and a = 1 m/s². The unit is named after Isaac Newton, who worked out the laws of motion."
+    },
+    {
+      "bonus": true,
+      "ask": "A skateboarder pushes backward on the ground with one foot and rolls forward.",
+      "parts": [
+        {
+          "ask": "What pushes the skateboarder forward?",
+          "lines": 1,
+          "answer": "**The ground,** which pushes forward on the skateboarder's foot."
+        },
+        {
+          "ask": "What pushes the ground backward?",
+          "lines": 1,
+          "answer": "**The skateboarder's foot**"
+        },
+        {
+          "ask": "What is a pair of forces like this called?",
+          "lines": 2,
+          "answer": "**An action–reaction pair,** from Newton's third law. The two forces are equal in size and opposite in direction. They act on different objects, so they do not cancel."
+        }
+      ]
+    }
+  ]
+}

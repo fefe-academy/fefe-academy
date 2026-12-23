@@ -1,0 +1,178 @@
+{
+  "topic": "physics-1-A-006-scientific-notation-writing-very-big-and-very-small-numbers",
+  "objectives": [
+    "Write a number in scientific notation, such as 4.5 × 10³.",
+    "Turn a number in scientific notation back into an ordinary number.",
+    "Multiply and divide numbers written in scientific notation.",
+    "Estimate an order of magnitude, and use it to check that an answer is the right size."
+  ],
+  "note": "Show your work for questions 3, 4, 7, 8 and 9. The order of magnitude of a number is the power of ten it is nearest to.",
+  "questions": [
+    {
+      "ask": "Write each number in scientific notation.",
+      "parts": [
+        {
+          "ask": "4,500",
+          "lines": 1,
+          "answer": "**4.5 × 10³.** The point moves 3 places to the left."
+        },
+        {
+          "ask": "0.05",
+          "lines": 1,
+          "answer": "**5 × 10⁻².** The point moves 2 places to the right."
+        },
+        {
+          "ask": "384,400",
+          "lines": 1,
+          "answer": "**3.844 × 10⁵.** The point moves 5 places to the left."
+        },
+        {
+          "ask": "0.0000000001",
+          "lines": 1,
+          "answer": "**1 × 10⁻¹⁰.** The point moves 10 places to the right."
+        }
+      ]
+    },
+    {
+      "ask": "Write each number out in full, without a power of ten.",
+      "parts": [
+        {
+          "ask": "7.4 × 10⁵",
+          "lines": 1,
+          "answer": "**740,000.** The point moves 5 places to the right."
+        },
+        {
+          "ask": "2 × 10⁻⁴",
+          "lines": 1,
+          "answer": "**0.0002.** The point moves 4 places to the left."
+        },
+        {
+          "ask": "9.81 × 10⁰",
+          "lines": 1,
+          "answer": "**9.81.** 10⁰ is 1, so nothing moves."
+        }
+      ]
+    },
+    {
+      "ask": "Multiply these, and give each answer in scientific notation.",
+      "parts": [
+        {
+          "ask": "(3 × 10⁶) × (2 × 10³)",
+          "lines": 2,
+          "answer": "**6 × 10⁹.** 3 × 2 = 6, and 6 + 3 = 9."
+        },
+        {
+          "ask": "(4 × 10⁻²) × (5 × 10³)",
+          "lines": 3,
+          "answer": "**2 × 10².** 4 × 5 = 20, and −2 + 3 = 1, which gives 20 × 10¹. The 20 is too big for scientific notation. It is 2 × 10¹, so the answer is 2 × 10²."
+        }
+      ]
+    },
+    {
+      "ask": "Divide these, and give each answer in scientific notation.",
+      "parts": [
+        {
+          "ask": "(6 × 10⁹) ÷ (2 × 10³)",
+          "lines": 2,
+          "answer": "**3 × 10⁶.** 6 ÷ 2 = 3, and 9 − 3 = 6."
+        },
+        {
+          "ask": "(9 × 10⁵) ÷ (3 × 10⁻²)",
+          "lines": 2,
+          "answer": "**3 × 10⁷.** 9 ÷ 3 = 3, and 5 − (−2) = 7. Taking away a negative power means adding."
+        }
+      ]
+    },
+    {
+      "ask": "A question asks for the speed of sound in air, and someone answers 3.4 × 10⁸ m/s.",
+      "parts": [
+        {
+          "ask": "What have they most likely mixed up?",
+          "lines": 2,
+          "answer": "**The speed of sound and the speed of light.** Light travels at 3 × 10⁸ m/s."
+        },
+        {
+          "ask": "How could you tell that the answer is wrong without knowing the speed of sound by heart?",
+          "lines": 4,
+          "answer": "**Thunder arrives seconds after the lightning,** so sound has to be far slower than light. In air it travels at about 340 m/s, which is 3.4 × 10² m/s, so the answer is six orders of magnitude too big."
+        }
+      ]
+    },
+    {
+      "ask": "Give the order of magnitude of each number.",
+      "parts": [
+        {
+          "ask": "12,000",
+          "lines": 1,
+          "answer": "**10⁴.** 12,000 is much nearer to 10,000 than to 100,000."
+        },
+        {
+          "ask": "8,200,000",
+          "lines": 1,
+          "answer": "**10⁷.** 8,200,000 is nearer to 10,000,000 than to 1,000,000."
+        },
+        {
+          "ask": "0.08",
+          "lines": 1,
+          "answer": "**10⁻¹.** 0.08 is nearer to 0.1 than to 0.01."
+        },
+        {
+          "ask": "0.0009",
+          "lines": 1,
+          "answer": "**10⁻³.** 0.0009 is nearer to 0.001 than to 0.0001."
+        }
+      ]
+    },
+    {
+      "ask": "Light travels at about 3 × 10⁸ m/s, and an atom is about 1 × 10⁻¹⁰ m wide.",
+      "parts": [
+        {
+          "ask": "How many atoms, side by side, would stretch as far as light travels in one second?",
+          "lines": 3,
+          "answer": "**3 × 10¹⁸ atoms.** In one second light covers 3 × 10⁸ m, and (3 × 10⁸) ÷ (1 × 10⁻¹⁰) = 3 × 10¹⁸, or three billion billion."
+        },
+        {
+          "ask": "What does that tell you about the range of sizes in physics?",
+          "lines": 3,
+          "answer": "**It covers many powers of ten.** Written out in full, that answer has 19 digits, which is why physicists prefer powers of ten."
+        }
+      ]
+    },
+    {
+      "ask": "The Earth's diameter is about 12,700 km.",
+      "parts": [
+        {
+          "ask": "Write it in scientific notation, in kilometers.",
+          "lines": 1,
+          "answer": "**1.27 × 10⁴ km.** The point moves 4 places to the left."
+        },
+        {
+          "ask": "What is its order of magnitude, in kilometers?",
+          "lines": 1,
+          "answer": "**10⁴ km**"
+        },
+        {
+          "ask": "Jupiter is about 11 times as wide as the Earth. Could its diameter be 1,000,000 km? Explain.",
+          "lines": 3,
+          "answer": "**No.** 11 × 12,700 is about 140,000 km, or 1.4 × 10⁵ km, so 1,000,000 km is about seven times too big."
+        }
+      ]
+    },
+    {
+      "bonus": true,
+      "ask": "Write each one in scientific notation, and give its order of magnitude.",
+      "parts": [
+        {
+          "ask": "the number of seconds in a day",
+          "lines": 3,
+          "answer": "**8.64 × 10⁴ s, order of magnitude 10⁵ s.** 24 × 60 × 60 = 86,400, which is nearer to 100,000 than to 10,000."
+        },
+        {
+          "ask": "the length of a half marathon in meters, about 21,100 m",
+          "lines": 2,
+          "answer": "**2.11 × 10⁴ m, order of magnitude 10⁴ m.** 21,100 is nearer to 10,000 than to 100,000."
+        }
+      ]
+    }
+  ]
+}

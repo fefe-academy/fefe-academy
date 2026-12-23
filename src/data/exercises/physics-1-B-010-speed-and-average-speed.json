@@ -1,0 +1,128 @@
+{
+  "topic": "physics-1-B-010-speed-and-average-speed",
+  "objectives": [
+    "Define speed as the distance traveled in each unit of time.",
+    "Calculate a speed from distance and time, and a distance from speed and time.",
+    "Convert between meters per second and kilometers per hour.",
+    "Explain why the average speed of a trip is not simply the average of the speeds."
+  ],
+  "note": "For questions 1 and 7, show the five steps: (1) find the question, (2) list the givens, (3) choose the formula, (4) substitute carefully, (5) check the unit and the size.",
+  "questions": [
+    {
+      "ask": "A train travels 150 km in 2 h 30 min.",
+      "parts": [
+        {
+          "ask": "Find its average speed in km/h.",
+          "lines": 2,
+          "answer": "**60 km/h.** 2 h 30 min = 2.5 h, and 150 ÷ 2.5 = 60."
+        },
+        {
+          "ask": "Find its average speed in m/s. Show all five steps.",
+          "lines": 6,
+          "answer": "**16.7 m/s.** (1) The average speed in m/s. (2) 150 km = 150,000 m and 2.5 h = 9,000 s. (3) v = d/t. (4) v = 150,000 ÷ 9,000 ≈ 16.7. (5) The unit is m/s, as asked, and 16.7 × 3.6 is about 60 km/h, which matches part (a)."
+        }
+      ]
+    },
+    {
+      "ask": "You drive 10 km at 60 km/h, then 10 km at 30 km/h.",
+      "parts": [
+        {
+          "ask": "How long did each part take, in minutes?",
+          "lines": 2,
+          "answer": "**10 minutes, then 20 minutes.** 10 ÷ 60 = 1/6 h and 10 ÷ 30 = 1/3 h."
+        },
+        {
+          "ask": "What is the average speed for the whole trip? Explain why it is not 45 km/h.",
+          "lines": 4,
+          "answer": "**40 km/h.** The total distance is 20 km, the total time is 30 minutes or 0.5 h, and 20 ÷ 0.5 = 40. It is not 45 because you spent twice as long at 30 km/h as at 60 km/h, so the slow part counts for more."
+        }
+      ]
+    },
+    {
+      "ask": "A sprinter runs 100 m in 9.6 s.",
+      "parts": [
+        {
+          "ask": "What is the average speed in m/s?",
+          "lines": 2,
+          "answer": "**10.4 m/s.** 100 ÷ 9.6 ≈ 10.4."
+        },
+        {
+          "ask": "At their fastest, the sprinter was moving faster than that. What does an average speed not tell you?",
+          "lines": 3,
+          "answer": "**The speed at any particular moment.** It only compares the whole distance with the whole time. The sprinter starts from rest and takes several seconds to reach top speed, so the fastest moment has to be faster than the average."
+        }
+      ]
+    },
+    {
+      "ask": "Convert each speed.",
+      "parts": [
+        {
+          "ask": "72 km/h to m/s",
+          "lines": 1,
+          "answer": "**20 m/s.** 72 ÷ 3.6 = 20."
+        },
+        {
+          "ask": "25 m/s to km/h",
+          "lines": 1,
+          "answer": "**90 km/h.** 25 × 3.6 = 90."
+        },
+        {
+          "ask": "36 m/s to km/h",
+          "lines": 1,
+          "answer": "**129.6 km/h.** 36 × 3.6 = 129.6."
+        }
+      ]
+    },
+    {
+      "ask": "A cyclist rides at 15 km/h for 40 minutes, then at 24 km/h for 20 minutes.",
+      "parts": [
+        {
+          "ask": "Find the distance for each part.",
+          "lines": 2,
+          "answer": "**10 km and 8 km.** 40 minutes is 2/3 h and 20 minutes is 1/3 h, so 15 × 2/3 = 10 and 24 × 1/3 = 8."
+        },
+        {
+          "ask": "Find the total distance and the total time.",
+          "lines": 1,
+          "answer": "**18 km in 1 hour**"
+        },
+        {
+          "ask": "Find the average speed for the whole ride. Is it halfway between 15 and 24 km/h? Explain.",
+          "lines": 3,
+          "answer": "**18 km/h, which is below the halfway mark of 19.5 km/h.** The cyclist spent two thirds of the time at 15 km/h, so the average is pulled toward the slower speed."
+        }
+      ]
+    },
+    {
+      "ask": "A car's speedometer reads 90 km/h for most of a trip, but the car has to stop at several traffic lights. Explain why its average speed for the trip is less than 90 km/h.",
+      "lines": 4,
+      "answer": "**The stops add time without adding any distance.** Average speed is the whole distance divided by the whole time, so more time over the same distance means a lower average. Slowing down for the lights and speeding up again costs time as well."
+    },
+    {
+      "ask": "A train moves at a steady 48 km/h for 45 minutes. Find the distance it travels. Show all five steps.",
+      "lines": 6,
+      "answer": "**36 km.** (1) The distance, in km. (2) 48 km/h and 45 min, and 45 min = 0.75 h. (3) d = v × t. (4) d = 48 × 0.75 = 36. (5) (km/h) × h = km, and in three quarters of an hour the train should cover three quarters of 48 km, which is 36 km."
+    },
+    {
+      "bonus": true,
+      "ask": "A runner completes one lap of a 400 m track in 80 s and a second lap in 100 s.",
+      "parts": [
+        {
+          "ask": "Find the average speed over both laps together.",
+          "lines": 2,
+          "answer": "**4.4 m/s.** 800 m in 180 s, and 800 ÷ 180 ≈ 4.4."
+        },
+        {
+          "ask": "Find the average speed for each lap on its own.",
+          "lines": 2,
+          "answer": "**5 m/s and 4 m/s.** 400 ÷ 80 = 5 and 400 ÷ 100 = 4."
+        },
+        {
+          "ask": "Halfway between those two speeds is 4.5 m/s. Why is that not the same as your answer to part (a)?",
+          "lines": 3,
+          "answer": "**Because the slower lap took longer.** It lasted 100 s against 80 s, so it counts for more, and the true average is a little below 4.5 m/s."
+        }
+      ]
+    }
+  ]
+}

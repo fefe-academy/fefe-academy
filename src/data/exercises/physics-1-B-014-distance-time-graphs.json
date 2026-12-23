@@ -1,0 +1,146 @@
+{
+  "topic": "physics-1-B-014-distance-time-graphs",
+  "objectives": [
+    "Draw and read a distance–time graph.",
+    "Explain what the slope of a distance–time graph means.",
+    "Tell apart an object at rest, uniform motion and accelerated motion on a graph.",
+    "Read a speed from the slope of a straight section."
+  ],
+  "note": "Label the axes of every graph you draw. The slope of a distance–time graph is the speed.",
+  "questions": [
+    {
+      "ask": "Someone runs at a steady 5 m/s for 3 s from the start of a path.",
+      "parts": [
+        {
+          "ask": "Plot a graph of distance against time.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line through (0, 0), (1, 5), (2, 10) and (3, 15),** with time in seconds across the bottom and distance in meters up the side."
+        },
+        {
+          "ask": "What is the slope of your line?",
+          "lines": 1,
+          "answer": "**5 m/s.** The rise is 15 m, the run is 3 s, and 15 ÷ 3 = 5."
+        },
+        {
+          "ask": "How far has the runner gone at 2 s?",
+          "lines": 1,
+          "answer": "**10 m**"
+        }
+      ]
+    },
+    {
+      "ask": "A cyclist travels 30 m in 6 s at a steady speed.",
+      "parts": [
+        {
+          "ask": "Draw the distance–time graph.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line from (0, 0) to (6, 30)**"
+        },
+        {
+          "ask": "Use the rise and the run of your line to find the speed.",
+          "lines": 2,
+          "answer": "**5 m/s.** The rise is 30 m, the run is 6 s, and 30 ÷ 6 = 5. The unit is meters per second, because meters go up the side and seconds go across the bottom."
+        }
+      ]
+    },
+    {
+      "ask": "What does each of these distance–time graphs tell you about the motion?",
+      "parts": [
+        {
+          "ask": "a horizontal line",
+          "lines": 1,
+          "answer": "**Not moving.** The slope is zero, so the speed is zero."
+        },
+        {
+          "ask": "a straight line sloping up",
+          "lines": 1,
+          "answer": "**A constant speed.** The slope never changes."
+        },
+        {
+          "ask": "a curve that gets steeper",
+          "lines": 1,
+          "answer": "**Speeding up.** The slope is increasing."
+        },
+        {
+          "ask": "a curve that gets flatter",
+          "lines": 1,
+          "answer": "**Slowing down.** The slope is decreasing."
+        }
+      ]
+    },
+    {
+      "ask": "Someone walks steadily for 2 minutes, waits at an intersection for 30 seconds, then walks on at the same pace.",
+      "parts": [
+        {
+          "ask": "Sketch the distance–time graph.",
+          "lines": 0,
+          "graph": true,
+          "answer": "**A straight line going up, then a flat section, then another straight line with the same slope as the first.**"
+        },
+        {
+          "ask": "What is the slope of the flat part, and what does it tell you?",
+          "lines": 2,
+          "answer": "**Zero.** The distance is not changing, so the person is standing still."
+        }
+      ]
+    },
+    {
+      "ask": "Explain the difference between the slope of a chord and the slope of a tangent on a distance–time graph. What does each one tell you?",
+      "lines": 4,
+      "answer": "**A chord joins two points on the graph, and its slope is the average speed between them. A tangent touches the curve at one point, and its slope is the speed at that moment.** On a straight line the two are the same, because the speed never changes."
+    },
+    {
+      "ask": "A cyclist's distance–time graph is a curve that gets steadily steeper.",
+      "parts": [
+        {
+          "ask": "What is happening to the cyclist's speed?",
+          "lines": 1,
+          "answer": "**It is increasing.** The slope is the speed, and the slope is growing."
+        },
+        {
+          "ask": "Is the acceleration positive, negative or zero? Explain.",
+          "lines": 2,
+          "answer": "**Positive.** The speed is going up all the time."
+        }
+      ]
+    },
+    {
+      "ask": "A distance–time graph goes up in a straight line, then goes flat, then goes up in a straight line that is steeper than the first.",
+      "parts": [
+        {
+          "ask": "What was happening in each of the three parts?",
+          "lines": 3,
+          "answer": "**A steady speed, then a stop, then a steady but higher speed.**"
+        },
+        {
+          "ask": "Was the speed the same in the first and third parts?",
+          "lines": 1,
+          "answer": "**No.** The third part is steeper, and a steeper line means a higher speed."
+        }
+      ]
+    },
+    {
+      "bonus": true,
+      "ask": "A car's distance–time graph is a straight line from the origin to 200 m at 10 s.",
+      "parts": [
+        {
+          "ask": "Find the speed from the slope.",
+          "lines": 2,
+          "answer": "**20 m/s.** 200 ÷ 10 = 20."
+        },
+        {
+          "ask": "How far does the car travel in the first 4 s?",
+          "lines": 1,
+          "answer": "**80 m.** 20 × 4 = 80."
+        },
+        {
+          "ask": "At what time has it traveled 150 m?",
+          "lines": 1,
+          "answer": "**At 7.5 s.** 150 ÷ 20 = 7.5."
+        }
+      ]
+    }
+  ]
+}
