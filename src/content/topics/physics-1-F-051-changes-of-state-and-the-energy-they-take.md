@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 51
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Melting, boiling and condensing — and why a change of state takes energy without changing the temperature."
@@ -23,13 +23,13 @@ We have met the particle picture. Now the arrangements:
 Strong forces between them.
 
 **Liquid.** Particles close together but free to move past each other.
-Weaker forces.
+The attraction still holds them together, but no longer in fixed places.
 
-**Gas.** Particles far apart, moving freely, colliding occasionally. Very
-weak forces.
+**Gas.** Particles far apart, moving freely, colliding now and then. The
+attraction between them hardly matters.
 
-The rule for changing state: **to go further apart, you have to
-break more of the forces between the particles.** That takes energy.
+The rule for changing state: **to pull the particles apart, you have to
+work against the attraction between them.** That takes energy.
 
 ## What are the three changes and each one's cost?
 
@@ -39,12 +39,12 @@ Solid becomes liquid. The particles need to break free of their fixed
 positions and start moving past each other.
 
 **Energy goes in, but the temperature does not change.** The energy is
-going into breaking the forces, not into speeding the particles up.
+going into freeing the particles, not into speeding them up.
 
 ### What happens when a liquid boils?
 
-Liquid becomes gas. The particles need to break almost all the forces
-between them.
+Liquid becomes gas. The particles have to get away from each other
+almost completely.
 
 **More energy goes in than for melting, and again the temperature does
 not change.**
@@ -67,7 +67,7 @@ against time as you heat a substance steadily:
 speeding up the particles. The temperature rises.
 
 **A flat plateau.** The substance is changing state. The energy is going
-into breaking forces, and the temperature does not change.
+into pulling the particles apart, and the temperature does not change.
 
 **Another rising slope.** The new state is warming up.
 
@@ -89,13 +89,12 @@ $$
 Q = mc\Delta T
 $$
 
-Water has a specific heat capacity of about 4200 J/kg·K. Which means
+Water has a specific heat capacity of about 4200 J/kg·K. This means
 that of all the common substances, **water changes its temperature least
 for a given amount of energy**.
 
-That is why water is such a good coolant, and why a hot pan of water
-takes so long to boil, and why the sea takes so long to warm up in
-summer.
+That is why water is such a good coolant, why a pan of water takes so
+long to boil, and why the sea takes so long to warm up in summer.
 
 **Latent heat**, $L$, is the energy needed to change the state of one
 kilogram without changing its temperature. There is one for each change:
@@ -106,17 +105,19 @@ kilogram without changing its temperature. There is one for each change:
 Water's latent heat of fusion is about 334,000 J/kg, and its latent heat
 of vaporization about 2,260,000 J/kg.
 
-That second number is the reason a camping gas stove is so effective
-at boiling water: **the energy goes into turning the water into steam
-rather than into raising its temperature.** The steam carries away a
-great deal of energy that never got to warm the water past boiling.
+That second number is why boiling a pan of water dry takes so long:
+**once the water is boiling, all the energy goes into turning it into
+steam, and none of it raises the temperature.** Bringing a kilogram of
+cold water to a boil takes about 335,000 J, and boiling it all away
+takes nearly seven times as much.
 
 ## What are the everyday consequences of changes of state?
 
-**Why a burn from steam is worse than from boiling water.** The steam is
-at 100 °C, but to cool it to your skin and condense it into water, it
-gives up its latent heat of vaporization as well. Water at 100 °C gives
-up far less. The steam does much more damage.
+**Why a burn from steam is worse than from boiling water.** Both are at
+100 °C, but the steam has to condense into water before it can cool
+down, and that releases its latent heat of vaporization straight onto
+your skin. Boiling water gives up far less. The steam does much more
+damage.
 
 **Why sweating works.** Sweat evaporating from your skin absorbs
 2,260,000 joules per kilogram — the latent heat of vaporization. That is
@@ -124,14 +125,16 @@ how your body cools itself, and it is why you are much more comfortable
 in dry heat than in humid heat. In humid air the sweat cannot evaporate
 as fast, so it just runs off.
 
-**Why ice is so effective in a cool box.** Melting ice absorbs the latent
-heat of fusion. A kilogram of ice at 0 °C absorbs 334,000 joules on the
-way to becoming water at 0 °C, and it does it without warming up at all.
+**Why ice is so effective in a picnic cooler.** Melting ice absorbs the
+latent heat of fusion. A kilogram of ice at 0 °C absorbs 334,000 joules
+on the way to becoming water at 0 °C, and it does it without warming up
+at all.
 
-**Why a freezer is colder than a fridge.** The freezer has to remove
-the latent heat of fusion as well as the sensible heat of the food,
-because the water in the food has to be frozen, and that takes energy
-out with no change in temperature. Much more energy to remove.
+**Why freezing food takes so much energy.** Cooling the food down to 0
+°C is the easy part. Then the water in it has to freeze, and the freezer
+must carry away all of its latent heat of fusion with no change in
+temperature to show for it. That is why a large meal takes hours to
+freeze solid.
 
 ## How much energy does a change of state take?
 
@@ -141,7 +144,8 @@ $$
 Q = mL
 $$
 
-A cool box holds a 0.50 kg block of ice at 0 °C, and it melts completely.
+A picnic cooler holds a 0.50 kg block of ice at 0 °C, and it melts
+completely.
 
 *Step one, find the question:* the energy the ice takes in while it melts,
 in joules.
@@ -151,7 +155,7 @@ of water is 334,000 J/kg.
 
 *Step three, the equation:* $Q = mL$.
 
-*Step four, the arithmetic:* $Q = 0.50 \times 334000 = 167000$ J.
+*Step four, the arithmetic:* $Q = 0.50 \times 334{,}000 = 167{,}000$ J.
 
 *Step five, the check:* warming the same 0.50 kg of water by one degree
 takes 2,100 J, so melting the ice has to cost far more than a degree of
@@ -160,9 +164,9 @@ warming, and 167,000 J would have warmed it by about 80 degrees instead.
 ## What can the number not tell you?
 
 The energy says nothing about the time. A kettle and a candle can
-deliver the same 167,000 J, and one of them does it in minutes while the
-other takes all day, because the rate is set by the power and the energy
-only says how much.
+deliver the same 167,000 J, and the kettle does it in about a minute
+while the candle takes more than half an hour, because the rate is set
+by the power and the energy only says how much.
 
 ## What mistake do people make with both latent heats?
 
@@ -177,11 +181,14 @@ wrong one is wrong by that factor.
 
 **What are the three changes of state, and what does each one take?** Melting, where a solid becomes a liquid and takes energy; boiling or evaporation, where a liquid becomes a gas and takes more energy; and condensation, where a gas becomes a liquid and gives energy back. There is also sublimation, where a solid goes straight to a gas.
 
-**What does the heating curve show?** The temperature rising, then a plateau at the melting point while the energy goes into breaking the bonds rather than into kinetic energy, and then the temperature rising again as the liquid warms up.
+**What does the heating curve show?** The temperature rising, then a plateau at the melting point while the energy goes into freeing the particles rather than into speeding them up, and then the temperature rising again as the liquid warms up.
 
 **What are the two numbers that come out of this?** The specific heat capacity, which is the energy needed to raise the temperature of a kilogram by one degree, and the latent heat, which is the energy needed to change the state at a fixed temperature.
 
-**Why is a burn from steam worse than one from boiling water?** Because the steam is at 100 degrees Celsius but it also has to condense into water before it can cool your skin, and it gives up its latent heat as it does. That is a far bigger amount of energy than the water alone.
+**Why is a burn from steam worse than one from boiling water?** Because
+the steam has to condense into water before it can cool down, and it
+gives up its latent heat onto your skin as it does. That is far more
+energy than boiling water gives up from the same temperature.
 
 ## What to take away
 

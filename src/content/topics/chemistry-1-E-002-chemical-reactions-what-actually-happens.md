@@ -5,15 +5,18 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Bonds breaking and bonds forming, and the two numbers that decide whether the reaction gives out heat or takes it in."
 ---
-What actually happens at the level of the atoms? Atoms are rearranged: burning a gas hob, two molecules of methane react with five of oxygen, and you get two of carbon dioxide and four of water.
+What actually happens when gas burns on a stove? Each molecule of
+methane meets two molecules of oxygen. The bonds inside them break, the
+atoms join up again in a new arrangement, and one molecule of carbon
+dioxide and two of water come out.
 
-What actually happens at the level of the atoms? This lesson is about
-that.
+Every chemical reaction works that way, and the bonds that break and
+form decide whether it gives out heat or takes it in.
 
 ## What is a chemical reaction?
 
@@ -25,7 +28,7 @@ positions of electrons in the forming and breaking of chemical bonds
 between atoms, with no change to the nuclei** — no change to the elements
 present.
 
-**The substance initially involved in a chemical reaction are called
+**The substances initially involved in a chemical reaction are called
 reactants or reagents.** They **yield one or more products**, which
 usually have properties different from the reactants.
 
@@ -36,6 +39,7 @@ reaction mechanism.** What looks like one reaction is often a chain of
 them, each with its own barrier.
 
 ## What happens when bonds break and form?
+
 **Every reaction breaks some bonds and makes others.** That is the
 whole accounting.
 
@@ -43,15 +47,13 @@ whole accounting.
 against their attraction.
 
 **Making a bond gives out energy.** The atoms settle into a lower energy
-state, and the difference comes out as heat.
+state, and the difference comes out, usually as heat.
 
 The energy change of a reaction is a simple balance:
 
-
 $$
-E_{reaction} = \sum E_{bonds\ broken} - \sum E_{bonds\ made}
+E_{\text{reaction}} = \sum E_{\text{bonds broken}} - \sum E_{\text{bonds made}}
 $$
-
 
 **Whether that number is positive or negative decides the two kinds of
 reaction.**
@@ -60,33 +62,28 @@ reaction.**
 
 **Some reactions produce heat and are called exothermic reactions.**
 
-Burning is the obvious one. You have to break the C–H and O–O bonds in
-the methane and the oxygen, and then you form the much stronger C=O
-bonds in carbon dioxide and water. **More energy comes out than goes in,
-and the surplus leaves as heat.**
+Burning is the obvious one. You have to break the C–H bonds in the
+methane and the O=O bonds in the oxygen, and then you form the strong
+C=O bonds in carbon dioxide and the strong O–H bonds in water. **More
+energy comes out than goes in, and the surplus leaves as heat.**
 
-**The sign convention catches people out.** It depends on which side
-you write the equation. The usual convention for an exothermic reaction
-is:
-
+You can show the heat in the equation itself. In an exothermic reaction
+it goes on the right, with the products:
 
 $$
 \text{reactants} \rightarrow \text{products} + \text{heat}
 $$
 
-
 **Others may require heat to enable the reaction to occur, which are
 called endothermic reactions.** These are written the other way:
-
 
 $$
 \text{reactants} + \text{heat} \rightarrow \text{products}
 $$
 
-
-**The sign convention is the same idea:** in an exothermic reaction
-the enthalpy change ΔH is negative, because the system loses energy. In
-an endothermic reaction ΔH is positive.
+**The symbol ΔH says the same thing with a sign.** In an exothermic
+reaction the enthalpy change ΔH is negative, because the system loses
+energy. In an endothermic reaction ΔH is positive.
 
 ## What are everyday examples of exothermic and endothermic reactions?
 
@@ -99,17 +96,20 @@ water, and the energy comes out as ATP and heat. That is how you stay
 warm, and it is why a marathon runner heats up.
 
 **Endothermic: photosynthesis.** The plant takes in energy from the Sun
-and stores it in glucose. **This is the exact opposite of respiration,
-run in reverse.**
+and stores it in glucose. **Its overall equation is the one for
+respiration written backwards.**
 
-**Endothermic: dissolving ammonium nitrate salts** — the instant cold
-packs. When you snap the pack, the salt dissolves, and the process takes
-heat from the water around it, and the water gets cold.
+**Endothermic: thermal decomposition.** Heating calcium carbonate breaks
+it down into calcium oxide and carbon dioxide, and it takes in heat the
+whole way through.
 
-**Endothermic: thermal decomposition.** Heating calcium carbonate
-breaks it down, and the energy goes into the bonds of the products.
+**Dissolving can take in heat too.** When you snap an instant cold pack,
+ammonium nitrate dissolves in water, the process takes heat from that
+water, and the pack gets cold. Dissolving is a physical change rather
+than a chemical reaction, but the heat flows the same way.
 
 ## How fast do chemical reactions happen?
+
 **Chemical reactions happen at a characteristic reaction rate at a given
 temperature and chemical concentration.**
 
@@ -119,11 +119,11 @@ under the Earth's atmosphere is a slow reaction that can take many years.
 fractions of a second.**
 
 **For most reactions, the rate decreases as the reaction proceeds** —
-because the reactants are being used up, so there is less of them to react.
+because the reactants are being used up, so there are fewer particles left to react.
 
 ## What is a redox reaction?
 
-One classification that cuts across all of it.
+One classification cuts across all of these.
 
 **A reaction may be classified as redox, in which oxidation and reduction
 occur, or non-redox, in which neither occurs.**
@@ -136,16 +136,18 @@ by one atom is gained by another.
 decomposition, or a single displacement reaction.**
 
 **Oxidation is also the gain of oxygen and the loss of hydrogen.**
-Reduction is the loss of oxygen and the gain of hydrogen. That is the
-mnemonic every chemistry course teaches, and it works because oxygen is
-so electronegative.
+Reduction is the loss of oxygen and the gain of hydrogen. That older way
+of putting it works because oxygen is so electronegative that it pulls
+electrons toward itself.
 
 Burning methane is a redox reaction: the carbon is oxidized, the
 oxygen is reduced.
 
 ## What are metabolic pathways?
+
 **A consecutive series of chemical reactions, where the product of one
-reaction is the reactant of the next, form metabolic pathways.**
+reaction is the reactant of the next, is called a metabolic pathway when
+it runs inside a living cell.**
 
 **These reactions are often catalyzed by protein enzymes. Enzymes
 increase the rates of biochemical reactions, so that metabolic syntheses
@@ -159,13 +161,14 @@ fast you get there.
 
 ## Your turn
 
-**Why does a reaction release heat?** More energy is released forming
-the new bonds than was needed to break the old ones. The surplus leaves
-as heat.
+**Why does an exothermic reaction release heat?** More energy is
+released forming the new bonds than was needed to break the old ones.
+The surplus leaves as heat.
 
-**Why is dissolving ammonium nitrate endothermic?** The process
-takes heat from the surroundings to proceed, so the surroundings get
-colder. That is what makes it a cold pack.
+**Why does an instant cold pack get cold?** Dissolving ammonium nitrate
+takes in heat. Pulling the ions out of their crystal costs more energy
+than they give back when water surrounds them, and the difference is
+taken from the water.
 
 **Which is exothermic, respiration or photosynthesis?** Respiration.
 Photosynthesis is endothermic — it takes energy in from the Sun.
@@ -181,5 +184,5 @@ faster in both directions; it does not change where it settles.
 A reaction breaks bonds and makes others, and the energy balance between
 those two decides whether heat comes out or goes in. The rate is a
 separate question, and it depends on temperature and concentration.
-Redox reactions are the ones where electrons change hands, and they are
-most of the reactions you will meet.
+Redox reactions are the ones where electrons change hands, and burning,
+rusting and respiration are all among them.

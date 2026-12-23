@@ -5,22 +5,24 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "One dimensionless number decides whether a fluid flows smoothly or churns, and it lets engineers test a full-size aircraft in a small tunnel."
+cover: "One dimensionless number decides whether a fluid flows smoothly or churns, and it lets engineers learn about a full-size aircraft from a small model."
 ---
-Why does a canoe moving through still water leave a smooth V-shaped wake while the same canoe on a fast river leaves a churning mess of eddies? Nothing about the canoe changed; only the ratio of two forces that are always present in a moving fluid changed.
+Why does water from a barely open faucet run as a smooth, clear thread,
+while the same faucet opened wide gives a rough, cloudy stream? The
+water is the same. What has changed is the balance between two forces
+that are always present in a moving fluid.
 
-That ratio has a number, and the number is the Reynolds number. It
+That balance can be written as a single number, the Reynolds number. It
 is one of the most useful quantities in engineering, because it lets you
 predict the behavior of a flow without solving any equations.
 
 ## What does the Reynolds number measure?
 
 **The Reynolds number is the ratio of inertial forces to viscous forces
-within a fluid that is subjected to relative internal movement due to
-different fluid velocities.**
+in a moving fluid.**
 
 In symbols, with $\rho$ the density of the fluid, $u$ a characteristic
 flow speed, $L$ a characteristic length and $\mu$ the dynamic viscosity:
@@ -30,10 +32,9 @@ Re = \frac{\rho u L}{\mu}
 $$
 
 You can also write it with the kinematic viscosity $\nu = \mu/\rho$, in
-which case $Re = uL/\nu$. Because $\rho$ and $\mu$ are properties of
-the fluid alone while $u$ and $L$ belong to the problem, the Reynolds
-number is dimensionless, which is exactly what you want from a number
-whose job is to compare one situation with another.
+which case $Re = uL/\nu$. All the units cancel, so the Reynolds number
+is dimensionless, which is exactly what you want from a number whose job
+is to compare one situation with another.
 
 The physics it expresses is simple. Inertia is what keeps a fluid
 moving in a straight line once it has been pushed, and viscosity is what
@@ -42,8 +43,8 @@ When inertia wins, the flow goes turbulent.
 
 ## What are the Reynolds number thresholds?
 
-The thresholds are known and they are sharp. For fully developed
-flow in a straight pipe, laminar flow persists while
+The thresholds are best known for a straight pipe. Once the flow is
+fully developed, it stays laminar while
 
 $$
 Re_D < 2300
@@ -64,35 +65,38 @@ For a boundary layer growing along a flat plate, the transition happens
 much later, at $Re_x \approx 5 \times 10^5$, where $x$ is the distance from
 the leading edge.
 
-These thresholds carry a list of real cases. Blood flow in the
-brain is around $10^2$ and in the aorta around $10^3$, both safely
-laminar. A fast baseball pitch is about $2 \times 10^5$, and a person
+These numbers cover a huge range of real cases. Blood flow in the brain
+is around $10^2$ and in the aorta around $10^3$, both below the pipe
+threshold. A fast baseball pitch is about $2 \times 10^5$, a person
 swimming is about $4 \times 10^6$, and the Queen Elizabeth 2 at speed is
-about $5 \times 10^9$. A bacterium is around $10^{-4}$ and the ciliate
-Dictyostelium amoeba is around $10^{-6}$, both so small that viscosity
-dominates their entire lives, which is why the world of the very small is
-governed by different rules.
+about $5 \times 10^9$. At the other end, a single-celled ciliate swims
+at around $10^{-1}$, a bacterium at around $10^{-4}$, and the slime mold
+amoeba *Dictyostelium* creeps along at around $10^{-6}$. They are so
+small that viscosity dominates their entire lives, and if they stop
+pushing they stop moving almost at once.
 
-## What experiment named the Reynolds number?
+## Where does the Reynolds number come from?
 
-The number comes from a 1883 paper by Osborne Reynolds, and the
-experiment was beautifully simple. He used water in a large glass pipe
-with a valve at the end to vary the speed, and he injected a thin stream of
-dyed water into the center of the flow.
+George Stokes used the ratio in 1851, but it became famous through an
+1883 paper by Osborne Reynolds, whose experiment was beautifully simple.
+He used water in a large glass pipe with a valve at the end to vary the
+speed, and he injected a thin stream of dyed water into the center of
+the flow.
 
 At low speed the dye stayed as a distinct line all the way down the
 pipe. As he opened the valve, the line began to wander, and then broke
 up completely and the dye spread across the whole cross-section. The
 velocity at which that happened was the transition point.
 
-The same paper introduced the idea of splitting a turbulent velocity
-into a mean part and a fluctuating part, which is still the standard way of
-describing turbulence statistically.
+In a later paper, published in 1895, Reynolds introduced the idea of
+splitting a turbulent velocity into a mean part and a fluctuating part,
+which is still the standard way of describing turbulence statistically.
+Arnold Sommerfeld named the number after him in 1908.
 
 ## How do you calculate whether a flow is turbulent?
 
-A garden hose of internal diameter 10 mm pushes water at 2.0 m/s. 
-water at 20 °C has $\rho = 998$ kg/m³ and $\nu = 1.00\times10^{-6}$ m²/s.
+A garden hose of internal diameter 10 mm pushes water at 2.0 m/s. Water
+at 20 °C has $\rho = 998$ kg/m³ and $\nu = 1.00\times10^{-6}$ m²/s.
 
 The Reynolds number is
 
@@ -111,39 +115,47 @@ $$
 1000 is below 2300, so the flow in the needle is laminar. The
 difference between the hose and the needle was nothing but diameter.
 
-### Does the same flow have the same Reynolds number?
+### How do engineers match a small model to the real thing?
 
-If you want to know how a model behaves in a wind tunnel, you need the model's Reynolds number to match the full-size one, and matching it is done by adjusting the speed or the fluid. For a submarine in water at 10 m/s with a characteristic length of 5 m,
-
-$$
-Re = \frac{(10)(5)}{1.00\times10^{-6}} = 5.0\times10^{7}
-$$
-
-To match that in a 1 m model you would need a speed of
+If you want to know how a model behaves in a wind tunnel, you need the
+model's Reynolds number to match the full-size one, and you match it by
+adjusting the speed or the fluid. For a car 4.0 m long moving at 30 m/s
+through air, whose kinematic viscosity is about $1.5\times10^{-5}$ m²/s,
 
 $$
-u = \frac{Re \cdot \nu}{L} = \frac{(5.0\times10^{7})(1.00\times10^{-6})}{1} = 50 \text{ m/s}
+Re = \frac{(30)(4.0)}{1.5\times10^{-5}} = 8.0\times10^{6}
 $$
 
-That is a wind tunnel speed, and it is why tank testing at scale is
-standard practice in ship design.
+To match that with a half-size model, 2.0 m long, you would need a speed
+of
+
+$$
+u = \frac{Re \cdot \nu}{L} = \frac{(8.0\times10^{6})(1.5\times10^{-5})}{2.0} = 60 \text{ m/s}
+$$
+
+A good wind tunnel can reach that. A one-tenth model would need 300 m/s,
+close to the speed of sound, where air behaves differently, so engineers
+use large models or tunnels filled with dense, pressurized air. Ship
+designers face another problem, because the waves a ship makes matter
+more than viscosity does. They tow their models at the speed that
+reproduces the waves and correct for the Reynolds number afterward.
 
 ## Where does turbulence appear in the real world?
 
-Turbulence is not a defect. The mixing it produces is exactly what
-makes a power station burn fuel evenly, and a river carry sediment to the
-sea, and a jet engine mix its fuel and air properly.
+Turbulence is often useful. The mixing it produces is what makes a power
+station burn fuel evenly, a river carry sediment to the sea, and a jet
+engine mix its fuel and air properly.
 
-It is also why the boundary layer on a golf ball matters. A
-smooth sphere develops a laminar boundary layer that separates early and
-leaves a wide, low-pressure wake behind it. Dimples on the surface of
-a golf ball trip the boundary layer into turbulence, and a turbulent
-boundary layer stays attached much longer, and the wake is narrower, and
-the pressure drag is smaller, and the ball travels further.
+It is also why the boundary layer on a golf ball matters. A smooth
+sphere develops a laminar boundary layer that separates early and leaves
+a wide, low-pressure wake behind it. Dimples on the surface of a golf
+ball trip the boundary layer into turbulence. A turbulent boundary layer
+stays attached much longer, so the wake is narrower, the pressure drag
+is smaller and the ball travels further.
 
-The same physics is deliberately put to work in aircraft, where
-turbulators on the wing deliberately trip the boundary layer so that it
-stays attached at high angles of attack.
+The same physics is put to work on aircraft, where small strips or vanes
+on the wing trip the boundary layer on purpose, so that the air stays
+attached at high angles of attack.
 
 ## Your turn
 
@@ -154,10 +166,10 @@ It doubles, because $Re$ is linear in $u$.
 That is in the intermittent band between 2300 and 2900, where the flow
 switches between the two regimes.
 
-**Why must the density and viscosity of the fluid cancel out of the
-Reynolds number?** Because a number whose job is to compare different
-fluids and different geometries should depend only on the physics that
-matters, and the density cancels when you use the kinematic viscosity.
+**Why does the Reynolds number have no units?** Density, speed and
+length multiplied together have the same units as viscosity, so in
+$\rho uL/\mu$ everything cancels. That is what lets you compare a
+bacterium with a ship.
 
 **A model aircraft in a tunnel must match the Reynolds number of the
 full-size aircraft. What happens to the tunnel speed if the model is made

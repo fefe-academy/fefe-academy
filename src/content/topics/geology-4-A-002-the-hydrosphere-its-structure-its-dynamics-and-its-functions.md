@@ -5,14 +5,17 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The hydrosphere is the whole of the Earth's water, in every form and every place, and it is a closed system with a very fast turnover in some parts and an extremely slow one in others."
+cover: "The hydrosphere is all the water on Earth. It moves through the air in days, stays in the ocean for thousands of years, and does most of the work of shaping the land."
 ---
-What is the hydrosphere, and why is it the part of the Earth system most closely tied to geology? The hydrosphere is the combined body of water on, under and above the surface of the planet, and it is the part of the Earth system that geology is most closely tied to, because water is the agent that does most of the work.
+What is the hydrosphere? It is all the water on, under and above the
+surface of the planet. Of all the parts of the Earth system it is the
+one most closely tied to geology, because water does most of the work of
+wearing rock down and carrying the pieces away.
 
-It is worth starting with the size of it, because the number is bigger than most people expect.
+The amount of it is a good place to start.
 
 ## How much water is there, and where is it?
 
@@ -20,39 +23,69 @@ There are an estimated 1.386 billion cubic kilometers of water on Earth.
 
 Of that, 97.5 percent is salt water and only 2.5 percent is fresh.
 
-The fresh water is not evenly distributed. 68.9 percent of it is locked in ice caps and glaciers, and 30.8 percent is groundwater, and only 0.3 percent is in the lakes, rivers and reservoirs that people actually use.
+The fresh water isn't spread evenly. About 68.9 percent of it is locked
+in ice caps and glaciers, and 30.8 percent is underground. Only 0.3
+percent is in lakes, rivers and reservoirs.
 
-That last number is the important one. Of all the water on Earth, the accessible part is a fraction of a percent, and it is the part that is running out.
+That last part is less than 0.01 percent of all the water on Earth, and
+people depend on it more than on any other. In many dry regions they use
+it faster than the rain replaces it.
 
-About $2 \times 10^{13}$ tonnes of the total is water vapor in the atmosphere at any moment, and a large amount is held in soil moisture, groundwater and permafrost, and part is in living plants, animals and microorganisms.
+The air holds about $1.3 \times 10^{13}$ metric tons of water vapor at
+any moment. Small amounts are also held in the soil, in permafrost and
+in living things.
 
 The oceans cover about 71 percent of the Earth's surface, an area of some 361 million square kilometers, and the average salinity is about 35 grams of salt per kilogram of seawater, or 3.5 percent.
 
 ## How does the water cycle work?
 
-The hydrosphere is a closed system in the sense that the same water goes round and round, and the **water cycle**, or hydrologic cycle, is the description of that circulation.
+Almost no water reaches the Earth or leaves it, so the same water goes
+around again and again. That circulation is called the **water cycle**,
+or hydrologic cycle.
 
-It has four stages. **Evaporation** takes water from the surface into the atmosphere, and it is driven by the sun. **Transport** moves it, and the wind does most of the work. **Precipitation** brings it down, and the form it takes depends on the temperature it fell through. **Runoff and infiltration** return it to the surface and to the groundwater.
+It has four stages. In **evaporation**, the heat of the Sun turns liquid
+water into vapor. In **transport**, the wind carries the vapor. In
+**precipitation**, it falls as rain, snow or hail. In **runoff and
+infiltration**, water flows over the ground or sinks into it, and in the
+end it returns to the sea or to the air.
 
-The striking thing about the cycle is that it is fast at one end and slow at the other. The ocean, with its $1.34 \times 10^9$ cubic kilometers, turns over in something like 3,000 years. The atmosphere, with its $1.3 \times 10^{16}$ kilograms, turns over in about 9 days. The deep groundwater, with its enormous volume, has a residence time on the order of 10,000 years or more.
+Some parts of the cycle are fast and others are very slow. On average,
+water spends about 9 days in the air and about 3,000 years in the ocean.
+Deep groundwater can stay underground for 10,000 years or more.
 
-The residence time is the number that matters for geology, because it sets how quickly a rock can affect the chemistry of the water passing through it, and how long a contaminant stays in the system.
+The average time that water stays in one place is called its **residence
+time**. It matters in geology, because it shows how long the water has
+to react with the rock around it and how long a pollutant stays in the
+system.
 
 ## How does water interact with rock?
 
-Water is not a passive part of the system. It is the main agent of chemical weathering, and it dissolves rock.
+Water is the main agent of chemical weathering, because it dissolves
+some minerals and changes others.
 
-The chemistry of the water is set by the rock it passes through, and that is the basis of hydrogeology and of water quality assessment.
+The rock that water passes through sets its chemistry. That is the basis
+of **hydrogeology**, the study of water underground, and of tests of
+water quality.
 
 The standard classification is by the total dissolved solids: **fresh** water has less than 1,000 milligrams per liter, **brackish** has 1,000 to 10,000, **saline** has 10,000 to 35,000, and **brine** has more than 35,000.
 
-The ion that dominates is set by the rock: calcium and sulfate in limestone terrain, sodium and chloride in arid basins, silica in volcanic terrains, and bicarbonate in most temperate ground.
+The main dissolved ions depend on the rock. Limestone gives calcium and
+bicarbonate, gypsum gives calcium and sulfate, and salt beds in dry
+basins give sodium and chloride. Water from volcanic rock is often rich
+in dissolved silica.
 
-Water also creates landforms, and it does it by three mechanisms: it dissolves rock in solution, it moves material in suspension, and it moves it as bed load, and the third is by far the largest in volume.
+Water also shapes the land, because it carries rock away in three ways.
+Some of the rock is dissolved, some hangs in the water as suspended
+load, and some rolls along the bottom as bed load. Worldwide, the
+suspended load is by far the largest of the three.
 
-It transports everything soluble in the crust, and it is the mechanism that brings the dissolved components of the rock into the ocean, and it is what makes the ocean's salt content, which is the accumulated residue of billions of years of continental weathering.
+The dissolved part ends up in the ocean and is one source of its salt.
+Much of the chloride came from volcanic gases long ago. The salt doesn't
+simply pile up, because sediments, salt beds and reactions with the rock
+of the seafloor remove it about as fast as it arrives.
 
 ## How is a reservoir's residence time calculated?
+
 $$
 \tau = \frac{V}{Q}
 $$
@@ -61,38 +94,73 @@ $\tau$ is the residence time, $V$ is the volume of the reservoir and $Q$ is the 
 
 ### How do you calculate the ocean's residence time?
 
-Take the oceans: $V = 1.34 \times 10^9$ cubic kilometers, and the global annual discharge of water to the ocean from runoff, evaporation and groundwater together is about 46,000 cubic kilometers per year.
+Take the oceans, with $V = 1.34 \times 10^9$ cubic kilometers. Water
+leaves them mainly by evaporation, at about 434,000 cubic kilometers per
+year.
 
 $$
-\tau = \frac{1.34 \times 10^9}{46000} = 2.9 \times 10^4 \text{ years}
+\tau = \frac{1.34 \times 10^9}{434{,}000} \approx 3.1 \times 10^3 \text{ years}
 $$
 
-The ocean turns over in about 29,000 years, which is the figure usually quoted as about 30,000 years.
+Water therefore stays in the ocean for about 3,100 years on average.
+Most of what evaporates falls straight back into the sea as rain. Rivers
+and groundwater bring in only about 46,000 cubic kilometers a year, and
+on their own they would need about 29,000 years to fill the oceans.
 
-Now the same calculation for the atmosphere. The atmospheric water vapor is about $1.3 \times 10^{16}$ kilograms, and the global evaporation is about $5 \times 10^{17}$ kilograms per year.
+Now do the same for the atmosphere. It holds about $1.3 \times 10^{16}$
+kilograms of water vapor, and about $5 \times 10^{17}$ kilograms
+evaporate from the Earth's surface each year.
 
-$\tau = 1.3 \times 10^{16} / 5 \times 10^{17} = 0.026$ years, which is about 9.5 days.
+$\tau = 1.3 \times 10^{16} / (5 \times 10^{17}) = 0.026$ years, which is about 9.5 days.
 
-That contrast is the point: the same water does 30,000 years of ocean work and 9 days of atmospheric work, and the geological consequences of that difference are enormous.
+The same water can spend thousands of years in the sea and then only a
+week or two in the air, so its chances of reacting with rock are very
+different in the two places.
 
-### How is the salt in the sea calculated?
+### How much salt is in the sea?
 
-The oceans contain about $3.8 \times 10^{16}$ kilograms of salt, and rivers deliver roughly $4 \times 10^{11}$ kilograms of dissolved solids to the sea each year, mostly as calcium and bicarbonate, which then precipitate out as carbonate and gypsum.
+Seawater is 3.5 percent salt, so the oceans hold about
+$4.8 \times 10^{19}$ kilograms of it. Rivers deliver about
+$4 \times 10^{12}$ kilograms of dissolved material each year.
 
-If none were removed, the ocean would reach its present salinity in about 95,000 years. That is a nice result, because it means the ocean is roughly 100 times older than that, and the salt cycle has had time to run many times over, and the sulfate and the calcium in the sea are in a near steady state rather than accumulating without limit.
+Dividing the first number by the second gives about 12 million years. If
+nothing were removed, rivers could bring in all the salt in that time.
+The oceans are billions of years old, so salt has to be leaving them
+about as fast as it arrives, and the saltiness of the sea is a balance
+between the two.
 
 ## Your turn
 
-**What fraction of the Earth's water is fresh, and what fraction of that is accessible?** 2.5 percent is fresh, and only 0.3 percent of that, which is 0.0075 percent of all the water, is in rivers, lakes and reservoirs.
+**What fraction of the Earth's water is fresh, and what fraction of all
+the water is in lakes and rivers?** 2.5 percent is fresh, and 0.3
+percent of that is in lakes, rivers and reservoirs. That is 0.0075
+percent of all the water on Earth.
 
-**Calculate the residence time of a reservoir with 500 cubic kilometers and a throughput of 5 cubic kilometers per year?** 100 years.
+**A lake holds 500 cubic kilometers of water, and 5 cubic kilometers
+flow through it each year. What is its residence time?** 500 divided by
+5 is 100, so water stays in the lake for about 100 years on average.
 
-**Why is the average salinity of the ocean about 3.5 percent?** Because salt has been continuously delivered by rivers and has been almost entirely retained over billions of years, while the water itself cycles in about 30,000 years.
+**Why doesn't the sea keep getting saltier?** Salt is removed about as
+fast as rivers bring it in. It is buried in sediments, left behind in
+salt beds and taken up in reactions with the rock of the seafloor.
 
-**What determines the dominant dissolved ion in groundwater?** The rock the water has passed through, because the water picks up the soluble components of the rock it flows over.
+**What determines the main dissolved ions in groundwater?** The rock the
+water has passed through. Limestone gives calcium and bicarbonate, for
+example, while gypsum gives calcium and sulfate.
 
-**Why does the residence time matter to a geologist?** Because it sets how long the water can interact with the rock, and therefore how much the rock can alter the water's chemistry.
+**Why does the residence time matter to a geologist?** It shows how long
+the water has to react with the rock around it, and so how much the rock
+can change its chemistry.
 
 ## What to take away
 
-There are 1.386 billion cubic kilometers of water on Earth, of which 97.5 percent is salt water, and only about 0.3 percent of the fresh water is in lakes, rivers and reservoirs. The water cycle is closed, and its residence times run from about 9 days for atmospheric water vapor to about 30,000 years for the ocean and tens of thousands of years for deep groundwater. That spread is the geological point, because it sets how long water can interact with rock. Water dissolves, suspends and rolls rock, it determines groundwater chemistry through the rock it has passed over, and it is what delivered the ocean's salt over billions of years, in a near steady state rather than a runaway.
+There are 1.386 billion cubic kilometers of water on Earth. About 97.5
+percent of it is salt water, and only 0.3 percent of the fresh water is
+in lakes, rivers and reservoirs. The same water moves through the cycle
+again and again. On average it spends about 9 days in the air and about
+3,000 years in the ocean, and deep groundwater can stay put for more
+than 10,000 years. The residence time shows how long water has to react
+with rock. Water carries rock away in solution, in suspension and along
+the bottom, and the rock it passes through sets its chemistry. The sea
+stays about as salty as it is because salt leaves it about as fast as
+rivers bring it in.

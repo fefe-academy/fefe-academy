@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Light scattered off an electron comes out with a longer wavelength, and the amount tells you how much energy the electron took."
@@ -16,9 +16,9 @@ That was the second great blow to the wave picture of light.
 
 ## What was the Compton scattering experiment?
 
-**Compton scattering is the quantum theory of scattering of a
-high-frequency photon through an interaction with a charged particle,
-usually an electron.**
+**Compton scattering is what happens when a high-energy photon bounces
+off a charged particle, usually an electron, and hands over some of its
+energy.**
 
 The setup is the same shape as the photoelectric experiment, but
 with X-rays and a target rather than light and a metal. A narrow
@@ -31,16 +31,13 @@ scattering should keep its frequency. The experiment said otherwise.
 
 **The wavelength shift is:**
 
-
 $$
 \Delta\lambda = \lambda' - \lambda = \frac{h}{m_e c}(1 - \cos\theta)
 $$
 
-
-where $\theta$ is the scattering angle, and the quantity
-$h/(m_e c)$ is called the Compton wavelength of the electron, and it has
+where $\theta$ is the scattering angle. The quantity $h/(m_e
+c)$ is called the Compton wavelength of the electron, and it has
 the value:
-
 
 $$
 \lambda_C = \frac{h}{m_e c} = 2.426 \times 10^{-12} \text{ m}
@@ -59,81 +56,73 @@ scattered through 90 degrees by free electrons.
 **Step one, find the wavelength of the scattered photon.** At 90
 degrees, $\cos 90^\circ = 0$, so the shift is one Compton wavelength:
 
-
 $$
 \lambda' = \lambda + \lambda_C = 100 \text{ pm} + 2.426 \text{ pm} = 102.4 \text{ pm}
 $$
 
-
 **Step two, find the photon energy before and after.** 
 $E = hc/\lambda$:
 
-
 $$
-E = \frac{6.62607015 \times 10^{-34} \times 2.998 \times 10^8}{100 \times 10^{-12}} = 1.9864 \times 10^{-15} \text{ J} = 12.398 \text{ keV}
+E = \frac{6.62607015 \times 10^{-34} \times 2.99792 \times 10^8}{100 \times 10^{-12}} = 1.9864 \times 10^{-15} \text{ J} = 12.3984 \text{ keV}
 $$
-
 
 After:
 
-
 $$
-E' = \frac{6.62607015 \times 10^{-34} \times 2.998 \times 10^8}{102.426 \times 10^{-12}} = 1.9395 \times 10^{-15} \text{ J} = 12.105 \text{ keV}
+E' = \frac{6.62607015 \times 10^{-34} \times 2.99792 \times 10^8}{102.426 \times 10^{-12}} = 1.9394 \times 10^{-15} \text{ J} = 12.1047 \text{ keV}
 $$
-
 
 **Step three, find the energy the electron picked up.** Energy is
 conserved, so the difference goes into the electron:
 
-
 $$
-K_e = E - E' = 12.398 - 12.105 = 0.294 \text{ keV} = 294 \text{ eV}
+K_e = E - E' = 12.3984 - 12.1047 = 0.2937 \text{ keV} \approx 294 \text{ eV}
 $$
-
 
 **That is a check worth doing, because it confirms the picture.**
-The electron has picked up the energy the photon lost, and it has
-picked up momentum too, and the momentum has to balance in all three
+The electron has picked up the energy the photon lost. It has picked
+up momentum too, and the momentum has to balance in all three
 directions.
 
-**That is what makes the Compton effect a collision.** It took
-Compton two years of algebra to work it out, and Einstein's photon
-hypothesis was what made it tractable.
+**That is what makes the Compton effect a collision.** Compton had spent
+several years trying to explain his results with waves, and they only
+made sense once he treated each X-ray photon as a particle that bounces
+off an electron.
 
 ## What does the Compton shift depend on?
 
 One more fact about the shift is worth having.
 
 **The shift depends on the Compton wavelength of whatever particle you
-scatter from, and that scales as $1/m$.** An X-ray scattered by
-an electron shifts by $2.43$ pm, while the same X-ray scattered by a
-proton shifts by only $0.0013$ pm.
+scatter from, and that scales as $1/m$.** At 90 degrees, an X-ray
+scattered by an electron shifts by $2.43$ pm, while the same X-ray
+scattered by a proton shifts by only $0.0013$ pm.
 
-Compton noticed this in his original experiments. Some X-rays
-showed no measurable shift even after large-angle scattering, and in
-those cases the photon had failed to eject an electron. **The
-explanation is that the shift came from a single outer-shell electron,
-while coherent scattering off the whole atom is 10,000 times
+Compton saw this in his original experiments. Some of the X-rays came
+back with no measurable shift, even at large angles. **Those photons had
+scattered off a whole carbon atom instead of one loose electron, and the
+atom is about 22,000 times heavier, so its shift is about 22,000 times
 smaller.**
 
 ## How does relativistic mechanics apply to the nucleus?
 
-The Compton effect is where the quantum theory of light runs
-directly into special relativity, because a photon always travels at
-the speed of light, and so its energy and momentum are related by:
-
+The Compton effect is where the quantum theory of light runs directly
+into special relativity. A photon has no mass and always travels at the
+speed of light, so its energy and momentum are related by:
 
 $$
 E = pc
 $$
 
+**For a slow particle with mass, the kinetic energy is $p^2/(2m)$
+instead.** One relation covers both cases, $E^2 = p^2c^2 + m^2c^4$. Put
+the mass at zero and it becomes $E = pc$. At low speed it gives $mc^2$
+plus $p^2/(2m)$, where $mc^2$ is the energy the particle has when it is
+standing still.
 
-**For a slow particle the classical relation $E = p^2/(2m)$
-applies instead**, and the two agree in the limit of small velocity.
-
-That set of relations, $E = pc$ for photons and
-$E^2 = p^2c^2 + m^2c^4$ for particles with mass, is what allows the
-nucleus to be understood quantitatively.
+That rest energy, $mc^2$, is what allows the nucleus to be understood
+quantitatively.
 
 **Here is the connection.** The binding energy of a nucleus is
 the energy needed to pull its nucleons apart, and it comes from the
@@ -141,54 +130,53 @@ mass defect. A nucleus has less mass than its separate protons and
 neutrons, and that difference, converted by $E = mc^2$, is the binding
 energy.
 
-**A worked example.** A helium-4 nucleus has a mass of
-$4.002603$ u, and a free proton has a mass of $1.007276$ u and a free
-neutron $1.008665$ u. The mass defect is:
-
+**A worked example.** A helium-4 atom has a mass of $4.002603$ u, a
+hydrogen atom $1.007825$ u and a free neutron $1.008665$ u. Two hydrogen
+atoms bring two electrons with them, the same number as in the helium
+atom, so the electrons cancel out. The mass defect is:
 
 $$
-\Delta m = 2(1.007276) + 2(1.008665) - 4.002603 = 0.029279 \text{ u}
+\Delta m = 2(1.007825) + 2(1.008665) - 4.002603 = 0.030377 \text{ u}
 $$
-
 
 **Converting that to energy**, using 1 u $c^2 = 931.5$ MeV:
 
-
 $$
-E = 0.029279 \times 931.5 = 27.3 \text{ MeV}
+E = 0.030377 \times 931.5 = 28.3 \text{ MeV}
 $$
-
 
 **That is the total binding energy of the helium-4 nucleus, and the
-binding energy per nucleon is 6.82 MeV.**
+binding energy per nucleon is 7.07 MeV.**
 
-Do the same for every nucleus and a curve appears, and it is the
-most important curve in nuclear physics. The binding energy per nucleon
-rises steeply from light nuclei, peaks at about 8.8 MeV per nucleon for
-iron-56, and then falls slowly toward heavy nuclei.
+Do the same for every nucleus and a curve appears, and it is the most
+important curve in nuclear physics. The binding energy per nucleon rises
+steeply from light nuclei, peaks at about 8.8 MeV per nucleon around
+iron and nickel, and then falls slowly toward heavy nuclei.
 
-**That curve is the whole story of nuclear energy.** Splitting
-a heavy nucleus moves you down the curve toward the peak and releases
-energy, and fusing two light nuclei moves you up the curve and
-releases even more per nucleon.
+**That curve is the whole story of nuclear energy.** Splitting a heavy
+nucleus moves its nucleons up toward the peak from one side, and fusing
+light nuclei moves them up from the other. Both release energy, and
+fusing hydrogen into helium releases several times more per nucleon than
+splitting uranium does.
 
 ## What does the double-slit experiment show?
 
 The last piece is the experiment that refuses to be classified.
 
-**Thomas Young ran it with light in 1801**, and found that light
-through two slits made fringes, which is decisive evidence that light
-is a wave.
+**Thomas Young showed it with light in the early 1800s**, and his
+fringes were strong evidence that light is a wave.
 
-**In 1974** the same experiment was run with electrons, by a group
-led by Tonomura, steering single electrons one at a time through a pair
-of electrostatic "lenses" that acted as the slits. The screen
-registered a dot at a time, and the dots built up into a fringe
-pattern.
+**In 1974 Pier Giorgio Merli, Gian Franco Missiroli and Giulio Pozzi did
+it in Bologna with single electrons.** They used a fine charged wire
+that splits the electron beam in two and brings the halves back
+together, which does the job of a pair of slits. Akira Tonomura's group
+at Hitachi repeated it in 1989. The electrons land on the screen one dot
+at a time, and the dots build up into a fringe pattern.
 
-**In 1991 Carnal and Mlynek did it with helium atoms**, and in
-1999 with $C_{60}$ fullerene molecules. Measuring which slit the
-particle went through destroys the pattern.
+**In 1991 Carnal and Mlynek did it with helium atoms**, and in 1999 a
+team in Vienna sent $C_{60}$ molecules through a fine grating and saw
+them interfere too. Measuring which slit the particle went through
+destroys the pattern.
 
 ## Your turn
 
@@ -207,16 +195,17 @@ gained exactly that energy and momentum.
 an electron does?** The Compton wavelength scales as $1/m$, and a
 proton is 1836 times heavier than an electron.
 
-**Why does the electron interfere in a double slit even though it
-arrives one at a time?** Each electron is described by a wavefunction
-that passes through both slits.
+**Electrons are sent through a double slit one at a time. Why do they
+still build up an interference pattern?** Each electron is described by
+a wavefunction that passes through both slits, and that wavefunction
+sets where the dots are likely to land.
 
 ## What to take away
 
 The Compton effect is a collision between a photon and an electron, and
 the wavelength shift is $\lambda_C(1 - \cos\theta)$, with the Compton
-wavelength of the electron equal to 2.426 pm. The same relativistic
-relation $E = pc$ that governs photons lets the mass defect of a
-nucleus be read as binding energy, which is why the binding energy
-curve peaks at iron and why both fission and fusion release energy.
-The double-slit experiment is the sharpest test there is.
+wavelength of the electron equal to 2.426 pm. The rest energy $mc^2$
+lets the missing mass of a nucleus be read as its binding energy, and
+because the binding energy per nucleon peaks around iron and nickel,
+both fission and fusion can release energy. In a double slit, particles
+sent one at a time still build up the fringes of a wave.

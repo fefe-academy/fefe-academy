@@ -5,12 +5,15 @@ subject: physics
 unit: "H"
 order: 63
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Lodestone to fridge magnet, and the strange rule that a magnetic field cannot exist on its own."
+cover: "Lodestone to fridge magnet, and the strange rule that magnetic poles always come in pairs."
 ---
-What is a lodestone, and how long have people used it for navigation? A lodestone is a piece of magnetite that has become magnetized by itself. It was the first magnet there ever was, and people have been using it for navigation for two thousand years.
+What is a lodestone? It is a piece of the mineral magnetite that has
+become magnetized by itself. Lodestones were the first magnets anybody
+ever found, and for about a thousand years the compasses made with them
+have helped ships to find their way.
 
 This lesson is about magnets themselves, and about the rule that makes
 magnetic fields different from every other field in physics.
@@ -57,6 +60,7 @@ described as non-magnetic** — which is why people say a fridge magnet
 sticks to the fridge and not to the wooden door.
 
 ## What are magnetic poles, and what is the rule?
+
 **Magnetic field lines always form closed loops.** They never begin or
 end. A field line leaves the north pole of a magnet and enters the south
 pole — and then continues *inside* the magnet, from south back to north.
@@ -67,19 +71,21 @@ Every magnet has two poles: **north and south**.
 
 The remarkable consequence, which is worth stating plainly:
 
-**You cannot have a magnet with only one pole.** Cut a bar magnet in
-half and you get two magnets, each with a north and a south pole. Keep
-cutting and you get more magnets, each with two poles. **The single-pole
-magnet cannot be made.**
+**Every magnet ever made has two poles.** Cut a bar magnet in half and
+you get two magnets, each with a north and a south pole. Keep cutting
+and you get more magnets, each with two poles. **However small the
+pieces are, you never get one pole on its own.**
 
 That is not true of electric charge. A single charge — a single electron
 — is perfectly possible. A single magnetic pole has never been
 observed.
 
-There is a deep reason. **Maxwell's equations say that a magnetic
-field with no sources — a genuine monopole — would require the equations
-to be rewritten.** Electricity has its charges; magnetism has none. Its
-field lines are loops.
+There is a deep reason. **Maxwell's equations say that a magnetic field
+has no sources.** Electric field lines start and end on charges.
+Magnetism has no such charge, so its lines can only form loops.
+Physicists still look for a single pole, called a magnetic monopole,
+because the laws of physics would allow one, but none has ever been
+confirmed.
 
 ## How quickly does the pull fall away?
 
@@ -110,8 +116,8 @@ a quarter, and 0.10 N is a quarter of 0.40 N.
 
 ## What does the formula not tell you?
 
-The inverse square is written for two isolated poles, and there is no
-such thing as an isolated pole. A real bar magnet has its south pole a
+The inverse square is written for two isolated poles, and nobody has ever
+found an isolated pole. A real bar magnet has its south pole a
 few centimeters behind its north pole, so the two poles partly cancel and
 the force falls off faster than the square.
 
@@ -130,16 +136,17 @@ taught.
 **Ancient India.** The *Sushruta Samhita* describes using magnetite to
 remove arrows embedded in a body.
 
-**Ancient China.** The *Lüshi Chunqiu*, 2nd century BCE: "The lodestone
+**Ancient China.** The *Lüshi Chunqiu*, 3rd century BCE: "The lodestone
 makes iron approach; some (force) is attracting it." The *Lunheng* in
 the 1st century: "A lodestone attracts a needle."
 
 **The compass.** The 11th-century Chinese scientist **Shen Kuo** was the
-first to write about the magnetic needle compass, in the *Dream Pool
-Essays*, and that it improved navigation by using the true north. By the
-12th century the Chinese were using the lodestone compass for
-navigation — and they sculpted a directional spoon from lodestone, with
-the handle always pointing south.
+first to describe the magnetic needle compass, in the *Dream Pool
+Essays*, and he noticed that the needle points slightly away from true
+north. By the 12th century Chinese sailors were steering by it. Long
+before that, people in China had carved spoons out of lodestone whose
+handles came to rest pointing south, and used them to choose lucky
+directions.
 
 **Europe catches up.** Alexander Neckam described the compass by 1187.
 In 1269 **Peter Peregrinus de Maricourt** wrote the *Epistola de magnete*,
@@ -156,7 +163,9 @@ never been before, and come back.
 
 **What is ferromagnetism, and which three metals behave this way?** The type responsible for most of the effects of magnetism encountered in everyday life. A ferromagnet is strongly attracted to a magnet and can be magnetized permanently, and that is why iron and nickel and cobalt behave the way they do.
 
-**What is the rule about the poles?** Like poles repel and unlike poles attract. That is what makes a magnetic field different from every other field, because you can never have just one pole on its own.
+**What is the rule about the poles?** Like poles repel and unlike poles
+attract. A north pole pushes another north pole away and pulls a south
+pole in.
 
 **Why is the history of magnetism the history of navigation?** Because a compass is how you found your way across the ocean. The magnetic compass was the first instrument that let somebody who could not see the stars still know where north was.
 
@@ -164,7 +173,8 @@ never been before, and come back.
 
 ## What to take away
 
-Every material responds to a magnetic field, but only iron, cobalt and
-nickel respond strongly enough to feel. Like poles repel and unlike
-poles attract. A magnetic field always forms closed loops, so a
-single magnetic pole cannot exist — unlike a single electric charge.
+Every material responds to a magnetic field, but only ferromagnets such
+as iron, cobalt and nickel respond strongly enough to feel. Like poles
+repel and unlike poles attract. Magnetic field lines always form closed
+loops, and nobody has ever found a single magnetic pole, though single
+electric charges are everywhere.

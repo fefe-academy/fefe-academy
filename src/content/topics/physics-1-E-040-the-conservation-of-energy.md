@@ -5,12 +5,15 @@ subject: physics
 unit: "E"
 order: 40
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The rule that lets you solve problems you cannot solve, and the reason no perpetual motion machine can exist."
 ---
-Why is conservation of energy useful? It helps because a problem cannot be solved by working out the details: a pendulum swings, a ball bounces, two cars crash. Track every detail of the motion and the calculation is hopeless.
+Why is conservation of energy useful? Because some problems are hopeless
+if you try to follow every detail. A pendulum swings, a ball bounces,
+two cars crash, and tracking every part of the motion would take
+forever.
 
 You do not have to. If you know the total energy before and after,
 you know a great deal about what happened in between, without knowing
@@ -22,11 +25,12 @@ any of it.
 neither be created nor destroyed. It can only be transformed or
 transferred from one form to another.
 
-For a closed system — one where energy can enter or leave but nothing
-does — the total amount of energy within it can only change by energy
-crossing the boundary.
+An **isolated system** is one that neither energy nor matter can enter
+or leave. When energy does cross the boundary, as it does with almost
+everything around you, the total inside changes by exactly the amount
+that crossed.
 
-Because it lets you skip the hard part.
+The law is useful because it lets you skip the hard part.
 
 A ball is dropped and bounces on a trampoline. You could track its
 position and velocity at every thousandth of a second. Or you could say:
@@ -44,9 +48,9 @@ conservation of some underlying substance. Empedocles, writing between
 air, water and fire — *"nothing comes to be or perishes."* The elements
 are continually rearranged, but nothing is created or destroyed.
 
-Epicurus, around 350 BC, went further: everything in the universe is made
-of indivisible units of matter, and *"the sum total of things was always
-such as it is now, and such it will ever remain."*
+Epicurus, around 300 BC, went further: everything in the universe is
+made of indivisible units of matter, and *"the sum total of things was
+always such as it is now, and such it will ever remain."*
 
 They had the shape of the idea. They did not have the mathematics.
 
@@ -69,14 +73,15 @@ Once work and heat are linked, "energy" becomes the quantity that both of
 them are measured in, and conservation follows.
 
 ## What is the mathematical proof?
+
 In 1918, the mathematician Emmy Noether showed that **every continuous
-symmetry of the laws of physics gives rise to a conservation law.** 
-the symmetry in question here is time translation symmetry: the laws of
+symmetry of the laws of physics gives rise to a conservation law.** The
+symmetry in question here is time translation symmetry: the laws of
 physics do not change over time.
 
-**That is why energy is conserved.** It is not a pattern we have noticed.
-It is a consequence of the universe being the same today as it was
-yesterday.
+**That is why energy is conserved.** It is not a pattern we have
+noticed. It is a consequence of the laws of physics being the same today
+as they were yesterday.
 
 The conservation of momentum, likewise, follows from the symmetry of
 space. Angular momentum from rotational symmetry.
@@ -103,14 +108,14 @@ the rebound height is 1.1 m, and $g = 9.8$ m/s².
 *Step three, the equation:* $E_{\text{lost}} = m g h_{\text{before}} -
 m g h_{\text{after}}$.
 
-*Step four, the arithmetic:* and $0.50 \times 9.8 \times 1.8 = 8.82$ J
-going in. $0.50 \times 9.8 \times 1.1 = 5.39$ J coming back. 
+*Step four, the arithmetic:* $0.50 \times 9.8 \times 1.8 = 8.82$ J going
+in. $0.50 \times 9.8 \times 1.1 = 5.39$ J coming back.
 $8.82 - 5.39 = 3.43$ J.
 
-*Step five, the check:* and the rebound height is 61% of the drop height,
-so the energy that came back should be 61% of the energy that went in,
-because for one ball both are proportional to height. 3.43 J out of
-8.82 J is 39%, which leaves the other 61% behind.
+*Step five, the check:* the rebound height is 61% of the drop height, so
+the energy that came back should be 61% of the energy that went in,
+because for one ball both are proportional to height. 3.43 J out of 8.82
+J is 39%, which leaves the other 61% behind.
 
 ## What can the law not tell you?
 
@@ -132,8 +137,8 @@ This is the practical payoff, and it is absolute.
 amount of energy to its surroundings.** A perpetual motion machine of the
 first kind cannot exist. Not "has not been built yet" — cannot exist.
 
-Because if it could, it would take energy from nowhere and give it back,
-and the total would change. The total cannot change.
+If one existed, it would be making energy out of nothing, and the total
+would change. The total cannot change.
 
 Which is why every one of these, which have been tried and which are
 still being tried today, must fail:
@@ -142,9 +147,12 @@ still being tried today, must fail:
 - a table with balls that supposedly roll forever,
 - a flywheel on a frictionless bearing.
 
-Every one of them needs something to be perfect. The magnets decay. The
-balls lose energy to the air and the table. The bearing has friction.
-"Perfect" is not available.
+Every one of them is asking for energy that is not there. Over a full
+turn, magnets and weights give back exactly as much energy as they took,
+and never more. Friction in the bearing and the drag of the air take a
+little away on every turn. Even a perfect bearing would only keep the
+wheel spinning, and the wheel would slow down as soon as you asked it to
+drive anything.
 
 ## Your turn
 
@@ -152,11 +160,18 @@ balls lose energy to the air and the table. The bearing has friction.
 
 **Why is the law so useful?** Because it lets you skip the hard part. You can work out the energy at one end of a process from what you know at the other end, without working out the details in between.
 
-**How old is the idea?** Very. The earliest thinkers had it in some form, long before anyone could state it as a law, and Leibniz believed it was conserved.
+**How old is the idea?** Very old. Thales, Empedocles and Epicurus each
+had some version of it, more than two thousand years before anybody
+could state it as a law.
 
-**What was the decisive argument?** The argument about heat, and the fact that heat could be turned into work and work into heat, and that no machine could produce work from nothing. That is what made energy a conserved quantity rather than a useful idea.
+**What was the decisive argument?** The argument about heat. Joule
+showed that a fixed amount of mechanical work always produces the same
+amount of heat, however the work is done. Heat and work had to be the
+same kind of quantity, and energy is what both of them measure.
 
-**What is the practical consequence of the law?** That no perpetual motion machine is possible, of either kind. Not a machine that keeps going forever, and not a machine that produces more energy than you put in.
+**What is the practical consequence of the law?** That no perpetual
+motion machine can exist. A machine cannot give out more energy than it
+takes in, so none of them can run forever while doing useful work.
 
 ## What to take away
 

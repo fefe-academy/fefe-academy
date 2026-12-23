@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Two atoms that share instead of take, and the shapes that sharing produces."
@@ -16,14 +16,14 @@ This lesson is about covalent bonding, and about the shapes it produces.
 
 ## What is a shared pair of electrons?
 
-**Covalent bonding happens between two non-metal atoms, which share one
+**Covalent bonding happens between two nonmetal atoms, which share one
 or more pairs of electrons.**
 
-**Two atoms share one or more pairs of electrons. The shared pair is the
-covalent bond, and it holds the two atoms together.**
+**The shared pair is the covalent bond, and it holds the two atoms
+together.**
 
 Why share at all? Because both atoms are more stable with a full outer
-shell, and there is not always enough electrons to go round. Hydrogen
+shell, and there are not always enough electrons to go around. Hydrogen
 has one and wants two. Two hydrogens put their electrons together and
 each gets to count both.
 
@@ -37,7 +37,7 @@ are a triple bond.
 
 **Water, H₂O.** Oxygen has six outer electrons and needs two more. Each
 hydrogen brings one. The oxygen shares a pair with each hydrogen: two
-covalent bonds, one single to each hydrogen.
+covalent bonds, one to each hydrogen.
 
 **Carbon dioxide, CO₂.** The carbon shares two pairs with each oxygen —
 two double bonds, and the molecule is a straight line.
@@ -47,24 +47,25 @@ more. Two nitrogens share three pairs — a triple bond. **That is why
 nitrogen gas is so unreactive.** It takes an enormous amount of energy to
 break a triple bond, and nitrogen is already exactly what it wants to be.
 
-**That is also the origin of the phrase "nitrogen fixation".** Every
-nitrogen atom in every protein you have ever made had to be pulled out of
-the air by something with an enormous amount of energy to spend. The
-lightning in the Haber process, and the bacteria in a root nodule, both
-do it.
+**That is also why "nitrogen fixation" matters so much.** Every nitrogen
+atom in every protein in your body was once in the air, and had to be
+split from its partner before anything alive could use it. Lightning can
+do it, and so can the bacteria in the root nodules of plants like beans.
+The Haber process does it in factories, with an iron catalyst, high
+pressure and a temperature of about 450 °C.
 
 ## What are the two kinds of covalent bond?
 
 There is a distinction worth making, because it explains a lot.
 
 **When two identical atoms share, the electron pair is shared equally**,
-and the bond is **non-polar**. The shared electrons are equally likely to
+and the bond is **nonpolar**. The shared electrons are equally likely to
 be found near either nucleus.
 
-H₂, Cl₂, N₂, O₂ — all non-polar.
+H₂, Cl₂, N₂, O₂ — all nonpolar.
 
 **When two different atoms share, the more electronegative one pulls the
-shared electrons towards itself.** That is a **polar covalent bond**.
+shared electrons toward itself.** That is a **polar covalent bond**.
 
 In water, the oxygen is more electronegative than the hydrogen, so the
 shared electrons spend more time near the oxygen. The oxygen end of the
@@ -73,13 +74,14 @@ molecule is slightly negative and the hydrogen ends slightly positive.
 **That is a dipole**, and it is why water behaves the way it does.
 
 ## What determines the shape of a molecule?
+
 **The shape of a molecule is determined by the way the electron pairs
 around the central atom repel each other and spread out as far as they
 can.** That is VSEPR theory — Valence Shell Electron Pair Repulsion.
 
-**The important part: the repulsion between two bonding pairs is
-stronger than between a bonding pair and a lone pair**, which is stronger
-than between two lone pairs.
+**The important part: two lone pairs repel each other most strongly, a
+lone pair and a bonding pair come next, and two bonding pairs repel each
+other least.**
 
 The shape is worked out by counting the regions around the central
 atom and letting them spread out as far as possible:
@@ -96,9 +98,9 @@ the interesting shapes come from.
 ## Which molecular shapes are important to know?
 
 **Methane, CH₄.** Four bonding pairs, no lone pairs, tetrahedral. Every
-H–C–H angle is 109.5°. It is the same shape as the carbon atom's
-neighbors in diamond, which is why diamond is the hardest substance
-there is.
+H–C–H angle is 109.5°. The carbon atoms in diamond are arranged the same
+way, each bonded to four others in a network that runs right through the
+crystal, and that unbroken network is what makes diamond so hard.
 
 **Water, H₂O.** Two bonding pairs and two lone pairs on the oxygen. Four
 regions, so the electron pairs spread out tetrahedrally. **The
@@ -111,19 +113,19 @@ cancel. Because it is bent, they do not cancel, and the molecule has a
 net dipole.
 
 **Carbon dioxide, CO₂.** Two regions, linear. Two polar bonds — and they
-cancel. **CO₂ is non-polar**, despite having polar bonds.
+cancel. **CO₂ is nonpolar**, despite having polar bonds.
 
 **Ammonia, NH₃.** Three bonding pairs and one lone pair. The lone pair
 pushes the three bonds down into a **pyramid**, with an angle of 107°.
 
-**That is the difference between ammonia and water.** Both are bent
-or pyramidal, both are polar, and both have hydrogen bonds. The
-shapes are different, and so are the boiling points: ammonia boils at
-−33 °C and water at 100 °C.
+**Ammonia and water make a good comparison.** Both are polar, and both
+form hydrogen bonds. A water molecule can take part in about twice as
+many of them, which is why water boils at 100 °C and ammonia at −33 °C.
 
-**Methanal, CH₂O.** The most important shape of all in organic
-chemistry: **trigonal planar**, with the carbon, the oxygen and the two
-hydrogens all in one plane, 120° apart.
+**Methanal, CH₂O.** Three regions and no lone pairs on the carbon:
+**trigonal planar**, with the carbon, the oxygen and the two hydrogens
+all in one plane, about 120° apart. Every carbon with a double bond to
+oxygen has this shape, so you meet it all through organic chemistry.
 
 ## What is the size of a polar bond?
 
@@ -131,15 +133,13 @@ A polar bond is a dipole, and a dipole has a size. The size is the
 dipole moment, and it is the charge at one end multiplied by the distance
 between the ends:
 
-
 $$
 \mu = q d
 $$
 
-
 *Step one, find the question:* how much charge sits at each end of the bond in hydrogen chloride.
 
-*Step two, the givens:* the measured dipole moment is 1.08 debye, and one debye is $3.336 \times 10^{-30}$ C·m, so $\mu = 3.60 \times 10^{-30}$ C·m, and the bond is $1.27 \times 10^{-10}$ m long.
+*Step two, the givens:* the measured dipole moment is 1.08 debye. One debye is $3.336 \times 10^{-30}$ C·m, so $\mu = 3.60 \times 10^{-30}$ C·m. The bond is $1.27 \times 10^{-10}$ m long.
 
 *Step three, the equation:* $q = \frac{\mu}{d}$.
 
@@ -157,7 +157,7 @@ anything, and carbon dioxide is the case that shows it.
 
 ## Your turn
 
-**Why is carbon dioxide non-polar while water is polar?** CO₂ is
+**Why is carbon dioxide nonpolar while water is polar?** CO₂ is
 linear so the two C=O dipoles cancel. Water is bent so its two O–H
 dipoles do not.
 
@@ -181,5 +181,5 @@ closer to that nucleus and spreads out more.
 Covalent bonds are shared pairs, and they are polar when the two atoms
 differ in electronegativity. The shape of a molecule comes from the way
 its electron pairs spread out, and the shape decides whether the
-polarities cancel. Carbon dioxide is non-polar because it is linear;
+polarities cancel. Carbon dioxide is nonpolar because it is linear;
 water is polar because it is bent.

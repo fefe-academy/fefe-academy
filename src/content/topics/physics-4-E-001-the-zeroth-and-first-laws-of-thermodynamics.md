@@ -5,12 +5,17 @@ subject: physics
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Energy cannot be created or destroyed, only moved from one place to another and changed from one form to another. The first law is the accounting."
 ---
-What do the zeroth and first laws of thermodynamics explain? They explain what happens when you fill a bicycle pump and then push the piston down: the air inside gets hot, the pump gets hot, and the valve is hard to push against. Let a compressed gas expand and it gets cold. Put a cold can of beer on a warm table and it warms up and the table cools down.
+What do the zeroth and first laws of thermodynamics explain? They
+explain what happens when you fill a bicycle pump and then push the
+piston down: the air inside gets hot, the pump gets hot, and the valve
+is hard to push against. Let a compressed gas expand and it gets cold.
+Put a cold can of soda on a warm table and it warms up and the table
+cools down.
 
 Nothing is happening that the first law of thermodynamics does not
 already account for. The first law is bookkeeping.
@@ -30,18 +35,19 @@ not be defined at all. The name was coined by Ralph H. Fowler in the
 1930s, long after the first, second and third laws were well
 established.
 
-The point of the law is transitivity. **If A is in equilibrium with
-C, and B is in equilibrium with C, then A and B are in equilibrium with
-each other.** That lets you build a scale. You put a thermoscope
-next to a series of bodies whose temperatures you have calibrated by
-other means, and you have a thermometer, and then you can define
-temperature as the property that decides whether two bodies are in
-thermal equilibrium with each other.
+The point of the law is transitivity. **If A is in equilibrium with C,
+and B is in equilibrium with C, then A and B are in equilibrium with
+each other.** That is what makes a thermometer possible. Touch it to one
+body and then to another, and if it settles at the same reading both
+times, the two bodies are at the same temperature, even if they never
+touch each other.
 
-The reason the law works physically is that temperature is a
-measure of how badly the energy in a system is distributed. Two bodies
-in thermal equilibrium have energy flowing between them with no net
-transfer, and that is the whole definition.
+The reason the law works physically is that temperature measures the
+average random kinetic energy of the particles. When two bodies at
+different temperatures touch, energy passes from the hotter one to the
+colder one until those averages match. After that, energy still crosses
+in both directions, with no net transfer, and that is thermal
+equilibrium.
 
 ## What is internal energy?
 
@@ -57,11 +63,9 @@ can measure.
 remarkably simple statement.** For an ideal gas, the internal energy
 depends only on the temperature, and on nothing else:
 
-
 $$
 U = \frac{f}{2} nRT
 $$
-
 
 where $f$ is the number of degrees of freedom per molecule, $n$ is the
 number of moles and $R$ is the gas constant of 8.314 J/(mol·K).
@@ -69,11 +73,12 @@ For a monatomic gas, $f = 3$, so $U = \frac{3}{2}nRT$. For a
 diatomic gas like nitrogen at ordinary temperatures, $f = 5$, because
 there are three for translation and two for rotation.
 
-The remarkable part is what that means. **It means that if you
-compress an ideal gas, its temperature rises, because you have added
-energy to it. If you let it expand into a vacuum, its temperature
-falls, because the molecules have used up their own kinetic energy to
-push the container apart.**
+The remarkable part is what that means. **It means that if you squeeze
+an ideal gas quickly, its temperature rises, because the piston has done
+work on it. If the gas pushes the piston out instead, its temperature
+falls, because that work came out of the kinetic energy of its own
+molecules.** If it expands into a vacuum there is nothing to push
+against, so it does no work and an ideal gas keeps its temperature.
 
 ## What is the first law?
 
@@ -84,43 +89,37 @@ changes in accordance with the law of conservation of energy.**
 With the convention that heat entering the system is positive and
 work done by the system is positive:
 
-
 $$
 \Delta U = Q - W
 $$
-
 
 **$W$ here is the work done by the system on its surroundings**, and
 that sign convention is where most confusion comes from, so it is worth
 being explicit. $W = P \Delta V$ for a gas doing work by pushing
 its surroundings apart.
 
-**A worked example.** Here is one that touches every term. 
-consider 1.0 mol of ideal monatomic gas in a cylinder with a movable
-piston, at 300 K and occupying 0.0246 m³, which is the volume of one
-mole at that temperature and one atmosphere.
+**A worked example.** Here is one that touches every term. Consider 1.0
+mol of ideal monatomic gas in a cylinder with a movable piston, at 300 K
+and occupying 0.0246 m³, which is the volume of one mole at that
+temperature and one atmosphere.
 
 **Now heat the gas slowly and isothermally until its volume
 doubles.** The temperature is unchanged, so for an ideal gas
 $\Delta U = 0$. Therefore:
 
-
 $$
 0 = Q - W \quad\Rightarrow\quad Q = W
 $$
 
-
 The work done by the gas is the pressure times the change in
 volume, and for an isothermal expansion of an ideal gas:
-
 
 $$
 W = nRT \ln\left(\frac{V_2}{V_1}\right) = 1.0 \times 8.314 \times 300 \times \ln 2 = 1729 \text{ J}
 $$
 
-
-**1729 J of heat must have gone in, and 1729 J of work came
-out, and the internal energy is unchanged.** That is the picture
+**1729 J of heat went in, 1729 J of work came out, and the
+internal energy is unchanged.** That is the picture
 that makes the first law intuitive: energy entered as heat and left as
 work, and the temperature never changed because the molecules did not
 get any faster on average.
@@ -129,55 +128,48 @@ get any faster on average.
 constant volume, so that no work is done at all, since the piston does
 not move:
 
-
 $$
 W = P \Delta V = 0
 $$
-
-
 
 $$
 \Delta U = Q = \frac{3}{2} n R \Delta T
 $$
 
-
 For a temperature rise of 100 K:
-
 
 $$
 \Delta U = \frac{3}{2} \times 1.0 \times 8.314 \times 100 = 1247 \text{ J}
 $$
 
-
-**1247 J of heat went in and every joule of it stayed as
-internal energy**, and the temperature went up by 100 K. That is
-the difference between the two cases in one comparison: at constant
-volume all the heat stays inside, and at constant pressure some of it
-is spent pushing the surroundings aside.
+**1247 J of heat went in and every joule of it stayed as internal
+energy**, and the temperature went up by 100 K. That is the difference
+between the two cases in one comparison: at constant temperature all of
+the heat left again as work, and at constant volume all of it stayed
+inside.
 
 ## What is enthalpy?
 
 There is one more quantity that shows up constantly in chemistry
 and engineering, and it exists because of exactly this distinction.
 
-**Enthalpy is the total heat content of a system, defined as
-$H = U + PV$.**
+**Enthalpy is the internal energy of a system plus its pressure times
+its volume, $H = U + PV$.** The extra term is the energy it takes to
+push the surroundings aside and make room for the system.
 
 The reason it is useful is that for a process at constant pressure,
 the change in enthalpy is equal to the heat transferred:
-
 
 $$
 \Delta H = Q_P
 $$
 
-
-The familiar "heat of reaction" numbers on the label of a
-chemical product are enthalpy changes, and so is the energy content of
-fuel. In the power industry, a boiler at 15 MPa and 600 °C has a
-specific enthalpy of about 3258 kJ/kg, and the turbine exhaust at
-7 MPa and 44 °C has about 2300 kJ/kg, and the difference is the work
-the turbine extracts.
+The "heat of reaction" numbers in chemistry tables are enthalpy changes,
+and so is the energy content of a fuel. In a power station, steam
+leaving the boiler at 15 MPa and 600 °C has a specific enthalpy of about
+3580 kJ/kg. After the turbine it reaches the condenser at about 9 kPa
+and 44 °C with about 2300 kJ/kg, and the difference is the work the
+turbine extracts.
 
 ## Your turn
 
@@ -185,9 +177,9 @@ the turbine extracts.
 its surroundings. What happens to the internal energy?** It increases
 by 300 J, since $\Delta U = Q - W = 500 - 200 = 300$ J.
 
-**A gas is compressed quickly in an insulated cylinder. What is the
-temperature change?** It rises. The work done on the gas increases its
-internal energy, and because no heat leaves, $\Delta U = W$.
+**A gas is compressed quickly in an insulated cylinder. What happens to
+its temperature?** It rises. The piston does work on the gas, no heat
+can leave, and all of that work ends up as extra internal energy.
 
 **Why does an ideal gas have no change in internal energy in an
 isothermal expansion?** Because its internal energy depends only on

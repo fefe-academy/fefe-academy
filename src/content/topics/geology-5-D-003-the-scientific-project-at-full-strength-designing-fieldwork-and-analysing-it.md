@@ -5,58 +5,89 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The last lesson is the whole method end to end, from a question that can be answered to a conclusion that can be defended."
+cover: "Here is the whole method from end to end, from a question that can be answered to a conclusion that can be defended."
 ---
-What does this last lesson do? It ties everything together, and it is not a summary of the course. It is the complete procedure, from the first question to the last sentence of the report, and it is designed to be used.
+How do you run a scientific project from the first question to the
+finished report? You choose a question that can be answered, decide in
+advance what you will measure and how you will judge it, collect the
+data by a fixed routine, analyze it with its uncertainty, and write it
+up so that others can check it.
 
 ## What tests must the project question meet?
 
-The first deliverable of a geological project is a question, and it has to meet four tests.
+A project starts with a question, and the question has to pass four
+tests.
 
 It must be **answerable**, which means that some observation would settle it.
 
 It must be **falsifiable**, which means that some observation would count against it.
 
-It must be **bounded**, which means it says where and when and which property.
+It must be **bounded**, which means that it says where, when and which
+property.
 
-It must be **feasible**, which means the budget, the time and the access will actually allow it to be answered.
+It must be **feasible**, which means that the budget, the time and the
+access allow it to be answered.
 
-The most common failure is the unbounded question, and the most expensive failure is the infeasible one.
+The most common failure is a question without bounds. The most expensive
+one is a question that is not feasible, because the money is spent
+before anyone finds out.
 
 ## What components make up the design?
 
-The design has three components, and the third is the one that is usually skipped.
+The design has three parts, and the third is the one that is most often
+skipped.
 
-The **sampling design** says what will be observed, where, how many, and by what protocol. The number of observations comes from the required precision.
+The **sampling design** says what will be observed, where, how many
+times and in what order. The number of observations comes from the
+precision you need.
 
-The **measurement protocol** says how each observation will be made, and it has to be precise enough that two different people would get the same answer, and it has to be written down before the fieldwork, not invented afterwards.
+The **measurement protocol** says how each observation will be made,
+step by step, so that different people work in the same way. They will
+still differ a little, so some measurements are repeated by a second
+person to show how much. The protocol is written before the fieldwork
+starts.
 
-The **analysis plan** says what the data will be compared against, and what would count as a result, and what would count as a null result. Writing that down in advance is what protects the analysis from being shaped by the result.
+The **analysis plan** says what the data will be compared with, what
+would count as a result, and what would count as no effect. Writing it
+down in advance keeps the answer from shaping the analysis.
 
-## What does the fieldwork phase involve?
+## What happens during the fieldwork?
 
-The fieldwork itself is a routine, and the routine is the point.
+A routine, followed in the same way every day.
 
 Every observation is recorded at the moment it is made, with the location, the time, the observer, the conditions and a reference to the photograph or the sample. Every sample is labeled in the field and cross-referenced to the notebook. Every day ends with a check that the day's records are complete, because a gap filled in from memory a week later is a guess.
 
-The safety rules are not optional, and they are not a formality either. The ground is the hazard, and the rules about not working alone, about not going onto unstable ground, and about the weather are what make the fieldwork produce data rather than an accident.
+The safety rules come first. Never work alone, stay off unstable ground,
+watch the weather, and tell someone where you are going and when you
+will be back.
 
 ## What steps does the analysis involve?
 
-The analysis is where the discipline is.
+There are four, always in the same order.
 
-The first step is **quality control**, and it means looking for the errors before looking for the answer. It means checking the transcriptions, the instrument calibrations, the duplicates, the outliers and the blank samples, and it means deciding in advance whether an outlier is discarded or explained.
+The first is **quality control**, which means looking for errors before
+looking for the answer. Check the copied numbers, the calibration of the
+instruments, the repeated measurements and the blank samples, and follow
+a rule set in advance for values that lie far from the rest.
 
-The second step is the **descriptive statistics**: the number of observations, the mean, the standard deviation, the median, the range and the distribution.
+The second is **descriptive statistics**: the number of observations,
+the mean, the median, the standard deviation, the range and the shape of
+the distribution.
 
-The third step is the **comparison** with the model or the prediction.
+The third is the **comparison** with the prediction or the model, as the
+analysis plan laid it out.
 
-The fourth step is the **uncertainty**, and it must include the measurement uncertainty, the sampling uncertainty and the model uncertainty, and they are not interchangeable.
+The fourth is the **uncertainty**. It has several sources, which are the
+measurement, the sampling and the model, and each one has to be
+estimated separately.
 
 ### How does precision determine the sample size?
+
+The number of observations needed to find a mean to within a given error
+is
 
 $$
 n = \left(\frac{z\sigma}{E}\right)^2
@@ -64,54 +95,108 @@ $$
 
 $z$ is the number of standard deviations for the confidence level, $\sigma$ is the standard deviation of the population, and $E$ is the error that will be tolerated.
 
-### How do you work through the sample size calculation?
+### How many clasts do you need to measure?
 
-Suppose you are measuring the mean clast diameter in a conglomerate, and a pilot study of 12 clasts gives a standard deviation of 8 millimeters, and you want the mean to within 2 millimeters at 95 percent confidence, so $z = 1.96$.
+Suppose you want the mean diameter of the clasts in a conglomerate to
+within 2 millimeters, with 95 percent confidence, so $z = 1.96$. A pilot
+study of 12 clasts gives a standard deviation of 8 millimeters.
 
 $n = (1.96 \times 8/2)^2 = (7.84)^2 = 61.5$, so 62 clasts.
 
-Now the question that a good design answers: what if the tolerance is 1 millimeter? $n = (1.96 \times 8/1)^2 = (15.68)^2 = 246$, so 246 clasts, which is four times the work for half the error.
+For a tolerance of 1 millimeter,
+$n = (1.96 \times 8/1)^2 = (15.68)^2 = 246$ clasts, which is four times
+the work for half the error.
 
-What if the pilot standard deviation had been 4 millimeters rather than 8? $n = (1.96 \times 4/2)^2 = (3.92)^2 = 15.4$, so 16 clasts. The standard deviation from the pilot is the most influential number in the design, and it is the one most worth measuring well.
+If the pilot had given 4 millimeters, then
+$n = (1.96 \times 4/2)^2 = (3.92)^2 = 15.4$, and 16 clasts would have
+been enough. The result depends that strongly on the standard deviation,
+and a value from only 12 clasts is uncertain. The true one could be 30
+percent lower or 70 percent higher, so it is wise to measure more clasts
+than the formula asks for.
 
-### How are standard error and confidence interval calculated?
+### How do you calculate the standard error and the confidence interval?
 
 The standard error of the mean is
 
 $$
-SE = \frac{\sigma}{\sqrt{n}}
+\text{SE} = \frac{\sigma}{\sqrt{n}}
 $$
 
-With $\sigma = 8$ and $n = 62$, $SE = 8/\sqrt{62} = 8/7.874 = 1.02$ millimeters.
+With $\sigma = 8$ and $n = 62$, $\text{SE} = 8/\sqrt{62} = 8/7.874 = 1.02$ millimeters.
 
-The 95 percent confidence interval on the mean is then the mean plus or minus $1.96 \times SE$, which is the mean plus or minus 2.0 millimeters, as designed.
+The 95 percent confidence interval on the mean is then the mean plus or minus $1.96 \times \text{SE}$, which is the mean plus or minus 2.0 millimeters, as designed.
 
-The check is that the interval half-width must equal the tolerance $E$, because that is what the design was for. $1.96 \times 1.02 = 2.0$. The design and the result agree.
+That agreement is built in, because both calculations use the standard
+deviation from the pilot. The real check comes after the fieldwork, with
+the standard deviation of all 62 clasts. If it turns out to be 10
+millimeters, the interval is plus or minus
+$1.96 \times \frac{10}{\sqrt{62}} = 2.5$ millimeters, and the report has
+to say that the target was missed.
 
-## What does the report phase involve?
+## What goes into the report?
 
-The report has one job, which is to let a reader check the work.
+The report has one job, to let a reader check the work.
 
-The structure is standard. The **abstract** states the question, the method, the result and the conclusion in a paragraph. The **introduction** gives the question, the reason it matters and the state of knowledge. The **methods** give enough detail that the work could be repeated.
+Most reports follow the same order. The **abstract** gives the question,
+the method, the result and the conclusion in one paragraph. The
+**introduction** explains the question, why it matters and what is
+already known. The **methods** give enough detail for someone else to
+repeat the work. The **results** show what was measured, with its
+uncertainty, and the **discussion** says what it means and how it could
+be wrong.
 
-The **conclusion** states what was found, and it is the only place a claim should appear that has not already been supported by the results.
+The **conclusion** states what was found, and it claims nothing that the
+results have not already supported. Ideas that go further belong in the
+discussion, clearly labeled as ideas.
 
-The errors that recur are worth naming. **Over-generalization** from a local study to a regional or global claim. **Causal overreach**, asserting a mechanism that the data are consistent with but do not demonstrate. **Confusing absence of evidence with evidence of absence.** **Burying the uncertainty** in a footnote instead of the results.
+The same errors keep coming back. One is **overgeneralization**, from a
+local study to a whole region or the whole planet. Another is **causal
+overreach**, claiming a cause that the data allow but do not show. A
+third is **taking absence of evidence for evidence of absence**, and a
+fourth is **burying the uncertainty** in a footnote.
 
-One more, and it is the most damaging. **Not reporting the null result**, which is the result that the hypothesis was wrong, and which is the one that makes the other results credible.
+The last one is **leaving out a null result**, a result that shows no
+clear effect. A null result does not prove that the idea was wrong,
+because the study may have been too small to see the effect. Others
+still need to know about it, or they will hear only about the studies
+that found something.
 
 ## Your turn
 
-**What are the four tests a geological question must pass?** Answerable, falsifiable, bounded and feasible.
+**What are the four tests that a project question must pass?** It must
+be answerable, falsifiable, bounded and feasible within the budget, the
+time and the access.
 
-**Why is the analysis plan written before the fieldwork?** Because it specifies in advance what would count as a result and what would count as a null, which is what stops the analysis from being shaped by the answer.
+**Why is the analysis plan written before the fieldwork?** Because it
+fixes in advance what would count as a result and what would count as no
+effect, so the answer cannot shape the analysis.
 
-**Calculate the sample size needed to estimate a mean to within 3 units when the standard deviation is 12 units and the confidence is 95 percent?** $n = (1.96 \times 12/3)^2 = (7.84)^2 = 61.5$, so 62.
+**How many observations do you need to find a mean to within 3 units,
+with 95 percent confidence, when the standard deviation is 10 units?**
+$n = (1.96 \times 10/3)^2 = (6.53)^2 = 42.7$, so 43 observations are
+enough.
 
-**Calculate the standard error of the mean for a standard deviation of 12 and a sample of 62?** $SE = 12/\sqrt{62} = 12/7.874 = 1.52$ units.
+**What is the standard error of the mean for a standard deviation of 12
+units and a sample of 64?** It is
+$\frac{12}{\sqrt{64}} = \frac{12}{8} = 1.5$ units, so the 95 percent
+interval is about plus or minus 2.9 units.
 
-**Why is reporting a null result important?** Because it is the result that the hypothesis was wrong, and it is what makes the positive results credible, and suppressing it is what destroys trust in the whole report.
+**Why should a null result be reported?** Because others will otherwise
+hear only about the studies that found something. It tells them that no
+clear effect was detected, even though it does not prove that there is
+none.
 
 ## What to take away
 
-The complete method runs in five phases: a question that is answerable, falsifiable, bounded and feasible; a design with a sampling design, a measurement protocol and an analysis plan written down in advance; fieldwork done to a routine with everything recorded at the moment it is observed; an analysis that starts with quality control and reports the uncertainty; and a report that lets a reader check every step. The sample size follows from the required precision, $n = (z\sigma/E)^2$, and the pilot standard deviation is the most influential number in the design. The standard error of the mean, $\sigma/\sqrt{n}$, is what the confidence interval is built from, and the design and the result have to agree. The recurring errors are over-generalization, causal overreach, treating absence of evidence as evidence of absence, burying the uncertainty, and not reporting the null result, which is the one that makes the rest credible.
+A project runs in five stages. The question has to be answerable,
+falsifiable, bounded and feasible. The design fixes the sampling, the
+measurements and the analysis in advance. The fieldwork follows a
+routine in which everything is recorded on the spot. The analysis starts
+with quality control and ends with the uncertainty, and the report lets
+a reader check every step. The number of observations follows from the
+precision you need, $n = (z\sigma/E)^2$, and the standard error,
+$\sigma/\sqrt{n}$, gives the confidence interval. When the real data
+vary more than the pilot did, the interval is wider than planned, and
+the report says so. The errors to avoid are overgeneralization, causal
+overreach, taking absence of evidence for evidence of absence, burying
+the uncertainty and leaving out null results.

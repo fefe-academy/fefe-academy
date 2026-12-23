@@ -5,12 +5,15 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Why table salt has no molecules, and what a crystal lattice actually is."
 ---
-What is the structure of a single grain of salt? Pick it up and look at it: a perfect cube. Under a magnifying glass it is a stack of cubes, each made of two kinds of atom in strict alternation.
+What is the structure of a single grain of salt? Look at one through a
+magnifying glass and you see a tiny cube. The cube is built from two
+kinds of ion, sodium and chloride, in strict alternation, and they are
+far too small for any ordinary microscope to show.
 
 Here is the strange thing: **there is no molecule.** Not one grain of
 table salt contains a single NaCl molecule.
@@ -20,10 +23,10 @@ This lesson is about why.
 ## How does the bond form?
 
 **Ionic bonding happens when a metal atom transfers its outer electrons to
-a non-metal atom**, and the two are then held together by the attraction
+a nonmetal atom**, and the two are then held together by the attraction
 of their opposite charges.
 
-The metal has to lose electrons, and the non-metal has to gain them.
+The metal has to lose electrons, and the nonmetal has to gain them.
 
 **Sodium** has one outer electron and wants to be rid of it. **Chlorine**
 has seven and wants one more. Both are more stable with a full outer
@@ -32,9 +35,9 @@ shell, and both get what they want in the transfer.
 - Sodium: 11 protons, 11 electrons → loses one → **Na⁺**, 10 electrons, a full shell.
 - Chlorine: 17 protons, 17 electrons → gains one → **Cl⁻**, 18 electrons, a full shell.
 
-**The two attract each other with a force far stronger than any single
-covalent bond.** The attraction is between whole ions, each with a charge
-of one or more, and it acts in every direction.
+**The two attract each other strongly, and the attraction acts in every
+direction.** A covalent bond joins an atom to one particular neighbor.
+An ion pulls on every oppositely charged ion around it.
 
 ## How do the ions arrange themselves?
 
@@ -49,13 +52,13 @@ sodiums.
 of sodium to chloride in the lattice — one to one — not a discrete
 particle.
 
-Which is why:
+That lattice explains three things about salt.
 
 **Sodium chloride has a high melting point, 801 °C.** You have to overcome
 the attraction between every ion and every neighbor at once.
 
-**Sodium chloride is hard and brittle.** Move a layer of ions and the
-charges that were aligned are now misaligned, and the lattice shatters.
+**Sodium chloride is brittle.** Move a layer of ions and the charges
+that were aligned are now misaligned, and the lattice shatters.
 
 **It only dissolves in polar solvents.** The water molecules must get
 in between the ions to pull them apart, and only a polar solvent can do
@@ -75,28 +78,29 @@ This is the part that makes the formulas predictable.
 | Aluminum oxide | Al³⁺, O²⁻ | Al₂O₃ |
 | Calcium phosphate | Ca²⁺, PO₄³⁻ | Ca₃(PO₄)₂ |
 
-**The brackets in Ca₃(PO₄)₂ matter** — the 2 applies to the whole
-phosphate group, because it takes two of them to balance three calcium
-ions.
+**The parentheses in Ca₃(PO₄)₂ matter.** The 2 applies to the whole
+phosphate group, because it takes two of them to balance three calcium ions.
 
 ## What evidence shows that salt is a lattice?
 
-There is an experiment you can do at home that settles it.
+There is a simple test that settles it.
 
-**Molten sodium chloride conducts electricity. Solid sodium chloride does
-not.**
+**Molten sodium chloride conducts electricity. Solid sodium chloride
+does not.** Salt melts at 801 °C, so that is a job for a laboratory.
+Salt water gives the same answer safely: the dissolved salt conducts,
+and the dry crystals do not.
 
 In the solid, the ions are locked in place — they cannot move, so they
 cannot carry charge.
 
 **In the melt, the ions are free to move**, and they do: the positive
-sodium ions drift towards the cathode and the negative chloride ions
-drift towards the anode. The conductivity is not from electrons being
+sodium ions drift toward the cathode and the negative chloride ions
+drift toward the anode. The conductivity is not from electrons being
 freed, as in a metal. It is from whole ions traveling.
 
-**That is the strongest evidence that salt is a lattice of ions
-rather than a substance made of molecules.** If it were made of NaCl
-molecules, the liquid would not conduct at all.
+**That is strong evidence that salt is a lattice of ions rather than a
+substance made of molecules.** If it were made of NaCl molecules, the
+liquid would not conduct at all.
 
 ## What is lattice energy?
 
@@ -105,16 +109,15 @@ There is a number for how strong the arrangement is.
 **The lattice energy is the energy needed to separate one mole of an
 ionic solid into its gaseous ions.**
 
-It is large. For sodium chloride it is about 787 kJ/mol — which is
-why salt does not sublime, and why it takes serious heat to break it
-apart.
+It is large. For sodium chloride it is about 786 kJ/mol — which is why
+it takes serious heat to break salt apart.
 
 Here is the beautiful pattern: **lattice energy depends on the
 charge on the ions.** The bigger the charge, the bigger the attraction,
 the bigger the lattice energy.
 
-Sodium chloride, with singly charged ions: 787 kJ/mol.
-Magnesium oxide, with doubly charged ions: 3791 kJ/mol.
+Sodium chloride, with singly charged ions: 786 kJ/mol.
+Magnesium oxide, with doubly charged ions: 3795 kJ/mol.
 
 **Nearly five times as much.** That is why magnesium oxide has a melting
 point of 2852 °C while sodium chloride melts at 801 °C.
@@ -146,7 +149,8 @@ $1/(4\pi\varepsilon_0) = 8.99 \times 10^9$ N m²/C².
 *Step three, the equation:* $F = \frac{1}{4\pi\varepsilon_0}\frac{q_1 q_2}{r^2}$.
 
 *Step four, the arithmetic:*
-$F = 2.31 \times 10^{-28} / 7.95 \times 10^{-20} = 2.90 \times 10^{-9}$ N.
+$F = (2.31 \times 10^{-28}) / (7.95 \times 10^{-20}) = 2.90 \times 10^{-9}$
+N.
 
 *Step five, the check:* magnesium oxide, with charges of two at 210 pm,
 gives $2.09 \times 10^{-8}$ N, which is 7.2 times the sodium chloride
@@ -158,7 +162,8 @@ $282/210$ predicts.
 The force between one pair of ions is a different quantity from the
 lattice energy, and the two scale differently. The energy of a whole
 lattice goes as the charge product over the distance rather than over
-the distance squared, because the sum runs over every ion in the array.
+the distance squared, because energy is a force multiplied by a
+distance.
 
 One magnesium oxide pair pulls 7.2 times harder than one sodium
 chloride pair, while the lattice energy of magnesium oxide is only 4.8
@@ -166,14 +171,17 @@ times that of sodium chloride.
 
 ## Why does the salt dissolve anyway?
 
-A lattice energy of 787 kJ/mol sounds like a reason for salt never
+A lattice energy of 786 kJ/mol sounds like a reason for salt never
 to dissolve, and it dissolves in water all the same. An ion leaving
-the lattice is surrounded by polar water molecules, negative ends towards
-a cation and positive ends towards an anion, and that releases energy.
+the lattice is surrounded by polar water molecules, negative ends toward
+a cation and positive ends toward an anion, and that releases energy.
 
-A salt dissolves when that solvation energy is bigger than the
-lattice energy it has to pay, and a non-polar solvent has nothing to pay
-it with.
+For sodium chloride, the energy released is about 784 kJ/mol, almost as
+much as the lattice energy. The small shortfall is taken from the water
+as heat, so the water cools very slightly. Salt dissolves anyway,
+because ions spread through water can be arranged in far more ways than
+ions locked in a crystal. A nonpolar solvent cannot surround the ions
+like that, so it has nothing to pay the lattice energy with.
 
 ## Your turn
 
@@ -197,7 +205,7 @@ move.
 ## What to take away
 
 Ionic bonding is a transfer of electrons, and the result is a lattice of
-alternating charges rather than any molecule. The charges must balance to
-zero, which is what fixes the formula. The strength of the lattice
-depends on the charge and size of the ions, which is why melting points
-range from 801 to nearly 3000 degrees.
+alternating charges rather than any molecule. The charges must balance
+to zero, which is what fixes the formula. The strength of the lattice
+depends on the charge and size of the ions, which is why sodium chloride
+melts at 801 °C and magnesium oxide at 2852 °C.

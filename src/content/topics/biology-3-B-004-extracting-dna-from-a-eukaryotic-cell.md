@@ -5,36 +5,54 @@ subject: biology
 unit: "B"
 order: 4
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "DNA is a chemical, and like any chemical it can be taken out of a mixture and cleaned up. The difficulty is that the cell was carefully built to keep it in."
 ---
 
-## Why would you want the DNA?
-
-Why does molecular biology need DNA that is free of everything else? Every technique in molecular biology starts with the same requirement: DNA that is free of everything else. PCR needs it clean, because a polymerase will happily copy a template that has other nucleic acid mixed into it. Sequencing needs it clean, because a fragment of foreign DNA becomes a line in the output that a reader has to interpret. DNA extraction is also how the material for a vaccine is made. All of them begin with the same physical act of taking DNA out of a cell and getting rid of everything else that was in there.
+Why would you want DNA on its own, free of everything else in the cell?
+Most techniques that copy, read or cut DNA work best on a clean sample.
+PCR, which copies a chosen stretch of DNA, stalls when leftovers such as
+phenol, alcohol, salt or plant sugars get in the way of the copying
+enzyme. Sequencing needs it clean, because a fragment of foreign DNA
+becomes a line in the output that a reader has to interpret. DNA
+vaccines are made of purified DNA, and mRNA vaccines are copied from a
+purified DNA template. All of this begins with the same physical act of
+taking DNA out of cells and getting rid of everything else that was in
+there.
 
 ## When was DNA first isolated, and by whom?
 
-The first isolation of DNA was done in 1869 by Friedrich Miescher. The molecule he separated was called nuclein, and he found it in the nuclei of the white blood cells he collected from surgical dressings. At the time the role of the nucleus was not understood at all.
+DNA was first isolated in 1869 by the Swiss doctor Friedrich Miescher.
+He washed white blood cells out of used surgical bandages, broke open
+their nuclei and found a substance unlike any known protein, which he
+called nuclein. Nobody yet knew what the nucleus was for.
 
 ## Why is eukaryotic DNA extraction more complicated?
 
-A bacterium is a straightforward source of DNA: one membrane, no nucleus, one circular chromosome. Break the membrane and the DNA comes out. A eukaryotic cell is harder, in three specific ways.
+A bacterium is a fairly simple source of DNA. It has a cell wall to
+break, often with an enzyme called lysozyme, but it has no nucleus, and
+most of its DNA usually sits in one circular chromosome. A eukaryotic
+cell is harder, in three specific ways.
 
-First, the DNA is **inside a nucleus**, wrapped around histone proteins into chromatin, and the nucleus is itself a membrane-bound compartment. You have to get through two membranes and undo the packaging to reach it.
+First, the DNA is **inside a nucleus**, wrapped around histone proteins
+into chromatin. You have to get through the cell membrane and the double
+membrane of the nucleus, and then undo the packaging, to reach it.
 
 Second, the cell contains **other DNA** that you may not want: every mitochondrion carries its own small genome, and a plant cell carries chloroplast genomes besides.
 
-Third, eukaryotic cells are full of **nucleases**: enzymes whose job is to break down damaged DNA, and which are active the moment the cell is broken open. The clock starts the instant you lyse, and the DNA is being chewed from that moment.
+Third, the cell is full of **nucleases**, enzymes that cut up DNA and
+RNA. They are normally kept away from the cell's own DNA, and breaking
+the cell open lets them loose. The clock starts the moment you lyse the
+cells.
 
 ## What are the four steps of DNA extraction?
 
 Almost every method is the same four moves with different chemistry.
 
 1. **Lysis.** Break the cell open so the DNA is released into solution.
-2. **Removal of proteins.** The DNA is bound to proteins and threaded through lipids and sugars, so those have to go.
+2. **Removal of proteins.** The DNA is wrapped in proteins, and the broken cell is full of lipids and sugars, so those have to go.
 3. **Precipitation.** Bring the DNA out of solution so it can be collected.
 4. **Purification and resuspension.** Remove the last of the contaminants and put the DNA into a buffer that will not damage it.
 
@@ -42,64 +60,128 @@ Almost every method is the same four moves with different chemistry.
 
 | Reagent | What it does |
 |---|---|
-| A detergent, such as SDS or Tween-20 | Breaks the lipid bilayer apart, so the cell membrane comes apart and releases its contents |
+| A detergent, such as SDS or Tween-20 | Breaks up the membranes of the cell and the nucleus, which releases what is inside |
 | A protease enzyme, such as Proteinase K | Digests the proteins, including the histones the DNA is wound around |
-| Phenol and chloroform | Separate the DNA from the other cellular components by making them partition into different layers |
+| Phenol and chloroform | Draw proteins and lipids out into a separate layer, leaving the DNA in the watery one |
 | Ethanol or isopropanol | Precipitates the DNA out of the salt solution |
-| Salt, such as NaCl | Helps dissolve the DNA and maintain its stability |
+| Salt, such as NaCl | Cancels the negative charges on the DNA, so that the alcohol can bring it out of solution, and helps strip proteins off it |
 | EDTA | Inactivates enzymes such as nucleases by binding the metal ions they need as cofactors |
 | Tris-HCl | Holds the pH at the value the extraction needs |
 
-Read that table and the logic of the method is visible. The detergent opens the door. The protease unties the DNA from its packaging. The chelating agent stops the enzymes that would destroy it. The salt keeps it soluble. The alcohol takes it out of solution. Each step is aimed at a different thing that was trying to keep the DNA where it was.
+The logic of the method is visible in that table. The detergent opens
+the membranes. The protease frees the DNA from its packaging. The EDTA
+stops the enzymes that would destroy it. The salt cancels the charges on
+the DNA, so that the alcohol can take it out of solution.
 
-## How do you extract DNA in the classroom?
+## How can you extract DNA in a kitchen?
 
-The reagents have been simplified for school laboratories, and the simplifications are instructive. Dish soap replaces the detergent, because the surfactant in washing-up liquid does the same job on a cell membrane. Table salt replaces the salt solution, a warm incubation replaces the protease enzyme, and cold rubbing alcohol, which is mostly ethanol with some isopropanol, replaces the laboratory ethanol.
+Nearly every one of those chemicals has a kitchen stand-in. Dish soap
+replaces the detergent, because its surfactants do the same job on a
+cell membrane. Table salt replaces the salt solution. Fresh pineapple
+juice or meat tenderizer can replace the protease, since both contain
+enzymes that digest protein, though many recipes skip that step. Cold
+rubbing alcohol, which is usually isopropyl alcohol and water, replaces
+the laboratory alcohol.
 
-A small amount of a cell sample — onion, strawberry, or a cheek swab — is mashed up with the detergent and salt. The mashing does what an enzyme would do to a cell wall in a plant, and the detergent does the rest to the membrane. The mixture is warmed briefly, which helps release the DNA from its proteins. Then the cold alcohol is layered on top and the tube is left alone.
+A small sample of cells, such as strawberry or onion, is mashed up with
+the soap and salt. The mashing tears open the plant's cell walls, and
+the soap does the rest to the membranes. Warming the mixture for a few
+minutes speeds this up and inactivates some of the enzymes that cut DNA.
+The pulp is strained out, the cold alcohol is poured gently on top of
+the liquid, and the glass is left alone.
 
-The DNA comes out at the interface, as a white stringy precipitate. The reason it comes out at all is a change in solubility. The DNA is held in solution partly by the salt. Alcohol at that concentration, and cold alcohol especially, does not dissolve it, so it is driven out of the solution and gathers at the boundary.
+The DNA comes out where the two liquids meet, as white, stringy threads.
+The reason is a change in solubility. DNA stays dissolved in water
+because water molecules surround and shield its negatively charged
+phosphate groups. Alcohol weakens that shielding, the sodium ions from
+the salt cancel the charges, and the strands clump together and come out
+of the solution.
 
-One detail is worth more than it looks: the alcohol must be **cold**. Warm alcohol is a better solvent for DNA, and at room temperature some of it stays dissolved. The demonstration fails for a physical reason, not because the idea is wrong.
+The alcohol is usually **cold**. DNA also comes out of solution in
+alcohol at room temperature, so the cold isn't essential, but it slows
+down the enzymes that cut DNA and often gives a sharper result.
 
 ## How do you know you got the DNA?
 
 A white precipitate tells you something came out, not that it was DNA, and certainly not that it was clean.
 
-A **spectrophotometer** measures how much light a solution absorbs at 260 nanometres, where DNA absorbs strongly, and at 280 nanometres, where proteins absorb. The ratio of the two is a purity measure, and for clean DNA it comes out at about 1.8:
+A **spectrophotometer** measures how much light a solution absorbs at
+260 nanometers, where DNA absorbs strongly, and at 280 nanometers, where
+proteins absorb. The ratio of the two is a purity measure, and for clean
+DNA it comes out at about 1.8:
 
 $$
 \frac{A_{260}}{A_{280}} \approx 1.8
 $$
 
-A ratio well below that means protein is still in the sample.
+A ratio well below that usually means that protein or phenol is still in
+the sample, and RNA pushes the ratio up toward 2.0. Small amounts of
+protein hardly move it, so a good ratio doesn't prove that the sample is
+clean.
 
-An **agarose gel** separates the fragments by size as an electric field pulls them through a gel. Stained and lit, the DNA appears as bands, and a marker of known sizes alongside tells you the size of what you extracted. If the sample has been chewed up by nucleases, the DNA smears instead of sitting in tidy bands, and that smear is the diagnosis.
+An **agarose gel** separates DNA by size as an electric field pulls it
+through the gel. Stained and lit, unbroken DNA from a whole genome shows
+up as a single band near the top, above the largest pieces in most of
+the size markers run beside it. If nucleases have chewed up the sample,
+the DNA smears down the lane instead, and that smear is the diagnosis.
 
 ## Why does purity matter more than it sounds?
 
-A contaminated extract does not just give a messy result. It gives a **wrong** result, and quietly. Phenol left behind in the sample inhibits the DNA polymerase used in PCR, so the reaction fails and you cannot tell the difference between a negative result and a bad extract. RNA contamination inflates the measured concentration, because RNA absorbs at 260 nanometres too.
+A contaminated extract can give a **wrong** result, and quietly. Phenol
+left behind in the sample inhibits the DNA polymerase used in PCR, so
+the reaction fails and you can't tell a true negative from a bad
+extract. RNA left in the sample inflates the measured concentration of
+DNA, because RNA absorbs at 260 nanometers too.
 
 ## What are the rules of the bench?
 
-Working with these reagents has real hazards and they are not optional. Nothing from the laboratory goes into your mouth: no eating, no drinking, no pipetting by mouth, ever. Gloves on, and change them between samples. The ethanol is highly flammable and stays away from any flame. The tubes and the alcohol layer are chemical waste, never the sink. The extracted DNA is itself potentially infectious.
+Working with these reagents has real hazards. Phenol burns the skin and
+is poisonous, and chloroform is harmful to breathe, so both belong in a
+fume hood. Nothing in a laboratory goes near your mouth: no eating, no
+drinking, no pipetting by mouth. Gloves go on, and they are changed
+between samples. Ethanol and isopropyl alcohol are highly flammable and
+stay away from any flame. Waste goes into the right container, never
+down the sink. DNA purified from a strawberry or a person isn't
+infectious, but blood and saliva can carry microbes, so those samples
+need care before the cells are broken open.
 
 ## Your turn
 
 **What are the four steps of a DNA extraction?** Lysis, removing the proteins, precipitation, and then purification and resuspension. A fifth job follows: establishing what you actually extracted.
 
-**Why does a eukaryotic cell give a harder extraction than a bacterium?** Because the DNA is inside a nucleus and wrapped around histone proteins, because the cell also carries mitochondrial and chloroplast DNA you may not want, and because the nucleases that destroy DNA become active the moment you break the cell open.
+**Why does a eukaryotic cell give a harder extraction than a
+bacterium?** The DNA is inside a nucleus and wrapped around histone
+proteins. The cell also carries mitochondrial DNA, and chloroplast DNA
+in a plant, that you may not want. Breaking the cell open lets loose
+nucleases that destroy DNA.
 
-**What does EDTA do, and why is it in the mixture?** It binds the metal ions that nucleases need as cofactors, which inactivates them. That is what stops the DNA being digested while you are busy trying to extract it.
+**What does EDTA do, and why is it in the mixture?** It binds the metal
+ions that nucleases need as cofactors, which inactivates them. That
+keeps the DNA from being digested while you are trying to extract it.
 
-**Why must the alcohol be cold?** Because warm alcohol dissolves DNA better, so some of it stays in solution and never precipitates out. The demonstration fails for a physical reason rather than because the idea is wrong.
+**DNA also comes out of solution in room-temperature alcohol. Why do
+most recipes still ask for cold alcohol?** Cold slows down the enzymes
+that would cut the DNA, and it often gives a sharper, cleaner result.
+What the DNA can't do without is the salt, whose sodium ions cancel its
+negative charges.
 
-**A sample gives an absorbance ratio of 1.4 at 260 and 280 nanometres. What does that tell you?** That the extract still contains protein, because clean DNA gives a ratio of about 1.8. The extract is not fit for PCR until it is cleaned up further.
+**A sample gives an absorbance ratio of 1.4 at 260 and 280 nanometers.
+What does that tell you?** The extract isn't clean. Pure DNA gives a
+ratio of about 1.8, and a ratio this low points to leftover protein or
+phenol. It should be cleaned up further before it is used for PCR.
 
 ## What to take away
 
-DNA extraction is the same four moves every time — open the cell, strip the proteins off, precipitate the DNA, clean it up and put it in a buffer — and every reagent in the mixture is aimed at a different thing that was keeping the DNA where it was.
+DNA extraction is the same four moves every time: open the cell, strip
+the proteins off, precipitate the DNA, then clean it up and put it in a
+buffer. Every reagent in the mixture deals with a different thing that
+was keeping the DNA where it was.
 
-The eukaryotic cell is the harder case because the DNA is in a nucleus and packaged around histone proteins, because the cell carries other genomes you may not want, and because the enzymes that destroy DNA become active the instant you break the cell open.
+The eukaryotic cell is the harder case because the DNA is in a nucleus
+and packaged around histone proteins, because the cell carries other
+genomes you may not want, and because the enzymes that destroy DNA are
+let loose when you break the cell open.
 
-A precipitate is not a result. The purity check and the band on the gel are what turn a white stringy thread into evidence you can act on.
+White threads in a tube could be many things. The purity check and the
+band on the gel are what show that they are DNA, and that the DNA is
+clean and unbroken.

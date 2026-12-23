@@ -5,101 +5,175 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Soil formation is the slowest geological process you can watch, and its product is the most biologically active layer on the planet."
+cover: "A centimeter of soil takes centuries to form and can be lost in a few years. Here is what sets the pace, and what follows from it."
 ---
-How fast does soil form, and why does its rate matter? Soil formation is the slowest geological process on Earth's surface, and it produces the planet's most biologically active layer; both facts are connected.
+How fast does soil form, and why does its rate matter? Under natural
+conditions soil forms at only about 0.025 to 0.05 millimeters per year,
+so a single centimeter takes 200 to 400 years. A typical plowed field
+can lose that centimeter in about seven years.
 
-At this level the question is not what a soil profile looks like but **how fast it forms and what controls its rate**, because the rate is what sets the pace of everything that depends on the soil.
+The rate also depends strongly on the place, and that is much of the
+reason why the soils of the world are so different.
 
 ## Why is the rate the important number?
 
-The rates are small. Soil forms at about 0.025 to 0.05 millimeters per year under natural conditions, and that is roughly 1 centimeter in 200 to 400 years.
+A soil is a balance between what forms and what is lost, so its future
+depends on both rates.
 
-That number is the reason for three very different attitudes toward land.
+Three things follow from how slowly soil forms.
 
-The first is that soil is effectively **non-renewable** on any timescale that a human institution can plan for. If you lose the top 20 centimeters of a soil, and it forms at 3 millimeters a year, it takes about 70 years to replace it, and in practice it does not, because the soil that forms is not the same soil, and the ecosystem that made it is gone.
+The first is that soil is **not renewable** on any timescale that people
+can plan for. At 0.04 millimeters a year, the top 20 centimeters of a
+soil take about 5,000 years to form.
 
-The second is that the rate is **strongly controlled**, and therefore the rate is something that can be changed, and the changes are large.
+The second is that the rate **varies from place to place**, with the
+climate, the rock and the slope, so no single number fits every field.
 
-The third is that the rate is the denominator in every soil-related calculation, from the nutrient budget to the carbon stock to the erosion tolerance.
+The third is that the rate sets a **limit on erosion**. A field that
+loses soil faster than it forms is using up a store that will not be
+refilled in time.
 
 ## What controls how fast soil forms?
 
-There are five controls, and they act at very different scales.
+The five factors that make a soil also set its pace.
 
-**Climate** is the dominant control on the overall rate, because it sets the temperature, which sets the rate of chemical reaction, and the rainfall, which sets the supply of water to the weathering front. A warm, wet soil forms soil about ten times faster than a cold or dry one, which is why tropical soils are meters thick and polar soils are centimeters thick.
+**Climate** comes first. Warmth speeds up chemical reactions, and rain
+carries away whatever has dissolved, so rock weathers fastest where it
+is warm and wet. Many tropical soils are meters deep for that reason,
+and also because they are very old. Polar soils are often only
+centimeters deep.
 
-**Time** is the second control, and it is the one that is often misread. A soil profile needs enough time to differentiate into horizons, and the time needed is not linear.
+**Time** is the second. A young soil is thin and has hardly any layers.
+Clear horizons take thousands of years to appear, and the soil thickens
+more and more slowly, because the fresh rock lies farther and farther
+from the surface.
 
-**Organisms** are the third, and they are the ones that make soil rather than merely weathering rock. The arrival of land plants in the Ordovician began the making of soils on a continental scale for the first time, and deep-rooted forests in the Devonian made the thick forest soils that became the coal seams.
+**Organisms** are the third. Soils are older than land plants, and some
+fossil soils are more than 2.5 billion years old, but plants made soils
+deeper and richer. Their roots break up rock, their acids dissolve it,
+and their remains turn into humus.
 
-**Relief** is the fourth, and it works through drainage. A steep slope sheds material as fast as it forms it, and so it stays thin, and a gentle slope retains material, and so it thickens. That is why the same rock makes different soils on the same hill.
+**Relief** is the fourth. A steep slope sheds its soil about as fast as
+it forms, so the soil stays thin. A gentle slope keeps it, so the soil
+gets thicker. That is why one kind of rock can carry different soils on
+different parts of the same hill.
 
-The **parent material** is the fifth, and it sets the starting chemistry and the rate at which the material can be broken down.
+The **parent material** is the fifth. It sets the starting chemistry and
+how easily the rock breaks down.
 
 ## What makes soils so diverse?
 
-The diversity of soils is the diversity of these five factors combined, and it is systematic.
+The five factors combine in different ways around the world, and the
+climate leaves the clearest pattern.
 
-The world-scale pattern follows the climate bands. The **podzols** of the cold, wet, acid-rain forest zone have a thick bleached E horizon over a dense illuvial horizon of iron and aluminum.
+The **podzols** of the cold, wet conifer forests have a bleached E
+horizon above a dense layer of iron, aluminum and humus. Acids from the
+needles on the ground carried those metals down.
 
-The **oxisols** of the tropics are the most weathered soils there are, and they are deep and easy to work, and they are poor, because the leaching has taken everything except iron and aluminum oxides, and the phosphorus is locked up in the iron oxides in forms that plants cannot take.
+The **Oxisols** of the tropics are the most weathered soils there are.
+They are deep and easy to work but poor in nutrients, because leaching
+has taken almost everything except oxides of iron and aluminum. Those
+oxides lock up the phosphorus in forms that plants cannot take.
 
-The **aridisols** of the drylands are the opposite, because the scarce water means the salts and carbonates accumulate instead of being washed away, and that is why they are often the most fertile soils when irrigated, and why they are also the most vulnerable to salinization.
+The **Aridisols** of the drylands are the opposite. With so little
+water, salts and carbonates build up in the soil instead of washing
+away. Irrigation can make some of them productive, but without good
+drainage the water evaporates and leaves still more salt near the
+surface.
 
-The vertical zonation on a single mountain compresses the whole global sequence into a few kilometers.
+A single mountain can show several of these soils within a few
+kilometers, because its climate changes with height.
 
-## How are soil formation rate and erosion tolerance calculated?
+## How do you compare erosion with soil formation?
 
-Formation rate from the soil age and thickness, tolerance as the loss the soil can take and still form over the same time.
+Divide one rate by the other, then work out how long the soil will last.
 
-### How do you compare erosion with soil formation?
+### How long does the soil of a plowed field last?
 
-Take a soil forming at 0.04 millimeters per year, and take a field on a 5 degree slope with an annual soil loss of 15 millimeters per year under cultivation.
+Take a soil that forms at 0.04 millimeters per year, in a plowed field
+that loses 1.5 millimeters per year. That loss is about the middle value
+measured in plowed fields around the world.
 
-The ratio of erosion to formation is $15/0.04 = 375$.
+The ratio of erosion to formation is $\frac{1.5}{0.04} \approx 38$.
 
-The field is losing soil 375 times faster than the soil is being made, and at that rate the top 20 centimeters of the soil is gone in
+The field loses soil about 38 times faster than it is made. The net loss
+is $1.5 - 0.04 = 1.46$ millimeters per year, so the top 20 centimeters
+are gone in
 
 $$
-\frac{200 \text{ mm}}{15 \text{ mm/yr}} \approx 13 \text{ years}
+\frac{200 \text{ mm}}{1.46 \text{ mm/yr}} \approx 137 \text{ years}
 $$
 
-Now the same field under conservation tillage, where the loss is 3 millimeters per year.
+Farming without plowing, with the ground kept covered by plants or their
+remains, brings the loss down to about 0.08 millimeters per year.
 
-The ratio is $3/0.04 = 75$, and the time to lose 20 centimeters is $200/3 \approx 67$ years.
+The ratio is then $\frac{0.08}{0.04} = 2$ and the net loss is 0.04
+millimeters per year, so the same 20 centimeters last
+$\frac{200}{0.04} = 5{,}000$ years.
 
-Now the decisive calculation. If the erosion is reduced to 0.04 millimeters per year, the rate of formation, then the time to lose 20 centimeters is $200/0.04 = 5,000$ years.
+If erosion falls to 0.04 millimeters per year, it matches the rate of
+formation, and the soil keeps its thickness for as long as that balance
+lasts.
 
-### How do you calculate carbon stock and residence time?
+### How long does carbon stay in the soil?
 
-The second calculation is about carbon, and it links back to the climate.
+Soil gains carbon from dead leaves and roots, and it loses carbon as
+microbes break them down and breathe out carbon dioxide. The **residence
+time** is the amount stored divided by the amount that passes through
+each year.
 
-Take a soil with an organic carbon stock of 148.5 tonnes per hectare, as computed earlier, and a soil formation rate of 0.04 millimeters per year.
+Take a soil that holds 150 metric tons of organic carbon per hectare,
+under plants that add 5 metric tons of carbon per hectare each year.
 
-The mass of soil formed per hectare per year is $10000 \times 0.00004 = 0.4$ cubic meters, and at a bulk density of 1.35 megagrams per cubic meter, that is 0.54 tonnes of soil per hectare per year.
+The average residence time is $\frac{150}{5} = 30$ years.
 
-The new soil carries organic carbon at some concentration. If new soil contains 1 percent organic carbon, the carbon added per hectare per year is $0.54 \times 0.01 = 0.0054$ tonnes.
+The figure for the whole world is similar. The soil stores about 1,500
+billion metric tons of carbon and takes in about 60 billion a year,
+which gives 25 years.
 
-The **residence time** of the organic carbon is the stock divided by the flux, and if the carbon flux is 0.0054 tonnes per hectare per year, the residence time is $148.5/0.0054 = 27,500$ years.
+An average hides a wide range. Fresh litter is mostly gone within a few
+years, while 20 to 40 percent of the carbon stays for more than a
+century, bound to clay or protected inside crumbs of soil.
 
-That number is the reason soil carbon is slow. The carbon in a soil has been there for tens of thousands of years, and it cannot be removed quickly, and the only way to remove it quickly is to burn it, and that is what makes soil carbon a long-term store rather than a short-term one.
+Carbon that took decades to build up can be lost quickly. Plowing and
+draining let air reach the organic matter, and microbes then turn it
+into carbon dioxide within years to decades.
 
 ## Your turn
 
-**Why is a soil effectively non-renewable?** Because it forms at 0.025 to 0.05 millimeters per year, which is 1 centimeter in 200 to 400 years, and the soil that forms is not the same as the soil that was lost.
+**Why is soil not renewable in practice?** Because it forms at only
+0.025 to 0.05 millimeters per year, so a single centimeter takes 200 to
+400 years to replace.
 
-**Which climate produces the deepest soils, and why?** Warm and wet climates, because chemical weathering is faster at high temperature and the water supply is greater, so tropical soils are meters thick while polar soils are centimeters thick.
+**Which climate produces the deepest soils, and why?** A warm, wet one,
+because chemical reactions run faster in the warmth and there is plenty
+of water to carry away what dissolves. Many tropical soils are also very
+old.
 
-**A soil forms at 0.05 millimeters per year and erodes at 5 millimeters per year. What is the ratio, and how long does 15 centimeters of soil last?** The ratio is 100 to 1, and 150 millimeters divided by 5 gives 30 years.
+**A soil forms at 0.05 millimeters per year and erodes at 1 millimeter
+per year. How long will its top 19 centimeters last?** The net loss is
+0.95 millimeters per year, and 190 divided by 0.95 is 200 years.
 
-**Why do oxisols, the most weathered tropical soils, remain poor?** Because the leaching has removed the base cations and the phosphorus is locked up in iron and aluminum oxides in forms plants cannot take up.
+**How can irrigation ruin a dryland soil?** Without good drainage the
+water evaporates and leaves its salts behind, and they build up near the
+surface until crops can no longer grow.
 
-**A soil has a carbon stock of 150 tonnes per hectare and a carbon input of 0.006 tonnes per hectare per year. What is the residence time?** 150 divided by 0.006, which is 25,000 years.
+**A soil holds 120 metric tons of carbon per hectare, and plants add 4
+metric tons per hectare each year. What is the average residence time of
+the carbon?** 120 divided by 4 is 30 years, although part of the carbon
+stays for more than a century.
 
 ## What to take away
 
-Soil forms at 0.025 to 0.05 millimeters per year, so 1 centimeter takes 200 to 400 years, and that rate is the denominator of every soil calculation from the nutrient budget to the carbon stock. The rate is set by climate, time, organisms, relief and parent material, and the organisms are what make soil rather than merely weather rock. The world pattern follows the climate: podzols in the cold wet north, mollisols in the grasslands, oxisols in the tropics, aridisols in the drylands. The arithmetic of loss is stark, because a field eroding at 15 millimeters a year loses 20 centimeters in 13 years, while one eroding at the formation rate takes 5,000 years. The organic carbon in a soil has a residence time of tens of thousands of years, which is why soil carbon is a long-term store.
+Soil forms at about 0.025 to 0.05 millimeters per year, so 1 centimeter
+takes 200 to 400 years. Climate, time, organisms, relief and parent
+material set the pace, and their combinations make the soils of the
+world so different: podzols in the cold, wet north, Oxisols in the wet
+tropics and Aridisols in the drylands. A plowed field that loses 1.5
+millimeters a year uses up 20 centimeters of soil in about 137 years,
+and a field where erosion matches formation keeps its soil. Carbon stays
+in the soil for a few decades on average, and part of it stays for
+centuries.

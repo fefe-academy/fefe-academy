@@ -5,78 +5,143 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The same machinery, run at different speeds and with different settings, produces two daughter cells that are identical or four that are deliberately different."
+cover: "The same machinery, run with different settings, produces two daughter cells that are identical or four that are all different."
 ---
-What is the difference between mitosis and meiosis? It is not a difference of mechanism; it is a difference of settings, and once you can see the machine clearly, the two divisions turn out to be the same machine with the brake and the clutch changed.
+What is the difference between mitosis and meiosis? Both use the same
+machinery of fibers, motors and checkpoints, set up in different ways.
+Mitosis separates the two copies of each chromosome once. Meiosis first
+separates the two partners of each pair and then the copies, so it ends
+with four cells that each have half the chromosomes.
 
-This lesson takes the cycle apart at the level of the molecular machinery and asks what each piece is actually doing.
+This lesson takes the cycle apart and looks at what each piece of the
+machinery does.
 
 ## How does the cell cycle control system work?
 
-The timing is done by the cyclin-CDK system, and the kinases are the executors and the cyclins are the switches, and a cyclin is made, binds its kinase, activates it, and is then destroyed, and the kinase switches off again.
+The timing is set by pairs of proteins, each made of a cyclin and a
+kinase called a CDK. The kinase does the work and the cyclin switches it
+on. A cyclin is made, binds its kinase and activates it, and is then
+destroyed, so the kinase switches off again.
 
-The phases are marked by the cyclins that dominate them, and cyclin D with CDK4 and CDK6 drives the restriction point, and cyclin E with CDK2 drives the G1 to S transition, and cyclin A with CDK2 works through S phase, and cyclin B with CDK1 launches mitosis.
+Different pairs mark the phases. Cyclin D with CDK4 or CDK6 takes the
+cell up to the restriction point, the point of no return in G1. Cyclin E
+with CDK2 drives it from G1 into S phase. Cyclin A with CDK2 works
+through S phase, and cyclin B with CDK1 launches mitosis.
 
-The destruction is as important as the construction, and the anaphase-promoting complex is a ubiquitin ligase that tags the securin and the mitotic cyclins, and the proteasome destroys them, and the sister chromatids are then free to separate.
+Destroying proteins matters as much as making them. The
+anaphase-promoting complex tags two kinds of protein, securin and the
+mitotic cyclins, and the proteasome, the cell's protein shredder, breaks
+them down. Losing securin lets the sister chromatids come apart, and
+losing the cyclins lets the cell leave mitosis.
 
-The checkpoint is a different kind of control entirely, and it is not about timing, it is about correctness, and it holds the cell until every chromosome is attached.
+The checkpoints are a different kind of control. They hold the cell back
+until a step has been done correctly: the DNA is undamaged, the copying
+is finished, or every chromosome is attached.
 
-The three checkpoints are at G1 to S, at G2 to M, and the metaphase checkpoint, and they are why the whole thing is safe.
+The three main checkpoints come before S phase, before mitosis, and at
+metaphase, before the chromatids separate.
 
 ## What machinery does mitosis use?
 
-The spindle is built from microtubules, which are hollow tubes of tubulin, and they are dynamic, growing and shrinking as they search for the kinetochores.
+The spindle is built from microtubules, hollow tubes made of the protein
+tubulin. They keep growing and shrinking until they find and hold the
+kinetochores.
 
-The centrosomes are the organizing centers, and they duplicate at the start of S phase, and each then nucleates one pole.
+In animal cells the centrosomes are the organizing centers. They are
+copied around the start of S phase, and each one then forms a pole of
+the spindle. Plant cells build a spindle without them.
 
-The kinetochore is a protein complex built on the centromere, and it is what the spindle microtubules actually attach to, and each sister chromatid has one.
+The kinetochore is a protein complex built on the centromere, and it is
+what the spindle microtubules attach to. Each sister chromatid has one.
 
-The motor proteins that pull the chromosomes are kinesins and dyneins, and they walk along the microtubules using ATP.
+Motor proteins called kinesins and dyneins walk along the microtubules,
+using ATP, and help to move the chromosomes.
 
-The sister chromatids are held together by cohesin, and the removal of that by the anaphase-promoting complex is the event that starts anaphase, and there is a tension between the cohesin and the pulling force that the checkpoint senses, and that tension is what tells the cell that the attachment is correct.
+The sister chromatids are held together by rings of a protein complex
+called cohesin. When microtubules from opposite poles pull on the two
+sisters, the cohesin holds, and the tension tells the checkpoint that
+the attachment is correct. Once every chromosome passes, securin is
+destroyed, which frees an enzyme called separase. Separase cuts the
+cohesin, and anaphase begins.
 
-In animal cells the cleavage furrow is made of actin and myosin in a contractile ring, and in plant cells the cell plate forms in the middle of the cell, and its position was set earlier by the preprophase band of microtubules.
+At the end, an animal cell is pinched in two by a contracting ring of
+actin and myosin. A plant cell builds a new wall, the cell plate, from
+the middle outward, in a position that was marked before mitosis by a
+band of microtubules.
 
 ## What chemistry drives chromosome movement?
 
-The movement of a chromosome depends on the polymerization and depolymerization of the microtubules themselves, and the two motor systems pull in opposite directions, and the balance between them sets the speed of the chromosome.
+Much of the movement comes from the microtubules themselves. They lose
+tubulin at the end attached to the kinetochore, so they shorten, and the
+chromosome is carried along with the shrinking end. Motor proteins help
+to hold on, push and pull.
 
-The mitotic spindle is not a fixed structure, and it is assembled and disassembled as it goes, and in a typical human cell the whole spindle assembly takes only a few minutes.
+The spindle is never a fixed structure. Its microtubules are constantly
+being taken apart and rebuilt, and in a human cell the whole of mitosis,
+from setting up the spindle to clearing it away, takes about an hour.
 
-The machinery is the same in meiosis, and that is the point, and meiosis uses the same motors and the same kinetochores and the same checkpoint, and what changes is that the connections are made between homologues rather than sisters.
+Meiosis uses the same motors, the same kinetochores and the same
+checkpoint. The difference lies in which chromosomes are held together
+and pulled apart.
 
 ## How is meiosis the same machine, set differently?
 
-In meiosis I the kinetochores of one homologue attach to one pole and those of the other homologue to the other pole, and that is the whole of the difference, and it is what makes the homologues separate rather than the sisters.
+Three things are different in meiosis I. The two homologs of each pair,
+one from each parent, find each other and are joined by crossovers. The
+two sister kinetochores of each homolog then attach to the same pole, so
+whole homologs are pulled apart while the sisters stay together. A
+protein called shugoshin protects the cohesin at the centromeres, which
+keeps the sisters joined until meiosis II.
 
-Prophase I is long because of the pairing, and the synaptonemal complex holds the homologues 100 nanometers apart, and the repair machinery uses the matching homologue as a template for the crossing over.
+Prophase I is long because of the pairing. A protein structure called
+the synaptonemal complex holds the homologs about 100 nanometers apart
+along their whole length. The cell makes breaks in its own DNA and
+repairs them using the matching homolog as a template, and some of those
+repairs become crossovers.
 
-The number of crossovers is regulated, and there is a minimum of one per chromosome, and that is enforced by a checkpoint that will not let the cell proceed to anaphase I without it.
+The number of crossovers is regulated, and there is usually at least one
+for each pair of chromosomes. Pairs without one are more likely to be
+sent to the wrong cells.
 
-The second division is then an ordinary equational division, and meiosis II has no DNA replication in between, and that is the difference from mitosis that people most often forget.
+The second division looks much like mitosis, because the sister
+chromatids are pulled apart. The DNA isn't copied between the two
+divisions, which is why each final cell ends up with half the usual
+amount.
 
 ## What are the divisions for?
 
-The reason for the difference is the reason for the whole of sexual reproduction, and it is that meiosis halves the chromosome number so that fertilization can restore it, and mitosis keeps it constant so that a cell line can grow.
+Meiosis halves the chromosome number so that fertilization can restore
+it. Mitosis keeps the number constant so that a body can grow and repair
+itself.
 
-A multicellular organism is a body built by repeated mitosis from a single cell, and every cell in that body carries the same genome and the same set of checkpoints, and a cancer is a cell in which that set of checks has failed.
+A body is built by repeated mitosis from a single cell. Nearly every
+cell in it carries the same genome and the same set of checkpoints, and
+a cancer begins in a cell where those checks have failed.
 
-Meiosis is the other half, and it is the only way that a genome can be shuffled and recombined, and it is what makes the population variable on which selection can act.
+Meiosis also shuffles the genome. Crossing over and the random sorting
+of homologs give each egg or sperm its own mixture, and that variety is
+what natural selection can act on.
 
-### What does the worked calculation show?
+### How much DNA does a cell hold at each stage?
 
-The DNA content through the cycle is worth tabulating, because it is where the confusion lives.
+Counting chromosomes, chromatids and DNA stage by stage clears up most
+of the confusion.
 
-Take a human cell in G1, and give the haploid chromosome number n as 23 and the diploid as 2n as 46.
+In a human, the haploid number n is 23 and the diploid number 2n is 46.
+The DNA in one haploid set is called C.
 
 In G1 the cell has 46 chromosomes, each with one chromatid, so 46 chromatids, and the DNA content is 2C.
 
-In S phase the DNA is copied but the chromosomes are not yet separated, so the cell has 46 chromosomes and 92 chromatids, and the DNA content is 4C.
+During S phase the DNA content climbs from 2C to 4C as the copying goes
+on. When it is finished, in G2, the cell still has 46 chromosomes, but
+each has two chromatids, so there are 92 chromatids and 4C of DNA.
 
-In prophase and metaphase the numbers are still 46 chromosomes and 92 chromatids at 4C, and only at anaphase, when the centromeres split, does the count become 92.
+In prophase and metaphase the numbers are the same. At anaphase the
+sisters separate and each counts as a chromosome, so for a short time
+the cell has 92 chromosomes.
 
 The whole table in one line is
 
@@ -86,26 +151,51 @@ $$
 
 After cytokinesis each daughter has 46 chromosomes, 46 chromatids and 2C, back where it started.
 
-Meiosis has the same table with one extra row, because after meiosis I the cell has 23 chromosomes but 46 chromatids, which is n chromosomes and 2C DNA.
+Meiosis adds one more step. After meiosis I each cell has 23 chromosomes
+and 46 chromatids, with 2C of DNA. After meiosis II each has 23
+chromosomes of one chromatid each, with 1C.
 
-The DNA content per gamete is therefore half that of a body cell, and that is the number that matters in fertilization.
+The DNA content of a gamete is therefore half that of a body cell in G1,
+and fertilization brings it back to 2C.
 
 ## Your turn
 
-**Why does the cell cycle have checkpoints if the enzymes are already controlled?** Because the cyclin-CDK system controls timing but not correctness, and the checkpoints sense actual attachment and actual damage, and they hold the cell until the previous stage is genuinely finished.
+**Why does the cell cycle need checkpoints as well as cyclins?** Cyclins
+and their kinases set the timing, but they can't tell whether a step
+went well. Checkpoints sense damaged DNA, unfinished copying or
+unattached chromosomes, and they hold the cell until the problem is
+fixed.
 
-**What does the tension between cohesin and the pulling motor proteins signal?** That the kinetochore is properly attached to the spindle from one pole only, and that attachment generates tension, and that tension is what the checkpoint reads before allowing anaphase.
+**What does tension between two sister chromatids tell the cell?** It
+shows that the sisters are attached to opposite poles. The microtubules
+pull them in opposite directions while the cohesin holds them together,
+and the tension that results is the sign that the attachment is correct.
 
-**A cell in metaphase has 46 chromosomes and 92 chromatids. What are its DNA content and chromosome count if the centromeres have already split?** 92 chromosomes and still 4C, because the DNA has not yet been divided between the daughters, so the chromosomes have separated in number but the cell is still one cell.
+**A human cell in metaphase has 46 chromosomes and 92 chromatids. What
+are its chromosome count and DNA content just after the sister
+chromatids separate?** It has 92 chromosomes and still 4C of DNA. The
+chromatids now count as separate chromosomes, but the DNA hasn't yet
+been divided between two cells.
 
-**Why is prophase I of meiosis so much longer than prophase of mitosis?** Because the homologues have to be paired, held together by the synaptonemal complex, and recombined by crossing over, and none of that has any counterpart in mitosis.
+**Why is prophase I of meiosis so much longer than prophase of
+mitosis?** The homologs have to find each other, be held together by the
+synaptonemal complex, and exchange pieces by crossing over. None of that
+is a normal part of mitosis.
 
-**What would happen if meiosis II were preceded by a round of DNA replication?** Each of the two haploid cells would end up with 4C DNA instead of 1C, and the resulting gametes would carry twice the normal chromosome content, which is exactly the error of meiosis I nondisjunction but applied to both divisions.
+**What would happen if the DNA were copied again before meiosis II?**
+After meiosis I each cell has 2C of DNA, so another round of copying
+would raise it to 4C. Meiosis II would then leave 2C in each gamete,
+twice the normal amount, and fertilization would no longer restore the
+usual 2C.
 
 ## What to take away
 
-The cycle is run by cyclin-CDK pairs and checked by three checkpoints, and the checkpoints test correctness rather than timing, and they are the reason the division is safe.
+Cyclins and their kinases set the timing of the cycle, and three main
+checkpoints test whether each step has gone well.
 
-Mitosis and meiosis use the same spindle, the same kinetochores, the same motors and the same checkpoint, and what differs is whether the connections are made between sisters or between homologues.
+Mitosis and meiosis use the same spindle, kinetochores, motors and
+checkpoints. In mitosis and in meiosis II the sister chromatids are
+pulled apart, and in meiosis I whole homologs are.
 
-The DNA content table is the cleanest way to hold it all together, and it explains why a body cell and a gamete differ by exactly a factor of two.
+The DNA content sums it up: a body cell goes from 2C to 4C and back to
+2C, and a gamete ends with 1C.

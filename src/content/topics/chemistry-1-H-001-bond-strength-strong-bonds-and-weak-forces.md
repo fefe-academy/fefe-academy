@@ -5,12 +5,15 @@ subject: chemistry
 unit: "H"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Strong bonds and weak bonds, and why the weak ones decide the shape of everything around you."
 ---
-How strong is a chemical bond, and why is the range so wide? A covalent bond in a diamond is one of the strongest bonds in chemistry; a hydrogen bond in a sheet of paper is one of the weakest.
+How strong is a chemical bond, and why is the range so wide? The
+covalent bonds in a diamond are among the strongest in chemistry, while
+the hydrogen bonds that help hold a sheet of paper together are more
+than ten times weaker.
 
 Yet the paper tears, the diamond does not, and both are made of atoms
 held together by the electromagnetic force.
@@ -35,22 +38,22 @@ Then the detail that makes it work: **bonded nuclei maintain an
 optimal distance (the bond distance) that balances attractive and
 repulsive effects.**
 
-That is the same idea as a covalent bond in a molecule, and it is why
-molecules have fixed shapes and fixed lengths.
+That balance is why every kind of bond has its own typical length.
 
 ## Which bonds are strong and which are weak?
 
-**Chemical bonds are described as having different strengths: there are
-"strong bonds" or "primary bonds" such as covalent, ionic, and metallic
-bonds, and "weak bonds" or "secondary bonds" such as dipole–dipole
-interactions, the London dispersion force, and hydrogen bonds.**
+**Chemical bonds have different strengths. The "strong" or "primary" bonds
+are covalent, ionic and metallic bonds, and the "weak" or "secondary" ones are dipole–dipole interactions, the London dispersion force and hydrogen bonds.**
 
-**Strong bonds** are the ones that build the molecule. Breaking them
-takes a lot of energy, and that is why these substances have high melting
-points and boiling points, and why reactions that break them need
+**Strong bonds** hold the atoms together inside a molecule, or run all
+the way through a salt crystal, a metal or a diamond. Breaking them
+takes a lot of energy. That is why salt, metals and diamond have high
+melting points, and why reactions that break strong bonds usually need
 heating.
 
-**Weak bonds** are the ones that hold molecules together in groups.
+**Weak bonds** are the ones that hold separate molecules to each other.
+They are all that has to give way when a substance made of molecules
+melts or boils.
 
 Here is the point that surprises people: **the weak bonds are what
 decide the properties of the everyday world.**
@@ -62,9 +65,9 @@ negative end. The negative end of one attracts the positive end of the
 next.
 
 **London dispersion forces.** Present in every atom and molecule. The
-electrons in a molecule are not still — they are spread out, and some
-moment the distribution is uneven. That temporary dipole attracts the
-temporary dipoles nearby.
+electrons in a molecule are not still — they are spread out, and at any
+moment the distribution can be uneven. That temporary dipole attracts
+the temporary dipoles nearby.
 
 **London dispersion forces get stronger as the molecules get
 bigger.** This is the key to a whole family of physical properties.
@@ -75,21 +78,23 @@ small atoms that hold on to their electrons very tightly — and that
 hydrogen then attracts the lone pair on a neighboring molecule.
 
 ## What are the consequences of these weak bonds?
+
 **Water's boiling point is far higher than its molecular mass would
-suggest.** If water were a similar-sized molecule with only London
-forces, it would boil at around −80 °C, like ammonia. It boils at 100 °C,
-because of hydrogen bonding between the molecules.
+suggest.** Its relatives hydrogen telluride, hydrogen selenide and
+hydrogen sulfide boil lower and lower as the molecules get smaller, and
+if water followed that trend it would boil at around −80 °C. It boils at
+100 °C, because of hydrogen bonding between the molecules.
 
 **Ice is less dense than liquid water, so it floats.** The hydrogen bonds
 hold the molecules in an open hexagonal lattice, with the water molecules
 sitting further apart than in the liquid. That is the same open structure
 that stops lakes freezing solid all the way through.
 
-**It is why DNA holds itself together.** The two strands of the
-double helix are joined by hydrogen bonds between complementary bases.
-**Every base pair has a different number of hydrogen bonds** — adenine
-and thymine have two, guanine and cytosine have three. That is what makes
-the helix stable but able to unzip, so it can be copied.
+**It is why DNA holds itself together.** The two strands of the double
+helix are joined by hydrogen bonds between complementary bases. **There
+are only two kinds of pair.** Adenine and thymine are joined by two
+hydrogen bonds, guanine and cytosine by three. That is what makes the
+helix stable but able to unzip, so it can be copied.
 
 **Proteins fold into specific shapes.** The secondary structure of a
 protein — the alpha helix and the beta sheet — is held together by
@@ -97,6 +102,7 @@ hydrogen bonds between the backbone. The fold depends on which
 bonds form.
 
 ## What determines the optimal bond length?
+
 **Bonded nuclei maintain an optimal distance that balances attractive and
 repulsive effects.** Attraction pulls the nuclei together; repulsion
 between the two nuclei pushes them apart. The bond length is where those
@@ -104,16 +110,17 @@ two balance.
 
 That gives you a way to measure bonds:
 
-**The bond enthalpy of a bond is the energy needed to break it.** 
-because the bond length and the bond enthalpy go together — a shorter
-bond is a stronger bond — you can compare them.
+**The bond enthalpy of a bond is the energy needed to break it.** Bond
+length and bond enthalpy usually go together, and a shorter bond is a
+stronger bond.
 
-Which is exactly what Pauling did to build his electronegativity scale in
-1932. **He used the difference in bond energy between a real bond and
-what you would expect if the two atoms were identical, and that
-difference is a measure of how unevenly the electrons are shared.**
+Pauling used bond energies to build his electronegativity scale in 1932.
+**He compared the energy of a real bond with what you would expect if
+the two atoms were identical, and the difference is a measure of how
+unevenly the electrons are shared.**
 
 ## How do bonds determine the shape you build?
+
 **Bonded nuclei maintain an optimal distance, and the angles between the
 bonds are set by the way the electron pairs around the central atom
 repel each other and spread out as far as they can.**
@@ -137,7 +144,7 @@ molecule, is the last lesson of the bonding unit.**
 
 ## Your turn
 
-**Why does a diamond scratch everything?** Covalent bonds between
+**Why does a diamond scratch almost everything?** Covalent bonds between
 carbon atoms are exceptionally strong, and the network is rigid in every
 direction.
 
@@ -146,18 +153,22 @@ have hydrogen, but oxygen is smaller and holds its electrons more
 tightly, so water's hydrogen bonds are stronger. Water has two of
 them per molecule; ammonia has one.
 
-**Why does a diamond sink in water while graphite floats?** Diamond
-is a rigid three-dimensional network with no free molecules. Graphite
-has sheets of carbon held to each other by weak London forces, and those
-sheets slide apart — which is also why graphite is used as a lubricant.
+**Why is diamond so hard while graphite is soft enough to write with?**
+Diamond is a rigid three-dimensional network of strong bonds. Graphite
+has strong bonds within its sheets of carbon and only weak London forces
+between them, so the sheets slide apart. That is also why graphite is
+used as a lubricant.
 
-**What shape is a molecule with two bonding pairs and one lone pair,
-like water?** Bent. The three electron pairs spread out as far as they
-can — into a triangle — and the molecule has the shape of two of the
-corners. That is why water is polar and bent rather than straight. The
-method for working it out is in the last lesson of the bonding unit.
+**What shape is a water molecule, which has two bonding pairs and two
+lone pairs?** Bent. The four electron pairs spread out toward the
+corners of a tetrahedron, and the two hydrogens sit at two of those
+corners, about 104.5° apart. That is why water is polar.
 
-**Why does a double bond take more energy to break than a single one?** It holds twice as many shared pairs of electrons, and each pair is held by the same attractive force as a single bond. Pulling all of them apart takes proportionally more energy.
+**Why does a double bond take more energy to break than a single one?**
+It has two shared pairs of electrons instead of one, so the two atoms
+are pulled together more strongly and sit closer. A carbon–carbon double
+bond takes about 610 kJ/mol to break, against about 350 kJ/mol for a
+single one.
 
 ## What to take away
 

@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 16
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-016-motion-in-real-life-cars-bikes-running-and-road-safety.pdf"
@@ -49,15 +49,16 @@ speed, double the thinking distance.
 What reaction time should you use? The Highway Code, the book of rules
 for drivers in Britain, uses zero point six seven seconds. That is the
 best case — it assumes a driver who is alert, concentrating, and not
-impaired. When the road safety charity Brake asked the Transport Research
-Laboratory to measure how long drivers actually take, they found an
+impaired. When the road safety charity Brake asked the Transport
+Research Laboratory how long drivers actually take, the answer was an
 average of one and a half seconds. More than double the official figure.
 
 Reaction time is personal. Fatigue, distraction, a bad night — all of
-them lengthen it. Which is why the thinking distance is the part you
+them lengthen it. That is why the thinking distance is the part you
 control, and the part most people get wrong.
 
 ## How do braking distance and thinking distance add up?
+
 **Braking distance does not grow in direct proportion to speed. It grows much, much faster.**
 
 Let's use the graph from the last lesson. A car doing ten meters per
@@ -104,18 +105,18 @@ and the deceleration is 5 m/s².
 
 *Step three, the equation:* $d = v t_r + v^2/(2a)$.
 
-*Step four, the arithmetic:* and $20 \times 1.5 = 30$ m of thinking, and
+*Step four, the arithmetic:* $20 \times 1.5 = 30$ m of thinking, and
 $400 / 10 = 40$ m of braking. $30 + 40 = 70$ m.
 
-*Step five, the check:* and the official 0.67 s gives 13.4 m of thinking
-and 53.4 m in total, so a realistic reaction time adds 16.6 m.
+*Step five, the check:* the official 0.67 s gives 13.4 m of thinking and
+53.4 m in total, so a realistic reaction time adds 16.6 m.
 
 ## What can the equation not tell you?
 
-The equation assumes a constant deceleration and a driver who is
-already looking at the road. It knows nothing about the surface. 
-at 2.5 m/s² on a wet road the braking distance doubles to 80 m, and the
-total goes from 70 m to 110 m.
+The equation assumes a constant deceleration and a driver who is already
+looking at the road. It knows nothing about the surface. At 2.5 m/s² on
+a wet road the braking distance doubles to 80 m, and the total goes from
+70 m to 110 m.
 
 ## How does the same physics apply to a bike?
 
@@ -123,15 +124,15 @@ Your tires grip the road. When the road is wet, or when you are on gravel,
 or on leaves, there is much less grip. Less grip means the brakes cannot
 slow you down as quickly.
 
-Which means the braking distance is longer. On a wet road, the Highway
-Code says it can double. The maths has not changed — what changed is how
+That means the braking distance is longer. On a wet road, the Highway
+Code says it can double. The math has not changed — what changed is how
 hard the road can push back on the tires.
 
 The same thing happens on foot. A sprinter pushes hard off the blocks,
-and covers their first few meters faster than they cover their last few —
-the acceleration is biggest right at the start, and then falls away as they
-approach their top speed. We are going to look properly at friction in a
-later lesson. For now, the takeaway: grip is a resource, and on a slippery
+and the acceleration is biggest right at the start, then falls away as
+they approach their top speed. On a wet track the shoes slip before they
+can push that hard. We are going to look properly at friction in a later
+lesson. For now, the takeaway: grip is a resource, and on a slippery
 road you have less of it.
 
 ## What should you actually do on the road?
@@ -151,17 +152,23 @@ suggestion.
 
 **Thirty-six kilometers per hour is how many meters per second?** Ten meters per second, because 36 divided by 3.6 is 10. The 3.6 is worth remembering, because it is the conversion that turns the speedometer reading into the units the physics wants.
 
-**What is the thinking distance?** The distance you travel between the moment you need to stop and the moment your foot actually reaches the brake. It is entirely about your reaction time, and nothing to do with the brakes or the road.
+**What is the thinking distance?** The distance you travel between the
+moment you need to stop and the moment your foot actually reaches the
+brake. It is your speed multiplied by your reaction time, and it has
+nothing to do with the brakes or the road.
 
-**Why does the braking distance not grow in direct proportion to speed?** Because it grows with the square of the speed. The reason is that the energy you have to shed is the kinetic energy, and that goes as the speed squared, and the brakes have to take all of it out.
+**Why does the braking distance not grow in direct proportion to speed?** Because it grows with the square of the speed. The reason is that the energy you have to shed is the kinetic energy, which goes as the speed squared, and the brakes have to take all of it out.
 
 **What happens to the total stopping distance when you double your speed?** It grows by more than double. The thinking distance doubles, because it depends on speed, but the braking distance quadruples, because it depends on the square of the speed, and the braking part is usually the bigger of the two.
 
-**What should you actually do about it?** Leave a gap, and make the gap depend on your speed and on your reaction time. The law sets a minimum, but a minimum written for a dry road and an alert driver is not a gap you want to rely on in the rain.
+**What should you actually do about it?** Leave a gap, and make the gap
+depend on your speed and on your reaction time. The usual advice is two
+seconds behind the car in front, and that is written for a dry road and
+an alert driver, so in the rain you want at least double.
 
 ## What to take away
 
 Stopping distance is thinking distance plus braking distance. Thinking
 distance is speed multiplied by reaction time. Braking distance grows with
-the square of the speed — double the speed, and it quadruples. Which is
+the square of the speed — double the speed, and it quadruples. That is
 why the gap you leave has to grow with your speed too.

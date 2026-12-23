@@ -5,12 +5,16 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Two postulates, one transformation, and a geometry in which time and space cannot be separated."
 ---
-What are the Lorentz transformations? They are the high-speed alternative. Everything you have measured about space and time so far was measured at speeds utterly negligible compared with the speed of light, and for those speeds Galilean mechanics works perfectly: time passes the same for everyone, and velocities add.
+What are the Lorentz transformations? They are the rules that turn one
+observer's distances and times into those of another observer who is
+moving past. At everyday speeds, which are tiny compared with the speed
+of light, a much simpler set of rules works very well: time passes the
+same for everyone, and velocities add.
 
 At high speeds that whole framework breaks. It does not break by a
 little. The reason it breaks is one experimental fact, measured by
@@ -26,20 +30,20 @@ time and space themselves to change shape.
 The whole theory rests on two statements.
 
 The first is the principle of relativity: **the laws of physics are the
-same in every inertial reference frame.** An inertial frame is one in
-which no net force acts, so a space station coasting in deep space and a
-train running at constant speed on a level track are both inertial, and
-the laws of physics must be identical in both.
+same in every inertial reference frame.** An inertial frame is one that
+is not accelerating, so a spacecraft coasting in deep space and a train
+running at constant speed on a straight, level track are both inertial,
+and the laws of physics must be identical in both.
 
 The second is the constancy of the speed of light: **the speed of light
 in vacuum has the same value for all inertial observers, regardless of the
 motion of the source or the observer.**
 
-The second postulate is the expensive one. It does not follow from
-the first. Maxwell's electromagnetism, presented in 1864, predicted a
-constant speed of light in vacuum, and that prediction did not obey
-Galilean relativity, and the resulting tension is what a hundred years of
-experiments resolved in favor of Einstein.
+The second postulate is the expensive one. It does not follow from the
+first. Maxwell's electromagnetism, presented in 1864, predicted one
+fixed speed for light in a vacuum. That prediction did not fit Galilean
+relativity, and a century of experiments settled the conflict in favor
+of Einstein.
 
 ## How do Galilean transformations become Lorentz transformations?
 
@@ -68,25 +72,23 @@ $$
 $$
 
 The geometry is different too. In Lorentzian geometry the distance
-between two events, the interval, includes the time coordinate with a minus
-sign:
+between two events, the interval, gives time and space opposite signs:
 
 $$
 c^2\Delta\tau^2 = c^2\Delta t^2 - \Delta x^2 - \Delta y^2 - \Delta z^2
 $$
 
-That interval has the same value for every observer regardless of
-relative velocity. This is not a small correction. The time
-coordinate is mixed into the space coordinate and vice versa, in both
-transformations.
+That interval has the same value for every observer, whatever their
+relative velocity. Each transformation mixes time into space and space
+into time, and this combination is what stays the same.
 
 ### Where did the Lorentz transformations come from?
 
-Lorentz did not get these from Einstein. In the 1890s he developed
-the transformations as mathematical aids for his ether-based
-electrodynamics, using them from 1892 to 1904. The idea of a
-contraction of moving bodies was put forward independently by George
-FitzGerald in 1889 and by Lorentz in 1892, to rescue the aether from the
+Lorentz did not get these from Einstein. In the 1890s he developed the
+transformations as mathematical aids for his aether-based
+electrodynamics, using them from 1892 to 1904. The idea of a contraction
+of moving bodies was put forward independently by George FitzGerald in
+1889 and by Lorentz in 1892, to rescue the aether from the
 Michelson-Morley null result. Joseph Larmor was the first to state
 explicitly, in 1897, that the scale of time is enlarged.
 
@@ -113,26 +115,28 @@ $$
 \Delta t' = \gamma \Delta t
 $$
 
-Every clock of a given period at rest ticks with that same period when
-observed from the moving frame, whether it is mechanical, electronic or
-optical.
+Every clock behaves the same way, whether it is mechanical, electronic
+or biological. Whatever makes it tick, an observer who sees it moving
+finds its period stretched by the same factor $\gamma$.
 
-The numbers are dramatic. The laboratory lifetime of the muon is
-2.197 μs, and a cosmic-ray muon traveling at 98% of the speed of light
-lives about five times longer, which is exactly what
-$\gamma = 1/\sqrt{1-0.98^2} \approx 5.03$ predicts. Rossi and Hall
-compared the muon population at the top of a mountain with that at sea
-level in 1941 and found it.
+The numbers are dramatic. The laboratory lifetime of the muon is 2.197
+μs, and a cosmic-ray muon traveling at 98% of the speed of light lives
+about five times longer, which is exactly what
+$\gamma = 1/\sqrt{1-0.98^2} \approx 5.03$ predicts. In 1941 Rossi and
+Hall compared the number of muons high in the Colorado mountains with
+the number lower down, and found that far more of them survived the trip
+than their short lifetime should allow.
 
-The effect at ordinary speeds is tiny but real. After six months
-aboard the International Space Station, orbiting at about 7700 m/s, an
-astronaut ages about 5 milliseconds less than a person on the ground. 
-in 2010, time dilation was observed at speeds below 10 m/s using optical
+The effect at ordinary speeds is tiny but real. After six months aboard
+the International Space Station, orbiting at about 7700 m/s, an
+astronaut ages about 5 milliseconds less than a person on the ground. In
+2010, time dilation was observed at speeds below 10 m/s using optical
 atomic clocks connected by 75 m of optical fiber.
 
-It matters practically. The navigation satellites in the GPS
-constellation must correct for both the motion of the satellite and the
-weaker gravity at altitude, or they would drift by kilometers.
+It matters practically. The clocks on the navigation satellites in the
+GPS constellation must be corrected both for the motion of the
+satellites and for the weaker gravity at their altitude. Without that,
+the positions they give would drift by about ten kilometers a day.
 
 ## What are length contraction and the relativity of simultaneity?
 
@@ -152,12 +156,13 @@ simultaneous to an observer in motion. The $vx/c^2$ term in the
 transformation of time is exactly the statement that simultaneity is
 frame-dependent.
 
-There is a reciprocity to all of this that trips people up. Each of
-two observers in relative motion measures the other's clock as running
-slow. This is not a contradiction, because it is the same situation as
-two people seeing each other as smaller: perspective handles it. It is
-also the resolution of the twin paradox, because the traveler changes
-inertial frames while the one at home does not.
+There is a reciprocity to all of this that trips people up. Each of two
+observers in relative motion measures the other's clock as running slow.
+This is not a contradiction, any more than two people standing far apart
+each seeing the other as smaller. The twin paradox is a different case.
+The traveling twin has to turn around, and so changes inertial frames,
+while the twin at home does not. Their situations are not the same, and
+the traveler really does come back younger.
 
 ## How do velocities transform between reference frames?
 
@@ -168,9 +173,9 @@ $$
 u' = \frac{u - v}{1 - uv/c^2}
 $$
 
-This is why the speed of light cannot be made to exceed $c$. Put
-$u = c$ in the numerator and denominator and you get $u' = c$, for any $v$
-below $c$. Velocities do not simply add any more.
+This is why nothing you do can make light go faster than $c$. Put
+$u = c$ in the numerator and denominator and you get $u' = c$, for any
+$v$ below $c$. Velocities do not simply add anymore.
 
 ## Your turn
 
@@ -178,7 +183,10 @@ below $c$. Velocities do not simply add any more.
 
 **How much longer does a muon live at 0.99c than at rest?** $\gamma = 1/\sqrt{1-0.9801} = 7.09$, so about seven times longer.
 
-**Why is length contraction not observed when you look at a moving train?** Because light takes time to arrive, and the visible appearance combines contraction with light travel time, and the result does not look contracted.
+**Why is length contraction not noticed when a fast train goes past?**
+Because the train is far too slow. At 100 m/s, a 200 m train is
+shortened by about 11 picometers, which is less than the width of an
+atom.
 
 **Two events are simultaneous in frame $F$. Are they simultaneous in $F'$?** Not in general. The $vx/c^2$ term means that if the events are at different positions, the second frame assigns them different times.
 
@@ -186,9 +194,9 @@ below $c$. Velocities do not simply add any more.
 
 ## What to take away
 
-Special relativity follows from two postulates: the laws of physics are the
-same in every inertial frame, and the speed of light is the same for every
-observer. The Lorentz transformations replace the Galilean ones and mix
-space with time. The consequences, time dilation, length contraction
-and the relativity of simultaneity, have all been confirmed by experiment
-and are used every day in the satellites that tell you where you are.
+Special relativity follows from two postulates: the laws of physics are
+the same in every inertial frame, and the speed of light is the same for
+every observer. The Lorentz transformations replace the Galilean ones
+and mix space with time. The consequences are time dilation, length
+contraction and the relativity of simultaneity, and the satellites that
+tell you where you are have to allow for them every day.

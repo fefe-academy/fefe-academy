@@ -5,36 +5,62 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The air is not a lid but a layered machine, and every layer does a different job for the planet below it."
+cover: "The air comes in layers, and each one does a different job for the planet below it."
 ---
-What is the atmosphere, and where does it fade into space? It is the layer of gas that surrounds the Earth, and it has no sharp upper edge; its density falls off continuously with altitude, and it simply fades into space somewhere around 100 kilometers up.
+What is the atmosphere, and where does it end? It is the layer of gas
+that surrounds the Earth, and it has no sharp upper edge. The air just
+gets thinner and thinner with height. Space is often said to begin at
+100 kilometers, but that is only a convention, and traces of air reach
+thousands of kilometers higher.
 
-It is usually described as if it were a set of shells, and for most purposes that is exactly right.
+It is usually described as a set of layers, and for most purposes that
+works well.
 
 ## What are the layers of the atmosphere?
 
-The layers are defined by how the temperature behaves with height, because that is what sets the dynamics.
+The layers are defined by how the temperature changes with height.
 
-The **troposphere** is the bottom layer, and it contains the bulk of the atmosphere's mass, somewhere between 80 and 98 percent depending on the planet, and on Earth about three quarters of the mass is in the first 11 kilometers. The weather happens entirely in the troposphere, and it happens because the ground heats the air from below, and the warm air rises, and the rising air cools and expands, and the convection produces cloud and rain.
+The **troposphere** is the bottom layer. It is about 11 kilometers deep
+on average, deeper near the equator and shallower near the poles, and it
+holds 75 to 80 percent of the mass of the air. Almost all weather
+happens here. The ground warms the air from below, and the warm air
+rises. The pressure around it falls as it goes up, so it expands, and
+expanding cools it. Water vapor then condenses into clouds and rain.
 
-The **stratosphere** is above it, and it is warmer than the top of the troposphere, and that inversion is caused by ozone. The ozone layer sits at 15 to 35 kilometers, and it absorbs ultraviolet radiation, and the energy goes into heating the ozone itself, and that is why the temperature rises with height through the stratosphere.
+The **stratosphere** lies above it, and there the temperature rises with
+height. The reason is ozone, most of which sits between about 15 and 35
+kilometers up. It absorbs ultraviolet light from the Sun, and the energy
+warms the air around it.
 
-That is worth pausing on, because it is a mechanism that runs in the opposite direction from the one we are used to. In the troposphere the warmth comes from the ground and the temperature falls with height, and in the stratosphere the warmth comes from the sun's ultraviolet and the temperature rises with height.
+The two layers are heated from opposite ends. The troposphere gets its
+warmth from the ground, so it is warmest at the bottom. The stratosphere
+gets its warmth from the Sun's ultraviolet light, so it is warmest at
+the top.
 
-The **mesosphere** is above the stratosphere, and the temperature falls again with height, and it reaches the coldest point of the whole atmosphere, at about 130 kelvin.
+In the **mesosphere** the temperature falls again with height. Its top,
+at about 85 kilometers, is the coldest place in the atmosphere, and it
+can drop to about 130 kelvin, or minus 143 degrees Celsius.
 
-The **thermosphere** is above that, and it gets hotter with height again, because it absorbs X-rays and extreme ultraviolet, and the few molecules up there are energetic, and "hot" up there means high energy per particle rather than warmth you could feel.
+In the **thermosphere** the temperature rises once more, because the
+thin gas absorbs X-rays and extreme ultraviolet light. The few molecules
+there move very fast, so the gas counts as hot, but it is so thin that
+you wouldn't feel any warmth from it.
 
-Above the thermosphere is the **exosphere**, where the atoms are so sparse and so energetic that they can escape into space entirely.
+The **exosphere** is the outermost layer, starting at about 600
+kilometers. The atoms there are so far apart that some of them escape
+into space.
 
-All of this together, from the ground through the thermosphere, is called the **barosphere**, because the barometric law, which says that pressure falls exponentially with height, holds throughout it.
+Everything below the exosphere is sometimes called the **barosphere**,
+because the barometric law, which says that pressure falls exponentially
+with height, applies there.
 
 ## How does air pressure depend on height?
 
-The barometric law is the equation behind the structure.
+The **barometric law** gives the pressure at any height, as long as the
+temperature doesn't change too much on the way up.
 
 $$
 p = p_0 \exp\left(-\frac{Mgh}{RT}\right)
@@ -44,64 +70,116 @@ $p$ is the pressure at height $h$, $p_0$ is the sea-level pressure, $M$ is the m
 
 ## How do you calculate the pressure on a mountain?
 
-The barometric law gives about 47,700 pascals at 5,500 meters, 47 percent of sea level.
+At 5,500 meters, the height of a high mountain camp, the barometric law
+gives a pressure of about 47,700 pascals. That is 47 percent of the
+pressure at sea level.
 
 ### How do you calculate pressure at 5,500 meters?
 
-Take sea-level pressure as 101,325 pascals, molar mass of air $M = 0.029$ kilograms per mole, $R = 8.314$ jouples per mole per kelvin, and a constant temperature of $T = 250$ kelvin, which is a reasonable average for the troposphere.
+Take sea-level pressure as 101,325 pascals, the molar mass of air as
+$M = 0.029$ kilograms per mole, $R = 8.314$ joules per mole per kelvin,
+and a constant temperature of $T = 250$ kelvin, which is a reasonable
+average for the troposphere.
 
-The exponent at a height of 5,500 meters, which is roughly the altitude of a mountain airliner cabin:
+The exponent at a height of 5,500 meters is
 
 $$
 \frac{Mgh}{RT} = \frac{0.029 \times 9.81 \times 5500}{8.314 \times 250}
 $$
 
-The numerator is $0.029 \times 9.81 = 0.2845$, times 5,500, which is 1,565. The denominator is $8.314 \times 250 = 2078.5$.
+The numerator is $0.029 \times 9.81 \times 5500 = 1565$, and the
+denominator is $8.314 \times 250 = 2078.5$.
 
 The exponent is $1565/2078.5 = 0.753$.
 
-The pressure is $101325 \times e^{-0.753} = 101325 \times 0.471$, which is about 47,700 pascals, or 47 percent of sea-level pressure.
+The pressure is $101{,}325 \times e^{-0.753} = 101{,}325 \times 0.471$, which is about 47,700 pascals, or 47 percent of sea-level pressure.
 
-That is the number behind the rule that aircraft cabins are pressurized to the equivalent of about 1,800 to 2,400 meters, where passengers feel comfortable, and it is also why the cabin is sealed: the pressure outside at cruising altitude is around a quarter of sea-level pressure.
+Airliners cruise at about 11 kilometers, where the pressure is less than
+a quarter of its value at sea level. Their cabins are sealed and kept at
+the pressure found at about 1,800 to 2,400 meters, where most people
+feel comfortable.
 
 ### How do you calculate the atmosphere's scale height?
 
-There is a useful single number here, and it is the **scale height**, which is the altitude at which the pressure falls by a factor of $e$, or about 2.7.
+One number sums up how fast the pressure falls. The **scale height** is
+the height over which the pressure drops by a factor of $e$, which is
+about 2.7.
 
 $$
 H = \frac{RT}{Mg}
 $$
 
-With the same values, $H = 2078.5 / (0.029 \times 9.81) = 2078.5/0.2845 = 7,305$ meters.
+With the same values,
+$H = 2078.5 / (0.029 \times 9.81) = 2078.5/0.2845 \approx 7300$ meters.
 
-The scale height of the Earth's atmosphere is about 7.3 kilometers, and the rule of thumb that pressure halves about every 5.5 kilometers follows from it.
+At this temperature the scale height is about 7.3 kilometers, and the
+pressure halves every $7.3 \times \ln 2$, or about 5.1 kilometers. The
+real air is warmer near the ground, so in practice the pressure halves
+about every 5.5 kilometers.
 
-The same formula at the surface of Mars, where the temperature is lower and the gravity is weaker and the molar mass is smaller, gives a scale height of about 11 kilometers, and that is why Mars has a much larger atmosphere relative to its surface gravity than Earth does.
+On Mars the scale height is about 11 kilometers. The air there is cold,
+and it is mostly carbon dioxide, which is heavier than the air on Earth.
+Both of those make the scale height smaller, but the gravity is only 38
+percent of the Earth's, and that outweighs them. The pressure on Mars
+therefore falls more slowly with height, although the air is very thin,
+with less than 1 percent of the Earth's surface pressure.
 
 ## What are the atmosphere's functions?
 
-The atmosphere does four jobs for the planet, and all four are geological.
+The atmosphere does four jobs for the planet, and all four matter to
+geology.
 
-It **filters the radiation**. The ozone layer absorbs the ultraviolet that would otherwise sterilize the surface, and the atmosphere scatters visible light, which is why the sky is blue, and it absorbs the infrared on the way out, which is the greenhouse effect, without which the average surface temperature would be about minus 18 degrees Celsius rather than about 15.
+It **filters the radiation**. The ozone layer absorbs most of the Sun's
+harmful ultraviolet light, and the air scatters blue light more than
+red, which is why the sky is blue. Greenhouse gases absorb infrared
+radiation on its way out, and that keeps the average surface temperature
+near 15 degrees Celsius. Without them it would be about minus 18.
 
-It **moves heat**. The atmosphere carries heat from the equator to the poles, and it carries water vapor, and the combination of the two is the engine of the climate.
+It **moves heat and water**. Winds carry heat from the tropics toward
+the poles, and they carry water vapor from the oceans to the land.
 
-It **weathers the surface**. The agents of chemical weathering are atmospheric gases, and carbon dioxide and oxygen and water vapor are all delivered to the rock by the air.
+It **weathers the surface**. Carbon dioxide, oxygen and water vapor all
+reach the rock through the air, and they do most of the chemical
+weathering.
 
-It **is a depositional agent**. Wind is an atmosphere-driven process, and it moves dust across continents, and it builds dunes, and it delivers fine sediment to the ocean, and it buries deserts under loess, and the rock record of the Quaternary is full of windblown dust.
+It **moves sediment**. Wind carries dust across whole oceans, builds
+dunes and lays down thick blankets of fine silt called loess. Much of
+the world's loess was laid down during the ice ages.
 
 ## Your turn
 
-**Why does temperature rise with height in the stratosphere but fall with height in the troposphere?** Because the troposphere is heated from below by the ground, while the stratosphere is heated by ozone absorbing ultraviolet radiation from above.
+**Why does temperature rise with height in the stratosphere but fall
+with height in the troposphere?** The ground heats the troposphere from
+below, so it is warmest at the bottom. Ozone in the stratosphere absorbs
+ultraviolet light from above, so that layer gets warmer with height.
 
-**Calculate the pressure at 3,000 meters using the barometric law?** The exponent is $0.029 \times 9.81 \times 3000 / 2078.5 = 0.411$, so the pressure is $101325 \times e^{-0.411} \approx 67,300$ pascals.
+**What is the pressure at 3,000 meters, if the pressure at sea level is
+101,325 pascals and the air is at 250 kelvin?** The exponent is
+$0.029 \times 9.81 \times 3000 / 2078.5 = 0.411$, so the pressure is
+$101{,}325 \times e^{-0.411} \approx 67{,}200$ pascals.
 
-**What is the scale height of the atmosphere at sea level, and what does it mean?** About 7.3 kilometers, and it is the height at which the pressure drops by a factor of $e$, so pressure roughly halves every 5.5 kilometers.
+**What is the scale height of the atmosphere, and what does it mean?**
+It is the height over which the pressure drops by a factor of $e$, which
+is about 2.7. At 250 kelvin it is about 7.3 kilometers.
 
-**Why would the surface temperature of a planet without an atmosphere be much lower?** Because the atmosphere absorbs outgoing infrared radiation and re-radiates it downward, and without it the surface would lose heat straight to space, averaging about minus 18 degrees Celsius.
+**Why would the surface of the Earth be much colder without greenhouse
+gases?** They absorb infrared radiation from the surface and send part
+of it back down. Without them the heat would escape straight to space,
+and the average would be about minus 18 degrees Celsius.
 
-**Name two geological processes driven by the atmosphere?** Weathering, which uses atmospheric gases and water vapor, and aeolian erosion and deposition, which uses wind to move and sort sediment.
+**Which two geological processes does the atmosphere drive directly?**
+Chemical weathering, which uses carbon dioxide, oxygen and water from
+the air, and the movement of sand and dust by the wind.
 
 ## What to take away
 
-The atmosphere has no sharp top and is layered by how temperature varies with height: the troposphere holds the mass and all the weather, the stratosphere is warmed by ozone absorbing ultraviolet, the mesosphere is the coldest place in the atmosphere, and the thermosphere is hot because its few molecules are energetic. The barometric law $p = p_0\exp(-Mgh/RT)$ governs the structure, and it gives a scale height of about 7.3 kilometers, so pressure roughly halves every 5.5 kilometers. The atmosphere filters radiation, moves heat and water, weathers the rock with its gases, and acts as a depositional agent through wind.
+The atmosphere has no sharp top, and its layers are defined by how
+temperature changes with height. The troposphere holds most of the mass
+and almost all the weather. The stratosphere is warmed by ozone, the top
+of the mesosphere is the coldest place in the atmosphere, and the
+thermosphere is hot but extremely thin. The barometric law
+$p = p_0\exp(-Mgh/RT)$ gives the pressure at any height. At 250 kelvin
+the scale height is about 7.3 kilometers, and in the real atmosphere the
+pressure halves about every 5.5 kilometers. The atmosphere filters
+radiation, moves heat and water, weathers rock with its gases and
+carries sediment on the wind.

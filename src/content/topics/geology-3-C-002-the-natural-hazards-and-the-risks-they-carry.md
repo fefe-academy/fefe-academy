@@ -1,54 +1,95 @@
 ---
-title: "The Natural Hazards and the Risks They Carry"
+title: "Natural Hazards and the Risks They Carry"
 level: 3
 subject: geology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A hazard is a geological condition. A disaster is what happens when that condition meets people who are not ready for it."
+cover: "A hazard is something dangerous that the Earth can do. A disaster is what happens when it strikes people who aren't ready for it."
 ---
-What is the distinction between a hazard and a disaster? It is the most useful single idea in this whole subject, and it is one that the literature has been arguing about since at least 1976.
+What is the difference between a hazard and a disaster? A hazard is
+something dangerous that the Earth can do. A disaster is what happens
+when it strikes people who are vulnerable to it.
 
-The current consensus is the sharp one: **a disaster happens when a hazard impacts a vulnerable community.** There is no such thing as a natural disaster, because the naturalness of the event is not what determines the outcome.
+An earthquake in an empty desert harms nobody, while the same earthquake
+under a city of weak buildings can be a disaster. **A disaster happens
+when a hazard impacts a vulnerable community.** Researchers have been
+making this point since at least 1976, and many of them avoid the phrase
+"natural disaster" for that reason.
 
 ## What do the key terms mean?
 
-A **geohazard** is an adverse geologic condition capable of causing widespread damage or loss of property and life, and it involves long-term or short-term geological processes.
+A **geohazard** is a geological condition that can cause widespread
+damage to property or loss of life. It can build up slowly or strike
+suddenly.
 
-It can be very large or very small. A submarine landslide is a geohazard, and so is a sinkhole in one suburb.
+It can be very large or quite small. A huge landslide on the seafloor
+is a geohazard, and so is a sinkhole in a single street.
 
-A **risk** is the probability of the hazard occurring multiplied by the consequences if it does. The risk is not a property of the hazard alone. The same earthquake in the same place carries a completely different risk in a city with strong codes and a city with unreinforced masonry.
+A **risk** is the probability that the hazard happens, multiplied by the
+consequences if it does. It isn't a property of the hazard alone. The
+same earthquake carries a completely different risk in a city with
+strong building codes and in a city of unreinforced brick.
 
-**Vulnerability** is the whole of the difference between the two cities, and it includes the buildings, the preparedness of the population, the warning systems and the emergency services.
+**Vulnerability** describes how badly people and buildings would be
+hurt. It depends on how strong the buildings are, how well people are
+prepared, and how good the warning systems and the emergency services
+are.
 
-The word **disaster** is best reserved for the outcome, because it describes what has happened to people and not what the Earth did.
+**Exposure** is how many people, or how much property, lie in the path
+of the hazard. The word **disaster** is best kept for the outcome,
+because it describes what has happened to people and not what the Earth
+did.
 
-## What geohazards are there, in order of damage?
+## What geohazards are there?
 
-The geological hazards fall into a rough order of how often they do damage.
+Each hazard does its damage in a different way.
 
-**Earthquakes** are the most damaging in total, because they strike without warning and can affect a whole region, and because they can trigger landslides, liquefaction, tsunamis and fires. In the 1906 San Francisco earthquake more deaths were caused by fire than by the shaking itself, and that remains the pattern in most urban earthquakes.
+**Earthquakes** strike without warning and can affect a whole region.
+Most of the harm comes from collapsing buildings. The shaking can also
+set off landslides, tsunamis and fires, and it can make wet, sandy
+ground behave like a liquid, which is called liquefaction. In San
+Francisco in 1906, the fires after the earthquake destroyed far more of
+the city than the shaking did.
 
-**Landslides** are the second most damaging, and they are triggered by rainfall, by earthquakes and by human excavation, and they are responsible for a large share of the deaths in earthquakes.
+**Landslides** are set off by heavy rain, by earthquakes and by digging
+into slopes. They usually affect smaller areas than earthquakes or
+floods, but they are common in steep country, and they can bury roads
+and houses.
 
-**Volcanic eruptions** are less frequent but more total, and the hazards are not only the lava but the ash, the pyroclastic flows, the lahars and the gases.
+**Volcanic eruptions** are less frequent, but a large one can devastate
+everything for kilometers around. Lava is only one of the hazards. Ash,
+gases, avalanches of hot gas and rock called pyroclastic flows, and
+mudflows called lahars usually do more harm.
 
-**Tsunamis** are the underwater earthquakes and submarine landslides that displace a large volume of ocean, and they cross whole oceans at 700 to 800 kilometers per hour, and they are lethal far from the source.
+**Tsunamis** are series of waves. They form when an undersea earthquake,
+a landslide or an eruption suddenly moves a large volume of water. In
+the deep ocean they travel at 700 to 800 kilometers an hour, so they can
+cross a whole ocean in a day and do damage far from where they started.
 
-**Floods** are the most frequent, and they are the hazard that affects the most people, and they are also the one most directly connected to the external processes, since the water that floods comes from the catchment.
+**Floods** are the most frequent hazard of all. They affect the most
+people, and their losses are among the highest. The water comes from
+rain or melting snow upstream, or from the sea in a storm.
 
-Then **subsidence**, which is the sinking of the ground, and it is caused by the compaction of sediment, by the withdrawal of groundwater, and by the removal of oil and gas, and it is slow and almost invisible and it damages buildings continuously.
+**Subsidence** is the slow sinking of the ground. It happens when
+sediment compacts, and also when groundwater, oil or gas is pumped out.
+It is hard to notice, and it damages buildings a little more every year.
 
-**Sinkholes** occur where soluble rock is dissolved underground, and the collapse is sudden and usually without warning.
+**Sinkholes** form where water dissolves soluble rock such as limestone
+or salt underground. The roof of the hole can collapse suddenly, with
+little or no warning.
 
-**Coastal hazards** include coastal erosion, which removes land from the bottom of cliffs and takes houses with it, and **ground settlement** from consolidation of compressible soils.
+**Coastal erosion** removes rock and sand from the foot of cliffs and
+from beaches, and it can take houses with it. **Ground settlement**
+happens when the weight of a building squeezes soft, wet soil.
 
 ## How do you calculate risk with the risk equation?
 
-The risk calculation is the practical core of the whole discipline, and it is where the effort goes.
+A number for the risk makes it possible to compare places and to decide
+where to spend money first.
 
 The standard form is
 
@@ -56,46 +97,82 @@ $$
 R = H \times E \times V
 $$
 
-$R$ is the risk, $H$ is the probability of the hazard, $E$ is the exposure, which is the number of people or the value of assets at risk, and $V$ is the vulnerability, which is the fraction of that exposure that will actually be harmed.
+$R$ is the risk, $H$ is the probability of the hazard, and $E$ is the
+exposure, which is the number of people or the value of the property at
+risk. $V$ is the vulnerability, which is the fraction of that exposure
+that would be harmed.
 
-### How do you work through the earthquake risk example?
+### How much difference does a building code make?
 
-Suppose a region has an annual probability of a damaging earthquake of 0.01, and 20,000 people live in the zone, and the vulnerability is 0.05, meaning that 5 percent of the exposed population would be harmed in a typical event.
+Suppose a region has an annual probability of 0.01 for a damaging
+earthquake, and 20,000 people live in it. The vulnerability is 0.05,
+which means that 5 percent of them would be harmed in a typical event.
 
 Then
 
 $$
-R = 0.01 \times 20000 \times 0.05 = 10
+R = 0.01 \times 20{,}000 \times 0.05 = 10
 $$
 
-The expected number of people harmed per year is 10.
+On average, 10 people a year would be harmed.
 
-Now the same place with better building codes, and the vulnerability falls to 0.01. Then $R = 0.01 \times 20000 \times 0.01 = 2$, and the expected harm falls from 10 people a year to 2.
+With better building codes, the vulnerability falls to 0.01. Then
+$R = 0.01 \times 20{,}000 \times 0.01 = 2$, and the expected harm falls
+from 10 people a year to 2.
 
-Note that nothing about the earthquake changed. The probability was identical, and the exposure was identical, and the only thing that changed was how the buildings were built, and that is the entire point of the exercise.
+Nothing about the earthquake changed. Its probability is the same, and
+so is the exposure. The only difference is how the buildings were built.
 
 ### How do you calculate a flood's return period?
 
-Flood risk is usually expressed the other way round, as the **return period**, which is the reciprocal of the annual exceedance probability.
+Flood risk is often given as a **return period**. It is 1 divided by the
+probability that a flood of that size or larger happens in any one year,
+which is called the annual exceedance probability.
 
 A flood with an annual exceedance probability of 0.02 has a return period of $1/0.02 = 50$ years.
 
-A flood with a 0.1 annual exceedance probability has a return period of 10 years, and a flood with 0.01 has one of 100 years, and a flood with 0.002 has one of 500 years.
+In the same way, a probability of 0.1 gives a return period of 10 years,
+0.01 gives 100 years and 0.002 gives 500 years.
 
-The "100-year flood" is the most misunderstood phrase in the subject. It does not mean a flood that happens every 100 years. It means a flood with a 1 percent chance in any given year, and in a 100-year period there is a 63 percent chance of at least one of them, and in a 1,000-year period there is a 99.995 percent chance.
+The "100-year flood" is one of the most misunderstood phrases in the
+subject. It is a flood with a 1 percent chance of happening in any given
+year, and two of them can come close together. In a 100-year period
+there is a 63 percent chance of at least one, and in a 1,000-year period
+the chance is 99.996 percent.
 
 ## Your turn
 
-**What is the difference between a hazard and a disaster?** A hazard is the adverse geological condition itself, while a disaster is the outcome when that condition meets a vulnerable community.
+**What is the difference between a hazard and a disaster?** A hazard is
+the dangerous geological condition itself. A disaster is the outcome
+when it strikes a vulnerable community.
 
-**A flood has a 0.04 annual exceedance probability. What is its return period?** 25 years, because the return period is the reciprocal, 1 divided by 0.04.
+**A flood has a 0.04 annual exceedance probability. What is its return
+period?** The return period is 1 divided by the probability, and 1
+divided by 0.04 is 25 years.
 
-**In the risk equation, which factor is usually the one you can change?** Vulnerability, because building codes, land use planning and warning systems act on it, while probability and exposure are largely fixed.
+**In the risk equation, which factors can people change?** Stronger
+buildings and warnings cut the vulnerability, and keeping houses off
+floodplains and active faults cuts the exposure. Dikes and drainage can
+make some floods and landslides less likely, but nobody can do that for
+an earthquake.
 
-**What is the chance of at least one 100-year flood in a 50-year period?** $1 - (1 - 0.01)^{50}$, which is about 39 percent.
+**What is the chance of at least one 100-year flood in a 50-year
+period?** The chance is $1 - (1 - 0.01)^{50}$, which is about 39
+percent.
 
-**Why is the phrase "natural disaster" discouraged?** Because the outcome is determined by exposure and vulnerability, which are human choices, and calling it natural lets those choices out of the picture.
+**Why do many experts avoid the phrase "natural disaster"?** The outcome
+depends on where people live and how well they have prepared, and those
+are human choices. Calling a disaster natural hides them.
 
 ## What to take away
 
-A geohazard is an adverse geological condition, and a disaster is what happens when that condition meets a vulnerable community, so the phrase "natural disaster" is misleading. Risk is $R = H \times E \times V$, and of the three factors, vulnerability is the one society can change: the same earthquake with the same probability and the same exposure carries a very different risk depending on how the buildings were built. Earthquakes, landslides, volcanic eruptions, tsunamis, floods, subsidence and sinkholes make up the catalog of geohazards. The "100-year flood" has a 1 percent annual probability, which means about a 39 percent chance in 50 years, not a flood every century.
+A geohazard is a dangerous geological condition, and a disaster is what
+happens when it strikes a vulnerable community. Risk is
+$R = H \times E \times V$. Vulnerability can be cut with better
+buildings and warnings, and exposure can be cut by keeping people off
+the most dangerous ground. The same earthquake can therefore carry a
+very different risk in two cities. Earthquakes, landslides, volcanic
+eruptions, tsunamis, floods, subsidence, sinkholes and coastal erosion
+are the main geohazards. The "100-year flood" has a 1 percent chance of
+happening in any year, which adds up to about a 39 percent chance in 50
+years.

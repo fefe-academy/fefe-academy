@@ -5,113 +5,191 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Putting a region back together is a detective story with a fixed method. Here is the sequence, and the reasoning that goes with each step."
+cover: "Putting a region back together is a detective story with a method. Here are the steps, and the reasoning that goes with each one."
 ---
-What does reconstructing the history of a region involve? It is the synthesis that geology exists to do, and it has a fixed method that has not changed much in a century.
+How do geologists reconstruct the history of a region? They work out the
+order of the rocks, then the shape those rocks have been bent and broken
+into, then their ages, and last of all the processes that explain it.
+What they find at one step can send them back to an earlier one.
 
-The method is not "interpret the rocks". It is: establish the stratigraphic framework, establish the structure, establish the age, and then explain it all with a mechanism.
+The order matters, because each step rests on the one before it.
 
 ## How do you build the stratigraphic framework?
 
-The first job is to work out what is there. That means going to the map, and identifying the units, and working out their order, and working out their distribution.
+First find out what is there. Walk the area with a map, identify the
+rock units, and work out their order and where each one is exposed.
 
-The key output is a **correlation table**, in which every unit in the area is listed against every other unit, and every intersection is marked with the relation that holds there: the unit above is younger, the unit below is older, the two are equivalent, or the two are in unconformable contact.
+The first result is a table of **relative ages**, with every unit listed
+against every other. Each box says how the two are related: one lies
+above the other, one cuts the other, or they are the same age.
 
-That table is the skeleton of the reconstruction, and it is built entirely from the principles, and it requires no ages at all.
+The table comes entirely from the principles of relative dating, and it
+needs no ages in years.
 
-Then the **stratigraphic column**, a standard diagram showing the units in order with their thicknesses and their fossil content, is drawn for the area, and it is the object on which the rest of the work is done.
+Then comes the **stratigraphic column**, a drawing of the units in
+order, with their thicknesses and their fossils. Columns from different
+places, set side by side against a time scale, make a **correlation
+chart**.
 
 ## How do you work out the structure?
 
-The second job is the geometry.
+Next comes the shape of the rocks underground.
 
-The **map pattern** is examined first, because the pattern of the outcrops is the most reliable evidence of the structure there is. A sequence that repeats across a belt of parallel ridges and valleys is a fold, and a sequence that widens in one direction is a fault, and a sequence that has a consistent strike and dip over a wide area is a homocline.
+The **map pattern** is the first clue, because the way units come to the
+surface shows how they lie. A sequence that repeats in parallel belts
+may be folded, or it may be a stack of slices piled up by thrust faults.
+A fold repeats the layers in mirror order on its two sides, and thrust
+slices repeat them in the same order each time. A belt that gets wider
+in one direction usually means that the dip, the slope or the thickness
+is changing. A sequence with the same strike and dip over a wide area is
+a homocline.
 
-Then the **cross-sections** are constructed, and the structures are projected into them, and the three-dimensional geometry is assembled.
+Then you draw **cross-sections**, vertical slices through the area, and
+fit them together into a three-dimensional picture.
 
-The key is the **structural depth**, or the level at which the units become flat or inverted, and it is where the deformation dies out, and it is the single most useful number in a structural interpretation.
+In a folded region, one important number is the **depth to detachment**.
+The folded layers have slid over a weak layer, such as salt or shale,
+and the rocks below it are not folded. A good cross-section puts that
+surface at a depth that fits the amount of folding above it.
 
-## How do absolute dates constrain the age?
+## What do dates in years add?
 
-Only now do the absolute dates come in, and their role is to constrain.
+They tie the sequence to real time, and they test the structure.
 
-There are three things the dates can do. They can **anchor** the sequence, by dating a volcanic unit at a specific level and so fixing the age of everything below it.
+They can **anchor** the sequence. A dated lava flow or ash bed tells you
+that the layers below it are older than that date and the layers above
+it are younger. A dated intrusion is younger than every rock it cuts.
 
-They can **test** the structural interpretation, because a structure that requires 50 million years of deformation between two dated units when the rocks are only 10 million years old is wrong.
+They can **test** the interpretation. If your structure needs 50 million
+years of folding between two units, and the dates put those units only
+10 million years apart, the structure is wrong.
 
-The **magnetic polarity** deserves a mention here, because it is a very powerful correlation tool in the younger record.
+**Magnetic polarity** helps as well. The Earth's field has reversed many
+times, and the pattern of normal and reversed layers can be matched with
+the dated record, above all in the last 180 million years, for which the
+seafloor keeps the full sequence.
 
-## What process produced this?
+## What process made the region?
 
-The last step is the hardest, and it is where the reconstruction becomes a scientific argument rather than a description.
+This last step is the hardest, because the answer has to explain
+everything found so far.
 
-The question is: **what process produced this?** The answer has to be consistent with the timing, the structure and the geochemistry all at once.
+It has to fit the timing, the structure and the chemistry of the rocks
+all at once.
 
-The competing hypotheses for a particular belt of metamorphic rock might be: a collision between two continents, a hot spot passing, or a large intrusion.
+A belt of metamorphic rock, for example, might come from a collision
+between two continents or from the heat of a large intrusion. The two
+leave different evidence. A collision makes a wide belt of foliated
+rock, with minerals that grew under high pressure, and an intrusion
+bakes a narrower zone around itself.
 
-There are two errors to avoid. The first is **uniqueness**, and the mistake of believing that one interpretation has been found when the evidence does not discriminate between two.
+Two errors are common here. The first is **false uniqueness**, settling
+on one explanation when the evidence fits two equally well. The second
+is **causal overreach**, claiming a cause that the evidence allows but
+does not show.
 
-## How do you construct a balanced section?
+## How do you check a cross-section?
 
-Draw the fold so that bed lengths and thicknesses are preserved across it.
+Folding and faulting move rock around without creating or destroying it,
+so a **balanced section** keeps the area of every layer the same before
+and after.
 
-### How do you calculate a fold's structural depth?
+### How deep does the folding go?
 
-Take a fold with a wavelength of 8,000 meters and an amplitude of 2,000 meters, and the beds are of constant thickness.
+Take a fold drawn on a cross-section. The length of a bed along the
+fold, compared with the straight distance between its two ends, gives
+the shortening.
 
-The **structural depth** of a fold, in the simplest sinusoidal case, is related to the wavelength by an empirical relationship, and the rule of thumb that structural planners use is
+The rock pushed up into the fold comes from the shortening of everything
+above the detachment. If the section has been shortened by $s$, and the
+detachment lies at a depth $D$ below the bed, the area pushed up is
+$A = s \times D$, so
 
 $$
-D \approx \frac{\lambda}{4\pi} \quad \text{to} \quad \frac{\lambda}{2\pi}
+D = \frac{A}{s}
 $$
 
-For a wavelength of 8,000 meters, that gives a structural depth between $8000/12.57 = 637$ meters and $8000/6.28 = 1274$ meters.
+If the area pushed up is 6 square kilometers and the shortening is 2
+kilometers, the detachment lies $\frac{6}{2} = 3$ kilometers below the
+bed.
 
-That is the scale over which the deformation dies out, and it is the depth below which the beds are effectively undeformed.
+Below that depth the layers should lie flat, and if the drawing shows
+the folds going deeper, something in it is wrong. The American geologist
+Rollin Chamberlin worked out this method in 1910.
 
-### How do you calculate a folded bed's thickness?
+### How do you find the thickness of a tilted bed?
 
-Take a bed of true thickness $t$ folded into a fold with a wavelength $\lambda$ and an amplitude $A$, and the beds are parallel.
+A tilted bed crosses the ground in a strip that is wider than the bed is
+thick.
 
-The relationship between the true thickness, the bed length and the fold amplitude is
+The width depends on the angle $\beta$ between the bed and the ground.
 
-$$
-L = \lambda \frac{\arcsin(A/R)}{\pi} \times 2
-$$
-
-That is getting complicated, so the practical method is the one that field geologists actually use, which is the **outcrop width** method.
-
-The formula for the outcrop width of a bed on a dip slope is
+Measured along the slope, at right angles to the strike, it is
 
 $$
 W = \frac{t}{\sin(\beta)}
 $$
 
-Where $t$ is the true thickness and $\beta$ is the angle between the bed and the slope.
+where $t$ is the true thickness of the bed.
 
-The practical value of the formula is that it is easy to apply in reverse. You measure the outcrop width $W$ on the map, and you know the dip of the bed and the dip of the slope, and you solve for the thickness.
+In the field you use the formula backward. You measure the width along
+the slope, work out the angle from the dip of the bed and the slope of
+the ground, and get the thickness from $t = W \sin\beta$.
 
-Take a bed 30 meters thick, dipping at 20 degrees, on a slope of 10 degrees. The angle between the bed and the slope is 10 degrees, and so $W = 30/\sin 10 = 30/0.174 = 173$ meters.
+Take a bed 30 meters thick that dips at 20 degrees, on a hillside that
+slopes at 10 degrees in the same direction. The angle between them is 10
+degrees, so $W = \frac{30}{\sin 10^\circ} = \frac{30}{0.174} = 173$
+meters.
 
-Take the same bed where the slope is 35 degrees and the bed dips at 20 degrees, so the angle between them is 15 degrees, and $W = 30/0.259 = 116$ meters.
+On a hillside that slopes at 35 degrees, the angle is 15 degrees, and
+the strip is $\frac{30}{\sin 15^\circ} = \frac{30}{0.259} = 116$ meters
+wide. Where the hill slopes the opposite way from the bed, the two
+angles add up instead.
 
-That is the practical trap. The same bed outcrops at 173 meters on one slope and 116 on another, and if you assumed the outcrop width was constant you would get the thickness wrong by 50 percent, and that is exactly the error that a geological map is designed to avoid, because the map shows the outcrop width changing.
+The same bed makes a strip 173 meters wide on one slope and 116 on
+another, so a change in width does not have to mean a change in
+thickness. A map shows horizontal distances, so a width read from a map
+has to be turned into a distance along the slope before it goes into the
+formula.
 
 ## Your turn
 
-**What goes into a correlation table?** Every unit in the area listed against every other unit, with each intersection marked by the relative age relation, and it is built entirely from the principles without any ages.
+**What goes into a table of relative ages?** Every unit in the area is
+listed against every other, with a note of which one is older or that
+they are the same age. It comes from the principles of relative dating
+and needs no ages in years.
 
-**Why is the map pattern the most reliable evidence of structure?** Because the outcrop pattern is a direct projection of the three-dimensional structure onto the horizontal surface, and a repeating parallel pattern cannot be produced by any other geometry.
+**A fold and a stack of thrust slices both repeat the same layers on a
+map. How can you tell them apart?** A fold repeats the layers in mirror
+order on its two sides, while thrust slices repeat them in the same
+order each time.
 
-**What is the structural depth, and why is it useful?** The level below which the deformation dies out, and it sets the scale of the tectonic structure and the limit of how far the folding can be traced.
+**What is the depth to detachment in a folded region?** It is the depth
+of the weak layer that the folded rocks have slid over. The layers above
+it are folded, and the layers below it are not.
 
-**A bed of true thickness 40 meters has an outcrop width of 200 meters on a slope. What is the true thickness if the angle between the bed and the slope is 12 degrees?** $t = W \sin\beta = 200 \times 0.208 = 41.6$ meters.
+**A bed crops out over 200 meters of a hillside, and the angle between
+the bed and the ground is 12 degrees. How thick is the bed?** Its
+thickness is $200 \times \sin 12^\circ = 200 \times 0.208 = 41.6$
+meters.
 
-**Name the two errors in the final interpretive step?** Uniqueness, the mistake of believing one interpretation has been found when the evidence does not discriminate, and causal overreach, the mistake of asserting a mechanism that is consistent but not actually supported.
+**What are the two common errors in explaining how a region formed?**
+Settling on one explanation when the evidence fits two equally well, and
+causal overreach, which means claiming a cause that the evidence allows
+but does not show.
 
 ## What to take away
 
-Reconstructing a region follows a fixed sequence: establish the stratigraphic framework with a correlation table and a stratigraphic column, establish the structure from the map pattern and the cross-sections, bring in the ages to anchor and to test, and then supply a mechanism that fits the timing, the geometry and the chemistry at once. The correlation table is built from the principles alone and needs no dates. The map pattern is the most reliable structural evidence there is, and the structural depth sets the scale of the whole structure. The outcrop width formula $W = t/\sin\beta$ is the field check on the geometry, and the same bed can outcrop at 173 meters on one slope and 116 on another. The two errors to avoid are uniqueness and causal overreach.
+Reconstructing a region goes in steps: the order of the rocks, their
+structure, their ages, and then the process that made them. The order
+comes from the principles of relative dating alone. The map pattern
+shows the structure, and the depth to detachment tells you how far down
+the folding goes. Dates anchor the sequence and test the structure. The
+explanation at the end has to fit the timing, the structure and the
+chemistry together, and it should claim no more than the evidence shows.
+The thickness of a tilted bed comes from the width of its outcrop along
+the slope, $t = W \sin\beta$, and the same bed can make a strip 173
+meters wide on one slope and 116 on another.

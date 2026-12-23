@@ -5,24 +5,41 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Two of the great medical interventions, and the arithmetic behind both of them. How immunization works, how a body accepts a foreign organ, and what prevents disease in the first place."
 ---
-How do vaccines and transplants both work? A vaccine and a transplant are opposite ideas: a vaccine teaches your own immune system to recognize an enemy, and a transplant asks your immune system to tolerate an alien, and both work only if you understand the machinery underneath.
+How do vaccines and transplants both work? They ask opposite things of
+the immune system. A vaccine teaches it to recognize an invader, and a
+transplant needs it to tolerate something foreign. Both work only if you
+understand the machinery underneath.
 
-This lesson is about both, and about prevention, which is the part that never gets the headlines and saves the most lives.
+This lesson is about both, and about prevention, which gets few
+headlines and saves many lives.
 
 ## How does a vaccine work?
 
-A vaccine is a **controlled infection**, and that is literally what it is.
+A vaccine is a **rehearsal**. It shows the immune system what a pathogen
+looks like, without the disease.
 
-The idea goes back further than most people think. **Variolation**, the deliberate infection with real smallpox, was practiced in China and the Ottoman Empire and then in colonial America, and it worked, and it killed about 1 to 2 percent of those who received it, and that was a huge improvement on the 20 to 30 percent death rate of natural smallpox.
+The idea goes back further than most people think. **Variolation**, the
+deliberate infection with real smallpox, was practiced in China and the
+Ottoman Empire, and later in Britain and colonial America. It killed
+about 1 to 2 percent of those who received it, which was a huge
+improvement on the 20 to 30 percent death rate of natural smallpox.
 
-Then in 1796 **Edward Jenner** did the crucial step. He noticed that milkmaids who had caught **cowpox**, a mild disease, seemed not to catch smallpox, and he took material from a cowpox sore on a milkmaid's hand and inoculated **James Phipps**, an eight-year-old boy, and then deliberately exposed him to smallpox, and he did not get it.
+In 1796 **Edward Jenner** took the crucial step. He noticed that
+milkmaids who had caught **cowpox**, a mild disease, seemed not to catch
+smallpox. He took material from a cowpox sore on a milkmaid's hand and
+inoculated a local boy with it. Later he deliberately exposed the boy to
+smallpox, and the boy did not get it.
 
-Jenner's work was published in 1798, and it is the first documented vaccine, and the word "vaccination" comes from *vacca*, the Latin for cow. The mechanism. A vaccine presents the immune system with a **non-dangerous version of the pathogen**, and the immune system responds exactly as it would to the real thing, and the difference is that the real thing does not arrive.
+Jenner published his work in 1798, and it was the first vaccine
+described in print. The word "vaccination" comes from *vacca*, the Latin
+for cow. A vaccine presents the immune system with a **harmless version
+of the pathogen**, or a piece of it. The immune system responds much as
+it would to the real thing, and it keeps the memory.
 
 There are several ways of making that version.
 
@@ -32,10 +49,25 @@ There are several ways of making that version.
 | Inactivated | Killed pathogen | Hepatitis A, rabies |
 | Subunit | Only some molecules, often a protein | Hepatitis B, HPV |
 | Toxoid | Inactivated toxin | Tetanus, diphtheria |
-| Viral vector | A harmless virus carrying a gene | Ebola, some malaria vaccines |
+| Viral vector | A harmless virus carrying a gene | Ebola, some COVID-19 vaccines |
 | Nucleic acid | DNA or mRNA that makes one protein | mRNA COVID-19 vaccines |
 
-The response. The primary response takes **one to two weeks** to produce high levels of antibody, and the secondary response, on re-exposure, is **days** and produces far more antibody, and that difference is the entire reason a booster works. The numbers. The World Health Organization estimates that vaccination prevents **3.5 to 5 million deaths every year**, and a WHO-funded study published in *The Lancet* estimated that over the fifty years from 1974, vaccination prevented **154 million deaths**, of which 146 million were in children under five. Smallpox. It killed 20 to 60 percent of infected adults and over 80 percent of infected children, and it was eradicated in 1979, and it had killed an estimated **300 to 500 million people** in the twentieth century alone, and the only other human disease ever eradicated is **rhesus disease**, and both were achieved by vaccination.
+The first response takes **one to two weeks** to produce high levels of
+antibody. The secondary response, on re-exposure, takes only **days**
+and produces far more antibody, and that difference is why a booster
+works. The World Health Organization estimates that vaccination prevents
+**3.5 to 5 million deaths every year**. A study published in *The
+Lancet* in 2024 estimated that over the fifty years from 1974 it
+prevented **154 million deaths**, of which 146 million were in children
+under five.
+
+Smallpox shows what is possible. It killed about three in ten of the
+people who caught it, an estimated **300 to 500 million people** in the
+twentieth century alone. The last natural case was in 1977, and the
+World Health Organization declared it eradicated in 1980. It is still
+the only human disease ever eradicated. The only other one is
+**rinderpest**, a disease of cattle, declared gone in 2011, and vaccines
+made both possible.
 
 ### How do you calculate the herd immunity threshold?
 
@@ -43,74 +75,166 @@ This is the number that explains vaccination policy, and it comes from the repro
 
 The **herd immunity threshold** is the fraction that must be immune for the disease to burn out, and it is:
 
-$
+$$
 H = 1 - \frac{1}{R_0}
-$
+$$
 
 For **measles**, with an $R_0$ of about 15:
 
-$
+$$
 H = 1 - \frac{1}{15} = 1 - 0.067 = 0.933 = 93.3\%
-$
+$$
 
-About 93 percent of a population needs to be immune, and that is why measles vaccination targets **95 percent**, and why the gaps that open up in any population, in a school or a district, are exactly where outbreaks start.
+About 93 percent of a population needs to be immune. That is why measles
+vaccination targets **95 percent**, and why outbreaks start
+where the gaps are, often in a single town or district.
 
-For a less contagious disease, and say influenza with an $R_0$ of about 2:
+For a less contagious disease with an $R_0$ of 2, close to that of a
+pandemic strain of influenza:
 
-$
+$$
 H = 1 - \frac{1}{2} = 0.50 = 50\%
-$
+$$
 
-The complication. Most vaccines are not 100 percent effective, and if the vaccine only reduces the risk of infection by 90 percent, then the coverage has to be higher, and it divides the threshold by the effectiveness:
+No vaccine protects everyone who gets it. If it works in a share $E$ of
+them, you divide the threshold by $E$ to find the coverage you need. Two
+doses of measles vaccine protect about 97 percent of people, so:
 
-$
-\text{coverage needed} = \frac{H}{0.90} = \frac{0.933}{0.90} = 1.037
-$
+$$
+\text{coverage needed} = \frac{H}{E} = \frac{0.933}{0.97} = 0.96 = 96\%
+$$
 
-That is over 100 percent, and it means that with a 90 percent effective measles vaccine and an $R_0$ of 15, no amount of vaccination coverage alone is quite enough, and you need both the vaccine and better case detection and isolation.
+That is hard to reach but possible. With a vaccine that protected only
+90 percent, the same division would give 104 percent. No amount of
+vaccination alone would then be enough, and programs would also have to
+find and isolate cases quickly.
 
 ## How is a transplant accepted?
 
 A transplant is the opposite problem, and it is harder.
 
-When an organ is transplanted, the recipient's immune system sees it as foreign, and the **major histocompatibility complex** molecules on the donated cells are the specific problem, and the **HLA system** in humans is extraordinarily diverse, and the chance of a perfect match on all six main antigens is small. The types of graft. An **autograft** is tissue moved within one body, and skin grafts after a burn are autographs, and they are accepted with no trouble at all. An **isograft** is a graft between genetically identical individuals, and the classic example is an identical twin, and it is also accepted without trouble. The hard ones. An **allograft** is a graft between two genetically different members of the same species, and that is the ordinary case of a kidney from a deceased donor to a different person. A **xenograft** is a graft between different species, and the pig heart transplanted into a human in 2022 was a xenograft, and it worked for a while. Rejection. The immune system attacks the graft through three routes.
+When an organ is transplanted, the recipient's immune system sees it as
+foreign. The **major histocompatibility complex** molecules on the
+donated cells are the main problem. In humans they are called **HLA**,
+they are extraordinarily diverse, and the chance of a perfect match on
+all six main antigens is small.
 
-**Hyperacute rejection** happens within minutes to hours, and it is driven by pre-existing **antibodies** against the donor's blood group antigens, and it is why the **ABO blood group** has to be matched, and it is why some children are given **ABO-incompatible** transplants, because their antibody titers are low enough.
+Some grafts are easy. An **autograft** is tissue moved within one body,
+such as a skin graft after a burn, and it is accepted with no trouble at
+all. An **isograft** is a graft between genetically identical
+individuals, such as identical twins, and it is also accepted.
 
-**Acute cellular rejection** happens over days to months, and it is driven by **T cells** recognizing the donor's HLA as foreign, and it is the commonest form.
+Others are hard. An **allograft** is a graft between two genetically
+different members of the same species, and that is the ordinary case,
+such as a kidney from a donor to an unrelated person. A **xenograft** is
+a graft between different species. A pig heart was transplanted into a
+man in 2022, and it worked for about two months. The immune system can
+reject a graft in three ways.
 
-**Chronic rejection** happens over years, and it is a slow scarring of the graft's blood vessels, and it is the form that eventually ends most transplants. The treatment. The standard is **immunosuppressive drugs**, and the main ones are the calcineurin inhibitors **cyclosporine** and **tacrolimus**, plus corticosteroids and **antimetabolites**, and they work by disabling the T cells that do the rejecting, and they leave the patient vulnerable to infection and to cancer for the rest of their lives. The numbers. More than **100,000 people** are on the organ transplant waiting list in the United States at any time, and about **20 to 30 organs** are transplanted every day in the United States, and about 90 percent of the kidneys offered are taken. The alternatives. **Dialysis** does the job of the nephron when the kidneys fail, and it takes 12 hours a week, and it is what keeps people alive while they wait. **Xenotransplantation** and **3D-printed organs** and **organoids** are all being worked on, and the shortage is the reason.
+**Hyperacute rejection** happens within minutes to hours. It is driven
+by **antibodies** that the recipient already has, most often against the
+donor's blood group, and that is why the **ABO blood group** has to be
+compatible. Babies have not yet made many of these antibodies, so they
+can sometimes receive a heart from a donor whose blood group does not
+match.
+
+**Acute cellular rejection** happens over days to months and is the most common form. It is driven by **T cells** that recognize the donor's HLA as foreign.
+
+**Chronic rejection** happens over years. It is a slow scarring of the
+graft's blood vessels, and it eventually ends many transplants.
+
+The standard treatment is **immunosuppressive drugs**. The main ones are
+the calcineurin inhibitors **cyclosporine** and **tacrolimus**, together
+with corticosteroids and **antimetabolites**. They hold back the T cells
+that do the rejecting, and they leave the patient more open to
+infections and to some cancers for as long as they are taken.
+
+More than **100,000 people** are on the organ transplant waiting list in
+the United States at any time. About **130 organs** are transplanted
+there every day, and about a quarter of the kidneys recovered from
+deceased donors are never used. **Dialysis** does part of the work of
+the kidneys when they fail, for about 12 hours a week, and it keeps
+people alive while they wait. **Xenotransplants**, **3D-printed organs**
+and **organoids** are all being worked on because of the shortage.
 
 ## How is a program judged?
 
-A vaccine is only useful if it is given to enough people, on schedule, and if its effect is measured, and that is a whole discipline in itself.
+A vaccine helps only if enough people receive it, on schedule, and if
+its effect is measured.
 
-The three numbers that decide it are **coverage**, which is the share of the eligible population vaccinated, **effectiveness**, which is the reduction in disease among the vaccinated compared with the unvaccinated, and **impact**, which is the change in the disease in the whole population. The arithmetic that connects them. The **herd immunity threshold** is the coverage that would be needed if every vaccinated person were fully immune, and the coverage that is actually needed is higher, because the vaccine only works in a proportion of those who get it.
+Three numbers decide the result. **Coverage** is the share of the
+eligible population vaccinated. **Effectiveness** is the reduction in
+disease among the vaccinated compared with the unvaccinated. **Impact**
+is the change in the disease in the whole population. The calculation above
+connects the first two, and it can be done for any vaccine. Rubella has
+an $R_0$ of about 7, so its threshold is $1 - 1/7 = 0.857$, and one dose
+of vaccine protects about 97 percent of people:
 
-$
-\text{coverage needed} = \frac{H}{E} = \frac{0.933}{0.90} = 1.037
-$
+$$
+\text{coverage needed} = \frac{H}{E} = \frac{0.857}{0.97} = 0.88 = 88\%
+$$
 
-A vaccine that is 90 percent effective against a disease with an $R_0$ of 15 needs more than complete coverage, and that is a genuinely difficult situation, and it is why measles programs also chase the last few percent, and why rapid case detection and isolation matter as much as the injections. The target. The Global Immunization Agenda set a target of **90 percent coverage for every vaccine in every district**, and the World Health Organization's own assessment is that reaching it would prevent about **50 million deaths** over the next decade, and that more than half of the unvaccinated children in the world live in just a handful of countries with conflict or weak health systems, and so the reason a child is not vaccinated is nearly always a reason of logistics and politics rather than of refusal.
+Measles needs about 96 percent and rubella about 88. The two vaccines
+are usually given in the same injection, so a program that reaches its
+measles target stops rubella too.
+
+The world's plan for this decade, the Immunization Agenda 2030, aims for
+**90 percent coverage** with the main childhood and adolescent vaccines.
+The World Health Organization estimates that meeting its goals would
+prevent about **50 million deaths** in ten years. More than half of the
+children who receive no vaccines live in a small number of countries,
+many of them with conflict or weak health systems, so a child often
+misses out because the vaccine never arrives.
 
 ## What does prevention mean?
 
-Prevention is the part that is unglamorous and effective. The **water and sanitation** story. Cholera was the great killer of the nineteenth century, and it was carried by contaminated water, and the discovery that John Snow made in 1854, when he mapped cholera cases in Soho and traced them to the Broad Street pump, was one of the founding acts of epidemiology, and the fix was not a cure but a water supply. **Vector control**. For malaria, the interventions that work are insecticide-treated bed nets, indoor residual spraying, and clearing standing water where mosquitoes breed, and the mosquito is a vector, and the pathogen is the parasite, and controlling the vector breaks the chain. **Antibiotics and resistance**. Antibiotics work against bacteria, and they do nothing at all against viruses, and using them when they are not needed is what drives resistance, and resistance is now a serious global problem.
+Prevention gets little attention, and it is very effective. Clean water
+is the best example. Cholera was one of the great killers of the
+nineteenth century, and contaminated water carried it. In 1854 John Snow
+mapped the cholera cases in Soho, in London, and traced them to the
+Broad Street pump. His map was one of the founding acts of epidemiology,
+and the lasting answer was a safe water supply.
 
-The mechanism matters. Bacteria acquire resistance by **mutation**, and by picking up **resistance genes on plasmids** from other bacteria, and the plasmid route is the fast one, and it is why the problem is worse in hospitals, where antibiotic use is heavy and the resident population is already carrying plasmids. The numbers. A common figure used by the World Health Organization is that antibiotic resistance could cause **10 million deaths a year by 2050**, and the 2050 figure is a projection rather than a measurement, and the direction is not in doubt.
+Malaria is fought by **vector control**. The mosquito is the vector that
+carries the parasite, so bed nets treated with insecticide, indoor
+spraying and clearing standing water all break the chain.
+
+Antibiotics have to be protected too. They work against bacteria and do
+nothing against viruses, and using them when they are not needed drives
+resistance, which is now a serious global problem.
+
+Bacteria acquire resistance by **mutation**, and by picking up
+**resistance genes on plasmids** from other bacteria. The plasmid route
+is the fast one. It is one reason why the problem is worse in hospitals,
+where antibiotic use is heavy and many bacteria already carry plasmids.
+A large study published in *The Lancet* in 2024 projected that by 2050
+resistant infections could directly cause about **1.9 million deaths a
+year** and play a part in about 8 million.
 
 ## Your turn
 
-**A disease has an R0 of 6. What is the herd immunity threshold?** $1 - 1/6 = 0.833$, so about 83 percent.
+**A disease has an $R_0$ of 6. What is the herd immunity threshold?** $1 - 1/6 = 0.833$, so about 83 percent.
 
 **Why is a skin graft from a person's own leg not rejected?** Because it is an autograft, and the tissue carries the same identity markers, so the immune system recognizes it as self.
 
-**What is the difference between hyperacute and acute cellular rejection?** Hyperacute happens within minutes and is driven by pre-existing antibodies against blood group antigens, and acute cellular rejection happens over days to months and is driven by T cells reacting to the donor's HLA.
+**What is the difference between hyperacute and acute cellular
+rejection?** Hyperacute rejection happens within minutes to hours and is
+driven by antibodies the recipient already has, most often against blood
+group antigens, and acute cellular rejection happens over days to months
+and is driven by T cells reacting to the donor's HLA.
 
-**Why is antibiotic resistance worse in hospitals?** Because antibiotic use is heavy, which selects for resistant strains, and because the resident bacteria already carry plasmids carrying resistance genes that they can pass to incoming bacteria.
+**Why is antibiotic resistance worse in hospitals?** Because antibiotic use is heavy, which selects for resistant strains, and because many of the bacteria there already have plasmids with resistance genes that they can pass on to others.
 
-**How many lives does the WHO estimate vaccination saves each year?** Between 3.5 and 5 million deaths a year.
+**How many lives does the WHO estimate vaccination saves each year?**
+Between 3.5 and 5 million.
 
 ## What to take away
 
-A vaccine is a controlled infection that teaches the immune system to recognize an enemy, and the herd immunity threshold of $1 - 1/R_0$ sets the coverage needed, which is 93 percent for measles and more once vaccine effectiveness is taken into account. A transplant asks the opposite question, and it is fought with immunosuppressants against acute cellular rejection while the ABO match prevents hyperacute rejection. Prevention, from clean water to bed nets to antibiotic stewardship, does more for health than any treatment.
+A vaccine teaches the immune system to recognize an invader without the
+disease. The herd immunity threshold of $1 - 1/R_0$ sets the coverage
+needed. For measles it is 93 percent, or about 96 percent once the
+effectiveness of the vaccine is taken into account. A transplant needs
+the immune system to tolerate something foreign, so blood groups are
+matched to prevent hyperacute rejection and immunosuppressants hold back
+acute rejection. Prevention, from clean water to bed nets to careful use
+of antibiotics, saves lives before anyone needs treatment.

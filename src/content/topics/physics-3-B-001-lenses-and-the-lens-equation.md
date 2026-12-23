@@ -5,16 +5,18 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "One equation, 1/f = 1/d_o + 1/d_i, decides where a lens puts the image and how big it is."
 ---
-What handles these three very different lens jobs? A magnifying glass is a lens, a camera lens is a lens, and the pair of glasses you are wearing are two lenses in a frame. One equation handles all three very different jobs.
+What do a magnifying glass, a camera and a pair of glasses have in
+common? All three work with lenses, and one equation handles three very
+different jobs.
 
 That equation also tells you where the image is, whether it is real or
-imaginary, whether it is upright or inverted, and how much bigger than
-the object it is.
+virtual, whether it is upright or inverted, and how much bigger than the
+object it is.
 
 This lesson is about that equation and what it means.
 
@@ -36,9 +38,8 @@ beam, after passing through the lens, appears to emanate from a
 particular point on the axis in front of the lens. **Its focal length
 is negative with respect to the focal length of a converging lens.**
 
-**That last point is the one that trips people up. The focal
-length is a signed quantity, and the sign is the whole of the sign
-convention.** A converging lens has $f > 0$; a diverging lens has
+**That last point is the one that trips people up: the focal
+length carries a sign.** A converging lens has $f > 0$; a diverging lens has
 $f < 0$.
 
 ## What are the three rays?
@@ -47,7 +48,7 @@ $f < 0$.
 need two of them plus the lens.**
 
 **Any ray that enters parallel to the axis on one side of the lens
-proceeds towards the focal point on the other side. Any ray that
+proceeds toward the focal point on the other side. Any ray that
 arrives at the lens after passing through the focal point on the front
 side comes out parallel to the axis on the other side. Any ray that
 passes through the center of the lens will not change its direction.**
@@ -57,22 +58,20 @@ image.** Draw them from the top of an object and you have the whole
 construction.
 
 ## What is the lens equation?
-By following the paths of these rays, the relationship between the object distance $d_o$ and the image distance $d_i$ can be shown to be:**
 
+By following the paths of these rays, the relationship between the
+object distance $d_o$ and the image distance $d_i$ can be shown to be:
 
 $$
 \frac{1}{f} = \frac{1}{d_o} + \frac{1}{d_i}
 $$
 
-
 **The magnification is the ratio of image size to object size, and
 it comes with a minus sign that encodes the inversion:**
-
 
 $$
 M = -\frac{d_i}{d_o}
 $$
-
 
 **Read the sign carefully.** If $d_i$ is positive the image is real,
 formed on the far side of the lens, and the minus sign makes $M$
@@ -96,11 +95,9 @@ diopters (reciprocal meters).**
 **The shape of the glass gives the focal length through the
 lensmaker's equation. For a lens in air, $f$ is given by:**
 
-
 $$
 \frac{1}{f} = (n - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)
 $$
-
 
 **where $n$ is the refractive index of the lens material, $R_1$ is the
 radius of curvature of the surface closer to the light source, and $R_2$
@@ -122,50 +119,44 @@ and opposite signs, so the two terms add.**
 
 **Step two, rearrange the lens equation for $d_i$:**
 
-
 $$
 \frac{1}{d_i} = \frac{1}{f} - \frac{1}{d_o}
 $$
 
-
 **Step three, substitute.**
-
 
 $$
 \frac{1}{d_i} = \frac{1}{0.200} - \frac{1}{0.300} = 5.00 - 3.33 = 1.67\ \text{m}^{-1}
 $$
 
-
-
 $$
 d_i = 0.600\ \text{m}
 $$
 
-
 **Step four, the magnification.**
-
 
 $$
 M = -\frac{d_i}{d_o} = -\frac{0.600}{0.300} = -2.0
 $$
 
-
 **Read the answer.** The image is 0.600 m behind the lens, real, and
-twice the size of the object, and the negative magnification means it
-is inverted. **That is exactly the arrangement in a camera when the
-object is a little under twice the focal length away** — which is why
-a camera's image on the sensor is upside down, and why the camera
-flips it before you see it.
+twice the size of the object, and the negative magnification means it is
+inverted. **That is the arrangement in a projector, which holds a small
+bright picture a little more than one focal length from the lens and
+throws a large inverted image on the screen.** A camera works the other
+way around: the object is far beyond $2f$, a small inverted image lands
+on the sensor, and the camera turns it the right way up before you see
+it.
 
-**Note the special cases.** Put the object exactly at $f$ and the
-image goes to infinity — that is the configuration of a searchlight.
-Put it at $2f$ and the image comes back at $2f$, the same size and
-inverted — that is how a simple camera obscura works.
+**Note the special cases.** Put the object exactly at $f$ and the image
+goes to infinity — that is the configuration of a searchlight. Put it at
+$2f$ and the image comes back at $2f$, the same size and inverted — that
+is how a photocopier makes a full-size copy.
 
 **Cameras and telescopes rarely use one lens, and the same
 arithmetic handles a stack of them.**
 
-**A simplest case is where thin lenses are placed in contact. Then the
+**The simplest case is where thin lenses are placed in contact. Then the
 combined focal length $f$ of the lenses is given by
 $\frac{1}{f} = \frac{1}{f_1} + \frac{1}{f_2}$. Since $\frac{1}{f}$ is
 the power of a lens with focal length $f$, it can be seen that the
@@ -175,10 +166,10 @@ powers of thin lenses in contact are additive.**
 combined focal length of $\frac{1}{f} = \frac{1}{f_1} + \frac{1}{f_2} -
 \frac{d}{f_1 f_2}$.**
 
-**This is why telephoto lenses are long.** Two positive lenses
-separated by more than the sum of their focal lengths produce a
-combined system with a long focal length and a short physical length —
-and a long focal length is what magnifies distant objects.
+**This is how a telephoto lens stays short.** A converging group at the
+front is followed by a diverging group behind it, so $f_1$ is positive
+and $f_2$ is negative. Together they have a focal length longer than the
+lens itself, and a long focal length is what magnifies distant objects.
 
 ## Your turn
 
@@ -194,9 +185,9 @@ m — negative, so virtual, on the same side as the object.
 and a real image formed by a single thin lens is inverted. The minus
 sign in $M = -d_i/d_o$ records it.
 
-**What is the magnification of the lens in the previous question?**
-$M = -(-0.267)/0.80 = +0.33$, so the image is upright and one third the
-size of the object.
+**A diverging lens forms a virtual image at $-0.267$ m when the object
+is at 0.80 m. What is the magnification?** $M = -(-0.267)/0.80 = +0.33$,
+so the image is upright and one third the size of the object.
 
 **A biconvex lens of index 1.50 has surfaces of radius 0.10 m each.
 What is its focal length?** $1/f = 0.50 \times (10 + 10) = 10$, so

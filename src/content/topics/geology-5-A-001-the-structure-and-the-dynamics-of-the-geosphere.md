@@ -5,95 +5,193 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The geosphere as a whole: how it is built, what it is made of, and how the heat from its own interior keeps everything moving."
 ---
-What are the structure, composition, and dynamics of the solid geosphere? At this level geology stops being a set of topics and becomes a single machine. The geosphere is its solid part, with three properties everything else depends on: a structure layered by density, a composition that is the product of that layering, and a dynamics that convert heat into motion.
+How is the solid Earth built, what is it made of, and what keeps it
+moving? It is layered by density, with light rock on the outside and
+dense metal at the center, and the heat that escapes from its interior
+keeps the mantle and the plates in motion.
 
-The motion is what has built every landscape and every hazard in this course.
+That motion raises mountain ranges, and it is behind nearly every
+earthquake and volcano.
 
-## What is the structure when taken as a whole?
+## How is the Earth layered?
 
-The Earth is not a set of separate shells. It is one body, and each layer is in mechanical and chemical contact with the ones above and below, and the transitions between them are where most of the interesting physics happens.
+The layers are named in two ways: by what they are made of, and by how
+they behave when they are pushed.
 
-The **crust** is the chemically distinct silicate skin, 0 to 35 kilometers, and it splits into the basaltic oceanic crust at about 6 kilometers and the granitic continental crust at about 35, and the difference is the whole of the continental-versus-oceanic contrast.
+By composition, the outermost layer is the **crust**. Under the oceans
+it is basalt and gabbro, 6 to 7 kilometers thick. Under the continents
+it is closer to granite on average, about 35 kilometers thick, and as
+much as 70 under the highest mountains.
 
-The **mantle** is 35 to 2,890 kilometers, and it is a single compositional layer that is divided by phase, not by chemistry, and the phase changes at 410 and 660 kilometers mark the transitions in crystal structure from olivine to its high-pressure polymorphs.
+The **mantle** lies below the crust and reaches down to 2,890
+kilometers. It is solid rock, made mostly of olivine and pyroxene in its
+upper part, and the growing pressure squeezes those minerals into denser
+forms. At 410 kilometers olivine turns into a denser form of itself,
+wadsleyite. Near 660 kilometers its last dense form breaks down into two
+other minerals, bridgmanite and ferropericlase.
 
-The **lithosphere** and the **asthenosphere** are a mechanical division rather than a chemical one, and the lithosphere is the rigid shell that has broken into plates.
+The **core** is mostly iron with some nickel. The **outer core**, from
+2,890 to 5,150 kilometers down, is liquid. The **inner core**, from
+there to the center at 6,371 kilometers, is even hotter, but the
+pressure keeps it solid. Its radius of 1,220 kilometers is about one
+fifth of the Earth's.
 
-The **outer core** is the liquid layer, 2,890 to 5,100 kilometers, and the **inner core** is solid, 5,100 to 6,378, and the inner core's radius is about one fifth of the Earth's.
+By behavior, the crust and the top of the mantle form one rigid shell,
+the **lithosphere**, which is broken into plates. The hotter mantle
+beneath it, the **asthenosphere**, is still solid but weak enough to
+flow slowly.
 
-The whole system is in a state of **chemical differentiation** that is still incomplete.
+The sorting by density that made these layers is called **chemical
+differentiation**. It has not stopped, because melting at the ridges and
+above sinking plates still separates new crust from the mantle.
 
-## What is the composition when taken as a whole?
+## What is the Earth made of?
 
-The bulk composition is iron 32.1 percent, oxygen 30.1 percent, silicon 15.1 percent, magnesium 13.9 percent, sulfur 2.9 percent, nickel 1.8 percent, calcium 1.5 percent and aluminum 1.4 percent, with 1.2 percent in trace elements.
+By mass, the whole Earth is iron 32.1 percent, oxygen 30.1 percent,
+silicon 15.1 percent, magnesium 13.9 percent, sulfur 2.9 percent, nickel
+1.8 percent, calcium 1.5 percent and aluminum 1.4 percent, with 1.2
+percent of everything else.
 
-The **crust** is different from the whole Earth, and over 99 percent of it is oxides of 11 elements, and the silicates are about 90 percent of it, and that is the direct consequence of the sorting.
+The **crust** is very different. More than 99 percent of it can be
+written as oxides of 11 elements, led by silicon and aluminum, and about
+90 percent of it is silicate minerals. Iron makes up only about 6
+percent of it, because most of the Earth's iron sank into the core.
 
-The **mantle** is peridotitic, dominated by olivine and the pyroxenes, and it is remarkably homogeneous, because it has been stirred by convection over billions of years, and the only material that escapes that stirring is the basalt that rises to the surface at the ridges.
+The **mantle** is broadly the same rock everywhere, a peridotite rich in
+magnesium and iron. Billions of years of convection have stirred it
+without mixing it completely. Slabs of old ocean floor are still sinking
+through it, two continent-sized masses of unusual rock sit on top of the
+core, and the lavas of ocean islands carry the chemistry of those
+different parts.
 
-The **core** is the iron-nickel-sulfur alloy, and it is the source of the magnetic field.
+The **core** is about 89 percent iron and 6 percent nickel, with a few
+percent of lighter elements such as sulfur. The motion of its liquid
+outer part makes the Earth's magnetic field.
 
-## What is the dynamics when taken as a whole?
+## What drives the motion?
 
-The dynamics of the geosphere is heat flow, and everything else is a consequence of it.
+Heat drives it. The inside of the Earth is hot, the outside is cold, and
+the rock moves as it carries the heat out.
 
-The heat has two sources: **primordial heat**, left over from the formation, and **radiogenic heat**, from the decay of potassium-40, uranium-238 and thorium-232.
+The heat has two sources of roughly equal size: **primordial heat**,
+left over from the formation of the planet, and **radiogenic heat**,
+from the decay of potassium-40, uranium-238 and thorium-232.
 
-The heat is lost at 87 milliwatts per square meter, a total of $4.42 \times 10^{13}$ watts, and of that, a substantial fraction goes out through the mid-ocean ridges, because that is where the mantle is coming to the surface.
+The Earth loses heat at an average of 87 milliwatts per square meter, a
+total of $4.42 \times 10^{13}$ watts. About two thirds of it leaves
+through the ocean floor. The flow is strongest near the mid-ocean
+ridges, where hot mantle comes closest to the surface.
 
-The **convection** in the mantle is the engine.
+**Convection** carries the heat through the mantle. Cold plates sink at
+the trenches, hotter rock rises to take their place, and the plates at
+the surface are the top of the moving mass.
 
-This is where the geosphere couples to the other spheres, and the couplings are the important part.
+The moving Earth also shapes the air, the water and life.
 
-The geosphere raises the land, and the atmosphere and hydrosphere then take it apart.
+It raises the land, and rain, rivers and ice wear the land down again.
+Its volcanoes give off carbon dioxide and water vapor.
 
-The geosphere makes the oxygen, because the carbon that is buried in the sediments and organic carbon that is buried with it leave the atmosphere oxygen-rich, and the oxygen is what makes the ozone layer, and the ozone is what makes the surface habitable, and the surface is where the biology is, and the biology makes the soils, and the soils hold the carbon, and the carbon holds the geosphere together.
+It also helps oxygen to build up in the air. Photosynthesis makes the
+oxygen, and when the carbon of dead plants and microbes is buried in
+sediment, that oxygen is left over instead of being used up in decay.
+The buried carbon returns to the air over millions of years, through
+volcanoes and through the weathering of old rock. This is the long-term
+carbon cycle.
 
-## How do you calculate heat production and the lifetime?
+## How do you put numbers on the interior?
 
-From the volume of mantle rock, its heat production per kilogram, and the rate at which the heat leaves.
+Work out the volumes of the layers, then the heat that crosses each
+boundary.
 
-### How do you calculate the mantle's volume?
+### How do you calculate the volume of the mantle?
 
-The mantle volume is the volume of the Earth less the volume of the core and the crust.
+The mantle is what is left of the Earth's volume after taking away the
+core and the crust.
 
-The total volume of the Earth is $1.0836 \times 10^{21}$ cubic meters, as computed earlier.
+The radius of the Earth is 6,371 kilometers, so its volume is
+$\frac{4}{3}\pi (6.371 \times 10^6)^3 = 1.083 \times 10^{21}$ cubic
+meters.
 
-The core is a sphere of radius 3,479 kilometers, so $3.479 \times 10^6$ meters, and its volume is $\frac{4}{3}\pi (3.479 \times 10^6)^3 = 1.76 \times 10^{20}$ cubic meters.
+The core is a sphere with a radius of 3,480 kilometers, so its volume is
+$\frac{4}{3}\pi (3.480 \times 10^6)^3 = 1.77 \times 10^{20}$ cubic
+meters. The crust adds up to about $1 \times 10^{19}$ cubic meters.
 
-The mantle is $1.0836 \times 10^{21} - 1.76 \times 10^{20} = 9.08 \times 10^{20}$ cubic meters.
+The mantle is therefore
+$(10.83 - 1.77 - 0.1) \times 10^{20} = 8.96 \times 10^{20}$ cubic
+meters, about 83 percent of the Earth.
 
-The heat flow out of the surface is $4.42 \times 10^{13}$ watts.
+### How much heat comes out of the core?
 
-The heat flux at the core-mantle boundary is $4.42 \times 10^{13} / 1.52 \times 10^{14} = 0.29$ watts per square meter.
+The heat that crosses from the core into the mantle is estimated at 5 to
+15 terawatts. The boundary is a sphere with a radius of 3,480
+kilometers, so its area is
+$4\pi (3.480 \times 10^6)^2 = 1.52 \times 10^{14}$ square meters.
 
-That is a low number for a fluid, and it is low because most of the heat does not come from the mantle at all, and it comes from the radiogenic elements concentrated in the crust, and it goes out through the thin plates rather than through the mantle.
+Taking 10 terawatts, the average flux is
+$\frac{10 \times 10^{12}}{1.52 \times 10^{14}} = 0.066$ watts per square
+meter, or 66 milliwatts per square meter.
 
-### How do you calculate a plate's heat flow?
+The core therefore supplies roughly a tenth to a third of the heat that
+the Earth loses. The rest comes from the mantle and the crust, partly
+from radioactive decay and partly from slow cooling.
 
-The heat flow through an old, thick, cold plate in the interior of a plate is about 50 milliwatts per square meter, and through a young, thin plate at a ridge it is about 200 milliwatts per square meter, and through a hot volcanic province it can be several hundred.
+### How much heat leaves through the ocean floor?
 
-The oceanic crust covers about $3.61 \times 10^{14}$ square meters. If the mean oceanic heat flow were about 100 milliwatts per square meter, that would be $3.61 \times 10^{14} \times 0.1 = 3.6 \times 10^{13}$ watts, which is most of the total.
+About 50 milliwatts per square meter flow out through old, thick, cold
+plate. Near a ridge, where the plate is young and thin, the flow is 200
+or more, and in hot volcanic areas it can be several hundred.
 
-The conclusion is forced. Most of the Earth's heat leaves through the ocean floor, and it leaves through the places where the mantle is coming to the surface, and the plates are the cooling system of the whole planet.
+Oceanic crust covers about $3.0 \times 10^{14}$ square meters, nearly 60
+percent of the Earth's surface. With an average of about 100 milliwatts
+per square meter, it loses
+$3.0 \times 10^{14} \times 0.1 = 3.0 \times 10^{13}$ watts, about two
+thirds of the total.
+
+Most of the Earth's heat therefore leaves through the ocean floor. New
+plate forms hot at the ridges and cools on its way to the trenches, so
+the plates act as the cooling system of the planet.
 
 ## Your turn
 
-**What is the difference between a chemical and a mechanical division of the Earth's interior?** The chemical division, crust from mantle from core, is based on composition, while the mechanical division, lithosphere from asthenosphere, is based on rigidity and behavior.
+**What is the difference between a chemical and a mechanical division of
+the Earth's interior?** The chemical division into crust, mantle and
+core goes by composition, while the mechanical division into lithosphere
+and asthenosphere goes by how rigid the rock is.
 
-**Why is the mantle so chemically homogeneous?** Because convection has stirred it over billions of years, and the only material that escapes that stirring is the basalt that rises at the ridges.
+**Has convection made the mantle the same everywhere?** Only broadly.
+Almost all of it is peridotite, but sinking slabs of old ocean floor and
+two huge masses of unusual rock above the core show that the mixing is
+incomplete.
 
-**Calculate the mean heat flux at the core-mantle boundary?** The total of $4.42 \times 10^{13}$ watts divided by the core surface area of $1.52 \times 10^{14}$ square meters, which is about 0.29 watts per square meter.
+**If 12 terawatts leave the core through a boundary of
+$1.52 \times 10^{14}$ square meters, what is the average heat flux
+there?** It is $\frac{12 \times 10^{12}}{1.52 \times 10^{14}} = 0.079$
+watts per square meter, or 79 milliwatts per square meter.
 
-**Why does most of the Earth's heat leave through the ocean floor rather than through the continents?** Because the plates are the cooling system of the mantle, and the ocean basins are where the mantle comes closest to the surface, while the thick, cold continental roots are a poor conductor.
+**Why does most of the Earth's heat leave through the ocean floor rather
+than through the continents?** Because new ocean floor forms hot at the
+ridges and cools as it moves away, while the continents sit on thick,
+cold lithosphere that lets less heat through.
 
-**What is the largest chemical difference between the whole Earth and the crust?** The whole Earth is 32.1 percent iron, while the crust has almost none of it and is instead made of the light oxides of silicon, aluminum, calcium, magnesium, potassium and sodium.
+**Which element differs most between the whole Earth and its crust?**
+Iron, which makes up 32 percent of the whole Earth and only about 6
+percent of the crust, because most of it sank into the core while the
+Earth was young and molten.
 
 ## What to take away
 
-The geosphere is one body, layered by composition at the crust, mantle and core, and by rigidity at the lithosphere and asthenosphere, and its bulk composition is 32.1 percent iron and 30.1 percent oxygen by mass while its crust is 90 percent silicate. Its dynamics are heat flow, from primordial heat and from the decay of potassium-40, uranium-238 and thorium-232, and that heat drives the mantle convection that drives the plates. The mean heat flux at the core-mantle boundary is only about 0.29 watts per square meter, which proves that most of the heat comes from the radiogenic elements concentrated in the crust and leaves through the thin ocean plates. The geosphere is coupled to the other spheres through volcanic outgassing, weathering and burial, which is the long-term carbon cycle.
+The solid Earth is layered by composition into crust, mantle and core,
+and by behavior into rigid lithosphere and weaker asthenosphere. By mass
+it is 32.1 percent iron and 30.1 percent oxygen, while its crust is
+about 90 percent silicate minerals. Heat left over from its formation
+and heat from radioactive decay drive convection in the mantle, and the
+plates move as part of it. The Earth loses $4.42 \times 10^{13}$ watts,
+about two thirds of it through the ocean floor, and the core supplies
+roughly a tenth to a third. Volcanoes, weathering and burial tie the
+geosphere to the air, the water and life through the long-term carbon
+cycle.

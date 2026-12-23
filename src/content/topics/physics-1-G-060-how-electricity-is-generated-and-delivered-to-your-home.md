@@ -5,12 +5,16 @@ subject: physics
 unit: "G"
 order: 60
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "How electricity is generated and delivered to your home, from the turbine to the socket."
 ---
-How is electricity generated and delivered to your home? The answer is that your wall plug delivers electricity at 230 volts, 50 times a second, after a machine turning at 3000 revolutions a minute, a transformer the size of a person, and a grid that has to keep everything in step got it there.
+How is electricity generated and delivered to your home? In most of the
+world the socket in the wall gives you 230 volts, swinging back and
+forth 50 times a second. Behind it stand a machine turning at 3000
+revolutions a minute, a chain of transformers, and a grid that has to
+keep everything in step.
 
 This lesson is about where the electricity comes from, and how it gets to
 the socket.
@@ -28,30 +32,32 @@ turning coil in a magnetic field produces current.
 
 The turning comes from somewhere:
 
-**A steam turbine** — burning gas, coal or nuclear fuel boils water, and
-the high-pressure steam pushes the blades. This is about two-thirds of
-the world's electricity.
+**A steam turbine.** Heat from burning coal or gas, or from nuclear
+fission, boils water, and the high-pressure steam pushes the blades.
+Together with gas turbines, which are pushed by the hot exhaust itself,
+this makes about two-thirds of the world's electricity.
 
 **A hydroelectric turbine** — water falls and pushes the blades. Over
 90% efficient, and it can be turned up and down on demand.
 
-**A wind turbine** — the wind turns the blades. With a cut-in speed
-below which it does nothing, and a cut-out speed above which it shuts
-down to protect itself. A **Betz limit** of about 59%, because the
-air has to keep moving past the blades.
+**A wind turbine** — the wind turns the blades. It has a cut-in
+speed below which it does nothing, and a cut-out speed above which it shuts down to protect itself. The **Betz limit** says that no turbine can take more than about 59% of the wind's energy, because the air has to keep moving past the blades.
 
-**A solar cell** — no turbine at all. Photons hit a semiconductor and
-become current directly. This is why solar has a much higher practical
-efficiency ceiling than thermal generation: the chain is far shorter.
+**A solar cell.** No turbine at all. Photons hit a semiconductor and
+become current directly. A typical panel turns about a fifth of the
+sunlight into electricity, and what comes out is direct current, which
+electronics convert before it joins the grid.
 
-**An engine generator** — a petrol or diesel engine driving a
+**An engine generator** — a gasoline or diesel engine driving a
 generator. Used for backup power and for places off the grid.
 
-**A nuclear station** — fission heat boils water, and after that it is
-exactly the same as a gas station. The fuel contains an enormous
-amount of energy in a small volume, and the efficiency is far higher.
+**A nuclear station.** Fission heat boils water, and after that it is
+exactly the same as a coal station. The efficiency is about the same
+too, roughly a third. The fuel contains an enormous amount of energy in
+a small volume.
 
-## Why is AC a problem?
+## Why does the grid run on AC?
+
 The output of a generator is **alternating current**. The voltage
 reverses direction many times a second.
 
@@ -60,8 +66,9 @@ Why alternating? Because it makes the next step possible.
 **A transformer can only work on alternating current.** A transformer
 is the machine that makes electricity usable over distance.
 
-The grid is AC from the generator all the way to the transformer, and
-then it becomes DC where it needs to be.
+The grid is AC from the generator all the way to your socket. The direct
+current that a phone or a laptop needs is made at the very end, inside
+its charger.
 
 ## How does a transformer operate?
 
@@ -82,7 +89,7 @@ secondary voltage is higher. This is what happens at the power station:
 the generator's output is stepped up from about 20,000 volts to 400,000
 volts or more before it goes onto the grid.
 
-**Step down** — the other way round, and this is what happens at your
+**Step down** — the other way around, and this is what happens at your
 substation: 400,000 volts down to something a distribution cable can
 carry, and then down again to 230 volts at the last transformer near
 your street.
@@ -101,20 +108,21 @@ That is why transmission lines carry 400,000 volts rather than 230. The
 alternative would be to burn most of the power in the wires.
 
 ## What must the grid do?
-**The grid itself is the largest machine ever built.**
+
+**The grid is often called the largest machine ever built.**
 
 **It has to balance supply and demand continuously**, second by second,
 across a whole continent.
 
 **It has to keep every generator in step.** Every generator on the grid
 runs at the same frequency, because they are all connected to each
-other. If one runs fast, it drags the others with it. That is why the
-grid is the largest rotating machine in existence and why it is
-synchronized.
+other. If one tries to run ahead, the pull of all the others holds it
+back, so thousands of machines across a continent turn together.
 
-**It has to handle the losses.** Around 6% of the electricity generated
-is lost as heat in the transmission and distribution network. Older
-lines lose more; modern ones carry it at very high voltage to lose less.
+**It has to handle the losses.** Around 6% to 8% of the electricity
+generated is lost as heat in the transmission and distribution network.
+Older lines lose more; modern ones carry it at very high voltage to lose
+less.
 
 **It has to keep the voltage right at the socket**, whatever is
 happening on the grid. The 230 volts that comes out of your wall is
@@ -124,29 +132,37 @@ that let the substation control the voltage it sends down the line.
 ## What are the standard volts and hertz?
 
 **230 volts and 50 hertz** in most of the world. **120 volts and 60
-hertz** in North America and Japan.
+hertz** in North America. Japan uses 100 volts, at 50 hertz in the east
+of the country and 60 hertz in the west.
 
 The frequency is set by the speed of the generators: a two-pole
-generator at 3000 rpm produces 50 Hz; a four-pole one at 3000 rpm
-produces 60 Hz. **The frequency of the grid is the speed of its
-generators**, which is why it is so hard to change.
+generator has to turn at 3000 rpm to give 50 Hz and at 3600 rpm to give
+60 Hz, and a four-pole one needs half those speeds. **The frequency of
+the grid is the speed of its generators**, which is why it is so hard to
+change.
 
 ## Your turn
 
 **What machine generates almost all the world's electricity?** The generator, and behind it a turbine. It is the same machine every time: a coil turned in a magnetic field, or a magnet turned inside a coil.
 
-**What is the problem with AC that shaped the whole system?** That it is hard to transform. A transformer only works on alternating current, so the fact that AC is what the grid uses comes down to this one practical problem.
+**Why does the grid run on AC?** Because a transformer only works on
+alternating current. AC can be stepped up to a very high voltage for the
+long journey and stepped down again near your home, and that one fact
+shaped the whole system.
 
 **What does a transformer do?** It steps the voltage up or down using changing magnetic fields, and it does it with no moving parts. It is why the electricity arrives at your house at a safe voltage rather than at the voltage a power station produces.
 
-**What is the grid, and what has to stay in step for it to work?** The largest machine ever built. It is a network of generators, transformers and cables, and everything on it has to stay in step or the whole thing falls apart.
+**What is the grid, and what has to stay in step for it to work?** It is
+often called the largest machine ever built. It is a network of
+generators, transformers and cables, and everything on it has to stay in
+step or the whole thing falls apart.
 
-**What are the numbers you meet in most of the world?** 230 volts and 50 hertz at the socket. The frequency is the one number that has to be exactly right, because it is set by the speed of the turbines and not by a switch.
+**What are the numbers you meet in most of the world?** 230 volts and 50 hertz at the socket. The frequency has to be held very close to its standard value, because it is set by the speed of the generators and all of them turn in step.
 
 ## What to take away
 
-A generator turns a turbine and produces alternating current. A
-transformer can only work on AC, which is why the grid is AC — and
-stepping the voltage up cuts the transmission losses dramatically. The
-whole system exists to keep the frequency, the voltage and the balance
-between supply and demand steady.
+A turbine turns a generator, and the generator produces alternating
+current. A transformer can only work on AC, which is why the grid is AC
+— and stepping the voltage up cuts the transmission losses dramatically.
+The whole system exists to keep the frequency, the voltage and the
+balance between supply and demand steady.

@@ -5,12 +5,12 @@ subject: physics
 unit: "G"
 order: 62
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Putting Ohm's law and the two circuit rules to work on the problems you will actually be set."
+cover: "Putting Ohm's law and the two circuit rules to work on the problems you will actually meet."
 ---
-How do you do simple circuit calculations? A battery, a resistor, a lamp, three quantities, one law, and a couple of rules about how components combine: that is enough to answer almost every question you will be set in this topic.
+How do you do simple circuit calculations? A battery, a resistor, a lamp, three quantities, one law, and a couple of rules about how components combine: that is enough to answer almost every question you will meet in this topic.
 
 This lesson is the working one.
 
@@ -25,36 +25,37 @@ $$
 **Always write down which quantity you want, and which two you have.**
 Then choose the form of Ohm's law that gives you what you want.
 
-There are two more that you will need constantly:
+There are three more, for power, that you will need constantly:
 
 $$
 P = VI \qquad P = I^2 R \qquad P = \frac{V^2}{R}
 $$
 
-Power is measured in watts, and one watt is one joule per second. A
-watermark on an appliance tells you its power.
+Power is measured in watts, and one watt is one joule per second. The
+label on an appliance tells you its power.
 
 ## What are the two rules for combining components?
 
-Then the rules about combinations, which are where most marks are
-lost.
+Then the rules about combinations, which are where most mistakes are
+made.
 
 **Series:** the current is the same everywhere, and the voltages add.
 
 $$
-R_{total} = R_1 + R_2 + R_3 + \cdots
+R_{\text{total}} = R_1 + R_2 + R_3 + \cdots
 $$
 
 **Parallel:** the voltage is the same everywhere, and the currents add.
 
 $$
-\frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \cdots
+\frac{1}{R_{\text{total}}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \cdots
 $$
 
 Those two are the whole of series and parallel. Everything else is
 arithmetic.
 
 ## What method should you follow every time?
+
 **Step one: draw the circuit.** Draw it properly, with the battery, every
 component, and arrows for the current. Most mistakes are caught at this
 step, not at the arithmetic.
@@ -124,9 +125,9 @@ which matches the total. It fits.
 
 *Power in each:* $P = VI = 12 \times 2 = 24$ watts. 48 watts total.
 
-**Compare that with example two.** Same components, same supply. Series
-gives 12 watts; parallel gives 48. Four times the power, because the
-total resistance is a quarter.
+**Compare that with the series circuit.** Same components, same supply.
+Series gives 12 watts; parallel gives 48. Four times the power, because
+the total resistance is a quarter.
 
 ## How do you find current and lamp voltage?
 
@@ -143,8 +144,9 @@ across the lamp.**
 *Voltage across the resistor:* $1.33 \times 6 = 8$ volts. $16 + 8 =
 24$, which matches the supply. It fits.
 
-The power in the lamp: $P = VI = 16 \times 1.33 = 21.3$ watts. 
-it is a 24-volt-ish lamp of about 21 watts.
+The power in the lamp: $P = VI = 16 \times 1.33 = 21.3$ watts. On its
+own across the full 24 volts the same lamp would take $24^2/12 = 48$
+watts, so in this circuit it glows dimly.
 
 ## How much energy does the circuit use?
 
@@ -155,22 +157,22 @@ $$
 E = Pt
 $$
 
-$E$ is the energy in joules, with $P$ in watts and $t$ in seconds. 
-the unit on an electricity bill is the kilowatt-hour, which is a kilowatt
+$E$ is the energy in joules, with $P$ in watts and $t$ in seconds. The
+unit on an electricity bill is the kilowatt-hour, which is a kilowatt
 held for an hour, and one kilowatt-hour is 3.6 million joules.
 
-*Step one, find the question:* the energy the lamp from worked example four
+*Step one, find the question:* the energy the lamp in the last example
 uses in two hours, in joules and in kilowatt-hours.
 
-*Step two, the givens:* the lamp takes 21.3 W, and two hours is 7 200 s.
+*Step two, the givens:* the lamp takes 21.3 W, and two hours is 7,200 s.
 
 *Step three, the equation:* $E = Pt$.
 
-*Step four, the arithmetic:* $E = 21.3 \times 7200 = 153\,360$ J, which is
+*Step four, the arithmetic:* $E = 21.3 \times 7200 = 153{,}360$ J, which is
 about 153 kJ. 21.3 W is 0.0213 kW, so the same energy is
 $0.0213 \times 2 = 0.0426$ kWh, about 0.043 kWh.
 
-*Step five, the check:* 0.0426 kWh times 3.6 million joules is 153 360 J,
+*Step five, the check:* 0.0426 kWh times 3.6 million joules is 153,360 J,
 which is the figure the first route gave, so the two answers agree.
 
 ## What can the equations not tell you?
@@ -200,11 +202,14 @@ which carries only its own share of the total.
 
 **What are the rules about combinations?** In series the resistances add. In parallel it is the reciprocals that add, and the total is always smaller than the smallest resistance in the group.
 
-**What is the method for solving a simple circuit calculation?** Write down which quantity you want and which two you have, pick the equation that has the unknown on its own, substitute, and check the units. Doing it the same way every time is what stops you making random sign errors.
+**What is the method for solving a simple circuit calculation?** Write
+down which quantity you want and which two you have, pick the equation
+that has the unknown on its own, substitute, and check the units. Doing
+it the same way every time is what stops you making careless mistakes.
 
 **A 12-volt battery is connected to a single 4-ohm resistor. What is the current?** 3 amps, because I equals V over R, and 12 divided by 4 is 3. 3 amps through 4 ohms gives back 12 volts, so the answer checks.
 
-**A lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. The resistances add to 18 ohms, and 24 divided by 18 is 1.333, and the lamp gets 16 volts and the resistor 8, and the same 1.33 amps runs through both.
+**A lamp of 12 ohms in series with a 6-ohm resistor across a 24-volt supply. What is the current?** About 1.33 amps. The resistances add to 18 ohms, and 24 divided by 18 is 1.33. The lamp gets 16 volts and the resistor gets 8, with the same 1.33 amps through both.
 
 ## What to take away
 

@@ -5,25 +5,26 @@ subject: physics
 unit: "C"
 order: 19
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "How a force can change an object's shape without moving it, and why a rubber band springs back but a spoon does not."
 ---
-Why does the same force and pull give a completely different result—a bent metal spoon stays bent, while a stretched rubber band springs straight back? Bend the spoon and it stays bent; stretch the rubber band and let go—it springs straight back. One stays deformed; the other returns to its original shape.
+Why does a bent metal spoon stay bent, while a stretched rubber band
+springs straight back? You can use the same hand and the same force on
+both. One stays deformed, and the other returns to its original shape.
 
 A force can change motion. It can also change something else
 entirely — the shape of an object — without moving it at all.
 
 ## What is deformation?
 
-Remember the three things a force can do. Change the speed. 
-change the direction. Change the shape. The first two are about
-motion. The third one is different.
+Remember the three things a force can do. Change the speed. Change the
+direction. Change the shape. The first two are about motion. The third
+one is different.
 
-When you squash a sponge, it changes shape. It does not go
-anywhere. Its speed stays zero and its direction stays nowhere. 
-yet a force has done real work on it.
+When you squash a sponge, it changes shape. It does not go anywhere, and
+its speed stays zero, yet a force has done real work on it.
 
 A force can change an object's shape without changing its motion.
 That is what **deformation** is: a change of shape caused by a force.
@@ -49,10 +50,10 @@ The opposite is **plastic deformation**. The object is deformed,
 and when you remove the force it stays deformed. A bent spoon is
 plastic. A crumpled paper ball is plastic.
 
-Here is the interesting part. Bending a spoon takes work — you
-have to keep pushing, and your fingers get tired. The shape change
-happens whether you do it slowly or quickly, and it stays changed. 
-plastic deformation is permanent.
+Here is the interesting part. Bending a spoon takes work — you have to
+keep pushing, and your fingers get tired. The shape change happens
+whether you do it slowly or quickly, and it stays changed. Plastic
+deformation is permanent.
 
 ## How does Hooke's law relate force and extension?
 
@@ -104,7 +105,7 @@ and it says how hard the material is being worked. Strain is the
 fraction by which the length has changed, and it has no units at all,
 because a length divided by a length is just a number. The general
 form of Hooke's law says that stress is proportional to strain, and the
-constant of proportionality is called the Young modulus.
+constant of proportionality is called Young's modulus.
 
 ## Where does the energy in a stretched spring go?
 
@@ -116,16 +117,16 @@ coils.
 The energy has to come from somewhere. Where does it come from
 when you pull a spring?
 
-From you. Every time you stretch a spring, your muscles do work
-on it, and that work is stored as elastic potential energy. Stretch it
-further, store more. Let go, and the spring gives all of it back —
-that is what makes it fly across the room.
+From you. Every time you stretch a spring, your muscles do work on it,
+and that work is stored as elastic potential energy. Stretch it further,
+store more. Let go, and the spring gives nearly all of it back — that is
+what makes it fly across the room.
 
 That is the deepest idea here. **Work done on an object does not
 have to make it move.** It can go into changing its shape instead.
 
-The second half of that sentence is exactly why a stretched spring can
-sit perfectly still on a desk and still be full of energy.
+That is why a squashed spring, held shut by a catch, can sit perfectly
+still on a desk and still be full of energy.
 
 ## What are elastic and plastic deformation?
 
@@ -135,38 +136,49 @@ plastic, and it has been changed for good. The point where one becomes
 the other is the **elastic limit**, which is a real number for a real
 spring, and past it the material has been permanently deformed.
 
-The elastic limit is where Hooke's law stops being true. Inside
-the limit, the force is proportional to the extension and the shape comes
-back. Outside it, the material has been stretched further than its
-atoms can spring back from, and the new shape is the shape it now wants
-to be.
+Hooke's law stops being true at about the same point. Inside the limit,
+the force is proportional to the extension and the shape comes back.
+Outside it, the material has been stretched further than its atoms can
+spring back from, and the new shape is the shape it now wants to be.
 
-That is why a spring scale has a scale that stops. The numbers on
-it mark the force where the spring stops returning to its original shape.
+That is why the markings on a spring scale stop where they do. The highest mark is
+set below the force at which the spring would stop returning to its
+original shape.
 
 ## Why do the spoon and rubber band behave differently?
 
-**The rubber band is elastic.** Stretch it and it stores energy in
-its shape. Let go and it springs back, giving the energy back to the
-air as motion.
+**The rubber band is elastic.** Stretch it and it stores energy in its
+shape. Let go and it springs back, giving the energy back as motion.
 
-**The spoon is plastic.** Bend it and the new shape is permanent.
-The energy you put in went into rearranging the metal — and it stays
-there, as the new shape of the spoon.
+**The spoon is plastic.** Bend it and the new shape is permanent. The
+energy you put in went into rearranging the metal, and most of it ended
+up as heat. Bend a paper clip back and forth a few times and you can
+feel the bend getting warm.
 
 Same force. Same hand. Different material, different answer.
 
 ## Your turn
 
-**What is deformation, and what are the other two jobs a force can do?** A change of shape caused by a force. It is the third job a force can do, after speeding something up and slowing it down, and it is the one that is easiest to forget.
+**What is deformation, and what are the other two jobs a force can do?**
+A change of shape caused by a force. The other two are changing how fast
+something moves and changing which way it moves. Changing the shape is
+the one that is easiest to forget.
 
 **What does a spring do when you stretch it?** It stores energy in its shape. It is elastic, which means it goes back to its original shape when you let go, and gives the energy back as it does.
 
-**Where does the energy go when you stretch a spring?** Into the elastic energy stored in the stretched shape. It comes back out when the spring returns, which is why a spring can throw a ball further than the hand that threw it.
+**Where does the energy go when you stretch a spring?** Into the elastic
+energy stored in the stretched shape. It comes back out when the spring
+returns, which is why a squashed spring can launch a ball across a room.
 
-**What is the difference between the spoon and the rubber band?** The rubber band is elastic: stretch it and it goes back. The spoon is plastic: bend it and it keeps its new shape. The spoon stores the energy and never gives it back, while the rubber band gives it all back.
+**What is the difference between the spoon and the rubber band?** The
+rubber band is elastic: stretch it and it goes back. The spoon is
+plastic: bend it and it keeps its new shape. The work done on the spoon
+ends up mostly as heat in the metal, while the rubber band gives nearly
+all of its energy back.
 
-**What does that tell you about where energy goes?** That energy is not used up when something is deformed. It is stored, in one form or another, and the question is whether it comes back.
+**What does that tell you about where energy goes?** That energy is not
+used up when something is deformed. In an elastic object it is stored
+and comes back, and in a plastic one most of it turns into heat.
 
 ## What to take away
 

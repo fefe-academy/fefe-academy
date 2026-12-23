@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 10
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-010-speed-and-average-speed.pdf"
@@ -21,11 +21,9 @@ why is the whole point of this lesson.
 Speed tells you how fast something is moving. It tells you by dividing
 the distance traveled by the time it took.
 
-
-$
+$$
 v = \frac{d}{t}
-$
-
+$$
 
 That is the whole formula. The units matter, and they are not
 decoration.
@@ -54,13 +52,11 @@ kilometers per hour.
 
 *Step five, the check:* 60 kilometers per hour is a perfectly normal
 speed for a train. In meters per second it should be about 16.7,
-because 60 kilometers is 60 000 meters, and an hour is 3 600 seconds.
+because 60 kilometers is 60,000 meters, and an hour is 3,600 seconds.
 
-
-$
-v = \frac{60\,000 \ \text{m}}{3\,600 \ \text{s}} = 16.7 \ \text{m/s}
-$
-
+$$
+v = \frac{60{,}000 \ \text{m}}{3{,}600 \ \text{s}} = 16.7 \ \text{m/s}
+$$
 
 That gives you a shortcut you will use for the rest of the course: to go
 from kilometers per hour to meters per second, divide by 3.6.
@@ -80,11 +76,9 @@ time at 60, and two thirds of the time at 30.
 Average speed is total distance over total time. Twenty kilometers, over
 half an hour.
 
-
-$
-v_{avg} = \frac{20 \ \text{km}}{0.5 \ \text{h}} = 40 \ \text{km/h}
-$
-
+$$
+v_{\text{avg}} = \frac{20 \ \text{km}}{0.5 \ \text{h}} = 40 \ \text{km/h}
+$$
 
 The answer is 40, not 45.
 
@@ -123,12 +117,13 @@ that was never slower than 80 while it was moving. That is the same
 arithmetic again, with the second leg running at zero.
 
 ## What does an average speed not tell you?
+
 A sprinter runs 100 meters in 9.6 seconds. Their average speed over the whole race is 100 divided by 9.6, which is 10.4 meters per second.
 
-Their fastest moment is much quicker. The fastest a human has ever
-been recorded running is 44.72 kilometers per hour — about 12.4 meters
-per second — and that was reached for a couple of strides in the middle
-of one race. The average for that same race was 37.6 kilometers per hour.
+Their fastest moment is much quicker. The fastest a human has ever been
+recorded running is 44.72 kilometers per hour — about 12.4 meters per
+second — and that was reached for a couple of strides partway through
+one race. The average for that same race was 37.6 kilometers per hour.
 
 An average speed tells you almost nothing about the journey. It does
 not tell you how fast you were going at any particular moment, or whether
@@ -152,23 +147,36 @@ other way, multiply by 3.6.
 
 Where does 3.6 come from? There are 1000 meters in a kilometer, and 3600
 seconds in an hour. One kilometer per hour is 1000 meters over 3600
-seconds, which is a bit under a third of a meter per second. Multiply
-that by 3.6 and you are back where you started.
+seconds, which is a little under a third of a meter per second. Multiply
+that by 3.6 and you get exactly one meter per second.
 
 Remember the unit check. If the question asked for meters per second
 and your answer is in kilometers per hour, you have not finished yet.
 
 ## Your turn
 
-**How is average speed calculated, and what is its weakness as a single number?** The total distance divided by the total time. It is a single number that summarizes the whole journey, and that is exactly its strength and its weakness.
+**How is average speed calculated, and what is its weakness as a single
+number?** The total distance divided by the total time. It is a single
+number that summarizes the whole journey, and that is its strength. Its
+weakness is that it hides everything that happened along the way.
 
 **A train travels 150 kilometers in 2 hours 30 minutes. What is its average speed?** 60 kilometers per hour, because 2 hours 30 minutes is 2.5 hours, and 150 divided by 2.5 is 60. Putting the time into hours first is the step that makes it come out right.
 
-**You drive ten kilometers at sixty kilometers per hour and then ten kilometers at thirty. What is your average speed for the whole trip, and why is it not forty-five?** That the speed on each part of the journey can be completely different, and the average hides it. The first ten kilometers at sixty took ten minutes while the second ten at thirty took twenty, so two thirds of the time was spent at thirty. Twenty kilometers over half an hour is forty kilometers per hour, not forty-five.
+**You drive ten kilometers at sixty kilometers per hour and then ten
+kilometers at thirty. What is your average speed for the whole trip, and
+why is it not forty-five?** Forty kilometers per hour. The first ten
+kilometers at sixty took ten minutes, while the second ten at thirty
+took twenty, so two thirds of the time was spent at thirty. Twenty
+kilometers over half an hour is forty kilometers per hour.
 
-**What does an average speed not tell you?** The speed at any particular moment. It does not tell you whether you were speeding up or slowing down, and it does not tell you whether there was a long wait, because a stopped hour counts the same as a fast hour.
+**What does an average speed not tell you?** The speed at any particular
+moment. It does not tell you whether you were speeding up or slowing
+down, and it does not tell you whether there was a long wait, because
+the time spent stopped is simply part of the total.
 
-**What units do you measure speed in?** Meters per second, or kilometers per hour. The units have to be written down, because the number on its own does not say whether you were doing 60 or 0.06, and those are very different speeds.
+**What units do you measure speed in?** Meters per second, or kilometers
+per hour. The units have to be written down, because 60 kilometers per
+hour and 60 meters per second are very different speeds.
 
 ## What to take away
 

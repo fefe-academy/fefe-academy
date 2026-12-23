@@ -5,37 +5,55 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A function is a machine with one input and exactly one output. That single idea turns a pile of numbers into a rule you can reason about."
 ---
 
-What is a function? Take a machine into which you drop a number and out of which comes a number. Every time you drop in the same number, the same number comes out. The machine might be "multiply by 3", or "square it", or "add 1 and divide by 2". That machine is a **function**, and it is one of the most useful ideas in mathematics.
+What is a function? It is a rule that turns each input into exactly one
+output. Think of a machine. You drop a number in at the top, another
+number comes out at the bottom, and the same input always gives the same
+output. The rule inside might be "multiply by 3", or "square it", or
+"add 1 and divide by 2".
 
 This lesson is about what functions are, what they can and cannot do, and how to write them down.
 
 ## What is the definition of a function?
 
-A function $f$ takes an input, called the **argument** or the **input**, and produces exactly one output, called the **value** or the **image**. The set of all allowed inputs is the **domain**, and the set of all outputs produced is the **range**.
+A function $f$ takes an **input**, also called the argument, and
+produces exactly one **output**, also called the value. The set of all
+allowed inputs is the **domain**, and the set of all outputs that it
+actually produces is the **range**.
 
-The word that does the work in that definition is "exactly one". It is a restriction, not a description of something convenient. A rule that gives two different answers for the same input is not a function, no matter how useful you find it.
+The words that matter in that definition are "exactly one". A rule that
+gives two different answers for the same input is not a function,
+however useful it may be.
 
-### How do you test a rule as a function?
+### How do you test whether a rule is a function?
 
-You are given the rule "the square of the input, or 5 if the input is 3", and asked whether it is a function. You look for an input that gives two answers. For the input 3, the rule says both "the square of 3, which is 9" and "5", so the input 3 produces two different outputs, and so the rule is not a function.
+You are given the rule "the output is a number whose square is the
+input", and asked whether it is a function. Look for an input that gives
+two answers. For the input 9, both 3 and minus 3 fit, so one input leads
+to two outputs, and the rule is not a function.
 
 $$
-f(3) = 3^2 = 9 \quad \text{and} \quad f(3) = 5
+3^2 = 9 \quad \text{and} \quad (-3)^2 = 9
 $$
 
-By contrast, "the square of the input" gives exactly one output for every input, so that one is a function, with domain all the real numbers and range all the numbers from 0 upward, because you cannot square a real number and get a negative one.
+By contrast, "the square of the input" gives exactly one output for
+every input, so it is a function. Its domain is all the real numbers.
+Its range is all the numbers from 0 upward, because the square of a real
+number is never negative.
 
 ## What are the three ways to write a function?
 
-The same function can be written down in three different ways, and each one shows you something different.
+The same function can be written in three different ways, and each one
+shows you something different.
 
-The **rule** is the algebraic form, like $f(x) = x^2 + 1$. The **table** lists some input-output pairs. The **graph** is the picture of the set of points.
+The **rule** is a formula, such as $f(x) = x^2 + 1$. The **table** lists
+some pairs of inputs and outputs. The **graph** is the picture made by
+all the points.
 
 ### How do you write the same function three ways?
 
@@ -43,86 +61,140 @@ Take $f(x) = 2x + 1$.
 
 The rule is $f(x) = 2x + 1$, with domain all the real numbers, and range also all the real numbers, since $2x + 1$ takes every value as $x$ varies.
 
-The table is $f(0) = 1$, $f(1) = 3$, $f(2) = 5$, and $f(-1) = -1$.
+The table lists some of the pairs.
 
-The graph is the straight line through those points, with a slope of 2 and an intercept of 1.
-
-| $x$ | 0 | 1 | 2 | -1 |
+| $x$ | $-1$ | 0 | 1 | 2 |
 |---|---|---|---|---|
-| $f(x)$ | 1 | 3 | 5 | -1 |
+| $f(x)$ | $-1$ | 1 | 3 | 5 |
 
-The three descriptions must agree, and if they do not, one of them is wrong.
+The graph is the straight line through those points. It crosses the
+$y$-axis at 1 and climbs 2 units for every unit you move to the right.
+
+All three describe the same function, so they must agree. If they do
+not, one of them is wrong.
 
 ## What functions are not given by formulas?
 
-A function does not have to be given by a formula at all. The definition only requires one output per input. "The number of days in each month" is a function, defined on the months and giving 31, 28, 30 and so on.
+A function does not have to be given by a formula at all. The definition
+asks only for one output per input. "The capital of each state" is a
+function defined on the fifty states, because every state has exactly
+one capital. "The number of days in each month" is a function of the
+month and the year together, because February has 28 days in some years
+and 29 in others.
 
-This matters more than it sounds, because the definition of a function is about the pairing and not about the form. A computer scientist who says a function is a mapping from one set to another, with each input having exactly one output, has the same idea with different vocabulary.
+What makes something a function is the way the inputs and outputs are
+paired, whatever form it is written in. When a computer scientist talks
+about a mapping from one set to another, with exactly one output for
+each input, it is the same idea in other words.
 
-## What can a function not do?
+## What are functions allowed to do?
 
-Two things are worth saying explicitly, because both are common misconceptions.
+Two points often cause confusion.
 
-The first is that a function cannot have two outputs for one input, but it can perfectly well have two inputs with the same output. $f(x) = x^2$ sends 3 to 9 and minus 3 to 9 as well, and that is completely fine. The test for a function is about outputs, not inputs.
+The first is that a function can never have two outputs for one input,
+but it can have two inputs with the same output. $f(x) = x^2$ sends both
+3 and minus 3 to 9, and that is completely fine.
 
-The second is that a function does not have to be smooth, or continuous, or even nice. The function that sends each real number to 0 if it is rational and to 1 if it is irrational is a perfectly good function, and it is a famous example because it has no limit anywhere.
+The second is that a function does not have to be smooth, or even
+possible to draw. The rule that gives 0 for every rational number and 1
+for every irrational number is a perfectly good function. It jumps
+between 0 and 1 in every interval, however small, so it has no limit
+anywhere.
 
 ## What does composition of functions mean?
 
-One last piece of machinery, and it is the one that makes functions worth studying. You can feed the output of one function into another, and that is called **composition**, written $f(g(x))$.
+You can feed the output of one function into another. That is called
+**composition**, and it is written $f(g(x))$.
 
 ### How do you compose two functions?
 
-Let $f(x) = x + 1$ and $g(x) = 2x$. Then $f(g(x))$ means you apply $g$ first and then $f$. $g(3) = 6$, and then $f(6) = 7$. Algebraically, $f(g(x)) = g(x) + 1 = 2x + 1$.
+Let $f(x) = x + 1$ and $g(x) = 2x$. In $f(g(x))$ you apply $g$ first and
+then $f$. For the input 3, $g(3) = 6$ and then $f(6) = 7$. In general,
+$f(g(x)) = g(x) + 1 = 2x + 1$.
 
 $$
 f(g(x)) = 2x + 1, \qquad f(g(3)) = 7
 $$
 
-The order matters, because $g(f(x))$ is a different function: $g(f(x)) = 2(x+1) = 2x + 2$. This is exactly the order of operations, showing up in a new place.
+The order matters. The other way around, $g(f(x)) = 2(x+1) = 2x + 2$,
+which is a different function. In a composition the inner function
+always acts first, and swapping the two usually changes the result.
 
-## Why is the definition stated this way?
+## Why does the definition insist on one output?
 
-It is worth pausing on why the definition insists on exactly one output, because it looks like an arbitrary restriction until you see what it buys.
+It looks like an arbitrary restriction until you see what it allows.
 
-The reason is that a function is a **rule**, and a rule that gives different answers for the same question is not a rule at all. Once you have a rule like that, you can chain it, and you can substitute, and you can compose it with other rules. Every one of those operations depends on the input determining the output uniquely.
+A rule that gives different answers to the same question is hard to
+calculate with. When every input has exactly one output, you can
+substitute numbers, compose functions and compare them, and the result
+never depends on a choice.
 
-The second thing it buys is the ability to talk about a function's behavior without knowing its formula. A function can be given entirely as a table, and the table is enough to determine everything about it.
+It also lets you work with a function whose formula you do not know. If
+a table lists the output for every input in the domain, the table is the
+function. If it lists only a sample of them, as a table of measurements
+does, the values in between are still open.
 
 ## What is the language of functions?
 
 The vocabulary around functions is precise and worth using exactly.
 
-An expression like $f(x) = x^2 + 1$ is read "f of x equals x squared plus one", and the $x$ on the right is a **dummy variable**, because it is a placeholder that could be called anything. The set of inputs the function accepts is its **domain**, and the set of outputs it actually produces is its **range**, and the domain of $f(x) = x^2 + 1$ is all the reals while its range is all the reals from 1 upward.
+An expression like $f(x) = x^2 + 1$ is read "f of x equals x squared
+plus one". The $x$ is only a placeholder, so $f(t) = t^2 + 1$ is the
+same function. Its domain is all the real numbers. Its range is all the
+real numbers from 1 upward, because $x^2$ is never less than 0.
 
-When two functions are given by rules and you want to know when they agree, you solve $f(x) = g(x)$, and the solutions are the **intersection points** of their graphs. When you want to know when one is above the other, the same equation tells you the boundary and the graphs tell you which side is which.
+To find where two functions agree, you solve $f(x) = g(x)$, and the
+solutions are the $x$ values where their graphs meet. As long as neither
+graph has a break, one of them stays above the other between two
+neighboring crossings.
 
 ### How do you find where two functions meet?
 
-You want the points where $f(x) = x^2 + 1$ and $g(x) = 3x$ are equal. You set the right-hand sides equal and solve: $x^2 + 1 = 3x$, so $x^2 - 3x + 1 = 0$. The quadratic formula gives $x = \frac{3 \pm \sqrt{9 - 4}}{2} = \frac{3 \pm \sqrt{5}}{2}$, which is about 0.38 and about 2.62. At those two values the curves cross, and between them one is above the other.
+You want the points where $f(x) = x^2 + 1$ and $g(x) = 3x$ are equal.
+Setting them equal gives $x^2 + 1 = 3x$, and collecting the terms gives
+$x^2 - 3x + 1 = 0$. The quadratic formula gives two solutions, about
+0.38 and about 2.62, and the graphs cross at both. Between them the line
+is above the curve, because at $x = 1$ the line is at 3 and the curve is
+at 2.
 
 $$
 x = \frac{3 \pm \sqrt{5}}{2} \approx 0.38, \ 2.62
 $$
 
-## Are functions found everywhere?
+## Where do functions turn up in everyday life?
 
-It is worth noticing how many things in ordinary life are already functions without anyone calling them that. The temperature at a given hour of the day is a function of the hour. The height of a ball is a function of the time since it was dropped.
+Many things in ordinary life are functions, although nobody calls them
+that. The temperature outside your window during one day is a function
+of the time. The height of a falling ball is a function of the time
+since you let it go.
 
-The practical value of seeing this is that it tells you what a graph of the thing means. If you plot temperature against time, every feature of the graph, the peaks, the troughs, the rate of change, is a fact about the process.
+Seeing this helps you read a graph. If you plot the temperature against
+the time, the peaks, the dips and the steep parts all tell you something
+about the day.
 
 ## Your turn
 
-**What makes a rule a function?** Each allowed input produces exactly one output.
+**What makes a rule a function?** It gives exactly one output for each
+allowed input, so the same input can never lead to two different
+answers.
 
-**Is $f(x) = x^2$ a function even though 3 and -3 both give 9?** Yes, because the restriction is on outputs, not inputs, and each input still gives exactly one output.
+**Why is $f(x) = x^2$ a function, even though 3 and $-3$ both give 9?**
+Because each input still gives exactly one output. Two different inputs
+are allowed to share the same output.
 
-**If $f(x) = 3x - 4$, what is $f(-2)$?** Six minus 4, which is 2.
+**If $f(x) = 3x - 4$, what is $f(-2)$?** It is
+$3 \times (-2) - 4 = -6 - 4 = -10$.
 
-**What is the domain of $f(x) = \frac{1}{x-3}$?** All real numbers except 3, because at 3 the denominator is zero.
+**What is the domain of $f(x) = \frac{1}{x-3}$?** It is all the real
+numbers except 3, because at 3 the denominator is zero.
 
-**If $f(x) = x + 1$ and $g(x) = 2x$, what is $g(f(4))$?** $f(4) = 5$, and then $g(5) = 10$.
+**If $f(x) = x + 1$ and $g(x) = 2x$, what is $g(f(4))$?** The inner
+function acts first, so $f(4) = 5$ and then $g(5) = 10$.
 
 ## What to take away
 
-A function takes each allowed input to exactly one output, and the set of inputs is the domain and the set of outputs is the range. The same function can be given by a rule, a table or a graph, and all three must agree. Functions may be composed, one feeding into another, and the order of composition matters.
+A function takes each allowed input to exactly one output. The set of
+inputs is the domain, and the set of outputs is the range. The same
+function can be given by a rule, a table or a graph, and all three must
+agree. Functions can be composed, with the output of one feeding into
+another, and the order usually matters.

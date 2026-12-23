@@ -7,7 +7,7 @@ topic: "physics-1-a-002-how-scientists-think-observations-questions-and-experime
 <details>
 <summary>Solution</summary>
 
-The wrong inference is that the crumpled sheet is heavier. The right one is that its shape gives it more air resistance, so it falls more slowly. Both sheets weigh exactly the same.
+The wrong inference is that the crumpled sheet is heavier. The right one is that its smaller, more compact shape meets less air resistance, so it falls faster than the flat sheet. Both sheets weigh exactly the same.
 
 </details>
 

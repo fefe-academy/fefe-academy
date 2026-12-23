@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 8
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-008-how-to-solve-a-physics-problem-a-system-you-can-repeat.pdf"
@@ -53,22 +53,21 @@ unit, meters per second. Two conversions are coming.
 
 *Step three.* The formula: $v = d/t$.
 
-*Step four.* Substitute, and convert as you go. 120 kilometers is 120 000
-meters. 2 hours is 7 200 seconds.
-
+*Step four.* Convert, then substitute. 120 kilometers is 120,000 meters. 2
+hours is 7,200 seconds.
 
 $$
-v = \frac{120\,000 \ \text{m}}{7\,200 \ \text{s}} = 16.7 \ \text{m/s}
+v = \frac{120{,}000 \ \text{m}}{7{,}200 \ \text{s}} = 16.7 \ \text{m/s}
 $$
-
 
 *Step five.* Check. Meters per second is what we asked for. 16.7
 meters per second is about 60 kilometers per hour, which is a sensible
 road speed.
 
-Notice something. We converted before we calculated. That was step
-two, not step four. If you wait until the end to convert, you will be
-doing sums with numbers that are in the wrong units.
+Notice something. We converted before we calculated. Step two is where
+you spot the conversions, and you do them before you divide anything. If
+you wait until the end to convert, you will be calculating with numbers that
+are in the wrong units.
 
 ## How do you rearrange a formula?
 
@@ -76,16 +75,14 @@ Sometimes the formula is not in the shape you need, and step three means
 rearranging it.
 
 Here is one. You know the speed is 20 meters per second, and the time is
-5 seconds. You want the distance. The speed formula is $v = d/t$, and the
-distance is on the bottom, so you cannot just use it as it is.
+5 seconds. You want the distance. The speed formula is $v = d/t$, and
+the distance is not on its own, so you cannot just use it as it is.
 
 Multiply both sides by $t$:
-
 
 $$
 v \times t = d
 $$
-
 
 which gives you $d = v \times t$. That is the whole trick: whatever you
 want to find, move it to one side on its own, and move everything else to
@@ -93,34 +90,37 @@ the other side. Then it is just the formula again.
 
 Check it. 20 meters per second times 5 seconds is 100 meters. Now
 look at the units: meters per second times seconds, the seconds cancel,
-and you are left with meters. Which is exactly what a distance should be.
+and you are left with meters. That is exactly what a distance should be.
 
 ## How do you catch a wrong answer?
+
 A ball is traveling at 30 meters per second. How far does it go in 4
 seconds? Somebody uses the speed formula backwards. They divide: 30
 divided by 4. That is 7.5. They write 7.5 meters.
 
-7 point 5 what? Meters per second, divided by seconds, gives meters
-per second squared. Meters per second squared is not a distance. It is
-the unit of acceleration. This answer is not a distance at all. **The
-unit check caught it.**
+7.5 what? Meters per second, divided by seconds, gives meters per second
+squared. Meters per second squared is not a distance. It is the unit of
+acceleration. This answer is not a distance at all. **The unit check
+caught it.**
 
-There is a second check too: the size. Seven and a half meters in
-four seconds is slower than a stroll. Something traveling at 30 meters per
-second should cover a long way. The number itself was telling you
+There is a second check too: the size. Seven and a half meters in four
+seconds is only a brisk walking pace. Something traveling at 30 meters
+per second should cover a long way. The number itself was telling you
 something was wrong.
 
 ## What are the three failure modes?
 
-**Using the wrong formula.**
+**Using the wrong formula.** Pick the formula that looks right instead
+of the one that answers the question, and everything after it goes the
+wrong way.
 
-**Forgetting to convert.** If you divide 120 by 2, get 12, and only then
-decide the units were kilometers and hours, you have no idea whether the
-answer is 12 or 12 000. Convert first.
+**Forgetting to convert.** If you divide 120 by 2, get 60, and only then
+ask what the units were, you have no idea whether the answer is in
+kilometers per hour or in meters per second. Convert first.
 
 **A unit mismatch.** If the units do not come out as the units you were
 asked for, something has gone wrong. The units are not decoration. They
-are the quickest check you have got.
+are the quickest check you have.
 
 ## What is a formula with two speeds in it?
 
@@ -165,16 +165,20 @@ the same for the whole time, and a real car never quite manages that.
 
 **What is the first step of the five?** Work out what is being asked, and not what is being given. Those are different, because a problem usually hands you more than you need, and the extra numbers are there to be discarded on purpose.
 
-**Why do you have to convert the units before you substitute?** Because a formula only works when every quantity is in the unit it was written for. If you divide 120 by 2, get 12, and only then decide the units were kilometers and hours, you have no idea whether the answer of 12 is kilometers per hour or meters per second.
+**Why do you have to convert the units before you substitute?** Because
+a formula only works when every quantity is in the unit it was written
+for. If you divide 120 by 2, get 60, and only then ask what the units
+were, you have no idea whether that 60 is kilometers per hour or meters
+per second.
 
 **What is the most common reason a physics answer comes out wrong?** Using the wrong formula. The usual reason for that is not carelessness but picking the formula that looks right rather than the one that answers the question you actually asked.
 
 **How do you catch an answer that is wrong even though the arithmetic was right?** Check it against what you already know: the size, the direction and the units. An answer that is a factor of a thousand out, or that comes out in seconds when the question asked for minutes, is telling you something even if every step of the working was correct.
 
-**Why is rearranging a formula part of the method rather than an extra?** Because the formula you are given is very often not in the shape you need. Step three of the five is putting it in shape, and algebra is how you do that, and if you cannot do it you cannot do the problem.
+**Why is rearranging a formula part of the method rather than an extra?** Because the formula you are given is very often not in the shape you need. Step three of the five is putting it in shape. Algebra is how you do that, and if you cannot do it you cannot do the problem.
 
 ## What to take away
 
 Five steps: find the question, list the givens, choose the formula,
-substitute carefully, and check. Two checks: the unit and the size. 
-always convert before you calculate, never after.
+substitute carefully, and check. Two checks: the unit and the size.
+Always convert before you calculate, never after.

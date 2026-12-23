@@ -5,16 +5,17 @@ subject: physics
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Almost every potential looks like a spring near equilibrium, which is why one exactly solvable system describes molecules, crystals and nuclei alike."
 ---
-What happens when you apply quantum mechanics to a classical harmonic oscillator? The spring on the kitchen scales is a classical harmonic oscillator, and so is the pendulum in a clock; when you apply quantum mechanics to them, both turn into something with a ladder of energy levels, a ground state that is not at rest, and a set of wavefunctions with names.
+What happens when you apply quantum mechanics to a classical harmonic oscillator? The spring in a kitchen scale is one, and so is the pendulum in a clock. In quantum mechanics both turn into something with a ladder of energy levels, a ground state that is not at rest, and a set of wavefunctions with names.
 
-The quantum harmonic oscillator is the one quantum system whose exact
-solution is known in closed form. For that reason it is where most
-people meet quantum mechanics properly.
+The quantum harmonic oscillator is one of the few quantum systems that
+can be solved exactly, along with the particle in a box and the hydrogen
+atom. For that reason it is where many people meet quantum mechanics
+properly.
 
 ## Why is it the important model?
 
@@ -36,8 +37,8 @@ H = \frac{p^2}{2m} + \frac{1}{2}kx^2 = \frac{p^2}{2m} + \frac{1}{2}m\omega^2 x^2
 $$
 
 The quantum version replaces the classical position and momentum with
-operators, and $\hat{p} = -i\hbar \frac{\partial}{\partial x}$, and asks
-for the states that are eigenstates of $H$:
+operators, where $\hat{p} = -i\hbar \frac{\partial}{\partial x}$, and
+asks for the states that are eigenstates of $\hat{H}$:
 
 $$
 \hat{H}|\psi\rangle = E|\psi\rangle
@@ -55,9 +56,9 @@ mechanics.
 
 ## What four things does the spectrum tell you?
 
-The first is that the energies are quantized. Only
-integer-plus-half multiples of $\hbar\omega$ are allowed, and this is a
-general feature of any quantum system in which a particle is confined.
+The first is that the energies are quantized. Only integer-plus-half
+multiples of $\hbar\omega$ are allowed. Discrete energies are a general
+feature of any quantum system in which a particle is confined.
 
 The second is that the levels are equally spaced, by exactly
 $\hbar\omega$. This is unlike the Bohr model of the atom, where the
@@ -70,21 +71,24 @@ sits $\hbar\omega/2$ above it. This is called zero-point energy, and it
 means the oscillator in its ground state is never at rest at the bottom of
 the well.
 
-The reason is the uncertainty principle. The position and
-momentum uncertainties satisfy
+The reason is the uncertainty principle, which sets a least possible
+value for the product of the position and momentum uncertainties:
 
 $$
-\Delta x \Delta p = \frac{\hbar}{2}
+\Delta x \Delta p \geq \frac{\hbar}{2}
 $$
 
 The general formulas, from the wavefunction, are
 
 $$
-\langle x^2 \rangle = \frac{(2n+1)\hbar^2}{2m\omega}, \qquad \langle p^2 \rangle = \frac{(2n+1)m\hbar\omega}{2}
+\langle x^2 \rangle = \frac{(2n+1)\hbar}{2m\omega}, \qquad \langle p^2 \rangle = \frac{(2n+1)m\hbar\omega}{2}
 $$
 
-They grow with $n$, so higher levels are more spread out. Note that $\langle x \rangle = 0$ and
-$\langle p \rangle = 0$ for every level, by the symmetry of the problem.
+They grow with $n$, so higher levels are more spread out. Together they
+give $\Delta x \Delta p = (n + \frac{1}{2})\hbar$, so only the ground
+state reaches the least possible value. Note that
+$\langle x \rangle = 0$ and $\langle p \rangle = 0$ for every level, by
+the symmetry of the problem.
 
 The fourth is that the levels are nondegenerate, so every eigenvalue
 is associated with exactly one state.
@@ -98,30 +102,31 @@ and a reduced mass of $8.4\times10^{-28}$ kg.
 The angular frequency is
 
 $$
-\omega = \sqrt{\frac{k}{\mu}} = \sqrt{\frac{575}{8.4\times10^{-28}}} = \sqrt{6.85\times10^{30}} = 2.62\times10^{15} \text{ rad/s}
+\omega = \sqrt{\frac{k}{\mu}} = \sqrt{\frac{575}{8.4\times10^{-28}}} = \sqrt{6.85\times10^{29}} = 8.27\times10^{14} \text{ rad/s}
 $$
 
 The spacing between adjacent levels is $\hbar\omega$, and with
 $\hbar = 1.055\times10^{-34}$ J·s:
 
 $$
-\hbar\omega = (1.055\times10^{-34})(2.62\times10^{15}) = 2.76\times10^{-19} \text{ J}
+\hbar\omega = (1.055\times10^{-34})(8.27\times10^{14}) = 8.72\times10^{-20} \text{ J}
 $$
 
 Dividing by the electronvolt, at $1.602\times10^{-19}$ J per eV, gives
 
 $$
-\hbar\omega = 1.72 \text{ eV}
+\hbar\omega = 0.54 \text{ eV}
 $$
 
-That number is a real experimental measurement. The infrared
-absorption spectrum of hydrogen molecules shows lines separated by exactly
-1.72 eV, and the same number comes out of the model.
+Measurements come close to that. When hydrogen molecules scatter light,
+some of the light loses exactly one step of vibration, and that step is
+0.52 eV. The steps get slightly smaller higher up the ladder, because a
+real bond is not a perfect spring.
 
 ### How do you calculate a simple oscillator's ground state?
 
-Take an oscillator with $m = 0.50$ kg and $k = 200$ N/m, the same
-spring from before. $\omega = \sqrt{200/0.50} = 20$ rad/s.
+Take an ordinary mass on a spring, with $m = 0.50$ kg and $k = 200$ N/m.
+Then $\omega = \sqrt{200/0.50} = 20$ rad/s.
 
 The zero-point energy is
 
@@ -136,7 +141,7 @@ not at rest.
 The position uncertainty in the ground state is
 
 $$
-\Delta x = \sqrt{\frac{\langle x^2\rangle}{1}} = \sqrt{\frac{\hbar}{2m\omega}} = \sqrt{\frac{1.055\times10^{-34}}{2(0.50)(20)}} = \sqrt{5.28\times10^{-36}} = 2.3\times10^{-18} \text{ m}
+\Delta x = \sqrt{\langle x^2\rangle} = \sqrt{\frac{\hbar}{2m\omega}} = \sqrt{\frac{1.055\times10^{-34}}{2(0.50)(20)}} = \sqrt{5.28\times10^{-36}} = 2.3\times10^{-18} \text{ m}
 $$
 
 That is far smaller than a nucleus, and that is why the classical world
@@ -145,10 +150,10 @@ looks classical.
 ## How does the ladder operator method work?
 
 There is a shortcut, and it was developed by Paul Dirac. Instead of
-solving the differential equation, you define two operators, $\hat{a}$ and
-its adjoint $\hat{a}^\dagger$, which act as a ladder. $\hat{a}$ on a
-state lowers the quantum number by one and annihilates the ground state,
-and $\hat{a}^\dagger$ raises it by one.
+solving the differential equation, you define two operators, $\hat{a}$
+and its adjoint $\hat{a}^\dagger$, which act as a ladder. $\hat{a}$
+lowers the quantum number by one and gives zero when it acts on the
+ground state, and $\hat{a}^\dagger$ raises it by one.
 
 The Hamiltonian becomes
 
@@ -157,9 +162,9 @@ $$
 $$
 
 The energies follow immediately, with no differential equation at all.
-This is the method that gave Dirac the ladder picture of the
-hydrogen atom, and later the creation and annihilation operators of quantum
-field theory.
+The same two operators later became the creation and annihilation
+operators of quantum field theory, where one step up the ladder adds one
+particle, such as a photon.
 
 ## Where does the classical world come back?
 
@@ -201,10 +206,10 @@ quantum number by one, so it takes the $n$ state to the $n+1$ state.
 ## What to take away
 
 The quantum harmonic oscillator has an exact solution, and its spectrum
-$E_n = \hbar\omega(n + 1/2)$ contains quantization, equally spaced levels,
-a zero-point energy of $\hbar\omega/2$ and nondegeneracy all at once. 
-because almost any potential looks harmonic near a stable equilibrium
-point, this one system is the model for molecules, crystals and nuclei
-alike. The ladder operator method gets the answer without solving a
-differential equation, and it is the ancestor of the creation and
-annihilation operators used in quantum field theory.
+$E_n = \hbar\omega(n + 1/2)$ contains quantization, equally spaced
+levels, a zero-point energy of $\hbar\omega/2$ and nondegeneracy all at
+once. Because almost any potential looks harmonic near a stable
+equilibrium point, this one system is the model for molecules, crystals
+and nuclei alike. The ladder operator method gets the answer without
+solving a differential equation, and it is the ancestor of the creation
+and annihilation operators used in quantum field theory.

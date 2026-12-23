@@ -5,14 +5,14 @@
       "topic": "physics-1-a-001-what-is-physics-and-why-should-you-care",
       "id": "two-balls",
       "title": "Two balls, dropped side by side",
-      "caption": "The heavy ball and the light ball land together. The heavy one has more inertia, and it also has more gravitational force pulling on it — the two effects cancel exactly.",
+      "caption": "When air resistance is small, the heavy ball and the light ball land together. Gravity pulls harder on the heavy ball, and the heavy ball also has more inertia, in the same proportion. The two effects cancel, so both balls speed up at the same rate.",
       "file": "two-balls.svg"
     },
     {
       "topic": "physics-1-a-002-how-scientists-think-observations-questions-and-experiments",
       "id": "method-cycle",
       "title": "The method as a loop, not a line",
-      "caption": "A test that comes back negative sends you back to the observation, not to the answer. That is the loop doing its job.",
+      "caption": "When a test does not support the hypothesis, you go back to the observation and start around the loop again with what you have learned.",
       "file": "method-cycle.svg"
     }
   ]

@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 17
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-017-what-is-a-force.pdf"
@@ -36,8 +36,8 @@ rules forces obey.
 A force can do three things to an object, and this is the heart of
 the whole unit.
 
-**It can change how fast the object is moving.** Push a shopping
-trolley and it speeds up. Hit the brakes and it slows down.
+**It can change how fast the object is moving.** Push a shopping cart
+and it speeds up. Hit the brakes and it slows down.
 
 **It can change which way the object is moving.** Hit a ball
 off-center and it veers off in a new direction, even though it might be
@@ -48,6 +48,7 @@ all.** Squeeze a sponge and it flattens — it has not gone anywhere,
 but the force has done something to it.
 
 ## Does a force belong to an object?
+
 A force does not belong to an object. It happens to one.
 
 Every force has a source and a target. Your hand pushes the wall:
@@ -59,8 +60,7 @@ call them action and reaction, and Newton's third law is entirely about
 them.
 
 When someone asks what force is acting on this object, the honest
-answer names the source. Gravity. Friction. The floor. A
-magnet. A rope.
+answer names the other object. The Earth. The road. The floor. A magnet. A rope.
 
 ## What are the two kinds of force?
 
@@ -77,13 +77,13 @@ A charged ruler lifts your hair.
 
 ## Can one force do all three jobs?
 
-A footballer kicks a ball. The boot is in contact with the ball,
+A soccer player kicks a ball. The shoe is in contact with the ball,
 so this is a contact force.
 
-The ball's **speed** changes — from nothing at all to twenty meters
-per second. Its **direction** changes, because the kick was off-center.
-Its **shape** changes too: the ball squashes flat on impact and
-springs back out.
+The ball's **speed** changes — from nothing at all to twenty meters per
+second. Its **direction** changes too, if it was already rolling when
+the shoe arrived. Its **shape** changes as well: the ball squashes flat
+on impact and springs back out.
 
 One force, three effects. Every kick, every catch, every punch
 does the same three things at once. That is why forces are the right
@@ -122,11 +122,11 @@ acceleration, and what does that mean for its speed?
 *Step one, find the question:* the acceleration, in meters per second
 squared.
 
-*Step two, the givens:* the mass is 5.0 kg and the net force is 10 N. 
-because the 10 N is already the net force, there is no need to know what
+*Step two, the givens:* the mass is 5.0 kg and the net force is 10 N.
+Because the 10 N is already the net force, there is no need to know what
 the other forces are doing.
 
-*Step three, the formula:* $a = F/m$, which is $F = ma$ turned round.
+*Step three, the formula:* $a = F/m$, which is $F = ma$ turned around.
 
 *Step four, substitute:* $a = 10/5.0 = 2.0$ m/s².
 
@@ -138,11 +138,17 @@ nothing else is competing with the force.
 
 **What is the careful definition of a force?** An action that can cause an object to change its velocity, or to change its shape. It is the word action that does the work, because a force is always something happening between two things.
 
-**What are the three things a force can do to an object?** Speed it up, slow it down, and change its direction. That list is the heart of the whole subject, because every question about motion comes down to which of the three is happening and how much.
+**What are the three things a force can do to an object?** Change how
+fast it is moving, change which way it is moving, and change its shape.
+The first two are changes of velocity, and the third can happen to
+something that is not going anywhere.
 
 **Why does it not make sense to say that an object has a force inside it?** Because a force is an interaction, not a possession. There is no such thing as a force on its own: whenever there is a force there is something else there as well, and the force belongs to the pair.
 
-**How can one force do all three jobs at once?** A footballer kicking a ball does it: the kick speeds the ball up, spins it so that different parts of it travel in different directions, and squashes it for an instant before it springs back. One action, three jobs.
+**How can one force do all three jobs at once?** A soccer player kicking
+a ball does it: the kick changes the ball's speed, changes the way it is
+heading, and squashes it for an instant before it springs back. One
+action, three jobs.
 
 **What does it mean that a force can change an object's shape?** That a force can deform something, and not only move it. That is the link to the next lesson, where we find out what happens to the energy when you squash or stretch something.
 

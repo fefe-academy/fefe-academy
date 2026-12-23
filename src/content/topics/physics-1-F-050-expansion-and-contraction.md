@@ -5,16 +5,18 @@ subject: physics
 unit: "F"
 order: 50
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Why things get bigger when you heat them, and the three everyday jobs that depend on it."
 ---
-What happens when you heat a metal ring? Take a metal ring. Put it over a metal ball. Now heat the ring. It gets bigger — and you can lift the ball straight out.
+What happens when you heat a metal ring? Take a metal ring and a metal
+ball that is just too big to pass through it. Heat the ring and it
+grows, and now the ball slips straight through.
 
-That is not a party trick. It is a way of measuring temperature that
-worked for two thousand years, and it depends on exactly the same physics
-as a bridge expanding in the summer.
+The demonstration goes back to the Dutch physicist Willem 's Gravesande,
+in the early eighteenth century, and it depends on exactly the same
+physics as a bridge that gets longer in the summer.
 
 ## What are thermal expansion and contraction?
 
@@ -30,19 +32,19 @@ that is called **thermal contraction**.
 
 ## Why does thermal expansion happen?
 
-This is the part from the last lesson, applied.
+The reason is in the particles.
 
-Temperature is a measure of the average kinetic energy of the molecules
-in a body. As the energy in the particles increases, they move faster and
-faster, which **weakens the intermolecular forces** between them — and
-therefore the substance expands.
+Temperature is a measure of the average kinetic energy of the particles
+in a body. As they gain energy they vibrate and jostle more vigorously,
+and they push each other slightly further apart against the forces
+holding them together. That is why the substance expands.
 
 **The molecules do not grow. They move further apart.**
 
-The expansion is not linear, either. The coefficient of thermal
-expansion typically **increases** with temperature, because the higher
-thermal energy reduces the intermolecular forces further and allows
-greater atomic displacement.
+The expansion is not perfectly even, either. For most solids the
+coefficient of thermal expansion **increases** slowly with temperature,
+so a bar grows a little more for each degree when it is hot than when it
+is cold.
 
 ## What are the three expansion coefficients?
 
@@ -81,23 +83,23 @@ forces between them are strong, so there is little room to change.
 past each other.
 
 **Gases expand the most** — dramatically so. Their particles are far
-apart, and the forces between them are already very weak, so weakening
-them further allows a much bigger increase in the average separation.
+apart and hardly attract each other at all, so there is almost nothing
+to hold them back.
 
 There is one thing to watch out for: **water is the exception.**
 Water's coefficient of expansion drops to zero as it is cooled to
 3.983 °C, and then becomes **negative** below that temperature. Water has
 a **maximum density at about 4 °C**.
 
-That is why a lake freezes from the top down rather than bottom up. Water
-at 4 °C is the densest and sinks to the bottom; water below 4 °C is less
-dense and stays above. The ice floats on top, because it is even less
-dense still. Because the cold water is on top, it stays at that
-temperature during a long freeze.
+That is why a lake freezes from the top down rather than bottom up.
+Water at 4 °C is the densest and sinks to the bottom; water below 4 °C
+is less dense and stays above, so it is the surface that freezes. The
+ice floats on top, because it is even less dense still, and it shields
+the water underneath.
 
-**A body of water maintains this temperature at its lower depths during
-extended periods of sub-zero weather.** Lakes do not freeze solid all the
-way through, and that is the reason.
+**The deep water stays at about 4 °C through long spells of freezing
+weather.** Deep lakes do not freeze solid all the way through, and that
+is the reason.
 
 ## How do you calculate a bridge deck's summer expansion?
 
@@ -123,15 +125,14 @@ temperature rise to 60 K would double the expansion to 7.2 cm.
 
 The equation uses one coefficient for the whole range, and the
 coefficient itself climbs as the metal gets hotter, so a very large
-temperature change comes out slightly low. It says nothing about a
-bar that is not free to grow. A steel bar clamped at both ends that
-wants to lengthen by 3.6 cm and cannot builds a stress of
-$E \alpha \Delta T = 72$ MPa instead, and that is what cracks a pavement
-slab in July.
+temperature change comes out slightly low. It says nothing about a bar
+that is not free to grow. A steel bar clamped at both ends that wants to
+lengthen by 3.6 cm and cannot builds a stress of
+$E \alpha \Delta T = 72$ MPa instead, and a stress of the same kind is what buckles a sidewalk slab in July.
 
 ## Does the hole get bigger too?
 
-The mistake that catches people is the hole. A plate with a hole
+The mistake that trips people up is the hole. A plate with a hole
 cut in it expands exactly as if the hole were filled with more of the
 same metal, because the hole is part of the plate's shape. That is
 why a heated ring can clear a ball it would not clear when cold.
@@ -140,22 +141,23 @@ why a heated ring can clear a ball it would not clear when cold.
 
 Because a small expansion over a long distance is a large expansion.
 
-**Railway tracks.** The rails are laid with gaps between them. In cold
-weather the rails shrink, and the gaps open. In hot weather they expand,
-and the gaps close. That is why there is a gap every so often, and why
-you can hear a click as a train passes over the joints.
+**Railroad tracks.** Rails also grow in hot weather and shrink in cold.
+Older tracks leave small gaps between the rails, which close up in the
+heat, and those gaps make the click you hear as a train passes over the
+joints. Most main lines now use rails welded into one long piece, fixed
+down while they are warm or stretched, so that they do not buckle in
+summer.
 
 **Bridges.** Bridges have expansion joints for the same reason. A
 bridge with no expansion joint on a hot day would buckle.
 
 **Bimetallic strips.** Two metals with different expansion rates bonded
 together. Heat bends the strip, because one metal gets longer than the
-other. That is the mechanism in an oven thermostat, in a bimetallic
-fuse, and in a bimetal thermometer.
+other. That is how an electric kettle switches itself off, how many
+circuit breakers trip, and how a dial thermometer moves its needle.
 
-**The hot ring.** The metal ring and the metal ball are made of
-different metals, with different coefficients. Heat the ring and it
-expands more than the ball does, so it clears the ball.
+**The hot ring.** The ring and the ball can be made of the same metal.
+Only the ring is heated, so only the ring grows, and it clears the ball.
 
 **Concrete and steel.** Concrete expands at roughly the same rate as
 steel, which is why reinforced concrete works. If they were badly
@@ -171,11 +173,14 @@ mismatched, the reinforcement would crack the concrete.
 
 **How do solids, liquids and gases compare?** Gases expand the most for the same temperature rise, and liquids more than solids. The differences are large, which is why a liquid thermometer works at all and a solid one is awkward.
 
-**Why do engineers care so much about it?** Because a small expansion per unit length over a long distance is a large total expansion. Bridges, railway lines and pavements all have gaps and joints in them for exactly this reason.
+**Why do engineers care so much about it?** Because a small expansion
+per unit length over a long distance is a large total expansion.
+Bridges, railroad tracks and sidewalks all have gaps and joints in them
+for exactly this reason.
 
 ## What to take away
 
-Matter expands when heated, because faster particles weaken the forces
-between them. Solids expand least and gases most. Water is the
+Matter expands when heated, because faster particles push each other
+further apart. Solids expand least and gases most. Water is the
 exception, with a maximum density at 4 °C — which is why lakes freeze
 from the top down.

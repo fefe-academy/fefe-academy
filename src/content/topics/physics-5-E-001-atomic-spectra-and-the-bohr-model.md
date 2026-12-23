@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Sharp lines at specific wavelengths and nothing in between, which is the first hard evidence that atomic energy comes in discrete amounts."
@@ -21,13 +21,12 @@ in discrete amounts.
 and continuous spectrum, and it may result from either emission or
 absorption of light in a narrow frequency range.**
 
-The two kinds are produced by opposite processes. An absorption
-line appears when photons from a hot, broad source pass through a cooler
-material, and the intensity in a narrow frequency range is reduced because
-the material absorbs it and re-emits it in random directions. A
-bright emission line is produced when photons from a hot material are
-detected in the presence of a broad spectrum from a cooler source, and the
-intensity in a narrow range is increased.
+The two kinds are produced by opposite processes. An absorption line
+appears when photons from a hot, broad source pass through a cooler
+material, and the intensity in a narrow frequency range is reduced
+because the material absorbs it and re-emits it in random directions. A
+bright emission line appears when a hot, thin gas gives out light of its
+own, which raises the intensity in a narrow range.
 
 The mechanism in both cases is the same. A photon with just the
 right amount of energy allows a change in the energy state of the system,
@@ -49,7 +48,7 @@ fall back down, energy is re-emitted as a photon, and the wavelength is
 fixed by the difference in energy between the two states:
 
 $$
-E_{photon} = h\nu = \frac{hc}{\lambda}
+E_{\text{photon}} = h\nu = \frac{hc}{\lambda}
 $$
 
 Because only certain transitions are possible, only certain
@@ -64,10 +63,11 @@ different initial states.
 
 ## What is the hydrogen formula?
 
-Beginning in the late 1860s, Johann Balmer and later Johannes Rydberg
-and Walther Ritz developed increasingly accurate empirical formulas
-matching the measured atomic spectral lines of hydrogen. Rydberg
-expressed his formula in terms of wave number, and it is
+Anders Ångström measured the visible lines of hydrogen in the 1860s. In
+1885 Johann Balmer found a simple formula that matched them, in 1888
+Johannes Rydberg made it more general, and in 1908 Walther Ritz extended
+the idea to the spectra of other elements. Rydberg expressed his formula
+in terms of wave number, which is one over the wavelength, and it is
 
 $$
 \frac{1}{\lambda} = R\left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)
@@ -76,9 +76,9 @@ $$
 $R$ is the Rydberg constant, about $1.097\times10^{7}$ m⁻¹, and $n_i$ and
 $n_f$ are integers.
 
-The remarkable thing is that no theory of the atom could reproduce
-these simple formulas. They were empirical fits with no explanation
-for two decades, until Bohr.
+The remarkable thing is that no theory of the atom could reproduce these
+simple formulas. They were fits to the data with no explanation for
+nearly three decades, until Bohr.
 
 ## How did Bohr explain the hydrogen formula?
 
@@ -101,9 +101,10 @@ $$
 E_n = -\frac{13.6 \text{ eV}}{n^2}
 $$
 
-For hydrogen, $Z = 1$.
+That is for hydrogen, where the nuclear charge is $Z = 1$. For any other
+ion with a single electron, multiply the energy by $Z^2$.
 
-### How do you calculate the Lyman series?
+### How do you calculate a line of the Lyman series?
 
 Take an electron falling from $n_i = 3$ to $n_f = 1$. The Rydberg
 formula gives
@@ -116,16 +117,16 @@ $$
 \lambda = \frac{1}{9.75\times10^{6}} = 1.03\times10^{-7} \text{ m} = 103 \text{ nm}
 $$
 
-103 nm is in the ultraviolet, and it is the third line of the Lyman
-series, which is the series with $n_f = 1$. The Balmer series has
-$n_f = 2$ and lies in the visible, and the Paschen series has $n_f = 3$
-and lies in the infrared.
+103 nm is in the ultraviolet, and it is the second line of the Lyman
+series, called Lyman-beta. The Lyman series is the one with $n_f = 1$.
+The Balmer series has $n_f = 2$, and its first lines lie in the visible.
+The Paschen series has $n_f = 3$ and lies in the infrared.
 
 Bohr's derivation gave not only the form of the Rydberg formula but
 the value of the constant:
 
 $$
-c R_H = \frac{2\pi^2 m_e e^4}{h^3}
+c R_H = \frac{2\pi^2 m_e k_e^2 e^4}{h^3}
 $$
 
 The agreement was so good that the model was accepted almost at once,
@@ -138,12 +139,11 @@ The energy of the photon emitted in the same transition is the
 difference between the two levels:
 
 $$
-\Delta E = 13.6\left(1 - \frac{1}{9}\right) = 12.1 \text{ eV}
+\Delta E = 13.6\left(1 - \frac{1}{9}\right) = 12.09 \text{ eV}
 $$
 
 With $E = hc/\lambda$ and $hc = 1240$ eV·nm, that gives
-$\lambda = 1240/12.1 = 102$ nm, the same answer to the precision of the
-rounding.
+$\lambda = 1240/12.09 = 103$ nm, the same answer.
 
 ## What did the Bohr model get wrong?
 
@@ -175,10 +175,9 @@ other cases the line is designated by the level of ionization with a
 Roman numeral: Cu II is copper with a +1 charge, and Fe III is iron with
 a +2 charge. The hydrogen lines carry names from their series.
 
-Several elements, including helium, thallium and cesium, were
-discovered by spectroscopic means. Spectral lines depend on temperature
-and density as well as on composition, which is how the conditions of a
-distant star are determined from its light alone.
+Spectral lines depend on temperature and density as well as on
+composition, which is how the conditions in a distant star are worked
+out from its light alone.
 
 ## Your turn
 
@@ -187,10 +186,11 @@ rainbow?** Because the electron energy levels are discrete, and only
 specific energy differences are available.
 
 **An emission line at 589 nm. What is the energy of the photon?**
-$E = hc/\lambda = 1240/589 = 2.10$ eV.
+$E = hc/\lambda = 1240/589 = 2.11$ eV.
 
-**What does the Rydberg formula become for neutral hydrogen with $n_f
-= 2$?** The Balmer series, the one in the visible.
+**Which series of hydrogen lines has $n_f = 2$, and where in the
+spectrum are its first lines?** The Balmer series, whose first lines are
+in the visible.
 
 **Why is the Bohr model wrong for the ground state of hydrogen?**
 Because it predicts orbital angular momentum of $\hbar$, where the true
@@ -203,8 +203,9 @@ yet been observed.
 
 ## What to take away
 
-Line spectra are the direct evidence that atomic energy comes in discrete
-amounts, and each element's pattern of lines is unique. The Rydberg formula
-describes hydrogen's spectrum exactly, and Bohr's model of 1913 explained
-why it has that form by quantizing angular momentum. The model's
-failures pointed directly at the orbital picture that replaced it.
+Line spectra are the direct evidence that atomic energy comes in
+discrete amounts, and each element's pattern of lines is unique. The
+Rydberg formula describes hydrogen's spectrum very closely, and Bohr's
+model of 1913 explained why it has that form by quantizing angular
+momentum. The model's failures pointed directly at the orbital picture
+that replaced it.

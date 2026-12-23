@@ -1,105 +1,194 @@
 ---
-title: "The Tissues and the Organs"
+title: "Tissues and Organs"
 level: 5
 subject: biology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Four kinds of tissue build every animal that has ever lived, and the whole of histology is the study of how those four are arranged."
+cover: "Four kinds of tissue build the human body and the bodies of most other animals, and histology is the study of how those four are arranged."
 ---
-What four kinds of tissue make up an animal body? Every animal body ever built, from a sponge to a human, is made of four kinds of tissue, and that is the deepest division in biology and the one that makes anatomy into histology.
+What are the four kinds of tissue in an animal body? They are
+epithelial, connective, muscle and nervous tissue, and almost every
+animal is built from them. Sponges are the best-known exception. They
+have no true tissues, so they have no nerves and no muscles.
 
-The word "tissue" was introduced into anatomy by Xavier Bichat in 1801, and he distinguished 21 types of elementary tissue without a microscope, and later authors reduced that number to four.
+Xavier Bichat introduced the word "tissue" into anatomy in 1801. He
+distinguished 21 types of elementary tissue without using a microscope,
+and later authors reduced that number to four.
 
-The four are epithelial, connective, muscle and nervous, and each of them is defined by how the cells are arranged and by what the cells are attached to.
+Each of the four is defined by what its cells look like, how they are
+arranged and what lies between them.
 
 ## What is epithelial tissue?
 
-Epithelial tissue is the tissue of surfaces and linings, and it is made of cells that are packed shoulder to shoulder with very little extracellular material between them.
+Epithelial tissue covers surfaces and lines cavities. Its cells are
+packed shoulder to shoulder, with very little material between them.
 
-The cells sit on a basement membrane, which is a layer of connective tissue, and that membrane is what separates the epithelium from everything else, and it is also what the cells migrate along when they are being replaced.
+The cells sit on a basement membrane, a thin sheet of proteins such as
+type IV collagen and laminin that the epithelial cells largely make
+themselves. It ties them to the connective tissue below, and it is the
+surface that new cells crawl along when the layer is being repaired.
 
-The epithelium is avascular, and it has no blood vessels of its own, and it gets its nutrients by diffusion from the connective tissue underneath, which is why an epithelium has to be thin.
+An epithelium has no blood vessels of its own. Its nutrients reach it by
+diffusion from the connective tissue underneath, which is why the living
+part of an epithelium has to be thin.
 
-There are three basic shapes, and squamous, which is flat and thin and lines the alveoli and the blood vessels, and cuboidal, which lines the kidney tubules and the glands, and columnar, which lines the intestine and the airway.
+There are three basic shapes. Squamous cells are flat and thin, and they
+line the air sacs of the lungs and the blood vessels. Cuboidal cells
+line the kidney tubules and the glands. Columnar cells line the
+intestine and much of the airway.
 
-The naming convention for a stratified epithelium, which is one in several layers, combines the shape of the cells at the free surface with the number of layers, and "stratified squamous keratinized" is the skin and "transitional" is the bladder, and the bladder one can stretch without tearing because it changes shape.
+An epithelium with several layers is called stratified, and it is named
+after the shape of the cells at its free surface. The surface of the
+skin is stratified, squamous and keratinized, which means that its outer
+cells are dead and filled with the tough protein keratin. The bladder
+has a type called transitional epithelium, which can stretch without
+tearing because its cells flatten as the bladder fills.
 
 ## What is connective tissue?
 
-Connective tissue is the odd one out, and its defining feature is that the cells are sparse and the extracellular matrix is abundant.
+Connective tissue is the odd one out, because it has few cells and a
+great deal of material between them, called the extracellular matrix.
 
-That matrix is what does the work, and it is made of collagen fibers, which are extremely strong in tension, and elastin fibers, which are stretchy, and the ground substance, which is a gel of polysaccharides and proteins.
+That matrix does most of the work. It is made of collagen fibers, which
+are extremely strong in tension, elastin fibers, which are stretchy, and
+the ground substance, a gel of polysaccharides and proteins.
 
-The range is enormous, and it goes from blood, which is connective tissue with a liquid matrix and no fibers, to loose connective tissue, to cartilage, which has a firm gel matrix with collagen, to bone, which is a matrix mineralized with calcium phosphate.
+The range is enormous. Blood is usually counted as a connective tissue
+with a liquid matrix and no fibers. Loose connective tissue fills the
+spaces between organs. Cartilage has a firm gel with collagen in it, and
+bone has a matrix mineralized with calcium phosphate.
 
-Bone is remarkable, and the hydroxyapatite gives it its hardness and the collagen gives it its toughness, and bone is constantly remodeled, and the remodeling is what keeps it from being brittle.
+In bone, the mineral, called hydroxyapatite, gives hardness and the
+collagen gives toughness. Bone is also constantly remodeled, which
+repairs the tiny cracks that everyday use leaves in it.
 
-Adipose tissue is connective tissue too, and it stores 9 kilocalories per gram against 4 for carbohydrate, and that is what makes it the long-term energy store of the body.
+Adipose tissue is connective tissue too. Fat holds 9 kilocalories per
+gram against 4 for carbohydrate, which makes it the body's long-term
+energy store.
 
 ## What is muscle tissue?
 
-Muscle tissue is the tissue that contracts, and it comes in three kinds.
+Muscle tissue contracts, and it comes in three kinds.
 
-Skeletal muscle is striated, and it is under voluntary control, and it is multinucleate with the nuclei pushed to the periphery of the cell.
+Skeletal muscle is striated, which means striped, and it is under
+voluntary control. Each of its long cells has many nuclei, pushed to the
+edge of the cell.
 
-Cardiac muscle is also striated, but it is involuntary, and it has one or two nuclei per cell in the center, and it has intercalated discs with gap junctions, and those gap junctions are what allow an electrical signal to spread from cell to cell so that the whole heart contracts as one.
+Cardiac muscle is also striated, but it is involuntary, and each cell
+has one or two nuclei in the center. Its cells are joined end to end by
+intercalated discs that contain gap junctions. The gap junctions let an
+electrical signal spread from cell to cell, so the whole heart contracts
+as one.
 
-Smooth muscle is not striated, and it is involuntary, and it is found in the walls of the gut, the blood vessels and the uterus, and it has a single nucleus and it works slowly and without fatigue.
+Smooth muscle has no stripes and is involuntary. It is found in the
+walls of the gut, the blood vessels and the uterus. Each cell has a
+single nucleus, and it contracts slowly and tires very little.
 
 ## What is nervous tissue?
 
-Nervous tissue is the tissue of communication, and it is made of neurons and glia.
+Nervous tissue carries messages, and it is made of neurons and glia.
 
-The neuron has a cell body, the soma, which is 10 to 25 micrometers across, and dendrites, which receive, and an axon, which conducts, and the axon leaves the soma at the axon hillock and can run for over a meter in a human.
+A neuron has a cell body, the soma, usually 10 to 25 micrometers across.
+Its dendrites receive signals and its axon sends them. The axon leaves
+the soma at the axon hillock, and in a human it can run for over a
+meter.
 
-The glia are more numerous than the neurons, and they do the work of supporting, insulating and feeding the neurons, and the myelin sheath is made by glia.
+The human brain has about 86 billion neurons and roughly as many glia.
+The glia support, insulate and feed the neurons, and some of them make
+the myelin sheath that wraps many axons.
 
-The tissues combine into organs, and an organ is a structure with a specific shape made of several tissues working together, and the heart has all four, and the wall of the small intestine has all four.
+Tissues combine into organs. An organ is a structure with its own shape
+and job, made of several tissues working together. The heart and the
+wall of the small intestine each contain all four.
 
-### What does this worked calculation show?
+### How does geometry shape an epithelium and a muscle?
 
-The geometry of an epithelium is worth doing, because it explains why diffusion alone can feed it.
+Two short calculations show why these tissues are built the way they
+are.
 
-The limiting factor in diffusion is the square of the distance, so the flux of a substance through a layer goes as $1/d^2$.
+The first is about diffusion, which is quick over short distances and
+very slow over long ones. The time it takes grows with the square of the
+distance, roughly $t \approx d^2/(2D)$, where $D$ is about $10^{-9}$
+square meters per second for a small molecule in water. Crossing 20
+micrometers takes about 0.2 seconds, and crossing 1 millimeter takes
+about 8 minutes.
 
-Take a simple cuboidal epithelium with cells 20 micrometers across and the intestine is lined by a single layer with the absorptive surface folded into villi.
+The intestine is lined by a single layer of columnar cells about 20
+micrometers tall, so nutrients cross it in a fraction of a second. The
+cells also need as much surface as possible to work with, and that is
+what the folds are for.
 
-The ratio of surface area to volume is what makes the intestine work, and a plain tube of radius r has a surface area of $2\pi r L$ and a volume of $\pi r^2 L$, so the ratio is
+A plain tube of radius r and length L has an inner surface of $2\pi r L$
+and a volume of $\pi r^2 L$, so the ratio of surface to volume is
 
 $$
 \frac{2\pi r L}{\pi r^2 L} = \frac{2}{r}
 $$
 
-For a tube of radius 1 centimeter that is 2 per centimeter, or 200 per meter, and every fold of the villi and every fold of the microvilli multiplies that again.
+For a tube of radius 1 centimeter that is 2 per centimeter, or 200 per
+meter. Folds, villi and microvilli each multiply it again.
 
-A human intestine has on the order of 200 square meters of absorptive surface, and the equivalent flat sheet would be about a tennis court.
+Careful measurements published in 2014 put the lining of the whole human
+digestive tract at about 32 square meters, nearly all of it in the small
+intestine. That is about half a badminton court. The older comparison
+with a tennis court overestimated the villi and folds.
 
-The second calculation is about muscle, and the reason muscle is arranged in parallel rather than in series.
+The second calculation is about the way muscle fibers are arranged. A
+fiber of length L that pulls with a force F and shortens by 30% does
+work equal to
 
-A muscle that shortens by 30% and develops a force of F has a work output of $0.3F$ per unit volume, and arranging the fibers in series multiplies the shortening and arranging them in parallel multiplies the force.
+$$
+W = F \times 0.3L
+$$
 
-That is the design principle of every muscle in the body, and it is why a muscle that must produce a large movement is built differently from one that must produce a large force.
+Two fibers joined end to end, or in series, pull with the same force but
+shorten twice as far. Two fibers side by side, or in parallel, shorten
+by the same distance but pull twice as hard. The work is the same in
+both cases, $0.6FL$.
+
+Muscles make use of this. The sartorius, which runs from the hip to the
+inside of the knee, has very long fibers and moves the leg through a
+wide range. The soleus in the calf has many short fibers packed side by
+side and produces a large force over a short distance.
 
 ## Your turn
 
-**Why are epithelia avascular?** Because they are avascular by design, and they rely on diffusion from the connective tissue underneath for their nutrients, and that only works if the epithelium is thin, and a layer of cells needs a blood supply it does not have.
+**Why do epithelia have no blood vessels of their own?** Their cells are
+joined tightly into a continuous barrier, which leaves no room for
+vessels. They are fed by diffusion from the connective tissue below, and
+that works only over short distances, so a living epithelium stays thin.
 
 **What makes cardiac muscle different from skeletal muscle at the cell level?** It is involuntary, it has one or two central nuclei rather than many peripheral ones, and it has intercalated discs with gap junctions that let the electrical signal pass from cell to cell so the heart contracts as one.
 
-**Why is bone stronger under tension than a mineral of the same composition alone?** Because the mineral gives the hardness and the collagen fibers give the toughness and the ability to resist tension, and the two together are much harder to break than either alone.
+**Why does bone resist breaking better than its mineral would alone?**
+The mineral gives hardness and stands up to being crushed. The collagen
+fibers resist being pulled and stop cracks from spreading. Together they
+are much harder to break than either one alone.
 
-**A tube of radius 0.5 centimeters has a surface area to volume ratio of what?** It is 2 over r, so 2 divided by 0.5, which is 4 per centimeter, or 400 per meter.
+**What is the ratio of surface area to volume of a tube with a radius of
+0.5 centimeters?** The ratio is 2 divided by the radius. 2 divided by
+0.5 is 4 per centimeter, or 400 per meter.
 
-**Why do smooth muscle and cardiac muscle fatigue less than skeletal muscle?** Because they have a much larger mitochondrial density and rely on aerobic respiration almost exclusively, and they are continuously supplied with oxygen and glucose, while skeletal muscle can and does run anaerobically.
+**Why do cardiac muscle and smooth muscle fatigue less than skeletal
+muscle?** Heart muscle is packed with mitochondria and has a rich blood
+supply, so it makes its ATP aerobically. Smooth muscle has few
+mitochondria, but it works slowly and can hold its tension on very
+little ATP.
 
 ## What to take away
 
-Four tissues, epithelial for surfaces, connective for structure, muscle for movement and nervous for communication, and every animal body is an arrangement of those four.
+The human body is an arrangement of four tissues. Epithelial tissue
+covers surfaces, connective tissue gives structure, muscle moves and
+nervous tissue communicates.
 
-The extracellular matrix is what makes connective tissue what it is, and the ratio of surface area to volume is what makes an epithelium work, and the arrangement of muscle fibers in series or in parallel is what makes a muscle fast or strong.
+Connective tissue is defined by its extracellular matrix. An epithelium
+has to be thin and well folded to absorb quickly. The way muscle fibers
+are arranged, in series or in parallel, decides whether a muscle is
+built for range or for force.
 
-Organs are the meeting point, and an organ is defined by having several tissues working together for one job, and the histology of an organ is the account of how that job is done.
+An organ is made of several tissues working together on one job, and its
+histology explains how that job gets done.

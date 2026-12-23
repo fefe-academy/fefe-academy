@@ -5,12 +5,16 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The heat of a reaction can be calculated from tables, even when nobody has ever run that reaction."
 ---
-How can you work out the heat of a reaction you cannot put in a bomb calorimeter? You cannot put every reaction in a bomb calorimeter: there are millions of them, some of them would take a furnace at 3000 °C to happen at all, and some of them happen so slowly that a calorimeter would outlive the experimenter. Yet you can calculate their heats.
+How can you work out the heat of a reaction you cannot put in a bomb
+calorimeter? You cannot put every reaction in a bomb calorimeter: there
+are millions of them, some of them would take a furnace at 3000 °C to
+happen at all, and some of them happen so slowly that the calorimeter
+would outlive the experimenter.
 
 Yet you can calculate their heats.
 
@@ -19,8 +23,8 @@ Yet you can calculate their heats.
 **The first thing to get straight is that enthalpy is a state
 function, and that single fact is what makes the whole subject work.**
 
-**Enthalpy is defined as heat content: H = U + pV**, where U is the
-internal energy and pV the pressure-volume term.
+**Enthalpy is defined as H = U + pV**, where U is the internal energy
+and pV the pressure-volume term. Its old name was heat content.
 
 **At constant pressure the heat of the reaction is exactly the
 enthalpy change of the reacting system.** The volume changes during the
@@ -28,18 +32,17 @@ reaction, so the system does work on its surroundings by expanding, and
 enthalpy is the accounting for that work.
 
 **At constant volume there is no work of that kind**, because the
-container is rigid, so the heat of reaction at constant volume equals the
-change in the internal energy, ΔU. The two are not the same number,
-which is why calorimeters are careful about being sealed and rigid.
+container is rigid, so the heat of reaction at constant volume equals
+the change in the internal energy, ΔU. The two are not the same number,
+which is why you have to know whether a calorimeter is sealed and rigid
+or open to the air.
 
 **The standard enthalpy of reaction is the working quantity.** It is
 related to the standard enthalpies of formation by:
 
-
 $$
 \Delta H_{\text{rxn}}^\ominus = \sum \nu_i \Delta H_{f,i}^\ominus(\text{products}) - \sum \nu_i \Delta H_{f,i}^\ominus(\text{reactants})
 $$
-
 
 **The formation enthalpy is the cleanest quantity in thermochemistry.**
 It is the enthalpy change during the formation of 1 mole of the substance
@@ -49,18 +52,17 @@ from its constituent elements in their standard states.
 pressure value is 10⁵ Pa, which is 1 bar, and tabulated formation
 enthalpies are given at 298 K.
 
-**The elements get a gift.** By convention, the enthalpy of each
-element in its standard state is assigned a value of zero, and that is
-why the sums above have no entries for O₂ or for graphite.
+**The elements get a gift.** By convention, the enthalpy of formation of
+each element in its standard state is zero, so O₂ and graphite add
+nothing to the totals.
 
 ## How do you calculate the enthalpy of burning methane?
-The reaction is the combustion of methane:
 
+The reaction is the combustion of methane:
 
 $$
 \text{CH}_4(\text{g}) + 2\text{O}_2(\text{g}) \rightarrow \text{CO}_2(\text{g}) + 2\text{H}_2\text{O}(\text{l})
 $$
-
 
 **The tabulated standard enthalpies of formation, in kJ/mol:**
 CH₄(g) −74.9, O₂(g) 0, CO₂(g) −393.509, H₂O(l) −285.8.
@@ -68,17 +70,13 @@ CH₄(g) −74.9, O₂(g) 0, CO₂(g) −393.509, H₂O(l) −285.8.
 **The sums run over products minus reactants, with the coefficients
 multiplied in:**
 
-
 $$
 \Delta H^\ominus = \left[(-393.509) + 2(-285.8)\right] - \left[(-74.9) + 2(0)\right]
 $$
 
-
-
 $$
 = [-393.509 - 571.6] - [-74.9] = -965.109 + 74.9 = -890.2\ \text{kJ/mol}
 $$
-
 
 **That is the answer, and it is negative because methane burns.**
 Every bond broken costs energy and every bond made returns some, and
@@ -88,11 +86,9 @@ here the making wins by 890 kJ/mol.
 different number.** H₂O(g) has a formation enthalpy of −241.818 kJ/mol,
 so:
 
-
 $$
 \Delta H^\ominus = \left[(-393.509) + 2(-241.818)\right] - (-74.9) = -802.2\ \text{kJ/mol}
 $$
-
 
 **The gap between the two answers is 88 kJ/mol, and that gap is the
 enthalpy of vaporizing the two moles of water.** A small, satisfying
@@ -155,22 +151,20 @@ it by 3, reverse the third and multiply it by 3, and add the fourth
 unchanged. The H₂, H₂O and B₂H₆ all cancel, and what is left is the
 target equation, with an enthalpy change of:
 
-
 $$
 -2035 + (-132) + 858 + 36 = -1273\ \text{kJ/mol}
 $$
 
-
 ## What is Hess's law useful for?
 
-**Hess's law allows the enthalpy change for a reaction to be
-calculated even when it cannot be measured directly.** It is
-specifically useful for the enthalpies of formation of unstable
-intermediates like CO(g) and NO(g), for heat changes in phase and
-allotropic transitions, for lattice energies of ionic substances by
-constructing Born-Haber cycles if the electron affinity is known, and for
-electron affinities using a Born-Haber cycle with a theoretical lattice
-energy.
+**Hess's law allows the enthalpy change for a reaction to be calculated
+even when it cannot be measured directly.** It is specifically useful
+for the enthalpies of formation of substances that are hard to make
+cleanly from their elements, like CO(g) and NO(g), for heat changes in
+phase and allotropic transitions, for lattice energies of ionic
+substances by constructing Born-Haber cycles if the electron affinity is
+known, and for electron affinities using a Born-Haber cycle with a
+theoretical lattice energy.
 
 **The same ideas reach beyond enthalpy.** Hess's law can be expanded
 to include entropy and Gibbs free energy, since these are also state

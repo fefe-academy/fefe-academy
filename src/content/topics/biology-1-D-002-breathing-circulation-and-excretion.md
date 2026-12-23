@@ -5,12 +5,12 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Three systems that keep the inside of your body steady: bringing in oxygen, moving it around, and taking out the waste. Here is how they fit together."
 ---
-How does your body keep your cells supplied and remove their waste? Your cells need oxygen and glucose continuously, and they produce carbon dioxide and urea continuously, and every second of every day your body is running three linked logistics systems to make that work.
+How does your body keep your cells supplied and remove their waste? Your cells need oxygen and glucose all the time, and they produce carbon dioxide and other waste all the time. Every second of every day your body is running three linked logistics systems to keep up.
 
 The link between them is the blood, and that is the key idea.
 
@@ -18,7 +18,7 @@ The link between them is the blood, and that is the key idea.
 
 The mechanics of breathing are mostly the work of one muscle, and the muscle is the **diaphragm**.
 
-The diaphragm is a dome of muscle under the lungs, and when it contracts it flattens downward, which increases the volume of the chest cavity, and because the chest is a sealed space, air rushes in. When the diaphragm relaxes it domes back up, the volume drops, and air is pushed out. The external intercostal muscles assist, and the ribs swing up and out like a bucket handle.
+The diaphragm is a dome of muscle under the lungs. When it contracts it flattens downward, which increases the volume of the chest cavity. The pressure inside drops, and air rushes in. When the diaphragm relaxes it domes back up, the volume drops, and air is pushed out. The external intercostal muscles assist, and the ribs swing up and out like a bucket handle.
 
 A normal resting breath moves about **500 milliliters** of air, and that is the **tidal volume**. You take roughly **12 to 20 breaths per minute** at rest.
 
@@ -28,37 +28,49 @@ The composition of the air in the alveoli barely changes from breath to breath, 
 
 ## How does gas exchange happen in the alveoli?
 
-Gas exchange happens in the **alveoli**, and there are about 300 million of them, and if you unfolded them all they would cover roughly **70 square meters**, which is about the floor of a two-bedroom apartment.
+Gas exchange happens in the **alveoli**, and there are about 480 million
+of them. If you unfolded them all they would cover roughly **70 square meters**, which is about the floor of a two-bedroom apartment.
 
 Each alveolus is wrapped in a dense capillary network, and the wall between the air and the blood is about half a micrometer thick, so oxygen and carbon dioxide have very little distance to travel.
 
-The driving force is a simple one, and it is **partial pressure**, which is the pressure a gas would exert if it were alone in the space, and the rule is that a gas diffuses from high partial pressure to low partial pressure.
+The driving force is **partial pressure**, which is the pressure a gas would exert if it were alone in the space. The rule is that a gas diffuses from high partial pressure to low partial pressure.
 
-In the alveoli the oxygen partial pressure is about **100 mmHg**, and in the blood arriving from the body it is about **45 mmHg**, so oxygen flows into the blood. In the reverse direction, the carbon dioxide partial pressure is about **40 mmHg** in the alveoli and about **45 mmHg** in the arriving blood, so carbon dioxide flows out.
+In the alveoli the oxygen partial pressure is about **100 mmHg**, and in
+the blood arriving from the body it is about **40 mmHg**, so oxygen
+flows into the blood. In the reverse direction, the carbon dioxide
+partial pressure is about **40 mmHg** in the alveoli and about **45
+mmHg** in the arriving blood, so carbon dioxide flows out.
 
-This is a mechanism that works in one direction only, and it works because the blood keeps arriving with a fresh deficit of oxygen and a fresh excess of carbon dioxide.
+The exchange never stops, because the blood keeps arriving with too
+little oxygen and too much carbon dioxide.
 
 ## How is oxygen carried in the blood?
 
-Oxygen does not dissolve well in blood, and it has to be carried, and the carrier is **hemoglobin**, the iron-containing protein in the red blood cells.
+Oxygen does not dissolve well in blood, so it has to be carried. The carrier is **hemoglobin**, the iron-containing protein in the red blood cells.
 
-Each hemoglobin molecule has four **heme groups**, each with an iron atom at its center, and each of those can hold one oxygen molecule, so one hemoglobin carries up to four oxygen molecules. A fully saturated red blood cell is therefore carrying about 270 million oxygen molecules, and when the hemoglobin releases them into the tissues it turns from bright red to dark red, which is why venous blood is dark and arterial blood is bright.
+Each hemoglobin molecule has four **heme groups**, each with an iron
+atom at its center, and each of those can hold one oxygen molecule, so
+one hemoglobin carries up to four oxygen molecules. A red blood cell
+holds about 270 million hemoglobin molecules, so a full one carries
+about a billion molecules of oxygen. When the hemoglobin releases them
+into the tissues it turns from bright red to dark red, which is why
+venous blood is dark and arterial blood is bright.
 
 About **98 percent** of your oxygen rides on hemoglobin, and the rest is dissolved directly in the plasma.
 
-Carbon dioxide travels the other way, and mostly as **bicarbonate**, and the reaction is catalyzed by **carbonic anhydrase**, an enzyme inside the red blood cell that makes the conversion fast enough to keep up.
+Carbon dioxide travels the other way, mostly as **bicarbonate**. The reaction is catalyzed by **carbonic anhydrase**, an enzyme inside the red blood cell that makes the conversion fast enough to keep up.
 
 ## How does circulation work as a delivery system?
 
-The heart is a muscular pump with four chambers, and it is about the size of your fist and it weighs **250 to 350 grams**, and it beats about **72 times a minute** when you are resting.
+The heart is a muscular pump with four chambers. It is about the size of your fist, it weighs **250 to 350 grams**, and it beats about **72 times a minute** when you are resting.
 
 The **right side** of the heart handles blood that has come back from the body, low in oxygen, and pumps it to the lungs. The **left side** handles the blood coming back from the lungs, rich in oxygen, and pumps it to the whole body. The two sides work at the same time, so the whole organ is two pumps side by side.
 
-The valves make it one-directional, and the beating is triggered by the **sinoatrial node**, a patch of pacemaker cells in the right atrium that set the rhythm, and the signal spreads through the atria, then through the atrioventricular node and the bundle of His down to the ventricles, which then contract.
+The valves keep the flow going one way. The beating is triggered by the **sinoatrial node**, a patch of pacemaker cells in the right atrium that sets the rhythm. The signal spreads through the atria, then through the atrioventricular node and the bundle of His down to the ventricles, which then contract.
 
 ### How do you calculate cardiac output?
 
-The amount of blood the heart pumps per minute is the **cardiac output**, and it is the single most useful number in circulation, and it is simply the heart rate multiplied by the stroke volume.
+The amount of blood the heart pumps per minute is the **cardiac output**, and it is the single most useful number in circulation. It is simply the heart rate multiplied by the stroke volume.
 
 $$
 Q = \text{heart rate} \times \text{stroke volume}
@@ -78,17 +90,29 @@ $$
 5.04 \times 60 \times 24 \approx 7{,}260 \,\text{liters per day}
 $$
 
-Your heart pumps about 7,260 liters of blood every day, which is about **200,000 blood volumes** for a body with roughly 5 liters of blood in it, and most of that volume is going round and round through the same vessels.
+Your heart pumps about 7,260 liters of blood every day, about **1,450
+times** the roughly 5 liters in your body. The same blood goes around and
+around, about once a minute.
 
-When you exercise, the output rises, and it does so by increasing both terms. The heart rate can go from 72 to 180 beats a minute in a trained athlete, and the stroke volume can roughly double, and so the maximum output is several times the resting output.
+When you exercise, the output rises, and it does so by increasing both
+terms. In a young adult the heart rate can go from 72 to about 190 beats
+a minute, and the stroke volume can rise by half or more, so the maximum
+output is several times the resting output.
 
 ## How does excretion remove waste from the body?
 
 The waste products of metabolism are **urea** from broken-down protein, **carbon dioxide** from respiration, and excess water and salts, plus a whole list of toxins and drugs.
 
-The **kidneys** do the heavy lifting. There are two of them, and each is about 12 centimeters long, and each contains about **1 million nephrons**, which are the functional units.
+The **kidneys** do the heavy lifting. There are two of them, each about 12 centimeters long, and each contains about **1 million nephrons**, which are the functional units.
 
-The process has three steps. **Filtration** happens in the glomerulus, and about **120 milliliters a minute** of blood plasma is pushed out of the capillaries under pressure, which adds up to about **180 liters a day**. **Reabsorption** takes almost all of it back, and the useful parts, including water, sodium, glucose, amino acids and bicarbonate, are pulled back into the blood, and glucose especially, which is reabsorbed completely in a healthy person. **Secretion** then adds the things you want to get rid of, including hydrogen ions, potassium and ammonium.
+The process has three steps. **Filtration** happens in the glomerulus,
+and about **125 milliliters a minute** of blood plasma is pushed out of
+the capillaries under pressure, which adds up to about **180 liters a
+day**. **Reabsorption** takes almost all of it back. The useful parts,
+including water, sodium, glucose, amino acids and bicarbonate, are
+pulled back into the blood, and in a healthy person all of the glucose
+returns. **Secretion** then adds the things you want to get rid of,
+including hydrogen ions, potassium and ammonium.
 
 Out of 180 liters of filtrate, the kidneys make roughly **1 to 2 liters of urine a day**, and that means about **99 percent** of the filtrate is reclaimed.
 
@@ -102,7 +126,9 @@ $$
 \text{reabsorbed} = \frac{180 - 1.5}{180} = 0.992 = 99.2\%
 $$
 
-That number is the point of the whole design, and it is also why the kidneys are so vulnerable to damage, because the filtration is done at high pressure and the tubules have to do a very precise job of pulling things back.
+That number shows how hard the kidneys work, and it is also why they are
+so vulnerable to damage. The filtration is done at high pressure and the
+tubules have to do a very precise job of pulling things back.
 
 ## Your turn
 
@@ -110,7 +136,9 @@ That number is the point of the whole design, and it is also why the kidneys are
 
 **How much blood does the heart pump in one hour at a resting output of 5 liters a minute?** 300 liters an hour.
 
-**Why is the small volume of air left in the alveoli useful?** It buffers the composition of the alveolar air, so the oxygen and carbon dioxide levels there stay nearly constant from breath to breath.
+**Why is it useful that some air always stays behind in the alveoli?**
+It buffers the composition of the alveolar air, so the oxygen and carbon
+dioxide levels there stay nearly constant from breath to breath.
 
 **What is the difference between filtration and reabsorption in the kidney?** Filtration pushes plasma out of the blood into the nephron, and reabsorption pulls the useful parts of that filtrate back into the blood.
 
@@ -118,4 +146,10 @@ That number is the point of the whole design, and it is also why the kidneys are
 
 ## What to take away
 
-Breathing moves air in and out with the diaphragm, and the alveoli provide 70 square meters of exchange surface driven by partial pressure gradients. The blood carries oxygen on hemoglobin, four heme groups at a time, and the heart moves it at about 5 liters a minute, which is 7,000 liters a day. The kidneys filter 180 liters a day and reclaim 99 percent of it, which is how the body holds its internal chemistry steady.
+Breathing moves air in and out with the diaphragm, and the alveoli
+provide 70 square meters of exchange surface driven by partial pressure
+gradients. The blood carries oxygen on hemoglobin, up to four molecules
+on each, and the heart moves it at about 5 liters a minute, which is
+7,000 liters a day. The kidneys filter 180 liters a day and reclaim 99
+percent of it, which is how the body holds its internal chemistry
+steady.

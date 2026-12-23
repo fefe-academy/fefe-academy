@@ -5,48 +5,103 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Five mass extinctions, one great oxidation, and the arrival of every body plan there is. Here is what happened, and how we know."
+cover: "Five mass extinctions, one great oxidation, and the arrival of nearly every animal body plan. Here is what happened, and how we know."
 ---
-How have the biosphere and the physical Earth changed each other over the history of life? The history of life is a history of the biosphere, and the biosphere has changed the physical Earth as much as the physical Earth has changed the biosphere. The oxygen that breathes today is a product of life, and the climate of the last 500 million years is a product of life.
+What are the biggest changes in the history of life, and how do we know
+about them? Microbes filled the air with oxygen, animals appeared in the
+sea, plants and then animals spread over the land, and five great
+extinctions cut life back. Living things changed the planet along the
+way: they made the oxygen we breathe today, and much of the limestone
+and all of the coal in the ground.
 
-The evidence is in the rock, and it comes in four kinds.
+The evidence comes in four kinds.
 
 ## What are the four kinds of evidence?
 
-**Fossils** are the first, and they are the most direct. They are preserved in many ways: as body fossils in hard parts, as molds and casts in soft sediments, as carbon films, as replacements by minerals, and as the chemical residue of the organic material itself.
+**Fossils** are the most direct. A body fossil is what is left of the
+organism itself, usually its hard parts. Organisms can also leave molds
+and casts in the sediment, thin films of carbon, copies in which
+minerals have replaced the original material, or traces of their organic
+molecules.
 
-**Trace fossils** record behavior rather than body, and they include tracks, burrows, coprolites and the microbial structures called stromatolites.
+**Trace fossils** record behavior. They include tracks, burrows and
+coprolites, which are fossil dung. The layered mounds built by microbes,
+called stromatolites, are often counted here too.
 
-**Geochemical signatures** are the second big kind. The oxygen isotope ratio in carbonates responds to the ratio of light to heavy oxygen in the oceans, which is affected by the amount of organic carbon buried, and so it is a proxy for the productivity and burial rate of life.
+**Geochemical signatures** are the second kind. Living things take up
+the light carbon-12 a little more easily than carbon-13, so when a lot
+of organic carbon is buried, the carbon left in the ocean is richer in
+carbon-13, and so is the limestone that forms from it. The carbon
+isotope ratio of limestone therefore tracks how much organic matter was
+being buried. The oxygen isotope ratio tracks temperature and the amount
+of ice.
 
-**Molecular evidence** is the third, and it is the newest. The sequence of genes in living organisms carries a record of common ancestry, and the molecular clock, calibrated against the fossil record, has turned out to agree remarkably well with the radiometric dates for the divergence of major groups.
+**Molecular evidence** is the third kind, and the newest. The genes of
+living organisms carry a record of their common ancestry, and the number
+of differences between two species gives a rough date for when their
+lines split. This molecular clock is set with fossils, and it is
+imprecise. Different methods can disagree by up to a factor of two, and
+they often place the origin of animals well before the first animal
+fossils.
 
-The fourth kind is **the rock itself**, because organisms have made and changed the sediment: shell beds, reefs, coal, chalk and the organic-rich shales that are the source rock for petroleum.
+The fourth kind is **the rock itself**, because organisms have made and
+changed the sediment. Shell beds, reefs, coal, chalk and the
+organic-rich shales that petroleum comes from are all products of life.
+
+The evidence gets fainter with age. The oldest widely accepted fossils
+are about 3.5 billion years old, and older traces are disputed, because
+rocks that old have been heated and squeezed and microbes leave few
+clear shapes.
 
 ## What was the Great Oxidation Event?
 
-The first major event is the **Great Oxidation Event**, between about 2.4 and 2.0 billion years ago, caused by cyanobacteria releasing oxygen as a waste product of photosynthesis.
+The **Great Oxidation Event** was the first buildup of oxygen in the
+air, between about 2.4 and 2.0 billion years ago. It was caused by
+cyanobacteria, which release oxygen as a waste product of
+photosynthesis.
 
-It was preceded by a mass extinction of microbial life, and it may have triggered the Huronian glaciations, because methane is a powerful greenhouse gas and its removal cooled the Earth.
+Oxygen was poisonous to many of the microbes of the time, and it is
+thought to have caused a great die-off, although microbes leave few
+fossils to prove it. It may also have triggered the Huronian
+glaciations. Methane is a powerful greenhouse gas, oxygen destroyed it,
+and without it the Earth cooled.
 
-The consequences were enormous. Atmospheric oxygen allows aerobic metabolism, which is far more efficient than anaerobic metabolism, and it allows the ozone layer to form, which allows life on land at all, and it allows iron to oxidize and precipitate, which created the banded iron formations.
+The oxygen also made aerobic respiration possible, which gets far more
+energy from food than any process without oxygen. It built the ozone
+layer, which shields the land from ultraviolet light. In the ocean it
+turned dissolved iron into solid oxides, which settled as banded iron
+formations.
 
-## What were the Cambrian explosion and colonization of land?
+## What were the Cambrian explosion and the move onto land?
 
-The **Cambrian explosion**, starting around 538.8 Ma, is the appearance of most of the major animal body plans in a geologically short interval. It was preceded by the Ediacaran biota, the first large complex organisms, and possibly by a Proterozoic extinction event.
+The **Cambrian explosion**, which began around 538.8 Ma, is the
+appearance of most of the major animal body plans in a geologically
+short time, roughly 20 million years. It was preceded by the Ediacaran
+biota, the first large, complex organisms, and possibly by an extinction
+at the very end of the Proterozoic.
 
-The Great Ordovician Biodiversification Event followed, and then life moved onto the land: plants in the Ordovician, then fungi, then arthropods, then vertebrates, and then the tetrapods in the Devonian.
+The Great Ordovician Biodiversification Event followed, when the variety
+of life in the sea multiplied. Life then spread over the land: small
+plants and fungi in the Ordovician, arthropods by the Silurian, and the
+first four-limbed vertebrates, the tetrapods, in the Devonian.
 
-The colonization of the land by plants changed the ground itself, because deep-rooted plants began making soils on a scale that had never happened before, and that fed the Devonian forests and the coal seams.
+Plants changed the ground itself. Their roots broke up rock and held the
+debris in place, which made deep soils for the first time. Those soils
+carried the first forests in the Devonian and the swamps of the
+Carboniferous, whose buried wood became coal.
 
 ## What were the Big Five mass extinctions?
 
-Then the mass extinctions. Estimates of the number of major mass extinctions in the last 540 million years range from as few as five to more than twenty, depending on what counts as major and which data are used.
+In a mass extinction, a large share of the world's species disappears in
+a geologically short time. Estimates of the number of major ones in the
+last 540 million years range from five to more than twenty, depending on
+what counts as major and which data are used.
 
-The **Big Five** of the Phanerozoic, identified in the landmark 1982 paper by Jack Sepkoski and David Raup, are:
+The **Big Five** of the Phanerozoic, identified in a 1982 paper by David
+Raup and Jack Sepkoski, are:
 
 - **Late Ordovician**, 445 to 444 Ma, probably a two-pulse event associated with glaciation
 - **Late Devonian**, around 372 to 359 Ma
@@ -54,44 +109,88 @@ The **Big Five** of the Phanerozoic, identified in the landmark 1982 paper by Ja
 - **Triassic-Jurassic**, 201.4 Ma
 - **Cretaceous-Paleogene**, 66 Ma, the asteroid impact
 
-The Big Five are not a set of separate catastrophes but the largest points on a continuum, and several Cambrian and early Ordovician events equal or exceed them in proportional severity.
+The Big Five are the largest points on a continuum. Several extinctions
+in the Cambrian and early Ordovician removed as large a share of the
+animals of their day, or a larger one.
 
-The Permian extinction is the one to know best. It was driven by the Siberian Traps, the eruption of about 2 million cubic kilometers of basalt, which released enormous volumes of carbon dioxide and sulfur dioxide, and which warmed the planet by perhaps 8 to 10 degrees and acidified the oceans.
+The Permian-Triassic extinction is the one to know best. It is blamed on
+the Siberian Traps, eruptions that poured out about 4 million cubic
+kilometers of basalt. They released enormous volumes of carbon dioxide
+and sulfur dioxide, which warmed the planet by perhaps 8 to 10 degrees
+Celsius and made the oceans more acidic.
 
-## How do you calculate the magnitude of an extinction?
+## How do you measure the size of an extinction?
 
-As the percentage of species lost, then the time to recover to the previous diversity.
+You measure it by the percentage of species lost and by how long life
+takes to regain its earlier variety.
 
-### How many major mass extinctions have there been?
+### How do the two best-known extinctions compare?
 
-The Permian extinction lost about 90 percent of marine species. The Cretaceous-Paleogene extinction lost about 75 percent of species, including all the non-avian dinosaurs.
+The Permian-Triassic extinction removed about 90 percent of marine
+species. The Cretaceous-Paleogene extinction removed about 75 percent of
+all species, including every dinosaur except the birds.
 
-If the diversity before the Permian event is taken as 100 species, then 90 are lost and 10 remain. If diversity then recovers to its previous level over the following 10 million years, the average rate of recovery is 9 species per million years.
+Take the diversity before the Permian-Triassic event as 100 species, so
+that 90 are lost and 10 remain. If diversity then recovers to its
+previous level over the following 10 million years, the average rate of
+recovery is 9 species per million years.
 
-Now the Cretaceous-Paleogene event. 100 species become 25, and they recover over about 10 million years too, so the recovery rate is 7.5 species per million years.
+In the Cretaceous-Paleogene event 100 species become 25. If they also
+recover over about 10 million years, the rate is 7.5 species per million
+years.
 
-Now the interesting comparison: what if the Permian event had been 90 percent rather than 75 percent? At 90 percent loss, the recovery rate of 9 species per million years is exactly the same as the Permian recovery rate computed above.
+What if the Cretaceous-Paleogene event had removed 90 percent rather
+than 75? With the same 10 million years of recovery, its rate would have
+been 9 species per million years, exactly the Permian-Triassic figure. A
+higher rate can therefore mean only that more was lost in the first
+place.
 
-### How do you calculate the tempo of the Phanerozoic?
+### How does that recovery compare with human history?
 
-The Permian extinction and its recovery took about 10 million years. The Phanerozoic as a whole is 538.8 million years.
+At 300,000 years, human history is short even next to a recovery. The 10
+million years after the Permian-Triassic extinction are
+$\frac{10^7}{3 \times 10^5} \approx 33$ times as long.
 
-Human history, at 300,000 years, is $3 \times 10^5 / 5.388 \times 10^8 = 0.056$ percent of the Phanerozoic.
-
-The ratio between the two is about 34 to 1: the Permian extinction and recovery spans about 34 times as long as the entire human species has existed.
+Of the whole Phanerozoic, 538.8 million years, human history is
+$\frac{3 \times 10^5}{5.388 \times 10^8} = 0.056$ percent.
 
 ## Your turn
 
-**Name the four kinds of evidence for the history of life?** Fossils, including trace fossils; geochemical signatures such as carbon and oxygen isotope ratios; molecular evidence, including the molecular clock; and the rock itself, through shell beds, reefs, coal and source rocks.
+**What are the four kinds of evidence for the history of life?**
+Fossils, including trace fossils; geochemical signatures such as carbon
+and oxygen isotope ratios; molecular evidence from the genes of living
+species; and the rock itself, such as reefs, coal and chalk.
 
-**Why did the Great Oxidation Event cause the Huronian glaciations?** Because oxygen destroyed the methane that had been warming the Earth, and methane is a powerful greenhouse gas, so removing it cooled the planet.
+**How could the Great Oxidation Event have caused the Huronian
+glaciations?** The oxygen destroyed methane that had been warming the
+Earth. Methane is a powerful greenhouse gas, so removing it cooled the
+planet.
 
-**Which extinction is the largest, and what caused it?** The Permian-Triassic at 251.9 Ma, caused by the eruption of the Siberian Traps, which released so much carbon dioxide and sulfur dioxide that the planet warmed by 8 to 10 degrees and the oceans acidified.
+**Which extinction is the largest, and what caused it?** The
+Permian-Triassic, at 251.9 Ma. The eruptions of the Siberian Traps
+released so much carbon dioxide and sulfur dioxide that the planet
+warmed by perhaps 8 to 10 degrees Celsius and the oceans became more
+acidic.
 
-**A 90 percent extinction followed by recovery to the previous diversity in 10 million years gives what recovery rate?** 9 species per million year.
+**An extinction removes 60 of every 100 species, and the earlier variety
+returns in 8 million years. What is the average recovery rate?** The 60
+lost species are replaced in 8 million years, which is 7.5 species per
+million years.
 
-**Why is it hard to date the origin of life precisely?** Because the earliest evidence is microbial and chemically subtle, the rocks are metamorphosed, and the fossil and radiometric signals become less distinct as you go further back in time.
+**Why is it hard to date the origin of life precisely?** Because the
+earliest life was microbial and left few clear shapes, and rocks that
+old have been heated and squeezed, so traces older than about 3.5
+billion years are disputed.
 
 ## What to take away
 
-The evidence for the history of life comes in four kinds: fossils and trace fossils, geochemical signatures such as carbon and oxygen isotopes, molecular evidence including the molecular clock, and the rock itself. The Great Oxidation Event between 2.4 and 2.0 billion years ago changed the atmosphere, the ocean chemistry and the iron ore, and the Cambrian explosion at 538.8 Ma brought in nearly all the animal body plans. The Big Five extinctions are the largest points on a continuum, not a set of separate catastrophes, and the Permian-Triassic event was driven by the Siberian Traps. At 90 percent loss and 10 million years of recovery, the rate is 9 species per million year, and the Permian event and its recovery span about 34 times as long as the entire human species has existed.
+The evidence for the history of life comes in four kinds: fossils,
+including trace fossils, geochemical signatures such as carbon isotopes,
+the genes of living species, and the rock itself. The Great Oxidation
+Event, between 2.4 and 2.0 billion years ago, changed the air, the ocean
+and the iron ore. The Cambrian explosion, which began at 538.8 Ma,
+brought in most of the animal body plans, and plants and animals then
+spread over the land. The Big Five extinctions are the largest of many.
+The Permian-Triassic event, blamed on the Siberian Traps, removed about
+90 percent of marine species, and the 10 million years of recovery that
+followed are about 33 times as long as the whole of human history.

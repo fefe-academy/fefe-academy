@@ -5,78 +5,149 @@ subject: maths
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Half of all bad mathematics starts with a vague question. This lesson is about turning a broad worry into a question with a definite number at the end of it."
+cover: "A lot of bad mathematics starts with a vague question. This lesson is about turning a broad worry into a question that a number can answer."
 ---
 
-"Is coffee bad for you?" It is a perfectly reasonable question, and it cannot be answered by mathematics, because it does not say what to measure or what the answer would look like. The trouble is not that the question is uninteresting. The trouble is that mathematics cannot get to work on it until it is sharpened.
+How do you ask a question that mathematics can answer? You say what to
+measure, in what unit, and what to compare it with. "Is coffee bad for
+you?" does none of that. It is a perfectly reasonable question, but it
+does not say what an answer would look like, so no calculation can
+start.
 
-This lesson is about the sharpening. It is about the three things every answerable question needs: something to measure, something to compare it against, and a way of deciding.
-
-How can mathematics get to work on the question "Is coffee bad for you?" It is a perfectly reasonable question, and it cannot be answered by mathematics, because it does not say what to measure or what the answer would look like; the question must be sharpened first. The trouble is not that the question is uninteresting. The trouble is that mathematics cannot get to work on it until it is sharpened.
+This lesson is about sharpening questions like that one until a
+measurement can settle them.
 
 ## What are the three parts of an answerable question?
 
-The first requirement is a **variable**, which is the thing you will actually measure. The second is a **unit**, because a number without a unit is not a measurement. The third is a **comparison**, because a single measurement on its own usually tells you very little.
+The first is a **variable**, the thing you will actually measure. The
+second is a **unit**, because a number without a unit is not a
+measurement. The third is a **comparison**, because a single measurement
+on its own usually tells you very little.
 
-"Is coffee bad for you" becomes something like "does the average caffeine content of a cup of brewed coffee exceed the 200 milligrams per day that the average adult weighs about 2.4 milligrams per kilogram of body mass?" That version has a variable, a unit, and a comparison, and it can be looked up, and it can be argued about.
+"Is coffee bad for you?" could become "does someone who drinks four cups
+of coffee a day take in more than 400 milligrams of caffeine, the amount
+that food-safety agencies in the United States and Europe consider safe
+for healthy adults?" That version has a variable, a unit and a
+comparison. A typical cup has about 95 milligrams, so four cups come to
+380, just under the limit. A large or strong cup can have much more, and
+that can be measured too.
 
 ### How do you make a question measurable?
 
-A friend claims that their new car is more efficient than the old one. The vague version is unfalsifiable. The sharpened version is: "does the car travel more kilometers per liter on a full tank than the previous model?" Now there is a variable, the distance traveled per liter, and a unit, and a comparison, and you can test it by filling the tank and driving it until the gauge reads empty.
+A friend claims that their new car is more efficient than the old one.
+Nobody can test that until "efficient" has a meaning. The sharpened
+version is: "does the new car travel more kilometers per liter than the
+old one?" Now there is a variable, a unit and a comparison. To test it,
+you fill the tank, drive a measured distance, fill the tank again, and
+divide the distance by the liters you added. Then you do the same with
+the other car.
 
-A third version would add conditions, because fuel consumption depends on how you drive and where you drive, and so the sharpened version might say "on a 100 kilometer highway journey at a constant speed of 100 kilometers per hour". Each addition makes the question narrower and the answer more trustworthy.
+A third version would add conditions, because fuel consumption depends
+on how and where you drive. It might say "on a 100-kilometer highway
+trip at a steady 100 kilometers per hour". Each condition makes the
+question narrower and the answer more trustworthy.
 
 ## How do you ensure a question can be settled?
 
-There is a further test, and it is the one that separates science from argument. A good question is **falsifiable**, which means there is some possible observation that would show the claim to be wrong. If no observation could ever do that, then the claim is not a question that mathematics can answer, whatever the phrasing.
+A claim about the world should be **falsifiable**, which means that some
+possible observation would show it to be wrong. If nothing you could
+ever observe would count against it, no measurement can settle it.
+Questions inside mathematics are settled in another way, by calculation
+or proof. You do not need an experiment to find out whether 91 is prime,
+because $91 = 7 \times 13$.
 
-"Is this the best design?" cannot be settled by measurement, because "best" depends on what you are optimizing, and that is a judgment rather than a fact. "Is this design faster?" can be settled, provided you specify faster how, over what distance, and under what conditions.
+"Is this the best design?" cannot be settled by measurement alone,
+because "best" depends on what you want from it. "Is this design
+faster?" can be settled, once you say over what distance and under what
+conditions.
 
-The related trap is the **loaded question**, which contains the answer inside it. "Why does the taller tower cost more to build?" assumes the answer, and a better question is "does the height of a tower affect its construction cost?".
+A related trap is the **loaded question**, which contains its own
+answer. "Why does the taller tower cost more to build?" assumes that it
+does. A better question is "does the height of a tower affect what it
+costs to build?"
 
 ## What is an operational definition?
 
-There is a subtle and important point here, and it is about how you turn a vague word into a measurement. You do it with an **operational definition**, which is a rule for how the thing will actually be measured.
+You turn a vague word into a measurement with an **operational
+definition**, which is a rule that says exactly how the thing will be
+measured.
 
-"How tired are you" cannot be measured until you say what you will measure, and you might use a rating on a printed scale from 1 to 10, or the time it takes to fall asleep, or a score on a questionnaire. Each of those is a different operational definition of tiredness, and each might give a different answer, and there is no way to settle the question without choosing one.
+"How tired are you?" cannot be measured until you say what you will
+record. It could be a rating on a scale from 1 to 10, the time it takes
+you to fall asleep, or a score on a questionnaire. Each one is a
+different operational definition of tiredness, and they can give
+different answers, so you have to choose one and say which.
 
 This is why scientists argue about definitions as much as about results. When two studies disagree, the first thing to check is whether they measured the same thing.
 
-### How can the same word have two measures?
+### Why can two studies of the same thing disagree?
 
-Two studies both claim to measure "average stress" in students. The first uses a questionnaire score, and the second uses the concentration of cortisol in saliva. They report different numbers, and neither is wrong, and the disagreement is entirely about the operational definition of stress. The honest thing to say is not that one study is right but that the two measured different quantities.
+Two studies of the same office workers both claim to measure stress. The
+first uses a questionnaire, and the second measures the hormone cortisol
+in saliva. One reports high stress and the other does not, and both can
+be right, because they measured different quantities. The disagreement
+comes from the two operational definitions.
 
 ## How do you turn a question into numbers?
 
-The last step is the one that connects this lesson to everything else. Once you have decided what to measure, in what units, and against what comparison, you can write down the quantities you need, and then the mathematics begins.
+Once you have decided what to measure, in what units and against what
+comparison, you can write down the quantities, and the mathematics
+begins.
 
-"Is the plant growing faster than before?" becomes: the height of the plant today, in centimeters, compared with the height a week ago, in centimeters, divided by 7 to give a rate in centimeters per day. That rate is a number you can compare, and plot, and test.
-
-The discipline of doing this properly, every time, is what separates a question that mathematics can answer from one that it cannot.
+"Is the plant growing faster than before?" needs two growth rates. You
+measure its height today, a week ago and two weeks ago. Suppose the
+readings are 31, 24 and 20 centimeters. This week it grew
+$\frac{31 - 24}{7} = 1$ centimeter per day, and the week before it grew
+$\frac{24 - 20}{7}$, about 0.57 centimeters per day. The answer is yes,
+and anyone can check it.
 
 ## What is the cost of a vague question?
 
-There is a practical reason to care about all of this, and it is that a vague question is expensive. Every vague question produces an argument instead of an answer, and every argument has to be settled somehow, and usually it is settled by whoever is louder or more insistent rather than by the evidence.
+A vague question is expensive. It produces an argument instead of an
+answer, and the argument is usually won by whoever is most insistent,
+whatever the evidence says.
 
-A sharpened question, by contrast, can be handed to someone else and worked on independently, and two people can then check each other's work. That is the real point. Mathematics as a subject exists because it makes it possible for a stranger to check your reasoning without meeting you.
+A sharp question can be handed to someone else. Two people can work on
+it separately and then compare their answers, and a stranger can check
+your reasoning without ever meeting you.
 
-The practical habit that follows is small and worth forming. When you meet a claim, ask what would have to be measured for it to be settled, and ask what the units would be. Most vague claims turn into a specific question within a minute of asking.
+The habit that follows is small and worth forming. When you meet a
+claim, ask what would have to be measured to settle it, and in what
+units. Most vague claims turn into a specific question within a minute.
 
 ## Your turn
 
-**What are the three things an answerable question needs?** Something to measure, a unit for it, and a comparison to make it meaningful.
+**What three things does an answerable question need?** Something to
+measure, a unit to measure it in, and a comparison that gives the result
+a meaning.
 
-**Rewrite "does this road have more traffic?" as a measurable question.** For example, what is the average number of vehicles passing a fixed point per hour between 7 and 9 in the morning, compared with the same measure on a Sunday?
+**How could you turn "does this road have more traffic?" into a
+measurable question?** You could ask whether more vehicles per hour pass
+a fixed point between 7 and 9 on a weekday morning than at the same time
+on a Sunday.
 
-**Why is "is this design better?" not a question mathematics can answer?** Because "better" is not a measured quantity, and there is no observation that could settle it without first saying what better means.
+**Why can no measurement settle "is this design better?" as it stands?**
+Because "better" has not been defined. You first have to say what you
+want from the design and how you will measure it.
 
-**Give an operational definition of "heavy" for a suitcase.** For example, a mass of more than 15 kilograms, measured with a luggage scale.
+**What could an operational definition of a "heavy" suitcase be?** It
+could be a mass of more than 15 kilograms, measured with a luggage
+scale.
 
-**A study finds that plant A grew 4 cm in 7 days and plant B grew 5 cm in 9 days. Which grew faster?** Plant A, because its rate is 4 over 7, about 0.57 cm per day, against 5 over 9, about 0.56 cm per day.
+**Plant A grew 4 centimeters in 7 days, and plant B grew 5 centimeters
+in 9 days. Which grew faster?** Plant A, because it grew $\frac{4}{7}$,
+about 0.57 centimeters a day, and plant B grew $\frac{5}{9}$, about
+0.56.
 
 ## What to take away
 
-A question that mathematics can answer names what to measure, in what units, and against what comparison. It must also be possible to show the claim wrong, because a claim nothing could refute is not a question but a preference. Vague words get their meaning from an operational definition, which is why two studies can measure the same idea and disagree. Sharpening the question is the work that makes the mathematics possible.
+A question that mathematics can answer says what to measure, in what
+units, and against what comparison. If it is about the world, some
+possible observation must be able to show that the claim is wrong. Vague
+words get their meaning from an operational definition, which is why two
+studies can measure the same idea in different ways and disagree.
+Sharpening the question comes first, because every calculation depends
+on it.

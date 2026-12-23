@@ -5,15 +5,15 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A mass on a spring is the simplest oscillator there is, and its period depends on the mass and the spring, and on nothing else."
 ---
 What determines the period of a mass on a spring? A spring, a mass and a wall are the three ingredients of the most-studied oscillator in physics, and the formula that comes out is one you can hold in your head: the period depends on the mass and the spring constant, and on nothing else at all.
 
-A car suspension and a tuning fork and every molecule in a solid are
-all versions of the same machine.
+A car's suspension, a tuning fork and every molecule in a solid are all
+versions of the same machine.
 
 ## What does the restoring force mean?
 
@@ -78,7 +78,7 @@ That result is remarkable for what it does not contain. **The period of
 a spring-mass oscillator does not depend on the amplitude.** Push the mass
 twice as far and it takes exactly the same time to come back.
 
-### How is the oscillator's energy calculated?
+### How do you calculate the period and the frequency?
 
 A 0.50 kg mass hangs from a spring with a spring constant of 200 N/m.
 
@@ -92,15 +92,17 @@ and the frequency in hertz.
 then $f = 1/T$.
 
 *Step four, the arithmetic:* $\omega = \sqrt{200/0.50} = \sqrt{400} =
-20$ rad/s, and $T = 2\pi/20 = 0.314$ s, and $f = 1/0.314 = 3.18$ Hz.
+20$ rad/s, so $T = 2\pi/20 = 0.314$ s and $f = 1/0.314 = 3.18$ Hz.
 
 *Step five, the check:* the frequency and the period have to multiply to
-one, and $3.18 \times 0.314 = 1.00$. The formula wants a mass, and the
-weight of 0.50 kg is 4.91 N, and putting 4.91 in its place gives 0.98 s.
+one, and $3.18 \times 0.314 = 1.00$. The formula needs the mass in kilograms.
+Putting in the weight, 4.91 N, by mistake would give 0.98 s.
 
-This is why a spring is a poor clock and a good sensor. It is why
-the bathroom scale is a spring, and it works because $k$ is known
-precisely.
+Because the period does not change with the size of the swing, a wheel
+on a spring keeps good time, and that is what ticks inside a mechanical
+watch. A spring is a good sensor too. A bathroom scale with a spring
+inside turns your weight into a stretch, and it works because $k$ is
+known precisely.
 
 ## How much energy does the oscillator have?
 
@@ -143,10 +145,10 @@ The speed at the equilibrium point is the maximum, since all of that
 energy is kinetic there:
 
 $$
-\frac{1}{2}mv_{max}^2 = 1.0 \text{ J} \quad \Rightarrow \quad v_{max} = \sqrt{\frac{2 \times 1.0}{0.50}} = 2.0 \text{ m/s}
+\frac{1}{2}mv_{\text{max}}^2 = 1.0 \text{ J} \quad \Rightarrow \quad v_{\text{max}} = \sqrt{\frac{2 \times 1.0}{0.50}} = 2.0 \text{ m/s}
 $$
 
-It also follows that $v_{max} = \omega A = 20 \times 0.10 = 2.0$ m/s,
+It also follows that $v_{\text{max}} = \omega A = 20 \times 0.10 = 2.0$ m/s,
 which is the same number arrived at in a different way.
 
 ## How much energy is present at any point?
@@ -158,9 +160,8 @@ $$
 v = \omega\sqrt{A^2 - x^2} = 20\sqrt{0.10^2 - 0.06^2} = 1.6 \text{ m/s}
 $$
 
-The kinetic energy there is $\frac{1}{2}(0.50)(1.6)^2 = 0.64$ J, and
-the elastic energy is $\frac{1}{2}(200)(0.06)^2 = 0.36$ J, and the two add
-to 1.00 J.
+The kinetic energy there is $\frac{1}{2}(0.50)(1.6)^2 = 0.64$ J, the
+elastic energy is $\frac{1}{2}(200)(0.06)^2 = 0.36$ J, and the two add to 1.00 J.
 
 ## What is missing from the formula?
 
@@ -181,11 +182,15 @@ driving frequency far from resonance the mass barely responds, and at
 resonance the amplitude can become many times larger than the static
 deflection would suggest.
 
-Engineers both fear and use this. A tall building, a bridge deck
-and a car body all have a natural frequency, and a steady wind at that
-frequency is dangerous for exactly this reason. The Tacoma Narrows
-Bridge failure of 1940, in which wind-induced torsional oscillations tore
-the deck apart, is the standard example.
+Engineers both fear this and use it. A tall building, a bridge deck and
+a car body all have natural frequencies, and a push that repeats at one
+of them is dangerous. When London's Millennium Bridge opened in 2000,
+the deck swayed sideways about once a second, close to the rate at which
+the feet of a walking crowd push from side to side, and the bridge
+closed for almost two years while dampers were installed. The Tacoma
+Narrows Bridge failure of 1940 is often given as an example of
+resonance, but the wind there was steady. It fed a twisting motion that
+grew by itself, which engineers call flutter.
 
 The flip side is the tuning fork, the flute and the radio, all of
 which work by driving a resonance on purpose.
@@ -203,12 +208,13 @@ natural frequency is a property of the system alone.
 **A 0.20 kg mass on a 50 N/m spring. What is its period?**
 $T = 2\pi\sqrt{0.20/50} = 2\pi\sqrt{0.004} = 0.40$ s.
 
-**What happens to the total energy if you pull the mass from 0.10 m to
-0.20 m and release it from rest?** It quadruples, since $E = \frac{1}{2}kA^2$
-and the amplitude has doubled.
+**What happens to the total energy if you release the mass from 0.20 m
+instead of 0.10 m?** It quadruples, since $E = \frac{1}{2}kA^2$ and the
+amplitude has doubled.
 
-**Why does a bathroom scale work at all?** It is a calibrated spring,
-and $F = kx$ with a known $k$ turns an unknown weight into a reading.
+**How does the spring in a bathroom scale turn your weight into a
+reading?** The spring is calibrated, so its $k$ is known, and $F = kx$
+turns the distance it moves into a force.
 
 ## What to take away
 

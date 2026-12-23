@@ -5,105 +5,195 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Growing a bacterium in the laboratory is a chain of procedures, and every one of them can fail in a way that looks like success."
 ---
-Why is culturing a microorganism one of the most useful and most easily botched techniques in biology? It is one of the most useful techniques in biology, and it is easily botched because a contaminated plate looks exactly like a successful plate.
+Why is growing a microorganism so easy to get wrong? A plate
+contaminated by a stray microbe can look exactly like a successful one,
+so every step has to be done carefully and checked.
 
-The whole of modern microbiology exists because of one constraint, and the constraint is that most microorganisms will not grow on a laboratory medium, and the ones that will grow on top of each other unless you separate them.
+Two problems shape the whole subject. Most microorganisms won't grow on
+any laboratory medium anyone has found, and the ones that do grow all
+mixed together unless you separate them.
 
 ## What are the plate and the medium?
 
-The medium has to be a defined set of nutrients, and there are four kinds of thing it must supply, and a carbon and energy source, and nitrogen and sulfur, and minerals including phosphorus, and growth factors, which are the organic compounds some organisms cannot make for themselves.
+A growth medium has to supply four kinds of thing: a source of carbon
+and energy, nitrogen and sulfur, minerals including phosphorus, and
+growth factors, which are organic compounds that some organisms can't
+make for themselves. In a defined medium every ingredient and its amount
+is known. A complex medium, such as broth, is made from extracts of
+yeast or meat, and its exact composition isn't known.
 
-The difference between a minimal medium and a rich one is the growth factors, and a rich medium like broth supplies everything.
+A minimal medium contains only what a hardy organism needs to make
+everything else for itself. A rich medium supplies almost everything
+ready-made, including growth factors.
 
-MacConkey agar has bile salts and crystal violet to inhibit the gram-positive bacteria and neutral red to make lactose-fermenting colonies pink.
+Some media also sort bacteria. MacConkey agar has bile salts and crystal
+violet, which hold back gram-positive bacteria, and neutral red, which
+turns the colonies of lactose-fermenting bacteria pink.
 
 ## How does the streak plate work?
 
-The streak plate is the technique for separating individual colonies, and it is older than the Petri dish.
+The streak plate separates single cells so that each one grows into its
+own colony. The method goes back to Robert Koch's laboratory in the
+1880s and is older than the Petri dish.
 
-The principle is that if you drag a sterile loop across an agar surface in overlapping zigzags, you thin the inoculum out exponentially, and somewhere on the last streaks there are single cells.
+You drag a sterile loop across the surface of the agar in overlapping
+zigzags. Each pass thins out the cells, and somewhere on the last
+streaks they are far enough apart to grow alone.
 
-Those single cells divide into a visible colony, and a colony is a clone, and a clone is a pure culture, and every identification after that point depends on the purity of that plate.
+Each of those cells divides until it forms a visible colony. All the
+cells in a colony descend from one, so a well-separated colony is a pure
+culture, and every identification after that depends on it.
 
 ## How do counting and dilution work?
 
-The count of a culture is done by plating, and by serial dilution, and by counting the colonies that grow.
+To count the living cells in a culture, you dilute it, spread a little
+on a plate and count the colonies that grow.
 
-The procedure is to make a dilution series, and to plate a known volume from one of the dilutions on replicate plates, and to incubate, and to count the colonies of one dilution, and to calculate back.
+In practice you make a series of dilutions, spread a known volume from
+them on several plates and incubate the plates. Then you count the
+colonies from one suitable dilution and work back to the original
+sample.
 
 ## What were Koch's postulates and what replaced them?
 
-The attempt to link a microbe to a disease was formalized by Robert Koch and Friedrich Loeffler in 1884 and refined by Koch in 1890, and the four postulates are that the organism must be present in every case of the disease and absent from healthy animals, that it must be isolated from a diseased host and grown in pure culture, that the cultured organism must cause the disease when introduced into a healthy susceptible host, and that the same organism must then be re-isolated from the experimentally diseased host.
+Robert Koch and Friedrich Loeffler set out rules for proving that a
+microbe causes a disease in 1884, and Koch refined them in 1890. There
+are four postulates. The organism must be present in every case of the
+disease and absent from healthy animals. It must be isolated from a
+diseased host and grown in pure culture. The cultured organism must
+cause the disease in a healthy, susceptible host. The same organism must
+then be isolated again from that host.
 
-They worked for most of the infectious diseases of the time, and they have been superseded since the 1950s because of the exceptions.
+They worked for many infectious diseases, and they still can.
+*Helicobacter pylori* met them in the 1980s, when Barry Marshall and Robin
+Warren were showing that it causes gastritis and stomach ulcers. Other
+microbes don't fit the rules.
 
-Viruses cannot be grown in pure culture on a medium at all, and Mycobacterium leprae cannot be grown on any artificial medium, and Treponema pallidum, the cause of syphilis, cannot either, and neither can the agent of periodontal disease.
+Viruses can't be grown on a medium at all, because they multiply only
+inside living cells. *Mycobacterium leprae*, which causes leprosy, has
+never been grown on an artificial medium. *Treponema pallidum*, the cause
+of syphilis, grows only alongside living cells.
 
-Asymptomatic carriers break the first postulate, and that is common in poliomyelitis, herpes simplex, HIV and hepatitis C.
+People who carry a microbe without symptoms break the first postulate.
+That is common with poliovirus, herpes simplex virus, HIV and hepatitis
+C virus.
 
-The modern replacement is the molecular version, and Stanley Falkow proposed three molecular Koch's postulates in 1988, and they identify the virulence genes rather than the organism.
+In 1988 Stanley Falkow proposed a molecular version of the postulates,
+which looks for the genes that make a microbe harmful. A suspect gene
+should be found in the harmful strains. Switching it off should make
+them less harmful, and putting it back should restore the harm.
 
 ## How is antibiotic resistance measured and spread?
 
-The same techniques are what measures resistance, and the world Health Organization calls antimicrobial resistance one of the top global public health and development threats, and it estimates that resistance was directly responsible for 1.27 million global deaths in 2019 and contributed to over 4 million deaths in 2021, and in 2024 nearly 5 million deaths were associated with resistance.
+The same techniques are used to measure antibiotic resistance. The World
+Health Organization calls antimicrobial resistance one of the top global
+threats to public health and development. Resistant bacteria directly
+caused about 1.27 million deaths in 2019 and played a part in nearly 5
+million. For 2021 the estimates are about 1.1 million and 4.7 million.
 
-The testing is done with the minimum inhibitory concentration, the lowest concentration of antibiotic that stops visible growth, and by the disk diffusion test, the Kirby-Bauer test, where a paper disk of antibiotic is placed on an agar plate and the clear zone around it is measured and compared against standard tables.
+One measurement is the minimum inhibitory concentration, the lowest
+concentration of an antibiotic that stops visible growth. Another is the
+disk diffusion test, also called the Kirby-Bauer test. A paper disk
+soaked in antibiotic is placed on an agar plate, and the clear zone that
+forms around it is measured and compared with standard tables.
 
-The reason resistance spreads is horizontal gene transfer, and a plasmid carrying a resistance gene can pass between bacteria of completely different species, and that is how the same gene ends up in a hospital.
+Resistance spreads in several ways. A resistant cell passes its genes to
+all its descendants. Genes also move sideways from one cell to another,
+often on a plasmid, even between completely different species. Resistant
+strains then pass from person to person, as drug-resistant tuberculosis
+does.
 
-The policy response is to reduce the pressure, and as many as 1 in 3 antibiotic prescriptions are unnecessary, and about 154 million are written a year.
+Using antibiotics only when they are needed slows this down. In the
+United States around 2010, doctors' offices and emergency departments
+wrote about 154 million antibiotic prescriptions a year, and at least
+30% of them were unnecessary.
 
 ### How do you calculate a culture count?
 
-The serial dilution is the calculation to do, because it is the one that decides whether the count is right.
+A plate count is worked out backward, from the colonies to the culture.
 
-Take 1 mL of a broth culture and add 9 mL of diluent, and that is a 1 in 10 dilution, and repeat it four times, and the total dilution is
+Take 1 mL of a broth culture and add 9 mL of diluent, which makes a 1 in
+10 dilution. Do that four times in a row, and the total dilution is
 
 $$
 10^{-4} = \frac{1}{10{,}000}
 $$
 
-Then plate 1 mL of the fourth dilution on an agar plate and count 143 colonies after incubation.
+Then plate 1 mL of the fourth dilution and count 143 colonies after
+incubation.
 
-The original concentration is the number of colonies divided by the volume plated, multiplied by the dilution factor, and the volume plated is 0.001 liters, so
-
-$$
-N = \frac{143}{0.001} \times 10^4 = 143{,}000 \times 10^4 = 1.43 \times 10^9 \text{ cells per mL}
-$$
-
-143 colonies is inside the 30 to 300 range, and that check is the built-in quality control of the method, and if the count had been 12 or 3,000 the answer would not be trustworthy and the whole exercise would have to be repeated with a different dilution.
-
-The second calculation is the growth of a resistant population. If a resistant bacterium has a generation time of 30 minutes in a patient on an antibiotic that kills the susceptible cells, and the susceptible population is 10 to the 9 cells per milliliter and the resistant fraction is 1 in 10 to the 6, then the resistant population starts at 10 to the 3.
-
-In 12 hours, which is 24 doublings, the resistant population reaches
+Each colony grew from a single cell or a small clump, so the result is
+given in colony-forming units, or CFU. Divide the number of colonies by
+the volume plated, 1 mL, and multiply by the dilution factor:
 
 $$
-10^3 \times 2^{24} = 10^3 \times 1.68 \times 10^7 = 1.68 \times 10^{10}
+N = \frac{143}{1 \text{ mL}} \times 10^4 = 1.43 \times 10^6 \text{ CFU per mL}
 $$
 
-That is above the 10 to the 9 threshold, so the resistant population overtakes the susceptible one within a day of treatment starting, and that is the clinical meaning of resistance.
+The count of 143 is inside the usual range of 30 to 300. A plate with 12
+colonies would depend too much on chance, and one with 3,000 couldn't be
+counted, so a different dilution would be needed.
+
+The second calculation follows a resistant population. Suppose an
+infection has $10^9$ cells per milliliter, 1 in a million of them is
+resistant, and an antibiotic kills all the others. That leaves 1,000
+resistant cells per milliliter. With plenty of food they could double
+every 30 minutes.
+
+After 20 doublings, which would take 10 hours, there would be
+
+$$
+10^3 \times 2^{20} \approx 1.05 \times 10^{9} \text{ cells per mL}
+$$
+
+On paper, the infection is back to its old size in 10 hours, and now
+every cell is resistant. In a real infection growth is slower, because
+food is limited and the immune system kills many of the cells. Often it
+clears the survivors. When it doesn't, the infection returns and the
+same antibiotic no longer works.
 
 ## Your turn
 
-**Why is a streak plate better than pouring a plate for isolating a pure culture?** Because the streak progressively thins the inoculum so that single cells are separated on the later streaks, and those grow into isolated colonies, each of which is a clone.
+**Why does a streak plate give a pure culture?** Dragging the loop
+across the agar spreads the cells more and more thinly. On the last
+streaks single cells are far enough apart to grow into separate
+colonies, and each colony descends from one cell.
 
-**Why must a plate count use a dilution giving 30 to 300 colonies?** Because below 30 the sampling statistics are unreliable and above 300 the colonies merge and cannot be counted separately, so the method has a defined range of validity.
+**Why should a plate count use a dilution that gives 30 to 300
+colonies?** Below 30, the number depends too much on chance. Above 300,
+the colonies run together and can't be counted one by one, so the count
+is reliable only between the two.
 
-**What did Koch's postulates get wrong?** Several things, and viruses cannot be grown in pure culture, and some pathogens cannot be grown on artificial media at all, and asymptomatic carriers break the first postulate, and the classic case is the rejection of Marshall and Warren over Helicobacter pylori.
+**Where do Koch's postulates break down?** Viruses and some bacteria
+can't be grown on an artificial medium, so they can't pass the second
+postulate. People who carry a microbe without symptoms break the first,
+because it is then present in a healthy host.
 
-**A 1 mL sample is diluted 1 in 100 and then 1 mL of that is plated, giving 87 colonies. What is the original cell count?** 87 divided by 0.001 is 87,000, and multiplied by the dilution factor of 100 gives 8.7 times 10 to the 6 cells per milliliter.
+**A sample is diluted 1 in 100, and 1 mL of the dilution gives 87
+colonies. What was the original count?** 87 colonies from 1 mL,
+multiplied by the dilution factor of 100, gives 8,700 colony-forming
+units per milliliter.
 
-**Why does reducing unnecessary antibiotic prescribing slow the spread of resistance?** Because every unnecessary course applies selection pressure, and the bacteria that survive and multiply are the ones that already carry resistance, so fewer courses means fewer opportunities for that selection.
+**Why does cutting unnecessary antibiotic prescriptions slow the spread
+of resistance?** Every course kills the susceptible bacteria and leaves
+the resistant ones room to multiply. Fewer unnecessary courses mean
+fewer chances for that selection.
 
 ## What to take away
 
-Culturing a microorganism is a chain of procedures, and every link in it can fail invisibly, and the selective medium and the streak plate are the two that do the real work of isolating a pure culture.
+Growing a microorganism is a chain of steps, and each of them can fail
+without showing it. Selective media and the streak plate do much of the
+work of getting a pure culture.
 
-Koch's postulates were the right idea for a century and are now exceptions on every side, and the molecular replacement identifies the virulence genes rather than the organism.
+Koch's postulates tied many microbes to their diseases, but viruses,
+bacteria that can't be cultured and healthy carriers all break them. The
+molecular version looks for the genes that make a microbe harmful.
 
-The resistance numbers are the ones to hold, and 1.27 million deaths directly attributable in 2019, and 1 in 3 prescriptions unnecessary, and a resistant population that overtakes a susceptible one in a single day of treatment.
+Resistant bacteria directly caused about 1.27 million deaths in 2019. An
+antibiotic course that isn't needed gives them one more chance to
+multiply and spread.

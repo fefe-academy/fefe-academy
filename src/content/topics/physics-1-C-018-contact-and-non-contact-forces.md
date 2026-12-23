@@ -5,13 +5,13 @@ subject: physics
 unit: "C"
 order: 18
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-018-contact-and-non-contact-forces.pdf"
 cover: "The one question that sorts every force into one of two kinds, and why a magnet can pull across a gap."
 ---
-Can a force act across empty space? Yes. Put a magnet on a table and slide a paperclip towards it. Keep going, keep going until the paperclip lifts off the table and jumps to the magnet. Nothing ever touched it, yet it moved.
+Can a force act across empty space? Yes. Put a magnet on a table and slide a paperclip toward it. Keep going, keep going until the paperclip lifts off the table and jumps to the magnet. Nothing ever touched it, yet it moved.
 
 ## Does something have to touch for this to work?
 
@@ -22,9 +22,8 @@ If the answer is yes, it is a **contact force**. Friction needs
 two surfaces rubbing together. A rope has to be attached to something.
 The floor has to be under your feet.
 
-If the answer is no, it is a **non-contact force**. Gravity pulls
-across a gap. A magnet pulls across a gap. Does a charged
-ruler.
+If the answer is no, it is a **non-contact force**. Gravity pulls across
+a gap. A magnet pulls across a gap. So does a charged ruler.
 
 That is the whole distinction — and there is a very good reason it
 matters. **You can only feel a contact force with your hand**, because
@@ -98,9 +97,9 @@ $g = 9.8$ m/s²?
 
 *Step four, substitute:* $W = 60 \times 9.8 = 588$ N.
 
-*Step five, the check:* 588 N is roughly the weight of a 60 kg person,
-which is what a bathroom scale would show them, and it is a force, so it
-belongs in newtons.
+*Step five, the check:* 588 N is the force a 60 kg person presses on a
+bathroom scale with, and the scale turns it back into 60 kg on the
+display. It is a force, so it belongs in newtons.
 
 ## Why does the paperclip jump?
 
@@ -123,8 +122,8 @@ Gravity and the electrostatic force do not need to touch, and the way
 they manage it is with a field. A gravitational field is the region
 around a mass where another mass would feel a pull, and the strength of
 that pull falls off with the square of the distance, which is why the
-gravity at the surface of a planet depends on how big the planet is and
-not on how much of it you are standing on.
+gravity at the surface of a planet depends on both its mass and its
+size.
 
 A field is not a substance. It is not a thing you can see or pour
 out. It is a way of describing how a mass has arranged the space
@@ -136,9 +135,9 @@ magnet there is a magnetic field, and the paperclip above reaches into it
 and finds a pull waiting for it. Around a charged ruler there is an
 electric field, and that is what lifts your hair.
 
-Fields also let you ask a sharper question than "does it touch?" 
-how strong is the field here? How does it change as you move? The
-answer is a number, measured in newtons per kilogram for gravity.
+Fields also let you ask a sharper question than "does it touch?": how
+strong is the field here, and how does it change as you move? The answer
+is a number, measured in newtons per kilogram for gravity.
 
 ## Which forces are contact and which are non-contact?
 
@@ -158,9 +157,13 @@ for this to work? If yes, it is contact. If no, it is not.
 
 **Which forces are contact forces, and which are non-contact forces?** Contact: friction, the tension in a rope, the normal force, buoyancy, air resistance, and the grip between a tire and the road. Non-contact: gravity, magnetism, and the electrostatic force.
 
-**Why does a paperclip jump towards a magnet?** Because the magnet's field acts on it at a distance, with nothing touching. That is a non-contact force, and the clip is not being pushed by anything you can see.
+**Why does a paperclip jump toward a magnet?** Because the magnet's field acts on it at a distance, with nothing touching. That is a non-contact force, and the clip is not being pushed by anything you can see.
 
-**Which list does air resistance belong to?** The contact list, because the air has to touch the object for the drag to exist. It is worth noticing that the air itself is made of molecules, so the force is really millions of little collisions rather than one big hand on the object.
+**Which list does air resistance belong to?** The contact list, because
+the air has to touch the object for the drag to exist. It is worth
+noticing that the air itself is made of molecules, so the force is
+really countless little collisions rather than one big hand on the
+object.
 
 **Why is it worth sorting forces into two lists?** Because it tells you what to look for in a situation. If you are working out whether something can push a thing, the first question is whether anything is in contact with it at all.
 

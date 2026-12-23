@@ -106,9 +106,11 @@ card(
 
 # one per subject, in that subject's accent
 for s in SUBJECTS:
+    # The card holds two lines. A blurb that is longer loses the list after
+    # its colon, so the card still shows a whole sentence.
     blurb = s["blurb"].split(". ")[0].rstrip(".")
     if len(blurb) > 96:
-        blurb = blurb[:93].rsplit(" ", 1)[0] + "…"
+        blurb = blurb.split(": ")[0]
     card(
         f"subject-{s['id']}.png",
         ACCENT.get(s.get("accent", "blue"), BLUE),

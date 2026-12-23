@@ -5,12 +5,14 @@ subject: physics
 unit: "G"
 order: 56
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The three quantities every circuit is about, the law that relates them, and what actually flows down the wire."
 ---
-What relates the current, the voltage across the battery, and the resistance of the components? A circuit has three quantities in it: the current, the voltage across the battery, and the resistance of the components. One law relates all three, and it is the most used equation in electrical engineering.
+What ties together the three quantities in every circuit? They are the
+current, the voltage and the resistance. One law relates all three, and
+it is the most used equation in electrical engineering.
 
 ## What is an electric current?
 
@@ -34,17 +36,20 @@ The moving particles are called **charge carriers**, and they depend on the cond
 The symbol $I$ comes from the French *intensité du courant*, and was used by André-Marie Ampère — after whom the unit is named — in his force law of 1820.
 
 ## What is the conventional direction of current?
+
 **The conventional direction of current is arbitrarily defined as the direction in which positive charges would flow.**
 
-In a metal wire, the electrons actually move the other way. The conventional current goes with the electrons' absence — the electrons moving one way looks exactly like positive charges moving the other.
+In a metal wire, the electrons actually move the other way. Negative
+charge moving one way has almost exactly the same effect as positive
+charge moving the other way.
 
-In a simple circuit: electrons flow from the negative terminal of the battery, round the circuit, and into the positive terminal. **The conventional current goes the other way.**
+In a simple circuit: electrons flow from the negative terminal of the battery, around the circuit, and into the positive terminal. **The conventional current goes the other way.**
 
 ## What is voltage?
 
-**Electric potential is the work done to move an electric charge from one
-position to another within an electric field**, typically measured in
-volts.
+**Voltage is the work done on each coulomb of charge as it moves from
+one position to another in an electric field.** It is also called a
+difference in electric potential, and it is measured in volts.
 
 A volt is a joule per coulomb. Voltage is the **energy given to each
 coulomb of charge** as it moves through something.
@@ -63,6 +68,7 @@ thermal energy.** That is what a resistor in a light bulb or a heater
 does, and it is why they get hot.
 
 ## What is Ohm's law?
+
 **Ohm's law ties the three together:**
 
 $$
@@ -94,8 +100,8 @@ over many orders of magnitude of current.
 
 **Some materials do not obey it.** These are called **non-ohmic**, and
 they include diodes, light bulbs, and anything where heating changes the
-resistance. A filament light bulb is non-ohmic, which is why its
-resistance rises as it heats up.
+resistance. A filament light bulb is non-ohmic because its resistance
+rises as it heats up.
 
 The law was named after **Georg Ohm**, who in a treatise published in
 1827 described measurements of applied voltage and current through simple
@@ -116,10 +122,11 @@ Find its resistance.
 
 *Step five, the check:* $V = IR = 2 \times 6 = 12$ volts. It fits.
 
-The power? $P = VI = 12 \times 2 = 24$ watts. Which is a
-twenty-four-watt lamp — the bulb size.
+The power? $P = VI = 12 \times 2 = 24$ watts. That makes it a
+twenty-four-watt lamp.
 
 ## What is Ohm's law actually used for?
+
 **It lets you find the third quantity when you know the other two.** 
 More importantly, it connects a circuit to something you can see.
 
@@ -127,14 +134,15 @@ That lamp takes 2 amps because the voltage across it is 12 volts and its
 resistance is 6 ohms. Change the resistance and the current changes.
 Double the resistance and the current halves.
 
-**It is the reason the mains voltage and the appliance rating have to
-match.** A 240-volt lamp on a 120-volt supply gets half the voltage, half
-the current, and about a quarter of the power. It glows dimly and its
-filament does not reach its working temperature.
+**It is the reason the supply voltage and the appliance rating have to
+match.** A 240-volt filament lamp on a 120-volt supply glows dimly. Its
+filament stays cooler than it should, so its resistance is lower than
+normal, the current is a little more than half of the usual one, and the
+power comes out at about a third.
 
-## How much energy does a battery give each coulomb?
+## How much energy does a battery deliver?
 
-The energy given to each coulomb can be written down:
+The energy a battery gives is the charge that passes multiplied by the voltage:
 
 $$
 E = QV
@@ -157,9 +165,9 @@ for 240 s is 720 J, so the two routes agree.
 
 ## What mistake do people make with the volt?
 
-A volt is a ratio, and it is easy to read it as an amount of charge. 
-a battery holds chemical energy, and the volts tell you how many joules each
-coulomb is given on the way round.
+A volt is a ratio, and it is easy to read it as an amount of charge. A
+battery holds chemical energy, and the volts tell you how many joules
+each coulomb is given on the way around.
 
 ## What can the equations not tell you?
 
@@ -172,7 +180,10 @@ the power. The same 720 J delivered in half the time is twice the power.
 
 **What is the conventional direction of current, and why does it matter?** From positive to negative, and it is the opposite of the way the electrons actually move. It is a convention, and it will confuse you if you meet it without being told.
 
-**What is voltage, and why is it a difference rather than an amount?** The work done to move an electric charge from one position to another within an electric field, typically measured in volts. It is a difference, not an amount: between two points.
+**What is voltage, and why is it a difference rather than an amount?**
+The work done on each coulomb of charge as it moves between two points,
+measured in volts. It is a difference because it always compares two
+points, the way a climb compares two heights.
 
 **What is resistance, and what does it do to a voltage in a circuit?** How much a component opposes the flow of charge. It is what turns a voltage into a current, and what stops a circuit from being a short circuit.
 

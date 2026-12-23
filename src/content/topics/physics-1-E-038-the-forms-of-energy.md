@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 38
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Kinetic, potential, and everything else — and the fact that the labels are a convenience, not a law of nature."
@@ -16,16 +16,16 @@ This lesson is about the forms it wears.
 
 ## What are the two families of energy?
 
-Energy comes in a huge variety of forms. They all fall into two
-families, and the division is simple.
+Energy comes in a huge variety of forms. Nearly all of them fall into
+two families, and the division is simple.
 
 **Kinetic energy** is the energy of motion.
 
 **Potential energy** is the energy an object has because of where it is
 or what is stored within it.
 
-Every form of energy belongs to one or the other — or, usually, a
-mixture of both.
+Most forms of energy belong to one or the other, or are a mixture of
+both.
 
 ## What forms of energy are there?
 
@@ -36,10 +36,10 @@ falling stone, the molecules of a gas, the electrons in a wire.
 a shelf, a raised weight, water stored behind a dam.
 
 **Elastic potential energy** — stored in a stretched or squashed object.
-A spring, a stretched rubber band, a compressed gas.
+A spring, a stretched rubber band, a bent bow.
 
 **Chemical energy** — stored in the bonds of atoms and molecules.
-Petrol, food, a battery, a piece of dynamite.
+Gasoline, food, a battery, a piece of dynamite.
 
 **Nuclear energy** — stored in the nucleus of an atom, held by the
 nuclear force.
@@ -56,10 +56,9 @@ waves, X-rays, infrared.
 of its mass.
 
 ## Are energy labels just a convenience?
+
 **These categories are not mutually exclusive.** A rolling ball has
-translational kinetic energy from moving, rotational kinetic energy from
-spinning, and it may have thermal energy from friction, and if it is on a
-slope it has gravitational potential energy too. All at once.
+translational kinetic energy from moving and rotational kinetic energy from spinning. It may have thermal energy from friction, and if it is on a slope it has gravitational potential energy too. All at once.
 
 The physics convention is to talk about particular combinations as
 if they were their own form. The sum of translational and rotational
@@ -71,10 +70,12 @@ These are useful labels for handling a particular situation. They are not
 separate things. They are bookkeeping entries.
 
 ## Is heat a substance or a process?
+
 **Whether heat is a substance or a process** is a question that took physics two hundred years to sort out.
 
-For most of the nineteenth century, the argument ran like this. When
-something is heated, where does the heat go? Two schools of thought:
+For the first half of the nineteenth century, the argument ran like
+this. When something is heated, where does the heat go? Two schools of
+thought:
 
 The **caloric theory** said heat was a fluid — a substance that flowed
 from hot things to cold ones, like water from a high tank to a low one.
@@ -87,8 +88,8 @@ produced the same amount of heat, whatever the method.
 
 **That was the moment energy became a single subject.** Before it, heat
 was a fluid and work was a force times a distance, and there was no
-reason to think they were the same thing. After it, they were two names
-for one quantity.
+reason to think they were the same thing. After it, heat and work were
+two ways of moving the same quantity.
 
 ## What is the mechanical equivalent of heat?
 
@@ -162,15 +163,26 @@ different ways.
 
 ## Your turn
 
-**What are the two families of energy?** Kinetic and potential. The kinetic ones are about motion, and the potential ones are about position or configuration, and the same object can have both at once.
+**What are the two families of energy?** Kinetic and potential. The kinetic ones are about motion, the potential ones are about position or configuration, and the same object can have both at once.
 
-**Which forms of energy are there, and what do they have in common?** Kinetic, gravitational potential, elastic, chemical, electrical, nuclear, thermal, and sound. They are not all equal: the chemical energy in a fuel and the kinetic energy of a moving car are the same quantity in different clothes.
+**Which forms of energy are there, and what do they have in common?**
+Kinetic, gravitational potential, elastic, chemical, electrical,
+nuclear, thermal, and sound. What they have in common is that they are
+all the same quantity, counted in joules, and energy can be passed from
+one form to another.
 
 **What is the caveat about the labels?** That they are a convenience and not a deep truth. The same physical process can be described in more than one way, and the labels tell you which description is being used rather than what is going on.
 
-**What was the deep trouble physics took two hundred years to sort out?** Whether heat is a substance or a process. For most of the nineteenth century the caloric theory of heat was taken seriously, and the argument that settled it is the argument about conservation.
+**What was the deep trouble physics took two hundred years to sort
+out?** Whether heat is a substance or a process. Well into the
+nineteenth century the caloric theory treated heat as a fluid. Joule
+settled it by showing that the same amount of work always produces the
+same amount of heat.
 
-**Why does it matter whether the forms are interchangeable?** Because the conservation of energy only works if all the forms can be converted into one another. A heat that could not be turned into work would break the whole scheme.
+**Why does it matter whether the forms are interchangeable?** Because
+the conservation of energy only works if all the forms can be converted
+into one another. If one form could not be exchanged for another, the
+books would not balance.
 
 ## What to take away
 

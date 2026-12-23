@@ -1,99 +1,198 @@
 ---
-title: "The Non-Linear Equations and the Inequalities"
+title: "Nonlinear Equations and Inequalities"
 level: 4
 subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "An inequality is a statement about a whole region rather than a single point, and solving one means finding where a graph lies above or below a line."
+cover: "An inequality describes a whole range of values instead of a single one, and solving it means finding where one graph lies above or below another."
 ---
-How is solving an inequality different from solving an equation? Solving an equation means finding the inputs where two sides are equal, and solving an inequality means finding the inputs where one side is bigger than the other. This is a small difference in wording and a large difference in the mathematics, because an equation gives isolated points and an inequality gives whole stretches of the number line.
+How is solving an inequality different from solving an equation? An
+equation asks where two sides are equal, and the answer is usually a few
+separate points. An inequality asks where one side is larger than the
+other, and the answer is usually a whole stretch of the number line. The
+algebra is the same for both, except for one extra rule about
+multiplying by negative numbers.
 
-The good news is that inequalities are solved with the same algebra you already know, with one extra rule and one extra step.
+This lesson starts with equations that are not linear, because you often
+have to solve one of those before you can solve an inequality.
+
+## How do you solve an equation that is not linear?
+
+An equation is **nonlinear** when the unknown is squared, cubed, under
+a root or in a denominator. The usual plan is to bring everything to one
+side and factor, or to replace a repeated expression with a single
+letter. Two habits keep you out of trouble. Never divide both sides by
+something that could be zero, because that can lose a solution. If you
+square both sides, or multiply them by an expression that contains the
+unknown, check every answer in the original equation, because that can
+add a false one.
+
+### How do you solve an equation with a square root?
+
+You want to solve $\sqrt{x} = x - 6$. Squaring both sides gives
+$x = x^2 - 12x + 36$, which is $x^2 - 13x + 36 = 0$, and that factors as
+$(x - 4)(x - 9) = 0$. Now you check both answers. At $x = 9$ both sides
+are 3, so 9 is a solution. At $x = 4$ the left side is 2 and the right
+side is $-2$, so 4 is a false solution that came in when you squared.
+
+### How do you solve an equation by substitution?
+
+You want to solve $x^4 - 5x^2 + 4 = 0$. If you write $u$ for $x^2$, the
+equation becomes $u^2 - 5u + 4 = 0$, which factors as
+$(u - 1)(u - 4) = 0$. That means $x^2 = 1$ or $x^2 = 4$, so there are
+four solutions, $x = 1$, $x = -1$, $x = 2$ and $x = -2$.
 
 ## What rule flips the inequality sign?
 
-The extra rule is this. When you multiply or divide an inequality by a negative number, you must **reverse** the direction of the inequality.
+When you multiply or divide both sides of an inequality by a negative
+number, you must **reverse** the direction of the sign. In every other
+way you can treat it like an equation.
 
-$x > 3$ stays $x > 3$ when you add 5 to both sides, and it becomes $x < -2$ when you multiply by $-1$, because $-x > -3$ is the same statement as $x < 3$.
+If $x > 3$, then adding 5 to both sides gives $x + 5 > 8$, and the sign
+stays the same. Multiplying both sides by $-1$ gives $-x < -3$, and the
+sign is reversed. Numbers show you why: 6 is greater than 2, but $-6$ is
+less than $-2$.
 
 ### How do you solve an inequality?
 
-You want to solve $3x - 7 < 11$. Adding 7 to both sides gives $3x < 18$, and dividing by 3, which is positive, keeps the direction, and you get $x < 6$.
+You want to solve $3x - 7 < 11$. Adding 7 to both sides gives $3x < 18$.
+Dividing by 3, which is positive, keeps the direction, so $x < 6$.
 
-Now try $3x - 7 > 11$ with a negative multiplier. Writing it as $-7 - 3x < -11$, and multiplying by $-1$ reverses both signs, giving $7 + 3x > 11$, and then $3x > 4$ and $x > \frac{4}{3} = 1.33$.
+Now try $7 - 3x > 1$. Subtracting 7 from both sides gives $-3x > -6$.
+Dividing by $-3$, which is negative, reverses the sign, so $x < 2$. A
+quick test confirms it: at $x = 0$ the left side is 7, which is greater
+than 1, and at $x = 3$ it is $-2$, which is not.
 
 ## How do you write an inequality in interval notation?
 
-The answer to an inequality is a set, and there are two ways to write it. $x < 6$ is written in **interval notation** as $(-\infty, 6)$, and the bracket tells you whether the end is included: a square bracket means included, a round one means not, and infinity always gets a round bracket because you cannot reach it.
+The answer to an inequality is a set of numbers, and there is a short
+way to write it called **interval notation**. $x < 6$ becomes
+$(-\infty, 6)$. A square bracket means that the end is included, and a
+parenthesis means that it is not. Infinity always gets a parenthesis,
+because it is not a number that can be included.
 
-$2 \le x \le 5$ is written $[2, 5]$, and $x > 3$ is written $(3, \infty)$, and $x \ne 4$ is written as all reals except 4, which is $(-\infty, 4) \cup (4, \infty)$.
+In the same way, $2 \le x \le 5$ is written $[2, 5]$ and $x > 3$ is
+written $(3, \infty)$. The condition $x \ne 4$ leaves two intervals,
+which are joined with a union sign: $(-\infty, 4) \cup (4, \infty)$.
 
 ## How do you solve with a sign chart?
 
-When the expression has the unknown on both sides, or when there is more than one term, the method is to bring everything to one side, find where the expression is zero, and then test the intervals between those points.
+When an inequality is not linear, you bring everything to one side, find
+where that expression is zero, and then test the intervals between those
+points.
 
 ### How do you solve a quadratic inequality?
 
-You want to solve $x^2 - 5x + 6 > 0$. Factor it as $(x - 2)(x - 3) > 0$, and the expression is zero at $x = 2$ and $x = 3$. Between them the two factors have opposite signs and the product is negative, and outside them the factors have the same sign and the product is positive.
+You want to solve $x^2 - 5x + 6 > 0$. The left side factors as
+$(x - 2)(x - 3)$, so it is zero at $x = 2$ and at $x = 3$. Between those
+two points the factors have opposite signs and the product is negative.
+Outside them the factors have the same sign and the product is positive.
 
 The solution is $x < 2$ or $x > 3$, which in interval notation is $(-\infty, 2) \cup (3, \infty)$.
 
-The sign chart is the tool that makes this routine. You find the zeros, you write them in order, you test one point in each interval, and you write the sign above.
+A **sign chart** makes this routine. You mark the zeros in order on a
+number line, you test one point in each interval, and you write the sign
+of the expression above that interval.
 
-## How does a sign chart work in detail?
+## How does a sign chart work for a fraction?
 
-The sign chart is worth spelling out, because it turns a fiddly question into a table you can read.
+A fraction is zero where its numerator is zero, and it is undefined
+where its denominator is zero. Its sign can change at both kinds of
+point, so both go on the chart.
 
-You write the expression with its zeros marked on a number line, and you test one point in each interval, and you write the sign of the expression in that interval above the line. A rational expression has more than one zero, and the zeros of the numerator make the expression zero and the zeros of the denominator make it undefined, and both go on the chart.
+It is tempting to multiply both sides by the denominator to get rid of
+it. That is risky, because the denominator can be negative for some
+values of $x$, and then the sign would have to be reversed.
 
 ### How do you solve a rational inequality?
 
-You want to solve $\frac{x - 1}{x + 3} > 0$. The zeros are at $x = 1$, where the expression is zero, and at $x = -3$, where it is undefined. The intervals are $(-\infty, -3)$, $(-3, 1)$ and $(1, \infty)$. Testing $x = -4$ gives $\frac{-5}{-1} = 5$, which is positive. Testing $x = 0$ gives $\frac{-1}{3}$, which is negative. Testing $x = 2$ gives $\frac{1}{5}$, which is positive.
+You want to solve $\frac{x - 1}{x + 3} > 0$. The points to mark are
+$x = 1$, where the fraction is zero, and $x = -3$, where it is
+undefined. They make three intervals: $(-\infty, -3)$, $(-3, 1)$ and
+$(1, \infty)$. Testing $x = -4$ gives $\frac{-5}{-1} = 5$, which is
+positive. Testing $x = 0$ gives $-\frac{1}{3}$, which is negative.
+Testing $x = 2$ gives $\frac{1}{5}$, which is positive.
 
-The solution is $(-\infty, -3) \cup (1, \infty)$, and note that $x = 1$ is excluded because the expression is zero there and zero is not greater than zero.
+The solution is $(-\infty, -3) \cup (1, \infty)$. The point $x = 1$ is
+not included, because the fraction is zero there and zero is not greater
+than zero.
 
 ## What do inequalities in two variables describe?
 
-An inequality in two variables describes a **region** of the plane rather than a line, and the boundary is the line where the expression is equal to zero.
+An inequality in two variables describes a **region** of the plane. Its
+boundary is the line or the curve where the two sides are equal.
 
-$y > 2x + 1$ is the region above the line $y = 2x + 1$, and $x^2 + y^2 < 25$ is the inside of the circle of radius 5.
+For example, $y > 2x + 1$ is the region above the line $y = 2x + 1$, and
+$x^2 + y^2 < 25$ is the inside of the circle of radius 5 around the
+origin.
 
-### How do you find the region of a system?
+### How do you find the region described by several inequalities?
 
-You want the region where $y \ge x + 2$ and $y \le 6$. The first is the region above the line $y = x + 2$ and the second is the region below the horizontal line $y = 6$. They overlap in a triangle, and the corner is where the two lines meet, and $x + 2 = 6$ gives $x = 4$, so the corner is at $(4, 6)$. The other corners are where the line $y = x + 2$ meets the $x$-axis, which is at $(-2, 0)$, and the origin.
+You want the region where $y \ge x + 2$, $y \le 6$ and $x \ge 0$. The
+first inequality is the region on or above the line $y = x + 2$. The
+second is the region on or below the horizontal line $y = 6$. The third
+is the region on or to the right of the $y$-axis. Together they make a
+triangle, and its corners are where the boundary lines meet: $(0, 2)$,
+$(0, 6)$ and $(4, 6)$. The last one comes from $x + 2 = 6$.
 
-The region matters because it is the **feasible region** of a linear programming problem, and the best answer is always at a corner of it.
+Regions like this one are at the heart of **linear programming**, where
+each inequality is a limit, such as the hours or the materials you have,
+and you want the largest profit or the lowest cost. If there is a best
+answer, you can always find it at a corner of the region.
 
 ## How are inequalities used in the sciences?
 
-An inequality is often a physical statement rather than an algebraic one. The condition for a body to tip over is that the line of action of its weight must fall inside its base, and that is an inequality about distances.
+In physics, a standing object tips over when the vertical line through
+its center of mass falls outside its base, so staying upright is an
+inequality about distances.
 
-In chemistry a solution is saturated when the concentration equals a maximum, and unsaturated means an inequality, and supersaturated means it has been pushed past the boundary and will crystallize when disturbed.
+In chemistry, a solution is saturated when its concentration is exactly
+the most the liquid can hold. It is unsaturated below that limit and
+supersaturated above it, and a supersaturated solution can crystallize
+as soon as you disturb it.
 
-In physics the conditions for a body to be in equilibrium are inequalities and equalities together, because a force balance is an equality while the condition for tipping rather than sliding is an inequality about where the line of action falls.
+Friction gives you another one. A box on the floor stays still as long
+as your push is no larger than the maximum friction force, so "the box
+does not slide" is an inequality too.
 
-The half-life of a radioactive sample is also an inequality statement. "Half the sample has decayed after one half-life" is an equality, and "more than half has decayed after any time greater than one half-life" is the inequality that follows from it.
+Radioactive decay leads to one as well. After exactly one half-life,
+half of a sample has decayed, and after any longer time more than half
+has.
 
-In statistics the confidence interval is exactly this shape, a statement that the true value lies in a range, and the whole machinery of the subject is about making that range as narrow as the data allows.
-
-In statistics an interval is a statement of the form "the true value lies between these two numbers", and finding that interval is one of the main jobs of the subject.
+In statistics, a **confidence interval** is a statement that the true
+value probably lies between two numbers, and collecting more data makes
+that range narrower.
 
 ## Your turn
 
-**Solve $-2x + 5 > 11$.** Subtracting 5 gives $-2x > 6$, and dividing by $-2$ reverses the sign, so $x < -3$.
+**What is the solution of $-2x + 5 > 11$?** Subtracting 5 gives
+$-2x > 6$, and dividing by $-2$ reverses the sign, so $x < -3$.
 
-**Solve $3(x - 1) \le 9$.** Dividing by 3 gives $x - 1 \le 3$, so $x \le 4$, which is the interval $(-\infty, 4]$.
+**What is the solution of $3(x - 1) \le 9$ in interval notation?**
+Dividing by 3 gives $x - 1 \le 3$, so $x \le 4$, which is the interval
+$(-\infty, 4]$.
 
-**Solve $x^2 - 1 < 0$.** The expression is zero at $x = 1$ and $x = -1$, and it is negative between them, so the solution is $-1 < x < 1$.
+**For which values of $x$ is $x^2 - 1 < 0$?** The left side is zero at
+$x = -1$ and $x = 1$ and negative between them, so the solution is
+$-1 < x < 1$.
 
-**Why must you reverse the inequality when dividing by a negative number?** Because negative numbers are ordered the opposite way round, so $6 > 2$ becomes $-6 < -2$.
+**Why must you reverse an inequality when you divide it by a negative
+number?** Because changing the signs reverses the order of the numbers:
+6 is greater than 2, but $-6$ is less than $-2$.
 
-**What region does $x + y < 4$ describe?** The half of the plane below the line $x + y = 4$, not including the line itself.
+**What region does $x + y < 4$ describe?** It is the half of the plane
+below the line $x + y = 4$, not including the line itself.
 
 ## What to take away
 
-An inequality is solved with the same algebra as an equation, except that dividing by a negative number reverses the direction of the sign. The answer is a set, written in interval notation with brackets showing whether the ends are included. In two variables an inequality describes a region, and the corners of that region are where the linear programming answers live.
+You solve a nonlinear equation by factoring or by substitution, and you
+check the answers whenever you have squared both sides. You solve an
+inequality with the same algebra, except that multiplying or dividing by
+a negative number reverses the sign. The answer is a set of numbers, and
+interval notation shows whether the ends are included. In two variables
+an inequality describes a region of the plane, and linear programming
+looks for the best answer at the corners of such a region.

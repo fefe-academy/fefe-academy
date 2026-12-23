@@ -5,12 +5,12 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Newton wrote three laws that work for almost everything you will ever calculate. Knowing where they stop working matters more than memorizing them."
 ---
-Why meet Newton's three laws again at this level? At the level below, you met them; now they are worth meeting again because you can see what they assume and where they break.
+Why meet Newton's three laws again at this level? You met them at the level below. They are worth meeting again because now you can see what they assume and where they break.
 
 This lesson is about the laws themselves, and their limits.
 
@@ -43,10 +43,8 @@ approximation for real bodies when the motion of internal parts can be
 neglected, and when the separation between bodies is much larger than the
 size of each.**
 
-**The example given is the Earth and the Sun. For instance, the Earth
-and the Sun can both be approximated as pointlike when considering the
-orbit of the former around the latter, but the Earth is not pointlike
-when considering activities on its surface.**
+**The Earth and the Sun are a good example.** Both can be treated
+as points when you follow the Earth's orbit, but the Earth is not a point when you study what happens on its surface.
 
 **The laws quietly assume three things:** that the bodies are small
 compared with the distance between them, that the internal motion of the
@@ -60,19 +58,19 @@ and "constant motion" only mean something relative to something. The law
 is claiming that there are frames in which the first law holds — and
 those frames are the inertial frames.**
 
-**In modern times, limitations to Newton's laws have been discovered;
-new theories were consequently developed, such as quantum mechanics and
-relativity to address the physics of objects in more extreme cases.**
+**In modern times, limits to Newton's laws have been found,
+and new theories such as quantum mechanics and relativity were developed to deal with the more extreme cases.**
 
 ## Where do Newton's laws break down?
 
 **The limits are not vague. They are three, and each has a scale.**
 
 **First: speed.** Classical mechanics assumes that time passes the same
-for everyone and that mass does not change with speed. **Both are false,
-and they are false in a way that becomes measurable at a substantial
-fraction of the speed of light.** A spacecraft going at 30,000 km/s has a
-different mass and a different clock rate from one standing still.
+for everyone and that speeds simply add up. **Both are false, and they
+are false in a way that becomes measurable at a substantial fraction of
+the speed of light.** On a spacecraft going at 30,000 km/s, a tenth of
+the speed of light, the clocks run about 0.5 percent slow compared with
+clocks at home.
 
 **Second: the very small.** Quantum mechanics is needed when the
 de Broglie wavelength of an object becomes comparable with its size.
@@ -82,23 +80,24 @@ will never see a tennis ball diffract.
 
 **Third: gravity.** Newton's law of gravitation works beautifully for
 almost everything you will calculate, and it is still the law used to
-plan a spacecraft to Mars. **It is not the real story at the scale
-of the universe, where general relativity is.**
+plan a spacecraft's route to Mars. **It falls short where gravity is
+very strong and at the scale of the universe as a whole, and there you
+need general relativity.**
 
 ## Why are Newton's laws still worth learning?
 
 **The honest answer is: because they are almost always the right
 answer.**
 
-**For a rolling ball, a car, a swing, a bridge, a satellite, a
-satellite's orbit, a falling apple and a flicked hockey puck, Newton's
-laws are exactly what you want.**
+**For a rolling ball, a car, a swing, a bridge, a falling apple and a
+flicked hockey puck, Newton's laws are exactly what you want.** GPS
+satellites are the well-known exception in daily life: their orbits are
+Newton's, and their clocks need relativity to stay in step with yours.
 
-**Because there is something else in them. The three laws are a
-compressed statement of a much deeper idea: that the laws of physics do
-not depend on where you are or how fast you are moving.** **That is the
-principle of relativity, and it is the reason the laws can be written
-down at all.**
+**There is a deeper idea in them as well: the laws of physics look the
+same wherever you are, and they look the same whether you are standing
+still or moving steadily in a straight line.** **That is the principle
+of relativity, and it was part of mechanics long before Einstein.**
 
 **In the time since Newton, new insights, especially around the
 concept of energy, built the field of classical mechanics on his
@@ -106,12 +105,12 @@ foundations.** Energy turned out to be a better organizing idea than
 force, and much of modern physics is written in terms of what is
 conserved rather than what is pushed.
 
-## At what wavelength does the second law break?
+## When does an object behave like a wave?
 
 The second law is one line, and every calculation in this unit comes back to it:
 
 $$
-\vec{F}_{net} = m\vec{a}
+\vec{F}_{\text{net}} = m\vec{a}
 $$
 
 The quantum limit has an equation of its own, and a body behaves like a wave when that wavelength is comparable with its size:
@@ -124,15 +123,22 @@ $$
 
 An electron and a tennis ball, at ordinary speeds.
 
-*Step one, find the question:* And the question is the de Broglie wavelength of each, against its size.
+*Step one, find the question:* the de Broglie wavelength of each,
+against its size.
 
-*Step two, the givens:* And the electron is $9.11 \times 10^{-31}$ kg at $1.0 \times 10^6$ m/s, the ball is 0.058 kg at 30 m/s, and $h$ is $6.626 \times 10^{-34}$ J·s.
+*Step two, the givens:* the electron is $9.11 \times 10^{-31}$ kg at
+$1.0 \times 10^6$ m/s, the ball is 0.058 kg at 30 m/s, and $h$ is
+$6.626 \times 10^{-34}$ J·s.
 
-*Step three, the equation:* And $\lambda = h/(mv)$ for both.
+*Step three, the equation:* $\lambda = h/(mv)$ for both.
 
-*Step four, the arithmetic:* And the electron gives $7.3 \times 10^{-10}$ m, and the ball gives $3.8 \times 10^{-34}$ m.
+*Step four, the arithmetic:* the electron gives $7.3 \times 10^{-10}$ m,
+and the ball gives $3.8 \times 10^{-34}$ m.
 
-*Step five, the check:* And an atom is about $10^{-10}$ m across, so the electron's wavelength is a few atomic diameters. The ball is 0.067 m across, $1.8 \times 10^{32}$ times its wavelength, so it never diffracts.
+*Step five, the check:* an atom is about $10^{-10}$ m across, so the
+electron's wavelength is a few atomic diameters. The ball is 0.067 m
+across, $1.8 \times 10^{32}$ times its wavelength, so it never
+diffracts.
 
 ## What do Newton's laws leave out?
 
@@ -147,9 +153,9 @@ reference frames in which it holds, and those frames are defined by the
 property itself. The law is a statement about which frames are special.
 
 **A spacecraft passes Earth at 30,000 km/s. Which of Newton's
-assumptions has failed?** The classical one that time passes the same for
-everyone and that mass is constant. Relativistic effects become
-measurable at that speed.
+assumptions has failed?** The one that time passes the same for
+everyone. At a tenth of the speed of light the spacecraft's clocks run
+about 0.5 percent slow, which is easy to measure.
 
 **Why do we not see a tennis ball diffract?** Because its de Broglie
 wavelength is far smaller than its size. Diffraction becomes visible
@@ -160,13 +166,18 @@ ball would reach only at about 1.7 × 10⁻³¹ m/s.
 exhaust, and the exhaust pushes back. Newton's third law needs no
 surrounding medium.
 
-**What happens to the second law for an object drifting in deep space with nothing pushing it?** It keeps going in a straight line at constant speed. That is what inertia means, and the second law only describes what happens when a force does act.
+**What happens to the second law for an object drifting in deep space
+with nothing pushing it?** It still holds. The net force is zero, so
+$\vec{F}_{\text{net}} = m\vec{a}$ gives an acceleration of zero, and the object
+keeps going in a straight line at constant speed, exactly as the first
+law says.
 
 ## What to take away
 
 Newton's three laws connect force to motion and they work for almost
 everything you will calculate. Their assumptions are explicit: bodies
 small compared with their separation, negligible internal motion, and an
-inertial frame in which the laws hold. They fail at very high speeds,
-at very small scales, and for gravity on a cosmic scale — and knowing
-which regime you are in is part of knowing the answer.
+inertial frame in which the laws hold. They fail at very high speeds, at
+very small scales, and where gravity is very strong or acts across the
+whole universe — and knowing which regime you are in is part of knowing
+the answer.

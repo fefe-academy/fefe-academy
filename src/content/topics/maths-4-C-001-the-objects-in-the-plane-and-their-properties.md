@@ -1,87 +1,176 @@
 ---
-title: "The Objects in the Plane and Their Properties"
+title: "Objects in the Plane and Their Properties"
 level: 4
 subject: maths
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A point, a line, an angle, a circle. Each one has properties that let you prove things about the other, which is where geometry gets its power."
+cover: "A point, a line, an angle, a circle. Each has properties that let you prove things about the others, and that is where geometry gets its power."
 ---
-What is plane geometry, and why is it so old? Plane geometry is the study of flat figures, and it is older than almost everything else in mathematics, because the first geometric problems were practical ones. The Egyptians needed it to survey fields after the Nile flooded, and the Greeks turned it into a system of proof, and Euclid's *Elements* held the geometry of the world for two thousand years.
+What is plane geometry, and why is it so old? Plane geometry is the
+study of flat figures, and it is one of the oldest parts of mathematics
+because its first problems were practical ones. The Egyptians needed it
+to measure their fields again after the Nile had flooded them. The
+Greeks turned it into a system of proof, and Euclid's *Elements*,
+written around 300 BC, remained the standard work on geometry for two
+thousand years.
 
-The objects are few. A **point** has position and no size, and a **line** goes on forever in both directions, and a **ray** goes on forever in one, and a **line segment** has two endpoints, and a **circle** is every point at a fixed distance from a center. The properties of those objects, and the rules about how they meet, are what the rest of the subject is built from.
+The objects are few. A **point** has a position and no size. A **line**
+goes on forever in both directions, a **ray** goes on forever in one,
+and a **line segment** has two endpoints. A **circle** is every point at
+a fixed distance from a center. Everything else in the subject is built
+from these objects and from the rules about how they meet.
 
 ## What are angles?
 
-An **angle** is made of two rays with a common endpoint, the vertex, and it is measured in degrees or radians.
+An **angle** is made of two rays that share an endpoint, called the
+vertex, and it is measured in degrees or radians.
 
-The names are worth learning. An angle of 90 degrees is **right**, and one of 180 degrees is **straight**, and one between 90 and 180 degrees is **obtuse**, and one between 0 and 90 is **acute**. Two angles that add to 180 degrees are **supplementary**, and two that add to 90 degrees are **complementary**. Two angles are **vertically opposite** when they are formed by two crossing lines, and they are equal.
+The names are worth learning. An angle of 90 degrees is **right**, and
+one of 180 degrees is **straight**. An angle between 0 and 90 degrees is
+**acute**, and one between 90 and 180 degrees is **obtuse**. Two angles
+that add up to 180 degrees are **supplementary**, and two that add up to
+90 degrees are **complementary**. When two lines cross, the angles that
+face each other are called **vertical angles**, and they are equal.
 
 ## What are triangles?
 
-The **interior angles** of any triangle add to 180 degrees, and that fact is the engine of a huge number of proofs.
+The **interior angles** of any triangle add up to 180 degrees, and a
+huge number of proofs depend on that fact.
 
-The sides and angles are related too. The **sine rule** and the **cosine rule** connect the angles to the side lengths, and the **area** of a triangle is $\frac{1}{2} \times \text{base} \times \text{height}$, and the area formula works for any triangle because the height is always perpendicular to the base.
+The sides and the angles are related too. The **sine rule** and the
+**cosine rule** connect the angles with the lengths of the sides. The
+**area** of a triangle is
+$\frac{1}{2} \times \text{base} \times \text{height}$, and that works
+for every triangle, as long as you measure the height at right angles to
+the base.
 
-Triangles are classified in two ways. By side they are **scalene**, with all sides different, **isosceles**, with two equal, or **equilateral**, with all three equal. By angle they are **acute**, **right** or **obtuse**, and an isosceles triangle has equal angles opposite the equal sides, and a right triangle has the Pythagorean relation between its sides.
+Triangles are classified in two ways. By their sides they are
+**scalene**, with all sides different, **isosceles**, with at least two
+sides equal, or **equilateral**, with all three equal. By their largest
+angle they are **acute**, **right** or **obtuse**. In an isosceles
+triangle the angles opposite the equal sides are equal too, and in a
+right triangle the sides obey the Pythagorean theorem.
 
 ### How do you calculate the angles of a triangle?
 
-A triangle has angles of 40 degrees and 75 degrees. The third angle is $180 - 40 - 75 = 65$ degrees. If it is isosceles with the 40 degree angles then the third angle is $180 - 80 = 100$ degrees, which is obtuse, and the triangle is an obtuse isosceles one.
+A triangle has angles of 40 degrees and 75 degrees. The third angle is
+$180 - 40 - 75 = 65$ degrees. Now take a different triangle, an
+isosceles one with two angles of 40 degrees. Its third angle is
+$180 - 80 = 100$ degrees, so it is obtuse as well as isosceles.
 
 ## What are circles?
 
-A circle is defined by its center and its radius, and every point on it is the same distance from the center. The **diameter** is twice the radius, and the **circumference** is $\pi d = 2\pi r$, and the area is $\pi r^2$.
+A circle is defined by its center and its radius, and every point on it
+is the same distance from the center. The **diameter** is twice the
+radius. The **circumference** is $\pi d = 2\pi r$, and the area is
+$\pi r^2$.
 
-The theorems about circles are the most useful in the subject. The **angle at the center** is twice the angle at the circumference standing on the same arc. The angle in a **semicircle** is always a right angle, which is Thales's theorem. Two angles in the same segment of a circle are equal, and opposite angles of a cyclic quadrilateral add to 180 degrees.
+Four theorems about angles in a circle do most of the work. The **angle
+at the center** is twice the angle at the circumference that stands on
+the same arc. The angle in a **semicircle** is always a right angle,
+which is Thales's theorem. Two angles at the circumference that stand on
+the same arc, from the same side, are equal. The opposite angles of a
+quadrilateral whose corners all lie on the circle add up to 180 degrees.
 
 ### How do you calculate angles in a circle?
 
-Two chords of a circle meet inside it, and the angle between them is 70 degrees. The angle between two chords equals half the sum of the two arcs that the angle and its opposite angle cut off, so those two arcs have to add to $2 \times 70 = 140$ degrees. One of them is 100 degrees, so the other is $140 - 100 = 40$ degrees, and the remaining two arcs make up the other $360 - 140 = 220$ degrees. The other angle at the crossing is therefore half of 220, which is 110 degrees. The four angles at the crossing are 70, 110, 70 and 110 degrees, and they add to 360, which is the check that the arithmetic is right.
+Two chords cross inside a circle, and one of the angles between them is
+70 degrees. The angle between two chords is half the sum of the two arcs
+cut off by that angle and the one facing it. Those two arcs therefore
+add up to $2 \times 70 = 140$ degrees, so if one of them is 100 degrees,
+the other is 40 degrees. The remaining two arcs make up
+$360 - 140 = 220$ degrees, so the other angle at the crossing is half of
+220, which is 110 degrees. As a check, the four angles at the crossing
+are 70, 110, 70 and 110 degrees, and they add up to 360.
 
-## What are angles in parallel lines?
+## What angles do parallel lines make?
 
-When a transversal crosses two parallel lines it creates eight angles, and four pairs of them are equal. The **co-interior angles**, on the same side of the transversal and inside the parallel lines, add to 180 degrees. The **alternate angles**, on opposite sides of the transversal and inside, are equal. These are the facts that let you work out angles in a diagram without measuring.
+A line that crosses two others is called a **transversal**. When the two
+lines are parallel, the angles at one crossing are copies of the angles
+at the other. **Corresponding angles**, in the same position at the two
+crossings, are equal. **Alternate angles**, between the parallel lines
+and on opposite sides of the transversal, are equal as well.
+**Co-interior angles**, between the parallel lines and on the same side
+of the transversal, add up to 180 degrees. With these facts you can work
+out the angles in a diagram without measuring them.
 
 ### How do you calculate angles in parallel lines?
 
-Two parallel lines are crossed by a transversal, and the co-interior angle on one side is 110 degrees. The other co-interior angle on the same side is also 110 degrees, and the alternate angle on the other side is 70 degrees, because it is supplementary to 110.
+Two parallel lines are crossed by a transversal, and one of the angles
+between the parallel lines is 110 degrees. The co-interior angle on the
+same side is $180 - 110 = 70$ degrees. The alternate angle on the other
+side is equal to the first one, so it is 110 degrees.
 
 ## What are polygons?
 
-A **polygon** is a closed figure made of straight sides, and the **interior angles** of an $n$-sided polygon add to $(n - 2) \times 180$ degrees. A quadrilateral has 360 degrees of interior angle, and a pentagon has 540, and a hexagon has 720.
+A **polygon** is a closed figure made of straight sides. The **interior
+angles** of a polygon with $n$ sides add up to $(n - 2) \times 180$
+degrees, because you can cut it into $n - 2$ triangles. That gives 360
+degrees for a quadrilateral, 540 for a pentagon and 720 for a hexagon.
 
-The regular polygons have all sides and all angles equal, and their interior angle is $\frac{(n-2) \times 180}{n}$, so a regular hexagon has 120 degrees and a regular octagon has 135.
+A **regular polygon** has all its sides equal and all its angles equal.
+Each interior angle is $\frac{(n-2) \times 180}{n}$ degrees, so a
+regular hexagon has angles of 120 degrees and a regular octagon has
+angles of 135.
 
 ## How is geometry used in the sciences?
 
-In crystallography the shape of a crystal is a lattice of repeating cells, and the angles of those cells are fixed by symmetry, and that is why ice has hexagonal symmetry and why a snowflake has six arms.
+In a crystal the atoms repeat in a regular pattern, and the symmetry of
+that pattern fixes the angles between the faces of the crystal. The
+water molecules in ice are arranged in hexagons, which is why a
+snowflake has six arms.
 
-In surveying, and in navigation, and in the design of any machine that has to move in a straight line, the same facts about angles and lines are what get used.
+Surveyors, navigators and the people who design machines all rely on the
+same facts about angles and lines.
 
-Two lines that never meet, however far you extend them, are **parallel**, and two lines that meet at a right angle are **perpendicular**, and in three dimensions a third possibility appears, where two lines are **skew** and lie in different planes so that they never meet.
+## What if two lines never meet?
 
-It was the one axiom that mathematicians doubted for two thousand years, and there are in fact consistent geometries in which it is false.
+Two lines in a plane that never meet, however far you extend them, are
+**parallel**, and two lines that meet at a right angle are
+**perpendicular**. In three dimensions there is another possibility. Two
+lines can be **skew**, which means that no single plane contains them
+both, so they neither meet nor run parallel.
 
-There is one more piece of vocabulary that earns its keep. Two lines that never meet, however far you extend them, are **parallel**, and two lines that meet at a right angle are **perpendicular**, and in three dimensions a third possibility appears, where two lines are **skew** and lie in different planes so that they never meet however far you extend them.
-
-The theorem that ties the whole subject together is **Euclid's fifth postulate**, the parallel postulate, which says that through a point not on a line there is exactly one line parallel to it. It was the one axiom that mathematicians doubted for two thousand years, because it does not look like the others. In fact there are consistent geometries in which it is false, the hyperbolic and elliptic geometries, and general relativity needs one of them.
+One assumption about parallel lines holds the whole subject together. It
+is **Euclid's fifth postulate**, and in its usual modern form it says
+that through a point not on a line there is exactly one line parallel to
+it. It looks less obvious than Euclid's other assumptions, and for two
+thousand years mathematicians tried to prove it from them. In the
+nineteenth century they found out why nobody had succeeded: there are
+consistent geometries in which it is false, called hyperbolic and
+elliptic geometry. The curved space and time of general relativity grew
+out of that discovery.
 
 ## Your turn
 
-**The angles of a triangle are in the ratio 2:3:4. What are they?** They add to 180, so one part is 20 degrees, and the angles are 40, 60 and 80 degrees.
+**The angles of a triangle are in the ratio 2:3:4. What are they?** The
+nine parts add up to 180 degrees, so one part is 20 degrees, and the
+angles are 40, 60 and 80 degrees.
 
-**An angle at the center of a circle is 140 degrees. What is the angle at the circumference on the same arc?** It is half, so 70 degrees.
+**An angle at the center of a circle is 140 degrees. What is the angle
+at the circumference on the same arc?** It is half of the angle at the
+center, which makes 70 degrees.
 
-**Why is the angle in a semicircle always 90 degrees?** Because the diameter is a chord and the angle standing on it is half the angle at the center, and the angle at the center for a diameter is 180 degrees.
+**Why is the angle in a semicircle always 90 degrees?** Because it
+stands on a diameter, which makes an angle of 180 degrees at the center,
+and the angle at the circumference is half of that.
 
-**What is the interior angle of a regular pentagon?** It is $\frac{(5-2) \times 180}{5} = 108$ degrees.
+**What is the interior angle of a regular pentagon?** It is
+$\frac{(5-2) \times 180}{5} = \frac{540}{5}$, which is 108 degrees.
 
-**Two parallel lines are crossed by a transversal and one angle is 65 degrees. What is its co-interior angle?** It is 115 degrees, because co-interior angles add to 180.
+**Two parallel lines are crossed by a transversal, and one of the angles
+between them is 65 degrees. What is its co-interior angle?** It is 115
+degrees, because co-interior angles add up to 180.
 
 ## What to take away
 
-The objects of plane geometry have fixed properties, and the properties of lines, angles, triangles and circles are what every proof is built from. The interior angles of a triangle add to 180, and the angles of a polygon add to $(n-2) \times 180$. The circle theorems, especially the angle at the center being twice the angle at the circumference, are the most useful of them all.
+Lines, angles, triangles and circles have fixed properties, and proofs
+are built from them. The angles of a triangle add up to 180 degrees, and
+those of a polygon with $n$ sides add up to $(n-2) \times 180$. The
+angle at the center of a circle is twice the angle at the circumference
+on the same arc. When a line crosses two parallel lines, corresponding
+and alternate angles are equal, and co-interior angles add up to 180.

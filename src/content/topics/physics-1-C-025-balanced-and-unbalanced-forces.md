@@ -5,16 +5,16 @@ subject: physics
 unit: "C"
 order: 25
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Why a book on a table does not move, and what has to change for anything to start moving."
 ---
 Why does a book lie still on a desk? Gravity is pulling it down with a force of about six newtons. The desk is pushing it up with a force of about six newtons. The book sits there, perfectly still, for as long as you like.
 
-Two forces. Both of them real. Yet the book does not move at
-all. The subject here is why — and about the one thing that has to
-change for anything to start moving.
+Two forces. Both of them real. Yet the book does not move at all. The
+subject here is why, and the one thing that has to change for anything
+to start moving.
 
 ## What are balanced forces?
 
@@ -32,14 +32,15 @@ A book on a desk is in **equilibrium**. A ship steaming across
 the ocean at a constant speed is in equilibrium too, even though it is
 moving quickly.
 
-A book on a desk in equilibrium is a **stable** equilibrium. Push it
-a little to one side and let go, and it falls back. Move it a bit
-further and it topples over and stays there — that is an **unstable**
-equilibrium, and the difference between the two is just how far you have to
-push.
+A book lying flat on a desk is in **neutral** equilibrium: slide it a
+little to one side and it simply stays in its new place. Stand the book
+on its end and things are different. Tip it slightly and it rocks back
+upright, so for small pushes its equilibrium is **stable**. Balance a
+pencil on its point and the smallest push sends it over, which is
+**unstable** equilibrium.
 
 $$
-F_{resultant} = F_1 \pm F_2, \qquad \sum F = ma
+F_{\text{resultant}} = F_1 \pm F_2, \qquad \sum F = ma
 $$
 
 The sign is the whole of it. A plus sign when the two forces push
@@ -61,10 +62,10 @@ direction you would guess. The direction of the *sum*.
 
 ### How do you calculate resultant force and acceleration?
 
-Two people push a trolley of mass 60 kg. One pushes with 30 N and
-the other with 18 N, both in the same direction. What is the resultant
-force, and what is the trolley's acceleration? What happens if the
-second person pushes the other way?
+Two people push a cart of mass 60 kg. One pushes with 30 N and the other
+with 18 N, both in the same direction. What is the resultant force, and
+what is the cart's acceleration? What happens if the second person
+pushes the other way?
 
 *Step one, find the question:* the resultant force and the acceleration, and
 then the result if the forces oppose.
@@ -90,7 +91,7 @@ Two teams pulling on a rope. If both pull equally hard, the
 resultant force is zero and nothing happens. The rope goes nowhere.
 
 Now one team pulls slightly harder. The resultant force points
-towards the stronger team, and the whole thing accelerates that way.
+toward the stronger team, and the whole thing accelerates that way.
 
 This is worth sitting with, because it explains a great deal about the
 world. Whenever something moves, look for the unbalanced force that
@@ -105,8 +106,8 @@ nothing happens.
 friction opposing the slide. The friction is unbalanced, so it slows
 down — and it slows down because of the friction, not in spite of it.
 
-**A kicked football.** The boot pushes it, so it speeds up. Then
-the boot stops touching it, and friction from the grass and the air slow it
+**A kicked soccer ball.** The foot pushes it, so it speeds up. Then
+the foot stops touching it, and friction from the grass and the air slow it
 down. Different forces, different parts of the story.
 
 **A car at a steady speed on a level road.** The engine pushes
@@ -119,6 +120,7 @@ It is not the engine alone that accelerates the car. It is the
 engine minus everything fighting it.
 
 ## What trap is worth naming?
+
 Nothing pushes a hockey puck across the ice once it is going. If
 the ice were perfectly frictionless, the puck would go on forever, at the
 same speed, in the same direction. The first law says exactly that.
@@ -136,8 +138,7 @@ means the velocity is not changing, and stationary is just one of the ways a
 velocity can stop changing.
 
 The words are easy to confuse. A hockey puck coasting across
-frictionless ice is in equilibrium, and it is not still at all, and it never
-will be.
+frictionless ice is in equilibrium, yet it is not still and it never will be.
 
 The practical test is simple. Ask whether the velocity is changing,
 not whether the object is at rest.
@@ -148,17 +149,26 @@ not whether the object is at rest.
 
 **What happens when the forces are not balanced?** The object accelerates, in the direction of the net force. That is the whole of Newton's first law in one sentence: a change of velocity needs a net force.
 
-**A book sits on a desk. Which forces act on it, and do they balance?** Its weight pulls down and the desk's normal force pushes up, and they balance, and that is why nothing happens. Take the desk away, as the next section does, and the book accelerates downward.
+**A book sits on a desk. Which forces act on it, and do they balance?**
+Its weight pulls down and the desk's normal force pushes up. They balance,
+and that is why nothing happens. Take the desk away and the
+book accelerates downward.
 
-**Why does a hockey puck keep sliding across the ice with nothing pushing it?** Thinking that a force is needed to keep something moving. Nothing pushes a hockey puck across the ice once it is going; it keeps moving because no unbalanced force acts on it.
+**Why does a hockey puck keep sliding across the ice with nothing
+pushing it?** Because nothing needs to push it. A force is only needed
+to change a motion, and with no unbalanced force on it the puck carries
+on as it was.
 
-**In a tug of war, what happens if one team pulls harder than the other?** The net force is not zero, so the rope accelerates towards the stronger team. As soon as they stop pulling harder, the forces balance again and the rope is once more at rest.
+**In a tug of war, what happens if one team pulls harder than the
+other?** The net force is not zero, so the rope accelerates toward the
+stronger team. If the two pulls become equal again, the rope stops
+speeding up and carries on at a steady speed until something slows it.
 
 ## What to take away
 
 Forces add together, and the resultant force decides the motion.
 Balanced forces mean no change in velocity. Unbalanced forces mean
-acceleration, in the direction of the resultant. Nothing needs to
-push something that is already moving steadily. The rule for the sum is
-$F_{resultant} = F_1 \pm F_2$, with $\sum F = ma$ saying what the sum
-does next.
+acceleration, in the direction of the resultant. Nothing needs to push
+something that is already moving steadily. The rule for the sum is
+$F_{\text{resultant}} = F_1 \pm F_2$, with $\sum F = ma$ saying what the
+sum does next.

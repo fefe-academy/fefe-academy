@@ -1,109 +1,202 @@
 ---
-title: "The Regulation of Genes and the Genomes"
+title: "Gene Regulation and Genomes"
 level: 4
 subject: biology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A human cell has the same genome as every other human cell, and the difference between a neuron and a skin cell is almost entirely in which genes are read and how much."
+cover: "Nearly every cell in your body has the same genome. The difference between a neuron and a skin cell lies almost entirely in which genes are read, and how much."
 ---
-Why do cells with the same genome make different proteins and behave differently? Every cell in your body carries the same genome, roughly the same 6.4 billion base pairs, and yet a neuron and a liver cell are made of entirely different proteins and behave in entirely different ways because different genes are switched on, and how strongly, and when.
+Why do cells with the same genome make different proteins and behave
+differently? Nearly every cell in your body carries the same genome,
+about 6.4 billion base pairs, and yet a neuron and a liver cell look and
+behave in entirely different ways. They differ in which genes are
+switched on, how strongly, and when.
 
-The difference is not which genes are present, it is which genes are switched on, and how strongly, and when, and the machinery that does that switching is what this lesson is about.
+This lesson is about the machinery that does the switching, first in
+bacteria and then in cells like ours.
 
 ## How many genes are there?
 
 The human genome holds about 20,000 protein-coding genes spread over 3.1 billion base pairs, and the protein-coding part is only about 1.5% of the DNA.
 
-The rest is not junk. It includes regulatory sequences, introns, repetitive elements, satellite DNA, and a large set of long non-coding RNAs, with estimates of between 16,000 and 100,000 long non-coding RNA genes.
+How much of the rest matters is still debated. It includes sequences
+that control genes, introns, repeated elements, satellite DNA and genes
+for long non-coding RNAs, with estimates from 16,000 to 100,000 of
+those. Only about 10% of the genome shows clear signs of being preserved
+by natural selection, and published estimates of the working share run
+from under 10% to about 80%.
 
 ## How does the prokaryotic operon system work?
 
-The simplest and best-understood system is the bacterial operon, and the lac operon of E. coli was the first gene regulation system to be identified, in 1961, by François Jacob and André Lwoff, and the 1965 Nobel Prize in Physiology or Medicine went to Jacob, Lwoff and Monod for it.
+The simplest and best-understood system is the bacterial operon. The lac
+operon of *E. coli*, explained by François Jacob and Jacques Monod in
+1961, was the first system of gene control to be understood clearly. The
+1965 Nobel Prize in Physiology or Medicine went to Jacob, Monod and
+their colleague André Lwoff.
 
-An operon is a group of genes transcribed together from one promoter into one polycistronic messenger RNA, and the first gene in the cluster encodes a regulator protein, and the repressor binds the operator and blocks transcription when it is bound.
+An operon is a group of genes transcribed together, from one promoter,
+into a single messenger RNA. The lac operon holds three genes for using
+the sugar lactose. A separate gene nearby, which is always switched on,
+makes a repressor protein. The repressor binds to a stretch of DNA
+called the operator and blocks transcription.
 
-The trp operon, discovered in 1953, was the first repressible operon, and it works the other way round, because the repressor is inactive until tryptophan binds it.
+Lactose lifts the block. The cell turns some of it into allolactose,
+which binds to the repressor and makes it let go of the DNA, and the
+enzymes for using lactose are then made. A molecule that does this is
+called an inducer.
 
-The repressor can be blocked by an inducer, and that is what happens with lactose, because allolactose, which the cell makes from lactose, binds the lac repressor and inactivates it, and then the enzymes for using lactose are made.
+The trp operon works the other way around. Its repressor is inactive
+until it binds tryptophan, so the genes for making tryptophan are
+switched off when the cell already has plenty.
 
-The system is not simply on or off, because it has a second input, and glucose also regulates it through catabolite repression, so the lactose enzymes are made only when lactose is present and glucose is absent.
+The lac operon has a second input as well. When glucose is plentiful the
+operon stays nearly silent even if lactose is there, an effect called
+catabolite repression. The enzymes are made in quantity only when
+lactose is present and glucose is scarce.
 
 ## How do eukaryotes control genes in many ways?
 
-Eukaryotes do not use operons much, and they regulate genes with a much larger and more varied apparatus.
+Eukaryotes seldom use operons. They control their genes in several
+layers.
 
-The first layer is the chromatin itself, and DNA is wrapped around histone proteins to make nucleosomes, and chemical modification of those histones, by methylation, acetylation and phosphorylation, changes how tightly the DNA is packaged and how accessible it is to the transcription machinery.
+The first layer is the chromatin itself. DNA is wrapped around histone
+proteins to make nucleosomes, and chemical tags on the histones, such as
+acetyl, methyl and phosphate groups, change how tightly the DNA is
+packed and how easily it can be read.
 
-The second layer is the transcription factors, and there are hundreds of them, and they bind specific sequences near a gene, and some of them are activators that recruit the polymerase and some are repressors that block it.
+The second layer is the transcription factors, about 1,600 of them in
+humans. They bind to specific sequences near a gene. Some are activators
+that bring in the polymerase, and some are repressors that keep it away.
 
-The third layer is the core promoter, and the general transcription factors assemble there, and they are what actually positions RNA polymerase at the start of the gene.
+The third layer is the core promoter, where the general transcription
+factors assemble and place RNA polymerase at the start of the gene.
 
-The fourth layer is the enhancer, which can sit thousands of base pairs away from the gene it controls and loops round to touch it, and that looping is why eukaryotic gene control is combinatorial, because a gene is on only when the right combination of enhancers is bound.
+The fourth layer is the enhancers. An enhancer can sit many thousands of
+base pairs away from the gene it controls, and the DNA loops around to
+bring the two together. A gene can have many enhancers, each bound by
+its own set of transcription factors, so it is the combination that
+switches a gene on in the right cell at the right time.
 
-The fifth layer is the RNA itself, and microRNAs pair with messenger RNA and block its translation or trigger its destruction, and the Fire and Mello discovery of microRNA won the Nobel Prize in 2006.
+The fifth layer is the RNA itself. MicroRNAs pair with messenger RNA and
+block its translation or speed up its destruction, and Victor Ambros and
+Gary Ruvkun won the 2024 Nobel Prize for discovering them. The 2006
+prize went to Andrew Fire and Craig Mello for a related discovery, RNA
+interference, in which double-stranded RNA silences a gene.
 
 ## How does epigenetics control genes without changing the sequence?
 
-There is one more level of control that is not in the sequence at all, and it is the methylation of cytosine bases.
+One more level of control leaves the sequence untouched. It works
+through small chemical groups, called methyl groups, attached to
+cytosine bases.
 
-The CpG sites are places where a cytosine is followed by a guanine, and there are about 28 million of them in the human genome, and about 70% of them are methylated in normal cells.
+Most of them sit where a cytosine is followed by a guanine, called a CpG
+site. The human genome has about 28 million CpG sites, and about 70% of
+them are methylated in normal cells.
 
-Methylation of a promoter region switches the gene off, by blocking transcription factor binding or by recruiting proteins that compact the chromatin, and the pattern is copied to the daughter cell during replication by a maintenance methylase that reads the old strand and methylates the new one.
+Methylation of a promoter usually switches the gene off, by blocking
+transcription factors or by attracting proteins that pack the chromatin
+tightly. The pattern is copied when the cell divides, by an enzyme that
+reads the methyl groups on the old strand and adds them to the new one.
 
-That is why a cell type can be stably different from its parent without any change in the sequence, and why one X chromosome is shut down in each female mammalian cell.
+A cell type can therefore stay different from the cells it came from
+without any change in its sequence. The same marks help to keep one of
+the two X chromosomes shut down in the cells of female mammals.
 
-## What are genomes made of?
+## How big are genomes?
 
-The last thing worth knowing is that genomes are not all the same size.
+Genomes vary enormously in size, and biologists have been reading them
+since the 1970s.
 
-The first genome sequenced was that of a virus in 1977, and then a bacterium in 1995, and yeast in 1996, and the human genome project started in 1990 and produced its first draft in 2001.
+The first complete genome, of a virus called MS2, was sequenced in 1976.
+A bacterium followed in 1995 and yeast in 1996. The Human Genome Project
+started in 1990 and published its first draft in 2001, and a truly
+complete human sequence came only in 2022.
 
-The puzzle is the C-value paradox, which is that the amount of DNA per cell does not track the complexity of the organism, and some amphibians have genomes far larger than the human one.
+The puzzle is the C-value paradox: the amount of DNA per cell doesn't
+track how complex an organism is. Some salamanders have genomes ten or
+more times the size of ours.
 
-The excess is mostly repetitive, and much of it is transcribed, and its function is not known.
+The excess is mostly repeated sequence, much of it copies of mobile
+elements that have multiplied over time, and most of it has no known
+function.
 
-### How do you work through a calculation?
+### How many new mutations in control DNA does each child carry?
 
-The arithmetic of gene density and of the cost of a mutation is worth doing, because it explains why the regulation is so tight.
+Start with how thinly the genes are spread.
 
-Take 3.1 billion base pairs and 20,000 protein-coding genes, and the average spacing is
+Take 3.1 billion base pairs and 20,000 protein-coding genes. The average
+spacing is
 
 $$
 \frac{3.1 \times 10^9}{20{,}000} = 155{,}000 \text{ base pairs per gene}
 $$
 
-That average hides a huge variation, and some genes are only a few thousand base pairs long while others span millions.
+That average hides a huge variation. Some genes are only a few thousand
+base pairs long, while others span millions.
 
-Now the regulatory burden. A typical promoter region carries binding sites for several transcription factors, and the gene body carries sites for dozens of regulatory proteins, and if any single site mutates the binding is lost.
+Each gene also depends on short stretches of DNA where transcription
+factors bind, and a mutation in one of them can weaken or destroy the
+binding.
 
-With a base mutation rate of about $10^{-8}$ per base per generation, and about 3 billion bases, the expected number of new mutations per generation is 32, and if the genome has on the order of 10 million regulatory sites, each with a mutation rate of $10^{-8}$, then the expected number of regulatory mutations per generation is
+A child inherits about 6.4 billion letters, and the mutation rate is
+about $1.2 \times 10^{-8}$ per letter per generation. Suppose that 5% of
+the genome is control DNA, which is within the range of current
+estimates. The expected number of new mutations in it is
 
 $$
-10^7 \times 10^{-8} = 0.1
+6.4 \times 10^9 \times 0.05 \times 1.2 \times 10^{-8} \approx 3.8
 $$
 
-About one regulatory site in ten generations acquires a change, and that is the timescale on which regulatory evolution works, and it is why a regulatory change can spread through a population long before a change to the protein it controls would be tolerated.
+Each child is born with about four new mutations in control DNA, and
+most of them do little or nothing. In a population of millions, that
+adds up to millions of new regulatory mutations in every generation, so
+natural selection has plenty to work with.
 
 ## Your turn
 
-**How does the lac operon decide whether to make the lactose enzymes?** It needs two signals at once, and lactose must be present to inactivate the repressor, and glucose must be absent to relieve catabolite repression, and only with both conditions met are the enzymes made.
+**How does the lac operon decide whether to make the lactose enzymes?**
+It needs two signals at once. Lactose must be present, so that the
+repressor lets go of the DNA, and glucose must be scarce, so that
+catabolite repression is lifted. The enzymes are made in quantity only
+when both conditions are met.
 
-**What does methylation of a CpG site do to a gene?** It switches the gene off, by blocking transcription factor binding or by recruiting proteins that compact the chromatin, and the pattern is copied to the daughter cell so the shut state is inherited.
+**What does methylation of the CpG sites in a promoter do to a gene?**
+It usually switches the gene off, by blocking transcription factors or
+by attracting proteins that pack the chromatin tightly. The pattern is
+copied when the cell divides, so the daughter cells keep the gene off
+too.
 
-**What is the C-value paradox?** It is that the amount of DNA per cell does not match the complexity of the organism, and some amphibians have far larger genomes than the human one, with most of the excess being repetitive sequence of unknown function.
+**What is the C-value paradox?** It is the finding that the amount of
+DNA per cell doesn't match the complexity of the organism. Some
+salamanders have genomes ten or more times the size of the human one,
+and most of the excess is repeated sequence with no known function.
 
-**A human cell has 3.1 billion base pairs and 20,000 protein-coding genes. What is the average number of base pairs per gene?** 3.1 times 10 to the 9 divided by 20,000, which is 155,000 base pairs per gene.
+**A human genome has 3.1 billion base pairs and 20,000 protein-coding
+genes. What is the average number of base pairs per gene?** It is 3.1
+times 10 to the 9 divided by 20,000, which is 155,000 base pairs per
+gene.
 
-**Why is the 16S ribosomal RNA gene so useful for classifying organisms?** Because it is present in every prokaryote, because it is long enough to carry a lot of phylogenetic information, and because it diverges slowly, so even very distantly related organisms have comparable sequences.
+**How can an enhancer control a gene that is thousands of base pairs
+away?** The DNA loops around, which brings the enhancer, and the
+transcription factors bound to it, up against the gene's promoter. A
+gene can have many enhancers, and the combination that is active decides
+when and where it is switched on.
 
 ## What to take away
 
-A human cell has the same genome as every other human cell, and the difference between cell types comes from which genes are read, how strongly and when.
+Nearly every cell in a person has the same genome, and the difference
+between cell types comes from which genes are read, how strongly and
+when.
 
-Bacteria do it with operons and repressors, and eukaryotes do it with chromatin modification, transcription factors, enhancers that act from a distance, and microRNAs.
+Bacteria do it with operons and repressors. Eukaryotes do it with
+changes to the chromatin, transcription factors, enhancers that act from
+a distance, and microRNAs.
 
-On top of the sequence sits the epigenome, the methylation pattern that is copied at replication and can be reversed, and that is why a cell can be stably different from its parent without a single base changing.
+On top of the sequence sits the epigenome, which includes a methylation
+pattern that is copied when the cell divides and can be reversed. That
+is how a cell can stay different from the cells it came from without a
+single letter changing.

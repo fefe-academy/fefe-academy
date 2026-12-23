@@ -5,15 +5,17 @@ subject: physics
 unit: "D"
 order: 36
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "How a law written for an apple and a cannonball turned out to run the solar system."
 ---
-What did Newton's law of gravitation unify? Newton worked it out because of two things: falling apples and the Moon, trying to answer a question that had occupied astronomers for two thousand years. In answering it, he unified the falling apple with the solar system in a single equation.
+What did Newton's law of gravitation unify? It put a falling apple and
+the Moon into a single equation, and it answered a question that had
+occupied astronomers for two thousand years: what keeps the planets
+moving the way they do?
 
-This lesson is about what that law does, and about the discovery that
-proved it right.
+Here is what that law does, and the discovery that proved it right.
 
 ## What did Newton's law achieve?
 
@@ -24,11 +26,9 @@ above it.
 
 Newton's Principia, published in 1687, put them in the same equation.
 
-
 $$
 F = G\frac{m_1 m_2}{r^2}
 $$
-
 
 The most startling consequence, which Newton checked himself: **the
 gravity of the Earth on the Moon is the same law as the gravity of the
@@ -38,9 +38,12 @@ The Moon is about 384,000 kilometers away, and the apple is in your hand.
 The force is fantastically different in size. It is the *same law*,
 and the same constant.
 
-Newton verified this with the numbers available at the time. He knew the
-Moon's distance and its orbital period, and the radius of the Earth and
-the period of a falling body. They agreed.
+Newton verified this with the numbers available at the time. The Moon is
+about sixty times further from the Earth's center than the apple is, so
+its acceleration toward the Earth should be sixty squared, or 3,600,
+times smaller. He worked out the Moon's acceleration from its distance
+and its orbital period, compared it with the apple's, and the two
+agreed.
 
 ## How did Newton build on Kepler's laws?
 
@@ -56,22 +59,23 @@ equal times.
 cube of the orbital distance.
 
 The third law is the one that cracked it. Before Newton, Wren, Hooke and
-Halley had all worked out that if the orbits were circles, Kepler's third
-law would follow from an inverse-square law. The orbits are ellipses.
+Halley had all worked out that if the orbits were circles, Kepler's
+third law pointed to an inverse-square force. The real orbits are
+ellipses, and that case was much harder.
 
-At Halley's suggestion, Newton tackled the harder case — and proved that
-ellipses follow from the inverse square law too. He sent Halley a
-manuscript in 1684 titled *De motu corporum in gyrum* — *On the motion of
-bodies in an orbit*. Halley was so impressed he urged Newton to expand
-it. Three years later, the Principia appeared.
+In August 1684 Halley asked Newton what path a planet would follow under
+an inverse-square force. An ellipse, said Newton, and that November he
+sent Halley the proof in a short manuscript titled *De motu corporum in
+gyrum*, or *On the motion of bodies in an orbit*. Halley urged him to
+expand it, and three years later the Principia appeared.
 
 ## What part did Hooke play?
 
-It would be wrong to leave Hooke out. He published his ideas in
-*Micrographia* in 1657, including the idea that the Moon must have its
-own gravity. In a Royal Society paper in 1666 and his 1674 Gresham
-lecture, he set out the position that all heavenly bodies attract each
-other, and that the attraction is stronger the closer they are.
+It would be wrong to leave Hooke out. He published his ideas in *Micrographia*
+in 1665, including the idea that the Moon must have its own gravity. In
+a Royal Society paper in 1666 and his 1674 Gresham lecture, he set out
+the position that all heavenly bodies attract each other, and that the
+attraction is stronger the closer they are.
 
 Then he wrote something remarkable: *"As to the proportion in which those
 forces diminish by an increase of distance, I own I have not discovered
@@ -79,12 +83,13 @@ it."*
 
 He had the idea and could not do the mathematics. He wrote to Newton in
 1679 with his model of planetary motion, and that letter likely turned
-Newton's thinking in a new direction. When Newton published in 1686,
-Hooke claimed the inverse-square law was his "notion". The priority
-argument has run for three hundred years. Hooke had the insight; Newton
-had the proof.
+Newton's thinking in a new direction. When the first part of the
+Principia was shown to the Royal Society in 1686, Hooke claimed the
+inverse-square law was his "notion". The priority argument has run for
+three hundred years. Hooke had the insight; Newton had the proof.
 
 ## How was Newton's law later proved right?
+
 In 1821, the French astronomer Alexis Bouvard made a careful table of
 Uranus's orbit. The table did not fit. Uranus's actual trajectory
 differed significantly from what Newton's law predicted.
@@ -92,57 +97,63 @@ differed significantly from what Newton's law predicted.
 Several astronomers speculated that there was a large unknown object
 beyond Uranus, disturbing its orbit.
 
-In 1846, John Couch Adams and Urbain Le Verrier independently calculated
-where that object must be, using Newton's law. **The planet was found
-there within a day of the prediction.**
+In 1845 and 1846, John Couch Adams and Urbain Le Verrier independently
+calculated where that object must be, using Newton's law. Le Verrier
+wrote to Johann Galle at the Berlin Observatory. **Galle found the
+planet on September 23, 1846, the night the letter arrived, within one
+degree of the predicted spot.**
 
 They had found Neptune without ever seeing it. They had calculated its
 position from a law about an apple.
 
 ## What does gravity do in the solar system?
 
-**It holds the planets in orbit.** A planet's orbital speed is the
-resultant of gravity pulling it in and its own inertia carrying it
-straight. It falls continuously, and misses. That is what an orbit is.
+**It holds the planets in orbit.** A planet's path is the result of
+gravity pulling it in and its own motion carrying it straight on. It
+falls continuously, and misses. That is what an orbit is.
 
 **It makes the tides.** The Moon's pull on the Earth's oceans is real
-and measurable, and so is the Sun's. The two pull at different times of
-the month, which is why we have spring tides and neap tides.
+and measurable, and so is the Sun's. At new and full Moon the two pull
+along the same line and give big spring tides, and halfway between they
+pull at right angles and give small neap tides.
 
 **It shapes the planets.** A planet with enough mass pulls itself into a
-sphere. A small one stays lumpy. The reason the Earth has a core is
-that the interior is under enormous pressure from the weight above.
+sphere, while a small moon or an asteroid stays lumpy. Gravity sorts the
+inside as well. When the young Earth was hot, the dense iron sank
+toward the middle and became the core.
 
-**It gives the stars their fuel.** A star is a ball of hydrogen in the
-middle of a balance. The gravity pulling it together is resisted by the
-pressure of the nuclear fusion in its core. The light it gives out
-is what stops the whole thing collapsing.
+**It lights the stars.** A star is a ball of hot gas, mostly hydrogen
+and helium, held in balance. Its own gravity squeezes the center until
+it is hot enough for nuclear fusion, and the pressure of that hot gas is
+what stops the whole thing collapsing.
 
-**It holds the galaxies together.** On the largest scales, gravity is the
-only force there is. It gathered the primordial hydrogen and the dark
-matter into the clouds that became stars, and the stars into the
-galaxies.
+**It holds the galaxies together.** On the largest scales, gravity is
+the only force that matters. It gathered the first gas, along with the
+dark matter, into galaxies, and inside them it gathered the gas into
+stars.
 
 ## Why are orbits ellipses, not circles?
 
 One last piece of the picture, and it is worth having.
 
-A cannonball lobbed weakly off a tall cliff lands in the same time as
-one dropped from rest — because gravity only affects the downward
-momentum, and the horizontal movement is unaffected.
+A cannonball fired gently and horizontally off a tall cliff lands in the
+same time as one dropped from rest — because gravity only changes the
+downward motion and leaves the horizontal motion alone.
 
 Launch it harder horizontally and it travels further before landing, but
 it still lands in the same time. **The horizontal speed does not change
 the fall time at all.**
 
-Launch it harder still, and it falls for so long that the Earth's
-curvature catches up with it — and it misses the ground entirely. It is
-in orbit.
+Launch it harder still, and the ground starts to curve away beneath it
+as it falls. Fast enough, and it misses the ground entirely. It is in
+orbit.
 
-Newton realized that if you launch it fast enough, it keeps missing. 
-the path it takes is an ellipse, with the Earth at one focus.
+Newton realized that if you launch it fast enough, it keeps missing. The
+path it takes is an ellipse, with the Earth's center at one focus, and a
+circle is the special case where the speed is exactly right.
 
-That is Kepler's first law, falling out of Newton's third.
+That is Kepler's first law, falling out of the inverse-square law of
+gravity.
 
 ## Your turn
 
@@ -150,11 +161,19 @@ That is Kepler's first law, falling out of Newton's third.
 
 **What did Newton build his work on?** On Kepler's laws, which were empirical, and on Hooke's work on orbital motion. It would be wrong to leave Hooke out of the story.
 
-**What was the punchline of the proof that came later?** That the law of gravitation was not a separate fact but a consequence of a deeper theory. The theory of the inverse square was shown to imply Kepler's laws exactly, with no special pleading.
+**How was Newton's law later proved right?** By the discovery of a
+planet. Uranus was not following the path the law predicted, so Adams
+and Le Verrier calculated where an unknown planet would have to be to
+pull it off course. Neptune was found almost exactly there.
 
-**What does gravity do in the solar system?** It holds the planets in orbit. A planet's orbital speed is the resultant of gravity pulling it inward and its own inertia carrying it straight on.
+**What does gravity do in the solar system?** It holds the planets in
+orbit. A planet's path is the result of gravity pulling it inward and
+its own motion carrying it straight on.
 
-**Why are the orbits ellipses and not circles?** Because gravity falls off with the square of the distance, so a planet is pulled hardest when it is closest. A circle would need the pull to be constant, and it is not.
+**Why are the orbits ellipses and not circles?** Because a circle needs
+exactly the right speed for its distance, and a real planet almost never
+has it. Under an inverse-square pull, every other closed path is an
+ellipse with the Sun at one focus.
 
 ## What to take away
 

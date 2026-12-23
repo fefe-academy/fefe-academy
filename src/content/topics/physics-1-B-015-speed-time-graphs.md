@@ -5,15 +5,15 @@ subject: physics
 unit: "B"
 order: 15
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-015-speed-time-graphs.pdf"
-cover: "The same journey drawn a different way, where the gradient means acceleration and the area means distance."
+cover: "The same journey drawn a different way, where the slope means acceleration and the area means distance."
 ---
 How is a journey drawn as a speed–time graph? Instead of distance against time, it is speed against time; on this graph, the height of the line is the speed at that moment, and the area underneath the line is the distance.
 
-That sounds strange. It is not.
+The part about the area sounds strange, and it is easy to check.
 
 ## What does the shape of the graph tell you?
 
@@ -23,16 +23,16 @@ shape tells you what is happening, instantly.
 **A flat line up high** means the speed is constant, and constant at a
 high value. A steady thirty meters per second for the whole journey.
 
-**A line sloping upwards** means the speed is increasing, and the
+**A line sloping upward** means the speed is increasing, and the
 slope is the acceleration.
 
-**A line sloping downwards** means the speed is decreasing. The
+**A line sloping downward** means the speed is decreasing. The
 graph is showing you the deceleration.
 
 On this graph the height is the speed, and the slope is the
 acceleration. Two different things, read off the same picture.
 
-## How do you find the gradient?
+## How do you find the slope?
 
 The same idea as the distance–time graph: rise over run.
 
@@ -53,17 +53,18 @@ a = \frac{\Delta v}{\Delta t}
 $$
 
 A downward slope gives a negative number. This train slows from
-thirty meters per second to ten over eight seconds. The gradient is
+thirty meters per second to ten over eight seconds. The slope is
 minus twenty over eight, which is minus two and a half meters per second
 squared. The negative sign says it is slowing down.
 
 ## What does the area under the line show?
+
 **The area under the speed–time graph is the distance traveled.**
 
-Here is why it works. Imagine the journey is one second long and
-you are doing ten meters per second. The distance is ten meters. 
-on the graph that is a rectangle one second wide and ten high — and the
-area of that rectangle is ten. The same number.
+Here is why it works. Imagine the journey is one second long and you are
+doing ten meters per second. The distance is ten meters. On the graph
+that is a rectangle one second wide and ten high — and the area of that
+rectangle is ten. The same number.
 
 The area under the line gives you the distance, as long as your
 axes are in seconds and meters per second.
@@ -72,7 +73,7 @@ $$
 d = \text{area under the graph}
 $$
 
-When the speed is changing, the area is a triangle or a trapezium
+When the speed is changing, the area is a triangle or a trapezoid
 instead of a rectangle. The area of a triangle is half the base times
 the height.
 
@@ -112,11 +113,12 @@ twenty, which is forty meters.
 The **second part**: a rectangle, ten seconds wide and twenty high.
 Its area is two hundred meters.
 
-The total distance is two hundred and forty meters. The gradient
+The total distance is two hundred and forty meters. The slope
 of the first part is twenty divided by four, which is five meters per
 second squared — the acceleration, exactly as the line says.
 
 ## How is the same journey drawn another way?
+
 The same journey, drawn as a distance–time graph instead.
 
 On the distance–time graph, the first part is a curve — because the
@@ -149,7 +151,7 @@ being everything the vehicle covered.
 
 ## Your turn
 
-**What does the gradient of a speed-time graph give you?** The acceleration. It is the same rise-over-run as before, except that now the quantity on the vertical axis is speed and the one along the bottom is time.
+**What does the slope of a speed-time graph give you?** The acceleration. It is the same rise-over-run as before, except that now the quantity on the vertical axis is speed and the one along the bottom is time.
 
 **What does the area under a speed-time graph give you?** The distance traveled. It is the surprising one, because an area under a graph is not the kind of thing you normally read off a graph, and it works because the height of the strip is the speed and its width is the time.
 
@@ -161,7 +163,7 @@ being everything the vehicle covered.
 
 ## What to take away
 
-The height is the speed. The gradient is the acceleration. The area
+The height is the speed. The slope is the acceleration. The area
 underneath is the distance traveled. Three different things, one
 picture. Flat means constant speed, sloping up means speeding up,
 sloping down means slowing down.

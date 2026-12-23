@@ -5,16 +5,23 @@ subject: physics
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Four integers decide which orbital an electron is in, and the rule for filling them is why the periodic table looks the way it does."
+cover: "Four numbers describe every electron in an atom, and the rule for filling the orbitals is why the periodic table looks the way it does."
 ---
-What is an orbital? The word orbital entered physics in 1932, when Robert S. Mulliken coined it as a short form for one-electron orbital wave function. The word marks the distance physics had traveled. Bohr had described electrons revolving in circles, and the modern word describes a shape of wavefunction, which is not a circle at all.
+What is an orbital? It is the wavefunction of a single electron in an
+atom, and it tells you where that electron is likely to be found. The
+word entered physics in 1932, when Robert S. Mulliken coined it as a
+short form for one-electron orbital wave function. It marks the distance
+physics had traveled. Bohr had described electrons revolving in circles,
+and the modern word describes the shape of a wavefunction, which is not
+a circle at all.
 
-Four numbers, each with a restricted set of allowed values, decide
-which orbital an electron is in. Those four numbers are why the
-periodic table has the shape it has.
+Four numbers, each with a restricted set of allowed values, describe an
+electron in an atom. Three of them pick out the orbital, and the fourth
+is the electron's spin. Those four numbers are why the periodic table
+has the shape it has.
 
 ## What are the four quantum numbers?
 
@@ -51,18 +58,17 @@ L_z = m_\ell \hbar
 $$
 
 $m_\ell$ runs from $-\ell$ to $+\ell$ in steps of one. The s
-subshell, with $\ell = 0$, contains only one orbital, and the p subshell,
-with $\ell = 1$, contains three, and the d subshell, with $\ell = 2$,
-contains five.
+subshell, with $\ell = 0$, contains only one orbital, the p subshell, with
+$\ell = 1$, contains three, and the d subshell, with $\ell = 2$, contains five.
 
 The fourth is the spin quantum number $m_s$, which is $+1/2$ or
 $-1/2$.
 
 ### How do you count the orbitals in a shell?
 
-How many orbitals are available in the third shell? $\ell$ runs
-from 0 to $n-1 = 2$, so there are three subshells. Each has $2\ell + 1$
-orbitals:
+How many orbitals are available in the third shell? $\ell$ runs from 0
+to $n-1 = 2$, so there are three subshells. Each has $2\ell + 1$
+orbitals, and adding them up gives
 
 $$
 \text{orbitals in shell } n = n^2
@@ -83,10 +89,10 @@ or ion, electrons first fill subshells of the lowest available energy,
 then fill subshells of higher energy.**
 
 Two other rules complete it. Hund's rule asserts that if multiple
-orbitals of the same energy are available, electrons will occupy different
-orbitals singly and with the same spin before any is occupied doubly. 
-the Pauli exclusion principle requires that two electrons in the same
-orbital must have opposite spins.
+orbitals of the same energy are available, electrons will occupy
+different orbitals singly and with the same spin before any is occupied
+doubly. The Pauli exclusion principle requires that two electrons in the
+same orbital must have opposite spins.
 
 The order of filling is set by the Madelung rule, also called the
 $n + \ell$ rule. Subshells are filled in order of increasing $n +
@@ -103,28 +109,32 @@ $[\text{Ar}]\,4s^2 3d^{10}$.
 
 ### How do you calculate electrons in a full shell?
 
-Consider chlorine, with 17 electrons. Filling in the Madelung order,
-the 1s takes 2, the 2s takes 2, the 2p takes 6, the 3s takes 2, and the
-3p takes 6, which is 18 in total. Chlorine, with one electron
-short, has the configuration $1s^2 2s^2 2p^6 3s^2 3p^5$, or $[\text{Ne}]\,3s^2
-3p^5$. That one missing electron in the outer p subshell is why
-chlorine wants one more electron so badly, and why it forms salts.
+Consider chlorine, with 17 electrons. Filling in the Madelung order, the
+1s takes 2, the 2s takes 2, the 2p takes 6, the 3s takes 2, and the 3p
+can take 6, which is 18 in total. Chlorine is one electron short of
+that, so its configuration is $1s^2 2s^2 2p^6 3s^2 3p^5$, or
+$[\text{Ne}]\,3s^2 3p^5$. That one missing electron in the outer p
+subshell is why chlorine wants one more electron so badly, and why it
+forms salts.
 
 ## What shapes do orbitals have?
 
 The quantum numbers fix the shape of the orbital, and the shape fixes
 the chemistry.
 
-An s orbital, $\ell = 0$, is spherically symmetric, and the electron
-density is zero at the nucleus and rises to a maximum at a radius equal to
-the Bohr radius for a hydrogen ground state. A p orbital, $\ell = 1$,
-has a nodal plane through the nucleus and two lobes on opposite sides, and
-there are three of them, oriented along x, y and z.
+An s orbital, $\ell = 0$, is spherically symmetric. In the ground state
+of hydrogen the electron density is highest at the nucleus itself. There
+is very little room close to the nucleus, though, so the distance at
+which you are most likely to find the electron is one Bohr radius, about
+53 pm. A p orbital, $\ell = 1$, has a nodal plane through the nucleus
+and two lobes on opposite sides, and there are three of them, oriented
+along x, y and z.
 
-A d orbital, $\ell = 2$, has two nodal planes and four lobes, and there
-are five of them. The lobes of d orbitals point between the axes
-rather than along them, which is why d orbitals overlap sideways with
-other d orbitals and form the kind of bonds that metals make.
+There are five d orbitals, with $\ell = 2$. Four of them have four lobes
+each, and the fifth has two lobes along the z axis with a ring around
+its middle. Three of the five point between the axes and two point along
+them. In many metals, the d orbitals of neighboring atoms overlap, and
+that helps to hold the metal together.
 
 The shapes are not decoration. The azimuthal quantum number
 specifies the shape of an atomic orbital and strongly influences chemical
@@ -133,27 +143,27 @@ bonds and bond angles.
 ## What does a quantum number mean?
 
 There is a way to state what the four numbers do in one line each. 
-$n$ sets the size of the orbital, and $\ell$ sets its shape, and $m_\ell$
-sets its orientation, and $m_s$ sets its spin.
+$n$ sets the size of the orbital, $\ell$ sets its shape, $m_\ell$ sets its
+orientation, and $m_s$ gives the spin of the electron.
 
-That is the whole of the shell model of the atom in one sentence. 
-it is also the whole of the shell model of the nucleus, because the
-nuclear shell model is used to predict the configuration of protons and
-neutrons in an atomic nucleus, and the same rules apply.
+That is the shell model of the atom in one sentence. Protons and
+neutrons fill shells inside the nucleus too, but the forces in there are
+different, so the nuclear shells close at numbers of their own: 2, 8,
+20, 28, 50, 82 and 126.
 
 ## Your turn
 
 **How many electrons can the fourth shell hold?** $2n^2 = 2 \times 16 =
 32$.
 
-**How many orbitals does the f subshell have?** $\ell = 3$, so $2\ell + 1
-= 7$, and each holds 2 electrons, so 14.
+**How many orbitals does the f subshell have?** $\ell = 3$, so there are
+$2\ell + 1 = 7$. Each holds 2 electrons, so the subshell holds 14.
 
 **Why are there three p orbitals but only one s orbital?** Because
 $\ell = 1$ gives $m_\ell = -1, 0, +1$, while $\ell = 0$ gives only
 $m_\ell = 0$.
 
-**In which subshell does the first d orbital appear?** The third shell,
+**In which shell does the first d orbital appear?** The third shell,
 because $\ell = 2$ requires $n \geq 3$.
 
 **What determines the order in which subshells fill?** The $n + \ell$
@@ -161,10 +171,10 @@ rule: lower $n + \ell$ first, and lower $n$ first where those tie.
 
 ## What to take away
 
-Four quantum numbers, each with restricted allowed values, describe every
-orbital in every atom: $n$ for size, $\ell$ for shape, $m_\ell$ for
-orientation and $m_s$ for spin. The Aufbau principle, Hund's rule and the
-Pauli exclusion principle say how the electrons are distributed among
-them, and the $n + \ell$ rule sets the filling order. That filling
+Four quantum numbers, each with restricted allowed values, describe
+every electron in an atom: $n$ for size, $\ell$ for shape, $m_\ell$ for
+orientation and $m_s$ for spin. The Aufbau principle, Hund's rule and
+the Pauli exclusion principle say how the electrons are distributed
+among them, and the $n + \ell$ rule sets the filling order. That filling
 order is the reason the periodic table has the shape it has, because the
 valence electrons of an atom are the ones in its outermost subshell.

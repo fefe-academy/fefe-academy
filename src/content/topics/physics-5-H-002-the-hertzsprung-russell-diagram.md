@@ -5,12 +5,12 @@ subject: physics
 unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Two astronomers plotted the same thing independently in 1911 and 1913, and the map they drew turned out to be the story of how stars live."
 ---
-What did Ejnar Hertzsprung and Henry Norris Russell plot? In 1911 Ejnar Hertzsprung published a diagram, and in 1913 Henry Norris Russell published one too, independently, and neither knew about the other; what they had both plotted was the same thing: the temperature of a star against its luminosity.
+What did Ejnar Hertzsprung and Henry Norris Russell plot? Hertzsprung published his diagram in 1911, and Russell reached the same idea on his own and published his in 1913. Both had plotted the temperature of a star against its luminosity.
 
 That diagram turned out to be the map of stellar evolution. Almost
 everything a modern astronomer knows about how stars live and die can be
@@ -53,36 +53,37 @@ sequence, they are fusing hydrogen in their cores. The Sun is on the
 main sequence, at about 5800 K, and it has been there for 4.6 billion
 years.
 
-The main sequence is not a band of stars that happen to be similar. 
-it is a snapshot of a process. A star on it is converting its hydrogen
-into helium, and the more massive it is, the faster it burns and the
-shorter it lives.
+The main sequence is not a band of stars that happen to be similar. It
+is a snapshot of a process. A star on it is converting its hydrogen into
+helium, and the more massive it is, the faster it burns and the shorter
+it lives.
 
 ## What are the red giants and their varieties?
 
-A prominent group of cool stars is found at higher luminosities and
-larger sizes than main-sequence stars. These are known as red giants,
-and they come in three varieties. There is the red giant branch, of
-stars fusing hydrogen around an inert helium core. There is the
-horizontal branch, of stars fusing helium in their cores. There is the
-asymptotic giant branch, of stars fusing helium and hydrogen in shells
-around a largely inert core.
+A prominent group of cool stars is found at higher luminosities than
+main-sequence stars of the same temperature. A cool surface gives out
+little light per square meter, so these stars have to be enormous, as
+$L = 4\pi R^2 \sigma T^4$ shows. They are known as red giants, and they
+come in three varieties. There is the red giant branch, of stars fusing
+hydrogen around an inert helium core. There is the horizontal branch, of
+stars fusing helium in their cores. There is the asymptotic giant
+branch, of stars fusing helium and hydrogen in shells around a largely
+inert core.
 
-The red giants are separated from the main sequence by the
-Hertzsprung gap, populated by subgiants and located between A5 and G0
-spectral type and between +1 and −3 absolute magnitudes. The gap is
-not empty of physics. A star crossing it changes its internal
-structure so fast that it does not spend long enough there to be found.
+The red giants are separated from the main sequence by the Hertzsprung
+gap, populated by subgiants and located between A5 and G0 spectral type
+and between +1 and −3 absolute magnitudes. A star crossing the gap
+changes its internal structure so fast that few stars are ever caught
+there.
 
-Other groups distinguished in the diagram are supergiants, rare
-evolved massive stars prominent because of their high luminosity, and
-white dwarfs, very common but with very low luminosities, and brown
-dwarfs, very cool and with very low luminosities. RR Lyrae variable
+Other groups stand apart in the diagram too. Supergiants
+are rare, massive stars near the end of their lives, and they are extremely luminous. White dwarfs are very common but give out little light, and brown dwarfs are very cool and dimmer still. RR Lyrae variable
 stars are horizontal-branch stars in a section of the diagram called the
 instability strip, and Cepheid variables also fall on the instability
 strip, at higher luminosities.
 
 ## How can the H-R diagram measure distance?
+
 The H-R diagram can be used to measure roughly how far away a star cluster is from Earth. The method compares the apparent magnitudes of the stars in the cluster to the absolute magnitudes of stars with known distances, shifting the observed group vertically until the two main sequences overlap. The difference in magnitude bridged is called the distance modulus.
 
 This technique is known as main sequence fitting, and it is a type of
@@ -97,7 +98,7 @@ $$
 \mu = m - M = 5\log_{10}\left(\frac{d}{d_0}\right)
 $$
 
-Where $m$ is the apparent magnitude, $M$ the absolute magnitude, $d$ the
+Here $m$ is the apparent magnitude, $M$ the absolute magnitude, $d$ the
 distance and $d_0$ is 10 parsecs.
 
 Take a cluster member with an apparent magnitude of 12.0, and suppose
@@ -112,8 +113,9 @@ $$
 d = d_0 \times 10^{\mu/5} = 10 \text{ pc} \times 10^{1.6} = 10 \times 39.8 = 398 \text{ pc}
 $$
 
-That is about 1300 light years, and it is the distance to a cluster
-whose stars have a main sequence position matching the Sun's.
+That is about 1300 light-years. Astronomers do the same for the whole
+cluster at once by sliding its main sequence over the standard one,
+which gives a much better answer than any single star can.
 
 ## What argument made the diagram a physics diagram?
 
@@ -128,10 +130,11 @@ Earth. The conflict was resolved only in the 1930s, when nuclear fusion
 was identified as the source of stellar energy.
 
 After Russell's presentation of the diagram to the Royal Astronomical
-Society in 1912, Arthur Eddington was inspired to build stellar physics on
-it. In 1926, in "The Internal Constitution of the Stars", he explained
-how stars fit on the diagram, and correctly proposed that a star's power
-came from hydrogen fusion and gravitational contraction together.
+Society in June 1913, Arthur Eddington was inspired to build stellar physics
+on it. In 1920 he suggested that stars shine by turning hydrogen into
+helium, years before anyone could show how that works, and in 1926, in
+"The Internal Constitution of the Stars", he explained how stars fit on
+the diagram.
 
 ESA's Gaia mission showed several features in the diagram that were
 either not known or were suspected to exist. It found a gap in the
@@ -164,7 +167,7 @@ geological and biological evidence for a much older Earth.
 
 The H-R diagram is a plot of stellar temperature against luminosity, and
 almost every star in it is either on the main sequence, above it on the
-giant branches, or below it as a white dwarf. The position of a star
-on that diagram tells you what it is doing, how long it will live and how
-far away it is. It was the diagram that forced stellar physics to
-take nuclear fusion seriously.
+giant branches, or below it as a white dwarf. The position of a star on
+that diagram tells you what stage of its life it has reached, and
+comparing its luminosity with how bright it looks from Earth tells you
+how far away it is.

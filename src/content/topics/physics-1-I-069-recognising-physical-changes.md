@@ -5,15 +5,16 @@ subject: physics
 unit: "I"
 order: 69
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The change that alters a substance without altering what it is, and the five tests for spotting one."
 ---
-Which change is chemical? Ice melts, a piece of paper tears, a magnet picks up a nail, and iron rusts—only rusting is chemical.
+Which change is chemical? Ice melts, a piece of paper tears, a magnet
+picks up a nail, and iron rusts. Only the rusting is a chemical change.
 
-Four changes, and only one of them is a chemical change. This lesson is
-about telling them apart, and about why the distinction matters.
+This lesson is about telling the two kinds of change apart, and about why
+the distinction matters.
 
 ## What is the definition of a physical change?
 
@@ -23,10 +24,10 @@ substance, but not its chemical composition.**
 That is the whole thing. The substance stays the same; what changes is
 its **form**.
 
-**Physical changes are used to separate mixtures into their component
-compounds, but cannot usually be used to separate compounds into chemical
-elements or simpler compounds.** That is the practical consequence, and
-it is worth holding on to.
+**Physical changes are used to separate mixtures into their components,
+but cannot usually be used to separate compounds into chemical elements
+or simpler compounds.** That is the practical consequence, and it is
+worth holding on to.
 
 The general rule: **in general a physical change is reversible using
 physical means.** Salt dissolved in water can be recovered by letting the
@@ -53,8 +54,9 @@ That is the whole checklist. **If one of those changed and the
 composition did not, it was a physical change.**
 
 ## What tests can spot a physical change?
-**Test one: is it reversible?** Most physical changes are. Freeze the
-water back and you have the same water.
+
+**Test one: is it reversible?** Many physical changes are. Freeze the
+meltwater and you have ice again.
 
 **Test two: is the substance still the same?** Melt lead, and it is
 still lead. You can pour it back into a mold and have a lead brick.
@@ -67,54 +69,59 @@ changes, so this does not discriminate on its own — but it does tell you
 something. Melting ice absorbs latent heat; the temperature does not
 change.
 
-**Test five: does it produce a gas, a color change or an odour?** This
-is where it gets tricky, and the article is blunt about it: **many
-chemical changes are irreversible, and many physical changes are
-reversible, but reversibility is not a certain criterion for
-classification.** **Although chemical changes may be recognized by an
-indication such as odour, color change, or production of a gas, every
-one of these indicators can result from physical change.**
+**Test five: does it produce a gas, a color change or an odor?** This is
+where it gets tricky. **Many chemical changes are irreversible and many
+physical changes are reversible, but reversibility is not a certain
+criterion for classification.** **Although chemical changes may be
+recognized by an indication such as odor, color change, or production of
+a gas, every one of these indicators can result from physical change.**
 
 A fizzy tablet is a chemical change (new substances, and the gas is
-carbon dioxide). A sealed bottle of warm water that fizzes is just
-dissolved gas coming out of solution — a physical change.
+carbon dioxide). A bottle of sparkling water that fizzes when you open
+it is dissolved gas coming out of solution, which is a physical change.
 
 ## What are the specific cases of physical change?
 
 **Melting, boiling, sublimation.** Many elements and some compounds
 change from solids to liquids and from liquids to gases when heated, and
-the reverse when cooled. **Some substances such as iodine and carbon
-dioxide go directly from solid to gas in a process called sublimation.**
-Dry ice is carbon dioxide, and it does exactly this.
+the reverse when cooled. **Some solids go directly to a gas in a process
+called sublimation.** Dry ice is solid carbon dioxide, and it does
+exactly this at ordinary pressure.
 
 **Changes of crystal form.** This one is interesting, because the
-composition stays identical while the arrangement of the atoms changes
-completely. Diamond and graphite are both pure carbon. They are both
-physical forms of the same element — but their properties are utterly
-different, because the arrangement of the atoms is different.
+composition stays identical while the arrangement inside the solid
+changes. Sulfur is a clean example. Below about 95 °C it forms chunky
+rhombic crystals, and above that temperature it forms long needles. Both
+are built from the same ring-shaped molecules of eight sulfur atoms,
+stacked in a different way, and the needles slowly turn back when they
+cool.
 
-**Tempering steel.** The article gives this as an example of a physical
-change: a steel blank is repeatedly heated and hammered, which changes
-its hardness, its flexibility, and its ability to maintain a sharp edge.
+**Tempering steel.** Heat steel until it glows and plunge it into water,
+and it becomes very hard and brittle. Heat it again, this time only to a
+few hundred degrees, and it gives up a little of that hardness and
+becomes much tougher. That second, gentler heating is called tempering.
 The composition is unchanged. The structure is not.
 
 **Dissolving.** Salt in water. Recoverable by evaporation.
 
 **Magnetization.** A piece of iron becomes a magnet. The iron is still
-iron — it has just been rearranged internally.
+iron, and the tiny magnetic regions inside it have simply been lined up.
 
 ## Why does this distinction matter?
+
 **Separating mixtures.** Physical changes are how you do it. Filtration,
 evaporation, distillation, crystallization, chromatography — all of them
-work by physical changes, and none of them changes a single atom's
-identity.
+work by physical changes, and none of them turns one substance into
+another.
 
 **Separating compounds needs chemistry.** You cannot get the elements
 back out of a compound by physical means. To break water into hydrogen
-and oxygen, you need an electrolysis, which is a chemical change.
+and oxygen you can use electrolysis, which is a chemical change.
 
-**In industry and in life, the distinction decides whether a process
-can be reversed at all.**
+**In industry and in life, the distinction tells you what kind of
+process could undo a change.** Salty water needs only evaporation to
+give the salt back. Rust needs another chemical reaction to turn it back
+into iron.
 
 ## How can you put a number on a change?
 
@@ -125,14 +132,14 @@ $$
 \rho = \frac{m}{V}
 $$
 
-$\rho$ is the density in kilograms per cubic meter, and $m$ is the
-mass in kilograms. $V$ is the volume in cubic meters. In a
-physical change the mass stays where it was and the volume moves, so the
-density moves with it.
+$\rho$ is the density in kilograms per cubic meter, and $m$ is the mass
+in kilograms. $V$ is the volume in cubic meters. In a physical change
+the mass stays the same, so when the volume changes, the density changes
+with it.
 
 ### How do you work through the calculation?
 
-A 1.00 kg block of ice sits in a glass and melts.
+A 1.00 kg block of ice sits in a bowl and melts.
 
 *Step one, find the question:* the volume of the ice, the volume of the
 water it turns into, and how much more room the ice took up.
@@ -144,21 +151,22 @@ is 1000 kg/m³.
 turned around.
 
 *Step four, the arithmetic:* the ice is $1.00/917 = 0.0010905$ m³, or
-1090.5 cm³, and the water is $1.00/1000 = 0.001000$ m³, or 1000 cm³, and
-the difference is 90.5 cm³.
+1090.5 cm³. The water is $1.00/1000 = 0.001000$ m³, or 1000 cm³. The
+difference is 90.5 cm³.
 
-*Step five, the check:* the ice should come out a little under a tenth
-bigger than the water, and 90.5 cm³ out of 1000 cm³ is 9.0%, and water
-expands by about a tenth when it freezes.
+*Step five, the check:* 90.5 cm³ out of 1000 cm³ is about 9%, which fits
+what every burst pipe shows in winter: water takes up roughly a tenth
+more room when it freezes.
 
 ## What can the number not tell you?
 
-A change in density on its own does not tell you which kind of change
-it was. Rust is a third less dense than the iron it came from, and
+A change in density on its own does not tell you which kind of change it
+was. Rust is at least a third less dense than the iron it came from, and
 that is a chemical change, because iron oxide is a different substance
-from iron. 1.00 kg of graphite takes up 441 cm³ while 1.00 kg of
-diamond takes up 284 cm³, and that is a physical difference, because both
-are pure carbon and only the arrangement has moved.
+from iron. 1.00 kg of rhombic sulfur takes up about 483 cm³ while 1.00
+kg of the needle form takes up about 510 cm³, and that is a physical
+difference, because both are built from the same sulfur molecules and
+only the stacking has changed.
 
 ## Your turn
 
@@ -166,7 +174,11 @@ are pure carbon and only the arrangement has moved.
 
 **What kinds of property change in a physical change?** Physical properties: the state, the shape, the size, the density, the color, the hardness, the solubility. What does not change is the identity of the substance and its chemical composition.
 
-**What is the simplest test for a physical change?** That the original substance can be recovered unchanged. Usually it is even reversible: the water goes back to ice if you cool it, and the salt comes back if you evaporate the water off.
+**What is the simplest test for a physical change?** Ask whether a new
+substance has formed. If the original substance is still there, or can
+be recovered by physical means, the change was physical: the water goes
+back to ice if you cool it, and the salt comes back if you evaporate the
+water off.
 
 **Which specific cases count as physical changes?** Melting, boiling, sublimation, and the reverses of all three. Dissolving a solid in a liquid is another one, and crushing a crystal is another.
 

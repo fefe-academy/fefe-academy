@@ -5,18 +5,19 @@ subject: chemistry
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "How to get from grams to molecules to liters of gas, and back again, without losing your place."
 ---
 How do you answer quantitative chemistry questions? Almost every one comes down to the same few steps: get the amount in moles, use the mole ratio, convert back.
 
-Get that routine right and most of the course becomes arithmetic.
+Get that routine right and most of quantitative chemistry becomes
+arithmetic.
 
 ## What are the two equations?
 
-**They are the only two you need for almost everything.**
+**These two turn a mass, or a volume of gas, into moles.**
 
 $$
 n = \frac{m}{M}
@@ -28,7 +29,7 @@ $$
 n = \frac{V}{V_m}
 $$
 
-The amount of substance, from the volume and the molar volume.
+The amount of a gas, from its volume and the molar volume.
 
 From the first, the mass of one mole is the molar mass — so the molar
 mass of water is 18 g/mol, and 18 grams of water is one mole.
@@ -36,11 +37,10 @@ mass of water is 18 g/mol, and 18 grams of water is one mole.
 **The molar mass is found by adding the atomic masses in the formula.**
 Water: 2 × 1 for hydrogen + 16 for oxygen = 18.
 
-## What are the three forms of one formula?
+## Which of the three formulas do you need?
 
-$n = m/M$, $n = cV$ and $c = n/V$ are the same relationship seen from
-three directions, and you pick the one that has two of the three quantities
-you already know.
+$n = cV$ and $c = n/V$ are the same relationship seen from two
+directions, and $n = m/M$ connects them to the mass on a balance.
 
 $$
 n = \frac{m}{M}, \qquad n = cV, \qquad c = \frac{n}{V}
@@ -73,18 +73,19 @@ concentration from the moles and the volume.
 *Step four, substitute:* $n = 5.85/58.5 = 0.100$ mol, and
 $c = 0.100/0.250 = 0.400$ mol/dm³.
 
-*Step five, the check:* a quarter of a liter holding a tenth of a mole is
-0.4 moles per liter, and 5.85 g is exactly 0.100 mol because the numbers
-were built that way, which is how you spot a right answer.
+*Step five, the check:* a tenth of a mole in a quarter of a liter is the
+same as four tenths of a mole in a whole liter.
 
 ## What is the five-step routine for mole calculations?
-Five steps.
+
+It goes the same way whatever the question is.
 
 **Step one: write down what you are given and what you want.** In
 symbols, with units. This step alone catches most of the mistakes.
 
-**Step two: convert everything to moles.** Mass to moles. Volume to moles
-if it is a gas. Concentration to moles. Solution to moles.
+**Step two: convert everything to moles.** Mass to moles. Volume to
+moles if it is a gas. Concentration and volume to moles if it is a
+solution.
 
 **Step three: use the balanced equation.** The coefficients give you the
 ratio: 2 moles of this give 1 mole of that.
@@ -92,8 +93,8 @@ ratio: 2 moles of this give 1 mole of that.
 **Step four: convert the moles you want into what you want it in.** Mass,
 volume, concentration.
 
-**Step five: check.** Does the answer make sense? A mass of 200 grams
-from 20 grams of reactant is plausible, and 2000 is not.
+**Step five: check.** Does the answer make sense? If everything you put
+in weighs 20 grams, you cannot get 200 grams out.
 
 ### How many grams of water form when methane burns?
 
@@ -117,13 +118,13 @@ and the extra mass comes from the oxygen, which is correct. **36 grams.**
 
 ### What volume of sodium hydroxide reacts with hydrochloric acid?
 
-One with a solution, because that is where the molar concentration
-comes in.
+This one uses a solution, so the concentration comes in.
 
 **What volume of 0.5 mol/dm³ sodium hydroxide solution is needed to
 react completely with 0.25 moles of hydrochloric acid?**
 
-The equation is NaOH + HCl → NaCl + H₂O.
+**Step one.** The equation is NaOH + HCl → NaCl + H₂O, and we want a
+volume of solution.
 
 **Step two.** We have 0.25 moles of HCl. The ratio is 1:1, so we need
 0.25 moles of NaOH.
@@ -138,8 +139,8 @@ quarter of a mole. Correct.
 
 ## How do you compare moles on both sides?
 
-An equation is a recipe, and a recipe can be read in moles just as
-well as in grams, because the coefficients are the mole ratios.
+An equation is a recipe, and the coefficients tell you the amounts in
+moles.
 
 The equation for the burning of methane, CH₄ + 2O₂ → CO₂ + 2H₂O,
 says that one mole of methane reacts with two moles of oxygen and makes
@@ -149,11 +150,12 @@ That is how you work out how much of one reactant you need to react
 with a given amount of another. If you have 3 moles of methane then
 you need 6 moles of oxygen, and you get 6 moles of water.
 
-It is also how you check your working afterwards, because if the
+It is also how you check your working afterward, because if the
 numbers of moles on the two sides are not in the ratio of the
 coefficients then something has gone wrong.
 
 ## What are limiting reactants?
+
 **When the reactants are not in the exact ratio the equation requires,
 one of them runs out first. That one is the limiting reactant, and it
 sets how much product you get.**
@@ -166,13 +168,14 @@ to work out which one runs out first.
 **Worked example.** 10 g of hydrogen and 10 g of oxygen, with the
 equation 2H₂ + O₂ → 2H₂O.
 
-Moles of H₂: 10/2 = 5. Moles of O₂: 10/32 = 0.3125. To use
-up 5 moles of H₂ you need 2.5 moles of O₂, and you only have 0.3125. **
-the oxygen is the limiting reactant.**
+Moles of H₂: 10/2 = 5. Moles of O₂: 10/32 = 0.3125. To use up 5 moles of
+H₂ you need 2.5 moles of O₂, and you only have 0.3125. **Oxygen is the
+limiting reactant.**
 
 The product is therefore 2 × 0.3125 = 0.625 moles of water, which is
-11.25 grams. **Not** the 22.5 grams you would get if you used all the
-hydrogen.
+11.25 grams. If all the hydrogen could react it would make 5 moles of
+water, which is 90 grams, but there is nowhere near enough oxygen for
+that.
 
 **The general rule: the limiting reactant is the one that gives the
 smaller amount of product.**
@@ -186,8 +189,9 @@ is 40 + 12 + 48 = 100. 25/100 = 0.25 moles.
 carbonate?** CaCO₃ → CaO + CO₂. The ratio is 1:1. 0.25 moles of CaO,
 and its molar mass is 56, so 14 grams.
 
-**What volume of carbon dioxide is that?** 0.25 moles × 24 L/mol = 6
-liters.
+**What volume of carbon dioxide, at room temperature, comes from 25
+grams of calcium carbonate?** The ratio is 1:1, so 0.25 moles of CO₂,
+and 0.25 moles × 24 L/mol = 6 liters.
 
 **Why must you find the limiting reactant before calculating the
 product?** Because the product is set by whichever runs out first, and

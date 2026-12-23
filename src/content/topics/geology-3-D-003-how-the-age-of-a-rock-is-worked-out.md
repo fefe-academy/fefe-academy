@@ -5,30 +5,44 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Radiometric dating turns a rock into a clock. Here is the physics of the clock, and how the number is calculated from a measurement."
+cover: "Radioactive decay turns some rocks into clocks. Here is how the clock works, and how a measurement becomes an age."
 ---
-How is the age of a rock worked out? Relative dating tells which of two rocks is older, but it does not tell whether that rock is 50 million years old or 500 million, and for a long time that was the limit of what geology could do.
+How is the age of a rock worked out? Relative dating tells you which of
+two rocks is older, but not whether a rock is 50 million years old or
+500 million. For that you need a clock, and many rocks contain one.
 
-Then somebody worked out that the rock itself is the clock.
+The clock is radioactive decay, and people learned to read it in the
+early 1900s.
 
 ## What is the idea behind radioactive dating?
 
-Radioactive decay is a random process, and every radioactive isotope has a characteristic **half-life**, the time it takes for half the atoms in a sample to decay.
+Radioactive decay is a random process. Nobody can say when a particular
+atom will decay, but every radioactive isotope has a characteristic
+**half-life**, the time it takes for half the atoms in a sample to
+decay.
 
-Carbon-14 has a half-life of 5,730 years. Uranium-238 has a half-life of about 4.5 billion years, and uranium-235 about 700 million.
+Carbon-14 has a half-life of about 5,700 years. Uranium-238 has a
+half-life of about 4.5 billion years, and uranium-235 about 700 million.
 
-The crucial point is that the half-life is a property of the nucleus and nothing else. It does not depend on the temperature, the pressure, the chemical environment or the state of the sample. That is what makes it a clock rather than a trend.
+The half-life is a property of the nucleus. For the isotopes used in
+dating, it doesn't change measurably with temperature, pressure or
+chemistry, and that is what makes the decay a reliable clock.
 
-The second crucial point is that the clock starts when the system is **closed**, that is, when the parent and daughter elements are separated from any reservoir that could add or remove either.
+The clock starts when the system is **closed**, which means that no
+parent or daughter atoms can get in or out any more. A mineral usually
+closes when it cools below a certain temperature.
 
-This is why dating a metamorphosed rock is hard: metamorphism opens the system and resets the clock, often partially.
+That is why metamorphic rock is hard to date. Heat can open the system
+again and let daughter atoms escape, which resets the clock, often only
+partly.
 
 ## What is the age equation for radioactive decay?
 
-The mathematics is exponential decay, and it comes from the fact that the rate of decay is proportional to the number of parent atoms left.
+The mathematics is exponential decay, because the rate of decay is
+proportional to the number of parent atoms left.
 
 $$
 N = N_0 e^{-\lambda t}
@@ -48,15 +62,23 @@ $$
 t = \frac{1}{\lambda}\ln\left(\frac{N_0}{N}\right)
 $$
 
-$N_0$ is the tricky one. For a simple system you know it: a mineral crystallizes with a certain amount of radium in it and none of the daughter radon, and you can work out how much radium there should be for the amount of uranium present.
+$N_0$ can't be measured directly, because some of those atoms are gone.
+The way around it is to count the daughter atoms. Each parent atom that
+decayed has become one daughter atom, so $N_0 = N + D$, where $D$ is the
+number of daughter atoms. This works best in a mineral that shuts the
+daughter out when it forms. Zircon is the favorite, because its crystals
+take in uranium and almost no lead.
 
 ## How do you calculate the age of a rock?
 
-The ratio of parent to daughter atoms, fed into the decay equation, gives the age.
+The numbers of parent and daughter atoms, fed into the decay equation,
+give the age.
 
-### How do you work through the uranium-lead calculation?
+### How do you calculate a uranium-lead age?
 
-Suppose you analyze a sample and find 300 milligrams of uranium-238 remaining and 100 milligrams of lead-206, the daughter product.
+Suppose you analyze a mineral and find 300 milligrams of uranium-238 and
+100 milligrams of lead-206, the stable daughter that uranium-238 ends up
+as.
 
 The half-life of uranium-238 is $4.5 \times 10^9$ years, so the decay constant is
 
@@ -64,60 +86,107 @@ $$
 \lambda = \frac{\ln 2}{4.5 \times 10^9} = \frac{0.6931}{4.5 \times 10^9} \approx 1.54 \times 10^{-10} \text{ yr}^{-1}
 $$
 
-For every atom of uranium that decays, one atom of lead is created, so the amount of daughter produced is the amount of parent that was lost. If there are still 300 milligrams of uranium and there are 100 milligrams of lead, then the amount of uranium that has decayed is 100 milligrams, and the original amount was 300 plus 100, which is 400 milligrams.
+Each uranium atom that decays ends up as one lead atom, so you have to
+compare numbers of atoms and not milligrams. A uranium-238 atom is
+heavier than a lead-206 atom, so 100 milligrams of lead came from
+$100 \times 238/206 = 115.5$ milligrams of uranium. The mineral
+therefore started with $300 + 115.5 = 415.5$ milligrams of uranium-238.
 
 $$
-\frac{N_0}{N} = \frac{400}{300} = 1.333
+\frac{N_0}{N} = \frac{415.5}{300} = 1.385
 $$
 
 The age is
 
 $$
-t = \frac{1}{1.54 \times 10^{-10}}\ln(1.333) = 6.49 \times 10^9 \times 0.2877 \approx 1.87 \times 10^9 \text{ years}
+t = \frac{1}{1.54 \times 10^{-10}}\ln(1.385) = 6.49 \times 10^9 \times 0.3257 \approx 2.1 \times 10^9 \text{ years}
 $$
 
-The rock is about 1.9 billion years old.
+The mineral is about 2.1 billion years old.
 
-### How do you calculate the carbon-14 age?
+### How do you calculate a carbon-14 age?
 
-Suppose a sample of charcoal contains 25 percent of the carbon-14 it had when the tree died. The half-life is 5,730 years, so $\lambda = 0.6931/5730 = 1.209 \times 10^{-4}$ per year.
+Suppose a piece of charcoal contains 25 percent of the carbon-14 it had
+when the tree died. The half-life is 5,700 years, so
+$\lambda = 0.6931/5700 = 1.216 \times 10^{-4}$ per year.
 
 $$
-t = \frac{1}{1.209 \times 10^{-4}}\ln\left(\frac{1}{0.25}\right) = 8271 \times \ln(4) = 8271 \times 1.386
+t = \frac{1}{1.216 \times 10^{-4}}\ln\left(\frac{1}{0.25}\right) = 8224 \times \ln(4) = 8224 \times 1.386
 $$
 
-That is about 11,470 years.
+That is about 11,400 years.
 
-The shortcut is simpler: 25 percent remaining means one quarter, and one quarter is two half-lives, so the age is two times 5,730, which is 11,460 years. The two methods agree.
+There is a shortcut here. One quarter of the carbon-14 is left, so two
+half-lives have passed, and two times 5,700 is also 11,400 years.
 
 ## How do you choose the dating method?
 
-The choice of isotope is a matter of the time scale you are working on.
+The choice of method depends mostly on what the rock is made of and on
+how old it is likely to be.
 
-**Carbon-14** works on organic material up to about 60,000 years, and after that so little remains that accurate dating is no longer possible. It works on anything that was once alive: charcoal, bone, shell, peat.
+**Carbon-14** works on things that were once alive, such as charcoal,
+bone, shell and peat, up to about 50,000 years old. After that too
+little of it is left to measure well. The amount of carbon-14 in the air
+has changed over time, so the ages are corrected with tree rings and
+other records of known age.
 
-**Uranium-lead** works on igneous rocks and on zircons, and on the oldest known terrestrial material, at 4.4 billion years.
+**Uranium-lead** works on zircon and a few other minerals, from about a
+million years to the age of the Earth. The oldest crystals found on
+Earth are zircons from Western Australia, about 4.4 billion years old.
 
-**Potassium-argon** works on volcanic rocks and on minerals that trap argon when they crystallize, and it is good from about 100,000 years to billions of years.
+**Potassium-argon** works on volcanic rocks, from about 100,000 years to
+billions of years. Argon is a gas that escapes from melted rock, so the
+clock starts when the lava turns solid.
 
-**Rubidium-strontium**, **samarium-neodymium** and **lead-lead** fill other gaps, and there is a whole menu.
+**Rubidium-strontium** and **samarium-neodymium** fill other gaps. The
+**lead-lead** method needs only the ratio of lead-207 to lead-206, and
+Clair Patterson used it on meteorites in 1956 to measure the age of the
+Earth.
 
-The choice that actually gets made in practice is usually between the radiometric method that suits the material and the question being asked.
+Geologists like to have two clocks in the same sample. A zircon has them
+built in, because uranium-238 turns into lead-206 while uranium-235
+turns into lead-207 at a different rate. If the two ages agree, nothing
+has leaked in or out.
 
-The precision of a dating method depends on the half-life of the isotope, and a long half-life is good for old rocks and bad for young ones, because with a long half-life the amount of daughter produced in a short interval is tiny and hard to measure.
+A long half-life is good for old rocks and bad for young ones. In a
+short time almost none of the parent decays, so there is too little of
+the daughter to measure well.
 
 ## Your turn
 
-**Why does a long half-life make dating a young sample difficult?** Because very little of the parent decays in a short time, so very little daughter is produced, and the measurement is correspondingly uncertain.
+**Why does a long half-life make it difficult to date a young sample?**
+Very little of the parent decays in a short time, so there is very
+little of the daughter to measure, and the result is uncertain.
 
-**A sample retains 12.5 percent of its carbon-14. How old is it?** One-eighth is three half-lives, so 3 times 5,730, which is 17,190 years.
+**A sample retains 12.5 percent of its carbon-14, which has a half-life
+of 5,700 years. How old is it?** 12.5 percent is one eighth, which means
+that three half-lives have passed, and 3 times 5,700 is 17,100 years.
 
-**A sample has 200 milligrams of parent left and 300 milligrams of daughter. What is the original amount of parent, and what is the age ratio?** The original amount was 500 milligrams, so $N_0/N = 500/200 = 2.5$.
+**A crystal has 200 million parent atoms and 300 million daughter atoms,
+and it started with no daughter atoms. What is $N_0/N$?** Every daughter
+atom was once a parent atom, so the crystal started with 500 million
+parent atoms. That makes $N_0/N = 500/200 = 2.5$.
 
-**Why is metamorphic rock hard to date directly?** Because metamorphism heats the rock and opens the chemical system, so the radiogenic daughter can escape or be added, which resets the clock.
+**Why is metamorphic rock hard to date directly?** Heat can open the
+minerals so that daughter atoms escape. That resets the clock, often
+only partly, so the age may record the heating and not the original
+rock.
 
-**How does the lead-lead method provide a cross-check on uranium-lead dating?** The same sample provides two independent clocks, one from uranium-235 to lead-207 and one from uranium-238 to lead-206, and they should agree.
+**How do the two uranium-lead clocks check each other?** Uranium-238
+turns into lead-206 and uranium-235 turns into lead-207, at different
+rates. If nothing has leaked in or out of the crystal, both clocks give
+the same age.
 
 ## What to take away
 
-Radiometric dating works because the half-life is a property of the nucleus alone and is unaffected by temperature, pressure or chemical environment, and because the clock starts when the system closes. The mathematics is exponential decay, $N = N_0 e^{-\lambda t}$, with $\lambda = \ln 2 / T_{1/2}$, and the working equation is $t = \frac{1}{\lambda}\ln(N_0/N)$. Worked through on a uranium-lead sample with 300 milligrams of parent and 100 of daughter, the age comes out at about 1.9 billion years. The method is chosen for the time scale: carbon-14 for organic material up to about 60,000 years, potassium-argon for volcanic rocks, uranium-lead for the oldest material. A long half-life is good for old rocks and bad for young ones, because little daughter is produced in a short interval.
+Radiometric dating works because the half-life of an isotope stays the
+same whatever happens to the rock, and because the clock starts when a
+mineral closes. The mathematics is exponential decay,
+$N = N_0 e^{-\lambda t}$, with $\lambda = \ln 2 / T_{1/2}$, and the
+working equation is $t = \frac{1}{\lambda}\ln(N_0/N)$. $N_0$ is the
+number of parent atoms that are left plus the number of daughter atoms,
+so the daughter has to be counted in atoms and not in milligrams.
+Carbon-14 dates things that were once alive, up to about 50,000 years
+old, potassium-argon dates volcanic rocks, and uranium-lead dates the
+oldest crystals. A long half-life suits old rocks, because little of the
+daughter forms in a short time.

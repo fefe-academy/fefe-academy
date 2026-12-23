@@ -5,105 +5,194 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Three boundary types, and from each one a predictable relief, a predictable set of earthquakes, and a predictable kind of volcano."
+cover: "Three kinds of plate boundary, and each one has its own relief, its own earthquakes and its own volcanoes."
 ---
-What do Earth's active mountain belts, deep ocean trenches, volcanic island arcs, transform valleys and earthquake belts have in common? Every active mountain belt, every deep ocean trench, every volcanic island arc, every transform valley and every earthquake belt on Earth sits on one of three kinds of plate boundary. Each boundary type produces its own relief and its own activity, and the mapping between them is close to deterministic.
-
-This lesson puts the three together in one framework, because at this level the boundary is the organizing principle of the whole of geomorphology and hazard.
+What do active mountain belts, deep ocean trenches, island arcs and
+earthquake belts have in common? Nearly all of them sit on one of three
+kinds of plate boundary. Each kind makes its own relief, its own
+earthquakes and its own volcanoes, so knowing the boundary lets you
+predict most of what you will find there.
 
 ## What are the three types and their geometry?
 
-The classification rests on the relative motion of the plates, and the geometry that follows from it is what sets everything else.
+They differ in how the plates move relative to each other, and
+everything else follows from that.
 
-A **divergent boundary** has plates moving apart, and it has a **central rift valley** at the spreading axis, flanked by **normal faults** that tilt away from the axis, and the relief is a broad, low, submarine mountain range.
+At a **divergent boundary** the plates move apart. The crust stretches
+and breaks along **normal faults** that dip toward the axis, the blocks
+between them drop, and in many places they leave a **central rift
+valley**. Under the sea the whole boundary is a broad, low mountain
+range, the mid-ocean ridge.
 
-A **convergent boundary** has plates coming together, and it has a **trench** on the subducting side and a **volcanic arc** on the overriding side, and the relief ranges from the deepest point on Earth to the highest mountains on Earth.
+At a **convergent boundary** the plates come together. Where an ocean
+plate sinks, it makes a **trench**, with a **volcanic arc** on the plate
+above it. Where two continents meet, they crumple into a mountain range.
+The deepest and the highest places on Earth both lie along these
+boundaries.
 
-A **transform boundary** has plates sliding past each other, and it has a **linear valley** along the fault because the fault zone is crushed and fractured and the streams preferentially cut into it.
+At a **transform boundary** the plates slide past each other. The rock
+along the fault is crushed, and streams cut into it easily, so the fault
+often shows as a long, straight valley.
 
 ## What relief does each boundary type make?
 
-The numbers are worth having.
+The differences are measured in kilometers.
 
-A mid-ocean ridge stands 2,000 to 3,000 meters above the abyssal plains, and the ridge axis is a rift valley 1 to 2 kilometers deep and 10 to 30 kilometers wide.
+A mid-ocean ridge stands 2,000 to 3,000 meters above the abyssal plains.
+A slow ridge, such as the Mid-Atlantic Ridge, has a rift valley along
+its axis, 1 to 2 kilometers deep and 10 to 30 kilometers wide. A fast
+one, such as the East Pacific Rise, has a smooth crest and no rift
+valley.
 
-A deep ocean trench reaches 10,925 meters at the Mariana Trench, and the typical trench depth is 6,000 to 8,000 meters, and the trench marks the subduction of old, cold, dense oceanic lithosphere.
+Trenches are typically 6,000 to 8,000 meters deep, and the Mariana
+Trench reaches 10,925. They mark the line where cold, dense ocean plate
+starts to sink.
 
-The volcanic arc on the overriding side stands 1,000 to 4,000 meters, and behind it, in the continental case, the Cordilleran orogen rises to 6,000 to 8,000 meters, and the collision orogen rises to 8,000 to 9,000 meters in the Himalaya.
+The volcanoes of an arc commonly stand 1,000 to 4,000 meters above the
+sea. Along the edge of a continent the range can be higher, and in the
+Andes the highest peak, Aconcagua, reaches about 6,960 meters. A
+collision builds the highest of all: every peak on Earth above 8,000
+meters is in the Himalaya or the Karakoram.
 
-The transform valley is the smallest of the three in relief terms, because a transform boundary makes almost no relief directly. The San Andreas valley is only a few kilometers wide and about a kilometer deep, and the mountains on either side of it are made by the folding and uplift associated with the restraining bends in the fault.
+A transform boundary makes the least relief. The crushed zone along the
+San Andreas Fault is between about 100 meters and 1.6 kilometers wide,
+and in many places it shows as a shallow, straight trough. The mountains
+beside it rise where the fault bends and its two sides are squeezed
+together.
 
 ## What activity happens at each boundary type?
 
-The activity divides into three kinds: earthquakes, volcanoes and deformation.
+The activity comes in three kinds: earthquakes, volcanoes and
+deformation.
 
-**Earthquakes** occur at all three boundary types, and the difference is the mechanism. At a divergent boundary the earthquakes are **normal** faults, small, and shallow. At a transform boundary they are **strike-slip**, and they can be large, because a transform fault is a single large fault with no length limit imposed by the lithosphere.
+**Earthquakes** happen at all three, by different mechanisms. At
+divergent boundaries they come from **normal** faults, and they are
+shallow and mostly small. At transform boundaries they are
+**strike-slip**, also shallow, and they can reach about magnitude 8. At
+convergent boundaries they come from **thrust** faults, and the largest
+of all happen on the megathrusts, where one plate slides under another.
+A strike-slip fault breaks only the brittle crust, down to about 20
+kilometers, while a megathrust can break across a width of up to about
+200 kilometers.
 
-The **volcanoes** are the sharpest discriminator. **Basaltic** volcanism happens at divergent boundaries, and **arc** volcanism happens at convergent boundaries, and the composition difference is not in the source but in the process, because the fluids released from the subducting slab lower the melting point of the mantle wedge and so a larger fraction of it melts.
+**Volcanoes** differ even more. At divergent boundaries the mantle melts
+because the pressure on it drops as it rises, and the lava is
+**basalt**. At subduction zones, water from the sinking plate lowers the
+melting point of the mantle above it. That melt starts as basalt too. It
+gains silica on the way up, as crystals settle out of it and as it melts
+and mixes with the crust, so **arc** volcanoes erupt a lot of andesite.
+Transform boundaries and collisions have few volcanoes.
 
-**Deformation** differs too. Divergent boundaries extend, convergent boundaries shorten, and transform boundaries neither, and the shortening at convergent boundaries is what thickens the crust and builds the orogen.
+**Deformation** differs too. Divergent boundaries stretch the crust.
+Convergent boundaries shorten and thicken it, which is what builds
+mountains. Transform boundaries mostly do neither.
 
-## How do you calculate a convergent boundary's geometry?
+## How do you put numbers on a convergent boundary?
 
-Arc-trench distance times the sine of the dip gives the slab depth beneath the arc.
+Start with the dip of the slab. Its depth under any point is the
+horizontal distance from the trench times the tangent of the dip.
 
 ### How deep is the slab beneath the volcanic arc?
 
-Take a subduction zone where the oceanic plate descends at 30 degrees. The trench is at 7,000 meters depth, and the volcanic arc is 400 kilometers from the trench.
+Take a slab that goes down at an average of 30 degrees, with the
+volcanic arc 190 kilometers from the trench.
 
 The depth of the slab beneath the arc is
 
 $$
-d = L \sin\theta
+d = L \tan\theta
 $$
 
-Where $L$ is the horizontal distance from the trench to the arc, which is 400 kilometers, and $\theta$ is the dip.
+where $L$ is the horizontal distance from the trench to the arc and
+$\theta$ is the dip.
 
-$d = 400 \times \sin 30 = 400 \times 0.5 = 200$ kilometers.
+$d = 190 \times \tan 30^\circ = 190 \times 0.577 = 110$ kilometers.
 
-That is the standard result: the slab is at about 100 to 200 kilometers depth beneath the volcanic arc, and that is exactly the depth range in which the mantle wedge partially melts and the arc magma forms, because the slab has released its fluids by then.
+Under real arcs the slab is usually between about 65 and 130 kilometers
+down. At that depth it is releasing water into the hot mantle above it,
+and that is where the magma forms.
 
-The same calculation with a 45 degree dip gives $d = 400 \times 0.707 = 283$ kilometers, which puts the slab deeper beneath the arc, and the melting zone is correspondingly farther back.
+If the same slab dipped at 45 degrees, it would reach 110 kilometers
+only $\frac{110}{\tan 45^\circ} = 110$ kilometers from the trench. A
+steep slab puts the volcanoes close to the trench, and a gentle one puts
+them far from it.
 
-### How do you calculate a megathrust's slip rate?
+### How fast does a thrust fault slip?
 
-Take a subduction zone where the plate convergence rate is 8 centimeters per year, and the megathrust is 500 kilometers long and dips at 20 degrees.
+In a mountain belt, a thrust fault takes up shortening by pushing one
+block of crust up over another. Suppose a belt shortens by 2 centimeters
+per year on a fault that dips at 30 degrees.
 
-The **slip rate** on the fault is the convergence rate projected onto the fault plane, and it is reduced by the sine of the dip:
+The block moves along the sloping fault, so it travels farther than the
+horizontal shortening:
 
 $$
-v_{\text{slip}} = v_{\text{conv}} \cos\theta
+v_{\text{slip}} = \frac{v_{\text{conv}}}{\cos\theta}
 $$
 
-$v_{\text{slip}} = 8 \times \cos 20 = 8 \times 0.94 = 7.5$ centimeters per year.
+$v_{\text{slip}} = \frac{2}{\cos 30^\circ} = \frac{2}{0.866} = 2.3$
+centimeters per year. On a megathrust the sinking plate bends and slides
+down the fault as fast as it arrives, so there the slip rate is simply
+the convergence rate.
 
-The **seismic moment** of a great earthquake on that fault is $M_0 = \mu A \Delta$, where the rupture area is the fault length times the down-dip width.
+### How large is a great megathrust earthquake?
 
-Take a down-dip width of 150 kilometers, so $A = 500 \times 150 = 75,000$ square kilometers, which is $7.5 \times 10^{10}$ square meters.
+The **seismic moment** of an earthquake is $M_0 = \mu A \Delta$, the
+rigidity of the rock times the area that breaks times the slip.
 
-Take the maximum plausible slip for a great earthquake as 20 meters, and the rigidity as $3 \times 10^9$ pascals.
+Take a megathrust that breaks along 500 kilometers of its length and 150
+kilometers of its width, so $A = 500 \times 150 = 75{,}000$ square
+kilometers, which is $7.5 \times 10^{10}$ square meters.
 
-$M_0 = 3 \times 10^9 \times 7.5 \times 10^{10} \times 20 = 4.5 \times 10^{21}$ N m.
+Take a slip of 20 meters, which is large even for a great earthquake,
+and a rigidity of $3 \times 10^{10}$ pascals.
 
-The moment magnitude is $\frac{2}{3}(\log_{10}(4.5 \times 10^{21}) - 9.1) = \frac{2}{3}(21.65 - 9.1) = \frac{2}{3}(12.55) = 8.37$.
+$M_0 = 3 \times 10^{10} \times 7.5 \times 10^{10} \times 20 = 4.5 \times 10^{22}$
+N m.
 
-That is a great earthquake, and it is the kind of event that makes mountain belts.
+The moment magnitude is
+$\frac{2}{3}(\log_{10}(4.5 \times 10^{22}) - 9.1) = \frac{2}{3}(22.65 - 9.1) = 9.0$.
+
+Earthquakes of that size are rare, because the slip takes a long time to
+build up. If the plates converge at 8 centimeters per year and the fault
+stays locked, 20 meters take $\frac{20}{0.08} = 250$ years.
 
 ## Your turn
 
 **What kind of fault produces the earthquakes at each boundary type?** Normal faults at divergent boundaries, strike-slip faults at transform boundaries, and reverse or thrust faults at convergent boundaries.
 
-**Why is the transform boundary the one that produces the largest earthquakes on a single fault?** Because a transform fault has no length limit imposed by the lithosphere, unlike a normal fault in the thin oceanic crust or a subduction zone limited by the slab.
+**Why do convergent boundaries produce the largest earthquakes?**
+Because a megathrust slopes gently, so a very wide area of it can break
+at once, up to about 200 kilometers across. A strike-slip fault breaks
+only the top 20 kilometers or so of the crust.
 
-**Calculate the depth of the slab beneath the volcanic arc where the arc is 300 kilometers from the trench and the dip is 45 degrees?** $300 \times \sin 45 = 300 \times 0.707 = 212$ kilometers.
+**A slab dips at 40 degrees, and the volcanic arc is 130 kilometers from
+the trench. How deep is the slab beneath the arc?**
+$130 \times \tan 40^\circ = 130 \times 0.839 = 109$ kilometers, which is
+inside the usual range of about 65 to 130 kilometers.
 
-**Why is the arc magma more silica-rich than the ridge magma?** Because the fluids released from the subducting slab lower the melting point of the mantle wedge, so a larger fraction of it melts, and partial melting enriches the melt in silica.
+**Why is arc magma richer in silica than ridge magma?** Because it
+changes on the way up. It starts as basalt in the mantle. Crystals settle
+out of it as it rises, it melts some of the crust and mixes with it, and all of that leaves it richer in silica.
 
-**A convergent boundary has a convergence rate of 6 centimeters per year and a dip of 30 degrees. What is the slip rate on the fault?** $6 \times \cos 30 = 6 \times 0.866 = 5.2$ centimeters per year.
+**A mountain belt shortens by 3 centimeters per year on a thrust fault
+that dips at 25 degrees. What is the slip rate on the fault?**
+$\frac{3}{\cos 25^\circ} = \frac{3}{0.906} = 3.3$ centimeters per year,
+a little more than the shortening.
 
 ## What to take away
 
-Each boundary type has a characteristic geometry, a characteristic relief and a characteristic activity. Divergent boundaries make a rift valley flanked by normal faults and a low submarine ridge; convergent boundaries make a trench on one side and a volcanic arc on the other, and behind the arc either a cordillera or, in a collision, the highest mountains on Earth; transform boundaries make a linear valley along a crushed fault zone. The earthquakes differ by mechanism: normal at divergent, strike-slip at transform, and the great megathrust thrust earthquakes at convergent. The slab sits at 100 to 200 kilometers beneath the volcanic arc, which is where the fluids have lowered the mantle melting point and the arc magma forms. A 500-kilometer megathrust with a 7.5 centimeter per year slip rate carries a seismic moment of $4.5 \times 10^{21}$ N m, a moment magnitude of 8.4.
+Each kind of boundary has its own geometry, relief and activity.
+Divergent boundaries make a mid-ocean ridge, with normal faults and,
+where the plates move slowly, a rift valley. Convergent boundaries make
+a trench and a volcanic arc, or, where continents collide, the highest
+mountains on Earth. Transform boundaries make long, straight valleys
+along a crushed fault zone. The earthquakes are normal at divergent
+boundaries, strike-slip at transform ones and thrust at convergent ones,
+which have the largest of all. The slab lies about 65 to 130 kilometers
+beneath a volcanic arc, where its water makes the mantle melt. A
+megathrust that slips 20 meters over an area of 500 by 150 kilometers
+releases a moment of $4.5 \times 10^{22}$ N m, a magnitude of 9.0.

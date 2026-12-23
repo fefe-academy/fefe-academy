@@ -5,12 +5,15 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "One number computed from a matrix decides whether it can be inverted, whether it stretches or flattens the plane, and whether a system has a solution."
+cover: "One number calculated from a matrix tells you whether it can be inverted, how much it stretches the plane, and whether a system of equations has exactly one solution."
 ---
-What is the determinant, and what does it decide? The **determinant** of a square matrix is a single number computed from its entries, and it turns out to carry an astonishing amount of information. It tells you whether the matrix can be inverted, and it tells you the factor by which the matrix stretches area, and it tells you how many solutions a system has.
+What is the determinant, and what does it decide? The **determinant** of
+a square matrix is a single number calculated from its entries. It tells
+you whether the matrix can be inverted, by what factor it stretches
+areas, and whether a system of equations has exactly one solution.
 
 For a $2 \times 2$ matrix the formula is short enough to memorize:
 
@@ -18,92 +21,175 @@ $$
 \det\begin{pmatrix} a & b \\ c & d \end{pmatrix} = ad - bc
 $$
 
-For a $3 \times 3$ matrix it is the sum of three products of entries along the diagonals, with signs:
+For a $3 \times 3$ matrix you go along the first row. You multiply each
+entry by the $2 \times 2$ determinant that is left when you cross out
+its row and its column, and the signs alternate:
 
 $$
-\det A = a(ei - fh) - b(di - fg) + c(dh - eg)
+\det\begin{pmatrix} a & b & c \\ d & e & f \\ g & h & i \end{pmatrix} = a(ei - fh) - b(di - fg) + c(dh - eg)
 $$
 
 ## How do you calculate a 3 by 3 determinant?
 
-$A = \begin{pmatrix} 2 & 1 & 0 \\ 3 & -1 & 2 \\ 1 & 4 & 5 \end{pmatrix}$. Expanding along the first row gives $2((-1)(5) - (2)(4)) - 1((3)(5) - (2)(1)) + 0$, which is $2(-5 - 8) - 1(15 - 2) = -26 - 13 = -39$.
+Take
+$A = \begin{pmatrix} 2 & 1 & 0 \\ 3 & -1 & 2 \\ 1 & 4 & 5 \end{pmatrix}$.
+Expanding along the first row gives
+$2((-1)(5) - (2)(4)) - 1((3)(5) - (2)(1)) + 0$, which is
+$2(-13) - 13 = -39$.
 
-The check is that the determinant must be zero if the matrix is singular, and if one row is a combination of the others. Here no row is, so a nonzero determinant is what we expect.
+You can check it by expanding along a different line. Down the third
+column the calculation is
+$0 - 2((2)(4) - (1)(1)) + 5((2)(-1) - (1)(3)) = -14 - 25 = -39$, which
+agrees.
 
 ## What does the determinant decide?
 
-The fundamental fact about determinants is this: **a square matrix is invertible if and only if its determinant is nonzero**.
+The most important fact about determinants is this: **a square matrix
+has an inverse if and only if its determinant is not zero**.
 
-That single statement is why the determinant is worth computing. It also decides the number of solutions of a system, because $A\mathbf{x} = \mathbf{b}$ has a unique solution when $\det A \ne 0$, and either none or infinitely many when $\det A = 0$.
+That also decides how many solutions a system has.
+$A\mathbf{x} = \mathbf{b}$ has exactly one solution when $\det A \ne 0$,
+and it has either none or infinitely many when $\det A = 0$.
 
-There is a second property that is just as useful, and it is about **area**. The determinant of a matrix is the factor by which the matrix scales area, and a determinant of 2 means the transformation doubles every area, and a determinant of $\frac{1}{2}$ halves it, and a determinant of $-1$ preserves area but reverses the orientation, which is what a reflection does.
+The determinant also measures **area**. When a matrix transforms the
+plane, it multiplies every area by the absolute value of its
+determinant, so a determinant of 2 doubles every area and a determinant
+of $\frac{1}{2}$ halves it. A negative determinant means that the plane
+has been flipped over as well. A reflection has a determinant of $-1$,
+so it keeps every area the same and reverses the orientation.
 
-### How do you calculate a determinant's scale factor?
+### How do you find the scale factor for area?
 
-$A = \begin{pmatrix} 3 & 0 \\ 0 & 2 \end{pmatrix}$. The determinant is 6, and the matrix stretches the $x$-direction by 3 and the $y$-direction by 2, so it multiplies every area by 6. A unit square becomes a rectangle of area 6.
+Take $A = \begin{pmatrix} 3 & 0 \\ 0 & 2 \end{pmatrix}$. It stretches
+the $x$-direction by 3 and the $y$-direction by 2, so a unit square
+becomes a rectangle with an area of 6. The determinant,
+$3 \times 2 - 0 \times 0$, is 6 as well.
 
-$B = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, the rotation matrix, has determinant 1, and a rotation preserves area exactly, which is a nice consistency check.
+The matrix $B = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ rotates
+the plane by 90 degrees, and its determinant is
+$0 \times 0 - (-1) \times 1 = 1$. That fits, because turning a shape
+does not change its area.
 
 ## What are the rules of determinants?
 
-There are a handful of properties that let you compute determinants without expanding, and they are worth having.
+A few rules let you find a determinant with much less work.
 
-**Laplace expansion** along any row or column gives the determinant as a sum of signed minors, and you expand along the row or column with the most zeros. **Row operations** change the determinant in predictable ways: adding a multiple of one row to another leaves the determinant unchanged, swapping two rows changes its sign, and multiplying a row by $k$ multiplies the determinant by $k$. The **determinant of a product** is the product of the determinants, and the **determinant of a transpose** equals the determinant.
+You can expand along any row or column, which is called **Laplace
+expansion**, so you choose the one with the most zeros. **Row
+operations** change the determinant in predictable ways. Adding a
+multiple of one row to another leaves it unchanged, swapping two rows
+changes its sign, and multiplying a row by $k$ multiplies the
+determinant by $k$. The determinant of a product is the product of the
+determinants, and a matrix and its transpose have the same determinant.
 
 ### How do you calculate determinants using row operations?
 
-$A = \begin{pmatrix} 1 & 1 \\ 2 & 3 \end{pmatrix}$. Subtracting twice the first row from the second row leaves the determinant unchanged and gives $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, whose determinant is $1 \times 1 - 0 \times 1 = 1$. The original determinant is $1 \times 3 - 1 \times 2 = 1$ as well.
+Take $A = \begin{pmatrix} 1 & 1 \\ 2 & 3 \end{pmatrix}$. Subtracting
+twice the first row from the second gives
+$\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ and leaves the
+determinant unchanged. When everything below the diagonal is zero, the
+determinant is the product of the diagonal entries, which is
+$1 \times 1 = 1$. The original matrix gives
+$1 \times 3 - 1 \times 2 = 1$ as well.
 
 ## How does the determinant work in three dimensions?
 
-The area interpretation generalizes. The absolute value of the determinant of three vectors is the volume of the parallelepiped they span, and if the determinant is zero then the three vectors are coplanar, and one of them is a combination of the other two.
+The same idea works one dimension up. Three vectors in space span a
+slanted box called a **parallelepiped**, and its volume is the absolute
+value of the determinant of the matrix that has the three vectors as its
+rows. If the determinant is zero the box is flat, which means that the
+three vectors lie in one plane.
 
 ### How do you calculate the volume of a parallelepiped?
 
-The vectors are $\mathbf{u} = (1, 0, 0)$, $\mathbf{v} = (0, 1, 0)$ and $\mathbf{w} = (1, 1, 1)$. The determinant of the matrix with those as rows is 1, and the volume of the parallelepiped is 1 cubic unit. $\mathbf{w}$ is the sum of $\mathbf{u}$ and $\mathbf{v}$ plus one in the third direction, and the parallelepiped really is a unit cube sheared a little.
+The vectors are $\mathbf{u} = (1, 0, 0)$, $\mathbf{v} = (0, 1, 0)$ and
+$\mathbf{w} = (1, 1, 1)$. The determinant of the matrix with those rows
+is 1, so the volume is 1 cubic unit. That makes sense, because the box
+is a unit cube whose top has been slid sideways, and sliding the top
+does not change the volume.
 
 ## What is Cramer's rule?
 
-When the determinant is nonzero you can solve a system with determinants alone, and this is **Cramer's rule**.
+When the determinant is not zero, you can solve a system with
+determinants alone. The method is called **Cramer's rule**.
 
-For $A\mathbf{x} = \mathbf{b}$ with $A$ a $2 \times 2$ matrix, the first unknown is:
+For a system of two equations, $A\mathbf{x} = \mathbf{b}$, the first
+unknown is:
 
 $$
 x = \frac{\det A_1}{\det A}
 $$
 
-Where $A_1$ is the matrix $A$ with its first column replaced by $\mathbf{b}$.
+Here $A_1$ is the matrix $A$ with its first column replaced by
+$\mathbf{b}$. The second unknown is $y = \frac{\det A_2}{\det A}$, where
+$A_2$ has its second column replaced instead.
 
-### How do you calculate using Cramer's rule?
+### How do you use Cramer's rule?
 
-The system is $2x + y = 5$ and $x - 3y = -1$. $\det A = 2(-3) - 1(1) = -7$. $A_1 = \begin{pmatrix} 5 & 1 \\ -1 & -3 \end{pmatrix}$, whose determinant is $5(-3) - 1(-1) = -15 + 1 = -14$, so $x = \frac{-14}{-7} = 2$.
+The system is $2x + y = 5$ and $x - 3y = -1$, so
+$\det A = 2(-3) - 1(1) = -7$. Replacing the first column gives
+$A_1 = \begin{pmatrix} 5 & 1 \\ -1 & -3 \end{pmatrix}$, whose
+determinant is $5(-3) - 1(-1) = -14$, so $x = \frac{-14}{-7} = 2$.
 
-$A_2 = \begin{pmatrix} 2 & 5 \\ 1 & -1 \end{pmatrix}$, whose determinant is $2(-1) - 5(1) = -7$, so $y = \frac{-7}{-7} = 1$.
+Replacing the second column gives
+$A_2 = \begin{pmatrix} 2 & 5 \\ 1 & -1 \end{pmatrix}$, whose determinant
+is $2(-1) - 5(1) = -7$, so $y = \frac{-7}{-7} = 1$.
 
-Cramer's rule is elegant but it is slower than elimination in practice, and it is taught because it shows the structure clearly.
+Cramer's rule is convenient for two or three unknowns. For larger
+systems elimination is far quicker, because the work of expanding a
+determinant grows enormously with its size.
 
 ## How is the determinant used in the sciences?
 
-In physics the determinant appears wherever you have a system of coupled equations, and the vanishing of a determinant is often a **resonance condition**, because it says that a nontrivial solution exists at that particular value of the parameter.
+In physics, setting a determinant to zero picks out special values. A
+structure or a molecule can vibrate freely only at certain frequencies,
+and those are the ones that make a certain determinant zero. They are
+its **natural frequencies**, where resonance happens.
 
-In chemistry the determinant of the rate matrix of a reaction network gives the rates, and the vanishing of the determinant of the matrix of a conservation law gives the equilibrium.
+In chemistry, when substances turn into one another at rates
+proportional to their concentrations, the rates form a matrix. If
+nothing enters or leaves, the total amount is conserved, and that makes
+the determinant of the matrix zero. The equilibrium is the mixture that
+the matrix sends to zero.
 
-In geometry the determinant of three vectors gives the volume of the parallelepiped they span, and setting it to zero says they are coplanar.
+In geometry, a determinant gives you the area of a triangle. You write
+the vectors along two of its sides as the rows of a $2 \times 2$ matrix
+and take half of the absolute value of its determinant.
 
-In structural engineering the determinant of the stiffness matrix of a frame decides whether the frame is rigid, and a zero determinant means there is a mechanism and the structure can move without the members being stressed at all.
+In structural engineering, the determinant of the stiffness matrix of a
+frame on its supports tells you whether the frame is rigid. If it is
+zero, the frame is a **mechanism**, and it can move without any of its
+parts being stretched or bent.
 
 ## Your turn
 
-**Find the determinant of $\begin{pmatrix} 4 & 2 \\ 3 & 1 \end{pmatrix}$.** It is $4 \times 1 - 2 \times 3 = 4 - 6 = -2$.
+**What is the determinant of
+$\begin{pmatrix} 4 & 2 \\ 3 & 1 \end{pmatrix}$?** You multiply along the
+two diagonals and subtract, which gives $4 \times 1 - 2 \times 3 = -2$.
 
-**What does a determinant of zero tell you?** That the matrix is singular, that it has no inverse, and that the corresponding system has either no solution or infinitely many.
+**What does it tell you when the determinant of a matrix is zero?** The
+matrix has no inverse, so a system of equations with that matrix has
+either no solution or infinitely many.
 
-**A matrix has determinant 3. What happens to area under the transformation it represents?** Every area is multiplied by 3.
+**A matrix has determinant 3. What happens to areas under the
+transformation it represents?** Every area is multiplied by 3, and the
+orientation stays the same because the determinant is positive.
 
-**Why is a reflection's determinant negative?** Because it reverses the orientation of the plane, and the sign of the determinant records that orientation.
+**Why is the determinant of a reflection negative?** Because a
+reflection flips the plane over, and the sign of the determinant records
+whether the orientation has been reversed.
 
-**Apply Cramer's rule to $3x + 2y = 7$ and $x - y = 1$.** The determinant is $3(-1) - 2(1) = -5$, and replacing the first column gives $\begin{pmatrix} 7 & 2 \\ 1 & -1 \end{pmatrix}$ with determinant $-9$, so $x = \frac{-9}{-5} = 1.8$, and replacing the second gives $\begin{pmatrix} 3 & 7 \\ 1 & 1 \end{pmatrix}$ with determinant $-4$, so $y = \frac{-4}{-5} = 0.8$.
+**What does Cramer's rule give for $3x + 2y = 7$ and $x - y = 1$?** The
+determinant is $3(-1) - 2(1) = -5$. Replacing the first column gives
+$7(-1) - 2(1) = -9$, so $x = 1.8$. Replacing the second gives
+$3(1) - 7(1) = -4$, so $y = 0.8$.
 
 ## What to take away
 
-The determinant of a matrix is one number computed from its entries, and it is nonzero exactly when the matrix is invertible. It scales area, and its sign records orientation. It decides the number of solutions of a system, and Cramer's rule uses it to find them without any row reduction.
+The determinant is one number calculated from the entries of a square
+matrix, and it is nonzero exactly when the matrix has an inverse. Its
+absolute value is the factor by which the matrix scales areas, or
+volumes in three dimensions, and its sign tells you whether the
+orientation is reversed. When it is not zero, a system of equations has
+exactly one solution, and Cramer's rule finds it from determinants
+alone.

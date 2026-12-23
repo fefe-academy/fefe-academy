@@ -5,14 +5,16 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Pull your arms in while spinning and you speed up. A conserved quantity most people never meet, and the reason the Moon is drifting away."
+cover: "Pull your arms in while you are spinning and you speed up. The quantity that stays the same while you do it is also the reason the Moon is drifting away."
 ---
 What do angular momentum and its conservation explain? They explain these motions: a spinning ice skater pulls her arms in and speeds up, a spinning wheel slows down when a brake is applied, and a gyroscope in an aircraft holds its orientation against a turn that would flip anything else.
 
-None of that involves a force in the ordinary sense.
+What decides all three is where a force acts as well as how strong it
+is, because only a force that acts at a distance from the axis can
+change a spin.
 
 ## What is the spin analog of momentum?
 
@@ -20,20 +22,16 @@ None of that involves a force in the ordinary sense.
 is the product of a body's moment of inertia and its angular
 velocity, and it has both a magnitude and a direction.**
 
-
 $$
 \vec{L} = I \vec{\omega}
 $$
 
-
 For a single particle moving in a circle, the angular momentum
 about the center is:
-
 
 $$
 \vec{L} = \vec{r} \times m\vec{v}
 $$
-
 
 The direction of $\vec{L}$ is set by the right-hand rule: curl the
 fingers of your right hand in the direction of rotation and the thumb
@@ -47,11 +45,9 @@ angular momentum of that system does not change.**
 Torque plays exactly the role that force plays in the linear
 case:
 
-
 $$
 \vec{\tau} = \vec{r} \times \vec{F} \qquad\text{and}\qquad \vec{\tau} = \frac{d\vec{L}}{dt}
 $$
-
 
 Like linear momentum, it is conserved because of a symmetry.
 **Noether's theorem states that every conservation law is associated
@@ -61,60 +57,48 @@ system is unchanged if you rotate it by any angle about any axis, and
 that symmetry is what forces angular momentum to be conserved.
 
 ## How do you work through the ice skater example?
-A skater is spinning at 5.0 revolutions per second with her arms
-extended, and her moment of inertia is $1.2$ kg·m². She pulls
-her arms in, and her moment of inertia becomes $0.40$ kg·m². The
+
+A skater is spinning at 1.5 revolutions per second with her arms and one
+leg stretched out, and her moment of inertia is $3.0$ kg·m². She pulls
+everything in, and her moment of inertia becomes $1.0$ kg·m². The
 question is: how fast is she spinning now?
 
 **Step one, write the conservation law.** There is very little
 external torque on a spinning skater, so:
 
-
 $$
-L_{before} = L_{after}
+L_{\text{before}} = L_{\text{after}}
 $$
-
-
 
 $$
 I_1 \omega_1 = I_2 \omega_2
 $$
 
-
 **Step two, substitute.**
 
-
 $$
-1.2 \times 5.0 = 0.40 \times \omega_2
-$$
-
-
-
-$$
-\omega_2 = \frac{1.2 \times 5.0}{0.40} = 15.0 \text{ rev/s}
+3.0 \times 1.5 = 1.0 \times \omega_2
 $$
 
+$$
+\omega_2 = \frac{3.0 \times 1.5}{1.0} = 4.5 \text{ rev/s}
+$$
 
-**She has tripled her spin rate.** The reason is worth
-spelling out, because it is not that she has somehow created energy.
-She has pulled mass inward, and the moment of inertia went down by a
-factor of three, and the angular momentum had to stay the same, so
-the angular velocity had to go up by a factor of three. The
-kinetic energy went up as well, and that energy came from her muscles
-doing work against the centrifugal tendency.
+**She has tripled her spin rate.** The reason is worth spelling out,
+because it is not that she has somehow created energy. Pulling mass inward
+cut her moment of inertia to a third. Her angular momentum had to stay the same, so her angular velocity had to triple. The kinetic energy went up as well,
+and that energy came from her muscles, which did work as they pulled her
+arms inward. Top skaters really do reach 5 turns a second or a little
+more.
 
-**The same argument runs the other way.** That is what happens
-when a spinning body sheds mass. A spinning wheel with a hole in the
-rim slows down as the hole is drilled out, because the moment of
-inertia goes down while the angular momentum has to stay constant. 
-the same thing happens to the Earth-Moon system: the Moon raises tides
-on the Earth, and by Newton's third law the Earth raises tides on the
-Moon, and the torque from those tides transfers angular momentum from
-the Earth's rotation to the Moon's orbit. **As a result the Earth's
-day lengthens by about 65.7 nanoseconds per day, and the Moon's orbit
-grows by about 3.82 centimeters per year.** That is a real,
-measured effect, and it is why the Moon will eventually stop receding
-and the rotation will stop slowing.
+**The same argument works for a planet and its moon.** The Moon raises
+tides on the Earth, the turning Earth carries the bulges slightly ahead
+of the Moon, and the pull between the bulges and the Moon passes angular
+momentum from the Earth's rotation to the Moon's orbit. **As a result
+the Earth's day gets about 65.7 nanoseconds longer every day, and the
+Moon's orbit grows by about 3.82 centimeters per year.** That is a real,
+measured effect. If it could run for long enough, the day and the month
+would end up the same length, and the exchange would stop.
 
 ## What happens to angular momentum in collisions?
 
@@ -122,26 +106,25 @@ The reason angular momentum is worth keeping as a separate quantity
 is that it is often conserved when energy is not, and it is conserved
 in a different set of situations.
 
-**The classic demonstration is a ball on a string.** Take a heavy
-ball on a string, set it swinging in a horizontal circle, and then let
-the string wind up onto the stick. The ball speeds up dramatically, and
-it does so because the tension force pulls inward, and the inward
-force exerts a torque about the axis of the stick, but that torque has
-no component along the vertical axis. The component of angular
-momentum along the vertical axis is unchanged, and as the radius
-shrinks the ball must speed up to compensate.
+**The classic demonstration is a ball on a string.** Thread the string
+down through a tube, swing the ball in a horizontal circle above it, and
+then pull the string down from below. The ball speeds up dramatically.
+The pull points straight at the axis, so it exerts no torque about it,
+the angular momentum stays the same, and as the radius shrinks the ball
+must speed up to compensate.
 
-**The same thing happens with a spinning person and a mass on a
-rope.** There is a famous demonstration in which a student stands
-on a platform holding a spinning wheel, and the platform turns the
-other way when the wheel is turned. The total angular momentum of
-the system stays at zero.
+**Another famous demonstration uses a spinning wheel and a turntable.**
+Someone stands on the turntable holding a spinning bicycle wheel with
+its axle upright, and then turns the wheel over. The turntable begins to
+turn. The wheel's angular momentum has been flipped, and the person and
+the turntable have to pick up the difference, so that the total stays
+exactly what it was at the start.
 
-In collisions, the same pattern holds. **A spinning ball can
-transfer spin to another object, and the total angular momentum about
-any axis with no external torque stays the same.** That is why a
-cue ball striking an object ball off-center imparts spin to the
-object ball, which is why a masse shot curves.
+In collisions, the same pattern holds. **A spinning ball can pass spin
+to another object, and the total angular momentum about any axis with no
+external torque stays the same.** When a spinning cue ball hits an
+object ball in a game of pool, the friction where they touch passes on a
+little of that spin.
 
 ## How do the conservation laws work together?
 
@@ -150,23 +133,23 @@ because the pattern is the same in each case.
 
 - **Linear momentum** is conserved when the net external force is zero, and it comes from translational symmetry.
 - **Angular momentum** is conserved when the net external torque is zero, and it comes from rotational symmetry.
-- **Energy** is conserved in every closed system, and it comes from symmetry under time translation.
+- **Energy** is conserved in every isolated system, and it comes from symmetry under time translation.
 
 All three are not accidents of how the universe happens to be
 built. They are consequences of the fact that the laws of physics are
 the same everywhere, in every direction, and at every moment.
 
 The practical consequence is enormous. **When a problem has more
-unknowns than equations, you look for another conservation law.** 
-in a collision problem you almost always find one, because the forces
-during the collision are enormous and last an incredibly short time,
-and working out what those forces are would be hopeless.
+unknowns than equations, you look for another conservation law.** In a
+collision problem you almost always find one, because the forces during
+the collision are enormous and last an incredibly short time, and
+working out what those forces are would be hopeless.
 
 ## Your turn
 
-**A skater spinning at 4.0 rev/s with a moment of inertia of 0.80
-kg·m² pulls her arms in to 0.20 kg·m². What is her new spin rate?**
-$\omega_2 = 0.80 \times 4.0 / 0.20 = 16$ rev/s.
+**A skater spinning at 1.2 rev/s with a moment of inertia of 3.2 kg·m²
+pulls her arms in, which brings it down to 0.80 kg·m². What is her new
+spin rate?** $\omega_2 = 3.2 \times 1.2 / 0.80 = 4.8$ rev/s.
 
 **A 2 kg ball on a 0.5 m string is whirled at 4 rev/s. What is its
 angular momentum?** $L = mr^2\omega = 2 \times 0.5^2 \times 2\pi \times 4
@@ -177,17 +160,15 @@ the string is pulled in to 0.5 m. What is the new rotation rate?**
 Since $L$ is conserved and $L = mr^2\omega$, the rate scales as
 $1/r^2$, so the new rate is $2 \times (1/0.5)^2 = 8$ rev/s.
 
-**Why does a spinning skater's breathing matter when she pulls her
-arms in?** Because her diaphragm and her chest muscles exert a torque
-on the rest of her body, and that torque has a component along the
-vertical axis, which changes the angular momentum of the parts but not
-of the whole.
+**A skater spins faster when she pulls her arms in. Where does the extra
+kinetic energy come from?** From her muscles. They do work as they pull
+her arms inward, and that work becomes kinetic energy while her angular
+momentum stays the same.
 
-**A tall ladder falls over. Which way does the center of mass go
-after it hits the ground?** It comes to rest lower than where it
-started, because some of the potential energy became heat and sound
-and deformation, and the angular momentum about the point of contact
-was carried away by the ground.
+**Why does a spinning top stay up when a still one falls over?** Its
+angular momentum points along its axis, and the small torque from
+gravity can only swing that direction slowly around. The top wobbles in a
+circle instead of toppling, until friction has taken most of its spin.
 
 ## What to take away
 

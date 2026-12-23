@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 53
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The two kinds of charge, the law that governs them, and why adding them together is not adding them up."
@@ -24,39 +24,41 @@ unlike charges attract.** That is not a definition of positive and
 negative — it is a definition of the *interaction*, and the names are
 assigned by convention.
 
-Here is the conservation law that follows from it.
+There is a conservation law for it, too.
 
 **The total charge of an isolated system is conserved.** Charge is
 never created and never destroyed. It is transferred.
 
-That is why Franklin's kite worked the way it did. The cloud carried
-up a charge, the string carried it down, and the key delivered a spark.
-**Charge moved, and it did not appear.**
+Franklin's kite is a good example. The air under a storm cloud is full
+of charge, and the wet string collected some of it and led it down to
+the key, which gave off a spark. **The charge moved from one place to
+another, and none of it was created.**
 
 ## How strong is the force between charges?
 
 Coulomb's law gives the force between two charges:
 
-
 $$
 F = k\frac{q_1 q_2}{r^2}
 $$
 
-
 The constant $k$ is the **Coulomb constant**, about
 $8.99 \times 10^9$ N·m²/C².
 
-There is something remarkable about that number. It is **about a
-billion times larger** than the corresponding constant for gravity. That
-is why electricity dominates at the scale of atoms and gravity dominates at
-the scale of planets, and why you can stand on the floor without the floor
-being pulled up into you.
+To get a feel for how large that number is, compare the two forces.
+**Between two electrons, the electrical force is about
+$4 \times 10^{42}$ times stronger than the gravitational one.** That is
+why electricity rules at the scale of atoms, and why the top layer of
+atoms in a floor can hold you up against the pull of the whole planet.
+Gravity wins at the scale of planets because positive and negative
+charges cancel out almost perfectly, while mass only ever adds up.
 
 Note the sign. If $q_1$ and $q_2$ have the same sign, the force is
 repulsive — positive. If they have opposite signs, it is attractive —
 negative. The law handles both cases without a separate rule.
 
 ## What happens when you add charges?
+
 **Charge is additive.**
 
 Add two positive charges and you get a bigger positive charge. Add a
@@ -65,10 +67,10 @@ positive and a negative and you get **less**, possibly nothing.
 **Adding charges does not mean adding their magnitudes.** It means
 adding them algebraically.
 
-This is not true of most things. If you add two kilograms you get
-two kilograms. If you add two temperatures you do not get twice the
-temperature — you get something in between, because temperature is an
-average. Charges behave like temperature in that respect, not like mass.
+Mass only ever adds up, because there is no negative mass. Charges come
+with a sign, so a large positive charge and a large negative one
+together can leave you with nothing at all. An object with no net charge
+can still have an enormous number of charges inside it.
 
 ## Why does a charged object attract things?
 
@@ -76,13 +78,14 @@ This is the question everybody asks eventually: **why does a charged
 ruler pick up bits of paper, if the charges are all the same sign?**
 
 Because the paper is neutral — it has equal amounts of positive and
-negative charge. When the charged ruler comes close, it **polarizes**
-the paper: the negative charges in the paper shift slightly towards the
-ruler and the positive ones slightly away.
+negative charge. Say the ruler is negative. When it comes close, it
+**polarizes** the paper: the negative charges in the paper shift
+slightly away from the ruler, and the side facing the ruler is left
+slightly positive.
 
-The nearer negative charges now experience a stronger attraction than
-the further positive charges experience a repulsion — because the force falls
-off with the square of the distance, and the near charges are much nearer.
+The nearer positive charges are now attracted more strongly than the
+further negative charges are repelled, because the force falls off with
+the square of the distance.
 
 **The net force is an attraction.** The paper was neutral, and it is
 still neutral — it has not been charged. It has merely had its charges
@@ -92,52 +95,47 @@ That is the same principle behind static electricity picking up your
 hair, and behind why a charged balloon sticks to a wall.
 
 ## What is an electric field?
+
 **The presence of a charge produces an electric field.** The field is
 the region around the charge where another charge would feel a force.
 
-An electric field is a real thing, not just a convenience. It has
-an energy stored in it, and you can store energy in it — that is what a
-capacitor does.
+An electric field is a real thing, not just a convenience. It holds
+energy, and storing energy in a field is exactly what a capacitor does.
 
 The force on a charge $q$ sitting in a field of strength $E$ is the
 charge multiplied by the field strength:
-
 
 $$
 F = qE
 $$
 
-
 The sign matters: a negative charge feels the force the other way.
 
 Here is the key step for what comes next: **the motion of charge
-carriers is an electric current, and it produces a magnetic field.** 
-charge makes a field. Moving charge makes a current. A current makes
-a magnetic field.
+carriers is an electric current, and it produces a magnetic field.**
+Charge makes a field. Moving charge makes a current. A current makes a
+magnetic field.
 
 ## Does electric charge come in whole packets?
 
 The smallest charge anyone has ever seen carried is the charge on one
 proton or one electron, and everything bigger is a whole number of those.
 
-That is why the charge on a rubbed balloon comes in big jumps rather
-than sliding smoothly, and why two objects rubbed with the same materials
-always pick up equal and opposite charges.
+The charge on a rubbed balloon therefore changes in steps of one
+electron. The steps are far too small for an ordinary meter to notice,
+so it looks as if the charge slides smoothly up and down.
 
 It is also why the charge on a body is countable. A charge that
 moves is a **current**, and a current is a rate of charge flow. The
 amount of charge that passes a point in a given time is the current
 multiplied by the time:
 
-
 $$
 Q = It
 $$
 
-
-$Q$ is the charge in coulombs, and $I$ is the current in amperes, and
-$t$ is the time in seconds. One ampere is one coulomb every second, and
-that is the whole definition of the ampere.
+$Q$ is the charge in coulombs, $I$ is the current in amperes, and $t$
+is the time in seconds. One ampere is one coulomb every second.
 
 ### How do you work through an electric charge example?
 
@@ -151,17 +149,20 @@ charge on one electron is $1.60 \times 10^{-19}$ C.
 
 *Step three, the formula:* $Q = It$.
 
-*Step four, substitute:* and $Q = 2.0 \times 30 = 60$ C. The number of
+*Step four, substitute:* $Q = 2.0 \times 30 = 60$ C. The number of
 electrons is $60/(1.60 \times 10^{-19}) = 3.75 \times 10^{20}$, so about
 $3.8 \times 10^{20}$ electrons.
 
-*Step five, the check:* and 60 C is a small number of coulombs next to the
-ones in a lightning flash, and $3.8 \times 10^{20}$ electrons is about a
-million million million, which is why the current can be so steady.
+*Step five, the check:* a lamp takes half a minute to pass 60 C, and a
+typical lightning flash moves less charge than that in a fraction of a
+second. $3.8 \times 10^{20}$ electrons is nearly four hundred million
+million million of them, which is why the flow looks perfectly smooth.
 
 ## Your turn
 
-**How many kinds of electric charge are there?** Exactly two, and they are called positive and negative. There is no third kind, and there is no such thing as a small amount of either.
+**How many kinds of electric charge are there?** Exactly two, and they
+are called positive and negative. There is no third kind. Like kinds
+repel and unlike kinds attract.
 
 **What does Coulomb's law say, and what is k?** That the force between two charges is k times q one times q two divided by r squared. The constant k, the Coulomb constant, is about 8.99 times ten to the nine newton meters squared per coulomb squared.
 

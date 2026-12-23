@@ -5,19 +5,22 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A fiber optic cable is a glass thread that carries light by refusing to let it out."
 ---
-What happens to a ray of light traveling in water at a steep angle to the surface? It cannot get out: it hits the boundary and comes straight back.
+What happens to a ray of light traveling in water when it meets the
+surface at a shallow angle? It cannot get out: it bounces off the
+surface as if the surface were a perfect mirror, and it stays in the
+water.
 
-This is the reason a fiber optic cable works, the reason a diamond
-sparkles, and the reason a lens has a hard limit on how sharply it can
-focus.
+This is the reason a fiber optic cable works, and it is a large part of
+the reason a diamond sparkles.
 
-This lesson is about that boundary behavior, about the fibers built on
-it, and about the diffraction limit that no lens can beat.
+This lesson is about that boundary behavior and the fibers built on it.
+It ends with a different limit, the one that diffraction sets on how
+sharply any lens can focus.
 
 ## When can a ray of light not leave?
 
@@ -34,23 +37,21 @@ reflection.**
 **The critical angle is fixed by the two refractive indices, through
 Snell's law:**
 
-
 $$
 \sin\theta_c = \frac{n_2}{n_1}
 $$
-
 
 **where $n_1$ is the index of the denser medium and $n_2$ the index of
 the less dense one.**
 
 **The numbers are worth having.** For glass into air,
-$\sin\theta_c = 1/1.50 = 0.667$ and $\theta_c = 41.8°$. For water into
-air, $\theta_c = 48.8°$. **For diamond, with a refractive index of
-about 2.42, the critical angle is about 24.5°** — which is why a cut
-diamond behaves so differently from a cut glass stone.
+$\sin\theta_c = 1/1.50 = 0.667$ and $\theta_c = 41.8^\circ$. For water into
+air, $\theta_c = 48.8^\circ$. **For diamond, with a refractive index of about
+2.42, the critical angle is about 24.4°** — which is why a cut diamond
+behaves so differently from a cut glass stone.
 
-**It is a one-way street.** Light going from air into water can
-never be trapped, because the denser medium is the other way round.
+**It is a one-way street.** Light going from air into water can never be
+trapped, because it is moving into the denser medium.
 
 ## How does the brilliant cut make a diamond bright?
 
@@ -62,13 +63,13 @@ especially suitable for this treatment, because its high refractive index
 and consequently small critical angle yield the desired behavior over a
 wide range of viewing angles.**
 
-**A fiber optic cable is the same physics at enormous scale.**
-**Optical fibers typically include a core surrounded by a transparent
-cladding material with a lower index of refraction. Light is kept in the
-core by the phenomenon of total internal reflection which causes the
-fiber to act as a waveguide.** The light bounces back and forth off the
-boundary between the core and the cladding, zigzagging down the fiber,
-and none of it escapes sideways.
+**A fiber optic cable is the same physics at enormous scale.** **Optical
+fibers typically include a core surrounded by a transparent cladding
+material with a lower index of refraction. Light is kept in the core by
+the phenomenon of total internal reflection which causes the fiber to
+act as a waveguide.** The light bounces back and forth off the boundary
+between the core and the cladding, zigzagging down the fiber, and almost
+none of it escapes sideways.
 
 **The engineering problem is that you cannot make the fiber
 perfectly pure.** **Charles Kao and George Hockham of the British
@@ -97,32 +98,33 @@ numerical aperture lets you couple light in from a wide range of
 angles, but it increases dispersion, because rays at different angles
 take different paths and therefore different times to get to the end.
 
-**Single-mode fiber wins on distance.** **Single-mode fibers are
-used for most communication links longer than 1,050 meters**, because
-there is only one path, so there is no dispersion penalty at all.
+**Single-mode fiber wins on distance.** **Single-mode fibers are used
+for most communication links longer than 1,050 meters**, because with
+only one path, a pulse is not smeared out by rays arriving at different
+times. A smaller smearing remains, since different colors of light
+travel through the glass at slightly different speeds, and long links
+have to correct for it.
 
 ## What is the resolution limit of a lens?
 
 **In classical physics, diffraction is described by the Huygens–Fresnel
-principle, and the result is that a circular aperture produces a
-central bright disc surrounded by rings. The Rayleigh criterion for
-barely resolving two point sources of light, such as stars seen through
-a telescope, is that the center of the Airy disk for the first object
+principle, and the result is that a circular aperture produces a central
+bright disk surrounded by rings. The Rayleigh criterion for barely
+resolving two point sources of light, such as stars seen through a
+telescope, is that the center of the Airy disk for the first object
 occurs at the first minimum of the Airy disk of the second. This means
 that the angular resolution of a diffraction-limited system is:**
-
 
 $$
 \theta \approx 1.22\frac{\lambda}{D}
 $$
 
-
 **where $\theta$ is the angular resolution in radians, $\lambda$ is the
-wavelength of the light, and $D$ is the diameter of the lens'
+wavelength of the light, and $D$ is the diameter of the lens's
 aperture.**
 
-**The factor 1.22 is derived from a calculation of the position of
-the first dark circular ring surrounding the central Airy disc of the
+**The factor 1.22 is derived from a calculation of the position of the
+first dark circular ring surrounding the central Airy disk of the
 diffraction pattern.** The number is more precisely 1.21966989.
 
 **There are two things to take from this.** Bigger aperture,
@@ -139,41 +141,37 @@ m.
 
 **Step two, the Rayleigh criterion.**
 
-
 $$
 \theta \approx 1.22\frac{\lambda}{D}
 $$
 
-
 **Step three, substitute.**
-
 
 $$
 \theta \approx 1.22 \times \frac{550 \times 10^{-9}}{8.0} = 8.39 \times 10^{-8}\ \text{rad}
 $$
 
-
 **Convert to something more useful.** One radian is
-$206\,265$ arcseconds, so:
-
+$206{,}265$ arcseconds, so:
 
 $$
-\theta \approx 8.39 \times 10^{-8} \times 206\,265 \approx 0.017\ \text{arcseconds}
+\theta \approx 8.39 \times 10^{-8} \times 206{,}265 \approx 0.017\ \text{arcseconds}
 $$
 
-
-**Check it.** That is fine enough to separate the two components of
-a double star a few light years away. **It is worth noticing what
-the number depends on.** Double the aperture to 16 m and the resolution
-halves to about 0.0086 arcseconds. **Move to ultraviolet, at
-$\lambda = 100$ nm, and the same 8 m aperture resolves to about 0.0032
-arcseconds** — five times better, from nothing more than changing the
-wavelength of the light you use.
+**Check it.** That is fine enough to separate the two components of a
+double star a few light-years away, once the telescope has corrected for
+the blurring caused by the air above it. **It is worth noticing what the
+number depends on.** Double the aperture to 16 m and the resolution
+halves to about 0.0087 arcseconds. **Move to ultraviolet, at
+$\lambda = 100$ nm, and an 8 m aperture resolves to about 0.0031
+arcseconds** — five and a half times better, from nothing more than
+changing the wavelength of the light you use. Air absorbs ultraviolet
+that short, so that telescope would have to be in space.
 
 ## Your turn
 
 **What is the critical angle for light going from glass with index
-1.6 into air?** $\sin\theta_c = 1/1.6 = 0.625$, so $\theta_c = 38.7°$.
+1.6 into air?** $\sin\theta_c = 1/1.6 = 0.625$, so $\theta_c = 38.7^\circ$.
 
 **A lens has a 0.10 m aperture and works at 600 nm. What is its
 angular resolution?** $1.22 \times 600 \times 10^{-9}/0.10 = 7.3 \times
@@ -185,18 +183,19 @@ $n_2/n_1$, and it only exists when $n_1 > n_2$. Light going the other
 way has no critical angle to exceed.
 
 **Why is single-mode fiber better for long links?** Because with one
-path there is no dispersion, so pulses spread far less over distance.
+path, pulses are not smeared out by rays arriving at different times, so
+they spread far less over distance.
 
 **A grating has 5,000 lines per millimeter. What is the highest
 diffraction order available at 500 nm?** $m \leq d/\lambda =
-2.0\times10^{-7}/5.0\times10^{-7} = 0.4$, so only the zero order.
+2.0\times10^{-7}/(5.0\times10^{-7}) = 0.4$, so only the zero order.
 
 ## What to take away
 
-Light traveling in a dense medium hits a boundary at a steep enough
-angle and cannot escape at all; it is entirely reflected. That is total
-internal reflection, and it is what keeps light inside a fiber and what
-makes a cut diamond bright. The same wave physics that produced
-interference puts a floor under how sharply any lens can focus: the
-Rayleigh criterion, $\theta \approx 1.22\lambda/D$, which no amount of
-clever lens design can beat.
+Light traveling in a dense medium that meets the boundary at more than
+the critical angle from the normal cannot escape at all; it is entirely
+reflected. That is total internal reflection, and it is what keeps light
+inside a fiber and what makes a cut diamond bright. The same wave
+physics that produced interference puts a floor under how sharply any
+lens can focus: the Rayleigh criterion, $\theta \approx 1.22\lambda/D$,
+which no amount of clever lens design can beat.

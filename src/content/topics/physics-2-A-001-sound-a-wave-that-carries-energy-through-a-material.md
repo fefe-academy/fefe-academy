@@ -5,12 +5,15 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Sound cannot travel through a vacuum, and that single fact tells you most of what a sound wave is."
 ---
-What is sound? Put a bell inside a jar, pump the air out, and ring it: the bell is still being struck, and the metal is still ringing, but the sound stops, because a sound wave needs a material medium to carry it.
+What is sound? Put a bell inside a jar, pump the air out, and ring it:
+the bell is still being struck, and the metal is still ringing, but the
+sound fades almost to nothing, because a sound wave needs a material to
+carry it.
 
 That is not a trick. It is the whole idea of a sound wave in one
 experiment.
@@ -48,8 +51,8 @@ They do not travel to you.
 
 ## What travels, and what does not?
 
-This distinction is worth being precise about, because it is the
-thing students get wrong most often.
+This distinction is worth being precise about, because it is the thing
+people get wrong most often.
 
 **Mechanical waves transfer energy, momentum and information.** They do
 not transfer matter.
@@ -79,13 +82,16 @@ sound travels.
 
 **Mechanical waves include both transverse and longitudinal.** A wave on
 a rope is transverse. A wave in a spring, pushed along its length, is
-longitudinal.
+longitudinal. A solid can carry both kinds at once.
 
-**This is why the bell in the vacuum jar is silent rather than
-merely quiet.** A longitudinal wave needs the particles to be able to be
-pushed back and forth. With no air there are no particles to push.
+**This is why the bell fades as the air leaves the jar.** A longitudinal
+wave needs particles that can be pushed back and forth, and the fewer of
+them there are, the less sound gets through. A real pump never removes
+every last particle, and a little sound also escapes through whatever
+holds the bell up, so a very faint ring is usually left.
 
 ## What are compressions and rarefactions?
+
 **The variations in the medium are compressions and rarefactions.** When
 the particles are pushed together, that is a compression. When they are
 pulled apart, that is a rarefaction.
@@ -96,12 +102,13 @@ alternation, passing along at a fixed speed, is the wave.
 **Here is the part that matters for how sound behaves: the speed of
 sound in a medium depends on the medium.** Sound travels at about **343
 meters per second in air at 20 °C**, about **1,480 m/s in water** and
-about **5,100 m/s in steel**.
+between **5,000 and 6,000 m/s in steel**, depending on the shape of the
+piece.
 
-**Which is why you hear the chain of a domino topple before you hear the
-handclap that started it.** The visual signal travels at the speed of
-light. The sound travels much more slowly. The gap between them is the
-distance divided by 343.
+**Light reaches you first.** Watch a carpenter hammering on a roof a few
+hundred meters away and you see the hammer land before you hear the
+blow. The light arrives almost instantly and the sound travels much more
+slowly, so the gap between them is the distance divided by 343.
 
 ## What sounds can your ear hear?
 
@@ -112,16 +119,18 @@ sound.
 20 kHz.**
 
 **Below 20 Hz is infrasound.** You cannot hear it, but you can sometimes
-feel it — a heavy lorry passing is the usual example, and it is why some
+feel it — a heavy truck passing is the usual example, and it is why some
 people find a bus's low-frequency rumble uncomfortable.
 
-**Above 20 kHz is ultrasound.** Dogs hear it, and so do bats and
-dolphins, which is how echolocation works.
+**Above 20 kHz is ultrasound.** Dogs can hear some of it, and bats and
+dolphins use it to find their way by echo.
 
-**A bat's echolocation is worth a moment's thought.** It emits
-ultrasound at a frequency well above 20 kHz, and it listens for the
-echoes. **The echo delay gives it the distance, because it knows the
-speed of sound.** That is the same arithmetic you would use.
+**A bat's echolocation is worth a moment's thought.** It sends out
+ultrasound at a frequency well above 20 kHz and listens for the echoes.
+**The longer an echo takes to come back, the further away the object
+is.** You would work it out the same way, by multiplying the speed of
+sound by the delay and halving it, because the sound goes there and
+back.
 
 ## What is the science behind sound?
 
@@ -135,34 +144,35 @@ may be referred to as an acoustical engineer. **An audio engineer, by
 contrast, is concerned with the recording, manipulation, mixing, and
 reproduction of sound.**
 
-**The practical applications are everywhere.** Medical imaging
-techniques, oral language, and parts of science — the list from the
-definition is not decorative.
+**The practical applications are everywhere.** Ultrasound scanners that
+look inside the body, concert halls shaped so that every seat hears
+well, quieter aircraft engines, loudspeakers, hearing aids and the sonar
+on a fishing boat all come out of it.
 
 ## Your turn
 
 **Why is there no sound in space?** Sound is a mechanical wave and
 needs particles to carry the disturbance. Space has essentially none.
 
-**Why is sound faster in steel than in air?** The particles in a solid
-are tightly packed and bonded, so the disturbance is passed along much
-faster.
+**Why is sound faster in steel than in air?** The atoms in steel are
+held together by stiff bonds, so a push on one is passed to the next far
+more quickly than it is between the loose molecules of a gas.
 
 **A clap happens 100 m away. How long before you hear it?** The sound
 takes 100 ÷ 343 ≈ 0.29 s. You see the clap essentially immediately,
 because light covers 100 m in about 0.3 microseconds.
 
-**Why does a struck tuning fork push the air along the direction of
-its vibration?** Because in air the wave must be longitudinal, so the
-particle motion is along the direction of travel.
+**Which way does the air move when a tuning fork sends out a sound?**
+Back and forth along the direction the sound is traveling, because in
+air a sound wave can only be longitudinal.
 
-**What does the air near the bell actually do?** It moves a little and
-comes back. It does not travel to your ear; the disturbance does.
+**What does the air near a ringing bell actually do?** It moves a little
+and comes back. It does not travel to your ear; the disturbance does.
 
 ## What to take away
 
 Sound is a mechanical wave: a disturbance of pressure that propagates
 from particle to particle through a material medium. It carries energy,
 momentum and information, but not the material. In fluids it can only be
-longitudinal, which is why it needs something to push against — and why
-a bell in a vacuum is silent.
+longitudinal, and it always needs something to push against, which is
+why a bell in a vacuum cannot be heard.

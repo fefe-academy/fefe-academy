@@ -1,107 +1,204 @@
 ---
-title: "The Objects in Space and Their Properties"
+title: "Objects in Space and Their Properties"
 level: 5
 subject: maths
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Flat shapes have area and solid shapes have volume. The rules for the solids are worth knowing, because they are the shapes that everything physical is made of."
+cover: "Flat shapes have an area, and solid ones have a volume and a surface as well. A handful of formulas covers most of the solids you will ever need."
 ---
-What does solid geometry study, and why are the properties of its objects worth memorizing? Solid geometry deals with the three-dimensional objects that everything you can see is actually made of, while plane geometry deals with flat figures; the objects are few enough to learn and their properties are regular enough to be worth memorizing, because the volume of a sphere or the surface area of a cylinder comes up in every quantitative science.
+What does solid geometry study, and why are the properties of its
+objects worth memorizing? Solid geometry is about shapes with three
+dimensions, such as boxes, cylinders and spheres. There are only a few
+basic ones, and their volumes and surface areas come up in every
+quantitative science, so it pays to know them well.
 
-The vocabulary starts with the distinction between a **polyhedron**, whose faces are all flat polygons, and a **curved solid**, whose surface is curved. A cube is a polyhedron and a cylinder is not, and the two families have completely different formulas.
+The first distinction is between a **polyhedron**, whose faces are all
+flat polygons, and a **curved solid**, which has at least one curved
+surface. A cube is a polyhedron and a cylinder is not, because its side
+is curved.
 
 ## Which solids are formed by rotating a plane shape?
 
-Three solids are made by rotating a plane shape about an axis, and they are the **cylinder**, the **cone** and the **sphere**. Their properties follow from the shape being rotated.
+Three familiar solids are made by spinning a plane shape around an axis.
+A rectangle spun around one of its sides gives a **cylinder**, a right
+triangle spun around one of its legs gives a **cone**, and a half circle
+spun around its diameter gives a **sphere**.
 
-A **cylinder** of radius $r$ and height $h$ has volume $V = \pi r^2 h$ and curved surface area $2\pi r h$, and the total surface area adds the two circular ends.
+A cylinder of radius $r$ and height $h$ has the volume $V = \pi r^2 h$.
+Its curved surface has an area of $2\pi r h$, and the two circular ends
+add another $2\pi r^2$.
 
-A **cone** of radius $r$ and height $h$ has volume $V = \frac{1}{3}\pi r^2 h$ and curved surface area $\pi r l$, where $l$ is the slant height, and $l = \sqrt{r^2 + h^2}$.
+A cone of radius $r$ and height $h$ has the volume
+$V = \frac{1}{3}\pi r^2 h$. Its curved surface has an area of $\pi r l$,
+where $l = \sqrt{r^2 + h^2}$ is the **slant height**, the distance from
+the tip to the edge of the base.
 
-A **sphere** of radius $r$ has volume $V = \frac{4}{3}\pi r^3$ and surface area $A = 4\pi r^2$, and both of those are exact, which is remarkable, because the sphere is the shape whose volume is hardest to visualize.
+A sphere of radius $r$ has the volume $V = \frac{4}{3}\pi r^3$ and the
+surface area $A = 4\pi r^2$. Archimedes proved that a sphere fills
+exactly two thirds of the smallest cylinder that contains it.
 
 ### How do you calculate volumes and surface areas?
 
-A sphere of radius 3 cm has volume $\frac{4}{3}\pi(27) = 36\pi = 113$ cm³ and surface area $4\pi(9) = 36\pi = 113$ cm². The numbers are equal in value, and that is a coincidence of units and not a fact.
+A sphere with a radius of 3 cm has a volume of
+$\frac{4}{3}\pi(27) = 36\pi = 113$ cm³ and a surface area of
+$4\pi(9) = 36\pi = 113$ cm². The two numbers match only because the
+radius is exactly 3 of the units being used. In millimeters they would
+be completely different.
 
-A cone of radius 6 cm and height 8 cm has volume $\frac{1}{3}\pi(36)(8) = 96\pi = 302$ cm³, and its slant height is $\sqrt{36 + 64} = 10$ cm, so the curved surface area is $\pi(6)(10) = 60\pi = 188$ cm².
+A cone with a radius of 6 cm and a height of 8 cm has a volume of
+$\frac{1}{3}\pi(36)(8) = 96\pi = 302$ cm³. Its slant height is
+$\sqrt{36 + 64} = 10$ cm, so its curved surface has an area of
+$\pi(6)(10) = 60\pi = 188$ cm².
 
 ## What are the regular polyhedra?
 
-There are exactly five **regular polyhedra**, the Platonic solids, and they are the only shapes made of identical regular polygons meeting at identical angles. They are the tetrahedron with 4 faces, the cube with 6, the octahedron with 8, the dodecahedron with 12 pentagonal faces, and the icosahedron with 20 triangular faces.
+A **regular polyhedron** has the same regular polygon for every face,
+and the same number of faces meets at every corner. If you leave out
+star-shaped solids that cave inward, there are exactly five, known as
+the **Platonic solids**. They are the tetrahedron with 4 triangular
+faces, the cube with 6 squares, the octahedron with 8 triangles, the
+dodecahedron with 12 pentagons and the icosahedron with 20 triangles.
 
-A **prism** is a solid with two identical polygonal ends joined by rectangles, and a **pyramid** has a polygonal base and triangular faces meeting at a single apex. The volume of a prism is the area of the base times the height, and the volume of a pyramid is a third of that.
+A **prism** has two identical, parallel polygons as its ends, and the
+faces that join them are rectangles when the prism stands upright. A
+**pyramid** has a polygon as its base and triangular faces that meet at
+a single point, the **apex**. The volume of a prism is the area of its
+base times its height, and the volume of a pyramid is a third of that.
 
 ### How do you calculate prism and pyramid volumes?
 
-A prism with a triangular base of area 20 cm² and length 15 cm has volume $20 \times 15 = 300$ cm³. A pyramid with the same base and height has volume $\frac{1}{3} \times 300 = 100$ cm³.
+A prism with a triangular base of 20 cm² and a length of 15 cm has a
+volume of $20 \times 15 = 300$ cm³. A pyramid with the same base and a
+height of 15 cm has a volume of $\frac{1}{3} \times 300 = 100$ cm³.
 
-The factor of one third is worth remembering, because it comes from slicing a pyramid into infinitely thin prisms whose cross-sections shrink linearly, and the average cross-sectional area is a third of the base.
+You can see where the third comes from if you slice the pyramid parallel
+to its base. Halfway up, the sides of the slice are half as long as
+those of the base, so its area is only a quarter. The area of a slice
+falls with the square of its distance from the apex, and the average of
+that square over the whole height is exactly one third.
 
-## What does Euler's formula show about structure?
+## What does Euler's formula say?
 
-There is a beautiful fact that connects all the polyhedra, and it is **Euler's formula** for a convex polyhedron:
+One simple fact connects all the convex polyhedra, the ones without any
+dents. It is called **Euler's formula**:
 
 $$
 V - E + F = 2
 $$
 
-$V$ is the number of vertices, $E$ the number of edges and $F$ the number of faces. For a cube that is $8 - 12 + 6 = 2$, and for a tetrahedron $4 - 6 + 4 = 2$, and it holds for every convex polyhedron you can build.
+Here $V$ is the number of vertices, $E$ is the number of edges and $F$
+is the number of faces. A cube gives $8 - 12 + 6 = 2$, a tetrahedron
+gives $4 - 6 + 4 = 2$, and every other convex polyhedron gives 2 as
+well.
 
-The formula is also a counting argument, and it is a good example of a theorem that is about structure rather than about measurement.
+Nothing in the formula depends on lengths or angles. It only counts how
+the corners, edges and faces are joined, so a long thin box gives the
+same result as a cube.
 
 ### How do you use Euler's formula?
 
-A polyhedron has 10 faces and 16 edges. Euler's formula gives $10 - 16 + V = 2$, so $V = 8$. It tells you the number of vertices without any drawing.
+A convex polyhedron has 10 faces and 16 edges. Euler's formula gives
+$V - 16 + 10 = 2$, so it has $V = 8$ vertices, and you know that without
+drawing it.
 
-## How can you find volume by dissection?
+## How can you find a volume by slicing?
 
-Every one of those volume formulas has the same origin, and it is worth seeing, because then you can derive the ones you do not know.
+All of these volume formulas come from the same idea, and once you know
+it you can work out volumes that you have never seen a formula for.
 
-The idea is to build the solid up from thin slices. A cylinder cut into discs of thickness $dh$ has a slice of volume $\pi r^2 dh$, and adding them up gives $\pi r^2 h$. A cone cut into discs has slices of radius that shrink linearly from $r$ to 0, and the area of a disc of radius $x$ is $\pi x^2$, and the average of $x^2$ over a linear shrink from $r$ to 0 is $r^2/3$, and that is where the factor of one third comes from.
+You build the solid from thin slices. If you cut a cylinder into disks
+of thickness $dh$, each one has a volume of $\pi r^2\, dh$, and adding
+them up gives $\pi r^2 h$. In a cone the radius of the disks shrinks
+steadily from $r$ to 0, so their areas shrink with the square of the
+distance from the tip. The average of that square is one third, which
+gives $\frac{1}{3}\pi r^2 h$.
 
-The sphere is the same argument taken further. A sphere cut into discs has slice radii that shrink as the square root of the height, and integrating that gives $\frac{4}{3}\pi r^3$, and Archimedes found this by a method of exhaustion two thousand years before the calculus made it routine.
+The sphere works in the same way. At a height $h$ above the center, the
+Pythagorean theorem gives a disk of radius $\sqrt{r^2 - h^2}$, so its
+area is $\pi(r^2 - h^2)$. Adding up the disks from the bottom to the top
+gives $\frac{4}{3}\pi r^3$. Archimedes found this almost two thousand
+years before calculus made it routine.
 
 ## What are cross-sections?
 
-Another fact that pays for itself is that a cross-section of a solid depends on the plane you cut it with. A cut through a cube can be a square, a rectangle, a regular hexagon, or an irregular polygon, and a cut through a sphere is always a circle.
+A **cross-section** is the flat shape you see when you cut a solid with
+a plane, and it depends on where and how you cut. A cut through a cube
+can give a triangle, a square, a rectangle, a regular hexagon or another
+polygon. A cut through a sphere always gives a circle.
 
-This is why engineers care about cross-sections, because a beam cut by a plane at an angle is weaker than the same beam cut square.
+Engineers care about cross-sections because the shape of a beam's
+section decides how much the beam bends. A steel I-beam has most of its
+material far from the middle, so it is much stiffer than a square bar
+with the same amount of steel.
 
 ## How are cylinders and cones represented in coordinates?
 
-A cylinder with its axis along the $z$-axis has the equation $x^2 + y^2 = r^2$, with no $z$ term, because it goes on forever in that direction. A cylinder with its axis along some other direction is the same thing rotated, and it becomes a quadratic equation in $x$, $y$ and $z$ once you expand it out.
+A cylinder with its axis along the $z$-axis has the equation
+$x^2 + y^2 = r^2$. There is no $z$ in it, because the surface goes on
+forever in that direction. A cylinder that points in some other
+direction is the same surface rotated, and its equation is still
+quadratic in $x$, $y$ and $z$.
 
-A cone with vertex at the origin and axis along $z$ has the equation $x^2 + y^2 = k^2 z^2$, and the constant $k$ is the ratio of the radius to the height, so it fixes the opening angle of the cone.
+A cone with its tip at the origin and its axis along the $z$-axis has
+the equation $x^2 + y^2 = k^2 z^2$. The constant $k$ is the radius
+divided by the height, so it tells you how wide the cone opens.
 
 ### How do you find the equation of a cone?
 
-A cone with vertex at the origin, axis along $z$, and base radius 6 at height 8 has $k = \frac{6}{8} = 0.75$, so the equation is $x^2 + y^2 = 0.5625z^2$. You can check it by putting in the point $(6, 0, 8)$: $36 + 0 = 0.5625 \times 64 = 36$, which is right.
+A cone with its tip at the origin and its axis along the $z$-axis has a
+radius of 6 at a height of 8. That gives $k = \frac{6}{8} = 0.75$, so
+the equation is $x^2 + y^2 = 0.5625z^2$. The point $(6, 0, 8)$ is on the
+rim, and it fits, because $36 + 0 = 0.5625 \times 64 = 36$.
 
 ## Where do the sciences need this?
 
-In chemistry the volume of a mole of gas is what the molar volume is, and it is $22.4$ liters per mole at standard conditions, and the shape of the container does not matter because the volume of a gas is not the volume of the solid liquid.
+In chemistry, a mole of almost any gas takes up about 22.4 liters at 0
+°C and 1 atm. A gas spreads out to fill whatever holds it, so its volume
+is the volume of the container, whatever shape that has.
 
-In physics the moment of inertia of a solid cylinder is $\frac{1}{2}mr^2$ and of a solid sphere is $\frac{2}{5}mr^2$, and the difference between those two numbers is the difference in how the mass is distributed, and it changes how a body rotates.
+In physics, a solid cylinder spinning around its axis has a moment of
+inertia of $\frac{1}{2}mr^2$, and a solid sphere has $\frac{2}{5}mr^2$.
+The sphere has less because more of its mass lies close to the axis, and
+for that reason a ball beats a cylinder in a race down a slope.
 
-In biology the volume of a cell is what determines its surface-area-to-volume ratio, and that ratio is what limits how fast a cell can exchange material with its surroundings, and it is why large cells are usually divided into smaller ones.
+In biology, the ratio of surface area to volume limits how fast a cell
+can exchange material with its surroundings. The ratio falls as a cell
+grows, and it depends on the shape as well. A long, flat or folded cell
+has far more surface than a round one with the same volume, and many
+large cells have shapes like that.
 
 ## Your turn
 
-**Find the volume of a cone of radius 5 cm and height 12 cm.** It is $\frac{1}{3}\pi(25)(12) = 100\pi = 314$ cm³.
+**What is the volume of a cone with a radius of 5 cm and a height of 12
+cm?** It is $\frac{1}{3}\pi(25)(12) = 100\pi$, which is about 314 cm³.
 
-**Find the total surface area of a cylinder of radius 4 cm and height 10 cm.** It is $2\pi rh + 2\pi r^2 = 80\pi + 32\pi = 112\pi = 352$ cm².
+**What is the total surface area of a cylinder with a radius of 4 cm and
+a height of 10 cm?** The side and the two ends give
+$2\pi rh + 2\pi r^2 = 80\pi + 32\pi = 112\pi$, which is about 352 cm².
 
-**A polyhedron has 12 vertices and 20 edges. How many faces does it have?** Euler's formula gives $12 - 20 + F = 2$, so $F = 10$.
+**A convex polyhedron has 12 vertices and 20 edges. How many faces does
+it have?** Euler's formula gives $12 - 20 + F = 2$, so it has $F = 10$
+faces.
 
-**Why does a pyramid have a third of the volume of the prism with the same base and height?** Because its cross-sections shrink linearly from the base to the apex, and the average area of a linear shrink is a third of the original.
+**Why does a pyramid have a third of the volume of the prism with the
+same base and height?** Because the area of its slices falls with the
+square of the distance from the apex, and the average of that square
+over the height is one third.
 
-**What is the slant height of a cone with radius 5 cm and height 12 cm?** It is $\sqrt{25 + 144} = 13$ cm.
+**What is the slant height of a cone with a radius of 5 cm and a height
+of 12 cm?** The radius, the height and the slant height make a right
+triangle, so it is $\sqrt{25 + 144} = 13$ cm.
 
 ## What to take away
 
-The solids of revolution have volumes that follow from rotating a plane shape, and the cone is a third of the corresponding cylinder. The Platonic solids are the only five regular ones, and Euler's formula $V - E + F = 2$ holds for every convex polyhedron. In the sciences these formulas turn a shape into a mass, an area or a moment of inertia.
+Spinning a plane shape around an axis gives a cylinder, a cone or a
+sphere, and a cone has a third of the volume of the cylinder with the
+same base and height. There are five Platonic solids, and Euler's
+formula $V - E + F = 2$ holds for every convex polyhedron. You can find
+a volume by slicing a solid and adding up the slices. In the sciences,
+these formulas turn a shape into a mass, a surface or a moment of
+inertia.

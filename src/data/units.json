@@ -309,14 +309,14 @@
    "letter": "A",
    "title": "The Atomic Model and the Periodic Table",
    "order": 1,
-   "status": "draft"
+   "status": "verified"
   },
   {
    "id": "chemistry-2-B",
    "level": 2,
    "subject": "chemistry",
    "letter": "B",
-   "title": "Chemical Bonds and the Formulae That Follow",
+   "title": "Chemical Bonds and the Formulas That Follow",
    "order": 2,
    "status": "verified"
   },
@@ -327,7 +327,7 @@
    "letter": "C",
    "title": "The Mole: Counting Atoms and Calculating With Masses",
    "order": 3,
-   "status": "draft"
+   "status": "verified"
   },
   {
    "id": "chemistry-2-D",
@@ -336,7 +336,7 @@
    "letter": "D",
    "title": "Gases: The Kinetic Model, Pressure and Volume",
    "order": 4,
-   "status": "draft"
+   "status": "verified"
   },
   {
    "id": "chemistry-2-E",
@@ -561,7 +561,7 @@
    "letter": "J",
    "title": "The History of Chemistry and the Environmental Question",
    "order": 10,
-   "status": "draft",
+   "status": "verified",
    "path": "humanities"
   },
   {
@@ -677,7 +677,7 @@
    "level": 4,
    "subject": "geology",
    "letter": "D",
-   "title": "Soil: The Thin Skin That Makes Life Possible",
+   "title": "Soil and Geological Heritage",
    "order": 4,
    "status": "verified"
   },
@@ -716,7 +716,7 @@
    "level": 5,
    "subject": "geology",
    "letter": "D",
-   "title": "The Geological Heritage and Using It Responsibly",
+   "title": "Geological Heritage, Methods and Fieldwork",
    "order": 4,
    "status": "verified",
    "path": "core"
@@ -1048,7 +1048,7 @@
    "letter": "B",
    "title": "Light and the Electromagnetic Spectrum",
    "order": 2,
-   "status": "draft"
+   "status": "verified"
   },
   {
    "id": "physics-2-C",
@@ -1212,7 +1212,7 @@
    "level": 5,
    "subject": "physics",
    "letter": "E",
-   "title": "General Physics II: The Spectrum, Quantum Physics and the Nucleus",
+   "title": "General Physics II: The Spectrum and Quantum Physics",
    "order": 5,
    "status": "verified",
    "path": "sciences"
@@ -1222,7 +1222,7 @@
    "level": 5,
    "subject": "physics",
    "letter": "F",
-   "title": "Applied Physics: Solids, Fluids, Heat and Electronics",
+   "title": "Applied Physics: Solids and Electronics",
    "order": 6,
    "status": "verified",
    "path": "technology"
@@ -1257,12 +1257,12 @@
   {
    "id": "sciences",
    "name": "Sciences",
-   "blurb": "For those heading for the sciences: deeper into the quantum picture, the nucleus and the analytical techniques."
+   "blurb": "For those heading for the sciences: deeper into the quantum picture of the atom, metal complexes, and the instruments that read a molecule."
   },
   {
    "id": "technology",
    "name": "Technology",
-   "blurb": "For those heading for technology: the same laws applied to solids, fluids, heat and circuits."
+   "blurb": "For those heading for technology: the physics of solids and circuits, and the chemistry of materials from the laboratory to the plant."
   },
   {
    "id": "economics",
@@ -1276,13 +1276,13 @@
   }
  ],
  "pathDetail": {
-  "physics-sciences": "This pathway goes into the quantum picture, the nucleus and the techniques that measure them: the spectrum, atomic structure, wave-particle duality, and the working of a nuclear reactor. It is the right choice if you intend to study physics or engineering at a university. The three lessons move in one line: the spectrum of hydrogen and the Bohr model, the quantum numbers and orbitals that replaced it, and the quantum harmonic oscillator as the first system where the mathematics is done exactly. Each assumes the wave equation from Level 4 and the idea of a potential well.",
-  "physics-technology": "The same laws, applied: solids, fluids, heat and electronics. Less about proving the law, more about using it, through band structure, semiconductors, diodes, transistors and the circuits they make. Three lessons on the physics that makes a device. Crystals and band structure explain why a semiconductor conducts sometimes and not others; the Hall effect and superconductivity show the same electrons in a magnetic field; diodes, transistors and integrated circuits show the three components built from those ideas.",
-  "physics-economics": "The physics of energy as a resource: how power stations work, what the Carnot limit really forbids, and why the energy transition is a physics problem as much as an economic one. Three lessons on energy as a system. How a power station converts heat into electricity, what the Carnot limit forbids and why efficiency has a ceiling, and what the energy transition asks of physics: storage, transmission and the arithmetic of a grid that must stay balanced.",
-  "physics-humanities": "The large questions: the scale of the cosmos, the life of a star, and the physics behind the climate and the greenhouse effect. Three lessons on scale and consequence. The scale of the cosmos gives the size of things; the Hertzsprung-Russell diagram plots the life of a star; and the physics of the climate sets out the greenhouse effect with the equations, so that the argument about it can be had honestly.",
-  "chemistry-sciences": "Coordination chemistry, instrumental analysis and the environment. This is the analytical end of the subject: what the instruments actually measure, and what their output does and does not mean. Three lessons at the analytical end. Transition metals and their complexes, the instruments that read a molecule and what their output does and does not mean, and the chemistry of the environment: the cycles, the pollutants and the measurements behind a regulation.",
-  "chemistry-technology": "Materials, polymers and chemical engineering: how a molecule made in the laboratory becomes a ton of product in a plant. Three lessons on materials. Polymers and how a chain repeats, ceramics, glass, metals and alloys and why each is hard or soft, and the step from a reaction in a flask to a plant that makes a ton of it.",
-  "chemistry-economics": "The chemistry of what you buy and what you eat: plastics, food, medicine, and the environmental cost of making them. Three lessons on the chemistry of what is bought and eaten. The plastics problem: what is made, how it degrades and what is left; the chemistry of food, from cooking to digestion to additives; and the chemistry of medicine, from the molecule to the patient.",
-  "chemistry-humanities": "The history of the subject and its environmental question: where the atomic theory came from, and what the industry built on it did to the air and the water. Three lessons on the subject's history. Alchemy and phlogiston and the birth of the atomic theory; Mendeleev, Arrhenius and the Braggs; nitrogen, pollution, and the question the subject now faces."
+  "physics-sciences": "Three lessons on the quantum picture of the atom. They start with the spectrum of hydrogen and the Bohr model, go on to the quantum numbers and orbitals that replaced it, and finish with the quantum harmonic oscillator, a system whose equation can be solved exactly. All three build on the waves of Level 4. This is the right choice if you want to study physics or engineering at a university.",
+  "physics-technology": "Three lessons on the physics inside an electronic device. Crystals and band structure explain why a semiconductor conducts under some conditions and not under others. The Hall effect and superconductivity show how the electrons in a solid behave in a magnetic field and at very low temperature. Diodes, transistors and integrated circuits are the components built from those ideas.",
+  "physics-economics": "Three lessons on energy as a resource. The first follows a power station as it turns heat into electricity. The second works out what the Carnot limit forbids and why every heat engine has a ceiling. The third is about what the energy transition asks of physics: storage, transmission, and a grid that has to stay balanced.",
+  "physics-humanities": "Three lessons on the large questions. The first gives the sizes and distances of the cosmos, the second follows the life of a star across the Hertzsprung-Russell diagram, and the third works through the physics of the climate and the greenhouse effect, with the equations.",
+  "chemistry-sciences": "Three lessons at the analytical end of the subject. They cover the transition metals and their complexes, the instruments that read a molecule and what their output does and does not mean, and the chemistry of the environment, from the greenhouse effect and acid rain to clean water.",
+  "chemistry-technology": "Three lessons on materials and how they are made. The first is about polymers, long chains built from a unit that repeats. The second explains why ceramics, glass, metals and alloys are hard, brittle or soft. The third follows a reaction from a flask in the laboratory to a plant that makes tons of the product.",
+  "chemistry-economics": "Three lessons on the chemistry of what people buy, eat and take as medicine. The first is about plastics: how they are made, how they degrade and what is left. The second goes through food, from cooking to digestion to additives. The third follows a medicine from the molecule to the patient.",
+  "chemistry-humanities": "Three lessons on the history of chemistry and the question it faces now. They run from alchemy and phlogiston to the birth of the atomic theory, then to Mendeleev, Arrhenius and the Braggs, and end with nitrogen, pollution, and what chemistry does next."
  }
 }

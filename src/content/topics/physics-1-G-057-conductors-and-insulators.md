@@ -5,19 +5,21 @@ subject: physics
 unit: "G"
 order: 57
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Why metals conduct and plastics do not, what a semiconductor is for, and where the boundary actually sits."
 ---
-What decides whether a material carries current? A copper wire carries current and a plastic sheath around it does not; both are in the same cable, touching each other, and one carries current while the other refuses to—because of delocalized electrons.
+What decides whether a material carries current? A copper wire carries
+current and the plastic sheath around it does not. Both are in the same
+cable, touching each other.
 
-This lesson is about what decides.
+The answer lies in how tightly each material holds on to its electrons.
 
 ## What rule decides whether a material conducts?
 
-It comes straight back to the atomic model from the first lesson of this
-unit.
+It comes straight back to the structure of the
+atom.
 
 **A conductor has delocalized electrons** — outer electrons that are free
 to move through the material. **An insulator has none**; every electron
@@ -39,8 +41,8 @@ whole length of the metal.
 
 **Copper, silver and gold** are the best conductors. Copper is used for
 wiring because it is nearly as good as silver and a great deal cheaper.
-Aluminum is used for overhead power lines for the same reason: it is
-light, and the weight of the cable matters over long spans.
+Aluminum is used for overhead power lines because it is light, and the
+weight of the cable matters over long spans.
 
 **Why are metals good at carrying heat too?** The same free electrons
 carry thermal energy. That is why a metal spoon heats up and a wooden one
@@ -52,18 +54,18 @@ Insulators have no free electrons.
 
 **Rubber, plastic, glass, ceramics, dry wood, fabrics** — all insulators.
 
-Here is the interesting bit: **insulators are not just poor
+Here is the interesting part: **insulators are not just poor
 conductors, they are good at one specific thing.** They resist the
 movement of charge. That is exactly what you want from the sheath on a
 cable, from the plastic around a plug, and from the glass of a bulb.
 
-**Dry wood and damp wood are different.** Wood is an insulator because
-the electrons are bound to the molecules. Wood is porous, and water
-dissolves into it. Water — with dissolved salts — conducts. Damp
-wood conducts, and that is why the wooden handle of a hammer is a
-disaster rather than a safety feature.
+**Dry wood and damp wood are different.** In dry wood the electrons are
+bound to the molecules, so it insulates fairly well. Wood is porous,
+though. It soaks up water, and water with salts dissolved in it conducts. That is why a wooden handle or a wooden ladder cannot be
+trusted to protect you once it is damp.
 
 ## What is a semiconductor and how does it work?
+
 **A semiconductor conducts a little, and more importantly its
 conductivity can be controlled.**
 
@@ -72,14 +74,15 @@ amount of another material — **doping** it — and its conductivity changes
 enormously.
 
 That is the whole basis of the transistor. The transistor is the basis
-of essentially every electronic device ever made.
+of almost every electronic device around you.
 
 Why it works: in a pure semiconductor, the electrons are bound to their
 atoms and there are almost none free. Add an impurity with the right
 number of electrons and you create charge carriers that can move.
 
-**N-type** semiconductors have an extra free electron. **P-type** have
-a missing one — a "hole" that behaves like a positive charge carrier.
+**N-type** semiconductors have extra free electrons. **P-type** ones
+have missing electrons, and each gap is a "hole" that behaves like a
+positive charge carrier.
 
 Putting the two together makes the **p-n junction**, which is the
 heart of every diode, every transistor, and every integrated circuit.
@@ -89,23 +92,25 @@ flow one way and blocks it the other. That is not a limitation — that is
 what it is for.
 
 ## Where is the boundary between conductors and insulators?
+
 **Liquids.** Pure water is a poor conductor. Ordinary water is not
 pure — it has dissolved salts and minerals in it. Salt water
 conducts well, because the salt separates into **ions** that are free to
 move.
 
-**That is why you never put electricity and water together.** It is
-why the bathroom is the most dangerous room in the house: tap water is a
-good conductor, and your body is mostly water.
+**That is why you never put electricity and water together.** It is why
+the bathroom is the most dangerous room in the house: tap water
+conducts, wet skin conducts far better than dry skin, and your body is
+mostly salty water.
 
-**The human body** conducts. That is how an ECG reads your heartbeat, and
-how a defibrillator works — both send current through you, and both
-depend on you being conductive enough for the current to arrive.
+**The human body** conducts. Every heartbeat makes tiny voltages that
+spread to the skin, and that is what an ECG picks up. A defibrillator
+works the other way around and drives a current through the chest.
 
-**Air** normally does not conduct. When the field is strong enough,
-the molecules in the air ionize and it becomes a conductor — and that is
-a spark. That is lightning. The same threshold is what a lightning
-rod is designed to reach deliberately, and bleed off.
+**Air** normally does not conduct. When the field is strong enough, the
+molecules in the air ionize and it becomes a conductor — and that is a
+spark. That is lightning. A lightning rod does not stop it happening. It
+gives the strike a safe path down to the ground.
 
 ## What number replaces the two categories?
 
@@ -166,9 +171,12 @@ the field reaches the whole wire.
 
 **Why do insulators not conduct?** Because they have no free electrons. All of theirs are tied up in chemical bonds, so there is nothing free to carry the charge across.
 
-**What are semiconductors, and why did they change the world?** A class that conducts a little, and much more when you add impurities or heat them. That switchability is what let a whole computer be built out of them.
+**What are semiconductors, and why did they change the world?**
+Materials that conduct a little, and much more when you add impurities
+or heat them. That switchability is what let a whole computer be built
+out of them.
 
-**Where does the boundary between conductor and insulator really sit?** Not cleanly. In real life a material can sit anywhere between the two, and what matters is how well it conducts, not which side of the line it is on.
+**Where does the boundary between conductor and insulator really sit?** There is no sharp line. In real life a material can sit anywhere between the two, and what matters is how well it conducts.
 
 ## What to take away
 

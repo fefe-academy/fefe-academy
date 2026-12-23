@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Two waves crossing in a pond do not bounce off each other. They pass through, and where they overlap they add."
@@ -20,12 +20,12 @@ effects — interference and diffraction — that follow from it.
 ## What is superposition?
 
 **The principle of superposition states that when two or more
-propagating waves act on the same point, the amplitude of the resulting
-wave is the vector sum of the amplitudes of the individual waves.**
+propagating waves meet at the same point, the displacement there is the
+vector sum of the displacements of the individual waves.**
 
-**The word "linear" matters here.** For small amplitudes in
-ordinary media, the waves pass through each other and carry on
-unchanged. **Two sound waves cross and each is still there afterwards.**
+**It holds as long as the waves are not too big.** For small amplitudes
+in ordinary media, the waves pass through each other and carry on
+unchanged. **Two sound waves cross and each is still there afterward.**
 
 **The sum is what produces the two behaviors worth naming.**
 **If a crest of a wave meets a crest of another wave of the same
@@ -49,17 +49,15 @@ wave alone.
 distance traveled by the two waves.**
 
 **The geometry of that is simple enough to draw.** For two slits
-separated by a distance $d$, with the waves arriving at an angle
+separated by a distance $d$, with the waves leaving at an angle
 $\theta$, the path difference is $d\sin\theta$ when the viewing distance
 is large compared with $d$.
 
 **Then the condition is a plain integer count:**
 
-
 $$
 d\sin\theta_n = n\lambda, \qquad n = 0, 1, 2, \ldots
 $$
-
 
 **Those are the bright fringes.** **When the path difference equals half
 a wavelength, or one and a half wavelengths, and so on, the two waves
@@ -67,8 +65,11 @@ cancel and the summed intensity is zero. Those are the dark fringes.**
 
 ## What was Young's experiment and why did it matter?
 
-**The experiment that turned light from a stream of particles into a
-wave was done in 1801 by Thomas Young, using two slits.**
+**The experiments that made the case for light as a wave were done by
+Thomas Young in the first years of the 1800s.** In 1801 he told the
+Royal Society how two sets of light waves can add up or cancel out, and
+in his lectures, printed in 1807, he described the arrangement with two
+narrow slits that now carries his name.
 
 **The background is worth a paragraph, because the experiment was
 against the consensus.** **Robert Hooke and Christiaan Huygens
@@ -78,9 +79,11 @@ of light according to which light is emitted from a luminous body in the
 form of tiny particles.** By the end of the 18th century Newton's
 reputation gave the emission theory a wide lead.
 
-**In 1800 Young presented a paper to the Royal Society, written in
-1799, in which he argued that light was also a wave motion.** The
-double-slit experiment was his evidence, and it worked.
+**In 1800 Young had already presented a paper to the Royal Society,
+written in 1799, in which he argued that light was also a wave motion.**
+His interference experiments were the evidence. They were attacked at
+the time, and the wave view won only after Augustin Fresnel worked out
+the full theory and François Arago tested it, around 1819.
 
 **Here is the extraordinary part.** Young was not a physicist by
 training. **While studying medicine at Göttingen in the 1790s, Young
@@ -100,9 +103,9 @@ different distance to the screen, and they interfere.
 
 **The rule of thumb that decides when you see it is simple: the
 diffraction pattern is pronounced when the aperture is comparable to the
-wavelength.** A doorway a meter wide diffracts visible light by a
-fraction of a millimeter, and you do not notice. A slit a micron wide
-sends light around corners.
+wavelength.** A doorway a meter wide spreads visible light by a few
+thousandths of a millimeter across a room, and you do not notice. A slit
+a micron wide spreads the same light through tens of degrees.
 
 ## What are the two worked examples?
 
@@ -117,26 +120,21 @@ $\lambda = 550 \times 10^{-9}$ m.
 $d\sin\theta_{n+1} - d\sin\theta_n = \lambda$, and for small angles
 $\sin\theta \approx \theta$, so:
 
-
 $$
 \Delta\theta = \frac{\lambda}{d}
 $$
 
-
 **Step three, substitute.**
-
 
 $$
 \Delta\theta = \frac{550 \times 10^{-9}}{0.40 \times 10^{-3}} = 1.375 \times 10^{-3}\ \text{rad}
 $$
 
+**In degrees that is about $0.079^\circ$.**
 
-**In degrees that is about $0.079°$.**
-
-**Check it.** That is a small angle, so the small-angle
-approximation is fine. The number has the right sign: a larger
-wavelength gives wider fringes, and wider-spaced slits give narrower
-fringes.
+**Check it.** That is a small angle, so the small-angle approximation is
+fine. The formula also behaves the right way: a longer wavelength gives
+wider fringes, and wider-spaced slits give narrower fringes.
 
 **A diffraction grating is many slits, evenly spaced, and it is the
 same mathematics with a sharper result.**
@@ -151,17 +149,13 @@ propagation-mode of interest called the diffraction order.**
 $d = 1/5000$ mm $= 2.0 \times 10^{-7}$ m. Light of wavelength 600 nm
 strikes it. What is the angle of the first-order maximum?**
 
-
 $$
 d\sin\theta_1 = 1 \times \lambda
 $$
 
-
-
 $$
 \sin\theta_1 = \frac{600 \times 10^{-9}}{2.0 \times 10^{-7}} = 3.0
 $$
-
 
 **That is impossible.** A sine cannot exceed 1, so the first order
 does not exist for this grating and wavelength. **The largest order that
@@ -181,7 +175,7 @@ conserved. It is redistributed to the bright regions.
 
 **A double slit has a separation of 0.2 mm and is lit with 700 nm
 light. What is the angular fringe spacing?** $\lambda/d = 700\times10^{-9}
-/2.0\times10^{-4} = 3.5 \times 10^{-3}$ rad.
+/(2.0\times10^{-4}) = 3.5 \times 10^{-3}$ rad.
 
 **Why do we not see diffraction around doorways?** The doorway is
 millions of wavelengths wide, so the diffraction angle is far too small
@@ -189,7 +183,7 @@ to notice.
 
 **A grating with 10,000 lines per millimeter is used with 500 nm
 light. What is the highest visible order?** $m \leq d/\lambda = 10^{-7}
-/5\times10^{-7} = 0.2$, so only the zero order appears.
+/(5\times10^{-7}) = 0.2$, so only the zero order appears.
 
 ## What to take away
 

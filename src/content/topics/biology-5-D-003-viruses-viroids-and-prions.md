@@ -5,105 +5,189 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Three things that are not cells and not alive, and the differences between them are the differences between a machine, a molecule and a folded shape."
+cover: "Three kinds of infectious agent aren't cells. A virus is a packaged genome, a viroid is a bare loop of RNA, and a prion is a misfolded protein."
 ---
-Where is the boundary of life drawn, and what lies on the other side? The boundary of life is drawn at the cell, and there are three classes of infectious agent on the other side of it, and they are less alive than a bacterium in different ways.
+What lies on the other side of the boundary of life? The boundary is
+usually drawn at the cell. Three classes of infectious agent lie outside
+it, and each is simpler than the last.
 
-A virus is a particle that cannot reproduce by itself, a viroid is a bare loop of RNA with no protein coat at all, and a prion is a misfolded protein with no genetic material whatsoever.
+A virus is a particle that can't reproduce by itself, a viroid is a bare
+loop of RNA with no protein coat, and a prion is a misfolded protein
+with no genetic material at all.
 
-The third of those is the one that genuinely unsettles people, and it is the one that took the longest to be believed.
+The prion took the longest to be believed, because nobody expected a
+protein alone to be infectious.
 
 ## What are viruses?
 
-A virus was not discovered as a living thing at all, and the first one was found by accident.
+The first virus was found by people who were looking for a bacterium.
 
-In 1886 Adolf Mayer described a tobacco disease that could be transferred between plants, and in 1892 Dmitri Ivanovsky showed that the sap of a diseased plant stayed infectious even after passing through a Chamberland filter that removed every bacterium, and in 1898 Martinus Beijerinck repeated the filtration and showed that the agent could reproduce inside the host cell, and he coined the term "virus".
+In 1886 Adolf Mayer described a disease of tobacco that could be passed
+from plant to plant. In 1892 Dmitri Ivanovsky showed that the sap of a
+diseased plant stayed infectious after passing through a Chamberland
+filter, which holds back bacteria. In 1898 Martinus Beijerinck repeated
+the filtration, showed that the agent multiplied only in living,
+dividing cells, and called it a virus.
 
-In 1931 the electron microscope confirmed that these agents were particles, and in 1935 Wendell Meredith Stanley crystallized the tobacco mosaic virus and showed that the crystals stayed active.
+In 1935 Wendell Meredith Stanley crystallized the tobacco mosaic virus
+and showed that the crystals were still infectious. The first electron
+microscope had been built in 1931, and in 1939 it produced the first
+pictures of a virus. It was the same tobacco virus, and it turned out to
+be a thin rod.
 
-Stanley's conclusion that the crystals were pure protein was later shown to be wrong, because the infectivity is in the RNA, and in 1955 Fraenkel-Concat and Williams showed that purified TMV RNA and its coat protein assemble by themselves into functional viruses.
+Stanley thought the crystals were pure protein. They also contained RNA,
+and the RNA is what carries the infection. In 1955 Heinz Fraenkel-Conrat
+and Robley Williams showed that purified RNA and coat protein from the
+virus assemble by themselves into functional viruses.
 
-A virus particle is called a virion, and it is between 20 and 300 nanometers, and it consists of a genome of DNA or RNA in a protein capsid built of subunits called capsomeres.
+A virus particle is called a virion. Most are between 20 and 300
+nanometers across, though a few giant viruses are as big as small
+bacteria. Each has a genome of DNA or RNA inside a protein capsid, which
+is built of subunits called capsomeres.
 
-The capsid shape is a small set of possibilities, and the commonest is the icosahedron, with 20 triangular faces and 60 asymmetric units, so an icosahedral virus is built of 60N protein subunits.
+Capsids come in only a few shapes. The most common is the icosahedron,
+which has 20 triangular faces, and it is built from 60 protein subunits
+or a multiple of 60.
 
-HIV is a retrovirus, and it is about 120 nanometers across and roughly spherical, and it carries two copies of positive-sense single-stranded RNA coding for nine genes, and the capsid is 2,000 copies of the protein p24.
+HIV is a retrovirus, roughly spherical and about 120 nanometers across.
+It carries two copies of its genome, a single strand of RNA with nine
+genes, inside a cone-shaped capsid made of about 1,500 copies of the
+protein p24.
 
-The bacteriophages are the other great group, and there are estimated to be more than $10^{31}$ of them on the planet, more than every living organism including bacteria combined.
+Bacteriophages are the viruses that infect bacteria. There are estimated
+to be more than $10^{31}$ of them on the planet, more than every living
+organism combined, bacteria included.
 
 ## What are viroids?
 
-Viroids are smaller and simpler still, and they are naked RNA.
+Viroids are smaller and simpler still. They are naked RNA.
 
-The first one recognized was the agent of the potato spindle tuber disease, and Theodor Otto Diener discovered it and named it in 1971, and he had to establish that it was not a virus by showing that it had no protein coat at all.
+Theodor Otto Diener discovered the first one in 1971 and gave viroids
+their name. It was the agent of potato spindle tuber disease, and he had
+to show that it wasn't a virus by proving that it had no protein coat.
 
-It is a short circular single-stranded RNA molecule of about 350 nucleotides with no coding capacity at all, and it depends entirely on the host's enzymes to replicate.
+A viroid is a short circle of single-stranded RNA, between about 250 and
+470 nucleotides long. It codes for no proteins, and it depends entirely
+on the plant's own enzymes to copy it.
 
-Viroids cause disease in plants only, and they are transmitted by pollen and by grafting and by mechanical damage, and they are of agricultural importance because they can cause losses in potato, tomato, cucumber and coconut.
+Viroids cause disease only in plants. They spread through pollen, by
+grafting and through wounds made by tools, and they damage crops such as
+potato, tomato, cucumber and coconut.
 
 ## What are prions?
 
-The prion is the one with no genome at all, and it is a protein and nothing else.
+A prion has no genome at all. It is a protein and nothing else.
 
-The word was coined in 1982 by Stanley Prusiner, and he specified in the paper that it is pronounced pree-on, and he won the Nobel Prize in 1997 for it.
+Stanley Prusiner coined the word in 1982, and he specified in the paper
+that it is pronounced pree-on. He won the Nobel Prize for his work on
+prions in 1997.
 
-The protein is called PrP, and in humans it has 209 amino acids, one disulfide bond and a molecular mass of 35 to 36 kilodaltons, and in its normal form, PrPC, it is mainly alpha-helical.
+The protein is called PrP. In humans it has 209 amino acids, one
+disulfide bond and a molecular mass of 35 to 36 kilodaltons. In its
+normal form, PrPC, it is mainly alpha-helical.
 
-The disease form, PrPSc, is the same sequence with a different shape, and the shape is what is infectious, and it propagates by templating, with the abnormal conformation acting as a catalyst that converts normal molecules into abnormal ones at a rate of around 10 to the 15 times.
+The disease form, PrPSc, has the same sequence folded into a different
+shape, and the shape is what is infectious. Its molecules stack into
+fibers. A normal molecule that attaches to the end of a fiber is
+refolded into the same shape, so the fiber grows.
 
-That is the mechanism, and it is why the disease spreads without any replication of a genome, and why it is so slow and so relentless.
+The fibers also break, and each piece can grow in its turn. That is how
+the disease spreads without copying any genome.
 
-The incubation period for the human prion diseases is 5 to 20 years or more, and once symptoms appear the disease progresses rapidly to brain damage and death.
+In people it can take from 5 years to more than 20 for symptoms to
+appear. Once they do, the brain is damaged quickly, and prion diseases
+are always fatal.
 
 ### How do the infectious agents compare in size?
 
-The size comparison is the calculation that makes the scale of these three things clear, and it is worth doing.
+The sizes and the genomes of these agents can both be compared with
+those of cells.
 
-A typical bacterium is 1 micrometer across, which is 1,000 nanometers, and an influenza virus is about 100 nanometers across, and a viroid is about 10 nanometers across, and a prion protein is about 10 nanometers across as well.
+A typical bacterium is 1 micrometer across, which is 1,000 nanometers,
+and an influenza virus is about 100 nanometers across. A viroid is a
+thin rod of RNA about 50 nanometers long and only a few nanometers
+thick. A single prion protein is a few nanometers across, although in
+disease the molecules stick together into fibers that can be hundreds of
+nanometers long.
 
-A virus is about a tenth the diameter of a bacterium, and the ratio of the volumes is
+The influenza virus has about a tenth of the diameter of the bacterium,
+so the ratio of the volumes is
 
 $$
 \left(\frac{100}{1000}\right)^3 = \frac{1}{1000}
 $$
 
-A virus has about a thousandth of the volume of the cell it infects.
+The virus has about a thousandth of the volume of the bacterium. The
+human cells that influenza infects are around 15 micrometers across, and
+beside one of those it has less than a millionth of the volume.
 
-The genome size is the other calculation, and it shows how much information is at stake.
+The genomes differ even more in size.
 
-A human cell has 6.4 billion base pairs in its genome, and the HIV genome is 9,500 nucleotides long, and the viroid is about 350, and the prion has nothing at all.
+A human cell has 6.4 billion base pairs of DNA, the HIV genome is about
+9,700 nucleotides long, and a viroid has about 350. A prion has nothing
+at all.
 
-The ratio of the HIV genome to the human genome is 9,500 divided by 6.4 times 10 to the 9, which is about 1.5 times 10 to the minus 6.
+The ratio of the HIV genome to the human one is 9,700 divided by
+$6.4 \times 10^9$, which is about $1.5 \times 10^{-6}$.
 
-A single HIV particle carries about one and a half millionths of the genetic information of the cell it infects, and yet it takes that cell over completely, because what it carries is not a genome but instructions for a handful of proteins.
+A single copy of the HIV genome carries about one and a half millionths
+of the genetic information of the cell it infects, and yet it takes that
+cell over completely. Its nine genes are enough because the virus
+borrows the rest of what it needs, such as ribosomes and energy, from
+the cell.
 
-If each converted molecule acts as a catalyst that converts a further k molecules, then the amplification factor per round is k, and Manfred Eigen showed that the conversion rate is accelerated by a factor of around 10 to the 15, and if the rate constant doubles the population every day, then to go from one misfolded molecule to a billion takes
+The last calculation is about prions. If the number of misfolded
+molecules doubles at a steady rate, going from one to a billion takes
 
 $$
-\log_2(10^9) = 30 \text{ doubling times} = 30 \text{ days}
+\log_2(10^9) \approx 30 \text{ doublings}
 $$
 
-The clinical incubation is 5 to 20 years, and so the in vivo rate constant is much slower than that, and the discrepancy is one of the standing puzzles of the prion field.
+Spread over an incubation of 5 to 20 years, that is one doubling every 2
+to 8 months, so the process is slow. A real infection starts with more
+than one molecule and ends with far more than a billion, so these are
+only rough figures.
 
 ## Your turn
 
-**Why did Ivanovsky's filtration experiment not settle the question on its own?** Because a negative result is ambiguous, and showing that bacteria could not pass through the filter does not show what did, and Beijerinck's further demonstration that the agent multiplied inside the host cell was what established it as a distinct class of pathogen.
+**Why did Ivanovsky's filtration experiment not settle the question on
+its own?** It showed that the agent was smaller than known bacteria, but
+it could still have been a tiny bacterium or a poison. Beijerinck showed
+that it multiplied, and only in living cells, which made it something
+new.
 
-**How does a viroid differ from a virus?** A viroid is a bare circle of small single-stranded RNA with no protein coat, about 350 nucleotides long, and it has no coding capacity and relies entirely on host enzymes, while a virus has a coat and usually codes for proteins.
+**How does a viroid differ from a virus?** A viroid is a bare circle of
+RNA, about 350 nucleotides long, that codes for no proteins. A virus has
+a protein coat around its genome, and the genome carries genes for
+proteins.
 
-**Why is a prion able to propagate without any genetic material?** Because the abnormal folded shape of the molecule templates the conversion of normal molecules into the abnormal shape, and the abnormal conformation then templates more, so the information is carried in the shape rather than in a sequence.
+**How can a prion multiply without any genetic material?** Its abnormal
+shape acts as a template. A normal molecule that attaches to it refolds
+into the same shape and can then convert others, so the information is
+carried in the shape and not in a sequence.
 
-**How much bigger in diameter is a bacterium than a viroid, and how does that compare with volume?** A bacterium at 1,000 nanometers is 100 times the diameter of a 10-nanometer viroid, and the volume ratio is 100 cubed, which is a million to one.
+**The HIV genome is about 9,700 nucleotides long and a viroid about 350.
+How many times longer is the HIV genome?** 9,700 divided by 350 is about 28.
+The viroid is so short that it codes for no proteins at all, while HIV
+has room for nine genes.
 
-**Why was Stanley's claim that tobacco mosaic virus was pure protein wrong?** Because the infectivity is in the RNA, and the coat protein alone cannot replicate, as Fraenkel-Conrat and Williams showed in 1955 by separating the two and reconstituting functional virus from them.
+**Why was Stanley's claim that tobacco mosaic virus was pure protein
+wrong?** His crystals also held a small amount of RNA, about 6% of the
+particle, and the RNA carries the infection. The coat protein alone
+can't make new viruses.
 
 ## What to take away
 
-A virus is a particle that cannot reproduce alone, a viroid is a bare loop of RNA with no coat, and a prion is a misfolded protein with no genome at all.
+A virus is a particle that can't reproduce alone, a viroid is a bare
+loop of RNA with no coat, and a prion is a misfolded protein with no
+genome at all.
 
-The prion is the instructive one, because it shows that shape can carry heritable information and be subject to selection without any sequence being copied.
+Prions show that a shape can be passed on, and even be subject to
+selection, without any sequence being copied.
 
-The scale runs from a micron to a nanometer, and the information content from 6.4 billion base pairs to nothing, and that gap is the whole of the argument about what life is.
+Viruses carry from a few thousand to over a million letters of genetic
+code, viroids a few hundred and prions none. None of them can multiply
+without something that a living cell provides.

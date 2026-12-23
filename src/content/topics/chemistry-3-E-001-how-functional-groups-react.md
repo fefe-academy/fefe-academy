@@ -5,12 +5,15 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Every functional group has a reaction it does better than any other, and once you know the group you know the reaction."
 ---
-What does a hydroxyl group tell you about a molecule? If a molecule has a hydroxyl group, you know it will react with sodium metal, it will form an ester, and it will oxidize to a carbonyl compound.
+What does a hydroxyl group tell you about a molecule? If you find one on
+a carbon chain, you can expect the molecule to react with sodium metal,
+to form an ester with a carboxylic acid and, in most cases, to oxidize
+to a carbonyl compound.
 
 That is a remarkable thing to be able to do, because the rest of the
 molecule can be almost anything at all.
@@ -23,25 +26,25 @@ functional group will undergo the same or similar chemical reactions
 regardless of the rest of the molecule's composition.
 
 **The reactivity of a functional group can be modified by other
-functional groups**, which is why a molecule's behavior is a property of its
-whole structure rather than of any one part of it. Functional groups make
-the molecule more acidic or basic through their electronic effects: a
-carboxylic acid is more acidic than an alcohol because the resonance-stabilized
-carboxylate anion spreads the negative charge over two oxygen atoms, and the
-same group is a carboxylic acid because of the carbonyl next to it.
+functional groups**, which is why a molecule's behavior is a property of
+its whole structure rather than of any one part of it. Functional groups
+make the molecule more acidic or basic through their electronic effects.
+The −OH of a carboxylic acid is far more acidic than the −OH of an
+alcohol because of the carbonyl next to it: once the proton has gone,
+the negative charge is spread over two oxygen atoms.
 
-**The practical payoff is enormous.** Different functional groups have
-different pKa values and bond strengths, which leads to increased
-electrophilicity with lower pKa and increased nucleophile strength with
-higher pKa. More basic groups attack electrophilic groups with a lower
-pKa on another molecule, or within the same molecule.
+**The practical payoff is enormous.** Groups rich in electrons, such as
+the nitrogen of an amine, attack groups that are short of them, such as
+the carbon of a carbonyl, on another molecule or within the same one. If
+you can say which group is which, you can predict where a reaction will
+start.
 
 ## What reaction does each functional group undergo?
 
 **Each family has a reaction it does better than any other**, and this
 is the table worth learning.
 
-| group | family | its characteristic reaction |
+| Group | Family | Its characteristic reaction |
 |---|---|---|
 | C=C | alkene | addition across the double bond |
 | C≡C | alkyne | addition across the triple bond |
@@ -55,21 +58,24 @@ is the table worth learning.
 
 **The hydrocarbons first, because they are the reference case.** Alkanes
 have no functional group beyond the C–C and C–H bonds, so they undergo
-substitution rather than addition, and they burn cleanly:
+substitution rather than addition, and in plenty of oxygen they burn
+completely:
 
 $$
-\mathrm{C_nH_{2n+2} + (n+1)O_2 \rightarrow (n+1)H_2O + nCO_2}
+\mathrm{C_nH_{2n+2}} + \frac{3n+1}{2}\,\mathrm{O_2} \rightarrow n\,\mathrm{CO_2} + (n+1)\,\mathrm{H_2O}
 $$
 
 **Alkenes and alkynes are the unsaturated ones**, and their
 characteristic reaction is addition across the multiple bond. The pi
-electrons are weak and exposed, so they are the first thing to go.
+bond is weaker than the sigma bond, and its electrons are exposed, so it
+is the first thing to react.
 
 **Haloalkanes are the ones where the carbon-halogen bond is the
-handle.** With a nucleophile in a polar solvent, the halogen leaves and takes
-the pair with it, and the nucleophile takes its place. The bond gets
-weaker as the halogen gets bigger, because the bigger halogen spreads its
-charge over more atoms.
+handle.** With a nucleophile in a polar solvent, the halogen leaves and
+takes the pair with it, and the nucleophile takes its place. The bond
+gets weaker as the halogen gets bigger, because it gets longer and the
+orbitals overlap less well. The larger halide ion also spreads its
+charge over a larger volume, so it leaves more easily.
 
 **Alcohols are the group you meet most often.** The hydroxyl group is the
 site of everything: substitution by halides, elimination to alkenes, oxidation
@@ -81,18 +87,17 @@ readily oxidized to carboxylic acids and ketones are not, and that difference
 is the standard test for which one you have.
 
 **Carboxylic acids are the acids of organic chemistry, and they do three
-characteristic things.** They lose a proton to give a carboxylate anion and
-they are neutralized by bases, they react with alcohols to give esters, and
-they decarboxylate to give carbon dioxide.
+characteristic things.** They lose a proton to give a carboxylate anion
+and they are neutralized by bases, they react with alcohols to give
+esters, and some of them lose carbon dioxide when they are heated.
 
-**Esters are the mirror image of that, and they hydrolyze back.**
-Acid-catalyzed hydrolysis of an ester gives the carboxylic acid and the
-alcohol, and base-catalyzed hydrolysis gives the carboxylate salt, a reaction
-called saponification.
+**Esters can go back the way they came, by hydrolysis.** Acid-catalyzed
+hydrolysis of an ester gives the carboxylic acid and the alcohol, and
+hydrolysis with a base gives the alcohol and the carboxylate salt, a
+reaction called saponification.
 
-**Amines are the bases of organic chemistry**, and because they are basic
-they react with acids to form salts, and the lone pair on the nitrogen is
-what does the work.
+**Amines are the bases of organic chemistry**, and they react with acids
+to form salts. The lone pair on the nitrogen does the work.
 
 ## How do you name a molecule?
 
@@ -101,11 +106,11 @@ systematic convention for putting them together.** Combining the names of
 functional groups with the names of the parent alkanes generates a systematic
 nomenclature for naming organic compounds.
 
-**In traditional nomenclature, the first carbon atom after the carbon
-that attaches to the functional group is called the alpha carbon**, the
-second the beta carbon, the third the gamma carbon, and so on. The IUPAC
-convention calls for numeric labeling of the position instead, so
-4-aminobutanoic acid rather than gamma-aminobutyric acid.
+**In traditional nomenclature, the carbon atom next to the functional
+group is called the alpha carbon**, the one after it the beta carbon,
+the third the gamma carbon, and so on. The IUPAC convention calls for
+numeric labeling of the position instead, so 4-aminobutanoic acid rather
+than gamma-aminobutyric acid.
 
 **The prefix and suffix table is how you read any systematic name you
 meet:**
@@ -115,7 +120,7 @@ meet:**
 | Alkyl | R(CH₂)ₙH | alkyl- | -ane |
 | Alkenyl | R₂C=CR₂ | alkenyl- | -ene |
 | Alkynyl | RC≡CR′ | alkynyl- | -yne |
-| Phenyl | RC₆H₅R | phenyl- | -benzene |
+| Phenyl | RC₆H₅ | phenyl- | -benzene |
 | Halo | RX | halo- | alkyl halide |
 | Hydroxyl | ROH | hydroxy- | -ol |
 | Ketone | RCOR′ | -oyl- or oxo- | -one |
@@ -125,30 +130,31 @@ meet:**
 | Carboalkoxy | RCOOR′ | alkanoyloxy- | alkyl alkanoate |
 | Ether | ROR′ | alkoxy- | alkyl ether |
 
-## How do you count handles in a worked example?
+## How do you count the functional groups in a sample?
 
-**The useful thing about a functional group is that you can count them**,
-and that turns a mass of a compound into a number of reactions.
+**Functional groups can be counted**, and that turns a mass of a
+compound into a number of reactions.
 
 **Take 25.0 g of ethanol, C₂H₆O.** Its molar mass is
 2(12.011) + 6(1.008) + 15.999 = 46.069 g/mol, so the amount of ethanol is:
 
 $$
-n = \frac{25.0}{46.069} = 0.5426\ \text{mol}
+n = \frac{25.0}{46.069} = 0.5427\ \text{mol}
 $$
 
 **Every molecule of ethanol carries exactly one hydroxyl group**, so
-there are 0.5426 mol of hydroxyl groups in the sample, and that is the number
-of reactions you can expect from sodium metal, from an acid anhydride, or
-from a carboxylic acid making an ester.
+there are 0.5427 mol of hydroxyl groups in the sample, and that is the
+number of reactions you can expect from sodium metal, from an acid
+anhydride, or from a carboxylic acid making an ester.
 
 **A molecule with two groups carries two handles**, and the count
-doubles. 25.0 g of ethanoic acid, C₂H₄O₂, at 60.052 g/mol, is 0.4163
-mol, and every molecule of it has one carboxyl group, so it will react with
-0.4163 mol of a base and give 0.4163 mol of carbon dioxide when it meets
-sodium bicarbonate.
+doubles. 25.0 g of ethane-1,2-diol, C₂H₆O₂, at 62.068 g/mol, is 0.4028
+mol, and every molecule of it has two hydroxyl groups, so the sample
+contains 0.8056 mol of them. Acetic acid has one carboxyl group per
+molecule, so 25.0 g of it, at 60.052 g/mol, is 0.4163 mol, and it will
+give 0.4163 mol of carbon dioxide when it meets sodium bicarbonate.
 
-**That is the point of the whole idea.** The rest of the molecule is
+**That is the point of the whole idea.** The rest of the molecule is a
 spectator, and the group is what reacts.
 
 ## Your turn
@@ -170,7 +176,7 @@ direction the conditions favor.
 long way, because the amide's nitrogen lone pair is delocalized into the
 carbonyl and is less available.
 
-**How many moles of ester groups are in 100 g of ethyl ethanoate,
+**How many moles of ester groups are in 100 g of ethyl acetate,
 C₄H₈O₂?** Its molar mass is 88.106 g/mol, so 100/88.106 = 1.135 mol, and
 each molecule carries one ester group, so 1.135 mol of ester groups.
 

@@ -1,109 +1,201 @@
 ---
-title: "The Climate Change and the Carbon Cycle"
+title: "Climate Change and the Carbon Cycle"
 level: 5
 subject: biology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The greenhouse effect is old, the extra greenhouse gas is new, and the carbon cycle is the plumbing that decides how much of it stays."
 ---
-Is the greenhouse effect new or a problem? No: it is not a new thing, and it is not a problem in itself, and without it the Earth would be about minus 18 degrees Celsius instead of about 14.
+Is the greenhouse effect a bad thing? The natural one keeps the planet
+livable. Without it the Earth's surface would average about minus 18
+degrees Celsius instead of about 15.
 
-What is new is the amount of greenhouse gas, and the question is not whether the greenhouse effect works but how much extra of it we have added and where the carbon is going.
+The new part is the extra greenhouse gas that people have added. What
+matters is how much we have added, where the carbon goes and what the
+warming does to living things.
 
 ## How does the greenhouse effect work?
 
-The mechanism is simple, and it was proposed by Joseph Fourier in 1824 and strengthened by Claude Pouillet in 1827 and 1838.
+Joseph Fourier proposed the idea in 1824, and Claude Pouillet
+strengthened it in 1827 and 1838. John Tyndall measured in 1859 which
+gases absorb heat, and in 1896 Svante Arrhenius made the first estimate
+of the warming that extra carbon dioxide would cause.
 
-The Sun's surface is at about 5,500 degrees Celsius, and it emits most of its energy as shortwave radiation in the visible and near-infrared.
+The Sun's surface is at about 5,500 degrees Celsius, so it gives off
+most of its energy as visible light and near-infrared, which are called
+shortwave radiation.
 
-The atmosphere absorbs only about 23% of that incoming shortwave radiation, and about 90% of the longwave radiation the surface emits back upward, and that absorbed longwave is what warms the surface.
+The atmosphere absorbs only about 23% of the sunlight that comes in. It
+absorbs about 90% of the longwave radiation, or radiant heat, that the
+surface sends back up. The air then radiates part of that heat down
+again, which keeps the surface warmer than sunlight alone could.
 
-The name "greenhouse" was first applied by Nils Gustaf Ekholm in 1901.
+Nils Gustaf Ekholm was the first to call it a greenhouse, in 1901.
 
-The modern warming is about 1.2 degrees Celsius since the Industrial Revolution, rising at 0.18 degrees Celsius per decade since 1981, and 2024 was the warmest year on record at plus 1.60 degrees Celsius since regular tracking began in 1850.
+The world has warmed by about 1.4 degrees Celsius since the late
+nineteenth century, and it is now warming by about 0.27 degrees per
+decade. The years from 2023 to 2026 are the four warmest on record. In
+2024 the average was about 1.55 degrees above the level of 1850 to 1900.
 
 ## What is putting the carbon cycle under pressure?
 
-The carbon cycle is the plumbing, and the human addition is running the taps.
+Carbon moves all the time between the air, living things, the soil and
+the ocean. People are adding carbon that had been locked away in rock
+for millions of years.
 
-Atmospheric carbon dioxide was at 422.7 parts per million in 2024, a record, and it has increased nearly 52% over pre-industrial levels, and humans over the past two centuries have increased the carbon in the atmosphere by nearly 50% by burning fossil fuels and making concrete.
+Ice cores and direct measurements show the result. Carbon dioxide was at
+about 280 parts per million before industry and averaged about 428 in
+2026, an increase of about 53%. The extra comes from burning fossil
+fuels, making cement and clearing forests.
 
-The response of the natural sinks is what makes it interesting, and the oceans have taken up a large share of the extra carbon, and that is why the ocean is becoming less alkaline, and the carbonate–silicate cycle is the long-term thermostat of the Earth.
+The natural sinks have taken up about half of what people release. Part
+of it goes into land plants and soils. The rest dissolves in the ocean,
+which is making seawater less alkaline. Over hundreds of thousands of
+years a slower process, the weathering of silicate rocks, works as the
+Earth's thermostat, because it removes carbon dioxide faster when the
+climate is warm.
 
-The models put that 600 million years ahead, and the carbon cycle is expected to end between 1 and 2 billion years from now, as the Sun warms and the carbonate–silicate feedback weakens.
+In the far future that thermostat will work against life. As the Sun
+slowly brightens, weathering will draw down carbon dioxide until, about
+600 million years from now, there is too little left for most plants.
+The carbon cycle itself is expected to end between 1 and 2 billion years
+from now.
 
-The feedbacks determine the sensitivity of the system, and the ice-albedo feedback is that less ice means less reflection and more absorption and more warming and less ice.
+Feedbacks decide how strongly the climate responds. In the ice-albedo
+feedback, warming melts ice, the darker land and water underneath absorb
+more sunlight, and the extra heat melts more ice.
 
-The water vapor feedback is stronger, and it is that warmer air holds more water vapor and a greenhouse gas that is also a feedback.
+The water vapor feedback is stronger. Air can hold about 7% more water
+vapor for each degree of warming, and water vapor is itself a greenhouse
+gas.
 
-The carbon feedback is the dangerous one, and it is that warming speeds up decomposition in the soil, and soil respiration has been rising by about 0.1% a year between 1989 and 2008.
+The soil feedback is harder to predict. Warming speeds up decomposition,
+which releases more carbon dioxide, and soil respiration rose by about
+0.1% a year between 1989 and 2008.
 
 ## What are the other greenhouse gases?
 
-Carbon dioxide is the one that matters most for the long term, but it is not the only one, and the others matter for the shorter term.
+Carbon dioxide matters most in the long run, but other gases add to the
+warming.
 
-Methane is about 80 times more potent than carbon dioxide as a greenhouse gas over 20 years, though less over 100 years, and it comes from gas leaks, livestock and rice paddies, and from the permafrost, which is a carbon store beginning to thaw.
+Methane traps about 80 times as much heat as the same mass of carbon
+dioxide over 20 years, and about 28 times as much over 100 years,
+because most of it is gone from the air within a couple of decades. It
+comes from wetlands, livestock, gas leaks, landfills and rice paddies.
+Thawing permafrost, which holds a large store of old carbon, releases
+more.
 
-The halocarbons, including the CFCs, were successfully controlled by the Montreal Protocol, and that is the one story in this area that went well.
+CFCs and related gases are strong greenhouse gases too. The Montreal
+Protocol of 1987 phased them out to protect the ozone layer, and that
+has also avoided a good deal of warming.
 
 ## What happens to the ecosystems?
 
-The biology of climate change is not about the atmosphere, it is about what happens to the organisms in it, and there are three standard responses.
+Living things respond to a warmer climate in three main ways.
 
-The first is to move, and the range of a species is shifting poleward and upslope, and that is measurable, and it is happening fast enough to outrun the conservation efforts that are designed to protect a fixed place.
+The first is to move. On average, species have been shifting toward the
+poles by about 17 kilometers per decade and uphill by about 11 meters
+per decade. That can carry them out of the reserves that were set up to
+protect them.
 
-The second is to change the timing, and the phenology is shifting, and the flowering of a plant and the emergence of an insect and the arrival of a migratory bird all have to shift together or the relationship breaks.
+The second is to change the timing of their year, which is called
+phenology. A plant's flowering, an insect's hatching and a migrating
+bird's arrival often depend on one another. If they shift by different
+amounts, the relationship breaks.
 
-The third is to adapt in place, and that is possible but slow, and it is limited.
+The third is to adapt in place through natural selection. That takes
+many generations, so it may be too slow for long-lived species such as
+trees.
 
-The numbers are stark. The 2015 Paris Agreement commits nations to keep warming well under 2 degrees Celsius, and with the pledges actually made under the Agreement the warming would still reach about 2.8 degrees Celsius by the end of the century.
+How much warming they will face depends on what people do. The Paris
+Agreement of 2015 commits nations to keep warming well below 2 degrees
+Celsius. The pledges made so far would lead to about 2.6 degrees by the
+end of the century, and the policies actually in place to about 2.8.
 
-### How do you calculate the rate of warming?
+### How do you turn parts per million into tons of carbon?
 
-The carbon budget is the calculation that turns the atmospheric number into a physical quantity, and it is worth doing carefully.
+Instruments measure carbon dioxide in parts per million, but the carbon
+cycle is counted in tons. The conversion takes a few steps.
 
-Take the increase in atmospheric carbon dioxide from about 280 parts per million pre-industrial to 422.7 parts per million in 2024.
+Carbon dioxide has risen from about 280 parts per million before
+industry to about 428 in 2026.
 
-The mass of the atmosphere is about $5.15 \times 10^{18}$ kilograms, and the mass fraction of carbon dioxide is roughly 0.00042 at today's concentration, so the mass of carbon dioxide in the atmosphere is
+Parts per million count molecules, not mass. A carbon dioxide molecule
+has a mass of 44 units and an average air molecule about 29, so the
+share by mass is larger by a factor of 44/29. The whole atmosphere has a
+mass of about $5.15 \times 10^{18}$ kilograms, so the mass of carbon
+dioxide in it is
 
 $$
-5.15 \times 10^{18} \times 0.00042 = 2.16 \times 10^{15} \text{ kg}
+5.15 \times 10^{18} \times 0.000428 \times \frac{44}{29} \approx 3.34 \times 10^{15} \text{ kg}
 $$
 
-The mass of carbon in that, since carbon dioxide is 12/44 of the molecule by mass, is
+Carbon makes up 12 of the 44 units of mass in each molecule, so the mass
+of carbon is
 
 $$
-2.16 \times 10^{15} \times \frac{12}{44} = 5.9 \times 10^{14} \text{ kg} = 590 \text{ gigatonnes}
+3.34 \times 10^{15} \times \frac{12}{44} \approx 9.1 \times 10^{14} \text{ kg} = 910 \text{ billion metric tons}
 $$
 
-The atmosphere now holds about 590 gigatonnes of carbon, and the extra since pre-industrial is roughly 590 times the fraction 42.7 divided by 280, which is 0.152, and so about 90 gigatonnes of carbon.
+Dividing 910 by 428 gives about 2.13 billion metric tons of carbon for
+each part per million. The increase of 148 parts per million therefore
+means about 315 billion metric tons of carbon added to the air.
 
-That is the number to compare with the rest of the cycle. The soil holds about 1,500 gigatonnes and the living organisms about 500, and the fossil fuel reserves are of the same order, and so the 90 gigatonnes added to the atmosphere is small against the reservoirs but it is the fastest-moving part of the cycle by far.
+The soil holds about 1,500 billion metric tons of carbon and living
+things on land about 500 billion. The extra carbon in the air is large
+even beside those stores, about a fifth of what the soil holds.
 
-The second calculation is the emission rate. Fossil fuel burning and cement production together put about 40 gigatonnes of carbon into the atmosphere a year, and the atmospheric increase is about 5 gigatonnes a year, and the difference, which is roughly 35 gigatonnes a year, is what the land and ocean sinks have taken up.
+The yearly flows can be worked out in the same way. In 2026 people
+released about 43 billion metric tons of carbon dioxide, which contains
+about 11.7 billion metric tons of carbon. About 10.4 of that came from
+fossil fuels and cement, and the rest from clearing land. The carbon in
+the atmosphere has been rising by about 5.5 billion metric tons a year,
+so the land and the ocean take up the difference, about 6.2.
 
-The sinks are currently absorbing about 87% of what we emit, and that is the number that has to stay high, because it is the buffer between the emissions and the atmospheric concentration.
+That is a little over half of what people release. If the sinks weaken,
+more of each year's emissions will stay in the air.
 
 ## Your turn
 
-**Why is carbon dioxide the greenhouse gas that matters most over a century?** Because the others, methane and the halocarbons, are either much less abundant or are already controlled, and the carbon dioxide concentration is directly proportional to the amount of fossil carbon burned, which makes it the controllable one.
+**Why is carbon dioxide the greenhouse gas that matters most over a
+century?** People release far more of it than of any other greenhouse
+gas, and a large part stays in the air for centuries. Methane is
+stronger, but most of it is gone within a couple of decades.
 
-**What is the ice-albedo feedback?** That warming melts ice, and ice reflects a large fraction of incoming sunlight while dark ocean absorbs most of it, so less ice means more absorption and more warming and more melting.
+**What is the ice-albedo feedback?** Ice reflects much of the sunlight
+that falls on it, while dark ocean absorbs most of it. When warming
+melts ice, more sunlight is absorbed, which causes more warming and more
+melting.
 
-**A soil respiration flux of 98 billion tonnes of carbon dioxide a year sounds alarming. Why is it not a net transfer of carbon to the atmosphere?** Because most of that carbon is being returned to the soil by plant growth and litter fall, so the flux is a turnover rather than an addition, and the net balance is what matters.
+**Soils release about 98 billion metric tons of carbon a year, about ten
+times as much as fossil fuels do. Why is that not a net transfer to the
+atmosphere?** Plants take up about as much carbon by photosynthesis and
+return it to the soil as dead leaves and roots, so the flux is mostly
+turnover. Only the difference between the two changes the air.
 
-**The atmosphere holds about 590 gigatonnes of carbon. If it was 280 parts per million before industrialization, roughly how much has been added?** About 15%, and so roughly 90 gigatonnes, and that is the quantity the land and ocean sinks have absorbed since then.
+**Carbon dioxide rose from 280 parts per million to 428, and each part
+per million is about 2.13 billion metric tons of carbon. How much carbon
+has been added to the air?** 428 minus 280 is 148 parts per million, and
+148 times 2.13 is about 315 billion metric tons of carbon. That is about
+53% more than there was before industry.
 
-**Humanity emits about 40 gigatonnes of carbon a year and the atmosphere gains about 5. What fraction of the emissions are the sinks absorbing?** 40 minus 5 is 35, and 35 divided by 40 is 0.875, so about 87%, and that buffer is what has kept the atmospheric concentration growing more slowly than the emissions.
+**People release about 11.7 billion metric tons of carbon a year, and
+the atmosphere gains about 5.5. What fraction do the land and the ocean
+absorb?** 11.7 minus 5.5 is 6.2, and 6.2 divided by 11.7 is about 0.53,
+so a little over half of what people release.
 
 ## What to take away
 
-The greenhouse effect is old and necessary, and what is new is the amount of gas, and the carbon cycle is the plumbing that decides how much of it stays in the atmosphere.
+The greenhouse effect is old and necessary. The extra gas is new, and
+the carbon cycle decides how much of it stays in the air.
 
-The feedbacks, ice albedo, water vapor and soil carbon, set how sensitive the system is, and the soil feedback is the one that could accelerate the whole thing.
+Feedbacks from ice, water vapor and soils decide how strongly the
+climate responds, and the one from soils is still hard to predict.
 
-The biology is about ranges shifting, timings shifting and adaptations failing to keep pace, and the 87% of emissions that the sinks currently absorb is the buffer that everything depends on.
+Species respond by moving, by changing their timing and by adapting, and
+many can't keep pace. The land and the ocean take up a little over half
+of the carbon people release, and the rest stays in the air.

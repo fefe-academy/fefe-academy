@@ -5,57 +5,95 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The geosphere is the solid Earth, and it is the slowest, densest and most ancient of the four spheres, and it drives the other three."
+cover: "The geosphere is the rock and metal body of the Earth. It is the slowest and the densest of the four spheres, and it shapes the other three."
 ---
-What does the word **geosphere** mean? It has been used in more than one sense, and the useful modern one comes from Earth system science, where it means the solid parts of the Earth, sitting alongside the atmosphere, the hydrosphere and the biosphere.
+What is the **geosphere**? In Earth system science it means the rock and
+metal body of the planet, from the crust to the center. The other parts
+of the system are the atmosphere, the hydrosphere and the biosphere.
 
-In that context the term **lithosphere** is sometimes used instead, and the two are not quite the same: the lithosphere refers only to the uppermost layers, the oceanic and continental crust and the uppermost mantle, while the geosphere is the whole solid body.
+The word **lithosphere** is sometimes used instead, but it means
+something narrower. The lithosphere is only the rigid outer shell, made
+of the crust and the uppermost mantle, while the geosphere goes all the
+way down.
 
-There is a broader usage in which the geosphere is taken to include the hydrosphere, the cryosphere and the atmosphere as well, and in that sense it means the whole Earth system.
+Some authors use geosphere in a wider sense, for the whole Earth system
+with its water, ice and air. This lesson keeps to the first meaning.
 
 ## How is the geosphere structured?
 
-The geosphere is layered by density, and the layers are the ones you have already met.
+The geosphere is layered by density, with the lightest material on the
+outside.
 
-The **crust** is 0 to 35 kilometers, and it is the chemically distinct outer skin, with the Mohorovičić discontinuity at its base, and it is split into the denser basaltic oceanic crust, about 6 kilometers thick, and the less dense granitic continental crust, about 35 kilometers thick.
+The **crust** is the thin outer skin, with the Mohorovičić discontinuity
+at its base. Oceanic crust is basaltic, denser and about 6 kilometers
+thick. Continental crust is closer to granite in composition, less dense
+and about 35 kilometers thick.
 
-The **mantle** runs from 35 to 2,890 kilometers, and it is mostly solid but flows over geological time, and the transition zone between the upper and lower mantle sits at 410 and 660 kilometers, marked by changes in crystal structure.
+The **mantle** runs from the base of the crust down to 2,890 kilometers.
+It is almost all solid, but it flows over geological time. Between about
+410 and 660 kilometers down lies the transition zone, where the pressure
+forces minerals into denser crystal structures.
 
-The **outer core** is liquid, from 2,890 to 5,100 kilometers, and the **inner core** is solid, from 5,100 to 6,378 kilometers, and the outer core is where the magnetic field is made, by a dynamo driven by the convection of iron.
+The **outer core** is liquid, from 2,890 to 5,150 kilometers, and the
+**inner core** is solid, from there to the center at 6,371 kilometers.
+The moving iron of the outer core acts as a dynamo and makes the Earth's
+magnetic field.
 
-Above the mantle, the **lithosphere** is the rigid shell, about 0 to 100 kilometers, broken into plates, and the **asthenosphere** beneath it is the weak layer the plates ride on.
+The outer layers can also be divided by strength. The **lithosphere** is
+the rigid shell, about 100 kilometers thick on average, and it includes
+the crust and the top of the mantle. It is broken into plates. The
+**asthenosphere** beneath it is the weak layer that the plates ride on.
 
 ## What is the geosphere made of?
 
-The whole Earth is made of a few elements, and the proportions are set by the way the planet sorted itself.
+A few elements make up nearly all of the Earth.
 
-The bulk composition by mass is iron at 32.1 percent, oxygen at 30.1 percent, silicon at 15.1 percent, magnesium at 13.9 percent, sulfur at 2.9 percent, nickel at 1.8 percent, calcium at 1.5 percent and aluminum at 1.4 percent, with the remaining 1.2 percent in trace amounts of other elements.
+By mass, the whole Earth is about 32.1 percent iron, 30.1 percent
+oxygen, 15.1 percent silicon, 13.9 percent magnesium, 2.9 percent
+sulfur, 1.8 percent nickel, 1.5 percent calcium and 1.4 percent
+aluminum. All the other elements together make up the last 1.2 percent.
 
-In the core the proportions are different, because the dense elements sank: the core is 88.8 percent iron, with sulfur and the rest making up the balance.
+The core is different, because dense metal sank to the center. It is
+about 88.8 percent iron and 5.8 percent nickel, and sulfur and other
+light elements make up most of the rest.
 
-Over 99 percent of the crust is composed of various oxides of 11 elements, principally silicon, aluminum, iron, calcium, magnesium, potassium and sodium, and that is why the silicate minerals dominate.
+The crust is different again. More than 99 percent of it is made of the
+oxides of 11 elements, above all silicon and aluminum, followed by iron,
+calcium, magnesium, sodium and potassium. That is why silicate minerals
+dominate the crust.
 
-## What are the dynamics of the geosphere?
+## How does the geosphere move and change?
 
-The dynamics of the geosphere are the plate tectonics that you have already met, and they can be summarized in three statements.
+Its movements are plate tectonics, and three statements sum them up.
 
-The **first** is that the geosphere is a heat engine. The Earth loses 87 milliwatts per square meter, $4.42 \times 10^{13}$ watts in total, and that heat drives convection in the mantle, and the convection drives the plates, and the plates drive everything else.
+**First, the geosphere is a heat engine.** The Earth loses heat at 87
+milliwatts per square meter, or $4.42 \times 10^{13}$ watts in total.
+The mantle turns over as it carries that heat outward, and the plates
+move as part of the same circulation.
 
-The **second** is that the geosphere is a recycler. Oceanic crust is created at ridges and destroyed at trenches, and most of the ocean floor is less than 100 million years old, and the continental crust escapes this mill and survives for billions of years.
+**Second, the geosphere is a recycler.** Oceanic crust is made at ridges
+and destroyed at trenches, and most of the ocean floor is less than 100
+million years old. Continental crust is too light to stay down in the
+mantle, and pieces of it have survived for about 4 billion years.
 
-The **third** is that the geosphere is a slow system coupled to fast ones. The mantle convects at centimeters per year, and the atmosphere circulates at meters per second, and the coupling between them is what makes both landscapes and climates.
+**Third, the geosphere is slow, and it is tied to fast systems.** The
+mantle moves at centimeters a year, while the wind blows at meters per
+second. Volcanoes add gases to the air, mountains steer the winds and
+catch the rain, and the weathering of rock takes carbon dioxide out of
+the air.
 
 ## How do you calculate the heat flowing out?
+
 $$
 Q = A \times q
 $$
 
 $Q$ is the total heat flow, $A$ is the surface area of the Earth, and $q$ is the mean heat flux.
 
-### How do you carry out this heat flow calculation?
+### How much heat does the whole Earth lose?
 
 The Earth's surface area is $4\pi r^2$, with $r = 6.371 \times 10^6$ meters.
 
@@ -67,34 +105,72 @@ $$
 Q = 5.10 \times 10^{14} \times 0.087 \approx 4.4 \times 10^{13} \text{ W}
 $$
 
-That is 44 terawatts, and it is the number that powers the whole system.
+That is 44 terawatts, a little more than twice the power that all of
+humanity uses.
 
-Now the geothermal gradient, which is what a geologist actually measures underground. The heat flows through the crust at roughly 80 milliwatts per square meter, and the average conductivity of granite is about 3 watts per meter per kelvin, and so the gradient is $q/k = 0.08/3 = 0.027$ kelvin per meter, which is 27 kelvin per kilometer.
+What geologists measure underground is the **geothermal gradient**, the
+rate at which the temperature rises with depth. Suppose heat flows
+through the crust at about 80 milliwatts per square meter, and the
+granite there conducts heat at about 3 watts per meter per kelvin. The
+gradient is then $q/k = 0.08/3 = 0.027$ kelvin per meter, which is 27
+kelvin per kilometer.
 
-That is a comfortable estimate to check a real one against. In a normal continental area the gradient is 25 to 30 degrees Celsius per kilometer, and in an area of high heat flow, like the Yellowstone caldera or a young volcanic province, it can be 100 or more, and that is how geothermal prospectors find the hot rocks.
+That fits what drillers find. In normal continental crust the
+temperature rises by 25 to 30 degrees Celsius per kilometer. In volcanic
+areas such as Yellowstone it can rise by 100 or more, which is why
+people look for geothermal energy in places like that.
 
-### How is the ocean floor's age calculated?
+### How long does it take to replace the ocean floor?
 
-The surface area of the Earth's ocean basins is about $3.61 \times 10^{14}$ square meters, and the total volume of oceanic crust created at the ridges is roughly the area times the average thickness of 7 kilometers, which is $2.5 \times 10^{18}$ cubic meters.
+The oceans cover about $3.61 \times 10^{14}$ square meters. All the
+ridges together make about 2.7 square kilometers of new seafloor a
+year, which is $2.7 \times 10^6$ square meters.
 
-The volume of new crust created per year, at a mean global spreading rate of about 7 centimeters per year, is $3.61 \times 10^{14} \times 0.07 = 2.5 \times 10^{13}$ cubic meters per year.
+At that rate, replacing the whole ocean floor would take
+$3.61 \times 10^{14} / (2.7 \times 10^6) \approx 1.3 \times 10^8$ years,
+or about 130 million years.
 
-The mean age of the ocean floor, if it were a simple conveyor, would be $2.5 \times 10^{18} / 2.5 \times 10^{13} = 10^5$ years, which is 100,000 years.
-
-The real figure is a little over twice that, because the oldest ocean floor is about 180 to 200 million years old, and the discrepancy is because the ocean basins are not simply swept, and because a large fraction of the crust is consumed before it reaches the far side.
+The oldest large areas of ocean floor are about 180 million years old,
+so the estimate is about the right size. Some pieces of seafloor last
+longer than others, because they lie far from any trench.
 
 ## Your turn
 
-**How does the geosphere differ from the lithosphere?** The geosphere is the whole solid Earth, while the lithosphere is only the rigid outer shell of crust and uppermost mantle.
+**How does the geosphere differ from the lithosphere?** The geosphere is
+the whole rock and metal body of the Earth, from the crust to the
+center. The lithosphere is only the rigid outer shell, made of the crust
+and the uppermost mantle.
 
-**Calculate the total heat flow from the Earth?** The surface area is $5.10 \times 10^{14}$ square meters, and at 0.087 watts per square meter that gives about $4.4 \times 10^{13}$ watts.
+**The Earth has a surface area of $5.10 \times 10^{14}$ square meters
+and loses heat at an average of 0.087 watts per square meter. What is
+the total heat flow?** Multiplying the two gives about
+$4.4 \times 10^{13}$ watts, or 44 terawatts.
 
-**What geothermal gradient do you expect in normal continental crust, and how is it calculated?** About 25 to 30 degrees Celsius per kilometer, from the heat flux divided by the thermal conductivity of the rock.
+**How fast does the temperature rise with depth in normal continental
+crust, and how is that calculated?** It rises by about 25 to 30 degrees
+Celsius per kilometer. The number is the heat flow divided by the
+thermal conductivity of the rock.
 
-**Why is the core richer in iron than the whole Earth?** Because the Earth sorted itself by density over billions of years, and iron sank to the center while the light silicates stayed near the surface.
+**Why is the core richer in iron than the Earth as a whole?** Early in
+its history the Earth was hot enough for its iron to melt. The dense
+iron sank to the center within a few tens of millions of years, and the
+lighter silicates stayed above it.
 
-**What is the age of the oldest ocean floor, and why is it so much younger than the oldest continental rock?** About 180 to 200 million years, because oceanic crust is continuously created and subducted, while continental crust escapes subduction and survives for billions of years.
+**How old is the oldest ocean floor, and why is it so much younger than
+the oldest continental rock?** It is about 180 million years old.
+Oceanic crust is made at ridges and sinks again at trenches, while
+continental crust is too light to stay down and can survive for billions
+of years.
 
 ## What to take away
 
-The geosphere is the solid Earth, layered by density from a 0 to 35 kilometer crust through a 2,890 kilometer mantle to a two-part core, and it differs from the lithosphere, which is only the rigid outer shell. Its bulk composition is 32.1 percent iron and 30.1 percent oxygen by mass, and over 99 percent of the crust is oxides of 11 elements, mostly silicon, aluminum, iron, calcium, magnesium, potassium and sodium. It is a heat engine losing 44 terawatts, a recycler whose oceanic crust is continuously created and destroyed, and a slow system coupled to fast ones. The geothermal gradient of 25 to 30 degrees Celsius per kilometer in normal continental crust is what a geologist measures, and the ocean floor turns over in 100,000 to 200,000 years while continental crust survives for billions.
+The geosphere is the rock and metal body of the Earth. It has a thin
+crust, a mantle that reaches down to 2,890 kilometers and a two-part
+core, and the lithosphere is only its rigid outer shell. By mass it is
+32.1 percent iron and 30.1 percent oxygen, while the crust is almost all
+oxides of 11 elements, led by silicon and aluminum. It is a heat engine
+that loses 44 terawatts, and a recycler that would need about 130
+million years to replace the whole ocean floor. Pieces of continental
+crust have survived for about 4 billion years. In normal continental
+crust the temperature rises by 25 to 30 degrees Celsius for every
+kilometer of depth.

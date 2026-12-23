@@ -165,7 +165,7 @@ function page({ title, subtitle, groups }) {
 ${body}
 <footer>
   Every lesson on <a href="https://fefe.academy">fefe.academy</a> is free. This sheet is the formula list only:
-  the worked explanations and the problems are on the lesson pages.
+  the explanations and the questions with their answers are on the lesson pages.
   © FEFE Academy. All rights reserved: free to read, not to copy or republish.
   <a href="https://fefe.academy/license/">fefe.academy/license</a>
 </footer>
@@ -221,8 +221,8 @@ function build() {
     jobs.push({
       file: `fefe-academy-level-${l.id}-${l.name.toLowerCase()}-formula-cheatsheet.pdf`,
       html: page({
-        title: `Level ${l.id} · ${l.name} — the formula cheatsheet`,
-        subtitle: `Every formula used in Level ${l.id} ${l.name}, in one table. ${rows.length} formulas.`,
+        title: `Level ${l.id} · ${l.name}: the formula cheatsheet`,
+        subtitle: `The formulas of Level ${l.id} ${l.name}, in one table. ${rows.length} formulas.`,
         groups,
       }),
     });
@@ -239,7 +239,7 @@ function build() {
         const r = rowsFor(topicsOfUnit(u).map((t) => t.id));
         if (r.length)
           groups.push({
-            heading: `Level ${l.id} · ${l.name} — ${subjectName(u.subject)} · ${u.title}`,
+            heading: `Level ${l.id} · ${l.name} · ${subjectName(u.subject)} · ${u.title}`,
             rows: r,
           });
       }
@@ -248,7 +248,7 @@ function build() {
       file: "fefe-academy-complete-formula-cheatsheet.pdf",
       html: page({
         title: "The complete formula cheatsheet",
-        subtitle: `Every formula in the course, level by level. ${rows.length} formulas.`,
+        subtitle: `The formulas of the whole course, level by level. ${rows.length} formulas.`,
         groups,
       }),
     });

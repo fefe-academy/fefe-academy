@@ -5,13 +5,15 @@ subject: physics
 unit: "C"
 order: 22
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-022-friction.pdf"
 cover: "The force people think of as the enemy, and that you could not walk, ride or stop without."
 ---
-What is friction? Friction is the force that opposes motion. Put a heavy box on the floor and push it. It does not move. Push harder — and finally it gives way. Something was resisting you the whole time, and you could only tell by looking at the box.
+What is friction? Friction is the force that opposes motion. Put a heavy
+box on the floor and push it. It does not move. Push harder — and
+finally it gives way. Something was resisting you the whole time.
 
 That something is friction: the force that opposes motion. The
 subject here is a force people think of as the enemy — and that you could not
@@ -39,16 +41,15 @@ sliding, and sliding friction, which takes over once it has started.
 It depends on one main thing: how hard the two surfaces are pressed
 together.
 
-Press a box down with your hand and it becomes much harder to slide. 
-press a tablecloth down and pull it — and the plates stay exactly where they
-were.
+Press a box down with your hand and it becomes much harder to slide.
+Take some of its weight by lifting one side, and it slides more easily.
 
 The rule is that friction is proportional to the load pressing the
 surfaces together. Double the load and you roughly double the friction.
 
 Here is the surprise: **friction does not depend on how big the area in
-contact is.** A brick on its edge slides just as hard as the same brick
-lying flat.
+contact is.** A brick on its edge is just as hard to slide as the same
+brick lying flat.
 
 The whole rule fits in one line:
 
@@ -96,12 +97,12 @@ Once the box is sliding, the friction drops to a smaller, roughly
 constant value, which is why a moving box needs less force to keep moving
 than to start moving.
 
-The reason is in the surfaces themselves. The friction between two
-surfaces is the interlocking of tiny bumps — the microscopic hills and valleys
-every surface has, even a polished one. To start the surfaces sliding you
-have to lift one set of bumps over the other, and once they are sliding they
-ride up and over instead of having to be lifted clear. The static
-coefficient is always the larger of the two.
+The reason is in the surfaces themselves. Even a polished surface has
+microscopic hills and valleys, so two surfaces really touch only at
+scattered high points, and at those points they stick. To start the
+surfaces sliding you have to break all of those contacts at once, and
+once they are sliding the contacts have less time to form. The static
+coefficient is almost always the larger of the two.
 
 ## Why is the rule a rule, not a law?
 
@@ -126,33 +127,32 @@ Guillaume Amontons rediscovered them in 1699.
 
 ## Where does friction earn its keep?
 
-**Your shoes.** When you walk, your foot pushes the ground backwards,
-and the ground pushes your foot forwards. That push is friction — and
-it is the only reason you can walk at all.
+**Your shoes.** When you walk, your foot pushes the ground backward,
+and the ground pushes your foot forward. That push is friction, and it is the only reason you can walk at all.
 
 **Your tires.** A car grips the road through friction. Brake pads
 work by squeezing a disc, turning your speed into heat. That is what a
 brake is for.
 
-Matches, and chewing gum, and the grip of a climbing shoe on a wall. 
-friction is everywhere you would rather it was not.
+Striking a match, holding a pen, a climbing shoe on a wall. Friction is
+doing the work in all of them.
 
 ## When do you want less friction?
 
-A wardrobe door that squeaks and sticks. A zip that jams. A
-machine part that heats up and wears away.
+A wardrobe door that squeaks and sticks. A zipper that jams. A machine
+part that heats up and wears away.
 
-The answer is to change what is touching. Put oil between the
-surfaces and the metal no longer rubs on metal — it rubs on a film of oil
-that flows away.
+The answer is to change what is touching. Put oil between the surfaces
+and the metal no longer rubs on metal, because the two parts slide on a
+film of oil.
 
 You can also change the shape, so the surfaces slide less. A ball
 bearing replaces sliding with rolling, and rolling friction is much smaller
 than sliding friction.
 
-Of course sometimes you want more of it, not less: the grippy edge on a
-skate, the tread on a tire, the rough sole of a climbing shoe. Friction
-is a tool, and the skill is knowing which way to turn it.
+Sometimes you want more of it: the rubber of a climbing shoe, a tire on
+a wet road, the rough tape on a skateboard. Friction is a tool, and the
+skill is knowing which way to turn it.
 
 ## Your turn
 
@@ -160,11 +160,13 @@ is a tool, and the skill is knowing which way to turn it.
 
 **What does the size of friction depend on most?** On how hard the two surfaces are being pressed together. The rougher the surfaces are, the more they catch each other, and the more force it takes to slide one past the other.
 
-**How do your shoes let you walk?** Your foot pushes the ground backwards, and the ground pushes your foot forwards. That push is friction, and without it your foot would simply slide and you would go nowhere.
+**How do your shoes let you walk?** Your foot pushes the ground backward, and the ground pushes your foot forward. That push is friction, and without it your foot would simply slide and you would go nowhere.
 
 **What is friction's direction, always?** Opposite to the relative motion of the surfaces. It is the relative motion that matters, because a conveyor belt can carry a box along with it while the belt and the box are, technically, at rest with respect to each other.
 
-**When would you want less friction?** A wardrobe door that squeaks and sticks, and a skier on ice, and a skate on a rink. When you want more, it is the opposite: a boot on a slope, a brake pad, a tire on a road.
+**When would you want less friction?** In the hinge of a wardrobe
+door that squeaks and sticks, under a ski on snow, or under a skate on a rink. When you want more,
+it is the opposite: a boot on a slope, a brake pad, a tire on a road.
 
 ## What to take away
 

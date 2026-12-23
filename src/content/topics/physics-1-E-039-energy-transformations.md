@@ -5,16 +5,16 @@ subject: physics
 unit: "E"
 order: 39
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A dropped book that never stops changing form, and the rule that governs every change it makes."
 ---
 What happens to energy when a book is dropped from a height? It falls, hits the floor, bounces, falls again, bounces lower, and eventually stops; at every stage, its energy changes form.
 
-Every one of those stages is the energy changing form. The thing
-worth noticing is that the energy never stops changing form — it just runs
-out of forms worth changing into.
+The thing worth noticing is that none of it is ever lost. By the time
+the book lies still, all of it has turned into forms that no longer move
+the book.
 
 ## What is the rule for energy?
 
@@ -22,7 +22,7 @@ out of forms worth changing into.
 created or destroyed.**
 
 That is the whole content of the law. Energy comes from somewhere
-and goes somewhere. It changes hands, and it changes form, and the
+and goes somewhere. It changes hands and it changes form, and the
 total stays exactly the same.
 
 That gives you a way of thinking about any process: **follow the
@@ -41,20 +41,17 @@ case and does not change the story.
 kinetic energy increases by exactly the same amount. At any point in
 the fall, the total is the same.
 
-**At the impact.** Here is the interesting moment. The kinetic
-energy does not disappear. It is *transformed*: into sound — which is
-why the drop makes a noise — and into thermal energy in the book and the
-floor, which is why both are warm afterwards, and into deformation energy
-as the book squashes and the floor compresses, and into a little bit of
-potential energy again, which is what makes it bounce back up.
+**At the impact.** Here is the interesting moment. The kinetic energy
+does not disappear. It is *transformed*. Some of it becomes sound, which is
+why the drop makes a noise. Some becomes thermal energy in the book and the floor, which is why both are very slightly warmer afterward. Some goes into squashing the book and compressing the floor, and the part of that which springs back is what makes the book bounce up again.
 
 **During the bounce.** Kinetic energy converts back to potential
 energy. The bounce is lower than the drop, because most of the
 energy went into heat and sound.
 
-**After a few bounces.** Each bounce is lower, and each one is
-quieter, and the book gets slightly warmer. The energy is still
-there. It is just in a form that does not move the book any more.
+**After a few bounces.** Each bounce is lower and quieter, and the
+book gets slightly warmer. The energy is still
+there. It is just in a form that does not move the book anymore.
 
 ## Why is friction not the enemy?
 
@@ -72,8 +69,9 @@ the microscopic jiggling of atoms, where it is very hard to get back.
 
 That is the real difference between mechanical energy and thermal
 energy. Mechanical energy is organized — all the motion is in one
-direction, in one object. Thermal energy is disordered — the same
-total of motion, spread over trillions of atoms going in every direction.
+direction, in one object. Thermal energy is disordered — the same amount
+of energy, spread over trillions of trillions of atoms going in every
+direction.
 
 **That is why you cannot get it back.** Not because it has been
 destroyed, but because you cannot collect the random motion of a warm
@@ -84,13 +82,13 @@ book and turn it into a book that rolls.
 That gives us the word **efficiency**: the fraction of the energy you
 put in that comes out in the form you wanted.
 
-A light bulb puts in 60 watts and gives you light and heat. Most
-of the energy leaves as heat, which is why a bulb is hot. That is not
-a mistake; it is what an incandescent bulb does.
+An old filament bulb takes in 60 watts and gives you light and heat.
+Most of the energy leaves as heat, which is why a bulb is hot. That is
+not a mistake; it is what an incandescent bulb does.
 
-An LED puts in the same 60 watts and gives you much more light and
-much less heat. It is more efficient because it transforms less of the
-energy into the form you did not want.
+An LED taking in the same 60 watts gives you much more light and much
+less heat. It is more efficient because it transforms less of the energy
+into the form you did not want.
 
 ## How do you write efficiency as a number?
 
@@ -130,10 +128,11 @@ The total energy never changes, so the question of efficiency is not
 about how much energy there is but about how much of it ends up where you
 wanted it.
 
-A lamp at 20 percent is not unusual at all: almost every energy
-conversion you can name wastes most of what it is given, because the
-wasted part comes out as heat. A filament bulb does much worse than
-that, with less than 5 percent of its energy coming out as visible light.
+A lamp at 20 percent is not unusual at all. Many machines waste most of
+the energy they are given, from car engines to coal power stations, and
+the wasted part comes out as heat. A filament bulb does much worse than
+that, with less than 5 percent of its energy coming out as visible
+light.
 
 That is not a failure of the law of conservation. The energy is
 all still there, in the filament, in the air, in the room. It is
@@ -147,16 +146,19 @@ simply in a form that is no use to you.
 
 **Why is friction not the enemy?** Because the thermal energy it produces is still energy. It has been transformed from something you wanted into something you did not, and that is a transformation and not a destruction.
 
-**What does efficiency measure, and why is it always less than one?** The fraction of the energy you put in that comes out in the form you wanted. It is always less than one, because in any real process something goes to heat.
+**What does efficiency measure, and why is it always less than one?**
+The fraction of the energy you put in that comes out in the form you
+wanted. It is always less than one, because in any real machine some of
+the energy turns into heat you did not ask for.
 
 **Why is a fire's energy useful even though most of it ends up as heat?** Because the heat is the part you wanted in that case. The point of efficiency is not that the other forms are wasted, it is that the form you asked for is a fraction of what you put in.
 
 ## What to take away
 
-Energy is transferred and transformed, never created or destroyed. Follow
-the energy through any process and the total is the same. Friction
-transforms energy into heat rather than destroying it — and heat is the
-form you cannot get back.
+Energy is transferred and transformed, never created or destroyed.
+Follow the energy through any process and the total is the same.
+Friction transforms energy into heat rather than destroying it — and
+heat is the hardest form to get back.
 
 Efficiency is the fraction of the input that comes out in the form
 you wanted, and it is the useful output over the energy input.

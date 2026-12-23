@@ -5,12 +5,14 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The mole is the bridge between a number you can count and a mass you can weigh, and molar mass is how you cross it."
 ---
-How do you connect mass to a particle count? You can weigh a lump of copper on a balance, and you can count the atoms in a sample of copper, but neither of those numbers is useful on its own, because you cannot put an atom on a balance and you cannot weigh a number; the mole is the bridge.
+How do you connect a mass to a particle count? You can weigh a lump of
+copper, but you cannot count its atoms, and no balance can weigh a
+single one of them.
 
 You need a bridge, and the bridge is called the mole.
 
@@ -19,23 +21,22 @@ You need a bridge, and the bridge is called the mole.
 **The mole is a counting unit, and one mole is exactly
 $6.02214076 \times 10^{23}$ particles.**
 
-That number was made exact in 2019, when the definition was
-rewritten so that it no longer depends on the mass of anything, because
-the mass of a carbon-12 sample was the least certain part of the old
-definition. The old definition is still worth knowing: one mole used
-to be the number of atoms in exactly 12 grams of carbon-12.
+That number was made exact in 2019, when the definition was rewritten so
+that it no longer depends on the mass of anything. Until then, one mole
+was the number of atoms in exactly 12 grams of carbon-12, so it depended
+on the kilogram, and the kilogram was still a metal cylinder kept in a
+vault near Paris.
 
-That number is called Avogadro's number, and it is enormous, and the
-point of it is not that you could ever count it. The point is that
-it lets you do arithmetic about particles that you cannot see.
+That number is called Avogadro's number. It is enormous, and it lets you
+do arithmetic about particles that you cannot see.
 
 ## How is the periodic table number a bridge?
+
 The atomic mass of an element is the average mass of its atoms in daltons, and the molar mass of that element is that same number in grams per mole.
 
-The two are numerically equal, and that is not a coincidence, it is
-the whole point. It means you never have to look up a separate
-molar mass table. The number printed under the symbol on the
-periodic table IS the molar mass.
+The two are numerically equal, because the mole was chosen to make it
+so. It means you never have to look up a separate molar mass table. The
+number printed under the symbol on the periodic table IS the molar mass.
 
 For a compound, you add the molar masses of the elements in the
 formula. That is how you get from a formula to a mass.
@@ -49,10 +50,11 @@ $$
 M(\text{NaCl}) = 22.990 + 35.453 = 58.443 \ \text{g mol}^{-1}
 $$
 
-That number says something very concrete: one mole of salt weighs
-58.443 grams. If you had a single salt crystal in your hand, it
-would weigh $58.443 / 6.02214076 \times 10^{23}$ grams, which is about
-$9.7 \times 10^{-23}$ grams, which is far too small to see.
+That number says something very concrete: one mole of salt weighs 58.443
+grams. Divide that by $6.02214076 \times 10^{23}$ and you get the mass
+of one formula unit, a single sodium ion with its chloride ion, which is
+about $9.7 \times 10^{-23}$ grams. One ordinary grain of table salt
+holds more than a hundred million billion of them.
 
 ## How do you convert mass to moles?
 
@@ -70,8 +72,7 @@ is the sign of a formula that means what it says.
 ### What is the calculation for a calcium carbonate sample?
 
 Suppose a sample of calcium carbonate weighs 25.0 grams, and you
-want to know how many moles it holds, and how many formula units that
-is. Calcium carbonate is $\text{CaCO}_3$, so the molar mass is
+want to know how many moles it holds and how many formula units that is. Calcium carbonate is $\text{CaCO}_3$, so the molar mass is
 calcium at 40.078, plus carbon at 12.011, plus three oxygens at
 15.999 each.
 
@@ -91,7 +92,7 @@ $1.504 \times 10^{23}$ of them.
 
 ## How do you convert moles to mass in reverse?
 
-The same formula turned round is the one you use when you know the
+The same formula turned around is the one you use when you know the
 moles and want the mass. It is worth being comfortable in both
 directions, because the direction you need usually depends on what the
 question gives you.
@@ -100,13 +101,15 @@ $$
 m = n \times M
 $$
 
-A worked example. If you have 0.400 moles of sodium hydroxide,
-then the mass is $0.400 \times 40.000 = 16.0$ grams, because the molar
-mass of sodium hydroxide is sodium at 22.990 plus oxygen at 15.999 plus
-hydrogen at 1.008, which comes to 39.997, and rounds to 40.000.
+A worked example. Suppose you have 0.400 moles of sodium hydroxide. Its
+molar mass is sodium at 22.990 plus oxygen at 15.999 plus hydrogen at
+1.008, which comes to 39.997 grams per mole, so the mass is
+$0.400 \times 39.997 = 16.0$ grams.
 
 ## How is the mole used in an experiment?
-In a laboratory you almost never weigh out a mole. What you do instead is make a gas and measure its volume.
+
+Weighing is the usual way to find an amount in a laboratory. When the
+product is a gas, it is easier to measure its volume instead.
 
 A nice example is the reaction between magnesium and hydrochloric
 acid, which makes hydrogen gas:
@@ -117,31 +120,29 @@ $$
 
 If you put 0.50 grams of magnesium into excess acid and collect the
 hydrogen that comes off over water, you can measure the volume of gas
-and work backwards to the number of moles of hydrogen, and then to the
-number of moles of magnesium, and then compare that with the 0.0205
-moles you weighed out to find the percentage yield.
+and work backwards to the number of moles of hydrogen, and from there to the number of moles of magnesium. Comparing that with the 0.0206 moles you weighed out gives the percentage yield.
 
-The calculation works like this. At 1.00 atmosphere and 273.15
-kelvin, one mole of any gas occupies 22.4 liters, so a gas volume of
-0.459 liters is $0.459 / 22.4 = 0.0205$ moles of hydrogen. The
-equation says one mole of magnesium makes one mole of hydrogen, so the
-magnesium that reacted was 0.0205 moles, which is $0.0205 \times 24.305
-= 0.498$ grams, which is 99.6 percent of the 0.50 grams you started
-with.
+The calculation works like this. At room temperature and 1.00
+atmosphere, one mole of any gas occupies about 24.0 liters. Gas
+collected over water also has some water vapor mixed in, so suppose that
+has already been subtracted and the hydrogen alone comes to 0.490
+liters. That is $0.490 / 24.0 = 0.0204$ moles. The equation says one
+mole of magnesium makes one mole of hydrogen, so the magnesium that
+reacted was 0.0204 moles, which is $0.0204 \times 24.305 = 0.496$ grams,
+about 99 percent of the 0.50 grams you started with.
 
-You never touched a single atom, and you never counted a single
-molecule, and you know the answer exactly. That is the mole doing
-its job.
+You never counted a single atom, and you know how much magnesium reacted
+to within a few thousandths of a gram.
 
 ## Why is the mole worth the trouble?
-Consider two samples, one of water and one of hydrogen peroxide. 
-they have the same mass, say 36.0 grams each. The water is 2.00
-moles of $\text{H}_2\text{O}$ and the peroxide is 1.00 mole of
-$\text{H}_2\text{O}_2$. They are both made of the same two
-elements, and they weigh the same, and yet they contain a completely
-different number of atoms: the water sample holds $2.00 \times 6.022
-\times 10^{23} = 1.204 \times 10^{24}$ molecules, and the peroxide
-sample holds $6.022 \times 10^{23}$.
+
+Consider two samples, one of water and one of hydrogen peroxide, with a
+mass of 36.0 grams each. The water is 2.00 moles of
+$\text{H}_2\text{O}$, because $36.0/18.015 = 2.00$. The peroxide is 1.06
+moles of $\text{H}_2\text{O}_2$, because $36.0/34.014 = 1.06$. They are
+made of the same two elements and they weigh the same, yet the water sample holds
+$2.00 \times 6.022 \times 10^{23} = 1.204 \times 10^{24}$ molecules,
+while the peroxide sample holds only $6.38 \times 10^{23}$.
 
 Mass alone cannot tell you that. Moles can, because the mole
 counts particles. That is the entire reason chemistry works in
@@ -165,10 +166,10 @@ that?** The molar mass of sodium carbonate is 105.99 grams per mole, so
 mass of magnesium is 24.305 grams per mole, so 2.50 moles weigh 60.8
 grams.
 
-**Why is a mole of water heavier than a mole of hydrogen peroxide,
-when both are made of hydrogen and oxygen?** Because a mole of water is
-18.015 grams and a mole of hydrogen peroxide is 34.015 grams, because
-the peroxide molecule carries one extra oxygen atom.
+**Why is a mole of water lighter than a mole of hydrogen peroxide, when
+both are made of hydrogen and oxygen?** A mole of water is 18.015 grams
+and a mole of hydrogen peroxide is 34.014 grams, because the peroxide
+molecule carries one extra oxygen atom.
 
 ## What to take away
 

@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Three numbers that describe a sound wave, and one equation that ties them together."
@@ -29,11 +29,9 @@ compression to the next, or from one crest to the next.
 
 **The relationship between them is the wave equation:**
 
-
 $$
 v = f\lambda
 $$
-
 
 where $v$ is the speed, $f$ the frequency and $\lambda$ the
 wavelength.
@@ -50,18 +48,19 @@ the wavelength.
 at 440 Hz in air and one at 880 Hz in air both produce waves traveling at
 343 m/s. The second one just has shorter wavelengths.
 
-**The medium can change how a sound is heard without changing the
-source at all.** **That is what happens in a helium-filled balloon.**
-Your vocal cords vibrate at the same frequency, so the note you make is
-the same note. Helium carries sound faster, so the resonances of your
-throat and mouth move up, and the voice that comes out sounds thin and
-high.
+**The medium can change how a sound is heard without changing the source
+at all.** **That is what happens to a voice in helium.** The vocal cords
+vibrate at almost the same frequency, so the note is the same note.
+Helium carries sound nearly three times faster than air, so the
+resonances of the throat and mouth move up, and the voice that comes out
+sounds thin and squeaky.
 
-**This is also why the pitch of a violin string changes when you press
-it down.** Pressing a string shortens the part that is vibrating. The
-frequency goes up, and the wavelength in the air goes down.
+**A violin string is the opposite case, where the player changes the
+source.** Pressing a string down shortens the part that is vibrating.
+The frequency goes up, and the wavelength in the air goes down.
 
 ## How do you calculate a wavelength?
+
 **A tuning fork produces a sound of frequency 440 Hz in air, where the
 speed of sound is 343 m/s. What is the wavelength?**
 
@@ -69,41 +68,38 @@ speed of sound is 343 m/s. What is the wavelength?**
 
 **Step two, rearrange the wave equation for the wavelength:**
 
-
 $$
 \lambda = \frac{v}{f}
 $$
 
-
 **Step three, put the numbers in.**
-
 
 $$
 \lambda = \frac{343}{440} = 0.78 \text{ m}
 $$
 
-
 **The compressions are 78 centimeters apart.**
 
-**Check it.** A wavelength of 0.78 m is a little under a meter, and
-a note at 440 Hz is the A above middle C — a note with a wavelength
-roughly the size of a piano's soundboard. That is the right order of
-magnitude.
+**Check it.** A wavelength of 0.78 m is a little under a meter, and it
+sits where it should, between the 17 m of the lowest note you can hear
+and the 1.7 cm of the highest.
 
 ## What is the frequency range of hearing?
+
 **The human ear is sensitive to audio frequencies ranging from 20 Hz to
 20 kHz.**
 
 **The wavelengths that go with that are worth knowing.**
 
 **At 20 Hz**, the wavelength in air is 343 ÷ 20 ≈ **17 m**. That is
-about the length of a five-story building, and it is why low-frequency
-sound goes round corners — a wavelength that long diffracts around
+about the height of a five-story building, and it is why low-frequency
+sound goes around corners — a wavelength that long diffracts around
 obstacles almost completely.
 
 **At 20 kHz**, the wavelength is 343 ÷ 20,000 ≈ **1.7 cm**. That is
-about the size of the ear canal, and it is why high frequencies are
-directional and why you can localize a hiss but not a rumble.
+shorter than your ear canal, and waves that short are blocked by your
+head, which is one reason you can tell where a hiss is coming from more
+easily than a rumble.
 
 **The whole audible range, from the lowest note to the highest, spans
 wavelengths from 17 meters down to 1.7 centimeters — a factor of a
@@ -121,23 +117,24 @@ waves traveling in opposite directions makes a standing wave.**
 **In a standing wave, the amplitude of vibration has nulls at some
 positions where the wave amplitude appears smaller or even zero.**
 
-**The air inside an organ pipe or a flute is a standing wave.** The
-sound reflects off the open end, travels back, and interferes with the
-outgoing wave. The places where the two always cancel are the nodes, and
-the places where they always add are the antinodes.
+**The air inside an organ pipe or a flute holds a standing wave.** The
+sound reflects at the end of the tube, travels back, and interferes with
+the outgoing wave. The places where the two always cancel are the nodes,
+and the places where they always add are the antinodes.
 
 **This is why the length of a pipe sets the note it plays.** A pipe
 closed at one end has a quarter-wavelength resonance; open at both ends,
 a half-wavelength. **Change the length and you change the note.** That
-is how an organ, a flute and a clarinet of different lengths can play
-the same note at different pitches.
+is why an organ needs a separate pipe for every note, and why opening a
+hole in the side of a flute, which shortens the vibrating column of air,
+raises the note.
 
-**The note is not quite what you would expect from the air alone.**
-**A flute's pitch depends on the effective length of the air column, but
-the reed and the mouthpiece contribute too**, so the pitch sits slightly
-sharp of the pure air-column calculation. In the other direction, a
-violin's pitch depends on the string, not the air inside the body at
-all — the body is a resonator that amplifies it.
+**The note is not quite what the length of the tube alone would give.**
+The vibrating air reaches a little way past each open end, so the column
+behaves as if it were slightly longer than the tube, and the real note
+comes out slightly lower than the simple calculation. A violin works
+differently: its pitch comes from the string, and the hollow body makes
+the sound louder.
 
 ## How does a pipe's length set its note?
 
@@ -177,37 +174,39 @@ wavelength of $1540/(3 \times 10^{6}) = 0.51$ mm.
 
 ## What can the wave equation not tell you?
 
-The wave equation ties frequency, wavelength and speed together, and
-it says nothing about loudness. A shout and a whisper at the same
-pitch have the same wavelength and a different amplitude. Amplitude
-is a separate measurement, and it is what your ear uses to judge
-distance.
+The wave equation ties frequency, wavelength and speed together, and it
+says nothing about loudness. A shout and a whisper at the same pitch
+have the same wavelength and a different amplitude. Amplitude is a
+separate measurement, and it is most of what you hear as loudness.
 
 ## Your turn
 
 **A sound has a frequency of 200 Hz in air. What is its
 wavelength?** 343 ÷ 200 ≈ 1.7 m.
 
-**The wavelength of a sound is 2 m and its frequency is 343 Hz. What
-is the speed?** $v = f\lambda = 343 × 2 = 686$ m/s.
+**The wavelength of a sound is 2 m and its frequency is 740 Hz. What is
+the speed?** $v = f\lambda = 740 \times 2 = 1480$ m/s, so this sound is
+traveling through water.
 
-**Why does a sound of 1000 Hz in water have a shorter wavelength than
-the same sound in air?** Sound travels faster in water, and $v = f\lambda$
-with the frequency unchanged, so the wavelength must be shorter.
+**Why does a sound of 1000 Hz have a longer wavelength in water than in
+air?** Sound travels more than four times faster in water and the
+frequency is unchanged, so $\lambda = v/f$ gives a wavelength more than
+four times longer: 1.48 m instead of 0.34 m.
 
-**Why can you hear a bass note from round a corner but not a
+**Why can you hear a bass note from around a corner but not a
 treble?** The bass note has a wavelength of several meters, and a wave
 that long diffracts around the corner almost completely. The treble's
 centimeter-scale wavelength is blocked by the wall.
 
-**An organ pipe is 1.37 m long and open at both ends. What note does
-it play?** Half a wavelength fits, so $\lambda = 2.74$ m, and
-$f = 343/2.74 = 125$ Hz.
+**An organ pipe is 1.37 m long and open at both ends. What note does it
+play?** Half a wavelength fits, so $\lambda = 2.74$ m, and
+$f = 343/2.74 = 125$ Hz, close to the B just over an octave below middle
+C.
 
 ## What to take away
 
 Frequency is how fast the medium oscillates, wavelength is the distance
 between successive compressions, and the wave equation ties them to the
-speed: $v = f\lambda$. The speed belongs to the medium, so changing the
-medium changes the wavelength and therefore the pitch — which is exactly
-what happens to your voice in a helium balloon.
+speed: $v = f\lambda$. The source sets the frequency and the medium sets
+the speed, so a sound that passes from one medium into another keeps its
+pitch and changes its wavelength.

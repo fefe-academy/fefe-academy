@@ -5,15 +5,17 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Everything you touch is made of atoms that are mostly nothing, and the force that holds them together."
 ---
-What is matter made of? Take a drop of water: it contains about a sextillion molecules, and if you take one of those molecules apart, you find a nucleus about ten thousand times smaller in volume than the whole thing, surrounded by a cloud of electrons.
+What is matter made of? Take a drop of water. It contains more than a
+sextillion molecules, and every one of them is made of three atoms. Look
+inside one of those atoms and you find a nucleus tens of thousands of
+times narrower than the atom itself, surrounded by a cloud of electrons.
 
-That is where the course starts, and not with a list of substances to
-memorize, but with what matter actually is.
+This is where chemistry starts, with what matter actually is.
 
 ## What are atoms?
 
@@ -33,6 +35,7 @@ copper. That number is the whole of the identity of an element, and
 nothing else changes what an element *is*.
 
 ## How small are atoms?
+
 **Atoms are typically around 100 picometers across** — a picometer is
 a trillionth of a meter, and **a human hair is a million carbon atoms
 wide**.
@@ -43,19 +46,17 @@ a microscope resolves by wavelength.
 
 They are so small that **accurately predicting their behavior using
 classical physics is not possible due to quantum effects.** The
-electron is not a little ball on a track, it is a probability
-distribution, and much of the course exists because of that.
+electron is not a little ball on a track. It is a probability distribution, and much of chemistry follows from that.
 
 ## Why do we talk about relative masses?
 
 **More than 99.94% of an atom's mass is in the nucleus**, and
 everything else — all the electrons, all the space between them — is
-almost nothing by weight. Think of a stadium, and if the nucleus were
-a pea at the center, the electrons would be scattered in the upper tiers,
-and the pea would outweigh the whole lot.
+almost nothing by weight. Think of a stadium. If the nucleus were a
+pea at the center, the electrons would be scattered in the upper tiers, and the pea would outweigh the whole lot.
 
-A magnesium atom really does weigh about $4 \times 10^{-26}$ kg, and
-no scale in the world can tell you the mass of a single atom.
+A magnesium atom weighs about $4 \times 10^{-26}$ kg, and no balance can
+weigh a single atom.
 
 Chemists do not weigh atoms, they compare them. The standard
 is one atom of carbon-12, and the relative atomic mass is an atom's mass
@@ -65,12 +66,15 @@ $$
 A_r = \frac{\text{mass of one atom}}{\tfrac{1}{12}\text{ of the mass of a carbon-12 atom}}
 $$
 
-One twelfth of the mass of a carbon-12 atom is called a **dalton**,
-and it is the unit all of chemistry is measured in. Carbon-12 was
-chosen for good reasons: it is easy to make, perfectly stable, and there
-are a great many of it. Because the standard is one twelfth of a
-carbon atom, carbon's relative atomic mass is exactly 12. $A_r$ is a
-ratio, and ratios have no units.
+One twelfth of the mass of a carbon-12 atom is called a **dalton**, and
+it is the unit chemists use for the masses of atoms. Carbon-12 has been
+the standard since 1961. Before that, physicists and chemists used two
+slightly different scales based on oxygen, and carbon-12 was a
+compromise that both could accept. It is common, it is perfectly stable,
+and it works well as a reference in the instruments that measure atomic
+masses. Because the standard is one twelfth of a carbon-12 atom, the
+relative atomic mass of carbon-12 is exactly 12. $A_r$ is a ratio, and
+ratios have no units.
 
 ### How do you calculate relative atomic mass?
 
@@ -90,7 +94,7 @@ twelfth of a carbon-12 atom.
 
 *Step four, substitute:* one twelfth of the carbon-12 atom is
 $1.99 \times 10^{-26}/12 = 1.658 \times 10^{-27}$ kg, and
-$A_r = 4.0 \times 10^{-26}/1.658 \times 10^{-27} = 24.1$.
+$A_r = 4.0 \times 10^{-26}/(1.658 \times 10^{-27}) = 24.1$.
 
 *Step five, the check:* magnesium's relative atomic mass is about 24.3,
 so 24.1 from such rough masses is as good as the numbers allow.
@@ -100,19 +104,20 @@ so 24.1 from such rough masses is as good as the numbers allow.
 **Protons have a positive electric charge. Neutrons have no
 charge.** The nucleus is positive overall.
 
-**The electrons are negatively charged, and this opposing charge
-binds them to the nucleus.** The attraction is electromagnetic, the
-same force that made an electron attract a ruler.
+**The electrons are negatively charged, and this opposing charge binds
+them to the nucleus.** The attraction is electromagnetic, the same force
+that lets a rubbed ruler pick up scraps of paper.
 
 Inside the nucleus there is a second force: **the nuclear force**
 attracts the protons and neutrons to each other, and it is usually
 stronger than the repulsion between protons.
 
-Not always. **Under certain circumstances the repelling
-electromagnetic force becomes stronger than the nuclear force. In this
-case the nucleus splits and leaves behind different elements.** That
-is nuclear decay, and it is why the elements heavier than uranium do not
-exist naturally.
+Not always. Some nuclei are unstable, and sooner or later they throw out
+a small piece of themselves and **become a different element.** That is
+radioactive decay. It is also why hardly any elements heavier than
+uranium are found in nature. Their nuclei decay so quickly, compared
+with the age of the Earth, that whatever was here at the start is long
+gone.
 
 ## When are atoms neutral and when not?
 
@@ -126,31 +131,30 @@ up.
 electrons than protons it is a negative ion, an **anion**, and if it has
 more protons than electrons it is a positive ion, a **cation**.
 
-This is where the electricity unit earns its keep. An ion is
-just an atom that has gained or lost electrons, and once you know that
-you know a great deal of chemistry. Sodium chloride is not a
-molecule; it is a crystal of sodium cations and chloride anions held
-together by their opposite charges.
+This is where electricity meets chemistry. An ion is just an atom that
+has gained or lost electrons, and once you know that you know a great
+deal of chemistry. Sodium chloride is not a molecule; it is a crystal of
+sodium cations and chloride anions held together by their opposite
+charges.
 
 ## How do we know any of this?
 
-Nobody has ever seen an atom, and it is fair to ask how the numbers
-above were arrived at.
+Atoms are far too small for an ordinary microscope to show, so it is
+fair to ask how the numbers above were arrived at.
 
 The answer is two whole technologies: diffraction and spectroscopy.
 A crystal is a stack of layers of atoms in a repeating pattern, and
 an X-ray beam sent through it comes out at angles that depend on the
-spacing of those layers, and that spacing works out at the scale of an
-atom.
+spacing of those layers. Measure the angles, and the spacing turns out to be about the size of an atom.
 
 Spectroscopy reads the light that atoms give out. An electron
-pushed up to a higher energy level falls back down and emits a photon,
-and the energy of that photon is set by the two levels it fell between,
-and those energies differ for every element, so each element has its own
+pushed up to a higher energy level falls back down and emits a photon.
+The energy of that photon is set by the two levels it fell between, and those energies differ for every element, so each element has its own
 fingerprint of wavelengths, like a barcode.
 
-The numbers were built up over a century out of many experiments
-that agreed, and that agreement is the only reason to believe them.
+The numbers were built up over a century out of many experiments that
+agreed. Since the 1980s, special microscopes that feel their way across
+a surface have made pictures of single atoms too, and the sizes match.
 
 ## How do atoms join together?
 
@@ -158,20 +162,28 @@ that agreed, and that agreement is the only reason to believe them.
 form chemical compounds such as molecules or crystals.**
 
 The reason that matters: **the ability of atoms to attach and detach
-from each other is responsible for most of the physical changes observed
-in nature.** That is the whole of chemistry in one sentence.
+from each other is responsible for most of the changes you see in
+nature.** That is the whole of chemistry in one sentence.
 
 ## Your turn
 
-**An atom with 11 protons and 11 electrons.** Sodium, and neutral.
+**An atom has 11 protons and 11 electrons. What is it?** Sodium, and it
+is neutral.
 
-**An atom with 11 protons and 10 electrons.** Sodium, and a cation — a sodium ion, written Na⁺. It has lost an electron.
+**An atom has 11 protons and 10 electrons. What is it?** Sodium, and a
+cation: a sodium ion, written Na⁺. It has lost an electron.
 
-**An atom with 17 protons and 18 electrons.** Chlorine, and an anion — a chloride ion, Cl⁻. It has gained an electron.
+**An atom has 17 protons and 18 electrons. What is it?** Chlorine, and
+an anion: a chloride ion, Cl⁻. It has gained an electron.
 
-**Why is an atom 99.94% empty space?** Because the nucleus is so much smaller than the atom. The electrons occupy a volume roughly ten thousand times larger than the nucleus.
+**Why is an atom almost entirely empty space?** Because the nucleus
+holds nearly all of the mass and is tens of thousands of times narrower
+than the atom. The electrons are spread through all the rest.
 
-**Why do the electrons stay bound?** Because they are negatively charged and the protons are positively charged, and the electromagnetic attraction between them is stronger than anything else acting at that distance.
+**Why do an atom's electrons stay bound to the nucleus?** Because they
+are negatively charged and the protons are positively charged, and the
+electromagnetic attraction between them is stronger than anything else
+acting at that distance.
 
 ## What to take away
 

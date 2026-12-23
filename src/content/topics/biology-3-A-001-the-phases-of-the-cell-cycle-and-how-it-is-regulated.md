@@ -5,28 +5,46 @@ subject: biology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Every time a cut heals and every time a child grows, cells are dividing on schedule, and the schedule is run by checkpoints, chemical clocks and brakes."
 ---
-What are the phases of the cell cycle, and how is it regulated? Every cell in every organism runs its division through a fixed program of stages, with inspection points built into it, and with a molecular clock that decides when the next stage may begin. A cell that divides at the wrong moment is the whole difference between a healthy body and a tumor.
+What are the phases of the cell cycle, and how is it regulated? A
+dividing cell runs through a fixed program of stages, with inspection
+points built into it and a molecular clock that decides when the next
+stage may begin. When several of these controls fail in the same cell, a
+tumor can grow.
 
-The surprising thing is how similar that program is across the living world. A bacterium and a human liver cell both copy their DNA before they divide, and both pause at a checkpoint to check that the copy is sound, even though a bacterium has no nucleus and no mitotic spindle.
+The surprising thing is how similar the job is across the living world.
+A bacterium and a human liver cell both copy their DNA before they
+divide, and both can hold the division back if the DNA is damaged, even
+though a bacterium has no nucleus and no mitotic spindle.
 
 ## What are the two halves of the cell cycle?
 
-The cell cycle divides into two halves. The first half is interphase, and the second is the M phase, and interphase is the long one, taking at least 91% of the whole cycle.
+The cell cycle has two parts, interphase and the M phase. Interphase is
+by far the longer one. In a human cell that divides once a day it takes
+about 95% of the cycle, and the M phase takes about an hour.
 
-Interphase is not a rest. It is where the cell grows, where it makes the enzymes, ribosomes and mitochondria it will need, and where it copies its entire genome.
+The cell is busy all through interphase. It grows, it makes the enzymes,
+ribosomes and mitochondria it will need, and it copies its entire
+genome.
 
-The M phase is the short, dramatic half, made of two processes that normally run together, and they are karyokinesis, in which the nucleus divides, and cytokinesis, in which the cytoplasm, the organelles and the membrane are divided into two cells.
+The M phase is the short, dramatic part. It is made of two processes
+that normally run together. In karyokinesis the nucleus divides, and in
+cytokinesis the cytoplasm, the organelles and the membrane are divided
+between two cells.
 
-The naming is old. Walther Flemming coined the word "mitosis" in 1882, from the Greek word for a warp thread, because the separated chromosomes look like threads pulled apart on a loom.
+The naming is old. Walther Flemming coined the word "mitosis" in 1882,
+from a Greek word for thread, because the chromosomes looked to him like
+fine threads.
 
 ## What decision does a cell make in G1?
 
-The first stage of interphase is G1, the first gap. The word "gap" is misleading if you take it to mean empty, because G1 is the busiest part of the cycle in most cells, and it is where the cell manufactures proteins at a high rate.
+The first stage of interphase is G1, the first gap. The word "gap" is
+misleading if you take it to mean empty, because this is where the cell
+grows and makes proteins at a high rate.
 
 At the end of G1 the cell faces a decision, and there are three answers available. It can go on into S phase and commit to dividing, or it can leave the cycle altogether and enter G0 and differentiate, or it can arrest in G1 and re-enter later.
 
@@ -36,43 +54,74 @@ The place where that decision is taken is called the restriction point, and it i
 
 The second stage is S phase, for synthesis, and this is where the DNA is copied. By the end of S phase every chromosome consists of two sister chromatids joined at the centromere.
 
-The amount of DNA in the cell has doubled and the number of chromosomes has not, and that distinction is worth holding on to, because it is the difference between printing a second copy of a book and printing a second book with twice as many pages.
+The amount of DNA in the cell has doubled and the number of chromosomes
+has not, because two joined chromatids still count as one chromosome.
+Think of a book and its photocopy tied together with string and counted
+as one parcel.
 
 ## What happens in G2 before the split?
 
 The third stage is G2, the second gap, and here the cell finishes growing and loads up with the proteins it will need.
 
-G2 is also the last chance to repair damage, and the checkpoint here is largely run by the tumor protein p53, and if the DNA is damaged p53 either stops the cycle to give the repair machinery time, or it triggers apoptosis, the programmed suicide of the cell.
+G2 is also the last chance to repair damage. Two enzymes called ATM and
+ATR sense damaged DNA, and they keep the switch for mitosis turned off
+until the repair is done. The tumor protein p53 helps to hold the cell
+there. If the damage is too great, p53 can trigger apoptosis, the cell's
+own program for taking itself apart.
 
-When p53 is broken, cells with damaged DNA sail on into the division, and that is one of the central failures that turn into cancer.
+When p53 is broken, cells with damaged DNA can go on dividing. It is
+broken in about half of all human cancers.
 
 ## What are the checkpoints and the brakes?
 
 There are three checkpoints that matter most, and they sit at the end of G1, at the end of G2, and at the metaphase plate in M phase.
 
-P21 is switched on by p53, so the damage signal and the brake are wired together.
+The brakes are proteins that block the machinery of the clock, which the
+next section describes. When DNA is damaged, p53 switches on the gene
+for p21, and p21 stops the cell in G1. A related brake, p27, holds back
+cells that are not receiving signals to grow. A third, p16, blocks the
+two kinases that push a cell out of G1, CDK4 and CDK6.
 
 ## How does the molecular clock work?
 
-All of this is run by two kinds of protein, cyclins and cyclin-dependent kinases. The kinases are the workers, and they are always present in the cell, and they are inactive on their own.
+All of this is run by two kinds of protein, cyclins and cyclin-dependent
+kinases, or CDKs. The kinases are the workers. They are present
+throughout the cycle, but they are inactive on their own.
 
-The cyclins are the timers, and they are made at specific moments and bind to the kinases to activate them, and then they are destroyed and the kinases switch off again. The combination decides the target, so cyclin D with CDK4 pushes the cell through the restriction point and cyclin B with CDK1 launches mitosis itself.
+The cyclins are the timers. They are made at specific moments and bind
+to the kinases to activate them, and then they are destroyed and the
+kinases switch off again. The combination decides the target. Cyclin D
+with CDK4 pushes the cell through the restriction point, and cyclin B
+with CDK1 launches mitosis itself.
 
-In G1 the story runs through the retinoblastoma protein, a tumor suppressor. Unphosphorylated Rb sits on the transcription factor E2F and keeps the S phase genes shut, and cyclin D with CDK4 phosphorylates Rb, and phosphorylated Rb lets go of E2F, and E2F transcribes the cyclin E gene.
+In G1 the story runs through the retinoblastoma protein, or Rb, a tumor
+suppressor. Rb sits on the transcription factor E2F and keeps the S
+phase genes shut. Cyclin D with CDK4 adds phosphate groups to Rb, which
+makes it let go. E2F then switches on the gene for cyclin E, and the
+cell moves toward S phase.
 
-The destruction matters as much as the construction. The anaphase-promoting complex tags the kinetochore proteins and the mitotic cyclins with ubiquitin, and the proteasome destroys them, and then the sister chromatids separate.
+The destruction matters as much as the construction. In mitosis, the
+anaphase-promoting complex tags two kinds of protein with ubiquitin, and
+the proteasome destroys them. One is securin. Its loss frees an enzyme
+called separase, which cuts the cohesin that holds the sister chromatids
+together, so they can separate. The other is the mitotic cyclins, and
+their loss lets the cell leave mitosis.
 
-Leland Hartwell, Tim Hunt and Paul Nurse shared the Nobel Prize in 2001 for finding these molecules, and most of the early work was done in yeast, where the genes were named cdc for cell division cycle.
+Leland Hartwell, Tim Hunt and Paul Nurse shared the Nobel Prize in 2001
+for finding these molecules. Hartwell and Nurse worked with yeast, where
+the genes were named cdc for cell division cycle. Hunt found the cyclins
+in the eggs of sea urchins.
 
 ### How do you calculate the length of interphase?
 
-A cultured human cell completes one cycle in 24 hours, and 91% of that is interphase, so the M phase takes
+A cultured human cell completes one cycle in 24 hours, and 95% of that
+is interphase, so the M phase takes
 
 $$
-24 \times 0.09 = 2.16 \text{ h}
+24 \times 0.05 = 1.2 \text{ h}
 $$
 
-Interphase takes $24 \times 0.91 = 21.84$ hours.
+Interphase takes $24 \times 0.95 = 22.8$ hours.
 
 A dish starts with $1.0 \times 10^3$ cells and every cell divides once a day, so after $n$ days the number of cells is
 
@@ -83,12 +132,17 @@ $$
 To reach $1.0 \times 10^9$ cells the culture must multiply by $10^6$, so $2^n = 10^6$, and taking logarithms gives
 
 $$
-n = \frac{6 \log_{10}(10)}{\log_{10}(2)} = \frac{6 \times 1}{0.301} = 19.9
+n = \frac{\log_{10}(10^6)}{\log_{10}(2)} = \frac{6}{0.301} = 19.9
 $$
 
-The culture needs 20 days to go from a thousand cells to a billion.
+The culture needs about 20 days to go from a thousand cells to a
+billion.
 
-That arithmetic is the arithmetic of a tumor as much as of a culture. A tumor starting from a single transformed cell needs roughly 30 doublings to reach a billion cells, and at one doubling a day that is close to a month, and the doubling time is one of the numbers prognosticians watch most closely.
+The same arithmetic applies to a tumor. One transformed cell needs about
+30 doublings to reach a billion cells, which is a lump of roughly one
+cubic centimeter. A real tumor grows far more slowly than a culture,
+because many of its cells die or stop dividing. Doubling often takes
+months, so those 30 doublings usually take years.
 
 ## Your turn
 
@@ -104,8 +158,14 @@ That arithmetic is the arithmetic of a tumor as much as of a culture. A tumor st
 
 ## What to take away
 
-The cell cycle is not a timer that runs on its own. It is a sequence of stages separated by checkpoints, and the checkpoints ask whether the previous stage was done properly before allowing the next one to start, and the answers come from cyclins, which switch kinases on and off by arriving and then being destroyed.
+The cell cycle is a sequence of stages separated by checkpoints. Each
+checkpoint asks whether the previous stage was done properly before the
+next one may start. The clock itself is made of cyclins, which switch
+kinases on when they arrive and let them switch off when they are
+destroyed.
 
 G1 is where the decision to divide is made, S phase copies the DNA, G2 checks the copy, and the M phase separates the chromosomes and cuts the cell in two.
 
-The brakes matter as much as the engine, because p53, p21, p27 and p16 exist to stop a cell that should not be dividing, and every one of them is a tumor suppressor.
+The brakes matter as much as the engine. The proteins p53, p21, p27 and
+p16 stop a cell that should not be dividing, and losing them helps
+tumors to grow.

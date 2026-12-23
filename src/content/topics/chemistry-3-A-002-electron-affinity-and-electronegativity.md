@@ -5,16 +5,15 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "One number says how easily an atom loses an electron, and another says how eagerly it takes one. Together they explain most of the table."
 ---
 What do electron affinity and electronegativity measure? Ionization energy tells you how reluctant an atom is to lose an electron, while electron affinity asks how willing an atom is to pick one up and electronegativity describes how strongly it pulls on shared electrons.
 
-There is a second number that asks the opposite question: how willing
-is this atom to pick one up? Because a reaction between two atoms is
-usually decided by which of the two is hungrier for the shared pair.
+You need all three, because a reaction between two atoms is usually
+decided by which of them pulls harder on the electrons they share.
 
 ## What is the energy price of grabbing an electron?
 
@@ -22,19 +21,17 @@ usually decided by which of the two is hungrier for the shared pair.
 amount of energy released when an electron attaches to a neutral atom or
 molecule in the gaseous state to form an anion.**
 
-
 $$
 \mathrm{X(g) + e^- \longrightarrow X^-(g) + energy}
 $$
 
- **The sign convention here is the thing that catches everybody out, so it is worth being precise about it.** The definition says energy *released*, and for almost every atom the attachment really does release energy, so the positive values in tables are amounts of energy given out. The formal relation is:
-
+**The sign convention here is the thing that trips everybody up, so it is worth being precise about it.** The definition says energy *released*, and for almost every atom the attachment really does release energy, so the positive values in tables are amounts of energy given out. The formal relation is:
 
 $$
-E_{ea} = -\Delta E(\text{attach})
+E_{\text{ea}} = -\Delta E(\text{attach})
 $$
 
- **A table entry of +349 kJ/mol for chlorine means that 349 kJ/mol comes out when a chlorine atom takes an electron, and it does not mean that the attachment costs 349 kJ/mol.** A negative entry means the attachment genuinely costs energy, and those negatives are not rare: nitrogen is −7 kJ/mol, and the noble gases are all negative too, because their shells are already full.
+**A table entry of +349 kJ/mol for chlorine means that 349 kJ/mol comes out when a chlorine atom takes an electron, and it does not mean that the attachment costs 349 kJ/mol.** A negative entry means the attachment genuinely costs energy, and those negatives are not rare: nitrogen is −7 kJ/mol, and the noble gases are all negative too, because their shells are already full.
 
 **Like ionization energy, this is a gas-phase property.** You cannot
 measure the electron affinity of an atom sitting in a crystal, because its
@@ -46,9 +43,17 @@ energy levels have been changed by contact with its neighbors.
 
 **Then group 18 breaks it, completely.** A noble gas has a full outer shell and no room for another electron, so attachment costs energy rather than releasing it.
 
-**The exception that surprises people is that the trend does not run down the columns.** It is natural to expect electron affinity to fall as you go down a group, since the atoms get bigger. For group 2 the values actually rise: calcium is 2 kJ/mol, strontium 5, barium 14.
+**The surprise is how weak and uneven the trend is down the columns.**
+It is natural to expect electron affinity to fall as you go down a
+group, since the atoms get bigger. Chlorine releases more than fluorine
+does, though, and in group 2 the values actually rise: calcium is 2
+kJ/mol, strontium 5, barium 14.
 
-**The reason is that these atoms are stubbornly keeping their full s subshell.** A group 2 atom has an s² configuration, and adding an electron means putting it into a higher-energy p orbital while leaving a half-filled s² shell behind. The effect grows as the atom gets bigger, because the p orbital sits further out and there is less to lose by staying as it is.
+**The reason in group 2 is the filled s subshell.** A group 2 atom has
+an s² configuration, and that subshell is full, so an added electron has
+to go into a higher-energy orbital, where it is held only weakly.
+Beryllium and magnesium cannot hold it at all, and the heavier atoms
+manage it only just.
 
 ## How does electronegativity differ from electron affinity?
 
@@ -62,21 +67,21 @@ energy levels have been changed by contact with its neighbors.
 Cesium sits at the bottom of that range and fluorine at the top, and
 almost every table you meet uses it.
 
-**It increases along a period and decreases down a group,** which
-means it broadly tracks ionization energy across the table, and broadly
-runs the opposite way to electron affinity down the columns.
+**It increases along a period and decreases down a group,** which means
+it broadly tracks ionization energy across the table. Electron affinity
+mostly falls down the groups as well, with the exceptions you have just
+seen.
 
 ## How is a Pauling difference calculated from bond energies?
+
 Pauling noticed that the bond between two different atoms is stronger than the average of the bonds between like atoms, and he attributed the extra stability to the contribution of ionic forms of the bond.
 
 **The difference in electronegativity between two atoms is
 proportional to the square root of that extra energy:**
 
-
 $$
 \lvert \chi_A - \chi_B \rvert = (\text{eV})^{-1/2}\sqrt{E_d(\text{AB}) - \frac{E_d(\text{AA}) + E_d(\text{BB})}{2}}
 $$
-
 
 **The factor of $(\text{eV})^{-1/2}$ is there purely to make the
 answer dimensionless**, since the bond energies inside the square root are
@@ -88,41 +93,33 @@ energies are known: the dissociation energies of H–Br, H–H and Br–Br are
 
 **The average of the two homonuclear bonds is:**
 
-
 $$
 \frac{4.52 + 2.00}{2} = 3.26\ \text{eV}
 $$
 
-
 **The extra stability of the H–Br bond over that average is:**
-
 
 $$
 3.79 - 3.26 = 0.53\ \text{eV}
 $$
 
-
 **The electronegativity difference is:**
 
-
 $$
-\lvert \chi_H - \chi_{Br} \rvert = \sqrt{0.53} = 0.73
+\lvert \chi_{\mathrm{H}} - \chi_{\mathrm{Br}} \rvert = \sqrt{0.53} = 0.73
 $$
 
-
-**That is exactly the figure Pauling published for hydrogen and
-bromine.** Notice what has just happened: two bond energies that you
-could measure in a calorimeter have produced a number that says how
-strongly bromine pulls on a shared pair relative to hydrogen.
+**The modern table gives almost the same figure:** 2.96 for bromine
+minus 2.20 for hydrogen is 0.76. Notice what has just happened: three
+bond energies have produced a number that says how strongly bromine
+pulls on a shared pair relative to hydrogen.
 
 **The same idea can be turned around into a bond energy estimate.**
 Rearranging the same relation gives:
 
-
 $$
 E_d(\text{AB}) = \frac{E_d(\text{AA}) + E_d(\text{BB})}{2} + (\chi_A - \chi_B)^2\ \text{eV}
 $$
-
 
 **That is genuinely useful, because it means you can estimate the
 strength of a bond you have never made from two you have.**
@@ -137,40 +134,32 @@ Robert S. Mulliken proposed that the arithmetic mean of the first
 ionization energy and the electron affinity should measure the tendency of
 an atom to attract electrons:
 
-
 $$
-\chi = \frac{E_i + E_{ea}}{2}
+\chi = \frac{E_i + E_{\text{ea}}}{2}
 $$
-
 
 **Because that is an energy in real units, it is called an absolute
 electronegativity, and it can be converted back onto something resembling
 the Pauling scale with a linear transformation.** For energies in
 kilojoules per mole:
 
-
 $$
-\chi = (1.97 \times 10^{-3})(E_i + E_{ea}) + 0.19
-$$
-
-
-**A worked example is worth doing.** For chlorine, the first
-ionization energy is 1256 kJ/mol and the electron affinity is 349 kJ/mol,
-so the absolute value is:
-
-
-$$
-\chi = \frac{1256 + 349}{2} = 802\ \text{kJ mol}^{-1}
+\chi = (1.97 \times 10^{-3})(E_i + E_{\text{ea}}) + 0.19
 $$
 
+**A worked example is worth doing.** For chlorine, the first ionization
+energy is 1251 kJ/mol and the electron affinity is 349 kJ/mol, so the
+absolute value is:
+
+$$
+\chi = \frac{1251 + 349}{2} = 800\ \text{kJ mol}^{-1}
+$$
 
 **Converted:**
 
-
 $$
-\chi = (1.97 \times 10^{-3})(1256 + 349) + 0.19 = 3.35
+\chi = (1.97 \times 10^{-3})(1251 + 349) + 0.19 = 3.34
 $$
-
 
 **That lands right next to the Pauling value of 3.16 for chlorine,
 which is the reassuring part, because the two scales are built from
@@ -189,10 +178,10 @@ chloride ions.
 outer shells are already full, so an added electron is destabilized and
 is ejected again almost immediately.
 
-**Why is the electron affinity of chlorine (349 kJ/mol) larger than
-that of fluorine (328 kJ/mol)?** Fluorine's 2p shell is very small, so the
-incoming electron crowds the two electrons already there, while chlorine
-has more room in its larger 3p shell.
+**Why is the electron affinity of chlorine (349 kJ/mol) larger than that
+of fluorine (328 kJ/mol)?** Fluorine's outer shell is very small, so the
+incoming electron is crowded by the seven already there, while chlorine
+has more room in its larger outer shell.
 
 **Using the bond energies H–H 4.52 eV, Cl–Cl 2.48 eV and H–Cl 4.43
 eV, what is the Pauling electronegativity difference between hydrogen
@@ -206,4 +195,11 @@ kJ/mol?** (800 + 200)/2 = 500 kJ/mol.
 
 ## What to take away
 
-Electron affinity measures how much energy an isolated gaseous atom releases when it takes an electron, and positive values mean energy comes out. Electronegativity measures how strongly an atom pulls on shared electrons in a bond, and the Pauling scale derives it from the extra strength of a heteronuclear bond. Both rise across a period, and both have exceptions at the noble gases, at nitrogen, and in group 2, and every one of those exceptions is a statement about full or half-filled subshells.
+Electron affinity measures how much energy an isolated gaseous atom
+releases when it takes an electron, and positive values mean energy
+comes out. Electronegativity measures how strongly an atom pulls on
+shared electrons in a bond, and the Pauling scale derives it from the
+extra strength of a heteronuclear bond. Both rise across a period.
+Electron affinity has exceptions at the noble gases, at nitrogen and in
+group 2, and every one of them comes from a full or half-filled
+subshell.

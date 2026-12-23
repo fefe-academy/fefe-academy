@@ -5,107 +5,200 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Biodiversity is not a decoration on the functioning of an ecosystem, it is the functioning, and the waste problem is the clearest place where that is visible."
+cover: "An ecosystem works through its many species and by recycling its matter. Losing species weakens the first, and waste overloads the second."
 ---
-Why does the fastest rate of species loss in the history of life matter, and where can we watch an ecosystem fail? This matters not sentimentally but because the diversity is what makes an ecosystem work, and the waste problem is where you can watch one fail.
+Why does it matter that species are disappearing? An ecosystem works
+through the species in it, and they are being lost far faster than the
+natural background rate. Waste causes a second kind of failure, because
+it overloads or breaks the recycling of matter.
 
 ## How much life exists and how much is lost?
 
-The estimate of how much life there is has itself changed enormously.
+Nobody knows exactly how many species there are, and the estimates have
+changed enormously.
 
-There are approximately 8.7 million terrestrial species and 2.2 million oceanic species, and 220,000 vascular plants, and 10 to 30 million insects of which some 0.9 million are known, and 5 to 10 million bacteria, and 1.5 to 3 million fungi.
+A well-known study from 2011 put the total at about 8.7 million species
+with complex cells, which leaves out bacteria. About 2.2 million of
+those live in the ocean. Some groups are known far better than others.
+About 350,000 vascular plants have been named. So have about a million
+insects, out of perhaps 5.5 million, and about 155,000 fungi, out of
+perhaps 2.5 million. For bacteria the estimates run from a few million
+to a trillion.
 
-The number of species formally described is a small fraction of that, and most of the ocean is unmapped.
+About 2.2 million species have been described in all, which is a small
+part of the likely total. Most of the deep ocean has never been
+explored.
 
-The tropical forests are the concentration, and they cover less than one-fifth of the Earth's land area and hold about 50% of the world's species.
+Tropical forests are the richest places. They cover less than one-fifth
+of the Earth's land and hold about 50% of its species.
 
-The historical context is not encouraging either, and the Permian-Triassic extinction 251 million years ago was the worst, and vertebrate recovery took 30 million years.
+Extinction is natural, but species are now estimated to disappear at 100
+to 1,000 times the background rate. The fossil record shows how long
+recovery can take. After the worst mass extinction, at the end of the
+Permian about 252 million years ago, the communities of land vertebrates
+needed about 30 million years to recover.
 
-The causes are in a short list, and habitat loss is the largest, and the second is the introduction of alien species, and Charles Elton's 1958 book The Ecology of Invasion by Animals and Plants created the general picture that still holds.
+The main causes are well known. In order of impact they are the
+conversion of land and sea to human use, overfishing and overhunting,
+climate change, pollution, and invasive species. The study of invasive
+species was founded by Charles Elton's book *The Ecology of Invasions by
+Animals and Plants*, published in 1958.
 
-The definition used in United States Executive Order 13112 is that an invasive species is an alien species whose introduction does or is likely to cause harm.
+United States Executive Order 13112 defines an invasive species as an
+alien species whose introduction does or is likely to cause harm to the
+economy, to the environment or to human health.
 
 ## Why does diversity matter to how an ecosystem works?
 
-The reason diversity is not a decoration is that the stability of an ecosystem depends on it, and the mechanism is redundancy.
+Diversity helps to keep an ecosystem stable, and the first reason is
+redundancy, which means having spares.
 
-If a species is doing a job and there are ten others that can do it too, then losing one is absorbed. If there is only one, then losing it is a functional loss.
+If ten species can do a job, the system can lose one and carry on. If
+only one species can do it, losing that species means losing the job.
 
-The counter-intuitive result is that more diverse ecosystems are not simply more productive, they are more stable in the face of disturbance, which the experiments that reduce a plot to a single species and perturb it demonstrate.
+Experiments support this. In grassland plots in Minnesota, David Tilman
+and colleagues found that plots with more species produced more plant
+matter, varied less from year to year and were hurt less by a severe
+drought.
 
-There is a second mechanism, and that is the interaction network, which makes a species valuable beyond its own function, and the honeybees pollinating the crops are the standard example.
+The second reason is the web of interactions, which can make a species
+important far beyond its own job. Pollinators are the standard example.
+About three quarters of the leading food crops depend on them at least
+in part.
 
-There is a third, and that is the genetic diversity within a species, which lets a population respond to a new disease.
+The third is the genetic diversity within a species, which gives a
+population a chance when a new disease arrives.
 
 ## What is the problem with waste?
 
-Waste is the clearest demonstration that an ecosystem is a system, and that the cycles of matter can be broken.
+Waste shows what happens when the cycles of matter are overloaded or
+broken.
 
-The simplest case is eutrophication, and it is the enrichment of water with nutrients, and the definition is the degradation of water quality by nutrient enrichment resulting in excessive algal growth and decay.
+The simplest case is eutrophication, the enrichment of water with
+nutrients. Fertilizer, sewage and manure feed the algae, which grow far
+more than usual, and the quality of the water falls when they die and
+decay.
 
-It was recognized as a problem in European and North American lakes in the mid-20th century, and the breakthrough evidence came from the Experimental Lakes Area in Ontario in the 1970s, where the researchers split Lake 226 with an impermeable curtain and showed that the lakes were phosphorus-limited, and that was a decisive experiment.
+It was recognized as a problem in European and North American lakes in
+the mid-twentieth century. The decisive experiment came in 1973 at the
+Experimental Lakes Area in Ontario. Researchers divided Lake 226 with a
+curtain and gave carbon and nitrogen to both halves, but phosphorus to
+only one. The half with phosphorus filled with algae, which showed that
+phosphorus was the nutrient holding growth back.
 
-The consequences are severe, and the dead algae settle and undergo anaerobic digestion releasing methane and carbon dioxide, and in the Gulf of Mexico an area of seasonal anoxia more than 5,000 square miles has developed since the 1950s.
+The consequences can be severe. When the algae die they sink, and the
+bacteria that break them down use up the oxygen in the deep water. Every
+summer the oxygen in part of the northern Gulf of Mexico falls below 2
+milligrams per liter, too little for most fish. This dead zone has
+averaged about 5,000 square miles since the 1980s, but it reached 8,776
+in 2017 and shrank to about 1,300 in 2026. Where the oxygen runs out
+completely, other bacteria take over and release hydrogen sulfide in the
+sea, or methane in lakes.
 
-The World Resources Institute has identified 375 hypoxic coastal zones worldwide, concentrated in Western Europe, the eastern and southern coasts of the United States, and East Asia.
+At least 500 coastal areas around the world have reported low oxygen,
+about ten times as many as in 1950. Many of them are in Western Europe,
+along the eastern and southern coasts of the United States, and in East
+Asia.
 
-The survey numbers are sobering, and 54% of lakes in Asia are eutrophic, 53% in Europe, 48% in North America, 41% in South America and 28% in Africa.
+Lakes are affected everywhere. An international survey around 1990 found
+that 54% of the lakes studied in Asia were eutrophic, 53% in Europe, 48%
+in North America, 41% in South America and 28% in Africa.
 
-The plastic problem is the one everybody sees, and the production numbers have gone from 1.5 million tonnes in the 1950s to 368 million tonnes in 2019, with 51% of that in Asia, and from the 1950s to 2018 an estimated 6.3 billion tonnes of plastic have been produced, of which an estimated 9% has been recycled and another 12% incinerated.
+Plastic is the waste everybody sees. Production grew from 1.5 million
+metric tons in 1950 to 368 million in 2019, about half of it in Asia,
+and it is now over 400 million a year. By 2015 about 8.3 billion metric
+tons had been made in all, and about 6.3 billion of that had already
+become waste. About 9% of the waste had been recycled and 12% burned.
 
-The plastic that is not recycled goes to landfill or the environment, and 79% of plastic products are treated inefficiently.
+The other 79% was in landfills or in the environment. Plastic in the
+environment breaks into smaller and smaller pieces, which spread through
+soils, rivers and the sea.
 
-### How much plastic has been recycled or incinerated?
+### How much plastic is thrown away, and how much oxygen does a dead zone lose?
 
-The waste arithmetic is worth doing, because it is the part that turns a general worry into a number you can argue about.
+Two short calculations put the waste into numbers.
 
-Take the world's plastic production of 368 million tonnes in 2019 and a world population of 7.8 billion.
+In 2019 the world made 368 million metric tons of plastic and had about
+7.8 billion people.
 
-The per capita production is
+The production per person is
 
 $$
-\frac{368 \times 10^6 \text{ tonnes}}{7.8 \times 10^9} = 47 \text{ kg per person per year}
+\frac{368 \times 10^9 \text{ kg}}{7.8 \times 10^9} \approx 47 \text{ kg per person per year}
 $$
 
-Now the fraction that is recycled. 9% recycled and 12% incinerated, so 79% is untreated, and the untreated mass is
+Now take all the plastic waste made up to 2015, about 6.3 billion metric
+tons. The 79% that was neither recycled nor burned is
 
 $$
-368 \times 10^6 \times 0.79 = 291 \times 10^6 \text{ tonnes}
+6.3 \times 0.79 \approx 5.0 \text{ billion metric tons}
 $$
 
-That is the number that has to be dealt with every year, and note that it is not a stock, it is a flow, and the stock of plastic in the environment grows by roughly that amount minus whatever is still being degraded, which is very little.
+That is about 670 kilograms for each of the 7.4 billion people alive in 2015.
+The amount keeps growing, because most plastics take decades to
+centuries to break down.
 
-The second calculation is about the eutrophication, and it is the oxygen cost of the algae.
+The second calculation is the oxygen that dead algae cost the water.
 
-The dead algae are decomposed by aerobic microbes, which consume dissolved oxygen, and the microbial decomposition of organic matter requires roughly 1 gram of oxygen per gram of organic carbon oxidized, and the Gulf of Mexico dead zone has been measured at over 5,000 square miles.
+Bacteria use about 1 gram of oxygen for each gram of dry algae they
+break down, or about 2.7 grams for each gram of carbon in it.
 
-The volume of water over that area at 20 meters deep is $5{,}000 \times 2.6 \text{ km}^2 \times 0.02 \text{ km} = 260$ cubic kilometers, and if the oxygen in that water drops from 5 milligrams per liter to less than 2, the amount of oxygen removed is
+Take a dead zone of 5,000 square miles, about 13,000 square kilometers,
+with a layer of low-oxygen water 5 meters deep. Its volume is about 65
+cubic kilometers, or $65 \times 10^9$ cubic meters. If the oxygen in it
+drops from 5 milligrams per liter to 2, each cubic meter loses 3 grams,
+and the total is
 
 $$
-260 \times 10^9 \text{ m}^3 \times 3 \text{ mg/L} = 7.8 \times 10^{11} \text{ g} = 780{,}000 \text{ tonnes}
+65 \times 10^9 \text{ m}^3 \times 3 \text{ g/m}^3 = 1.95 \times 10^{11} \text{ g} = 195{,}000 \text{ metric tons}
 $$
 
-That is about 780,000 tonnes of oxygen destroyed in one dead zone in one year, and the oxygen is not gone, it has simply been moved out of the water and into the anaerobic sediments as sulfide.
+That is about 195,000 metric tons of oxygen, used up by the decay of
+roughly the same mass of dry algae. The bacteria have turned it into
+carbon dioxide and water. The deep water gets oxygen back only when wind
+and cooler weather mix it with the water above.
 
 ## Your turn
 
-**Why does a more diverse ecosystem handle disturbance better?** Because functional redundancy means several species can fill each role, so losing one is absorbed, and the genetic diversity within species lets the survivors respond to a new pathogen or a new condition.
+**Why does a more diverse ecosystem handle disturbance better?** Several
+species can fill each role, so losing one is less serious. Genetic
+diversity within each species also makes it more likely that some
+individuals survive a new disease or a new climate.
 
-**What did the split-lake experiment at the Experimental Lakes Area show?** That the lakes were phosphorus-limited rather than nitrogen-limited, and that adding phosphate was what triggered the algal blooms, which was a decisive finding because it identified a specific limiting nutrient.
+**What did the split-lake experiment at the Experimental Lakes Area
+show?** Both halves of the lake received carbon and nitrogen, and only
+the half that also received phosphorus filled with algae. Phosphorus was
+the nutrient that limited their growth.
 
-**What makes a species invasive rather than merely introduced?** An introduced species becomes invasive when it causes economic or environmental harm, and the usual hallmarks are a rapid reproduction rate, an efficient dispersal mechanism and the ability to persist at low densities before the population grows.
+**What makes a species invasive rather than merely introduced?** It is
+invasive when it causes harm to the economy, to the environment or to
+human health. Fast reproduction and easy dispersal make that more
+likely, along with an ability to persist while its numbers are still
+low.
 
-**A country produces 400,000 tonnes of plastic a year with a population of 10 million. What is the per capita figure, and what mass is untreated if 79% is untreated?** The per capita figure is 400,000 times 1,000 divided by 10 million, which is 40 kilograms, and the untreated mass is 400,000 times 0.79, which is 316,000 tonnes a year.
+**A country makes 400,000 metric tons of plastic waste a year and has 10
+million people. How much is that per person, and how much is left if 21%
+is recycled or burned?** It is 400 million kilograms divided by 10
+million, or 40 kilograms per person. The other 79% is 400,000 times
+0.79, which is 316,000 metric tons a year.
 
-**Why is plastic in the ocean worse than plastic in a landfill?** Because in the ocean it fragments into ever smaller pieces that enter the food chain, and 90% of seabirds now carry plastic in their bodies, and the fragments persist for centuries, while landfill plastic at least stays in one place.
+**Why is plastic in the ocean worse than plastic in a landfill?** In the
+ocean it breaks into ever smaller pieces that animals swallow, and it
+lasts for decades to centuries. An estimated 90% of seabirds have eaten
+some. Plastic in a well-run landfill at least stays in one place.
 
 ## What to take away
 
-Biodiversity is the redundancy, the interaction network and the genetic variation that make an ecosystem work, and losing species at the current rate is not a slow attrition but a collapse of function.
+Biodiversity gives an ecosystem spare species for each job, a web of
+interactions and the genetic variety to cope with change. Every loss
+leaves it a little less able to recover.
 
-Waste breaks the cycles of matter, and eutrophication shows it at the level of a lake and plastic shows it at the level of the planet.
+Waste overloads or breaks the cycles of matter. Eutrophication shows it
+in lakes and coastal seas, and plastic shows it across the whole planet.
 
-The numbers are not abstract, and 79% of plastic production is untreated, and a dead zone of 5,000 square miles destroys about 780,000 tonnes of oxygen a year, and both figures are consequences of how we organize matter.
+By 2015 about 79% of all plastic waste, some 5 billion metric tons, was
+in landfills or in the environment. A dead zone of 5,000 square miles
+can use up around 195,000 metric tons of oxygen in a summer.

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Every model of the atom has been wrong. Each one was wrong in a way that told the next scientist exactly what to fix."
@@ -28,27 +28,28 @@ alpha-particle scattering.**
 
 **Rutherford put a nucleus in it.** Geiger and Marsden fired alpha
 particles at gold foil and found most went straight through, a few
-deflected, and about one in twenty thousand came straight back. **A
-diffuse positive charge cannot do that.** Rutherford said the atom is
-mostly empty space with a tiny, dense, positive nucleus.
+deflected, and about one in twenty thousand was turned through a right
+angle or more, as if it had bounced. **A diffuse positive charge cannot
+do that.** Rutherford said the atom is mostly empty space with a tiny,
+dense, positive nucleus.
 
-**Rutherford kept failing afterwards, because the model could not
-explain the electron.** A classical orbiting electron radiates energy
-and spirals into the nucleus within a fraction of a second. Every atom
-would collapse. They do not.
+**Rutherford's model could not explain the electron.** A classical
+orbiting electron radiates energy and spirals into the nucleus within a
+fraction of a second. Every atom would collapse. They do not.
 
 **Bohr put quantum jumps in it.** In 1913, Bohr proposed that electrons
 occupy specific allowed orbits, and that light is emitted or absorbed
 only when an electron jumps between them. **This explained the hydrogen
-spectrum exactly, and it failed for everything else.** It had no
-mechanism for the jumps, and it treated every other atom as if it had
-one electron.
+spectrum beautifully, and it failed for every atom with more than one
+electron.** It had no mechanism for the jumps, and it treated every
+other atom as if it had one electron.
 
 **Schrödinger replaced the orbit with a wave function.** In 1926 he
-published his eigenfunction equation, and the quantum description of
-the atom replaced Bohr's.
+published his wave equation, and the quantum description of the atom
+replaced Bohr's.
 
 ## What does the modern model say?
+
 **In quantum mechanics, an atomic orbital is a function describing the
 location and wave-like behavior of an electron in an atom. This function
 describes an electron's charge distribution around the atom's nucleus,
@@ -76,22 +77,22 @@ momentum projected along a chosen axis.**
 quantum numbers are needed. The traditional set of quantum numbers
 includes the principal, azimuthal, magnetic, and spin quantum numbers.**
 
-| number | what it says | values |
+| Number | What it says | Values |
 |---|---|---|
 | $n$ | the shell, and the energy | 1, 2, 3, … |
 | ℓ | the subshell, and the shape | 0 to $n-1$ |
 | $m_ℓ$ | the orientation | −ℓ to +ℓ |
 | $m_s$ | the spin | +½ or −½ |
 
-**The shell names come from the subshell shapes:** **The simple names
-s orbital, p orbital, d orbital, and f orbital refer to orbitals with
+**The subshells have letters as well as numbers.** **The simple names s
+orbital, p orbital, d orbital, and f orbital refer to orbitals with
 angular momentum quantum number ℓ = 0, 1, 2, and 3 respectively.**
 
 **There is a beautiful piece of history in those letters. These names
 are derived from early descriptions of certain series of alkali metal
 spectroscopic lines as sharp, principal, diffuse, and fundamental.** The
-letters are nothing to do with the shapes. They are the initials of
-descriptions of spectral lines that turned out to be the right ones.
+letters have nothing to do with the shapes. They are the initials of old
+descriptions of spectral lines.
 
 **For ℓ > 3 the letters continue alphabetically — g, h, i, k — omitting
 j, because some languages do not distinguish between the letters "i" and
@@ -107,13 +108,12 @@ own projection of spin $m_s$.**
 **Two electrons in the same orbital must have opposite spins.** This is
 the Pauli exclusion principle, and it is why the shell structure exists
 at all. It is why the second shell has eight electrons and not sixteen,
-and why the third has eighteen.
+and why the third can hold eighteen.
 
-**The reason is worth stating, because it is a real fact about the
-universe rather than a rule we invented: two electrons with identical
-quantum numbers would be the same electron.** If they had the same four
-numbers, they would be indistinguishable, and then there would be no
-difference between one and two, which is nonsense.
+**This is a fact about the universe, and not every particle obeys it.**
+Particles of light can crowd into the same state in any number, which is
+what happens inside a laser beam. Electrons belong to a family called
+fermions, and two identical fermions are never found in the same state.
 
 ## What is an electron configuration?
 
@@ -146,9 +146,9 @@ associated with each electron configuration. In certain conditions,
 electrons are able to move from one configuration to another by the
 emission or absorption of a quantum of energy, in the form of a photon.**
 
-**An emission spectrum is a list of the energies available, and that is
-exactly why every element has a unique fingerprint.** The levels are
-different for every element because the electron arrangements are
+**An emission spectrum is a list of the gaps between those energies, and
+that is exactly why every element has a unique fingerprint.** The levels
+are different for every element because the electron arrangements are
 different, and the light tells you the arrangement.
 
 **This is the payoff of the whole story.** Rutherford's model had
@@ -165,7 +165,9 @@ configuration energies, and it works for every element.**
 
 **Why does the second shell hold eight electrons and not sixteen?** Because of the Pauli exclusion principle — two per orbital, and there are only four orbitals in the second shell (one s and three p).
 
-**What does the emission spectrum of an element tell you?** Its electron energy levels, and therefore its electron configuration.
+**What does the emission spectrum of an element tell you?** The gaps
+between its electron energy levels. They are different for every
+element, so the spectrum also tells you which element it is.
 
 **Why did Rutherford's model fail for the electron?** A classical orbiting electron radiates energy, so it should spiral into the nucleus. It does not.
 

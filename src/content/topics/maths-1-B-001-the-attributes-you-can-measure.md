@@ -5,73 +5,151 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Everything you can put a number on has a small list of basic properties, and once you know them you can measure any object in the world. Here they are."
+cover: "Every measurement comes down to a short list of basic quantities. Here they are, with their units and the honest way to say how sure you are."
 ---
 
-What is a measurement? Every measurement you will ever make is a number attached to a property of something: the mass of a sample is a number attached to how much matter is in it, the length of a wire is a number attached to how long it is, and the temperature of the air is a number attached to how hot it is.
+What is a measurement? It is a number attached to a property of
+something. The mass of a sample says how much matter is in it, the
+length of a wire says how long it is, and the temperature of the air
+says how hot it is.
 
-It turns out that a small list of basic properties covers everything. When you have measured those, everything else you might want to know can be worked out from them by arithmetic. This lesson introduces that list, and explains the two ideas that make measurement a science rather than a guess: a **unit**, which is the agreed yardstick the number is measured against, and an **uncertainty**, which is the honest statement of how much you can trust the number.
+A short list of basic properties is enough, because everything else you
+might want to know can be worked out from them by arithmetic. This
+lesson introduces that list, and the two ideas that turn a number into a
+measurement: a **unit**, which is the agreed yardstick the number is
+measured against, and an **uncertainty**, which says how far you can
+trust the number.
 
 ## What does a measurement really mean?
 
-A **unit of measurement** is a definite magnitude of a quantity, defined and adopted by convention or by law, and used as a standard for measuring other quantities of the same kind. A length is a physical quantity, and the meter is a unit of length, and 10 meters is the number that goes with it.
+A **unit of measurement** is a definite amount of a quantity, adopted by
+agreement or by law, that other amounts of the same quantity are
+compared with. Length is a quantity and the meter is a unit of length,
+so 10 meters means ten of those units.
 
-The reason units matter so much is that numbers alone are meaningless. "5" is not a measurement of anything, and "5 kilograms" is a measurement of a mass, and "5 kilometers" is a measurement of a distance, and the difference between them is the difference between a mass and a distance, which is not small.
+Units matter because a number alone says nothing. "5" is not a
+measurement of anything. "5 kilograms" is a mass and "5 kilometers" is a
+distance, and only the unit tells you which.
 
-People have always needed agreed units, and long before the modern system the units were taken from the body. The cubit was the length of the forearm, and the pace was a stride, and a foot was a foot. When people began to trade at a distance, unfair measures became a real problem, which is why weights and measures have been regulated in most societies for most of history.
+People have always needed agreed units, and long before the modern
+system many of them came from the body. The cubit was the length of a
+forearm and hand, the pace was a stride, and the foot was a foot. When
+people began to trade over long distances, unfair measures became a real
+problem, which is why most societies have made laws about weights and
+measures.
 
-The modern system exists because different nations had different units, and converting between them was a permanent source of error. In 1795 France defined the metric system by law, with the meter, the liter and the kilogram as its three foundation stones, and the rest of the world followed over the following two centuries.
+Local units differed from country to country, and often from town to
+town, and converting between them was a constant source of error. In
+April 1795 France set up the metric system by law, with the meter as its
+basis and the liter and the gram among its other units. Most of the
+world followed over the next two centuries.
 
 ## What are the seven base quantities?
 
-The modern system, the **SI**, is built on seven **base quantities**, which are the properties that are defined directly and cannot be expressed in terms of others. They are length, mass, time, electric current, temperature, luminous intensity, and amount of substance. Each has one **base unit**: the meter, the kilogram, the second, the ampere, the kelvin, the candela, and the mole.
+The modern system, the **SI**, is built on seven **base quantities**,
+which serve as the starting points for all the rest. They are length,
+mass, time, electric current, temperature, amount of substance and
+luminous intensity. Each has one **base unit**: the meter, the kilogram,
+the second, the ampere, the kelvin, the mole and the candela.
 
-Everything else is built from these by multiplying and dividing. An area is a length times a length, so its unit is the square meter. A speed is a length divided by a time, so its unit is the meter per second. A force is a mass times an acceleration, so its unit is the newton, and one newton is one kilogram times one meter per second squared. These are called **derived units**, and there are an enormous number of them, but they all trace back to the same seven.
+Everything else is built from these by multiplying and dividing. An area
+is a length times a length, so its unit is the square meter. A speed is
+a length divided by a time, so its unit is the meter per second. A force
+is a mass times an acceleration, and its unit, the newton, is one
+kilogram times one meter per second squared. These are called **derived
+units**. There are a great many of them, and they all trace back to the
+same seven.
 
-Two of the base units are special, and knowing which is instructive. The kilogram is the only SI base unit defined in terms of an object, namely a cylinder of platinum-iridium kept under lock in Paris, and the second is defined by the number of oscillations of a cesium atom, and the meter by the speed of light. Each definition gets better over time, because a definition tied to a physical constant cannot drift.
+The definitions of the base units have improved over time. For more than
+a century the kilogram was the mass of one particular object, a cylinder
+of platinum-iridium kept near Paris, and careful comparisons showed that
+it was drifting slightly against its own copies. Since 2019 all seven
+units have been defined by fixing the values of constants. The kilogram
+comes from the Planck constant, the meter from the speed of light, and
+the second from the radiation of one particular transition in the
+cesium-133 atom, which goes through 9,192,631,770 cycles every second.
+Constants do not drift the way a metal cylinder does.
 
 ### How do you get a unit from first principles?
 
-You want the unit of density, which is mass per unit volume. The unit of mass is the kilogram. The unit of volume is the cubic meter. The unit of density is kilograms per cubic meter.
+You want the unit of density, which is mass divided by volume. The unit
+of mass is the kilogram and the unit of volume is the cubic meter, so
+the unit of density is the kilogram per cubic meter.
 
 $$
 \text{density}: \quad \frac{\text{kg}}{\text{m}^3}
 $$
 
-The same reasoning works for anything you have never seen before, and that is the point of doing it. You do not need to memorize the unit of density, you derive it.
+The same reasoning works for quantities you have never met before. If
+you know how a quantity is calculated, you can work out its unit instead
+of memorizing it.
 
-## How do units combine by the rules of indices?
-Units can be multiplied and divided freely, exactly as the numbers they accompany can be. A unit multiplied by itself gains an exponent, so meters times meters is meters squared. Units can only be added to other units of the same kind, because adding a length to a mass has no meaning at all.
+## How do units combine?
+
+Units can be multiplied and divided just like the numbers they belong
+to. A unit multiplied by itself gains an exponent, so meters times
+meters is square meters. Quantities can be added only when they are of
+the same kind, because adding a length to a mass has no meaning at all.
 
 ### How do you check a calculated answer?
 
-A student writes that a car traveling at 20 kilometers per hour covers 60 kilometers in 20 minutes. Check the units: 20 kilometers per hour is a speed, and multiplying it by a time gives a distance, and the time you have is 20 minutes, not 20 hours. The calculation should have been 20 kilometers per hour times one third of an hour, which is about 6.7 kilometers, and the student's figure of 60 kilometers is off by a factor of nine because the hours and the minutes were confused.
+How far does a car go in 20 minutes at 20 kilometers per hour? Someone
+multiplies 20 by 20 and writes down 400 kilometers. With the units
+included, the product is 20 kilometers per hour times 20 minutes, and
+hours do not cancel minutes, so the result is not a distance yet. Twenty
+minutes is one third of an hour, and $20 \times \frac{1}{3}$ is about
+6.7 kilometers.
 
-The unit check caught the error before the arithmetic did, and that is the real lesson. Units obey the laws of indices, and if your answer does not have the right dimensions, the arithmetic was never going to save you.
+The units catch the mistake at once. An answer with the wrong units
+cannot be right, however carefully the arithmetic was done.
 
-## What is precision, and why does honesty matter?
+## How precise is a measurement?
 
-A measurement is never a bare number. "The length is 4.0 centimeters" and "the length is 4 centimeters" are different claims, because the first promises the measurement was taken to within a millimeter and the second promises only to within a centimeter. The number of digits you write should match the precision of your instrument, and writing extra digits is a kind of dishonesty.
+"The length is 4.0 centimeters" and "the length is 4 centimeters" are
+different claims. The first says that the length was read to the nearest
+millimeter, and the second only to the nearest centimeter. The digits
+you write should match the precision of your instrument, because extra
+digits claim more than you measured.
 
-Every measurement carries an **uncertainty**, which is an interval that the true value is known to lie inside. The rule of thumb is that a reading is trustworthy to about half of the smallest division on the scale you used. On a ruler marked in millimeters, a reading of 4.3 centimeters has an uncertainty of about 0.05 centimeters, and the honest way to write it down is 4.3 plus or minus 0.05 centimeters.
+Every measurement carries an **uncertainty**, a range around the reading
+in which the true value probably lies. A common rule of thumb is half of
+the smallest division on the scale. On a ruler marked in millimeters, a
+reading of 4.3 centimeters has an uncertainty of about 0.05 centimeters,
+and it is written as $4.30 \pm 0.05$ centimeters.
 
-When you combine measurements, the uncertainties combine too, and this is where careful work pays off. If you measure a length twice and add the two pieces, the uncertainties add as well, and if you square the length to get an area, the uncertainty in the area is roughly twice the uncertainty in the length, because the error is carried through the multiplication twice.
+When you combine measurements, their uncertainties combine too. If you
+measure a length in two pieces and add them, the uncertainties can add
+up as well. If you square a length to get an area, the percentage
+uncertainty doubles, because the same error enters the multiplication
+twice. A side known to within 1 percent gives an area known to within
+about 2 percent.
 
 ## Your turn
 
-**What are the seven SI base quantities?** Length, mass, time, electric current, temperature, luminous intensity, and amount of substance.
+**What are the seven SI base quantities?** Length, mass, time, electric
+current, temperature, amount of substance and luminous intensity.
 
-**What is the unit of speed, derived from first principles?** Length divided by time, so meters per second, or kilometers per hour.
+**How do you derive the unit of speed from the base units?** Speed is a
+length divided by a time, so its unit is the meter per second.
 
-**Why is it wrong to add 5 kilograms to 3 meters?** Because the units are different kinds of quantity, and the rule is that only like units may be added.
+**Why can you not add 5 kilograms to 3 meters?** Because a mass and a
+length are different kinds of quantity, and only quantities of the same
+kind can be added.
 
-**A ruler is marked in millimeters and you read 12.4 centimeters. What is the uncertainty?** About 0.05 centimeters, half of the smallest division, so 12.4 plus or minus 0.05 centimeters.
+**A ruler is marked in millimeters, and you read 12.4 centimeters. What
+is the uncertainty?** It is about 0.05 centimeters, half of the smallest
+division, so the reading is $12.40 \pm 0.05$ centimeters.
 
 **What is wrong with writing the mass of a sample as 2.340 grams when the balance reads only to 0.01 grams?** It claims a precision the instrument does not have, and the honest value is 2.34 grams.
 
 ## What to take away
 
-Every measurement is a number, a unit, and an uncertainty. The SI system rests on seven base quantities, and every other unit can be derived from them by multiplying and dividing. Units follow the laws of indices, so checking the units of an answer catches errors that arithmetic will not. The number of digits you report should match the precision of the instrument you used.
+Every measurement is a number, a unit and an uncertainty. The SI rests
+on seven base quantities, and every other unit can be derived from them
+by multiplying and dividing. Units multiply and divide just as numbers
+do, so checking the units of an answer catches mistakes that the
+arithmetic will not. The number of digits you report should match the
+precision of the instrument you used.

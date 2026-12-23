@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The table is not a list. It is a map of the elements, and it tells you things you have not been told."
@@ -42,21 +42,23 @@ different sort of metal from cesium.
 from the bottom left of the periodic table to the top right.**
 
 **Diagonal.** These are the hardest to see and the most interesting,
-because they are where the compromises are. The diagonal relationship
-between lithium and oxygen, or between beryllium and aluminum, is not a
-coincidence of layout.
+because they are where the compromises are. Lithium behaves a lot like
+magnesium, one step down and to the right, and beryllium behaves a lot
+like aluminum. A step to the right shrinks the atom and a step down
+enlarges it, so along a diagonal the two changes nearly cancel.
 
 ## What are the three trends that explain almost everything?
+
 **Atomic radius.** It **decreases across a period** and **increases down
 a group**.
 
 Across a period: the nuclear charge rises while the shielding stays
 roughly the same, so the nucleus pulls the outer electrons in tighter.
 Down a group: each step down adds a whole new shell, so the outer
-electrons are further out and further from the nucleus.
+electrons are further from the nucleus.
 
-**Ionization energy.** The energy needed to remove an electron from an
-outer atom. It **increases across a period** and **decreases down a
+**Ionization energy.** The energy needed to remove an outer electron
+from an atom. It **increases across a period** and **decreases down a
 group** — the mirror image of the atomic radius, and for the same
 reason.
 
@@ -70,12 +72,12 @@ group**, again following the radius.
 given chemical element to attract shared electrons (or electron density)
 when forming a chemical bond.**
 
-It is determined by **both the nuclear charge and the distance at
-which the valence electrons reside from the charged nucleus.** The more
-protons an atom has, the more pull it has on the electrons; the more
-electrons it has, the further out the valence electrons are, so they feel
-less of the positive charge — both because of the increased distance and
-because the core electrons shield them.
+It is determined by **both the nuclear charge and the distance at which
+the valence electrons reside from the charged nucleus.** The more
+protons an atom has, the more pull it has on the electrons. The more
+shells of electrons it has, the further out the valence electrons are,
+so they feel less of the positive charge, both because of the increased
+distance and because the core electrons shield them.
 
 **Electronegativity serves as a simple way to quantitatively estimate the
 bond energy, and the sign and magnitude of a bond's chemical polarity,
@@ -124,15 +126,17 @@ Here are the values you will use most:
 | Cesium | 0.79 |
 
 ## What do the trends tell you?
+
 **A bond between two elements with a small electronegativity difference is
 covalent** — the electrons are shared more or less evenly.
 
 **A bond between two elements with a large difference is ionic** — the
 electrons are transferred.
 
-**The difference between the two electronegativities, plotted against
-the bond energy, is the basis of Pauling's scale.** That is where the
-numbers came from in the first place.
+**Pauling worked his scale out from bond energies.** A bond between two
+different atoms is usually stronger than you would expect from the bonds
+each of them makes with its own kind, and he turned that extra strength
+into an electronegativity difference.
 
 ## What is the difference, and what does it decide?
 
@@ -153,35 +157,36 @@ and carbon is 2.55.
 
 *Step three, the equation:* $\Delta\chi = \chi_A - \chi_B$.
 
-*Step four, the arithmetic:* and for Na–S, $2.58 - 0.93 = 1.65$. For
-C–O, $3.44 - 2.55 = 0.89$.
+*Step four, the arithmetic:* for Na–S, $2.58 - 0.93 = 1.65$. For C–O,
+$3.44 - 2.55 = 0.89$.
 
-*Step five, the check:* and 1.65 is about 1.85 times 0.89, so the Na–S
-bond is the more ionic. The largest difference on the table is 3.19,
-for cesium fluoride, so 1.65 sits mid-scale.
+*Step five, the check:* 1.65 is about 1.85 times 0.89, so the Na–S bond
+is the more ionic. The largest difference on the table is 3.19, for
+cesium fluoride, so 1.65 sits mid-scale.
 
 ## What can the electronegativity number not tell you?
 
-The difference is a rough guide and nothing more. It says nothing
-about the bond energy, and nothing about how the compound behaves in
+The difference is a rough guide and nothing more. A large difference
+usually goes with a stronger bond, but the number does not tell you the
+bond energy, and it says nothing about how the compound behaves in
 water.
 
 The mistake people make is treating the difference as a switch. 
-1.7 is often quoted as the ionic threshold, and Na–S at 1.65 sits just
-under it, and yet sodium sulfide conducts when melted.
+A difference of 1.7 is often quoted as the ionic threshold and Na–S, at
+1.65, sits just under it, yet sodium sulfide conducts when melted.
 
 ## Your turn
 
 **Which is more electronegative, sodium or chlorine?** Chlorine, by a
-long way — 3.16 against 0.93. Which is why sodium chloride is ionic.
+long way — 3.16 against 0.93. That is why sodium chloride is ionic.
 
 **Which bond is more polar, C–O or C–C?** C–O. The difference in
 electronegativity is 3.44 − 2.55 = 0.89 for C–O, and zero for C–C.
 
 **Why is fluorine the most electronegative element?** It is at the top
-right of the table: few protons pulling, but the outer electrons are
-very close to the nucleus because there is only one shell, so they feel
-the pull strongly.
+right of the table. Its outer electrons are in the second shell, very
+close to the nucleus, with only two inner electrons to shield them from
+nine protons, so they feel the pull strongly.
 
 **Why is cesium the most reactive metal?** It is at the bottom left:
 a large atomic radius, so the outer electron is far from the nucleus and
@@ -192,7 +197,7 @@ readily.
 
 ## What to take away
 
-The table is a map, not a list. The trends in atomic radius, ionization
-energy and electronegativity all run the same way, and between them they
-tell you which elements will bond ionically, which will bond covalently,
-and how reactive each will be.
+The table is a map, not a list. Ionization energy and electronegativity
+rise as atomic radius falls, and between them these three trends tell
+you which elements will bond ionically, which will bond covalently, and
+how reactive each will be.

@@ -5,16 +5,19 @@ subject: chemistry
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "One element builds more molecules than all the others put together, and the reason is a single number: four."
 ---
-Why does carbon form so many compounds? Carbon has four bonds, and more than a hundred million carbon compounds have been described and indexed, and about two hundred million appear in the published chemical literature.
+Why does carbon form so many compounds? Chemists have recorded well over
+a hundred million of them, and in almost every one each carbon atom
+makes exactly four bonds.
 
-Carbon is the only one of them that builds the machinery of life. The
-reason is not how common carbon is, because silicon is nearly as abundant in
-the rocks around us and it builds nothing like the same list.
+No other element comes close. Carbon does not win by being common,
+because the rocks of the Earth's crust hold more than a thousand times
+as much silicon, which also makes four bonds and builds nothing like the
+same list.
 
 The reason is a number on the periodic table.
 
@@ -26,21 +29,22 @@ sit in that shell, carbon can either lose all four or share all four, and it
 shares.
 
 **Carbon shares all four, which is why the resulting bonds are so strong
-and so equal to one another.** A carbon atom is tetrahedral, with its four
-bonds pointing 109.5° apart, and the carbon–carbon distance in a single bond
-is 1.53 Å. A carbon that has already made three single bonds and still holds
-one spare can reach for a double bond instead, pulling the two carbons to
-1.33 Å, and a triple bond pulls them to 118 pm.
+and so equal to one another.** A carbon atom with four single bonds is
+tetrahedral, with the bonds pointing 109.5° apart, and the carbon–carbon
+distance in a single bond is 1.53 Å. A carbon can also spend two of its
+four bonds on the same neighbor, which makes a double bond and pulls the
+two carbons in to 1.33 Å, or three of them, which makes a triple bond
+and pulls them in to 1.20 Å.
 
 **The covalent radius of carbon shrinks as the bond order rises:** 77.2 pm
 for a single bond, 66.7 pm for a double, and 60.3 pm for a triple.
 
 ## What is catenation in carbon?
 
-**Catenation is the ability of an atom to bond to itself in chains.** 
-carbon does it better than any other element, because a carbon–carbon bond is
-strong enough to hold a chain of thousands of them together, and because the
-carbon atom is small enough that the bonds do not strain.
+**Catenation is the ability of an atom to bond to itself in chains.**
+Carbon does it better than any other element, because a carbon–carbon
+bond is strong enough to hold a chain of thousands of them together, and
+because the carbon atom is small enough that the bonds do not strain.
 
 **The consequence is a skeleton.** The skeleton comes in shapes: a
 straight chain, a branched chain, or a ring, and the number of ways to arrange
@@ -54,27 +58,28 @@ why a fuel is nearly always a mixture.
 
 ## Why does silicon not form chains like carbon?
 
-Silicon has the same four valence electrons and nearly the same
-abundance in the rocks, and it still builds nothing like the same list.
-The reason is the size of the atom. The covalent radius of
-silicon is 117.6 pm against 77.2 pm for carbon. The Si–Si bond
-averages about 226 kJ/mol where the C–C bond averages 356, so the link
-holding a silicon chain together carries only about 63% of the energy,
-and that is why silicon builds chains of Si–O into rock instead.
+Silicon has the same four valence electrons and is far more common in
+the rocks, and it still builds nothing like the same list. The reason is
+the size of the atom. The covalent radius of silicon is 117.6 pm against
+77.2 pm for carbon. The Si–Si bond averages about 226 kJ/mol where the
+C–C bond averages about 347, so the link holding a silicon chain
+together is only about 65% as strong, and that is why silicon builds
+chains of Si–O into rock instead.
 
 ## How do branches affect boiling points?
 
 **The shape of the skeleton decides how the molecules fit past each
-other, and that decides the boiling point.** n-Butane and isobutane have the
-same formula and the same bonds, but n-butane is a straight stick and
-isobutane is a compact blob, and the straight one has more surface area in
-contact with its neighbors. N-butane boils at 0 °C while isobutane boils
-at −12 °C.
+other, and that decides the boiling point.** n-Butane and isobutane have
+the same formula and the same bonds, but n-butane is a straight stick
+and isobutane is a compact blob, and the straight one has more surface
+area in contact with its neighbors. The straight one boils at about −0.5
+°C and the compact one at about −12 °C.
 
-**The rule of thumb for the whole series is regular:** the boiling point
-rises by 20 to 30 °C for every carbon added to the chain. Methane through
-butane are gases, pentane through heptadecane are liquids, and everything
-from octadecane upward is a waxy solid.
+**The boiling point climbs with every carbon added to the chain**, in
+steps that get smaller: 73 °C from methane to ethane, 47 °C from ethane
+to propane, and only 20 to 30 °C per carbon from about heptane upward.
+Methane through butane are gases, pentane through heptadecane are
+liquids, and everything from octadecane upward is a waxy solid.
 
 ## How do carbon chains form rings?
 
@@ -84,10 +89,12 @@ because the two carbons that close the loop spend a bond on each other
 instead of on a hydrogen. Cyclohexane is C₆H₁₂ where hexane is C₆H₁₄, and
 cyclopentane is C₅H₁₀ where pentane is C₅H₁₂.
 
-**The small rings are strained:** cyclopropane and cyclobutane are
-strained ones, and cyclopentane and cyclohexane are the comfortable ones.
-Rings bring strain to multiple bonds too, and benzyne, with a triple bond
-inside a six-membered ring, cannot be isolated at all.
+**The small rings are strained.** Cyclopropane and cyclobutane have to
+bend their bonds well away from the angle carbon prefers, while
+cyclopentane and cyclohexane are comfortable. A triple bond strains a
+small ring too. Benzyne, with a triple bond inside a six-membered ring,
+cannot be kept at room temperature, although it has been trapped in
+frozen argon and studied there.
 
 ## How do you calculate what a formula tells you?
 

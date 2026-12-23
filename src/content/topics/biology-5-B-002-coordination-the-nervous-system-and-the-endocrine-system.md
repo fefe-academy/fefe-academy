@@ -5,69 +5,129 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Two systems with completely different designs for the same problem, and the whole of physiology is the study of how they divide the work."
+cover: "The nervous system is fast and exact, the endocrine system is slower and reaches the whole body, and the two share the work of keeping it in order."
 ---
-Which system is in charge? A body has two coordination systems that work by opposite principles, and almost every question about how the body regulates itself comes down to which system is in charge of a given problem.
+What coordinates the body, its nerves or its hormones? Both do, and they
+work by opposite principles. The body uses one or the other depending on
+how fast and how widely a signal has to act.
 
-One is the nervous system, which is fast, specific and short-lived, and the other is the endocrine system, which is slow, general and long-lasting.
+The nervous system is fast, specific and short-lived. The endocrine
+system is slow, general and long-lasting.
 
 ## How does the nervous system work?
 
-The nervous system first arose in wormlike organisms about 550 to 600 million years ago, and it is built from neurons and glia, and the neuron is the cell that does the signaling.
+Nervous systems first appeared in animals at least 550 to 600 million
+years ago. They are built from neurons and glia, and the neuron is the
+cell that does the signaling.
 
-The structure of a neuron is designed for one job, and the soma is 10 to 25 micrometers across, the dendrites receive and the axon conducts.
+Every part of a neuron serves that one job. The cell body, or soma, is
+usually 10 to 25 micrometers across. The dendrites receive signals, and
+the axon sends them on.
 
-The axon leaves the soma at the axon hillock and can travel as far as a meter in a human.
+The axon leaves the soma at the axon hillock and can be more than a
+meter long in a human.
 
-The signal is an action potential, and it was modeled accurately by Hodgkin and Huxley in 1952, who shared the Nobel Prize in 1963 for it.
+The signal is called an action potential. Alan Hodgkin and Andrew Huxley
+described it with an accurate mathematical model in 1952, and they
+shared a Nobel Prize in 1963.
 
-The resting potential is about minus 70 millivolts, set by the potassium gradient and the leak channels, and the equilibrium potential for potassium is about minus 75 millivolts.
+At rest the inside of a neuron is at about minus 70 millivolts compared
+with the outside. Most of that comes from potassium, which leaks out
+through channels that are always open. If the membrane let only
+potassium through, the voltage would settle at about minus 95
+millivolts, which is the equilibrium potential for potassium.
 
-The ion gradients are maintained by the sodium-potassium pump, and in a healthy animal cell the sodium permeability is about 5% of the potassium permeability or less, so the resting potential sits slightly depolarized from the potassium reversal potential, at about minus 73 millivolts.
+The sodium-potassium pump maintains the ion gradients. At rest the
+membrane also lets a little sodium in, with a permeability of about 5%
+of the permeability to potassium. That small leak holds the resting
+potential at about minus 70 millivolts, above the value for potassium
+alone.
 
-The action potential is the sodium one, and it lasts under a millisecond, and it is all-or-nothing, and once the threshold of about minus 55 millivolts is crossed the sodium current dominates and the membrane runs toward the sodium equilibrium potential.
+An action potential is carried by sodium and lasts about a millisecond.
+It is all-or-nothing. Once the membrane crosses a threshold of about
+minus 55 millivolts, sodium rushes in and the voltage runs toward the
+equilibrium potential for sodium.
 
-The calcium-based action potentials last 100 milliseconds or longer.
+In heart muscle, where calcium prolongs the signal, an action potential
+lasts 200 milliseconds or more.
 
-Two neurons are joined by a synapse, and the word was introduced in 1897 by Charles Sherrington, and the gap is real, and the signal crosses it chemically, with neurotransmitter released from vesicles.
+Two neurons meet at a synapse, a word introduced in 1897 by Charles
+Sherrington. There is a real gap between the cells, and the signal
+crosses it chemically, carried by a neurotransmitter released from small
+vesicles.
 
-The neurotransmitter arrives at receptors, and the two most common in the brain are glutamate and GABA, with largely consistent actions, and dopamine, serotonin and acetylcholine have their own systems.
+The neurotransmitter binds to receptors on the next cell. The two most
+common in the brain are glutamate, which mostly excites, and GABA, which
+mostly inhibits. Dopamine, serotonin and acetylcholine have systems of
+their own.
 
 ## How does the endocrine system work?
 
-The endocrine system is the slow system, and its messengers are hormones, and the definition came from Ernest Starling in 1905, who coined the word from the Greek to arouse or excite, defining hormones as the chemical messengers speeding from cell to cell along the blood stream that coordinate the activities and growth of different parts of the body.
+The endocrine system is the slow one, and its messengers are hormones.
+Ernest Starling coined the word in 1905 from the Greek for "to arouse or
+excite". He described hormones as chemical messengers that speed from
+cell to cell along the blood stream and coordinate the activities and
+growth of different parts of the body.
 
-The first hormone to be discovered was adrenaline, and it was Oliver and Schäfer in 1894, and they published it as a full paper in 1895, and it has been wrongly credited to Bayliss and Starling, whose secretin came in 1902.
+The first hormone whose effect was shown was adrenaline, also called
+epinephrine. In 1894 George Oliver and Edward Schäfer reported that an
+extract of the adrenal glands raises the blood pressure. The first
+hormone is often credited to William Bayliss and Ernest Starling, but
+they found theirs, secretin, in 1902.
 
-The anterior pituitary then secretes the tropic hormones, and the list runs TRH, TSH and the thyroid hormones, GnRH, LH and FSH and the sex hormones, CRH, ACTH and cortisol, and renin, angiotensin and aldosterone.
+Many hormones work in chains of three. The hypothalamus releases a first
+hormone, which makes the anterior pituitary release a second, and that
+one acts on a gland elsewhere in the body. TRH leads to TSH and then to
+the thyroid hormones. GnRH leads to LH and FSH and then to the sex
+hormones. CRH leads to ACTH and then to cortisol. The kidneys start a
+separate chain, in which renin leads to angiotensin and then to
+aldosterone.
 
-The thyroid axis is the cleanest example, and the hypothalamus secretes TRH, the pituitary secretes TSH, and the thyroid secretes T3 and T4, and those regulate the metabolic rate of all cells, and they feed back to inhibit both TRH and TSH.
+The thyroid chain is the clearest example. The hypothalamus secretes
+TRH, the pituitary secretes TSH, and the thyroid secretes T3 and T4.
+These set the metabolic rate of nearly all cells, and they also hold
+back the release of both TRH and TSH.
 
-The feedback is negative, and that is the design, and it is the same design at every level of the axis.
+This is negative feedback, and the other two chains that run through the
+pituitary work in the same way.
 
-The pancreas is a good special case, and it contains nearly 1 to 2 million islets, and the beta cells make up 60% of the cells in them and make insulin, and the delta cells are 5% and make somatostatin.
+The pancreas doesn't need the pituitary. It contains 1 to 2 million
+small islets of hormone-making cells that respond directly to the sugar
+in the blood. About 60% of the cells in an islet are beta cells, which
+make insulin, and about 30% are alpha cells, which make glucagon. Most
+of the rest are delta cells, which make somatostatin.
 
 ## How do the two systems work together?
 
-The division of labor is by timescale, and a nerve impulse arrives in milliseconds and lasts milliseconds, while a hormone takes seconds to arrive and lasts minutes to days.
+The two systems divide the work by timescale. A nerve impulse arrives
+within milliseconds and lasts milliseconds, while a hormone takes
+seconds to arrive and lasts minutes to days.
 
-The adrenal medulla is the clearest illustration, because it is innervated by a nerve and it secretes a hormone, so the nervous system triggers the endocrine system and the effect is amplified enormously, because one nerve impulse can cause the release of millions of hormone molecules.
+The adrenal medulla shows how they connect. A nerve runs to it, and it
+releases a hormone, so the nervous system can set off the endocrine
+system. The effect is amplified enormously, because one nerve impulse
+can release millions of hormone molecules.
 
-The stress response is the canonical example, and it runs from the hypothalamus through the pituitary to the adrenal cortex and cortisol.
+A frightened or stressed body uses both speeds. Adrenaline from the
+medulla acts within seconds. A slower signal runs from the hypothalamus
+through the pituitary to the adrenal cortex, which releases cortisol
+over minutes to hours.
 
-### What does the worked calculation demonstrate?
+### How do you calculate the equilibrium potential of potassium?
 
-The action potential is the calculation to do, because the numbers are the whole point.
+The voltage across a neuron's membrane follows from its ion
+concentrations.
 
-The concentration of potassium inside a typical neuron is 140 millimolar and outside it is 4, and the resting potential is about minus 70 millivolts.
+Inside a typical neuron the concentration of potassium is 140
+millimolar, and outside it is 4.
 
 The Nernst equation for potassium is
 
 $$
-E = \frac{RT}{zF} \ln \frac{[K^+]_o}{[K^+]_i}
+E = \frac{RT}{zF} \ln \frac{[\mathrm{K^+}]_o}{[\mathrm{K^+}]_i}
 $$
 
 With $R = 8.314$ joules per kelvin per mole, $T = 310$ kelvin, $z = 1$ and $F = 96{,}485$ coulombs per mole, the factor $RT/F$ is
@@ -76,34 +136,65 @@ $$
 \frac{8.314 \times 310}{96{,}485} = 0.0267 \text{ V}
 $$
 
-The logarithm of the ratio is the logarithm of 4 divided by 140, which is the logarithm of 0.0286, which is minus 3.53.
+The natural logarithm of 4 divided by 140 is minus 3.56, so
 
 $$
-E_K = 0.0267 \times (-3.53) = -0.094 \text{ V} = -94 \text{ mV}
+E_K = 0.0267 \times (-3.56) = -0.095 \text{ V} = -95 \text{ mV}
 $$
 
-The measured resting potential is about minus 70 millivolts, and the gap between minus 94 and minus 70 is the whole story of why the resting potential is not at the potassium equilibrium, and it is because the membrane is also slightly permeable to sodium, whose equilibrium potential is plus 60 millivolts, and pulling the resting potential up toward it.
+The measured resting potential is about minus 70 millivolts. The
+difference comes from sodium. The membrane is slightly permeable to it,
+and its equilibrium potential is about plus 60 millivolts, so the leak
+of sodium pulls the resting potential up from minus 95.
 
-The second calculation is the timescale, and it is the reason for the division of labor. A nerve impulse travels at 100 meters per second, so a signal from the finger to the spinal cord at 1.5 meters arrives in about 15 milliseconds.
+The second calculation compares the speeds. The fastest nerve fibers
+carry a signal at about 100 meters per second, so it covers the 1 meter
+from a finger to the spinal cord in about 10 milliseconds.
 
-A hormone at a blood concentration of 1 nanomole per liter has to travel to its target, and at a blood flow of 5 liters per minute the transit time is a few seconds, and the effect then lasts from seconds to days depending on how fast the hormone is broken down.
+A hormone travels with the blood. The heart pumps about 5 liters a
+minute, which is roughly all the blood in the body, so a hormone needs
+from several seconds to about a minute to reach its target. The effect
+then lasts from minutes to days, depending on how fast the hormone is
+broken down.
 
 ## Your turn
 
-**Why does the resting potential sit at minus 70 millivolts rather than at the potassium equilibrium of about minus 94?** Because the membrane is also slightly permeable to sodium, whose equilibrium potential is about plus 60 millivolts, and that small sodium leak pulls the resting potential up from the pure potassium value.
+**Why does the resting potential sit at about minus 70 millivolts
+instead of the potassium equilibrium of about minus 95?** The membrane
+is also slightly permeable to sodium, whose equilibrium potential is
+about plus 60 millivolts. That small sodium leak pulls the resting
+potential up from the value for potassium alone.
 
-**What makes the action potential regenerative?** Once the threshold of about minus 55 millivolts is crossed, the inward sodium current exceeds the outward potassium current, and the voltage runs toward the sodium equilibrium potential, which opens more sodium channels, and the process is self-amplifying until the channels inactivate.
+**What makes the action potential regenerative?** Once the threshold of
+about minus 55 millivolts is crossed, sodium flows in faster than
+potassium flows out. The rising voltage opens more sodium channels, and
+the process feeds itself until the channels inactivate.
 
-**Why is a nerve signal faster than a hormone signal?** A nerve impulse is a physical change in one membrane traveling at up to 100 meters per second, while a hormone must diffuse through the blood and reach its target by circulation, which takes seconds.
+**Why is a nerve signal faster than a hormone signal?** A nerve impulse
+is a change in one cell's membrane that travels at up to 100 meters per
+second. A hormone has to be carried around the body by the blood, which
+takes seconds.
 
-**What is the role of negative feedback in the thyroid axis?** The thyroid hormones inhibit the pituitary and the hypothalamus, so as the hormone level rises the stimulation falls and the system settles at a set point rather than running away.
+**What is the role of negative feedback in the thyroid axis?** The
+thyroid hormones hold back the pituitary and the hypothalamus. As their
+level rises the stimulation falls, so the system settles at a set point.
 
-**A neuron has 140 millimolar potassium inside and 4 outside. What is the potassium equilibrium potential at 310 kelvin?** Using the Nernst equation, 0.0267 volts times the logarithm of 4 divided by 140, which is 0.0267 times minus 3.53, which is about minus 94 millivolts.
+**A neuron has 140 millimolar potassium inside and 4 outside. What is
+the potassium equilibrium potential at 310 kelvin?** By the Nernst
+equation it is 0.0267 volts times the natural logarithm of 4 divided by 140.
+That is 0.0267 times minus 3.56, or about minus 95 millivolts.
 
 ## What to take away
 
-The nervous system is fast, specific and short-lived, and the endocrine system is slow, general and long-lived, and the two divide the work by timescale.
+The nervous system is fast, specific and short-lived, and the endocrine
+system is slow, general and long-lasting. The two divide the work by
+timescale.
 
-The nervous system works by action potentials, whose speed and all-or-nothing character come from the ion gradients and the sodium-potassium pump, and the endocrine system works by feedback loops built around a small number of axes.
+The nervous system works by action potentials, which draw on the ion
+gradients that the sodium-potassium pump maintains. The endocrine system
+works by feedback loops, many of them built around the hypothalamus and
+the pituitary.
 
-They are joined at the hypothalamus, which is neural tissue that secretes hormones, and at the adrenal medulla, where a nerve impulse releases millions of hormone molecules.
+The two systems are joined at the hypothalamus, which is nervous tissue
+that secretes hormones, and at the adrenal medulla, where a nerve
+impulse releases millions of hormone molecules.

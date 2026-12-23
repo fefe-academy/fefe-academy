@@ -5,76 +5,130 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Where the plates meet, the ground shakes, the mountains rise and the volcanoes erupt. Here is the global pattern and the numbers behind it."
 ---
-What do the boundaries you have just met produce on a global scale? They produce three things: earthquakes, volcanoes and mountain belts. They are not three separate subjects; they are all consequences of the same thing, which is stress accumulating in rock until it fails.
+What happens on a global scale along the edges of the plates? Most of
+the world's earthquakes, volcanoes and mountain belts are found there.
+Earthquakes happen where rock breaks under stress, volcanoes grow where
+rock melts, and mountain belts rise where the crust is squeezed and
+thickened. Moving plates cause all three.
 
 ## What are earthquakes?
 
-An earthquake is the sudden release of strain energy accumulated in rock, and it happens at a fault, and the fault slips.
+An earthquake is a sudden slip on a fault. The plates keep moving, but
+the rock on the two sides of a fault sticks, so it bends and stores
+energy. When the stress becomes too great, the fault slips, and the
+energy is released as waves and heat.
 
-The size of an earthquake is measured on the **moment magnitude scale**, and it is based on the seismic moment, which is the product of the total rupture area, the average slip on the fault, and the rigidity of the rock. That is better than the Richter scale, developed by Charles Francis Richter in 1935, because the Richter scale saturates above about magnitude 7 and the moment scale does not.
+The size of an earthquake is measured on the **moment magnitude scale**.
+It is based on the seismic moment, which is the area of the fault that
+slipped, multiplied by the average slip and by the stiffness of the
+rock. The older scale that Charles Richter published in 1935 stops
+growing above about magnitude 7, which is called saturation, so it can't
+tell the largest earthquakes apart. The moment scale can.
 
-The important thing about magnitude is that it is logarithmic. The Gutenberg-Richter law says
+Magnitude is a logarithmic scale, and so is the rule for how often
+earthquakes of each size happen. The rule is called the
+**Gutenberg-Richter law**.
 
 $$
 \log_{10} N = a - bM
 $$
 
-$N$ is the number of earthquakes in a region and time window above magnitude $M$, and $a$ and $b$ are constants for the region, and $b$ is typically close to 1.
+$N$ is the number of earthquakes of magnitude $M$ or more in a region
+over a chosen period. $a$ and $b$ are constants for the region, and $b$
+is usually close to 1.
 
-Because $b$ is about 1, one step up in magnitude means about ten times as many earthquakes, and each step up means about 32 times as much energy released, because energy goes as the square of the amplitude and magnitude is logarithmic in amplitude.
+When $b$ is about 1, each step up in magnitude means about ten times
+fewer earthquakes. Each step up also means about 32 times as much
+energy. That factor is $10^{1.5}$, and it comes from measurements of the
+energy given out by earthquakes of different sizes.
 
-This is why the statistics are so lopsided: there are thousands of small earthquakes, hundreds of moderate ones and a handful of great ones, and the great ones do almost all of the damage.
+Around the world there are more than a thousand earthquakes of magnitude
+5 each year, about 15 of magnitude 7 and about one of magnitude 8 or
+more. That single great earthquake can release as much energy as all the
+smaller ones put together.
 
-Most earthquakes are not at plate boundaries at all. About 90 percent of them are on the boundaries, and the remaining 10 percent are on intraplate faults, and those intraplate events are what have caused some of the deadliest earthquakes in history, because nobody was expecting them.
+More than 90 percent of earthquakes happen at or near plate boundaries.
+The rest strike inside plates, where people are often less prepared for
+them.
 
 ## What are volcanoes?
 
-Volcanoes come in two behaviors, and the difference is about viscosity.
+A volcano is an opening where magma, ash and gas reach the surface, together with the mountain they build around it. Volcanoes erupt in two main ways. The difference depends mostly on how
+runny the magma is and how much gas it holds.
 
-**Effusive** eruptions are the quiet ones, and they happen with basaltic magma, and the lava flows out and runs. The Hawaiian volcanoes are the standard example, and they build shields, which are broad and low.
+**Effusive** eruptions are the quiet ones. Runny basaltic lava pours out
+and flows downhill. The volcanoes of Hawaii are the standard example,
+and they are **shield volcanoes**, which are broad and have gentle
+slopes.
 
-**Explosive** eruptions are the violent ones, and they happen with silica-rich magma, and the viscosity traps the gas, and the pressure builds until it explodes. The classic examples are Mount Vesuvius in 79 CE, which destroyed Pompeii and Herculaneum, and Mount Tambora in 1815, whose eruption created the global climate anomaly known as the Year Without a Summer.
+**Explosive** eruptions are the violent ones. Magma rich in silica is
+thick and sticky, so gas can't escape from it, and the pressure builds
+until the magma blows apart. The eruption of Vesuvius in 79 CE buried
+Pompeii and Herculaneum. Tambora, in Indonesia, erupted in 1815, and its
+gases cooled the climate so much that 1816 is remembered as the Year
+Without a Summer.
 
-The **volcanic explosivity index**, or VEI, runs from 0 for Hawaiian-type eruptions to 8 for supervolcanic ones. About 60 historical VEI 8 eruptions have been identified in the geologic record, and only four supervolcanoes are known from the last million years.
+The **volcanic explosivity index**, or VEI, ranks eruptions by how much
+material they throw out. It runs from 0, for quiet eruptions like those
+in Hawaii, to 8, for the very largest. No VEI 8 eruption has happened in
+recorded history. The most recent one was at Taupo in New Zealand, about
+25,500 years ago.
 
-About 90 percent of the world's volcanoes are found along the Ring of Fire, the belt of subduction zones around the Pacific.
+About 90 percent of earthquakes and about two thirds of the world's
+volcanoes are found along the **Ring of Fire**, the belt of trenches and
+subduction zones around the Pacific.
 
 ## What are mountain belts?
 
-The mountain belts are the accumulated product of the same boundaries. The two great families are the cordilleras of the Americas and the collision belts of the Old World.
+A mountain belt is a long line of ranges that were
+raised by the same plate movements. The great ones formed where plates have been pushing together for tens of millions of years, and there are two main systems.
 
-The **Alpine-Himalayan belt** runs from the Atlantic through the Mediterranean, the Middle East and into Asia, and it includes the Alps, the Zagros, the Himalayas and the Tibetan Plateau, and it is the product of the closing of the Tethys Sea.
+The **Alpine-Himalayan belt** runs from the Atlantic through the
+Mediterranean and the Middle East into Asia. It includes the Alps, the
+Zagros and the Himalaya, with the Tibetan Plateau behind them. It formed
+as the ancient Tethys Ocean closed and the continents on its two sides
+collided.
 
-The **Pacific belt**, the circum-Pacific orogenic belt, includes the Rockies, the Sierra Nevada, the Andes and the Japanese and Philippine islands.
+The **circum-Pacific belt** includes the Andes, the ranges of western
+North America and the mountains of Japan and the Philippines.
 
-Both belts are still active, and the Himalaya are still growing at about 5 to 10 millimeters per year, and they are being eroded just as fast on their southern flank by the rivers of the Ganges and the Brahmaputra.
+Both belts are still active. The rock of the Himalaya is rising by about
+5 to 10 millimeters a year in places, and the rivers that feed the
+Ganges and the Brahmaputra wear it away at a similar rate.
 
-The Andes are the other great case, and they are unusual because they are a young range, only about 20 to 30 million years old, and they are still rising while the Himalaya are already in the stage of being taken apart.
+The Andes are still rising too. Oceanic plates have been sinking beneath
+South America for well over 100 million years, and the mountains gained
+most of their present height in about the last 30 million.
 
-## How do you calculate the energy in an earthquake?
-The seismic moment is
+## How do you calculate the size of an earthquake?
+
+The calculation starts with the seismic moment, which is
 
 $$
 M_0 = \mu A \Delta
 $$
 
-Where $\mu$ is the rigidity of the rock, $A$ is the rupture area and $\Delta$ is the average slip.
+$\mu$ is the rigidity of the rock, which measures how stiff it is, $A$
+is the area of the fault that slipped, and $\Delta$ is the average slip.
 
-### What calculation makes the magnitude scale concrete?
+### How big is an earthquake on a fault 300 kilometers long?
 
-Take an earthquake with a rupture area of 300 kilometers by 100 kilometers, which is $3 \times 10^5$ meters by $10^5$ meters, so $A = 3 \times 10^{10}$ square meters.
+Take an earthquake that breaks a fault 300 kilometers long and 100
+kilometers wide. That is $3 \times 10^5$ meters by $10^5$ meters, so
+$A = 3 \times 10^{10}$ square meters.
 
-Take an average slip of 2 meters and a rock rigidity of $3 \times 10^9$ pascals, which is a typical value for crust.
+Take an average slip of 2 meters and a rigidity of $3 \times 10^{10}$
+pascals, which is a typical value for the crust.
 
 Then
 
 $$
-M_0 = 3 \times 10^9 \times 3 \times 10^{10} \times 2 = 1.8 \times 10^{20} \text{ N m}
+M_0 = 3 \times 10^{10} \times 3 \times 10^{10} \times 2 = 1.8 \times 10^{21} \text{ N m}
 $$
 
 The moment magnitude is
@@ -83,30 +137,61 @@ $$
 M_w = \frac{2}{3}\left(\log_{10} M_0 - 9.1\right)
 $$
 
-$\log_{10}(1.8 \times 10^{20}) = 20.26$, so
+$\log_{10}(1.8 \times 10^{21}) = 21.26$, so
 
 $$
-M_w = \frac{2}{3}(20.26 - 9.1) = \frac{2}{3}(11.16) \approx 7.4
+M_w = \frac{2}{3}(21.26 - 9.1) = \frac{2}{3}(12.16) \approx 8.1
 $$
 
-That is a major earthquake.
+That is a great earthquake, of a size that happens about once a year
+somewhere in the world.
 
-Now compare the energy with a magnitude 6 event. Because energy scales as $10^{1.5M}$, the ratio is $10^{1.5 \times 1.4} = 10^{2.1}$, which is about 126 times as much energy.
+Now compare its energy with that of a magnitude 6 earthquake. Energy
+grows as $10^{1.5M}$, so the ratio is $10^{1.5 \times 2.1} = 10^{3.15}$,
+which is about 1,400 times as much energy.
 
-That ratio is the practical reason that building codes are so sensitive to magnitude, and that a magnitude 7.4 does roughly a hundred times the damage of a magnitude 6.
+The damage doesn't follow the energy in such a simple way. It depends on
+how deep the earthquake is, how far away people live, what kind of
+ground they live on and how their buildings are made.
 
 ## Your turn
 
-**Why is the moment magnitude scale preferred over the Richter scale?** Because it is based on the actual seismic moment, so it does not saturate at large magnitudes, where the Richter scale stops discriminating.
+**Why is the moment magnitude scale preferred over the Richter scale?**
+It is based on the area that slipped, the amount of slip and the
+stiffness of the rock, so it keeps growing for the largest earthquakes.
+The Richter scale stops growing above about magnitude 7.
 
-**What does the Gutenberg-Richter law with $b$ close to 1 mean for earthquake numbers?** That there are about ten times as many earthquakes at each step down in magnitude, so small earthquakes vastly outnumber large ones.
+**What does the Gutenberg-Richter law with $b$ close to 1 mean for
+earthquake numbers?** There are about ten times as many earthquakes for
+each step down in magnitude, so small earthquakes vastly outnumber large
+ones.
 
-**Why do the largest earthquakes cause proportionally more damage than the middle ones?** Because energy release goes as $10^{1.5M}$, so one step up in magnitude means about 32 times the energy, and the damage rises faster still.
+**How much more energy does a magnitude 8 earthquake release than a
+magnitude 6?** Energy grows as $10^{1.5M}$, so two steps up in magnitude
+give $10^3$, or about 1,000 times as much energy.
 
-**What distinguishes an effusive eruption from an explosive one?** The silica content and therefore the viscosity of the magma: fluid basalt flows quietly, while viscous silica-rich magma traps gas and explodes.
+**What distinguishes an effusive eruption from an explosive one?**
+Mostly the silica in the magma. Runny basalt lets its gas escape and
+flows quietly, while magma rich in silica is sticky, traps its gas and
+explodes.
 
-**A rupture area is 200 by 50 kilometers with an average slip of 3 meters and a rigidity of $3 \times 10^9$ pascals. What is the seismic moment?** $3 \times 10^9 \times 10^{11} \times 3 = 9 \times 10^{19}$ N m, which gives a moment magnitude of about 7.2.
+**An earthquake breaks a fault 200 kilometers long and 50 kilometers
+wide, with an average slip of 3 meters and a rigidity of
+$3 \times 10^{10}$ pascals. What is its seismic moment?** The area is
+$10^{10}$ square meters, so the moment is
+$3 \times 10^{10} \times 10^{10} \times 3 = 9 \times 10^{20}$ N m. That
+is a moment magnitude of about 7.9.
 
 ## What to take away
 
-Earthquakes, volcanoes and mountain belts are all consequences of stress accumulating at the three kinds of plate boundary. Earthquake size is measured by moment magnitude, which is based on the seismic moment and does not saturate, and the Gutenberg-Richter law says there are about ten times as many earthquakes for each step down in magnitude, with energy going as $10^{1.5M}$, so one step up means roughly 32 times the energy. Effusive basaltic eruptions build broad shields, and explosive silicic eruptions build cones and destroy cities, as Vesuvius and Tambora did. Around 90 percent of the world's volcanoes lie on the Ring of Fire, and the two great mountain belts are the Pacific cordilleras and the Alpine-Himalayan collision belt, both of which are still growing.
+Most earthquakes, volcanoes and mountain belts lie along the boundaries
+between plates. The size of an earthquake is measured by its moment
+magnitude, which comes from the area that slipped, the amount of slip
+and the stiffness of the rock. By the Gutenberg-Richter law there are
+about ten times as many earthquakes for each step down in magnitude, and
+each step up releases about 32 times as much energy. Runny basaltic
+magma erupts quietly and builds broad shields, while sticky magma rich
+in silica erupts explosively, as at Vesuvius and Tambora. About 90
+percent of earthquakes and two thirds of volcanoes lie on the Ring of
+Fire. The two great mountain systems, around the Pacific and from the
+Alps to the Himalaya, are both still active.

@@ -5,58 +5,96 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A mineral is a chemical compound with an ordered structure, and a rock is a pile of them. Telling the two apart is the first skill of geology."
+cover: "A mineral is an element or a compound with an ordered structure, and a rock is a mass of one or more minerals. Telling the two apart is the first skill of geology."
 ---
-What is the difference between a mineral and a rock? Hold a piece of granite in your hand and you are holding two different things at once: a mineral is a chemical compound with a formula you could write on paper, and a rock is a mixture of a dozen such compounds, each with its own grain size, its own color, and its own arrangement of atoms.
+What is the difference between a mineral and a rock? A mineral is a
+single substance with a formula you could write on paper. A rock is a
+mass of one or more minerals. A piece of granite is a rock, and the
+pale, pink and black grains you can see in it are its minerals.
 
-The whole of geology rests on keeping those two ideas apart.
+Most of geology builds on keeping those two ideas apart.
 
 ## What is the definition of a mineral?
 
-A mineral is a naturally occurring, inorganic, solid substance with a definite chemical composition and an ordered internal structure. The International Mineralogical Association, the body that names minerals, has five requirements for something to count as a distinct species, and every one of them has bitten somebody at some point.
+A mineral is usually defined as a naturally occurring, inorganic solid
+with a definite chemical composition and an ordered internal structure.
+The International Mineralogical Association, or IMA, is the body that
+approves new minerals, and its rule is slightly looser. It asks for an
+element or a compound, normally crystalline, that formed by geological
+processes. The five parts of the everyday definition are the best place
+to start.
 
-The first requirement is that it occurs naturally, and that sounds obvious until you notice that a laboratory-made quartz crystal is not a mineral, however perfect it is.
+The first is that it occurs naturally. A quartz crystal grown in a
+laboratory isn't a mineral, however perfect it is.
 
-The second is that it is inorganic, which is a way of saying that it was not built by a living thing, although the boundary is fuzzy: calcite is often biogenic, and organisms make hydroxylapatite, and both are still minerals.
+The second is that it is inorganic, which means that it wasn't built by
+a living thing. The boundary is fuzzy. Shells are made of calcite, and
+bones contain a form of hydroxylapatite, but material made entirely by
+an organism doesn't count as a mineral. Calcite and hydroxylapatite are
+still mineral species, because geological processes make them too.
 
-The third is that it is solid, and that rules out liquids and gases outright.
+The third is that it is solid, so ice is a mineral and liquid water
+isn't. The IMA accepts one famous exception, native mercury, which is
+liquid at ordinary temperatures.
 
 The fourth is that it has a definite chemical composition. That means the proportions of the elements are fixed, or vary in a known and regular way, so a mineral has a formula you can write down, like $\text{SiO}_2$ for quartz or $\text{CaCO}_3$ for calcite.
 
-The fifth is that it has an ordered internal structure, which means the atoms sit in a repeating arrangement, and that arrangement is called a crystal structure. It is the strictest of the five requirements, because a substance can be natural, solid and pure without being crystalline: glass, opal and obsidian all fail it, and geologists call them mineraloids instead.
+The fifth is that it has an ordered internal structure, which means the
+atoms sit in a repeating arrangement called a crystal structure. A
+substance can be natural, solid and pure without being crystalline. Opal
+and volcanic glass both fail this test, and geologists call them
+mineraloids instead.
 
-As of August 2026 the IMA recognizes 6,228 official mineral species, and every one of them has a name, a formula and a set of physical properties recorded in the international literature.
+In 2026 the IMA recognized more than 6,200 mineral species, each with a
+name, a formula and a set of physical properties recorded in the
+international literature.
 
 ## What is the definition of a rock?
 
-A rock is a bulk solid geologic material that is relatively homogeneous at a large enough scale. It is normally an aggregate of one or more minerals, spatially segregated into distinct phases, and it need not have any of the five mineral requirements.
+A rock is a solid mass of geological material that looks much the same
+throughout, as long as you take a big enough piece. It is normally an
+aggregate of one or more minerals. Limestone can be almost pure calcite,
+while granite mixes several minerals.
 
-Granite is a rock because it is a mass of stuff big enough to hold, and because the proportions of quartz, feldspar and mica in it shift from one outcrop to the next without breaking any rule at all.
+The proportions of quartz, feldspar and mica in granite change from one
+outcrop to the next, and it is still granite.
 
-The practical difference is this: a mineral has an identity you can state in a formula, and a rock has a recipe you can only state in percentages.
+A mineral therefore has an identity you can state as a formula, and a
+rock has a recipe you can state only in percentages.
 
 ## How can two minerals have the same formula?
-Quartz and stishovite are both pure silicon dioxide, $\text{SiO}_2$, and they have the same chemical formula, and they are two different mineral species. The reason is that their atoms are arranged in different lattices, and the name that goes with a given arrangement is the species.
 
-The same chemistry can appear under several names: diamond, graphite and lonsdaleite are all carbon, and they are three species of carbon, and they are all the same atoms doing three different things with each other.
+Quartz and stishovite are both pure silicon dioxide, $\text{SiO}_2$, and
+they are two different mineral species. Their atoms are arranged in
+different lattices, and each arrangement counts as a species of its own.
 
-This matters practically, because the arrangement is what gives a mineral its hardness, its luster and its cleavage, and those are the properties you actually use to tell samples apart in the field.
+Carbon does the same. Diamond, graphite and lonsdaleite are three
+species made of the same atoms in three different arrangements.
+
+The difference matters in practice. The arrangement of the atoms gives a
+mineral its hardness, its luster and its cleavage, and those are the
+properties you use to tell samples apart in the field.
 
 ## How do you measure a mineral?
 
-The first measurement worth making on any mineral sample is its density, and density is mass divided by volume.
+The first measurement worth making on a mineral sample is its density,
+which is its mass divided by its volume.
 
 $$
 \rho = \frac{m}{V}
 $$
 
-$\rho$ is the density in grams per cubic centimeter, $m$ is the mass in grams, and $V$ is the volume in cubic centimeters. Because water has a density of very close to 1 gram per cubic centimeter, geologists divide through by it and quote the result as specific gravity, which is a ratio and carries no units at all.
+$\rho$ is the density in grams per cubic centimeter, $m$ is the mass in
+grams, and $V$ is the volume in cubic centimeters. Geologists often
+divide the result by the density of water, which is very close to 1 gram
+per cubic centimeter. The answer is called the specific gravity. It is a
+ratio, so it has no units.
 
 $$
-SG = \frac{\rho_{\text{mineral}}}{\rho_{\text{water}}}
+\text{SG} = \frac{\rho_{\text{mineral}}}{\rho_{\text{water}}}
 $$
 
 ### How do you calculate density and specific gravity?
@@ -65,28 +103,53 @@ Suppose a pale, translucent crystal comes out of a granite and weighs 25.0 grams
 
 The density is 25.0 divided by 9.42, which is 2.65 grams per cubic centimeter. The specific gravity is 2.65 divided by 1.00, which is 2.65.
 
-Quartz has a specific gravity of 2.65, and feldspar sits near 2.56, and calcite near 2.71, and mica near 2.8 to 3.0. The measurement points straight at quartz, and then the hardness test confirms it.
+Quartz has a specific gravity of 2.65, feldspar is near 2.56, calcite is
+near 2.71, and mica is between 2.8 and 3.0. The measurement points to
+quartz, and a hardness test would confirm it.
 
-Notice that the arithmetic was trivial and the identification was decisive. That is the usual bargain in geology: the measurements are easy and the interpretation is the work.
+The arithmetic is easy. The skill lies in knowing which minerals to
+compare the answer with.
 
-## Where do the rocks come from?
+## What is most of the crust made of?
 
-One last piece of scale belongs here. Silicate minerals make up roughly 90 percent of the Earth's crust by volume, which means that the recipe of most of the solid Earth is variations on silicon, oxygen, aluminum, iron, calcium, magnesium, potassium and sodium tied together in crystal lattices.
+Silicate minerals make up roughly 90 percent of the Earth's crust by
+volume. They are all built from silicon and oxygen, and most
+of them also contain aluminum, iron, calcium, magnesium, potassium or sodium.
 
-The rocks you can pick up are made almost entirely of that small family, and the two or three dozen minerals that account for the rest are what give rock its color, its sparkle and its resistance to decay.
+The rocks you can pick up are made mostly of a few of them, above all
+feldspar and quartz. Carbonates such as calcite make up much of the
+rest, and small amounts of iron oxide give many rocks their red and
+brown colors.
 
 ## Your turn
 
-**A sample weighs 31.5 grams and displaces 14.3 cubic centimeters of water. What is its specific gravity?** 2.20, because 31.5 divided by 14.3 is 2.20 and water has a density of 1.00 gram per cubic centimeter.
+**A sample weighs 31.5 grams and displaces 14.3 cubic centimeters of
+water. What is its specific gravity?** Its density is 31.5 divided by
+14.3, or 2.20 grams per cubic centimeter. Water has a density of 1.00,
+so the specific gravity is 2.20.
 
-**Why is glass not a mineral?** It fails the fifth requirement, because it cools too quickly for its atoms to arrange themselves in an ordered structure, so it is a mineraloid.
+**Why is glass not a mineral?** It cools too quickly for its atoms to
+arrange themselves in an ordered structure, so it isn't crystalline.
+Natural glass, such as volcanic glass, is called a mineraloid.
 
-**Diamond and graphite are both pure carbon. Why are they two different mineral species?** Because their atoms are arranged in different crystal structures, and the structure is part of what defines a species.
+**Diamond and graphite are both pure carbon. Why are they two different
+mineral species?** Their atoms are arranged in different crystal
+structures, and the structure is part of what defines a species.
 
-**A rock is a mixture and a mineral is a compound. What does that mean for how you identify each one?** A mineral can be identified from its formula and its properties, while a rock has to be identified from the proportions and the arrangement of the minerals in it.
+**How do you identify a mineral, and how do you identify a rock?** A
+mineral is identified by properties such as hardness and density, which
+follow from its formula and structure. A rock is identified by the
+minerals in it, their proportions and the way they are arranged.
 
-**Why does specific gravity carry no units?** Because it is the density of the sample divided by the density of water, and the two units cancel.
+**Why does specific gravity carry no units?** It is the density of the
+sample divided by the density of water, and the two units cancel.
 
 ## What to take away
 
-A mineral is a naturally occurring, inorganic solid with a definite chemical composition and an ordered crystal structure, and a rock is a bulk aggregate of minerals that does not need to satisfy those rules. The crystal structure is what separates species that share a formula, like quartz and stishovite. Density and specific gravity turn a handful in your hand into a number you can look up, and silicates make up about 90 percent of the crust.
+A mineral is a naturally occurring, inorganic solid with a definite
+chemical composition and an ordered crystal structure. A rock is a mass
+of one or more minerals and doesn't have to meet those rules. The
+crystal structure is what separates species that share a formula, like
+quartz and stishovite. Density and specific gravity turn the sample in
+your hand into a number you can look up. Silicates make up about 90
+percent of the crust.

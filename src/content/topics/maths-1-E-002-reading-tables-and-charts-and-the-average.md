@@ -5,25 +5,40 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A chart is a picture of data, and every chart hides something on purpose. This lesson is about reading them accurately and about what the average does and does not tell you."
+cover: "A chart is a picture of data, and every picture leaves something out. This lesson is about reading charts accurately, and about what the average does and does not tell you."
 ---
 
-How do you turn a long list of data into something you can read? Data on its own is a list, and a list of forty numbers is almost impossible to take in, while a **chart** is the picture that makes it visible. The word chart covers several kinds of picture, each good at showing one thing, and each bad at showing others.
+How do you turn a long list of data into something you can read? You
+draw it, or you sum it up in a few numbers. A list of forty values is
+almost impossible to take in, while a **chart** makes its shape visible
+at a glance. There are several kinds of chart, and each one is good at
+showing one thing.
 
-This lesson is about how to read those pictures accurately, and about the single number that gets used more than any other to summarize a set of numbers: the average.
+This lesson is about reading those pictures accurately, and about the
+number used more than any other to summarize a set of data, the average.
 
 ## What are the main types of chart?
 
-A **bar chart** compares separate categories, and the length of each bar carries the value. A **pie chart** shows how a whole is divided into parts, and each slice's angle or area carries its share. A **line graph** shows how a quantity changes over time or over another continuous quantity, and it is the only one of the three that suggests values between the points plotted. A **histogram** is a bar chart for a continuous variable, where the bars touch because the intervals join up.
+A **bar chart** compares separate categories, and the length of each bar
+carries the value. A **pie chart** shows how a whole is divided into
+parts, and the angle of each slice carries its share. A **line graph**
+shows how a quantity changes over time or over another continuous
+quantity, and the line suggests values between the points. A
+**histogram** looks like a bar chart, but it shows the distribution of a
+continuous variable, and its bars touch because the intervals join up.
 
-Choosing between them is a matter of what you are showing. Categories go in bars, parts of a whole go in a pie, change over time goes in a line, and a distribution goes in a histogram.
+Choose the chart by what you want to show. Categories go in bars, parts
+of a whole go in a pie, change over time goes in a line, and a
+distribution goes in a histogram.
 
 ### How do you read a bar chart?
 
-A bar chart shows the number of books read last month by five students: 3, 7, 5, 2, 8. The question asks how many books were read in total. You add the heights of the bars: 3 plus 7 plus 5 plus 2 plus 8, which is 25 books.
+A bar chart shows how many books each of five friends read last month:
+3, 7, 5, 2 and 8. To find how many they read in total, add the heights
+of the bars.
 
 $$
 3 + 7 + 5 + 2 + 8 = 25
@@ -31,7 +46,9 @@ $$
 
 ## What is the average?
 
-The **mean**, or average, is the total divided by the number of values. It is the value that, if you replaced every value with it, would leave the total unchanged.
+The **mean**, which is what most people call the average, is the total
+divided by the number of values. If you replaced every value with the
+mean, the total would stay the same.
 
 $$
 \text{mean} = \frac{\text{sum of the values}}{\text{number of values}}
@@ -39,7 +56,8 @@ $$
 
 ### How do you calculate the mean?
 
-The five numbers above, 3, 7, 5, 2 and 8, have a total of 25 and there are five of them, so the mean is 25 divided by 5, which is 5 books.
+The five numbers above have a total of 25, so the mean is 25 divided by
+5, which is 5 books.
 
 $$
 \text{mean} = \frac{25}{5} = 5
@@ -47,45 +65,82 @@ $$
 
 ## What are the median and the mode?
 
-The mean is not the only average, and the other two often tell a truer story.
+There are two other kinds of average, and they often tell a truer story.
 
-The **median** is the middle value when the data is put in order, and if there are an even number of values you take the mean of the two middle ones. It is the middle that matters, not the average, and that difference is where the trouble comes from.
+The **median** is the middle value when the data is put in order. If
+there is an even number of values, it is the mean of the two middle
+ones. Only the order matters, so one very large value hardly affects it.
 
-The **mode** is the value that occurs most often, and it is the only average that makes sense for a categorical variable, since a set of blood types has no meaningful mean but does have a most common type.
+The **mode** is the value that occurs most often. It is the only average
+that works for categories without an order. A set of blood types has no
+mean and no median, but it does have a most common type.
 
 ### Why can the median differ from the mean?
 
-Five students scored 3, 7, 5, 2 and 8 on a test. The mean is 5. The median is found by sorting them: 2, 3, 5, 7, 8, and the middle one is 5, so here they agree.
+Take the five book counts again: 3, 7, 5, 2 and 8. The mean is 5. In
+order they are 2, 3, 5, 7 and 8, and the middle one is 5, so here the
+mean and the median agree.
 
-Now suppose the same five students scored 3, 7, 5, 2 and 100. The mean is now 117 divided by 5, which is 23.4, but the median is still 5, because the middle of 2, 3, 5, 7, 100 is unchanged. The mean has been dragged upward by one enormous value, and that is exactly what you would want a student to understand about the difference between the two.
+Now suppose that the last friend read 100 books instead of 8. The mean
+becomes 117 divided by 5, which is 23.4, while the median is still 5,
+because the middle of 2, 3, 5, 7 and 100 has not changed. One enormous
+value has dragged the mean far above what the other four friends read.
 
 $$
 \text{mean} = \frac{117}{5} = 23.4, \qquad \text{median} = 5
 $$
 
-The rule of thumb is that the mean is the right summary when the data is fairly even and free of outliers, and the median is the right summary when it is not.
+As a rule of thumb, the mean is a good summary when the data is fairly
+even and has no extreme values. When it is lopsided or has a few extreme
+values, the median is better.
 
 ## How can charts mislead?
 
-A chart is a picture with choices built into it, and knowing the common tricks is a form of literacy. The most common trick is the **truncated axis**, where the vertical axis does not start at zero, so a difference of one unit can be drawn to look like a dramatic collapse. A second trick is choosing a scale that makes a flat trend look like an exponential one.
+A chart is a picture with choices built into it. The most common trick
+is the **truncated axis**, where the vertical axis does not start at
+zero, so a small difference between two bars looks enormous. Another is
+to stretch or squeeze the scale, which can make a gentle trend look
+steep or a steep one look flat.
 
-The honest check is always the same. What does the axis actually say. Does it start at zero. What is the unit. A chart that has none of those three labeled clearly is not worth reading.
+Read the axes before you read the shape. What does each axis measure, in
+what unit, and where does it start? If a chart does not label its axes
+and their units, you cannot check what it claims.
 
 ### How can you spot a misleading chart?
 
-Two charts show the same monthly sales: one runs from 0 to 100 and shows a gentle slope, and the other runs from 98 to 102 and shows what looks like a collapse and then a recovery. The data has not changed at all, and the second chart has made a 2 percent variation look like the end of the business. The fix is to look at the axis, and to plot it against a scale that starts at zero.
+Two charts show the same monthly sales. One has an axis from 0 to 100
+and shows a nearly flat line. The other runs from 98 to 102 and shows
+what looks like a collapse and then a recovery. The data has not
+changed, and the second chart has turned a change of about 2 percent
+into a drama. A bar chart should always start at zero, because the
+length of each bar carries its value. A line graph can use a narrower
+scale when small changes matter, as a chart of body temperature does,
+but its axis has to be clearly labeled.
 
 ## What more is there to know about the mean?
 
-The mean has a property that makes it more than just another summary. Because it is the total divided by the count, adding a new value changes both the numerator and the denominator, so the mean moves a little every time. The mean of a set is also the balance point of that set: if you imagine the data as weights on a seesaw, the mean is where you would put the pivot.
+The mean is the balance point of the data. If you imagine the values as
+equal weights along a seesaw, the mean is where you would put the pivot.
+One weight far out on one side moves that point a long way, which is
+another way to see why extreme values pull on the mean.
 
-This is why the mean is the right summary for repeated measurement. If you measure the same thing 20 times and the readings scatter around a true value, the mean of the 20 is a better estimate of the true value than any single reading, because the random errors partly cancel.
+The mean is also the usual summary for repeated measurements. If you
+measure the same thing 20 times and the readings scatter around a true
+value, the mean of the 20 is a better estimate of the true value than
+any single reading, because the random errors partly cancel.
 
-There is a second useful property. The mean of two groups together is a weighted average of the two group means, weighted by how many are in each group. If you know the mean and the size of each group you can work out the combined mean without going back to the raw data.
+Two groups can be combined as well. The mean of both together is a
+weighted average of the two means, weighted by how many values are in
+each group. If you know the mean and the size of each group, you do not
+have to go back to the raw data.
 
-### How do you calculate by combining two groups?
+### How do you combine the means of two groups?
 
-A class of 20 students has a mean score of 72, and a class of 30 students has a mean score of 65. The combined mean is not 68.5, which is the average of the two means, because the groups are different sizes. It is 20 times 72 plus 30 times 65, which is 1,440 plus 1,950, which is 3,390, divided by 50, which is 67.8.
+A group of 20 hikers takes 72 minutes on average to walk a trail, and a
+group of 30 takes 65 minutes. The mean for all of them is not 68.5, the
+average of the two means, because the groups have different sizes. The
+total time is 20 times 72 plus 30 times 65, which is 3,390 minutes, and
+dividing by 50 hikers gives 67.8.
 
 $$
 \frac{20(72) + 30(65)}{50} = \frac{3390}{50} = 67.8
@@ -93,22 +148,43 @@ $$
 
 ## How do you choose the right summary?
 
-A good rule is that you should always report more than one. A set of numbers described only by its mean hides everything that made it interesting, and a set described only by its median hides the size of the extremes. Reporting the mean, the median, the range and the number of observations together tells a reader most of what they need, and it takes four numbers.
+It is usually best to report more than one number. The mean alone hides
+extreme values, and the median alone hides how large they are. The mean,
+the median, the range, which is the largest value minus the smallest,
+and the number of observations tell a reader most of what they need.
 
-It is also worth asking what the average is an average **of**. "The average person has 2.4 children" is a statement about a distribution and not about anyone at all, and it is a good illustration of how a summary number can be true of no one.
+It is also worth asking what the average is an average **of**. "The
+average family has 1.9 children" is a statement about all the families
+together, and it is true of none of them.
 
 ## Your turn
 
-**The heights of five plants are 12, 15, 15, 18 and 40 cm. Find the mean, the median and the mode.** The mean is 20 cm, the median is 15 cm, and the mode is 15 cm.
+**Five plants are 12, 15, 15, 18 and 40 centimeters tall. What are the
+mean, the median and the mode?** The mean is 20 centimeters, and the
+median and the mode are both 15 centimeters.
 
-**Why is the mode the only sensible average for a categorical variable?** Because a categorical variable has no numerical order and therefore no meaningful mean or median.
+**Why is the mode the only average that works for blood types?** Because
+blood types cannot be added up or put in order, so they have no mean and
+no median.
 
-**A bar chart of two equal bars looks like one because the axis runs from 90 to 100. What is wrong?** The axis does not start at zero, so equal bars are drawn with different lengths and the chart misleads.
+**A bar chart shows 97 and 99, and the second bar is twice as long as
+the first because the axis starts at 95. What is wrong?** The axis does
+not start at zero, so a difference of about 2 percent looks like a
+doubling.
 
-**What chart would you use to show how air temperature changed over a day?** A line graph, because it shows change over a continuous quantity and makes the trend visible.
+**What chart would you use to show how the air temperature changed over
+a day?** A line graph, because it shows change over time and makes the
+trend visible.
 
-**A class has test scores 70, 80, 90, 100. What is the mean and the median?** The mean is 85 and the median is also 85, because the four values split evenly in the middle.
+**Four parcels weigh 70, 80, 90 and 100 grams. What are the mean and the
+median?** Both are 85 grams. The mean is 340 divided by 4, and the
+median is halfway between 80 and 90.
 
 ## What to take away
 
-A bar chart compares categories, a pie chart shows parts of a whole, a line graph shows change, and a histogram shows a distribution. The mean is the total divided by the count, but it can be dragged by a single large value, while the median describes the middle and the mode the most common. Every chart has choices baked into its axes, so the axis labels and the zero point are the first thing to read.
+A bar chart compares categories, a pie chart shows parts of a whole, a
+line graph shows change, and a histogram shows a distribution. The mean
+is the total divided by the count, and a single extreme value can drag
+it a long way. The median is the middle value, and the mode is the most
+common one. Every chart has choices built into its axes, so read the
+labels, the units and the starting point first.

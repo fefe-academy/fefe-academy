@@ -5,17 +5,26 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The mathematical prism that takes a chord apart into its pitches, and turns a stubborn integral into a multiplication."
 ---
-How does your ear take a chord apart into its notes? Every musical chord played on a piano is a mixture of frequencies, and your ear takes that mixture apart without being told how. The mathematics that describes the taking-apart is the Fourier transform, and it is the same tool that lets a radio engineer find one station in a crowded band and that lets a chemist identify a molecule from the light it emits.
+How does your ear take a chord apart into its notes? Every musical chord
+played on a piano is a mixture of frequencies, and your ear takes that
+mixture apart without being told how. The mathematics that describes the
+taking-apart is the Fourier transform, and it is the same tool that lets
+a radio engineer find one station in a crowded band and a chemist
+identify a molecule from the light it absorbs.
 
-The transform was invented to solve a practical problem. In 1822
-Joseph Fourier claimed that any function, whether continuous or
-discontinuous, can be expanded into a series of sines. The claim was
-scoffed at by the mathematicians of his day, and he was right.
+The transform grew out of a practical problem, which was how heat
+spreads through a solid. In 1807 Joseph Fourier told the Paris Institute
+that any function at all, smooth or broken, could be built from sines
+and cosines, and Lagrange and Laplace objected. He published the idea in
+a book in 1822. In 1829 Peter Gustav Lejeune Dirichlet proved that it
+works for a very broad class of functions, which covers almost
+everything that turns up in practice, and later mathematicians found a
+few strange functions for which it fails.
 
 ## What is the Fourier transform?
 
@@ -23,12 +32,8 @@ scoffed at by the mathematicians of his day, and he was right.
 input and outputs another function describing the extent to which various
 frequencies are present in the original function.**
 
-The analogy is the one that makes it obvious. A chord is a sum of
-pitches, and a prism is a device that takes white light apart into
-wavelengths, and the Fourier transform is a mathematical prism. The
-output is a complex-valued function of frequency, and the output is
-sometimes called the frequency domain representation of the original
-function.
+An analogy makes it clearer. A chord is a sum of pitches, in the way
+that white light is a sum of colors. A prism takes white light apart, and the Fourier transform is a mathematical prism. Its output is a complex-valued function of frequency, sometimes called the frequency domain representation of the original function.
 
 For a periodic function the equivalent operation is the Fourier series,
 which writes the function as a sum of sines and cosines at integer
@@ -52,8 +57,8 @@ from its components, provided the transform converges.
 
 ## Why is the Fourier transform useful?
 
-The reason engineers love it is that arithmetic in one domain becomes
-something different in the other.
+Engineers love it because a hard operation in one domain often becomes
+an easy one in the other.
 
 **The convolution theorem says that the Fourier transform of the
 convolution of two functions is the product of their transforms.** The
@@ -106,14 +111,13 @@ $$
 \xi = \frac{1}{\tau} = \frac{1}{1.0\times10^{-3}} = 1000 \text{ Hz}
 $$
 
-That means the pulse carries essentially no energy above about 1 kHz.
-A 10 ms pulse has its first zero at 100 Hz, and a 1 microsecond pulse
-has it at 1 MHz.
+That means about 90% of the pulse's energy lies below 1 kHz, and the
+rest is spread over the weaker lobes above it. A 10 ms pulse has its
+first zero at 100 Hz, and a 1 microsecond pulse has it at 1 MHz.
 
-This is the practical heart of the whole subject. A short pulse
-needs a wide bandwidth, and a wide bandwidth is what lets a system carry
-a lot of information, and it is also what limits how fast a signal can
-change.
+This is the practical heart of the whole subject. A short pulse needs a
+wide bandwidth. A wide bandwidth is also what lets a system carry a lot
+of information, because it lets the signal change quickly.
 
 ### Does the Fourier transform preserve energy?
 
@@ -160,10 +164,11 @@ of $N$ points has a discrete Fourier transform, computed by the fast
 Fourier transform algorithm, which reduces the cost from $N^2$ to
 $N\log N$ and made real-time spectral analysis practical.
 
-The same idea, applied to a table of numbers rather than a signal,
-became the discrete Fourier transform of 1965, and it is the algorithm
-behind almost every audio file, every digital photograph and every
-compressed video you have ever played.
+James Cooley and John Tukey published the fast version in 1965, and it
+later turned out that Carl Friedrich Gauss had worked out the same trick
+around 1805, while he was calculating the orbits of asteroids. MP3
+files, JPEG photographs and compressed video use a close relative of the
+transform, called the discrete cosine transform.
 
 ## Your turn
 
@@ -171,26 +176,27 @@ compressed video you have ever played.
 of the first zero in its spectrum?** $\xi = 1/\tau = 1/(0.5\times10^{-3})
 = 2000$ Hz.
 
-**Why does narrowing a pulse in space widen it in frequency?** Because
+**Why does making a pulse shorter in time widen its spectrum?** Because
 the transform of a narrow function is a wide one, which is the
 uncertainty principle in its mathematical form.
 
-**What does the convolution theorem say in plain words?** That
-smoothing two signals together is the same as multiplying their spectra.
+**What does the convolution theorem say in plain words?** That blending
+one signal with another, the way a blur spreads out every point of a
+picture, is the same as multiplying their spectra.
 
-**A signal has a rectangular spectrum of width 10 kHz. What does that
-tell you about the pulse?** Its first spectral zero is at 10 kHz, so the
-pulse lasts on the order of $1/10{,}000$ s, that is 0.1 ms.
+**A pulse has a spectrum about 10 kHz wide. Roughly how long does the
+pulse last?** About one over the bandwidth, $1/10{,}000$ s, which is 0.1
+ms.
 
-**Why is the Gaussian special in all this?** It is the only shape whose
-transform is the same shape, and it is the case in which the uncertainty
-bound is reached exactly.
+**Why is the Gaussian special in all this?** Its transform is another
+Gaussian, and it is the only shape that reaches the uncertainty bound
+exactly.
 
 ## What to take away
 
 The Fourier transform decomposes any signal into its frequencies, and it
 turns convolution into multiplication and differentiation into a simple
 factor. Its properties encode conservation of energy and the uncertainty
-principle in the same package. The discrete version, computed with
-the fast Fourier transform, is what every piece of digital audio and
-image processing actually runs on.
+principle in the same package. The discrete version, computed with the
+fast Fourier transform, is what most digital sound and signal processing
+runs on.

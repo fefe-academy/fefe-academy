@@ -5,12 +5,12 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Momentum always survives a collision. Kinetic energy often does not, and the number that tells you which is which is the coefficient of restitution."
 ---
-What happens when two carts collide on a frictionless track? Afterwards one of them is moving faster than either was before, and the other is moving backwards, and together they have less kinetic energy than they started with.
+What happens when two carts collide on a frictionless track? Afterward one of them is moving faster than either was before and the other is moving backward. Together they have less kinetic energy than they started with.
 
 Nothing has been destroyed. That apparent contradiction is the
 whole subject of this lesson.
@@ -27,19 +27,18 @@ number has to match.
 
 The two extremes are worth naming.
 
-**A perfectly elastic collision is one in which the objects rebound with
-no loss of kinetic energy but in the opposite directions, and its
-coefficient of restitution is exactly 1.**
+**A perfectly elastic collision is one in which no kinetic energy is
+lost, so the objects move apart exactly as fast as they came together,
+and its coefficient of restitution is exactly 1.**
 
 **A perfectly inelastic collision is one in which the objects stick
 together and move off with a common velocity, and its coefficient of
 restitution is exactly 0.**
 
-In real life almost nothing is at either extreme. A superball
-bounces back at nearly the speed it arrived at, so it has a
-coefficient of restitution close to 1. A ball of plasticine hitting
-the floor does not bounce at all, so it has a coefficient of restitution
-close to 0.
+In real life almost nothing is at either extreme. A superball bounces
+back at nearly the speed it arrived at, so it has a coefficient of
+restitution close to 1. A ball of modeling clay hitting the floor does
+not bounce at all, so it has a coefficient of restitution close to 0.
 
 ## What is the coefficient of restitution?
 
@@ -51,11 +50,9 @@ restitution.**
 
 In symbols, for a one-dimensional collision between objects A and B:
 
-
 $$
 e = \frac{|v_b - v_a|}{|u_a - u_b|}
 $$
-
 
 where $u_a$ and $u_b$ are the velocities before the collision and
 $v_a$ and $v_b$ are the velocities after it. $e$ is a dimensionless
@@ -67,97 +64,76 @@ laboratory. **If an object is dropped from rest onto a horizontal
 surface and bounces back to a height $h$, having fallen from a height
 $H$, then:**
 
-
 $$
 e = \sqrt{\frac{h}{H}}
 $$
-
 
 That follows from the same physics: the fall converts height to
 speed, the bounce converts speed back to height, and if the bounce is
 elastic then $h = H$.
 
-## What does the billiard ball and block example calculate?
+## How do you work through a ball and block collision?
 
 Now some numbers. A 2.0 kg ball moving at 3.0 m/s hits a 1.0 kg
 block at rest on a frictionless table, and the coefficient of
 restitution between the two is 0.60. We want the velocities
-afterwards.
+afterward.
 
 **Step one, write down momentum conservation.** Taking the original
 direction as positive:
-
 
 $$
 2.0 \times 3.0 + 1.0 \times 0 = 2.0 v_a + 1.0 v_b
 $$
 
-
-
 $$
 6.0 = 2.0 v_a + v_b
 $$
 
-
 **Step two, write down the restitution equation.**
-
 
 $$
 0.60 = \frac{|v_b - v_a|}{|3.0 - 0|} = \frac{|v_b - v_a|}{3.0}
 $$
 
-
 **That gives $|v_b - v_a| = 1.8$ m/s.** Now there are two
 possible signs, and you have to pick the physical one: the ball must
 separate from the block, so $v_b$ must be greater than $v_a$.
-
 
 $$
 v_b - v_a = 1.8
 $$
 
-
 **Step three, substitute that into the momentum equation.**
-
 
 $$
 6.0 = 2.0 v_a + (v_a + 1.8)
 $$
 
-
-
 $$
 4.2 = 3.0 v_a
 $$
-
-
 
 $$
 v_a = 1.4 \text{ m/s} \qquad v_b = 3.2 \text{ m/s}
 $$
 
-
-**Both objects are moving in the original direction.** That is
-not what most people expect, but it is right: a 2 kg ball at 3 m/s has
-twice the momentum of a 1 kg block at rest, so there is plenty of
-momentum to share, and the block, being lighter, ends up moving faster
-than the ball did.
+**Both objects are moving in the original direction.** That is not what
+most people expect, but it is right. The ball is the heavier of the two,
+so the block cannot turn it back, and the block, being lighter, ends up
+moving faster than the ball did at the start.
 
 **Step four, check the energy.** Before the collision:
 
-
 $$
-K_{before} = \frac{1}{2} \times 2.0 \times 3.0^2 = 9.0 \text{ J}
+K_{\text{before}} = \frac{1}{2} \times 2.0 \times 3.0^2 = 9.0 \text{ J}
 $$
-
 
 After the collision:
 
-
 $$
-K_{after} = \frac{1}{2} \times 2.0 \times 1.4^2 + \frac{1}{2} \times 1.0 \times 3.2^2 = 1.96 + 5.12 = 7.08 \text{ J}
+K_{\text{after}} = \frac{1}{2} \times 2.0 \times 1.4^2 + \frac{1}{2} \times 1.0 \times 3.2^2 = 1.96 + 5.12 = 7.08 \text{ J}
 $$
-
 
 **1.92 J has gone missing.** It has not been destroyed. It
 has been converted into internal energy: the block and the ball are
@@ -172,36 +148,30 @@ It is worth solving the general problem in the center-of-mass
 frame, because then the algebra collapses.
 
 **In the center-of-mass frame the total momentum is zero, and the two
-objects must therefore rebound with equal and opposite velocities.**
-If the collision is elastic, they also keep the same speeds, which
-means they simply reverse direction there.
+objects must therefore leave with equal and opposite momenta.** If the
+collision is elastic, they also keep the same speeds, which means they
+simply reverse direction there.
 
-Working back to the laboratory frame gives two clean results that
-cover most textbook problems.
+Working back to the laboratory frame gives two clean results that cover
+most of the problems you will meet.
 
 **For a one-dimensional elastic collision:**
-
 
 $$
 v_a = \frac{m_a - m_b}{m_a + m_b} u_a + \frac{2m_b}{m_a + m_b} u_b
 $$
 
-
-
 $$
 v_b = \frac{2m_a}{m_a + m_b} u_a + \frac{m_b - m_a}{m_a + m_b} u_b
 $$
-
 
 **For a one-dimensional perfectly inelastic collision**, the two
 objects end up with a common velocity, which is found by dividing the
 total momentum by the total mass:
 
-
 $$
 v = \frac{m_a u_a + m_b u_b}{m_a + m_b}
 $$
-
 
 That common velocity is just the velocity of the center of mass,
 which is why the center of mass is the natural place to do any
@@ -217,9 +187,9 @@ moving at 3 m/s and one at rest, what happens?** The moving one stops
 dead and the stationary one takes off at 3 m/s. The velocity is simply
 exchanged.
 
-**A 3 kg trolley at 4 m/s hits a 1 kg trolley at rest and they stick
-together. What is their common speed?** $v = (3 \times 4 + 1 \times
-0)/(3 + 1) = 3$ m/s.
+**A 3 kg cart at 4 m/s hits a 1 kg cart at rest and they stick together.
+What is their common speed?**
+$v = (3 \times 4 + 1 \times 0)/(3 + 1) = 3$ m/s.
 
 **Why is the coefficient of restitution a property of the pair of
 surfaces rather than of one object?** Because what is being measured is

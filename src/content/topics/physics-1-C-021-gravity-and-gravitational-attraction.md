@@ -5,13 +5,17 @@ subject: physics
 unit: "C"
 order: 21
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-021-gravity-and-gravitational-attraction.pdf"
 cover: "The rule that governs every pull in the universe, why everything falls down, and how it was first measured."
 ---
-How does gravity act between two masses? Put two heavy steel balls on a table, a few centimeters apart, and roll one gently towards the other. Now watch: as it gets close, the second ball starts to move — before the first one has ever touched it.
+How does gravity act between two masses? Put two heavy steel balls on a
+table, a few centimeters apart. They are pulling on each other right
+now, across the gap between them, with a force so small that the
+friction of the table hides it completely. Hang one of them from a long,
+thin wire instead and, with enough patience, you can see the pull.
 
 That is gravity. An attraction between every mass in the universe
 and every other mass — and here we find out how strong it is, and how we
@@ -36,10 +40,10 @@ $$
 F = G\frac{m_1 m_2}{r^2}
 $$
 
-The law tells you the shape of the answer, but it does not tell you
-how big. For that you need the constant $G$, and it is the hardest
-number in physics to measure, because gravity between ordinary masses is
-so very weak.
+The law tells you the shape of the answer, but it does not tell you how
+big. For that you need the constant $G$, and it is one of the hardest
+numbers in physics to measure accurately, because gravity between
+ordinary masses is so very weak.
 
 $$
 F = \frac{GMm}{r^2}, \qquad G = 6.67 \times 10^{-11}\ \text{N m}^2\text{kg}^{-2}
@@ -67,69 +71,73 @@ and $G = 6.67 \times 10^{-11}$.
 and dividing that by $1.0^2$ gives $6.67 \times 10^{-11}$ N.
 
 *Step five, the check:* the force is absurdly small, and that is not a
-mistake. Two one-kilogram masses a meter apart pull on each other with
-far less force than the weight of a small coin.
+mistake. Two one-kilogram masses a meter apart pull on each other with a
+force about equal to the weight of a speck of dust.
 
 ## Why does everything fall down?
 
 If everything attracts everything, why does everything fall down?
 
-Because the Earth is unimaginably more massive than the apple. The
-Earth's pull on the apple is enormous. The apple's pull on the Earth is
-tiny — but it is not zero, and it is exactly the same size.
+Because the Earth is unimaginably more massive than the apple. The two
+pull on each other with exactly the same force, about one newton for an
+ordinary apple. That is plenty to set the apple falling and far too
+little to shift the Earth.
 
-The Earth moves towards the apple, just very slightly. The
-apple moves towards the Earth a lot — because we are close to the surface
-and an enormous distance from the Earth's center.
+The Earth does move toward the apple, by an amount far too small to
+measure. The apple moves a lot, because its mass is so small.
 
-The rule is symmetrical. **The bigger mass pulls harder — and the
-bigger mass moves less.**
+The rule is symmetrical. **The two pulls are equal, and the bigger mass
+moves less.**
 
 ## How weak is gravity actually?
 
-The weakness is the whole reason you can stand on the ground. The
-Earth's pull on you is about 700 newtons, and the pull of everything else
-in the universe — every other person, every building, every galaxy — comes
-to about 700 newtons as well, and it comes from thousands of different
-directions, so it very nearly cancels. The ground under your feet holds
-you up because it is so much closer.
+Weak enough that you can stand up against the pull of a whole planet.
+The Earth pulls on you with about 700 newtons, and it takes all of its
+mass to do it. A person standing a meter away pulls on you too, with
+less than a millionth of a newton. The ground holds you up with a normal
+force that matches the Earth's pull. That push comes from the electric
+forces between atoms, which are enormously stronger than gravity.
 
-The pull that ends up doing the work is not a big pull at all. 
-it is a very small number multiplied by an enormous amount of mass. 
-gravity is not a strong force between small things, and it only looks
-strong from up close.
+The pull that ends up doing the work is a very small number multiplied
+by an enormous amount of mass. Between small things gravity is always
+feeble, and it only shows when at least one of the masses is as big as a
+moon or a planet.
 
 ## Where does the law stop being simple?
 
-The inverse-square rule holds when you are far enough from a mass that
-it looks like a point. Inside a mountain, or in a mine shaft, the mass
-above and around you pulls in different directions and cancels, so the
-effective gravity falls as you go deeper, and at the center of the Earth it
-is zero.
+The inverse-square rule works when you are outside a mass. Go inside one
+and part of the mass is above you, pulling the other way, so the simple
+rule no longer applies. At the center of the Earth the pulls from every
+side cancel, and gravity there is zero.
 
-The square of the distance is a rule about the outside of a mass,
-and the inside is a different story. In a mine, the deeper you go, the
-less you weigh, and the scale down there agrees with you.
+It does not fall away steadily on the way down, because the Earth is not
+the same all the way through. The rock near the surface is much less
+dense than the core, so in a deep mine gravity is very slightly stronger
+than it is at the surface. It only drops toward zero once you are
+inside the core.
 
 ## How was the gravitational constant first measured?
 
-Newton's law was so hard to test that it was a hundred years before
-anybody managed to measure it.
+Newton's law was so hard to test that it was more than a hundred years
+before anybody managed to measure it.
 
-In 1798, Henry Cavendish built a **torsion balance**: a rod hanging
-from a very thin wire, with small lead balls on the ends, and large lead
-balls placed nearby.
+In 1798, Henry Cavendish published an experiment done with a **torsion
+balance**, an instrument designed by his friend John Michell: a rod
+hanging from a very thin wire, with small lead balls on the ends, and
+large lead balls placed nearby.
 
-The large balls pulled on the small ones. The rod turned — the
-wire twisted — by an angle so tiny that Cavendish had to measure the size
-of the swings, not the resting position.
+The large balls pulled on the small ones. The rod turned — the wire
+twisted — by an angle so tiny that Cavendish watched it through a
+telescope from outside the room, so that his own warmth would not stir
+the air around it.
 
-He had measured a gravitational attraction between masses, small enough
-that hardly anybody believed it was there at all. From that
-measurement he worked out a number for the strength of gravity itself —
-the gravitational constant.
+He had measured the gravitational attraction between masses sitting in a
+room. He used it to work out the density of the Earth, and the
+gravitational constant $G$ was calculated later from the same
+measurements.
 
 ## What question is left for later?
+
 If you found a planet ten times the radius of the Earth, would you weigh more, or less?
 
 It is not as obvious as it looks. A bigger planet has far more
@@ -146,11 +154,23 @@ back to this one.
 
 **If everything attracts everything, why does everything fall down?** Because the Earth is so much more massive than the objects around it that its pull on them is by far the biggest of all the forces acting on them. The pull of a brick on you is real, and it is utterly negligible next to the Earth's.
 
-**Why was Newton's law so hard to test?** Because the force between ordinary masses is extremely small, and it took a hundred years before anybody managed to measure it at all. Cavendish did it with a torsion balance, measuring the twist of a thin fiber under the attraction of a small weight.
+**Why was Newton's law so hard to test?** Because the force between
+ordinary masses is extremely small, and it took a hundred years before
+anybody managed to measure it at all. Cavendish did it with a torsion
+balance, measuring the twist of a thin wire as large lead balls pulled
+on small ones.
 
-**What does the square of the distance in the law mean in practice?** That gravity falls off very fast with distance. Doubling the distance makes the force a quarter of what it was, which is why a spacecraft in low orbit feels gravity strongly and the same spacecraft near the Moon feels almost none.
+**What does the square of the distance in the law mean in practice?**
+That gravity falls off very fast with distance. Doubling the distance
+makes the force a quarter of what it was, which is why a spacecraft in
+low orbit feels the Earth's gravity almost as strongly as you do, and
+near the Moon it feels less than a thousandth of that.
 
-**What would a scale read inside a freely falling lift, and why is the answer not the one most people expect?** The one about what a scale would read inside a freely falling lift. It is worth thinking about, because the answer is not the one most people expect.
+**What would a scale read inside a freely falling elevator, and why is
+the answer not the one most people expect?** Zero. The scale and the
+person fall together with the same acceleration, so neither one presses
+on the other. Gravity is pulling on both of them just as hard as before,
+which is the part most people miss.
 
 ## What to take away
 

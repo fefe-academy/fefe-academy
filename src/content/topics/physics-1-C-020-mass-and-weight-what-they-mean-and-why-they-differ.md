@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 20
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-020-mass-and-weight-what-they-mean-and-why-they-differ.pdf"
@@ -18,9 +18,9 @@ Why do mass and weight differ? Mass is the stuff in an object; weight is the for
 Mass is the amount of stuff in an object. It is measured in
 kilograms. Here is the important part: **it does not change. Ever.**
 
-Squeeze a sponge and there is still the same amount of sponge. 
-warm it, cool it, carry it to the Moon — still the same mass. Nothing
-has been added and nothing has been taken away.
+Squeeze a sponge and there is still the same amount of sponge. Warm it,
+cool it, carry it to the Moon — still the same mass. Nothing has been
+added and nothing has been taken away.
 
 Mass is a property of the object itself. It goes with the object
 everywhere.
@@ -30,9 +30,8 @@ everywhere.
 Weight is a different thing entirely. Weight is **the force of
 gravity acting on an object** — and it is measured in newtons.
 
-A force is something that can change motion, or change shape. 
-weight is a force, pulling your suitcase down towards the center of the
-Earth.
+A force is something that can change motion, or change shape. Weight is
+a force, pulling your suitcase down toward the center of the Earth.
 
 Here is the key difference. Weight is not a property of the object
 on its own. **It is a property of the object and where it happens to
@@ -51,15 +50,15 @@ is the field strength. Field strength is measured in newtons per
 kilogram, and on the surface of the Earth it is about nine point eight
 newtons per kilogram.
 
-Let's do one. A person with a mass of sixty kilograms. 
-their weight on Earth is sixty times nine point eight, which is five
-hundred and eighty-eight newtons.
+Let's do one. A person with a mass of sixty kilograms. Their weight on
+Earth is sixty times nine point eight, which is five hundred and
+eighty-eight newtons.
 
 Now take them to the Moon. The Moon's gravity is about one sixth
 of Earth's, so their weight there is five hundred and eighty-eight
 divided by six — about ninety-eight newtons.
 
-Six times lighter to lift. Their mass? Still sixty
+One sixth as hard to lift. Their mass? Still sixty
 kilograms. Exactly the same. The person has not lost an ounce of
 themselves.
 
@@ -84,15 +83,16 @@ and 147 divided by 24.5 is six. The mass has not changed at all by the
 journey, which is the whole point.
 
 ## What does a bathroom scale actually measure?
+
 Your bathroom scale — the one that says seventy-two point five. What is it actually measuring?
 
-It measures mass. How? A spring inside is being squashed
-by your weight, and the scale uses a fixed number — nine point eight — to
-turn that into kilograms. **A scale that reads kilograms is
-secretly measuring newtons.**
+It measures a force. A spring inside is being squashed by your weight,
+and the scale divides by a fixed number, nine point eight, to turn that
+force into kilograms. **A scale that reads kilograms is secretly
+measuring newtons.**
 
 That is why a bathroom scale is only trustworthy on the Earth. Take
-it to the Moon and the spring underneath would be pushed six times less
+it to the Moon and the spring underneath would be pushed one sixth as
 hard, so it would read about a sixth of your mass. The scale would not
 be broken — it would just be measuring a different force.
 
@@ -109,8 +109,8 @@ Mass is not size. Weight is not size either.
 ## Why is the pull different in different places?
 
 The field strength $g$ is a property of the place, not of the object.
-On the surface of the Earth it is about 9.8 newtons per kilogram, and
-on the Moon it is about 1.63, and on Mars about 3.71.
+On the surface of the Earth it is about 9.8 newtons per kilogram, on
+the Moon about 1.63, and on Mars about 3.71.
 
 Even on one planet it is not quite the same everywhere. The field
 strength is a little lower at the equator and a little higher at the
@@ -118,7 +118,7 @@ poles, because the Earth is turning and because the planet is not a
 perfect sphere. It also gets smaller as you climb, because you are
 further from the center.
 
-When a textbook says $g = 9.8$, it means a rounded average for the
+When you see $g = 9.8$, it is a rounded average for the
 surface of the Earth. The mass of an object does not care about any of
 that. The weight of an object does.
 
@@ -127,10 +127,11 @@ that. The weight of an object does.
 **Mass:** constant. Wherever you go and whatever you do — sixty
 kilograms. It is the amount of stuff.
 
-**Weight:** it depends where you are. On the Earth, five hundred
-and eighty-eight newtons. On the Moon, about ninety-eight. On a
-space station, almost nothing at all, because you and the station are
-falling together.
+**Weight:** it depends where you are. On the Earth, five hundred and
+eighty-eight newtons. On the Moon, about ninety-eight. On a space
+station the Earth still pulls you with about nine tenths of your weight
+on the ground, but a scale there reads nothing, because you and the
+station are falling together.
 
 Same person. Same mass. Different weight — because weight
 includes the pull of gravity, and gravity is different everywhere.
@@ -145,7 +146,10 @@ includes the pull of gravity, and gravity is different everywhere.
 
 **Which of mass and weight changes when you travel to the Moon?** Weight, because the field strength out there is about a sixth of the Earth's, so the same mass weighs about a sixth as much. Mass stays exactly the same, because it is the same amount of stuff.
 
-**Why do astronauts on the Moon weigh so little on a scale?** Because the scale is measuring the push on it, and with a weaker field there is less push. The mass reading would be unchanged, and it is the mass that a spacecraft has to push and accelerate.
+**Why do astronauts on the Moon weigh so little on a scale?** Because
+the scale is measuring the push on it, and with a weaker field there is
+less push. Their mass is unchanged, and it is the mass that a spacecraft
+has to push and accelerate.
 
 ## What to take away
 

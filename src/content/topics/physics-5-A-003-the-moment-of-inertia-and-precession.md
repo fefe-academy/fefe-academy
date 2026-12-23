@@ -5,10 +5,10 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Why a hoop is harder to spin than a disc of the same mass, and why a spinning wheel walks its axis around instead of falling over."
+cover: "Why a hoop is harder to spin than a disk of the same mass, and why a spinning wheel walks its axis around instead of falling over."
 ---
 Why is mass not enough to describe rotation, and what number captures the difference? Mass alone cannot describe rotating objects: a solid cylinder and a hoop of the same mass and the same radius behave very differently when you try to spin them, and the number that captures the difference is called the moment of inertia.
 
@@ -41,8 +41,8 @@ distance.
 
 ### Which standard shapes have known moments of inertia?
 
-Three results cover most practical work. A uniform rod of mass $M$
-and length $L$ pivoted about one end has
+A handful of results covers most practical work. A uniform rod of mass
+$M$ and length $L$ pivoted about one end has
 
 $$
 I = \frac{1}{3}ML^2
@@ -54,7 +54,7 @@ $$
 I = \frac{1}{12}ML^2
 $$
 
-A solid disc or cylinder of mass $M$ and radius $R$ about its symmetry
+A solid disk or cylinder of mass $M$ and radius $R$ about its symmetry
 axis has
 
 $$
@@ -67,18 +67,21 @@ hoop about its axis has $I = MR^2$.
 ## What does the parallel axis theorem tell us?
 
 The moment of inertia depends on where you put the axis, and there is a
-rule for shifting it sideways. If the axis is displaced by a distance
-$d$ from the center of mass, then
+rule for shifting it sideways. If you move it to a parallel axis a
+distance $d$ from the center of mass, then
 
 $$
-I = I_{cm} + Md^2
+I = I_{\text{cm}} + Md^2
 $$
 
-This is easy to see, because moving the axis adds $d^2$ to every
-particle's distance squared. The theorem is why a figure skater's spin
-rate roughly doubles when she pulls her arms in.
+Moving the axis adds $d^2$ to every particle's distance squared, plus a
+term that is positive on one side of the center of mass and negative on
+the other, and those extra terms cancel over the whole body. The theorem
+lets you add up the moment of inertia of something built from several
+parts, such as a wheel with heavy spokes or a skater with outstretched
+arms.
 
-### How do you find a gyroscope's precession rate?
+### How do you calculate a rod's moment of inertia?
 
 A uniform rod of mass 2.0 kg and length 1.20 m is pivoted about one
 end. Its moment of inertia about the pivot is
@@ -90,7 +93,7 @@ $$
 About its center it would be
 
 $$
-I_{cm} = \frac{1}{12} \times 2.0 \times (1.20)^2 = 0.24 \text{ kg·m}^2
+I_{\text{cm}} = \frac{1}{12} \times 2.0 \times (1.20)^2 = 0.24 \text{ kg·m}^2
 $$
 
 The parallel axis theorem gives the same answer for the pivot:
@@ -114,9 +117,9 @@ With no external torque, $L$ is conserved, and because $L = I\omega$,
 shrinking $I$ speeds the rotation up. That is exactly what a skater
 does, and what a diver does tucking in mid-flight.
 
-For a body that is not symmetric about its axis of rotation, the
-angular momentum and the angular velocity point in different directions,
-and that mismatch is the source of the next phenomenon.
+For a body that is not symmetric about its axis of rotation, the angular
+momentum and the angular velocity point in different directions, and
+that mismatch makes a body wobble even when nothing is pushing on it.
 
 ## What are gyroscopes, and what does precession mean?
 
@@ -126,11 +129,11 @@ frame around it. That rigidity in space is why gyroscopes are used in
 aircraft heading indicators and in the gyrocompass, which detects the
 Earth's rotation and seeks true north rather than magnetic north.
 
-Now put the gyroscope on a pivot under its center of mass and let
-gravity pull the center down. You might expect it to topple. 
-instead, its axis swings sideways, describing a cone. That motion is
-called precession, and it happens because the torque from gravity changes
-the direction of the angular momentum rather than its size.
+Now rest one end of the gyroscope's axle on a pivot and let gravity pull
+the wheel down. You might expect it to topple. Instead, its axis swings
+sideways around the pivot. That motion is called precession, and it
+happens because the torque from gravity changes the direction of the
+angular momentum rather than its size.
 
 The precession rate for a fast-spinning gyroscope is
 
@@ -142,7 +145,7 @@ The striking thing about this formula is that a faster spin gives a
 slower precession. Spin the gyroscope harder and its axis wanders more
 slowly.
 
-### How do you calculate a rod's moment of inertia?
+### How do you find a gyroscope's precession rate?
 
 A gyroscope wheel has a moment of inertia of 0.010 kg·m² about its spin
 axis and is spinning at 300 rad/s, and a torque of 0.060 N·m acts on it.
@@ -155,7 +158,7 @@ stated above.
 *Step three, the equation:* $L = I\omega$, then $\Omega = \tau/L$, then
 $T = 2\pi/\Omega$.
 
-*Step four, the arithmetic:* and its angular momentum is
+*Step four, the arithmetic:* its angular momentum is
 
 $$
 L = I\omega = 0.010 \times 300 = 3.0 \text{ kg·m}^2/\text{s}
@@ -178,10 +181,13 @@ momentum doubles, so the same torque precesses it at half the rate, and one
 circuit takes 628 s, about 10.5 minutes.
 
 There is a second kind of precession, which needs no external torque at
-all. When a body is not symmetric about its rotation axis, the angular
-momentum stays fixed in space while the axis of rotation turns underneath
-it. The Earth does this, and the slow movement of the equinoxes along
-the zodiac is the precession of the equinoxes.
+all. When a body is not spinning exactly about its axis of symmetry, the
+angular momentum stays fixed in space while the body's axis wobbles
+around it. The Earth does this very slightly: the Chandler wobble moves
+its poles by a few meters about every 433 days. The precession of the
+equinoxes is much larger, and it is the first kind. The Sun and the Moon
+pull on the bulge around the Earth's equator, and that torque swings the
+Earth's axis around once in about 25,800 years.
 
 A top that is not spinning fast enough will nutate as well as precess,
 meaning the axis nods up and down as it circles.
@@ -194,44 +200,44 @@ $$
 I_1\omega_1 = I_2\omega_2
 $$
 
-The subscripts are the moment of inertia and the spin rate before and
-after the change. The equation says nothing about how long the change
-takes, and it only holds while no external torque acts.
+The subscripts 1 and 2 mark the moment of inertia and the spin rate
+before and after the change. The equation says nothing about how long
+the change takes, and it only holds while no external torque acts.
 
 ## Why does a gyroscope's axis move in a circle?
 
 The torque from gravity acts at right angles to the angular momentum,
 because the weight pulls down at a point displaced along the axis. A
 torque at right angles to $L$ turns $L$ without changing its size, so the
-axis sweeps round rather than dropping, and a wheel that is not spinning
+axis sweeps around rather than dropping, and a wheel that is not spinning
 simply falls.
 
 ## Your turn
 
-**A solid disc and a hoop have the same mass and radius. Which spins up
-faster under the same torque?** The disc, because its moment of inertia is
+**A solid disk and a hoop have the same mass and radius. Which spins up
+faster under the same torque?** The disk, because its moment of inertia is
 $\frac{1}{2}MR^2$ against $MR^2$ for the hoop.
 
 **Why can a figure skater spin faster with her arms in?** Angular
 momentum is conserved, so reducing $I$ forces $\omega$ to rise.
 
-**The moment of inertia of a rod about its center is 0.24 kg·m². What is
-it about an end 0.60 m away?** $I_{cm} + Md^2$, and with $M = 2.0$ kg that
-gives $0.96$ kg·m².
+**A 2.0 kg rod has a moment of inertia of 0.24 kg·m² about its center.
+What is it about an end, 0.60 m away?**
+$I_{\text{cm}} + Md^2 = 0.24 + 2.0 \times 0.60^2 = 0.96$ kg·m².
 
 **A gyroscope precesses at 0.020 rad/s. How long does one circuit of
 the axis take?** $2\pi/0.020 = 314$ s, about 5.2 minutes.
 
 **What is torque-free precession?** Precession with no external torque,
-where the angular momentum stays fixed while the body's axis turns beneath
-it.
+where the angular momentum stays fixed while the body's axis wobbles
+around it.
 
 ## What to take away
 
-Rotating systems are described by the moment of inertia rather than by mass
-alone, and the parallel axis theorem $I = I_{cm} + Md^2$ tells you what
-happens when the axis moves. Angular momentum $L = I\omega$ is conserved
-without external torque, which is the mechanism behind every spin-up in
-nature. A spinning wheel under a sideways torque precesses at a rate
-$\Omega = \tau/(I\omega)$, which is why a gyroscope walks its axis around
-instead of falling over.
+Rotating systems are described by the moment of inertia rather than by
+mass alone, and the parallel axis theorem $I = I_{\text{cm}} + Md^2$ tells you
+what happens when the axis moves. Angular momentum $L = I\omega$ is
+conserved without external torque, which is why a skater speeds up when
+she pulls her arms in. A spinning wheel under a sideways torque
+precesses at a rate $\Omega = \tau/(I\omega)$, which is why a gyroscope
+walks its axis around instead of falling over.

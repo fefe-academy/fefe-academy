@@ -5,95 +5,185 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Metamorphic rock is rock that changed in the solid state, and the minerals it grew tell you exactly how hot and how squeezed it was."
+cover: "Metamorphic rock changed while it stayed solid, and the minerals that grew in it show how hot it got and how hard it was squeezed."
 ---
-What is metamorphic rock, and why can it change without melting? Metamorphic rock is rock that was changed without ever melting, because the solid state is not rigid.
+What is metamorphic rock, and why can it change without melting? It is
+rock that heat and pressure have changed while it stayed solid. That is
+possible because the atoms in a hot solid can still move, very slowly,
+and settle into new minerals.
 
-Rocks deform. They deform in three ways at once: they can change shape without changing volume, they can change volume by losing material, and they can recrystallize, which is the real business and the one that makes new minerals.
+A rock under stress can bend and flatten without breaking, and it can
+lose material that hot water carries away. It can also recrystallize,
+which means that its grains grow into new shapes or into new minerals.
+Recrystallization is the change that makes a rock metamorphic.
 
-The melting point of most rocks is between 600 and 1,200 degrees Celsius, and below that the same rock can be squashed and heated and turn into something else entirely.
+Most rocks melt somewhere between 600 and 1,200 degrees Celsius. At
+lower temperatures, from about 200 degrees upward, the same rock can be
+squeezed and heated until it looks nothing like it did before.
 
 ## What does pressure do to rock?
 
-Pressure in the crust comes from three sources, and they behave differently.
+There are three kinds of pressure in the crust, and they act in
+different ways.
 
-**Lithostatic pressure** is the weight of the rock above, and it rises steadily with depth, and it squeezes the rock from all directions at once. This is the pressure that flattens and folds sedimentary layers.
+**Lithostatic pressure** comes from the weight of the rock above. It
+rises steadily with depth and squeezes the rock equally from all
+directions. It makes rock denser, but it can't fold or flatten it,
+because no direction is squeezed more than another.
 
-**Directed pressure**, or stress, is applied in one direction, and it is what produces foliation.
+**Directed pressure**, or stress, is stronger in one direction than in
+the others. It folds and flattens rock, and it lines up flat minerals,
+which gives the rock a layered look called foliation.
 
-**Fluid pressure** is the pressure of the water in the pores, and it is astonishingly powerful, because hot water carrying dissolved chemicals is a solvent that can dissolve rock and re-deposit it.
+**Fluid pressure** is the pressure of the water in the pores. The water
+also does chemical work. When it is hot it dissolves material in one
+place and leaves it in another, and it helps new minerals to grow
+faster.
 
-Metamorphism needs one more ingredient, and it is heat, and the source of that heat is threefold: the heat of the Earth itself, the heat of the magma intruding into the crust, and the heat of friction from the shearing of a fault.
+Metamorphism also needs heat. Most of it is the Earth's own heat, which
+rises with depth. Magma pushing into the crust brings more, and so does
+friction along a fault.
 
 ## What are grade and index minerals?
 
-Metamorphic rocks are described by their **grade**, which is how far the change has gone.
+Metamorphic rocks are described by their **grade**, which is how far the
+change has gone. It depends mostly on temperature.
 
-The low-grade end starts with **slate**, which is a fine-grained rock that splits into flat sheets because of the alignment of microscopic mica and chlorite flakes, and it is the roofing material of half the world.
+**Slate** is a low-grade rock. It is fine-grained, and it splits into
+flat sheets because its microscopic flakes of mica and chlorite are
+lined up. People have used those sheets for roofs for centuries.
 
-Above that come **phyllite**, with a silky sheen and visible mica, and **schist**, with visible and abundant platy minerals, and **gneiss**, with banding of light and dark minerals, and finally at the highest grade the rock begins to melt and you are back in the magma.
+**Phyllite** comes next and has a silky sheen. In **schist** the flakes
+of mica are big enough to see, and **gneiss** has bands of light and
+dark minerals. At the highest grade the rock begins to melt, and a rock
+that has partly melted is called migmatite.
 
-The **index minerals** are the ones that appear at a particular grade and then disappear at the next, and they are the thermometer. The standard sequence for the low-grade series is chlorite, then biotite, then garnet, then staurolite, then kyanite, and each one appearing means the rock was carried to a higher temperature than the last.
+**Index minerals** mark the steps. Each one first appears in a rock at a
+certain grade, and many of them last into higher grades. In rocks that
+began as mud, the standard sequence is chlorite, biotite, garnet,
+staurolite, kyanite and sillimanite, and each new one means that the
+rock got hotter than the last. George Barrow worked out this sequence in
+the Scottish Highlands in 1893.
 
-The metamorphic grade is therefore a thermometer that survived the rock.
+The minerals stay in the rock when it cools, so they record roughly the
+highest temperature it reached.
 
 ## How do foliated and non-foliated rocks differ?
 
-The other dividing line is **texture**, and it is the one that tells you what kind of pressure did the work.
+The other dividing line is **texture**, which is the way the grains are
+arranged.
 
-**Foliated** rocks have platy minerals aligned into bands, and they form where directed pressure has been at least as important as the confining pressure. The classic sequence of increasing alignment is slate, phyllite, schist, gneiss.
+**Foliated** rocks have flat minerals lined up in sheets or bands. They
+form when directed pressure acts on a rock that contains minerals such
+as mica. The classic sequence is slate, phyllite, schist and gneiss.
 
-**Non-foliated** rocks have no preferred orientation, and they form where confining pressure dominates. The reason is that they are dominated by minerals that grow in roughly equant grains, such as quartz, calcite and garnet, and those have no shape to align.
+**Non-foliated** rocks have no such alignment, and there are two
+possible reasons. Some were heated without much directed pressure, such
+as hornfels, which forms beside an intrusion. Others are made of
+minerals that grow in blocky or rounded grains, such as quartz and
+calcite. Those have no flat shape to line up, even under strong directed
+pressure.
 
-Marble is the standard non-foliated example: it is limestone that was recrystallized, and the original fossils were destroyed in the process, and the result is a rock that takes a polish beautifully.
+Marble is the standard example. It is limestone that has recrystallized.
+The process usually destroys the original fossils and leaves
+interlocking crystals of calcite, and the rock takes a beautiful polish.
 
-Quartzite is the other one, and it is quartz sandstone whose quartz grains have been welded together by the growth of new quartz between them, and it is much harder than the sandstone it came from.
+Quartzite is another. It is sandstone whose quartz grains have grown
+together into one solid mass, and it is much tougher than the sandstone
+it came from.
 
-## How do you read pressure from a rock?
+## How do you work out the pressure a rock was under?
 
-The pressure at depth can be estimated from the rock itself, and there is a neat way to do it using the thickness of the crust and the density of the rock.
+If you can estimate how deep a rock was, the density of the rock above
+it gives you the pressure.
 
 ### How deep was the schist?
 
-Suppose you find a schist whose index minerals include garnet and whose foliation is strongly developed, and you want to know roughly how deep it was.
+Suppose you find a schist that contains garnet, and you want to know
+roughly how deep it was.
 
-The pressure at the base of a 30-kilometer-thick column of rock of average density 2,700 kilograms per cubic meter is
+In rocks that began as mud, garnet first appears near 500 degrees
+Celsius. In many mountain belts the temperature rises by about 25
+degrees for every kilometer of depth, so the rock reaches 500 degrees at
+about 500 divided by 25, or 20 kilometers. If the rock above has an
+average density of 2,700 kilograms per cubic meter, the pressure at that
+depth is
 
 $$
-P = \rho g h = 2700 \times 9.81 \times 30000 \approx 7.9 \times 10^8 \text{ Pa}
+P = \rho g h = 2700 \times 9.81 \times 20{,}000 \approx 5.3 \times 10^8 \text{ Pa}
 $$
 
-That is 790 megapascals, or about 8 kilobars, and converting to a temperature using the typical metamorphic geothermal gradient of about 25 degrees Celsius per kilometer of depth, that puts it at around 750 degrees Celsius, which is exactly the temperature at which garnet begins to appear in the schist series.
+That is 530 megapascals, which is more than 5,000 times the pressure of
+the air at sea level.
 
-The check works: the mineral and the estimate agree, and you can trust the depth calculation.
+This is only a rough estimate. The temperature rises much faster near a
+volcano, and much more slowly in the cold plate at a subduction zone.
+Geologists check the result with minerals that respond to pressure.
+Kyanite and andalusite have the same formula, $\text{Al}_2\text{SiO}_5$,
+for example, but kyanite forms at higher pressure.
 
-The pressure also tells you the direction, in the sense that a strongly foliated rock at that pressure is telling you that the stress was directed, which means the rock was in a zone of shear, which means it was near a fault or a mountain belt.
+The foliation adds something that the pressure can't. A strongly
+foliated rock was squeezed harder in one direction than in the others,
+as happens in a mountain belt or beside a large fault.
 
 ## How does the rock cycle close?
 
-Metamorphic rock completes the loop, and the cycle is now closed.
+Metamorphic rock is the last piece of the rock cycle.
 
-Igneous rock weathers into sediment, and sediment becomes sedimentary rock, and sedimentary rock goes down into the heat and becomes metamorphic rock, and metamorphic rock goes down further and melts into magma, and magma comes back up and cools into igneous rock.
+Igneous rock weathers into sediment, and sediment becomes sedimentary
+rock. Buried deep enough, sedimentary rock becomes metamorphic rock, and
+if it gets hot enough it melts into magma. Magma that rises and cools
+makes igneous rock again.
 
-None of these steps is a one-way street. Metamorphic rock that is uplifted and eroded makes excellent sediment, because a metamorphic rock that has been through the fire tends to be mechanically strong and to produce angular, poor-sorted debris when it breaks.
+Rocks can also take shortcuts. Metamorphic rock that is lifted up to the
+surface weathers into sediment like any other, and igneous rock can
+become metamorphic rock without ever being worn down.
 
-The whole circulation is powered by the heat coming out of the Earth, which is itself powered by the radioactive decay of potassium-40, uranium-238 and thorium-232, and by the primordial heat left over from the formation of the planet.
+The deep part of the cycle is powered by the heat coming out of the
+Earth. Some of that heat is left over from the formation of the planet,
+and some comes from the radioactive decay of potassium-40, uranium-238
+and thorium-232. At the surface, where rock is worn down and carried
+away, the power comes from sunlight, which drives the weather, and from
+gravity.
 
 ## Your turn
 
-**Why does rock deform without melting?** Because the solid state is not rigid: atoms can migrate slowly through the crystal lattice, and bonds can break and reform, given enough time and enough heat.
+**Why can rock deform without melting?** Atoms can move slowly through a
+hot solid, and the bonds between them can break and form again. Given
+enough heat and enough time, the rock changes shape while it stays
+solid.
 
-**A non-foliated metamorphic rock tells you what about the pressure it formed under?** That the confining pressure dominated over the directed pressure, because its equant minerals had no shape to align.
+**What can make a metamorphic rock non-foliated?** Either there was
+little directed pressure, as beside an intrusion, or the rock is made of
+grains that aren't flat, such as quartz or calcite. Those grains can't
+line up even under strong directed pressure.
 
-**Which index minerals would you expect in a high-grade rock, and how do you know the order?** Garnet, staurolite and kyanite, because the standard sequence runs chlorite, biotite, garnet, staurolite, kyanite, and each appears at a higher temperature than the last.
+**Which index minerals would you expect in a high-grade rock that began
+as mud, and what comes before them?** Kyanite and sillimanite. The
+sequence runs chlorite, biotite, garnet, staurolite, kyanite,
+sillimanite, and each one first appears at a higher temperature than the
+last.
 
-**Calculate the pressure at 20 kilometers in rock of density 2,700 kilograms per cubic meter?** $2700 \times 9.81 \times 20000 \approx 5.3 \times 10^8$ Pa, or 530 megapascals.
+**What is the pressure at a depth of 30 kilometers in rock with a
+density of 2,700 kilograms per cubic meter?**
+$2700 \times 9.81 \times 30{,}000 \approx 7.9 \times 10^8$ Pa, or about 790
+megapascals.
 
-**Why is marble usually free of fossils?** Because the recrystallization that makes marble destroys the original shells and skeletal remains and replaces them with interlocking calcite crystals.
+**Why is marble usually free of fossils?** Limestone recrystallizes as
+it turns into marble. The original shells are destroyed, and
+interlocking crystals of calcite take their place.
 
 ## What to take away
 
-Metamorphic rock is rock changed in the solid state, below the 600 to 1,200 degree Celsius melting range, by lithostatic pressure, directed stress and hot fluid. Grade records temperature, index minerals record it more precisely, and foliation records whether the pressure was directed or confining. Slate, phyllite, schist and gneiss form the low-grade to high-grade series, while marble and quartzite are the non-foliated results of pure confining pressure. The cycle has no fixed order, so igneous, sedimentary and metamorphic are stages in a continuous circulation powered by the Earth's internal heat.
+Metamorphic rock is rock that heat, directed pressure and hot fluids
+have changed while it stayed solid. Its grade depends mostly on
+temperature, and index minerals such as garnet and kyanite show how far
+the change went. Slate, phyllite, schist and gneiss run from low grade
+to high. Foliation shows that a rock was squeezed more in one direction
+than in the others, while marble and quartzite lack it because their
+grains aren't flat. The rock cycle has no fixed order. It is powered by
+the Earth's internal heat at depth, and by sunlight and gravity at the
+surface.

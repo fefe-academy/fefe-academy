@@ -5,20 +5,17 @@ subject: chemistry
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The measurement that finds the concentration of something you cannot weigh, to four significant figures."
 ---
-How much acid was in the bottle? A pH tells you how acidic a solution is right now, not how much acid was in the bottle; titration measures it.
-
-This lesson is about the measurement that does.
+How much acid was in the bottle? The pH tells you how acidic a solution is right now. To find out how much acid it holds, you have to use the acid up and measure what that takes, and the method for doing it is called titration.
 
 ## What is neutralization?
 
-**In chemistry, neutralization or neutralization is a chemical reaction
-in which acid and a base react with an equivalent quantity of each
-other.**
+**In chemistry, neutralization is a chemical reaction in which an acid
+and a base react with an equivalent quantity of each other.**
 
 **In a reaction in water, neutralization results in there being no
 excess of hydrogen or hydroxide ions present in the solution.** The pH
@@ -29,22 +26,20 @@ reactants.
 dissociates completely and a strong base dissociates completely, so
 the reaction between hydrochloric acid and sodium hydroxide is:
 
-
 $$
 \text{H}^+(\text{aq}) + \text{OH}^-(\text{aq}) \rightarrow \text{H}_2\text{O}(\text{l})
 $$
 
-
 **The sodium and the chloride take no part in the reaction at all.**
-They are spectator ions, and they sit in the solution afterwards doing
+They are spectator ions, and they sit in the solution afterward doing
 nothing.
 
 **Neutralization is exothermic.** The standard enthalpy change for
 the reaction H+ + OH− → H₂O is −57.30 kJ/mol, and that number is the
 same whatever acid and base you used, as long as both are strong.
 
-**The amount of base added to an acid must be equal to the amount of
-acid present initially.** That amount of base is the equivalent amount,
+**To neutralize an acid completely, the base you add has to match the amount of
+acid that was there at the start.** That amount of base is the equivalent amount,
 and the point where it is reached is the equivalence point.
 
 **The reaction is not limited to solutions.** Limestone reacting
@@ -55,17 +50,17 @@ one in soil chemistry.
 
 **The technique is called volumetric analysis**, and the word
 "titration" comes from the French word tiltre, meaning the proportion
-of gold or silver in coins. Joseph Louis Gay-Lussac first used titer as
-a verb, to determine the concentration of a sample, in 1828.
+of gold or silver in coins. In 1828, Joseph Louis Gay-Lussac was the
+first to use it as a verb, meaning to determine the concentration of a sample.
 
-**The hardware is a burette, a graduated tube with a tap at the bottom,
-and a pipette, which delivers a fixed volume.**
+**The hardware is a burette, a graduated tube with a stopcock at the
+bottom, and a pipette, which delivers a fixed volume.**
 
 **The method is this.** A measured volume of the solution you want to
-know about goes into a conical flask with a couple of drops of an
-indicator. The burette holds the solution of known concentration, and the
-titrant is run in while the flask is swirled continuously so that it is
-dispersed uniformly.
+know about goes into a conical (Erlenmeyer) flask with a couple of drops
+of an indicator. The burette holds the solution of known concentration,
+and the titrant is run in while the flask is swirled continuously so
+that it is dispersed uniformly.
 
 **The endpoint is where the indicator changes color, and it is not
 the same thing as the equivalence point.** The endpoint is just the
@@ -86,14 +81,14 @@ fall inside the steep part of the pH curve at the equivalence point.
 
 | Indicator | Color on acidic side | Range of color change (pH) | Color on basic side |
 |---|---|---|---|
-| Methyl violet | Yellow | 0.0—1.6 | Violet |
-| Bromophenol blue | Yellow | 3.0—4.6 | Blue |
-| Methyl orange | Red | 3.1—4.4 | Yellow |
-| Methyl red | Red | 4.4—6.3 | Yellow |
-| Litmus | Red | 5.0—8.0 | Blue |
-| Bromothymol blue | Yellow | 6.0—7.6 | Blue |
-| Phenolphthalein | Colorless | 8.3—10.0 | Pink |
-| Alizarin yellow | Yellow | 10.1—12.0 | Red |
+| Methyl violet | Yellow | 0.0–1.6 | Violet |
+| Bromophenol blue | Yellow | 3.0–4.6 | Blue |
+| Methyl orange | Red | 3.1–4.4 | Yellow |
+| Methyl red | Red | 4.4–6.2 | Yellow |
+| Litmus | Red | 5.0–8.0 | Blue |
+| Bromothymol blue | Yellow | 6.0–7.6 | Blue |
+| Phenolphthalein | Colorless | 8.2–10.0 | Pink |
+| Alizarin yellow | Yellow | 10.1–12.0 | Red |
 
 **The titration curve tells you which row to use.** For a strong acid
 titrated with a strong base the curve is smooth and very steep near the
@@ -101,51 +96,45 @@ equivalence point, so a small change in titrant volume gives a large pH
 change, and many indicators would be appropriate: litmus,
 phenolphthalein or bromothymol blue.
 
-**For a weak acid titrated with a strong base the curve is
-irregular, and the equivalence point occurs between pH 8 and 10, which
-means the solution is basic at that point, and phenolphthalein is the
-right indicator.** A titration of a weak base with a strong acid is
-analogous, with the solution acidic at the equivalence point, so methyl
-orange or bromothymol blue are most appropriate.
+**For a weak acid titrated with a strong base the curve is irregular,
+and the equivalence point occurs between pH 8 and 10, so the solution
+is basic at that point and phenolphthalein is the right indicator.** A titration of a weak base with a strong acid is analogous,
+with the solution acidic at the equivalence point, so methyl red or
+methyl orange is the right choice.
 
 **A weak acid titrated with a weak base has a very irregular curve,
 and no definite indicator may be appropriate**, so a pH meter is used to
 monitor the reaction instead.
 
 ## How do you find an unknown concentration?
+
 **Suppose 25.00 cm³ of sodium hydroxide of unknown concentration is
 titrated with 0.100 mol/dm³ hydrochloric acid, and the endpoint is
 reached after 23.45 cm³ of acid has been added.**
 
-**Step one is the moles of base, and the volume has to be in
-liters.** Concentrations are in mol/dm³, so:
-
+**Step one is the moles of acid, and the volume has to be in liters.**
+Concentrations are in mol/dm³, so:
 
 $$
-n(\text{NaOH}) = 0.02500\ \text{dm}^3 \times 0.100\ \text{mol dm}^{-3} = 2.500\times10^{-3}\ \text{mol}
+n(\text{HCl}) = 0.02345\ \text{dm}^3 \times 0.100\ \text{mol dm}^{-3} = 2.345\times10^{-3}\ \text{mol}
 $$
-
 
 **Step two is the reaction, and at the equivalence point the acid and
-the base have reacted exactly, one for one**, so the moles of
-hydrochloric acid used are the same:
-
+the base have reacted exactly, one for one**, so the moles of sodium
+hydroxide are the same:
 
 $$
-n(\text{HCl}) = 2.500\times10^{-3}\ \text{mol}
+n(\text{NaOH}) = 2.345\times10^{-3}\ \text{mol}
 $$
-
 
 **Step three is the concentration, which is the moles divided by the
-volume of acid that was used:**
-
+volume of sodium hydroxide in the flask:**
 
 $$
-c(\text{HCl}) = \frac{2.500\times10^{-3}}{0.02345} = 0.1066\ \text{mol dm}^{-3}
+c(\text{NaOH}) = \frac{2.345\times10^{-3}}{0.02500} = 0.0938\ \text{mol dm}^{-3}
 $$
 
-
-**That is the answer: 0.107 mol/dm³ to three significant figures.**
+**That is the answer: 0.0938 mol/dm³ to three significant figures.**
 
 **Now the version where the ratio is not one to one, and this is
 where people go wrong.** Suppose 20.00 cm³ of a solution of sulfuric
@@ -154,29 +143,23 @@ hydroxide, and the endpoint is reached after 18.40 cm³ of alkali.
 
 **Step one is the moles of sodium hydroxide:**
 
-
 $$
 n(\text{NaOH}) = 0.01840 \times 0.200 = 3.680\times10^{-3}\ \text{mol}
 $$
-
 
 **Step two is the balanced equation**, which is
 H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O, so two moles of sodium hydroxide are
 needed for every mole of sulfuric acid:
 
-
 $$
 n(\text{H}_2\text{SO}_4) = \frac{3.680\times10^{-3}}{2} = 1.840\times10^{-3}\ \text{mol}
 $$
 
-
 **Step three is the concentration of the acid:**
-
 
 $$
 c(\text{H}_2\text{SO}_4) = \frac{1.840\times10^{-3}}{0.02000} = 0.0920\ \text{mol dm}^{-3}
 $$
-
 
 ## Your turn
 
@@ -186,8 +169,9 @@ equivalence point is set by the stoichiometry, so the two only coincide
 if the color change happens where the pH is moving very fast.
 
 **30.0 cm³ of 0.250 mol/dm³ sulfuric acid is neutralized by sodium
-hydroxide. How many moles of NaOH are needed?** 0.0150 mol of acid, so
-0.0300 mol of NaOH, because the ratio is 2:1.
+hydroxide. How many moles of NaOH are needed?** 0.0300 × 0.250 = 0.00750
+mol of acid, so 0.0150 mol of NaOH, because each mole of acid needs two
+of NaOH.
 
 **A weak acid is titrated with a strong base. Which indicator do you
 use, and why?** Phenolphthalein, because the equivalence point lies
@@ -200,8 +184,8 @@ less exothermic with a weak acid, because some energy goes into ionizing
 the weak acid as well.
 
 **Why is the second titration of a pair usually better than the
-first?** Because the first rough titration locates the endpoint roughly,
-so the second can be run carefully without overshooting.
+first?** Because the first, rough titration shows about where the
+endpoint is, so the second can be run carefully without overshooting it.
 
 ## What to take away
 

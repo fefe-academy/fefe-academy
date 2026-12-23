@@ -1,6 +1,6 @@
 <svg viewBox="0 0 680 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="smTitle smDesc">
   <title id="smTitle">The scientific method as a cycle</title>
-  <desc id="smDesc">Four stages in a loop: observe, question, hypothesize, test. A marker travels the loop. When a test comes back positive the answer holds and you stop; when it comes back negative you go back to the observation rather than to the answer.</desc>
+  <desc id="smDesc">Four stages in a loop: observe, question, hypothesize, test. A marker travels the loop. When a test supports the hypothesis, the hypothesis holds for now; when it does not, you go back to the observation.</desc>
 
   <style>
     .sm-loop   { fill: none; stroke: var(--border, #2a3a7a); stroke-width: 2.5; marker-end: url(#smHead); }
@@ -71,13 +71,13 @@
 
   <!-- the two ways out of the test -->
   <path class="sm-out" d="M 170 322 L 170 400" />
-  <text class="sm-yes" x="186" y="368">supported — it holds up</text>
+  <text class="sm-yes" x="186" y="368">supported: it holds for now</text>
 
-  <text class="sm-no" x="186" y="164">not supported —</text>
+  <text class="sm-no" x="186" y="164">not supported:</text>
   <text class="sm-no" x="186" y="182">back to the observation</text>
 
   <!-- the footer -->
   <text class="sm-note" x="340" y="440" text-anchor="middle">
-    A failed test is not a failed method. It is the method working, and telling you where to look next.
+    A test that comes back negative is still useful: it tells you where to look next.
   </text>
 </svg>

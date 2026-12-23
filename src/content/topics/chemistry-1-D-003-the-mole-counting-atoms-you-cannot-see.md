@@ -5,12 +5,14 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The unit that lets you count things too small to count, and why a dozen was not enough."
 ---
-How can you count atoms you cannot see? You can count a dozen eggs, but a mole of carbon atoms contains 602,214,076,000,000,000,000,000 of them, and you cannot count that anywhere near that way.
+How can you count atoms you cannot see? You can count a dozen eggs, but
+a mole of carbon atoms contains 602,214,076,000,000,000,000,000 of them,
+and nobody could ever count those one by one.
 
 The mole is the unit that lets you work with atoms as if they were
 objects on a bench.
@@ -32,18 +34,17 @@ The mole is a dozen, scaled to the size of atoms.
 The size of the number is worth putting in perspective, because it is
 the sort of number that makes people look away.
 
-There are roughly $10^{21}$ grains of sand on all the beaches of the
-world, and a mole is $6.022 \times 10^{23}$, so a mole is about six
-hundred times as many as all that sand put together.
+One well-known estimate puts the grains of sand on all the beaches of
+the world at about $7.5 \times 10^{18}$. A mole is
+$6.022 \times 10^{23}$, so you would need the beaches of about 80,000
+Earths to collect one mole of grains.
 
-The point is not the size of the number. The point is that the
-mole turns atoms into a countable thing, so that you can weigh out a
-known number of them and know exactly how many are in the flask.
+What makes the mole useful is that it turns atoms into a countable
+thing, so that you can weigh out a known number of them and know exactly
+how many are in the flask.
 
 That is the whole trick. A balance measures a mass in grams, and
-the molar mass tells you how many grams one mole weighs, and from those
-two numbers you get a number of atoms that nobody could ever count by
-hand.
+the molar mass tells you how many grams one mole weighs. From those two numbers you get a number of atoms that nobody could ever count by hand.
 
 ## What is the definition of a mole?
 
@@ -54,17 +55,17 @@ particles.
 That number is 602,214,076,000,000,000,000,000 — approximately 602
 sextillion, or 602 billion multiplied by one trillion.
 
-**The number of particles in a mole is the Avogadro number** (symbol N₀),
-and **the numerical value of the Avogadro constant** (symbol N_A) has
-units of mol⁻¹.
+**The number of particles in a mole is the Avogadro number**, which is a
+plain number. **The Avogadro constant** (symbol N_A) is the same number
+with a unit attached, *per mole*, written mol⁻¹.
 
 $$
-\text{1 mol} = N_0 = N_A = 6.02214076 \times 10^{23}
+N_A = 6.02214076 \times 10^{23}\ \text{mol}^{-1}
 $$
 
-**The Avogadro constant is an SI defining constant with the exact value
-6.02214076 × 10²³ mol⁻¹.** It is exact, because the mole is now defined
-in terms of it.
+**The Avogadro constant is one of the constants that define the SI
+units.** Its value is exact, because the mole is now defined in terms of
+it.
 
 The name: **both the constant and the number are named after the
 Italian physicist and chemist Amedeo Avogadro.**
@@ -75,18 +76,18 @@ Italian physicist and chemist Amedeo Avogadro.**
 of the mole as the amount of substance that corresponds to the number of
 atoms in 12 grams of ¹²C.**
 
-That is this: take exactly 12 grams of carbon-12, and you have one
+In other words, take exactly 12 grams of carbon-12 and you have one
 mole of carbon atoms.
 
-**Which made the molar mass of a compound in grams per mole numerically
+**That made the molar mass of a compound in grams per mole numerically
 equal to the average molecular mass of the compound expressed in
-daltons.** Water, with a molecular mass of 18, has a molar mass of
-18 grams per mole.
+daltons.** Water, with a molecular mass of 18, has a molar mass of 18
+grams per mole.
 
 **With the 2019 revision of the SI, the numerical equivalence is now
 only approximate, but may still be assumed with high accuracy.** The
 mole is now defined by the particle count, and the molar masses are derived
-from it rather than the other way round.
+from it rather than the other way around.
 
 ## What is the mole used for?
 
@@ -111,16 +112,16 @@ One mole of any gas at 0 °C and 1 atmosphere takes up about 22.4 dm³,
 and at room temperature about 24 dm³.
 
 A mole of gas takes up a space you can measure, and that is useful,
-because it means you can do chemistry with gases in a measuring cylinder
+because it means you can do chemistry with gases in a graduated cylinder
 rather than on a balance.
 
-The reason the volume is the same for every gas is that the volume a
-gas occupies depends on how many molecules there are and how fast they
-are moving, and not on what the molecules are made of.
+The reason the volume is the same for every gas is that it depends on
+how many molecules there are, on the temperature and on the pressure,
+and hardly at all on what the molecules are made of.
 
-That is why the molar volume is so handy. A syringe holding
-24 cm³ of gas at room temperature holds exactly a thousandth of a mole,
-because 24 cm³ is 0.024 dm³.
+That is why the molar volume is so handy. A syringe holding 24 cm³ of
+gas at room temperature holds about a thousandth of a mole, because 24
+cm³ is 0.024 dm³.
 
 ## What are the two working equations?
 
@@ -141,16 +142,17 @@ $$
 n = \frac{m}{M}
 $$
 
-The mass divided by the molar mass gives you moles. The molar mass
-$M$ is in grams per mole, and for most elements it is numerically equal to
-the atomic mass.
+The mass divided by the molar mass gives you moles. The molar mass $M$
+is in grams per mole, and it has the same numerical value as the
+relative atomic mass of an element or the relative formula mass of a
+compound.
 
 The full chain is: grams → divide by molar mass → moles → multiply
 by Avogadro constant → particles.
 
 The same relationship can be run the other way as well, and the number
 of particles comes from the amount in moles multiplied by the Avogadro
-constant, written out to three figures:
+constant, written here to four figures:
 
 $$
 N = n \times N_A, \qquad N_A = 6.022 \times 10^{23}\ \text{mol}^{-1}
@@ -178,11 +180,10 @@ of atoms, and a quarter of 63.5 g is about 16 g.
 
 ### How do you work through 18 grams of water?
 
-**How many molecules are in 18 grams of water?** The molar mass of
-water is 18 grams per mole, so $n = m/M = 18/18 = 1$ mole, and
+**How many molecules are in 18 grams of water?** The molar mass of water
+is 18 grams per mole, so $n = m/M = 18/18 = 1$ mole, and
 $N = n \times N_A = 6.022 \times 10^{23}$ molecules. That is 602
-sextillion molecules in a tablespoon, and the mass, 18 grams, is right
-for a mole of water.
+sextillion molecules in a little more than a tablespoon of water.
 
 ## Your turn
 

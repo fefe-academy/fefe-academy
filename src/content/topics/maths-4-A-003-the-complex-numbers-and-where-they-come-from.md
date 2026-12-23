@@ -1,30 +1,43 @@
 ---
-title: "The Complex Numbers and Where They Come From"
+title: "Complex Numbers and Where They Come From"
 level: 4
 subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The square root of minus one is not a contradiction, it is an extension. The complex numbers turn the whole of algebra into something cleaner and stranger."
+cover: "The square root of minus one looked impossible, and then it turned out to be useful. The complex numbers make the whole of algebra cleaner, and a little stranger."
 ---
-What is the one thing you cannot do with real numbers, and how did mathematicians get around it? You cannot take the square root of a negative number, because every real number squared is positive or zero. Mathematicians who needed to do that in the sixteenth century found a way around it, and what they found turned out to be more useful than the problem that started it.
+Where do complex numbers come from? They come from a question that the
+real numbers cannot answer. The square of every real number is positive
+or zero, so no real number is the square root of a negative one. In the
+sixteenth century, mathematicians who were solving cubic equations kept
+meeting such square roots, and they found that they could calculate with
+them as if they were ordinary numbers. The numbers they built that way
+turned out to be far more useful than the problem that started it.
 
-A **complex number** is a number of the form $a + bi$, where $a$ and $b$ are real numbers and $i$ is the **imaginary unit**, defined by $i^2 = -1$. $a$ is the **real part** and $b$ is the **imaginary part**, and $i$ itself is not imaginary in any misleading sense, it is simply a number that behaves differently from the real ones.
+A **complex number** has the form $a + bi$, where $a$ and $b$ are real
+numbers and $i$ is the **imaginary unit**, defined by $i^2 = -1$. The
+number $a$ is the **real part**, and $b$ is the **imaginary part**. The
+word "imaginary" is left over from the days when people did not trust
+these numbers.
 
-The whole subject rests on one piece of algebra. If you accept that $i$ is a number like any other, with $i^2 = -1$, then everything else follows.
+If you accept that $i$ is a number with $i^2 = -1$, everything else
+follows from the ordinary rules of algebra.
 
 ## How do you do arithmetic with complex numbers?
 
-Addition and subtraction work exactly as you would hope, with the real parts adding and the imaginary parts adding:
+To add or subtract, you deal with the real parts and the imaginary parts
+separately:
 
 $$
 (a + bi) + (c + di) = (a + c) + (b + d)i
 $$
 
-Multiplication is the ordinary rule for expanding brackets, with $i^2 = -1$ used to simplify:
+To multiply, you expand the parentheses as usual and then replace $i^2$
+with $-1$:
 
 $$
 (a + bi)(c + di) = (ac - bd) + (ad + bc)i
@@ -32,9 +45,14 @@ $$
 
 ### How do you multiply complex numbers?
 
-$(2 + 3i)(1 - 2i)$. Expanding gives $2(1) + 2(-2i) + 3i(1) + 3i(-2i) = 2 - 4i + 3i - 6i^2$. Since $i^2 = -1$, the last term is $-6(-1) = 6$, and so the answer is $8 - i$.
+Take $(2 + 3i)(1 - 2i)$. Expanding gives
+$2(1) + 2(-2i) + 3i(1) + 3i(-2i) = 2 - 4i + 3i - 6i^2$. Because
+$i^2 = -1$, the last term is $-6(-1) = 6$, and the answer is $8 - i$.
 
-Division is done by multiplying by the **conjugate**, which is the number with the sign of the imaginary part flipped: the conjugate of $a + bi$ is $a - bi$. The reason is that the product of a complex number and its conjugate is always real:
+To divide, you use the **conjugate**, which is the number with the sign
+of its imaginary part flipped. The conjugate of $a + bi$ is $a - bi$. It
+helps because the product of a complex number and its conjugate is
+always real:
 
 $$
 (a + bi)(a - bi) = a^2 + b^2
@@ -42,7 +60,8 @@ $$
 
 ### How do you divide complex numbers?
 
-$\frac{1 + 2i}{1 - i}$. Multiply numerator and denominator by the conjugate of the denominator, which is $1 + i$:
+Take $\frac{1 + 2i}{1 - i}$. You multiply the top and the bottom by the
+conjugate of the bottom, which is $1 + i$:
 
 $$
 \frac{(1 + 2i)(1 + i)}{(1 - i)(1 + i)} = \frac{1 + i + 2i + 2i^2}{1 - i^2} = \frac{-1 + 3i}{2}
@@ -51,76 +70,135 @@ $$
 The answer is $-0.5 + 1.5i$.
 
 ## What is the complex plane?
-A complex number $a + bi$ corresponds exactly to the point $(a, b)$ in the plane, and the plane of these points is called the **complex plane**.
 
-Addition then becomes addition of the points, and multiplication becomes a rotation combined with a scaling. Multiplying by $i$ turns the point 90 degrees, because $i(a + bi) = -b + ai$, and that is the coordinates of the original point turned a quarter turn.
+Every complex number $a + bi$ matches one point $(a, b)$ of a plane, and
+that plane is called the **complex plane**.
+
+Adding complex numbers then works like adding vectors, and multiplying
+by a complex number is a rotation combined with a scaling. Multiplying
+by $i$ turns a point by 90 degrees counterclockwise, because
+$i(a + bi) = -b + ai$, and those are the coordinates of the point after
+a quarter turn.
 
 ## What are polar form and Euler's formula?
 
-There is a second way to write a complex number that turns out to be far more powerful. In **polar form** you give the distance from the origin and the angle:
+There is a second way to write a complex number, and it makes
+multiplication much easier. In **polar form** you give the distance $r$
+from the origin, called the **modulus**, and the angle $\theta$ from the
+positive real axis, called the **argument**:
 
 $$
 z = r(\cos\theta + i\sin\theta)
 $$
 
-Then Euler's formula ties the trigonometric functions to the exponential function:
+**Euler's formula** ties these trigonometric functions to the
+exponential function:
 
 $$
 e^{i\theta} = \cos\theta + i\sin\theta
 $$
 
-The physicist Richard Feynman called it "our jewel" and "the most remarkable formula in mathematics", and it is the bridge between the two halves of the course.
+The physicist Richard Feynman called it "our jewel" and "the most
+remarkable formula in mathematics". It joins two kinds of function that
+look nothing alike, one that grows without end and two that repeat
+forever.
 
-The payoff of the polar form is the multiplication rule, which becomes an addition of angles:
+The polar form turns the multiplication of complex numbers into an
+addition of angles:
 
 $$
 z_1z_2 = r_1r_2(\cos(\theta_1 + \theta_2) + i\sin(\theta_1 + \theta_2))
 $$
 
-To multiply two complex numbers you multiply their magnitudes and add their arguments, and to divide you divide the magnitudes and subtract the arguments.
+You multiply the moduli and add the arguments. To divide, you divide the
+moduli and subtract the arguments.
 
 ### How do you multiply complex numbers in polar form?
 
-$z_1 = 2(\cos 30^\circ + i\sin 30^\circ)$ and $z_2 = 3(\cos 45^\circ + i\sin 45^\circ)$. The product has magnitude $2 \times 3 = 6$ and angle $30 + 45 = 75$ degrees, so $z_1z_2 = 6(\cos 75^\circ + i\sin 75^\circ) = 1.55 + 5.80i$.
+Take $z_1 = 2(\cos 30^\circ + i\sin 30^\circ)$ and
+$z_2 = 3(\cos 45^\circ + i\sin 45^\circ)$. The product has a modulus of
+$2 \times 3 = 6$ and an argument of $30 + 45 = 75$ degrees, so
+$z_1z_2 = 6(\cos 75^\circ + i\sin 75^\circ) = 1.55 + 5.80i$.
 
 ## How do you find roots of complex numbers?
 
-The polar form pays off again when you want the square roots of a complex number. To find the $n$th roots of $z = re^{i\theta}$ you write $z = re^{i(\theta + 2\pi k)}$, take the modulus to the $1/n$ power and divide the angle by $n$, and you get $n$ roots evenly spaced around a circle.
+The polar form helps again when you want the roots of a complex number.
+To find the $n$th roots of $z = re^{i\theta}$, you take the $n$th root
+of $r$ and divide the angle by $n$. Adding a full turn to $\theta$
+before you divide gives you another root, and so on, until you have $n$
+roots evenly spaced around a circle.
 
 ### How do you calculate a complex number's square roots?
 
-You want the square roots of $-4$. $-4$ has modulus 4 and argument 180 degrees, and the two square roots have modulus $\sqrt{4} = 2$ and arguments $90$ degrees and $270$ degrees. They are $2(\cos 90^\circ + i\sin 90^\circ) = 2i$ and $2(\cos 270^\circ + i\sin 270^\circ) = -2i$.
+You want the square roots of $-4$. The number $-4$ has a modulus of 4
+and an argument of 180 degrees, so its square roots have a modulus of
+$\sqrt{4} = 2$ and arguments of 90 and 270 degrees. They are
+$2(\cos 90^\circ + i\sin 90^\circ) = 2i$ and
+$2(\cos 270^\circ + i\sin 270^\circ) = -2i$.
 
-The check is easy: $(2i)^2 = 4i^2 = -4$, and the other one gives the same.
+You can check that $(2i)^2 = 4i^2 = -4$, and that $-2i$ gives the same.
 
-The roots of a real negative number are always of the form $a + bi$ and $a - bi$, and that is what the phrase "complex conjugates" means in practice.
+The numbers $2i$ and $-2i$ are conjugates of each other, and that is no
+accident. If the coefficients of a polynomial are real, its roots that
+are not real always come in pairs $a + bi$ and $a - bi$, called
+**complex conjugates**.
 
 ## How do you solve equations with complex numbers?
 
-The polar form makes some equations trivial. To solve $z^3 = 8$ you write it as $z^3 = 8e^{i0}$, take the cube root, and get modulus 2 and arguments $0$, 120 and 240 degrees. The three roots are $2$, $2(\cos 120^\circ + i\sin 120^\circ) = -1 + 1.73i$ and $-1 - 1.73i$, and their product is $-8$, as it must be for a monic cubic with these roots.
+To solve $z^3 = 8$, you write 8 in polar form, with a modulus of 8 and
+an argument of 0. The cube roots have a modulus of 2 and arguments of 0,
+120 and 240 degrees. The three roots are $2$,
+$2(\cos 120^\circ + i\sin 120^\circ) = -1 + 1.73i$ and $-1 - 1.73i$. As
+a check, the last two multiply to $1 + 3 = 4$, and 2 times 4 is 8, as it
+should be.
 
 ## Why do complex numbers matter?
 
-The payoff is that the **fundamental theorem of algebra** holds over the complex numbers. Every polynomial of degree $n$ has exactly $n$ roots in the complex plane, counted with multiplicity, and so the quadratic equation always has its two roots and the cubic always has its three.
+With complex numbers, every polynomial equation has a solution. The
+**fundamental theorem of algebra** says that a polynomial of degree $n$
+has exactly $n$ complex roots, counted with multiplicity. A quadratic
+equation therefore always has its two roots, and a cubic always has its
+three.
 
-In physics the complex numbers are not a convenience but a tool. An alternating current is naturally written with $e^{i\omega t}$ because the imaginary part of that expression is exactly the oscillating quantity you want, and the rules for manipulating it are the same as for the real part. In quantum mechanics the wavefunction is a complex-valued function, and the complex phases in it are what produce interference.
+In quantum mechanics, the wave function of a particle is a
+complex-valued function, and the angles of those complex numbers are
+what produce interference.
 
-The same trick handles the alternating current in a circuit. An AC voltage is written $V = V_0e^{i\omega t}$, and the real part of that is the voltage you would measure on a meter, and the imaginary part is the quantity that makes the algebra work, and it is the standard way that electrical engineers do the whole of their subject.
+An alternating voltage can be written as $V = V_0e^{i\omega t}$. By
+convention, the real part of that expression is the voltage in the wire
+at each instant. The imaginary part comes along because it makes the
+algebra easier, and electrical engineers do most of their calculations
+with alternating current this way.
 
-Even the equations of physics get simpler with them. A wave, a vibration and a growing or decaying amplitude all appear in one formula, and the Fourier techniques that analyze a wave owe their existence to the complex exponential.
+The same trick works for any vibration, including one that grows or dies
+away. Fourier analysis, which splits a signal into simple waves, began
+in the early nineteenth century with sines and cosines, and its formulas
+became much shorter once they were written with complex exponentials.
 
 ## Your turn
 
-**What is $(3 + 4i)(3 - 4i)$?** It is $3^2 + 4^2 = 25$, because a number times its conjugate is the sum of the squares of the parts.
+**What is $(3 + 4i)(3 - 4i)$?** It is $3^2 + 4^2 = 25$, because a number
+times its conjugate is the sum of the squares of its two parts.
 
-**Simplify $(1 + i)^2$.** It is $1 + 2i + i^2 = 1 + 2i - 1 = 2i$.
+**What is $(1 + i)^2$ in its simplest form?** It is
+$1 + 2i + i^2 = 1 + 2i - 1$, which is $2i$.
 
-**What is the argument of $3 + 4i$?** It is $\arctan(4/3) = 53.1$ degrees, and the magnitude is 5.
+**What are the modulus and the argument of $3 + 4i$?** The modulus is
+$\sqrt{3^2 + 4^2} = 5$, and the argument is $\arctan\frac{4}{3} = 53.1$
+degrees.
 
-**Why does multiplication by $i$ rotate a point in the complex plane?** Because $i(a + bi) = -b + ai$, which is the coordinates of the point turned 90 degrees counterclockwise.
+**Why does multiplying by $i$ rotate a point in the complex plane?**
+Because $i(a + bi) = -b + ai$, and those are the coordinates of the
+point turned 90 degrees counterclockwise.
 
 **How many roots does a cubic equation have in the complex plane?** Exactly three, counted with multiplicity, by the fundamental theorem of algebra.
 
 ## What to take away
 
-The complex numbers extend the real numbers by adding a number $i$ with $i^2 = -1$, and the arithmetic on them is ordinary algebra with that one rule applied. A complex number is a point in a plane, and the polar form turns multiplication into addition of angles. Euler's formula links the exponential function to the trigonometric ones, and the fundamental theorem of algebra is the price you get for the extension.
+The complex numbers extend the real numbers with a number $i$ for which
+$i^2 = -1$, and you calculate with them using ordinary algebra and that
+one rule. A complex number is a point in a plane, and in polar form you
+multiply two of them by multiplying their moduli and adding their
+angles. Euler's formula links the exponential function to the sine and
+the cosine. The reward for the extension is the fundamental theorem of
+algebra, which gives every polynomial all of its roots.

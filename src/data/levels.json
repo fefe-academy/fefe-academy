@@ -5,7 +5,7 @@
       "id": 1,
       "name": "Foundation",
       "tagline": "How the world is measured, described and tested",
-      "blurb": "Where the course starts. You learn what science is, how to measure and calculate with it, and how to think about a question that can be settled by an experiment.",
+      "blurb": "Where the course starts. You learn what science is, how to measure and calculate with it, how to think about a question that can be settled by an experiment, and the first ideas of each subject.",
       "accent": "blue",
       "assumes": "Nothing. This is where the course starts."
     },
@@ -13,33 +13,33 @@
       "id": 2,
       "name": "Core",
       "tagline": "The ideas that everything else is built on",
-      "blurb": "The middle of the course, and the deepest it goes on the fundamentals: sound and light, the atom and the mole, forces and energy, the cell and the rock, and the mathematics every other subject assumes.",
+      "blurb": "The ideas that every later level uses: sound and light, the atom and the mole, forces and energy, the cell and the rock, and the mathematics the other subjects assume.",
       "accent": "green",
-      "assumes": "You can measure, calculate with units, and solve a problem step by step."
+      "assumes": "You can measure, calculate with units, and solve a problem step by step, as in Level 1."
     },
     {
       "id": 3,
       "name": "Advanced",
       "tagline": "When the simple models start to break",
-      "blurb": "Optics and waves, relativity, the nucleus, equilibrium and pH, organic chemistry, genetics and evolution, and the mathematics of functions and trigonometry. This is where the picture gets more accurate and more interesting, and where the calculations get longer.",
+      "blurb": "Optics and waves, relativity, the nucleus, equilibrium and pH, organic chemistry, genetics and evolution, plate tectonics, and the mathematics of functions and trigonometry. This is where the picture gets more accurate and more interesting, and where the calculations get longer.",
       "accent": "yellow",
-      "assumes": "You are comfortable with the core ideas of motion, force and energy, and with algebra."
+      "assumes": "You know the core ideas of the subject from Levels 1 and 2, and you can rearrange a simple formula."
     },
     {
       "id": 4,
       "name": "Specialized",
-      "tagline": "The full course, in depth",
-      "blurb": "The most demanding material in the course: mechanics and gravitation, fluid mechanics and thermodynamics, quantum ideas, chemical equilibrium, electrochemistry, the chemistry of carbon, molecular biology, and the calculus that the sciences are written in.",
+      "tagline": "Each subject in depth",
+      "blurb": "The sciences in depth: mechanics and gravitation, fluids and thermodynamics, quantum ideas, chemical equilibrium, electrochemistry, the chemistry of carbon, molecular biology, the history of the Earth, and the calculus that the sciences are written in.",
       "accent": "pink",
-      "assumes": "You can work with the equations of the core levels without needing them explained again."
+      "assumes": "You can use the ideas and equations of Levels 1 to 3 without needing them explained again."
     },
     {
       "id": 5,
       "name": "Pathways",
       "tagline": "A common core, then your own direction",
-      "blurb": "The final level splits. Everyone takes the common core of the sciences, and then you choose one of four directions and go deeper into it.",
+      "blurb": "The final level starts with a common core that everyone takes. Physics and chemistry then split into four directions, and you choose one and go deeper into it.",
       "accent": "blue",
-      "assumes": "You have finished the levels below, and you know which direction you want to take."
+      "assumes": "You have finished the four levels below. In physics and chemistry, it also helps to know which direction you want to take."
     }
   ]
 }

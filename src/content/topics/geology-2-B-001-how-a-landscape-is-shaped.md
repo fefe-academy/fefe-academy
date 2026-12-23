@@ -5,56 +5,99 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A landscape is the sum of what builds it up and what wears it down, and every feature you can see is the balance of the two."
+cover: "Some processes build the land up and others wear it down. Every landscape you can see is the balance between the two."
 ---
-How is a landscape shaped? Geomorphology—the study of the origin and evolution of the landforms at or near the Earth's surface—has a central idea simple enough for one sentence: **A landscape is the balance between the processes that build relief upward and the processes that wear it down.**
+How is a landscape shaped? Some processes build the land up, and others
+wear it down. **A landscape is the balance between the two.** The study
+of landforms and of how they change is called geomorphology.
 
-**A landscape is the balance between the processes that build relief upward and the processes that wear it down.**
-
-Every landscape you have ever seen is that balance, frozen at one moment, in one place.
+Any landscape you look at shows that balance at one moment, in one
+place.
 
 ## What are the two families of process?
 
-The processes fall into two groups, and the distinction matters because they operate on completely different scales and timescales.
+The processes fall into two groups, depending on where their energy
+comes from.
 
-**Internal processes** are those coming from inside the Earth: plate movement, uplift, subsidence, volcanic growth, isostatic adjustment. They build relief, and they are slow, and they are large. A mountain range is their work.
+**Internal processes** come from inside the Earth. Plates move, land
+rises or sinks, and volcanoes grow. They build relief, which is the
+difference in height between high ground and low ground. Most of them
+are slow and need millions of years to raise a mountain range, but an
+earthquake can lift a coast by several meters in a minute or two.
 
-**External processes** are those acting at or near the surface: water, wind, ice, gravity, and the chemical reactions that make soil. They wear relief down, and they are fast, and they are local. A valley is their work.
+**External processes** act at or near the surface. Water, wind, ice,
+gravity and chemical reactions wear the relief down. Their speed varies
+too. A landslide can be over in seconds, while a river needs thousands
+of years or more to cut a valley.
 
-The surface we walk on is an intersection of the two, and geomorphology is the study of that intersection.
+The surface we walk on is where the two meet.
 
 ## What are the main external agents?
 
-There are four that do most of the work.
+Four agents do most of the work.
 
-**Running water** is the biggest. Rivers cut valleys, transport sediment, and deposit it when they slow down. The standard sequence is erosion, transport, deposition, and the shape of the valley records the balance.
+**Running water** does the most. Rivers cut valleys, carry sediment and
+drop it when they slow down. Where a river is cutting down quickly, its
+valley is usually V-shaped.
 
-**Ice** does something different. Glaciers are far more powerful than rivers, and they carve U-shaped valleys where rivers carve V-shaped ones, and they leave behind characteristic deposits: till, drumlins, eskers, and erratics, which are boulders carried far from their source rock and dropped when the ice melted.
+**Ice** works differently. A glacier can wear down rock faster than a
+river does, and it carves a U-shaped valley. It leaves behind till, an
+unsorted mixture of everything it carried, along with smooth hills
+called drumlins and long ridges called eskers. It also leaves erratics,
+which are boulders that were carried far from their source and dropped
+when the ice melted.
 
-**Wind** does its work in dry places, and it makes yardangs and deflation hollows, and it moves sand into dunes, and the sorting is extreme, because the wind carries only the finest grains.
+**Wind** does most of its work in dry places. It scours out hollows,
+carves ridges of rock called yardangs and piles up sand into dunes. Dune
+sand is very well sorted. The wind can't lift gravel, and it carries
+fine dust far away, so what builds the dunes is sand, which bounces
+along close to the ground.
 
-**Gravity** moves material downslope directly, in **mass wasting**. The types are distinguished by how fast they move and by how they move: creep, solifluction, rockfalls, debris flows and landslides. Creep is slow and long-term and deforms roads and breaks pipelines, while landslides are seconds.
+**Gravity** moves material downslope directly, which is called **mass
+wasting**. The types differ in how fast they go and in how they move.
+Creep is the slowest, at a few millimeters or centimeters a year, and
+over time it tilts fences and bends roads. Solifluction is the slow flow
+of waterlogged soil. Rockfalls, debris flows and many landslides are
+over in seconds or minutes.
 
 ## What landform terms should you know?
 
-A few terms carry a lot of weight.
+A few terms come up again and again when people describe rivers and
+valleys.
 
-A **watershed** or **drainage basin** is the area of land that drains to a given point, and it is the natural unit of any landscape study, and every one of them has an area, a shape and a slope.
+A **watershed**, or **drainage basin**, is the area of land that drains
+to a given point. It is the natural unit for studying a landscape,
+because everything that happens in it can affect the river at its
+outlet.
 
-The **base level** is the lowest level to which a stream can erode, and it is set by the sea or by a lake or by a resistant rock, and it is the line that the whole drainage system is working down toward.
+The **base level** is the lowest level to which a stream can erode. The
+sea sets it for most large rivers, and a lake or a band of resistant
+rock can set it for the streams above.
 
-**Base level** and **grade** together explain why a river stops cutting where it does.
+A river is **graded** when its slope is just steep enough to carry the
+sediment that reaches it, so that on average it neither cuts down nor
+builds up its bed. Base level and grade together explain why a river
+stops cutting where it does.
 
-A **knickpoint**, a step in the profile of a river, marks where the base level has recently dropped, and the river will eat its way upstream toward it, and that is called **headward erosion**.
+A **knickpoint** is a steep step in the profile of a river, such as a
+waterfall. It can form where the base level has dropped, where the land
+has risen, or where the river crosses hard rock. The water wears the
+step back, so the knickpoint moves slowly upstream, and this is called
+**headward erosion**.
 
-**Incision** is the cutting of a channel into a former floodplain, and the abandoned floodplain is left as a **terrace**, and terraces are the fossil shorelines of a river system that has been rising.
+**Incision** is the cutting of a channel down into its own floodplain.
+The old floodplain is left standing above the river as a **terrace**.
+Terraces often mean that the land has risen or that the base level has
+fallen.
 
 ## How do you calculate the discharge of a river?
 
-A river's capacity to carry sediment and to cut a channel depends on its discharge, and discharge is simple arithmetic.
+How much sediment a river can carry, and how fast it can cut its
+channel, depend on its **discharge**, which is the volume of water that
+passes each second.
 
 $$
 Q = A \times v
@@ -62,42 +105,82 @@ $$
 
 $Q$ is the discharge in cubic meters per second, $A$ is the cross-sectional area of the channel in square meters, and $v$ is the mean velocity in meters per second.
 
-### How do you work through a river discharge example?
+### What is the discharge of a small stream?
 
-A stream at a gauging station is 4.0 meters wide and 1.2 meters deep at its bankfull stage, and the mean velocity across the section is 1.5 meters per second.
+A stream is 4.0 meters wide and 1.2 meters deep when it is full to the
+top of its banks, which is called the **bankfull** stage. The mean
+velocity across the section is 1.5 meters per second.
 
 The cross-sectional area is 4.0 times 1.2, which is 4.8 square meters.
 
 The discharge is 4.8 times 1.5, which is 7.2 cubic meters per second.
 
-Now the useful comparison. The same river in a dry month is 0.5 meters deep at the same width, so the area is 2.0 square meters, and the velocity in a shallower, slower flow might be 0.6 meters per second, giving a discharge of 1.2 cubic meters per second.
+In a dry month the same stream is 0.5 meters deep at the same width, so
+the area is 2.0 square meters. The water is also slower, at 0.6 meters
+per second, and the discharge is 1.2 cubic meters per second.
 
-The bankfull flow is six times the low flow, and the bankfull flood is the one that does the work of cutting the channel, because that is the flow for which the channel is the right size.
+The bankfull flow is six times the low flow. Over the years, flows close
+to bankfull do most of the work of shaping a channel. Bigger floods are
+more powerful but rare, and smaller flows are common but weak.
 
-The same arithmetic works for sediment: a flood that carries 7.2 cubic meters per second for 6 hours moves $7.2 \times 3600 \times 6 = 155,520$ cubic meters of water, and if that water carries 2 kilograms of sediment per cubic meter, the flood moves about 311 tonnes of sediment past the gauge in a single event.
+The same arithmetic works for sediment. A flood of 7.2 cubic meters per
+second that lasts 6 hours moves $7.2 \times 3600 \times 6 = 155{,}520$
+cubic meters of water. If every cubic meter carries 2 kilograms of
+sediment, about 311 metric tons of it go past in a single event.
 
 ## How does a landscape change?
 
-The modern picture of landscape evolution is a competition, and it has a name.
+The height of the land depends on a contest between two rates.
 
-**Uplift** raises the land, and **erosion** lowers it, and the difference between them sets how much relief there is at any moment. Where uplift is fast, the rivers cannot keep up and the relief grows, and where uplift is slow, the rivers win and the land is worn down toward a low surface.
+**Uplift** raises the land, and **erosion** lowers it. Where uplift is
+fast, the land gets higher and steeper, and steeper slopes erode faster,
+until the two rates match. Where uplift is slow or has stopped, erosion
+wins, and the land is worn down toward a low surface.
 
-**Denudation** is the overall lowering of the land surface by erosion, and it is remarkably slow in most landscapes: a fraction of a millimeter to a few millimeters per year over a whole drainage basin, and the highest denudation rates in actively uplifting mountains reach several tens of millimeters per year.
+**Denudation** is the overall lowering of the land surface by weathering
+and erosion. In most landscapes it is slow, from a few hundredths of a
+millimeter to about a millimeter a year, averaged over a whole drainage
+basin. In the fastest-rising mountains it can reach about 10 millimeters
+a year.
 
-Human beings have changed the balance. Human activity has increased the rate of soil erosion globally by a factor of 10 to 40, and in intensively farmed areas of the Appalachian Mountains the increase has reached 100 times the natural rate.
+Human beings have changed the balance. Plowed fields lose soil about 10
+to 100 times faster than new soil forms. In the southern Piedmont, the
+foothills east of the Appalachian Mountains, clearing and farming in the
+late 1800s and early 1900s raised erosion on the slopes to about 100
+times its natural rate.
 
 ## Your turn
 
-**A channel is 3.0 meters wide and 0.8 meters deep, with a mean velocity of 1.2 meters per second. What is the discharge?** 2.9 cubic meters per second, because the area is 2.4 square meters and 2.4 times 1.2 is 2.9.
+**A channel is 3.0 meters wide and 0.8 meters deep, with a mean velocity
+of 1.2 meters per second. What is the discharge?** The area is 3.0 times
+0.8, or 2.4 square meters, and 2.4 times 1.2 gives about 2.9 cubic
+meters per second.
 
-**What is the base level of a stream, and why does it matter?** The lowest level to which the stream can erode, and it sets the floor beneath which the whole drainage system cannot cut.
+**What is the base level of a stream, and why does it matter?** It is
+the lowest level to which the stream can erode, set by the sea, a lake
+or a band of hard rock. The streams above it can't cut any deeper than
+that.
 
-**A river leaves an abandoned floodplain above its current channel. What is that surface called?** A river terrace, and it records a former floodplain preserved as the channel incised.
+**A river leaves an abandoned floodplain above its current channel. What
+is that surface called?** It is called a river terrace, and it shows
+where the river flowed before it cut down to its present level.
 
-**How do you tell a glacial valley from a river valley in the field?** A glacial valley is U-shaped with a flat floor and steep sides, while a river valley is V-shaped, and the glacial one may carry till and erratics.
+**How do you tell a glacial valley from a river valley in the field?** A
+glacial valley is U-shaped, with steep sides and a broad floor, and it
+may hold till and erratics. A valley that a river is cutting is usually
+V-shaped.
 
-**By roughly what factor have human activities increased global soil erosion?** By between 10 and 40 times, and up to 100 times the natural rate in some intensively farmed regions.
+**How does soil loss from plowed fields compare with the rate at which
+new soil forms?** Plowed fields lose soil about 10 to 100 times faster
+than new soil forms, so the soil gets thinner as the years go by.
 
 ## What to take away
 
-A landscape is the balance between internal processes that build relief and external processes that wear it down, and every landform is that balance at one moment. Running water, ice, wind and gravity do the wearing, and their characteristic shapes differ: V-shaped river valleys, U-shaped glacial valleys, dunes and yardangs. Discharge is $Q = A \times v$, and the bankfull flood does most of the work of cutting the channel. Uplift against erosion sets the relief, and human activity has sped up erosion globally by a factor of 10 to 40.
+A landscape is the balance between internal processes that build relief
+and external processes that wear it down. Running water, ice, wind and
+gravity do the wearing, and each leaves its own shapes, such as V-shaped
+river valleys, U-shaped glacial valleys and sand dunes. Discharge is
+$Q = A \times v$, and flows close to bankfull do most of the work of
+shaping a channel. Uplift against erosion sets the relief. Farming has
+tipped the balance in many places, and plowed fields lose soil about 10
+to 100 times faster than new soil forms.

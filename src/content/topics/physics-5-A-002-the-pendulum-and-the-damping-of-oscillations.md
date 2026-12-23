@@ -5,16 +5,18 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A pendulum's period depends on its length and on gravity, and almost on nothing else. Damping decides how it finally stops."
+cover: "A pendulum's period depends on its length and on gravity, and on almost nothing else. Damping decides how it finally stops."
 ---
-What makes the pendulum the oldest precision instrument in physics and the first device to show that time can be counted rather than merely measured? It works through a small piece of trigonometry that turns the pull of gravity into a restoring force.
+What makes a pendulum keep such steady time, and why does it stop in the
+end? A small piece of trigonometry turns the pull of gravity into a
+restoring force, and for small swings every swing takes the same time.
 
 The pendulum also exposes the limits of the simple oscillator model,
 because a real pendulum is not ideal. It loses energy to the air and to
-its pivot, and eventually it stops, and the way it stops tells you about
+its pivot, and eventually it stops. The way it stops tells you about
 damping everywhere else in physics.
 
 ## What equation describes a pendulum's motion?
@@ -32,7 +34,7 @@ $$
 I\alpha = -mgL\sin\theta
 $$
 
-With the moment of inertia substituted, $mL^2$ cancels and you are left
+With the moment of inertia substituted, $mL$ cancels and you are left
 with the exact equation of motion for a simple pendulum:
 
 $$
@@ -42,6 +44,7 @@ $$
 That equation is not linear, because $\sin\theta$ is not linear.
 
 ## What does the small-angle approximation state?
+
 For small angles, measured in radians, $\sin\theta \approx \theta$, and the equation becomes
 
 $$
@@ -60,7 +63,7 @@ does not depend on the mass of the bob, and to a good approximation it does
 not depend on the amplitude either.** That property, called
 isochronism, is why a pendulum can be a clock.
 
-### How do you carry out a damping calculation?
+### How do you calculate a pendulum's period?
 
 A pendulum of length 0.994 m in a laboratory where $g = 9.81$ m/s² has
 a period of
@@ -69,23 +72,28 @@ $$
 T = 2\pi\sqrt{\frac{0.994}{9.81}} = 2\pi\sqrt{0.10133} = 2\pi \times 0.31832 = 2.000 \text{ s}
 $$
 
-Exactly two seconds, which is why the length of a seconds pendulum is
-close to one meter, and why that length was once the standard of
-measurement in France.
+That is two seconds for a full swing there and back, so this pendulum
+passes its lowest point once every second, and it is known as a seconds
+pendulum. Its length is so close to one meter that French scientists
+considered using it to define the meter. In 1791 they chose a fraction
+of the distance from the North Pole to the equator instead, because the
+strength of gravity changes from place to place, and the length of a
+seconds pendulum changes with it.
 
 The approximation has a price. At an amplitude of 0.4 radians, about
 23°, the true period is 1% longer than the formula predicts, and the error
 grows steadily as the swing gets wider.
 
-### What does the history in the numbers reveal?
+### How did the pendulum become the best clock in the world?
 
-Christiaan Huygens built the first pendulum clock in 1656, and it became
-the world's standard manner of timekeeping for several centuries, and the
-Shortt-Synchronome clock achieved an accuracy of about one second per year
-before the quartz clock superseded it in the 1930s. Before that, a
-seismometer built by the Chinese scientist Zhang Heng in the first century
-used a suspended weight to report the direction of distant earthquakes,
-dropping a ball into the mouth of one of eight bronze frogs.
+Christiaan Huygens built the first pendulum clock in 1656, and pendulum
+clocks were the best timekeepers in the world for more than two
+centuries. The Shortt-Synchronome clock of the 1920s kept time to about
+one second per year, before quartz clocks began to replace it in the
+1930s. Long before any of them, in the year 132, the Chinese scholar
+Zhang Heng showed the Han court a device that is thought to have used a
+swinging weight to feel distant earthquakes. It dropped a ball into the
+mouth of one of eight bronze toads to show the direction.
 
 ## Why does a pendulum's swing eventually die away?
 
@@ -100,22 +108,22 @@ $$
 The first term is inertia, the second is damping, and the third is the
 restoring force. The ratio that decides the character of the motion is
 the damping ratio $\zeta$, which measures the actual damping coefficient
-against the critical value $c_{crit} = 2\sqrt{km}$:
+against the critical value $c_{\text{crit}} = 2\sqrt{km}$:
 
 $$
-\zeta = \frac{c}{c_{crit}}
+\zeta = \frac{c}{c_{\text{crit}}}
 $$
 
-Four regimes follow from it. At $\zeta = 0$ the oscillator never
-stops, which is the idealization. For $0 < \zeta < 1$ it overshoots the
+Four cases follow from it. At $\zeta = 0$ the oscillator never stops,
+which is the idealization. For $0 < \zeta < 1$ it overshoots the
 equilibrium each swing and the amplitude decays, and this is the
 underdamped case. At $\zeta = 1$ it returns to equilibrium in the
-shortest possible time without overshooting at all, and this is critical
-damping, and a car door closer is designed to produce it. For
-$\zeta > 1$ the system creeps back to equilibrium with no oscillation at all,
-and this is overdamping.
+shortest possible time without overshooting at all. This is critical
+damping, and a good door closer is designed to come close to it. For
+$\zeta > 1$ the system creeps back to equilibrium with no oscillation at
+all, and this is overdamping.
 
-### How do you calculate the damping ratio?
+### How do you calculate the damping ratio and the quality factor?
 
 Take the 0.50 kg mass on the 200 N/m spring from before, and add a
 damping coefficient of 4.0 N·s/m.
@@ -123,7 +131,7 @@ damping coefficient of 4.0 N·s/m.
 The critical damping coefficient is
 
 $$
-c_{crit} = 2\sqrt{km} = 2\sqrt{200 \times 0.50} = 2\sqrt{100} = 20 \text{ N·s/m}
+c_{\text{crit}} = 2\sqrt{km} = 2\sqrt{200 \times 0.50} = 2\sqrt{100} = 20 \text{ N·s/m}
 $$
 
 $$

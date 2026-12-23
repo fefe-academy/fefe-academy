@@ -5,95 +5,194 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A matrix is a table of numbers with rules about how the tables combine. Once you see that it is a machine for doing the same operation to many things at once, it stops being frightening."
+cover: "A matrix is a table of numbers that you can treat as a single object. You can add two of them, multiply them, and use one to turn or stretch the whole plane."
 ---
-What is a matrix, and how is its size written? A **matrix** is a rectangular array of numbers, or of other mathematical objects, arranged in **rows** and **columns**, and the numbers in it are called its **entries** or its **elements**. The size of a matrix is its number of rows and columns, written $m \times n$ and read "m by n".
+What is a matrix, and how is its size written? A **matrix** is a
+rectangular array of numbers arranged in **rows** and **columns**. The
+numbers in it are called its **entries** or its **elements**. The size
+of a matrix is its number of rows and its number of columns, written
+$m \times n$ and read "m by n".
 
-At first a matrix seems to be nothing more than a table, and it is worth sitting with that for a moment. A table of numbers is exactly what you have when you record many measurements of many subjects, or many coefficients of many equations, or the state of many things at once. What a matrix gives you is the ability to operate on all of those numbers together, as one object.
+At first a matrix looks like nothing more than a table, and tables of
+numbers turn up whenever you record many measurements, the coefficients
+of many equations, or the state of many things at once. What a matrix
+adds is that you can work with all of those numbers together, as one
+object.
 
 ## What operations can you do with matrices?
 
-Three operations matter.
+There are three operations to learn.
 
-You can **add** two matrices, but only if they have the same size, and then you add entry by entry. You can **multiply** a matrix by a number, and then you multiply every entry by it. You can **multiply** two matrices, and that one has a rule that catches everybody the first time.
+You can **add** two matrices of the same size by adding them entry by
+entry. You can **multiply a matrix by a number** by multiplying every
+entry by that number. You can also **multiply two matrices**, and that
+rule surprises almost everyone the first time.
 
-The rule is that you multiply rows by columns. The entry in row $i$ and column $j$ of the product $AB$ is the dot product of row $i$ of $A$ with column $j$ of $B$. The size of the result is set by the inner dimensions: an $m \times n$ matrix times an $n \times p$ matrix gives an $m \times p$ matrix.
+You multiply rows by columns. The entry in row $i$ and column $j$ of the
+product $AB$ is the dot product of row $i$ of $A$ with column $j$ of
+$B$. This only works if the rows of $A$ are as long as the columns of
+$B$, so an $m \times n$ matrix times an $n \times p$ matrix gives an
+$m \times p$ matrix.
 
 ### How do you multiply two matrices?
 
-$A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ and $B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}$. The top left entry of $AB$ is row 1 of $A$ dotted with column 1 of $B$, which is $1 \times 5 + 2 \times 7 = 19$. The top right is $1 \times 6 + 2 \times 8 = 22$. The bottom left is $3 \times 5 + 4 \times 7 = 43$. The bottom right is $3 \times 6 + 4 \times 8 = 50$.
+Take $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ and
+$B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}$. The top left entry
+of $AB$ is row 1 of $A$ times column 1 of $B$, which is
+$1 \times 5 + 2 \times 7 = 19$. The top right is
+$1 \times 6 + 2 \times 8 = 22$. The bottom left is
+$3 \times 5 + 4 \times 7 = 43$, and the bottom right is
+$3 \times 6 + 4 \times 8 = 50$. The product is
+$AB = \begin{pmatrix} 19 & 22 \\ 43 & 50 \end{pmatrix}$.
 
-Notice that $AB \ne BA$, because $BA$ has top left entry $5 \times 1 + 6 \times 3 = 23$. Matrix multiplication is not commutative, and that is one of the things that makes matrices different from numbers.
+$BA$ is a different matrix. Its top left entry is
+$5 \times 1 + 6 \times 3 = 23$, so $AB \ne BA$. Matrix multiplication is
+not commutative, which is one of the big differences between matrices
+and numbers.
 
 ## What are the identity and the transpose?
 
-There are two special matrices that come up constantly.
+Two more ideas come up constantly.
 
-The **identity matrix** $I$ has ones on the diagonal and zeros elsewhere, and it does nothing: $AI = A$ and $IA = A$. For a $2 \times 2$ it is $\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$.
+The **identity matrix** $I$ has ones on the diagonal and zeros
+everywhere else. Multiplying by it changes nothing, so $AI = A$ and
+$IA = A$. The $2 \times 2$ version is
+$\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$.
 
-The **transpose** of a matrix is what you get by exchanging rows and columns, and the transpose of $A$ above is $\begin{pmatrix} 1 & 3 \\ 2 & 4 \end{pmatrix}$, and it matters because $(AB)^T = B^T A^T$.
+The **transpose** of a matrix, written $A^T$, is what you get when you
+turn its rows into columns. The transpose of the matrix $A$ above is
+$\begin{pmatrix} 1 & 3 \\ 2 & 4 \end{pmatrix}$. If you transpose a
+product, the order of the two matrices is reversed: $(AB)^T = B^T A^T$.
 
 ## How do matrices transform the plane?
 
-The reason matrices matter is that they perform transformations of the plane, and the same matrix that encodes a system of equations also encodes a rotation or a stretch.
+A matrix can also describe a transformation of the plane. If you write a
+point as a column with its two coordinates and multiply it by a
+$2 \times 2$ matrix, you get the coordinates of a new point.
 
-A matrix that scales the $x$-direction by 2 and the $y$-direction by 3 is $\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$, and applying it to the point $(1, 1)$ gives $(2, 3)$.
+For example, $\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$ stretches
+the plane by 2 in the $x$-direction and by 3 in the $y$-direction, so it
+sends the point $(1, 1)$ to $(2, 3)$.
 
-A matrix that rotates by an angle $\theta$ is:
+The matrix that rotates the plane counterclockwise around the origin by
+an angle $\theta$ is:
 
 $$
 \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}
 $$
 
-That single object encodes a whole geometric operation, and it is the foundation of the computer graphics you use every day.
+Those four numbers describe the whole rotation. Computer graphics use
+matrices like this one to turn and move everything you see on a screen.
 
 ### How do you rotate a point with a matrix?
 
-You want to rotate the point $(1, 0)$ by 90 degrees. $\cos 90^\circ = 0$ and $\sin 90^\circ = 1$, and the matrix is $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, and multiplying gives $(0, 1)$, which is the point a quarter turn counterclockwise from $(1, 0)$. That is right.
+You want to rotate the point $(1, 0)$ by 90 degrees. Because
+$\cos 90^\circ = 0$ and $\sin 90^\circ = 1$, the matrix is
+$\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$. Multiplying it by the
+column for $(1, 0)$ gives $(0, 1)$, which is a quarter turn
+counterclockwise from where the point started.
 
-## How are systems of equations solved with matrices?
+## How does a matrix hold a system of equations?
 
-The reason matrices exist as a subject is that they are the natural form for a system of equations, and that comes next in this topic.
+Two equations such as $2x + y = 5$ and $x - 3y = -1$ can be written as a
+single one:
 
-For now it is enough to see that a matrix equation is a compressed way of writing several equations at once, and that matrix multiplication is the operation that updates all of them together.
+$$
+\begin{pmatrix} 2 & 1 \\ 1 & -3 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 5 \\ -1 \end{pmatrix}
+$$
 
-### How is a recurrence written as a matrix equation?
+If you multiply out the left side row by row, you get the two original
+equations back. Solving an equation like this has a lesson of its own,
+and the method works for a hundred unknowns as well as for two.
 
-A population of bacteria grows with 20% each generation, and 10% of the population is removed each generation. Then the next generation's population is $0.9$ times the current one plus $0.1$ times the current one, which is $0.8N$. A more interesting case has two populations that feed each other, and then the update is a matrix multiplication.
+### How does a matrix describe change from one step to the next?
 
-If $\begin{pmatrix} N_1' \\ N_2' \end{pmatrix} = \begin{pmatrix} 0.9 & 0.2 \\ 0.1 & 1.0 \end{pmatrix}\begin{pmatrix} N_1 \\ N_2 \end{pmatrix}$, then everything about the future of the system is contained in that one matrix.
+Suppose a population grows by 20% in each generation, and then 10% of it
+is removed. The next generation is $1.2 \times 0.9 = 1.08$ times the
+current one, so a single number describes the change. Two populations
+that affect each other need a matrix.
 
-## What is the mathematics of matrices?
+Suppose animals live in two regions. Every year 10% of those in region 1
+move to region 2, and 20% of those in region 2 move to region 1. The
+numbers for the next year are then
+$\begin{pmatrix} N_1' \\ N_2' \end{pmatrix} = \begin{pmatrix} 0.9 & 0.2 \\ 0.1 & 0.8 \end{pmatrix}\begin{pmatrix} N_1 \\ N_2 \end{pmatrix}$.
+If you multiply by the same matrix again you get the year after that,
+and so on for as long as the pattern lasts.
 
-The set of all $n \times n$ matrices forms what is called **matrix algebra**, and the important facts are these.
+## What else can a matrix tell you?
 
-The **rank** of a matrix is the number of linearly independent rows or columns, and it tells you how much independent information the matrix carries. A matrix with more rows than columns, or the other way round, is **rectangular** and cannot be inverted. The **trace** of a square matrix is the sum of its diagonal entries.
+Three more ideas come up whenever people work with matrices: the rank,
+the trace and the eigenvalues.
 
-The eigenvalue equation $A\mathbf{v} = \lambda \mathbf{v}$ says that applying $A$ to a particular vector $\mathbf{v}$ leaves it pointing in the same direction and scales its length by $\lambda$, and those directions are the ones a transformation leaves unchanged, and they turn out to govern almost everything about how a matrix behaves.
+The **rank** of a matrix is the number of rows that are independent of
+each other, which means that none of them can be built from the others.
+It tells you how much separate information the matrix holds, and
+counting columns instead gives the same number. The **trace** of a
+square matrix is the sum of its diagonal entries. Only a square matrix
+can have an **inverse**, which is a matrix that undoes it.
+
+An **eigenvector** of a matrix $A$ is a nonzero vector that the matrix
+only stretches, shrinks or flips, and the number it is multiplied by is
+its **eigenvalue** $\lambda$. In symbols,
+$A\mathbf{v} = \lambda \mathbf{v}$. The matrix for the two regions has
+the eigenvector $(200, 100)$, because
+$0.9 \times 200 + 0.2 \times 100 = 200$ and
+$0.1 \times 200 + 0.8 \times 100 = 100$. Its eigenvalue is 1, so with
+200 animals in region 1 and 100 in region 2 the numbers stay the same
+year after year.
 
 ## Where are matrices used?
 
-Matrices are the standard tool in almost every quantitative science. A system of linear equations becomes a matrix equation. The equilibrium of a chemical reaction network is a matrix equation with a zero eigenvalue, because the amounts at equilibrium are the vector that does not change. The rotation of a rigid body in three dimensions is a matrix, and so is the stress in a structure, and so is the covariance matrix of a Gaussian distribution.
+Matrices are a standard tool in almost every quantitative science. When
+substances turn into one another at rates proportional to their
+concentrations, the rates can be collected in a matrix, and at
+equilibrium the concentrations form a vector that this matrix sends to
+zero. The rotation of a rigid body in three dimensions is a matrix, and
+so is the stress at a point inside a structure. In statistics, the
+covariances between many variables form a matrix too.
 
-In computing, a matrix is how you store a linear transformation, and the fast algorithms for multiplying matrices are among the most studied code in existence.
+In computing, both the images in a video game and the neural networks
+behind speech recognition come down to huge numbers of matrix
+multiplications, so a lot of work goes into doing them quickly.
 
-There is one more idea that makes matrices feel less arbitrary. The eigenvalues of a matrix, the special vectors it leaves pointing the same way, tell you how the transformation behaves over many repetitions. If an eigenvalue is larger than 1 then repeated application grows along that direction, and if it is smaller than 1 then it decays, and if it is exactly 1 then it stays, and that single statement explains the stability of a chemical network, the growth of a population and the oscillation of a coupled system.
+Eigenvalues also tell you what happens when the same matrix is applied
+again and again. If the absolute value of an eigenvalue is greater than
+1, vectors in that direction grow at every step. If it is less than 1
+they shrink, and if the eigenvalue is exactly 1 they stay as they are. A
+negative eigenvalue also flips the direction each time. That is how you
+find out whether a population grows, dies out or settles down.
 
 ## Your turn
 
-**What is the size of the product of a $3 \times 5$ matrix and a $5 \times 2$ matrix?** It is $3 \times 2$, because the inner dimensions 5 and 5 must match.
+**What is the size of the product of a $3 \times 5$ matrix and a
+$5 \times 2$ matrix?** It is $3 \times 2$. The two inner numbers, 5 and
+5, have to match, and the two outer ones give the size of the result.
 
-**Compute the entry in row 1, column 2 of $AB$ where $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ and $B = \begin{pmatrix} 5 & 6 \\ 7 & 8 \end{pmatrix}$.** It is $1 \times 6 + 2 \times 8 = 22$.
+**What is the entry in row 1, column 2 of $AB$ when
+$A = \begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ and
+$B = \begin{pmatrix} 4 & 5 \\ 6 & 7 \end{pmatrix}$?** It is row 1 of $A$
+times column 2 of $B$, which is $2 \times 5 + 1 \times 7 = 17$.
 
-**Why is matrix multiplication not commutative?** Because the top left entry of $AB$ and of $BA$ are different numbers in general, $1 \times 5 + 2 \times 7 = 19$ against $5 \times 1 + 6 \times 3 = 23$.
+**Why is matrix multiplication not commutative?** Because $AB$ combines
+the rows of $A$ with the columns of $B$, while $BA$ combines the rows of
+$B$ with the columns of $A$, and those usually give different numbers.
 
-**What does the identity matrix do?** Nothing, because $AI = A$, and it is the multiplicative equivalent of the number zero for addition.
+**What does the identity matrix do when you multiply by it?** It changes
+nothing, so $AI = A$. It plays the same role for matrices as the number
+1 does when you multiply numbers.
 
-**What does it mean for a vector to be an eigenvector of a matrix?** That applying the matrix to it leaves it pointing in the same direction, only longer or shorter by the eigenvalue.
+**What does it mean for a vector to be an eigenvector of a matrix?** The
+matrix only stretches, shrinks or flips it. The result is the same
+vector multiplied by a number, and that number is the eigenvalue.
 
 ## What to take away
 
-A matrix is a rectangular array of numbers with addition, scaling and multiplication defined on it, and multiplication works by taking dot products of rows with columns. Matrices are not commutative and the identity leaves everything alone. The reason they matter is that they encode transformations of the plane and space, and the same object solves systems of equations.
+A matrix is a rectangular array of numbers that you can add, scale and
+multiply, and you multiply two of them by taking dot products of rows
+with columns. The order matters in a product, so $AB$ and $BA$ are
+usually different, and multiplying by the identity changes nothing. A
+matrix can describe a transformation of the plane, a system of
+equations, or a change from one step to the next.

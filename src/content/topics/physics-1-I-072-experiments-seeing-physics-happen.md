@@ -5,7 +5,7 @@ subject: physics
 unit: "I"
 order: 72
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "How to run an experiment that proves something, and how to be honest about whether it did."
@@ -63,6 +63,7 @@ values you never measured.
 that shows whether you understood what you did.
 
 ## What are examples of good experiments?
+
 **The falling ball.** Drop balls of different sizes and measure the
 time. The temptation is to change two things — the size and the mass —
 and then to be confused when the result does not match your prediction.
@@ -74,15 +75,16 @@ swings. The relationship between period and length is not a straight
 line, and finding that out is a better lesson than being told.
 
 **The cooling curve.** Measure the temperature of hot water every thirty
-seconds. The graph curves, and it flattens towards room temperature
+seconds. The graph curves, and it flattens toward room temperature
 without ever quite reaching it. That is thermal equilibrium, drawn by
 the data.
 
 **The inclined plane.** Roll a ball down ramps of different heights and
-measure how far it goes. Then repeat with different masses and get
-the same answer, which is the point.
+measure how far it goes. Then repeat with different masses and get very
+nearly the same answer, which is the point.
 
 ## How should you measure honestly?
+
 **Repeat it.** Once is an accident. Five times is a measurement. If
 your five results are scattered, that scatter is information — it is the
 uncertainty in your answer, and you should report it.
@@ -91,9 +93,9 @@ uncertainty in your answer, and you should report it.
 wire depends on its length, you need several lengths and a spread of
 results, not two.
 
-**Watch for systematic error.** A balance that reads zero when empty
-will make everything else wrong in the same direction, and no amount of
-repeating will fix it.
+**Watch for systematic error.** A balance that does not read zero when
+it is empty shifts every reading by the same amount in the same
+direction, and no amount of repeating will fix it.
 
 **Control for what you have not thought of.** The famous one: a
 pendulum's period depends on its length, but it also depends slightly on
@@ -102,7 +104,7 @@ notes that, and either controls it or states it.
 
 ## How do evidence and conclusions connect?
 
-Then the last part, which is where a lot of marks are won or lost.
+Then comes the last part, which is where many good experiments go wrong.
 
 **A conclusion must be supported by the evidence you gathered, and it
 must go no further than that.**
@@ -133,19 +135,22 @@ the result.
 it? Did you measure the right things?
 
 **How could you improve it?** More repeats, a better ruler, a smaller
-step size, a wider range of values, a way of removing the draught.
+step size, a wider range of values, a way of removing the draft.
 
-**What would you expect to change?** If the improvement would not
-change the conclusion, say so — that is a strong answer, because it shows
-you know which parts of the experiment matter.
+**What would you expect to change?** If the improvement would not change
+the conclusion, say so. That is useful to know, because it shows which
+parts of the experiment matter.
 
 ## Your turn
 
 **What is the difference between an experiment and a demonstration?** That an experiment is set up to answer a question, and set up so that it could come out the other way. A demonstration shows something that was never in doubt.
 
-**What is step one of the method?** A question, and not a topic. Does temperature affect the volume of a gas is a question, while gas volume is a topic, and you cannot test a topic.
+**What is step one of the method?** A question, and not a topic. "Does temperature affect the volume of a gas?" is a question, while "gas volume" is a topic, and you cannot test a topic.
 
-**What makes the four good experiments good?** That they change one thing, they measure it properly, and the result could have come out the other way. That last one is the mark of a real experiment rather than a demonstration.
+**What do the falling ball, the pendulum, the cooling curve and the ramp
+have in common as experiments?** Each one changes one thing, measures it
+properly, and could have come out the other way. That last part is the
+mark of a real experiment rather than a demonstration.
 
 **What most separates a good experiment from a flawed one?** Honest measurement. That means recording what you actually saw, including the trials that did not work and the results that did not fit the idea you started with.
 

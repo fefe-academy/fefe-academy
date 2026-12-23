@@ -5,60 +5,100 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Geology and biology share a record. Here is how life is classified, how much of it we have named, and why the gap between the two is a geological problem."
+cover: "Geology and biology share a record. Here is how life is classified, how much of it we have named, and what the rocks add to the case for protecting it."
 ---
-How are geology and biology connected in the case for conservation? They are not separate subjects: they share a single archive, the record of the rocks is also the record of the life, and the classification of that life is the tool that makes the record readable.
-
-This lesson joins the two, because the case for conservation has a geological dimension that is usually left out.
+What does geology have to do with protecting living species? Every
+species lives on a particular piece of ground, with its own rock, soil
+and water, and the rocks hold the only record of how life came through
+earlier extinctions. To use that record, you first need to know how
+living things are sorted and how many of them there are.
 
 ## What are the main taxonomic ranks?
 
 **Taxonomy** is the science of naming, defining and classifying groups of organisms, and the principal ranks in modern use are domain, kingdom, phylum, class, order, family, genus and species.
 
-That system is called the **Linnaean system**, after Carl Linnaeus, and it was transformed in the twentieth century from a fixed scheme into a system intended to reflect evolutionary relationships, both among living organisms and among extinct ones.
+The system goes back to Carl Linnaeus in the 18th century. It has since
+become a way of showing evolutionary relationships, among living
+organisms and extinct ones alike.
 
-In modern practice the ranks are used with a clear logic. The **domain** separates the three great groups: Bacteria, Archaea and Eukarya.
+The highest rank, the **domain**, separates the three great groups:
+Bacteria, Archaea and Eukarya.
 
-The **species** is the real unit of conservation, and the definition that matters is the **biological species concept**: a group of actually or potentially interbreeding natural populations that are reproductively isolated from other such groups.
+The **species** is the usual unit of conservation. The best-known
+definition is the **biological species concept**: a group of natural
+populations that breed with one another and not with other groups.
 
-That definition has real limits, and the limits are where the conservation arguments get difficult.
+The definition has limits. It cannot be applied to fossils or to
+organisms that reproduce without sex, and some groups that count as
+separate species do interbreed where they meet.
 
 ## How much of life has been named?
 
-The number is the one that makes the case.
+About 2.2 million species have been described so far, and that is
+probably a small part of the total.
 
-The estimates are large and uncertain, and they vary by group. About 220,000 vascular plants have been estimated.
+A widely quoted estimate puts the number of animals, plants, fungi and
+other organisms with complex cells at about 8.7 million. About 350,000
+vascular plants have been named, which is probably most of them.
 
-For fungi the estimates run from 1.5 to 3 million, against about 75,000 described by 2001, and the bacteria are somewhere between 5 and 10 million.
+About a million insects have been named, out of perhaps 5.5 million, and
+about 155,000 fungi, out of perhaps 2.5 million. For bacteria and
+archaea the estimates run from about a million to a trillion, depending
+on how a microbial species is defined.
 
-The named fraction is small, and it is smallest exactly where the diversity is largest.
+The named share is smallest in the groups with the most species.
 
-## What is the state of the populations?
+## How are the known species doing?
 
-The measurements of decline come from the **IUCN Red List**, and about 40 percent of the 40,177 species assessed with its criteria are listed as threatened with extinction, which is a total of 16,119.
+The **IUCN Red List** assesses how close species are to extinction. In
+December 2026 it covered 180,090 species, and 50,633 of them, about 28
+percent, were threatened.
 
-The **Living Planet Index** tracks average abundance of monitored vertebrate populations, and it reports that 68 percent of the population of the examined species was destroyed between 1970 and 2016, with the worst hit in Latin America at 83 percent.
+The **Living Planet Index** follows the size of monitored populations of
+mammals, birds, fish, amphibians and reptiles. The 2026 report found an
+average fall of 73 percent between 1970 and 2022, and of 95 percent in
+Latin America and the Caribbean. This is an average of the change in
+each population. It does not mean that 73 percent of all animals are
+gone, and about half of the populations are stable or growing.
 
-The projections are stark.
+Species are now thought to be disappearing 100 to 1,000 times faster
+than the long-term average in the fossil record.
 
-## What is the geological dimension of conservation?
-The **habitat** of a species is a geological entity.
+## What does geology add to the case?
 
-The **fossil record** shows that the rate of extinction in the background has been low, and that the present rate is not.
+**Habitat** starts with the ground. The rock, the soil, the slope and
+the water decide which plants can grow in a place, and so which animals
+can live there.
 
-The **rock record** is the archive of the previous five mass extinctions, and each of them is now understood in terms of the same mechanisms that are operating now: the Siberian Traps and the Permian, the Deccan Traps and the end-Cretaceous, and the meteorite impact.
+The **fossil record** gives the background rate of extinction, which is
+how we know that the present rate is unusual.
 
-**The physical habitat** is what a conservation plan actually operates on.
+The **rock record** also shows five earlier mass extinctions and what
+followed them. The Permian one is tied to the eruptions of the Siberian
+Traps. The Cretaceous one is tied to an asteroid impact, perhaps made
+worse by eruptions in India. Most losses today have other causes, above
+all the clearing of land, but some of the effects are familiar from the
+past, such as rapid warming and a more acidic ocean. The rocks also show
+that recovery takes millions of years.
 
-**Soils** are the pivot. The organisms that most of the decomposition and nutrient cycling depends on live in the soil, and a third of the world's agricultural land is already degraded, and the soil is the part of the biosphere that regenerates most slowly.
+Two parts of the physical habitat matter more than most.
 
-**Freshwater** is the second pivot. Only 0.3 percent of the Earth's water is in rivers, lakes and reservoirs, and rivers are the habitat of a large fraction of the species, and a river is a geological system with a channel, a gradient and a sediment load.
+**Soils** hold the organisms that do most of the work of decomposition,
+and they form very slowly. The UN Food and Agriculture Organization
+estimates that about a third of the world's soils are already degraded.
 
-## How do you calculate with the species-area relationship?
-The **species-area relationship** is
+**Rivers and lakes** hold less than 0.01 percent of the Earth's water,
+and about 10 percent of all known animal species live in them. A river
+is a geological system, with a channel, a slope and a load of sediment,
+and a dam changes all three.
+
+## How does the number of species depend on area?
+
+A larger area holds more species, but the number rises slowly. The
+**species-area relationship** is
 
 $$
 S = cA^z
@@ -66,9 +106,11 @@ $$
 
 $S$ is the number of species, $A$ is the area, $c$ is a constant and $z$ is the exponent.
 
-The exponent $z$ is the interesting parameter, and it is typically between 0.15 and 0.35 for different groups and different regions, and it is larger for more isolated regions and for more mobile groups.
+The exponent $z$ is usually between 0.15 and 0.35. It is larger on
+islands and in other isolated places, and smaller for groups that travel
+easily, such as birds.
 
-### How do you apply the species-area equation?
+### How many species does a larger reserve hold?
 
 Take a region where a 100 square kilometer reserve holds 200 species, with $z = 0.25$.
 
@@ -76,40 +118,74 @@ The constant is $c = 200/100^{0.25}$, and $100^{0.25} = 10^{0.5} = 3.162$, so $c
 
 Now double the reserve to 200 square kilometers.
 
-$S = 63.2 \times 200^{0.25}$, and $200^{0.25} = 10^{0.575} = 3.76$, and so $S = 238$ species.
+$S = 63.2 \times 200^{0.25}$, and $200^{0.25} = 10^{0.575} = 3.76$, so
+$S = 238$ species.
 
-The result is worth pausing on. Doubling the area of the reserve gains 38 species, or 19 percent, and it does not double the biodiversity.
+Doubling the area of the reserve adds 38 species, or 19 percent.
 
-Now the consequence for design. To gain a further 10 percent of species from the larger reserve, what area is needed?
+How much more land would it take to gain another 10 percent?
 
-$S = 238 \times 1.1 = 262$, and $262 = 63.2 A^{0.25}$, and so $A^{0.25} = 4.146$, and $A = 4.146^4 = 295$ square kilometers.
+The number of species grows with $A^{0.25}$, so the area has to grow by
+a factor of $1.1^4 = 1.46$, from 200 to about 293 square kilometers.
 
-A 10 percent gain in species needed a further 95 square kilometers, and the returns diminish sharply.
+A 10 percent gain in species takes 46 percent more land.
 
-### How do you calculate extinction debt?
+### How do you calculate an extinction debt?
 
-Take a population of 200 species in a habitat that is being lost at 1 percent per year, and assume the populations decline proportionally with the habitat.
+The same law works in reverse. Take a forest with 200 species that loses
+half its area, again with $z = 0.25$.
 
-The number of species lost per year is $0.01 \times 200 = 2$ species per year.
+In the long run the smaller forest can hold
+$200 \times 0.5^{0.25} = 200 \times 0.84 = 168$ species, so 32 species
+are expected to disappear.
 
-If the habitat loss continues for 50 years, and the species decline linearly with it, then the population falls by half over that time, and 100 species are lost.
+They do not all disappear at once. Some hang on for years or decades in
+numbers too small to last. If 10 of the 32 have gone so far, another 22
+will follow even if no more forest is cut.
 
-The **extinction debt** is the number of species that will eventually be lost because the habitat loss has already happened.
+Those 22 species are the **extinction debt**, the losses still to come
+because of habitat that has already gone.
 
-The practical consequence for conservation is that restoring the habitat does not immediately restore the species, and the recovery timescale is set by the biology of the organisms and not by the speed of the restoration.
+Part of the debt can still be avoided. If enough habitat is restored
+before the last populations die out, some of those species survive. Once
+they are gone, restoring the habitat does not bring them back.
 
 ## Your turn
 
-**What are the eight principal ranks in modern taxonomy?** Domain, kingdom, phylum, class, order, family, genus and species.
+**What are the eight main ranks in modern taxonomy?** Domain, kingdom,
+phylum, class, order, family, genus and species.
 
-**What is the biological species concept, and where does it fail?** A group of interbreeding natural populations reproductively isolated from others, and it fails for fossils, for asexual organisms and for populations that interbreed across what a geneticist would treat as a boundary.
+**What is the biological species concept, and where does it fail?** A
+species is a group of populations that breed with one another and not
+with others. It cannot be applied to fossils or to organisms without
+sex, and some species do interbreed where they meet.
 
-**About what fraction of the species assessed by the IUCN Red List are listed as threatened?** About 40 percent, which is 16,119 of the 40,177 assessed.
+**About what share of the species on the IUCN Red List were threatened
+in December 2026?** About 28 percent, or 50,633 of the 180,090 species
+that had been assessed.
 
-**A 50 square kilometer reserve holds 120 species with $z = 0.2$. How many species would a 200 square kilometer reserve hold?** $c = 120/50^{0.2} = 120/2.186 = 54.9$, and $S = 54.9 \times 200^{0.2} = 54.9 \times 2.885 = 158$ species.
+**A reserve of 50 square kilometers holds 120 species. With $z = 0.2$,
+how many species would a reserve of 200 square kilometers hold?** The
+area is 4 times as large, so the number is
+$120 \times 4^{0.2} = 120 \times 1.32 = 158$ species.
 
-**Why is the extinction debt larger than the number of species lost so far?** Because a habitat that has been destroyed commits its species to extinction over decades or centuries afterwards, so the losses continue long after the cause has stopped.
+**Why do species keep disappearing after the clearing of a forest has
+stopped?** Because the smaller forest can hold fewer species. Some hang
+on for decades in numbers too small to last, and those future losses are
+the extinction debt.
 
 ## What to take away
 
-Taxonomy's eight ranks run from domain to species, and the species is the working unit of conservation even though the biological species concept cannot be applied to fossils or to asexual organisms. The named fraction of life is small and is smallest where the diversity is greatest, with about 8.7 million species estimated and the insects alone accounting for most of the gap. The IUCN Red List puts about 40 percent of the assessed species at risk, and the Living Planet Index reports a 68 percent fall in monitored vertebrate populations since 1970. The geology is in this throughout, because the habitat of a species is a geological entity with a finite extent and a finite rate of change, because the rock record holds the precedent for every previous extinction, and because soils and freshwater are the two slow-regenerating resources on which the biosphere depends. The species-area relationship shows the diminishing returns, and the extinction debt shows why restoration does not restore the species immediately.
+Taxonomy sorts life into ranks from domain down to species, and the
+species is the usual unit of conservation, although the biological
+species concept cannot be applied to fossils or to organisms without
+sex. About 2.2 million species have been described, out of an estimated
+8.7 million animals, plants, fungi and other complex organisms. In
+December 2026 about 28 percent of the species on the IUCN Red List were
+threatened, and the Living Planet Index shows an average fall of 73
+percent in monitored vertebrate populations between 1970 and 2022.
+Geology adds the ground that every habitat rests on, and the record of
+earlier extinctions, after which recovery took millions of years. The
+number of species rises slowly with area, $S = cA^z$. With $z$ at 0.25,
+losing half of a habitat costs about 16 percent of its species, and part
+of that loss comes later, as an extinction debt.

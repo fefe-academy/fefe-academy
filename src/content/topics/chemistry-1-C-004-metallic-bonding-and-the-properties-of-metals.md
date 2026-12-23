@@ -5,15 +5,17 @@ subject: chemistry
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Why a metal conducts, why it bends instead of breaking, and why some metals are brittle."
 ---
-Why does a copper wire move when pushed, while a copper spoon snaps? Push a copper wire and it moves. Push a copper spoon and it snaps.
+Why does a copper wire bend when you push it, while a bronze rod of the
+same thickness hardly moves? Both are mostly copper. Bronze has a little
+tin mixed in, and that is enough to change how the whole metal behaves.
 
-Same element. Same bonds. The difference is what the metal is made of
-and how it is put together.
+The atoms are held together in the same way in both. The difference is
+how easily their layers can slide past each other.
 
 This lesson is about metallic bonding.
 
@@ -27,9 +29,8 @@ electrons.**
 
 **The bond is the attraction between them.**
 
-That is the whole model, and it is the model that comes straight out of
-the electricity unit. Every metal atom contributes its outer electrons
-to a shared pool, and the result is a structure held together
+That is the whole model. Every metal atom contributes its outer
+electrons to a shared pool, and the result is a structure held together
 everywhere rather than in specific pairs.
 
 **There is no partner atom.** Every ion is surrounded by many
@@ -64,12 +65,12 @@ direction: they can be drawn into a wire.
 Here is a case that shows the model has limits.
 
 **Some metals are brittle at room temperature**, and the reason is that
-their crystal structure allows a layer shift to bring like charges
-together.
+their layers cannot slide past each other easily.
 
 **Bismuth is the classic example.** It is a metal, it conducts, it
-shines — and it is brittle, because its crystal structure is such that
-sliding a layer brings similar charges into alignment.
+shines, and it is brittle. Its atoms form puckered layers, and some of
+the bonds between them point in fixed directions, a little like covalent
+bonds, so a blow cracks the crystal instead of bending it.
 
 **This is why alloys are made the way they are.** Adding atoms of a
 different size to a metal — carbon into iron to make steel, zinc into
@@ -88,32 +89,31 @@ This is also why metals look different when they are rough. A smooth
 surface reflects the light in one direction, so you see a clear image.
 A rough surface scatters it in every direction, and it looks dull.
 
-**Why gold and copper look different from silver.** The color comes
-from which wavelengths the free electrons absorb. Gold's electrons absorb
-blue and green and reflect the rest, so gold looks yellow. Copper's
-absorb blue, so copper looks red.
+**Why gold and copper look different from silver.** The color comes from
+which wavelengths the electrons in the metal absorb. Gold absorbs blue
+light and reflects the rest, so it looks yellow. Copper absorbs blue and
+green, so it looks reddish. Silver reflects all the colors almost
+equally.
 
 ## What are the transition metals?
-**The d-block metals — iron, copper, zinc, and the rest — have their d
+
+**The transition metals, such as iron, copper and chromium, have their d
 orbitals filling in**, and that is what gives them their distinctive
 properties.
 
 **Their oxidation states vary.** Iron forms Fe²⁺ and Fe³⁺. Copper forms
-Cu⁺ and Cu²⁺. The reason is the d electrons: there are five d
-orbitals, and they fill one at a time, so different numbers of d
-electrons are available to lose.
+Cu⁺ and Cu²⁺. The reason is that the d electrons have almost the same
+energy as the outer s electrons, so an atom can lose a different number
+of electrons in different reactions.
 
 **Their compounds are often colored.** Again the reason is the d
-electrons. A d electron can absorb a photon and jump to a higher d
-orbital, and that absorption is in the visible range — so the compound
-looks colored.
+electrons. A d electron can absorb a photon and jump to a slightly
+higher d orbital, and the energy it needs falls in the visible range, so
+the compound looks colored.
 
-**They form colored compounds** because the energy gap between the d
-orbitals falls in the visible range.
-
-**They are hard and have high melting points.** The d electrons
-contribute to the bonding in more than one direction, which is what is
-called metallic bonding of higher order.
+**Most of them are hard and have high melting points.** Their d
+electrons join in the bonding along with the outer electrons, so the
+atoms are held together more tightly.
 
 ## How many electrons are in the sea?
 
@@ -147,19 +147,19 @@ $4.74 \times 10^{22}$ does.
 
 ## What does the model not tell you?
 
-The count of electrons does not tell you how hard the metal is. 
-sodium puts one electron into the sea and can be cut with a knife, while
-magnesium puts two in and is far harder, so the charge on the ion and its
-size matter as much as the number of electrons.
+The count of electrons does not tell you how hard the metal is. Sodium
+puts one electron into the sea and can be cut with a knife, while
+magnesium puts two in and is far harder, so the charge on the ion and
+its size matter as much as the number of electrons.
 
 The count says nothing about color either, because the color comes from
 which wavelengths those free electrons absorb and re-emit.
 
 ## Your turn
 
-**Why is a copper wire drawn into a thin wire rather than hammered?**
-Both work, because copper is ductile as well as malleable. Drawing leaves
-the metal stronger, because the layers are stretched rather than disturbed.
+**What property lets you pull copper out into a thin wire?** Ductility.
+The layers of ions slide past each other as the metal stretches, and the
+sea of electrons keeps holding them together.
 
 **Why does a diamond not conduct, though it is made of carbon?** Every
 carbon electron in diamond is tied up in a covalent bond. There are none
@@ -172,15 +172,16 @@ layers sliding.
 **Why does a metal feel cold to the touch?** The free electrons carry
 heat away from your skin very quickly.
 
-**Why is copper used for wire and not aluminum?** Copper conducts
-better. Aluminum is used where the weight matters, because it is much
-lighter for the same conductivity.
+**Why is household wiring usually copper and not aluminum?** Copper
+conducts better for the same thickness. Aluminum is used where the
+weight matters, as in overhead power lines, because it is much lighter
+for the same resistance.
 
 ## What to take away
 
 Metallic bonding is a sea of delocalized electrons holding a lattice of
 positive ions, and it explains conductivity, malleability, ductility and
 shine all at once. The transition metals get their variable oxidation
-states and their colored compounds from their d electrons. Brittleness
-comes from a lattice that lets like charges meet — which is why alloys
-work by stopping the layers from sliding.
+states and their colored compounds from their d electrons. Alloys are
+harder than pure metals because atoms of a different size stop the
+layers from sliding.

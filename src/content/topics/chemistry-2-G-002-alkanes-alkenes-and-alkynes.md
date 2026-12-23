@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Saturated means the carbon already holds every hydrogen it can. Everything else about hydrocarbons follows from where the spare bonds are."
@@ -28,23 +28,24 @@ takes two of those hydrogens away.
 reactions, they carry fewer hydrogens, and they have somewhere for new atoms
 to go.
 
-| family | general formula | example | bonds |
+| Family | General formula | Example | Bonds |
 |---|---|---|---|
 | alkane | CₙH₂ₙ₊₂ | methane, CH₄ | all single |
 | alkene | CₙH₂ₙ | ethene, C₂H₄ | one double |
 | alkyne | CₙH₂ₙ₋₂ | ethyne, C₂H₂ | one triple |
 
-The alkenes are usually called olefins, and the alkynes are usually
-called acetylenes.
+The alkenes are also called olefins, especially in industry, and the
+alkynes are sometimes called acetylenes.
 
 ## What is the extra bond in multiple bonds?
 
 **A carbon–carbon double bond is one sigma bond and one pi bond, and a
 triple bond is one sigma bond and two pi bonds.** The sigma bond is the
-strong one, sitting between the two nuclei, and the pi bond is the weaker one,
-sitting above and below the line of the nuclei and made from sideways overlap
-of p orbitals. That difference in strength is why a double bond breaks
-before a single bond, and why the pi bond is where the chemistry happens.
+strong one, sitting between the two nuclei, and the pi bond is the
+weaker one, sitting above and below the line of the nuclei and made from
+sideways overlap of p orbitals. That difference in strength is why the
+pi part of a double bond opens first, and why it is where the chemistry
+happens.
 
 **The numbers are specific.** The C=C bond in ethene is 611 kJ/mol
 against 347 kJ/mol for a C–C single bond, and the C≡C bond in ethyne is
@@ -66,30 +67,27 @@ separately at room temperature.
 **An alkane has no room for addition, so it swaps instead.** Methane and
 chlorine under ultraviolet light give chloromethane and hydrogen chloride, and
 further substitution keeps going until the hydrogens run out. Alkanes also
-burn, and burning is the other thing they do well, and it is what makes them
-the most-used fuels on Earth.
+burn, and burning is what makes them the most-used fuels on Earth.
 
 **An alkene adds.** Ethene takes hydrogen across the double bond with a
-palladium or platinum catalyst and becomes ethane, and it takes bromine with
-no catalyst at all and becomes 1,2-dibromoethane, and it takes water in the
-presence of an acid and becomes ethanol. The bromine reaction is the
+palladium or platinum catalyst and becomes ethane. It takes bromine with no catalyst at all and becomes 1,2-dibromoethane, and with an acid as the catalyst it takes water and becomes ethanol. The bromine reaction is the
 classic test, because bromine water loses its orange color when an alkene is
 present, and the mass of bromine a 100 g sample can absorb is called its
-bromine number. Strong oxidizing agents cut the double bond apart, with
-ozone and with hot acidified potassium permanganate, and the products say
-where the double bond was.
+bromine number. Ozone and hot acidified potassium permanganate cut the double
+bond apart, and the products show where it was.
 
 **Ethene is the organic compound made in the largest quantity in the
-world**, and it comes from cracking longer hydrocarbons at high temperature
-over a zeolite catalyst.
+world.** Most of it comes from steam cracking, in which ethane or light
+oil is mixed with steam and heated to around 850 °C for a fraction of a
+second, with no catalyst.
 
-**An alkyne adds twice over, and it has the sharpest flame of the common
-gases.** Acetylene burns in oxygen at over 3,600 K, releasing 11.8 kJ/g, which
-is why the oxyacetylene torch cuts steel. Acetylene is still made from
-calcium carbide and water — CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ — a reaction
-discovered by Friedrich Wöhler in 1862 and put to commercial use by Thomas
-Willson in 1892, and about 20% of the acetylene made today goes to industrial
-gas for welding.
+**An alkyne adds twice over, and it has the hottest flame of the common
+fuel gases.** Acetylene burns in oxygen at more than 3,100 °C, releasing
+about 50 kJ/g, which is why the oxyacetylene torch cuts steel. Acetylene
+is still made from calcium carbide and water — CaC₂ + 2H₂O → Ca(OH)₂ +
+C₂H₂ — a reaction discovered by Friedrich Wöhler in 1862 and put to
+commercial use by Thomas Willson in 1892, and about 20% of the acetylene
+made today is used as a gas for welding and cutting.
 
 **A terminal alkyne is also much more acidic than its neighbors**, with a
 pKa near 25 against about 40 for an alkene and about 50 for an alkane,
@@ -132,7 +130,7 @@ arithmetic says why again: the second pi bond in a triple bond is worth only
 
 ## Your turn
 
-**What is the general formula of a straight-chain alkane with 12 carbons?**
+**What is the formula of a straight-chain alkane with 12 carbons?**
 C₁₂H₂₆, because the hydrogens are 2n + 2.
 
 **Which reacts faster with bromine, propane or propene, and why?** Propene,
@@ -152,9 +150,9 @@ to the nucleus, so it is held more tightly.
 ## What to take away
 
 Saturated means filled with hydrogen, and it is the leftover bonds that
-decide the chemistry: an alkane can only substitute, while an alkene or an
-alkyne adds across its pi bond. The pi bond is the weak part of a
+decide the chemistry: an alkane can only substitute, while an alkene or
+an alkyne adds across its pi bond. The pi bond is the weak part of a
 multiple bond, 272 kJ/mol in a double bond, which is why those molecules
 react faster and why their geometry is locked in place. The heat of a
-reaction can be read straight off the bond energies, with the bonds made
-always worth more than the bonds broken.
+reaction can be read straight off the bond energies: when the bonds made
+are worth more than the bonds broken, the reaction gives out heat.

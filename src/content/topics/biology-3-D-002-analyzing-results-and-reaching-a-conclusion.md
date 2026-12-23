@@ -5,64 +5,106 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The step from numbers to meaning is where most scientific mistakes are made, and it is a step that can be done well if you know what the numbers are allowed to say."
+cover: "The step from numbers to meaning is where many scientific mistakes are made, and it can be done well if you know what the numbers are allowed to say."
 ---
-How do you analyze results and reach a conclusion? A table of numbers is not a conclusion, and the gap between the two is where most of the bad science in the world happens.
+How do you get from results to a conclusion? You look at how much the
+numbers vary, test whether the difference could be chance, and then
+claim only what the evidence supports. A table of numbers is not a
+conclusion, and a lot of bad science happens in the gap between the two.
 
-The reason it is hard is that the temptation to over-read a result is strongest exactly when you have worked hardest to get it, and a good analysis is one that survives being told the disappointing answer.
+It is hard because the temptation to read too much into a result is
+strongest when you have worked hardest to get it. A good analysis is one
+you would accept even if the answer were disappointing.
 
 ## Why should you start with the uncertainty?
 
-The first thing to compute is not the difference between the groups but the spread within them, because a difference smaller than the noise is not a difference.
+Look first at the spread within the groups, because a difference between
+them means little until you know how much the values vary on their own.
+A real difference can be hidden by that variation, and then only more
+replicates will reveal it.
 
 The most useful summary is the mean, which is the sum of the values divided by the number of values, and alongside it goes the standard deviation, which measures how far the individual values scatter around that mean.
 
-A more honest approach for a small sample is the standard error of the mean, which is the standard deviation divided by the square root of the number of measurements, and it answers the question of how precisely you know the mean.
+The standard error of the mean answers a different question: how
+precisely you know the mean. It is the standard deviation divided by the
+square root of the number of measurements. It is always the smaller of
+the two, so say which one you are reporting, because a standard error on
+its own can make the data look less variable than they are.
 
-A useful rule of thumb in biology is that the variation between replicate samples of the same treatment is often smaller than the variation between treatments, and if that is not true, the experiment has not separated the treatments cleanly.
+If the values within a group vary as much as the groups differ from each
+other, the likeliest reading is that the treatment had little or no
+effect that this experiment could detect. A statistical test makes that
+comparison precise.
 
 ## What does significance mean and not mean?
 
 The statistical test compares the observed difference with the difference you would expect by chance, and the p-value is the probability of getting a difference at least this large if there were in fact no real effect.
 
-The conventional threshold is p less than 0.05, which means a 5% false positive rate, and some fields demand p less than 0.01 or p less than 0.001.
+The conventional threshold is p less than 0.05. It means that when there
+is no real effect, about 1 test in 20 will still pass. Some fields
+demand p less than 0.01 or p less than 0.001.
 
-The famous warning is that p less than 0.05 does not mean the result is likely to be true, and it does not mean the effect is important, and it does not mean it will replicate.
+A p-value below 0.05 doesn't tell you that the result is likely to be
+true, that the effect is important, or that it will replicate.
 
-A p-value of 0.04 is not meaningfully different from a p-value of 0.06, and the number is a threshold applied to a continuous quantity.
+A p-value of 0.04 is not meaningfully different from a p-value of 0.06.
+The p-value varies smoothly, and 0.05 is a line that people have drawn
+across it.
 
-The deeper problem is that with enough repetitions almost anything becomes significant, and a study with 20 comparisons and a 5% threshold will produce at least one result that looks significant by chance alone, and the probability of that is $1 - 0.95^{20}$, which is 64%.
+A deeper problem is that if you make enough comparisons, something will
+probably look significant. In a study that makes 20 independent
+comparisons where nothing real is going on, the chance that at least one
+passes the 5% threshold is $1 - 0.95^{20}$, which is 64%.
 
 ## What is the base rate problem?
 
 There is a second, subtler trap, and it is the one that catches medical screening hardest.
 
-The test is excellent, with a false positive rate of 5%, and the condition is rare, affecting 1 in 1,000 people, and the test is 100% sensitive, so every person with the condition tests positive.
+Imagine a test that catches every person who has a condition and wrongly
+flags only 5% of the people who don't. The condition is rare, affecting
+1 in 1,000 people.
 
-The question is what a positive result means, and the answer is not 95% and not even 50%, and it is about 2%.
+If your result comes back positive, how likely is it that you have the
+condition? The usual guess is 95%. The answer is about 2%.
 
-The reason is that the true cases are rare, so most positives are false positives, and this is what Bayes' theorem is for, and the posterior probability is the prior probability multiplied by the likelihood ratio.
+The true cases are so rare that most of the positives are false. Bayes'
+theorem is the tool for this. The odds after the test equal the odds
+before it multiplied by the likelihood ratio, which is how many times
+more often the test is positive in people with the condition than in
+people without it. Here the odds start at 1 to 999 and the ratio is 100%
+divided by 5%, which is 20. They end at 20 to 999, about 1 to 50.
 
-The general lesson is that the same test behaves differently in different populations, and a screening program that works where the condition is common can be nearly useless where it is rare, and the threshold has to be chosen with the base rate in mind.
+The same positive result is worth different amounts in different
+populations. A screening program that works well where the condition is
+common can mislead where it is rare, so a positive result is usually
+followed by a second, different test.
 
 ## How do you turn numbers into a claim?
 
-A conclusion has three parts, and they are worth separating deliberately.
+A conclusion has three parts, and it helps to keep them apart.
 
-The first is the measurement, and that is a number with an uncertainty attached. The second is the inference, and that is what you think the number means. The third is the scope, and that is what you are claiming it applies to.
+The first is the measurement, a number with an uncertainty attached. The
+second is the inference, what you think the number means. The third is
+the scope, what you are claiming it applies to.
 
 A good conclusion names all three, and says what would change it.
 
-The words that do damage are the ones that overreach, and a result supports a claim, it is consistent with a claim, and it suggests a claim, and it is the strongest single piece of evidence for a claim, and each of those is weaker than the one before.
+The words that do damage are the ones that overreach. From strongest to
+weakest, the evidence can strongly support a claim, support it, suggest
+it, or be consistent with it. "Proves" is stronger than any of these,
+and an experiment almost never earns it.
 
 ### How do you calculate the screening arithmetic by hand?
 
-The arithmetic of screening is worth doing by hand, because the result is counter-intuitive enough to be worth the trouble.
+The result is surprising enough to be worth checking by hand.
 
-Take a population of 10,000 people, and a condition that affects 1 in 1,000 of them, so there are 10 cases. Take a test that is 100% sensitive, so all 10 cases test positive, and a test with a 5% false positive rate, so 5% of the 9,990 healthy people test positive too.
+Take a population of 10,000 people and a condition that affects 1 in
+1,000 of them, so there are 10 cases. The test is 100% sensitive, so all
+10 cases test positive. It has a 5% false positive rate, so 5% of the
+9,990 healthy people test positive too.
 
 The number of false positives is
 
@@ -76,28 +118,59 @@ $$
 \frac{10}{510} \approx 0.0196 \approx 2\%
 $$
 
-The reason is that the true cases are so rare that the false positives swamp them, and the same calculation for a condition affecting 1 in 100 people would give a very different answer, because then there are 100 cases against about 495 false positives, and the probability jumps to about 17%.
+The true cases are so rare that the false positives swamp them. For a
+condition that affects 1 in 100 people, there would be 100 cases against
+about 495 false positives, and the probability jumps to about 17%.
 
-That is the whole lesson of the base rate, and it is why the same test has to be used with different thresholds in different populations.
+The test is the same in both cases, and only the base rate has changed.
 
 ## Your turn
 
-**Why do you report the standard error rather than only the standard deviation?** Because the standard deviation describes the spread of the individual measurements, while the standard error describes the precision of the mean, and what you want to know is usually how well you know the average.
+**What does the standard error tell you that the standard deviation
+doesn't?** The standard deviation describes how far the individual
+measurements spread. The standard error describes how precisely you know
+their mean, so it is the one to use when you compare averages.
 
-**A treatment gives 12.1 cm and the control gives 9.4 cm, each with a standard deviation of 2.8 cm over 10 plants. Is the difference convincing?** Not on that information alone, because the standard error of each mean is 2.8 divided by the square root of 10, which is 0.89 cm, and the difference of 2.7 cm is about 2.2 combined standard errors, which is suggestive but needs a proper test and a check that the two spreads are comparable.
+**A treatment gives 12.1 cm and the control gives 9.4 cm, each with a
+standard deviation of 2.8 cm over 10 plants. Is the difference
+convincing?** Only partly. The standard error of each mean is 2.8
+divided by the square root of 10, which is 0.89 cm, and the standard
+error of the difference is about 1.25 cm. The difference of 2.7 cm is
+about 2.2 of those, which just passes the usual 5% threshold. A result
+that close to the line deserves to be repeated, with more plants.
 
-**Why does a p-value of 0.04 not mean the result is 96% likely to be true?** Because the p-value is the probability of seeing data this extreme if the null hypothesis were true, not the probability that the null hypothesis is false, and the two are different quantities that are easy to confuse.
+**Why does a p-value of 0.04 not mean the result is 96% likely to be
+true?** The p-value is the probability of seeing a difference at least
+this large if there were no real effect. The probability that the effect
+is real is a different quantity, and it also depends on how likely the
+effect was before the experiment.
 
-**A screening test has a 5% false positive rate and the condition affects 1 in 1,000 people. Out of 10,000 people screened, about how many will test positive?** The condition affects 10 people and all 10 will test positive, and of the remaining 9,990 people 5% will test false positive, which is 499.5, so about 510 positives of which 10 are real, which is about 2%.
+**A screening test catches every case and has a 5% false positive rate,
+and the condition affects 1 in 1,000 people. Out of 10,000 people
+screened, about how many will test positive?** The condition affects 10
+people, and all 10 test positive. Of the remaining 9,990 people, 5% test
+positive by mistake, which is about 500. That makes about 510 positives,
+of which only 10, about 2%, are real cases.
 
-**What is the difference between "supports" and "proves" in a scientific conclusion?** Supports means the evidence is consistent with the claim and weighs in its favor, and proves means no other explanation is possible, and science almost never earns the second word, because an alternative explanation that has not been excluded yet always remains available.
+**What is the difference between "supports" and "proves" in a scientific
+conclusion?** "Supports" means that the evidence weighs in favor of the
+claim. "Proves" means that no other explanation is possible. Science
+almost never earns the second word, because there may always be an
+explanation that nobody has ruled out yet.
 
 ## What to take away
 
-The analysis starts with the spread, not with the difference, and the mean alone tells you nothing about whether two groups are actually different.
+The analysis starts with the spread of the values, because the means
+alone can't tell you whether two groups really differ.
 
-Significance is a statement about the data, not about the claim, and a threshold like 0.05 is a convention that shifts with the number of comparisons, and a significant result can still be trivial or irreproducible.
+A p-value is a statement about the data and not about the claim. The
+0.05 threshold is a convention that has to be made stricter when there
+are many comparisons, and a significant result can still be trivial or
+fail to replicate.
 
-The base rate decides what a positive result means, and no result can be read properly without it, because the same test performs completely differently in a common condition and a rare one.
+The meaning of a positive result depends on the base rate. The same test
+can be convincing for a common condition and nearly worthless for a rare
+one.
 
-A conclusion should separate the measurement from the inference from the scope, and it should say what would change it.
+A conclusion should keep the measurement, the inference and the scope
+apart, and it should say what would change it.

@@ -5,64 +5,75 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A reaction that takes ten years in a cold flask can take ten minutes in a warm one. The reason is one number, and it sits inside an exponential."
+cover: "A reaction that takes ten years in a cold flask can take ten minutes in a hot one. The reason is one number, and it sits inside an exponential."
 ---
-Why does warming a reaction by ten degrees roughly double or triple its rate? The Arrhenius equation explains this temperature dependence.
+Why does warming a reaction by ten degrees roughly double or triple its
+rate? The answer is in the Arrhenius equation, which says how a rate
+depends on temperature.
 
-That is not a rough rule of thumb, it is a consequence of the
-Arrhenius equation, and once you have the equation you can work out
-exactly how much a given change in temperature will do, and how much a
-catalyst will buy you.
+With it you can work out exactly how much a given change in temperature
+will do, and how much a catalyst will buy you.
 
 ## What does each part of the Arrhenius equation mean?
 
-**In physical chemistry, the Arrhenius equation is a formula for the temperature dependence of reaction rates. In 1889 while working with Wilhelm Ostwald at Leipzig University, Svante Arrhenius proposed the equation on the basis of the work of Dutch chemist Jacobus Henricus van 't Hoff, who had noted in 1884 that the Van 't Hoff equation for the temperature dependence of equilibrium constants suggests such a formula for the rates of both forward and reverse reactions.**
+**In physical chemistry, the Arrhenius equation is a formula for the
+temperature dependence of reaction rates. In 1889 Svante Arrhenius
+proposed the equation on the basis of the work of Dutch chemist Jacobus
+Henricus van 't Hoff, who had noted in 1884 that the Van 't Hoff
+equation for the temperature dependence of equilibrium constants
+suggests such a formula for the rates of both forward and reverse
+reactions.**
 
 The equation is:
-
 
 $$
 k = A e^{-E_a/(RT)}
 $$
 
-
 **Every symbol in it is doing a job.**
 
-**$k$ is the rate constant, and $T$ is the absolute temperature in kelvin, and $R$ is the universal gas constant, which is 8.314 J mol⁻¹ K⁻¹.**
+**$k$ is the rate constant, $T$ is the absolute temperature in kelvin, and $R$ is the universal gas constant, which is 8.314 J mol⁻¹ K⁻¹.**
 
-**$A$ is the pre-exponential factor, or frequency factor, and it is the interesting one, because it is the only part of the equation that describes the reaction rather than the temperature.** Arrhenius originally considered it to be a temperature-independent constant for each chemical reaction.
+**$A$ is the pre-exponential factor, or frequency factor, and together
+with the activation energy $E_a$ it is what makes one reaction different
+from another.** Arrhenius originally considered it to be a
+temperature-independent constant for each chemical reaction.
 
-**The unit of the pre-exponential factor are identical to those of the rate constant and will vary depending on the order of the reaction. If the reaction is first order it has the unit inverse second, s⁻¹, and for that reason it is often called the frequency factor or attempt frequency of the reaction.**
+**The units of the pre-exponential factor are identical to those of the
+rate constant and will vary depending on the order of the reaction. If
+the reaction is first order it has the unit inverse second, s⁻¹, and for
+that reason it is often called the frequency factor or attempt frequency
+of the reaction.**
 
 **There is a physical way to read the whole equation.** Most simply, $A$ is the number of collisions per second occurring with the proper orientation to react, and $e^{-E_a/(RT)}$ is the probability that any given collision will result in a reaction.
 
-**The two factors multiply out the story of a reaction.** Only a fraction of collisions have the right orientation, and of those, only a fraction have enough energy, and the product is the rate.
+**The two factors multiply out the story of a reaction.** Only some
+collisions have the right orientation, and only a fraction of those have enough energy. Multiply the two and you have the rate constant.
 
-**The exponential factor is the fraction of molecules with energy greater than or equal to $E_a$**, and this is where the extreme temperature sensitivity comes from, because $E_a$ sits in the exponent divided by a small number.
+**The exponential factor is the fraction of molecules with energy
+greater than or equal to $E_a$**, and this is where the extreme
+temperature sensitivity comes from, because the temperature sits in the
+exponent.
 
 ## How do two rate constants give activation energy?
-**Take logarithms of the Arrhenius equation:**
 
-**You get it by taking logarithms of the Arrhenius equation:**
-
+**Take logarithms of both sides of the Arrhenius equation:**
 
 $$
 \ln k = \ln A - \frac{E_a}{R}\left(\frac{1}{T}\right)
 $$
 
- **A plot of $\ln k$ against $1/T$ is a straight line, whose slope and intercept can be used to determine $E_a$ and $A$ respectively.**
+**A plot of $\ln k$ against $1/T$ is a straight line, whose slope and intercept can be used to determine $E_a$ and $A$ respectively.**
 
 **The two-temperature form, which avoids the plotting entirely, comes
 from subtracting two of those equations:**
 
-
 $$
 \ln\frac{k_2}{k_1} = \frac{E_a}{R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right)
 $$
-
 
 **Here is the worked example.** A reaction has a rate constant of
 1.50 × 10⁻³ s⁻¹ at 300 K and 4.80 × 10⁻³ s⁻¹ at 320 K. What is the
@@ -70,83 +81,92 @@ activation energy?
 
 **The first step is the logarithm of the ratio:**
 
-
 $$
 \ln\frac{k_2}{k_1} = \ln\frac{4.80\times10^{-3}}{1.50\times10^{-3}} = \ln 3.20 = 1.1632
 $$
 
-
 **The second step is the reciprocal temperatures:**
-
 
 $$
 \frac{1}{300} - \frac{1}{320} = 0.0033333 - 0.0031250 = 2.0833\times10^{-4}\ \text{K}^{-1}
 $$
 
-
 **The third step is the substitution, with $R$ = 8.314 J mol⁻¹ K⁻¹:**
-
 
 $$
 E_a = \frac{R \ln(k_2/k_1)}{1/T_1 - 1/T_2} = \frac{8.314 \times 1.1632}{2.0833\times10^{-4}} = 46{,}418\ \text{J mol}^{-1}
 $$
 
-
-
 $$
 \boxed{E_a = 46.4\ \text{kJ mol}^{-1}}
 $$
 
-
 **Now the payoff, which is to predict a rate constant at a temperature
 you have never run the reaction at. Say 350 K:**
 
-
 $$
-\ln\frac{k_3}{k_1} = \frac{46418}{8.314}\left(\frac{1}{300} - \frac{1}{350}\right) = 5583.5 \times 4.7620\times10^{-4} = 2.6588
-$$
-
-
-
-$$
-k_3 = 1.50\times10^{-3} \times e^{2.6588} = 1.50\times10^{-3} \times 14.28 = 2.14\times10^{-2}\ \text{s}^{-1}
+\ln\frac{k_3}{k_1} = \frac{46{,}418}{8.314}\left(\frac{1}{300} - \frac{1}{350}\right) = 5583.1 \times 4.7619\times10^{-4} = 2.6586
 $$
 
-**The rate constant at 350 K is 2.14 × 10⁻² s⁻¹, which is fourteen times the value at 300 K,** and the same reaction at 300 K would take a hundred times longer to finish.
+$$
+k_3 = 1.50\times10^{-3} \times e^{2.6586} = 1.50\times10^{-3} \times 14.28 = 2.14\times10^{-2}\ \text{s}^{-1}
+$$
+
+**The rate constant at 350 K is 2.14 × 10⁻² s⁻¹, about fourteen times
+the value at 300 K,** so the same reaction takes about fourteen times
+longer at 300 K than at 350 K.
 
 **You can also recover the pre-exponential factor from the same
 data,** by rearranging the original equation for any one of the points:
 
-
 $$
-A = k_1 e^{E_a/(RT_1)} = 1.50\times10^{-3} \times e^{46418/(8.314 \times 300)} = 1.81\times10^5\ \text{s}^{-1}
+A = k_1 e^{E_a/(RT_1)} = 1.50\times10^{-3} \times e^{46{,}418/(8.314 \times 300)} = 1.81\times10^5\ \text{s}^{-1}
 $$
 
-**That is a collision frequency of the right order of magnitude for a gas at room temperature.**
+**That is small for a frequency factor.** Many first-order reactions
+have a value around 10¹³ s⁻¹, close to the rate at which chemical bonds
+vibrate. A value as low as this one says that very few of the molecules
+with enough energy are arranged in the right way to react.
 
-**The rough rule at the start of the lesson is now a consequence rather than a coincidence.** For this reaction, going from 300 K to 310 K multiplies k by 1.82, and the article's observation holds generally: it can be roughly estimated that the rate of reaction increases by a factor of about 2 to 3 for every rise in temperature, for common values of activation energy and temperature range.
+**You can now see where the rough rule about ten degrees comes from.**
+For this reaction, going from 300 K to 310 K multiplies k by 1.82. With
+the slightly higher activation energies of many common reactions, a rise
+of ten degrees near room temperature multiplies the rate by about 2 to 3.
 
 ## What can catalysts do and not do?
 
-**The exponential form is exactly why a catalyst is worth so much.** A catalyst works by providing an alternative pathway with a lower activation energy, and the lower the barrier the more of the collision energy survives, so a modest reduction in $E_a$ buys an enormous increase in rate.
+**The exponential form is exactly why a catalyst is worth so much.** A
+catalyst works by providing an alternative pathway with a lower
+activation energy. The lower the barrier, the larger the fraction of
+collisions with enough energy to get over it, so a modest reduction in
+$E_a$ buys an enormous increase in rate.
 
 **Here is the size of that effect, using the same numbers.** Suppose a catalyst brings the activation energy down to 20 kJ/mol:
 
-
 $$
-\frac{k_{catalyzed}}{k_{uncatalyzed}} = e^{(E_a - E_a')/RT} = e^{(46418 - 20000)/(8.314 \times 300)} = e^{10.60}
+\frac{k_{\text{catalyzed}}}{k_{\text{uncatalyzed}}} = e^{(E_a - E_a')/RT} = e^{(46{,}418 - 20{,}000)/(8.314 \times 300)} = e^{10.59}
 $$
 
- **That is about 40,000 times faster.** That is why the catalytic converter in a car's exhaust works so well.
+**That is about 40,000 times faster.** That is why the catalytic converter in a car's exhaust works so well.
 
-**The catalysis article puts the mechanism precisely.** Catalysts generally react with a reactant, and in doing so they offer an alternative reaction pathway with a lower activation energy. The catalyst is then returned to its initial state at the end of the reaction.
+**A catalyst takes part in the reaction and comes out of it again.**
+Catalysts generally react with a reactant, and in doing so they offer an
+alternative reaction pathway with a lower activation energy. The
+catalyst is then returned to its initial state at the end of the
+reaction.
 
 **The classic illustration is the decomposition of hydrogen peroxide.** This reaction proceeds because the products are more stable than the starting compound, but the decomposition is so slow that hydrogen peroxide solutions are commercially available. In the presence of a catalyst such as manganese dioxide, it proceeds much more rapidly, and the effervescence of oxygen is unmistakable.
 
 **In living organisms, this same reaction is catalyzed by enzymes
 (proteins that serve as catalysts) such as catalase.**
 
-**What a catalyst cannot do is just as important.** Catalysts do not change the extent of a reaction: they have no effect on the chemical equilibrium of a reaction, and the ratio of the forward and the reverse reaction rates is unaffected. The reason is thermodynamic rather than kinetic: if such a catalyst shifted an equilibrium, introducing it would result in a reaction moving to the new equilibrium, producing energy, and removing it would result in a reaction producing energy too, which cannot be.
+**What a catalyst cannot do is just as important.** Catalysts do not
+change the extent of a reaction: they have no effect on the chemical
+equilibrium of a reaction, and the ratio of the forward and the reverse
+reaction rates is unaffected. There is a good reason for that. If a
+catalyst could shift an equilibrium, you could put it in and take it out
+again and again, and collect energy each time the reaction moved. That
+would create energy from nothing.
 
 **The commercial scale of this is worth knowing.** Estimates are that 90% of all commercially produced chemical products involve catalysts at some stage in the process of their manufacture.
 
@@ -160,11 +180,11 @@ extremely sensitive to a change in T.
 **A reaction has a rate constant of 2.50 × 10⁻⁴ s⁻¹ at 300 K and
 5.00 × 10⁻⁴ s⁻¹ at 320 K. What is the activation energy?** ln 2 = 0.6931,
 and 1/300 − 1/320 = 2.0833 × 10⁻⁴ K⁻¹, so $E_a = 8.314 \times 0.6931 /
-2.0833\times10^{-4}$ = 27,660 J mol⁻¹, or 27.7 kJ mol⁻¹.
+(2.0833\times10^{-4})$ = 27,660 J mol⁻¹, or 27.7 kJ mol⁻¹.
 
 **A catalyst lowers the activation energy of a reaction from 60 kJ/mol
 to 40 kJ/mol. At 400 K, how much faster is the catalyzed reaction?**
-The ratio is $e^{20000/(8.314 \times 400)} = e^{6.01}$, which is about 410
+The ratio is $e^{20{,}000/(8.314 \times 400)} = e^{6.01}$, which is about 410
 times faster.
 
 **What is the pre-exponential factor's unit for a second-order
@@ -178,4 +198,11 @@ the equilibrium position, is unchanged.
 
 ## What to take away
 
-The Arrhenius equation says that the rate constant is the collision frequency multiplied by the fraction of collisions with enough energy to react, and because the fraction sits in an exponent divided by a small number, the rate is extremely sensitive to temperature. A catalyst works by lowering the activation energy, and because that change is in the exponent it multiplies the rate by a large factor. A catalyst changes nothing else: it does not move the equilibrium, and it does not change the yield of a reversible reaction.
+The Arrhenius equation says that the rate constant is the collision
+frequency multiplied by the fraction of collisions with enough energy to
+react. That fraction depends on temperature through an exponential, so
+the rate is extremely sensitive to temperature. A catalyst works by
+lowering the activation energy, and because that change is in the
+exponent it multiplies the rate by a large factor. A catalyst changes
+nothing else: it does not move the equilibrium, and it does not change
+the yield of a reversible reaction.

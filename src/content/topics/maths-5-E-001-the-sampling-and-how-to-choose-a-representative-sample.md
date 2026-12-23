@@ -1,60 +1,113 @@
 ---
-title: "The Sampling and How to Choose a Representative Sample"
+title: "Sampling and How to Choose a Representative Sample"
 level: 5
 subject: maths
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "You cannot measure everybody, so you measure some. How you pick that some determines whether the answer means anything."
+cover: "You usually cannot measure everybody, so you measure a few. How you choose them decides whether the answer means anything."
 ---
-How can sampling tell you about a whole population? Most of the numbers reported about the world come from a **sample** rather than a complete census: a poll of a thousand people tells you something about a hundred million, and the whole of statistics is about how to make that leap honestly.
+How can sampling tell you about a whole population? If you choose the
+people or things you measure at random, a small group can stand in for a
+huge one. A well-run poll of about a thousand people can tell you what a
+hundred million think to within a few percentage points. It only works
+if you choose the group carefully.
 
-The leap has two halves, and they are the **sampling method** and the **sample size**. A beautiful sample of the wrong size gives you a wrong answer, and a big sample of the wrong kind gives you a wrong answer too.
+Two things matter, the **sampling method** and the **sample size**. A
+sample that is too small gives you a vague answer, and a large sample
+chosen in the wrong way gives you a wrong one.
 
 ## What are the population and the sample?
 
-The **population** is the whole group you want to know about, and the **sample** is the group you actually measured. The **parameter** is the number about the population, like its mean, and the **statistic** is the number you computed from the sample, and the whole of inference is about how well the statistic estimates the parameter.
+The **population** is the whole group you want to know about, and the
+**sample** is the part of it that you actually measure. A **parameter**
+is a number that describes the population, such as its mean. A
+**statistic** is the matching number worked out from the sample.
+Inference is about how close the statistic is likely to be to the
+parameter.
 
-A **census** measures everyone, and it is the most accurate thing available and it is often too expensive or too slow, and that is why sampling exists.
+A **census** measures everyone, so nothing depends on the luck of the
+draw. It is often too expensive or too slow, though, and sometimes it is
+impossible. If you test how long batteries last by running them flat,
+you cannot test every battery and still sell them.
 
 ## What are the different ways of sampling?
 
-There are several **sampling methods**, and they differ in one crucial respect: whether the members of the sample were chosen in a way that could have produced a biased result.
+There are several **sampling methods**, and the most important
+difference between them is whether chance decides who gets into the
+sample.
 
-**Simple random sampling** means every member of the population had an equal chance of being chosen, and that is the gold standard. It can be done with a lottery, or with a computer, or with a random number generator.
+In **simple random sampling**, every member of the population has the
+same chance of being chosen, and so does every possible group of the same size. A computer usually makes the draw.
 
-**Systematic sampling** means taking every $k$th member from a list, and it is easy and it is dangerous, because if the list has a hidden periodic structure the sample inherits it.
+In **systematic sampling**, you take every $k$th member from a list,
+starting at a random point. It is easy to do. It goes wrong if the list
+has a hidden pattern with the same spacing, because the sample then
+picks up the pattern.
 
-**Stratified sampling** means dividing the population into groups and sampling from each group in proportion, and it is the method to use when the population has distinct subpopulations that would otherwise be underrepresented.
+In **stratified sampling**, you divide the population into groups and
+take a random sample from each one in proportion to its size. It is the
+method to use when the groups are likely to differ from each other,
+because it makes sure that every one of them is properly represented.
 
-**Cluster sampling** means dividing the population into groups and sampling whole groups, and it is cheaper but less precise.
+In **cluster sampling**, you divide the population into many small
+groups, such as city blocks, choose some of the blocks at random, and
+measure everyone in them. It is cheaper, and usually less precise,
+because people who live close together tend to be alike.
 
-**Voluntary response sampling**, where people choose whether to respond, is the one that is almost always biased, and that is why opinion polls are the most unreliable numbers in the news.
+In **voluntary response sampling**, people decide for themselves whether
+to answer, as in an open poll on a news site. It is almost always
+biased, because the people with the strongest opinions are the most
+likely to reply. Professional opinion polls do not work like that. They
+choose or weight their samples carefully, and they report a margin of
+error.
 
-### How do you calculate stratified sampling?
+### How do you divide up a stratified sample?
 
-A school has 600 students, of whom 480 are in the sciences and 120 in the arts, and it wants a sample of 100. The proportional allocation gives $\frac{480}{600} \times 100 = 80$ from the sciences and $\frac{120}{600} \times 100 = 20$ from the arts.
+A company has 600 employees, 480 in its factories and 120 in its
+offices, and it wants a sample of 100 people. In proportion, that is
+$\frac{480}{600} \times 100 = 80$ people from the factories and
+$\frac{120}{600} \times 100 = 20$ from the offices.
 
-That guarantees the sample has the same mix as the population, and if you sampled at random instead you might get 70 and 30, and then the average score of the sample would be biased toward whichever group is larger.
+The sample then has exactly the same mix as the company. A simple random
+sample of 100 would also be right on average, but by chance it might
+contain 75 factory workers and 25 office workers. That is random error,
+which evens out over many samples. Fixing the proportions removes it, so
+the estimate is more precise.
 
 ## What are the sources of bias?
 
-**Bias** is a systematic error that does not average away as the sample grows, and it is far more dangerous than random error.
+**Bias** is an error that pushes every sample in the same direction. It
+does not shrink as the sample grows, and that makes it more dangerous
+than random error.
 
-The sources are worth listing. **Selection bias** happens when the method of choosing favors some members. **Non-response bias** happens when the people who do not respond differ from the people who do. **Response bias** happens when people answer inaccurately, which happens with questions about income, drug use and politics. **Measurement bias** happens when the instrument is calibrated wrong.
+**Selection bias** happens when the method of choosing favors some
+members over others. **Non-response bias** happens when the people who
+do not answer differ from the people who do. **Response bias** happens
+when people give inaccurate answers, for example about income, drug use
+or politics. **Measurement bias** happens when the instrument itself is
+off, such as a scale that always reads 100 grams too much.
 
-The important thing about bias is that a bigger sample does not fix it. A thousand biased answers are exactly as wrong as ten.
+A bigger sample does not fix bias. A thousand biased answers cluster
+tightly around the wrong value, so they look more convincing than ten,
+and they are no closer to the truth.
 
-### How do you calculate non-response bias?
+### How much difference can missing answers make?
 
-A survey of 1000 people on their weekly hours of sleep finds an average of 6.2 hours, and then a follow-up of the 100 who did not reply finds that they sleep 8.1 hours on average. If the non-responders are included the true average is closer to $\frac{900 \times 6.2 + 100 \times 8.1}{1000} = 6.39$ hours, and the survey as it stands is understating by nearly a fifth of an hour.
+A survey asks 1,000 people how many hours they sleep each night. The 900
+who reply average 6.2 hours. A follow-up reaches the other 100 and finds
+that they average 8.1 hours. The average for everyone is
+$\frac{900 \times 6.2 + 100 \times 8.1}{1{,}000} = 6.39$ hours, so the
+first result was about 0.2 hours too low.
 
 ## How large should the sample be?
 
-The size is governed by how precise you want to be and how much the population varies, and the two enter through the **standard error**.
+It depends on how precise you want to be and on how much the population
+varies. Both of them enter through the **standard error**, which tells
+you how far a sample mean typically lies from the true mean.
 
 The standard error of the sample mean is:
 
@@ -62,36 +115,69 @@ $$
 \text{SE}(\bar{x}) = \frac{s}{\sqrt{n}}
 $$
 
-Where $s$ is the sample standard deviation and $n$ is the sample size. The important consequence is that the error falls as the **square root** of the sample size, and so to halve the error you need four times as many samples.
+Here $s$ is the standard deviation of the sample and $n$ is the sample
+size. The error falls as the **square root** of the sample size, so to
+halve it you need four times as many measurements.
 
 ### How do you work out the sample size needed?
 
-You want the standard error of a mean to be 0.5 hours, and the population standard deviation is about 1.5 hours. The standard error is $\frac{1.5}{\sqrt{n}}$, and setting that to 0.5 gives $\sqrt{n} = 3$, so $n = 9$. That is a surprisingly small number, and it is a sign of how hard it is to estimate a mean accurately.
+You want to estimate the mean time that people spend watching television
+each day, with a standard error of 0.5 hours. The standard deviation is
+about 1.5 hours. The standard error is $\frac{1.5}{\sqrt{n}}$, and
+setting it to 0.5 gives $\sqrt{n} = 3$, so $n = 9$. A rough estimate is
+cheap.
 
-If you wanted the error to be 0.25 hours then $n = 36$.
+A standard error of 0.25 hours takes $n = 36$, and a standard error of
+0.05 hours takes $n = 900$. High precision is what costs a lot.
 
 ## Where do the sciences need this?
 
-In medicine every drug trial is a sampling problem, and the sample size is decided before the trial starts by a power calculation.
+In medicine, every clinical trial studies a sample, and its size is
+fixed before the trial starts. A **power calculation** makes sure that
+the trial is large enough to detect an effect worth having.
 
-In ecology the population of a species is estimated by **mark and recapture**, and that is a sampling method with a correction for the animals that were never caught.
+In ecology, biologists estimate the size of a wild population by **mark
+and recapture**. They catch some animals, mark them and let them go. If
+a tenth of the animals in a second catch carry the mark, the first catch
+was probably about a tenth of the whole population.
 
-In quality control the samples come off a production line at regular intervals, which is systematic sampling, and the interval has to be chosen so that the sampling does not lock onto the period of the machine.
+In quality control, parts are often taken from a production line at
+regular intervals, which is systematic sampling. The interval must not
+match the rhythm of the machine, or you might test parts from the same
+mold every time.
 
-In astronomy the same problem appears with observing stars, and the standard answer is to randomize the order of the observations rather than to observe them in a neat sequence.
+In astronomy, observers often measure their targets in a random order.
+If they always used the same order, a slow change in the sky or in the
+instrument during the night could look like a real difference between
+the stars.
 
 ## Your turn
 
-**A researcher wants the number of hours a student spends studying to be estimated to within 0.2 hours, and the standard deviation is 1.2 hours. How large a sample is needed?** The standard error is $\frac{1.2}{\sqrt{n}} = 0.2$, so $\sqrt{n} = 6$ and $n = 36$.
+**A measurement has a standard deviation of 1.2 hours. How large a
+sample do you need for a standard error of 0.2 hours?** Setting
+$\frac{1.2}{\sqrt{n}} = 0.2$ gives $\sqrt{n} = 6$, so you need a sample
+of 36.
 
-**Why is voluntary response sampling unreliable?** Because the people who choose to answer differ systematically from those who do not, and that difference does not average out with a larger sample.
+**Why is voluntary response sampling unreliable?** Because the people
+who choose to answer usually differ from the people who do not, and a
+larger sample does not remove that difference.
 
-**A population has 70% under 30 years old. In a stratified sample of 200, how many of that group are included?** It is $\frac{70}{100} \times 200 = 140$.
+**In a population, 70% of the people are under 30. How many of them
+belong in a stratified sample of 200?** The sample keeps the same
+proportions, so it is $0.70 \times 200 = 140$ people.
 
 **What is the standard error of a sample mean?** It is $\frac{s}{\sqrt{n}}$, the standard deviation of the sample divided by the square root of the sample size.
 
-**Why does doubling the sample size only reduce the error by about 30%?** Because the error falls as one over the square root of $n$, and $\sqrt{2}$ is about 1.41.
+**Why does doubling the sample size only reduce the standard error by
+about 30%?** Because the error is divided by $\sqrt{2}$, which is about
+1.41, and that leaves about 71% of it.
 
 ## What to take away
 
-A sample is a subset of the population and the statistic estimates the parameter, and the sampling method decides whether the estimate is honest. Bias is a systematic error that a larger sample does not fix, and it comes from selection, non-response, response and measurement. The standard error falls as one over the square root of the sample size, which is why large samples are expensive.
+A sample is a part of the population, and you use a statistic from the
+sample to estimate a parameter of the whole. Choosing at random is what
+makes the estimate fair. Bias pushes every sample in the same direction,
+so a larger sample does not fix it. It can come from the way you choose,
+from missing answers, from inaccurate answers or from the instrument.
+The standard error falls as one over the square root of the sample size,
+so high precision takes a lot of measurements.

@@ -1,6 +1,6 @@
 <svg viewBox="0 0 660 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tbTitle tbDesc">
   <title id="tbTitle">Two balls dropped side by side</title>
-  <desc id="tbDesc">On the left, a heavy ball and a light ball fall at the same rate and land together. On the right, the same drop as most people expect it, with the heavy ball falling faster and landing first.</desc>
+  <desc id="tbDesc">On the left, a heavy ball and a light ball fall at the same rate and land together, because air resistance is small. On the right, the same drop as many people expect it, with the heavy ball falling faster and landing first.</desc>
 
   <style>
     /* The drop is a constant acceleration from rest, so the distance
@@ -69,10 +69,10 @@
   <rect class="tb-frame" x="16"  y="16" width="304" height="330" rx="14" />
   <rect class="tb-frame" x="340" y="16" width="304" height="330" rx="14" />
 
-  <text class="tb-title" x="168" y="48" text-anchor="middle">What happens</text>
-  <text class="tb-sub"   x="168" y="68" text-anchor="middle">they land together</text>
-  <text class="tb-title" x="492" y="48" text-anchor="middle">What most people expect</text>
-  <text class="tb-sub"   x="492" y="68" text-anchor="middle">the heavy one lands first</text>
+  <text class="tb-title" x="168" y="43" text-anchor="middle">What happens</text>
+  <text class="tb-sub"   x="168" y="61" text-anchor="middle">they land together</text>
+  <text class="tb-title" x="492" y="43" text-anchor="middle">What many people expect</text>
+  <text class="tb-sub"   x="492" y="61" text-anchor="middle">the heavy one lands first</text>
 
   <!-- the ground -->
   <line class="tb-ground" x1="40"  y1="306" x2="296" y2="306" />
@@ -111,6 +111,6 @@
 
   <!-- the footer -->
   <text class="tb-note" x="330" y="372" text-anchor="middle">
-    Gravity pulls every mass the same way. The heavy one has more inertia, and that is exactly why the two cancel.
+    With little air resistance, the stronger pull on the heavy ball is matched by its greater inertia.
   </text>
 </svg>

@@ -5,76 +5,144 @@ subject: biology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "From a stretch of DNA to a working protein there is a fixed sequence of steps, and every one of them is a place where the cell can regulate what comes out."
 ---
-How does a gene become a protein, and why do cells with identical genomes differ? The gene-to-protein path is a four-stage pipeline whose output the cell regulates at every stage, and a cell with the same genome as another can still be a completely different cell because of which stages it uses.
+How does a gene become a protein, and why do cells with the same genome
+differ? In a cell with a nucleus the path runs through four stages, and
+the cell can turn the output up or down at every one of them. Two cells
+with the same genome can be completely different because they make
+different proteins, in different amounts.
 
-The four stages are transcription, processing, export and translation, and the chemistry of each is different from the last.
+The four stages are transcription, processing, export and translation.
+They overlap, because much of the processing happens while the message
+is still being copied. A bacterium has no nucleus, so it skips
+processing and export, and its ribosomes start translating a message
+before it is finished.
 
 ## How does transcription copy a gene?
 
-Transcription begins when RNA polymerase binds to the promoter, the stretch of DNA just upstream of the gene, and the enzyme then reads the template strand in the 3' to 5' direction and builds the transcript in the 5' to 3' direction.
+Transcription begins when RNA polymerase binds to the promoter, the
+stretch of DNA just upstream of the gene. The enzyme then reads the
+template strand from 3′ to 5′ and builds the transcript from 5′ to 3′.
 
-It is the same chemistry as replication, a phosphodiester bond between the 5' phosphate of the incoming nucleotide and the 3' hydroxyl of the growing chain, but with ribose instead of deoxyribose and uracil instead of thymine.
+It is the same chemistry as replication, a phosphodiester bond between the 5′ phosphate of the incoming nucleotide and the 3′ hydroxyl of the growing chain, but with ribose instead of deoxyribose and uracil instead of thymine.
 
-In eukaryotes there are three polymerases doing different jobs, and RNA polymerase II makes the messenger RNA, and polymerase I makes most of the ribosomal RNA, and polymerase III makes 5S ribosomal RNA and the transfer RNAs.
+Eukaryotes divide the work among three main polymerases. RNA polymerase
+II makes messenger RNA, polymerase I makes most of the ribosomal RNA,
+and polymerase III makes the transfer RNAs and the small 5S ribosomal
+RNA.
 
-Transcription is where most of the regulation of gene expression happens, and the regulatory machinery is large, and it works by binding DNA sequences near the gene and physically blocking or physically encouraging the polymerase.
+Most of the control over a gene happens at this stage. Proteins bind to
+DNA sequences near the gene, or sometimes far from it, and either help
+the polymerase get started or block it.
 
 ## How does processing make the message usable?
 
-The raw transcript from a eukaryotic gene is not the final message, and the processing is substantial.
+The raw transcript of a eukaryotic gene needs three changes before it
+can be used.
 
-The 5' end gets a cap, which is a 7-methylguanosine added by enzymatic reactions, and it protects the RNA from degradation by exonucleases and it is what the nuclear export machinery recognizes.
+The 5′ end gets a cap, a modified nucleotide called 7-methylguanosine.
+The cap protects the RNA from enzymes that would chew it up from the
+end, and later it helps the message leave the nucleus and attach to a
+ribosome.
 
-The 3' end gets a poly(A) tail, and a polyadenylation signal of AAUAAA in the transcript tells the machinery where to cut, and then around 200 adenines are added, and that tail also protects the message and it is what the ribosome binds through the cap-binding complex.
+The 3′ end gets a poly(A) tail. A signal in the transcript, usually
+AAUAAA, tells the machinery where to cut, and then around 200 adenines
+are added. The tail also protects the message. A protein bound to it
+links up with the proteins at the cap, and together they help bring in
+the ribosome.
 
-Then the introns come out, and this is the biggest change of all, and it is done by the spliceosome, a complex of small nuclear RNAs and proteins.
+Then the introns, the stretches that don't belong in the final message,
+are cut out. This is the biggest change of all, and it is done by the
+spliceosome, a complex of small RNAs and proteins.
 
-The spliceosome recognizes three things in each intron, a donor site with an almost invariant GU at the 5' end, a branch point with an invariant A about 20 to 50 nucleotides upstream of the acceptor, and an acceptor site ending in AG.
+The spliceosome recognizes three signals in each intron. The first is a
+donor site at the 5′ end, which almost always begins with GU. The second
+is a branch point, an A about 20 to 50 nucleotides before the end of the
+intron. The third is an acceptor site, ending in AG.
 
-The splicing itself is two transesterification reactions, and the result is a lariat, and the excised intron is degraded.
+The splicing itself takes two linked reactions. The intron is cut free
+in the shape of a loop with a tail, called a lariat, and the exons on
+either side are joined. The intron is then broken down.
 
-The reason introns exist is not settled, and one strong idea is that they make recombination easier, because shuffling exons is a fast way to make new proteins.
+Why introns exist is not settled. One idea is that they make it easier
+to shuffle exons between genes, which is a quick way to make new
+proteins.
 
-The alternative splicing that results is a big deal, and about 95% of human multi-exon genes are spliced in more than one way, and one human gene can make dozens of different proteins.
+The same transcript can also be spliced in different ways, which is
+called alternative splicing. It happens to about 95% of human genes with
+more than one exon, so one gene can make several different proteins, and
+sometimes dozens.
 
 ## How does mature messenger RNA leave the nucleus?
 
-The mature messenger RNA leaves the nucleus through a pore in the nuclear envelope, and the cap-binding complex and the poly(A) tail are what it is grabbed by, and it is escorted into the cytoplasm by an export receptor.
+The finished messenger RNA leaves the nucleus through a pore in the
+nuclear envelope. Proteins that joined it during processing, including
+some at the cap, mark it as ready, and an export receptor carries it
+through the pore.
 
 ## How does translation make the protein?
 
-Translation happens on the ribosome, and the ribosome has two subunits, a large one and a small one, and the small one binds the messenger RNA and the transfer RNAs, and the large one catalyzes the peptide bonds.
+Translation happens on the ribosome, which has two subunits. The small
+one holds the messenger RNA and checks that each transfer RNA matches
+it, and the large one joins the amino acids with peptide bonds.
 
-The translator is the transfer RNA, and it is about 80 nucleotides long, and it has an anticodon that reads three bases of the messenger RNA and a 3' end that carries the matching amino acid.
+The translator is the transfer RNA, about 80 nucleotides long. One part
+of it, the anticodon, pairs with three bases of the messenger RNA, and
+its 3′ end carries the matching amino acid.
 
-The amino acid is attached by an aminoacyl-tRNA synthetase, and there is one for each of the 20 amino acids, and each synthetase checks that it has attached the right amino acid to its transfer RNA, and that proofreading is what stops the wrong amino acid being inserted.
+The amino acid is attached by an enzyme called an aminoacyl-tRNA
+synthetase, and there is one for each of the 20 amino acids. Most of
+them rely on a very exact fit. Those whose amino acid has a close
+look-alike also check their work: the enzyme for isoleucine, for
+example, removes valine if it has been attached by mistake.
 
-The three steps of the elongation cycle are the binding of the aminoacyl-tRNA, the peptide bond formation, which uses the energy of GTP, and the translocation, which moves the ribosome along by one codon.
+Each turn of the cycle adds one amino acid, in three steps. A transfer
+RNA carrying its amino acid binds to the next codon. A peptide bond
+forms between that amino acid and the chain, using energy that was
+stored when the amino acid was attached to its transfer RNA. The
+ribosome then moves along by one codon. The first and last steps use the
+energy of GTP.
 
-The cycle runs at about 5 to 10 amino acids per second in a bacterium and slower in a eukaryote.
+In a fast-growing bacterium a ribosome adds about 12 to 21 amino acids
+per second. In a mammalian cell it adds about 5 or 6.
 
 ## What happens after the protein is made?
 
-The protein that comes off the ribosome is not necessarily the finished protein, and it usually needs to be folded, and it often needs to be cut, and it often needs to be modified chemically.
+The chain that comes off the ribosome is not always the finished
+protein. It has to fold, and it often has to be cut or modified
+chemically.
 
-The folding is done by the chaperones, as in the biomolecules unit, and the cutting is done by proteases at specific sites, and a classic example is the digestive enzyme pepsin, which is released as pepsinogen and activated by acid.
+The information for folding lies in the order of the amino acids, and
+many proteins fold by themselves. Others need help from chaperones,
+proteins that keep new chains from clumping together. The cutting is
+done by proteases at specific sites. The digestive enzyme pepsin, for
+example, is released as inactive pepsinogen, and it becomes active when
+a piece of it is cut off in the acid of the stomach.
 
-The modifications include glycosylation, phosphorylation and lipid anchors, and they change where the protein goes and what it binds to.
+The chemical changes include adding sugars, phosphate groups or lipid
+anchors, and they affect where the protein goes, what it binds to and
+whether it is active.
 
-The whole system is regulated at every stage, and the regulation of translation itself is done by microRNAs, which pair with messenger RNA and block translation or trigger degradation.
+Every stage of the path is regulated, translation included. Short RNAs
+called microRNAs pair with a messenger RNA and block its translation or
+speed up its destruction. Some proteins bind to a message and hold it
+back. A stressed cell can slow down nearly all its translation at once,
+by attaching a phosphate to one of the factors that start it.
 
 ### How do you calculate translation speed?
 
-The arithmetic of a single gene is worth doing, because it shows how much information a cell is reading at any moment.
+The arithmetic of a single gene shows what one message can do.
 
-Take a human gene of 30,000 base pairs, and the coding part of it, which is the exons, might be 3,000 base pairs of it.
+Take a human gene of 30,000 base pairs. Most of it is introns, and parts
+of the first and last exons are never translated, so the coding sequence
+might be 3,000 base pairs.
 
-Each codon is 3 bases, and one of them is the stop codon, so the number of amino acids is
+Each codon is 3 bases, and the last one is the stop codon, so the number
+of amino acids is
 
 $$
 \frac{3000}{3} - 1 = 999
@@ -92,26 +160,49 @@ $$
 \frac{999}{5} = 200 \text{ s} \approx 3.3 \text{ minutes}
 $$
 
-The ribosome is not idle, because a single messenger RNA can be translated by many ribosomes at once, and a single molecule of messenger RNA in a mammalian cell produces on average about 2,800 protein molecules.
+Many ribosomes can translate the same messenger RNA at once, one behind
+the other. In mouse cells there are, on average, a few thousand protein
+molecules for every molecule of messenger RNA.
 
-The real output is much larger than the time to build one protein suggests, and that multiplication is why a single activated gene can change the whole balance of a cell.
+That multiplication is why switching on a single gene can change the
+whole balance of a cell.
 
 ## Your turn
 
-**What are the three signals the spliceosome reads in each intron?** A donor site with an almost invariant GU at the 5' end, a branch point with an invariant A about 20 to 50 nucleotides upstream of the acceptor, and an acceptor site ending in AG.
+**What are the three signals the spliceosome reads in each intron?** A
+donor site at the 5′ end that almost always begins with GU, a branch
+point with an A about 20 to 50 nucleotides before the end of the intron,
+and an acceptor site ending in AG.
 
-**Why does a eukaryotic messenger RNA need a 5' cap and a poly(A) tail?** The cap of 7-methylguanosine protects the RNA from exonucleases and is what the export machinery and the ribosome bind, and the poly(A) tail of around 200 adenines also protects the message and is part of the ribosome's grip.
+**Why does a eukaryotic messenger RNA need a 5′ cap and a poly(A)
+tail?** Both protect the RNA from enzymes that would chew it up from the
+ends. The cap also helps the message leave the nucleus and attach to a
+ribosome, and the tail, around 200 adenines long, helps bring in the
+ribosome too.
 
-**What stops the wrong amino acid being attached to a transfer RNA?** Each aminoacyl-tRNA synthetase checks the amino acid it has just charged onto its transfer RNA, and if it is wrong the amino acid is hydrolyzed off and the correct one loaded.
+**What keeps the wrong amino acid from being attached to a transfer
+RNA?** Each amino acid has its own enzyme, an aminoacyl-tRNA synthetase,
+whose active site fits it closely. Where two amino acids are very alike,
+as valine and isoleucine are, the enzyme also has an editing step that
+removes the wrong one.
 
 **A gene has 4,500 base pairs of coding sequence. How many amino acids does its protein have?** 4,500 divided by 3 is 1,500 codons, and one of them is the stop codon, so the protein is 1,499 amino acids long.
 
-**Why does alternative splicing matter so much for complexity?** Because about 95% of human multi-exon genes are spliced in more than one way, so one gene can produce dozens of different proteins, and the number of distinct proteins in a human is far larger than the number of genes.
+**Why does alternative splicing matter so much?** About 95% of human
+genes with more than one exon are spliced in more than one way. One gene
+can make several proteins, so humans can have far more kinds of protein
+than their 20,000 or so protein-coding genes.
 
 ## What to take away
 
-A gene becomes a protein through four stages, and transcription copies the sequence, processing caps and tails and removes the introns, export moves the message out of the nucleus, and translation assembles the chain on a ribosome.
+A gene becomes a protein through four stages. Transcription copies the
+sequence, processing adds a cap and a tail and removes the introns,
+export moves the message out of the nucleus, and translation builds the
+chain on a ribosome.
 
-The cell regulates the pipeline at every stage, and the regulation at transcription is the largest and the most important.
+The cell can regulate every stage, and for most genes the control over
+transcription has the largest effect.
 
-The chemistry of each stage is the chemistry of the previous one, modified, and the differences between DNA and RNA, and the two ends of a chain, and the proofreading of every enzyme, are what make the whole thing accurate.
+The accuracy comes from base pairing at each step, from enzymes that fit
+only the right molecule, and from checks that catch many of the
+mistakes.

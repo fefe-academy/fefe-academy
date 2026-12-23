@@ -5,12 +5,15 @@ subject: physics
 unit: "E"
 order: 41
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The two energies of a swinging pendulum, and the equation that ties them together."
 ---
-How do kinetic and gravitational potential energy trade as a pendulum swings? A pendulum swings: at the bottom it is moving fast, and at the top it is moving slowly but it is higher up. At every point in between there is a trade — and the trade is exact.
+How do kinetic and gravitational potential energy trade as a pendulum
+swings? At the bottom it is moving fast, and at the top it stops for an
+instant but is higher up. At every point in between there is a trade,
+and the trade is exact.
 
 This is about the two kinds of mechanical energy and the equation that ties
 them together.
@@ -74,6 +77,7 @@ Where one goes up, the other goes down, and they cross where the
 energies are equal.
 
 ## How do you calculate the energy exchange?
+
 Suppose a pendulum of mass $m$ is released from a height $h$ above the lowest point.
 
 At the top: kinetic energy zero, potential energy $mgh$, and a total
@@ -126,10 +130,10 @@ That is only true if there is no drag. The reason a swing dies down
 is that every cycle a little of the energy is turned into heat in the air
 and in the ropes.
 
-You can see it happening if you push a swing and then stop pushing. 
-each swing is a little shorter than the last, until it stops. Nobody
-took any energy away: it is still in the swing, in the ropes and in the air,
-as warmth.
+You can see it happening if you push a swing and then stop pushing. Each
+swing is a little shorter than the last, until it stops. Nobody took any
+energy away: it is still in the swing, in the ropes and in the air, as
+warmth.
 
 ## What does braking distance have to do with squaring?
 
@@ -149,16 +153,18 @@ Braking distance goes as the square of the speed: a car doing 60 km/h
 takes nine times the distance to stop as the same car at 20 km/h.
 
 ## When does conservation of mechanical energy break down?
+
 **The total is only constant if nothing is lost.**
 
 A real pendulum loses energy to friction in the pivot and to the air, so
 the total mechanical energy *decreases*, and the swing gets lower until it
 stops.
 
-That is exactly what you see in a real clock. Pendulum clocks are
-designed so that the amplitude stays constant despite losses, with
-escapements that give the pendulum a small push, or with a tiny heater
-that corrects its length as the temperature changes.
+You can see a clock fighting that loss. A pendulum clock has an
+escapement, which gives the pendulum a tiny push on each swing so that
+the swing stays the same size. The best clocks also had pendulums built
+from two different metals, arranged so that the length stayed the same
+as the room warmed up or cooled down.
 
 The same thing happens to a roller coaster. The cars reach their
 maximum kinetic energy at the bottom of the path, and as they rise again
@@ -167,11 +173,14 @@ constant, ignoring losses to rolling resistance and drag.
 
 ## Your turn
 
-**What are the two kinds of energy a moving object can have, and what does each one depend on?** Kinetic energy, which is the energy of motion, and gravitational potential energy, which is the energy an object has because of where it is.
+**What are the two kinds of energy a moving object can have, and what
+does each one depend on?** Kinetic energy, which depends on its mass and
+on the square of its speed, and gravitational potential energy, which
+depends on its mass, its height and the strength of gravity.
 
 **What does the kinetic energy equation tell you?** That the kinetic energy grows with the square of the speed. Double the speed and you have four times the energy, and that is the same squaring you meet in the braking distance.
 
-**What happens to the energy of a swinging pendulum?** It trades back and forth. The potential energy at the top becomes kinetic energy at the bottom, and back again, and the total stays the same all the way down and back up.
+**What happens to the energy of a swinging pendulum?** It trades back and forth. The potential energy at the top becomes kinetic energy at the bottom and then turns back again. The total stays the same all the way down and back up.
 
 **Where does the idea break down?** Where there is friction or air resistance. Then some of the mechanical energy ends up as thermal energy, and the pendulum does not swing back to its original height.
 

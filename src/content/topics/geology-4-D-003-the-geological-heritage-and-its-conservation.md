@@ -1,107 +1,187 @@
 ---
-title: "The Geological Heritage and Its Conservation"
+title: "Geological Heritage and Its Conservation"
 level: 4
 subject: geology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A cliff, a quarry, a mine and a footprint in stone are all evidence. Here is what geological heritage is, and how it is looked after."
 ---
-What is geological heritage? Geological heritage is the record of the Earth written in rock, and it is heritage in exactly the sense that a building is heritage: something whose loss cannot be repaired, because it cannot be made again.
+What is geological heritage? It is the part of the Earth's record that
+is rare, clear or beautiful enough to be worth keeping, in the rocks,
+fossils and landforms where that record is written. It is heritage in
+the sense that an old building is heritage: once it is lost, it cannot
+be made again.
 
-The reason that is true here is worth stating plainly.
+An exposure of rock is the result of one particular set of events, often
+spread over millions of years, and nobody can repeat them.
 
 ## What counts as geological heritage?
 
-**Geoconservation** is the practice of recognizing, protecting and managing sites and landscapes which have value for their geology or geomorphology.
+**Geoconservation** is the practice of recognizing, protecting and
+managing sites and landscapes that are valued for their geology or their
+landforms.
 
-The value can be several kinds at once.
+A site can have several kinds of value at once.
 
-**Scientific** value is the primary one, and it is the value of a site as the only place where something is recorded, such as the only exposure of a particular formation, or the locality where a fossil was first found.
+**Scientific** value comes first. A site may be the only exposure of a
+particular rock formation, or the place where a fossil species was first
+found.
 
-**Educational** value covers the sites that show a process clearly enough to be understood, and the classic example is a geological section showing the whole sequence in one place.
+**Educational** value belongs to sites that show something clearly
+enough to be understood on the spot, such as a cliff with a whole
+sequence of layers in view.
 
-**Aesthetic** value is the landscape value, and it is the reason that many national parks exist in the first place.
+**Aesthetic** value is the beauty of the landscape, and many national
+parks were created for it.
 
-**Economic** value is the value of the resources themselves, and it cuts both ways, because the same quarry that supplies aggregate may also destroy the exposure.
+**Economic** value cuts both ways. A famous site brings visitors who
+spend money nearby, but the stone in it can also be sold, and selling it
+may destroy the exposure.
 
-The principles of geoconservation are standard. You make an **inventory** of sites, you **assess** their value, you **manage** their conservation, you **monitor** them, and you **interpret** them for the public.
+The work follows five steps. You make an **inventory** of the sites,
+**assess** their value, **manage** their conservation, **monitor** their
+condition, and **interpret** them for the public.
 
 ## How is geological heritage protected?
 
-The protection runs from the national down to the local.
+Protection works at three levels: international, national and local.
 
-At the international level, the **UNESCO Global Geoparks** are areas with internationally significant geological heritage and a demonstrable commitment to sustainable development, and the network has grown steadily since the first ones were designated.
+At the international level, **UNESCO Global Geoparks** are areas with
+geology of international importance, managed for protection, education
+and sustainable development together. In April 2026 there were 241 of
+them, in 51 countries.
 
-The **World Heritage Convention** covers sites of outstanding universal value, and there are a small number of geological sites on the World Heritage list.
+The **World Heritage Convention** protects places of outstanding
+universal value. More than 100 of the sites on its list are there at
+least partly for their geology, and the Grand Canyon is one of them.
 
-At the national level, most countries have some form of geological heritage legislation, and in Europe the state of geoconservation legislation in 37 countries was described by specialists and published in *Geoheritage in Europe and its conservation* in 2012 by ProGEO, which has since become the International Association for the Conservation of the Geological Heritage.
+At the national level, many countries protect geological sites by law,
+although often under laws written for nature or for landscapes in
+general. In 2012 the association ProGEO published *Geoheritage in Europe
+and its conservation*, which describes the situation in 37 European
+countries.
 
-At the regional and local level the instruments are more varied. Over 3,000 sites across Britain were identified and many are now designated as sites of special scientific interest, and many thousands more geosites are given protection at a lower level than that.
+Local protection is more varied. In Britain, a national review picked
+out more than 3,000 important geological sites, and many of them are now
+protected by law as Sites of Special Scientific Interest. Thousands of
+other sites have weaker, local protection.
 
-**Geoparks** are the tool that has grown fastest, because they couple the protection of the geology with the development of the local economy, through tourism, education and local enterprise.
+**Geoparks** have spread quickly because they tie the protection of the
+geology to the local economy, through tourism, education and small
+businesses.
 
 ## What are the threats to geological heritage?
 
-The threats are consistent everywhere.
+The same few threats come up almost everywhere.
 
-**Commercial extraction** is the largest. A quarry that removes the whole of a sequence destroys the record permanently, and the argument about the economic value of the aggregate is usually stronger than the argument about the science.
+**Quarrying and mining** can remove a whole sequence of rock for good,
+and the money in the stone is easier to argue for than the science.
+Quarries have also opened up many of the best exposures, so what matters
+is which rock faces are kept when the work ends.
 
-**Infrastructure and urban development** are the second, and roads, cuttings and foundations cut through the record.
+**Roads, buildings and sea walls** cut through exposures or cover them
+up.
 
-**Coastal and river erosion** take the sites away gradually, and they take the ones that are of most interest to geologists, because the interesting ones are usually on the coast.
+**Coastal and river erosion** takes sites away, and it also keeps them
+fresh. On the Jurassic Coast of southern England, falling cliffs keep
+bringing out new fossils, so the erosion is left alone wherever no
+houses are at risk.
 
-**Visitor pressure** is the fourth, and the classic case is the cause of the damage: people taking the pieces.
+**Visitors** can wear a site away, and some of them take pieces home.
 
-**Climate change** is the newest and the least discussed, and it is changing the rates of coastal erosion and of slope failure everywhere.
+**Climate change** is the newest threat. Rising seas and heavier rain
+are speeding up coastal erosion and landslides in many places.
 
-The **lack of legal status** is the underlying problem. Geological sites are often protected more weakly than archaeological sites, and the reason is the perception that rock is renewable, which it is not on any timescale that matters.
+**Weak legal protection** makes all of these worse. Geological sites are
+often protected less strictly than archaeological ones, partly because
+rock seems to be everywhere and easy to replace. A particular exposure
+exists only once.
 
-## How is the cost of losing a site calculated?
+## How do you put a number on what a site is worth?
 
-As the cost of recording or protecting it against the value of what is lost with it.
+Work out the value people get from visiting it, then compare that with
+the cost of a replacement and the cost of protection.
 
-### How is the cost calculation worked out?
+### What is one exposure worth?
 
-Suppose a cliff exposure shows a complete sequence of rocks that is 40 meters high, and it is the only such exposure in the region.
+Suppose a cliff 40 meters high shows a complete sequence of rocks, and
+it is the only such exposure in the region.
 
-The value of the exposure as a teaching and research site can be estimated from the number of people who would use it. Suppose a university geology course of 200 students visits it once a year, for 30 years, and the visit is worth 60 dollars per student in teaching value.
+Suppose also that 200 people a year come on guided visits for 30 years,
+and that each visit is worth 60 dollars.
 
-The direct value is $200 \times 30 \times 60 = 360,000$ dollars over 30 years.
+The value of the visits is $200 \times 30 \times 60 = 360{,}000$ dollars
+over 30 years.
 
-Now the cost of losing it. A comparable exposure, elsewhere, has been estimated at 2 million dollars in capital cost for a purpose-built teaching facility, and 200,000 dollars a year in running costs.
+Now suppose the cliff were lost, and a visitor center with casts and
+models were built to take its place for 2 million dollars, with running
+costs of 200,000 dollars a year. Over 30 years that comes to
+$2 + 30 \times 0.2 = 8$ million dollars.
 
-The site is worth more to students over 30 years than a replacement building costs to build, and it does not have to be maintained.
+Replacing the cliff would cost more than 20 times the value of the
+visits, and visitors would see only copies. Protecting the original may
+take little more than a fence, a path and an information board.
 
-That is the argument, and it works at the level of one site. At the level of a whole landscape the numbers are much larger, because a landscape is worth more than the sum of its parts, since it is the combination that carries the information.
+The visits are only the part of the value that is easy to count. The
+scientific value, which includes the chance to answer questions that
+nobody has asked yet, has no price.
 
-### How do you calculate erosion rate and site lifetime?
+### How long will an eroding site last?
 
-The second calculation is about how much time there is.
+A sea cliff retreats sideways, into the land. The time left for
+something in the cliff is the distance it reaches inland divided by the
+rate of retreat.
 
-Take a cliff of soft sandstone retreating at 1 millimeter per year, and 40 meters high, so the face will be consumed at a rate of 1 millimeter per year of height, which is 40,000 years for the whole face.
+Take a bed of fossils that reaches 20 meters back from the face of a
+sandstone cliff. If the cliff retreats 1 millimeter a year, the bed will
+last $\frac{20}{0.001} = 20{,}000$ years.
 
-Take the same cliff in an unconsolidated material retreating at 1 meter per year, which is a realistic rate for a soft unconsolidated sea cliff in a stormy climate, and the whole face will be gone in 40 years.
+In loose material on a stormy coast, a cliff can retreat 1 meter a year,
+and then the same bed would be gone in 20 years. The height of the cliff
+does not come into it, because a retreating cliff keeps about the same
+height.
 
-Now the important comparison. A protected site, with an interpretation panel and a fence, costs a few thousand dollars.
-
-The cost of mapping and describing one square kilometer is roughly 15,000 dollars, and the cost of protecting one site is a small fraction of that, and the cost of losing it is the loss of the only record.
+The answer decides what to do. With 20,000 years left, a fence and an
+information board are enough. With 20 years left, the bed should be
+mapped, photographed and sampled while it is still there.
 
 ## Your turn
 
-**What are the five principles of geoconservation?** Make an inventory of sites, assess their value, manage their conservation, monitor the sites, and interpret them for the public.
+**What are the five steps of geoconservation?** Make an inventory of the
+sites, assess their value, manage their conservation, monitor their
+condition, and interpret them for the public.
 
-**Why is geological heritage weaker than archaeological heritage in law?** Because rock is often perceived as renewable, when in practice a particular exposure exists once and cannot be made again.
+**Why is geological heritage often protected less strictly than
+archaeological heritage?** Partly because rock seems to be everywhere
+and easy to replace, although a particular exposure exists only once and
+cannot be made again.
 
-**Which is the largest threat to geological sites?** Commercial extraction, because it removes the whole sequence at once and the economic case for the aggregate usually outweighs the scientific one.
+**How can a quarry both help and harm geological heritage?** It can open
+up rock that nobody had seen, and it can also remove a whole sequence
+for good, so what matters is which faces are kept when the work ends.
 
-**A 30-meter cliff of unconsolidated material erodes at 1 meter per year. How long will it last?** 30 years.
+**A bed of fossils reaches 45 meters inland from a cliff that retreats
+1.5 meters a year. How long will it last?** About 30 years, because 45
+divided by 1.5 is 30. The height of the cliff makes no difference.
 
-**A course of 150 students visits a site every year for 25 years, and the visit is valued at 50 dollars per student. What is the total teaching value?** 150 times 25 times 50, which is 187,500 dollars.
+**A site gets 150 visitors a year for 25 years, and each visit is valued
+at 50 dollars. What is the total value of the visits?** It is
+$150 \times 25 \times 50 = 187{,}500$ dollars, and that leaves out the
+scientific value, which has no price.
 
 ## What to take away
 
-Geological heritage is heritage because it cannot be remade, and geoconservation recognizes, protects and manages sites and landscapes with geological or geomorphological value, using an inventory, an assessment, a management plan, monitoring and interpretation. The value is scientific, educational, aesthetic and economic at once, and the economic value cuts both ways because the quarry that supplies aggregate may destroy the exposure. Protection runs from UNESCO Global Geoparks and the World Heritage list down to local geosites, and Britain alone has over 3,000 sites with statutory status. The threats are extraction, infrastructure, coastal erosion, visitor pressure and climate change, and the weakest point is the legal status. A site worth 187,500 dollars in teaching value over 25 years costs a few thousand dollars to protect, and it cannot be replaced.
+Geological heritage is the part of the Earth's record that is worth
+keeping and cannot be made again. Geoconservation looks after it in five
+steps: inventory, assessment, management, monitoring and interpretation.
+A site can have scientific, educational, aesthetic and economic value at
+once. Protection runs from UNESCO Global Geoparks and the World Heritage
+list down to local sites, and in Britain more than 3,000 important sites
+have been identified, many of them protected by law. The main threats
+are quarrying, building, erosion, visitors, climate change and weak
+legal protection. How long an eroding site has left depends on how far
+it reaches inland and on how fast the cliff retreats.

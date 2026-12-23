@@ -5,15 +5,16 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Momentum is conserved; acceleration is not. That is why collisions are solved with momentum and not with Newton's second law."
+cover: "In a crash the speeds change and the forces are hard to follow, and the total momentum stays exactly the same. That is why collisions are solved with momentum."
 ---
-Why is momentum conservation the cleaner way to think about mechanics? Here is a strange fact about mechanics: **A moving object's acceleration can change for all sorts of reasons. its momentum, in a closed system, cannot.**
-
-**A moving object's acceleration can change for all sorts of reasons. 
-its momentum, in a closed system, cannot.**
+Why is momentum conservation the cleaner way to think about mechanics?
+Watch two cars bump into each other and everything seems to change at
+once: each car's speed changes, and each car's momentum changes with it.
+Add the two momenta together, though, and the total is the same before
+and after.
 
 This lesson is about momentum, and about why it is often the better way
 to think about a problem.
@@ -24,37 +25,34 @@ to think about a problem.
 velocity of an object. It is a vector quantity, possessing a magnitude
 and a direction.**
 
-
 $$
 p = m v
 $$
 
-
-**The name comes from the Latin *pellere*, "push, drive".**
+**The word is Latin and meant "movement". The letter $p$ is often said
+to come from another Latin word, *pellere*, "to push, to drive".**
 
 **In the International System of Units (SI), the unit of measurement
 of momentum is the kilogram meter per second (kg·m/s), which is
 dimensionally equivalent to the newton-second.**
 
-**The vector nature is worth being careful about.** A 2 kg object
-moving right at 10 m/s and the same object moving left at 10 m/s have
-the same momentum magnitude and opposite momentum. **That single
-fact is what makes a collision calculation work.**
+**The vector nature is worth being careful about.** A 2 kg object moving
+right at 10 m/s and the same object moving left at 10 m/s have momenta
+of the same size in opposite directions. **That single fact is what
+makes a collision calculation work.**
 
 ## Why is momentum conserved?
 
 **Newton's second law of motion states that the rate of change of a body's
 momentum is equal to the net force acting on it.**
 
-
 $$
 F = \frac{dp}{dt}
 $$
 
-
-**That is the second law in the form it was written in, and the units
-take care of themselves, because momentum in kilogram meters per second
-divided by time in seconds leaves newtons.**
+**That is close to the form Newton himself gave the second law, and the
+units take care of themselves, because momentum in kilogram meters per
+second divided by time in seconds leaves newtons.**
 
 **Momentum is conserved exactly when the net force is zero.**
 
@@ -95,8 +93,9 @@ quantity. **Translational symmetry gives linear momentum. Rotational
 symmetry gives angular momentum. Time-translation symmetry gives
 energy.**
 
-**That is why the same three laws of physics hold everywhere and
-always, and why energy is conserved too.**
+**The conservation laws rest on something simpler than any single
+experiment: physics works the same way here as it does over there, and
+the same way today as it did yesterday.**
 
 ## What is the distinction that matters?
 
@@ -108,47 +107,41 @@ incorporate symmetries and constraints. In these systems the conserved
 quantity is generalized momentum, and in general this is different from
 the kinetic momentum defined above.**
 
-**The distinction matters in systems with constraints.** A ball
-rolling down a track, or a pendulum, has a conserved quantity that
-combines the motion with the constraint. **The concept of
-generalized momentum is carried over into quantum mechanics, where it
-becomes an operator on a wave function. The momentum and position
-operators are related by the Heisenberg uncertainty principle.**
+**The distinction matters for a charged particle in a magnetic field,
+for example, where the generalized momentum is $mv$ plus a part that
+comes from the field.** **The concept of generalized momentum is carried
+over into quantum mechanics, where it becomes an operator on a wave
+function. The momentum and position operators are related by the
+Heisenberg uncertainty principle.**
 
-**Which is a nice closing of a circle: the momentum you met here as
-$m v$ becomes, at the smallest scale, an operator that cannot even be
-measured at the same time as position.**
+**That closes a circle: the momentum you met here as $m v$ becomes, at
+the smallest scale, an operator, and nature sets a limit on how
+precisely it and the position can both be known.**
 
 ## How do you work through a collision?
 
-**Two identical carts, each 2 kg, roll towards each other. One moves
+**Two identical carts, each 2 kg, roll toward each other. One moves
 right at 3 m/s and the other left at 1 m/s. They stick together. What
 speed do they move at?**
 
 **Step one, take right as positive and write the total momentum before.**
 
-
 $$
-p_{before} = (2)(+3) + (2)(-1) = 6 - 2 = 4 	ext{ kg·m/s}
+p_{\text{before}} = (2)(+3) + (2)(-1) = 6 - 2 = 4 \text{ kg·m/s}
 $$
-
 
 **Step two, the momentum is conserved and they stick together, so the
 combined mass is 4 kg.**
 
-
 $$
-p_{after} = (m_{total})(v) = 4v
+p_{\text{after}} = (m_{\text{total}})(v) = 4v
 $$
-
 
 **Step three, set them equal.**
 
-
 $$
-4 = 4v \quad\Rightarrow\quad v = 1 	ext{ m/s}
+4 = 4v \quad\Rightarrow\quad v = 1 \text{ m/s}
 $$
-
 
 **They move to the right at 1 m/s.**
 
@@ -161,27 +154,32 @@ the payoff of momentum.
 The same bookkeeping settles a recoil, and it starts from a total of
 zero.
 
-A 70 kg student stands on a 150 kg boat, and both are at rest. The
-student jumps off horizontally at 3.0 m/s, and the boat moves the other
-way at a speed that momentum fixes.
+A 70 kg person stands on a 150 kg boat, and both are at rest. The person
+jumps off horizontally at 3.0 m/s, and the boat moves the other way at a
+speed that momentum fixes.
 
 *Step one, find the question:* the velocity of the boat after the jump, in meters per second, taking the direction of the jump as positive.
 
-*Step two, the givens:* the student is 70 kg and leaves at 3.0 m/s, the boat is 150 kg, and the total momentum before the jump is zero because nothing was moving.
+*Step two, the givens:* the person is 70 kg and leaves at 3.0 m/s, the
+boat is 150 kg, and the total momentum before the jump is zero because
+nothing was moving.
 
 *Step three, the equation:* momentum is conserved, so $p_{\text{before}} = p_{\text{after}}$, and that is $0 = (70)(3.0) + (150)v$.
 
 *Step four, the arithmetic:* $210 + 150v = 0$, so $150v = -210$, and $v = -1.4$ m/s.
 
-*Step five, the check:* the boat is a little more than twice the mass of the student, so it should move at a little under half the speed, and 1.4 m/s against 3.0 m/s is exactly that ratio. That is a walking pace, which is a plausible drift for a boat.
+*Step five, the check:* the boat is a little more than twice the mass of
+the person, so it should move at a little under half the speed, and 1.4
+m/s against 3.0 m/s is exactly that ratio. That is a walking pace, which
+is a plausible drift for a boat.
 
 ## What can the law not tell you?
 
 The conservation law fixes the total, and it says nothing about how that
-total was shared out. It cannot tell you how much energy was lost, and
-two carts that stick together keep every bit of their momentum and lose most
-of their kinetic energy. A separate energy calculation is the only way
-to find that loss.
+total was shared out. It cannot tell you how much energy was lost
+either. The two carts above kept every bit of their total momentum and
+lost 8 of their 10 joules of kinetic energy. A separate energy
+calculation is the only way to find that loss.
 
 ## Your turn
 
@@ -190,16 +188,17 @@ to find that loss.
 **The momentum of a system is conserved. What does that tell you
 about the net force?** That it is zero, by Newton's second law.
 
-**Why is momentum conserved when the system is at rest?** The
-translational symmetry is just as exact when nothing is moving. The
-symmetry is about where the experiment is, not what is happening.
+**Two skaters stand still on the ice and push each other away. What
+happens to their total momentum?** It was zero before the push and it is
+zero afterward, because the two momenta are the same size and point in
+opposite directions.
 
 **A ball bounces off a wall and reverses. Its momentum changes. Is
 momentum conserved?** For the ball alone, no. For ball plus wall plus
 Earth, yes.
 
-**Why can momentum not be conserved in an inertial frame if there is
-a net force?** Because a net force is exactly a change of momentum, by
+**Why does the momentum of a body change when a net force acts on it?**
+Because a net force is exactly the rate at which momentum changes, by
 the second law.
 
 ## What to take away

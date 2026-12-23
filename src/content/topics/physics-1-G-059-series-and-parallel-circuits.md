@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 59
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Two ways of joining components, and the one rule that tells you which is which at a glance."
@@ -49,15 +49,15 @@ current has nowhere else to go, so the same current flows through both.
 **The resistances add too:**
 
 $$
-R_{series} = R_1 + R_2
+R_{\text{series}} = R_1 + R_2
 $$
 
 The consequence people forget: **if one component fails, the whole
 circuit fails.** Break the loop anywhere and no current flows anywhere.
 
-That is why old Christmas lights were wired in series — one bulb blowing
-killed the whole string. It is why the "one fuse protects the
-wiring" arrangement works: the fuse is in series with everything.
+Old Christmas lights were wired in series, and one bulb blowing killed
+the whole string. A fuse makes good use of the same rule. It sits in
+series with everything it protects, so when it melts, everything stops.
 
 ## What happens when components are connected in parallel?
 
@@ -65,12 +65,13 @@ Join two components across the same two points and each gets the full
 voltage.
 
 **The currents add.** Two 1.5-volt cells in parallel still give 1.5
-volts, but they can supply twice the current, so they last twice as long.
+volts, but each one supplies only half of the current, so together they
+last about twice as long.
 
 **The resistances combine differently:**
 
 $$
-\frac{1}{R_{parallel}} = \frac{1}{R_1} + \frac{1}{R_2}
+\frac{1}{R_{\text{parallel}}} = \frac{1}{R_1} + \frac{1}{R_2}
 $$
 
 The practical consequence: **if one component fails, the others keep
@@ -89,13 +90,12 @@ to squeeze through all of them in turn.
 The current in a circuit is set by the voltage and the resistance
 together:
 
-
 $$
 I = \frac{V}{R}
 $$
 
-
-Here is a circuit with two resistors in series across a battery.
+Here is the same pair of resistors, connected first one way and then the
+other.
 
 ### How do the series and parallel results compare?
 
@@ -111,26 +111,26 @@ arrangement.
 *Step three, the formulas:* resistances add in series, the reciprocals add
 in parallel, and $I = V/R$.
 
-*Step four, substitute:* and in series, $R = 6.0 + 6.0 = 12.0$ ohm, so
-$I = 12/12.0 = 1.0$ A. In parallel, $1/R = 1/6.0 + 1/6.0 = 0.333$,
-so $R = 3.0$ ohm and $I = 12/3.0 = 4.0$ A.
+*Step four, substitute:* in series, $R = 6.0 + 6.0 = 12.0$ ohm, so
+$I = 12/12.0 = 1.0$ A. In parallel, $1/R = 1/6.0 + 1/6.0 = 0.333$, so
+$R = 3.0$ ohm and $I = 12/3.0 = 4.0$ A.
 
-*Step five, the check:* and the parallel arrangement has a quarter of the
-resistance and four times the current, and both currents split equally
-between the two resistors, so 2 A each.
+*Step five, the check:* the parallel arrangement has a quarter of the
+resistance and draws four times the current, and in parallel that 4.0 A
+splits equally between the two resistors, so 2.0 A each.
 
 In series, each of the two resistors has 6 volts across it, because
-$6.0 \times 1.0 = 6$ V, and 6 plus 6 is 12, which matches the supply. 
-in parallel, each branch has the full 12 volts across it, because they are
+$6.0 \times 1.0 = 6$ V, and 6 plus 6 is 12, which matches the supply. In
+parallel, each branch has the full 12 volts across it, because they are
 across the same two points.
 
-**Parallel gives more current for the same supply. That is why the
-resistance is lower.**
+**Parallel gives a lower total resistance, and that is why the same
+supply drives a larger current.**
 
-## Why does a lamp in parallel make others brighter?
+## What happens to the other lamps when you add one in parallel?
 
-It is because the supply voltage does not change when you add a branch,
-so the other lamps get exactly the same voltage as before and draw exactly
+Nothing. The supply voltage does not change when you add a branch, so
+the other lamps get exactly the same voltage as before and draw exactly
 the same current. In series the other lamps get less than the full
 voltage, so they dim.
 
@@ -145,16 +145,17 @@ out at once.
 
 ## What circuits will you meet in real life?
 
-**Christmas lights.** The old ones, in series, so one failure kills
-the string. The modern ones have a small chip in each bulb that bypasses
-the filament if it fails, so the string keeps working.
+**Christmas lights.** The old ones, in series, so one failure kills the
+string. Newer filament strings have a shunt in each bulb, a coated wire
+that starts to conduct when the filament breaks, so the rest of the
+string keeps working.
 
-**House lighting.** Parallel. Every lamp gets the full mains
-voltage and works independently.
+**House lighting.** Parallel. Every lamp gets the full supply voltage
+and works independently.
 
-**Car headlights.** Often wired so that the dipped beam is on one
-side and the main beam on the other, in series, so a failed bulb leaves you
-with one headlight rather than none.
+**Car headlights.** Parallel. Each lamp sits on its own branch across
+the battery, so a failed bulb leaves you with one headlight rather than
+none.
 
 **Multiple batteries.** In series for more voltage; in parallel for
 more current and longer life. Sometimes both, in banks of cells.
@@ -173,7 +174,10 @@ circuit does not black out the whole building.
 
 **The same two 6-ohm resistors in parallel across 12 volts. What is the total resistance and the current?** 3 ohms and 4 amps. The total resistance in parallel is always smaller than the smallest one, and 12 divided by 3 is 4.
 
-**What do the old-style Christmas lights teach you?** That a series string dies with a single failed bulb, because the current has one path and a gap in it stops everything. That is why modern strings are wired in parallel.
+**What do the old-style Christmas lights teach you?** That a series
+string dies with a single failed bulb, because the current has one path
+and a gap in it stops everything. That is why modern strings use
+parallel branches or build a bypass into every bulb.
 
 ## What to take away
 

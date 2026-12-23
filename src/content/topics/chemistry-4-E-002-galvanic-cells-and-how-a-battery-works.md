@@ -5,10 +5,10 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Two half-reactions, a wire, and something in the wire that lets the ions through. That is the whole of a battery."
+cover: "Two half-reactions, a wire that carries the electrons, and a bridge that lets the ions through. That is the whole of a battery."
 ---
 What happens when you put a strip of zinc into copper sulfate solution? Something happens immediately: dark solid collects on the zinc, and the blue fades from the solution.
 
@@ -23,13 +23,11 @@ reactions.** An example consists of two different metals, each immersed in
 separate beakers containing their respective metal ions in solution, that
 are connected by a salt bridge or separated by a porous membrane.
 
-**The reaction in that beaker is the familiar one:**
-
+**With zinc and copper, the overall reaction is the familiar one:**
 
 $$
-Zn(s) + Cu^{2+}(aq) \rightarrow Zn^{2+}(aq) + Cu(s)
+\mathrm{Zn(s)} + \mathrm{Cu^{2+}(aq)} \rightarrow \mathrm{Zn^{2+}(aq)} + \mathrm{Cu(s)}
 $$
-
 
 **When the metals are in separate beakers, the electrons have to travel
 through the wire instead of straight from one atom to the next.** That
@@ -44,19 +42,17 @@ neutral and the current keeps flowing.**
 
 **The whole cell can be written in one line, the cell diagram:**
 
-
 $$
-Zn(s)\ |\ Zn^{2+}(1\ \text{M})\ |\ Cu^{2+}(1\ \text{M})\ |\ Cu(s)
+\mathrm{Zn(s)}\ |\ \mathrm{Zn^{2+}}(1\ \text{M})\ \|\ \mathrm{Cu^{2+}}(1\ \text{M})\ |\ \mathrm{Cu(s)}
 $$
 
+**A single vertical line marks the boundary between two phases, here a
+metal and the solution around it, and the double line is the salt
+bridge.** By convention the anode, where oxidation happens, is written
+on the left.
 
-**The single vertical line is the limit between the phases where
-oxidation happens, and the double line is the salt bridge.**
-
-**Then Faraday showed that the galvanic cell was chemical in nature.**
-Galvani thought the source of electricity was in the animal, Volta thought
-it was in the physical properties of the isolated electrodes, but Faraday
-correctly identified the source of emf as the chemical reactions at the
+**It was Michael Faraday who showed that the galvanic cell is
+chemical in nature.** Luigi Galvani, who had made frogs' legs twitch with two metals, thought the electricity came from the animal, and Alessandro Volta thought it came from the contact between the metals. Faraday correctly identified the source of emf as the chemical reactions at the
 two electrode–electrolyte interfaces. He introduced the vocabulary:
 electrode, cathode and anode, electrolyte, and ion.
 
@@ -69,11 +65,9 @@ at the anode and reduction at the cathode.
 the two electrode potentials.** For a redox reaction that takes place in a
 cell, the potential difference is:
 
-
 $$
-E^{\ominus}_{cell} = E^{\ominus}_{red}(cathode) - E^{\ominus}_{red}(anode) = E^{\ominus}_{red}(cathode) + E^{\ominus}_{oxi}(anode)
+E^{\ominus}_{\text{cell}} = E^{\ominus}_{\text{red}}(\text{cathode}) - E^{\ominus}_{\text{red}}(\text{anode}) = E^{\ominus}_{\text{red}}(\text{cathode}) + E^{\ominus}_{\text{ox}}(\text{anode})
 $$
-
 
 **The electrode potentials are independent of the number of electrons
 transferred, because they are expressed in volts, which measure energy per
@@ -81,20 +75,18 @@ electron transferred.** The two can be combined even if different
 numbers of electrons are involved in the two electrode reactions.
 
 ## How do you calculate a galvanic cell's potential?
+
 A zinc electrode in zinc sulfate solution and a copper electrode in copper sulfate solution, with a salt bridge between them.
 
 **Step one, write the two half-equations and their potentials.**
 
-
 $$
-Zn^{2+}(aq) + 2e^- \rightleftharpoons Zn(s) \qquad E^{\ominus} = -0.76\ \text{V}
-$$
-
-
-$$
-Cu^{2+}(aq) + 2e^- \rightleftharpoons Cu(s) \qquad E^{\ominus} = +0.34\ \text{V}
+\mathrm{Zn^{2+}(aq)} + 2e^- \rightleftharpoons \mathrm{Zn(s)} \qquad E^{\ominus} = -0.76\ \text{V}
 $$
 
+$$
+\mathrm{Cu^{2+}(aq)} + 2e^- \rightleftharpoons \mathrm{Cu(s)} \qquad E^{\ominus} = +0.34\ \text{V}
+$$
 
 **Step two, decide which way it runs.** The half with the higher reduction
 potential runs as the reduction, at the cathode. **Copper at +0.34 V is
@@ -103,11 +95,9 @@ anode.**
 
 **Step three, calculate the cell potential.**
 
-
 $$
-E^{\ominus}_{cell} = (+0.34) - (-0.76) = +1.10\ \text{V}
+E^{\ominus}_{\text{cell}} = (+0.34) - (-0.76) = +1.10\ \text{V}
 $$
-
 
 **That is the Daniell cell, and 1.10 V is its standard voltage.**
 
@@ -115,46 +105,43 @@ $$
 the Gibbs free energy change must be negative, in accordance with the
 equation:
 
-
 $$
-\Delta G = -nFE_{cell}
+\Delta G = -nFE_{\text{cell}}
 $$
 
-
-**Here $n$ is the number of moles of electrons per mole of products
-and $F$ is the Faraday constant, about 96,485 C/mol.** Since $n$ and
-$F$ are both positive, a negative $\Delta G$ requires a positive
-$E_{cell}$. **That is the rule: if $E^{\ominus}_{cell} > 0$, the process
-is spontaneous and the cell is galvanic; if it is negative, the reaction
-will not run on its own and you have to push it.**
+**Here $n$ is the number of moles of electrons per mole of products and
+$F$ is the Faraday constant, about 96,485 C/mol.** Since $n$ and $F$ are
+both positive, a negative $\Delta G$ requires a positive $E_{\text{cell}}$.
+**That is the rule under standard conditions: if
+$E^{\ominus}_{\text{cell}} > 0$, the process is spontaneous and the cell is
+galvanic; if it is negative, the reaction will not run on its own and
+you have to push it.**
 
 **The free energy for this cell works out.** With $n = 2$ and
-$E_{cell} = 1.10$ V:
-
+$E_{\text{cell}} = 1.10$ V:
 
 $$
-\Delta G = -(2)(96485)(1.10) = -212\ \text{kJ mol}^{-1}
+\Delta G = -(2)(96{,}485)(1.10) = -212\ \text{kJ mol}^{-1}
 $$
-
 
 **That is a large negative number, which is what makes the zinc and
 copper cell such a useful source of current.**
 
-**One detail that saves marks.** Changes in the stoichiometric
-coefficients of a balanced cell equation will not change the $E^{\ominus}$
-value, because the standard electrode potential is an intensive property.
+**One detail trips people up.** Changes in the stoichiometric
+coefficients of a balanced cell equation will not change the
+$E^{\ominus}$ value, because the standard electrode potential is an
+intensive property.
 
 **There is also a link to the equilibrium constant you have already
 met**, and the two are the same fact seen twice:
 
-
 $$
-\Delta G^{\ominus} = -RT\ln K = -nFE^{\ominus}_{cell}
+\Delta G^{\ominus} = -RT\ln K = -nFE^{\ominus}_{\text{cell}}
 $$
 
-
-**Rearranging gives $E^{\ominus}_{cell} = \frac{RT}{nF}\ln K$, so a
-large equilibrium constant and a large cell potential mean the same.
+**Rearranging gives $E^{\ominus}_{\text{cell}} = \frac{RT}{nF}\ln K$, so a
+large equilibrium constant and a large cell potential mean the same
+thing.**
 
 ## How do batteries and fuel cells work?
 
@@ -191,15 +178,15 @@ than copper's, so magnesium is oxidized.
 
 **Why does the salt bridge have to be in the circuit at all?** Because
 charge builds up in each half-cell as the reaction proceeds, and the
-build-up stops the current.
+buildup stops the current.
 
 **What happens to the cell potential if you double every coefficient in
 the balanced equation?** Nothing. The standard electrode potential is an
 intensive property.
 
-**A cell has $E^{\ominus}_{cell} = +0.46$ V and transfers 2 moles of
+**A cell has $E^{\ominus}_{\text{cell}} = +0.46$ V and transfers 2 moles of
 electrons. What is $\Delta G^{\ominus}$?**
-$-(2)(96485)(0.46) = -88.8$ kJ/mol.
+$-(2)(96{,}485)(0.46) = -88.8$ kJ/mol.
 
 **Why are fuel cells stacked in series?** Because each one produces
 only about 0.7 volts, which is far too little for anything useful.

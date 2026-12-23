@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 9
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-009-position-distance-and-displacement.pdf"
@@ -36,8 +36,9 @@ picked.
 Distance is simpler. It is the total length of the path you actually
 traveled. All of it. Every step, every detour, every wrong turn.
 
-Look at our three steps. Three forward is three meters. Two back is two
-more. One forward is one more. Total distance traveled: six meters.
+Look at those steps again, and say each one is a meter long. Three
+forward is three meters. Two back is two more. One forward is one more.
+Total distance traveled: six meters.
 
 Notice what a distance is not. It is just a number. Six meters. No
 direction. Six meters in any direction is still six meters. In physics we
@@ -49,19 +50,20 @@ Displacement is the other question. Not how much ground you covered. How
 far are you now from where you started, and which way?
 
 You draw a straight line, from where you started to where you ended up.
-That line is the displacement. For our three steps, you ended up two steps
-forward of where you started, so the displacement is two meters, forwards.
+That line is the displacement. After those six steps, you ended up two
+steps forward of where you started, so the displacement is two meters,
+forward.
 
 We have two quantities, and one of them has a direction and one does
 not. A displacement has a size and a direction. We call that a **vector
-quantity**. Two meters forwards is a complete answer. Two meters on its
+quantity**. Two meters forward is a complete answer. Two meters on its
 own is not.
 
 ## How do you work the distance and displacement example?
 
-Every square on this grid is one meter. You start at the origin. You go
-three squares right, two squares up, one square right, and two squares
-down.
+Picture a grid where every square is one meter. You start at the origin.
+You go three squares right, two squares up, one square right, and two
+squares down.
 
 **Distance first.** Add up every square you traveled: three, plus two,
 plus one, plus two. Eight meters of ground covered.
@@ -128,7 +130,7 @@ displacement, in meters.
 displacement is $s = \sqrt{(\Delta x)^2 + (\Delta y)^2}$.
 
 *Step four, the arithmetic:* the distance is $300 + 400 = 700$ m, and the
-displacement is $\sqrt{300^2 + 400^2} = \sqrt{250000} = 500$ m, pointing
+displacement is $\sqrt{300^2 + 400^2} = \sqrt{250{,}000} = 500$ m, pointing
 about 53 degrees north of east.
 
 *Step five, the check:* the displacement has to come out shorter than the
@@ -146,7 +148,7 @@ a hiker who runs the same two legs finish with exactly the same displacement.
 
 ## What mistake do people make with the components?
 
-The commonest slip is adding the two legs together and calling that the
+The most common slip is adding the two legs together and calling that the
 displacement, which works on a straight line and fails the moment the walk
 turns a corner.
 
@@ -158,7 +160,7 @@ if the signs survive.
 
 **What is the difference between distance and displacement?** Distance is the total length of the path you actually took, and displacement is the straight line from the start to the finish, with a direction attached. One of them has no direction and the other cannot do without one.
 
-**You run one full lap of a 400 meter circular track. What are your distance and your displacement?** Your distance is 400 meters, and your displacement is zero, because you finished exactly where you started. The same lap in a straight line of 400 meters would give you a distance of 400 and a displacement of 400.
+**You run one full lap of a 400 meter circular track. What are your distance and your displacement?** Your distance is 400 meters, and your displacement is zero, because you finished exactly where you started. Run the same 400 meters in a straight line and both of them would be 400 meters.
 
 **Why is displacement signed and distance not?** Because displacement has a direction, so it can be positive or negative depending on which way you have chosen to call positive. Distance is a length, and a length is never negative.
 

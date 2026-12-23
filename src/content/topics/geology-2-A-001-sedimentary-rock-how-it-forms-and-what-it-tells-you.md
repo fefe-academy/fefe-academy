@@ -5,98 +5,181 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Every layer of sedimentary rock is a page in a diary, and the diary records weather, water, and life across millions of years."
 ---
-What makes sedimentary rock a readable diary? Sedimentary rock is the most common rock on the Earth's surface, and it is the only rock type that keeps a readable diary. The diary is written in layers, and the layers are the whole point.
+What makes sedimentary rock like a diary? It is laid down in layers, one
+on top of another, and each layer keeps a trace of the conditions at the
+time. Sedimentary rock covers about three quarters of the Earth's land,
+so there is a great deal of it to read.
 
-Because sediment settles, and because it settles in order, the oldest layer is at the bottom. A single cliff face can therefore be read like a book, from the bottom up.
+Sediment settles on top of whatever is already there, so in layers that
+haven't been disturbed the oldest is at the bottom. You read a cliff
+face from the bottom up.
 
 ## Where does the sediment come from?
 
-There are three routes by which material reaches the surface to become sediment.
+Sediment is made, moved and laid down in three steps.
 
-**Weathering** breaks rock down at or near the surface, and there are two kinds. **Physical weathering** breaks rock into fragments without changing its chemistry, through freeze-thaw action, through thermal expansion and contraction, and through the growth of roots in cracks. **Chemical weathering** changes the rock's chemistry, and it is dominated by the action of water, which dissolves and hydrates minerals, and of carbon dioxide, which makes weak carbonic acid that eats rock.
+**Weathering** breaks rock down at or near the surface, and there are
+two kinds. **Physical weathering** breaks rock into fragments without
+changing its chemistry. Water freezes in cracks, the rock expands and
+shrinks as its temperature changes, and roots push the cracks open.
+**Chemical weathering** changes the rock itself. Water dissolves some
+minerals and turns others into clay, and carbon dioxide dissolved in the
+water makes a weak acid that speeds this up.
 
-**Erosion** then moves the material, by water, by wind, by ice or by gravity.
+**Erosion** then carries the material away, by water, wind, ice or
+gravity.
 
-**Deposition** happens when the carrying capacity of the medium drops below the load it is carrying. A river slows down when it reaches flatter ground, and it drops its coarsest material first, so a river lays down gravel, then sand, then silt, then clay, in that order as it slows.
+**Deposition** happens when the water, wind or ice can no longer carry
+its load. A river slows down when it reaches flatter ground, and it
+drops its coarsest material first. As it slows it lays down gravel, then
+sand, then silt, then clay.
 
-That sorting is the single most useful thing sedimentary rock tells you, because the grain size of a bed tells you the speed of the water that laid it down.
+That sorting is one of the most useful things about sedimentary rock,
+because the grain size of a bed tells you how fast the water that laid
+it down was moving.
 
 ## What are the three families of sedimentary rock?
 
-The three families again, now with the mechanism spelled out.
+Sedimentary rocks are grouped by how their material came together.
 
-**Clastic** rock is made of rock fragments, called clasts, that were eroded, transported, deposited and cemented. The clasts are usually grains of quartz, feldspar or clay minerals, and quartz survives because it is hard and it does not dissolve in weak acid.
+**Clastic** rock is made of rock fragments, called clasts, that were
+eroded, transported, deposited and cemented. The clasts are usually
+grains of quartz, feldspar or clay minerals. Quartz survives the trip
+best, because it is hard and hardly reacts with weak acid.
 
-**Biochemical** rock is made by organisms. Most limestone is biochemical: the calcium carbonate comes from the shells and skeletons of marine life, and the rock preserves those remains.
+**Biochemical** rock is made by organisms. Most limestone is
+biochemical. Its calcium carbonate comes from the shells and skeletons
+of marine life, and you can often still see them in the rock.
 
-**Chemical** rock precipitates straight out of a solution, and the evaporites, halite, sylvite, baryte and gypsum, are the classic examples, and they form where seawater evaporates.
+**Chemical** rock precipitates straight out of a solution, and the
+evaporites are the classic examples. Rock salt, which is made of the
+mineral halite, and rock gypsum form where salty water evaporates. If
+the water dries up almost completely, it also leaves potassium salts
+such as sylvite.
 
-There is also a fourth, miscellaneous family: rocks formed by impacts, volcanism and other minor processes, such as the impact breccias.
+A small fourth group takes in rocks made in unusual ways, such as the
+shattered rock left by a meteorite impact, which is called impact
+breccia.
 
 ## How does loose sediment become rock?
 
 Loose sediment becomes rock by **lithification**, and lithification has two stages.
 
-**Compaction** comes first, and it is simply the weight of everything above squeezing the pore space out. Sand turns to sandstone this way, and the porosity of a fresh sandstone might be 40 percent, and a deeply compacted one much less.
+**Compaction** comes first. The weight of everything above squeezes out
+the pore space. Mud changes the most, because its flat clay particles
+pack closely together, and it becomes mudstone or shale. Grains of sand
+already touch each other, so sand shrinks much less. Fresh sand is about
+40 percent pore space, and a deeply buried sandstone has much less than
+that.
 
-**Cementation** comes second, and it is the precipitation of minerals in the pore space between the grains, and the common cements are calcite, silica, iron oxide and clay.
+**Cementation** comes second. Water moving through the pores leaves
+minerals behind, and they bind the grains together. This is the main
+step that turns sand into sandstone. The common cements are calcite,
+silica, iron oxide and clay.
 
-This is the moment when the diary begins to be written, because the layers accumulate one on top of another, and each layer records a slice of time.
+The record itself is written earlier, when each layer settles on the one
+below. Lithification hardens the layers and preserves them.
 
 ## How do you read the environment from grain size?
-The Udden-Wentworth scale, which is the standard, puts the boundaries where they are because they are where the physics changes.
+
+Geologists sort grains with the Udden-Wentworth scale. Its limits are a
+convention, a series in which each step is half the size of the one
+before, and these are the four main groups.
 
 - **Gravel:** larger than 2 mm
 - **Sand:** 0.0625 mm to 2 mm
 - **Silt:** 0.0039 mm to 0.0625 mm
 - **Clay:** smaller than 0.0039 mm
 
-The velocity of a suspended particle follows a settling law that geologists use to estimate grain sizes from photographs and from settling experiments.
+Fine grains sink through water at a speed that depends on the square of
+their diameter. The rule is called Stokes's law, and for quartz grains
+in water at 20 degrees Celsius it comes to
 
 $$
-v_d = 0.5 + 0.6\log_{10}\left(\frac{D}{d}\right)
+v \approx 90\,D^2
 $$
 
-$v_d$ is the settling velocity in centimeters per second, $D$ is the particle diameter in millimeters, and $d$ is the diameter of the sphere of the same density, which for quartz in water is about 0.22 mm.
+$v$ is the settling speed in centimeters per second, and $D$ is the
+diameter of the grain in millimeters. The law works for grains up to
+about 0.1 millimeters across. Bigger grains stir up the water behind
+them and settle more slowly than it predicts.
 
 ### How do you calculate settling velocity from grain size?
 
-Suppose you drop a quartz grain of diameter $D = 0.5$ mm into still water and time how long it takes to settle through 30 cm.
+Suppose you drop a grain of silt with a diameter of $D = 0.05$ mm into
+still water and time how long it takes to settle through 30 cm.
 
-$D/d = 0.5/0.22 = 2.27$, and the logarithm of 2.27 is 0.356, and so $v_d = 0.5 + 0.6 \times 0.356 = 0.5 + 0.214 = 0.714$ cm/s.
+Its speed is $v = 90 \times 0.05^2 = 90 \times 0.0025 = 0.225$ cm/s.
 
-The time to settle 30 cm is then 30 divided by 0.714, which is about 42 seconds.
+The time to settle 30 cm is 30 divided by 0.225, which is about 133
+seconds, or a little over two minutes.
 
-Now do the same for a fine sand grain of $D = 0.1$ mm. $D/d = 0.1/0.22 = 0.455$, and the logarithm of 0.455 is -0.342, and so $v_d = 0.5 - 0.205 = 0.295$ cm/s, and the settling time through 30 cm is 30 divided by 0.295, or about 102 seconds.
+Now do the same for a particle of clay with $D = 0.002$ mm. Its speed is
+$v = 90 \times 0.002^2 = 0.00036$ cm/s, and the time to settle 30 cm is
+30 divided by 0.00036, which is about 83,000 seconds, or 23 hours.
 
-A sand grain takes two and a half times as long to settle as a half-millimeter grain, and a mudstone takes weeks. That difference in settling time is exactly why the sea floor is stratified by grain size and why a river lays down a graded bed.
+The clay particle is 25 times smaller, and it settles 625 times more
+slowly. A grain of sand 0.5 mm across is too big for the law, but
+measurements show that it falls at about 7 cm/s, so it covers the same
+30 cm in about 4 seconds. That is why a river drops its sand as soon as
+it slows down, while clay stays in the water until it reaches a quiet
+lake or the sea.
 
 ## What do the layers tell you?
-The **bed** is the smallest unit, and a bed usually represents one depositional event, and it may be a single flood or a single storm.
 
-The **formation** is a body of rock with a recognizable character and a mappable extent, and it is the working unit of the geological map.
+The **bed** is the smallest unit that geologists usually name. A bed
+often records one event, such as a single flood or a single storm.
 
-The **unconformity** is a gap in the record, and it is one of the most valuable things a geologist can find, because it marks a period of time during which nothing was deposited, or everything deposited was removed.
+The **formation** is a body of rock with a recognizable character that
+is large enough to draw on a map. It is the working unit of the
+geological map.
 
-The fossils carry the rest of the story. They give you the age, because fossil species appear and disappear in a known order, and they give you the environment, because the organisms tell you what the water was doing.
+The **unconformity** is a gap in the record. It marks a time when
+nothing was deposited, or when what had been deposited was worn away
+again.
+
+Fossils carry the rest of the story. They help to give the age of a bed,
+because species appear and disappear in a known order. They also point
+to the environment, because each animal and plant lived in a certain
+kind of place.
 
 ## Your turn
 
-**Why does quartz survive as a clast while feldspar does not?** Quartz is hard and it is insoluble in weak acids, while feldspar is softer and reacts with the acidic water that weathers rock.
+**Why does quartz survive weathering better than feldspar?** Quartz is
+hard and hardly reacts with weak acid. Feldspar reacts with the slightly
+acidic water that weathers rock, and it slowly turns into clay.
 
-**Compaction and cementation are two different processes that turn sediment into rock. What does each one do?** Compaction squeezes pore space out under the weight of overburden, while cementation fills that pore space with precipitated minerals that bind the grains together.
+**Compaction and cementation are two different processes that turn
+sediment into rock. What does each one do?** Compaction squeezes out
+pore space under the weight of the layers above. Cementation fills the
+pore space that is left with minerals that bind the grains together.
 
-**A quartz grain of 0.5 mm settles 30 cm in about 42 seconds. What is its settling velocity?** 0.71 cm/s, because 30 divided by 42 is 0.71.
+**A grain of quartz silt settles through 30 cm of still water in 133
+seconds. How fast does it settle, and how big is it?** Its speed is 30
+divided by 133, which is about 0.23 cm/s. Stokes's law,
+$v \approx 90D^2$, then gives a diameter of about 0.05 mm.
 
-**What does an unconformity tell you?** That there is a gap in the record: a period of missing time, either because nothing was deposited or because what was deposited was eroded away.
+**What does an unconformity tell you?** It tells you that there is a gap
+in the record. Either nothing was deposited for a time, or what was
+deposited was later eroded away.
 
-**Why is a bed of coarse gravel evidence for a fast current?** Because gravel can only be carried by fast water, and a river that drops gravel has slowed enough to leave its coarsest load behind.
+**Why is a bed of coarse gravel evidence for a fast current?** Only fast
+water can move gravel. The river dropped it when the current slowed, and
+the finer grains were carried on downstream.
 
 ## What to take away
 
-Sedimentary rock is made by weathering, erosion, deposition and lithification, and it comes in clastic, biochemical and chemical families. Lithification is compaction plus cementation, and it is the point at which the diary starts. Grain size records the speed of the water that laid the sediment down, and the settling law $v_d = 0.5 + 0.6\log_{10}(D/d)$ lets you turn a settling time into a grain size. Beds, formations and unconformities build up into the record that later levels of this course will read.
+Sedimentary rock is made by weathering, erosion, deposition and
+lithification, and it comes in clastic, biochemical and chemical
+families. Each layer records its conditions when it settles, and
+compaction and cementation then preserve it. Grain size records the
+speed of the water that laid the sediment down. The settling speed of
+fine grains depends on the square of their diameter, so sand sinks
+through 30 centimeters of water in seconds, while clay can take a day.
+Beds, formations and unconformities together make up the record that
+geologists read.

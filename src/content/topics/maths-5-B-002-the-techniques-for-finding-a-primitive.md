@@ -1,54 +1,77 @@
 ---
-title: "The Techniques for Finding a Primitive"
+title: "Techniques for Finding an Antiderivative"
 level: 5
 subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Most integrals are not obvious. There are three standard techniques that between them find almost every primitive you will ever be asked for."
+cover: "Most integrals are not obvious. Three standard techniques between them take care of a large share of the ones you will meet."
 ---
-What tools do you need to find an antiderivative? Finding one is the reverse of differentiating, and like any reverse process it needs more than one tool: the **power rule** reversed handles most polynomials, and then **substitution** and **integration by parts** handle everything else that appears regularly.
+What tools do you need to find an antiderivative? An **antiderivative**
+of a function, also called a **primitive**, is a function whose
+derivative is the one you started with, so finding it is the reverse of
+differentiating. The **power rule** run backward takes care of
+polynomials, and **substitution** and **integration by parts** take care
+of many of the others.
 
-The reason these work is that they are the reversals of the chain rule and the product rule, which is exactly what you would expect.
+Each technique comes from a rule for derivatives. Substitution is the
+chain rule run backward, and integration by parts is the product rule
+run backward.
 
 ## How do you reverse the power rule?
 
-The rule is that:
+The rule is:
 
 $$
 \int x^n\, dx = \frac{x^{n+1}}{n+1} + C
 $$
 
-It works for every $n$ except $-1$, and the reason for that exception is worth seeing. If you apply the rule formally to $n = -1$ you get $\frac{x^0}{0}$, which is division by zero, and the actual answer is the logarithm.
+It works for every $n$ except $-1$. If you try it with $n = -1$ you get
+$\frac{x^0}{0}$, which is a division by zero. The antiderivative of
+$\frac{1}{x}$ is $\ln|x|$ instead.
 
-### How do you work through a polynomial integral?
+### How do you integrate a polynomial?
 
-$\int (3x^2 - 4x + 5)\, dx$ is $\frac{3x^3}{3} - \frac{4x^2}{2} + 5x + C = x^3 - 2x^2 + 5x + C$. The check is to differentiate: $3x^2 - 4x + 5$, which is the original.
+You integrate one term at a time:
+$\int (3x^2 - 4x + 5)\, dx = \frac{3x^3}{3} - \frac{4x^2}{2} + 5x + C = x^3 - 2x^2 + 5x + C$.
+To check it, differentiate the answer. You get $3x^2 - 4x + 5$, which is
+what you started with.
 
 ## How does substitution work in integration?
 
-**Substitution** is the reverse of the chain rule, and it is what you use when the integrand contains a function whose derivative also appears.
+You use **substitution** when the function you are integrating contains
+an inner function, and the derivative of that inner function appears as
+a factor.
 
-The procedure is to spot the inner function, set it equal to $u$, replace $dx$ with $\frac{du}{u'}$, integrate, and then substitute back.
+You call the inner function $u$, replace $dx$ with $\frac{du}{u'}$,
+integrate with respect to $u$, and then put the original expression
+back.
 
-### How do you work through a substitution integral?
+### How do you integrate by substitution?
 
-You want $\int 2x(x^2 + 1)^4\, dx$. The inner function is $u = x^2 + 1$, and its derivative is $du = 2x\, dx$, which is exactly the other factor.
+You want $\int 2x(x^2 + 1)^4\, dx$. The inner function is $u = x^2 + 1$.
+Its derivative is $2x$, so $du = 2x\, dx$, which is exactly the other
+factor.
 
 $$
 \int (x^2 + 1)^4 \cdot 2x\, dx = \int u^4\, du = \frac{u^5}{5} + C = \frac{(x^2 + 1)^5}{5} + C
 $$
 
-The check is to differentiate, and the chain rule brings the $2x$ back exactly where it started.
+When you differentiate the answer, the chain rule brings the factor $2x$
+back, so it checks.
 
-Sometimes the substitution needs a small adjustment. $\int \frac{2x}{x^2 + 1}\, dx$ has the same shape, and with $u = x^2 + 1$ it becomes $\int \frac{1}{u}\, du = \ln|u| + C = \ln(x^2 + 1) + C$.
+The same idea works when the inner function is in a denominator. In
+$\int \frac{2x}{x^2 + 1}\, dx$, setting $u = x^2 + 1$ gives
+$\int \frac{1}{u}\, du = \ln|u| + C = \ln(x^2 + 1) + C$.
 
 ## How does integration by parts work?
 
-**Integration by parts** is the reverse of the product rule, and it is what you use when one factor can be differentiated easily and the other can be integrated easily, and substitution is not working.
+You use **integration by parts** when you have a product in which one
+factor gets simpler when you differentiate it and you know how to
+integrate the other.
 
 The formula is:
 
@@ -56,82 +79,134 @@ $$
 \int u\, dv = uv - \int v\, du
 $$
 
-The reason it works is that you start from the product rule, $d(uv) = u\, dv + v\, du$, and rearrange.
+It comes from the product rule, $d(uv) = u\, dv + v\, du$. If you
+integrate both sides and rearrange, you get the formula.
 
-The choice of which factor to call $u$ is the skill. The standard advice is to call $u$ the factor that gets simpler when you differentiate it, and $dv$ the factor that gets simpler when you integrate it, and the usual list of candidates for $u$ in order is: a power of $x$, a logarithm, an exponential, a sine or cosine, and anything else.
+The skill lies in choosing which factor to call $u$. You want a $u$ that
+gets simpler when you differentiate it and a $dv$ that you can
+integrate. A common order of preference for $u$ is a logarithm first,
+then an inverse trigonometric function, then a power of $x$, then a sine
+or cosine, and last an exponential. In $\int x\ln x\, dx$, for example,
+you have to choose $u = \ln x$, and the answer is
+$\frac{x^2}{2}\ln x - \frac{x^2}{4} + C$.
 
-### How do you work through integration by parts?
+### How do you integrate by parts?
 
-You want $\int x e^x\, dx$. $u = x$ and $dv = e^x\, dx$, so $du = dx$ and $v = e^x$. Then:
+You want $\int x e^x\, dx$. Choose $u = x$ and $dv = e^x\, dx$, so
+$du = dx$ and $v = e^x$. Then:
 
 $$
 \int x e^x\, dx = x e^x - \int e^x\, dx = x e^x - e^x + C = e^x(x - 1) + C
 $$
 
-The check is to differentiate: $\frac{d}{dx}[e^x(x-1)] = e^x(x-1) + e^x = xe^x$, which is the original.
+Differentiating gives $\frac{d}{dx}[e^x(x-1)] = e^x(x-1) + e^x = xe^x$,
+which is the function you started with.
 
-### How do you work through the classic case?
+### How do you integrate x times a cosine?
 
-You want $\int x\cos x\, dx$. $u = x$ and $dv = \cos x\, dx$, so $du = dx$ and $v = \sin x$.
+You want $\int x\cos x\, dx$. Choose $u = x$ and $dv = \cos x\, dx$, so
+$du = dx$ and $v = \sin x$. Then:
 
 $$
 \int x\cos x\, dx = x\sin x - \int \sin x\, dx = x\sin x + \cos x + C
 $$
 
-The check is $\frac{d}{dx}(x\sin x + \cos x) = \sin x + x\cos x - \sin x = x\cos x$, which is right.
+The check is
+$\frac{d}{dx}(x\sin x + \cos x) = \sin x + x\cos x - \sin x = x\cos x$.
 
-## How do you work an example of each technique?
+## What if one round is not enough?
 
-It is worth seeing all three applied to one integral, because the choice between them is the skill.
+Some integrals need the same technique twice.
 
-Consider $\int x^2 e^x\, dx$. The power rule alone does not reach it, because of the exponential. Substitution does not reach it either, because there is no inner function to set. Integration by parts with $u = x^2$ and $dv = e^x\, dx$ gives:
+Consider $\int x^2 e^x\, dx$. The power rule does not reach it because
+of the exponential, and there is no inner function to substitute.
+Integration by parts with $u = x^2$ and $dv = e^x\, dx$ gives:
 
 $$
 \int x^2 e^x\, dx = x^2 e^x - \int 2x e^x\, dx = x^2 e^x - 2\left(x e^x - e^x\right) + C = e^x(x^2 - 2x + 2) + C
 $$
 
-The check is to differentiate, and $e^x(x^2 - 2x + 2) + e^x(2x - 2) = e^x x^2$, which is the original integrand.
+To check it, differentiate with the product rule:
+$e^x(x^2 - 2x + 2) + e^x(2x - 2) = x^2 e^x$.
 
-Notice that the second integral also needed integration by parts, and that a single application is often not enough.
+The second integral, $\int 2x e^x\, dx$, needed integration by parts as
+well. Each round lowers the power of $x$ by one.
 
-### How do you choose between them in a calculation?
+### How do you choose a technique?
 
-Consider $\int x\sqrt{x^2 + 1}\, dx$. The power rule does not apply because of the root. Integration by parts would work but is clumsy. Substitution is right, because the inner function $x^2 + 1$ has derivative $2x$, and:
+Consider $\int x\sqrt{x^2 + 1}\, dx$. The power rule does not apply
+directly because of the root. Substitution does, because the inner
+function $x^2 + 1$ has the derivative $2x$, and the factor $x$ is half
+of that:
 
 $$
 \int x\sqrt{x^2+1}\, dx = \frac{1}{2}\int u^{1/2}\, du = \frac{1}{2} \cdot \frac{u^{3/2}}{3/2} + C = \frac{1}{3}(x^2+1)^{3/2} + C
 $$
 
-The rule of thumb that works is this: if you can see an inner function whose derivative appears as a factor outside, substitute, and if you cannot, and one factor is a polynomial, integrate by parts.
+A useful rule of thumb is to look for an inner function whose derivative
+appears as a factor, apart from a constant. If you see one, substitute.
+If you do not, and one of the factors is a polynomial or a logarithm,
+try integration by parts.
 
-## Which choices catch people out?
+## Which mistakes are easy to make?
 
-There are two mistakes that account for most of the wrong answers.
+Two mistakes are especially common.
 
-The first is forgetting the constant. $\int 2x\, dx$ is $x^2 + C$ and not $x^2$, and in a definite integral the constant cancels anyway, which is why it does no harm there.
+The first is forgetting the constant. $\int 2x\, dx$ is $x^2 + C$, and
+$x^2$ on its own is only one of the answers. In a definite integral the
+constant cancels, so leaving it out does no harm there.
 
-The second is the coefficient in a substitution. When you substitute $u = x^2 + 1$ you must also replace $dx$, and getting that wrong loses a factor of $2x$ and the answer does not check.
+The second is losing a factor in a substitution. When you set
+$u = x^2 + 1$ you also have to replace $dx$ with $\frac{du}{2x}$. If you
+forget, the answer is wrong, and differentiating it will show you that.
 
 ## Where do the sciences need these?
 
-The techniques are not decoration, they are how the physical integrals get done. The work done in stretching a spring is $\int kx\, dx$, and the energy stored is $\int_0^x kx'\, dx'$. The charge on a capacitor is $\int \frac{V}{R} e^{-t/RC}\, dt$, and that is a substitution. The mass of a thin rod, and the moment of inertia of a disk, are both integrals where by parts or by substitution is what makes them manageable.
+In physics, the work done in stretching a spring by a distance $x$ is
+$\int_0^x kx'\, dx' = \frac{1}{2}kx^2$, which is also the energy stored
+in it. The moment of inertia of a uniform disk with a mass per unit area
+of $\sigma$ is $\int_0^R r^2 \cdot 2\pi\sigma r\, dr = \frac{1}{2}MR^2$.
+Both of those need only the power rule. The charge that reaches a
+capacitor is $\int \frac{V}{R} e^{-t/RC}\, dt$, and that one takes a
+substitution.
 
-In chemistry the concentration of a product in a reversible reaction needs both techniques in the same integral, because the rate is a difference of two products and one of them wants a substitution and the other wants by parts.
+In chemistry, a first-order reaction has a rate proportional to the
+concentration, $\frac{dc}{dt} = -kc$. If you bring everything with $c$
+to one side, you get $\int \frac{dc}{c} = -\int k\, dt$. The left side
+is a logarithm, and solving for $c$ gives an exponential decay. A
+reversible first-order reaction takes a substitution first, and its
+concentrations approach equilibrium exponentially.
 
-In engineering the volume of a tapered column and the drag force on an aircraft wing are both integrals that come straight out of a physical model once you have integrated them, and the numbers you get from them are what size the structure.
+In engineering, integrating the cross-sectional area of a tapered column
+along its height gives its volume, and integrating the pressure over the
+surface of a wing gives the lift.
 
 ## Your turn
 
-**Find $\int 5x^4\, dx$.** It is $\frac{5x^5}{5} + C = x^5 + C$.
+**What is $\int 5x^4\, dx$?** Adding 1 to the exponent and dividing by
+the new one gives $\frac{5x^5}{5} + C = x^5 + C$.
 
-**Find $\int x(x^2 + 3)^3\, dx$.** With $u = x^2 + 3$ and $du = 2x\, dx$, it is $\frac{1}{2} \int u^3\, du = \frac{u^4}{8} + C = \frac{(x^2+3)^4}{8} + C$.
+**What is $\int x(x^2 + 3)^3\, dx$?** With $u = x^2 + 3$ and
+$du = 2x\, dx$, it is
+$\frac{1}{2} \int u^3\, du = \frac{u^4}{8} + C = \frac{(x^2+3)^4}{8} + C$.
 
-**Find $\int x e^{2x}\, dx$.** By parts with $u = x$ and $dv = e^{2x}\, dx$, so $v = \frac{e^{2x}}{2}$, it is $\frac{x e^{2x}}{2} - \frac{e^{2x}}{4} + C$.
+**What is $\int x e^{2x}\, dx$?** By parts with $u = x$ and
+$v = \frac{e^{2x}}{2}$, it is
+$\frac{x e^{2x}}{2} - \int \frac{e^{2x}}{2}\, dx = \frac{x e^{2x}}{2} - \frac{e^{2x}}{4} + C$.
 
-**Why does the power rule not work for $n = -1$?** Because it would give $\frac{x^0}{0}$, and the antiderivative of $\frac{1}{x}$ is the logarithm instead.
+**Why does the power rule for integrals not work for $n = -1$?** Because
+it would mean dividing by zero. The antiderivative of $\frac{1}{x}$ is
+$\ln|x|$ instead.
 
-**What is wrong with writing $\int 2x\, dx = x^2$?** It omits the constant of integration, and while the constant cancels in a definite integral it matters for an indefinite one.
+**What is missing from $\int 2x\, dx = x^2$?** The constant of
+integration is missing. The answer is $x^2 + C$, because every function
+of that form has the derivative $2x$.
 
 ## What to take away
 
-Most primitives come from the power rule reversed, from a substitution that removes a chain rule, or from integration by parts, which reverses the product rule. Choosing which factor is $u$ in integration by parts is the skill that decides whether it works. Every answer should be checked by differentiating, because that catches the lost constants and the lost factors of 2.
+Most of the antiderivatives you will meet come from the power rule run
+backward, from a substitution, which reverses the chain rule, or from
+integration by parts, which reverses the product rule. In integration by
+parts, the choice of $u$ decides whether the new integral is easier than
+the old one. Check every answer by differentiating it, because that
+catches lost factors and wrong signs.

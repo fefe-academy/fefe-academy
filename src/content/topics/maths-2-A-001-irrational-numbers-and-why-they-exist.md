@@ -5,53 +5,102 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The square root of 2 cannot be written as a fraction. That fact cost the ancient Greeks a voyage, and it created a whole family of numbers."
+cover: "The square root of 2 cannot be written as a fraction. The ancient Greeks proved it, and the proof opened up a whole family of numbers."
 ---
 
-Why do irrational numbers exist? Ask for the side of a square whose area is 2 square units, and you get the square root of 2. Ask what that number actually is, as a decimal, and the answer runs on forever without repeating: 1.41421356237... There is no fraction that equals it exactly.
+Why do irrational numbers exist? Because some lengths that you can draw
+are not equal to any fraction. Take a square with an area of 2 square
+units. Its side is the square root of 2, and as a decimal that number
+runs on forever without repeating: 1.41421356237... No fraction equals
+it exactly.
 
-This is not an oddity. It is the first crack in the idea that all numbers are ratios, and once you see it you cannot unsee it. This lesson is about the numbers that cannot be written as fractions, about the proof that they exist, and about why mathematics was forced to accept them.
+This lesson is about the numbers that cannot be written as fractions,
+the proof that they exist, and the reason mathematics had to accept
+them.
 
-## What two kinds of number make one family?
+## What are the two kinds of real number?
 
-A **rational number** is any number that can be written as a ratio of two integers, with a nonzero denominator. $\frac{3}{4}$, $-2$, $0.25$ and $6$ are all rational, because each is some ratio of whole numbers, with the number of tenths or quarters written as a fraction.
+A **rational number** is any number that can be written as a ratio of
+two integers, with a denominator that is not zero. $\frac{3}{4}$ is
+rational, and so are $-2 = \frac{-2}{1}$, $0.25 = \frac{1}{4}$ and
+$6 = \frac{6}{1}$.
 
 An **irrational number** is a real number that is not rational, which is to say that no ratio of integers equals it exactly.
 
-The two together account for every real number there is. The question is not whether irrational numbers exist but why we should have expected them not to.
+Together the two kinds make up all the real numbers, and no number
+belongs to both.
 
-## How can we prove irrational numbers exist?
+## How can you prove that the square root of 2 is irrational?
 
-The classical proof is the one that caused trouble in the ancient world. It goes like this.
+The classical proof works by contradiction. You assume the opposite of
+what you want to show, and then you find that it cannot be true.
 
-Suppose that the square root of 2 is rational, so that $\sqrt{2} = p/q$ with $p$ and $q$ whole numbers and no common factor. Squaring gives $p^2 = 2q^2$, so $p^2$ is even, and so $p$ itself must be even. Write $p = 2k$, and then $4k^2 = 2q^2$, so $q^2 = 2k^2$, so $q$ is even as well. Both $p$ and $q$ are even, which contradicts the assumption that they share no common factor.
+Suppose that the square root of 2 is rational. Then
+$\sqrt{2} = \frac{p}{q}$, where $p$ and $q$ are whole numbers with no
+common factor. Squaring gives $p^2 = 2q^2$, which means that $p^2$ is
+even. The square of an odd number is always odd, so $p$ itself must be
+even. Write $p = 2k$. Then $4k^2 = 2q^2$, which simplifies to
+$q^2 = 2k^2$, so $q$ is even as well. Both numbers are even, which
+contradicts the assumption that they have no common factor.
 
-$\sqrt{2}$ is not rational. It is worth noticing that the proof never computes the number. It does not need to. It shows a number cannot be written in a certain form, and that is enough to show it exists in the other form.
+The assumption was false, so no fraction has a square of exactly 2. The
+proof never computes the number, and it does not need to. It tells you
+only that the square root of 2 is not a fraction. The number itself is
+there all the same, because it is the diagonal of a square with sides of
+length 1.
 
-The story goes that the man who found this proof, Hippasus, was drowned at sea by his fellow Pythagoreans for making trouble with the mathematics. Whether or not that is true, it is certain that the discovery was unwelcome, because the Pythagoreans believed all things were ratios of whole numbers, and the square root of 2 broke their worldview.
+The discovery is usually credited to the followers of Pythagoras, who
+believed that everything could be explained with ratios of whole
+numbers. A legend says that one of them, Hippasus, was drowned at sea
+for revealing it. The sources were written centuries later and disagree
+with each other, so nobody knows how the news was really received.
 
 ## What makes a decimal irrational?
 
-The practical test is easier than the proof. A rational number's decimal expansion either terminates, like 0.5, or repeats forever, like 0.3333... An irrational number's decimal expansion does neither. It goes on forever without settling into a repeating block.
+The decimal tells the two kinds apart. The decimal of a rational number
+either ends, like 0.5, or repeats forever, like 0.3333... The decimal of
+an irrational number goes on forever and never settles into a repeating
+block.
 
-That is exactly why $\frac{1}{3}$ is rational and $\sqrt{2}$ is irrational. One third has a repeating digit, so it is a fraction, while the square root of 2 has a decimal that never settles.
+Long division shows why. When you divide 1 by 7, the only possible
+remainders are 1 to 6, so sooner or later one of them comes back and the
+digits start again. That gives $\frac{1}{7} = 0.142857142857...$, with a
+block of six digits. The same happens with every fraction whose division
+does not come to an end.
 
-The same test settles the case of $\frac{1}{7} = 0.142857142857...$, which repeats a block of six digits and is therefore rational. $\pi = 3.14159265358979...$ has no repeating block, and it is irrational.
+It works in the other direction too, because every decimal that ends or
+repeats can be turned back into a fraction. You cannot use the test just
+by looking at digits, though. $\pi$ begins 3.14159265358979..., and no
+list of its digits, however long, could prove that a repeating block
+never comes. Johann Lambert proved that $\pi$ is irrational in the
+1760s, by a very different route.
 
 ## Which irrational numbers are the most famous?
 
 Three of them matter more than the rest.
 
-**$\pi$** is the ratio of a circle's circumference to its diameter, and it is the same for every circle whatever its size, and it is about 3.14159. No fraction equals it. **$e$**, the base of natural logarithms, is about 2.71828, and it shows up in growth and decay everywhere. **$\sqrt{2}$** is the diagonal of a unit square.
+**$\pi$** is the ratio of a circle's circumference to its diameter. It
+is the same for every circle, about 3.14159. **$e$**, the base of
+natural logarithms, is about 2.71828, and it appears wherever something
+grows or decays continuously. **$\sqrt{2}$** is the diagonal of a square
+with sides of length 1.
 
-There are more that are famous for a different reason. $\sqrt{3}$, $\sqrt{5}$ and every other square root of a whole number that is not a perfect square is irrational. The sum of a rational and an irrational number is irrational, and the product of a nonzero rational and an irrational number is irrational, and those two facts are useful.
+There are infinitely many others. The square root of every whole number
+that is not a perfect square is irrational, so $\sqrt{3}$ and $\sqrt{5}$
+are. If you add a rational number to an irrational one, the result is
+irrational. If you multiply an irrational number by a rational number
+that is not zero, that is irrational as well.
 
 ### How do you prove a sum is irrational?
 
-You are asked to show that $\sqrt{2} + 3$ is irrational. You argue by contradiction. Suppose it were rational, say $\sqrt{2} + 3 = r$ with $r$ rational. Then subtracting 3 gives $\sqrt{2} = r - 3$, and the difference of two rational numbers is rational. $\sqrt{2}$ would be rational, which the proof above shows is impossible. $\sqrt{2} + 3$ is irrational.
+You want to show that $\sqrt{2} + 3$ is irrational, and you argue by
+contradiction again. Suppose it were rational, and call it $r$.
+Subtracting 3 gives $\sqrt{2} = r - 3$, and the difference of two
+rational numbers is rational. That would make $\sqrt{2}$ rational, which
+the proof above rules out. Therefore $\sqrt{2} + 3$ is irrational.
 
 $$
 \sqrt{2} + 3 = r \Rightarrow \sqrt{2} = r - 3 \in \mathbb{Q} \quad \text{(contradiction)}
@@ -59,24 +108,52 @@ $$
 
 ## Why did mathematics have to accept them?
 
-The reason this matters is not curiosity. It is that the irrational numbers are exactly what the Pythagorean theorem forces into existence. The theorem says that in a right triangle the square of the hypotenuse equals the sum of the squares of the other two sides, and take an isosceles right triangle with legs of 1, and the hypotenuse is $\sqrt{2}$, and that number has to exist whether or not anyone likes it.
+Geometry leaves no choice. The Pythagorean theorem says that in a right
+triangle the square of the hypotenuse equals the sum of the squares of
+the other two sides. Take a right triangle with two legs of length 1.
+The square of its hypotenuse is $1 + 1 = 2$, so the hypotenuse is
+$\sqrt{2}$. You can draw that line with a ruler, and it has to have a
+length.
 
-The geometric fact that a square of area 1 has a diagonal longer than 1 and shorter than 2 forces the number $\sqrt{2}$ into being, and the number turns out to be irrational, and there it stays.
+If only fractions counted as numbers, the diagonal of a simple square
+would have no length at all. Mathematicians accepted a larger set of
+numbers instead, the real numbers, in which every length has its place.
 
-The general lesson is worth stating, because it is one of the deepest habits in the subject. If mathematics proves that something must exist, then it exists, and finding out what it is like is a further problem rather than an objection.
+The same thing has happened more than once. The counting numbers have no
+answer to 3 minus 5, and that problem led to the negative numbers. When
+a sensible question has no answer among the numbers you have,
+mathematics extends the numbers.
 
 ## Your turn
 
-**What is the definition of an irrational number?** A real number that cannot be written as a ratio of two integers, and equivalently one whose decimal expansion neither terminates nor repeats.
+**What is an irrational number?** It is a real number that cannot be
+written as a ratio of two integers, which means that its decimal neither
+ends nor repeats.
 
-**Why is $0.3333...$ rational while $0.31415926...$ is not?** The first repeats a block of digits forever, and any repeating decimal is a fraction; the second has no repeating block.
+**Why is $0.3333...$ rational while $\frac{\pi}{10}$ is not?** The first
+repeats a digit forever, and every repeating decimal is a fraction. If
+$\frac{\pi}{10}$ were rational, ten times it would be rational too, and
+$\pi$ is not.
 
-**Show that $2\sqrt{3}$ is irrational.** If it were rational, dividing by the rational number 2 would make $\sqrt{3}$ rational, which it is not.
+**Why is $2\sqrt{3}$ irrational?** If it were rational, dividing it by 2
+would make $\sqrt{3}$ rational, and it is not, because 3 is not a
+perfect square.
 
-**Is the sum of two irrational numbers always irrational?** No. $\sqrt{2}$ and $-\sqrt{2}$ are both irrational and their sum is 0, which is rational.
+**What example shows that the sum of two irrational numbers can be
+rational?** $\sqrt{2}$ and $-\sqrt{2}$ are both irrational, and their
+sum is 0, which is rational.
 
-**How do you know the hypotenuse of a right triangle with legs of 1 must have a length?** The Pythagorean theorem says its square is 2, and a positive length whose square is 2 exists, and that length is $\sqrt{2}$.
+**How does a right triangle with two legs of length 1 show that there
+must be a number whose square is 2?** Its hypotenuse is a line you can
+draw, so it has a length, and the Pythagorean theorem says that the
+square of that length is 2.
 
 ## What to take away
 
-A rational number is a ratio of integers, and an irrational number is a real number that is not. The proof that the square root of 2 is irrational needs no arithmetic at all, only parity and contradiction. The practical test is the decimal: a rational decimal terminates or repeats, an irrational one does neither. The irrational numbers exist because the Pythagorean theorem forces them to.
+A rational number is a ratio of integers, and an irrational number is a
+real number that is not. The proof that the square root of 2 is
+irrational needs only odd and even numbers and a contradiction, and it
+never computes the number. The decimal of a rational number ends or
+repeats, and the decimal of an irrational one does neither. Irrational
+numbers had to be accepted because simple figures, such as the diagonal
+of a square, have irrational lengths.

@@ -5,104 +5,176 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Relief is the height difference between the highest and lowest point. Landscape is the whole shape of the ground. They are different things, and confusing them causes real mistakes."
+cover: "Relief is the difference in height between the highest and lowest points of an area. Landscape is the whole shape of the ground. Here is why the difference matters."
 ---
-What is the difference between relief and landscape? The two words get used as if they mean the same thing, and they do not: the difference between them is the difference between a number and a picture.
+What is the difference between relief and landscape? Relief is a number,
+and landscape is the whole picture.
 
-**Relief is the vertical distance between the highest and lowest points of an area. Landscape is the entire configuration of the surface, its shape, its materials, its drainage and its history.**
+**Relief is the vertical distance between the highest and lowest points
+of an area. Landscape is the entire surface, with its shape, its
+materials, its drainage and its history.**
 
-Relief is something you can put a number on. Landscape is something you can only describe.
+You can work out relief from a map in a minute. A landscape has to be
+described.
 
-## What exactly is the distinction?
+## How is relief different from elevation?
 
 Consider a flat plain at 300 meters above sea level with a single isolated hill rising 200 meters above it.
 
-The relief of that area is 200 meters, because the relief is the maximum height difference, not the height above sea level.
+The relief of that area is 200 meters. The height of the plain above sea
+level makes no difference to it.
 
-Consider a mountain range with peaks at 3,000 meters and valleys at 1,000 meters, in a country whose plains are at 100 meters.
+Now consider a mountain range with peaks at 3,000 meters and valleys at
+1,000 meters, in a country whose plains lie at 100 meters.
 
-That range has a relief of 2,000 meters, and its elevation is 2,900 meters above the plains.
+The relief inside the range is 2,000 meters. The elevation of the peaks
+is 3,000 meters, because elevation is measured from sea level. If the
+plains are counted as part of the area, the relief becomes 2,900 meters.
 
-The two numbers answer different questions. **Elevation** is height above a datum, usually sea level, and it is what you read on a topographic map. **Relief** is the internal variability, and it is what determines how much energy gravity has to release.
+The two numbers answer different questions. **Elevation** is height
+above a datum, usually sea level, and it is what you read on a
+topographic map. **Relief** is the range of elevations inside an area,
+and it tells you how far water and rock can fall.
 
-This is why relief matters more than elevation for most purposes. A place with 2,000 meters of relief has enormous potential for landslides, flash floods and avalanches, regardless of whether it is at sea level or on top of a plateau.
+For many purposes relief matters more than elevation. A place with 2,000
+meters of relief can have landslides, flash floods and avalanches,
+whether its valleys lie near sea level or high on a plateau.
 
 ## Why does the distinction matter in practice?
 
-The practical consequences run through everything.
+Relief affects almost everything that happens at the surface.
 
-**Hydrology** depends on relief, because the height difference between two points is what drives the flow of water between them. Two places with the same mean elevation can have completely different flood risk depending on how the relief is arranged.
+**Hydrology** depends on relief, because water runs from high ground to
+low ground. Two places with the same average elevation can have very
+different flood risks, depending on how steep the land around them is.
 
-**Erosion** depends on relief, because steeper slopes deliver more sediment downhill. The average rate of erosion in a mountain range with 2,000 meters of relief is typically several times that of a plain with 50 meters of relief, even if the plain is at a higher elevation.
+**Erosion** depends on relief, because steeper slopes deliver more
+sediment downhill. In regions where no mountains are being pushed up,
+the rate of erosion rises roughly in step with the relief. By that rule,
+a region with 2,000 meters of relief wears down about 40 times as fast
+as a plain with 50, and ranges that are still rising erode faster still.
 
-**Rock and soil** depend on relief, because a steep slope sheds material faster than it can accumulate soil, while a gentle slope retains soil and accumulates a thick profile.
+**Soil** depends on relief, because a steep slope sheds loose material
+before it can build up, while a gentle slope keeps it and can grow a
+thick layer.
 
-**Human settlement** depends on relief, because flat ground is easier and cheaper to build on, and this is why the great cities sit on plains or in broad valleys, and why the same city can be at 5 meters or 500 meters.
+**Human settlement** depends on relief, because flat ground is easier
+and cheaper to build on. Most great cities sit on plains or in broad
+valleys, whether the ground is 5 meters above sea level or 500.
 
-**Communication** depends on relief, because every pass, gorge and gradient is a pinch point on a route.
+**Transport** depends on relief, because roads and railroads have to
+pass through gaps and gorges and avoid the steepest grades.
 
 ## What are the measures of relief?
 
-There are three numbers you should be able to define.
+There are several measures, and their names are easy to mix up.
 
-**Absolute relief** is the maximum elevation of the area minus the minimum elevation of the area, and it is the simplest and most common.
+**Absolute relief** means the elevations themselves, measured above a
+datum such as sea level.
 
-**Relative relief** is the difference between the highest point and the local average, and it measures how prominent the high ground is within its own surroundings, which is why a 500-meter hill on a plain has a large relative relief and a 2,000-meter peak in a 3,000-meter range has a small one.
+**Relative relief** is the highest elevation in an area minus the
+lowest. It is what most people mean when they just say relief.
 
-**Local relief** is the roughness at a small scale, and it is what you feel when you walk across it, and it is the scale that matters for engineering and for erosion.
+**Local relief** is the same difference taken inside a window of a fixed
+size, often a circle about 10 kilometers across, so that different
+places can be compared fairly. Unevenness on a smaller scale, the kind
+you feel underfoot, is called **surface roughness**.
 
-There is a fourth, useful, measure: the **relief ratio**, which is the relative relief divided by the horizontal distance over which it occurs, and that ratio is a measure of how steep the landscape is overall, and it is what tells you whether a landscape looks mountainous or flat from a distance.
+The **relief ratio** is the relief of a river basin divided by its
+length. It is a quick measure of how steep the whole basin is.
 
-## How do you calculate relief and its energy?
-Consider a hillslope with a vertical drop of 400 meters over a horizontal distance of 2 kilometers, and the horizontal distance is 2,000 meters.
+## How do you calculate a slope and its energy?
 
-The **slope** is the drop over the run, which is 400 divided by 2,000, which is 0.20, or 20 percent, or a gradient of 1 in 5.
+Consider a hillslope that drops 400 meters over a horizontal distance of
+2 kilometers, which is 2,000 meters.
 
-The **gradient in degrees** follows from the tangent of the angle, so $\tan \theta = 0.20$, which gives $\theta \approx 11.3$ degrees.
+The **slope** is the drop over the run, 400 divided by 2,000, which is
+0.20. That is 20 percent, or 1 in 5.
 
-Now the number that matters. The **potential energy** available per unit mass is $g \times h$, where $h$ is the height difference.
+The angle follows from its tangent, so $\tan \theta = 0.20$ gives
+$\theta \approx 11.3$ degrees.
+
+Rock and water lose **potential energy** on the way down. For each
+kilogram the loss is $g \times h$, where $h$ is the height difference.
 
 $$
 E = g h = 9.81 \times 400 \approx 3924 \text{ J/kg}
 $$
 
-That is nearly 4 kilojoules of energy available for each kilogram of material, per kilogram, if it all goes into moving down the slope.
+That is nearly 4 kilojoules for every kilogram that goes from the top of
+the slope to the bottom.
 
 ### How do you compare two slopes?
 
-Now compare that with a 40-meter drop over 2 kilometers, a slope of 0.02, or 1.1 degrees.
+Now compare that with a 40-meter drop over the same 2 kilometers, a
+slope of 0.02, or 1.1 degrees.
 
-The available energy is $9.81 \times 40 = 392$ J/kg, which is one tenth of the first case.
+The energy is $9.81 \times 40 \approx 392$ J/kg, which is one tenth of
+the first case.
 
-The steep slope has ten times the gravitational energy available to move material. In practice the relationship is not linear, because on a steep slope material also has less time to settle, so the ratio of transport rates is usually steeper than 10 to 1.
+The steeper slope has ten times the energy available to move material.
+The difference in erosion can be larger than that on really steep
+ground, because slopes close to their limit begin to fail in landslides.
 
-This is the core of relief as a geomorphic variable: **relief is stored gravitational energy, and erosion spends it.**
+This is why relief matters so much to anyone who studies erosion.
+**Relief is stored gravitational energy, and erosion spends it.**
 
 ## Why is landscape more than relief?
 
-The final point is that landscape carries information that relief cannot.
+A landscape carries information that a single number can't.
 
-A plateau at 1,000 meters with 50 meters of relief is a different thing from a mountain at 1,000 meters with 50 meters of relief, and the difference is in the material, the structure and the history: one is a remnant of an old erosion surface and the other is a young fold.
+Two areas can have exactly the same relief and look nothing alike. A
+plateau with a canyon 500 meters deep has the same relief as a range of
+hills 500 meters high. The first is an old flat surface that a river has
+cut into, and the second may be folded rock that has been worn into
+ridges.
 
-The four things that make up a landscape description are: the **relief**, the **materials** at the surface, the **structure** of the rock beneath, and the **processes** acting on it. The geomorphologist's task is to say how the first three were produced by the fourth, and to explain why the same set of processes gives different landscapes in different places.
+A full description of a landscape has four parts. They are its
+**relief**, the **materials** at the surface, the **structure** of the
+rock beneath and the **processes** acting on it. The geologist's task is
+to explain how the processes, working on those materials and that
+structure, made the shapes you see.
 
-The usual reason is the lithology and the structure: a weak rock and a strong rock, under the same climate and the same rainfall, make completely different landscapes. That is why the geology has to come before the geomorphology in almost every real study.
+Weak rock and strong rock can make completely different landscapes under
+the same climate and the same rainfall. That is why the study of a
+landscape usually starts with a geological map.
 
 ## Your turn
 
-**A region has its highest point at 800 meters and its lowest at 250 meters. What is its absolute relief?** 550 meters, because the relief is the difference between the maximum and the minimum elevation.
+**A region has its highest point at 800 meters and its lowest at 250
+meters. What is its relief?** 800 minus 250 is 550 meters. Relief is the
+difference between the highest and the lowest elevation in the area.
 
-**Why is a hill of 200 meters on a plain more prone to landslides than a 200-meter range of low hills?** Because relative relief, not absolute elevation, measures how much energy the slope can release, and the isolated hill has more of it in a short distance.
+**Two hills both rise 200 meters. One drops to the plain over 500
+meters, and the other over 5 kilometers. Which is more likely to have
+landslides, and why?** The first one. Both have the same relief and the
+same energy per kilogram, but the first is ten times as steep. The risk
+of landslides depends on the steepness and on the rock.
 
-**A slope drops 300 meters over 1,500 meters. What is its gradient and its angle?** The gradient is 300 divided by 1,500, which is 0.20 or 1 in 5, and the angle is about 11.3 degrees.
+**A slope drops 300 meters over 1,200 meters. What is its gradient and
+its angle?** The gradient is 300 divided by 1,200, which is 0.25, or 1
+in 4, and the angle is about 14 degrees.
 
-**How much gravitational energy per kilogram is available on a 1,000-meter slope?** $9.81 \times 1000 = 9810$ J/kg, or about 9.8 kilojoules per kilogram.
+**How much gravitational energy does each kilogram lose on a slope with
+a drop of 1,000 meters?** $9.81 \times 1000 = 9810$ J/kg, or about 9.8
+kilojoules per kilogram.
 
-**What is the difference between absolute and relative relief?** Absolute relief is the range of elevation in the area, while relative relief is how far the highest point stands above the local average.
+**What is the difference between absolute and relative relief?**
+Absolute relief means elevations measured above a datum such as sea
+level. Relative relief is the highest elevation in an area minus the
+lowest.
 
 ## What to take away
 
-Relief is the vertical range of an area and landscape is its whole shape, its materials, its structure and its history. Elevation is height above a datum; relief is internal variability, and it is the variable that governs hydrology, erosion, soil depth and settlement. Absolute relief is the elevation range, relative relief is how far the high point stands above the local average, and local relief is the roughness at small scale. Because relief is stored gravitational energy, $E = gh$, the height difference sets the potential for erosion, and a slope with ten times the height difference has roughly ten times the energy to spend.
+Relief is the vertical range of an area, and landscape is its whole
+shape, its materials, its structure and its history. Elevation is height
+above a datum. Relief is the range of elevations inside an area, and it
+governs drainage, erosion, soil depth and settlement. Relative relief is
+the highest point minus the lowest, local relief is the same thing
+inside a window of fixed size, and absolute relief means the elevations
+themselves. Relief is stored gravitational energy, $E = gh$, so a slope
+with ten times the height difference gives each kilogram ten times the
+energy to spend.

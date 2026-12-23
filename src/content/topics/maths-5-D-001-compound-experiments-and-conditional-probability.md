@@ -5,123 +5,211 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Two experiments in a row, where the first changes the odds on the second. The machinery for that is the whole reason probability has a notation."
+cover: "When one thing has already happened, the chances of the next one can change. Conditional probability is how you keep track of that."
 ---
-What is a **compound experiment**, and why was probability notation invented for it? It is one made of two or more stages, and the notation of probability was invented for exactly this situation because the events in the later stages are not the same events as in the earlier ones, and you need to say which version of an event you mean.
+What is a **compound experiment**, and why does it need its own
+notation? It is an experiment with two or more stages, such as drawing
+two marbles from a bag one after the other. What happens at the first
+stage can change the chances at the second, so you need a way to write a
+probability that depends on something that has already happened.
 
-The tool is the **conditional probability**, $P(A \mid B)$, the probability of $A$ given that $B$ has already happened.
+The tool is the **conditional probability**, which is written
+$P(A \mid B)$ and read "the probability of $A$ given $B$".
 
-## How does conditional probability arise and what defines it?
+## How is conditional probability defined?
 
-Conditional probability is defined by a ratio:
+It is defined as a ratio:
 
 $$
 P(A \mid B) = \frac{P(A \cap B)}{P(B)}
 $$
 
-The picture behind it is simple. When you know $B$ has happened, the sample space shrinks to $B$, and the outcomes in $A$ are the part of $B$ that is also in $A$. The probability is that part divided by the whole of $B$.
+The picture behind it is simple. Once you know that $B$ has happened,
+only the outcomes in $B$ are still possible. The ones that also belong
+to $A$ make up the overlap of the two, so the probability is the size of
+the overlap divided by the size of $B$.
 
 ### How do you calculate with a shrinking sample space?
 
-A bag holds 4 red and 6 blue counters, and you draw one and it is red. Now the bag has 3 red and 6 blue left. The probability that the next one is red is $\frac{3}{9} = \frac{1}{3}$, and that is exactly what the formula gives, because $P(\text{red}) = \frac{4}{10}$, $P(\text{red and red}) = \frac{4}{10} \times \frac{3}{9}$, and dividing gives $\frac{3}{9}$.
+A bag holds 4 red and 6 blue marbles. You draw one and it is red, so 3
+red and 6 blue ones are left, and the probability that the next one is
+red is $\frac{3}{9} = \frac{1}{3}$. The formula agrees. The probability
+of two reds is $\frac{4}{10} \times \frac{3}{9}$ and the probability of
+a red first is $\frac{4}{10}$, so dividing one by the other leaves
+$\frac{3}{9}$.
 
-The conditioning is not a technicality. It changes the numbers, and the amount it changes them is the whole content of the subject.
+Before the first draw the probability of a red marble was
+$\frac{4}{10}$, so knowing the first result has changed the answer.
 
 ## How does the multiplication rule work in general?
 
-Conditional probability gives the multiplication rule in its general form:
+If you rearrange the definition, you get the multiplication rule in its
+general form:
 
 $$
 P(A \cap B) = P(B) \times P(A \mid B)
 $$
 
-The order of the two factors is a matter of convention and the condition is what matters. When the events are **independent**, meaning that knowing $B$ tells you nothing about $A$, the conditional probability collapses to the plain one and the rule becomes $P(A \cap B) = P(A)P(B)$.
+You can also start from $A$ and write it as $P(A) \times P(B \mid A)$.
+When the events are **independent**, knowing $B$ tells you nothing about
+$A$, so $P(A \mid B)$ is just $P(A)$ and the rule becomes
+$P(A \cap B) = P(A)P(B)$.
 
-## What does independence mean in both directions?
+## Does independence work in both directions?
 
-Independence is symmetric, and it is worth writing out what it means in probability language. Two events $A$ and $B$ are independent exactly when:
+It does. If knowing $B$ tells you nothing about $A$, then knowing $A$
+tells you nothing about $B$. As long as both events have a probability
+above zero, they are independent exactly when:
 
 $$
 P(A \mid B) = P(A) \quad \text{and} \quad P(B \mid A) = P(B)
 $$
 
-The second follows from the first when $P(A)$ and $P(B)$ are both nonzero, and it is worth checking both because the asymmetry of the notation hides the symmetry of the idea.
+Each of these follows from the other, so in practice you only have to
+check one of them. The quickest test is usually whether $P(A \cap B)$
+equals $P(A)P(B)$.
 
 ### How do you test whether events are independent?
 
-In a class of 50, 30 study French and 20 study German, and 12 study both. $P(F) = \frac{30}{50} = 0.6$ and $P(G) = \frac{20}{50} = 0.4$ and $P(F \cap G) = \frac{12}{50} = 0.24$. $P(F)P(G) = 0.6 \times 0.4 = 0.24$, which is exactly the joint probability, and so the two are independent.
+Of the 50 people in an office, 30 drink coffee, 20 drink tea and 12
+drink both. That gives $P(C) = \frac{30}{50} = 0.6$,
+$P(T) = \frac{20}{50} = 0.4$ and $P(C \cap T) = \frac{12}{50} = 0.24$.
+The product $0.6 \times 0.4$ is also $0.24$, so in this office the two
+are independent.
 
-The check that surprises people: the conditional probability $P(F \mid G) = \frac{0.24}{0.4} = 0.6$ equals $P(F)$, which is what independence means.
+The conditional probability says the same thing.
+$P(C \mid T) = \frac{0.24}{0.4} = 0.6$, which equals $P(C)$, so knowing
+that someone drinks tea tells you nothing about whether they drink
+coffee.
 
-## How does the chain rule work for longer chains?
+## How does the multiplication rule work for longer chains?
 
-For three or more stages the multiplication rule chains:
+For three stages you multiply three probabilities, and each one is
+conditional on everything that has happened before it:
 
 $$
 P(A \cap B \cap C) = P(A) \times P(B \mid A) \times P(C \mid A \cap B)
 $$
 
-In the sciences this is how a compound probability with a physical chain gets computed, and the conditional probability at each step is where the physics enters.
+This is called the **chain rule** of probability. In a real problem the
+hard part is usually finding the conditional probability at each step.
 
 ### How do you calculate a chain of events?
 
-A factory has two machines in series. The first works 95% of the time, and if the first works the second works 90% of the time, and if the first fails the second works only 40% of the time because it is fed a damaged part. The probability that a component passes both is:
+A factory runs every part through two machines. The first one works
+correctly 95% of the time. If it does, the second one works correctly
+90% of the time. If the first one fails, the second is fed a damaged
+part and works correctly only 40% of the time. The probability that both
+work correctly is:
 
 $$
-P(\text{both pass}) = P(\text{first passes}) \times P(\text{second passes} \mid \text{first passes}) = 0.95 \times 0.90 = 0.855
+P(\text{both work}) = P(\text{first works}) \times P(\text{second works} \mid \text{first works}) = 0.95 \times 0.90 = 0.855
 $$
 
-That $0.855$ is the answer to the question that was asked: a component has passed both machines when the first passed and the second passed. The second branch, where the first fails and the second somehow still works, contributes $0.05 \times 0.40 = 0.02$ to a different and less useful question, which is whether the part is accepted by at least one machine, and that comes to $0.855 + 0.02 = 0.875$.
+The second machine can also work after the first one has failed, with a
+probability of $0.05 \times 0.40 = 0.02$. Adding the two gives
+$0.855 + 0.02 = 0.875$, which is the probability that the second machine
+works, whatever the first one did. The probability that at least one of
+them works is $1 - 0.05 \times 0.60 = 0.97$.
 
-The point of the conditional probability here is that $0.90$ is not the second machine's pass rate, it is its pass rate *given that the first worked*, and the two are different numbers.
+The number 0.90 is the second machine's success rate *given that the
+first one worked*. Its success rate overall is 0.875, so the two are not
+the same.
 
 ## What does a tree diagram show?
 
-A **tree diagram** keeps the whole structure visible. Each branch is labeled with a conditional probability, and the probability of a route is the product along it, and the probability of the event is the sum over the routes that produce it.
+A **tree diagram** shows every route at once. You label each branch with
+its conditional probability. To get the probability of a route you
+multiply along it, and to get the probability of an event you add up the
+routes that lead to it.
 
 ### How do you read a tree diagram?
 
-The tree for the two-machine problem has four leaves, with probabilities $0.95 \times 0.90 = 0.855$, $0.95 \times 0.10 = 0.095$, $0.05 \times 0.40 = 0.02$ and $0.05 \times 0.60 = 0.03$. They add to 1.00, which is the check that every branch has been counted and that the tree is well formed.
+The tree for the two machines has four routes, with the probabilities
+$0.95 \times 0.90 = 0.855$, $0.95 \times 0.10 = 0.095$,
+$0.05 \times 0.40 = 0.02$ and $0.05 \times 0.60 = 0.03$. They add up to
+1, which confirms that every possibility has been counted.
 
 ## How does conditioning change the sample space?
 
-It is worth being concrete about what conditioning does, because the intuition that it sometimes fails to match.
+Intuition often goes wrong here, so it helps to spell out what
+conditioning does.
 
-When you condition on an event, the sample space for the conditional calculation is the conditioning event itself, and everything outside it becomes irrelevant. That is why $P(A \mid B)$ is generally different from $P(A)$, and why the size of the difference is the surprise factor.
+When you condition on an event, that event becomes the whole sample
+space, and everything outside it stops mattering. That is why
+$P(A \mid B)$ is usually different from $P(A)$.
 
-A useful diagnostic is to compute the conditional probability both ways. When $P(A \mid B)$ is much bigger than $P(A)$ then $A$ and $B$ are positively associated, and when it is much smaller they are negatively associated, and when they are equal they are independent.
+Comparing the two numbers tells you how the events are related. If
+$P(A \mid B)$ is larger than $P(A)$, the events are **positively
+associated**. If it is smaller, they are **negatively associated**, and
+if the two are equal, the events are independent.
 
-### How can two ways lead to two answers?
+### What does a negative association look like?
 
-In a class of 100, 40 study physics and 60 study chemistry, and 20 study both. $P(\text{physics}) = 0.4$, and $P(\text{physics} \mid \text{chemistry}) = \frac{20}{60} = 0.33$, which is smaller than 0.4.
+100 people are asked how they travel to work in a normal week. 40 of
+them cycle at least once, 60 drive at least once, and 20 do both. That
+gives $P(\text{cycles}) = 0.4$, while
+$P(\text{cycles} \mid \text{drives}) = \frac{20}{60} = 0.33$, which is
+smaller.
 
-Students who study chemistry are less likely to study physics than a random student is, and the two subjects are negatively associated, and the number 20 is what tells you that.
+In this group, the people who drive are less likely to cycle than a
+person picked at random, so the two are negatively associated. If they
+were independent, you would expect $100 \times 0.4 \times 0.6 = 24$
+people to do both.
 
 ## Where is conditional probability used?
 
-In medicine the sensitivity and specificity of a test are conditional probabilities, and combining a test result with the base rate of a disease is exactly this machinery.
+In medicine, the **sensitivity** of a test is the probability of a
+positive result given that the person is ill, and its **specificity** is
+the probability of a negative result given that the person is healthy.
+Both of them are conditional probabilities.
 
-In genetics the probability of an offspring's phenotype from its parents' genotypes is a chain of conditional probabilities.
+In genetics, the chance that a child shows a trait depends on the genes
+of both parents, and you work it out as a chain of conditional
+probabilities.
 
-In reliability engineering the whole point of a redundant system is that the failure of one component changes the probability of the others, and the conditional probability is what captures that.
+In reliability engineering, a backup protects you only if it does not
+fail together with the main part. If the same flood or power outage can
+knock out both, the chance that the backup fails *given that the main
+part has failed* is much higher than its ordinary failure rate, and the
+backup is worth far less than it seems.
 
-In geology the same structure appears when you are trying to work out which of two rock types produced a signal, because the reliability of the instrument depends on the rock it was looking at.
+In geology, some kinds of rock produce a certain signal more often than
+others. If you know the probability of the signal given each kind of
+rock, you can work out which rock you are probably looking at.
 
 ## Your turn
 
-**$P(A) = 0.4$, $P(B) = 0.5$ and $P(A \cap B) = 0.1$. What is $P(A \mid B)$?** It is $\frac{0.1}{0.5} = 0.2$.
+**If $P(A) = 0.4$, $P(B) = 0.5$ and $P(A \cap B) = 0.1$, what is
+$P(A \mid B)$?** It is the overlap divided by $P(B)$, which is
+$\frac{0.1}{0.5} = 0.2$.
 
-**Two dice are rolled. What is the probability that the second is a 6 given that the first was a 5?** The rolls are independent, so it is $\frac{1}{6}$, and the conditioning changes nothing.
+**Two dice are rolled and the first one shows a 5. What is the
+probability that the second one shows a 6?** It is still $\frac{1}{6}$,
+because the two rolls are independent and the first result changes
+nothing.
 
-**A bag holds 3 red and 5 blue counters. Two are drawn without replacement. What is the probability the second is red given the first was blue?** There are 9 counters left and 3 red ones, so it is $\frac{3}{9} = \frac{1}{3}$.
+**A bag holds 3 red and 5 blue marbles. You draw a blue one and do not
+put it back. What is the probability that the next one is red?** There
+are 7 marbles left and 3 of them are red, so it is $\frac{3}{7}$, about
+0.43.
 
-**Why does $P(A \mid B)$ need $P(B) > 0$?** Because you divide by $P(B)$, and an event that never happens leaves you with no information to condition on.
+**Why does $P(A \mid B)$ need $P(B) > 0$?** Because the definition
+divides by $P(B)$, and an event that never happens leaves you with
+nothing to condition on.
 
-**A chain has three links, and each works independently with probability 0.9. What is the probability that the whole chain works?** It is $0.9^3 = 0.729$.
+**A chain has four links, and each one holds with probability 0.95,
+independently of the others. What is the probability that the whole
+chain holds?** All four have to hold, so it is $0.95^4 = 0.815$.
 
 ## What to take away
 
-Conditional probability is the probability of one event given another, and it is a ratio that shrinks the sample space to the conditioning event. The multiplication rule in its general form always involves a conditional probability, and it simplifies to a plain product only when the events are independent. A tree diagram is the clearest way to keep a multi-stage experiment straight.
+A conditional probability is the probability of one event given that
+another has happened, and conditioning on an event makes it the whole
+sample space. The general multiplication rule always contains a
+conditional probability, and it turns into a plain product only when the
+events are independent. A tree diagram is the clearest way to keep track
+of an experiment with several stages.

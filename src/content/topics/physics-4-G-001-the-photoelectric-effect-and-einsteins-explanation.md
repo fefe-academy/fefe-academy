@@ -5,22 +5,22 @@ subject: physics
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Light ejects electrons from a metal. The wave picture of light cannot explain that, and the explanation that can gave us photons."
 ---
 Why does a faint light knock electrons out at all, and why does a bright light not knock them out harder? Light shines on a metal and electrons come out of it; that seems unremarkable until you ask those two questions. The answer is that light is not a continuous wave but a stream of discrete packets of energy.
 
-Neither answer fits the wave picture of light, and the failure of the
-wave picture is what produced modern physics.
+Neither fact fits the wave picture of light, and that failure is one of
+the places where modern physics began.
 
 ## Why did the experiment not fit the wave picture?
 
 The setup is simple. A vacuum tube contains a metal surface,
 the cathode, and a collector plate, the anode, with a variable
-voltage between them. Light is shone on the cathode, and a
-current is measured, and a curve of current against voltage is plotted.
+voltage between them. Light shines on the cathode, the current is
+measured at each voltage, and the results are plotted as a curve.
 
 The classical wave prediction is that light carries energy
 continuously and spread out over the wavefront. A brighter
@@ -55,11 +55,9 @@ won him the Nobel Prize.
 discrete packets of energy, now called photons, and that the energy of
 each photon is proportional to the frequency of the light:**
 
-
 $$
 E = h\nu
 $$
-
 
 where $h$ is the Planck constant, $h = 6.62607015 \times 10^{-34}$ J·s,
 an exact value by the definition of the SI system.
@@ -82,11 +80,9 @@ hands over its energy at once.** There is nothing to accumulate.
 Einstein wrote the whole thing as one equation, the photoelectric
 equation:
 
-
 $$
-K_{max} = h\nu - \Phi
+K_{\text{max}} = h\nu - \Phi
 $$
-
 
 ## How do you work through a photoelectric calculation?
 
@@ -95,34 +91,26 @@ on a cesium surface, whose work function is 2.14 eV.
 
 **Step one, find the frequency of the light.**
 
-
 $$
 \nu = \frac{c}{\lambda} = \frac{2.998 \times 10^8 \text{ m/s}}{300 \times 10^{-9} \text{ m}} = 9.99 \times 10^{14} \text{ Hz}
 $$
 
-
 **Step two, find the energy of one photon.** It is easier in
 electronvolts, because 1 eV is $1.602 \times 10^{-19}$ J:
-
 
 $$
 E = h\nu = 6.62607015 \times 10^{-34} \times 9.99 \times 10^{14} = 6.62 \times 10^{-19} \text{ J}
 $$
 
-
-
 $$
 E = \frac{6.62 \times 10^{-19}}{1.602 \times 10^{-19}} = 4.13 \text{ eV}
 $$
 
-
 **Step three, find the maximum kinetic energy of the electrons.**
 
-
 $$
-K_{max} = E - \Phi = 4.13 - 2.14 = 1.99 \text{ eV}
+K_{\text{max}} = E - \Phi = 4.13 - 2.14 = 1.99 \text{ eV}
 $$
-
 
 **That is the answer, and it is the whole theory in one subtraction.**
 In joules, $1.99$ eV is $3.19 \times 10^{-19}$ J.
@@ -133,37 +121,33 @@ because a retarding voltage can be applied to stop the fastest
 electrons dead. The work done by the retarding voltage must equal
 the kinetic energy:
 
-
 $$
-eV_0 = K_{max}
-$$
-
-$$
-V_0 = \frac{K_{max}}{e} = \frac{1.99 \text{ eV}}{e} = 1.99 \text{ V}
+eV_0 = K_{\text{max}}
 $$
 
+$$
+V_0 = \frac{K_{\text{max}}}{e} = \frac{1.99 \text{ eV}}{e} = 1.99 \text{ V}
+$$
 
-**The stopping potential is directly measurable, and it is a
-straight line against frequency.** Robert Millikan spent ten years
-from 1916 building the apparatus to do this experiment properly, and he
-confirmed Einstein's prediction to within a few percent, and he won the
-Nobel Prize in 1921 for it.
+**The stopping potential is easy to measure, and plotted against
+frequency it gives a straight line.** Robert Millikan doubted Einstein's
+idea and spent about ten years building the apparatus to test it. In
+1916 he published results that fell on the line and gave Planck's
+constant to within about 0.5 percent. The work was part of what won him
+the 1923 Nobel Prize.
 
 There is one more consequence worth having. **The threshold
 frequency is just the frequency at which the photon's energy equals the
 work function**, so:
 
-
 $$
 \nu_0 = \frac{\Phi}{h}
 $$
 
-
-For cesium that is $2.14$ eV over $4.136 \times 10^{-15}$ eV·s,
-which is $5.17 \times 10^{14}$ Hz, corresponding to a threshold
-wavelength of 580 nm. That is why cesium is used in
-photoelectric devices: it is the most photosensitive of the common
-metals.
+For cesium that is $2.14$ eV over $4.136 \times 10^{-15}$ eV·s, which is
+$5.17 \times 10^{14}$ Hz, corresponding to a threshold wavelength of 580
+nm. That is why cesium is used in photoelectric devices: its work
+function is the lowest of any pure metal, so visible light is enough.
 
 ## Where did this leave the physics?
 
@@ -178,27 +162,30 @@ that exactly.
 it exerts pressure, and in the photoelectric effect it delivers its
 energy in discrete lumps.
 
-The resolution that took nearly a century to settle is that light
-is not "sometimes a wave and sometimes a particle". It is a quantum
-field, and what the experiments measure is the distribution of
-individual photons, and the wave describes how that probability spreads
-out.
+Physicists had settled the question by the late 1940s, when the quantum
+theory of light was complete. Light is a quantum field. Detectors pick
+it up as individual photons, and the wave gives the probability of
+finding a photon in each place.
 
-The practical consequences are everywhere. **Photoelectric cells
-turn light into current, and that is how a burglar alarm, a light
-meter and a solar cell work.** The quantum description of light is
-what makes the laser possible, and what makes the LED, and what makes
-the phosphors in an X-ray screen.
+The practical consequences are everywhere. **A vacuum tube with a
+light-sensitive cathode turns light into a current, which is how early
+burglar alarms noticed a broken beam and how film projectors read the
+soundtrack at the edge of the film.** Photomultiplier tubes still use
+the effect to count single photons. A solar cell uses a close relative
+of it: a photon frees an electron inside a semiconductor, and the
+electron crosses a junction instead of leaving the surface. Lasers and
+LEDs depend on the same rule, that light is given out and taken in one
+photon at a time.
 
 ## Your turn
 
 **Light of wavelength 500 nm falls on a metal with a work function
 of 2.00 eV. What is the maximum kinetic energy of the emitted
 electrons?** The photon energy is $1240/500 = 2.48$ eV, so
-$K_{max} = 2.48 - 2.00 = 0.48$ eV.
+$K_{\text{max}} = 2.48 - 2.00 = 0.48$ eV.
 
-**What is the stopping potential in that case?** 0.48 V, because
-$eV_0 = K_{max}$.
+**The fastest electrons leaving a metal have 0.48 eV of kinetic energy.
+What is the stopping potential?** 0.48 V, because $eV_0 = K_{\text{max}}$.
 
 **Why does increasing the intensity of the light not change the
 maximum kinetic energy of the electrons?** Because intensity sets the
@@ -209,15 +196,15 @@ one photon and gets only that photon's energy.
 of 4.00 eV?** $\lambda_0 = 1240/4.00 = 310$ nm, which is in the
 ultraviolet.
 
-**Light with a frequency below the threshold is turned up in
-intensity. Will electrons be emitted?** No. The energy is spread over
-more photons, each with too little energy to free an electron.
+**Light with a frequency below the threshold is turned up in intensity.
+Will electrons be emitted?** No. A brighter light brings more photons,
+and each one still has too little energy to free an electron.
 
 ## What to take away
 
 Light is delivered in quanta, each carrying energy $h\nu$, and that
 single assumption explains the threshold frequency, the independence of
 electron energy from light intensity, and the absence of any delay.
-The photoelectric equation $K_{max} = h\nu - \Phi$ gives the
+The photoelectric equation $K_{\text{max}} = h\nu - \Phi$ gives the
 energy of the fastest electrons, and the stopping potential measures it
 directly.

@@ -5,12 +5,14 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Every atom has a price for losing an electron, and that price is the reason one element reacts while another sits still."
 ---
-What is ionization energy? It is the number behind why cesium gives up an electron almost for nothing while neon will not give one up at any temperature you can reach in a laboratory.
+What is ionization energy? It is the number behind why cesium gives up
+an electron almost for nothing while neon holds on to its electrons too
+tightly for any ordinary chemical reaction to take one.
 
 **That difference is a single number, and it is called the ionization
 energy.** It is one of the most useful numbers in chemistry, because it
@@ -23,15 +25,14 @@ need a spark.
 loosely bound electron(s) (the valence electron(s)) of an isolated gaseous
 atom, positive ion, or molecule.**
 
-"Gaseous" is doing real work in that sentence, because the number
-only means something for an atom on its own, with nothing else near it.
-It is quoted as the energy to remove one electron from one mole of atoms.
-
+"Gaseous" is doing real work in that sentence, because the number only
+means something for an atom on its own, with nothing else near it.
+Tables quote it for a whole mole of atoms, with one electron taken from
+each.
 
 $$
 \mathrm{X(g) + energy \longrightarrow X^{+}(g) + e^{-}}
 $$
-
 
 It is always endothermic. Taking an electron away from an atom always
 costs energy, never releases it, and that is why the ionization energy of
@@ -40,7 +41,6 @@ a neutral atom is a positive number.
 **The units depend on who is asking.** In physics you will meet
 ionization energies in electronvolts. In chemistry you will meet them in
 kilojoules per mole, and the conversion between the two is fixed:
-
 
 $$
 1\ \text{eV} \equiv 96.485\ \text{kJ mol}^{-1}
@@ -63,20 +63,21 @@ X²⁺, and the third is for X²⁺ to X³⁺.
 |---|---|---|---|---|
 | Sodium | 496 | 4560 | — | — |
 | Magnesium | 738 | 1450 | 7730 | — |
-| Aluminum | 577 | 1816 | 2881 | 11600 |
+| Aluminum | 577 | 1817 | 2745 | 11,577 |
 
 **Look at magnesium.** The first two ionizations cost 738 and 1450 kJ/mol, and the third is 7730 kJ/mol, so the big jump comes after the two valence electrons are gone.
 
 **The reason is the electron configuration.** Magnesium is [Ne]3s². Its
 two outermost electrons are both 3s electrons, reasonably far from the
-nucleus. The third electron has to come out of a filled 2p shell right
-at the nucleus, where the attraction is enormous.
+nucleus. The third electron has to come out of the filled second shell,
+much closer to the nucleus, where the attraction is enormous.
 
 **The huge jump is the table telling you where the shells are.** When
-the ionization energies jump by a factor of five or more, you have found
-the boundary between a valence shell and a core shell, and the number of
-electrons removed before the jump tells you how many were in the outer
-shell.
+one ionization energy is several times larger than the one before it,
+you have found the boundary between a valence shell and a core shell.
+The jump is about ninefold for sodium, fivefold for magnesium and
+fourfold for aluminum, and the number of electrons removed before it
+tells you how many were in the outer shell.
 
 ## How is the measurement actually made?
 
@@ -90,7 +91,7 @@ measurement is performed in the gas phase on single atoms.**
 
 "Single atoms" means the sample is genuinely monatomic, so for anything except a noble gas the solid is heated and vaporized into free atoms first, and the gas is held in an evacuated tube between two parallel electrodes.
 
-**There are two ways to do it, and they fail in different ways.**
+**There are two ways to do it.**
 
 **The first uses light.** The wavelength is swept down through the ultraviolet range, and at a certain wavelength the light quanta have enough energy to dislodge the least bound electrons. Those electrons are attracted to the positive electrode, the positive ions left behind drift to the negative one, and a current starts to flow. The ionization energy is the energy of the photons, $E_i = hf_i$, that caused the steep rise in current.
 
@@ -99,7 +100,11 @@ evacuated tube fires a beam whose energy is controlled by the
 acceleration voltage, and the beam energy that produces a sharp onset of
 current matches the ionization energy of the atoms.
 
-**The second method is the more useful one for a chemist, because the energy knob is a voltage dial, and voltages are easy to calibrate.**
+**The light method gives the sharper answer.** Every photon of one
+wavelength carries the same energy, while the electrons in a beam always
+have a small spread of energies, which blurs the point where the current
+starts. The most precise values in the tables come from spectroscopy, by
+finding the wavelength at which a series of spectral lines runs out.
 
 ## How does the Bohr model give hydrogen's ionization energy?
 
@@ -109,21 +114,17 @@ circular orbit.
 
 In that model the energy of the nth level is:
 
-
 $$
 E_n = -13.6\,\frac{Z^2}{n^2}\ \text{eV}
 $$
 
- where $Z$ is the atomic number and $n$ is the principal quantum number. For hydrogen in the ground state, $Z = 1$ and $n = 1$, so the energy before ionization is −13.6 eV. After ionization the electron is at rest infinitely far from the proton, so its energy is zero, and the ionization energy is the difference:
-
+where $Z$ is the atomic number and $n$ is the principal quantum number. For hydrogen in the ground state, $Z = 1$ and $n = 1$, so the energy before ionization is −13.6 eV. After ionization the electron is at rest infinitely far from the proton, so its energy is zero, and the ionization energy is the difference:
 
 $$
 I = E(\mathrm{H}^+) - E(\mathrm{H}) = 0 - (-13.6) = +13.6\ \text{eV}
 $$
 
-
 **Here is the same number in the units a chemistry table would use:**
-
 
 $$
 13.6\ \text{eV} \times 96.485\ \text{kJ mol}^{-1}\text{ per eV} = 1312\ \text{kJ mol}^{-1}
@@ -135,12 +136,12 @@ $$
 one electron and a bigger nuclear charge.** Take $\mathrm{He}^+$, which is
 a helium nucleus with a single electron: $Z = 2$, $n = 1$, so
 
-
 $$
 E_1 = -13.6\,\frac{4}{1} = -54.4\ \text{eV}
 $$
 
-**The ionization energy of $\mathrm{He}^+$ is 54.4 eV, which is 5249 kJ/mol, more than four times the value for hydrogen.**
+**The ionization energy of $\mathrm{He}^+$ is 54.4 eV, which is 5249
+kJ/mol, four times the value for hydrogen.**
 
 ## What are the ionization energy trends?
 
@@ -163,28 +164,32 @@ in a given group (that is, column).**
 that of the same atom?** Because you have already taken an electron away,
 so the remaining electrons feel a larger effective nuclear charge.
 
-**An element has ionization energies of 500, 4600, and then 6100
-kJ/mol for its first three. How many valence electrons does it have?**
-Two, because the jump from the second to the third is the big one, and the
-jump marks the end of the outer shell.
+**An element has ionization energies of 500, 4600, and then 6900 kJ/mol
+for its first three. How many valence electrons does it have?** One,
+because the big jump comes between the first and the second, so only one
+electron was in the outer shell. These are close to the values for
+sodium.
 
 **Convert an ionization energy of 9.3 eV into kJ/mol.** 9.3 × 96.485 =
-897 kJ/mol, which is the figure usually quoted for beryllium.
+897 kJ/mol, which is close to the 900 kJ/mol usually quoted for
+beryllium.
 
 **Why does sodium have a second ionization energy of 4560 kJ/mol when
 its first is only 496?** Because the second electron has to come out of
-the filled neon core, which is right down against the nucleus.
+the filled neon core, which sits much closer to the nucleus and is far
+less shielded from it.
 
 **In the Bohr model, what would the ionization energy of
-$\mathrm{Li}^{2+}$ be?** $Z = 3$ and $n = 1$, so $E_1 = -13.6 \times 9 =
--122.4$ eV, and the ionization energy is 122.4 eV, or 11,805 kJ/mol.
+$\mathrm{Li}^{2+}$ be?** $Z = 3$ and $n = 1$, so
+$E_1 = -13.6 \times 9 = -122.4$ eV, and the ionization energy is 122.4
+eV, or 11,810 kJ/mol.
 
 ## What to take away
 
 The ionization energy is the energy needed to strip an electron from an
 isolated gaseous atom, and it is always positive. The successive
 ionization energies of an element are wildly different from each other,
-and the big jump between them marks the boundary between the valence shell
-and the core. Across a period the values rise and down a group they fall,
-because of nuclear charge and the number of shells, and the spread between
-the most and least reactive elements is a factor of five or more.
+and the big jump between them marks the boundary between the valence
+shell and the core. Across a period the values rise and down a group
+they fall, because of nuclear charge and the number of shells, and the
+spread between cesium and neon is a factor of more than five.

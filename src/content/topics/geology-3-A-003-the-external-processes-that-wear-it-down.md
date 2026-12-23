@@ -5,90 +5,173 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Rivers, glaciers, wind and gravity are taking the mountains apart, and they do it fast enough to matter within a human lifetime."
 ---
-What shapes a mountain range? Every mountain range on Earth is being dismantled by the weather at the same time as it is being built from below, and the two rates are close enough that the shape of the range is a running argument between them.
+What shapes a mountain range? Movements inside the Earth raise it, and
+the weather wears it down. A young range such as the Himalaya is still
+rising while rivers and ice cut into it. An old one such as the
+Appalachians stopped being pushed up long ago, and it is slowly wearing
+away.
 
-The tools doing the dismantling are four, and they are all external: water, ice, wind and gravity.
+Four agents do the wearing down, and they are water, ice, wind and
+gravity.
 
-## What comes before erosion moves broken rock?
+## How does rock break up before it moves?
 
-Before anything can be moved, it has to be broken up, and that is **weathering**, the deterioration of rock at or near the surface by contact with water, atmospheric gases, sunlight and organisms.
+Before rock can be carried away, it has to be broken up. That is
+**weathering**, the breakdown of rock at or near the surface by contact
+with water, air, sunlight and living things.
 
-**Physical weathering** breaks rock into fragments without changing its chemistry, and the main agents are freeze-thaw action, thermal expansion and contraction, salt crystallization, and the growth of roots in cracks.
+**Physical weathering** breaks rock into fragments without changing its
+chemistry. The main agents are ice in cracks, heating and cooling, salt
+crystals growing in pores, and roots.
 
-The mechanism of freeze-thaw is worth understanding, because it is the strongest physical process in cold climates. Water gets into a crack, and it freezes, and water expands about 9 percent when it freezes, and it does so in a confined space, and the pressure it generates is enormous, and over a few hundred winters the crack widens and the rock falls apart.
+Freezing water is the strongest of these in cold climates. Water expands
+by about 9 percent when it freezes, so water sealed in a full crack can
+push the rock apart. Most cracks aren't sealed, and there the ice works
+more slowly. It draws in more water from the rock around it, and the
+growing layer of ice pries the crack open over many winters.
 
-**Chemical weathering** changes the rock's chemistry, and it is dominated by water, by carbon dioxide and by the acids that organisms produce. The main reaction is the dissolution of silicate minerals by weak carbonic acid, and the product is clay, and the clay goes into suspension and is carried away, and that is chemical weathering at work.
+**Chemical weathering** changes the minerals themselves. Rain picks up
+carbon dioxide and becomes a weak acid. It dissolves limestone, and it
+turns common silicate minerals such as feldspar into clay. Rivers then
+carry the clay and the dissolved material away.
 
-**Biological weathering** is the work of organisms, and it includes the acids that roots exude and the lichens that chemically attack the rock surface.
+**Biological weathering** is the work of living things. Roots and
+lichens give off acids that attack the rock, and growing roots wedge
+cracks open.
 
-The balance between physical and chemical weathering depends on climate. Physical weathering dominates in cold and dry places, and chemical weathering dominates in warm and wet places, which is why tropical soils are deep and layered and polar soils are thin and stony.
+The balance between physical and chemical weathering depends on climate.
+Physical weathering does more in cold and dry places, and chemical
+weathering does more in warm and wet ones. That is why tropical soils
+are often deep, while polar soils are thin and stony.
 
 ## What happens during erosion and transport?
 
-Once the material is broken up, it is **eroded**, moved and deposited.
+Once rock is broken up, it can be picked up, moved and dropped.
 
-The transport mechanism sets the sorting. **Bed load** is the material that rolls and hops along the bed, and it is the coarsest fraction. **Suspended load** is material held up in the water by turbulence, and it is finer. **Dissolved load** is material carried in solution, and it is the finest of all, and it is what makes river water taste of minerals.
+A river carries its load in three ways. **Bed load** rolls and hops
+along the bottom, and it is the coarsest material. **Suspended load** is
+finer, and turbulence holds it up in the water. **Dissolved load** is
+carried in solution, and it is the reason why some water tastes of
+minerals.
 
-The grain size of a deposit is the record of the energy that was available when it was laid down. A coarse gravel tells you about a flood; a fine clay tells you about a quiet lagoon.
+The grain size of a deposit records how much energy the water had when
+it dropped the material. Coarse gravel points to a flood, and fine clay
+points to a quiet lagoon.
 
-**Mass wasting** is the movement of material downslope under gravity alone, with no flowing medium carrying it, and it includes creep, solifluction, rockfalls, debris flows and landslides, and the timescales run from seconds to hundreds of years.
+**Mass wasting** is the movement of material downslope under gravity,
+without a river, a glacier or the wind to carry it. It includes creep,
+solifluction, rockfalls, debris flows and landslides, and it can take
+anything from seconds to centuries.
 
 ## How fast do these processes happen?
 
-The numbers are worth having, because they set the scale of everything.
+The rates vary enormously from one place to another.
 
-Denudation rates in most landscapes are slow: a fraction of a millimeter to a few millimeters per year, averaged over the whole drainage basin.
+**Denudation** is the lowering of the land by all of these processes
+together. In most landscapes it is slow, from a few hundredths of a
+millimeter to about a millimeter a year, averaged over a whole drainage
+basin.
 
-In actively uplifting mountain ranges, the local rates at the steepest and wettest slopes can reach several tens of millimeters per year, and that is fast enough to remove a large mountain in a few million years.
+In mountain ranges that are rising fast, it can reach about 10
+millimeters a year. At that rate, 10 kilometers of rock are removed in a
+million years.
 
-The comparison that makes it startling is with human activity: **human activity has increased the rate of soil erosion globally by a factor of 10 to 40, and in intensively farmed areas of the Appalachian Mountains by a factor of as much as 100.**
+Farming has changed the rate on much of the land. **Plowed fields lose
+soil about 10 to 100 times faster than new soil forms.** In the southern
+Piedmont, the foothills east of the Appalachian Mountains, clearing and
+farming in the late 1800s and early 1900s raised erosion on the slopes
+to about 100 times its natural rate.
 
-The erosion that took ten thousand years under natural conditions can now take a century or two.
+At 100 times the natural rate, a slope loses in a century what it would
+otherwise lose in 10,000 years.
 
 ## How do you calculate how long a mountain lasts?
-Suppose a mountain range has a mean elevation of 4,000 meters and it is being uplifted at 2 millimeters per year. Suppose the erosion rate averages 1 millimeter per year across the range.
 
-The **net rate of rise** is the uplift minus the erosion, which is 2 minus 1, which is 1 millimeter per year.
+Suppose a mountain range is 4,000 meters high. It is being pushed up by
+2 millimeters a year, and erosion removes 1 millimeter a year.
 
-### How do you calculate the lifetime of a range?
+The **net rate of rise** is the uplift minus the erosion, 2 minus 1,
+which is 1 millimeter a year, so the range is getting higher.
 
-The time to erode the whole 4,000 meters at that net rate is 4,000 meters divided by 0.001 meters per year, which is 4,000,000 years.
+### Does the range grow forever?
 
-The range is being built at 2 millimeters per year and destroyed at 1 millimeter per year, and it grows for four million years before the erosion catches up with the uplift.
+At that rate it would gain another 4,000 meters in 4,000 divided by
+0.001, which is 4,000,000 years.
 
-Now the same calculation with the erosion rate raised by human activity. If erosion runs at 20 millimeters per year, which is 20 times the natural rate, and uplift stays at 2 millimeters per year, then the range is losing ground at 18 millimeters per year, and it takes 4,000 divided by 0.018, which is about 222,000 years.
+In practice it doesn't. As a range gets higher and steeper, rivers and
+landslides wear it down faster, until erosion matches the uplift. After
+that the height stays about the same, and geologists call this a
+**steady state**.
 
-Change the numbers the other way, and the range is still losing height but at a thousandth of the rate, so it looks permanent to anyone planning for a lifetime, and it is not.
+Now suppose the uplift stops and erosion carries on at 1 millimeter a
+year. Dividing 4,000 meters by 0.001 meters a year suggests that the
+range will be gone in 4 million years. That calculation leaves out isostasy. As
+the top is worn away, the root of the range floats upward and lifts the
+surface again, so the surface drops by only about a sixth of the rock
+that is removed. The range lasts about six times as long, or roughly 24
+million years.
+
+A real range lasts longer still, because erosion slows down as the
+slopes become gentler. The Appalachians stopped being pushed up more
+than 250 million years ago, and they are still there.
 
 ### How do you calculate sediment from a hillside?
 
-A hillside loses 1 millimeter of material per year over an area of 1 square kilometer, and the bulk density of the soil is 1,400 kilograms per cubic meter.
+A hillside loses 1 millimeter of soil a year over an area of 1 square
+kilometer, and the bulk density of the soil is 1,400 kilograms per cubic
+meter.
 
-The volume lost per year is 1,000 meters squared times 0.001 meters, which is 1 cubic meter per year.
+One square kilometer is 1,000 meters times 1,000 meters, or 1,000,000
+square meters. The volume lost each year is 1,000,000 times 0.001, which
+is 1,000 cubic meters.
 
-The mass is 1 cubic meter times 1,400 kilograms per cubic meter, which is 1,400 kilograms per year.
+The mass is 1,000 times 1,400, which is 1,400,000 kilograms, or 1,400
+metric tons a year.
 
-Multiply by 100 for a square kilometer of catchment: 140,000 kilograms, or 140 tonnes, of soil leaving that hillside every year.
-
-If the catchment is 100 square kilometers, then 14,000 tonnes a year are leaving it, and that is what ends up in the reservoir, in the estuary, or in the sea, and it is why dams silt up and why coastal wetlands get buried.
+If a whole drainage basin of 100 square kilometers lost soil at that
+rate, 140,000 metric tons would come off it every year. Part of that
+ends up in reservoirs, in estuaries and in the sea, which is why the
+lakes behind dams slowly fill with silt.
 
 ## Your turn
 
-**Why is freeze-thaw weathering so effective?** Water expands about 9 percent on freezing, and in a confined crack that expansion generates enough pressure to widen the crack until the rock breaks.
+**Why is freezing water so good at breaking rock?** Water expands by
+about 9 percent when it freezes, so it can push a sealed crack apart. In
+open cracks the growing ice draws in more water and pries the rock open
+over many winters.
 
-**Why are tropical soils deeper than polar soils?** Because chemical weathering, which is driven by warm and wet conditions, is much faster than physical weathering in the cold and dry polar climate.
+**Why are tropical soils often deeper than polar soils?** Chemical
+weathering is much faster where it is warm and wet. In cold, dry places
+most of the weathering is physical, and it leaves thin, stony ground.
 
-**A mountain rises 4,000 meters and is uplifting at 2 millimeters per year while eroding at 1 millimeter per year. How long before it stops growing?** 4,000 meters divided by 0.001 meters per year, which is 4 million years.
+**A mountain range is being pushed up by 2 millimeters a year and loses
+1 millimeter a year to erosion. What happens to its height?** It gains 1
+millimeter a year at first. As it gets steeper, erosion speeds up until
+it matches the uplift, and then the height stays about the same.
 
-**What are the three ways sediment is transported?** As bed load rolling along the bottom, as suspended load held up by turbulence, and as dissolved load carried in solution.
+**What are the three ways a river carries sediment?** As bed load that
+rolls and hops along the bottom, as suspended load held up by
+turbulence, and as dissolved load carried in solution.
 
-**By how much have human activities increased global erosion rates?** By a factor of 10 to 40 globally, and by up to a factor of 100 in intensively farmed regions.
+**A field of 0.5 square kilometers loses 2 millimeters of soil a year,
+and the soil has a bulk density of 1,300 kilograms per cubic meter. How
+much soil is that?** The volume is 500,000 times 0.002, or 1,000 cubic
+meters, and 1,000 times 1,300 is 1,300,000 kilograms, or 1,300 metric
+tons a year.
 
 ## What to take away
 
-Weathering comes first, and it is physical where it is cold and chemical where it is warm and wet, and the balance is what makes tropical soils deep and polar soils thin. Erosion then moves the broken material, and the transport mechanism sorts it into bed load, suspended load and dissolved load. Mass wasting moves material under gravity alone, from creep to landslide. Denudation rates are usually a fraction of a millimeter to a few millimeters per year, and human activity has multiplied them by 10 to 40 globally and by up to 100 in some farmed regions, which is why erosion is now a hazard rather than a background process.
+Weathering comes first. It is mostly physical where it is cold or dry
+and mostly chemical where it is warm and wet, which is why tropical
+soils are often deep and polar soils are thin. Erosion then moves the
+broken material as bed load, suspended load and dissolved load, and mass
+wasting moves it under gravity alone. Denudation is usually less than
+about a millimeter a year, and it can reach about 10 in the
+fastest-rising mountains. A growing range settles into a steady state
+when erosion matches uplift. Plowed fields lose soil about 10 to 100
+times faster than new soil forms.

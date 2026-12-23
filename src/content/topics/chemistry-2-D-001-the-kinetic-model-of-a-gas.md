@@ -5,12 +5,12 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A gas is not a substance. It is a model of a substance: billions of particles, moving, bouncing, and behaving in a way you can write down exactly."
+cover: "A gas is billions of particles, moving and bouncing, and a simple model of them lets you write down how it behaves."
 ---
-How can we predict how a gas will behave when we cannot see its particles? You cannot see the particles in a gas, and you cannot see them in a liquid either, yet you can predict, to a few decimal places, how a gas will behave — and that prediction starts with a picture of a room full of billiard balls.
+How can we predict how a gas will behave when we cannot see its particles? The prediction starts with a picture of a room full of billiard balls, and it comes out right to a few decimal places.
 
 This lesson is about the model, and about the strange fact that it works
 so well.
@@ -55,79 +55,71 @@ collision is exactly the total kinetic energy after. **Nothing is
 converted into heat, sound or internal energy in the collision. All the
 energy stays as kinetic energy.**
 
-**That is why an ideal gas does not cool down by itself.** Real
-collisions in a real gas are not perfectly elastic, and the energy that
-is lost in the inelastic ones is what makes a real gas cool when it
-expands.
+**That is why the gas in a sealed, insulated box does not cool down by
+itself.** The particles go on colliding forever and lose no energy
+overall. A gas does cool when it expands and pushes something, such as a
+piston, because the particles give up some of their energy to it. A real
+gas usually cools a little even without a piston, because its molecules
+attract each other and moving apart costs them some of their speed.
 
 ## Where does pressure come from in the model?
+
 **Picture a single particle hitting a wall.** It arrives with momentum
 $mv$ and leaves with momentum $-mv$. **It has transferred $2mv$ of
-momentum to the wall in the time it takes to travel back.**
+momentum to the wall, and it does the same again every time it comes
+back.**
 
-**Do that for every particle, and for every particle hitting every wall,
-and sum them up. The total force on the container is the total rate of
-momentum transfer, and by Newton's second law, force on area is
-pressure.**
-
+**Do that for every particle hitting every wall, and sum them up. By
+Newton's second law, the total rate of momentum transfer is the force on
+the wall, and force divided by area is pressure.**
 
 $$
 P = \frac{1}{3}\frac{N}{V} m \overline{u^2}
 $$
-
 
 **Read that carefully, because every part of it means something:**
 
 - **More particles** ($N$ up) means more collisions: higher pressure.
-- **More volume** for the same particles ($V$ up) means the same collisions spread over more wall: lower pressure.
+- **More volume** for the same particles ($V$ up) means each particle takes longer to get from wall to wall, so there are fewer collisions on each bit of wall: lower pressure.
 - **Greater mean square speed** means each collision transfers more momentum: higher pressure.
 
-**The mean square speed is what temperature is.**
-
-$$
-P = \frac{1}{3}\frac{N}{V} m \overline{u^2}
-$$
-
-
-**This is the whole bridge between the microscopic and the
-macroscopic in one line.**
+**That one line is the whole bridge between the microscopic and the
+macroscopic.**
 
 ## How does the model define temperature?
+
 **In the kinetic model, temperature is proportional to the average
 kinetic energy of the particles.** Not to their average speed — to their
 average kinetic energy, which goes as the square of the speed.
 
-**That has a consequence worth checking: heavier particles at the
-same temperature move more slowly.** A helium atom at room temperature
-moves about four times faster than a nitrogen molecule, because it has
-one quarter of the mass and the same kinetic energy.
+**That has a consequence worth checking: heavier particles at the same
+temperature move more slowly.** A helium atom at room temperature moves
+about 2.6 times faster than a nitrogen molecule, because it has one
+seventh of the mass and the same average kinetic energy.
 
-**It also explains the strange behavior of liquid nitrogen and
-liquid helium when they are poured.** A flask of liquid nitrogen boils
-off in minutes, because the nitrogen molecules are moving fast enough to
-escape into the room, and they carry away a lot of heat with them. **The
-same is true of hot water and cold water: the molecules in hot water are
-moving faster, so they escape the surface more easily and carry more
-heat away per molecule.**
+**It also explains evaporation.** In any liquid some molecules move much
+faster than the average, and the fastest ones at the surface escape.
+**They take their energy with them, so the liquid left behind gets
+cooler.** In hot water more of the molecules are fast enough, so it
+evaporates faster than cold water. Liquid nitrogen is the extreme case.
+It boils at −196 °C, so a room is about 220 degrees too warm for it,
+heat keeps flowing in, and it boils until it is gone.
 
 ## What is the ideal gas law?
 
 **From the model, the ideal gas law falls out.**
 
-
 $$
 PV = nRT
 $$
 
-
 **where $n$ is the number of moles, $R$ is the gas constant, and $T$ is
 the absolute temperature in kelvin.**
 
-**Here is the thing that makes the law a law rather than a
-coincidence: $R$ comes out of the model.** The microphysics gives
+**The law can be derived from the model.** The microphysics gives
 $P = \frac{1}{3}\frac{N}{V}m\overline{u^2}$, the equipartition theorem
-gives $\frac{1}{2}m\overline{u^2} = \frac{3}{2}kT$, and multiplying
-them out gives $PV = NkT$ — and with $n = N/N_A$, the familiar form.
+gives $\frac{1}{2}m\overline{u^2} = \frac{3}{2}kT$, and multiplying them
+out gives $PV = NkT$ — and with $n = N/N_A$, the familiar form.
 
 **The gas laws were found empirically first, long before anyone
 had the model.** **The physical laws describing the behavior of gases
@@ -142,14 +134,13 @@ ideal gas law.**
 **That history is worth a paragraph, because the empirical laws came
 first and the explanation came later.**
 
-**In 1643, the Italian physicist and mathematician, Evangelista
-Torricelli, who for a few months had acted as Galileo Galilei's
-secretary, conducted a celebrated experiment in Florence. He demonstrated
+**In 1643, the Italian physicist and mathematician Evangelista
+Torricelli, who had been Galileo Galilei's secretary for a few months, conducted a celebrated experiment in Florence. He demonstrated
 that a column of mercury in an inverted tube can be supported by the
 pressure of air outside of the tube, with the creation of a small section
 of vacuum above the mercury.**
 
-**That experiment essentially paved the way towards the invention of
+**That experiment essentially paved the way toward the invention of
 the barometer, as well as drawing the attention of Robert Boyle, then a
 "skeptical" scientist working in England. Boyle was inspired by
 Torricelli's experiment to investigate how the elasticity of air responds
@@ -157,39 +148,37 @@ to varying pressure, and he did this through a series of experiments with
 a setup reminiscent of that used by Torricelli. Boyle published his
 results in 1662.**
 
-**Then: later on, in 1676, the French physicist Edme Mariotte,
-independently arrived at the same conclusions of Boyle, while also noting
-some dependency of air volume on temperature. However it took another
-century and a half for the development of thermometry and recognition of
-the absolute zero temperature scale, which eventually allowed the
-discovery of temperature-dependent gas laws.**
+**Later, in 1676, the French physicist Edme Mariotte arrived at
+the same law on his own, and he also noticed that the volume of air depends on its temperature. It took another century and a half to develop good thermometers and to recognize an absolute zero of temperature, and that is what made the temperature-dependent gas laws possible.**
 
-**The order was: pressure exists (Torricelli, 1643). Pressure and
-volume trade off (Boyle, 1662). Volume depends on temperature (Mariotte,
-1676). The absolute zero scale that makes the temperature law work
-took another hundred and fifty years.**
+**The order was: pressure exists (Torricelli, 1643). Pressure and volume
+trade off (Boyle, 1662). Volume changes with temperature (noticed by
+Mariotte, 1676). The absolute zero scale that makes the temperature law
+work took another hundred and fifty years.**
 
 ## Your turn
 
 **Why does pressure increase when you heat a sealed container?** The
-particles move faster, so each collision with the wall transfers more
-momentum.
+particles move faster, so they hit the walls more often and each
+collision transfers more momentum.
 
 **A gas is compressed to half its volume at constant temperature. What
-happens to the pressure?** It doubles, because the same number of
-collisions per second now happens over half the wall area.
+happens to the pressure?** It doubles. The same particles are packed
+into half the space, so each bit of wall is hit twice as often.
 
-**Why is a liquid nitrogen flask dangerous to touch?** The nitrogen
-molecules are moving fast enough to boil off, and they carry heat away
-from anything they touch.
+**Why is spilled liquid nitrogen dangerous?** It is at −196 °C, so it
+takes heat out of skin fast enough to freeze it. As it boils it also
+turns into nearly 700 times its own volume of gas, which can push the
+oxygen out of a small room.
 
-**Why does an ideal gas not cool when it expands?** Because its
-collisions are perfectly elastic, so no kinetic energy is lost in them.
+**Why does an ideal gas keep its temperature when it expands into empty
+space?** Its particles do not attract each other and there is nothing
+for them to push, so none of them loses any kinetic energy.
 
 **Helium atoms move faster than nitrogen molecules at the same
-temperature. Why?** The temperature is set by the average kinetic energy,
-which is the same for both; the helium atoms have a quarter of the mass,
-so they must move faster.
+temperature. Why?** The temperature is set by the average kinetic
+energy, which is the same for both; the helium atoms have only a seventh
+of the mass, so they must move faster.
 
 ## What to take away
 

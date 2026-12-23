@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Three ways atoms hold on to each other, and how to tell which one you are looking at."
@@ -35,11 +35,11 @@ There is a number that decides which kind of bonding it is, called
 electrons. You use it by taking the difference between the two:
 
 $$
-\Delta EN = |EN_1 - EN_2|
+\Delta\text{EN} = |\text{EN}_1 - \text{EN}_2|
 $$
 
 The thresholds are rough but they work most of the time: under about
-0.4 is non-polar covalent, 0.4 to 1.7 polar covalent, and over 1.7
+0.4 is nonpolar covalent, 0.4 to 1.7 polar covalent, and over 1.7
 ionic.
 
 ### How do you classify bonding in these examples?
@@ -52,14 +52,14 @@ Mg 1.31, O 3.44 and Cl 3.16.
 
 *Step two, the givens:* the electronegativities.
 
-*Step three, the formula:* work out $\Delta EN$ for each pair and compare
+*Step three, the formula:* work out $\Delta\text{EN}$ for each pair and compare
 it with the thresholds.
 
 *Step four, substitute:* sodium and chlorine differ by
-$3.16 - 0.93 = 2.23$, which is large, so the bond is ionic: sodium
-loses an electron and chlorine gains it. Oxygen and hydrogen differ
-by $3.44 - 2.20 = 1.24$, so the bond is polar covalent, because the
-difference is not zero.
+$3.16 - 0.93 = 2.23$, which is large, so the bond is ionic: sodium loses
+an electron and chlorine gains it. Oxygen and hydrogen differ by
+$3.44 - 2.20 = 1.24$, so the bond is polar covalent, because the
+difference falls between 0.4 and 1.7.
 
 *Step five, the check:* magnesium bonding to magnesium gives a difference
 of zero, and a metal is not made of molecules at all, so it is metallic
@@ -67,10 +67,10 @@ bonding, with the outer electrons free to move.
 
 ## What is ionic bonding?
 
-Ionic bonding happens between a metal and a non-metal.
+Ionic bonding happens between a metal and a nonmetal.
 
 It is a transfer, not a sharing. **The metal atom loses its outer
-electrons and the non-metal atom gains them.**
+electrons and the nonmetal atom gains them.**
 
 Sodium does it because it has one electron in its outer shell and wants
 to be rid of it, and chlorine does it because it has seven and wants one
@@ -81,19 +81,19 @@ find stable.
 - Chlorine: 17 protons, 17 electrons → gains one → **Cl⁻**, 18 electrons.
 
 **The two ions attract.** That electrostatic attraction is the ionic
-bond, and it is strong — which is why sodium chloride is a hard solid with a
+bond, and it is strong — which is why sodium chloride is a solid with a
 high melting point, and why it only dissolves in water if the water
 molecules can get in between the ions.
 
-**Which is why sodium metal is dangerous and sodium chloride is not.**
-The atoms in the metal are bonded to their neighbors by the metallic
-bond and there are no free sodium ions to react with water. Dissolve the
-chloride in water first and the ions are free, and then they react
-violently.
+**That is also why sodium metal is dangerous in water and sodium
+chloride is not.** The atoms in the metal still have their outer
+electron, and they give it up to the water, which sets free hydrogen gas
+and a lot of heat. The sodium ions in salt have already lost that
+electron, so there is nothing left to react.
 
 ## What is covalent bonding?
 
-Covalent bonding happens between two non-metals, and it is a sharing.
+Covalent bonding happens between two nonmetals, and it is a sharing.
 
 **Two atoms share one or more pairs of electrons.** The shared pair
 is the covalent bond, and it holds the two atoms together.
@@ -103,23 +103,20 @@ full shell, so two hydrogen atoms share a pair, H₂. That shared pair is
 one single covalent bond.
 
 **Water** is three atoms: the oxygen has six outer electrons and needs
-two more, and each hydrogen brings one. The oxygen shares a pair
-with each hydrogen: two covalent bonds, and a bent shape, because the
-two pairs push apart as far as they can while staying as close as they
-can.
+two more, and each hydrogen brings one. The oxygen shares a pair with
+each hydrogen: two covalent bonds, and a bent shape, because oxygen's
+two leftover pairs of electrons push the bonds together.
 
 **A double bond** is two shared pairs — carbon dioxide, CO₂, where the
 carbon shares two pairs with each oxygen.
 
-**A triple bond** is three — the nitrogen molecule, N₂, which is so
-strong that it is very difficult to break, which is why nitrogen gas is
-so unreactive.
+**A triple bond** is three — the nitrogen molecule, N₂. That bond is
+so strong that it is very difficult to break, which is why nitrogen gas is so unreactive.
 
 The sharing is not always equal: **when two different atoms share,
-the more electronegative one pulls the shared electrons towards itself.**
-That is why water is a polar molecule, and why it dissolves salt and
-sugar so well, and why it has such a high boiling point for such a
-small molecule.
+the more electronegative one pulls the shared electrons toward itself.**
+That is why water is a polar molecule. It is also why water dissolves
+salt and sugar so well, and why it has such a high boiling point for such a small molecule.
 
 ## What is metallic bonding?
 
@@ -154,10 +151,10 @@ bonding is spread throughout the structure.
 
 A metal has delocalized electrons that can move through the whole
 structure, so a current can flow through it. In an ionic solid the
-electrons are locked into their atoms and cannot move, so a solid lump of
-sodium chloride will not conduct, even though the melted liquid does,
-because melting frees the ions to move. That is why a wet crystal
-conducts and a dry one does not.
+electrons are locked into the ions, and the ions are locked into the
+lattice, so a solid lump of sodium chloride will not conduct. Melt it,
+or dissolve it in water, and the ions are free to move, so the liquid
+conducts.
 
 ## What are dative bonds?
 
@@ -171,13 +168,22 @@ bond is made it looks like any other covalent bond.
 
 ## Your turn
 
-**Magnesium chloride, MgCl₂.** Magnesium has 2 outer electrons and chlorine needs 1 each, so two chlorine atoms are needed for each magnesium. Two chloride ions, one magnesium ion, and the whole thing is a lattice of alternating charges.
+**Why does magnesium chloride have the formula MgCl₂?** Magnesium has 2
+outer electrons to give away and each chlorine atom needs 1, so it takes
+two chlorine atoms for each magnesium. The result is a lattice with two
+chloride ions for every magnesium ion.
 
-**Oxygen, O₂.** Two non-metals sharing. Each oxygen has 6 outer electrons and needs 2 more, so the two share two pairs — a double bond.
+**What kind of bond holds an oxygen molecule, O₂, together?** A double
+covalent bond. Each oxygen atom has 6 outer electrons and needs 2 more,
+so the two atoms share two pairs.
 
-**Why does copper wire work and a plastic one not?** Copper's delocalized electrons carry the current. Plastic has no free electrons at all.
+**Why does a copper wire carry a current when a plastic thread does
+not?** Copper's delocalized electrons carry the current. Plastic has no
+free electrons at all.
 
-**Why is a copper hammer able to flatten a sheet of metal without breaking it?** The layers of positive ions slide past each other, and the sea of delocalized electrons keeps them bonded whatever their arrangement.
+**Why can a hammer flatten a piece of copper without breaking it?** The
+layers of positive ions slide past each other, and the sea of
+delocalized electrons keeps them bonded whatever their arrangement.
 
 **Why does a diamond not conduct?** Every electron is tied up in a covalent bond. There are none free.
 

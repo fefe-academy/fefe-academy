@@ -5,12 +5,13 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Air is not one gas but a mixture, and each gas in the mixture pushes on the walls as if it were the only one there."
 ---
-Is air one substance? Air looks like one substance—you walk through it without noticing it, and it fills a room without filling anything—but it is a mixture of gases.
+Is air one substance? It certainly looks like one, because you walk
+through it without noticing it and it fills every corner of a room.
 
 It is not one substance at all. It is a mixture of nitrogen, oxygen,
 argon, carbon dioxide and a long tail of rarer gases, each one mixed in
@@ -23,11 +24,11 @@ mixture of non-reacting gases equals the sum of the partial pressures of
 each gas, where the partial pressure of a gas is the pressure it would
 exert on its own at the same temperature in the same volume.**
 
-The reason is a good one. The molecules of each gas are far apart
-from each other, and they are just as far apart from the molecules of
-the other gases, so they never collide with anything except the walls.
-Each gas hits the walls at its own rate, at its own speed, and
-contributes its own pressure, and the total is just the sum.
+The reason is a good one. The molecules are so far apart that they
+hardly attract or repel each other. They do collide, billions of times a
+second, but those collisions do not change how often each gas hits the
+walls on average. Each gas contributes its own pressure, and the total
+is just the sum.
 
 ### How do you calculate partial pressures in room air?
 
@@ -42,16 +43,16 @@ $$
 The nitrogen contributes $0.78$ atmospheres and the argon about
 $0.01$. Add them and you get 1.00 again.
 
-This matters in medicine and in diving. When a diver breathes
-compressed air at 30 atmospheres, the partial pressure of the oxygen is
-$30 \times 0.21 = 6.3$ atmospheres, and that is enough to poison the
-body over time, which is why divers breathe a mixture with less oxygen
-in it at depth.
+This matters in medicine and in diving. At 57 meters down the pressure
+is about 6.7 atmospheres, so a diver breathing ordinary air takes in
+oxygen at $6.7 \times 0.21 = 1.4$ atmospheres. Much beyond that, oxygen
+itself becomes poisonous and can bring on convulsions without warning,
+which is why divers breathe a mixture with less oxygen in it at depth.
 
 ## How do you put the whole gas law together?
 
-The individual gas laws, like Boyle's and Charles's, each hold a
-quantity fixed. When you want to change everything at once, you use
+The individual gas laws, like Boyle's and Charles's, each hold two
+quantities fixed. When you want to change everything at once, you use
 the combined form.
 
 **The ideal gas law relates the pressure, volume, temperature and amount
@@ -87,21 +88,21 @@ number that makes the mole feel reasonable.
 
 ## Why must temperature always be in kelvin?
 
-There is one detail that catches everyone out once. The
+There is one detail that trips everyone up once. The
 temperature in the gas law is the **absolute temperature**, in kelvin,
 and not the temperature in degrees Celsius.
 
-The reason is that the law describes what happens to the particles,
-and the number of particles going into a given volume is what matters,
-and that number scales with the absolute temperature. Zero on the
-Celsius scale is not zero of that kind, it is 273.15 kelvin, so a gas at
-0 degrees Celsius is at 273.15 kelvin and must be treated that way.
+The reason is that pressure and volume are proportional to the absolute
+temperature, which measures the average energy of the molecules from a
+true zero. Zero on the Celsius scale is only the freezing point of
+water, at 273.15 kelvin, so a gas at 0 degrees Celsius must be treated
+as a gas at 273.15 kelvin.
 
-A quick check is worth doing. At 1.00 atmosphere and 273.15
-kelvin, one mole of any ideal gas occupies 22.4 liters. That number,
-22.4 liters per mole, is worth remembering, because it lets you find a
-mole of gas from its volume at room conditions without any algebra at
-all.
+A quick check is worth doing. At 1.00 atmosphere and 273.15 kelvin, one
+mole of any ideal gas occupies 22.4 liters. That number, 22.4 liters per
+mole, is worth remembering, because it lets you turn a volume into moles
+without any algebra at all. At an ordinary room temperature of 25
+degrees Celsius the figure is about 24.5 liters.
 
 ## Where does the ideal gas law stop working?
 
@@ -110,32 +111,32 @@ knowing where the edges are.
 
 The law assumes that the molecules of the gas have no size at all
 and do not attract each other. Real molecules are not points, and
-they do attract each other, and when they are pushed close together
-those two effects start to matter.
+they do attract each other. When they are pushed close together those two effects start to matter.
 
-At high pressure the law fails, and it fails in a predictable
-direction. At low temperature it also fails, because the attractions
-pull the molecules together and the measured pressure comes out lower
-than the law predicts.
+At very high pressure the molecules are packed so closely that their own
+size matters, and the gas takes up more room than the law predicts. At
+low temperature the attractions pull the molecules together, and the
+measured pressure comes out lower than the law predicts.
 
-The classic demonstration is what happens to a gas at its critical
-point, where the attractions are strong enough to liquefy it no matter
-how much pressure you apply. Carbon dioxide has a critical point at
-31 degrees Celsius, and that is why a fire extinguisher works: the
+Cool a gas far enough and the attractions become strong enough for
+pressure alone to squeeze it into a liquid. The temperature where that
+first becomes possible is called the critical temperature. Above it, no
+amount of pressure will do. For carbon dioxide it is 31 degrees Celsius,
+and that is why a fire extinguisher works at room temperature: the
 carbon dioxide in it is a liquid under pressure, and when the valve is
 opened the pressure drops and the liquid boils into a gas that is denser
 than air and smothers the fire.
 
-## How do you check a gas calculation afterwards?
+## How do you check a gas calculation afterward?
 
 One habit is worth forming. Once you have an answer from the gas
 law, check that it is the kind of number it should be.
 
-A mole of any gas at 1.00 atmosphere and 273.15 kelvin occupies
-22.4 liters. If your calculation gives you 22 liters for one
-mole at those conditions, you are right, and if it gives you 224
-liters, you have left a factor of ten somewhere. If it gives you
-0.0224 liters, you have gone the other way.
+A mole of any gas at 1.00 atmosphere and 273.15 kelvin occupies 22.4
+liters. If your calculation gives you 22 liters for one mole at those
+conditions, you are right, and if it gives you 224 liters, you have left
+a factor of ten somewhere. If it gives you 0.0224, your answer is in
+cubic meters.
 
 ## How does density join the two ideas together?
 
@@ -148,11 +149,12 @@ $$
 \rho = \frac{M}{V_m}
 $$
 
-The molar volume at 1.00 atmosphere and 273.15 kelvin is 22.4
-liters per mole, so a gas with a molar mass of 58.443 grams per mole
-has a density of $58.443 / 22.4 = 2.61$ grams per liter. This is
-why helium floats and why a balloon full of carbon dioxide sinks, and
-why the gas in a room is stratified with the heavy stuff at the bottom.
+The molar volume at 1.00 atmosphere and 273.15 kelvin is 22.4 liters per
+mole, so carbon dioxide, with a molar mass of 44.01 grams per mole, has
+a density of $44.01 / 22.4 = 1.96$ grams per liter. Dry air comes to
+about 1.29. This is why a helium balloon floats and a balloon full of
+carbon dioxide sinks. The gases in the air of a room do not settle into
+layers, though, because their molecules never stop moving and mixing.
 
 ## Your turn
 
@@ -166,14 +168,13 @@ that gas alone would exert at the same temperature in the same volume.
 volume does it fill?** Rearranging the law gives $V = nRT/P = 0.500
 \times 0.0821 \times 400 / 2.00 = 8.21$ liters.
 
-**Why must the temperature be in kelvin in the gas law?** Because the
-law depends on the number of particles in the volume, and that scales
-with the absolute temperature, and the Celsius zero is not an absolute
-zero.
+**Why must the temperature be in kelvin in the gas law?** Because
+pressure and volume are proportional to the absolute temperature, and
+the Celsius zero is not an absolute zero.
 
-**A gas has a molar mass of 32.06 grams per mole. What is its density
+**Oxygen has a molar mass of 32.00 grams per mole. What is its density
 at 1.00 atmosphere and 273.15 kelvin?** The molar volume is 22.4 liters
-per mole, so the density is 32.06 divided by 22.4, which is 1.43 grams
+per mole, so the density is 32.00 divided by 22.4, which is 1.43 grams
 per liter.
 
 ## What to take away
@@ -182,6 +183,6 @@ Dalton's law says the total pressure of a gas mixture is the sum of the
 partial pressures, and each gas contributes as if it were alone.
 
 The ideal gas law brings pressure, volume, temperature and amount
-together in one equation, with the temperature always in kelvin. 
-dividing the molar mass by the molar volume gives the density, which is
+together in one equation, with the temperature always in kelvin.
+Dividing the molar mass by the molar volume gives the density, which is
 why helium floats and carbon dioxide does not.

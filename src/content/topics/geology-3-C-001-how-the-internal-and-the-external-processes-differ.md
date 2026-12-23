@@ -5,97 +5,169 @@ subject: geology
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Earthquakes come from below and landslides come from the slope, and they differ in where they act, how fast they act, and how much warning you get."
 ---
-How do the internal and the external processes differ? They are usually taught as a pair, and it is easy to assume they are opposites that cancel; they are not opposites at all and differ in almost every respect that matters for planning.
+How do the internal and the external processes differ? Internal
+processes run on the heat inside the Earth, and they build relief.
+External processes run on sunlight and gravity, and they wear it down.
+They also differ in where they act and in how much warning they give.
 
-## How do the two processes differ in a table?
+## How do the two kinds of process compare?
 
-The comparison is worth doing carefully, because it decides how you prepare for each.
+The table sets them side by side.
 
 | | Internal | External |
 |---|---|---|
-| Where they act | Inside the crust, at depth | At or near the surface |
-| Energy source | The Earth's internal heat, and gravity | Gravity, and the energy of water, wind and ice |
+| Where they act | Inside the Earth, at depth | At or near the surface |
+| Energy source | The Earth's internal heat | The Sun, through water, wind and ice, and gravity |
 | Typical timescale | Millions of years for the slow ones, seconds for the fast ones | Years to millions of years for the slow ones, seconds for the fast ones |
-| Spatial scale | Continental to global | Local to regional |
+| Spatial scale | From a single fault to a whole continent | From a single slope to a whole continent |
 | Typical products | Relief, mountains, basins, earthquakes, volcanoes | Valleys, plains, soils, landslides, floods |
-| Predictability | Poor for timing of the sudden ones | Better for the slow ones, worse for the sudden ones |
+| Predictability | The place is often known, but not the time | The slow ones are predictable, and the sudden ones often follow the weather |
 
-The crucial difference is the **energy source**. Internal processes get their energy from heat generated inside the Earth, and that heat flows outward at 87 milliwatts per square meter, and the total is $4.42 \times 10^{13}$ watts.
+The main difference is the **energy source**. Internal processes run on
+heat from inside the Earth. That heat flows outward at an average of 87
+milliwatts per square meter, a total of $4.42 \times 10^{13}$ watts.
 
-External processes get their energy from the Sun, via water and wind and ice, and from gravity acting on the rock that the Sun has already lifted there.
+External processes run on sunlight and gravity. The Sun evaporates water
+and drives the wind. The water falls again as rain and snow, and gravity
+pulls it downhill together with ice and loose rock. The rock got its
+height from internal processes, which lifted it in the first place.
 
 ## How do sudden and slow processes differ?
 
-This is the distinction that matters for hazard planning, and it cuts across the internal/external split.
+For anyone who plans for hazards, the speed of a process matters more
+than its source. Some internal processes are slow and some are sudden,
+and the same is true of external ones.
 
-**Slow processes** build relief and then wear it down, and over human timescales they look like the ground is standing still. The deep geology underneath a city is effectively fixed for as long as anyone will live there.
+**Slow processes** raise the land or wear it down so gradually that it
+seems to stand still. They still matter to people who build things to
+last. In Hayward, California, the ground on the two sides of a fault
+creeps past each other by a few millimeters a year, and since 1930 that
+has slowly cracked the old city hall.
 
-**Sudden processes** release in seconds or minutes what has been accumulating over years or centuries. An earthquake releases strain energy accumulated by plate motion over decades. A landslide releases the gravitational potential stored in a slope.
+**Sudden processes** release in seconds or minutes what has been
+building up for years or centuries. An earthquake releases energy that
+was stored as moving plates bent the rock beside a fault. A landslide
+releases the gravitational energy of a slope.
 
-The crucial thing about sudden processes is that the accumulation is slow and the release is fast, and so they are almost impossible to predict in time, and they must be prepared for in advance.
+The buildup is slow and the release is fast. The moment of release is
+very hard to predict, so people have to prepare for it in advance.
 
-That is the whole basis of hazard mitigation: you cannot stop the release, so you change the consequences.
+Nobody can stop an earthquake or an eruption, so the work goes into
+changing the consequences. Many landslides can be prevented, though, by
+draining the slope, anchoring it or cutting it back to a gentler angle.
 
 ## What are the trigger and the preparation?
 
-Every sudden event has a **trigger** and a long **preparation**.
+Most sudden events have a long **preparation** and a short **trigger**.
 
-An earthquake is prepared by years of plate motion loading the fault, and triggered by the moment the stress exceeds the frictional strength.
+An earthquake is prepared by decades or centuries of plate motion, which
+loads the fault. It starts when the stress becomes greater than the
+friction that holds the fault still.
 
-A landslide is prepared by the slow accumulation of water in a slope, which reduces friction, and by the weathering that weakens the rock, and triggered by a heavy rainfall event or an earthquake.
+A landslide is prepared by weathering, which weakens the rock, and by
+water that builds up in the slope and reduces the friction. Heavy rain
+or an earthquake can then trigger it.
 
-A volcanic eruption is prepared by the ascent of magma, which takes days to years, and triggered by the final overpressure of the gas cap.
+A volcanic eruption is prepared by magma that rises and collects beneath
+the volcano, which can take anything from days to centuries. It is
+triggered when the pressure of the magma and its gas overcomes the
+strength of the rock above. The trigger can also be the sudden loss of
+that rock, as in the great landslide at Mount St. Helens in 1980.
 
-The preparation is where the science has the most to offer, because the preparation is slow enough to be measured and forecast, and it is the preparation that tells you where and how big.
+The preparation is the part that scientists can measure. It often shows
+where an event is likely and how big it could be, even when nobody can
+say when it will come.
 
 ## How do you calculate the speed of a process?
-The useful number is the **characteristic time**, which is the time for a process to change something by an amount comparable to the thing itself.
 
-### What is the characteristic time of each process?
+A useful number is the **characteristic time**, which is how long a
+process takes to change something by an amount comparable to the thing
+itself.
 
-Consider a hillslope 20 meters high that is being lowered by erosion at 0.5 millimeters per year. The characteristic time to remove it is 20 meters divided by 0.0005 meters per year, which is 40,000 years.
+### How do erosion and a landslide compare?
 
-Now consider the same slope with a mass wasting event that moves 20 meters of material in 30 seconds.
+A slope 20 meters high is being lowered by erosion at 0.5 millimeters a
+year. The characteristic time to remove it is 20 meters divided by
+0.0005 meters a year, which is 40,000 years.
 
-The characteristic time of that event is 30 seconds, and the ratio between the two processes is 40,000 years over 30 seconds, which is about $4 \times 10^{10}$.
+Now suppose the same slope comes down in a landslide that lasts 30
+seconds.
 
-That ratio is why the two families behave so differently in practice. The slow process is irrelevant to any decision a person makes, because no individual lives long enough to see it, and the fast process can kill in the time it takes to read a warning.
+The characteristic time of the landslide is 30 seconds. There are about
+$1.3 \times 10^{12}$ seconds in 40,000 years, so in this example erosion
+takes about $4 \times 10^{10}$ times as long.
 
-It is also why the fast process is the one that gets a hazard map. You do not need a map of how much the hills will erode over the next ten thousand years, and you do need a map of which slopes can fail within the hour.
+Other pairs of processes give other ratios, but the gap is always
+enormous. Slow erosion changes a hill too little for most people to
+notice in a lifetime, while a landslide can be over before anyone has
+time to react.
 
-### How do you calculate the recurrence interval?
+That is why most hazard maps are made for sudden processes. A town
+rarely needs a map of how far its hills will wear down in 10,000 years,
+but it does need to know which slopes could fail in the next storm.
 
-There is a second calculation that matters, and it is the one behind hazard maps.
+### How do you calculate the chance of an earthquake?
 
-If an earthquake of magnitude 7 or greater has occurred in a region on average every 200 years, then the **recurrence interval** is 200 years. The **annual probability** of such an event is roughly
+Hazard maps also depend on a second calculation, which turns past events
+into a probability.
+
+If an earthquake of magnitude 7 or more has happened in a region every
+200 years on average, its **recurrence interval** is 200 years. The
+**annual probability** of such an event is roughly
 
 $$
 P = \frac{1}{T} = \frac{1}{200} = 0.005
 $$
 
-That is 0.5 percent per year, or 1 chance in 200.
+That is 0.5 percent a year, or 1 chance in 200.
 
-Over a 50-year building lifetime, the probability of experiencing one is $1 - (1 - 0.005)^{50}$, which is about 22 percent.
+Over the 50-year life of a building, the probability of at least one
+such earthquake is $1 - (1 - 0.005)^{50}$, which is about 22 percent.
 
-That number is the kind of thing a building code is actually built on, because the code does not try to stop the earthquake. It tries to make a building that can take the ground motion that a 1-in-200 event will produce.
+Building codes use the same kind of number, but they plan for shaking
+that is much rarer and stronger. In the United States, the maps behind
+the codes use shaking with about a 2 percent chance of being exceeded in
+50 years, which is expected about once in 2,500 years. The aim is to
+keep the building standing when the shaking comes.
 
 ## Your turn
 
-**Where does the energy for internal processes come from?** From the Earth's internal heat, generated by primordial heat and by the radioactive decay of potassium-40, uranium-238 and thorium-232.
+**Where does the energy for internal processes come from?** It comes
+from the Earth's internal heat. Some of that is left over from the
+Earth's formation, and some comes from the radioactive decay of
+potassium-40, uranium-238 and thorium-232.
 
-**Why does a landslide have a slow preparation and a fast trigger?** Because water accumulating in the slope and the weathering that weakens it happen over months to years, while the actual failure takes seconds.
+**Why is a landslide slow to prepare and fast to happen?** Weathering
+and water weaken the slope over months, years or longer. Once the slope
+gives way, the movement itself may take only seconds or minutes.
 
-**An event recurs every 500 years on average. What is the annual probability?** 1 in 500, or 0.2 percent per year.
+**An event recurs every 500 years on average. What is the annual
+probability?** 1 divided by 500 is 0.002, so the annual probability is
+0.2 percent, or 1 chance in 500.
 
-**A slope 50 meters high erodes at 1 millimeter per year. What is its characteristic time?** 50 meters divided by 0.001 meters per year, which is 50,000 years.
+**A slope 50 meters high erodes at 1 millimeter per year. What is its
+characteristic time?** 50 meters divided by 0.001 meters per year is
+50,000 years.
 
-**Why is a hazard map about sudden processes rather than slow ones?** Because slow processes change too little within a human life to be worth mapping, while sudden ones need to be anticipated in exactly the time frame of the decisions being made.
+**Why are most hazard maps made for sudden processes?** Slow processes
+usually change too little in a human lifetime to put people in danger.
+Sudden ones can happen at any moment, so people need to know in advance
+where they are likely.
 
 ## What to take away
 
-Internal processes act at depth on heat from inside the Earth and build relief over millions of years; external processes act at the surface on gravity and solar energy and wear it down. The practical split is between slow and sudden processes rather than between internal and external, and every sudden event has a slow preparation that can be measured and a fast trigger that cannot be forecast. The characteristic time of a process is the time it takes to change the thing by an amount comparable to itself, and it differs between the two by a factor of about $4 \times 10^{10}$. Hazard mapping therefore works on recurrence intervals, and the annual probability of an event is roughly $1/T$.
+Internal processes run on heat from inside the Earth and build relief,
+and external processes run on sunlight and gravity and wear it down. For
+planning, the difference between slow and sudden processes matters even
+more. Most sudden events have a slow preparation that can be measured
+and a trigger that is very hard to forecast. The characteristic time of
+a process is the time it takes to change something by an amount
+comparable to the thing itself. It was 40,000 years for the slope worn
+down by erosion and 30 seconds for the landslide. Hazard maps work with
+recurrence intervals, and the annual probability of an event is roughly
+$1/T$.

@@ -5,10 +5,10 @@ subject: chemistry
 unit: "I"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The difference between a measuring cylinder and a volumetric flask is the difference between a guess and a measurement."
+cover: "The difference between a graduated cylinder and a volumetric flask is the difference between a rough measurement and a precise one."
 ---
 How does laboratory equipment affect the numbers you get? A chemist's result is only as good as the measurement underneath it. Every number in this course that came out of a laboratory was measured by somebody, and the equipment they chose decided how many significant figures the answer could have.
 
@@ -16,13 +16,13 @@ This lesson is about that equipment.
 
 ## What are the two kinds of glassware?
 
-This is the distinction to start with, because it catches everybody
-once.
+This is the distinction to start with, because it trips everybody
+up once.
 
-**Graduated glassware** measures approximately. A measuring cylinder has
-marks every 10 cm³ and a certain amount of volume between the marks. You
-read the level and estimate the last decimal place. It is fast and it is
-cheap, and it is fine for making up a rough solution.
+**Graduated glassware** measures approximately. A 100 cm³ graduated
+cylinder has a mark every 1 cm³, and you read the level and estimate the
+last digit between the marks. It is fast and it is cheap, and it is fine
+for making up a rough solution.
 
 **Volumetric glassware** is calibrated to contain or deliver one exact
 volume at a fixed temperature.
@@ -44,18 +44,18 @@ precise than a wide vessel could give.
 
 ## What is a burette?
 
-The other piece you will meet immediately.
+It is the other piece of glassware you will meet right away.
 
-**A burette is a graduated glass tube with a tap at one end, for
+**A burette is a graduated glass tube with a stopcock at one end, for
 delivering known volumes of a liquid, especially in titrations.**
 
-**It is a long, graduated glass tube, with a stopcock at its lower end
-and a tapered capillary tube at the stopcock's outlet.** The flow of
-liquid is controlled by the stopcock valve.
+**Below the stopcock is a tapered capillary tube, so the liquid comes
+out in small drops.** The flow of liquid is controlled by the stopcock
+valve.
 
 **The crucial detail is that its graduations measure from top to
 bottom.** **The difference between the starting and the final volume
-is equal to the amount dispensed.** That is the opposite of a measuring
+is equal to the amount dispensed.** That is the opposite of a graduated
 cylinder, where you read a single level.
 
 **Compared to a volumetric pipette, a burette has similar precision if
@@ -76,15 +76,18 @@ mark and let it drain, and it delivers exactly what it says.
 contain.** You do not blow out the last drop — the calibration already
 accounts for the film left in the bore.
 
-**A pipette is more precise than a burette for a single fixed
-volume**, which is why the standard solution in a titration is made up
-with a pipette and the titrant is delivered from a burette.
+**A pipette is more precise than a burette for a single fixed volume**,
+which is why, in a titration, a pipette measures out the solution that
+goes into the flask and a burette delivers the solution that reacts with
+it.
 
 ## How do you make a standard solution?
+
 **The aim: make a solution of known concentration, to a known accuracy.**
 
-**Step one: calculate the mass needed.** Weigh out the amount of the
-substance that will give the volume and concentration you want.
+**Step one: calculate the mass needed.** Multiply the concentration you
+want by the volume of the flask and by the molar mass of the substance,
+$m = cVM$, and weigh that out.
 
 **Step two: dissolve it in some distilled water, in less than the final
 volume.** This is the step people get wrong. **Dissolve in a beaker
@@ -97,23 +100,24 @@ the glass rod into the flask, and rinse them again with a little more
 distilled water. **Quantitative means every last drop goes in.**
 
 **Step four: fill to the mark.** Add distilled water until the bottom of
-the meniscus sits on the line — **for a solution, the bottom of the
-meniscus; for a dark solution, the top.** **The temperature matters,
+the meniscus sits on the line — **for a clear solution, the bottom of
+the meniscus; for a dark one, the top.** **The temperature matters,
 because the flask is calibrated at 20 °C**, so you fill it at that
 temperature or you correct for it.
 
-**Step five: invert and mix.** Stopper it and invert it several times.
-**You do not shake a volumetric flask**, because shaking leaves some solution on the walls above the mark, which then runs down later and changes the concentration.
+**Step five: invert and mix.** Stopper it and turn it right over several
+times. **You do not just shake a volumetric flask**, because shaking
+hardly mixes the liquid in the narrow neck with the rest. Turning the
+flask over moves all of it through the bulb.
 
 ## How do you weigh out a substance?
 
-The other half of the measurement.
+Weighing is the other half of the measurement.
 
-**A top-pan balance** is for general work, to about 0.01 g. **An analytical
-balance** is a different instrument entirely, and it sits on a heavy
-stone bench in a draught shield, and it measures to 0.0001 g.
+**A top-pan balance** is for general work, to about 0.01 g. **An
+analytical balance** is a different instrument entirely. It sits on a heavy stone bench inside a draft shield, and it measures to 0.0001 g.
 
-**The reason for the draught shield is that the balance measures the
+**The reason for the draft shield is that the balance measures the
 weight of the sample, and air currents push on that sample.** The shield
 stops that.
 
@@ -128,33 +132,38 @@ liquid — and you weigh the container first.
 
 ## What are significant figures?
 
-Then the rule that turns all of this into an answer.
+One more rule turns all of this into an answer.
 
-**Significant figures are the digits in a number that carry meaning.** 
-in a measurement, **the precision of the answer is limited by the
-least precise measurement that went into it.**
+**Significant figures are the digits in a number that carry meaning.**
+In a measurement, **the precision of the answer is limited by the least
+precise measurement that went into it.**
 
-**That is the whole rule. The answer can only be as precise as its worst
-input.** If your mass is to 4 significant figures and your volume is to
-3, the answer is to 3.
+**The answer can only be as precise as its worst input.** If your mass
+is to 4 significant figures and your volume is to 3, the answer is to 3.
 
 In a titration, **the burette reading is to 0.05 cm³** — you read
 between the marks and estimate — so a volume delivered as the difference
 of two readings has two decimal places.
 
-**The number of decimal places in the answer matches the number of
-decimal places in the least precise measurement.** That is the other
-half of the rule, and it is how you report a result.
+**When you multiply or divide, the answer keeps as many significant
+figures as the input with the fewest. When you add or subtract, it keeps
+as many decimal places as the input with the fewest.** Those two rules
+are how you report a result.
 
 ## Your turn
 
-**Why do you invert a volumetric flask rather than shake it?** Because shaking leaves solution on the walls above the mark, and that runs down later and changes the concentration.
+**Why do you invert a volumetric flask rather than shake it?** Because
+shaking hardly moves the liquid in the narrow neck. Turning the flask
+right over carries that liquid through the bulb, so the whole solution
+ends up the same concentration.
 
 **Why do you dissolve the solid in a beaker first?** Because the solid takes up space, so filling the flask directly to the mark with solid in it gives the wrong final volume.
 
 **Why is the neck of a volumetric flask so narrow?** A small change in height is a very small change in volume, which makes the mark precise.
 
-**Your burette readings are 23.40 and 46.85 cm³. What volume was delivered?** 23.45 cm³, to 0.01 cm³.
+**Your burette readings are 23.40 and 46.85 cm³. What volume was
+delivered?** 46.85 − 23.40 = 23.45 cm³. Each reading is good to about
+0.05 cm³.
 
 **Why do you weigh by difference for a hygroscopic solid?** Because it absorbs moisture from the air, so its mass changes between weighings. The difference gives the mass that actually went into the flask.
 

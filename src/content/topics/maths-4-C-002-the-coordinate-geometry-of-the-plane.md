@@ -5,32 +5,51 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Descartes put numbers on the plane and turned shapes into algebra. Since then every geometric fact has had an equation attached to it."
+cover: "Descartes put numbers on the plane and turned shapes into algebra. Since then, a line or a circle can be written down as an equation."
 ---
-How did labeling every point with two numbers change geometry? For two thousand years geometry was done with pictures and words, and it was beautiful and it was also hard to check; then René Descartes had the idea of labeling every point in the plane with two numbers, and suddenly a circle became an equation and a line became a pair of numbers and every theorem became something you could verify by arithmetic.
+How did labeling every point with two numbers change geometry? It turned
+shapes into equations. For two thousand years geometry had been done
+with pictures and words, which was beautiful and often hard to check. In
+1637 René Descartes showed how to describe points in the plane with
+numbers. A line or a circle became an equation, and many questions about
+shapes could be settled by calculation.
 
-The system he introduced is the **Cartesian coordinate system**, and the study of shapes by their equations is called **analytic geometry**, and it is the bridge between the geometry you draw and the algebra you calculate.
+Our system of axes is called the **Cartesian coordinate system** after
+him, and the study of shapes through their equations is called
+**analytic geometry**. It connects the geometry you draw with the
+algebra you calculate.
 
 ## How is the plane divided by its axes?
 
-The plane is divided by two perpendicular axes, the horizontal $x$-axis and the vertical $y$-axis, which meet at the **origin**. A point is written as an **ordered pair** $(x, y)$, and the first number is the horizontal coordinate and the second is the vertical one.
+Two perpendicular axes, the horizontal $x$-axis and the vertical
+$y$-axis, divide the plane, and they meet at the **origin**. A point is
+written as an **ordered pair** $(x, y)$, where the first number is the
+horizontal coordinate and the second is the vertical one.
 
-The sign of the coordinates tells you the **quadrant**, and there are four of them. The point is that the distance between two points is now a formula rather than a measurement.
+The signs of the coordinates tell you which of the four **quadrants**
+the point is in. Once points have coordinates, you can calculate the
+distance between two of them instead of measuring it.
 
 ### How do you calculate distance and midpoint?
 
 The points are $A = (2, 3)$ and $B = (8, 11)$. The distance is $\sqrt{(8-2)^2 + (11-3)^2} = \sqrt{36 + 64} = \sqrt{100} = 10$ units.
 
-The **midpoint** is found by averaging the coordinates, and the midpoint here is $\left(\frac{2+8}{2}, \frac{3+11}{2}\right) = (5, 7)$.
+The **midpoint** is found by averaging the coordinates. Here it is
+$\left(\frac{2+8}{2}, \frac{3+11}{2}\right) = (5, 7)$.
 
 ## What equations describe a straight line?
 
-A straight line in the plane has an equation, and the most useful forms are these.
+Every straight line in the plane has an equation, and three forms are
+useful.
 
-The **gradient-intercept form** is $y = mx + c$, where $m$ is the gradient and $c$ is the intercept. The **point-gradient form** is $y - y_1 = m(x - x_1)$, which is what you use when you know one point. The **general form** is $Ax + By + C = 0$, which is what you use when you want to work with the line without fractions.
+The **slope-intercept form** is $y = mx + b$, where $m$ is the slope and
+$b$ is the intercept on the vertical axis. The **point-slope form** is
+$y - y_1 = m(x - x_1)$, which you use when you know the slope and one
+point. The **general form** is $Ax + By + C = 0$, which can describe
+every line, including the vertical ones.
 
 The **distance from a point to a line** has its own formula:
 
@@ -40,7 +59,9 @@ $$
 
 ### How do you calculate point-to-line distance?
 
-The line is $3x - 4y + 10 = 0$ and the point is $(2, 5)$. The numerator is $|3(2) - 4(5) + 10| = |6 - 20 + 10| = 4$, and the denominator is $\sqrt{9 + 16} = 5$, and so the distance is $\frac{4}{5} = 0.8$ units.
+The line is $3x - 4y + 10 = 0$ and the point is $(2, 5)$. The numerator
+is $|3(2) - 4(5) + 10| = |6 - 20 + 10| = 4$, and the denominator is
+$\sqrt{9 + 16} = 5$. The distance is $\frac{4}{5} = 0.8$ units.
 
 ## How do you write the equation of a circle?
 
@@ -50,7 +71,8 @@ $$
 (x - h)^2 + (y - k)^2 = r^2
 $$
 
-That is just the distance formula, written as an equation. A circle with the origin as its center has the simpler form $x^2 + y^2 = r^2$.
+That is the distance formula written as an equation. A circle with its
+center at the origin has the simpler form $x^2 + y^2 = r^2$.
 
 ### How do you find the center of a circle?
 
@@ -60,64 +82,123 @@ $$
 (x^2 - 6x + 9) + (y^2 + 8y + 16) = 11 + 9 + 16 = 36
 $$
 
-$(x - 3)^2 + (y + 4)^2 = 36$, and the center is $(3, -4)$ and the radius is 6.
+The equation becomes $(x - 3)^2 + (y + 4)^2 = 36$, so the center is
+$(3, -4)$ and the radius is 6.
 
-## How do intersections relate to conic sections?
+## How do you find where two shapes meet?
 
-Solving two line equations simultaneously gives the point where two lines cross, and solving a line and a circle together gives the points where the line meets the circle, and there can be 0, 1 or 2 of them.
+You solve their equations together. Two lines that cross have one common
+solution. A line and a circle can have 0, 1 or 2, because the line can
+miss the circle, touch it or cut through it.
 
-The same idea reaches further. An ellipse, a parabola and a hyperbola are all given by quadratic equations in two variables, and they are called **conic sections** because they are what you get by slicing a cone.
+Take the line $y = x + 1$ and the circle $x^2 + y^2 = 25$. Putting
+$x + 1$ in place of $y$ gives $x^2 + (x + 1)^2 = 25$, which simplifies
+to $x^2 + x - 12 = 0$, or $(x - 3)(x + 4) = 0$. The line cuts the circle
+at $(3, 4)$ and at $(-4, -3)$.
 
-The parabola $y = x^2$ opens upward forever, and the ellipse $x^2 + y^2 = 25$ is a closed oval, and the hyperbola $xy = 1$ has two branches that approach the axes.
+## What are the conic sections?
 
-## How are more shapes described by equations?
+The same method reaches further than lines and circles. A parabola, an
+ellipse and a hyperbola are all described by quadratic equations in $x$
+and $y$, and they are called **conic sections**, because you get them by
+slicing a cone. The simplest **parabola**, $y = x^2$, opens upward and
+has its vertex at the origin. An **ellipse** is the set of points whose
+distances from two fixed points, called the **foci**, add up to a
+constant. When its center is at the origin, its equation is
+$\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$, and when $a = b$ it is a
+circle.
 
-The same idea reaches further than lines and circles. A **parabola** in general position has a quadratic equation in $x$ and $y$, and the simplest one, $y = x^2$, opens upward and has its vertex at the origin. An **ellipse** is the set of points whose sum of distances from two fixed points is constant, and its equation is $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$, and when $a = b$ it is a circle.
-
-A **hyperbola** is the set of points whose **difference** of distances from two fixed points is constant, and its simplest form is $xy = 1$, which has two branches, and its asymptotes are the axes.
+A **hyperbola** is the set of points whose distances from two fixed
+points differ by a constant amount. Its standard equation is
+$\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$, and it has two separate
+branches. The curve $xy = 1$ is a hyperbola too, turned through 45
+degrees, and its branches approach the two axes without ever reaching
+them.
 
 ### How do you calculate the foci of an ellipse?
 
-The ellipse is $\frac{x^2}{25} + \frac{y^2}{9} = 1$. The semi-major axis is 5 and the semi-minor is 3, and the distance from the center to a focus is $\sqrt{25 - 9} = 4$, so the foci are at $(4, 0)$ and $(-4, 0)$.
+The ellipse is $\frac{x^2}{25} + \frac{y^2}{9} = 1$, so $a = 5$ and
+$b = 3$. The distance from the center to each focus is
+$\sqrt{a^2 - b^2} = \sqrt{25 - 9} = 4$, so the foci are at $(4, 0)$ and
+$(-4, 0)$.
 
 ## How do transformations change shapes?
 
-You can move a shape around and change its equation in a predictable way. Translating a graph right by $h$ replaces $x$ by $x - h$, and translating it up by $k$ adds $k$ to the whole expression, and reflecting it in the $x$-axis replaces $y$ by $-y$, and reflecting in the $y$-axis replaces $x$ by $-x$.
+When you move a shape, its equation changes in a predictable way. Moving
+it right by $h$ replaces $x$ with $x - h$, and moving it up by $k$
+replaces $y$ with $y - k$. Reflecting it in the $x$-axis replaces $y$
+with $-y$, and reflecting it in the $y$-axis replaces $x$ with $-x$.
 
-Stretching the graph of $y = f(x)$ vertically by a factor of 3 gives $y = 3f(x)$, and stretching it horizontally by a factor of 2 gives $y = f(x/2)$, and the direction of the fraction is the part that catches people out.
+Stretching the graph of $y = f(x)$ vertically by a factor of 3 gives
+$y = 3f(x)$. Stretching it horizontally by a factor of 2 gives
+$y = f\left(\frac{x}{2}\right)$. Dividing by 2 looks backward at first,
+but it means that $x$ has to be twice as large before the new graph
+reaches the same height.
 
 ### How do you transform a circle?
 
-The circle is $x^2 + y^2 = 9$, centered at the origin with radius 3. Moving it 4 units right and 2 units up gives $(x - 4)^2 + (y - 2)^2 = 9$, and that is a circle of radius 3 centered at $(4, 2)$.
+The circle is $x^2 + y^2 = 9$, with its center at the origin and a
+radius of 3. Moving it 4 units right and 2 units up gives
+$(x - 4)^2 + (y - 2)^2 = 9$, a circle of radius 3 with its center at
+$(4, 2)$.
 
 ## How are vectors represented in coordinates?
 
-The coordinate system turns the geometry of vectors into arithmetic. A line segment from $P = (x_1, y_1)$ to $Q = (x_2, y_2)$ has a direction described by the vector $(x_2 - x_1, y_2 - y_1)$, and the midpoint is the average of the endpoints, and the perpendicular bisector of a segment is the set of points equidistant from its two ends, which you can write down as a pair of equations and solve.
+Coordinates turn vectors into arithmetic too. The arrow from
+$P = (x_1, y_1)$ to $Q = (x_2, y_2)$ is the vector
+$(x_2 - x_1, y_2 - y_1)$, and its length is the distance between the two
+points.
 
-The distance between two points has already been given by the Pythagorean theorem, and that formula is the same one that gives the length of a vector.
+The **perpendicular bisector** of the segment $PQ$ is the set of points
+that are equally far from $P$ and from $Q$. If you set the two distances
+equal and square both sides, the terms with $x^2$ and $y^2$ cancel, and
+what is left is the equation of a single straight line.
 
 ## Where is coordinate geometry used?
 
-In physics the orbit of a planet under a central force is a conic, and so is the path of a projectile once gravity is taken into account, and so are the shapes of the reflecting surfaces in optics.
+In physics, the orbit of a planet around the Sun is an ellipse, and the
+path of a ball is a parabola as long as you can ignore air resistance.
+The mirrors of many telescopes are shaped like conic sections too.
 
-In surveying, the coordinates of a point are how a position is recorded, and the global positioning system works by finding the coordinates of a receiver from the distances to several satellites, which is a system of equations in three unknowns.
+Satellite navigation works by measuring the distances from a receiver to
+several satellites. The receiver has four unknowns to find, its three
+coordinates and the error of its own clock, so it needs at least four
+satellites and solves a system of equations.
 
-In engineering, the stress in a beam is computed from a quadratic equation in the distance along the beam, and the deflection is a cubic.
+In engineering, the shape of a loaded beam is described by an equation
+as well. When the load is spread evenly along the beam, the amount it
+sags is a polynomial of degree four in the distance along it.
 
-The coordinate description of a curve is also how a function is graphed. The graph of $y = f(x)$ is the set of all points $(x, f(x))$, and every feature of the graph, every turning point and every intercept, is a solution of an equation. That is the link between the algebra and the geometry of functions, and it is why the two are taught together.
+Graphs of functions work the same way. The graph of $y = f(x)$ is the
+set of all points $(x, f(x))$, so a question about the graph becomes a
+question about an equation. To find where it crosses the $x$-axis, for
+example, you solve $f(x) = 0$.
 
 ## Your turn
 
-**What is the distance between $(1, 2)$ and $(4, 6)$?** It is $\sqrt{3^2 + 4^2} = 5$ units.
+**What is the distance between $(1, 2)$ and $(4, 6)$?** The differences
+are 3 and 4, so the distance is $\sqrt{3^2 + 4^2} = 5$ units.
 
-**What is the midpoint of $(-2, 5)$ and $(6, 1)$?** It is $(2, 3)$.
+**What is the midpoint of $(-2, 5)$ and $(6, 1)$?** Averaging the
+coordinates gives $\left(\frac{-2+6}{2}, \frac{5+1}{2}\right) = (2, 3)$.
 
-**Find the center and radius of $x^2 + y^2 + 2x - 4y - 4 = 0$.** Completing the square gives $(x+1)^2 + (y-2)^2 = 9$, so the center is $(-1, 2)$ and the radius is 3.
+**What are the center and the radius of the circle
+$x^2 + y^2 + 2x - 4y - 4 = 0$?** Completing the square gives
+$(x+1)^2 + (y-2)^2 = 9$, so the center is $(-1, 2)$ and the radius is 3.
 
-**What is the gradient of the line joining $(0, 2)$ and $(4, 10)$?** It is $\frac{10 - 2}{4 - 0} = 2$.
+**What is the slope of the line through $(0, 2)$ and $(4, 10)$?** It is
+$\frac{10 - 2}{4 - 0} = 2$, so the line climbs 2 units for every step of 1.
 
-**Why is the equation of a circle a special case of the distance formula?** Because $(x-h)^2 + (y-k)^2 = r^2$ just says that the distance from $(x,y)$ to the center $(h,k)$ is $r$.
+**How does the equation of a circle come from the distance formula?**
+$(x-h)^2 + (y-k)^2 = r^2$ says that the distance from $(x,y)$ to the
+center $(h,k)$ is $r$.
 
 ## What to take away
 
-Coordinates turn geometry into algebra, and the distance, midpoint and gradient formulas are all consequences of the Pythagorean theorem. Every straight line has an equation, and every circle has the equation $(x-h)^2 + (y-k)^2 = r^2$. The conic sections are the shapes that this machinery hands you for free.
+Coordinates turn geometry into algebra. The distance between two points
+comes from the Pythagorean theorem, the midpoint is an average, and the
+slope is the ratio of two differences. Every straight line has an
+equation, and a circle has the equation $(x-h)^2 + (y-k)^2 = r^2$.
+Ellipses, parabolas and hyperbolas have quadratic equations of their
+own, and you find where two shapes meet by solving their equations
+together.

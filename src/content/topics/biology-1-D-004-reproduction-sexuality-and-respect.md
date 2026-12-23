@@ -5,40 +5,39 @@ subject: biology
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The third of the body's big functions, what it actually involves, and the two ideas about it that everybody gets wrong."
+cover: "Reproduction is one of the body's big jobs. Here is what it actually involves, and two ideas about it that many people get wrong."
 ---
-What is the fourth large thing your body does? Your body does a small number of large things, and you have met three already: it takes in fuel and builds itself up, senses the world and coordinates a response, defends itself against infection, and reproduces.
+What large jobs does your body do? It takes in fuel and builds itself
+up. It senses the world and coordinates a response. It defends itself
+against infection. The fourth large job is reproduction.
 
-The fourth is reproduction, and it is the one that most courses
-either skip or handle badly, and it is worth doing properly, because
-three separate misunderstandings hang off it.
+Reproduction is often explained badly or skipped, and several
+misunderstandings come from that, so this lesson takes it step by step.
 
 ## What is reproduction for?
 
 Reproduction makes new individuals from existing ones, and there are
-two ways of it.
+two ways of doing it.
 
 Asexual reproduction needs only one parent, and the offspring are
-genetically almost identical to it. A bacterium divides in two, and
-so does a yeast cell, and so does a hydra, and a strawberry plant sends
-out runners. Asexual reproduction is the fast way, and it works
+genetically almost identical to it. A bacterium divides in two, a
+hydra and most yeasts grow a bud that breaks away, and a strawberry plant sends out runners. Asexual reproduction is the fast way, and it works
 well when the environment is stable and the parent is well suited to it.
 
-Sexual reproduction needs two parents, and it mixes the genes. 
-that costs a great deal more, and it buys something specific: variation.
-A population of genetically identical individuals is extremely
-vulnerable, because one thing that gets past the defenses of one of them
-gets past the defenses of all of them. A population with variation
-has some individuals that will survive whatever it is that comes.
+Sexual reproduction needs two parents, and it mixes the genes. That
+costs a great deal more, and it buys something specific: variation. A
+population of genetically identical individuals is extremely vulnerable,
+because one thing that gets past the defenses of one of them gets past
+the defenses of all of them. A population with variation has some
+individuals that will survive whatever it is that comes.
 
 ## How does sexual reproduction work?
 
-Sexual reproduction works through gametes, and a gamete is a sex cell,
-and it is haploid, which means it carries one set of chromosomes instead
-of two.
+Sexual reproduction works through gametes, which are sex cells. A gamete is
+haploid, which means it carries one set of chromosomes instead of two.
 
 In a human body cell there are 23 pairs of chromosomes, so 46 in
 total. Meiosis, the division that makes gametes, halves that number
@@ -50,22 +49,24 @@ back to 46.
 The arithmetic is worth doing once, because it explains where the
 variation comes from.
 
-The body cell holds 23 pairs. Meiosis produces four gametes, and
-each of them holds one chromosome from each pair, and which one it gets
-is random. The number of possible combinations is $2^{23}$, and
-that is 8,388,608, and every one of them is a different person.
+A body cell holds 23 pairs. When meiosis makes a gamete, it puts in one
+chromosome from each pair, and which one it gets is random. For one
+parent the number of possible combinations is $2^{23}$, which is
+8,388,608. Before the pairs separate they also swap pieces with each
+other, which is called crossing over, and that makes the real number far
+larger.
 
-On top of that, the two gametes that join are themselves the
-product of random shuffling, and so the number of possible children is
-far larger still. That is what you are looking at when you compare
-yourself with your siblings, who share the same parents and are not
-alike.
+The other parent's gamete is shuffled in the same way, and any one of
+its combinations can meet any one of yours. That is what you are looking
+at when you compare yourself with your siblings, who share the same
+parents and are not alike.
 
-The mother's contribution is not random in the same way. It is
-because of the chromosome pairs, and because the two X chromosomes in a
-woman are not identical to each other the way the other pairs are. 
-that is why the sex of a child is decided by a coin that only has two
-faces, and why it is a boy or a girl and not something in between.
+The sex chromosomes are one of those 23 pairs. Every egg carries an X,
+and a sperm carries either an X or a Y, so the sperm settles which pair
+a child gets. Two X chromosomes usually lead to a female body, and an X
+and a Y usually lead to a male one. Many steps lie between the
+chromosomes and the finished body, and a later section comes back to
+them.
 
 ## How do the cycle and its hormones work?
 
@@ -73,58 +74,59 @@ In the female body the whole thing runs on a cycle, and it is worth
 knowing how it works, because it explains a great deal that people find
 confusing.
 
-The cycle is driven by two hormones, oestrogen and progesterone, and
-it has two halves that run at the same time. The ovarian cycle goes
-through a follicular phase, then ovulation, then a luteal phase. 
-the uterine cycle goes through a menstrual phase, then a proliferative
-phase, then a secretory phase. The two are coordinated, and the
-lining of the uterus is built up and then shed, and the shedding is
-what a period is.
+The cycle is driven by four hormones. The pituitary gland at the base of
+the brain releases two of them, FSH and LH, and the ovaries respond with
+the other two, estrogen and progesterone. A surge of LH triggers
+ovulation. Two cycles run at the same time. The ovarian cycle goes
+through a follicular phase, then ovulation, then a luteal phase. The
+uterine cycle goes through a menstrual phase, then a proliferative
+phase, then a secretory phase. The two are coordinated. The lining of
+the uterus is built up and then shed, and the shedding is what a period is.
 
 The cycles normally last between 21 and 35 days, with a median of
 about 28, and the first period usually arrives around the age of 12.
 
 ## Which two ideas get in the way?
-Contraception does not end a pregnancy. Contraception prevents a
-pregnancy from starting, and there is a world of difference between the
-two. The methods work in completely different places in the biology:
-a condom works as a physical barrier, so nothing gets through at all. A
-pill, a patch, a ring and an injection work on the hormones, so the
-ovulation does not happen in the first place. An intrauterine device
-works in the uterus. The World Health Organization sorts them by how
-well they work, and the most effective methods are sterilization, then
-the hormone-based ones, then barriers like condoms and diaphragms and
-fertility awareness methods, and the least effective are spermicides and
-withdrawal.
+
+Contraception does not end a pregnancy. It prevents a pregnancy from
+starting, and the methods do that at different places in the biology. A
+condom is a physical barrier, so the sperm never get through. A pill, a
+patch, a ring, an implant and an injection work on the hormones, and
+most of them stop ovulation. An intrauterine device works in the uterus,
+mainly by keeping sperm from reaching the egg. The World Health
+Organization sorts the methods by how well they work. Implants,
+intrauterine devices and sterilization come first, with fewer than 1
+pregnancy per 100 women in a year. Injections, pills, patches and rings
+come next, then condoms, diaphragms and fertility awareness methods. The
+least effective are withdrawal and spermicides used alone.
 
 The other misunderstanding is about consent.
 
-Consent has to be valid, and freely given, and specific, and
-informed, and active. Freely given means there is no pressure and
+Consent counts only when it is freely given, specific, informed and
+active. Freely given means there is no pressure and
 no consequence for saying no. Specific means it is about this
 person and this thing, and not a standing permission. Informed means
 both people know what is happening and what it means. Active means
 it is given, and not taken from silence or from a frozen yes.
 
-The part people most often leave out is that consent can be taken
-back. At any time. For any reason. A yes given last month
-is not a yes today, and a yes today is not a yes tomorrow.
+The part people most often leave out is that consent can be taken back,
+at any time and for any reason. A yes given last month is not a yes
+today, and a yes today is not a yes tomorrow.
 
-There is a law in every country that sets an age below which consent
-is not possible, and the number differs from place to place, and the law
-of the country you are in is the law. The reason that age exists is
-not to make people ill or strange. It exists because a child cannot
-give meaningful consent to an adult, and the law exists to protect
-children from adults who take advantage of that.
+Nearly every country has a law that sets an age below which a person
+cannot consent. The number differs from place to place, and the law of
+the country you are in is the one that applies. The age of consent
+exists to protect young people, who cannot give meaningful consent to an
+adult.
 
 ## Why is the body not as simple as pictured?
 
-The second thing that gets in the way is the assumption that there
-are only two possible configurations of a human body, and that the
-biology says so cleanly.
+Another idea that gets in the way is that there are only two possible
+arrangements of a human body, and that biology draws the line between
+them cleanly.
 
-It does not, and this is a matter of what is measurable rather than
-of opinion.
+Biology does not say that, and you can check it by looking at what can
+be measured.
 
 A person's sexual characteristics are made of several separate
 components: the chromosomes, the gonads, the hormones circulating in the
@@ -140,8 +142,7 @@ picture of a rainbow is a simplification of a spectrum.
 None of that is an argument about anybody. The practical
 conclusions are simpler than the argument: every person is entitled to
 have their body treated with respect and their name used the way they
-want it used, and to be free from pressure, and to accurate information
-about their own body.
+want it used, to be free from pressure, and to have accurate information about their own body.
 
 ## Your turn
 
@@ -164,14 +165,12 @@ at any time.
 
 **What is the difference between contraception and ending a
 pregnancy?** Contraception stops a pregnancy from starting. Ending one
-acts later, and the two are different things with different risks, and
-the law treats them differently.
+acts later. The two are different things with different risks, and the law treats them differently.
 
 ## What to take away
 
-Reproduction is one of the four large functions of the body, and sexual
-reproduction is expensive and buys exactly one thing, which is
-variation.
+Reproduction is one of the four large jobs of the body, and sexual
+reproduction costs a great deal and buys variation in return.
 
 Contraception and consent are two separate ideas that get tangled
 together, and untangling them matters. Consent has to be freely

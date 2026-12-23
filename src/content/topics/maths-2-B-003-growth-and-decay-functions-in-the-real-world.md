@@ -5,15 +5,23 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Some things double every year and some things halve every year. The functions that describe them are the same function with different settings, and they are everywhere."
 ---
 
-What family of functions describes a culture of bacteria doubling every hour, a sample of a radioactive isotope halving every four days, and populations growing and falling? The mathematics underneath all of these is one family of functions, and it is called the **exponential function**.
+What do a culture of bacteria that doubles every hour and a radioactive
+sample that halves every four days have in common? Each one changes by
+the same factor in equal steps of time. The functions that describe them
+belong to one family, the **exponential functions**, and so does the
+function for money in a savings account.
 
-## What is the shape of an exponential function?
+This lesson shows how to build a model with that family, and how to tell
+exponential growth apart from the linear growth it is often mistaken
+for.
+
+## What does an exponential function look like?
 
 An exponential function has the form
 
@@ -21,35 +29,51 @@ $$
 f(x) = a^x
 $$
 
-The base $a$ does all the work. $a$ must be positive, and if $a > 1$ the function grows without limit, and if $0 < a < 1$ the function decays toward zero. The value at $x = 0$ is always 1, whatever the base, because anything to the power zero is 1. That single point is where every exponential curve passes through, and it is worth remembering, because it means the starting value is not a free parameter in this form.
+The base $a$ is a positive number other than 1. If $a > 1$ the function
+grows without limit, and if $0 < a < 1$ it shrinks toward zero. At
+$x = 0$ the value is always 1, because any positive number to the power
+zero is 1, so every curve of this form passes through the point
+$(0, 1)$.
 
-The more common form in applications is $f(x) = ab^x$, where $a$ is the starting amount and $b$ is the growth factor, and that is the version you will actually use.
+Real quantities seldom start at 1, so in practice you use $f(x) = ab^x$,
+where $a$ is now the starting amount and $b$ is the growth factor.
 
 ## How do linear growth and exponential growth differ?
 
-The crucial comparison is with a **linear** function, $f(x) = mx + c$, which grows by the same amount each time. The difference is in the increments.
+A **linear** function changes by the same amount in every step. An
+exponential function changes by the same factor in every step.
 
-### How does the same 10 percent work two ways?
+### How do 10 units and 10 percent compare?
 
-You start with 100 units.
+Start with 100 units.
 
-With linear growth of 10 units per step, the values are 100, 110, 120, 130, and so on, and each step adds exactly 10.
+With linear growth of 10 units per step, the values are 100, 110, 120,
+130, and so on. Each step adds exactly 10.
 
-With exponential growth of 10 percent per step, the values are 100, then 100 times 1.1, which is 110, then 110 times 1.1, which is 121, then 121 times 1.1, which is 133.1. Each step adds 10, then 11, then 12.1, and the additions are themselves growing.
+With exponential growth of 10 percent per step, you multiply by 1.1 each
+time, and the values are 100, 110, 121, 133.1, and so on. The steps add
+10, then 11, then 12.1, so the additions themselves keep growing.
 
 $$
 f(n) = 100(1.1)^n: \quad 100, 110, 121, 133.1, 146.4
 $$
 
-After ten steps the linear version is at 200 while the exponential is at 259, and after thirty steps the linear is at 400 and the exponential is at 1,746. The gap widens without limit, and that is the practical difference.
+After ten steps the linear version is at 200 and the exponential one is
+at 259. After thirty steps they are at 400 and 1,745. The gap widens
+without limit.
 
-## How does decay work?
+## How does exponential decay work?
 
-Decay is the same formula with a factor between 0 and 1. A radioactive sample with a **half-life** of 5 days follows $N(t) = N_0 \times (1/2)^{t/5}$, and so does a drug in a bloodstream with a half-life of 4 hours.
+Decay uses the same formula with a factor between 0 and 1. A radioactive
+sample with a **half-life** of 5 days follows
+$N(t) = N_0 \times \left(\frac{1}{2}\right)^{t/5}$, with $t$ in days. A
+drug that has a half-life of 4 hours in the blood follows the same
+formula, with a 4 in place of the 5 and $t$ in hours.
 
 ### How do you calculate a decaying sample?
 
-A sample has a mass of 200 grams and a half-life of 5 days. The mass after 15 days is $200 \times (1/2)^3$, because 15 days is three half-lives. $(1/2)^3 = 1/8$, and 200 over 8 is 25. The sample has 25 grams left.
+A sample has a mass of 200 grams and a half-life of 5 days. Fifteen days
+is three half-lives, so the mass is halved three times.
 
 $$
 m = 200 \times \left(\tfrac{1}{2}\right)^{15/5} = 200 \times \tfrac{1}{8} = 25 \text{ g}
@@ -57,7 +81,8 @@ $$
 
 ## How does compound interest work?
 
-The most familiar exponential is money. The **compound interest** formula is
+Money in a savings account is the most familiar example of exponential
+growth. The formula for **compound interest** is
 
 $$
 A = P\left(1 + \frac{r}{n}\right)^{nt}
@@ -67,48 +92,95 @@ Here $P$ is the principal, the amount you start with, $r$ is the annual rate as 
 
 ### How do you calculate compound interest?
 
-You put 2,000 into an account at 5 percent a year, compounded annually. Then after 10 years the amount is $2000 \times 1.05^{10}$, and $1.05^{10}$ is about 1.629, and so the amount is about 3,258.
+You put 2,000 dollars into an account at 5 percent a year, and the
+interest is added once a year. After 10 years the amount is
+$2000 \times 1.05^{10}$, and $1.05^{10}$ is about 1.629, so you have
+about 3,258 dollars.
 
 $$
 A = 2000(1.05)^{10} \approx 2000 \times 1.629 = 3{,}258
 $$
 
-The same money at simple interest, where the interest is calculated on the original amount only, would be $2000 + 2000 \times 0.05 \times 10 = 3{,}000$. Compound interest gives you 258 more, and the gap grows with both the rate and the time.
+With simple interest, which is calculated on the original amount only,
+you would have $2000 + 2000 \times 0.05 \times 10 = 3{,}000$ dollars.
+Compound interest gives you 258 dollars more, and the gap grows with
+both the rate and the time.
 
-## How do you find the doubling time?
+## How long does it take to double?
 
-There is a lovely piece of arithmetic that comes out of this, and it is worth knowing because it needs no formula at all. If something grows by a factor $b$ each step, then the number of steps to double is about 70 divided by the percentage growth. The rule of thumb is that money doubles every 70 years at 1 percent, every 35 years at 2 percent, and every 7 years at 10 percent.
+A quick rule answers that, and it is called the **rule of 70**. The
+number of steps it takes to double is about 70 divided by the percentage
+growth per step. Money doubles in about 70 years at 1 percent, in about
+35 years at 2 percent, and in about 7 years at 10 percent.
 
-The reason is simple. If it doubles in $n$ steps then $b^n = 2$, and $b = 1 + r$, and for small $r$ the binomial expansion gives $(1+r)^n \approx 1 + nr$, so $nr \approx 1$, and $n \approx 1/r$, which is 100 divided by the percentage.
+The rule comes from the natural logarithm, which is explained at the end
+of this lesson. If something doubles in $n$ steps at a rate $r$, then
+$(1 + r)^n = 2$, and solving for $n$ gives
+$n = \frac{\ln 2}{\ln(1 + r)}$. For a small rate, $\ln(1 + r)$ is very
+close to $r$. The top is $\ln 2 \approx 0.693$, so $n$ is about
+$\frac{0.693}{r}$, which is 69 divided by the percentage. People use 70
+because it is easier to divide.
 
 ## How do you decide which model to use?
 
-The practical question is how you tell exponential growth apart from linear growth in real data. The test is simple: look at the increments. If the differences between successive values stay roughly constant, the model is linear. If the ratios between successive values stay roughly constant, the model is exponential.
+How do you tell exponential growth from linear growth in real data?
+Compare each value with the one before it. If the differences stay
+roughly constant, the growth is linear. If the ratios stay roughly
+constant, it is exponential.
 
-One warning is worth giving. A population that grows exponentially cannot grow that way for long, because resources run out. The famous example is the rabbits of Australia, imported in 1859, whose population was projected to fill the continent within a few decades, and which in fact crashed within about two years when the pasture ran out. The exponential model was never wrong about the mathematics. It was wrong about the assumptions.
+Nothing real grows exponentially for long. A single bacterium that
+divided every 20 minutes would outweigh the Earth in less than two days.
+In a real flask the growth slows down within hours, because the food
+runs out. The mathematics of the model is right, but it assumes that
+nothing limits the growth, and that is true only at the beginning.
 
-## What are the natural base and natural logarithm?
+## What are the number e and the natural logarithm?
 
-There is one base in this family that is more natural than the others, and it is $e$, which is about 2.71828. It is called the base of the natural logarithms, and it shows up in continuous growth and decay rather than in the discrete steps of a table.
+One base is more convenient than all the others. It is the number $e$,
+about 2.71828, and it belongs to growth that happens continuously
+instead of in separate steps.
 
-The reason is worth a paragraph, because it is a nice piece of mathematics. If you want a growth rate $r$ that is independent of how finely you divide the time, then you have to work with $\left(1 + \frac{r}{n}\right)^n$, and as $n$ grows that expression approaches $e^r$ whatever $r$ is. $e$ is the only base for which the continuous exponential and the discrete one agree, and that is why every formula for continuous growth uses it.
+You meet it when interest is added more and more often. At a yearly rate
+$r$ divided into $n$ steps, a year multiplies the money by
+$\left(1 + \frac{r}{n}\right)^n$. As $n$ grows, that factor gets closer
+and closer to $e^r$. Any positive base can describe continuous growth,
+because $b^t = e^{t \ln b}$, but the function $e^x$ has a property that
+no other base gives: its rate of change at every point is equal to its
+value there.
 
-The **natural logarithm**, written $\ln x$, is the inverse of $e^x$. If you know the growth has been for $t$ years and the amount has gone from $P$ to $A$, then $t = \ln(A/P)$ divided by $r$. Logarithms are the tool for undoing exponentials, and they are how you find the time at which something reached a given value.
+The **natural logarithm**, written $\ln x$, undoes $e^x$. If an amount
+grows continuously at a rate $r$ from $P$ to $A$, then $A = Pe^{rt}$,
+and the time it took is $t = \frac{\ln(A/P)}{r}$. That is how you find
+the moment at which something reaches a given value.
 
 ## Your turn
 
-**What is the difference between $f(x) = 2^x$ and $g(x) = 2x$?** The first grows by a factor of 2 each time, so the increments double; the second grows by a constant 2, so the increments stay the same.
+**What is the difference between $f(x) = 2^x$ and $g(x) = 2x$?** The
+first is multiplied by 2 at every step, so its increases keep doubling.
+The second goes up by 2 at every step, so its increases stay the same.
 
-This lesson is about that family, about how to model with it, and about how to tell exponential growth apart from the ordinary linear growth that it is easily mistaken for.
+**A drug has a half-life of 6 hours, and the dose is 40 milligrams. How
+much is left after 12 hours?** Twelve hours is two half-lives, so
+$40 \times \left(\frac{1}{2}\right)^2 = 10$ milligrams are left.
 
-**A drug has a half-life of 6 hours and you inject 40 mg. How much remains after 12 hours?** Two half-lives, so $40 \times (1/2)^2 = 10$ mg.
+**What do $a$ and $b$ stand for in $f(x) = ab^x$?** $a$ is the starting
+value at $x = 0$, and $b$ is the factor that the value is multiplied by
+at each step.
 
-**What does $a$ represent in $f(x) = ab^x$?** The starting value at $x = 0$, while $b$ is the growth factor per step.
+**You have 1,000 dollars at 7 percent a year, compounded annually. How
+much do you have after 2 years?** You have
+$1000 \times 1.07^2 = 1000 \times 1.1449$, which is about 1,145 dollars.
 
-**You have 1,000 dollars at 7 percent a year compounded annually. What is the amount after 2 years?** $1000 \times 1.07^2 = 1000 \times 1.1449$, which is about 1,145 dollars.
-
-**What test tells you whether a set of data is exponential rather than linear?** Whether the ratios between successive values are roughly constant, rather than the differences.
+**How can you tell from data whether growth is exponential or linear?**
+In exponential growth the ratios between successive values stay roughly
+constant, and in linear growth the differences do.
 
 ## What to take away
 
-An exponential function has the form $ab^x$, and the difference from a linear one is in the increments, which themselves grow or shrink. Growth uses a factor above 1, decay uses a factor below 1, and a half-life is just decay with a factor of one half. Compound interest is the most familiar member of the family, and the 70 percent rule gives the doubling time without any formula at all.
+An exponential function has the form $ab^x$, and it changes by the same
+factor in every step, while a linear function changes by the same
+amount. A factor above 1 gives growth and a factor below 1 gives decay,
+and a half-life is the time in which an amount falls to half. Compound
+interest is the most familiar example, and the rule of 70 gives its
+doubling time: divide 70 by the percentage rate. In the real world
+exponential growth always runs into a limit.

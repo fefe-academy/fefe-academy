@@ -5,92 +5,156 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Most wrong answers in school and in the laboratory come from two small decisions: which unit to use, and which operation to perform. Both can be made deliberately."
+cover: "Many wrong answers come from two small decisions made before any arithmetic: which unit to use, and which operation to perform. Both can be made deliberately."
 ---
 
 
-What two decisions come before the arithmetic? A recipe says to add 250 grams of flour. If you weigh out 250 ounces instead, the bread will be wrong in a way that is hard to diagnose. A car covers 60 kilometers in 40 minutes, and dividing instead of multiplying, or minutes instead of hours, gives a number that is confidently wrong. The arithmetic is not where these mistakes are made; the mistakes are made before the arithmetic starts, in two decisions: what unit, and what operation.
+What two decisions come before the arithmetic? The first is which unit
+to use, and the second is which operation to perform. A recipe asks for
+a teaspoon of salt, someone reads it as a tablespoon, and the soup gets
+three times too much. A car covers 60 kilometers in 40 minutes, someone
+divides 60 by 40 and calls the answer kilometers per hour, and it is 60
+times too small. In both cases the arithmetic can be perfect and the
+result is still wrong.
 
 ## How do you choose the right unit?
 
-The first decision is which unit to work in. The rule is not to pick the unit you like but to pick the unit that makes the numbers small. Because the metric system is built on powers of ten, converting between its units is a matter of moving the decimal point, and that is why scientists work in the metric system almost without exception.
+The first decision is which unit to work in. Pick the one that gives
+numbers of a convenient size for the job and for the instrument you are
+using. The metric system makes this easy, because it is built on powers
+of ten, and converting from one unit to another is a matter of moving
+the decimal point. That is one reason why scientists nearly always use
+it.
 
-The prefixes do the work. **Kilo** means a thousand, so a kilometer is 1,000 meters, and **centi** means a hundredth, so a centimeter is one hundredth of a meter, and **milli** means a thousandth, so a millimeter is one thousandth of a meter, and **micro** means a millionth. The prefixes stack, so a millimeter is also a tenth of a centimeter and a thousandth of a meter.
+The prefixes do the work. **Kilo** means a thousand, so a kilometer is
+1,000 meters. **Centi** means a hundredth, so a centimeter is one
+hundredth of a meter. **Milli** means a thousandth, so a millimeter is
+one thousandth of a meter, which makes it a tenth of a centimeter.
+**Micro** means a millionth.
 
 ### How do you convert units in one step?
 
-You need to express 0.045 kilometers in meters. The conversion is that 1 kilometer equals 1,000 meters. 0.045 kilometers is less than a tenth of a kilometer, so you expect the answer to be tens of meters.
+Suppose you need 0.045 kilometers in meters. One kilometer is 1,000
+meters, and 0.045 kilometers is less than a tenth of a kilometer, so you
+expect an answer of some tens of meters.
 
 $$
 0.045 \text{ km} \times \frac{1000 \text{ m}}{1 \text{ km}} = 45 \text{ m}
 $$
 
-The reason this works as one step, rather than two, is that the conversion factor is written as a fraction with the unwanted unit on top and the wanted unit on the bottom, so it cancels. That is a habit worth forming, because it makes the units of the answer obvious before you even do the numbers.
+The conversion is written as a fraction, with the unwanted unit on the
+bottom and the wanted unit on top, so the kilometers cancel and the
+meters remain. That is a habit worth forming, because it shows you the
+units of the answer before you even do the numbers.
 
-### How do you work in a sensible unit?
+### How do you choose a sensible unit?
 
-A rod is 5.5 meters long. You want the length in centimeters, because that is what the workshop ruler reads. You multiply by 100, and you get 550 centimeters. If you wanted the length in kilometers, you would divide by 1,000 and get 0.0055 kilometers, and both numbers describe the same rod exactly.
+A rod is 5.5 meters long, and you want its length in centimeters,
+because that is what the workshop ruler reads. You multiply by 100 and
+get 550 centimeters. In kilometers you would divide by 1,000 and get
+0.0055 kilometers. Both numbers describe the same rod exactly.
 
-The arithmetic is identical either way. The reason for choosing the sensible unit is not that the other choice is wrong but that a number in the wrong range is easy to misread and easy to get wrong when you check it, and a length of 0.0055 kilometers is much harder to sanity-check against a 5.5 meter rod than 550 centimeters is.
+Neither is wrong, but a number of an awkward size is easy to misread and
+hard to check. You can see at a glance that 550 centimeters is right for
+a rod of 5.5 meters. With 0.0055 kilometers you have to count zeros.
 
 ## How do you choose the right operation?
 
-The second decision is which operation the words of the problem are asking for. There are four operations, and each of them has a signature that you can learn to spot.
+The second decision is which operation the problem is asking for. There
+are four, and each has words that often go with it.
 
-- **Adding** puts things together, and the word in the problem is usually "total", "sum", "altogether", "combined" or "how much altogether".
-- **Subtracting** finds the difference, and the words are "left", "remaining", "how many more", "how much less" or "the difference".
-- **Multiplying** scales, and the words are "each", "per", "times", "altogether for", or a product of two quantities.
-- **Dividing** shares out or finds a rate, and the words are "per", "average", "share", "split evenly", or a rate per unit.
+- **Adding** puts things together, and the usual words are "total", "sum", "altogether" and "combined".
+- **Subtracting** finds a difference, and the usual words are "left", "remaining", "how many more" and "how much less".
+- **Multiplying** repeats or scales an amount, and the usual words are "each", "times" and "at this rate".
+- **Dividing** shares something out or finds a rate, and the usual words are "share", "split evenly", "average" and "how much for one".
 
-The giveaway is that "per" almost always means division, and it usually means the answer will be in a different unit from the things being divided.
+The word "per" marks a rate, and it can point either way. Finding a rate
+is a division: 240 kilometers in 3 hours is 80 kilometers per hour.
+Using a rate that you already know is a multiplication: 3 kilograms at 5
+dollars per kilogram cost 15 dollars.
 
-## How do you read the operation from the words?
+## How do the units confirm the operation?
 
-Once you know which operation the words are pointing at, the units of the answer tell you what to divide by what, or what to multiply by what. That is the second half of the decision, and it is the half that the unit check confirms.
+The words suggest an operation, and the units of the answer confirm it.
+They tell you what to divide by what, or what to multiply by what.
 
-### How do you spot the operation from the words?
+### How do you find an average speed?
 
-A car travels 240 kilometers in 3 hours. The question asks for the average speed. The word "per" tells you to divide, and the units of the answer tell you what to divide by what, because speed is distance per time.
+A car travels 240 kilometers in 3 hours, and you want its average speed.
+A speed is a distance per unit of time, so the answer has to be in
+kilometers per hour, which means dividing the kilometers by the hours.
 
 $$
 \text{speed} = \frac{\text{distance}}{\text{time}} = \frac{240 \text{ km}}{3 \text{ h}} = 80 \text{ km/h}
 $$
 
-The check is the units. Kilometers per hour is a speed, and it comes out at a number you recognize as a plausible highway speed, so the arithmetic is probably right.
+The units come out as kilometers per hour, as they should, and 80 is a
+plausible speed for a highway.
 
 ### How do you apply the order of operations?
 
-Sometimes a problem needs more than one operation, and then the order matters. "Twice 8 plus 3" is 19, because you do the doubling first, while "3 plus twice 8" is also 19 but for a different reason. The convention, encoded in the **order of operations**, is that you do brackets first, then powers, then multiplication and division from left to right, then addition and subtraction from left to right.
+Sometimes a problem needs more than one operation, and then the order
+matters. The convention is called the **order of operations**:
+parentheses first, then powers, then multiplication and division from
+left to right, then addition and subtraction from left to right. "Twice
+8 plus 3" is $2 \times 8 + 3 = 19$, because the multiplication comes
+first. "3 plus twice 8" is $3 + 2 \times 8 = 19$, for the same reason.
+If you want the addition to come first, you need parentheses.
 
 $$
 2 \times (8 + 3) = 2 \times 11 = 22
 $$
 
-The brackets do the work here. Without them, $2 \times 8 + 3$ is 19, because the multiplication happens first.
+The addition now happens before the multiplication, and the answer
+changes from 19 to 22.
 
-## What habit catches every mistake?
+## What habits catch most mistakes?
 
-The habit that catches nearly every mistake in this lesson is the one that costs the least: write the units on every number before you compute anything, and then look at the units of your answer and check they are the ones the question asked for. If you are asked for a speed and your answer comes out in kilometers, you have made a mistake, and you have made it before the arithmetic could hide it.
+The habit that catches the most mistakes is also the one that costs the
+least. Write the units on every number before you compute anything, and
+then check that the units of your answer are the ones the question asked
+for. If you are asked for a speed and your answer comes out in
+kilometers, something went wrong before the arithmetic started.
 
-This is why the physical sciences insist on units in every calculation. It is not pedantry. It is the cheapest error-check that has ever been invented.
+This is why scientists and engineers insist on units in every
+calculation. No other check is as cheap.
 
-There is a second habit that is nearly as cheap: estimate the answer before you calculate it. If a tank of 45 liters is poured into 900 milliliter bottles, then the answer is about 50, not 5 and not 500. When the number you compute comes out at 4,500, you know immediately that something went wrong, and you go looking for it while the mistake is still fresh.
+The second habit is nearly as cheap: estimate the answer before you
+calculate it. If you pour a tank of 45 liters into bottles that hold 900
+milliliters, a little under a liter each, you need a little over 45
+bottles. If your calculation gives 5 or 500, you know at once that
+something is wrong, and you look for it while the problem is still
+fresh.
 
 ## Your turn
 
-**Convert 3.7 kilometers to meters.** Multiply by 1,000, so 3,700 meters.
+**How many meters are there in 3.7 kilometers?** One kilometer is 1,000
+meters, so you multiply by 1,000 and get 3,700 meters.
 
-**A tank holds 45 liters. How many 900 milliliter bottles can it fill?** 45 liters is 45,000 milliliters, and 45,000 divided by 900 is 50 bottles.
+**A tank holds 60 liters. How many 750-milliliter bottles can it fill?**
+60 liters is 60,000 milliliters, and 60,000 divided by 750 is 80
+bottles.
 
-**A shop sells 3 notebooks for 11 dollars. What is the cost of one?** The word "per" means dividing, so 11 divided by 3 is about 3.67 dollars each.
+**A store sells 3 notebooks for 11 dollars. How much does one cost?** You
+want the price of one, so you divide: 11 divided by 3 is about 3.67
+dollars.
 
-**What is $4 + 2 \times 3$?** Ten, because the multiplication is done first and gives 6, and 4 plus 6 is 10.
+**What is $4 + 2 \times 3$, and why?** It is 10, because the
+multiplication is done first and gives 6, and 4 plus 6 is 10.
 
-**A recipe needs 0.5 liters of milk and you only have a 250 milliliter carton. How much is left over?** Half a liter is 500 milliliters, so 500 minus 250 is 250 milliliters left over.
+**A recipe needs 0.5 liters of milk, and you have a carton of 330
+milliliters. How much more milk do you need?** Half a liter is 500
+milliliters, so you need $500 - 330 = 170$ milliliters more.
 
 ## What to take away
 
-The unit comes first, and the metric prefixes make it a matter of moving a decimal point. The operation comes second, and the words in the problem usually name it: "total" adds, "remaining" subtracts, "each" multiplies, and "per" divides. Writing units on every number, then checking the units of your answer, catches most errors before the arithmetic can hide them.
+The unit comes first, and the metric prefixes make a conversion a matter
+of moving the decimal point. The operation comes second, and the words
+of the problem often suggest it: "total" points to adding, "remaining"
+to subtracting, "each" to multiplying and "share" to dividing. The word
+"per" marks a rate, which you find by dividing and use by multiplying.
+Writing the units on every number, checking the units of the answer and
+making a rough estimate first will catch most mistakes.

@@ -5,18 +5,18 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A kilogram of matter contains about 90 trillion joules. Turning that into a useful number took Einstein a paper."
+cover: "A kilogram of matter, just sitting there, holds about 90 quadrillion joules. Einstein showed it in a paper three pages long."
 ---
-How does special relativity change energy, mass, and speed? Ordinary mechanics says an object's energy is $\frac{1}{2}mv^2$, and that it gets very hard to make anything go faster than a few kilometers per second; special relativity says energy and mass are different things, with a wall at the speed of light that nothing gets through.
+How does special relativity change energy, mass, and speed? Ordinary
+mechanics says that a moving object's energy is $\frac{1}{2}mv^2$, and
+that with enough energy you could make anything go as fast as you like.
+Special relativity says that mass is itself a form of energy, and that
+there is a wall at the speed of light that nothing gets through.
 
-Special relativity says energy is a different thing, mass is a different
-thing, and there is a wall at the speed of light that nothing gets
-through.
-
-This lesson is about that.
+This lesson is about that wall, and about the energy locked up in mass.
 
 ## How are mass and energy equivalent?
 
@@ -32,7 +32,7 @@ formula implies that a small amount of mass corresponds to an enormous
 amount of energy.** **One kilogram of mass, converted entirely to
 energy, gives $E = 1 \times (3.00 \times 10^8)^2 = 9.0 \times 10^{16}$
 J.** $c$ is exactly 299,792,458 m/s, because the meter is defined
-as the distance light travels in $1/299\,792\,458$ of a second.
+as the distance light travels in $1/299{,}792{,}458$ of a second.
 
 **In nuclear physics the effect is the engine.** **The nuclear
 binding energy is the minimum energy that is required to disassemble the
@@ -58,19 +58,15 @@ in favor of referring to the body's relativistic energy.**
 **That is the sensible convention, because the total energy of a
 moving body is:**
 
-
 $$
 E = \gamma mc^2
 $$
 
-
 **The momentum has the same shape:**
-
 
 $$
 p = \gamma mv
 $$
-
 
 **Both reduce to the familiar Newtonian results when $v \ll c$,
 because then $\gamma$ is almost exactly 1.**
@@ -85,28 +81,27 @@ energy.
 **Using mass–energy equivalence, $E = mc^2$, the relativistic
 energy–momentum relationship can be written:**
 
-
 $$
 E^2 = (pc)^2 + (mc^2)^2
 $$
-
 
 **This holds even for massless particles such as photons; by setting
 $m = 0$ it follows that $E = pc$.** A photon has no rest mass, and it
 still carries energy and momentum.
 
 ## Why is the speed of light a wall?
+
 **The first fact is that the speed of light in vacuum is a universal
 physical constant denoted $c$, exactly equal to 299,792,458 m/s.** It
 is exact because, by international agreement, a meter is defined as the
 length of the path traveled by light in vacuum during a time interval
-of $1/299\,792\,458$ second.
+of $1/299{,}792{,}458$ second.
 
 **The second fact is that the Lorentz transformation replaces the
-Galilean rule for adding velocities.** **Interpreted as giving the
-resultant $u$ of the two velocities $v$ and $u'$, the forward and
-inverse transformations replace the formula $u = u' + v$, which is
-valid in Galilean relativity.**
+Galilean rule for adding velocities.** The old rule for combining two
+velocities was $u = u' + v$. **The new one is
+$u = \frac{u' + v}{1 + u'v/c^2}$**, and at everyday speeds the bottom of
+that fraction is so close to 1 that you would never notice it.
 
 **The third fact is the consequence, and it is airtight. Any two
 velocities with magnitude less than $c$ always combine to a velocity
@@ -115,25 +110,23 @@ then the intuitive Galilean transformations are an excellent
 approximation.**
 
 **That is the reason for the wall. The energy of a body goes as
-$\gamma mc^2$, and $\gamma$ goes to infinity as $v$ approaches $c$, so
-to accelerate a body closer and closer to the speed of light you need
-more and more energy, and at $v = c$ the energy would have to be
-infinite.** Not a rule written down because it seemed tidy — it is what
-the mathematics of the Lorentz transformation does.
+$\gamma mc^2$, and $\gamma$ goes to infinity as $v$ approaches $c$. To
+accelerate a body closer and closer to the speed of light you need more and more energy, and at $v = c$ the energy would have to be
+infinite.** The limit follows from the mathematics of the Lorentz
+transformation.
 
-**In the decay of uranium, about 0.1% of the mass of the original atom
-is lost**, and one uranium-235 fission releases about 200 MeV. **
-1 eV is $1.602 \times 10^{-19}$ J**, so 200 MeV is $3.2 \times 10^{-11}$
-J, and a kilogram of uranium-235 undergoing complete fission releases
-about $8 \times 10^{13}$ J.
+**In the fission of uranium, about 0.1% of the mass of the original atom
+is turned into energy**, and one uranium-235 fission releases about 200
+MeV. **1 eV is $1.602 \times 10^{-19}$ J**, so 200 MeV is
+$3.2 \times 10^{-11}$ J, and a kilogram of uranium-235 undergoing
+complete fission releases about $8 \times 10^{13}$ J.
 
-**For fusion the efficiency is even better.** **Via the
-mass–energy equivalence, fusion yields a 0.7% efficiency of reactant
-mass into energy.** **In theory it should be possible to convert all
-of the rest-energy associated with matter into heat and light, but none
-of the theoretically known methods are practical. One way to harness all
-of the energy associated with mass is to annihilate matter with
-antimatter.**
+**For fusion the efficiency is even better.** **Fusing hydrogen into
+helium turns about 0.7% of the mass into energy.** **In theory it should
+be possible to convert all of the rest-energy associated with matter
+into heat and light, but none of the theoretically known methods are
+practical. One way to harness all of the energy associated with mass is
+to annihilate matter with antimatter.**
 
 ## How do you calculate relativistic energy?
 
@@ -142,39 +135,34 @@ proton of rest mass $1.673 \times 10^{-27}$ kg?**
 
 **Step one, the Lorentz factor.**
 
-
 $$
 \gamma = \frac{1}{\sqrt{1 - 0.999^2}} = \frac{1}{\sqrt{1 - 0.998001}} = \frac{1}{\sqrt{0.001999}} = \frac{1}{0.04471} = 22.37
 $$
 
-
 **Step two, total energy.**
 
-
 $$
-E = \gamma mc^2 = 22.37 \times 1.673 \times 10^{-27} \times (3.00 \times 10^8)^2
+E = \gamma mc^2 = 22.37 \times 1.673 \times 10^{-27} \times (2.998 \times 10^8)^2
 $$
-
-
 
 $$
 E = 22.37 \times 1.673 \times 10^{-27} \times 8.99 \times 10^{16} = 3.36 \times 10^{-9}\ \text{J}
 $$
-
 
 **In electronvolts, which is how particle physicists say it.** The
 rest energy of the proton alone is about 938 MeV, so the total is about
 21 GeV.
 
 **The check that matters.** **How much of that is the rest energy?**
-$mc^2 = 1.673 \times 10^{-27} \times 8.99 \times 10^{16} = 1.50 \times
-10^{-10}$ J, which is 4.5% of the total. **95% of the energy of
-this proton is kinetic energy, and all of it came from the accelerator.**
+$mc^2 = 1.673 \times 10^{-27} \times 8.99 \times 10^{16} = 1.50 \times 10^{-10}$
+J, which is 4.5% of the total. **More than 95% of the energy of this
+proton is kinetic energy, and nearly all of it came from the
+accelerator.**
 
-**The second check, which is the interesting one.** **What if you
-tried to go to $0.9999c$?** $\gamma$ becomes 70.7, and the energy
-becomes 70.7 times the rest energy. **Four extra nines in the
-velocity, and three times the energy.** The wall is not a technicality.
+**The second check, which is the interesting one.** **What if you tried
+to go to $0.9999c$?** $\gamma$ becomes 70.7, and the energy becomes 70.7
+times the rest energy. **One extra nine in the velocity costs more than
+three times the energy.** The wall is not a technicality.
 
 ## Your turn
 
@@ -186,7 +174,9 @@ velocity, and three times the energy.** The wall is not a technicality.
 
 **An object has a kinetic energy of $3mc^2$. What is its Lorentz factor?** $E = \gamma mc^2$ and $E = mc^2 + K = 4mc^2$, so $\gamma = 4$.
 
-**Why does a rocket engine in deep space need so much fuel to reach high speed?** Because the energy required grows as $\gamma$, and $\gamma$ goes to infinity as the speed approaches $c$.
+**Why can no rocket ever reach the speed of light, however much fuel it
+carries?** Because the energy required grows as $\gamma$, and $\gamma$
+goes to infinity as the speed approaches $c$.
 
 ## What to take away
 

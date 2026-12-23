@@ -5,101 +5,203 @@ subject: biology
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Two kinds of specific immunity, one that works with antibodies in the blood and one that works with cells attacking other cells, and a set of tricks we use to fake the first one."
+cover: "Specific immunity comes in two kinds, one that works with antibodies and one that kills infected cells. Vaccines and ready-made antibodies put them to use."
 ---
-Why does the adaptive response split into two halves? They are not two versions of the same thing but two different solutions to two different problems.
+Why does the adaptive response split into two halves? Each half solves a
+different problem, because some invaders stay outside the body's cells
+and others get inside them.
 
-The humoral response deals with what is outside the cells, and the cellular response deals with what is inside them, and the split is not arbitrary, it follows from what the two kinds of pathogen do.
+The humoral response deals with what is outside the cells, using
+antibodies. The cellular response deals with what is inside them, by
+killing the cells that are infected.
 
 ## What does humoral immunity fight outside the cells?
 
-The humoral response is the antibody response, and it is carried out by B cells and by the plasma cells they turn into.
+The humoral response is the antibody response. It is carried out by B
+cells and by the plasma cells they turn into.
 
-The B cell that recognizes an antigen does three things, and it proliferates, and it secretes antibody, and it becomes a memory cell.
+A B cell that recognizes its antigen multiplies, usually with help from
+a T cell. Some of its descendants become plasma cells, which secrete
+antibody, and others become memory cells.
 
-The antibody itself is the elegant part, and it is a Y-shaped protein of about 150 kilodaltons and about 10 nanometers across, and it is built from four chains, two heavy and two light, and each chain is a series of immunoglobulin domains of about 110 amino acids each.
+A typical antibody is a Y-shaped protein of about 150 kilodaltons, about
+10 nanometers across. It is built from four chains, two heavy and two
+light, and each chain is a row of immunoglobulin domains of about 110
+amino acids each.
 
-The variable domains at the tips are what bind the antigen, and the constant domains at the base are what recruit the effector machinery, and the split is what allows one antibody to be adapted to many different targets without rebuilding it.
+The variable domains at the tips bind the antigen, and the constant
+domains recruit the rest of the defense. This split lets the same stem
+be combined with countless different tips, so many different targets can
+be marked for the same few ways of killing.
 
-The stem of the Y is the Fc region, and it is what macrophages and natural killer cells bind to through their Fc receptors, and it is also what the complement protein C1q binds to, and IgG and IgM can do that but IgA cannot, which is why IgA does not activate the classical complement pathway.
+The stem of the Y is called the Fc region. Macrophages and natural
+killer cells grip it with their Fc receptors, and the complement protein
+C1q binds it on IgG and IgM. C1q doesn't bind IgA, which is why IgA
+doesn't set off the classical complement pathway.
 
-The antigen binding fragments are the two Fab regions, and they are the parts that vary.
+The two arms are the Fab regions, the fragments that bind antigen. Each
+arm holds a variable domain and a constant domain from each of its two
+chains, and the variable domains at the tip decide what it binds.
 
-The affinity of an antibody for its antigen improves with time, and that is affinity maturation, and it happens in the germinal centers of the lymph nodes, and it is driven by the hypermutation of the genes for the variable regions, and it is a somatic mutation, and it is deliberate.
+Antibodies bind better as a response goes on, which is called affinity
+maturation. It happens in the germinal centers of the lymph nodes. An
+enzyme called AID triggers random mutations in the genes for the
+variable regions, and the B cells whose antibodies bind best are the
+ones that survive.
 
-The class of antibody also changes, and that is class switching, and the IgG has an exceptionally long half-life of 3 to 4 weeks because of the FcRn receptor that protects it from breakdown, and IgG3 has mutations at the FcRn binding site that reduce that affinity, which is thought to have evolved to limit the very inflammatory effects of that subclass.
+The class of antibody can change as well, which is called class
+switching. IgG lasts longest in the blood, with a half-life of about 3
+weeks, because a receptor called FcRn protects it from breakdown. One
+subclass, IgG3, binds FcRn less well and lasts only about a week, which
+may help to limit the strong inflammation it causes.
 
 ## What does cellular immunity fight inside the cells?
 
-A virus gets inside a cell and the humoral response cannot reach it, and that is what the cellular response is for.
+A virus inside a cell is out of reach of antibodies, and that is what
+the cellular response is for.
 
-A cytotoxic T cell, a CD8 killer cell, recognizes a viral peptide presented on class I MHC and kills the infected cell.
+A cytotoxic T cell, also called a CD8 killer cell, recognizes a viral
+peptide held out on class I MHC and kills the infected cell.
 
-The killing is done by releasing perforin and granzymes, and the granzymes trigger apoptosis in the target, which is a controlled death with no inflammation, which is what you want when the infection is inside a cell and spilling out would be worse.
+It does this by releasing perforin and granzymes. Perforin makes pores
+that let the granzymes in, and the granzymes trigger apoptosis. This is
+a controlled death with little inflammation, so the contents of the
+cell, viruses included, are mostly packed up instead of spilling out.
 
-Helper T cells are the coordinators, and they make cytokines that activate macrophages and that help B cells to class-switch, and the Th1 response is characterized by interferon-gamma and drives cell-mediated immunity, and the Th2 response is characterized by the cytokines that drive humoral immunity.
+Helper T cells are the coordinators. Their cytokines activate
+macrophages and help B cells to switch class. A Th1 response makes
+interferon-gamma and favors cell-mediated immunity. A Th2 response makes
+interleukin-4 and related signals and favors antibodies.
 
-The whole thing is regulated by regulatory T cells, and the failure of that regulation is what makes an autoimmune disease, and the common ones are Hashimoto's thyroiditis, rheumatoid arthritis, type 1 diabetes and systemic lupus erythematosus.
+Regulatory T cells hold the response in check. When the body's tolerance
+of its own tissues fails, the result is an autoimmune disease. Faulty
+regulation is one cause. Others are self-reactive cells that escape
+removal in the thymus and bone marrow, inherited risk genes, and
+triggers such as infections. Common examples are Hashimoto's
+thyroiditis, rheumatoid arthritis, type 1 diabetes and systemic lupus
+erythematosus.
 
-## What are the artificial kinds of immunity?
+## What are the natural and artificial kinds of immunity?
 
-The artificial kinds are the ones we do on purpose, and they are all ways of giving a patient the specific response without the infection.
+Immunity is active when the body makes its own antibodies and cells, and
+passive when the antibodies come ready-made. Each can come about
+naturally or on purpose, which gives four kinds.
 
-The first is active artificial immunity, and that is vaccination, and the vaccine presents the antigen in a form that cannot cause the disease, and the patient makes their own antibodies and memory cells.
+Active artificial immunity is vaccination. A vaccine presents the
+antigen in a form that doesn't cause the disease, and the body makes its
+own antibodies and memory cells.
 
-The oldest vaccine is the one against smallpox, and the first successful one was by Edward Jenner in 1796, using cowpox, and the word vaccine comes from vacca, cow.
+The first vaccine was the one against smallpox. Edward Jenner tested it
+in 1796 using cowpox, a much milder relative of the disease, and the
+word vaccine comes from *vacca*, the Latin for cow.
 
-The second is passive artificial immunity, and that is the injection of ready-made antibodies, and it works immediately, which matters enormously in the case of rabies, where the vaccine has to be given after the bite because the incubation period is long enough to be beaten.
+Passive artificial immunity is the injection of ready-made antibodies,
+which work at once. Rabies shows why that matters. After a bite the
+virus usually takes weeks or months to reach the brain, so there is time
+to vaccinate, but the vaccine needs one to two weeks to raise
+antibodies. Ready-made antibodies are injected into and around the wound
+to cover that gap.
 
-The antibodies given for rabies are humanized monoclonal antibodies, and the same technology is used for a wide range of medicines now.
+Those antibodies usually come from the donated blood plasma of
+vaccinated people or from horses. Some countries, including India and
+China, have approved monoclonal antibodies as an alternative. They are
+made by cells grown in tanks, and the same technology now supplies many
+other medicines, including some for cancers and autoimmune diseases.
 
-The third kind is passive natural immunity, and that is the antibodies in the breast milk, and they protect the newborn for the first months.
+Passive natural immunity is what a baby gets from its mother. IgG
+crosses the placenta before birth and protects the baby for its first
+months, and breast milk adds IgA, which guards the gut.
 
-The fourth is active natural immunity, and that is the immunity you get from having the disease, and it is the most complete and the most durable, and it is also the most dangerous way to acquire it.
+Active natural immunity comes from having the disease. It is often
+strong and long-lasting, as it is after measles. It isn't always. The
+tetanus toxin does its damage in amounts too small to raise a response,
+so people who recover from tetanus still need the vaccine. Falling ill
+is also the most dangerous way to become immune.
 
-### How do you work through a calculation?
+### How many people have to be vaccinated to stop an outbreak?
 
-The effectiveness of a vaccine is worth doing, because it is a calculation with a real-world consequence and it depends on the base rate.
+The first step is what a vaccine does for the people who get it.
 
-Take a vaccine that is 95% effective, and a disease that affects 1 in 1,000 people in a year, and a population of 100,000.
+Take a vaccine that is 95% effective, a disease that affects 1 in 1,000
+people in a year, and a population of 100,000.
 
-Without the vaccine, the expected number of cases is 100.
+Without the vaccine, about 100 cases are expected in a year.
 
-With the vaccine, 95% of the population is protected, so the expected number of cases is 5.
+If everyone is vaccinated, 95% of those cases are prevented and about 5
+are left.
 
-Now the harder question, and the one that actually matters, and that is how much benefit there is for the people who cannot be vaccinated, and the people who cannot be vaccinated are the ones whose immune systems do not respond, and the immunocompromised and the very young.
+Some people can't be vaccinated or don't respond to the vaccine, such as
+newborns and people with weakened immune systems. They depend on
+everyone else being immune, so that the disease can't reach them.
 
-If the vaccinated fraction is 95%, then the effective reproduction number falls by a factor of 0.95, and if the disease's reproduction number is 5, then it becomes
+Suppose 95% of the population is immune. Only 5% can still be infected,
+so the reproduction number, the average number of people each case
+infects, is multiplied by 0.05. If it starts at 5, it becomes
 
 $$
-R_e = 5 \times 0.05 = 0.25
+R_e = 5 \times (1 - 0.95) = 0.25
 $$
 
-Below 1 the infection dies out.
+When it is below 1, each case leads to fewer than one new case, and the
+infection dies out.
 
-The threshold for herd immunity is when the vaccination fraction times the effectiveness exceeds 1 over the reproduction number, and for a reproduction number of 5 and full effectiveness that is 80%.
+Herd immunity begins when the reproduction number falls to 1. The share
+of the population that has to be immune is
 
-That is the number that explains why the campaigns that fell below the threshold allowed the outbreaks to continue.
+$$
+f = 1 - \frac{1}{R_0} = 1 - \frac{1}{5} = 0.8
+$$
+
+For a reproduction number of 5 that is 80%. A vaccine that protects 95%
+of the people who get it has to reach more people than that, 0.8 divided
+by 0.95, or about 84%.
+
+Outbreaks return where coverage slips below the threshold, even though
+most people there are still vaccinated.
 
 ## Your turn
 
-**Why does the cellular response exist if antibodies cannot reach inside a cell?** Because viruses and some bacteria replicate inside cells, and an infected cell must be destroyed from within by a killer T cell that recognizes the viral peptide on the cell surface.
+**Why is a cellular response needed as well as antibodies?** Viruses and
+some bacteria multiply inside cells, where antibodies can't reach them.
+A killer T cell recognizes the viral peptide shown on the surface of an
+infected cell and destroys the whole cell.
 
-**What does affinity maturation do and how does it work?** It improves the binding strength of an antibody for its antigen over weeks, and it works by hypermutating the genes of the variable regions in the germinal centers and selecting the clones that bind best.
+**What does affinity maturation do, and how does it work?** It makes
+antibodies bind their antigen more tightly over the weeks of a response.
+The genes for the variable regions mutate at a high rate in the germinal
+centers, and the B cells that bind best are selected.
 
-**Why is passive immunity used for rabies rather than the vaccine alone?** Because the vaccine takes weeks to produce immunity and the rabies virus travels to the brain by fast axonal transport, so the ready-made antibodies have to be given immediately while the vaccine builds protection over the following weeks.
+**Why are ready-made antibodies given for rabies as well as the
+vaccine?** The vaccine needs one to two weeks to raise antibodies, and
+meanwhile the virus travels along the nerves toward the brain.
+Ready-made antibodies protect from the first day until the vaccine takes
+over.
 
-**A disease has a reproduction number of 4 and a vaccine is 95% effective. What fraction of the population must be vaccinated to stop transmission?** The effective protection is the vaccination fraction times 0.95, and that must exceed 1 over 4, so the fraction must exceed 1 over 3.8, which is about 0.26, so about 26%.
+**A disease has a basic reproduction number of 4 and a vaccine is 95%
+effective. What share of the population has to be vaccinated to stop
+transmission?** The immune share has to exceed 1 minus 1/4, which is
+0.75. It equals the vaccinated share times 0.95, so the vaccinated share
+has to exceed 0.75 divided by 0.95, about 79%.
 
-**Why does IgA not activate complement?** Because the complement protein C1q binds the Fc region, and the Fc region of IgA does not bind C1q, even though IgG and IgM do.
+**Why doesn't IgA activate the classical complement pathway?** The
+pathway starts when the protein C1q binds the stem of an antibody, the
+Fc region. C1q can bind the stems of IgG and IgM, and it can't bind the
+stem of IgA.
 
 ## What to take away
 
-Humoral immunity handles what is outside the cells, with antibodies whose variable ends bind the target and whose constant ends recruit the effectors, and cellular immunity handles what is inside them, by killing infected cells from within.
+Humoral immunity handles what is outside the cells, with antibodies
+whose variable tips bind the target and whose stem recruits the rest of
+the defense. Cellular immunity handles what is inside them, by killing
+infected cells.
 
-Both are regulated by helper T cells and by regulatory T cells, and the failure of that regulation is what autoimmune disease is.
+Helper T cells support both kinds, and regulatory T cells keep them in
+check. An autoimmune disease begins when the body's tolerance of its own
+tissues fails.
 
-The artificial immunities are the same mechanisms borrowed and aimed, and they differ in whether the body or the laboratory made the antibody.
+A vaccine makes the body build its own protection, which takes time and
+lasts. Ready-made antibodies protect at once, but only for weeks or
+months.

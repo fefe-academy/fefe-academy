@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 5
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: "0ztOQAA4Thw"
 videoPublished: "2026-12-20"
 duration: "6 min 33 s"
@@ -14,10 +14,8 @@ cover: "Which instrument to use, the difference between accuracy and precision, 
 ---
 Which shooter is the best? It depends what you mean by best. Here is a target, and three sets of shots on it. One shooter put three shots in a tight little cluster, but off to one side. One shooter spread their shots out, but scattered them right around the bullseye. One shooter put shots all over the place.
 
-Which shooter is the best?
-
-It depends what you mean by best. That turns out to be one of the
-most useful ideas in the whole of measurement.
+Working out what "best" means here leads to one of the most useful ideas
+in the whole of measurement.
 
 ## Which instrument should you use for what?
 
@@ -25,7 +23,7 @@ Length, you measure with a ruler. Mass, with a balance. Time, with a
 stopwatch. Temperature, with a thermometer.
 
 Every instrument has a smallest step it can show. That is called its
-**least count**. A meter rule has millimeter divisions, so its least
+**least count**. A meter stick has millimeter divisions, so its least
 count is one millimeter. A micrometer screw gauge goes down to a
 hundredth of a millimeter.
 
@@ -60,9 +58,9 @@ time. Maybe the object is not quite still. Maybe you are not quite sure
 where the edge is. If you measured the same thing ten times, you would
 get ten numbers scattered around the right one.
 
-Here is the good news about random error: it shrinks when you
-average. Take ten readings instead of one, add them up, divide by ten,
-and the wobble cancels out. **The fix for random error is repeat, and
+Here is the good news about random error: it shrinks when you average.
+Take ten readings instead of one, add them up, divide by ten, and most
+of the wobble cancels out. **The fix for random error is repeat, and
 average.**
 
 That is why a careful physicist never reports a single reading. They
@@ -80,14 +78,14 @@ it and correct it. You check the instrument against a known standard and
 adjust it, or you work out the correction and apply it yourself.
 
 Remember this pair. **Random error: repeat and average. Systematic
-error: calibrate and correct.** Get that the wrong way round and you will
+error: calibrate and correct.** Get that the wrong way around and you will
 average your mistake and call it a result.
 
 ## What are the two reading habits?
 
 Both of them trip people up.
 
-First, **read at eye level**. Look at a measuring cylinder from above and
+First, **read at eye level**. Look at a graduated cylinder from above and
 the liquid surface appears higher than it really is. From the side, it is
 true. This mistake has a name: parallax.
 
@@ -100,20 +98,22 @@ ruler has millimeter marks, the millimeters are certain, but you can
 usually estimate the next one. That is not cheating. That is a better
 estimate.
 
-That last habit has a name: **significant figures**. They are the digits
-you can actually trust.
+The digits you are sure of, plus that one estimated digit, are called
+**significant figures**.
 
 With a millimeter ruler, a reading of one hundred and fourteen
-millimeters has three significant figures. The one, the one and the four
-are all certain.
+millimeters has three significant figures. If you can judge that the
+edge sits about three tenths of the way to the next mark, one hundred
+and fourteen point three has four, and the last one is your estimate.
 
-A measurement must never claim more precision than the instrument
-has. If you write one hundred and fourteen point three two millimeters,
-from a millimeter ruler, you have not measured better. You have made up
-two digits.
+A measurement must never claim more precision than the instrument has.
+If you write one hundred and fourteen point three two millimeters, from
+a millimeter ruler, you have not measured better. You have made up the
+last digit.
 
 The honest way to write it is one hundred and fourteen millimeters, or
-eleven point four centimeters, and to say which instrument you used.
+one hundred and fourteen point three if you estimated between the marks,
+and to say which instrument you used.
 
 ## How should you report a measurement?
 
@@ -132,7 +132,11 @@ to trust it.
 
 ## Your turn
 
-**What is the difference between accuracy and precision?** Accuracy is how close your measurement is to the true value, and precision is how close your repeated readings are to each other. A badly adjusted ruler can be very precise and completely wrong, because it repeats the same mistake every time.
+**What is the difference between accuracy and precision?** Accuracy is
+how close your measurement is to the true value, and precision is how
+close your repeated readings are to each other. A badly adjusted balance
+can be very precise and completely wrong, because it repeats the same
+mistake every time.
 
 **What are the two kinds of error?** Systematic error, which is a bias that pushes every reading the same way in the same direction, and random error, which is scatter that lands either side of the true value. They behave completely differently when you repeat the measurement.
 
@@ -146,5 +150,5 @@ to trust it.
 
 Match the instrument to the quantity, and know its least count. Accuracy
 is closeness to the truth; precision is closeness to each other. Random
-errors shrink when you average. Systematic errors need calibrating. 
-report only the digits your instrument can support, with an uncertainty.
+errors shrink when you average. Systematic errors need calibrating.
+Report only the digits your instrument can support, with an uncertainty.

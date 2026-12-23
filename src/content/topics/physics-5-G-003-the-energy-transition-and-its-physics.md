@@ -5,16 +5,19 @@ subject: physics
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Square-law transmission losses, the coefficient of performance of a heat pump, and the falling price of a solar module: the physics of the transition."
 ---
-Where does most of the world's energy come from, and where did that energy originally come from? Over three-quarters of the world's energy needs are met by burning fossil fuels. Every joule of that came from sunlight that fell on plants millions of years ago and was buried and cooked into coal, oil and gas.
+Where does most of the world's energy come from, and where did that
+energy originally come from? Over three-quarters of the world's energy
+needs are met by burning fossil fuels. That energy came from sunlight
+that fell on plants and plankton millions of years ago, and their
+remains were buried and cooked into coal, oil and gas.
 
-The transition away from that is not a policy question. It is a
-question of physics and cost, and the physics has more to say about it
-than most of the argument suggests.
+How fast the world moves away from them depends on policy and on cost,
+and physics sets the limits that both have to work within.
 
 ## What does electricity actually cost?
 
@@ -23,21 +26,20 @@ formula: the power lost in a transmission line carrying current $I$ through
 a resistance $R$ is
 
 $$
-P_{loss} = I^2R
+P_{\text{loss}} = I^2R
 $$
 
 The current in a line delivering power $P$ at voltage $V$ is $I =
 P/V$.
 
 $$
-P_{loss} = \frac{P^2 R}{V^2}
+P_{\text{loss}} = \frac{P^2 R}{V^2}
 $$
 
-The loss falls as the square of the voltage. This is the entire
-reason alternating current won. High-voltage alternating current can
-be stepped up by transformers for transmission and stepped down at the
-other end, and the current in the wires is small, and the losses are
-small.
+The loss falls as the square of the voltage. This is the main reason
+alternating current won. Transformers step the voltage up for
+transmission and down again at the other end, so the current in the
+wires is small and the losses are small.
 
 ### How do you calculate why voltage is so high?
 
@@ -47,19 +49,19 @@ At 400 kV, the current is $I = 10^9/(4\times10^5) = 2500$ A, and
 the power lost is
 
 $$
-P_{loss} = (2500)^2 \times 10 = 6.25\times10^7 \text{ W} = 62.5 \text{ MW}
+P_{\text{loss}} = (2500)^2 \times 10 = 6.25\times10^7 \text{ W} = 62.5 \text{ MW}
 $$
 
 At 20 kV, the current would be 50,000 A, and the loss would be
 
 $$
-(50000)^2 \times 10 = 2.5\times10^{10} \text{ W} = 25 \text{ GW}
+(50{,}000)^2 \times 10 = 2.5\times10^{10} \text{ W} = 25 \text{ GW}
 $$
 
-That is 25 times the power being delivered, which is absurd. 
-raising the voltage by a factor of 20 cuts the loss by a factor of 400.
-This is why transmission lines carry hundreds of kilovolts, and why
-the price of electricity depends on how far it has to travel.
+That is 25 times the power being delivered, which is absurd. Raising the
+voltage by a factor of 20 cuts the loss by a factor of 400. This is why
+transmission lines carry hundreds of kilovolts, and why the price of
+electricity depends on how far it has to travel.
 
 ## Why does the energy transition need storage?
 
@@ -91,22 +93,19 @@ phasing down fossil fuels and changing as many processes as possible to
 operate on low-carbon electricity.**
 
 A previous energy transition took place during the Industrial
-Revolution from 1760 onwards, from wood and other biomass to coal,
+Revolution from 1760 onward, from wood and other biomass to coal,
 followed by oil and later natural gas.
 
 To meet the goals of the 2015 Paris Agreement on climate change,
 emissions must be reduced as soon as possible and reach net-zero by
-mid-century. Since the late 2010s the renewable transition has also
-been driven by the rapidly falling cost of both solar and wind power.
-After 2024, clean energy is cheaper than ever. Global solar
-module prices fell 35 percent to less than 9 cents/kWh.
+mid-century. Since the late 2010s the renewable transition has also been
+driven by the rapidly falling cost of both solar and wind power. The
+price of solar modules fell by about a third in 2024 alone, to around 10
+US cents for each watt of capacity.
 
-The benefits are not only carbon. Energy transitions have varied
-environmental and social effects, as they can create both burdens and
-benefits for different communities. Concepts such as energy justice
-and energy democracy emphasize the equitable distribution of energy costs
-and benefits, inclusive decision-making processes, and the recognition of
-historically marginalized groups.
+The effects go beyond carbon. An energy transition brings benefits and
+burdens that fall on different communities, so who pays and who gains
+has to be part of the plan.
 
 ## What are electrification and heat pumps?
 
@@ -115,11 +114,8 @@ most efficient technology by far. The reason is the coefficient of
 performance. A heat pump delivers 3 to 5 units of heat for each unit
 of electricity it consumes, while a resistance heater delivers exactly 1.
 
-This changes the arithmetic of the transition completely. A gas
-boiler is roughly 90% efficient at the point of use, and a heat pump is
-roughly 350% efficient by the coefficient of performance measure, and
-even if the electricity came from a gas power station at 60% efficiency
-the heat pump still wins.
+This changes the arithmetic of the transition completely. A gas boiler
+is roughly 90% efficient at the point of use, while a heat pump with a coefficient of performance of 3.5 is, by the same measure, 350% efficient. Even if the electricity comes from a gas power station at 60% efficiency, the heat pump still wins, with about 2.1 units of heat for each unit of gas against 0.9 from the boiler.
 
 To improve the flexibility of electrical grids, the installation of
 energy storage and super grids is vital to enable the use of variable,
@@ -129,48 +125,53 @@ energy transition.
 ## What is the physics of what remains?
 
 There are limits to how much renewables can supply, and they are
-physical limits. The solar resource is fixed by the Sun's luminosity
-and the orbit of the Earth, and a solar panel cannot exceed what the
-photons carry. The wind resource is set by the uneven heating of the
-atmosphere, and the Betz limit says an extractable turbine cannot capture
-more than about 16/27 of the kinetic energy of the undisturbed wind.
+physical limits. The solar resource is fixed by the Sun's luminosity and
+the orbit of the Earth, and a solar panel cannot exceed what the photons
+carry. The wind resource is set by the uneven heating of the atmosphere,
+and the Betz limit says that a wind turbine cannot capture more than
+16/27, about 59%, of the kinetic energy in the wind that would pass
+through its circle.
 
 Storage has a limit too, and it is set by energy density and by
 cost per unit of capacity. A pumped storage reservoir stores energy as
-gravitational potential energy, and the capacity is set by the height
-difference and the volume of water, and the power is set by the flow rate
-through the turbines.
+gravitational potential energy. How much it can hold is set by the height difference and the volume of water, and its power also depends on the flow rate through the turbines.
 
 The honest summary is that the transition is limited less by physics
-than by the rate at which the grid can be rebuilt. In 2023 it was
-reported that the global electricity supply was approaching peak CO2
-emissions thanks to the growth of solar and wind power.
+than by the rate at which the grid can be rebuilt. The CO₂ given off in
+making electricity reached a record in 2024. In 2025 it stayed level,
+because the growth in solar and wind power was enough to cover the whole
+increase in the world's demand for electricity.
 
 ## Your turn
 
 **Why does raising the transmission voltage reduce losses?** Because
-$P_{loss} = P^2R/V^2$, so the loss falls as the square of the voltage.
+$P_{\text{loss}} = P^2R/V^2$, so the loss falls as the square of the voltage.
 
-**A 100 MW power needs 5 MW of transmission loss over a line of 8 Ω.
-What voltage is being used?** $V = P\sqrt{R/P_{loss}} = 10^8\sqrt{8/5\times10^6} =
-10^8 \times 1.265\times10^{-3} = 1.265\times10^5$ V, about 127 kV.
+**A power line with a resistance of 8 Ω delivers 100 MW and loses 5 MW
+on the way. What voltage does it run at?**
+$V = P\sqrt{R/P_{\text{loss}}} = 10^8\sqrt{8/(5\times10^6)} = 10^8 \times 1.265\times10^{-3} = 1.265\times10^5$
+V, about 126 kV.
 
 **What is the COP of a heat pump compared with a resistance heater?**
 Three to five against 1.0.
 
-**Why does the electricity supply approaching peak CO2 emissions matter?**
-Because it shows that the growth in solar and wind is beginning to
-displace fossil generation rather than merely adding to it.
+**Solar and wind output grows by more than the demand for electricity in
+a year, and nothing else changes. What happens to generation from fossil
+fuels?** It falls. Supply has to match demand at every moment, so once
+clean power covers more than the whole increase, less coal and gas is
+burned.
 
-**What is the Betz limit and why does it exist?** It says an extractable
-turbine cannot capture more than about 16/27 of the undisturbed wind
-energy, because the air must slow down as it passes through the rotor.
+**What is the Betz limit and why does it exist?** It says that a wind
+turbine cannot capture more than 16/27 of the energy in the wind, about
+59%. The air has to keep moving after it has passed the blades, or it
+would pile up and block the wind behind it, so it always carries some of
+the energy away.
 
 ## What to take away
 
-The physics of the transition is mostly about two numbers: the square-law
-losses in transmission, which set where electricity can be delivered
-cheaply, and the coefficient of performance of a heat pump, which decides
-whether electrification saves energy. The falling cost of solar and
-wind, and the fast growth of storage, are what make the transition a
-process rather than a wish.
+The physics of the transition is mostly about two numbers: the
+square-law losses in transmission, which set where electricity can be
+delivered cheaply, and the coefficient of performance of a heat pump,
+which decides whether electrification saves energy. The falling cost of
+solar and wind, and the fast growth of storage, are what is driving it
+now.

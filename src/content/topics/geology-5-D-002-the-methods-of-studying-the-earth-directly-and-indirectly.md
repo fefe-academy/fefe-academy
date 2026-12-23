@@ -5,121 +5,217 @@ subject: geology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Some things you can touch and some you can only infer, and the geologist's skill is knowing which is which before the drilling starts."
 ---
-What are the two kinds of geological investigation? They are direct and indirect methods, and their difference runs through everything.
+How do geologists study what they cannot see? They take samples wherever
+they can reach, by hand, by trench or by drill. Everywhere else they
+measure signals at the surface, such as echoes, gravity and magnetism,
+and work out what lies below. The first are called direct methods, and
+the second are indirect ones.
 
-A **direct** method samples the material and measures it. An **indirect** method infers the material from a physical signal that the material produces.
+A **direct** method takes a sample of the material and measures it. An
+**indirect** method infers the material from a physical signal that it
+produces.
 
 ## What are the direct methods?
 
-There are four of them, and they get more expensive as they go down.
+There are four main ones.
 
-**Observation and measurement** are the cheapest and they carry the most information per unit of effort.
+**Observation and measurement** at the surface are the cheapest, and
+they give the most information for the effort.
 
-**Sampling** comes next, and you have already seen how a sample has to be representative and traceable and fit for purpose.
+**Sampling** comes next. A sample has to represent the rock it came
+from, its origin has to be recorded, and there has to be enough of it
+for the tests.
 
-**Drilling** comes third, and it gives you a continuous sequence, and it is the only way to sample an unexposed sequence, and the Kola Superdeep Borehole reached 12,262 meters, which is a little under 0.2 percent of the way to the center and cost about that much to find out what was there.
+**Drilling** reaches rock that is not exposed anywhere, and it can bring
+up a continuous core. The deepest hole ever made, the Kola Superdeep
+Borehole in Russia, reached 12,262 meters, a little under 0.2 percent of
+the way to the center of the Earth. At about 7 kilometers, where seismic
+surveys had predicted basalt, it found granite full of cracks and water.
+Near the bottom the temperature was about 180 degrees Celsius.
 
-**Trenching and excavation** is the fourth, and it is the method of last resort for archaeology and the first resort for mining, and it is the only direct method that exposes a horizontal surface over an area.
+**Trenching** opens a strip of ground a few meters deep, so that the
+layers can be seen in place. It is used to look for ore near the surface
+and to find the marks that old earthquakes left along a fault.
 
 ## What are the indirect methods?
 
-The indirect methods are the ones that make modern exploration possible, and they all work by measuring a field.
+They measure a signal at the surface and work out what kind of rock
+could have produced it.
 
-**Seismic refraction and reflection** uses the fact that the velocity of a seismic wave depends on the elastic properties of the rock.
+**Seismic surveys** send waves into the ground and time their return.
+The waves travel at different speeds in different rocks, and they bend
+or bounce back where one rock meets another.
 
-**Gravity survey** uses the fact that the density of the rock changes the local gravitational field, and the anomalies that result are called **Bouguer anomalies**, and they are the classic exploration tool for the salt domes that trap oil and gas, because a body of salt is much less dense than the sediments around it.
+**Gravity surveys** measure tiny differences in the pull of gravity,
+which depend on the density of the rock below. After corrections for
+latitude, for height and for the rock under the station, what is left is
+called the **Bouguer anomaly**. Deep down, a body of salt is lighter
+than the packed sediment around it, so it shows up as a low, and salt
+domes often trap oil and gas. In 1924 a gravity survey found the Nash
+salt dome in Texas, one of the first finds made with geophysics.
 
-**Magnetic survey** uses the magnetic susceptibility and the remanent magnetization of the rock, and it maps the igneous intrusions that host many of the world's mineral deposits.
+**Magnetic surveys** pick up rocks that contain magnetic minerals, above
+all magnetite. They are used to map igneous intrusions and the ore
+bodies that go with them.
 
-**Electrical and electromagnetic survey** measures the resistivity of the ground, and it is used for groundwater exploration and for mapping the clay that controls the flow, and the electromagnetic versions can be carried on a helicopter.
+**Electrical and electromagnetic surveys** measure how easily a current
+passes through the ground. Salty water and clay carry it well and dry
+rock does not, so these surveys are used to look for groundwater. Some
+versions are flown from a helicopter.
 
-**Remote sensing** is the broadest of all.
+**Remote sensing** covers the most ground of all. Satellites and
+aircraft record the light, heat and radar waves that come off the
+surface, which show rock types, faults and slow movements of the land.
 
 ## How do you choose between the methods?
 
-The choice is governed by a simple triangle of cost, resolution and invasiveness, and you cannot have all three.
+It is a balance between cost, detail and disturbance, and no single
+method wins on all three.
 
-The **direct** methods give the highest confidence, because you are measuring the thing itself, and they are the most expensive and the most intrusive, and for the deep interior they are simply impossible.
+**Direct** methods give the most certain answers, because you measure
+the rock itself. They are expensive, they disturb the ground, and they
+cannot reach the deep interior. Nature helps a little there. Volcanoes
+carry up pieces of the mantle, and a few diamonds hold tiny grains of
+minerals from between 410 and 660 kilometers down.
 
-The **indirect** methods give coverage at low cost, and they are non-invasive, and their weakness is that they are **non-unique**.
+**Indirect** methods cover large areas at low cost and leave the ground
+as it was. Their weakness is that they are **non-unique**, which means
+that different arrangements of rock can give the same signal.
 
-The resolution and the depth are linked. The shallow methods, the auger, the soil survey and the trench, give the highest resolution and reach only tens of meters, and the deep methods, the seismic and the drilling, give the lowest resolution and reach kilometers.
+In most indirect methods the detail fades with depth. A seismic survey
+can show layers less than a meter thick near the surface, but only
+layers tens of meters thick a few kilometers down. A drill core keeps
+its detail at any depth, but it shows only one narrow column of rock.
 
-## How do you calculate seismic velocity and reflector depth?
+## How do you find the depth to bedrock with seismic waves?
 
-From the refraction travel-time equation, solved for the depth of the interface.
+Time the first waves to arrive at different distances, and use the
+travel-time equation for two layers.
 
-### How do you work through the two-layer case?
+### How does the calculation work for two layers?
 
-Take a two-layer case: a layer of weathered material 30 meters thick with a seismic velocity of 600 meters per second, over bedrock with a velocity of 3,000 meters per second.
+Take a layer of weathered material 30 meters thick, in which seismic
+waves travel at 600 meters per second, over bedrock in which they travel
+at 3,000 meters per second.
 
-A source and a geophone are separated by 200 meters, and the first arrival time is measured at 0.22 seconds.
+A detector called a geophone stands 200 meters from the source.
 
-The ray that arrives first is the one that travels along the top of the bedrock, because once it has been refracted down into the faster rock it stays there and comes back up, and so it beats the direct ray. The **travel time** for such a ray is
-
-$$
-t = \frac{x}{v_1} + \frac{2z\sqrt{v_2^2 - v_1^2}}{v_1 v_2}
-$$
-
-Where $x$ is the source-to-geophone distance, $z$ is the depth to the interface, $v_1$ is the velocity of the upper layer and $v_2$ is the velocity of the lower one.
-
-The **intercept time** $t_i$, which is the time the curve would give at zero distance, is the part of the travel time that does not depend on $x$:
-
-$$
-t_i = \frac{2z\sqrt{v_2^2 - v_1^2}}{v_1 v_2}
-$$
-
-The critical distance $x_i$ at which the refracted ray first arrives is the distance at which it overtakes the direct ray, and it is
-
-$$
-x_i = 2z\sqrt{\frac{v_2 - v_1}{v_2 + v_1}}
-$$
-
-Now the numbers. With $z = 30$ meters, $v_1 = 600$ and $v_2 = 3000$ meters per second:
+Two waves race to the geophone. The direct wave stays in the top layer
+and arrives after $\frac{200}{600} = 0.333$ seconds. The refracted wave
+goes down to the bedrock, runs along its top at the higher speed and
+sends energy back up on the way. Its **travel time** is
 
 $$
-x_i = 60\sqrt{\frac{2400}{3600}} = 60\times 0.816 = 49 \text{ m}
+t = \frac{x}{v_2} + \frac{2z\sqrt{v_2^2 - v_1^2}}{v_1 v_2}
 $$
 
-The refracted ray first appears at about 49 meters, and beyond that distance it is the first arrival, and the travel-time curve bends over at that point, and that bend is what the surveyor reads.
+where $x$ is the distance from the source to the geophone, $z$ is the
+depth to the bedrock, $v_1$ is the speed in the upper layer and $v_2$ is
+the speed in the bedrock.
 
-The depth comes from the slope of the refracted branch, which is $1/v_2 = 1/3000$ seconds per meter, and the intercept time is then read off the straight line at zero distance.
-
-### How do you calculate a buried body's magnetic anomaly?
-
-The second calculation is the gravity one, and it shows the non-uniqueness directly.
-
-A spherical body of radius $r$ and density contrast $\Delta\rho$ buried at depth $d$ produces a maximum gravity anomaly of
+The second part does not depend on $x$. It is called the **intercept
+time**, and here it is
 
 $$
-\Delta g_{\max} = \frac{4\pi G r^3 \Delta\rho}{d^3}
+t_i = \frac{2 \times 30 \times \sqrt{3000^2 - 600^2}}{600 \times 3000} = 0.098 \text{ s}
 $$
 
-Take a body of radius 100 meters with a density contrast of 300 kilograms per cubic meter, buried at 200 meters.
+The refracted wave therefore arrives after
+$\frac{200}{3000} + 0.098 = 0.165$ seconds, well before the direct one.
+Close to the source the direct wave wins, because the refracted one has
+to go down and up again. The two arrive together at the **crossover
+distance**,
 
-The numerator is $4\pi \times 6.674 \times 10^{-11} \times 10^6 \times 300 = 2.52$ in SI units, giving $2.52 \times 10^{-3}$ times the volume term, so $\Delta g_{\max} \approx 2.52 \times 10^{-3}$.
+$$
+x_c = 2z\sqrt{\frac{v_2 + v_1}{v_2 - v_1}}
+$$
 
-Now the demonstration of the non-uniqueness.
+For these two layers it is
 
-That is the fundamental limitation of the indirect methods, and it is why every geophysical interpretation is followed by drilling.
+$$
+x_c = 60\sqrt{\frac{3600}{2400}} = 60 \times 1.225 = 73 \text{ m}
+$$
+
+Beyond about 73 meters the refracted wave is the first to arrive, and
+the plot of arrival time against distance bends there. That bend is what
+the surveyor looks for.
+
+In a real survey you work backward. The slope of the second part of the
+plot is $1/v_2$, so it gives the speed in the bedrock. Its intercept
+time then gives the depth,
+$z = \frac{t_i v_1 v_2}{2\sqrt{v_2^2 - v_1^2}}$, which for 0.098 seconds
+comes back to 30 meters.
+
+### How large is the gravity signal of a buried body?
+
+A gravity survey shows what non-unique means.
+
+A buried sphere of radius $r$, with its center at depth $d$ and a
+density that differs from the rock around it by $\Delta\rho$, changes
+gravity right above it by
+
+$$
+\Delta g_{\max} = \frac{4\pi G r^3 \Delta\rho}{3d^2}
+$$
+
+Take a sphere with a radius of 100 meters that is 300 kilograms per
+cubic meter denser than the rock around it, with its center 200 meters
+down.
+
+$\Delta g_{\max} = \frac{4\pi \times 6.674 \times 10^{-11} \times 100^3 \times 300}{3 \times 200^2} = 2.1 \times 10^{-6}$
+meters per second squared. That is about two ten-millionths of the
+normal pull of gravity, and a field instrument can still measure it.
+
+Now take a larger sphere at the same depth, with a radius of 126 meters
+and half the density difference. Its volume is twice as large, so the
+extra mass is the same, and so is the signal.
+
+Gravity alone cannot tell the two apart. Other surveys and the geology
+at the surface narrow down the choice, and the most promising targets
+are then drilled.
 
 ## Your turn
 
-**Why is the Kola Superdeep Borehole both the most expensive direct method and the least informative about the deep interior?** It reached 12,262 meters, which is under 0.2 percent of the way to the center, at a cost that bought almost nothing about the deep interior, and it also found that the expected Precambrian basement was not there.
+**What did the Kola Superdeep Borehole find at about 7 kilometers, where
+seismic surveys had predicted basalt?** It found granite full of cracks
+and water. The signal that had been read as basalt came from a change in
+the granite itself.
 
-**What is a Bouguer anomaly, and what is it used to find?** The departure of the observed gravity from the value predicted by the surrounding rocks, and it is the classic tool for finding salt domes and other low-density bodies.
+**What is a Bouguer anomaly, and what can it reveal?** It is what is
+left of a gravity measurement after corrections for latitude, height and
+the rock under the station. It reveals bodies that are lighter or denser
+than their surroundings, such as salt domes.
 
-**What is the critical distance in a seismic refraction survey?** The offset beyond which the refracted ray from the deeper, faster layer arrives before the direct ray, and it is $x_i = 2z\sqrt{(v_2 - v_1)/(v_2 + v_1)}$.
+**What is the crossover distance in a seismic refraction survey?** It is
+the distance at which the wave that ran along the bedrock catches up
+with the direct wave. Beyond it, the refracted wave arrives first.
 
-**Why is a geophysical inversion non-unique?** Because several different subsurface configurations can produce the same measured signal, so the interpretation always has to be tested by drilling.
+**Why can several different bodies underground explain the same gravity
+measurement?** Because the signal depends on the extra mass and its
+depth, so a small, dense body and a larger, less dense one can give the
+same reading.
 
-**A spherical body of density contrast 300 produces an anomaly at 100 meters depth. What radius at 200 meters depth gives the same anomaly?** The radius scales as the depth, so it is $100 \times 2^{1/3} = 126$ meters.
+**A sphere with a radius of 100 meters lies 200 meters down. What radius
+would give the same gravity signal at 400 meters, with the same
+density?** The signal falls with the square of the depth, so the volume
+must be 4 times larger and the radius $4^{1/3} = 1.59$ times larger,
+which is 159 meters.
 
 ## What to take away
 
-Direct methods sample and measure, and they are the most confident and the most expensive, and they cannot reach the deep interior. Indirect methods infer from a field, and they give wide coverage cheaply, and their fundamental weakness is non-uniqueness, because several subsurface configurations produce the same signal. The indirect methods are seismic reflection and refraction for structure, gravity and magnetics for the ore bodies and intrusions, resistivity for groundwater, and remote sensing for regional context. The choice is a triangle of cost, resolution and invasiveness, and you cannot have all three. The seismic refraction critical distance and the magnetic anomaly of a buried sphere are the two calculations that show both what the methods can do and where they fail.
+Direct methods take samples and give the most certain answers, but they
+cost a lot and cannot reach the deep interior. Indirect methods measure
+a signal at the surface and cover large areas cheaply, but different
+arrangements of rock can give the same signal. Seismic surveys show
+layers, gravity and magnetic surveys find bodies that are denser or more
+magnetic than their surroundings, electrical surveys look for
+groundwater, and remote sensing covers whole regions. In the two-layer
+example the refracted wave overtakes the direct one at 73 meters, and
+its intercept time gives the depth to the bedrock. In the gravity
+example a small, dense sphere and a larger, lighter one look exactly
+alike, which is why the best targets are drilled.

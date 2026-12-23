@@ -5,93 +5,173 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A landscape is a set of clues, and every one of them is a process that left its signature. Here is how to read the evidence."
+cover: "A landscape is a set of clues, and each one was left by a process. Here is how to read them."
 ---
-How do geologists read a landscape? A landscape looks like scenery to most people. To a geologist it is a document with lines through it, and the reading is a matter of knowing which processes leave which signatures.
+How do geologists read a landscape? They look for the marks left by the
+processes that shaped it. Each process leaves its own kind of mark, and
+four questions are enough to start.
 
-This is a skill that transfers to any place you visit, and it is the first thing a geologist does on arriving anywhere.
+You can ask the same four questions anywhere you go.
 
 ## Is the shape being built or destroyed?
 
-The first question is always the same: **is the shape being built or being destroyed?**
+The first question is whether the land is being built up or worn down.
 
-A mountain range with deep, steep-sided valleys cut into it is being destroyed, and the rock is being taken apart as fast as the tectonics can raise it. A broad, low, rolling surface is being worn down toward a plain, and that plain is called a **peneplain**.
+In a range with sharp peaks and deep, steep valleys, both are usually
+happening at once. The land is still rising, and rivers and ice are
+cutting into it. A broad, low, rolling surface has been worn down for a
+long time. When almost nothing is left to wear away, it is called a
+**peneplain**.
 
-A landscape that is being actively destroyed has **high relief**: sharp ridges, deep valleys, exposed rock everywhere. A landscape that has been mostly destroyed has **low relief**: gentle slopes, deep soil, few exposures.
+The difference in height between the ridges and the valleys is called
+**relief**. High relief comes with sharp ridges, deep valleys and bare
+rock. Low relief comes with gentle slopes, deep soil and few exposures.
 
 ## What does the drainage pattern tell you?
 
-The drainage pattern is the second thing, and it is the most diagnostic.
+The second question is what pattern the streams make on a map. It is
+often the best clue to the rock underneath.
 
-**Dendritic** drainage looks like the branches of a tree, and it develops on nearly horizontal beds with little structural control, and it is the commonest pattern there is.
+**Dendritic** drainage looks like the branches of a tree. It develops
+where the rock is much the same everywhere or lies in flat beds, so
+nothing steers the streams, and it is the most common pattern of all.
 
-**Trellis** drainage looks like a garden trellis: short streams running parallel to each other, joined at right angles by longer ones. It develops where folded or tilted alternating hard and soft beds guide the streams along the resistant layers.
+**Trellis** drainage looks like a garden trellis. Long main streams run
+parallel to each other, and short side streams join them at right
+angles. It develops on folded or tilted rock, where the main streams
+follow the soft beds and the hard beds stand up as ridges between them.
 
-**Radial** drainage radiates outward from a single high point, and it means a dome or a volcanic cone, and it is one of the most reliable single clues in landscape reading.
+**Radial** drainage spreads out from a single high point. It means a
+dome or a volcanic cone, and it is one of the easiest patterns to
+recognize.
 
-**Rectangular** drainage has right-angle bends, and it means joints and faults are guiding the water, and it usually shows a very different fabric from the surrounding ground.
+**Rectangular** drainage has many right-angle bends. It means that the
+streams follow two sets of joints or faults in the rock.
 
-The drainage tells you about the rock. A resistant bed forms a ridge and a weak bed forms a valley, and that is the standard trick of the Appalachian Ridge and Valley province, where the ridge-and-valley pattern is simply the erosion of folded alternating sandstone and shale.
+Hard beds form ridges, and soft beds form valleys. The Ridge and Valley
+province of the Appalachians is the classic example. Its long parallel
+ridges are made of hard sandstone, and the valleys between them were cut
+into softer shale and limestone.
 
 ## How do you read the rock and soil?
 
-The third question is what the rock is doing, and there are three common patterns.
+The third question is what the rock and the soil look like. Bare rock
+comes in three common patterns.
 
-**Massive** outcrops mean the rock is strong and the weathering is slow, and they often stand as tors or as rounded hills.
+**Massive** outcrops have few layers or cracks. The rock is strong and
+weathers slowly, and it often stands up as rounded hills or as tors,
+which are stacks of bare blocks.
 
-**Slabby** outcrops mean thinly bedded rock, and they form steps and benches.
+**Slabby** outcrops are made of thin beds, and they weather into steps
+and benches.
 
-**Rubbly** outcrops mean weak rock that breaks up as it weathers, and they form low, rounded, soil-covered ground.
+**Rubbly** outcrops are made of weak rock that breaks up as it weathers.
+The ground around them is usually low, rounded and covered with soil.
 
-Then there is the soil itself, and its thickness is a direct measure of how long the surface has been stable. A thin soil over hard rock means recent erosion or a cold climate, and a deep soil means a long quiet period.
+Then there is the soil itself. A deep soil often means that the surface
+has been stable for a long time, and a thin one can mean recent erosion.
+The climate, the slope and the kind of rock matter as well, so thickness
+is a clue and not a measurement.
 
-The color of the soil often tells you about the rock below: red soils over oxidized iron-rich rocks, black soils over basalt or shale, pale soils over limestone.
+The color of the soil says more about its chemistry than about the rock
+below. Red and yellow come from iron oxides, dark brown and black
+usually come from organic matter, and gray often means that the ground
+is waterlogged. A famous red soil, terra rossa, forms on pale limestone.
 
 ## Which process made this shape?
 
-The fourth question is the one that pulls it all together: **which process made this?**
+The fourth question pulls the others together. Which process made the
+shapes you see?
 
-If a valley has a U-shape and a stream in it too small to have cut it, then a glacier made the valley and the stream inherited it. That is called a **misfit stream**, and finding one is a strong piece of evidence for past glaciation.
+If a valley is U-shaped and holds a stream far too small to have cut it,
+a glacier probably made the valley and the stream moved in later. A
+stream like that is called a **misfit stream**.
 
-If a river runs along a straight line across rolling country, it did not choose that line, and it is following a fault or a weak joint, and it is called an **entrenched meander** if the bed has cut down into bedrock while keeping its old winding course.
+If a river runs in a straight line across rolling country, it is
+probably following a fault or a zone of joints, where the rock is broken
+and weak. If a river winds through a deep canyon with rock walls, its
+loops are called **entrenched meanders**. The river was already winding
+across flat ground when the land rose or the base level fell, and it
+kept its loops as it cut down. The Goosenecks of the San Juan River in
+Utah are a famous example.
 
-If a flat-floored valley has no stream in it at all, then it might be a dry valley from an arid period, or a former glacial channel, or an abandoned river course.
+If a valley has no stream in it at all, it was cut when more water ran
+over the surface than today. Dry valleys in chalk were cut when the
+ground was frozen or the water table was higher. Other dry valleys are
+old river courses, or channels that once carried meltwater from a
+glacier.
 
-One more: a single isolated block of rock standing on a flat plain is probably a **rock pedestal**, and the flat plain around it was once at a higher level and has been lowered by erosion.
+A single large rock on a plain has several possible explanations. A
+boulder that doesn't match the rock beneath it is probably an
+**erratic**, dropped by a glacier. An isolated hill is usually harder
+rock that was left standing when the land around it was worn down, and
+it is called an **inselberg** or a monadnock. A rock with a wide top and
+a narrow base is a **rock pedestal**, and it was undercut by weathering
+and windblown sand.
 
 ## How do you calculate the gradient of a river?
 
-The last piece of practical skill is quantitative, and it is the gradient, because a river's gradient controls what it can carry and how fast it flows.
+The last skill is a calculation. A river's **gradient** helps to decide
+how fast it flows and what it can carry.
 
 The gradient is the fall in height divided by the distance over which it happens.
 
-### How do you calculate a river's gradient?
+### How steep is a river that falls 400 meters?
 
-A river flows from a source at 400 meters above sea level to its mouth at sea level, over a course of 320 kilometers. Its gradient is 400 divided by 320, which is 1.25 meters per kilometer.
+A river starts 400 meters above sea level and reaches the sea after 320
+kilometers. Its gradient is 400 divided by 320, which is 1.25 meters per
+kilometer.
 
-The gradient is normally written as a ratio, and 1.25 meters per kilometer is 1 in 800.
+Gradients are often written as a ratio, and 1.25 meters per kilometer is
+1 in 800.
 
-Now the useful part. A steeper river carries its load further. The threshold for the transport of a given grain size scales with the gradient, so a river with twice the gradient can carry grains roughly twice the size.
+A steeper river pushes harder on its bed. The force on each square meter
+of the bed grows with the depth of the water and with the gradient. At
+the same depth, twice the gradient gives twice the force, which can move
+grains roughly twice the size.
 
-There is a rule of thumb that captures the whole of hydraulic sorting: a river that can carry gravel can usually also carry pebbles, sand and silt as well, because the fine material rides along in suspension and only the coarse fraction has to be pushed along the bed. That is why gravels are found at the base of gravel-bed rivers and why the sand in a river is carried as a mixture, not as a separate phase.
+A flow that can move one size of grain can usually move the smaller
+sizes too. A river strong enough to roll gravel along its bed also
+carries sand, silt and clay, and much of that hangs in the water. When
+the flow weakens, the gravel stops first.
 
-The practical reading: a stream with a gradient of 1 in 800 in a humid region is a slow river that deposits, and the same gradient in an arid region with a flashy flow is a cutting river, because the difference is not the gradient but how often big flows arrive.
+The gradient is only part of the story, because the depth of the water
+and the number of floods matter just as much. A river with a gentle
+gradient can still move gravel during a deep flood.
 
 ## Your turn
 
-**What does radial drainage tell you about the landscape?** That there is a single dome or cone of high ground, such as a volcanic cone or an eroded dome, with streams running off it in all directions.
+**What does radial drainage tell you about the landscape?** It tells you
+that there is a single high point, such as a volcanic cone or a dome,
+with streams running off it in all directions.
 
-**What is a misfit stream, and why is it evidence?** A stream too small to have cut the valley it occupies, which implies a larger agent, usually a glacier, cut the valley first.
+**What is a misfit stream, and what is it evidence of?** It is a stream
+too small to have cut the valley it sits in. Something larger, usually a
+glacier, made the valley first.
 
-**Why does alternating hard and soft folded rock produce a ridge-and-valley pattern?** Because the resistant beds resist erosion and stand up as ridges, while the weak beds erode into valleys along the same trend.
+**Why does folded rock with alternating hard and soft beds make a
+pattern of ridges and valleys?** The hard beds resist erosion and stand
+up as ridges. The soft beds wear away into valleys that run in the same
+direction.
 
-**A river falls 250 meters over a course of 200 kilometers. What is its gradient?** 250 divided by 200, which is 1.25 meters per kilometer, or 1 in 800.
+**A river falls 250 meters over a course of 100 kilometers. What is its
+gradient?** 250 divided by 100 is 2.5 meters per kilometer, which is 1
+in 400.
 
-**What does a deep soil over a subdued landscape suggest?** A long period of stability with little erosion, during which the weathering products accumulated.
+**What does a deep soil over low, gentle ground suggest?** It suggests a
+long stable period with little erosion, which gave the products of
+weathering time to build up.
 
 ## What to take away
 
-Reading a landscape means asking four questions in order: is it being built or destroyed, what does the drainage pattern say, what is the rock doing, and which process made this shape. Dendritic, trellis, radial and rectangular drainage each point to a different structural setting, and a trellis pattern in particular means folded alternating hard and soft beds. Misfit streams, entrenched meanders and rock pedestals are the classic signatures of an older landscape. The gradient, the fall over the distance, sets what a river can carry, with the rule of thumb that a river carrying gravel carries everything finer as well.
+Reading a landscape means asking four questions in order. Is the land
+being built up or worn down? What pattern do the streams make? What do
+the rock and the soil look like? Which process made the shapes?
+Dendritic, trellis, radial and rectangular drainage each point to a
+different kind of rock structure. A misfit stream records a larger flow
+that came before it, often a glacier, and entrenched meanders record
+land that rose or a base level that fell. The gradient of a river is its
+fall over the distance, and it helps to set what the river can carry.

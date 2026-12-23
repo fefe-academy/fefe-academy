@@ -5,20 +5,23 @@ subject: chemistry
 unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Two molecules can share every atom and every bond and still be different substances, and the difference is three-dimensional."
 ---
 
-How can two molecules have the same atoms, the same bonds, and the same formula and still be different substances? They can be different substances despite this, and they can even come out of the same jar of reagent.
+How can two molecules have the same atoms, the same bonds, and the same
+formula and still be different substances? The difference is in how the
+atoms are arranged in space, and two such substances often come out of
+the same reaction together.
 
 ## How do the priority rules name a shape?
 
 **A molecule is chiral if it cannot be superposed on its mirror image by
 any combination of rotations, translations, and some conformational changes.**
 The word comes from the Greek cheir, hand, because a hand is the canonical
-example. The commonest cause is a carbon atom with four distinct groups
+example. The most common cause is a carbon atom with four distinct groups
 attached in a tetrahedral geometry.
 
 **The two enantiomers need names that say which one you have**, and the
@@ -55,12 +58,14 @@ With the hydrogen pointing back, a clockwise path from 1 to 2 to 3 gives
 ## What are E and Z for a double bond?
 
 **The same rules name the geometry of a double bond.** When a double
-bond carries two different groups on each carbon, the two arrangements are
-named E and Z, from the German entgegen and zusammen, for opposite and
-together. The priority rule picks which side each group is on: if the
-two higher-priority groups are on the same side of the double bond the bond
-is Z, and if they are on opposite sides it is E. Cis and trans are the
-older names for the same thing.
+bond carries two different groups on each carbon, the two arrangements
+are named E and Z, from the German entgegen and zusammen, for opposite
+and together. The priority rule picks which side each group is on: if
+the two higher-priority groups are on the same side of the double bond
+the bond is Z, and if they are on opposite sides it is E. Cis and trans
+are older names that compare matching groups instead of priorities.
+Usually cis goes with Z and trans with E, but the two systems can
+disagree.
 
 ## What are enantiomers, racemates and optical activity?
 
@@ -79,10 +84,10 @@ of rotation has nothing to do with the R and S label.
 
 ## What is nucleophilic acyl substitution in the acid family?
 
-**The reactions of alcohols, carboxylic acids and esters are all
-variations on one move:** a nucleophile attacks the carbonyl carbon, and
-something leaves. The carbonyl carbon is the electrophile, because the
-oxygen pulls electron density away from it.
+**Many reactions of carboxylic acids and esters are variations on one
+move:** a nucleophile attacks the carbonyl carbon, and something leaves.
+The carbonyl carbon is the electrophile, because the oxygen pulls
+electron density away from it.
 
 **An acid is the starting point for the whole family.** It reacts with
 alcohols to give esters, and with amines to give amides, though that
@@ -91,15 +96,15 @@ far better substrates, so the ester is made first and the amide from it.
 
 **The more reactive derivatives are made by going up the ladder.** The
 hydroxyl on a carboxylic acid may be replaced with a chlorine atom using
-thionyl chloride to give an acyl chloride, and an acyl chloride reacts with
-an alcohol to give an ester, and that reaction is irreversible, which
-simplifies the work-up.
+thionyl chloride to give an acyl chloride. The acyl chloride then reacts with
+an alcohol to give an ester, and because that reaction is irreversible, the ester is easier to isolate.
 
-**Esters swap their alkyl groups in transesterification**, which is how
-the polyester PET is made industrially, from dimethyl terephthalate and
-ethylene glycol with methanol coming off. Because the leaving group is
-also an alcohol, a large excess of the reactant alcohol drives the reaction
-to completion.
+**Esters swap their alkyl groups in transesterification**, and the
+polyester PET was long made that way, from dimethyl terephthalate and
+ethylene glycol with methanol coming off. Most PET is now made directly
+from terephthalic acid and ethylene glycol, with water coming off
+instead. Because the leaving group is also an alcohol, a large excess of
+the reactant alcohol drives the reaction to completion.
 
 ## How do reactions make and break stereocenters?
 
@@ -127,7 +132,7 @@ the two enantiomers rotate by equal amounts in opposite directions, the
 fraction of the pure rotation you measure is the fraction of excess:
 
 $$
-ee = \frac{[\alpha]_{	ext{observed}}}{[\alpha]_{	ext{pure}}} 	imes 100\% = \frac{31.5}{54.0} 	imes 100 = 58.3\%
+\text{ee} = \frac{[\alpha]_{\text{observed}}}{[\alpha]_{\text{pure}}} \times 100\% = \frac{31.5}{54.0} \times 100 = 58.3\%
 $$
 
 **58.3% of the sample is the excess of the (+)-enantiomer over the
@@ -135,15 +140,15 @@ $$
 to 100:
 
 $$
-	ext{major} = \frac{100 + 58.3}{2} = 79.2\%
+\text{major} = \frac{100 + 58.3}{2} = 79.2\%
 $$
 
 $$
-	ext{minor} = \frac{100 - 58.3}{2} = 20.8\%
+\text{minor} = \frac{100 - 58.3}{2} = 20.8\%
 $$
 
 **A racemate has an ee of zero, a single enantiomer has an ee of 100%,
-and anything between is a mixture, and that is the number the pharmaceutical
+and anything between is a mixture. The ee is the number the pharmaceutical
 industry actually uses.**
 
 ## Your turn
@@ -168,9 +173,10 @@ something chiral steers the reaction.
 ## What to take away
 
 Stereoisomers have the same atoms and the same bonds and differ only in
-their three-dimensional arrangement, and the pi bond is what locks that
-arrangement in place. A carbon carrying four different groups is chiral,
-and the Cahn-Ingold-Prelog rules turn "chiral" into a name you can write
-down. The reactions of alcohols, acids and esters are one move, a
-nucleophile attacking the carbonyl carbon while something leaves, and that
-is what makes so many of their products racemic.
+their three-dimensional arrangement. A carbon carrying four different
+groups is chiral, and the Cahn-Ingold-Prelog rules turn "chiral" into a
+name you can write down. A double bond gives E and Z isomers, because
+its pi bond stops the two ends from turning. Reactions that turn a flat
+carbon into a stereocenter give racemic products unless something chiral
+steers them, and the enantiomeric excess tells you how far a sample is
+from being racemic.

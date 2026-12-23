@@ -5,101 +5,187 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Landscape evolution models are the attempt to explain the shape of a landscape from the processes acting on it, and there have been three that everybody knows."
+cover: "Why does a landscape have the shape it has? For more than a century geologists have answered with models, and each one saw something the others missed."
 ---
-Why does a landscape have the shape it has, given the processes acting on it and the time available? Landscape modeling is the attempt to explain this, and the history of the subject is a history of three models, each of which got something right and each of which got something badly wrong.
+Why does a landscape have the shape it has? The answer depends on the
+rock, the uplift, the climate, the rivers and the time they have had,
+and geologists build models to put those together. The best known are
+Davis's cycle of erosion, the slope models of Penck and King, and the
+process-based models used today.
 
-The models are the cycle of erosion, the slope replacement model and the process-based models that replaced them.
+Each of them got something right, and each left something out.
 
 ## What is the cycle of erosion?
 
-The **cycle of erosion** was proposed by William Morris Davis in the 1890s, and it is the first real attempt.
+The **cycle of erosion** was proposed by the American geographer William
+Morris Davis in the 1880s and 1890s, and it was the first model to be
+widely used.
 
-The idea is that a region passes through a **youthful stage**, where the rivers are cutting down faster than the land is being uplifted, and the drainage is dendritic and the valleys are V-shaped and the relief is at a maximum. Then a **mature stage**, where the valleys widen and the divides are rounded and the relief decreases, and the drainage is integrated.
+It starts with a block of land that is raised quickly and then left
+alone. In **youth**, rivers cut steep V-shaped valleys into the upland,
+and the relief grows. In **maturity** the relief is at its greatest, the
+valleys widen and the divides become rounded. In **old age** the land
+wears down to a nearly flat surface close to sea level, which Davis
+called a **peneplain**.
 
-Davis tied the cycle to the concept of **gradation**, the tendency of rivers to develop profiles of equilibrium, and he called the process **downwearing**.
+Davis also used the idea of a **graded river**, one whose slope is just
+steep enough to carry the sediment it receives. In his model the whole
+surface is worn down from above, which is called **downwearing**.
 
-The model's problem is that it assumes a stable sea level and a stable base level, and it assumes the landscape is a closed system evolving toward an endpoint. In a world with changing climate, changing sea level and continuing tectonic uplift, there is no endpoint. Davis himself eventually accepted that uplift and eustasy have to be woven in.
+The weakness of the model is the long quiet time that it needs. Uplift,
+climate and sea level keep changing, so few landscapes ever run through
+the whole cycle. Davis himself allowed for cycles interrupted by new
+uplift.
 
-## What is the slope replacement model?
+## What are the slope models of Penck and King?
 
-The **slope replacement model** was proposed by E. H. L. Schwartz, and it treats the landscape as a set of convex-up slopes that retreat parallel to themselves as they are lowered.
+The geologist Walther Penck, in a book published in 1924, looked at
+single slopes. In his **slope replacement** model, a gentle slope grows
+upward from the foot of a hill and gradually replaces the steeper slope
+above it.
 
-The mechanism is **parallel retreat**: as a slope is lowered, it does not flatten out but maintains its angle, and it retreats back into the hill at a constant rate, and eventually the hill becomes a rounded dome and then vanishes.
+Lester King, working in South Africa, argued in 1953 for **parallel
+retreat**. A steep slope keeps its angle and moves back into the hill,
+leaving a gently sloping plain at its foot. The hill shrinks but stays
+steep-sided to the end, as an isolated rock hill called an inselberg.
 
-The model's contribution is the recognition that **slope angle is inherited from the rock**, and that different rock types produce different slope angles, which is why lithology controls the shape of the landscape so directly. The great example is the **Appalachian Ridge and Valley province**, where the ridge-and-valley pattern is the differential erosion of folded alternating sandstone and shale.
+Penck read the steepness of a slope as a sign of how fast the land was
+being uplifted compared with how fast it was being eroded. King's
+parallel retreat works best where a hard layer lies on top of softer
+rock, as on the mesas of the American Southwest.
 
-Its problem is that it ignores the transport of material and the role of the streams in doing the work, and it treats the slope as the only unit of erosion.
+The rock itself matters just as much. In the **Ridge and Valley
+province** of the Appalachians, folded layers of hard sandstone stand up
+as ridges, and softer shale and limestone have worn down into valleys.
+In the 1960s the American geologist John Hack argued from the
+Appalachians that slopes and streams adjust to the rock beneath them
+until hard and soft parts wear down at the same rate, a balance called
+**dynamic equilibrium**.
+
+The slope models say little about the rivers, which carry the material
+away and set the level that the slopes wear down to.
 
 ## What are the process-based models?
 
-The modern approach is the **process-based model**, of which the classic is the **stream power law** of Stanley Schumm, and its companion the **transport capacity** model.
+The modern approach is to write the processes as equations and let a
+computer run them forward in time. The best-known equation is the
+**stream power law** for rivers that cut into bedrock, which Alan Howard
+and Gordon Kerby introduced in 1983.
 
-Schumm's stream power law says that the rate of erosion in a drainage basin is proportional to the drainage area raised to a power and to the gradient raised to a power:
+It says that the rate of erosion at a point on a river is proportional
+to the drainage area above it, raised to a power, and to the slope of
+the channel, raised to another:
 
 $$
 E = K A^m S^n
 $$
 
-$E$ is the erosion rate, $A$ is the drainage area, $S$ is the gradient, and $K$, $m$ and $n$ are empirical constants.
+$E$ is the erosion rate, $A$ is the drainage area, $S$ is the slope of
+the channel, and $K$, $m$ and $n$ are constants found from measurements.
+$K$ is large where the rock is weak or the climate is wet.
 
-The important consequence is that erosion is strongly area-dependent. The values of $m$ and $n$ in most studies are around 0.4 to 0.5, and so doubling the drainage area increases the erosive work by a factor of about $2^{0.45} \approx 1.37$, and doubling the gradient does about the same.
+The drainage area stands in for the amount of water in the river. The
+exponent $m$ is often about 0.5 and $n$ about 1. Doubling the drainage
+area then raises the erosion rate by a factor of $2^{0.5} \approx 1.41$,
+and doubling the slope doubles it.
 
-That is the empirical explanation of why big rivers do so much more work than small ones, and why headward erosion propagates into a landscape at a predictable rate.
+That is why a large river can keep cutting down on a gentle slope while
+a small stream needs a steep one, and why most rivers are steep near the
+source and gentle near the mouth.
 
-## How do you calculate the stream power law?
+## How do you use the stream power law?
 
-Erosion rate equals K times drainage area to the m times gradient to the n.
+Find $K$ from a place where the erosion rate is known, then change the
+area or the slope and see what happens.
 
-### How do you calculate K from one basin?
+### How do you calculate K for one river?
 
-Take a basin with a drainage area of 100 square kilometers, a mean gradient of 0.01, and an erosion rate of 50 millimeters per thousand years.
+Take a river with a drainage area of 100 square kilometers, a slope of
+0.01, and an erosion rate of 50 millimeters per thousand years.
 
-The model is $E = K A^m S^n$, and with $m = n = 0.45$, and $A$ in square kilometers and $S$ dimensionless.
+Use $m = 0.5$ and $n = 1$, with $A$ in square kilometers.
 
-The constant $K$ works out from this one basin: $K = E / (A^m S^n) = 50 / (100^{0.45} \times 0.01^{0.45})$.
+Rearranging the law gives
+$K = \frac{E}{A^m S^n} = \frac{50}{100^{0.5} \times 0.01}$.
 
-$100^{0.45} = 10^{0.9} = 7.94$, and $0.01^{0.45} = 10^{-0.9} = 0.126$, so the denominator is $7.94 \times 0.126 = 1.00$.
+The square root of 100 is 10, so the denominator is
+$10 \times 0.01 = 0.1$.
 
-$K \approx 50$ in these units, which is a convenient result and shows why this form of the model is useful: it normalizes to a coefficient near 1 for typical values.
+$K = \frac{50}{0.1} = 500$. The number depends on the units and on the
+exponents, so one value of $K$ can be compared only with others worked
+out in the same way.
 
-Now double the gradient and double the area.
+Now double both the drainage area and the slope.
 
-$A = 200$ and $S = 0.02$. $200^{0.45} = 10^{0.45 \times 2.301} = 10^{1.035} = 10.85$, and $0.02^{0.45} = 10^{0.45 \times (-1.699)} = 10^{-0.765} = 0.172$.
+$E = 500 \times 200^{0.5} \times 0.02 = 500 \times 14.1 \times 0.02 = 141$
+millimeters per thousand years.
 
-$E = 50 \times 10.85 \times 0.172 = 93.3$ millimeters per thousand years.
+The river erodes 2.8 times as fast, a factor of 1.41 from the area and 2
+from the slope.
 
-Doubling both the drainage area and the gradient nearly doubles the erosion rate, and that is the point of the model, because it says that erosion is a **nonlinear** function of the two things that control it, and therefore small changes in uplift or climate produce disproportionately large changes in the rate of landscape change.
+The slope has the stronger effect, and rivers adjust through it. When
+the land starts to rise faster, the channel gets steeper until its
+erosion matches the new rate of uplift.
 
-### How do you calculate the timescale of the response?
+### How long does a landscape take to respond?
 
-The second calculation is about how quickly a landscape can respond, and it uses the concept of the **response time**.
+The **response time** is how long a landscape takes to adjust to a
+change.
 
-A basin with a steep gradient responds fast, because the transport is quick, and a basin with a gentle gradient responds slowly.
+When uplift speeds up, a steep step called a **knickpoint** forms low on
+the river and moves upstream. The land above the knickpoint has not felt
+the change yet.
 
-Take the ratio of the transport time to the relief. A useful estimate of the transport time in a channel of length $L$ at velocity $v$ is $L/v$, and the relief is $h$.
+The response time is therefore the length of the river divided by the
+speed of the knickpoint, $t = \frac{L}{c}$.
 
-Take a hillslope 500 meters long with a velocity of 0.01 meters per second, and a relief of 100 meters.
+Take a river 50 kilometers long with a knickpoint that moves 5
+centimeters a year.
 
-The transport time is $500/0.01 = 50,000$ seconds, which is about 14 hours, and the response time is of the order of the transport time, because that is how long it takes the signal of a change in erosion to travel across the system.
+$t = \frac{50{,}000}{0.05} = 1{,}000{,}000$ years.
 
-A steep mountain basin has a transport time of hours, and so it responds to a tectonic or climatic change within years. A lowland river basin has a transport time of months to years, and so it responds over years to decades.
+Estimates for real mountain ranges run from about 250,000 to 2.5 million
+years. Water crosses the whole basin in hours, but the landscape can
+adjust only as fast as the river cuts through rock.
 
 ## Your turn
 
-**Name the three stages of Davis's cycle of erosion?** Youthful, mature and old, with relief rising, then narrowing the divides, then declining toward a peneplain.
+**What are the three stages of Davis's cycle of erosion?** Youth, when
+rivers cut down and the relief grows; maturity, when the relief is
+greatest and the valleys widen; and old age, when the land wears down to
+a nearly flat peneplain.
 
-**What does the slope replacement model add that the cycle of erosion lacks?** The idea that slope angle is inherited from the rock, so lithology directly controls the shape of the landscape.
+**How does parallel retreat differ from Davis's downwearing?** In
+parallel retreat a slope keeps its angle and moves back into the hill.
+In downwearing the whole surface is lowered and the slopes get gentler.
 
-**In the stream power law $E = K A^m S^n$, what does the exponent $m$ around 0.45 mean?** That erosion scales as the square root of the drainage area, so doubling the area increases erosion by only about 37 percent, and a basin is much more efficient than the sum of its parts.
+**In the stream power law $E = K A^m S^n$, what does an exponent $m$ of
+0.5 mean?** It means that erosion grows with the square root of the
+drainage area, so doubling the area raises the erosion rate by only
+about 41 percent.
 
-**A basin has $A = 50$, $S = 0.02$, and $E = 20$ in the model units. What is $K$?** $50^{0.45} = 5.89$, and $0.02^{0.45} = 0.172$, so $K = 20/(5.89 \times 0.172) = 19.7$.
+**A river has $A = 64$ square kilometers, $S = 0.02$ and an erosion rate
+of 40 millimeters per thousand years. With $m = 0.5$ and $n = 1$, what
+is $K$?** The square root of 64 is 8, so
+$K = \frac{40}{8 \times 0.02} = \frac{40}{0.16} = 250$ in these units.
 
-**Why does a mountain basin respond to a change in uplift rate faster than a lowland basin?** Because its transport time is hours rather than months, and the response time of a basin is set by the time it takes the signal to travel across it.
+**Why does a mountain range need hundreds of thousands of years or more
+to adjust to faster uplift?** Because the change moves upstream as a
+knickpoint, and a knickpoint can advance only as fast as the river cuts
+through rock.
 
 ## What to take away
 
-Three models have dominated landscape modeling, and each is best at something. Davis's cycle of erosion gave the subject its staging, from youthful through mature to old, but it assumes a stable base level and has no endpoint. The slope replacement model added the crucial insight that slope angle is inherited from the rock, which is why lithology controls landform so directly. The process-based models, built on Schumm's stream power law $E = K A^m S^n$, made the subject quantitative, and the exponents near 0.45 show that erosion scales as the square root of area and gradient, so the response is nonlinear. The response time of a basin is set by its transport time, which is why mountain basins adjust in years and lowland basins in decades.
+Davis's cycle of erosion gave landscapes an age, from youth through
+maturity to old age, but it needs a long quiet time that few landscapes
+ever get. Penck and King studied single slopes, which can be replaced
+from below or retreat at a constant angle, and Hack showed how slopes
+and streams adjust to the rock beneath them. Process-based models turned
+the subject into numbers. In the stream power law $E = K A^m S^n$, with
+$m$ about 0.5 and $n$ about 1, erosion grows with the square root of the
+drainage area and in proportion to the slope. A change in uplift travels
+upstream as a knickpoint, so mountain ranges take hundreds of thousands
+to millions of years to respond.

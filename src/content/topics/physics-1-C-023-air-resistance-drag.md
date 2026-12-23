@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 23
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-023-air-resistance-drag.pdf"
@@ -20,11 +20,11 @@ see.
 ## What is the definition of drag?
 
 Drag is a force acting **opposite to the direction of motion** of an
-object moving through a **fluid**. Air is a fluid. Is water.
+object moving through a **fluid**. Air is a fluid. So is water.
 
 Notice the word fluid. Drag is a contact force — of the fluid
-against the object. The air has to rub against the surface in order to
-push back.
+against the object. The air has to touch the surface in order to push
+back.
 
 ## What makes drag bigger?
 
@@ -38,7 +38,7 @@ Double the speed and the drag becomes four times as strong.
 Now use that, and something falls out.
 
 A falling object speeds up, so its drag grows. The drag gets bigger.
-Eventually the drag pulling up is exactly equal to the weight pulling
+Eventually the drag pushing up is exactly equal to the weight pulling
 down — and then the object stops speeding up.
 
 It carries on falling, at a steady speed. That speed is called the
@@ -75,11 +75,11 @@ $C_d$ and $A$ do not change.
 *Step three, the formula:* $F = \tfrac{1}{2}\rho C_d A v^2$.
 
 *Step four, substitute:* drag is proportional to the square of the speed, so
-$F_{new} = F_{old} \times (20/10)^2 = 4 F_{old}$.
+$F_{\text{new}} = F_{\text{old}} \times (20/10)^2 = 4 F_{\text{old}}$.
 
-*Step five, the check:* doubling the speed makes the drag four times bigger,
-not twice, which is why a rider has to work much harder to go faster than a
-walker.
+*Step five, the check:* doubling the speed makes the drag four times
+bigger, not twice, which is why riding fast is so much harder than
+riding slowly.
 
 That is why the power a rider needs grows faster still. Power is
 force times speed, so at twice the speed and four times the drag, the power
@@ -90,8 +90,7 @@ is eight times as big. That is the number that makes racing expensive.
 A parachutist is the clearest case of all. The weight pulls down and
 the drag pushes up, and the drag grows with the square of the speed, so it
 keeps growing until it matches the weight. Then the two balance, and the
-parachutist stops speeding up, and falls at a constant speed all the way
-down.
+parachutist stops speeding up and falls at a constant speed all the way down.
 
 The speed at which the balance arrives is set by the weight and the
 area. A heavy object reaches a higher terminal speed than a light one,
@@ -104,36 +103,37 @@ and very little weight, so the balance arrives early and at a low speed, and
 the parachutist comes down gently enough to land on their feet.
 
 The same reasoning runs in reverse for a speeding object. A car
-traveling at 100 km/h has to push a great deal of air out of the way, and
-the engine has to supply all of that, and that is why motorways have speed
-limits on them and why cars are shaped the way they are.
+traveling at 100 km/h has to push a great deal of air out of the way,
+and the engine has to supply all of that. That is why fuel use climbs at
+highway speeds, and why cars are shaped the way they are.
 
 ## Why does a parachute work?
 
-That is exactly why a parachute works. A parachute has a huge area
-facing the flow and very little weight, so it reaches its terminal velocity
-almost at once — and very slowly.
+A parachute has a huge area facing the flow and very little weight, so
+it reaches its terminal velocity almost at once, and that velocity is a
+low one.
 
 What decides the terminal speed? Two things, pulling in opposite
 directions.
 
-The **weight** pulling down, which wants the object to go faster. 
-the **drag** pulling up, which depends on the area facing the flow.
+The **weight** pulling down, which wants the object to go faster. The
+**drag** pushing up, which depends on the area facing the flow.
 
 A parachute has a lot of area and very little weight, so the drag wins
 easily and the terminal speed is low. A dart has almost no area and
 plenty of weight, so the terminal speed is high.
 
-Two parachutes, one twice as big as the other. The bigger one has
-more drag and the same weight, so it settles at a lower speed. **The
+Two parachutes, one twice as big as the other. The bigger one has more
+drag and carries the same person, so it settles at a lower speed. **The
 bigger the parachute, the slower you come down.**
 
 ## When do you want more drag and when less?
+
 Drag is always slowing you down — and sometimes you want it, and sometimes you do not.
 
-In sport you usually want less. A cyclist in a smooth, tight suit
-meets less air, so goes faster for the same effort. A skier crouches to
-cut the area facing the snow.
+In sport you usually want less. A cyclist in a smooth, tight suit meets
+less air, so goes faster for the same effort. A skier crouches to cut
+the area facing the wind.
 
 A parachutist wants more, and so does a bird — that is what a spread
 wing is for. A car is a compromise: too streamlined and you cannot see
@@ -152,7 +152,11 @@ negotiation with the air.
 
 **Why does drag get much bigger as you go faster?** Because the faster you go, the more air you have to push out of the way every second. It grows faster than in proportion to the speed, which is why doubling your speed more than doubles the drag.
 
-**When do you want more drag, and when less?** More when you want to stop quickly or to fall slowly: a parachute, a parachute brake, a parachute on a dragster. Less when you want to go quickly: a streamlined car, a bicycle in a time trial, a swimmer's suit.
+**When do you want more drag, and when less?** More when you want to
+stop quickly or to fall slowly: a skydiver's parachute, or the small one
+that opens behind a dragster at the end of its run. Less when you want
+to go quickly: a streamlined car, a bicycle in a time trial, a swimmer's
+suit.
 
 ## What to take away
 

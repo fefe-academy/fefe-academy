@@ -1,109 +1,185 @@
 ---
-title: "The Formulation of a Problem with Algebra"
+title: "Formulating a Problem with Algebra"
 level: 4
 subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Most of the hard work in a word problem happens before any algebra starts. It happens in deciding what the letters mean."
 ---
-How do you set up a word problem in algebra? A word problem looks like a puzzle and it is really a translation job. The hard part is not the algebra, the algebra is the easy part. The hard part is deciding what the unknowns are, what they mean, and what the sentence is actually telling you.
+How do you set up a word problem in algebra? You treat it as a
+translation job. You decide what the unknowns are, you give each of them
+a letter, and you turn the sentences into equations. Once you have done
+that carefully, the algebra that follows is usually the easy part.
 
-The good news is that there is a repeatable procedure, and if you follow it you will not get stuck.
+The same procedure works for almost every problem, and it gives you
+something to do when you feel stuck.
 
 ## What are the five steps?
 
-The first step is to **read the whole thing twice** before writing anything, and the second is to **name the unknowns**, and to do it with letters that mean something. Not $x$ and $y$, but $t$ for the time and $m$ for the mass and $v$ for the speed, because a letter that reminds you of what it stands for saves you from reading the equation back four times.
+The first step is to **read the whole thing twice** before you write
+anything. The second step is to **name the unknowns** with letters that
+mean something, such as $t$ for a time, $m$ for a mass and $v$ for a
+speed. A letter that reminds you of what it stands for saves you from
+going back to the text again and again.
 
-The third step is to **translate each sentence into an equation**, and the fourth is to **solve**, and the fifth is to **check the answer against the original words**.
+The third step is to **translate each sentence into an equation**. The
+fourth is to **solve** the equations. The fifth is to **check the answer
+against the original words**.
 
-The check in step five is the step everybody skips and it is the step that catches most of the mistakes, because the algebra can be perfect and the setup can still be wrong.
+Many people skip that last step, and it is the one that catches most of
+the mistakes, because the algebra can be perfect while the setup is
+wrong.
 
 ## What four jobs can a sentence do?
 
-Almost every sentence in a word problem does one of four jobs, and once you recognize them the translation becomes mechanical.
+Almost every sentence in a word problem does one of four jobs, and once
+you recognize them the translation becomes much easier.
 
-A sentence can define a **quantity**, and it can state a **relationship**, and it can state a **constraint**, and it can ask a **question**. The question sentence tells you which of your unknowns is the answer, and the relationship sentences give you the equations.
+A sentence can define a **quantity**, state a **relationship**, state a
+**constraint**, or ask a **question**. The question tells you which of
+your unknowns is the answer, and the relationships give you the
+equations.
 
 ### How do you solve a mixture problem?
 
-A chemist has a 20% salt solution and a 50% salt solution, and wants to make 30 liters of a 35% solution. Let $x$ be the liters of the weak solution and $y$ the liters of the strong one.
+A chemist has a 5% salt solution and a 20% salt solution, and wants to
+make 30 kilograms of a 10% solution. Let $w$ be the number of kilograms
+of the weak solution and $s$ the number of kilograms of the strong one.
 
-The first relationship is the volume, and it says the two amounts add to 30:
-
-$$
-x + y = 30
-$$
-
-The second relationship is the salt, and it says the salt in the mixture is 35% of 30 liters, which is 10.5 liters, and the salt coming in is 0.2 liters per liter of weak solution and 0.5 liters per liter of strong:
+The first relationship is the total mass. The two amounts add up to 30
+kilograms:
 
 $$
-0.2x + 0.5y = 10.5
+w + s = 30
 $$
 
-Multiplying the first equation by 0.2 gives $0.2x + 0.2y = 6$, and subtracting that from the second gives $0.3y = 4.5$, so $y = 15$, and then $x = 15$.
+The second relationship is the salt. The mixture has to contain 10% of
+30 kilograms, which is 3 kilograms of salt. Each kilogram of the weak
+solution brings 0.05 kilograms of it, and each kilogram of the strong
+one brings 0.2:
 
-The check is the important part. 15 liters of weak solution has 3 liters of salt, and 15 of strong has 7.5, and the total is 10.5 liters of salt in 30 liters, which is 35%. Both answers are positive and both are less than 30, which is what the story requires.
+$$
+0.05w + 0.2s = 3
+$$
+
+Multiplying the first equation by 0.05 gives $0.05w + 0.05s = 1.5$.
+Subtracting that from the second gives $0.15s = 1.5$, so $s = 10$, and
+then $w = 20$.
+
+Now check it against the story. 20 kilograms of the weak solution
+contain 1 kilogram of salt and 10 kilograms of the strong one contain 2,
+which makes 3 kilograms of salt in 30 kilograms of solution, or 10%.
+Both answers are positive and less than 30, as they have to be.
 
 ## How do you choose what to call the unknown?
 
-A good choice of unknown saves work, and sometimes it halves it.
+A good choice of unknown can save you half of the work.
 
-### How do you choose the unknown in this calculation?
+### How do you choose the unknown when two people work together?
 
-Two workers together dig a ditch in 4 hours, and the faster one alone would do it in 6 hours. The rates add, so the rate of the slower one is $\frac{1}{4} - \frac{1}{6}$ ditch per hour, and $\frac{1}{4} - \frac{1}{6} = \frac{3}{12} - \frac{2}{12} = \frac{1}{12}$, so the slower one alone would take 12 hours.
+Two workers together dig a ditch in 4 hours, and the faster one alone
+would need 6 hours. How long would the slower one need alone? You could
+name the length of the ditch and the speed of each worker, but nobody
+told you any of those. It is simpler to let $t$ be the number of hours
+the slower worker would need alone, because then that worker digs
+$\frac{1}{t}$ of the ditch every hour.
 
-The better choice of unknown was the one that made the equation a single line. By letting $t$ be the time the slower worker would take alone, the equation is:
+The faster worker digs $\frac{1}{6}$ of it every hour, and together they
+dig $\frac{1}{4}$, so the whole problem fits in one equation:
 
 $$
 \frac{1}{6} + \frac{1}{t} = \frac{1}{4}
 $$
 
-Solving it gives $\frac{1}{t} = \frac{1}{4} - \frac{1}{6} = \frac{1}{12}$, so $t = 12$ hours.
+Solving it gives
+$\frac{1}{t} = \frac{1}{4} - \frac{1}{6} = \frac{3}{12} - \frac{2}{12} = \frac{1}{12}$,
+so $t = 12$ hours.
 
-The check is the story again. Two workers who would take 6 hours and 12 hours alone should together take less than 6 hours, and 4 hours is less than 6, and the arithmetic $\frac{1}{6} + \frac{1}{12} = \frac{1}{4}$ confirms it.
+Check it against the story again. Working together has to be quicker
+than the faster worker alone, and 4 hours is less than 6. The numbers
+agree as well, because $\frac{1}{6} + \frac{1}{12} = \frac{1}{4}$.
 
 ## Why must every quantity carry its unit?
 
-Every quantity in the equation must carry its unit, and that is how dimensional analysis catches an error before you have computed anything.
+Write the unit next to every number that you put into an equation. The
+units on the two sides have to match, and if they do not, you have found
+a mistake before you calculate anything.
 
-If the equation is $\frac{d}{t} = v$ and $d$ is in kilometers while $v$ comes out in meters per second, the units will not cancel and you know something is wrong.
+Suppose the equation is $v = \frac{d}{t}$. If $v$ is supposed to be in
+meters per second and you divide a distance in kilometers by a time in
+hours, the two sides carry different units, and you know that a
+conversion is missing.
 
 ### How does checking catch a unit error?
 
-A car travels 120 km in 2 hours, and the speed is $\frac{120}{2} = 60$ km/h, and converting to meters per second gives $60 \times \frac{1000}{3600} = 16.7$ m/s. If your equation had produced 60 and you were expecting meters per second, the number 60 with the wrong units tells you the conversion was missed.
+A car travels 120 km in 2 hours, so its speed is $\frac{120}{2} = 60$
+km/h. In meters per second that is
+$60 \times \frac{1{,}000}{3{,}600} = 16.7$ m/s. If you were expecting
+meters per second and your equation gave you 60, the unit would tell you
+that the conversion had been left out.
 
 ## What habits make this method work?
 
-There are four habits that separate the people who are good at this from the people who are not.
+Four habits make the method reliable.
 
-You **draw a picture**, even a rough one, and it catches a surprising number of misunderstandings. You **label every quantity with its unit**. You **check the answer against the story**, not just against the algebra. You **ask whether the answer makes sense**, and a negative length or a time of 200 hours is a signal that the setup was wrong even if the algebra was right.
+**Draw a picture**, even a rough one, because it catches a surprising
+number of misunderstandings. **Label every quantity with its unit**.
+**Check the answer against the story** as well as against the algebra.
+**Ask whether the answer makes sense**, because a negative length or a
+walk to the corner that takes 200 hours is a sign that something went
+wrong in the setup.
 
-There is one more, and it is the most valuable. You **solve the problem twice, in two different ways**, if you can, and if the two answers agree you have good reason to trust both.
+If you have time, there is one more. **Solve the problem in a second
+way**, and if the two answers agree you have a good reason to trust them
+both.
 
 ## Where is this method used?
 
-This is the daily work of the physical sciences. The projectile problem, the circuit problem, the titration problem, the radioactive decay problem and the collision problem are all translations of English into algebra followed by a calculation.
+People in the sciences do this every day. A projectile, a circuit, a
+titration, a radioactive sample and a collision all start as a
+description in words, and someone has to turn that description into
+algebra before anything can be calculated.
 
-In engineering it is the same procedure with constraints added, and the constraints are what make the difference between a unique answer and a range of possible answers.
+Engineers follow the same procedure with more constraints, such as a
+maximum weight or a budget. The constraints decide whether there is one
+answer or a whole range of them.
 
-In biology the same translation turns "the population doubles every 3 hours" into an exponential equation, and "the enzyme works best below 40 degrees" into an inequality.
+In biology, "the population doubles every 3 hours" becomes an
+exponential equation, and "the enzyme stays active only below 40
+degrees" becomes the inequality $T < 40$.
 
 ## Your turn
 
-**A rectangle has a perimeter of 36 cm and its length is 4 cm more than its width. Find its area.** Let the width be $w$, so the length is $w + 4$, and the perimeter gives $2w + 2(w+4) = 36$, so $4w = 28$ and $w = 7$, and the length is 11, and the area is 77 square centimeters.
+**A rectangle has a perimeter of 36 cm, and its length is 4 cm more than
+its width. What is its area?** With a width of $w$, the perimeter gives
+$2w + 2(w+4) = 36$, so $w = 7$. The length is 11 cm, and the area is 77
+square centimeters.
 
 **Why is checking the answer against the story as important as checking the algebra?** Because the setup can be wrong while the algebra is perfectly correct, and only the story knows the difference.
 
-**What does it mean when the answer to a problem comes out negative?** That the setup is wrong, because a negative length or a negative time has no physical meaning, so you should go back to the translation.
+**What does it mean when the answer to a problem comes out negative?**
+It depends on the quantity. A temperature or a position can be negative,
+but a length cannot. If the equation has a positive solution as well,
+you keep that one, and if it does not, you check the setup.
 
-**A shop sells pens at 3 dollars each and notebooks at 5 dollars each, and 20 items cost 76 dollars. How many of each?** Let $p$ and $n$ be the numbers, and $p + n = 20$ and $3p + 5n = 76$, and subtracting three times the first from the second gives $2n = 16$, so $n = 8$ and $p = 12.
+**A store sells pens at 3 dollars each and notebooks at 5 dollars each,
+and 20 items cost 76 dollars. How many of each are there?** The
+equations are $p + n = 20$ and $3p + 5n = 76$. Subtracting three times
+the first from the second gives $2n = 16$, so $n = 8$ and $p = 12$.
 
-**What should you do first when a word problem seems impossible?** Read it twice and draw a picture, because the difficulty is almost always in the reading rather than in the mathematics.
+**What should you do first when a word problem seems impossible?** Read
+it again and draw a picture, because the difficulty is often in the
+wording and not in the mathematics.
 
 ## What to take away
 
-A word problem is a translation job, and the procedure is to read twice, name the unknowns with meaningful letters, turn each relationship into an equation, solve, and then check against the original words. The check is the step that catches the errors the algebra cannot. Units, pictures and a second method are the habits that make the procedure reliable.
+A word problem is a translation job. You read it twice, name the
+unknowns with letters that mean something, turn each relationship into
+an equation, solve the equations, and check the answer against the
+original words. That last check catches the errors that the algebra
+cannot. Units, pictures and a second method make the procedure even more
+reliable.

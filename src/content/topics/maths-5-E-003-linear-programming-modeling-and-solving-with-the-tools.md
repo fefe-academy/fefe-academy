@@ -5,89 +5,181 @@ subject: maths
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Optimize something subject to limits, with everything in straight lines. The answer is always at a corner of the region, which makes it findable by hand."
+cover: "You want the best result you can get within a set of limits, and every relationship is a straight line. If there is a best answer, you can find it at a corner."
 ---
-What does linear programming do? **Linear programming** is the technique of optimizing a linear objective function subject to linear equality and linear inequality constraints. In plain words it is the mathematics of getting the best possible result out of a situation where several things have to be balanced and none of them can be bent.
+What does linear programming do? **Linear programming** finds the
+largest or the smallest value of a quantity, such as a profit or a cost,
+when you have to stay within a set of limits. Everything in the problem
+has to be **linear**, which means that each variable is only multiplied
+by a number and added to the others.
 
-A factory that makes two products, with limited labor, limited material and a limited market, is the standard example. The surprising and very useful fact is that the answer is always at a **corner** of the feasible region.
+The standard example is a factory that makes two products with limited
+labor and limited material. The surprising and very useful fact is that
+if there is a best answer, you can find it at a **corner** of the region
+that the limits allow.
 
 ## How do you set up the model?
 
 A linear program has three parts, and getting them right is most of the work.
 
-The **decision variables** are the quantities you choose, one for each thing you can change. The **objective function** is the quantity you want to maximize or minimize, written in terms of the decision variables. The **constraints** are the limits, each one written as a linear inequality.
+The **decision variables** are the quantities you choose, one for each
+thing you can change. The **objective function** is the quantity you
+want to maximize or minimize, written in terms of those variables. The
+**constraints** are the limits, each one written as a linear inequality
+or equation.
 
 ### How do you set up a problem?
 
-A workshop makes chairs and tables. A chair gives a profit of $20 and a table gives $40. A chair takes 3 hours of labor and a table takes 6, and there are 60 labor hours available. A chair uses 2 units of material and a table uses 5, and there are 25 units available.
+A workshop makes chairs and tables. A chair brings a profit of 20
+dollars and a table brings 40 dollars. A chair takes 3 hours of work and
+a table takes 6, and 60 hours are available. A chair needs 2 boards and
+a table needs 5, and there are 25 boards.
 
-The decision variables are $c$ for the number of chairs and $t$ for the number of tables. The objective is to maximize $P = 20c + 40t$. The constraints are $3c + 6t \le 60$ for labor, $2c + 5t \le 25$ for material, and $c, t \ge 0$ for non-negativity.
+The decision variables are $c$, the number of chairs, and $t$, the
+number of tables. You want to maximize $P = 20c + 40t$. The constraints
+are $3c + 6t \le 60$ for the hours, $2c + 5t \le 25$ for the boards, and
+$c \ge 0$ and $t \ge 0$, because you cannot make a negative number of
+anything.
 
 ## How do you find the answer?
 
-The **feasible region** is the set of all points satisfying every constraint, and it is a convex polygon, and the objective function is a straight line, and the best value of a straight line over a polygon is always reached at a **corner**.
+The **feasible region** is the set of all the points that satisfy every
+constraint, and here it is a polygon. All the points with the same
+profit lie on a straight line. If you slide that line toward higher
+profits, the last part of the region that it touches is a **corner**, or
+a whole edge with a corner at each end.
 
 ### How do you find the corner points?
 
-The feasible region has corners where the constraint lines meet and at the intercepts.
+You look at where the region meets the axes and at where the constraint
+lines cross.
 
-On the chair axis, $3c = 60$ gives $c = 20$, and the material constraint $2(20) = 40 > 25$ rules that out, and the binding intercept is $c = 12.5$, so one corner is $(12.5, 0)$.
+If you make only chairs, the boards run out first. $2c = 25$ gives
+$c = 12.5$, while the hours would allow 20, so one corner is
+$(12.5, 0)$.
 
-On the table axis, $5t = 25$ gives $t = 5$, and the labor constraint $6(5) = 30 \le 60$, so another corner is $(0, 5)$.
+If you make only tables, the boards run out first again. $5t = 25$ gives
+$t = 5$, while the hours would allow 10, so another corner is $(0, 5)$.
 
-The two constraint lines meet where $3c + 6t = 60$ and $2c + 5t = 25$. Multiplying the first by 5 gives $15c + 30t = 300$ and the second by 6 gives $12c + 30t = 150$, and subtracting gives $3c = 150$, so $c = 50$, and then $t = -15$, which is not allowed.
+The two lines cross where $3c + 6t = 60$ and $2c + 5t = 25$. Multiplying
+the first equation by 5 and the second by 6 gives $15c + 30t = 300$ and
+$12c + 30t = 150$. Subtracting gives $3c = 150$, so $c = 50$ and
+$t = -15$, and you cannot make a negative number of tables.
 
-The two lines do not meet inside the first quadrant, and the feasible region is the triangle with corners $(0, 0)$, $(12.5, 0)$ and $(0, 5)$.
+That means that the lines do not cross anywhere in the region. It is the
+triangle with corners $(0, 0)$, $(12.5, 0)$ and $(0, 5)$.
 
-The profit at each of those corners is $0$, $20(12.5) = 250$ and $40(5) = 200$. The maximum is 250 at $(12.5, 0)$, which is 12.5 chairs and no tables, and the labor constraint is the one that binds while the material constraint is slack.
+The profit at those corners is 0, $20 \times 12.5 = 250$ and
+$40 \times 5 = 200$ dollars, so the largest value is 250 dollars at
+$(12.5, 0)$. The boards are what limits you there. All 25 of them are
+used, and only $3 \times 12.5 = 37.5$ of the 60 hours are.
+
+You cannot sell half a chair, though. If only whole numbers make sense,
+the best profit is 240 dollars, from 12 chairs or from 10 chairs and 1
+table. Problems with that extra condition belong to **integer
+programming**, and large ones are much harder to solve.
 
 ### How does the simplex method work?
 
-The **simplex method** is the algorithm that finds the corner without drawing anything, and it works by moving along the edges of the feasible region from one corner to a better one until no better one is available.
+The **simplex method** finds the best corner without any drawing. It
+moves along the edges of the feasible region from one corner to a better
+one, until no neighboring corner is better.
 
-It starts from the origin and, at each step, picks the variable that most improves the objective, moves as far along it as the constraints allow, and then re-optimizes. It terminates because the objective strictly improves at every step and there are only finitely many corners.
+It often starts from the origin. At each step it picks a variable that
+improves the objective and increases it as far as the constraints allow,
+and that brings it to another corner. There are only finitely many
+corners, so the method comes to an end, as long as it does not go around
+in a circle through steps that leave the objective unchanged. A simple
+rule for picking the variable prevents that.
 
-The practical version is a table of coefficients that gets rewritten at each step, and any spreadsheet or programming language can run it.
+In practice the method works on a table of numbers that is rewritten at
+every step. Spreadsheets have a solver that does it for you, and so do
+most programming languages, so your job is to set up the model
+correctly.
 
 ## What are the special cases?
 
-There are three outcomes and it is worth knowing all three.
+A linear program does not always have exactly one best answer. There are
+four possible outcomes.
 
-If the objective line touches a corner, the optimum is **unique**. If it lies along an edge, there are **infinitely many** optimal solutions, and every point on that edge is as good as every other. If the objective can improve without limit, the problem is **unbounded** and the answer is that the objective should be pushed as far as you like.
+The best answer can be **unique**, at a single corner. If two
+neighboring corners are equally good, every point on the edge between
+them is as good as they are, and there are **infinitely many** best
+answers. If the objective can improve without limit, the problem is
+**unbounded**. If the constraints contradict each other, no point
+satisfies them all, and the problem is **infeasible**.
 
-In a well-posed physical problem the third case is a sign that a constraint has been forgotten.
+In a real problem, an unbounded result is usually a sign that you have
+forgotten a constraint. An infeasible one means that you have asked for
+more than the limits allow.
 
-## What is the special case for transportation?
+## What is the transportation problem?
 
-One classic form deserves its own mention, because it is so common. The **transportation problem** is about moving goods from several warehouses to several shops at minimum cost, and the constraints are that each warehouse ships exactly what it has and each shop receives exactly what it needs, and the solution is again at a corner.
+One kind of linear program is so common that it has a name of its own.
+The **transportation problem** asks for the cheapest way to move goods
+from several warehouses to several stores. No warehouse can ship more
+than it has, and every store has to receive what it needs. The cheapest
+plan is again at a corner.
 
 ## Where do the sciences need this?
 
-In engineering the allocation of production between products is a linear program, and so is the scheduling of a project with limited crews.
+In engineering, companies use linear programs to divide production
+between several products and to plan the work of a limited number of
+crews.
 
-In chemistry the blending of a feedstock to meet a specification at minimum cost is a linear program, and so is the choice of a diet that meets nutritional requirements at least cost.
+In chemistry, refineries use them to blend a gasoline that meets every
+specification at the lowest cost. In nutrition, finding the cheapest
+diet that covers everything the body needs was one of the first large
+problems ever solved in this way.
 
-In medicine the allocation of beds or operating time between departments is a linear program, and the same tools decide how to allocate radiotherapy time to tumors of different sizes.
+In medicine, hospitals can plan their beds and operating rooms with
+them. In radiotherapy they help to choose the beams, so that a tumor
+gets the dose it needs and the dose to the healthy tissue around it
+stays below a limit.
 
-In economics the allocation of a budget between competing uses is a linear program, and that is where the subject was born, during the Second World War, when the problem of getting the most out of a limited supply of strategic materials was solved exactly this way.
+In economics, the method grew out of planning problems. Leonid
+Kantorovich described how to plan production with it in the Soviet Union
+in 1939, and George Dantzig developed the simplex method in the United
+States in 1947.
 
-The constraint that everything must be linear is what makes it solvable, and it is also its main limitation. A program with a curved constraint, like a product of two quantities, is a nonlinear program, and those are much harder, and the methods that work here do not transfer.
+Everything has to be linear, and that is the main limitation of the
+method. If the objective or a constraint contains a product of two
+variables, the problem is a **nonlinear program**. Its best answer need
+not be at a corner, and it is usually much harder to find.
 
 ## Your turn
 
-**Maximize $P = 3x + 5y$ subject to $x + y \le 10$ and $2x + y \le 12$.** The corners are $(0, 0)$, $(6, 0)$, $(2, 8)$ and $(0, 10)$, and the profits are 0, 18, 38 and 50, so the maximum is 50 at $(0, 10)$.
+**What is the maximum of $P = 3x + 5y$ when $x + y \le 10$,
+$2x + y \le 12$, $x \ge 0$ and $y \ge 0$?** The corners are $(0, 0)$,
+$(6, 0)$, $(2, 8)$ and $(0, 10)$, where $P$ is 0, 18, 46 and 50, so the
+maximum is 50 at $(0, 10)$.
 
-**Why must the optimum be at a corner of the feasible region?** Because a straight line over a polygon reaches its extreme value at a vertex, and moving along an edge never improves it.
+**If a linear program has a best value, why can you always find it at a
+corner?** Along any edge the objective either stays the same or changes
+steadily in one direction, so the best point on the edge is at one of
+its ends, and the ends are corners.
 
-**What does it mean if the objective line lies along an edge of the feasible region?** There are infinitely many optimal solutions, and every point on that edge gives the same value.
+**What does it mean if two neighboring corners both give the best
+value?** Every point on the edge between them gives the same value, so
+there are infinitely many best answers.
 
-**A linear program turns out to be unbounded. What has probably gone wrong?** A constraint is missing, and without it the objective can be pushed further without limit.
+**A linear program turns out to be unbounded. What has probably gone
+wrong?** A constraint is probably missing, because in real life
+something always stops a profit from growing forever.
 
-**What are the three parts of every linear program?** The decision variables, the objective function to optimize, and the constraints as linear inequalities.
+**What are the three parts of every linear program?** They are the
+decision variables, the objective function that you want to maximize or
+minimize, and the constraints, which are linear.
 
 ## What to take away
 
-A linear program has decision variables, an objective function and linear constraints, and the feasible region is a polygon. The optimum is always at a corner, so the problem can be solved by evaluating the corners, or by the simplex algorithm when there are too many to draw. The three outcomes, unique, infinitely many and unbounded, tell you what kind of answer the model is giving you.
+A linear program has decision variables, an objective function and
+linear constraints. The points that satisfy all of the constraints form
+the feasible region, and if there is a best value you can find it at a
+corner. With two variables you can check the corners by hand, and for
+larger problems the simplex method does it for you. A linear program can
+have one best answer or infinitely many. It has none if it is unbounded
+or if its constraints contradict each other.

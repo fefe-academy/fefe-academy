@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The opposite of an acid, and the reaction that undoes it."
@@ -35,7 +35,8 @@ image of the acid definition.
 
 **Lewis: a base is an electron pair donor.**
 
-What a base does that you can feel and see.
+You can feel and see some of what a base does, although strong ones burn
+skin and nobody should test them that way.
 
 **They are slippery to the touch, can taste bitter, and change the color
 of pH indicators** — red litmus paper turns blue.
@@ -49,47 +50,45 @@ of an acid is to increase the hydronium ion concentration in water,
 whereas bases reduce this concentration.
 
 ## What is neutralization and why does it matter?
+
 **A reaction between aqueous solutions of an acid and a base is called
 neutralization, producing a solution of water and a salt in which the
 salt separates into its component ions.**
 
 **The general equation:**
 
-
 $$
 \text{acid} + \text{base} \rightarrow \text{salt} + \text{water}
 $$
 
-
 **The ionic version, which is the one that shows what is really
 happening:**
 
-
 $$
-\text{H}^+(aq) + \text{OH}^-(aq) \rightarrow \text{H}_2\text{O}(l)
+\mathrm{H^+(aq) + OH^-(aq) \rightarrow H_2O(l)}
 $$
-
 
 **Only the H⁺ and the OH⁻ matter.** Everything else — the sodium, the
 chloride, the nitrate — is a spectator ion that sits in the solution
 doing nothing.
 
-**That is why neutralization is the reaction used for two entirely
-different jobs.** In the laboratory it is how you find out how much acid
-is in a solution, by titrating with a base of known concentration until the indicator changes color.
+**The same reaction does two entirely different jobs.** In the
+laboratory it is how you find out how much acid is in a solution, by
+titrating with a base of known concentration until the indicator changes
+color.
 
-**In the body it is how you control your blood pH.** The stomach
-produces acid, and the pancreas produces bicarbonate to neutralize it in
-the duodenum. **When that second one fails, you get acid reflux** —
-because there is not enough bicarbonate to neutralize the acid coming
-out of the stomach.
+**In the body it protects your intestine.** The stomach empties its acid
+into the duodenum, the first stretch of the small intestine, and the
+pancreas releases bicarbonate there to neutralize it. **Acid reflux is a
+different problem.** It happens when the valve at the top of the stomach
+does not close properly and acid flows back up into the esophagus.
 
 ## How does a titration work?
 
 The titration is worth understanding properly, because it is one of
 the most useful techniques in chemistry.
 
-**The set-up:** a burette holding the base of known concentration, and a
+**The setup:** a burette holding the base of known concentration, and a
 flask holding the acid of unknown concentration, with a few drops of
 indicator.
 
@@ -104,16 +103,15 @@ indicator.
 ## How do you calculate concentration from a titration?
 
 **The calculation has an equation, which is what the method was
-building towards:**
-
+building toward:**
 
 $$
 c_a V_a = c_b V_b
 $$
 
-
-**That is for a one-to-one reaction.** Sulfuric acid is
-two-to-one, so its side is halved.
+**That is for a one-to-one reaction.** Each molecule of sulfuric acid
+needs two of sodium hydroxide, so for that reaction the base side is
+divided by two.
 
 **A flask holds 25.0 cm³ of hydrochloric acid, and 22.5 cm³ of
 0.100 mol/dm³ sodium hydroxide reaches the endpoint.**
@@ -125,17 +123,17 @@ two-to-one, so its side is halved.
 
 *Step three, the equation:* $c_a = c_b V_b / V_a$.
 
-*Step four, the arithmetic:* and $0.100 \times 22.5 / 25.0 = 0.0900$
+*Step four, the arithmetic:* $0.100 \times 22.5 / 25.0 = 0.0900$
 mol/dm³.
 
-*Step five, the check:* and the base volume was 90% of the acid volume, so
-the acid must be 90% as concentrated.
+*Step five, the check:* the base volume was 90% of the acid volume, so
+the acid must be 90% as concentrated as the base.
 
 ## What can a titration not tell you?
 
-**A titration tells you how much acid there was and nothing else.** 
-it says nothing about which acid it was, because every strong acid gives
-the same endpoint at the same moles.
+**A titration tells you how much acid there was and nothing else.** It
+says nothing about which acid it was, because a mole of any acid that
+gives up one proton needs the same amount of base.
 
 **The mistake people make is reading the burette to the top of the
 meniscus.** A 0.1 cm³ error on 22.5 cm³ is 0.4%, and on 5 cm³ it is
@@ -151,8 +149,8 @@ metal that does not react with acids** — copper, silver and gold are all
 below hydrogen in the reactivity series and do not displace hydrogen from
 an acid.
 
-**Acid + metal hydroxide → salt + water.** The commonest one, and the
-titration reaction.
+**Acid + metal hydroxide → salt + water.** The most common one, and
+the titration reaction.
 
 **Acid + carbonate → salt + water + carbon dioxide.** This one has
 the fizz.
@@ -162,9 +160,10 @@ the fizz.
 **A strong base dissociates almost completely.** Sodium hydroxide is
 fully ionized in water.
 
-**A weak base only partly ionizes.** Ammonia is the classic one — about
-1% ionized, which is why ammonia solution is a mild thing to smell rather
-than a caustic one.
+**A weak base only partly ionizes.** Ammonia is the classic one, with
+only about 1% of it ionized. Weak does not mean harmless, though.
+Ammonia solution has a sharp, choking smell, and concentrated ammonia
+burns skin and eyes.
 
 **In every case, the neutralization of a strong acid with a strong
 base is the most complete**, because both are fully ionized and there is
@@ -176,8 +175,9 @@ nothing left to react.
 magnesium hydroxide, a base, and it neutralizes the excess acid in the
 stomach.
 
-**Why is sodium carbonate used to clean a pan?** It is a base, and it
-neutralizes the acids in the cooked food.
+**Why does sodium carbonate help to clean a greasy pan?** It is a base,
+and hot sodium carbonate solution turns some of the grease into soap,
+which dissolves in water and carries the rest away.
 
 **Why does a titration need the endpoint to be a permanent color
 change?** Because you are looking for the point at which the acid and the
@@ -188,7 +188,11 @@ have not reached it yet.
 endpoint is, so that the careful titrations can be done around it and
 without overshooting.
 
-**What is the difference between neutralization and a neutral solution?** Neutralization is a reaction in which an acid and a base cancel each other out. A neutral solution is one whose pH happens to be exactly seven, and arriving there by mixing is a different thing altogether.
+**What is the difference between neutralization and a neutral
+solution?** Neutralization is a reaction in which an acid and a base
+cancel each other out. A neutral solution is one whose pH is 7 at 25 °C.
+The two do not always go together, because neutralizing a weak acid with
+a strong base leaves a solution that is slightly basic.
 
 ## What to take away
 

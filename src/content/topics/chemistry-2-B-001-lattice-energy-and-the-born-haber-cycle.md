@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The strength of the pull between ions, and the clever route to a number that cannot be measured directly."
@@ -33,8 +33,9 @@ the energy required to convert the crystal into infinitely separated
 gaseous ions in vacuum, an endothermic process.
 
 **The two conventions disagree about the sign and agree about the
-size.** For sodium chloride the energy of formation is −786 kJ/mol, and
-the energy required to take it apart is +786 kJ/mol.
+size.** For sodium chloride the energy change when the ions come
+together is −786 kJ/mol, and the energy required to take the crystal
+apart is +786 kJ/mol.
 
 ## Why do the charges decide everything?
 
@@ -63,12 +64,12 @@ the lattice energy runs from 786 to 3054 kJ/mol.
 | CsCl | −657 kJ/mol | CsCl |
 | MgO | −3795 kJ/mol | NaCl |
 | CaO | −3414 kJ/mol | NaCl |
-| TiO₂ | −12150 kJ/mol | rutile |
+| TiO₂ | −12,150 kJ/mol | rutile |
 
-**Read that table downwards and you see the two rules.** The bigger
-the charge, the bigger the lattice energy. The closer the ions, the
-bigger the lattice energy, which is why the lithium and sodium halides
-fall steadily from LiF down to CsI as the cation grows.
+**Read that table downward and you see the two rules.** The bigger the
+charge, the bigger the lattice energy. The closer the ions, the bigger
+the lattice energy, which is why the size of the number falls from LiF
+to NaCl to NaI to CsCl as the ions grow.
 
 ## What is the Born-Haber cycle?
 
@@ -82,7 +83,7 @@ in 1919. It was also independently formulated by Kazimierz Fajans and
 published concurrently in the same journal.
 
 **The cycle is concerned with the formation of an ionic compound
-from the reaction of a metal with a halogen or other non-metallic element
+from the reaction of a metal with a halogen or other nonmetallic element
 such as oxygen.** A Born-Haber cycle applies Hess's law to calculate the
 lattice enthalpy by comparing the enthalpy of formation of the compound
 from the elements to the enthalpy required to make gaseous ions from
@@ -99,6 +100,7 @@ four energies from the net enthalpy of formation.
 for a cyclic process, starting and ending at the same solid, is zero.**
 
 ## How do you work through the sodium chloride example?
+
 **Step one is sublimation, because the metal has to become a gas
 before it can ionize.** Na(s) → Na(g) costs **+107.5 kJ/mol**.
 
@@ -120,40 +122,39 @@ Na⁺(g) + Cl⁻(g) → NaCl(s) has an enthalpy change of ΔH_latt.
 **The cycle closes, so the five steps sum to the enthalpy of
 formation:**
 
-
 $$
 -411.12 = 107.5 + 496 + 121.7 - 349 + \Delta H_{\text{latt}}
 $$
 
-
 **The arithmetic gives:**
-
 
 $$
 \Delta H_{\text{latt}} = -411.12 - 376.2 = -787.3 \ \text{kJ/mol}
 $$
 
+**You can test that number against theory.** The Born-Landé equation,
+which uses only the charges, the spacing of the ions and the arrangement
+of the crystal, gives about −756 kJ/mol for sodium chloride. The two
+routes share no measurements, and they land within about 4% of each
+other.
 
-**Compare that with the tabulated experimental value of −786 kJ/mol.**
-The calculation lands within about one kJ/mol of the measured number,
-which is the whole point of building the loop.
-
-**One warning about where the method works.** The Born-Haber cycle
-applies only to fully ionic solids such as certain alkali halides, and
-most compounds include covalent contributions to the bonding and to the
-lattice energy. Polarization matters here: in iron pyrite, FeS₂,
-neglecting it led to a 15% error, and including it cut that to 2%.
+**The gap between the two routes is useful in itself.** The cycle is
+only Hess's law, so it works for any ionic solid. The equations assume
+the bonding is purely ionic, so a wide gap means the crystal also has
+some covalent character. Polarization matters too: in calculations for
+iron pyrite, FeS₂, neglecting it led to a 15% error, and including it
+cut that to 2%.
 
 ## What does the lattice energy number buy you?
 
-**A crystal held together by 12150 kJ/mol of lattice energy per mole
-of TiO₂ is a very different material from one held together by 704 kJ/mol
-of NaI, and the melting points, hardness and solubilities all follow
-from that single number.
+A crystal held together by 12,150 kJ/mol of lattice energy, like TiO₂, is
+a very different material from one held together by 704 kJ/mol, like
+NaI, and **much of the difference in melting point, hardness and
+solubility follows from that one number.**
 
-**The practical summary is this: big charges and small ions give a
-large lattice energy, and a large lattice energy gives a high melting
-point, a hard crystal and a poor solubility.**
+**The practical summary is this: big charges and small ions give a large
+lattice energy, and a large lattice energy gives a high melting point, a
+hard crystal and, usually, a poor solubility.**
 
 ## Your turn
 
@@ -161,9 +162,10 @@ point, a hard crystal and a poor solubility.**
 sodium chloride has −786?** Because Mg²⁺ and O²⁻ carry four times the
 charge product of Na⁺ and Cl⁻, and the attraction scales with it.
 
-**The lattice energy of sodium iodide is −704 kJ/mol and of sodium
-fluoride is −1030 kJ/mol. What is the trend?** Going down the group the
-cation gets bigger, the ions sit further apart, and the attraction falls.
+**The lattice energy of sodium chloride is −786 kJ/mol and that of
+sodium iodide is −704 kJ/mol. Why is the second one smaller in size?**
+The iodide ion is bigger than the chloride ion, so the ions sit further
+apart and attract each other less.
 
 **In the Born-Haber cycle, which step is the unknown?** The lattice
 formation step, because it cannot be measured directly.
@@ -173,10 +175,11 @@ affinity of chlorine is 349 kJ/mol. Why do they have opposite signs in
 the sum?** Ionizing removes an electron and costs energy; attaching one
 releases energy. One is endothermic and one is exothermic.
 
-**The calculated lattice enthalpy of NaCl is −787.3 kJ/mol and the
-experimental value is −786 kJ/mol. Why the small gap?** Each step is a
-measured value carrying its own uncertainty, and the subtraction
-propagates it.
+**One cycle gives −787.3 kJ/mol for the lattice energy of sodium
+chloride, and a data book prints −786 kJ/mol. Why the small gap?** The
+data book value comes from the same kind of cycle with slightly
+different measurements. Each step carries its own uncertainty, and the
+subtraction adds them together.
 
 ## What to take away
 
@@ -184,6 +187,7 @@ The lattice energy is the energy of the crystal itself, −786 kJ/mol for
 sodium chloride, set by the charges on the ions and the distance between
 them. **It cannot be measured directly, so the Born-Haber cycle measures
 everything else and lets the lattice energy fall out of the closing sum,
-and the number it produces agrees with experiment to about one part in a
-thousand.** Because that number governs melting point, hardness and
-solubility, one calculation predicts a lot of measurable behavior.
+and a calculation from the charges and spacing of the ions agrees with
+it to within a few percent.** Because that number governs melting point,
+hardness and solubility, one calculation predicts a lot of measurable
+behavior.

@@ -5,12 +5,15 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "118 elements, arranged so that the table tells you what an element will do before you have met it."
 ---
-Why is the periodic table the most successful piece of predictive thinking in science? It lets a chemist look at an element they have never worked with and predict roughly how it will behave, and be right.
+Why is the periodic table one of the most successful pieces of
+predictive thinking in science? It lets a chemist look at an element
+they have never worked with and predict roughly how it will behave, and
+be right.
 
 This is about what the table is and how to read it.
 
@@ -32,16 +35,16 @@ $$
 its nuclei, and those variants have a name of their own.**
 
 **Atoms of one element can be transformed into atoms of a different
-element in nuclear reactions, which change an atom's atomic number.** 
-that is how transuranium elements are made — you change the protons.
+element in nuclear reactions, which change an atom's atomic number.**
+That is how transuranium elements are made — you change the protons.
 
-There is a historical wrinkle worth knowing. **The term
-"chemical element" is used in two different but closely related
-meanings:** it can mean a chemical substance consisting of a single kind
-of atom, or that kind of atom as a component of various substances. 
-water consists of the elements hydrogen and oxygen even though it does
-not contain the substances hydrogen and oxygen — the H₂O molecule is a
-different thing from an H₂ molecule and an O₂ molecule.
+There is a historical wrinkle worth knowing. **The term "chemical
+element" is used in two different but closely related meanings:** it can
+mean a chemical substance consisting of a single kind of atom, or that
+kind of atom as a component of various substances. Water consists of the
+elements hydrogen and oxygen even though it does not contain the
+substances hydrogen and oxygen — the H₂O molecule is a different thing
+from an H₂ molecule and an O₂ molecule.
 
 ### How do you find an element and its neutrons?
 
@@ -58,9 +61,8 @@ and the mass number is protons plus neutrons.
 *Step four, substitute:* 26 protons means atomic number 26, which is
 iron. The neutrons are $56 - 26 = 30$.
 
-*Step five, the check:* iron's common isotope really is iron-56, and an
-atom of iron with 30 neutrons is the commonest atom in the crust under
-your feet.
+*Step five, the check:* iron's common isotope really is iron-56, which
+makes up about 92% of the iron found in nature.
 
 ## How many chemical elements are there?
 
@@ -86,24 +88,19 @@ The law it depicts: **when the elements are arranged in order of
 their atomic numbers, an approximate recurrence of their properties is
 evident.**
 
-That is the magic. **The periodic table summarizes various properties
-of the elements, allowing chemists to derive relationships between them
-and to make predictions about exceedingly transient nuclides not yet
-observed, and the potential compounds these unknown elements might
-form.**
+That is the magic. **The periodic table shows how the elements are
+related, so chemists can use it to predict the behavior of elements
+nobody has made yet, and the compounds they might form.**
 
 ## What did Mendeleev do for the periodic table?
 
-**The first periodic table to become generally accepted was that of
-the Russian chemist Dmitri Mendeleev in 1869.** He published the
-first recognizable periodic table, organizing the elements by increasing
-atomic number into rows in which the columns share recurring physical
-and chemical properties.
+**The first periodic table to become generally accepted was that of the
+Russian chemist Dmitri Mendeleev in 1869.** He put the elements in order
+of increasing atomic mass, in rows arranged so that the elements in each
+column share physical and chemical properties.
 
-There is a detail in that which is usually told badly. Mendeleev
-formulated the periodic law as a dependence of chemical properties **on
-atomic mass** — he did not know about atomic numbers, which were not
-established until the early 1900s.
+He had no other order to use. Atomic numbers were not known until Henry
+Moseley worked them out from the X-rays the elements give off, in 1913.
 
 **As not all elements were then known, there were gaps in his table,
 and Mendeleev successfully used the periodic law to predict some
@@ -133,34 +130,46 @@ filing system — it is a set of predictions laid out in a shape.
 ## How do elements, compounds and mixtures differ?
 
 An element is a substance whose every atom has the same number of
-protons, and a compound is a substance whose atoms are chemically bonded
-in fixed combinations, and a mixture is atoms together without being
-bonded.
+protons. A compound is a substance whose atoms are chemically bonded in
+fixed combinations. A mixture is two or more substances together without
+being bonded to each other.
 
-That last one is why a mixture can be separated by physical means and
-a compound cannot. You can do it in a kitchen: sea water is a
-mixture, and you can boil the salt out of it, and the salt that is left
-behind is still a compound, with its sodium and chloride ions locked
+That last one is why a mixture can be separated by physical means and a
+compound cannot. You can do it in a kitchen. Sea water is a mixture, and
+if you boil the water away, the salt is left behind in the pan. That
+salt is still a compound, with its sodium and chloride ions locked
 together in a crystal, and no amount of boiling will pull them apart.
 
-The distinction is what lets a chemist write a formula. The
-formula of a compound says which atoms and how many, and it means the
-same thing every time. A mixture has no formula at all, because the
-proportions in it are a decision rather than a fact.
+The distinction is what lets a chemist write a formula. The formula of a
+compound says which atoms and how many, and it means the same thing
+every time. A mixture has no formula at all, because its parts can be
+mixed in any proportions you like.
 
 ## Your turn
 
-**An element with atomic number 26.** Iron. The atomic number is the
+**Which element has atomic number 26?** Iron. The atomic number is the
 identity; nothing else matters.
 
-**Two atoms of the same element with different numbers of neutrons.**
-Isotopes of that element. Same chemistry, different mass.
+**What do you call two atoms of the same element with different numbers
+of neutrons?** Isotopes of that element. They have the same chemistry
+and different masses.
 
-**Why did Mendeleev's table work when he thought it was about atomic mass?** Because for most of the table, atomic mass increases with atomic number, so the two give nearly the same ordering. The exceptions were the noble gases, and Mendeleev simply left gaps for them — and predicted their existence.
+**Why did Mendeleev's table work when he ordered it by atomic mass?**
+Because for most of the table atomic mass increases with atomic number,
+so the two give nearly the same order. Where they disagree, as with
+tellurium and iodine, he trusted the chemistry and put iodine with the
+other halogens, even though it is the lighter of the two.
 
-**Why is the top right of the table the nonmetallic region?** Because those elements have high atomic numbers and few outer electrons, so they gain electrons rather than losing them.
+**Why is the top right of the table the nonmetallic region?** Because
+the atoms there are small and their outer shells are nearly full. They
+hold their electrons tightly, and they gain or share electrons instead
+of losing them.
 
-**What would happen to the table if you arranged the elements by atomic mass instead of atomic number?** The table would fall apart. Argon weighs 40 and potassium weighs 39, so by mass the noble gas would come first and the two would sit in the wrong order. Atomic number is the ordering that works.
+**What would go wrong if you arranged the elements strictly by atomic
+mass instead of atomic number?** A few would land in the wrong columns.
+Argon weighs 40 and potassium weighs 39, so potassium would come first
+and sit among the noble gases, while argon would sit with the alkali
+metals. Atomic number is the ordering that works.
 
 ## What to take away
 

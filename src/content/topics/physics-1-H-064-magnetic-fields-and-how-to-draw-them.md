@@ -5,14 +5,14 @@ subject: physics
 unit: "H"
 order: 64
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The shape of a magnetic field, the rules for drawing it, and why the lines close."
 ---
 How do you draw a magnetic field? Put a bar magnet under a sheet of paper, sprinkle iron filings on top, and tap the paper gently. The filings line up in curves, and those curves are the shape of the field.
 
-The field itself is the subject here, and how to draw it.
+This lesson is about the field itself, and about how to draw it.
 
 ## What are the field lines?
 
@@ -41,17 +41,19 @@ move**. That last one is worth unpacking, because it is how you
 work out whether two magnets attract or repel without touching.
 
 ## What is the field of a bar magnet?
-Outside the magnet, the field lines curve out of the north pole,
-round, and into the south pole. They bow out, and **never meet in
-the middle**.
 
-Between the two poles, the field lines run almost straight from
-north to south.
+Outside the magnet, the field lines curve out of the north pole, around,
+and into the south pole. They bow out, and they crowd together at the
+two poles, where the field is strongest.
 
-Here is the important detail: **the lines never meet**. There is
-a point in the exact middle where the field is zero, and it is called
-the **neutral point**. A small compass there points nowhere, because
-there is no field to point along.
+Beside the middle of the magnet, the field lines run parallel to it,
+from the north end toward the south end.
+
+Here is the important detail: **the field beside the middle is weaker,
+but it is not zero**. A point where the field really is zero is called a
+**neutral point**, and it takes two fields that cancel each other, such
+as the space between two north poles that face each other. The two
+magnets give a small compass there nothing to line up with.
 
 ## How do two magnets interact in four cases?
 
@@ -68,24 +70,26 @@ repel**.
 straight from one to the other, and the field between them is strong.
 **They attract**.
 
-The same two magnets with one turned round flips the pattern, and
+The same two magnets with one turned around flips the pattern, and
 the interaction with it.
 
 This is a much better way to think about the interaction than
 memorizing the rule. **Look at the field lines**. If they join
 up between the magnets they attract, and if they bow away they repel.
 
-## What is the right-hand rule?
+## What are the right-hand and left-hand rules?
+
 **An electric current produces a magnetic field**.
 
 There is a rule for the direction, and it is the **right-hand grip
 rule**: point your right thumb along the current, and your curled
 fingers show the direction of the field.
 
-The same hand gives you the direction of a force. You point
-your **first finger** along the field, your **second finger** along the
-current, and your **thumb** gives the direction of the force. That
-is the motor rule.
+The direction of a force has a rule of its own, and it uses the **left
+hand**. Point your **first finger** along the field and your **second
+finger** along the current, at right angles to each other, and your
+**thumb** gives the direction of the force. That is the motor rule, also
+called Fleming's left-hand rule.
 
 The rule gives the direction and not the size. For the size
 there is a formula, and it is the one a motor obeys:
@@ -127,7 +131,7 @@ For a straight wire, the field lines are circles around the wire, and
 **the field is strongest right at the wire and weakens as you move away
 from it**. The circles sit close together near the wire and further
 apart further out, and the spacing shows the strength, as the spacing
-round a bar magnet does.
+around a bar magnet does.
 
 That is why a wire and a magnet push each other around without
 touching: the two fields act on each other.
@@ -148,13 +152,13 @@ works.
 
 Three things make a magnetic field stronger.
 
-**More current**. Doubling the current doubles the strength of
-the field around a wire. Not quite linearly — it goes as the square of
-the current for the force on a given object — but more current is more
-field.
+**More current**. Doubling the current doubles the strength of the field
+around a wire. The pull on a piece of iron grows even faster, roughly
+with the square of the current, because the field magnetizes the iron as
+well.
 
-**More turns**. A coil with ten times the turns makes ten times
-the field, for the same current.
+**More turns**. A coil with ten times the turns packed into the same
+length makes ten times the field, for the same current.
 
 **A core**. Putting an iron core through the coil concentrates
 the field enormously. The iron's domains line up with the field, and

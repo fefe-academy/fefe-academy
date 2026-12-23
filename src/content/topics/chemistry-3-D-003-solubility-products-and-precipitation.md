@@ -5,31 +5,34 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Whether a precipitate forms is decided by one comparison, and getting that comparison right is worth more than memorizing ten solubility rules."
 ---
-When does a precipitate form? Pour a solution of silver nitrate into a solution of sodium chloride and white curdles appear immediately, because the ion product is greater than the solubility product.
+When does a precipitate form? Pour a solution of silver nitrate into a
+solution of sodium chloride and white curds appear at once, because the
+product of the two ion concentrations is greater than the solubility
+product.
 
-Pour the same two solutions together, but much more dilute, and
-nothing at all happens. The difference between those two outcomes is a
-single number compared against a single number.
+Dilute both solutions until each ion is below about 1.3 × 10⁻⁵ mol dm⁻³
+after mixing, and nothing appears at all. Comparing two numbers tells
+you in advance which of the two you will see.
 
 ## What is a solubility equilibrium and Ksp?
 
 **A solubility equilibrium exists when a chemical compound in the solid state is in contact with a saturated solution of the same compound, and the rate of dissolution equals the rate of crystallization.**
 
-**When a salt dissolves it does not simply disappear, it splits into ions, and that is the point.**
+**When a salt dissolves, it splits into its ions, and the equilibrium is written in terms of them.**
 
-For a chemical equilibrium $\mathrm{A}_p\mathrm{B}_q \rightleftharpoons p\mathrm{A} + q\mathrm{B}$,
-the solubility product, Ksp for the compound AₚB_q is defined as:
-
+For a chemical equilibrium
+$\mathrm{A}_p\mathrm{B}_q \rightleftharpoons p\mathrm{A} + q\mathrm{B}$,
+the solubility product $K_{sp}$ of the compound
+$\mathrm{A}_p\mathrm{B}_q$ is defined as:
 
 $$
 K_{sp} = [\mathrm{A}]^p[\mathrm{B}]^q
 $$
-
 
 where [A] and [B] are the concentrations of A and B in a saturated
 solution.
@@ -44,27 +47,23 @@ clean.**
 **The solubility product of AgCl is 1.77 × 10⁻¹⁰ at 25 °C**, and
 the dissolution is:
 
-
 $$
 \mathrm{AgCl(s) \rightleftharpoons Ag^+(aq) + Cl^-(aq)}
 $$
 
-
 **The expression is:**
-
 
 $$
 K_{sp} = [\mathrm{Ag}^+][\mathrm{Cl}^-]
 $$
 
-**If you put solid silver chloride in pure water, then by the 1:1 stoichiometry the concentration of dissolved silver equals the concentration of dissolved chloride, and both equal the solubility s:**
-
+**If you put solid silver chloride in pure water, then by the 1:1
+stoichiometry the concentration of dissolved silver equals the
+concentration of dissolved chloride, and both equal the solubility, x:**
 
 $$
 K_{sp} = x \times x = x^2 = 1.77\times10^{-10}
 $$
-
-
 
 $$
 \text{Solubility} = x = \sqrt{K_{sp}} = 1.33\times10^{-5}\ \text{mol dm}^{-3}
@@ -74,29 +73,26 @@ $$
 
 **Here is the same solid, but with 0.010 mol dm⁻³ of sodium chloride already dissolved in the water.** The chloride concentration is then 0.010 + x, and the solubility is much lower:
 
-
 $$
 K_{sp} = x(0.010 + x) = 1.77\times10^{-10}
 $$
 
-
 **This is a quadratic in x:**
-
 
 $$
 x^2 + 0.010x - 1.77\times10^{-10} = 0
 $$
 
-
 **In the case of silver chloride, $x^2$ is very much smaller than
 0.010x, so the first term can be ignored, which gives:**
-
 
 $$
 \text{Solubility} = x = \frac{K_{sp}}{0.010\ \text{M}} = 1.77\times10^{-8}\ \text{mol dm}^{-3}
 $$
 
-**That is a reduction by a factor of about 750, from 1.33 × 10⁻⁵ to 1.77 × 10⁻⁸,** and this is the common-ion effect in action: the chloride already in the solution suppresses the dissociation of the solid.
+**That is a reduction by a factor of about 750, from 1.33 × 10⁻⁵ to 1.77
+× 10⁻⁸,** and this is the common-ion effect in action: the chloride
+already in the solution holds back the dissolving of the solid.
 
 ## How do you decide whether a precipitate forms?
 
@@ -110,28 +106,21 @@ equals Ksp, the solution is exactly saturated.**
 
 **The first step is to work out what the concentrations would be if nothing happened,** and that means mixing the volumes and diluting:
 
-
 $$
 [\mathrm{Ag}^+] = 0.0100 \times \frac{100}{200} = 0.00500\ \text{mol dm}^{-3}
 $$
-
-
 
 $$
 [\mathrm{Cl}^-] = 0.0100 \times \frac{100}{200} = 0.00500\ \text{mol dm}^{-3}
 $$
 
-
 **The second step is the ion product:**
-
 
 $$
 Q = [\mathrm{Ag}^+][\mathrm{Cl}^-] = 0.00500 \times 0.00500 = 2.50\times10^{-5}
 $$
 
-
 **The third step is the comparison:**
-
 
 $$
 Q = 2.50\times10^{-5} \gg K_{sp} = 1.77\times10^{-10}
@@ -139,51 +128,71 @@ $$
 
 **A precipitate forms, and it forms almost immediately, because the ion product is already five orders of magnitude larger than the solubility product.**
 
-**The same calculation with dilute solutions goes the other way.** If you mixed 100 cm³ of 0.0010 mol dm⁻³ silver nitrate with 100 cm³ of 0.0010 mol dm⁻³ sodium chloride, the ion product would be 2.50 × 10⁻⁷, which is still above Ksp, so a precipitate would still form, just far less of it.
+**The same calculation with very dilute solutions goes the other way.**
+If you mixed 100 cm³ of 1.0 × 10⁻⁵ mol dm⁻³ silver nitrate with 100 cm³
+of 1.0 × 10⁻⁵ mol dm⁻³ sodium chloride, each ion would be at 5.0 × 10⁻⁶
+mol dm⁻³. The ion product would be 2.5 × 10⁻¹¹, which is below Ksp, so
+nothing would precipitate.
 
-**That comparison is the whole mechanism of qualitative analysis.** Adding dilute hydrochloric acid to a solution of silver nitrate gives a white precipitate of silver chloride, while adding dilute sulfuric acid gives white barium sulfate, and every one of those is the same comparison done in a different order.
+**That comparison is the whole mechanism of qualitative analysis.**
+Adding dilute hydrochloric acid to a solution containing silver ions
+gives a white precipitate of silver chloride, and adding dilute sulfuric
+acid to a solution containing barium ions gives a white precipitate of
+barium sulfate. In each test the added ion pushes the ion product above
+Ksp.
 
 ## What forms can the solubility product take?
 
-**The stoichiometry of the salt decides the shape of the expression,
-and it is worth having all three cases in one place.**
+**The stoichiometry of the salt decides the shape of the expression, and
+it is worth having the common cases in one place.**
 
 | Salt | Ksp expression | Solubility S |
 |---|---|---|
-| AgCl, CaSO₄, FePO₄ | $[A][B]$ | $S = \sqrt{K_{sp}}$ |
-| Na₂SO₄, Ca(OH)₂ | $[A]^2[B]$ | $S = \sqrt[3]{K_{sp}/4}$ |
-| Na₃PO₄, FeCl₃ | $[A]^3[B]$ | $S = \sqrt[4]{K_{sp}/27}$ |
+| AgCl, BaSO₄, CaSO₄ | $[A][B]$ | $S = \sqrt{K_{sp}}$ |
+| Ag₂CrO₄ | $[A]^2[B]$ | $S = \sqrt[3]{K_{sp}/4}$ |
+| PbI₂, CaF₂ | $[A][B]^2$ | $S = \sqrt[3]{K_{sp}/4}$ |
+| Ag₃PO₄ | $[A]^3[B]$ | $S = \sqrt[4]{K_{sp}/27}$ |
+| Fe(OH)₃ | $[A][B]^3$ | $S = \sqrt[4]{K_{sp}/27}$ |
 
-**The numbers in those cube roots and fourth roots are not arbitrary, and understanding where they come from is the whole point.** For a salt that dissociates as A₂B, writing the solubility as S gives [A] = 2S and [B] = S, so $K_{sp} = (2S)^2(S) = 4S^3$, giving $S = \sqrt[3]{K_{sp}/4}$. For A₃B it is [A] = 3S and [B] = S, so $K_{sp} = 27S^4$, giving $S = \sqrt[4]{K_{sp}/27}$.**
-
+**The 4 and the 27 inside those roots come from the stoichiometry.** A
+salt A₂B releases two A ions for every B ion, so with solubility S you
+have [A] = 2S and [B] = S:
 
 $$
 K_{sp} = (2S)^2(S) = 4S^3 \quad \Rightarrow \quad S = \sqrt[3]{\frac{K_{sp}}{4}}
 $$
-
 
 **For A₃B it is [A] = 3S and [B] = S, so $K_{sp} = 27S^4$, giving
 $S = \sqrt[4]{K_{sp}/27}$.**
 
 ## What other things can change the solubility?
 
-**Temperature is the biggest one, and it is the one that has an
-industrial use.**
+**Temperature is the biggest one, and it is the one that makes
+recrystallization work.**
 
-**Solubility is sensitive to changes in temperature. It occurs because solubility products generally increase with temperature for most solids.** The effect is much larger than most other temperature dependences in chemistry, because a change in temperature shifts the position of the dissolution equilibrium, and the enthalpy of solution is not zero.
+**Most solids become more soluble as the temperature rises.** They take
+in heat as they dissolve, so warming shifts the equilibrium toward the
+dissolved ions and the solubility product goes up. A few, such as
+calcium hydroxide, release heat as they dissolve and become less soluble
+when warmed.
 
-**The classic demonstration of it is sugar.** Sugar is more soluble in hot water than cold, and tea leaves are brewed with hot water partly for that reason.
+**Lead(II) iodide shows it beautifully.** It is about five times as
+soluble in boiling water as it is at room temperature, so a hot
+saturated solution drops a shower of glittering golden crystals as it
+cools.
 
 **There is a second effect that is smaller and more subtle.** Solubility will increase with decreasing size of solute particle (or droplet) because of the additional surface energy. This effect is generally small unless particles become very small, typically smaller than 1 μm.
 
 **The third is complexation, and it is how a supposedly insoluble salt suddenly dissolves.** Silver chloride dissolves in concentrated ammonia because the ammonia molecules bind the silver ions:
 
-
 $$
 \mathrm{AgCl(s) + 2NH_3(aq) \rightleftharpoons [Ag(NH_3)_2]^+(aq) + Cl^-(aq)}
 $$
 
-**The addition of water softeners to washing powders to inhibit the formation of soap scum provides an example of practical application of this effect,** because the softener binds the calcium ions that would otherwise precipitate with the soap.
+**The addition of water softeners to laundry detergents to inhibit the
+formation of soap scum provides an example of practical application of
+this effect,** because the softener binds the calcium ions that would
+otherwise precipitate with the soap.
 
 ## Your turn
 
@@ -194,13 +203,22 @@ molar solubility in pure water?** √(5.0 × 10⁻¹³) = 7.07 × 10⁻⁷ mol d
 present?** Because the activity of a pure solid is defined as one, so the
 solid does not appear in the expression at all.
 
-**50.0 cm³ of 0.0020 mol dm⁻³ barium chloride is mixed with 50.0 cm³ of 0.0020 mol dm⁻³ sodium sulfate.** The ion product for BaSO₄ is (0.0010)(0.0010) = 1.0 × 10⁻⁶, which is far above Ksp, so barium sulfate precipitates.
+**50.0 cm³ of 0.0020 mol dm⁻³ barium chloride is mixed with 50.0 cm³ of
+0.0020 mol dm⁻³ sodium sulfate. Does barium sulfate, with Ksp = 1.1 ×
+10⁻¹⁰, precipitate?** Mixing halves both concentrations, so the ion
+product is (0.0010)(0.0010) = 1.0 × 10⁻⁶, which is far above Ksp, and
+barium sulfate precipitates.
 
 **A solution contains 0.010 mol dm⁻³ of both silver and lead ions. Will
 silver chloride precipitate if 0.010 mol dm⁻³ of chloride is added?** Q =
-0.010 × 0.010 = 1.0 × 10⁻⁴, which is far above 1.77 × 10⁻¹⁰, so yes.
+0.010 × 0.010 = 1.0 × 10⁻⁴, which is far above 1.77 × 10⁻¹⁰, so yes. The
+lead ions stay in solution, because 0.010 × 0.010² = 1.0 × 10⁻⁶ is below
+the 1.7 × 10⁻⁵ of lead(II) chloride.
 
-**Why is recrystallization a good way to purify a solid?** Because solubility usually increases sharply with temperature, so a hot saturated solution cools and the impurities stay in solution while the pure solid crystallizes out.
+**Why is recrystallization a good way to purify a solid?** Because
+solubility usually increases sharply with temperature, so when a hot
+saturated solution cools, the pure solid crystallizes out while the
+small amounts of impurity stay dissolved.
 
 ## What to take away
 

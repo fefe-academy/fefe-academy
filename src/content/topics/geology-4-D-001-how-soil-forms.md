@@ -5,18 +5,23 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Soil is made by the slow meeting of rock, water, air, climate and life. Here is how a barren surface becomes the thinnest and most productive layer on Earth."
 ---
-What is soil? Soil is the thin skin of the Earth, and on a global scale it is very thin indeed. It is made of everything: broken rock, broken organisms, broken minerals, and the air and water that fill the spaces between.
+How does bare rock turn into soil? Weather breaks the rock down, plants
+and microbes move in and add organic matter, and water carries material
+downward, until the ground has sorted itself into layers. The result is
+a thin skin of mineral grains, organic matter, water and air.
 
-It is also the most biologically active layer on the planet, and the only place where geology, chemistry, biology and climate all operate at once.
+Soil is rarely more than a few meters deep, and it is one of the most
+biologically active places on the planet.
 
 ## What are the factors of soil formation?
 
-**Pedogenesis** is the name for the formation of soil, and it is controlled by five factors, and Jenny's equation is the way of writing them down.
+**Pedogenesis** is the formation of soil. Five factors control it, and
+the soil scientist Hans Jenny wrote them down as an equation in 1941.
 
 $$
 S = f(cl, r, o, p, t)
@@ -24,53 +29,88 @@ $$
 
 $S$ is the nature of the soil, $cl$ is the climate, $r$ is the relief, $o$ is the organisms, $p$ is the parent material, and $t$ is time.
 
-The equation says that the soil is not a single thing but a **function** of five things at once, and that is why two places with the same rock and the same time can have completely different soils.
+The equation says that a soil is a **function** of five things at once.
+There are no numbers to put into it. It is a reminder that two places
+with the same rock and the same age can still have completely different
+soils.
 
-The **climate** does the most work, because it supplies the water and the heat that drive chemical weathering, and it sets the rate at which everything happens. The **organisms** do the chemistry, because roots exude acids, fungi decompose organic matter, and bacteria fix nitrogen. The **relief** sets how much water reaches the soil and how fast it drains away.
+The **climate** does the most work, because it supplies the water and
+the heat that drive chemical weathering. The **organisms** do much of
+the chemistry: roots release acids, fungi break down dead matter, and
+some bacteria fix nitrogen. The **relief**, which is the slope and shape
+of the land, sets how much water soaks in and how much soil washes away.
 
-The **parent material** sets the starting chemistry, and the **time** sets how far the process has got.
+The **parent material** sets the starting chemistry, and **time** sets
+how far the process has gone.
 
 ## What is a soil profile?
 
-Given sufficient time, an undifferentiated parent material evolves into a **soil profile** with distinguishable layers, called **horizons**.
+Given enough time, a uniform parent material develops into a **soil
+profile** with distinct layers, called **horizons**.
 
-The **O horizon** is organic material that has not yet been incorporated into the mineral soil: leaf litter, dead roots and humus.
+The **O horizon** is organic material lying on top of the mineral soil:
+leaf litter, dead roots and humus.
 
-The **A horizon**, or topsoil, is the zone of maximum biological activity, and it is where the mixing happens, and it is darker than the horizons below because it is enriched in organic matter.
+The **A horizon**, or topsoil, is where most of the life is. Roots and
+animals mix organic matter into the mineral grains, which makes it
+darker than the layers below.
 
-The **E horizon** is an eluviation layer, and it is where material has been leached out and carried downward, and it is usually pale, and it is often absent.
+The **E horizon** is a pale layer from which water has washed clay, iron
+and organic matter downward, a process called eluviation. Many soils do
+not have one.
 
-The **B horizon** is the subsoil, and it is where material leached from above has accumulated, or illuviated, and it is often the most colorful horizon, with red and yellow from iron oxides and pale gray from the reduction of iron in wet conditions.
+The **B horizon** is the subsoil. Material washed down from above
+collects here, which is called illuviation, and iron-bearing minerals
+weather in place here too. The iron oxides from both sources often color
+it red or yellow. In waterlogged ground the iron is reduced, and the
+layer turns gray.
 
-The **C horizon** is weathered parent material with little biological activity, and it is usually unconsolidated and can be cut with a spade when moist.
+The **C horizon** is partly weathered parent material with little life
+in it, usually loose enough to dig with a spade.
 
-The **R horizon** is bedrock.
+Below it lies the bedrock, marked **R**.
 
-The **solum** is the A and B horizons together, and it is the part of the profile that is soil proper, and the living component of the soil is largely confined to it.
+The **solum** is the A, E and B horizons together, the part of the
+profile that soil processes have shaped. Most of the life in a soil is
+confined to it.
 
-## What soil processes are at work?
+## Which processes build the layers?
 
-The processes are the ones you already know, running in a particular combination.
+Five processes work at the same time.
 
-**Weathering** is the physical and chemical breakdown of the parent material, and it happens at the surface and below it, and it is accelerated by the presence of organic acids.
+**Weathering** breaks down the parent material, physically and
+chemically. Acids from roots and decaying matter speed it up.
 
-**Translocation** is the movement of material down through the profile, and it is done by percolating water, and it sorts the minerals into the horizons: clay and iron go down, silica stays, and carbonates are dissolved out entirely in some climates.
+**Translocation** is the movement of material down through the profile
+in percolating water. Clay, iron and organic matter move down, quartz
+sand stays behind, and in wet climates carbonates are dissolved out
+altogether.
 
-**Humification** is the conversion of organic matter into humus, and humus is the stable fraction that holds the soil together, holds the nutrients and holds the water.
+**Humification** turns dead organic matter into humus, the dark, slowly
+decaying part that helps a soil hold together and store water and
+nutrients.
 
-**Mineralization** is the reverse, the release of nutrients from organic matter into forms plants can take up.
+**Mineralization** breaks organic matter all the way down and releases
+its nutrients in forms that plants can take up.
 
-**Aggregation** is the process by which mineral particles and organic matter clump into the stable aggregates that give a healthy soil its structure, and the aggregates are what create the pore space that lets air and water move.
+**Aggregation** clumps mineral grains and organic matter into crumbs.
+The gaps between the crumbs let air and water move through the soil.
 
-## How do you calculate a soil profile's mass?
+## How do you calculate the mass of a soil and the carbon in it?
 
-Each horizon's thickness times its bulk density, summed over the profile.
+Multiply the area, the thickness and the bulk density of each horizon,
+then add the results.
 
-### How do you work through this calculation?
+### How much does the soil under one hectare weigh?
 
-Suppose a soil profile has an O horizon 5 centimeters thick, an A horizon 20 centimeters thick, a B horizon 60 centimeters thick and a C horizon 100 centimeters thick, and the bulk density of the mineral soil is 1.35 megagrams per cubic meter, which is a typical value for a loam.
+Suppose a soil has an A horizon 20 centimeters thick, a B horizon 60
+centimeters thick and a C horizon 100 centimeters thick. The bulk
+density is the mass of dry soil in a cubic meter, pores included, and
+1.35 megagrams per cubic meter is typical of a loam. A megagram is the
+same as a metric ton.
 
-The mass of soil in a hectare to a depth of $d$ meters is
+The mass of a layer with area $A$, thickness $d$ and bulk density $\rho$
+is
 
 $$
 M = A \times d \times \rho
@@ -78,40 +118,72 @@ $$
 
 The area of a hectare is 10,000 square meters.
 
-For the A horizon at 0.20 meters: $M = 10000 \times 0.20 \times 1.35 = 2700$ megagrams, which is 2,700 tonnes.
+For the A horizon, at 0.20 meters,
+$M = 10{,}000 \times 0.20 \times 1.35 = 2700$ metric tons.
 
-For the B horizon at 0.60 meters: $M = 10000 \times 0.60 \times 1.35 = 8100$ tonnes.
+For the B horizon, at 0.60 meters,
+$M = 10{,}000 \times 0.60 \times 1.35 = 8100$ metric tons.
 
-For the C horizon at 1.00 meters: $M = 10000 \times 1.00 \times 1.35 = 13,500$ tonnes.
+For the C horizon, at 1.00 meter,
+$M = 10{,}000 \times 1.00 \times 1.35 = 13{,}500$ metric tons.
 
-The total to 1.85 meters, the depth of the C horizon plus the others, is $2700 + 8100 + 13500 = 24,300$ tonnes per hectare.
+The three layers, 1.80 meters in all, add up to
+$2700 + 8100 + 13{,}500 = 24{,}300$ metric tons per hectare.
 
-### How do you calculate the organic carbon stock?
+### How much organic carbon does it hold?
 
-The number that matters for climate is the **organic carbon stock**, and it is calculated the same way.
+For the climate, the important number is the **organic carbon stock**,
+which is worked out in the same way.
 
-Assume the A horizon has 4 percent organic carbon and the B horizon has 0.5 percent.
+Suppose the A horizon is 4 percent organic carbon by mass and the B
+horizon is 0.5 percent.
 
-The A horizon carbon is $2700 \times 0.04 = 108$ tonnes per hectare, and the B horizon carbon is $8100 \times 0.005 = 40.5$ tonnes per hectare.
+The A horizon then holds $2700 \times 0.04 = 108$ metric tons of carbon
+per hectare, and the B horizon holds $8100 \times 0.005 = 40.5$ metric
+tons.
 
-The total is $108 + 40.5 = 148.5$ tonnes of organic carbon per hectare, or 148.5 megagrams of carbon dioxide equivalent if it were all released, at 44/12, which is about 544 tonnes of carbon dioxide equivalent per hectare.
+The total is 148.5 metric tons of organic carbon per hectare. If all of
+it turned into carbon dioxide, every 12 grams of carbon would make 44
+grams of the gas, so the hectare would release
+$148.5 \times \frac{44}{12} = 544.5$ metric tons of carbon dioxide.
 
-Now the comparison that makes the arithmetic matter. A hectare is 10,000 square meters, so a square kilometer contains 100 hectares, and the carbon stock of a square kilometer is 14,850 tonnes of carbon.
+A square kilometer is 100 hectares, so the same soil holds 14,850 metric
+tons of carbon per square kilometer.
 
-That is the scale on which soil carbon is discussed, and it is the reason that soil is now treated as both an agricultural resource and a climate asset.
+Added up over all the land, the soil holds about 1,500 billion metric
+tons of carbon, more than the air and all land plants together. That is
+why farming that keeps carbon in the ground also helps the climate.
 
 ## Your turn
 
 **What are the five factors in Jenny's equation?** Climate, relief, organisms, parent material and time, and the soil is a function of all five acting together.
 
-**What is a solum?** The A and B horizons together, which are the part of the profile that is soil proper and where most of the biological activity is concentrated.
+**What is the solum of a soil?** It is the A, E and B horizons together,
+the part of the profile that soil processes have shaped and where most
+of the life is.
 
-**Why is a B horizon often red or yellow?** Because iron oxides have been illuviated into it from above, and the iron colors the horizon red or yellow.
+**Why is a B horizon often red or yellow?** Because iron oxides collect
+in it. Some are washed down from above, and some form in place as
+iron-bearing minerals weather.
 
-**Calculate the mass of soil in a hectare to a depth of 0.5 meters at a bulk density of 1.4 megagrams per cubic meter?** $10000 \times 0.5 \times 1.4 = 7000$ tonnes.
+**What is the mass of the soil under one hectare, to a depth of 0.5
+meters, at a bulk density of 1.4 metric tons per cubic meter?** A
+hectare is 10,000 square meters, so the mass is
+$10{,}000 \times 0.5 \times 1.4 = 7000$ metric tons.
 
-**What is the difference between humification and mineralization?** Humification converts organic matter into stable humus, while mineralization releases nutrients from organic matter into forms that plants can absorb.
+**What is the difference between humification and mineralization?**
+Humification turns organic matter into slowly decaying humus, while
+mineralization breaks it all the way down and releases nutrients that
+plants can absorb.
 
 ## What to take away
 
-Pedogenesis is controlled by five factors at once, which is what Jenny's equation says: $S = f(cl, r, o, p, t)$. Given enough time a profile develops with O, A, E, B, C and R horizons, and the solum is the A and B horizons where most of the life is. The processes are weathering, translocation, humification, mineralization and aggregation, and they sort the profile as they go. A hectare of a meter-thick mineral soil holds roughly 13,500 tonnes, and the organic carbon in it runs to about 148 tonnes per hectare, which is why soil is now counted as a climate asset as well as an agricultural one.
+Five factors control the formation of a soil at once, as Jenny's
+equation says: $S = f(cl, r, o, p, t)$. Given enough time a profile
+develops with O, A, E, B and C horizons over the bedrock, and most of
+the life is in the A, E and B horizons, called the solum. Weathering,
+translocation, humification, mineralization and aggregation build the
+layers and sort the material between them. In the example, the top 80
+centimeters of a hectare weigh 10,800 metric tons and hold nearly 150
+metric tons of organic carbon, which is why soil matters to the climate
+as well as to farming.

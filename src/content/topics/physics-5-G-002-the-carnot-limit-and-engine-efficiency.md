@@ -5,21 +5,22 @@ subject: physics
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The second law charges a tax on every conversion of heat into work, and the formula for the tax is the most useful number in engine design."
 ---
 What does the second law of thermodynamics impose on every conversion of heat into work? It imposes a tax; the tax has a name and a formula, and the formula is the most useful single number in the design of any engine, heater or refrigerator.
 
-The tax is paid in the temperature difference you have to work with.
+How big it is depends only on the two temperatures you have to work
+between.
 
 ## What is a heat engine?
 
 **A heat engine is a device that converts heat energy into work, by
 working between a high-temperature source and a low-temperature sink.**
 
-The working substance, called the working fluid, goes round a cycle:
+The working substance, called the working fluid, goes around a cycle:
 it absorbs heat from the hot reservoir, does work, rejects heat to the
 cold reservoir and returns to its starting state. The change in its
 internal energy over a cycle is zero, and the work done equals the net heat
@@ -68,12 +69,10 @@ $$
 \eta_C = 1 - \frac{T_C}{T_H}
 $$
 
-With the temperatures in kelvin.
+The temperatures have to be in kelvin.
 
-The efficiency can be rearranged into the more easily understood form
-that the theoretical maximum efficiency equals the difference in
-temperature between the hot and cold reservoir divided by the absolute
-temperature of the hot reservoir.
+Put another way, the maximum efficiency is the difference between the
+two temperatures divided by the temperature of the hot reservoir.
 
 ### How is the tax on a steam engine calculated?
 
@@ -94,10 +93,11 @@ $$
 \eta_C = 1 - 0.554 = 0.446
 $$
 
-55.4% of the heat has to be dumped into the condenser, and no
-engine working between those two temperatures can do better. A real
-steam engine manages about 10%, and a modern combined-cycle plant with a
-gas turbine in front reaches 63.62%.
+55.4% of the heat has to be dumped into the condenser, and no engine
+working between those two temperatures can do better. An old steam
+locomotive managed less than 10%. A modern combined-cycle plant beats
+60%, but only because its gas turbine starts far hotter than this
+boiler.
 
 The asymmetry in the formula is worth noticing. Lowering the
 temperature of the cold reservoir has more effect on the ceiling efficiency
@@ -107,12 +107,8 @@ ambient air or a river, so it is hard to move.
 
 ## What happens in real heat engines?
 
-The second law does not care about how clever the machine is. For
-a real heat engine, the total thermodynamic process is generally
-irreversible, and the working fluid is brought back to its initial state
-after one cycle, so the change in entropy of the fluid is zero, but the
-sum of the entropy changes in the hot and cold reservoirs in this one
-cyclical process is greater than zero.
+The second law does not care about how clever the machine is. In
+a real heat engine the process as a whole is irreversible. The working fluid comes back to its initial state after each cycle, so its own entropy does not change, but the total entropy of the hot and cold reservoirs goes up.
 
 The practical consequence is a more useful number. Curzon and
 Ahlborn calculated that for an engine running at a realistic power, the
@@ -121,11 +117,11 @@ two temperatures but the square root of that number. This result
 predicts the performance of real thermal generators better than the Carnot
 limit does.
 
-The material limits are just as binding. The hot temperature
-cannot be made extremely high for practical materials reasons, and the cold
-temperature can rarely be made very low. The highest thermal efficiency
-ever certified was 63.62%, achieved at the Joetsu Thermal Power Station
-No 1 in Japan in 2022.
+The material limits are just as binding. The hot temperature cannot be
+made extremely high for practical materials reasons, and the cold
+temperature can rarely be made very low. The most efficient
+combined-cycle power plant in the Guinness World Records list is Keadby
+2 in England, which reached 64.18% in 2024.
 
 ## What happens when an engine runs backwards?
 
@@ -134,7 +130,7 @@ and they are judged by a different number. The coefficient of
 performance is the ratio of useful heat movement per work input:
 
 $$
-COP = \frac{Q}{W}
+\text{COP} = \frac{Q}{W}
 $$
 
 An electrical resistance heater has a COP of 1.0, which is
@@ -142,10 +138,11 @@ considerably lower than a well-designed heat pump, which will typically
 have a COP of 3 to 5 with an external temperature of 10 °C and an internal
 temperature of 20 °C.
 
-The Carnot limit for a heat pump working between $T_C$ and $T_H$ is
+The Carnot limit for a heat pump that warms a room at $T_H$ with heat
+taken from outdoors at $T_C$ is
 
 $$
-COP_{Carnot} = \frac{T_C}{T_H - T_C}
+\text{COP}_{\text{Carnot}} = \frac{T_H}{T_H - T_C}
 $$
 
 ### How do you work through a heat pump calculation?
@@ -156,13 +153,14 @@ a room at 20 °C.
 $T_C = 278$ K and $T_H = 293$ K, and the Carnot limit is
 
 $$
-COP_{Carnot} = \frac{278}{293 - 278} = \frac{278}{15} = 18.5
+\text{COP}_{\text{Carnot}} = \frac{293}{293 - 278} = \frac{293}{15} = 19.5
 $$
 
-A real machine manages a COP of about 4. For every 1 kWh of
-electricity it consumes, it delivers 4 kWh of heat and moves 3 kWh from
-outside. The 1 kWh of electricity it used is the only part that
-appears on the meter.
+For a refrigerator, where the heat taken out of the cold side is the
+useful part, the top line is $T_C$ instead. A real heat pump manages a
+COP of about 4. For every 1 kWh of electricity it consumes, it delivers
+4 kWh of heat and moves 3 kWh from outside. The 1 kWh of electricity it
+used is the only part that appears on the meter.
 
 This is why heat pumps are the most efficient way to heat a building.
 In regions accounting for 70% of world energy consumption, the
@@ -193,9 +191,9 @@ were made hotter by the same amount.
 
 ## What to take away
 
-The Carnot efficiency $1 - T_C/T_H$ is the ceiling on any heat engine, and
-the fraction of the heat that must be dumped is $T_C/T_H$ in kelvin. 
-the second law imposes it through entropy, so no amount of engineering
+The Carnot efficiency $1 - T_C/T_H$ is the ceiling on any heat engine,
+and the fraction of the heat that must be dumped is $T_C/T_H$ in kelvin.
+The second law imposes it through entropy, so no amount of engineering
 beats it. Running the engine backwards gives the heat pump, which
 reaches a coefficient of performance greater than 1, and that is what
 makes it the most efficient way to heat a building.

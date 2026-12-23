@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Two molecules can have the same formula and the same bonds and still be different substances, and the difference is three-dimensional."
@@ -13,7 +13,7 @@ cover: "Two molecules can have the same formula and the same bonds and still be 
 
 How can one formula describe two substances? Molecular formula C₄H₁₀ describes two different substances: butane is a gas that condenses at about −0.5 °C, and isobutane condenses at about −11.7 °C.
 
-The same formula, with the same atoms, in a different arrangement, is a completely different chemical.
+The same atoms in a different arrangement make a different substance.
 
 **Isomers are molecules or polyatomic ions with an identical molecular
 formula, that is the same number of atoms of each element, but distinct
@@ -34,15 +34,15 @@ isomer of C₃H₈O is the ether methoxyethane, which belongs to a different
 family, since its oxygen is bonded to two carbons rather than sitting at the
 end of a chain with a hydrogen attached.
 
-**There is a trap in the naming that catches people.** The alcohol
+**There is a trap in the naming.** The alcohol
 "3-propanol" is not another isomer, since the difference between it and
 1-propanol comes from the direction of numbering the carbons along the
 chain.
 
-**One family of structural isomers interconvert on their own**, and they
-are called tautomers, and two or more species co-exist in equilibrium, and
-the important examples are keto-enol tautomerism and the zwitterionic form of
-an amino acid.
+**Some structural isomers turn into each other on their own.** They
+are called tautomers, and two or more of them exist side by side in
+equilibrium. Important examples are keto-enol tautomerism and the
+balance between the neutral and the zwitterionic form of an amino acid.
 
 ## How do same-bond stereoisomers differ in shape?
 
@@ -68,23 +68,22 @@ of its molecule is also obtained by a half-turn about a suitable axis, since
 it carries two identical hydrogens.
 
 **Enantiomers behave identically in chemical reactions, except when
-reacting with chiral compounds or in the presence of chiral catalysts, such as
-most enzymes.** That is the source of the enormous biological activity
-differences between stereoisomers, because the body is a chiral environment.
-The two enantiomers have the same physical properties, except that they
-often have opposite optical activities, which is why enantiomers were
-formerly called optical isomers.
+reacting with chiral compounds or in the presence of chiral catalysts,
+such as most enzymes.** That is the source of the enormous biological
+activity differences between stereoisomers, because the body is a chiral
+environment. The two enantiomers have the same physical properties,
+except that they rotate polarized light by equal amounts in opposite
+directions, which is why enantiomers were formerly called optical
+isomers.
 
-**Diastereomers are everything else.** They are stereoisomers that are
-not enantiomers, and some may contain chiral centers and some may not, and
-unlike enantiomers they have different physical properties.
+**Diastereomers are everything else.** They are the stereoisomers that
+are not enantiomers. Some contain chiral centers and some do not, and unlike enantiomers they have different physical properties.
 
 ## How many stereoisomers can a molecule have?
 
-**There is a piece of arithmetic here, and it is one of the most useful
-rules in the chapter.** A molecule with *n* stereocenters will usually have
-2ⁿ stereoisomers, because each center can independently take one of two
-configurations:
+**There is a useful piece of arithmetic here.** A molecule with *n*
+stereocenters will usually have 2ⁿ stereoisomers, because each center
+can independently take one of two configurations:
 
 $$
 N = 2^{n}
@@ -99,9 +98,10 @@ stereoisomers. The reason is that the (2R,3S) and (2S,3R) forms are the
 same molecule seen from the other side, and that one is the meso compound,
 bisected by an internal plane of symmetry that the other two do not have.
 
-**The rule for the count is therefore this: the maximum is 2ⁿ, and you
-subtract one for each meso form the molecule can have.** A compound with
-only one stereogenic carbon is always chiral, and a compound with several is
+**The rule for the count is therefore this: the maximum is 2ⁿ, and a
+molecule with two matching halves has fewer, because some of the
+combinations turn out to be the same molecule.** A compound with only
+one stereogenic carbon is always chiral, and a compound with several is
 typically, but not always, chiral.
 
 ## What is cis-trans isomerism and what causes it?
@@ -130,16 +130,18 @@ two enantiomers, and an organism that consumes a chiral compound usually can
 metabolize only one of its enantiomers.
 
 **The thalidomide story is worth telling carefully, because the popular
-version is wrong.** The drug was first prepared in 1957 in Germany and
-prescribed for morning sickness in pregnant women, and it turned out to be
-teratogenic. The popular claim that one enantiomer is safe and the other
-is the teratogen is incorrect: in the human body thalidomide undergoes
-racemization, so even if only one of the two enantiomers is administered, the
-other is produced anyway as a result of metabolism.
+version is wrong.** The drug was first made in the early 1950s and went
+on sale in West Germany in 1957. It was taken for morning sickness
+during pregnancy, and it turned out to harm the developing baby. The
+popular claim that one enantiomer is safe and the other is the teratogen
+is incorrect: in the human body the two enantiomers turn into each
+other, so even if only one of them is taken, the other soon appears as
+well.
 
-**The second example is cleaner.** The drug ibuprofen can exist as (R)-
-and (S)-isomers, and only the (S)-ibuprofen is active in reducing
-inflammation and pain.
+**The second example is cleaner.** The drug ibuprofen exists as (R)- and
+(S)-isomers, and the (S) form does most of the work of reducing
+inflammation and pain. The body turns much of the (R) form into the (S)
+form, which is why pharmacies can sell the two mixed together.
 
 ## Your turn
 
@@ -163,9 +165,10 @@ same molecule rather than a different one.
 
 ## What to take away
 
-Isomers share a molecular formula and differ in how the atoms are arranged,
-and they fall into two families. Structural isomers differ in the bonds
-themselves, and stereoisomers keep the same bonds but differ in how the atoms
-are spaced in space. The second family splits again into enantiomers,
-which are mirror images and behave differently in a living body, and
-diastereomers, which are not.
+Isomers share a molecular formula and differ in how the atoms are
+arranged, and they fall into two families. Structural isomers differ in
+the bonds themselves, and stereoisomers keep the same bonds but differ
+in how the atoms are arranged in space. The second family splits again
+into enantiomers, which are mirror images of each other, and
+diastereomers, which are not. Both kinds can behave differently in a
+living body.

@@ -5,22 +5,27 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Double the temperature and the rate doubles. Raise it by 60 degrees and the rate multiplies by a hundred. One number explains both."
+cover: "Warm a reaction by 10 degrees and its rate roughly doubles. Warm it by 60 and it can run a hundred times faster. One equation explains both."
 ---
-What sets the rate of a chemical process? Every chemical process has a clock, and the clock is set by an energy barrier that the reactants must climb before they can become products; knowing the shape of that clock — how the rate depends on concentration and on temperature — is what lets you run a reactor or keep food from spoiling.
+What sets the rate of a chemical process? Most reactions have an energy
+barrier that the reactants must climb before they can become products.
+Knowing how the rate depends on temperature and on concentration is what
+lets you run a reactor or keep food from spoiling.
 
 ## What is a rate law, and what is not?
 
 **The rate of a reaction is the change in concentration of a reactant or a product per unit time.** In a closed system at constant volume it is defined so that
 
 $$
-v = -\frac{1}{\nu_i}\frac{d[X_i]}{dt}
+v = \frac{1}{\nu_i}\frac{d[X_i]}{dt}
 $$
 
-**$\nu_i$ is the stoichiometric coefficient of species $X_i$ in the balanced equation, negative for a reactant and positive for a product.**
+**$\nu_i$ is the stoichiometric coefficient of species $X_i$ in the
+balanced equation, negative for a reactant and positive for a product,
+so $v$ always comes out positive.**
 
 **The rate law says how $v$ depends on the concentrations, and its most common form is a power law:**
 
@@ -28,7 +33,12 @@ $$
 v = k[A]^x[B]^y
 $$
 
-**$k$ is the rate constant, $x$ and $y$ are the partial orders of reaction, and their sum is the overall order.** Here is the part that catches people out: **the order of a reaction cannot be read off the stoichiometric coefficients** unless the reaction is a single elementary step. A reaction written as $2NO_2 \rightarrow N_2O_4$ may turn out to be first order, second order, or something with a fractional order in it.
+**$k$ is the rate constant, $x$ and $y$ are the partial orders of
+reaction, and their sum is the overall order.** Here is the part that
+trips people up: **the order of a reaction cannot be read off the
+stoichiometric coefficients** unless the reaction is a single elementary
+step. The decomposition $2\mathrm{N_2O_5} \rightarrow 4\mathrm{NO_2} + \mathrm{O_2}$ has a 2 in
+front of its reactant, and it is first order.
 
 **Orders are permitted to be zero, fractional, or even negative.** The pyrolysis of acetaldehyde to methane and carbon monoxide is three-halves order in acetaldehyde, and the conversion of ozone to oxygen in an excess of oxygen is second order in ozone and minus one in the oxygen.
 
@@ -36,24 +46,29 @@ $$
 
 **The standard method is the method of initial rates.** You run a series of experiments at one temperature, change one concentration at a time, and measure how the rate responds.
 
-**Here are data for the alkaline hydrolysis of ethyl acetate, in which the ester reacts with hydroxide to give ethanoate and ethanol.** It is known to be first order in each reactant and second order overall:
+**Here are data for the alkaline hydrolysis of ethyl acetate at 25 °C,
+in which the ester reacts with hydroxide to give acetate and ethanol.**
+It is first order in each reactant and second order overall:
 
-| Run | $[CH_3COOC_2H_5]$ (mol/L) | $[OH^-]$ (mol/L) | initial rate (mol/L/s) |
+| Run | $[\mathrm{CH_3COOC_2H_5}]$ (mol/L) | $[\mathrm{OH^-}]$ (mol/L) | Initial rate (mol/L/s) |
 | --- | --- | --- | --- |
-| 1 | 0.100 | 0.100 | $1.00 \times 10^{-4}$ |
-| 2 | 0.200 | 0.100 | $2.00 \times 10^{-4}$ |
-| 3 | 0.100 | 0.200 | $2.00 \times 10^{-4}$ |
-| 4 | 0.200 | 0.200 | $4.00 \times 10^{-4}$ |
+| 1 | 0.100 | 0.100 | $1.1 \times 10^{-3}$ |
+| 2 | 0.200 | 0.100 | $2.2 \times 10^{-3}$ |
+| 3 | 0.100 | 0.200 | $2.2 \times 10^{-3}$ |
+| 4 | 0.200 | 0.200 | $4.4 \times 10^{-3}$ |
 
 **Comparing runs 1 and 2, doubling the ester at constant hydroxide doubles the rate, so the order in ester is 1.** Runs 1 and 3 do the same for hydroxide. Run 4 confirms it: double both and the rate goes up fourfold.
 
 **The rate constant then falls out of any run, and its units tell you the overall order:**
 
 $$
-k = \frac{1.00 \times 10^{-4}\ \text{mol/L/s}}{(0.100\ \text{mol/L})(0.100\ \text{mol/L})} = 1.00 \times 10^{-2}\ \text{L mol}^{-1}\text{s}^{-1}
+k = \frac{1.1 \times 10^{-3}\ \text{mol/L/s}}{(0.100\ \text{mol/L})(0.100\ \text{mol/L})} = 0.11\ \text{L mol}^{-1}\text{s}^{-1}
 $$
 
-**The units are the check on everything.** A rate constant in $\text{s}^{-1}$ belongs to a first-order reaction, and one in $\text{mol L}^{-1}\text{s}^{-1}$ to a second-order one.
+**The units are the check on everything.** A rate constant in
+$\text{s}^{-1}$ belongs to a first-order reaction, one in
+$\text{L mol}^{-1}\text{s}^{-1}$ to a second-order one, and one in
+$\text{mol L}^{-1}\text{s}^{-1}$ to a zero-order one.
 
 ## What are the three integrated rate laws?
 
@@ -73,7 +88,9 @@ $$
 \frac{1}{[A]_t} = \frac{1}{[A]_0} + kt \qquad \text{(second order)}
 $$
 
-**A first-order reaction is worth working in full.** One with a half-life of 23.5 minutes is asked here how long until 90% of it has gone, which means 10% remains.
+**A first-order reaction is worth working in full.** Suppose its
+half-life is 23.5 minutes. How long does it take until 90% of the
+reactant has gone, which leaves 10%?
 
 **The integrated law rearranged gives $\ln([A]_0/[A]_t) = kt$, and with $[A]_0/[A]_t = 10$:**
 
@@ -85,13 +102,19 @@ $$
 
 ## What are the Arrhenius equation and the activation energy?
 
-**The rate constant itself depends on temperature, and the dependence is exponential.** Svante Arrhenius proposed the equation in 1889, while working with Wilhelm Ostwald at Leipzig University:
+**The rate constant itself depends on temperature, and the dependence is
+exponential.** Svante Arrhenius proposed the equation in 1889:
 
 $$
 k = A e^{-E_a/RT}
 $$
 
-**$A$ is the pre-exponential factor, $E_a$ is the activation energy in kJ/mol, $R$ is the gas constant $8.314\ \text{J mol}^{-1}\text{K}^{-1}$, and $T$ is the absolute temperature in kelvin.** The reading is clean: $A$ counts the collisions per second with the right orientation, and $e^{-E_a/RT}$ is the chance that any one of them carries enough energy to clear the barrier.
+**$A$ is the pre-exponential factor, $E_a$ is the activation energy in
+J/mol, $R$ is the gas constant $8.314\ \text{J mol}^{-1}\text{K}^{-1}$,
+and $T$ is the absolute temperature in kelvin.** The reading is clean:
+$A$ counts the collisions per second with the right orientation, and
+$e^{-E_a/RT}$ is the chance that any one of them carries enough energy
+to clear the barrier.
 
 **A catalyst works by lowering $E_a$, and it leaves the equilibrium alone.** The rule of thumb that falls out of the equation is that the rate roughly doubles or triples for every 10 °C of rise, for common values of $E_a$.
 
@@ -105,31 +128,39 @@ $$
 
 **A plot of $\ln k$ against $1/T$ is a straight line with slope $-E_a/R$ and intercept $\ln A$.**
 
-**Here are the numbers: a decomposition has $k = 4.6 \times 10^{-4}\ \text{L mol}^{-1}\text{s}^{-1}$ at 300 K and $k = 1.3 \times 10^{-3}\ \text{L mol}^{-1}\text{s}^{-1}$ at 320 K.** The ratio of the two logarithms gives $E_a$:
+**Here are the numbers: a decomposition has
+$k = 4.6 \times 10^{-4}\ \text{L mol}^{-1}\text{s}^{-1}$ at 300 K and
+$k = 1.3 \times 10^{-3}\ \text{L mol}^{-1}\text{s}^{-1}$ at 320 K.** The
+logarithm of their ratio gives $E_a$:
 
 $$
-E_a = \frac{R \ln(k_2/k_1)}{(1/T_1) - (1/T_2)} = \frac{8.314 \times 1.0392}{2.0833 \times 10^{-4}} = 4.15 \times 10^{4}\ \text{J/mol} = 41.5\ \text{kJ/mol}
+E_a = \frac{R \ln(k_2/k_1)}{(1/T_1) - (1/T_2)} = \frac{8.314 \times 1.0389}{2.0833 \times 10^{-4}} = 4.15 \times 10^{4}\ \text{J/mol} = 41.5\ \text{kJ/mol}
 $$
 
 **The same data predicts the rate constant at a third temperature, 350 K:**
 
 $$
-\ln\frac{k_3}{k_2} = \frac{E_a}{R}\left(\frac{1}{T_2} - \frac{1}{T_3}\right) = 4988 \times 2.6786 \times 10^{-4} = 1.3359
+\ln\frac{k_3}{k_2} = \frac{E_a}{R}\left(\frac{1}{T_2} - \frac{1}{T_3}\right) = 4987 \times 2.6786 \times 10^{-4} = 1.336
 $$
 
-**$k_3 = 1.3 \times 10^{-3} \times e^{1.3359} = 4.9 \times 10^{-3}\ \text{L mol}^{-1}\text{s}^{-1}$, 3.8 times the value at 320 K.**
+**$k_3 = 1.3 \times 10^{-3} \times e^{1.336} = 4.9 \times 10^{-3}\ \text{L mol}^{-1}\text{s}^{-1}$,
+3.8 times the value at 320 K.**
 
 ## Your turn
 
 **Why can the order of a reaction not be deduced from its balanced equation?** Because the equation states stoichiometry, and the order reflects the mechanism.
 
-**A first-order reaction has $k = 2.5 \times 10^{-4}\ \text{s}^{-1}$. What is its half-life?** $t_{1/2} = 0.693/2.5 \times 10^{-4} = 2772\ \text{s}$, which is 46.2 minutes.
+**A first-order reaction has $k = 2.5 \times 10^{-4}\ \text{s}^{-1}$. What is its half-life?** $t_{1/2} = 0.693/(2.5 \times 10^{-4}) = 2772\ \text{s}$, which is 46.2 minutes.
 
-**In the ethyl acetate data, what would the rate be with $[CH_3COOC_2H_5] = 0.300$ M and $[OH^-] = 0.200$ M?** $v = k[ester][OH^-] = 6.00 \times 10^{-4}$ mol/L/s.
+**The alkaline hydrolysis of ethyl acetate has
+$k = 0.11\ \text{L mol}^{-1}\text{s}^{-1}$ at 25 °C. What is its rate
+when the ester is at 0.300 M and the hydroxide at 0.200 M?**
+$v = k[\text{ester}][\mathrm{OH^-}] = 0.11 \times 0.300 \times 0.200 = 6.6 \times 10^{-3}$
+mol/L/s.
 
 **What does a plot of $\ln k$ against $1/T$ look like, and what does the slope tell you?** A straight line, because the logarithm of the Arrhenius equation has that form, with slope $-E_a/R$.
 
-**A catalyst lowers the activation energy from 60.0 kJ/mol to 45.0 kJ/mol at 500 K. How much faster is the reaction?** The factor is $e^{15000/(8.314 \times 500)} = e^{3.608}$, so about 37 times faster.
+**A catalyst lowers the activation energy from 60.0 kJ/mol to 45.0 kJ/mol at 500 K. How much faster is the reaction?** The factor is $e^{15{,}000/(8.314 \times 500)} = e^{3.608}$, so about 37 times faster.
 
 ## What to take away
 

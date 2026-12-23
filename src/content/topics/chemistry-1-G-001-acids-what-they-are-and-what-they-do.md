@@ -5,12 +5,15 @@ subject: chemistry
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Three definitions of an acid, and the one that matters when the definitions disagree."
 ---
-What are acids, and how can chemists define them? Lemon juice tastes sour, battery fluid eats your hand, and vinegar dissolves rust; all three are acids, and there are three different ways of defining what that word means.
+What are acids, and how can chemists define them? Lemon juice tastes
+sour, battery acid burns skin, and vinegar dissolves rust; all three are
+acids, and there are three different ways of defining what that word
+means.
 
 This lesson is about acids, and about why chemists needed three
 definitions.
@@ -21,12 +24,11 @@ definitions.
 (hydrogen cation, H⁺), known as a Brønsted–Lowry acid, or forming a
 covalent bond with an electron pair, known as a Lewis acid.**
 
-There are three, and they are listed in increasing order of
-generality.
+There is a third, older definition as well. Here they are in increasing
+order of generality.
 
-**The Arrhenius definition** is the one you met at school: an acid
-dissociates in water to give hydrogen ions. It is a special case of the
-Brønsted–Lowry one.
+**The Arrhenius definition** is the oldest: an acid dissociates in water
+to give hydrogen ions. It is a special case of the Brønsted–Lowry one.
 
 **The Brønsted–Lowry definition** is about proton transfer, and it is the
 most useful one for most purposes.
@@ -35,6 +37,7 @@ most useful one for most purposes.
 the most general.
 
 ## What is a Brønsted–Lowry proton donor?
+
 **A Brønsted–Lowry acid is a proton donor.** It gives away an H⁺.
 
 **The acid cannot do that alone.** Something has to receive the
@@ -53,8 +56,10 @@ Here the HCl is the acid and the water is the base. After the transfer,
 the Cl⁻ is the conjugate base of the HCl and the H₃O⁺ is the conjugate
 acid of the water.
 
-**This is why the strength of an acid depends on what it is dissolved
-in.** A conjugate pair is only as strong as the weakness of its partner.
+The stronger the acid, the weaker its conjugate base, because an acid
+that gives its proton away easily leaves behind something that hardly
+pulls it back. **The strength also depends on the solvent**, because the
+solvent is the base that has to take the proton.
 
 ## What is a Lewis electron pair acceptor?
 
@@ -64,22 +69,23 @@ miss.
 **A Lewis acid is a species that forms a covalent bond by accepting an
 electron pair.**
 
-**It turns out that every Brønsted–Lowry acid is also a Lewis acid**,
-because a proton is the smallest possible acceptor of an electron pair.
+**Every Brønsted–Lowry acid brings a Lewis acid with it**, because the
+proton it gives away accepts an electron pair.
 
 **Not every Lewis acid is a Brønsted–Lowry acid.** The classic
 example is how BF₃ behaves with ammonia.
 
 **BF₃ has only six electrons around the boron** — it is short of an
 octet. **The ammonia's lone pair is accepted by the boron, forming a
-coordinate bond.** No proton moves anywhere. BF₃ is a Lewis acid, and
-NH₃ is a Lewis base, and neither is a Brønsted acid or base.
+coordinate bond.** No proton moves anywhere. BF₃ is a Lewis acid and
+NH₃ is a Lewis base, and neither is acting as a Brønsted acid or base here.
 
 **This is why the Lewis definition matters: it covers metal
 complexes, and it is the framework the whole of coordination chemistry
 rests on.**
 
 ## What everyday properties do acids have?
+
 **Aqueous Arrhenius acids have characteristic properties that provide a
 practical description of an acid.** They form aqueous solutions with a
 sour taste, **can turn blue litmus red**, and **react with bases and
@@ -93,30 +99,33 @@ because it means "acid" and "corrosive" are not the same thing.
 
 ## What are the common acids?
 
-**Hydrochloric acid** — a solution of hydrogen chloride. **Found in gastric
-acid in the stomach, where it activates digestive enzymes.** The
-stomach makes about 2 liters of it a day, at pH 1.5 to 3.5, and it is
-strong enough to dissolve metal.
+**Hydrochloric acid** is a solution of hydrogen chloride. **It is found
+in gastric acid in the stomach, where it activates digestive enzymes.**
+The stomach makes about 2 liters of gastric juice a day, at a pH of
+about 1.5 to 3.5, which is acidic enough to attack reactive metals such
+as zinc and iron slowly.
 
 **Acetic acid** — vinegar is a dilute aqueous solution of it. It is a
-weak acid, which is what makes it safe to have in a kitchen.
+weak acid, and vinegar holds only about 5% of it, which is what makes it
+safe to have in a kitchen.
 
 **Sulfuric acid** — used in car batteries. It is the classic strong acid,
 and it is used to make fertilizers.
 
 **Citric acid** — found in citrus fruits.
 
-**Here is the point the examples make: acids, in the colloquial
-sense, can be solutions or pure substances, and can be derived from
-acids, in the strict sense, that are solids, liquids or gases.**
+**In everyday speech an acid can be a pure substance or a solution of
+one, and the pure substance can be a solid, a liquid or a gas.** Citric
+acid is a solid, sulfuric acid is a liquid, and hydrogen chloride is a
+gas.
 
 ## What reactions do acids undergo?
 
 These are the four you need.
 
 **With a metal: a salt and hydrogen.** Zinc and hydrochloric acid give
-zinc chloride and hydrogen gas. This is the reaction that makes the
-hydrogen for fuel cells.
+zinc chloride and hydrogen gas. It is a common way to make a little
+hydrogen in a laboratory.
 
 **With a carbonate: a salt, water and carbon dioxide.** This is the
 fizzing — the one that makes the bicarbonate volcano work, and the one
@@ -131,40 +140,47 @@ is the subject of the next lesson.
 
 ## What makes an acid strong or weak?
 
-Finally, the distinction that decides how much you need.
+The last distinction is about how much of an acid turns into ions.
 
-**A strong acid dissociates almost completely in water.** Hydrochloric
-acid is one molecule in a million that stays as HCl; the rest is ions.
+**A strong acid dissociates almost completely in water.** In dilute
+hydrochloric acid, no more than about one molecule in a million stays as
+HCl, and the rest are ions.
 
-**A weak acid dissociates only partially.** Acetic acid is about 1% ionized
-in water.
+**A weak acid dissociates only partially.** In a 0.1 mol/L solution,
+about 1% of the acetic acid is ionized.
 
 **The strength of an acid is not the same as its concentration.**
 Concentration is how much you have dissolved; strength is how completely
 it ionizes when you do.
 
-**Strength matters because of the pH.** The pH of a strong acid
-depends on its concentration. The pH of a weak acid does not, because it
-is the ionization that sets it.
+**Strength matters because of the pH.** At the same concentration, a
+strong acid has a lower pH than a weak one, because it releases far more
+hydrogen ions. Concentration still counts for both of them: dilute
+either one and its pH rises.
 
 ## Your turn
 
-**Why does vinegar fizz on baking soda?** Acetic acid and the carbonate
-ion react, and the carbon dioxide gas comes off. It is an acid-carbonate
-reaction.
+**Why does vinegar fizz on baking soda?** Acetic acid reacts with the
+bicarbonate ion in the powder, and the carbon dioxide gas comes off. It
+is an acid-carbonate reaction.
 
 **Is a Lewis acid always a Brønsted acid?** No. BF₃ is a Lewis acid
 and not a Brønsted one, because no proton moves.
 
-**Why does the stomach not dissolve itself?** Because the acid is
-secreted in a way that keeps it away from the stomach wall until it is
-needed, and the cells are protected by a layer of mucus and bicarbonate.
+**Why does the stomach not dissolve itself?** Because its wall is coated
+with a layer of mucus and bicarbonate that neutralizes the acid before
+it reaches the cells, and the cells themselves are replaced every few
+days.
 
-**Why is ethanoic acid safer than hydrochloric acid?** Because it is
-weak — it only partly ionizes, so it is a gentler acid, and it is not
-corrosive in the same way.
+**Why is acetic acid gentler than hydrochloric acid of the same
+concentration?** Because it is weak. Only a small fraction of it is
+ionized, so the solution contains far fewer hydrogen ions. Concentrated
+acetic acid still burns skin.
 
-**What is the difference between a strong acid and a weak one?** Not how concentrated it is, but how completely it ionizes in water. A strong acid splits essentially every molecule into ions, and a weak one splits only a small fraction, so a weak acid needs more of it to do the same work.
+**What is the difference between a strong acid and a weak one?** How
+completely it ionizes in water. A strong acid splits essentially every
+molecule into ions, and a weak one splits only a small fraction, so at
+the same concentration the strong acid has the lower pH.
 
 ## What to take away
 

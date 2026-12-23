@@ -5,70 +5,112 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Every chemical reaction in a cell is either building something up or breaking something down, and the two are coupled so that the energy of one pays for the other."
+cover: "The chemical reactions in a cell either build molecules up or break them down, and the two are coupled so that the energy of one pays for the other."
 ---
-What is metabolism, and how do its two halves relate? Metabolism is the sum of all the chemical reactions in an organism, and in a cell it is going on constantly, and the two halves of it run in opposite directions and are tied together.
+What is metabolism, and how do its two halves relate? Metabolism is the
+sum of all the chemical reactions in an organism. One half breaks
+molecules down and releases energy, the other half builds molecules up
+and uses energy, and the first pays for the second.
 
-The two halves are catabolism, which breaks molecules down and releases energy, and anabolism, which builds molecules up and consumes energy.
+The first half is called catabolism and the second is called anabolism.
 
 Neither can run alone, and the coupling between them is what makes a living cell possible.
 
 ## How does catabolism take things apart?
 
-Catabolism starts with the food, and the first step is digestion, and the macromolecules are broken down by hydrolysis into their monomers, and the bond-breaking is not spontaneous because it needs an enzyme and it needs water.
+Catabolism starts with food. Digestion breaks the large molecules down
+into their monomers by hydrolysis, a reaction that uses up water. The
+breakdown releases energy, but without enzymes it would be far too slow
+to be useful.
 
-The monomers then go into the central metabolic pathways, and there are only a few of them, and glycolysis, the link reaction and the Krebs cycle handle the carbon from carbohydrate, fat and protein alike.
+The monomers then enter a small number of central pathways. Carbon from
+carbohydrates, fats and proteins alike ends up in the Krebs cycle, and
+carbohydrates get there through glycolysis and the link reaction.
 
-These pathways do two things at once, and they extract energy and they convert the carbon skeletons into a small set of building blocks that can be used for anything.
+These pathways do two things at once. They extract energy, and they turn
+the carbon skeletons into a small set of building blocks that can be
+used for almost anything.
 
-The energy is captured, and it is captured in ATP, and ATP is the universal currency of the cell.
+The energy is captured in ATP, the common energy currency of the cell.
 
-The reduction of NADP+ to NADPH in the pentose phosphate pathway is the other half of the capture, and NADPH is the reducing power used for biosynthesis.
+Some reactions capture electrons as well. The pentose phosphate pathway
+turns NADP⁺ into NADPH, which supplies the electrons that many building
+reactions need.
 
 ## How does anabolism build things up?
 
-Anabolism is the reverse set of reactions, and it uses ATP and NADPH to build the complex molecules of the cell from the simple ones.
+Anabolism uses ATP and NADPH to build the complex molecules of the cell
+from simple ones. It has many enzymes and steps of its own, so a cell
+can control building and breaking down separately.
 
-Protein synthesis is anabolism, and so is the synthesis of lipids, and of nucleic acids, and of polysaccharides, and the cost is large.
+Making proteins, lipids, nucleic acids and polysaccharides is all
+anabolism, and the cost is large.
 
-The amino acids of the human body are in a state of continuous turnover, and the whole protein complement of an adult, which is on the order of 10 to 12 kilograms, is replaced over a period of weeks to months, and in the liver, which is the main site, over about 30 days.
+The body's proteins are constantly broken down and rebuilt. An adult
+holds about 10 to 12 kilograms of protein and replaces about 250 to 300
+grams of it a day. Some liver enzymes last only hours, while the
+collagen in tendons can last for years.
 
-The carbohydrate pool is far smaller, and the liver holds about 100 to 120 grams of glycogen, which is 8% of the fresh weight of the liver, and it can be broken down in hours.
+The carbohydrate store is small. The liver holds about 100 to 120 grams
+of glycogen, which is 5 to 8% of its weight, and a day without food uses
+up most of it.
 
-The fat store is the largest, and it is measured in kilograms, and that is why a person can survive weeks without food but not days.
+The fat store is the largest, and it is measured in kilograms. That is
+why a healthy adult can survive for weeks without food, though only for
+days without water.
 
-The cost of building protein is the number worth knowing, and it takes about 4 ATP equivalents per amino acid added to a chain, and three of those go into the peptide bond itself and one into the charging of the transfer RNA.
+Building protein is expensive. Each amino acid added to a chain costs
+about 4 ATP equivalents. Two are spent on attaching the amino acid to
+its transfer RNA, one on delivering it to the ribosome and one on moving
+the ribosome along.
 
 ## How are the two halves of metabolism coupled?
 
-The coupling is the central idea, and it is worth stating precisely.
+A reaction can run by itself only if it releases free energy. A reaction
+that needs energy won't run alone, and a reaction that releases energy
+simply warms the cell unless something captures part of it.
 
-A chemical reaction is spontaneous when it releases free energy, and the free energy change is negative, and the cell cannot run a reaction that requires energy on its own, and it cannot run a reaction that releases energy in a way that is useful either, because the released energy would simply become heat.
+ATP solves both problems. Making it captures part of the energy that
+catabolism releases, and breaking it down to ADP and phosphate drives
+reactions that wouldn't otherwise happen. Under standard conditions the
+breakdown releases about 30.5 kilojoules per mole. Inside a cell, where
+ATP is kept far more concentrated than ADP, it releases more, around 50
+to 60.
 
-ATP solves both problems, because the hydrolysis of ATP to ADP and phosphate releases about 30.5 kilojoules per mole, and that is enough to drive reactions that would not otherwise happen.
+The same carbon skeleton can go either way, to be burned or to be built
+into something, depending on what the cell needs.
 
-The two halves of metabolism are therefore tied, and the energy released by catabolism is spent on anabolism, and the same carbon skeleton can go either way depending on what the cell needs.
-
-The switching between them is done by the enzymes at the branch points, and those enzymes are regulated by the cell's energy state, and the sensor is the ATP and ADP ratio itself.
+The switching is done by enzymes at the branch points. They respond to
+the energy state of the cell, above all to how much ATP it has compared
+with ADP and AMP.
 
 ## How is metabolism controlled?
 
-The control is layered, and the first layer is the enzyme itself, and the most important single control point in all of metabolism is the enzyme phosphofructokinase in glycolysis.
+The control comes in layers. The first is the enzyme itself. The
+best-known example is phosphofructokinase, the main control point of
+glycolysis.
 
-It is inhibited by ATP and by citrate, and it is activated by AMP and by fructose-2,6-bisphosphate, and so it speeds up when the cell is short of energy and slows down when it is rich.
+ATP and citrate slow it down, and AMP and fructose 2,6-bisphosphate
+speed it up, so it works faster when the cell is short of energy and
+slower when it has plenty.
 
-The second layer is the amount of enzyme, and that is set by the regulation of gene expression, and the third layer is the compartment, and the different pathways run in different places in the cell.
+The second layer is the amount of enzyme, which is set by gene
+expression. The third is the compartment, because different pathways run
+in different parts of the cell.
 
-The fourth layer is the hormones, and they coordinate between tissues, and the two signals that matter most are fed state and stress, and insulin and glucagon.
+The fourth layer is the hormones, which coordinate the tissues. Insulin
+signals that the body has been fed, and glucagon signals that fuel is
+running low.
 
-The fifth layer is the substrate supply itself, and the availability of a substrate changes the rate of the reaction that uses it.
+The fifth layer is supply. When more of a substrate is available, the
+reaction that uses it usually runs faster.
 
-### How should a worked calculation be done?
+### How much ATP does a body use in a day?
 
-The energy budget of a human being is worth doing in full, because it ties the two halves of metabolism together with a number.
+The energy budget of a human being ties the two halves together.
 
 Take a resting adult who needs about 2,000 kilocalories a day, and one kilocalorie is 4.184 kilojoules, so the daily requirement is
 
@@ -76,38 +118,71 @@ $$
 2000 \times 4.184 = 8{,}368 \text{ kJ per day}
 $$
 
-Now the ATP side of that. A 70-kilogram adult turns over roughly 50 to 75 kilograms of ATP a day, and take 60 kilograms, and with a molar mass of 507 grams per mole, that is
+Now the ATP. Burning a mole of glucose releases about 2,870 kilojoules,
+and a cell makes about 30 moles of ATP from it. If all the energy came
+from glucose, the ATP made in a day would be
 
 $$
-\frac{60{,}000 \text{ g}}{507 \text{ g/mol}} = 118 \text{ mol per day}
+\frac{8{,}368}{2{,}870} \times 30 \approx 87 \text{ mol per day}
 $$
 
-Each mole of ATP hydrolyzed releases about 30.5 kilojoules, so the ATP turnover accounts for
+A mole of ATP has a mass of 507 grams, so that is about 44 kilograms a
+day. The body holds no more than about 100 grams at any moment, so each
+molecule is used and remade hundreds of times. Inside a cell each mole
+carries around 50 to 60 kilojoules of usable energy. Taking 55, the ATP
+carries
 
 $$
-118 \times 30.5 = 3{,}600 \text{ kJ per day}
+87 \times 55 \approx 4{,}800 \text{ kJ per day}
 $$
 
-That is only about 43% of the 8,368 kilojoules of food energy, and the missing 57% leaves as heat, and that is not a failure, it is the reason a warm-blooded animal needs to keep eating.
+That is about 57% of the food energy, and the rest leaves at once as
+heat, which helps to keep a warm-blooded animal warm. At the standard
+value of 30.5 kilojoules per mole the share would come out at only about
+32%, but the conditions in a cell are far from standard.
 
-The same arithmetic on the anabolism side gives the protein cost. A 70-kilogram adult turns over about 250 grams of body protein a day, and at 4 ATP equivalents per amino acid and about 12 grams of ATP per mole of ATP, that is roughly 250 divided by 110 moles of amino acid, times 4 times 12, which is about 110 moles of ATP, and that is close to a third of the total turnover, and that is what the cost of being a body actually looks like.
+The same arithmetic gives the cost of renewing protein. A 70-kilogram
+adult rebuilds about 250 grams of body protein a day. At 110 grams per
+mole of amino acid that is about 2.3 moles, and at 4 ATP each it costs
+about 9 moles of ATP, roughly a tenth of the daily total.
 
 ## Your turn
 
-**Why must catabolism and anabolism be coupled?** Because a reaction that releases free energy will simply dissipate it as heat unless it is captured, and a reaction that requires energy will not run unless it is supplied, and ATP carries energy from one to the other.
+**Why must catabolism and anabolism be coupled?** A reaction that
+releases energy wastes it as heat unless some of it is captured, and a
+reaction that needs energy won't run unless it is supplied. ATP carries
+the energy from one to the other.
 
-**How does a cell know whether to burn or to build?** Through the ATP and AMP ratio and through citrate, and the key control enzyme phosphofructokinase is inhibited by ATP and citrate and activated by AMP, so it speeds up when energy is short.
+**How does a cell know whether to burn or to build?** It responds to its
+own levels of ATP, AMP and citrate. Phosphofructokinase, the main
+control enzyme of glycolysis, is slowed by ATP and citrate and speeded
+up by AMP, so glucose is burned faster when energy is short.
 
-**Why can a person survive weeks without food but not days?** Because the fat store is measured in kilograms and can be broken down slowly, while the glycogen store is only about 100 to 120 grams and can be exhausted in hours, and the protein reserves cannot be used for energy without dismantling essential structures.
+**Why can a person survive for weeks without food when the liver's
+glycogen lasts only about a day?** The fat store is measured in
+kilograms and is broken down slowly, while the liver holds only about
+100 to 120 grams of glycogen. After the first day or so the body runs
+mostly on fat.
 
-**How much of the energy from food ends up in ATP rather than heat?** About 43%, because 3,600 kilojoules of the 8,368 kilojoules daily requirement are captured in the ATP turnover, and the rest leaves as heat.
+**How much of the energy from food ends up in ATP?** A little over half,
+and the rest leaves as heat. The estimate assumes about 30 ATP per
+glucose and around 55 kilojoules for each mole of ATP inside a cell.
 
-**What is the ATP cost of adding one amino acid to a growing protein chain?** About 4 ATP equivalents, three of them for the peptide bond formation itself and one for charging the transfer RNA with its amino acid.
+**What is the ATP cost of adding one amino acid to a growing protein
+chain?** About 4 ATP equivalents. Two go into attaching the amino acid
+to its transfer RNA, one into delivering it to the ribosome, and one
+into moving the ribosome along. The peptide bond itself needs no more
+energy.
 
 ## What to take away
 
-Catabolism breaks molecules down and releases energy, and anabolism builds molecules up and consumes energy, and the two are coupled through ATP.
+Catabolism breaks molecules down and releases energy, anabolism builds
+molecules up and uses energy, and ATP couples the two.
 
-The central metabolic pathways are few and universal, and they take the carbon from all three classes of food and turn it into a small set of building blocks and into ATP and NADPH.
+The central pathways are few, and most living things share them. They
+take the carbon from all three classes of food and turn it into ATP,
+NADPH and a small set of building blocks.
 
-The control is layered over the enzymes, the gene expression, the compartments, the hormones and the substrate supply, and the ATP and AMP ratio is the signal that ties it all together.
+Control comes in layers: the enzymes themselves, gene expression, the
+compartments of the cell, hormones and the supply of substrate. The
+balance of ATP and AMP is one of the main signals.

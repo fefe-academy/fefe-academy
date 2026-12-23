@@ -5,12 +5,15 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The oxidation state of an atom is the charge it would have if every bond were ionic. Get that number right and half of chemistry becomes arithmetic."
 ---
-What is oxidation state, and how does it help balance an equation? It is a piece of bookkeeping that lets you balance an equation you cannot balance by counting atoms; the number assigned to each atom is always the same, and the trick is to assign them in a fixed order.
+What is an oxidation state, and how does it help balance an equation? It
+is a piece of bookkeeping that keeps track of electrons, and it lets you
+balance equations that counting atoms alone cannot. The trick is to
+assign the numbers in a fixed order.
 
 ## What does an oxidation state actually mean?
 
@@ -31,17 +34,21 @@ What is oxidation state, and how does it help balance an equation? It is a piece
 - **Hydrogen is +1, except when it is bonded as a hydride to a metal or a metalloid, where it is −1.**
 - **Oxygen is −2, except when it is bonded to oxygen, as in the peroxides, where it is −1, or to fluorine, where it is +2.**
 
-**The priority order resolves the cases the list would otherwise contradict.** Hydrogen peroxide is decided by the oxygen rule before the hydrogen rule, which is why both oxygens are −1.
+**The priority order resolves the cases the list would otherwise
+contradict.** Hydrogen peroxide is settled by the hydrogen rule, which
+outranks oxygen's usual −2. Each hydrogen is +1, so each oxygen comes
+out at −1.
 
 ## How do the rules work in these compounds?
+
 | Species | Reasoning | Oxidation states |
 | --- | --- | --- |
-| $H_2SO_4$ | H is +1 (×2), O is −2 (×4), so S must balance the total | S = +6 |
-| $KMnO_4$ | K is +1, O is −2 (×4) | Mn = +7 |
-| $K_2Cr_2O_7$ | K is +1 (×2), O is −2 (×7) | Cr = +6 |
-| $Na_2O_2$ | Na is +1 (×2), and this is a peroxide, so O is −1 | O = −1 |
-| $NH_4^+$ | H is +1 (×4) and the ion has charge +1 | N = −3 |
-| $Cr_2O_7^{2-}$ | O is −2 (×7) and the ion has charge −2 | Cr = +6 |
+| $\mathrm{H_2SO_4}$ | H is +1 (×2), O is −2 (×4), so S must balance the total | S = +6 |
+| $\mathrm{KMnO_4}$ | K is +1, O is −2 (×4) | Mn = +7 |
+| $\mathrm{K_2Cr_2O_7}$ | K is +1 (×2), O is −2 (×7) | Cr = +6 |
+| $\mathrm{Na_2O_2}$ | Na is +1 (×2), and this is a peroxide, so O is −1 | O = −1 |
+| $\mathrm{NH_4^+}$ | H is +1 (×4) and the ion has charge +1 | N = −3 |
+| $\mathrm{Cr_2O_7^{2-}}$ | O is −2 (×7) and the ion has charge −2 | Cr = +6 |
 
 **The sulfuric acid line is worth doing slowly.** The total charge is zero, so $(+1)(2) + S + (-2)(4) = 0$, and $S = +6$.
 
@@ -53,46 +60,52 @@ What is oxidation state, and how does it help balance an equation? It is a piece
 
 ## How do you balance equations by oxidation number?
 
-**The first method uses the oxidation states as a ledger, and works when the atoms are few and the changes are simple.** The Bettendorf reaction, used to detect arsenite, is a good example:
+**The first method uses the oxidation states as a ledger, and works when
+the atoms are few and the changes are simple.** The Bettendorff
+reaction, used to detect arsenite, is a good example:
 
 $$
-As^{3+} + Sn^{2+} \rightarrow As^{0} + Sn^{4+}
+\mathrm{As^{3+}} + \mathrm{Sn^{2+}} \rightarrow \mathrm{As} + \mathrm{Sn^{4+}}
 $$
 
 **One tin goes from +2 to +4, which is a two-electron change, so a 2 goes in front of the arsenic.** One arsenic goes from +3 to 0, a three-electron change, so a 3 goes in front of the tin:
 
 $$
-2As^{3+} + 3Sn^{2+} \rightarrow 2As^{0} + 3Sn^{4+}
+2\mathrm{As^{3+}} + 3\mathrm{Sn^{2+}} \rightarrow 2\mathrm{As} + 3\mathrm{Sn^{4+}}
 $$
 
-**The charge check is what makes it trustworthy: 6+ on the left and 12+ on the right.**
+**The charge check is what makes it trustworthy: 12+ on the left and 12+
+on the right.**
 
 ## How do you balance equations by half-equations?
 
-**The second method works when atoms of the same element appear on both sides, and it leads directly into electrochemistry.** A half-reaction is the oxidation or the reduction half of a redox reaction, with the electrons written on one side.
+**The second method splits the reaction into two halves and balances
+each one separately, and it leads directly into electrochemistry.** A
+half-reaction is the oxidation or the reduction half of a redox
+reaction, with the electrons written on one side.
 
 **Here is the reaction between permanganate and iron(II) in sulfuric acid solution.** The skeleton is
 
 $$
-MnO_4^- + Fe^{2+} \rightarrow Mn^{2+} + Fe^{3+}
+\mathrm{MnO_4^-} + \mathrm{Fe^{2+}} \rightarrow \mathrm{Mn^{2+}} + \mathrm{Fe^{3+}}
 $$
 
 **The two halves are built separately, and the reduction half is written first with the electrons on the left:**
 
 $$
-MnO_4^- + 8H^+ + 5e^- \rightarrow Mn^{2+} + 4H_2O
+\mathrm{MnO_4^-} + 8\mathrm{H^+} + 5e^- \rightarrow \mathrm{Mn^{2+}} + 4\mathrm{H_2O}
 $$
 
 **The oxidation half has the electrons on the right:**
 
 $$
-Fe^{2+} \rightarrow Fe^{3+} + e^-
+\mathrm{Fe^{2+}} \rightarrow \mathrm{Fe^{3+}} + e^-
 $$
 
 **The iron half is multiplied by five so that the five electrons cancel, and the halves are added:**
 
 $$
-MnO_4^- + 8H^+ + 5Fe^{2+} \rightarrow Mn^{2+} + 4H_2O + 5Fe^{3+}
+\mathrm{MnO_4^-} + 8\mathrm{H^+} + 5\mathrm{Fe^{2+}} \rightarrow \mathrm{Mn^{2+}} + 4\mathrm{H_2O} + 5\mathrm{Fe^{3+}}
 $$
 
 **The charges balance: on the left there is −1 + 8 + 10 = +17, and on the right there is +2 + 0 + 15 = +17.**
@@ -100,24 +113,30 @@ $$
 **In basic solution the same job is done by adding water and hydroxide instead of hydrogen ions, so the lead half-reaction $\text{PbO}_2 \rightarrow \text{PbO}$ becomes**
 
 $$
-2e^- + H_2O + PbO_2 \rightarrow PbO + 2OH^-
+2e^- + \mathrm{H_2O} + \mathrm{PbO_2} \rightarrow \mathrm{PbO} + 2\mathrm{OH^-}
 $$
 
 **In acidic solution the same half-reaction becomes**
 
 $$
-2e^- + 2H^+ + PbO_2 \rightarrow PbO + H_2O
+2e^- + 2\mathrm{H^+} + \mathrm{PbO_2} \rightarrow \mathrm{PbO} + \mathrm{H_2O}
 $$
 
-**The practical rule is to balance a half-reaction in acidic solution always, and convert to basic at the end by adding hydroxide to both sides, because $H^+ + OH^- \rightarrow H_2O$.**
+**The practical rule is to balance a half-reaction in acidic solution always, and convert to basic at the end by adding hydroxide to both sides, because $\mathrm{H^+} + \mathrm{OH^-} \rightarrow \mathrm{H_2O}$.**
 
 ## Your turn
 
-**What is the oxidation state of chromium in $\text{K}_2\text{Cr}_2\text{O}_7$?** The potassiums are +1 each and the oxygens −2 each, so $2(+1) + 2Cr + 7(-2) = 0$, which gives Cr = +6.
+**What is the oxidation state of chromium in $\text{K}_2\text{Cr}_2\text{O}_7$?** The potassiums are +1 each and the oxygens −2 each, so $2(+1) + 2\mathrm{Cr} + 7(-2) = 0$, which gives Cr = +6.
 
 **Why is the oxygen in hydrogen peroxide −1 rather than −2?** Because the rule for −2 applies only when oxygen is not bonded to another oxygen atom. In the peroxide the two oxygens form an O–O bond and share the electrons equally, so each ends up one electron short of −2.
 
-**Balance $\text{Cr}_2\text{O}_7^{2-} + \text{Fe}^{2+} \rightarrow \text{Cr}^{3+} + \text{Fe}^{3+}$ in acidic solution.** The reduction half is $Cr_2O_7^{2-} + 14H^+ + 6e^- \rightarrow 2Cr^{3+} + 7H_2O$, and the oxidation half is $Fe^{2+} \rightarrow Fe^{3+} + e^-$, so multiply the iron half by six and add: $Cr_2O_7^{2-} + 14H^+ + 6Fe^{2+} \rightarrow 2Cr^{3+} + 7H_2O + 6Fe^{3+}$. 
+**What is the balanced equation for
+$\text{Cr}_2\text{O}_7^{2-} + \text{Fe}^{2+} \rightarrow \text{Cr}^{3+} + \text{Fe}^{3+}$
+in acidic solution?** The reduction half is
+$\mathrm{Cr_2O_7^{2-}} + 14\mathrm{H^+} + 6e^- \rightarrow 2\mathrm{Cr^{3+}} + 7\mathrm{H_2O}$, and the
+oxidation half is $\mathrm{Fe^{2+}} \rightarrow \mathrm{Fe^{3+}} + e^-$, so multiply the
+iron half by six and add:
+$\mathrm{Cr_2O_7^{2-}} + 14\mathrm{H^+} + 6\mathrm{Fe^{2+}} \rightarrow 2\mathrm{Cr^{3+}} + 7\mathrm{H_2O} + 6\mathrm{Fe^{3+}}$.
 
 **What is the oxidation state of nitrogen in ammonium nitrate, $\text{NH}_4\text{NO}_3$?** The ammonium nitrogen is −3 and the nitrate nitrogen is +5, because the compound is better written as $\text{NH}_4^+$ and $\text{NO}_3^-$. 
 

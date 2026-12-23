@@ -5,10 +5,10 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Every decay moves the nucleus along a chain, and the chain has a name, a start and an end."
+cover: "A heavy nucleus does not decay just once. It moves down a chain, and the chain has a name, a start and an end."
 ---
 How does a uranium-238 nucleus decay to lead-206? A uranium-238 nucleus does not decay once: it decays into thorium-234, which decays into protactinium-234, which decays into uranium-234, and so on, through fourteen steps, until it reaches lead-206 and stops.
 
@@ -19,8 +19,8 @@ about the chains they build.
 
 ## What are the four modes of decay?
 
-**There are four ways a nucleus changes, and each one has a
-signature in the numbers.**
+**There are four changes to know, and each one has a signature in the
+numbers: alpha decay, two kinds of beta decay, and gamma decay.**
 
 **Alpha decay is a type of radioactive decay in which an atomic nucleus
 emits an alpha particle (helium nucleus). The parent nucleus transforms
@@ -28,8 +28,9 @@ or "decays" into a daughter product, with a mass number that is reduced
 by four and an atomic number that is reduced by two.**
 
 **Beta decay is a type of radioactive decay in which an atomic nucleus
-emits a beta particle (fast energetic electron or positron), transforming
-into an isobar of that nuclide.**
+emits a beta particle (fast energetic electron or positron),
+transforming into an isobar of that nuclide.** The electron version is
+called beta-minus and the positron version beta-plus.
 
 **Gamma decay is the fourth.** **Gamma rays are produced during
 gamma decay, which normally occurs after other forms of decay occur,
@@ -49,14 +50,12 @@ by a sheet of paper or a few centimeters of air.**
 confined inside the nucleus by a barrier it does not have the energy to
 cross classically, and it tunnels out anyway.
 
-
 $$
 {}^{238}_{92}\text{U} \longrightarrow {}^{234}_{90}\text{Th} + {}^{4}_{2}\text{He}
 $$
 
-
-**The arithmetic works the way it must.** Mass numbers: 238 = 234 +
-4. Atomic numbers: 92 = 90 + 2. **The element changes, because the
+**The arithmetic works the way it must.** Mass numbers: $238 = 234 +
+4$. Atomic numbers: $92 = 90 + 2$. **The element changes, because the
 number of protons changes — that is nuclear transmutation, and it is why
 a daughter is a different chemical element.**
 
@@ -75,30 +74,24 @@ proton composed of a down quark and two up quarks.**
 **The neutron decay equation is the cleanest statement of beta-minus
 decay:**
 
-
 $$
 n \longrightarrow p + e^- + \bar{\nu}_e
 $$
 
-
 **The mass number does not change, but the atomic number goes up by
 one**, because a neutron becomes a proton. For a nucleus:
-
 
 $$
 {}^{14}_{6}\text{C} \longrightarrow {}^{14}_{7}\text{N} + e^- + \bar{\nu}_e
 $$
 
-
 **The positron version goes the other way: a proton becomes a
 neutron, and the mass number still does not change while the atomic
 number goes down by one.**
 
-
 $$
 {}^{22}_{11}\text{Na} \longrightarrow {}^{22}_{10}\text{Ne} + e^+ + \nu_e
 $$
-
 
 **Two things are worth being careful about here. Neither the beta
 particle nor its associated (anti-)neutrino exists within the nucleus
@@ -120,18 +113,20 @@ state.**
 **It is fast. The emission of a gamma ray from an excited nucleus
 typically requires only $10^{-12}$ seconds.**
 
-**Gamma rays are the most penetrating of the three, because they
-interact with matter electromagnetically rather than through the
-electromagnetic repulsion that stops an alpha or a beta.** That is why
-a gamma source needs lead around it and an alpha source needs a sheet
-of paper.
+**Gamma rays are the most penetrating of the three, because they carry
+no electric charge.** An alpha or a beta particle pulls or pushes on the
+electrons of every atom it passes, and it loses a little energy each
+time. A gamma photon goes past most atoms untouched, until it happens to
+hit something. That is why a gamma source needs lead around it and an
+alpha source needs only a sheet of paper.
 
 ## What are decay chains?
-**Only alpha decay (fission of a helium-4 nucleus) changes the atomic
-mass number (A) of the nucleus, and always decreases it by four.
-Because of this, almost any decay will result in a nucleus whose atomic
-mass number has the same residue mod 4. This divides the list of
-nuclides into four classes, each of which forms a main decay chain.**
+
+**Of these, only alpha decay changes the atomic mass number (A) of the
+nucleus, and it always decreases it by four. Because of this, every
+nucleus in a chain has a mass number that leaves the same remainder when
+you divide it by four. This sorts the heavy nuclides into four classes,
+each of which forms a main decay chain.**
 
 **Three of those chains are readily observed in nature, called the
 thorium series, the radium or uranium series, and the actinium series,
@@ -153,9 +148,9 @@ releasing 46.40 MeV in total.
 
 **The arithmetic of a chain is easy to check.** Start at uranium-238
 with $A = 238$ and $Z = 92$. Eight alpha decays take $A$ down by 32 to
-206 and $Z$ down by 16 to 76. Six beta-minus decays take $Z$ up by 6 to
-82. **Lead has $Z = 82$ and the most common stable isotope of
-lead-206.** It balances exactly.
+206 and $Z$ down by 16 to 76. Six beta-minus decays take $Z$ up by 6 to 82.
+**An atom with $Z = 82$ is lead, and lead-206 is one of its stable
+isotopes.** It balances exactly.
 
 ## Your turn
 
@@ -183,8 +178,8 @@ Each decay mode has its own signature in the numbers: alpha takes off 4
 from the mass number and 2 from the atomic number, beta-minus adds 1 to
 the atomic number and changes nothing in the mass number, beta-plus
 subtracts 1, and gamma changes nothing at all. Because only alpha
-changes the mass number, and always by 4, the nuclides sort themselves
-into four chains, each ending at a stable isotope of lead. A chain is
-nothing more than a series of these steps added together, and the
-balance of the numbers is a check you can do on the back of an
-envelope.
+changes the mass number, and always by 4, the heavy nuclides sort
+themselves into four chains. Three of them still run in nature, and each
+ends at a stable isotope of lead. A chain is a series of these steps
+added together, and the balance of the numbers is a check you can do on
+the back of an envelope.

@@ -5,10 +5,10 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Integration is the area under a curve, and it is also the sum of infinitely many tiny contributions. That second meaning is the one the sciences actually use."
+cover: "An integral is the area under a curve, and it is also a way of adding up countless tiny contributions. The second meaning is the one the sciences use most."
 ---
 What is a definite integral? A **definite integral** is the signed area between the graph of a function and the horizontal axis, over an interval:
 
@@ -16,104 +16,177 @@ $$
 \int_a^b f(x)\, dx
 $$
 
-$$
-\int_a^b f(x)\, dx
-$$
+The idea is old. Greek mathematicians found areas by filling a shape
+with more and more simple pieces, a method now called exhaustion, and
+Archimedes used it on the circle and on the parabola. Calculus takes the
+same idea to its limit, with pieces that become as thin as you like.
 
-$$
-\int_a^b f(x)\, dx
-$$
-
-The idea is old. The Greek mathematicians used a method of exhaustion, breaking a region into ever more pieces to find its area exactly, and Archimedes used it to compute the area of a circle, and the calculus that came later was the same idea with the number of pieces sent to infinity.
-
-The reason the area is worth computing is that the same integral answers a second and more important question. An integral adds up **small contributions**, and that is what every physical law of accumulation says.
+The same integral also answers a second question, and in the sciences it
+is usually the more important one. An integral adds up **small
+contributions**, so it gives you the total when you know the rate.
 
 ## How is the integral a limit of sums?
 
-The integral is a limit of sums. You split the interval into many thin strips, approximate each by a rectangle, add the areas, and let the number of strips grow while they get thinner.
+To find the area, you split the interval into many thin strips, replace
+each strip with a rectangle, and add up the areas. Then you let the
+number of strips grow while they get thinner. The integral is the value
+that these sums approach.
 
-### How do you calculate a rectangle approximation?
+### How do you approximate an area with rectangles?
 
-You want the area under $f(x) = x^2$ between 0 and 1. With two strips of width 0.5, using the right-hand edge, the rectangles have heights $0.25$ and $1$, and the areas are $0.125$ and $0.5$, and the total is $0.625$.
+You want the area under $f(x) = x^2$ between 0 and 1. With two strips of
+width 0.5, and the height of each rectangle taken at its right-hand
+edge, the heights are $0.25$ and $1$. The areas are $0.125$ and $0.5$,
+which add up to $0.625$.
 
-With four strips of width 0.25 the heights are $0.0625, 0.25, 0.5625, 1$, and the areas are $0.0156, 0.0625, 0.1406, 0.25$, and the total is $0.469$. The true area is $\frac{1}{3} = 0.333$, and the approximations are heading down toward it as the strips get thinner.
+With four strips of width 0.25 the heights are $0.0625, 0.25, 0.5625$
+and $1$. The areas are $0.0156, 0.0625, 0.1406$ and $0.25$, which add up
+to $0.469$. The true area is $\frac{1}{3}$, about $0.333$, and the
+approximations come down toward it as the strips get thinner.
 
 ## What is signed area?
 
-The integral is **signed**, and that matters. A region above the axis contributes positively and a region below it contributes negatively, and a curve that crosses the axis gives an integral that is the difference of the two areas.
+The integral is **signed**. A region above the axis counts as positive
+and a region below it counts as negative, so a curve that crosses the
+axis gives you the difference between the two.
 
-$\int_{-1}^{1} x\, dx = 0$, not because the region is empty but because the two halves cancel exactly.
+For example, $\int_{-1}^{1} x\, dx = 0$, because the region above the
+axis and the region below it have the same area and cancel exactly.
 
 ### How do you calculate signed area?
 
-You want $\int_{-2}^{2} (x - 1)\, dx$. The function is negative on $[-2, 1]$ and positive on $[1, 2]$, so the integral is the positive area from 1 to 2 minus the area from -2 to 1. The primitive is $\frac{x^2}{2} - x$, and evaluating gives $\left(\frac{4}{2} - 2\right) - \left(\frac{4}{2} + 2\right) = 0 - 4 = -4$. The negative sign says the region below the axis is bigger, which it is.
+You want $\int_{-2}^{2} (x - 1)\, dx$. The line $y = x - 1$ is below the
+axis from $-2$ to $1$ and above it from $1$ to $2$. Below the axis there
+is a triangle with base 3 and height 3, whose area is $4.5$. Above it
+there is a triangle with base 1 and height 1, whose area is $0.5$. The
+integral is $0.5 - 4.5 = -4$, and the negative sign tells you that more
+of the region lies below the axis than above it.
 
 ## How is the integral a total?
 
-The other reading of the integral is the one the sciences use most. If $f(x)$ is a **rate**, a flow per unit time, then the definite integral $\int_{t_1}^{t_2} f(t)\, dt$ is the total accumulated over that interval. If $f$ is a flow of charge then the integral is the charge delivered, and if $f$ is a flow of water then the integral is the volume delivered, and if $f$ is a rate of chemical consumption then the integral is the amount consumed.
+The other way to read an integral is the one the sciences use most. If
+$f(t)$ is a **rate**, an amount per unit of time, then
+$\int_{t_1}^{t_2} f(t)\, dt$ is the total amount that builds up between
+the two times. From a flow of charge you get the charge delivered, and
+from a flow of water you get the volume delivered. From the rate at
+which a reaction uses up a substance you get the amount used up.
 
-This second reading is the one that makes the integral indispensable rather than decorative. The area under a curve is a geometric fact, and a rate summed over time is a physical fact, and they are the same number, and knowing that is what lets you compute things you cannot measure directly.
+Both readings are the same calculation. In a very short time $dt$ the
+amount added is the rate multiplied by $dt$, and that is also the area
+of a thin strip under the graph of the rate. Adding up the strips gives
+the total, so you can find a total that nobody measured directly, as
+long as you know the rate.
 
-### How do you calculate an integral in physics?
+### How do you find a charge from a current?
 
-A current of $I(t) = 2 + t$ amperes flows for 4 seconds. The charge delivered is:
+A current of $I(t) = 2 + t$ amperes, with $t$ in seconds, flows for 4
+seconds. You need a function whose derivative is $2 + t$, which is
+called an **antiderivative**, and $2t + \frac{t^2}{2}$ is one. The
+charge is its value at the end minus its value at the start:
 
 $$
 Q = \int_0^4 (2 + t)\, dt = \left[2t + \frac{t^2}{2}\right]_0^4 = 8 + 8 = 16 \text{ C}
 $$
 
-The units work out, because amperes times seconds are coulombs.
+The units work out as well, because an ampere multiplied by a second is
+a coulomb.
 
-## What are the trapezium and midpoint rules?
+## What are the trapezoid and midpoint rules?
 
-Sometimes there is no antiderivative to be found, and then you approximate, and the two standard methods are the trapezium rule and the midpoint rule.
+Sometimes you cannot find an antiderivative, and then you approximate.
+Two standard ways are the trapezoid rule and the midpoint rule.
 
-The **trapezium rule** replaces each strip by a trapezium rather than a rectangle, and the **midpoint rule** uses the height at the middle of each strip. Both improve as you add more strips, and the midpoint rule is usually the more accurate of the two because the curve bulges above and below its chord in equal measure.
+The **trapezoid rule** replaces each strip with a trapezoid instead of a
+rectangle. The **midpoint rule** uses a rectangle with the height of the
+curve at the middle of the strip. Both get better as you add strips. For
+a smooth curve the midpoint rule usually misses by about half as much as
+the trapezoid rule, and in the opposite direction.
 
-### How do you calculate with the trapezium rule?
+### How do you use the trapezoid rule?
 
-You want $\int_0^2 x^2\, dx$ with three strips of width $\frac{2}{3}$. The heights are $0, \frac{4}{9}$ and $\frac{16}{9}$, and the rule gives $\frac{2}{3}\left(\frac{0 + \frac{4}{9}}{2} + \frac{\frac{4}{9} + \frac{16}{9}}{2} + \frac{\frac{16}{9} + \frac{16}{9}}{2}\right)$, which is $\frac{2}{3}(0.222 + 1.111 + 1.778) = \frac{2}{3}(3.111) = 2.07$.
+You want $\int_0^2 x^2\, dx$ with three strips of width $\frac{2}{3}$.
+The heights at the edges of the strips are $0$, $\frac{4}{9}$,
+$\frac{16}{9}$ and $4$. Each trapezoid has an area equal to its width
+times the average of its two heights, so the rule gives
+$\frac{2}{3}(0.222 + 1.111 + 2.889) = \frac{2}{3}(4.222) = 2.81$.
 
-The exact answer is $\frac{8}{3} = 2.67$, and the approximation is low, and adding more strips brings it up toward the true value.
+The exact answer is $\frac{8}{3} = 2.67$, so the rule comes out a little
+high. It always does for a curve that bends upward like this one,
+because the straight top of every trapezoid lies above the curve. The
+midpoint rule with the same three strips gives $2.59$, a little low, and
+more strips bring both of them closer to the exact value.
 
 ## What is the indefinite integral?
 
-The **indefinite integral** writes down the family of functions whose derivative is the integrand:
+The **indefinite integral** is the whole family of antiderivatives of a
+function:
 
 $$
 \int f(x)\, dx = F(x) + C
 $$
 
-The $C$ is the **constant of integration**, and it is there because the derivative of a constant is zero, so any constant added to an antiderivative is still an antiderivative. It is not a nuisance, it is a reminder that an antiderivative is not unique.
+The $C$ is the **constant of integration**. The derivative of a constant
+is zero, so if you add any number to an antiderivative, you get another
+antiderivative of the same function. The $C$ stands for all of those
+choices.
 
-The standard results are the **power rule** $\int x^n\, dx = \frac{x^{n+1}}{n+1} + C$ for $n \ne -1$, and $\int \frac{1}{x}\, dx = \ln|x| + C$, and the sum rule and the constant multiple rule.
+The results you need most often are the **power rule**,
+$\int x^n\, dx = \frac{x^{n+1}}{n+1} + C$ for $n \ne -1$, and
+$\int \frac{1}{x}\, dx = \ln|x| + C$. You can also integrate a sum one
+term at a time, and you can move a constant factor out in front of the
+integral.
 
 ## What if an integral has no elementary answer?
 
-Some functions simply do not have an antiderivative you can write down. $\int e^{-x^2}\, dx$ is the famous one, and it is called the **error function** and is tabulated rather than derived, and it is the normal distribution's integral in disguise.
+Some functions have no antiderivative that you can write down with
+ordinary functions. $\int e^{-x^2}\, dx$ is the famous example.
+Mathematicians gave it a name of its own instead: the **error function**
+is this integral from 0 to $x$, multiplied by $\frac{2}{\sqrt{\pi}}$.
+The bell curve of the normal distribution leads to the same integral.
 
-That is not a failure. The definite integral still exists, and you can compute it to any accuracy you like by numerical methods, and that is how a computer evaluates the normal distribution.
+The definite integral still exists, and you can calculate it to any
+accuracy you like with numerical methods. That is how a computer works
+out probabilities for the normal distribution.
 
 ## Where do the sciences need integrals?
 
-In physics the integral is how you get from a rate to a total. The work done by a force that varies with position is $\int F\, dx$, and the impulse is $\int F\, dt$, and the charge is $\int I\, dt$, and the energy stored in a capacitor is $\int V\, dq$.
+In physics, the work done by a force that varies with position is
+$\int F\, dx$, the impulse is $\int F\, dt$, the charge is
+$\int I\, dt$, and the energy stored in a capacitor is $\int V\, dq$.
 
-In chemistry the concentration of a product after time $t$ is $\int \text{rate}\, dt$, and the amount of heat released in a reaction is the integral of the rate of heat loss.
+In chemistry, the integral of the rate of a reaction is the amount of
+product made, and the integral of the rate at which heat is given off is
+the total heat released.
 
-In biology the total number of bacteria produced over a growth curve is the integral of the growth rate, and the area under a growth curve gives the total biomass.
+In biology, the integral of a growth rate is the increase in the
+population over that time. The integral of the population itself answers
+a different question. If you integrate the number of animals over a
+number of days you get animal-days, and multiplying that by what one
+animal eats in a day gives you the food they need.
 
 ## Your turn
 
-**What is the value of $\int_0^3 2x\, dx$?** It is $[x^2]_0^3 = 9$.
+**What is the value of $\int_0^3 2x\, dx$?** It is the area of a
+triangle with base 3 and height 6, which is 9. The antiderivative $x^2$
+gives the same answer, $9 - 0 = 9$.
 
-**Why does $\int_{-1}^{1} x\, dx = 0$?** Because the integrand is odd, and the region above the axis exactly cancels the region below it.
+**Why is $\int_{-1}^{1} x\, dx$ equal to zero?** Because the region
+above the axis and the region below it have the same area, and they
+cancel exactly.
 
-**A current of 3 A flows for 5 seconds. How much charge passes?** $Q = \int_0^5 3\, dt = 15$ C.
+**A current of 3 A flows for 5 seconds. How much charge passes?** It is
+$Q = \int_0^5 3\, dt = 3 \times 5$, which is 15 coulombs.
 
 **Why does the indefinite integral need a constant of integration?** Because the derivative of a constant is zero, so adding any constant to an antiderivative gives another antiderivative of the same function.
 
-**What is $\int x^3\, dx$?** It is $\frac{x^4}{4} + C$.
+**What is the indefinite integral of $x^3$?** The power rule adds 1 to
+the exponent and divides by the new one, so it is $\frac{x^4}{4} + C$.
 
 ## What to take away
 
-A definite integral is the signed area under a curve over an interval, computed as a limit of sums of thin strips. The same integral adds up small contributions, so it turns a rate into a total, and that is how physics and chemistry use it. An indefinite integral is a family of antiderivatives, one for each value of the constant of integration.
+A definite integral is the signed area between a curve and the axis over
+an interval, and it is the value that sums of thinner and thinner strips
+approach. The same integral adds up small contributions, so it turns a
+rate into a total. An indefinite integral is the family of all the
+antiderivatives of a function, which differ from each other only by a
+constant.

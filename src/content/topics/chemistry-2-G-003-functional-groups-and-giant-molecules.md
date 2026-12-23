@@ -5,15 +5,18 @@ subject: chemistry
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A small group of atoms decides what a molecule does, and a few thousand of those molecules in a row give you a bucket."
 ---
-What can functional groups do? Swap one hydrogen for a hydroxyl group and a gas becomes a liquid that mixes with water. String a few thousand of those molecules end to end and you get a plastic.
+What can functional groups do? Swap one hydrogen of ethane for a
+hydroxyl group and a gas becomes a liquid that mixes with water. Put a
+reactive group at each end of a small molecule and you can join
+thousands of them into a plastic.
 
-Both tricks come from the same small piece of the molecule, and that
-piece has a name.
+Both tricks come from the same kind of small piece, and that piece has a
+name.
 
 ## What does a functional group decide?
 
@@ -30,16 +33,15 @@ it will do.
 "like dissolves like", it is the shared functional groups that give rise to
 solubility, and sugar dissolves in water because both carry hydroxyl groups
 that interact strongly with each other. When a group is more
-electronegative than the atoms it hangs from, it becomes polar, and the whole
-molecule becomes polar with it.
+electronegative than the atom it hangs from, the bond between them is polar, and that usually makes the whole molecule polar.
 
 ## Which functional groups will you meet most?
 
-| group | formula | family | what it does to the molecule |
+| Group | Formula | Family | What it does to the molecule |
 |---|---|---|---|
 | carbon–carbon double bond | C=C | alkene | unsaturation; reactive |
 | carbon–carbon triple bond | C≡C | alkyne | unsaturation; very reactive |
-| carbon–halogen | C–X | haloalkane | polar; not flammable |
+| carbon–halogen | C–X | haloalkane | polar; many are hard to burn |
 | hydroxyl | −OH | alcohol | polar; hydrogen-bonds; soluble |
 | ether link | C−O−C | ether | polar; nearly unreactive |
 | aldehyde | −CHO | aldehyde | polar; reactive |
@@ -68,28 +70,27 @@ who spent the next decade finding the experimental evidence for it.
 
 **There are two ways of building a chain.** In addition polymerization
 the monomers add to the chain one at a time with nothing lost, and
-polyethylene is made this way, and so are polystyrene and PVC. In
+polyethylene, polystyrene and PVC are all made this way. In
 condensation polymerization the monomers join in steps and a small molecule,
-usually water, drops out at each step, and the polyester PET is made this way
-from terephthalic acid and ethylene glycol.
+usually water, drops out at each step. The polyester PET is made this way from terephthalic acid and ethylene glycol.
 
-**More than 330 million tons of synthetic polymers are made every year.**
-The same idea runs through nature: cellulose is the main constituent of
-wood and paper, and wool, silk and natural rubber are all polymers, and so
-are DNA and the proteins.
+**More than 400 million metric tons of plastics are made every year.**
+The same idea runs through nature: cellulose, the main constituent of wood
+and paper, is a polymer, and so are wool, silk, natural rubber, DNA and the proteins.
 
 ## How do you calculate molar masses and percentage composition?
 
 **The calculation is easier than it looks, because the two ways of
-building a chain differ in whether mass is lost.** The molar masses first.
-Ethane, C₂H₆, is 30.07 g/mol, and ethanol, C₂H₆O, is 46.07 g/mol, and
-ethanoic acid, C₂H₄O₂, is 60.05 g/mol. The hydroxyl group has added
-16.00 g/mol to the ethane, and the carboxyl group has added 30.00 g/mol to
-the ethanol. That 16.00 g/mol is also why ethanol is a liquid while
-ethane is a gas, because it is the mass of the oxygen that brings the
-hydrogen bonding with it.
+building a chain differ in whether mass is lost.** The molar masses
+first. Ethane, C₂H₆, is 30.07 g/mol, ethanol, C₂H₆O, is 46.07 g/mol, and
+acetic acid, C₂H₄O₂, the acid in vinegar, is 60.05 g/mol. (Its systematic name is ethanoic acid, with the −oic acid ending from the list above.) Swapping a
+hydrogen for a hydroxyl group adds one oxygen atom, 16.00 g/mol. Turning
+one end of ethane into a carboxyl group adds two oxygens and takes away
+two hydrogens, 29.98 g/mol in all. The extra mass is not what makes
+ethanol a liquid while ethane is a gas. The O–H group does that, because
+it lets the molecules form hydrogen bonds with each other.
 
-**For ethanoic acid the carbon and the oxygen dominate:**
+**For acetic acid the carbon and the oxygen dominate:**
 
 $$
 \%\ \text{carbon} = \frac{2(12.011)}{60.052} \times 100 = 40.0\%
@@ -122,8 +123,9 @@ $$
 M_{\text{repeat}} = M_{\text{acid}} + M_{\text{diol}} - 2 M_{\text{water}}
 $$
 
-PET is built from one terephthalic acid and one ethylene glycol, and two
-molecules of water leave at every link.
+PET is built from terephthalic acid and ethylene glycol, taken in turns.
+One molecule of water leaves at every link, and each repeat unit has two
+links, one at each end of the acid.
 
 *Step one, find the question:* the molar mass of the PET repeat unit.
 
@@ -171,7 +173,7 @@ twice as heavy holds twice as many.
 ethene goes in, how much polyethylene comes out?** 500 g, because nothing is
 lost.
 
-**What percentage of ethanoic acid's mass is oxygen?** 53.3%.
+**What percentage of acetic acid's mass is oxygen?** 53.3%.
 
 **Which groups make a molecule soluble in water?** The polar groups — the
 hydroxyl, the carboxyl, the amino — and the more polar bonds they bring, the
@@ -182,10 +184,10 @@ better it dissolves.
 
 ## What to take away
 
-A functional group is a handle on a molecule: find the group and you know
-what the molecule will react with and how it will behave in water. A
-polymer is that molecule repeated thousands of times, built either by
-addition, where nothing is lost and the polymer weighs what the monomer
-weighed, or by condensation, where a small molecule leaves at each step. 
-the difference between a plastic bag and a bucket is mostly the length of the
-chain and how the chains are held to each other.
+A functional group is a handle on a molecule: find the group and you
+know what the molecule will react with and how it will behave in water.
+A polymer is a small molecule joined up thousands of times, built either
+by addition, where nothing is lost and the polymer weighs what the
+monomer weighed, or by condensation, where a small molecule leaves at
+each step. The difference between a plastic bag and a bucket is mostly
+how branched the chains are and how closely they can pack.

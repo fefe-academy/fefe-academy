@@ -5,17 +5,20 @@ subject: chemistry
 unit: "I"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Every rule in a chemistry laboratory exists because something went wrong without it."
 ---
-What makes laboratory safety rules necessary? Chemistry is the only subject where the practical work can put you in hospital; everything else about the safety rules is a list of things that have happened to other people.
+What makes laboratory safety rules necessary? Practical chemistry can
+put you in the hospital, and every rule on the list is there because of
+something that has already happened to somebody.
 
 This lesson is about what the risks are and what protects you from
 them.
 
 ## What is actually dangerous?
+
 **Many laboratories contain significant risks**, and **the prevention of
 laboratory accidents requires great care and constant vigilance.**
 
@@ -41,6 +44,7 @@ why you never develop a lax attitude about a chemical you have handled
 many times.
 
 ## What measures prevent laboratory accidents?
+
 **Safety training and enforcement of laboratory safety policies**, **safety
 review of experimental designs**, **the use of personal protective
 equipment**, and **the use of the buddy system for particularly risky
@@ -57,7 +61,7 @@ places to report serious accidents.
 
 ## Which laboratory safety rules will you be told?
 
-The practical list, with the reason for each.
+Here is the practical list, with the reason for each rule.
 
 **Eye protection. Always.** Goggles, not safety glasses — safety glasses
 do not protect the side. They go on before you pick up anything, not
@@ -76,19 +80,19 @@ because polyester melts.
 not negotiable and it is not about how careful you are.
 
 **Label everything.** Every beaker, every flask, every bottle. **A
-solution in an unlabelled beaker is a solution nobody can use and
+solution in an unlabeled beaker is a solution nobody can use and
 somebody might drink.**
 
-**Work in the fume cupboard with anything volatile.** **A fume cupboard
-draws air through the cabinet and out.** Which means you work at the
-sash, not at the back of it, so your face is not in the draught.
+**Work in a fume hood with anything volatile.** **A fume hood draws air
+in past you and out through the back.** Keep the glass front, called the
+sash, as low as you can, and keep your head outside it, so the vapor is
+carried away from your face.
 
 **Know where the eyewash and the fire extinguisher are before you
 start**, not when you need them.
 
-**The buddy system for anything risky.** Two people for anything
-dangerous. Not because two sets of hands are twice as good, but because
-**one person cannot help themselves if they are the one who is hurt.**
+**The buddy system for anything risky.** Have two people there
+for anything dangerous, because **one person cannot help themselves if they are the one who is hurt.**
 
 ## What are the laboratory waste rules?
 
@@ -116,21 +120,21 @@ This is worth reading before you need it.
 
 **Eye contact.** Flush at the eyewash for at least 15 minutes, holding
 the eyelids open, and get the chemical out of the eye rather than trying
-to wipe it away.
+to wipe it away. Then get medical help.
 
 **On the skin.** Remove contaminated clothing, and flush with plenty of
 water.
 
 **A spill.** **Small spills are dealt with by the person who made them.**
-That is not a punishment, it is the rule — because a spill is at its
-worst the moment it happens and best handled immediately.
+That is not a punishment. A spill is at its worst the moment it happens, and
+it is best handled immediately.
 
 **A large spill, or any spill involving a toxic or unknown
 substance, is not yours to deal with.** You evacuate, you close the door
 behind you, and you tell somebody.
 
 **A fire.** Get out, and do not try to be a hero with an extinguisher on
-a chemical fire. **Get the Fire Service there and warn them what is
+a chemical fire. **Call the fire department and tell them what is
 burning**, because a sodium fire or a chlorine release needs very
 different handling from an ordinary electrical fire.
 
@@ -143,16 +147,17 @@ cover the sides, and a splash often comes from the side.
 Because the first exposure primes the immune system, and the reaction
 comes on the second.
 
-**Why do you work at the sash of a fume cupboard?** Because the air
-is drawn in at the front and out through the top, so your face is not
-in the draught of air carrying the vapor.
+**Why do you keep your head outside a fume hood?** Because the air is
+drawn in at the front and out through the back, so the vapor is carried
+away from you as long as your face is not in its path.
 
-**Why is a small spill the person who made it?** Because it is at its
-worst immediately, and because they know what it is.
+**Why does the person who made a small spill clean it up?** Because they
+know what it is and they are already there, and a spill is easiest to
+deal with right away.
 
-**Why must you never blow out the last drop of a pipette?** Because the
-pipette is calibrated to deliver, and that calibration already accounts
-for the film left in the bore.
+**Why must you never pipette by mouth?** Because one slip puts the
+liquid in your mouth, and no amount of care makes that safe. A pipette
+filler does the same job without the risk.
 
 ## What to take away
 

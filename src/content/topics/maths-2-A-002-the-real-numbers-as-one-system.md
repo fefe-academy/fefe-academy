@@ -5,81 +5,161 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Rationals and irrationals together make one complete system, with no gaps in it. This lesson is about the number line as a continuous whole and what that buys us."
 ---
 
-What does it mean that the number line does not have holes in it, and why does that matter? That sounds obvious until you ask what would happen if it did, and the answer is that half of calculus stops existing. The fact that the real numbers fill the line completely is called **completeness**, and it is the property that separates them from the rationals.
+What does it mean to say that the number line has no holes in it, and
+why does that matter? It means that whenever a list of numbers closes in
+on a point of the line, there is a number sitting at that point. This
+property is called **completeness**. The real numbers have it and the
+rational numbers do not, and without it most of calculus would not work.
 
 This lesson puts the rationals and the irrationals together as one system and looks at what that system is like.
 
 ## What are the real numbers?
 
-The **real numbers**, written $\mathbb{R}$, are all the numbers that can be placed on a number line: every rational number and every irrational number together. They include the integers, the fractions, the decimals that go on forever, and the negative numbers, and zero.
+The **real numbers**, written $\mathbb{R}$, are all the numbers that can
+be placed on a number line, which means every rational and every
+irrational number. They include zero, the positive and negative
+integers, the fractions, and the decimals that go on forever.
 
-The name "real" was coined to distinguish them from the **complex numbers**, which extend the number line with a second axis and cover quantities that the real numbers cannot describe.
+The name "real" goes back to René Descartes, who used it to tell these
+numbers apart from the ones he called imaginary. Today the two kinds
+together make up the **complex numbers**, which add a second axis to the
+number line.
 
-The real numbers form a **field**, which is a set of numbers you can add, subtract, multiply and divide, and where the answers come out in the set again. That property, closed under the four operations, is what makes them so useful for describing the physical world.
+The real numbers form a **field**. That means that you can add,
+subtract, multiply and divide them, except by zero, and the answer is
+always another real number. The rational numbers form a field as well,
+so this is not what makes the real numbers special. Completeness is.
 
-### How do the field properties work in a calculation?
+### How do you rationalize a denominator?
 
-You want to simplify $\frac{\sqrt{2}}{2}$. You can do it by rationalizing, which means removing the irrational number from the denominator. You multiply the numerator and denominator by $\sqrt{2}$, and the denominator becomes $\sqrt{2}\times\sqrt{2} = 2$, which is rational.
+You want to simplify $\frac{1}{\sqrt{2}}$. A fraction is usually easier
+to work with when its denominator is rational, so you multiply the top
+and the bottom by $\sqrt{2}$. That is the same as multiplying by 1, so
+the value does not change, and the denominator becomes
+$\sqrt{2} \times \sqrt{2} = 2$.
 
 $$
-\frac{\sqrt{2}}{2} \times \frac{\sqrt{2}}{\sqrt{2}} = \frac{2}{2\sqrt{2}} = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}
+\frac{1}{\sqrt{2}} \times \frac{\sqrt{2}}{\sqrt{2}} = \frac{\sqrt{2}}{2}
 $$
 
-Every step stayed inside the real numbers, which is exactly what the field property guarantees.
+Every step stayed inside the real numbers, as the field property says it
+must.
 
-## Where is the gap in the rationals?
-The rationals are **dense** on the number line, which means that between any two distinct rationals there is always another rational. Between 1 and 2 there is 1.5, and between 1.5 and 1.6 there is 1.55, and you can keep going forever.
+## Where are the gaps in the rational numbers?
 
-The rationals are not **complete**, and the way they fail is worth seeing. Consider the sequence $1, \sqrt{2}, \sqrt{3}, \sqrt{4}, \dots$, that is, the square roots of the counting numbers. Every term of this sequence is irrational except the perfect squares. The terms get closer and closer together, and the sequence is getting closer and closer to some limit, and that limit is $\sqrt{5}$, which is irrational.
+The rational numbers are **dense** on the number line, which means that
+between any two different rational numbers there is always another one.
+Between 1.5 and 1.6 there is 1.55, between 1.55 and 1.6 there is 1.575,
+and you can go on forever.
 
-The rationals have a hole in them at $\sqrt{5}$, a point where you can approach from either side using rational numbers but never arrive. The **rationals are not closed under limits**, and the real numbers are.
+Even so, they leave gaps. Look at the numbers 1, 1.4, 1.41, 1.414,
+1.4142, and so on, where each one has one more digit of $\sqrt{2}$. All
+of them are rational, because every decimal that ends is a fraction.
+They crowd closer and closer together, and the number they close in on
+is $\sqrt{2}$, which is not rational.
+
+The rational numbers have a hole at $\sqrt{2}$. You can get as near to
+it as you like with fractions, from below or from above, but no fraction
+sits exactly there. The real numbers have no such holes, and that is
+what **complete** means.
 
 ## What does completeness guarantee?
 
-Completeness is not an abstract nicety. It is the property that guarantees the intermediate value theorem, which says that if a continuous function takes the values 2 and 5 at two points, then somewhere in between it takes the value 3. That is the mathematical form of the fact that if you walk continuously from one side of a river to the other, at some moment you are in the river.
+Completeness guarantees the **intermediate value theorem**. It says that
+if a continuous function takes the values 2 and 5 at two points, then
+somewhere in between it takes the value 3, and every other value between
+2 and 5 as well. Crossing a river on foot gives you a picture of it. If
+you walk from one bank to the other without a jump, at some moment you
+are exactly in the middle.
 
-It is also what guarantees that the square root of every positive number exists, and that every number with a non-terminating decimal expansion is a real number. The general fact is this: a **complete ordered field** is a set of numbers that is ordered, closed under the four operations, and has no gaps. The real numbers are the unique complete ordered field, up to relabeling, and that uniqueness is why every formula you have ever seen behaves the same way everywhere.
+It also guarantees that every positive number has a square root, and
+that every endless decimal stands for a real number. Mathematicians call
+the real numbers a **complete ordered field**: they can be put in order,
+the four operations work, and there are no gaps. Any two systems with
+all of these properties match each other exactly, so there is really
+only one.
 
 ## How does the decimal expansion describe real numbers?
 
-There is a second way to describe the real numbers, and it is the more concrete one. Every real number has a decimal expansion, and the expansion either terminates, like 2.5, or repeats, like $\frac{1}{3}$, or goes on forever without repeating, like $\pi$. The first two kinds are rational and the third kind is irrational, and together the three kinds make up every real number.
+There is also a more concrete way to describe the real numbers. Each of
+them can be written as a decimal. The decimal ends, like 2.5, or
+repeats, like $\frac{1}{3} = 0.333...$, or goes on forever without
+repeating, like $\pi$. The first two kinds are rational, and the third
+kind is irrational.
 
-There is one small subtlety that catches people. Some numbers have two decimal expansions, because $0.4999...$ is the same number as $0.5$, and $2.999...$ is the same as 3. The rule is that the expansion that ends in an endless string of nines is the duplicate of the one that terminates.
+One detail surprises most people. Some numbers can be written in two
+ways, because $0.4999...$ is the same number as $0.5$, and $2.999...$ is
+the same number as 3. Every decimal that ends, except 0 itself, has a second
+form like these, with an endless string of nines.
 
 ### How do you place a number on the line?
 
-Where does $0.333...$ sit? It sits at exactly one third of the way from 0 to 1. To see it, multiply by 3 and you get $0.999...$, which is exactly 1. $\frac{1}{3} = 0.333...$, and the number is rational, which you already knew.
+Where does $0.333...$ sit? It sits exactly one third of the way from 0
+to 1. Multiply it by 3 and you get $0.999...$, which is exactly 1, so
+$0.333...$ is exactly $\frac{1}{3}$.
 
-Where does $\sqrt{2}$ sit? Between 1.4142 and 1.4143, and inside that interval, and inside the next one, and so on, forever. That is what an irrational number is on the number line: a point you can bracket more and more tightly and never land on.
+Where does $\sqrt{2}$ sit? It lies between 1.4142 and 1.4143, then
+between 1.41421 and 1.41422, and each new digit gives an interval ten
+times narrower. You can close in on an irrational number as tightly as
+you like with decimals that end, and none of them will ever be exactly
+equal to it.
 
-## What are the operations and their names?
+## What are the properties of the operations called?
 
-The real numbers come with a small set of named properties, and they are worth knowing by name because they are the vocabulary of every later argument.
+The operations on the real numbers have a few named properties, and the
+names turn up in many later arguments.
 
-They are **commutative** under addition and multiplication, so $a + b = b + a$. They are **associative**, so $(a + b) + c = a + (b + c)$. There is an **additive identity**, which is 0, and a **multiplicative identity**, which is 1. Every real number has an **additive inverse**, its negative, and every nonzero real has a **multiplicative inverse**, its reciprocal.
+Addition and multiplication are **commutative**, so $a + b = b + a$ and
+$ab = ba$. They are **associative**, so $(a + b) + c = a + (b + c)$ and
+$(ab)c = a(bc)$. There is an **additive identity**, which is 0, and a
+**multiplicative identity**, which is 1. Every real number has an
+**additive inverse**, its negative, and every real number except zero
+has a **multiplicative inverse**, its reciprocal.
 
-The distributive law ties them together: $a(b + c) = ab + ac$. That one law is the engine behind expanding brackets, and it is the law the whole of algebra is built on.
+The **distributive law** ties the two operations together:
+$a(b + c) = ab + ac$. It is the rule that lets you remove parentheses,
+and a large part of algebra is built on it.
 
-The order behaves the way you expect with the operations, with one important exception that catches people out. Multiplication by a negative number **reverses** the order, so if $a < b$ then $-a > -b$. That is the algebraic version of the fact that walking backwards along the number line moves you the other way.
+The order behaves the way you would expect, with one important
+exception. Multiplying by a negative number **reverses** it, so if
+$a < b$ then $-a > -b$. On the number line, multiplying by $-1$ reflects
+every point through zero. The numbers 2 and 5 land on $-2$ and $-5$, and
+the one that was farther to the right is now farther to the left.
 
 ## Your turn
 
-**What is completeness?** The property that there are no gaps, so that a sequence of numbers approaching a limit always has a limit inside the set.
+**What does it mean to say that the real numbers are complete?** It
+means that they have no gaps. Whenever the numbers of a sequence crowd
+closer and closer together, there is a real number that they close in
+on.
 
-**Are the rational numbers complete? Why not?** No, because a sequence of square roots of the counting numbers converges to the irrational number $\sqrt{5}$, which is not rational.
+**Why are the rational numbers not complete?** Because 1, 1.4, 1.41,
+1.414 and so on are all rational and crowd closer and closer together,
+but the number they close in on, $\sqrt{2}$, is not rational.
 
-**Simplify $\frac{1}{\sqrt{3}}$.** Multiply top and bottom by $\sqrt{3}$ to get $\frac{\sqrt{3}}{3}$.
+**How do you write $\frac{1}{\sqrt{3}}$ with a rational denominator?**
+Multiply the top and the bottom by $\sqrt{3}$, and you get
+$\frac{\sqrt{3}}{3}$.
 
-**Is 3 the same number as 2.999...?** Yes, because 2.999... is the repeating expansion that duplicates the terminating expansion of 3.
+**Why are 3 and 2.999... the same number?** Because $0.999...$ is three
+times $0.333...$, which is three times one third, or exactly 1. Adding 2
+gives $2.999... = 3$.
 
-**What does the intermediate value theorem say?** If a continuous function takes two values, then it takes every value between them somewhere in between.
+**What does the intermediate value theorem say?** If a continuous
+function takes two values, it also takes every value between them,
+somewhere in between.
 
 ## What to take away
 
-The real numbers are the rationals and the irrationals together, and they form a closed, ordered system with no gaps. The rationals alone are not complete, because sequences of them can converge to a limit that is not rational. Completeness is what guarantees square roots, the intermediate value theorem, and the existence of limits, which is why it is the property that the whole of calculus rests on.
+The real numbers are the rationals and the irrationals together. You can
+put them in order, you can add, subtract, multiply and divide them,
+except by zero, and they have no gaps. The rational numbers alone are
+not complete, because a sequence of them can close in on a number that
+is not rational. Completeness guarantees square roots, the intermediate
+value theorem and the limits of calculus.

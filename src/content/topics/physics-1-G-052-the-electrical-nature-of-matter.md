@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 52
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "How a piece of matter turned out to be mostly empty space with a tiny swarm of electrons in it."
@@ -23,12 +23,12 @@ and motion of matter possessing an electric charge.
 The history is extraordinary, because it took two thousand years and
 some of the strangest experiments in science.
 
-**Before 1600**, electricity was barely a curiosity. Ancient Egyptian
-texts from 2750 BCE described electric fish as "protectors of all other
-fish", and patients with gout were told to touch them for the cure. The
-Greeks knew that rubbed amber attracts feathers — Thales of Miletus made
-observations of static electricity around 600 BCE, though he concluded
-wrongly that it was a magnetic effect.
+**Before 1600**, electricity was barely a curiosity. Egyptian texts from
+2750 BCE described electric fish as "protectors of all other fish".
+Nearly three thousand years later, Roman doctors were telling patients
+with gout to stand on an electric ray. The Greeks knew that rubbed amber
+attracts feathers. Thales of Miletus is said to have studied it around
+600 BCE, and he concluded wrongly that it was a magnetic effect.
 
 **1600: William Gilbert.** He wrote *De Magnete*, and did the thing that
 started the field properly: he **distinguished the lodestone effect from
@@ -36,10 +36,9 @@ static electricity**. Before him, magnetism and electricity were the same
 mysterious thing. He also coined the word *electricus* — "of amber" —
 which gave us "electric" and "electricity".
 
-**1752: Benjamin Franklin.** Sold his possessions to fund his research. In
-June of that year he is reputed to have flown a kite in a storm-threatened
-sky with a metal key on the end of a dampened string. Sparks jumped from
-the key to his hand.
+**1752: Benjamin Franklin.** In June of that year he is reputed to have
+flown a kite in a storm-threatened sky with a metal key on the end of a
+dampened string. Sparks jumped from the key to his hand.
 
 **That experiment settled a question that had been open for millennia:
 lightning is electrical.** Franklin explained the Leyden jar — the
@@ -56,10 +55,12 @@ source* of electrical energy, rather than rubbing.
 light together.
 
 ## What is matter actually made of?
+
 An atom has a nucleus of protons and neutrons, with electrons around it.
-The nucleus is **about a hundred thousand times smaller across** than the
-whole atom. If an atom were a stadium, the nucleus would be a pea at
-the center, and the electrons would be somewhere out in the upper tiers.
+The nucleus is **about a hundred thousand times smaller across** than
+the whole atom. If an atom were a stadium, the nucleus would be a bead a
+few millimeters wide at the center, and the electrons would be somewhere
+out in the upper tiers.
 
 **Matter is overwhelmingly empty space.**
 
@@ -67,12 +68,14 @@ The electrons are not in fixed orbits. Quantum mechanics says they
 occupy orbitals — regions where you have a high probability of finding
 them. The picture that works for this unit is simpler:
 
-**The outer electrons are not tightly bound.** They are delocalized —
-free to move through the material.
+**In a metal, the outer electrons are not tied to any one atom.** They
+are delocalized, which means free to move through the whole piece of
+metal. In an insulator every electron stays with its own atom or its own
+bond.
 
-That is the whole of the electrical story of matter. **A conductor is
-a material with delocalized electrons. An insulator is a material whose
-electrons are stuck to their atoms.**
+That difference decides how a material behaves in a circuit. **A
+conductor is a material with delocalized electrons. An insulator is a
+material whose electrons are stuck to their atoms.**
 
 ## What is charge?
 
@@ -82,11 +85,12 @@ The presence of either a positive or negative electric charge produces an
 **electric field**. The motion of electric charge carriers is an
 **electric current**, which produces a magnetic field in turn.
 
-Charge makes a field, moving charge makes a current, and moving
-current makes a magnetic field. That chain is the whole subject, and
-we will follow it through the next ten lessons.
+Charge makes a field, moving charge makes a current, and a current makes
+a magnetic field. That chain is the whole subject, and we will follow it
+through the next ten lessons.
 
 ## Why do the electrons matter more than the nuclei?
+
 In a metal, the **positively charged atomic nuclei are fixed in place**,
 and the **negatively charged electrons are the charge carriers**, free to
 move about in the metal.
@@ -105,11 +109,9 @@ The charge carriers are not always electrons. What they always are is
 Every charged object carries a whole number of electron charges, because
 charge comes in packets and there is no half packet anywhere.
 
-
 $$
 q = n e
 $$
-
 
 $q$ is the charge in coulombs, and $n$ is the number of electrons that
 moved. The constant $e$ is the charge on one electron, which is
@@ -117,8 +119,9 @@ $-1.602 \times 10^{-19}$ C, and the minus sign is there because an electron
 is negative.
 
 Here is a calculation that turns a count of electrons into a number a
-meter could read. A balloon rubbed on a woolen jumper picks up
-$2.5 \times 10^{11}$ electrons, and the question is how much charge that is.
+meter could read. A balloon rubbed on a woolen sweater picks up
+$2.5 \times 10^{11}$ electrons, and the question is how much charge that
+is.
 
 *Step one, find the question:* the charge on the balloon, in coulombs.
 
@@ -137,9 +140,9 @@ nanocoulombs sits on a copper sphere and on a rubber balloon without the
 equation being able to say which one you meant, because a coulomb is a
 coulomb whatever it is sitting on.
 
-Nothing in it says how long the charge will last. A balloon in damp
-air keeps its charge for minutes while a charged metal sphere leaks it away
-far sooner, and the count on the meter is the same in both cases.
+Nothing in it says how long the charge will last. A balloon in dry air
+keeps its charge for a long time and the same balloon in damp air loses
+it within minutes, and the count at the start is the same in both cases.
 
 ## Your turn
 
@@ -151,7 +154,10 @@ far sooner, and the count on the meter is the same in both cases.
 
 **Why do the electrons matter more than the protons?** Because the electrons are the ones that move. They can be shifted from one object to another, which is what charging something is, while the protons are locked in the nucleus and stay put.
 
-**Where do the electrons come from when you rub a balloon against your jumper?** From one to the other. The balloon ends up with an excess of electrons and the jumper with a deficit, and both are now charged.
+**Where do the electrons come from when you rub a balloon against your
+sweater?** From the sweater. They cross from the wool to the rubber, so
+the balloon ends up with an excess of electrons and the sweater with a
+deficit, and both are now charged.
 
 ## What to take away
 

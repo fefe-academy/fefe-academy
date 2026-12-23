@@ -5,14 +5,14 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A flute, a violin and a trumpet all make the same note. They get there by completely different routes."
+cover: "A flute, a violin and a trumpet can all play the same note. They get there by completely different routes."
 ---
 Why does timing a push matter? Push a playground swing at the right moment and it goes higher and higher; push it at the wrong moment and you achieve nothing at all.
 
-Nothing about the swing has changed. Only the timing of your push
+Nothing about the swing has changed, only the timing of your push
 relative to the swing's own motion.
 
 This lesson is about resonance, about the harmonics that sit on top of
@@ -42,7 +42,7 @@ same.**
 
 **The sharpness of the peak has a name.** **The Q factor, or
 quality factor, is a dimensionless parameter that describes how
-under-damped an oscillator or resonator is, and characterizes the
+underdamped an oscillator or resonator is, and characterizes the
 bandwidth of a resonator relative to its center frequency.** It is
 defined as $Q = 2\pi \times$ (maximum energy stored) / (total energy
 lost per cycle at resonance). **A high Q means a narrow band of
@@ -65,12 +65,13 @@ are the antinodes.** **The locations at which the absolute value of the
 amplitude is minimum are called nodes, and the locations where the
 absolute value of the amplitude is maximum are called antinodes.**
 
-**A standing wave is not a wave that travels. It is a pattern that
-stays put while the medium inside it oscillates in and out.** That is
-why the frequency of a standing wave is fixed by the boundary
-conditions, and why the pattern of nodes is what you see.
+**A standing wave is not a wave that travels. It is a pattern that stays
+put while the medium inside it oscillates in and out.** Only the
+patterns that fit between the two ends survive, which is why the
+boundary conditions decide the frequencies you get.
 
 ## How do three instruments produce the same note differently?
+
 **A string fixed at both ends.** **The transverse vibration of a string
 is a function of tension and inertia, and is constrained by the length
 of the string as the ends are fixed.** This constraint limits the steady
@@ -103,6 +104,7 @@ tension and its mass per unit length — $f_1 = \frac{1}{2L}\sqrt{T/\mu}$
 fingerboard, which shortens the vibrating length.**
 
 ## What is timbre?
+
 **A harmonic is a sinusoidal wave whose frequency is a positive integer
 multiple of the fundamental frequency in a periodic signal.** A note
 on a piano and the same note on a violin have the same fundamental but
@@ -113,10 +115,11 @@ clarinet playing the same pitch.**
 **There is a practical version of this.** **An important difference
 between bowing and plucking a string is that in the former the
 phenomenon is periodic so that the overtones are kept in a strictly
-harmonic relationship to the fundamental.** Pluck a string and you get a
-harsh, bright spectrum full of non-harmonic content; bow it and the
-overtones settle into exact multiples. **Application of the bow
-close to the bridge produces an intense sound that acoustically
+harmonic relationship to the fundamental.** Pluck a string and its
+overtones come out very slightly sharp of exact multiples, because a
+real string is a little stiff, and each one fades at its own rate. Bow
+it, and the moving bow locks them into exact multiples. **Application of
+the bow close to the bridge produces an intense sound that acoustically
 emphasizes the upper harmonics.**
 
 ## How do you calculate harmonic frequencies?
@@ -127,24 +130,20 @@ frequency?**
 
 **Step one, the wave speed.**
 
-
 $$
-v = \sqrt{\frac{T}{\mu}} = \sqrt{\frac{55}{5.6 \times 10^{-4}}} = \sqrt{98\,214} \approx 313\ \text{m/s}
+v = \sqrt{\frac{T}{\mu}} = \sqrt{\frac{55}{5.6 \times 10^{-4}}} = \sqrt{98{,}214} \approx 313\ \text{m/s}
 $$
-
 
 **Step two, the fundamental.** The string is fixed at both ends, so half
 a wavelength fits along it:
-
 
 $$
 f_1 = \frac{v}{2L} = \frac{313}{2 \times 0.320} = \frac{313}{0.640} \approx 489\ \text{Hz}
 $$
 
-
-**Check it.** 489 Hz is close to B4, a semitone above the A above
-middle C at 440 Hz, which is roughly where a violin's open A string
-sits.
+**Check it.** A violin's open A string plays 440 Hz, and the B a whole
+tone above it is 494 Hz. This string comes out at 489 Hz, just below
+that B, which is a believable note for a violin.
 
 ## Your turn
 
@@ -159,10 +158,10 @@ harmonics change the timbre.
 Lightly. A high Q means a low rate of energy loss relative to the
 stored energy.
 
-**The driving frequency is 1% above the natural frequency of a
-lightly damped oscillator. Will the response be large?** No. The
-resonance is narrow, and 1% off the peak the amplitude has fallen well
-below its maximum.
+**An oscillator with a Q factor of 500 is driven 1% above its natural
+frequency. Will the response be large?** No. The resonance is narrow,
+and 1% off the peak the amplitude has fallen to about a tenth of its
+maximum.
 
 **Why does pushing a swing work only if you push in step with it?**
 So that your push does positive work at the moment the swing is moving
@@ -171,10 +170,10 @@ most, adding energy to the system instead of taking it out.
 ## What to take away
 
 A system driven at its natural frequency absorbs energy and swings
-violently, and how sharply it does so is measured by the Q factor.
+widely, and how sharply it does so is measured by the Q factor.
 Resonance in the form of standing waves is what turns a string or a
 column of air into a musical instrument, and the allowed modes are set
 by the boundary conditions — half-wavelengths for a string or an open
-pipe, quarter-wavelengths for a closed one. The mixture of
-harmonics above the fundamental is what makes a flute sound like a flute
-and not like a clarinet.
+pipe, quarter-wavelengths for a closed one. The mixture of harmonics
+above the fundamental is what makes a flute sound like a flute and not
+like a clarinet.

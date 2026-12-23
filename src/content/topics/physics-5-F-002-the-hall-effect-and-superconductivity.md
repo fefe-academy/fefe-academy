@@ -5,14 +5,21 @@ subject: physics
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "A voltage that appears across a conductor for no reason other than a magnetic field, and the matter that loses its resistance entirely below 4.2 kelvin."
+cover: "A voltage that appears across a conductor for no reason other than a magnetic field, and a metal that loses its resistance entirely below 4.2 kelvin."
 ---
-What happens when you run a current along a piece of metal and put a magnetic field across it? A voltage appears across the metal in the direction perpendicular to both. That voltage was found in 1879 by a graduate student named Edwin Hall, who was working on the electromagnetic theory of James Clerk Maxwell, and his measurements were an experimental tour de force, published under the name "On a New Action of the Magnet on Electric Currents".
+What happens when you run a current along a piece of metal and put a
+magnetic field across it? A voltage appears across the metal in the
+direction perpendicular to both. That voltage was found in 1879 by a
+young American physicist named Edwin Hall, who was working on the
+electromagnetic theory of James Clerk Maxwell. The voltage is tiny, so
+measuring it at all was a feat, and he published it under the name "On a
+New Action of the Magnet on Electric Currents".
 
-Eighteen years before the electron was discovered.
+The discovery came eighteen years before anyone knew that electrons
+exist.
 
 ## What is the Hall effect?
 
@@ -20,9 +27,8 @@ Eighteen years before the electron was discovered.
 electrical conductor that is transverse to an electric current in the
 conductor and to an applied magnetic field perpendicular to the current.**
 
-That potential difference is the Hall voltage, and the Hall
-coefficient is the ratio of the induced electric field to the product of
-the current density and the applied magnetic field, and it depends on the
+That potential difference is the Hall voltage. The Hall coefficient
+is the ratio of the induced electric field to the product of the current density and the applied magnetic field. It depends on the
 type, number and properties of the charge carriers that carry the
 current.
 
@@ -68,7 +74,9 @@ $$
 R_H = \frac{1}{nq}
 $$
 
-The Hall voltage across a sample of width $w$ is $V_H = E_y w$, so
+A sample of width $w$ and thickness $t$ that carries a current $I$ has a
+current density $j_x = I/(wt)$. The Hall voltage across its width is
+$V_H = E_y w$, so
 
 $$
 V_H = \frac{R_H I B}{t}
@@ -80,30 +88,29 @@ holes.
 
 ### How do you calculate the carrier density?
 
-A copper sample carries 5.0 A in a magnetic field of 0.80 T, and the
-Hall voltage across it is 0.62 mV, and the sample is 1.0 mm thick.
+A copper strip 0.10 mm thick carries 5.0 A in a magnetic field of 0.80
+T, and the Hall voltage across it is 2.2 μV.
 
 The Hall coefficient is
 
 $$
-R_H = \frac{V_H t}{I B} = \frac{(0.62\times10^{-3})(1.0\times10^{-3})}{(5.0)(0.80)} = \frac{6.2\times10^{-7}}{4.0} = 1.55\times10^{-7} \text{ m}^3/\text{C}
+R_H = \frac{V_H t}{I B} = \frac{(2.2\times10^{-6})(1.0\times10^{-4})}{(5.0)(0.80)} = \frac{2.2\times10^{-10}}{4.0} = 5.5\times10^{-11} \text{ m}^3/\text{C}
 $$
 
 Then the carrier density is
 
 $$
-n = \frac{1}{e|R_H|} = \frac{1}{(1.602\times10^{-19})(1.55\times10^{-7})} = \frac{1}{2.48\times10^{-26}} = 4.0\times10^{25} \text{ m}^{-3}
+n = \frac{1}{e|R_H|} = \frac{1}{(1.602\times10^{-19})(5.5\times10^{-11})} = \frac{1}{8.8\times10^{-30}} = 1.1\times10^{29} \text{ m}^{-3}
 $$
 
-Copper has one free electron per atom, and with about
-$8.5\times10^{28}$ atoms per cubic meter, this gives a measured density
-that is a small fraction of the atomic density, and that gap is the
-interesting part. Only about one electron in every two thousand is
-free to conduct, because the others are bound into the filled core bands.
+Copper has about $8.5\times10^{28}$ atoms per cubic meter, so the
+measurement says that each atom gives up roughly one electron to carry
+the current. Nobody can see those electrons or count them one by one. A
+magnet and a sensitive voltmeter do the counting.
 
 Hall sensors use the effect for position sensing in machinery, for
-current sensing in power distribution, and as switches in keyboards. 
-the sign of the Hall voltage in a semiconductor tells you which type of
+current sensing in power distribution, and as switches in keyboards. The
+sign of the Hall voltage in a semiconductor tells you which type of
 doping you have.
 
 ## What is meant by superconductivity?
@@ -114,51 +121,51 @@ There is a state of matter in which the resistance simply vanishes.
 a critical temperature, together with the expulsion of magnetic fields from
 its interior.**
 
-It was discovered in solid mercury on April 8, 1911, by Heike
-Kamerlingh Onnes, studying the resistance of mercury at cryogenic
-temperatures using the recently produced liquid helium. At 4.2 K he
-observed that the resistance abruptly disappeared. In
-the same experiment he also observed the superfluid transition of helium
-at 2.2 K, without recognizing its significance.
+Heike Kamerlingh Onnes discovered it in Leiden on April 8, 1911, while
+he was measuring the resistance of solid mercury cooled with liquid
+helium, which he had learned to make three years earlier. His notebook
+for that day records the resistance as practically zero at about 3 K,
+and later experiments that year showed that it vanishes suddenly at
+about 4.2 K. The same notebook entry describes a change in the liquid
+helium itself, near 2.2 K, which was the superfluid transition. He did
+not recognize its significance.
 
-In subsequent decades it was observed in several other materials: tin
-and lead at 3.8 K and 7 K in 1913, and niobium nitride at 16 K in 1941.
+In the following decades it was observed in several other materials: tin
+at 3.7 K and lead at 7 K by 1913, and niobium nitride at 16 K in 1941.
 
 ## What are the Meissner effect and critical temperature?
 
 Formulating a theory of superconductivity was one of the hardest
-problems in physics during the 20th century. The breakthrough came
-from an experiment by Meissner and Ochsenfeld in 1933, who discovered that
-superconductors exponentially expelled all internal magnetic fields as
-they crossed the superconducting threshold, and this has come to be known
-as the Meissner effect.
+problems in physics during the 20th century. A breakthrough came from an
+experiment by Meissner and Ochsenfeld in 1933, who discovered that a
+superconductor pushes magnetic fields out of its interior as it crosses
+the superconducting threshold. This has come to be known as the Meissner
+effect.
 
 This is the crucial distinction. A perfect conductor with zero
 resistance would let an existing magnetic field inside it stay there, while
 a superconductor expels it. Superconductivity is a distinct
 thermodynamic state, not merely a perfect conductor.
 
-A superconductor is generally considered high-temperature if it
-reaches a superconducting state above 30 K, as in the initial discovery by
-Georg Bednorz and K. Alex Müller. It may also reference materials that
-transition when cooled using liquid nitrogen, at only $T_c > 77$ K. 
-that 77 K matters commercially, because liquid nitrogen boils at 77 K and
-is far cheaper and easier to handle than liquid helium.
+A superconductor is generally considered high-temperature if it reaches
+a superconducting state above 30 K, as in the initial discovery by Georg
+Bednorz and K. Alex Müller. The name is also used for materials that
+superconduct above 77 K. That temperature matters commercially, because
+liquid nitrogen boils at 77 K and is far cheaper and easier to handle
+than liquid helium.
 
-## What is the Hall effect used for?
+## What are superconductors used for?
 
 Superconducting magnets are some of the most powerful electromagnets
 known. They are used in MRI and NMR machines, in mass spectrometers, in
 accelerator magnets and in the plasma confining magnets of some
 tokamaks. They can also be used for magnetic separation, where weakly
-magnetic particles are extracted from a background of less or non-magnetic
-particles, and in large wind turbines, with an industrial grade 3.6
-megawatt superconducting windmill generator tested successfully in
-Denmark.
+magnetic particles are extracted from a background of less magnetic or
+non-magnetic ones. A 3.6 megawatt wind turbine with a superconducting generator has been tested successfully in Denmark.
 
 In the 1950s and 1960s superconductors were used to build experimental
 digital computers using cryotron switches, and more recently to make
-rapid single flux quantum circuits and radio-frequency filters for mobile
+rapid single flux quantum circuits and radio-frequency filters for cell
 phone base stations.
 
 ## Your turn
@@ -168,9 +175,10 @@ carriers are electrons, since $R_H = 1/(nq)$ is negative for negative
 charge.
 
 **Why does the Hall voltage depend on the thickness of the sample?**
-Because $V_H = R_H I B/t$, and the current density $j_x = I/(wt)$ falls as
-the sample gets thicker while the Hall field stays the same for a given
-carrier density.
+Because the same current spread through a thicker sample means a lower
+current density. The carriers drift more slowly, the magnetic force on
+them is smaller, and so is the voltage. That is the $t$ in
+$V_H = R_H I B/t$.
 
 **What distinguishes a superconductor from a perfect conductor?** The
 Meissner effect: a superconductor expels magnetic fields from its interior,
@@ -189,6 +197,6 @@ The Hall effect turns a magnetic field and a current into a voltage, and
 the size and sign of that voltage give the density and the sign of the
 charge carriers in a material. Superconductivity is the extreme case,
 where the resistance vanishes and the Meissner effect expels magnetic
-fields entirely. The practical threshold is the 77 K of liquid
-nitrogen, which makes superconducting magnets and SQUID sensors
-engineering rather than physics.
+fields entirely. The practical threshold is 77 K, because a material
+that superconducts above it can be cooled with liquid nitrogen instead
+of liquid helium.

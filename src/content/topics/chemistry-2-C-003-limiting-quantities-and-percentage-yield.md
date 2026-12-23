@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "In a reaction, one ingredient runs out before the others do, and the one that runs out is the one that decides how much product you actually get."
@@ -20,14 +20,12 @@ in chemistry.
 **The limiting reagent is the reactant that is completely consumed first,
 and it is the one that limits how much product can form.**
 
-The other reagent, or reagents, are called the excess, because
-there is more of them than the reaction needs. The key phrase in
-that definition is "because the reaction cannot continue without it."
-As long as some of the limiting reagent is left, the reaction keeps
-going. When it is gone, it stops, no matter how much of the other
-stuff is standing there.
+The other reagent, or reagents, are in excess, because there is more of
+them than the reaction needs. As long as some of the limiting reagent is
+left, the reaction can keep going. When it is gone, the reaction stops,
+no matter how much of the others is still in the flask.
 
-Here is the thing that catches people out. You cannot tell which
+Here is the thing that trips people up. You cannot tell which
 reagent is limiting by looking at the masses. You have to convert
 both masses into moles first, because the reaction cares about
 particles and not about grams.
@@ -41,10 +39,10 @@ $$
 \text{Fe} + \text{S} \rightarrow \text{FeS}
 $$
 
-Suppose you have 10.0 grams of iron and 10.0 grams of sulfur. 
-they weigh exactly the same, and you might expect them to be used up at
-the same time. They are not, because the iron atom is much heavier
-than the sulfur atom, so the same mass contains far fewer iron atoms.
+Suppose you have 10.0 grams of iron and 10.0 grams of sulfur. They weigh
+exactly the same, and you might expect them to be used up at the same
+time. They are not, because the iron atom is much heavier than the
+sulfur atom, so the same mass contains far fewer iron atoms.
 
 The molar mass of iron is 55.845 grams per mole and of sulfur is
 32.06 grams per mole, so:
@@ -70,23 +68,21 @@ $$
 
 ## How can you quickly spot the limiting reagent?
 
-There is a second method, and it is the one to use when you want to
-avoid dividing by molar masses twice.
+There is a quicker way to compare the reactants, and it works for any
+number of them.
 
-You divide the moles of each reactant by the coefficient in front of
-it in the balanced equation. The reagent with the **smallest
-result** is the limiting one, and it does not matter that the others are
-in excess.
+You divide the moles of each reactant by the coefficient in front of it
+in the balanced equation. The reagent with the **smallest result** is
+the limiting one, and everything else is in excess.
 
 For the iron and sulfur, the coefficients are both 1, so the
-quotients are 0.1791 and 0.3119, and the smaller is the iron, and that
-is the answer, and it agrees with the calculation above.
+quotients are 0.1791 and 0.3119. The iron has the smaller one, so it is the limiting reagent, which agrees with the calculation above.
 
 The reason the division by the coefficient is there is worth
-understanding. When a reagent has a coefficient of 2, then every
-one of its molecules goes into a reaction that consumes two of the other
-reagent, so a small amount of it can soak up a large amount of the
-other, and the raw mole counts would then mislead you.
+understanding. A coefficient of 2 means that two units of that reagent
+are used up every time the reaction happens, so it runs out twice as
+fast as its raw mole count suggests. Dividing by the coefficient
+corrects for that.
 
 ### How do you calculate with a coefficient that matters?
 
@@ -94,16 +90,16 @@ Consider making calcium oxide from calcium and oxygen, where the
 equation is $2\text{Ca} + \text{O}_2 \rightarrow 2\text{CaO}$.
 Suppose you have 10.0 grams of calcium and 10.0 grams of oxygen.
 
-The molar masses are 40.078 for calcium and 32.00 for oxygen, so
-there are $10.0 / 40.078 = 0.2495$ moles of calcium and $10.0 / 32.00
-= 0.3125$ moles of oxygen. Dividing by the coefficients gives 0.2495
-over 2, which is 0.1247, and 0.3125 over 1, which is 0.3125. The
-smaller is 0.1247, so the calcium is the limiting reagent, and it makes
-0.2495 moles of calcium oxide, which is $0.2495 \times 56.077 = 14.0$
-grams.
+The molar masses are 40.078 for calcium and 32.00 for oxygen, so there
+are $10.0 / 40.078 = 0.2495$ moles of calcium and
+$10.0 / 32.00 = 0.3125$ moles of oxygen. Dividing by the coefficients
+gives 0.2495 over 2, which is 0.1248, and 0.3125 over 1, which is
+0.3125. The smaller is 0.1248, so the calcium is the limiting reagent,
+and it makes 0.2495 moles of calcium oxide, which is
+$0.2495 \times 56.077 = 14.0$ grams.
 
-Note that the oxygen is more than three quarters unused, and that is
-the sort of waste that a well-planned process avoids.
+Note that about three fifths of the oxygen is unused, and that is the
+sort of waste that a well-planned process avoids.
 
 ## What are theoretical yield and percentage yield?
 
@@ -111,13 +107,11 @@ That 15.74 grams is the **theoretical yield**: the amount you would
 get if the reaction went perfectly and every molecule found a partner.
 
 Real reactions do not go perfectly. Some product is lost when it
-is poured from one container to another, and some stays dissolved in the
-solvent, and some goes on to react further, and in any real reaction
-you get less than the theoretical amount.
+is poured from one container to another, some stays dissolved in the solvent, and some goes on to react further, so any real reaction gives less than the theoretical amount.
 
-The fraction you actually get is called the actual yield, and the
+The amount you really collect is called the **actual yield**, and the
 actual yield written as a percentage of the theoretical yield is the
-percentage yield.
+**percentage yield**.
 
 $$
 \%\text{ yield} = \frac{\text{actual yield}}{\text{theoretical yield}} \times 100
@@ -133,26 +127,23 @@ $$
 $$
 
 A percentage yield of 70 percent is quite normal for an organic
-reaction, and a percentage yield of 95 percent is excellent, and a
-percentage yield over 100 percent is not good news at all: it means
-there is an error somewhere, or the product was wet, or it was not pure.
+reaction, and 95 percent is excellent. A percentage yield over 100 percent is not good news at all. It means there is an error somewhere, or the product was wet, or it was not pure.
 
 ## Why does this matter beyond the textbook?
 
-The limiting reagent is not only an arithmetic problem, and it is
-the reason a reaction has to be planned and not just mixed.
+The limiting reagent is the reason a reaction has to be planned and not
+just mixed.
 
 The cost of a reaction is set by the reagent that runs out first.
 If you are making a lot of product, and one reagent is expensive
 and the other is cheap, then you make sure the expensive one is the
 limiting one, so that none of it is wasted. The same is true of the
-energy, and of the time, and of the space in the reactor.
+energy, the time and the space in the reactor.
 
-On the other side of the same idea, a percentage yield is a measure
-of how well a process is working, and industrial chemists chase it
-because every point of yield is money. When a company works out
-that a reaction gives 40 percent instead of 80 percent, that is not an
-exercise, that is a plant that is losing half of what it paid for.
+On the other side of the same idea, a percentage yield is a measure of
+how well a process is working, and industrial chemists chase it because
+every point of yield is money. When a reaction gives 40 percent instead
+of 80 percent, the plant is losing half of what it paid for.
 
 ## Your turn
 
@@ -164,9 +155,10 @@ reagent is still there.
 limiting reagent?** Because the reaction happens particle by particle in
 a fixed ratio, and grams do not tell you how many particles there are.
 
-**5.0 grams of magnesium reacts with 5.0 grams of sulfur. Which one
-runs out first?** Magnesium. It is 0.206 moles against 0.156 moles of
-sulfur, so the sulfur runs out first and is the limiting reagent.
+**5.0 grams of magnesium reacts with 5.0 grams of sulfur to make
+magnesium sulfide, MgS. Which one runs out first?** Sulfur. There are
+0.206 moles of magnesium and only 0.156 moles of sulfur, and they react
+one for one, so the sulfur is the limiting reagent.
 
 **A reaction has a theoretical yield of 25.0 grams and a percentage
 yield of 82 percent. What did you actually recover?** 20.5 grams.

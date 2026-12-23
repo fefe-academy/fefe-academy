@@ -5,18 +5,18 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A pulse is a mixture of frequencies, and the mixture does not always travel at the speed of any one of its parts."
 ---
 Why does nature almost never produce a single wave with a single frequency? That is an idealization: a pulse of sound, a flash of light, a click of a mouse and a burst of radio signal are all real signals, and all of them are made of many frequencies mixed together.
 
-When you mix many frequencies, the mixture does not always travel at
-the speed of one of its parts. That fact, which took a century and a
-half to understand, is called dispersion, and it explains why a prism
-splits light, why a rainbow forms, and why a pulse in an optical fiber
-spreads out as it travels.
+In most materials waves of different frequencies travel at different
+speeds, so the mixture does not always travel at the speed of any one of
+its parts. That is called dispersion, and it explains why a prism splits
+light, why a rainbow forms, and why a pulse in an optical fiber spreads
+out as it travels.
 
 ## What is a wave packet?
 
@@ -29,9 +29,9 @@ wavenumbers, with phases and amplitudes arranged so that they interfere
 constructively over a small region of space and destructively everywhere
 else.
 
-The stone thrown into a still pond makes the shape of this. The
-expanding ring is the wave group, and inside it are individual crests
-moving faster than the group as a whole.
+A stone thrown into a still pond shows it. The expanding ring is the
+wave group, and inside it are individual crests moving faster than the
+group as a whole.
 
 There is a hard constraint here. Any signal of limited width in
 time or space requires many frequency components clustered around a center
@@ -58,8 +58,8 @@ The function $\omega(k)$ that relates angular frequency to angular
 wavenumber is called the dispersion relation, and it is the whole story.
 If $\omega$ is directly proportional to $k$, then $v_g = v_p$ exactly
 and a wave of any shape travels undistorted. If $\omega = ak + b$ with
-$b \neq 0$, the two velocities differ but the packet keeps its shape. 
-if $\omega$ is not even linear in $k$, the envelope distorts as it
+$b \neq 0$, the two velocities differ but the envelope keeps its shape.
+If $\omega$ is not even linear in $k$, the envelope distorts as it
 travels, because each frequency component moves at its own group
 velocity.
 
@@ -101,11 +101,12 @@ $$
 v_g = \frac{\partial \omega}{\partial k} = \frac{g}{2\sqrt{gk}} = \frac{1}{2}\sqrt{\frac{g}{k}}
 $$
 
-$v_g = v_p/2$. That ratio has a visible consequence: the
-Kelvin wake behind a ship. The two wake arms meet the direction of
-travel at an angle of $\arcsin(1/3) = 19.47°$, and this holds for every
-speed, which is why the wake angle behind a slow dinghy and behind a fast
-container ship is the same.
+$v_g = v_p/2$. That ratio has a visible consequence: the Kelvin wake
+behind a ship. The two arms of the wake meet the direction of travel at
+an angle of $\arcsin(1/3) = 19.47^\circ$, and the angle is the same for a
+slow dinghy and a big container ship. It fails for boats that go very
+fast for their length. A study published in 2013 showed that their wakes
+are narrower, because a short hull hardly raises the longest waves.
 
 ### What are the numbers for a deep-water wave?
 
@@ -135,31 +136,31 @@ $$
 The group velocity has the extra term
 
 $$
-v_g = \frac{c}{n} - \frac{\lambda_0 \partial n}{\partial \lambda_0} = v_p\left(1 + \frac{\lambda}{n}\frac{\partial n}{\partial \lambda}\right)
+v_g = \frac{c}{n - \lambda_0 \, \partial n/\partial \lambda_0} \approx v_p\left(1 + \frac{\lambda_0}{n}\frac{\partial n}{\partial \lambda_0}\right)
 $$
 
-For most transparent materials the refractive index decreases with
-increasing wavelength, so $\partial n/\partial \lambda < 0$, and the group
-velocity comes out slightly below the phase velocity. In a prism, blue
-light is slowed more than red light, and the angles of refraction differ,
-and the beam fans into colors.
+Here $\lambda_0$ is the wavelength in a vacuum. For most transparent
+materials the refractive index decreases with increasing wavelength, so
+$\partial n/\partial \lambda_0 < 0$, and the group velocity comes out
+slightly below the phase velocity. In a prism, blue light is slowed more
+than red light, so the angles of refraction differ and the beam fans out
+into colors.
 
-A fiber optic cable is a good demonstration of the difference. 
-group velocity dispersion causes pulses of light to spread as they
-travel, and after enough distance the pulses overlap and the signal is
-destroyed. One of the great practical uses of the theory is the
-zero-dispersion wavelength, a particular color of light for which the
-material dispersion and the waveguide dispersion very nearly cancel.
+A fiber optic cable is a good demonstration of the difference. Group
+velocity dispersion causes pulses of light to spread as they travel, and
+after enough distance the pulses overlap and the signal is destroyed.
+One of the great practical uses of the theory is the zero-dispersion
+wavelength, a particular color of light for which the material
+dispersion and the waveguide dispersion very nearly cancel.
 
 ## Where does dispersion turn up in matter?
 
-Quantum mechanics needed the same idea before it was needed for
-engineering. Erwin Schrödinger solved his wave equation for a quantum
-harmonic oscillator and introduced the superposition principle, and used it
-to show that a compact state could persist. The following year
-Werner Heisenberg published his paper on the uncertainty principle, showing
-that Schrödinger's results applied to quantum harmonic oscillators and not,
-for instance, to the Coulomb potential of an atom.
+Quantum mechanics uses the same idea for particles. In 1926 Erwin
+Schrödinger added together solutions of his wave equation for a quantum
+oscillator and built a packet that swings back and forth without
+spreading. The following year Werner Heisenberg, in his paper on the
+uncertainty principle, showed that the oscillator is a special case, and
+that a packet in an atom does spread.
 
 The price is spreading. The narrower a wave packet, the better
 localized the position, and the larger the spread in momentum. In
@@ -171,26 +172,28 @@ T \approx \frac{m(\Delta x)^2}{\hbar}
 $$
 
 Because $\hbar$ is so small, a wave packet on the scale of a macroscopic
-object spreads only over cosmic timescales. A packet the size of an
-atom spreads so fast that it is unrecognizable within one orbit.
+object spreads only over cosmic timescales. An electron packet the size
+of an atom doubles in width in about $10^{-16}$ s.
 
 ## Your turn
 
 **A medium has $\omega = ck^2$. What are the phase and group
 velocities?** $v_p = \omega/k = ck$, and $v_g = \partial\omega/\partial k = 2ck$, so the group moves twice as fast as the crests.
 
-**Why can a single frequency not carry a sharp pulse?** Because a
-finite-width signal needs a range of frequencies, and a range of
-frequencies means a range of group velocities.
+**Why can a single frequency not carry a sharp pulse?** Because a pure
+tone goes on with the same strength forever. To make a wave that exists
+only for a moment, you have to add many frequencies that cancel out
+everywhere else.
 
 **The Kelvin wake angle is 19.47°. What is the ratio of group to phase
-velocity for deep water waves?** $\sin(19.47°) = 1/3$, and since $v_g =
-v_p/2$ the ratio is 0.5. The wake geometry involves $v_p/(2v_g)$, which
-gives $1/3$.
+velocity for deep water waves?** $v_g/v_p = 0.5$. If you call that ratio
+$r$, the geometry of the wake gives
+$\sin\theta = r/(2 - r) = 0.5/1.5 = 1/3$, and the angle whose sine is
+$1/3$ is 19.47°.
 
-**What happens to the dispersion of a pulse traveling through glass as
-it gets longer?** It spreads more, because the different frequency
-components accumulate more separation over a longer distance.
+**What happens to a pulse of light the further it travels through
+glass?** It spreads more and more, because the different frequencies in
+it move further apart as they go.
 
 **Why does a narrow wave packet mean a large momentum spread?** Because
 the Fourier transform of a narrow function is a wide one, and position and
@@ -198,9 +201,9 @@ momentum wave functions are Fourier transform pairs.
 
 ## What to take away
 
-A real signal is a packet of many frequencies, and its envelope travels at
-the group velocity while its crests travel at the phase velocity. The two
-differ exactly when the dispersion relation is not linear, and that
-difference is what makes a pulse distort. The same mathematics that
-explains rainbows and fiber optics governs how a quantum particle spreads
-out in space.
+A real signal is a packet of many frequencies, and its envelope travels
+at the group velocity while its crests travel at the phase velocity. The
+two differ whenever $\omega$ is not simply proportional to $k$, and when
+the relation between them is curved, the pulse spreads as it travels.
+The same mathematics that explains rainbows and fiber optics governs how
+a quantum particle spreads out in space.

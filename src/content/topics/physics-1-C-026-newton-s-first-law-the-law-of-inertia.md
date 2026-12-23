@@ -5,17 +5,18 @@ subject: physics
 unit: "C"
 order: 26
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Why a bus jolt throws you forward, and why nothing keeps a puck moving except friction."
+cover: "Why a braking bus throws you forward, and why a puck on perfect ice needs nothing to keep it moving."
 ---
-Why do you fall forwards when the bus brakes? The bus brakes, you lurch forwards, and nobody pushed you — the bus pushed itself, and you went on.
+Why do you fall forward when the bus brakes? The bus brakes, you lurch
+forward, and nobody pushed you. The bus slowed down and you kept going.
 
-Yet the law that explains it says you should have stayed exactly where
-you were. This is the first of Newton's three laws, and the one that
-sounds most obviously wrong until you have thought about it for five
-minutes.
+The law that explains it says you were only carrying on with what you
+were already doing. This is the first of Newton's three laws, and the
+one that sounds most obviously wrong until you have thought about it for
+five minutes.
 
 ## What does Newton's first law say?
 
@@ -23,8 +24,9 @@ minutes.
 line, unless acted upon by an unbalanced force.**
 
 Read that again, paying attention to the last four words. Not unless
-acted upon by a force — by an **unbalanced** force. A single push on a
-hockey puck does nothing, because friction cancels it out immediately.
+acted upon by a force — by an **unbalanced** force. Push gently on a
+heavy box and it stays where it is, because friction pushes back just as
+hard and the two forces balance.
 
 The law can be written down, and it is the second law with the
 acceleration set to zero:
@@ -37,6 +39,7 @@ Read that as one sentence: when the acceleration is zero, the net force
 is zero. The whole of the first law follows from the second.
 
 ## Which part of the law is not intuitive?
+
 A ball rolling on a table slows down and stops. The law says an object in motion stays in motion at a constant speed in a straight line. Both cannot be true.
 
 They can, because the ball is not a lone object on a frictionless table.
@@ -51,16 +54,16 @@ tendency of an object to keep doing what it is already doing. A thing at
 rest wants to stay at rest, and a thing moving wants to keep moving at the
 same speed in the same direction.
 
-## Why do you lurch forwards when the bus brakes?
+## Why do you lurch forward when the bus brakes?
 
-Back to the bus. It brakes, the car slows down, and you keep going
-forward at the speed you had. The seatbelt is the unbalanced force that
-stops you.
+Back to the bus. It brakes, it slows down, and you keep going forward at
+the speed you had. The unbalanced force that stops you comes from the
+seatbelt, or from the pole you grab.
 
-Here is the strange bit: **you did not feel the bus push you forward.**
-What you felt was the seatbelt pulling you back, and your body pressing
-against it. The bus was never in contact with your chest when you
-lurched forward.
+Here is the strange part: **you did not feel the bus push you forward.**
+What you felt was the belt or the pole pulling you back, and your body
+pressing against it. The bus was never in contact with your chest when
+you lurched forward.
 
 That tells you something important. When the bus accelerates, what
 you feel is the force from the thing you are in contact with — the seat,
@@ -68,20 +71,21 @@ the belt, the floor. The lurching is your inertia resisting the change.
 
 ### How do you work through the suitcase example?
 
-A suitcase stands on the floor of a train. The train pulls away, and
-the suitcase appears to fall backwards. Why?
+A suitcase on wheels stands in the aisle of a train. The train pulls
+away, and the suitcase appears to roll backward. Why?
 
-*Step one, find the question:* why the suitcase appears to move backwards.
+*Step one, find the question:* why the suitcase appears to move backward.
 
-*Step two, the givens:* the train accelerates forward, and the suitcase is
-on the floor.
+*Step two, the givens:* the train accelerates forward, and the suitcase
+is on wheels that roll freely.
 
 *Step three, the formula:* with no net force, the velocity does not change.
 
-*Step four, substitute:* the floor does not push the suitcase horizontally,
-so the horizontal net force on it is zero, so its acceleration is zero, so
-its velocity does not change. It keeps the speed it had when the train
-started, and the train moves out from under it.
+*Step four, substitute:* on freely rolling wheels the floor barely
+pushes the suitcase horizontally, so the horizontal net force on it is
+close to zero, so its acceleration is zero, so its velocity does not
+change. It keeps the speed it had when the train started, and the train
+moves out from under it.
 
 *Step five, the check:* if the suitcase had been tied to the floor, the floor
 would have pushed it forward, and it would have accelerated with the train.
@@ -90,7 +94,7 @@ would have pushed it forward, and it would have accelerated with the train.
 
 The law says nothing about objects at rest; those are just the case
 where the velocity happens to be zero. It does not say a moving object
-needs a force to keep moving, which is the commonest misreading of it.
+needs a force to keep moving, which is the most common misreading of it.
 
 That misreading comes from reading the word "rest" in the law and
 thinking rest is the special case. It is not: rest is the case where
@@ -113,15 +117,16 @@ far, and why a curling stone travels smoothly.
 
 ## Did Galileo get there first?
 
-Newton was not the first to see this. Galileo, three hundred years
-earlier, noticed something odd about the ground: it is easier to keep a
-heavy object moving than to start it moving, and once it is moving it will
-carry on unless something slows it.
+Newton was not the first to see this. Galileo, writing about fifty years
+earlier, argued that a ball rolling along a perfectly smooth, level
+surface would carry on forever unless something slowed it.
 
-He did experiments people had not thought to do before. He had a
-chute, a ball, and a water bowl, and he measured how far the ball rolled
-after rolling down different heights. The pattern he found led directly
-to the first law.
+He did experiments people had not thought to do before. He rolled a
+bronze ball down a grooved ramp and timed it by weighing the water that
+ran out of a vessel. He also pictured a ball rolling down one slope and
+up another, always trying to climb back to the height it started from.
+Make the second slope flatter and flatter and the ball has to go further
+and further. That picture led directly to the first law.
 
 ## What changes your mind about the law?
 
@@ -129,19 +134,19 @@ There is a deeper version of the law worth knowing, because it changes
 what "rest" means.
 
 The modern reading is this: **there is no way to tell, by any experiment
-inside a closed system, which of two observers is really moving.** One
-observer's state of rest is another observer's state of uniform motion in a
-straight line, and no experiment can say which is correct.
+inside a closed system, which of two observers is really moving, as long
+as neither of them is accelerating.** One observer's state of rest is
+another observer's state of uniform motion in a straight line, and no
+experiment can say which is correct.
 
 You standing on the ground watching a train go past are an inertial
-observer. Is the passenger sitting in the train, feeling nothing
-unusual. From inside the train everything is at rest — and that is just
-as true as your view.
+observer. So is the passenger sitting in the train, as long as it runs
+smoothly at a steady speed. From inside the train everything is at rest
+— and that is just as true as your view.
 
 **There is no absolute standard of rest.** Motion only means anything
 relative to something else. We say "the Earth is still" because it is
-convenient, and because the ground is in our reference frame, and the Earth
-is not going anywhere interesting.
+convenient, and because the ground is our reference frame.
 
 ## Your turn
 
@@ -153,7 +158,11 @@ is not going anywhere interesting.
 
 **What does a puck on frictionless ice do?** It keeps moving in a straight line at constant speed, in principle forever. That is the purest demonstration of the law there is, because with no friction there is no net force at all.
 
-**What is the deeper version of the law that changes what rest means?** The relativistic one. There is no absolute rest anywhere: every observer has their own rest frame, and the law holds in each of them, and that is something Newton could not have known.
+**What is the deeper version of the law that changes what rest means?**
+The principle of relativity. No experiment can pick out a state of
+absolute rest: every observer moving steadily has their own rest frame,
+and the law holds in each of them. Galileo had already described it,
+using the closed cabin of a smoothly sailing ship.
 
 ## What to take away
 

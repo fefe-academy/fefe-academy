@@ -5,16 +5,15 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "The most common mistake in stoichiometry is assuming the amounts you weighed all get used. Here is the method that never goes wrong."
 ---
-How much calcium chloride do you end up with when you have 20.0 g of chalk and 100 mL of hydrochloric acid and the reaction runs? The honest answer is that you have to work it out, because one of those two amounts runs out first and the other is simply left over sitting in the flask.
-
-The honest answer is that you have to work it out, because one of
-those two amounts runs out first and the other is simply left over
-sitting in the flask.
+How much calcium chloride do you end up with when you drop 20.0 g of
+chalk into 100 cm³ of hydrochloric acid at 2.00 mol dm⁻³? You have to
+work it out, because one of those two amounts runs out first and the
+other is simply left over in the flask.
 
 ## Which reagent runs out first?
 
@@ -31,7 +30,7 @@ the amount of product obtained when the limiting reagent reacts
 completely.**
 
 **There are two equivalent ways to find it, and the second one is
-better, because it scales to any number of reactants.**
+quicker when there are more than two reactants.**
 
 **The first method compares reactant amounts.** Choose one reactant, and
 use the balanced equation to find how much of the other one would be
@@ -39,69 +38,61 @@ needed to react with all of it. If the amount present exceeds what is
 required, that reactant is in excess and the other one is limiting.
 
 **The second method compares the product amounts each reactant could
-form, and it is the one to use.** The limiting reactant is the one which
-can form the smallest amount of the product considered.
+form, and it works the same way however many reactants there are.** The
+limiting reactant is the one which can form the smallest amount of the
+product considered.
 
-**The reason the second method is better is that the ratio between the reactants is not the same as the ratio of their coefficients, so dividing masses by coefficients directly is a trap.**
+**Both methods give the same answer, and both need moles. Comparing the
+masses you weighed is a trap, because equal masses of two substances
+contain different numbers of particles. Leaving out the coefficients is
+another.**
 
-**There is a shortcut version of the same idea.** The amount of
-product formed from each reagent X is proportional to the quantity
-moles of reagent X divided by the stoichiometric coefficient of reagent X.
-The reagent that decreases to zero moles with the lowest value is the
-limiting reagent.
+**There is a shortcut version of the same idea.** Divide the moles of
+each reactant by its coefficient in the balanced equation. The reactant
+with the smallest result reaches zero first, so it is the limiting
+reagent.
 
 ## How do you calculate chalk and acid in full?
-You are given 20.0 g of chalk, which is calcium carbonate at 85.0% purity
-by mass, and 100.0 cm³ of hydrochloric acid at 2.00 mol dm⁻³. The
-reaction is:
 
+You have 20.0 g of chalk, which is calcium carbonate at 85.0% purity by
+mass, and 100.0 cm³ of hydrochloric acid at 2.00 mol dm⁻³. The reaction
+is:
 
 $$
 \mathrm{CaCO_3 + 2HCl \longrightarrow CaCl_2 + H_2O + CO_2}
 $$
 
-
 **The first thing is to deal with the purity, because 20.0 g of chalk
 is not 20.0 g of calcium carbonate.** The chalk contributes:
-
 
 $$
 m(\mathrm{CaCO_3}) = 20.0\ \text{g} \times 0.850 = 17.0\ \text{g}
 $$
 
-
-
 $$
 n(\mathrm{CaCO_3}) = \frac{17.0}{100.09} = 0.1698\ \text{mol}
 $$
 
-
 **The acid:**
-
 
 $$
 n(\mathrm{HCl}) = 0.1000\ \text{dm}^3 \times 2.00\ \text{mol dm}^{-3} = 0.200\ \text{mol}
 $$
-
 
 **Now the comparison, using the second method, which means asking how
 much calcium chloride each reactant could produce.**
 
 **The calcium carbonate could make this much calcium chloride:**
 
-
 $$
 n(\mathrm{CaCl_2}) = 0.1698\ \text{mol} \times \frac{1}{1} = 0.1698\ \text{mol}
 $$
 
-
 **The acid could make this much:**
-
 
 $$
 n(\mathrm{CaCl_2}) = 0.200\ \text{mol} \times \frac{1}{2} = 0.1000\ \text{mol}
 $$
-
 
 **The acid gives less, so the hydrochloric acid is the limiting
 reagent, and the calcium carbonate is in excess.** The check with the
@@ -111,26 +102,23 @@ first.
 
 **Now the amount of calcium chloride, which is set by the acid:**
 
-
 $$
 n(\mathrm{CaCl_2}) = 0.1000\ \text{mol}
 $$
-
-
 
 $$
 m(\mathrm{CaCl_2}) = 0.1000 \times 110.98 = 11.10\ \text{g}
 $$
 
-
 **The carbon dioxide comes off alongside it:**
-
 
 $$
 n(\mathrm{CO_2}) = 0.1000\ \text{mol} \quad\Rightarrow\quad m(\mathrm{CO_2}) = 0.1000 \times 44.01 = 4.40\ \text{g}
 $$
 
-**The excess calcium carbonate is worth calculating, because it is often what is left in the flask.**
+**The excess calcium carbonate is worth calculating, because it is what
+is left in the flask.** The acid used up 0.1000 mol of the 0.1698 mol,
+so 0.0698 mol remains, which is $0.0698 \times 100.09 = 6.99$ g.
 
 ## Why does percentage yield disagree with the equation?
 
@@ -143,21 +131,18 @@ you actually collect, and it is almost always smaller.**
 **The percentage yield is a comparison between the actual yield and
 the theoretical yield, and it is defined as:**
 
-
 $$
 \text{percentage yield} = \frac{\text{actual yield}}{\text{theoretical yield}} \times 100
 $$
 
-
 **Suppose you collect 3.00 g of calcium chloride from the reaction
 above, rather than the 11.10 g the equation predicts. Then:**
-
 
 $$
 \text{percentage yield} = \frac{3.00}{11.10} \times 100 = 27.0\%
 $$
 
- **That is a terrible yield, and the question worth asking is why.** There are five standard reasons, and they are worth knowing because each one has a different fix.
+**That is a terrible yield, and the question worth asking is why.** There are five standard reasons, and they are worth knowing because each one has a different fix.
 
 **The first is that the reaction did not go to completion.** Many reactions are incomplete and the reactants are not completely converted to products, and if a reverse reaction occurs, the final state contains both reactants and products in a state of chemical equilibrium.
 
@@ -165,11 +150,16 @@ $$
 
 **The third is that losses occurred during the separation and purification of the desired product from the reaction mixture.** Purification steps always lower the yield, through losses incurred during the transfer of material between reaction vessels and purification apparatus or imperfect separation of the product from impurities.
 
-**The fourth is that the starting material was impure.** The fifth is that there was a mechanical loss, a spilled flask or a transfer down the sink.
+**The fourth is that the starting material was impure.** The fifth is a
+mechanical loss, such as a spilled flask or some of the product going
+down the sink.
 
 **The grading of a yield is a matter of laboratory convention.** Yields close to 100% are called quantitative, yields above 90% are excellent, yields above 80% are very good, yields above 70% are good, yields above 50% are fair, and yields below 40% are called poor.
 
-**The last thing to watch is that a yield can appear to be 100% or above when the products are impure, because the measured weight of the product will include the weight of any impurities.** Which is exactly why the purity figure in the first step of the calculation is not optional.
+**The last thing to watch is that a yield can appear to be 100% or above
+when the products are impure, because the measured weight of the product
+will include the weight of any impurities.** That is why the product has
+to be dried and checked for purity before its mass means anything.
 
 ## Your turn
 
@@ -188,11 +178,10 @@ produced?** n(Mg) = 0.206 mol and n(HCl) = 0.0500 mol. The reaction Mg +
 31.5 g. What is the percentage yield?** 31.5/45.0 × 100 = 70.0%, which by
 the laboratory convention is a good yield.
 
-**An impure sample of calcium carbonate is 92.0% pure by mass and
-0.500 g of it releases 0.202 g of carbon dioxide. What is the percentage
-purity of the sample, if the reaction is quantitative?** n(CO₂) = 0.202/44.01
-= 0.004589 mol, so the pure carbonate was 0.004589 × 100.09 = 0.4593 g,
-which is 91.9% of the 0.500 g sample.
+**0.500 g of impure calcium carbonate reacts completely with acid and
+releases 0.202 g of carbon dioxide. What is the percentage purity of the
+sample?** n(CO₂) = 0.202/44.01 = 0.004589 mol, so the pure carbonate was
+0.004589 × 100.09 = 0.4593 g, which is 91.9% of the 0.500 g sample.
 
 **Why can a measured yield exceed 100%?** Because the product was
 impure, so the mass weighed included impurities, and possibly because

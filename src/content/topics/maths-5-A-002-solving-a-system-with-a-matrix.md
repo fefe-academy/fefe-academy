@@ -5,12 +5,16 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Three equations in three unknowns looks hopeless until you notice they are all one kind of statement. Then the algebra does itself."
+cover: "You can write a whole system of equations as one matrix equation, and three simple operations on the rows are enough to solve it."
 ---
-How do you solve a system of linear equations with a matrix? A system of linear equations is a set of equations where each unknown appears only to the first power and is never multiplied by another unknown; a matrix handles one so well because a system of equations is a single algebraic object, and the matrix is the way of writing it down.
+How do you solve a system of linear equations with a matrix? In a linear
+equation each unknown appears only to the first power and is never
+multiplied by another unknown. You collect the numbers in front of the
+unknowns into a matrix, and then a few operations on its rows give you
+the solution, however many equations there are.
 
 The standard form is:
 
@@ -18,106 +22,165 @@ $$
 A\mathbf{x} = \mathbf{b}
 $$
 
-$A$ is the matrix of **coefficients**, $\mathbf{x}$ is the column of unknowns, and $\mathbf{b}$ is the column of constants. Writing it this way is not a trick, it is the observation that lets you manipulate the whole system at once.
+$A$ is the matrix of **coefficients**, $\mathbf{x}$ is the column of
+unknowns, and $\mathbf{b}$ is the column of constants. Written this way
+the system is a single equation, and you can work on all of it at once.
 
 ## How do you write a system as a matrix?
 
-The equations are $2x + y = 5$ and $x - 3y = -1$. The matrix equation is:
+Take the equations $2x + y = 5$ and $x - 3y = -1$. As a matrix equation
+they are:
 
 $$
 \begin{pmatrix} 2 & 1 \\ 1 & -3 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 5 \\ -1 \end{pmatrix}
 $$
 
-You check it by multiplying out, and the first row gives $2x + y$ and the second gives $x - 3y$, which are the original equations.
+You can check it by multiplying out. The first row gives $2x + y$ and
+the second gives $x - 3y$, which are the left sides of the original
+equations.
 
 ## What is Gaussian elimination?
 
-The method for solving the system is **Gaussian elimination**, and it is the same method as ordinary elimination done with the whole equation at once.
+The standard method is **Gaussian elimination**. It is the elimination
+you already use for a pair of equations, carried out on the rows of the
+matrix.
 
-You write the system as an **augmented matrix**, which is the coefficient matrix with a vertical bar and the constants on the right:
+You start by writing the **augmented matrix**, which is the coefficient
+matrix with the constants added on the right after a vertical bar:
 
 $$
 \left(\begin{array}{cc|c} 2 & 1 & 5 \\ 1 & -3 & -1 \end{array}\right)
 $$
 
-Then you use three **row operations**, and only three, and they are all things you can do to an equation without changing its solution.
+Then you can use three **row operations**. Each of them changes how the
+system looks without changing its solutions.
 
-You can **swap** two rows. You can **multiply** a row by a nonzero number. You can **add** a multiple of one row to another.
+You can **swap** two rows, you can **multiply** a row by a number that
+is not zero, and you can **add** a multiple of one row to another.
 
 ### How do you carry out the elimination?
 
-The augmented matrix is $\left(\begin{array}{cc|c} 2 & 1 & 5 \\ 1 & -3 & -1 \end{array}\right)$.
+First you swap the two rows, so that there is a 1 in the top left
+corner. The matrix becomes
+$\left(\begin{array}{cc|c} 1 & -3 & -1 \\ 2 & 1 & 5 \end{array}\right)$.
 
-The first step is to swap the rows, so that there is a 1 in the top left, and then the matrix is $\left(\begin{array}{cc|c} 1 & -3 & -1 \\ 2 & 1 & 5 \end{array}\right)$.
-
-Then you subtract twice the top row from the bottom row, and the bottom row becomes $0$, $7$ and $7$:
+Then you subtract twice the top row from the bottom one, which turns the
+bottom row into $0$, $7$ and $7$:
 
 $$
 \left(\begin{array}{cc|c} 1 & -3 & -1 \\ 0 & 7 & 7 \end{array}\right)
 $$
 
-The bottom row now says $7y = 7$, so $y = 1$, and the top row says $x - 3(1) = -1$, so $x = 2$.
+The bottom row now says $7y = 7$, so $y = 1$. The top row says
+$x - 3y = -1$, and with $y = 1$ that gives $x = 2$.
 
-The check: $2(2) + 1 = 5$ and $2 - 3(1) = -1$. Both hold.
+Now check both equations: $2(2) + 1 = 5$ and $2 - 3(1) = -1$.
 
-## How do back substitution and upper triangular form work?
+## What is back substitution?
 
-What the elimination has produced is an **upper triangular** matrix, where everything below the diagonal is zero, and that is a form you can read the answer from by **back substitution**, working from the bottom row upward.
+Elimination turns the matrix into an **upper triangular** one, where
+everything below the diagonal is zero. You read the answer from it by
+**back substitution**, which means that you solve the bottom row first
+and work upward.
 
-The shape of the result is worth noticing. You can see the diagonal $1, 7$ and the fact that no row has become all zeros means the system has a unique solution.
+The result also tells you how many solutions there are. Here the
+diagonal entries are 1 and 7. Neither of them is zero, so each unknown
+gets exactly one value, and the system has a unique solution.
 
 ## What is the inverse matrix?
 
-There is another route, and it is worth knowing because it is the one that generalizes.
+There is another route, and it is useful when you have to solve the same
+system again and again with different constants on the right.
 
-If $A$ has an inverse $A^{-1}$, then multiplying both sides of $A\mathbf{x} = \mathbf{b}$ by $A^{-1}$ gives:
+If $A$ has an inverse $A^{-1}$, multiplying both sides of
+$A\mathbf{x} = \mathbf{b}$ by $A^{-1}$ gives:
 
 $$
 \mathbf{x} = A^{-1}\mathbf{b}
 $$
 
-The inverse is the matrix that undoes $A$, so that $AA^{-1} = A^{-1}A = I$. Finding it is itself a piece of row reduction, because you augment $A$ with the identity matrix and row-reduce the left half to $I$, and whatever happens to the right half is the inverse.
+The **inverse** is the matrix that undoes $A$, so that
+$AA^{-1} = A^{-1}A = I$, where $I$ is the identity matrix. You can find
+it with row operations as well. Write $A$ and $I$ side by side, and
+apply the same row operations to both until the left half has become
+$I$. The right half is then the inverse.
 
 ### How do you invert a 2 by 2 matrix?
 
-$A = \begin{pmatrix} 2 & 1 \\ 1 & 3 \end{pmatrix}$. For a $2 \times 2$ matrix the inverse is $\frac{1}{ad - bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$, and here $ad - bc = 6 - 1 = 5$, so:
+For a $2 \times 2$ matrix $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$
+the inverse is
+$\frac{1}{ad - bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$, as
+long as $ad - bc$ is not zero. Take the matrix of the system above,
+$A = \begin{pmatrix} 2 & 1 \\ 1 & -3 \end{pmatrix}$. Here
+$ad - bc = 2 \times (-3) - 1 \times 1 = -7$, so:
 
 $$
-A^{-1} = \frac{1}{5}\begin{pmatrix} 3 & -1 \\ -1 & 2 \end{pmatrix}
+A^{-1} = -\frac{1}{7}\begin{pmatrix} -3 & -1 \\ -1 & 2 \end{pmatrix} = \frac{1}{7}\begin{pmatrix} 3 & 1 \\ 1 & -2 \end{pmatrix}
 $$
 
-Then $\mathbf{x} = A^{-1}\mathbf{b}$ with $\mathbf{b} = \begin{pmatrix} 5 \\ -1 \end{pmatrix}$ gives $\frac{1}{5}\begin{pmatrix} 15 + 1 \\ -5 - 2 \end{pmatrix} = \frac{1}{5}\begin{pmatrix} 16 \\ -7 \end{pmatrix} = \begin{pmatrix} 3.2 \\ -1.4 \end{pmatrix}$.
+Multiplying it by the constants
+$\mathbf{b} = \begin{pmatrix} 5 \\ -1 \end{pmatrix}$ gives
+$\mathbf{x} = \frac{1}{7}\begin{pmatrix} 15 - 1 \\ 5 + 2 \end{pmatrix} = \frac{1}{7}\begin{pmatrix} 14 \\ 7 \end{pmatrix} = \begin{pmatrix} 2 \\ 1 \end{pmatrix}$.
 
-The check is $A\mathbf{x} = \begin{pmatrix} 2(3.2) - 1.4 \\ 3.2 + 3(-1.4) \end{pmatrix} = \begin{pmatrix} 5 \\ -1 \end{pmatrix}$, which is right.
+That is $x = 2$ and $y = 1$, the same solution that elimination gave.
 
-## Which cases have no answer?
+## What does a row of zeros mean?
 
-Sometimes the elimination gives you a row of zeros, and then you have to stop and read the situation rather than push on.
+Sometimes elimination gives you a row that has only zeros to the left of
+the bar. Then the constant on the right tells you what is going on.
 
-A row of zeros with a nonzero constant means $0 = c$ with $c \ne 0$, which is a contradiction, and the system has **no solution**. A row of all zeros including the constant means $0 = 0$, which is no information at all, and the system has **infinitely many solutions**.
+If the constant is not zero, the row says $0 = c$ for some $c \ne 0$.
+That is impossible, so the system has **no solution**. If the constant
+is zero as well, the row says $0 = 0$, which tells you nothing new,
+because one of the equations repeated what the others already said. If
+no row is impossible and you end up with fewer useful equations than
+unknowns, the system has **infinitely many solutions**.
 
-The first case is the one worth checking for in the sciences, because it means the model you set up cannot be satisfied by any physical situation.
+When a model of a real situation gives you a system with no solution,
+its equations contradict each other, so at least one of the measurements
+or assumptions behind it must be wrong.
 
 ## Where is this method used?
 
-This is the standard tool of applied mathematics. The equilibrium of a network of chemical reactions is a matrix equation, and the growth of a population with age structure is a matrix equation, and the circuit equations of an electrical network are a matrix equation.
+Many practical problems turn into a system of linear equations.
+Kirchhoff's laws turn an electrical circuit into one, with the currents
+as the unknowns. Balancing a chemical equation gives another, with one
+equation for each element. The growth of a population divided into age
+groups is described by a matrix as well.
 
-In physics the equations of motion of a coupled system of oscillators are a matrix equation, and diagonalizing that matrix is how you find the normal modes.
+In physics, a set of masses joined by springs is described by a matrix,
+and the eigenvectors of that matrix are the **normal modes**, the
+patterns in which everything vibrates at a single frequency.
 
-In computing, the fast solution of a large sparse system is the practical reason that matrix methods dominate numerical work.
+Engineers who simulate a bridge or the air around a wing solve systems
+with millions of unknowns. Most of the entries in those matrices are
+zero, and special methods take advantage of that.
 
 ## Your turn
 
-**What are the three row operations allowed in Gaussian elimination?** Swapping two rows, multiplying a row by a nonzero number, and adding a multiple of one row to another.
+**What are the three row operations allowed in Gaussian elimination?**
+You can swap two rows, multiply a row by a number that is not zero, and
+add a multiple of one row to another.
 
-**What does a row of zeros with a nonzero constant in the augmented matrix mean?** That the system has no solution, because it says that a nonzero number equals zero.
+**What does a row of zeros with a nonzero constant in the augmented
+matrix mean?** It means that the system has no solution, because the row
+says that zero equals a number that is not zero.
 
-**Write the matrix equation for $3x + 2y = 7$ and $x - y = 1$.** It is $\begin{pmatrix} 3 & 2 \\ 1 & -1 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 7 \\ 1 \end{pmatrix}$.
+**What is the matrix equation for $3x + 2y = 7$ and $x - y = 1$?** It is
+$\begin{pmatrix} 3 & 2 \\ 1 & -1 \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} 7 \\ 1 \end{pmatrix}$.
 
-**What is the inverse of a matrix?** The matrix that undoes it, so that $AA^{-1} = A^{-1}A = I$.
+**What is the inverse of a matrix?** It is the matrix that undoes it, so
+that $AA^{-1} = A^{-1}A = I$.
 
-**Why does row reduction work on an augmented matrix?** Because each row operation corresponds to an operation on the equation that row represents, and each of the three operations leaves the solution set unchanged.
+**Why does row reduction on an augmented matrix leave the solution
+unchanged?** Each row stands for an equation, and each row operation is
+something you can do to equations without changing their solutions.
 
 ## What to take away
 
-A system of linear equations is the matrix equation $A\mathbf{x} = \mathbf{b}$, and Gaussian elimination row-reduces the augmented matrix to upper triangular form so you can back-substitute. The inverse matrix solves the same system in one multiplication. The shape of the reduced matrix tells you which of the three cases you are in: a unique solution, none, or infinitely many.
+You can write a system of linear equations as
+$A\mathbf{x} = \mathbf{b}$. Gaussian elimination turns the augmented
+matrix into upper triangular form, and back substitution then gives you
+the unknowns one by one. If $A$ has an inverse, multiplying it by
+$\mathbf{b}$ gives the same solution. The rows that are left at the end
+tell you whether there is one solution, none, or infinitely many.

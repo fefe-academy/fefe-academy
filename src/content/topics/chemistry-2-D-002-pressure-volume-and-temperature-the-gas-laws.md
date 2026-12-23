@@ -5,12 +5,14 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Three relationships between pressure, volume and temperature, each found by experiment long before anyone knew why it worked."
 ---
-What happens to a sealed gas when you squeeze, cool or warm it? Squash a sealed bottle of air by squeezing it and it fights back. Put it in a fridge and it shrinks. Put it in a warm car and it bulges.
+What happens to a sealed gas when you squeeze, cool or warm it? Squeeze
+a sealed plastic bottle of air and it pushes back. Put it in a fridge
+and it shrinks. Put it in a warm car and it bulges.
 
 Three relationships, three laws, and one equation that combines them.
 
@@ -25,48 +27,43 @@ time.**
 pressure, volume, amount of gas, and absolute temperature conditions are
 called gas laws.**
 
-**There are four quantities — $P$, $V$, $n$ and $T$ — and three
-laws, each holding one of them constant:**
+**There are four quantities — $P$, $V$, $n$ and $T$ — and three laws,
+each holding two of them constant:**
 
-- **Boyle's law:** at constant temperature, $P \propto 1/V$
-- **Charles's law:** at constant pressure, $V \propto T$
+- **Boyle's law:** at constant temperature and amount, $P \propto 1/V$
+- **Charles's law:** at constant pressure and amount, $V \propto T$
 - **Avogadro's law:** at constant temperature and pressure, $V \propto n$
 
 **Combining them gives the ideal gas law:**
-
 
 $$
 PV = nRT
 $$
 
-
-**The word "absolute" in "absolute temperature" is not decoration.**
-**Every one of these laws needs the temperature on a scale with a true
-zero.**
+**The word "absolute" in "absolute temperature" matters.** Every
+equation with $T$ in it needs the temperature on a scale with a true
+zero.
 
 ## What does Boyle's law state?
 
 **Boyle's law was the first of them, and it came out of a
 question about elasticity.**
 
-**In 1662, Robert Boyle investigated how the elasticity of air responds
-to varying pressure, following up Torricelli's 1643 barometer
-experiment. He published the results in 1662.**
+**Robert Boyle investigated how the elasticity of air responds to
+varying pressure, following up Torricelli's 1643 barometer experiment,
+and published the results in 1662.**
 
 **Boyle's law:**
-
 
 $$
 P_1 V_1 = P_2 V_2
 $$
 
-
-**The everyday version is the syringe.** **Pull the plunger of a
-syringe with the tip closed and the pressure inside drops, so the
-plunger comes back when you let go. Push it in and the pressure rises.
-The air is not springy in the way rubber is — but in the range you can
-reach with a syringe, the behavior is the same, and Boyle's law
-predicts it exactly.**
+**The everyday version is the syringe.** **Pull the plunger of a syringe
+with the tip closed and the pressure inside drops, so the plunger comes
+back when you let go. Push it in and the pressure rises. The air behaves
+like a spring, and in the range you can reach with a syringe Boyle's law
+predicts its pressure very closely.**
 
 **The limit is worth knowing: real gases stop obeying Boyle's law at
 high pressure.** **The particles are much smaller than their average
@@ -78,54 +75,46 @@ fails. The gas is then no longer ideal, and the deviations can be large.
 **Charles's law needed something Boyle's did not: a thermometer with
 a real zero.**
 
-**In 1676, the French physicist Edme Mariotte, independently arrived at
-the same conclusions of Boyle, while also noting some dependency of air
-volume on temperature. However it took another century and a half for the
-development of thermometry and recognition of the absolute zero
-temperature scale, which eventually allowed the discovery of
-temperature-dependent gas laws.**
+**In 1676, the French physicist Edme Mariotte arrived at Boyle's
+law on his own, and he also noticed that the volume of air depends on its temperature. It took another century and a half to develop good thermometers and to recognize an absolute zero of temperature, and that is what made the temperature-dependent gas laws possible.**
 
 **Charles's law:**
-
 
 $$
 \frac{V_1}{T_1} = \frac{V_2}{T_2}
 $$
 
-
 **$T$ is in kelvin, always.** **The ratio $V/T$ is only constant on an
 absolute scale**, which is why Charles's law as usually stated has
 kelvin in it. On a Celsius scale the ratio is not constant, because
-Celsius zero is not the point where the gas runs out.
+Celsius zero is only the freezing point of water. Kelvin starts at the
+temperature where the volume of an ideal gas would shrink to nothing.
 
-**The everyday version is the balloon.** **A balloon left in a car
-in summer expands, and in winter it shrinks.** That is why a
-football at a cold match feels harder than the same ball in a warm one.
+**The everyday version is the balloon.** **A balloon left in a car in
+summer expands, and in winter it shrinks.** A basketball left outside on
+a cold morning feels soft for a related reason. Its skin hardly shrinks,
+so the pressure inside drops instead.
 
 ## What does Avogadro's law state?
 
 **The third law is Avogadro's, and it is the one that turns a
-measurement into a counting.**
+measurement into a count.**
 
 **Avogadro's law:** at constant temperature and pressure, the volume of
 a gas is proportional to the number of moles.
-
 
 $$
 V \propto n
 $$
 
+**This is why one constant, $R$, works for every gas. Equal volumes of
+gases at the same temperature and pressure contain equal numbers of
+molecules** — whatever the molecules are like.
 
-**This is the law that lets the ideal gas law have $n$ in it. Equal
-volumes of gases at the same temperature and pressure contain equal
-numbers of molecules** — whatever the molecules are like.
-
-**You can see it with nitrogen dioxide.** **Nitrogen dioxide is
-brown. If you take two flasks of equal volume and double the amount of
-nitrogen dioxide in one of them, the darker one stays darker. The color
-intensity measures the concentration, and it does not change, because the
-extra gas was made by letting some of it out and the pressure went back
-to the same value.**
+**You can see it with a balloon.** Blow twice as much air into it and,
+as long as the temperature and pressure hardly change, it fills twice
+the volume. The same number of helium atoms or carbon dioxide molecules
+would fill it to the same size.
 
 ## What is partial pressure?
 
@@ -138,19 +127,16 @@ occupied the entire volume of the original mixture at the same
 temperature. The total pressure of an ideal gas mixture is the sum of the
 partial pressures of the gases in the mixture (Dalton's Law).**
 
-**The thought experiment that makes it obvious is a thought
-experiment with semipermeable pistons.** **If each gas had its own
-piston that only that gas could pass through, and you let each piston
-move until the pressure balanced, you would end up with the same final
-pressures as you get with one piston and a mixture. That is Dalton's
-law, argued rather than measured.**
+**The argument is short.** The molecules of a gas are so far apart that
+they hardly notice each other. Put oxygen and nitrogen in the same box,
+and each of them goes on hitting the walls just as it would if the other were not there. The two pressures add
+up.
 
-**The reason partial pressure matters is that gases do not react with
-each other in proportion to how much of each is there.** **Gases
-dissolve, diffuse, and react according to their partial pressures (which
-appear in reaction quotient or equilibrium constant of gas reactions) and
-not according to their concentrations in a gas mixture or as a solute in
-solution.**
+**The reason partial pressure matters is that it tells you how much of
+each gas is really there to do something.** Gases dissolve, diffuse and
+react according to their partial pressures, so a gas that makes up a
+fifth of a mixture at one atmosphere behaves like that gas on its own at
+a fifth of an atmosphere.
 
 **The medical version of this is worth knowing.** **The partial
 pressure of a dissolved gas in liquid (such as oxygen in arterial blood)
@@ -160,8 +146,8 @@ concept is also known as blood gas tension. In this sense, the diffusion
 of a gas in a liquid is said to be driven by differences in partial
 pressure (not concentration).**
 
-**That is why the oxygen in your blood is measured in millimeters of
-mercury and not in moles per liter.** **In chemistry and
+**That is why the oxygen in your blood is usually reported in
+millimeters of mercury, a unit of pressure.** **In chemistry and
 thermodynamics, this concept is generalized to non-ideal gases and
 instead called fugacity. The partial pressure of a real gas is a measure
 of its thermodynamic activity.**

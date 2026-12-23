@@ -5,12 +5,15 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Every plastic bottle, every nylon rope and every Kevlar vest is the same idea repeated a few hundred thousand times, and that number is a choice."
+cover: "Every plastic bottle, every nylon rope and every Kevlar vest is made of long chains that repeat one small unit hundreds or thousands of times. How long the chains are is a choice."
 ---
-What are polymers and what materials do they make? A plastic bottle is not a molecule. It is one molecule, roughly, with a few hundred thousand atoms in it, and it is made of a few thousand identical building blocks stuck together end to end.
+What are polymers and what materials do they make? A plastic bottle is
+made of an enormous number of long chain molecules tangled together.
+Each chain has thousands of atoms in it, and it is made of hundreds of
+identical building blocks joined end to end.
 
 Almost everything interesting about materials is a consequence of how long
 that chain is, how it is branched, and what holds the chains to each other.
@@ -28,15 +31,16 @@ toughness, high elasticity, viscoelasticity, and a tendency to form amorphous
 and semicrystalline structures.
 
 **The word is old.** The term was coined in 1833 by Jöns Jacob
-Berzelius, and the modern concept of polymers as covalently bonded
-macromolecular structures was proposed in 1920 by Hermann Staudinger, who
-spent a decade finding the experimental evidence for it.
+Berzelius, with a rather different meaning, and the modern concept of
+polymers as covalently bonded macromolecular structures was proposed in
+1920 by Hermann Staudinger, who spent a decade finding the experimental
+evidence for it.
 
 **Some polymers are natural and some are made.** Natural polymeric
-materials such as hemp, shellac, amber, wool, silk, and natural rubber have
-been used for centuries, and cellulose is the main constituent of wood and
-paper. The synthetic list, in order of demand, starts with polyethylene,
-polypropylene, and polystyrene.
+materials such as hemp, shellac, amber, wool, silk, and natural rubber
+have been used for centuries, and cellulose is the main constituent of
+wood and paper. The synthetic list, in order of demand, starts with
+polyethylene and polypropylene, followed by PVC and PET.
 
 ## What are the two ways of building a chain?
 
@@ -47,17 +51,17 @@ polymerization chains of monomers may combine with one another directly, such
 as in polyester.
 
 **Step-growth polymerization can be divided into polycondensation, in
-which a low-molar-mass by-product is formed in every reaction step, and
+which a low-molar-mass byproduct is formed in every reaction step, and
 polyaddition.** Polycondensation is the interesting one, because it is
 the route to the polyesters and the polyamides. The polyester PET comes
 from terephthalic acid and ethylene glycol, and the polyamide nylon-6,6 from
-hexamethylenediamine and adipic acid, and in both cases a molecule of water
-leaves every time the chain grows.
+hexamethylenediamine and adipic acid. In both cases a molecule of water leaves every time the chain grows.
 
-**That water loss is not a rounding error, it is a sixth of the mass that
-goes in.**
+**The mass of that water adds up. For PET it is about a sixth of
+everything that goes in.**
 
 ## How do you calculate repeat units and chain length?
+
 The repeat unit of PET is C₁₀H₈O₄, and its molar mass is:
 
 $$
@@ -82,12 +86,12 @@ the molar mass of the repeat unit. Take a sample of PET with a
 number-average molar mass of 50,000 g/mol:
 
 $$
-DP = \frac{50{,}000}{192.17} = 260
+\text{DP} = \frac{50{,}000}{192.17} = 260
 $$
 
-**That chain has about 260 repeat units, which is about 2600 carbons
-in a row**, and a sample is never one single length, because polymerization
-yields a distribution of chain lengths.
+**That chain has about 260 repeat units, which is about 2,600 carbon
+atoms and 5,700 atoms in all**. A sample is never one single length,
+because polymerization yields a distribution of chain lengths.
 
 **A second calculation puts the mass loss in perspective.** The two
 monomers together weigh 228.20 g for every 192.17 g of polymer they make, so
@@ -98,8 +102,9 @@ $$
 $$
 
 **84.2% of the mass you feed into a PET plant comes out as polymer**,
-and the remaining 15.8% leaves as water, which is why the feedstock has to be
-dried first.
+and the remaining 15.8% leaves as water. The plant has to draw that
+water off as it forms, because the reaction can run backwards, and water
+left in the mixture would cut the chains again.
 
 ## How does shape decide behavior?
 
@@ -113,8 +118,7 @@ rubber band its elasticity. Close-meshed cross-linking leads to
 thermosets, which do not melt.
 
 **The branching is what decides the density.** Polyethylene is the most
-commonly produced plastic, and most kinds have the chemical formula (C₂H₄)ₙ,
-and they differ in how branched the chains are.
+commonly produced plastic. Most kinds have the chemical formula (C₂H₄)ₙ, and they differ in how branched the chains are.
 
 | PE type | Density (g/cm³) | Structure |
 |---|---|---|
@@ -126,8 +130,7 @@ and they differ in how branched the chains are.
 together.** The less the chains are branched, and the lower the molecular
 weight, the higher the crystallinity, which ranges from 35% in the
 low-density grades to 80% in the high-density ones. The melting point
-runs from 105 to 115 °C for low-density polyethylene and 120 to 130 °C for
-high-density ones.
+runs from 105 to 115 °C for the low-density grades and from 120 to 130 °C for the high-density ones.
 
 ## How are materials put together?
 
@@ -143,13 +146,14 @@ distinct within the finished structure. The design principle is simple:
 concrete is aggregate held together by a cement binder, and the aggregate
 does the compressive work while the binder holds everything in place. In
 fiber-reinforced plastics the glass fiber is strong and stiff but brittle,
-and the polymer is ductile but weak, so the fiberglass is stiff, strong,
-flexible, and ductile at once.
+and the polymer is ductile but weak, so the fiberglass is stiff and
+strong without being brittle.
 
-**The polymer backbone is what makes the fiber strong.** The aramid
-fibers in Kevlar are held to each other by hydrogen bonds, which is why Kevlar
-is stronger and stiffer than a polyester, held together only by weaker
-dipole bonds.
+**The way the chains are held together is what makes a fiber strong.**
+The chains in Kevlar are stiff and lie side by side along the fiber, and
+hydrogen bonds hold each one to its neighbors. That makes Kevlar
+stronger and stiffer than a polyester, whose chains are held together
+only by weaker dipole forces.
 
 ## Your turn
 
@@ -161,17 +165,19 @@ number-average molar mass of 140,000 g/mol?** The repeat unit is C₂H₄ at
 branches stop the chains packing closely together, so the material occupies
 more volume for the same mass.
 
-**Why is a thermoset stronger than a thermoplastic of the same
-chemistry?** Because its close-meshed cross-linking stops the chains sliding
-past each other.
+**Why can a thermoplastic be melted and reshaped when a thermoset
+cannot?** The chains of a thermoplastic are held to each other by weak
+forces that heat can overcome, while close-meshed cross-links tie a
+thermoset into one network that breaks down before it melts.
 
 **What fraction of the mass fed into a PET plant ends up in the
 polymer?** 192.17/228.20 = 84.2%, with the remaining 15.8% leaving as
 water.
 
-**Why is a composite stronger than either of its constituents?** Because
-the two have complementary properties, with the stiff fiber carrying the load
-and the ductile polymer protecting it.
+**Why is a fiber-reinforced plastic more useful than either of its
+constituents alone?** The stiff fibers carry the load, and the ductile
+polymer holds them in place and stops a crack in one fiber from running
+through the whole piece.
 
 ## What to take away
 

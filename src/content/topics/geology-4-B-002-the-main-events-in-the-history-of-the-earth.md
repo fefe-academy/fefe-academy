@@ -5,60 +5,111 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "From a molten planet to an ice age to an industrial atmosphere, here is the sequence of events that produced the world we live on."
+cover: "From a molten planet to the ice ages to an industrial atmosphere, here is the sequence of events that produced the world we live in."
 ---
-What shape does Earth's history have? It is a sequence, and the sequence has a shape: a hot beginning, a long middle of quiet chemical change, and a fast last 540 million years in which life transformed the planet.
+What are the main events in the history of the Earth? A molten planet
+cooled and gained a crust and oceans, microbes appeared and slowly
+filled the air with oxygen, and in the last 540 million years animals
+and plants spread through the sea and over the land.
 
-The standard divisions of that sequence are the **eons**, and they are named for what happened in them.
+Geologists divide that story into four **eons**: the Hadean, the
+Archean, the Proterozoic and the Phanerozoic.
 
 ## What happened during the Hadean eon?
 
-The **Hadean** eon runs from the formation of the Earth to about 4.0 billion years ago, and it is the Hades, the underworld, and the name is apt.
+The **Hadean** eon runs from the formation of the Earth to about 4.0
+billion years ago. It is named after Hades, the Greek underworld,
+because the young planet was so hot.
 
-The Earth formed about 4.54 billion years ago from the accretion of material in the solar nebula, and it was hot and molten, and it was struck by large bodies, and the largest of those impacts is thought to have formed the Moon.
+The Earth formed about 4.54 billion years ago, when dust and rock in the
+solar nebula collided and stuck together. The collisions heated it until
+much of it melted. The largest of them, with a body about the size of
+Mars, is thought to have formed the Moon.
 
-The oldest direct evidence of the Earth's surface is the Hadean-aged zircon grains from Western Australia, dating back as far as 4.4 billion years, and they are remarkable because they survived everything that happened since.
+The oldest pieces of the Earth ever dated are zircon grains from Western
+Australia, up to 4.4 billion years old. The rock they grew in has long
+since worn away, but zircon is hard and resists weathering, so the
+grains survived. Their chemistry suggests that there was already liquid
+water at the surface.
 
-The first crust was probably mafic in composition, and the first continental crust formed later by the partial melting of that basaltic crust.
+The first crust was probably mafic, dark and rich in iron and magnesium
+like basalt. The first continental crust formed later, when parts of
+that basaltic crust melted again.
 
 ## What happened during the Archean eon?
 
 The **Archean** eon runs from 4.0 to 2.5 billion years ago.
 
-The two big events are life and the first supercontinents. Life appears, and it is microbial, and it is anaerobic, because there was essentially no free oxygen in the atmosphere.
+Its two big events are the appearance of life and the growth of the
+first continents. The oldest widely accepted fossils are about 3.5
+billion years old. That early life was microbial, and it lived without
+oxygen, because there was almost none in the air.
 
-The Archean is when the first continents assembled. About 3.2 to 3.0 billion years ago there was a supercontinent called **Kenorland** or **Vaalbara**, and it broke apart.
+The first large landmasses also assembled in the Archean. One proposed
+supercontinent, **Vaalbara**, may have existed from about 3.6 to 2.8
+billion years ago. Another, **Kenorland**, formed about 2.7 billion
+years ago and broke apart early in the next eon.
 
-The Archean is also when the first well-preserved geological evidence of the ocean appears, and when the oxygen-producing cyanobacteria began to change the atmosphere, though the change did not complete until the Proterozoic.
+The first rocks that clearly formed under an ocean are Archean too, such
+as the pillow lavas of southwest Greenland, more than 3.7 billion years
+old. By the end of the eon cyanobacteria were releasing oxygen, though
+the gas did not build up in the air until the Proterozoic.
 
 ## What happened during the Proterozoic eon?
 
-The **Proterozoic** eon runs from 2.5 billion to 538.8 million years ago, and it is the longest eon of the fan, taking up more than half of Earth's history.
+The **Proterozoic** eon runs from 2.5 billion to 538.8 million years
+ago. It is the longest of the four eons, about 43 percent of the Earth's
+history.
 
-The great event of the Proterozoic is the **Great Oxidation Event**, also called the Oxygen Catastrophe, which is thought to have run from about 2.4 to 2.0 billion years ago, and it was preceded by a far more extensive mass extinction of microbial life.
+Its great event is the **Great Oxidation Event**, also called the Oxygen
+Catastrophe. From about 2.4 to 2.0 billion years ago, free oxygen built
+up in the air for the first time. The gas was poisonous to many of the
+microbes that had lived without it, and it is thought to have killed
+large numbers of them, although microbes leave few fossils to prove it.
 
-The oxygen changed everything. It made the ozone layer, and it made the shallow seas, and it made the iron oxide deposits that are the world's biggest iron ore mines, because dissolved iron in the anoxic ocean oxidized and precipitated onto the seafloor.
+The oxygen built the ozone layer and rusted the iron in rocks on land,
+which left beds of red sandstone and shale. In the ocean it turned
+dissolved iron into solid oxides that settled on the seafloor. Most of
+those layers, the banded iron formations, were laid down around 2.5
+billion years ago as oxygen began to spread, and they are now mined as
+the world's largest iron ores.
 
-At about 750 Ma, one of the earliest known supercontinents, **Rodinia**, assembled, and it broke apart later.
+The supercontinent **Rodinia** assembled between about 1.1 and 1.0
+billion years ago and broke apart from about 825 to 750 million years
+ago. The "snowball Earth" ice ages followed, between about 720 and 635
+million years ago, when ice sheets reached the tropics.
 
-The Proterozoic ends with the **Ediacaran biota**, the first large complex organisms, and a possible extinction event just before the Cambrian.
+The Proterozoic ends with the **Ediacaran biota**, the first large,
+complex organisms, and with a possible extinction just before the
+Cambrian.
 
 ## What happened during the Phanerozoic eon?
 
-The **Phanerozoic** eon runs from 538.8 million years ago to the present, and it is where the story gets fast and detailed.
+The **Phanerozoic** eon runs from 538.8 million years ago to the
+present. Its name means visible life, and its rocks are full of shells,
+bones and leaves, so its history is known in far more detail.
 
-The **Paleozoic**, 538.8 to 251.9 Ma, is the age of marine invertebrates, the colonization of the land by plants and then by animals, and the assembly of **Pangaea** at the end of it. It contains three of the Big Five mass extinctions.
+The **Paleozoic**, 538.8 to 251.9 Ma, is the age of marine
+invertebrates. Plants and then animals spread over the land, and the
+continents joined into **Pangaea** by the end of it. It contains three
+of the Big Five mass extinctions.
 
-The **Mesozoic**, 251.9 to 66 Ma, is the age of the dinosaurs, and it ends with the Cretaceous-Paleogene extinction, driven by the impact of an asteroid about 10 kilometers across.
+The **Mesozoic**, 251.9 to 66 Ma, is the age of the dinosaurs. It ends
+with the Cretaceous-Paleogene extinction, driven by the impact of an
+asteroid about 10 kilometers across.
 
-The **Cenozoic**, 66 Ma to the present, is the age of mammals and of the radiation of the angiosperms, and it contains the rise of the ice ages and the arrival of humans.
+The **Cenozoic**, 66 Ma to the present, is the age of mammals. Flowering
+plants, which had spread during the Cretaceous, came to dominate the
+land, grasslands appeared, ice sheets grew at the poles, and humans
+arrived.
 
-## How do you calculate the rates of change?
+## How do the lengths of the eons compare?
 
-Divide the length of a division of time by the length of the interval you compare it with.
+Subtract the end of each eon from its start, then divide one length by
+another.
 
 ### How long did each eon last?
 
@@ -68,34 +119,71 @@ The Proterozoic, from 2.5 billion to 538.8 million years ago, lasted $1.9612 \ti
 
 The Phanerozoic, from 538.8 million years to now, has lasted $5.388 \times 10^8$ years.
 
-The Phanerozoic is about 27 percent as long as the Proterozoic, and 18 percent as long as the Archean.
+The Phanerozoic is about 27 percent as long as the Proterozoic, and 36
+percent as long as the Archean.
 
-Now the comparison that matters. The whole of human history, at 300,000 years, is $3 \times 10^5$ years, and the ratio to the Phanerozoic is $5.388 \times 10^8 / 3 \times 10^5 = 1,796$. The entire Phanerozoic is about 1,800 times as long as the entire human species has existed.
+Human history is a useful ruler for the rest. At 300,000 years, or
+$3 \times 10^5$ years, it goes into the Phanerozoic
+$\frac{5.388 \times 10^8}{3 \times 10^5} \approx 1{,}800$ times.
 
-The ratio for the Proterozoic is $1.9612 \times 10^9 / 3 \times 10^5 = 6,537$. The Proterozoic is about 6,500 times as long as human history.
+It goes into the Proterozoic
+$\frac{1.9612 \times 10^9}{3 \times 10^5} \approx 6{,}500$ times.
 
-### How is the Great Oxidation Event calculated in context?
+### How long did the great changes take?
 
-If the Great Oxidation Event ran from 2.4 to 2.0 billion years ago, that is $4 \times 10^8$ years of transition. The human species has existed for $3 \times 10^5$ years. The oxygenation took about 1,300 times as long as human history.
+If the Great Oxidation Event ran from 2.4 to 2.0 billion years ago, the
+change took $4 \times 10^8$ years. Our species has existed for
+$3 \times 10^5$ years, so the oxygenation took about 1,300 times as long
+as human history.
 
-That is the useful framing. The change was slow enough to be geological, and it was irreversible, and it happened without anything that could plan it.
+The change was slow, and it was permanent: there has been oxygen in the
+air ever since.
 
-The later events were faster. The Cretaceous-Paleogene extinction, at 66 Ma, took the better part of a million years of impact fallout and the collapse of the food chain, and the recovery took about 10 million years.
+Later changes were faster. The asteroid impact 66 million years ago and
+the Cretaceous-Paleogene extinction happened within about 32,000 years
+of each other, which is as closely as the rocks can be dated, and the
+darkness that stopped photosynthesis lasted only years. Life took about
+10 million years to recover its variety.
 
-The most recent major change, the Great Oxidation of the carbon cycle by human industry, has been running for about 250 years, and the carbon has gone into the atmosphere at a rate that is faster than any comparable event in the record.
+The most recent change is the release of carbon by human industry, which
+has been running for about 250 years. Carbon is now entering the air
+faster than in any event known from the last 66 million years.
 
 ## Your turn
 
-**Why are the oldest zircons from Western Australia so important?** They date back as far as 4.4 billion years, which makes them the oldest direct evidence of the Earth's surface, and they survived everything since.
+**Why are the oldest zircons from Western Australia so important?** They
+are up to 4.4 billion years old, which makes them the oldest pieces of
+the Earth ever dated, and their chemistry suggests that there was
+already liquid water at the surface.
 
-**What made the Archean world different from the Proterozoic one?** The Archean was essentially anoxic and the atmosphere had no free oxygen, while the Proterozoic ended with the Great Oxidation Event.
+**What made the Archean world different from the Proterozoic one?** The
+air of the Archean held almost no free oxygen. Early in the Proterozoic
+the Great Oxidation Event added enough to build an ozone layer and to
+rust the rocks on land.
 
-**Why are banded iron formations such good iron ore?** Because the iron precipitated out of the anoxic ocean as oxides when oxygen first entered it, and it did so at enormous scale.
+**Why are banded iron formations such good iron ore?** Because the iron
+dissolved in the ocean turned into solid oxides when it met oxygen, and
+it settled on the seafloor in thick layers over huge areas.
 
-**Calculate the ratio of the Proterozoic to human history?** $1.9612 \times 10^9 / 3 \times 10^5$, which is about 6,500 times.
+**The Archean lasted 1.5 billion years. How many times as long is that
+as the 300,000 years of human history?** About 5,000 times, because
+$\frac{1.5 \times 10^9}{3 \times 10^5} = 5{,}000$.
 
-**What ended the Mesozoic, and how long did it take to recover?** The Cretaceous-Paleogene extinction, driven by a large asteroid impact, after which the ecosystem took roughly 10 million years to recover.
+**What ended the Mesozoic, and how long did life take to recover?** The
+Cretaceous-Paleogene extinction, driven by the impact of an asteroid
+about 10 kilometers across. Life took roughly 10 million years to
+recover its variety.
 
 ## What to take away
 
-Earth's history runs through four eons: the Hadean, a hot and molten beginning with the oldest zircons at 4.4 billion years; the Archean, with the first life and the first supercontinents; the Proterozoic, the longest eon, in which the Great Oxidation Event changed the atmosphere, the ocean and the iron ore; and the Phanerozoic, the last 538.8 million years and only 11.8 percent of the total. Supercontinents assembled and broke apart repeatedly, including Rodinia at about 750 Ma and Pangaea at the end of the Paleozoic. The oxygenation took roughly 1,300 times as long as human history, and the Cretaceous-Paleogene extinction took about 10 million years to recover from.
+Earth's history runs through four eons. The Hadean was hot, and it left
+zircon grains up to 4.4 billion years old. The Archean brought the first
+life and the first continents. The Proterozoic, the longest eon, saw
+oxygen build up in the air during the Great Oxidation Event and iron
+settle out of the ocean. The Phanerozoic, the last 538.8 million years
+and about 12 percent of the total, is the age of animals and land
+plants. Supercontinents assembled and broke apart several times,
+including Rodinia about a billion years ago and Pangaea at the end of
+the Paleozoic. The oxygenation took roughly 1,300 times as long as human
+history, and life needed about 10 million years to recover from the
+Cretaceous-Paleogene extinction.

@@ -5,16 +5,19 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A reaction that has run for an hour has not stopped. It runs forward and backward at the same speed, and one number says where it settles."
 ---
-How can a reaction that has not stopped be in balance? It has been running for an hour, runs forward and backward at the same speed, and that balance can be predicted to several figures because it is governed by a single number.
+How can a reaction that has not stopped be in balance? After an hour it
+may look finished, yet it is still running forward and backward, at the
+same speed. The balance point can be predicted to several figures,
+because a single number governs it.
 
 ## Is equilibrium a balance of rates or amounts?
 
-**Chemical equilibrium is the state of a reversible reaction in which the forward and reverse reactions proceed at the same rate, so that the composition of the mixture does not change with time.** It is a dynamic state: the forward reaction is still running, and so is the reverse one, and the stillness is just the two rates matching.
+**Chemical equilibrium is the state of a reversible reaction in which the forward and reverse reactions proceed at the same rate, so that the composition of the mixture does not change with time.** It is a dynamic state: the forward reaction is still running and so is the reverse one, and the stillness is just the two rates matching.
 
 **The equilibrium constant is the value of the reaction quotient when the two rates match, and it depends only on the temperature, not on how much you started with.** That is what makes equilibrium useful: once you have measured $K$, you can find the composition of any mixture without running the reaction.
 
@@ -43,6 +46,7 @@ $$
 **The careful point is that $K$ itself is dimensionless, because it is built from activities, while the $K_c$ computed from concentrations carries the dimension of concentration to the power $\Delta n$.**
 
 ## How do you work out an equilibrium composition?
+
 The reaction is $A + B \rightleftharpoons C + D$ with $K_c = 16.0$, starting with 0.500 mol/L each of $A$ and $B$ and nothing of $C$ or $D$.
 
 **The method is to let $x$ be the concentration of $C$ that forms, and to write the same $x$ against everything the stoichiometry connects.**
@@ -57,7 +61,7 @@ $$
 16.0 = \frac{x \times x}{(0.500 - x)(0.500 - x)} = \left(\frac{x}{0.500 - x}\right)^2
 $$
 
-**Taking the square root gives $x/(0.500 - x) = 4$, so $x = 2.00 - 4x$, so $x = 0.400$ mol/L.** The check is easy: $0.400^2/(0.100 \times 0.100) = 16.0$.
+**Taking the square root gives $x/(0.500 - x) = 4$. That means $x = 2.00 - 4x$, so $x = 0.400$ mol/L.** The check is easy: $0.400^2/(0.100 \times 0.100) = 16.0$.
 
 **The mixture holds 0.100 mol/L each of $A$ and $B$, and 0.400 mol/L each of $C$ and $D$.**
 
@@ -92,10 +96,11 @@ $$
 **A reaction with $\Delta H^{\circ} = +50.0$ kJ/mol and $K = 4.0 \times 10^{-3}$ at 500 K has, at 600 K:**
 
 $$
-\ln K_2 = \ln(4.0 \times 10^{-3}) - \frac{50000}{8.314}\left(\frac{1}{600} - \frac{1}{500}\right) = -5.521 + 1.002 = -4.519
+\ln K_2 = \ln(4.0 \times 10^{-3}) - \frac{50{,}000}{8.314}\left(\frac{1}{600} - \frac{1}{500}\right) = -5.521 + 2.005 = -3.516
 $$
 
-**$K_2 = 1.09 \times 10^{-2}$.** An endothermic reaction gets more favorable as it gets hotter.
+**$K_2 = 2.97 \times 10^{-2}$, more than seven times larger.** An
+endothermic reaction gets more favorable as it gets hotter.
 
 ## How do you apply Le Chatelier quantitatively?
 
@@ -119,13 +124,25 @@ $$
 
 **What is the difference between the equilibrium constant and the equilibrium composition?** The constant is fixed by the temperature, and the composition is the set of concentrations that satisfy it. The composition depends on what you put in the flask.
 
-**A reaction has $K_c = 250$ for $A \rightleftharpoons 2B$, and $B$ starts at 0.100 mol/L with no $A$. What is $[B]$ at equilibrium?** Let $x$ be the concentration of $A$ formed, so $[A] = x$ and $[B] = 0.100 - 2x$. Then $250 = (0.100 - 2x)^2/x$, giving $x = 0.0363$ mol/L, so $[B] = 0.0274$ mol/L.
+**A reaction has $K_c = 250$ for $A \rightleftharpoons 2B$, and $B$
+starts at 0.100 mol/L with no $A$. What is $[B]$ at equilibrium?** Let
+$x$ be the concentration of $A$ formed, so $[A] = x$ and
+$[B] = 0.100 - 2x$. Then $250 = (0.100 - 2x)^2/x$, giving
+$x = 4.0 \times 10^{-5}$ mol/L, so $[B] = 0.0999$ mol/L. With a constant
+this large, almost no $A$ forms.
 
-**Why is $K$ dimensionless when $K_c$ appears to have units?** Because the thermodynamic constant is built from activities, which are pure numbers. The concentration quotient has an apparent dimension because each concentration is divided by its standard value.
+**Why is $K$ dimensionless when $K_c$ appears to have units?** Because
+the thermodynamic constant is built from activities, which are pure
+numbers. Each activity is a concentration divided by the standard value,
+1 mol/L, so the units cancel. $K_c$ seems to have units only when that
+division is left out.
 
-**An exothermic reaction has $\Delta H^{\circ} = -80.0$ kJ/mol and $K = 5.0 \times 10^{4}$ at 298 K. Is $K$ larger or smaller at 500 K?** Smaller, because an exothermic reaction is less favored as it gets hotter: $\ln K_2 = 10.82 - 6.78 = 4.04$, so $K_2 = 5.7 \times 10^{1}$.
+**An exothermic reaction has $\Delta H^{\circ} = -80.0$ kJ/mol and
+$K = 5.0 \times 10^{4}$ at 298 K. Is $K$ larger or smaller at 500 K?**
+Smaller, because an exothermic reaction is less favored as it gets
+hotter: $\ln K_2 = 10.82 - 13.05 = -2.23$, so $K_2 = 0.11$.
 
-**What happens to the equilibrium of $N_2 + 3H_2 \rightleftharpoons 2NH_3$ when the pressure is raised by compressing the vessel?** It shifts toward the ammonia, because four moles of gas become two and the side with fewer moles of gas is favored. The equilibrium constant itself does not change.
+**What happens to the equilibrium of $\mathrm{N_2} + 3\mathrm{H_2} \rightleftharpoons 2\mathrm{NH_3}$ when the pressure is raised by compressing the vessel?** It shifts toward the ammonia, because four moles of gas become two and the side with fewer moles of gas is favored. The equilibrium constant itself does not change.
 
 ## What to take away
 

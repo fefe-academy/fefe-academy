@@ -5,113 +5,190 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "The final unit of the course is about responsibility, and this lesson is about the oldest responsibility: looking after the record itself."
+cover: "An exposure of rock can be lost in a day and never made again. Here is how sites are valued, how they are protected, and what to do when one cannot be saved."
 ---
-What happens to the record, and to the people who depend on it? Everything in this course has been an argument about a record, and the last two lessons address that question.
-
-This one is about the record itself, and it is deliberately placed last because it is the part that outlives all of us.
+How do you protect a record that is written in rock? You decide which
+sites matter most, give them legal protection, deal with the things that
+threaten them, and record in detail whatever cannot be saved. Those
+sites matter because every claim about the Earth's past goes back to
+rocks that other people can visit and check.
 
 ## Why is geological heritage different?
 
-The first thing to say is that geological heritage is heritage in a stricter sense than most heritage, and the reason is that it cannot be made again.
+Once a geological site is gone, it cannot be made again.
 
-A species can be bred back, and a building can be reconstructed, and a painting can be copied, and a museum specimen can be replaced from another collection.
+A building can be rebuilt, a painting can be copied, and a species that
+still survives can be bred back from a few animals. An exposure of rock
+is the product of events that will not be repeated, so when it goes, the
+evidence goes with it.
 
-That has a direct consequence for how it is valued.
+That makes it hard to put a value on a site.
 
-The currency is the **replacement cost**, and it is the standard argument in the literature. It goes like this: if the site were destroyed, how much would it cost to replace the information it holds?
+You could ask what it would cost to replace the information, for example
+with a survey, casts and a museum display. That sum is only a lower
+limit, because questions that nobody has asked yet could be answered
+only at the real site. In practice, assessors mostly score sites against
+a list of criteria instead of pricing them.
 
-## What is the system of protection?
+## How are sites protected?
 
-The instruments run from the global to the local.
+Through a mixture of international recognition, national law and local
+agreements.
 
-**UNESCO Global Geoparks** are areas with internationally significant geological heritage and a demonstrable commitment to sustainable development, and they couple the protection of the geology with the development of the local economy, and that coupling is what makes them work where a purely regulatory approach fails.
+**UNESCO Global Geoparks** are areas with geology of international
+importance that combine protection with education, tourism and local
+business. The title brings no new laws with it, so the key sites inside
+a geopark still depend on national or local protection.
 
-The **World Heritage Convention** covers sites of outstanding universal value, and there are relatively few purely geological sites on that list, and the criterion that matters is that the site must be a place where the evidence is clearest.
+The **World Heritage Convention** covers places of outstanding universal
+value. One of its criteria is for outstanding examples of the Earth's
+history, including the record of life, of geological processes that are
+still going on, and of landforms. More than 100 sites are listed under
+it.
 
-**National legislation** varies enormously, and the survey of geoconservation law in 37 European countries published by ProGEO in 2012 showed the range, and the general pattern is that archaeology is protected by statute and geology by designation, which is a much weaker instrument.
+**National law** varies a great deal, as a survey of 37 European
+countries published by ProGEO in 2012 showed. In Great Britain the most
+important geological sites are Sites of Special Scientific Interest,
+protected by law, while thousands of local sites are recognized but have
+no protection in law.
 
-**Local and regional instruments** do most of the practical work.
+**Local groups and authorities** do much of the daily work. They clear
+plants from rock faces, keep paths open and watch for damage.
 
 ## What are the four kinds of value?
 
-The assessment of a site is normally made against four kinds of value, and it is worth being precise about them because the assessment is what decides the site.
+A site is usually assessed for four kinds of value.
 
-The **scientific** value is the primary one, and it is graded by the uniqueness of the site, by the quality of the exposure, and by the extent to which the site is essential to ongoing research.
+The **scientific** value comes first. It depends on how rare the site
+is, how good the exposure is, and how much research relies on it.
 
-The **educational** value is graded by how well the site shows the process or sequence, and by how accessible it is, and by how many students can use it safely.
+The **educational** value depends on how clearly the site shows a
+process or a sequence, how easy it is to reach, and how many people can
+visit it safely.
 
-The **aesthetic** value is the landscape value, and it is what brings the general public and the tourism money, and it is therefore the value that keeps a site financially alive.
+The **aesthetic** value is the beauty of the place. It brings most of
+the visitors, and the money they spend often helps to pay for the
+protection.
 
-The **economic** value is the value of the resources, and it is a genuine value and it is also the value that most often destroys the site, because the aggregate is worth more than the exposure in almost every negotiation.
+The **economic** value is the value of the stone or the ore. It often
+works against a site, because the stone can be sold and the exposure
+cannot. Quarries also create new exposures, though, and a quarry with a
+clean rock face can be a valuable site itself.
 
-The standard practice is to record the economic value of the site, so that the trade-off is explicit rather than hidden, and so that the case for protection can be made on the site, not only in the abstract.
+It helps to write the economic value down next to the others, so that
+everyone can see what is being traded for what.
 
 ## What are the threats and the responses?
 
-The threats are consistent, and so are the responses.
+Each threat needs its own response.
 
-**Commercial extraction** is the largest threat, and the response is the ** Minerals and Waste Planning framework**, in which the planning authority decides the use, and the geology has to be brought into that decision rather than discovered afterward.
+**Quarrying and mining** are dealt with in the permit. The authority
+that grants it can require some rock faces to be left open, or allow
+time for study before they are removed, as long as someone has told it
+what is there.
 
-**Infrastructure and urban development** is the second, and the response is the geological map and the development control that uses it.
+**Roads and buildings** are dealt with on the map. When the important
+sites are marked on the planning map from the start, a route can be
+moved in time.
 
-**Coastal and river erosion** is the third, and it is the one that is hardest to answer, because the site is being destroyed by a natural process and the response has to be managed retreat, or engineering, or documentation before it goes.
+**Erosion by the sea or by rivers** depends on the kind of site. At most
+cliffs it helps, because it keeps the rock fresh and brings out new
+fossils, and a sea wall that covered the rock would do more harm. Where
+the interest lies in a single fossil bed or a small landform, erosion
+will use it up, and then it has to be recorded in time.
 
-**Documentation before it goes** is the answer that works everywhere, and it is the **3D geological model** and the archive.
+**Recording** works everywhere. Photographs, measured sections, samples
+and a three-dimensional scan, kept in a public archive, save at least
+part of the information.
 
-**Visitor pressure** is the fourth, and the response is interpretation, and the classic case is the one where the visitors took the pieces.
+**Visitors** can wear a site away or take pieces of it home. Paths,
+signs and guides who explain why the rock matters prevent most of the
+damage.
 
-**The lack of legal status** is the underlying problem, and the response is the campaign to have geological sites recognized in the same way as archaeological ones.
+**Weak legal protection** makes every other threat worse. The response
+is to press for geological sites to be treated as seriously as
+archaeological ones.
 
-## How do you calculate a site's value and loss?
+## How do you decide where to spend the money?
 
-Use value, annual visitor numbers and years of remaining life to price the loss.
+Compare what the visits are worth with what protection costs, and check
+how long the site has left.
 
-### What does the worked calculation show?
+### Is the site worth protecting?
 
-Take a site that is the only exposure of a particular formation in the region, and that is visited by a geology course of 180 students every year for 30 years, and each visit is valued at 70 dollars per student.
+Take a site with the only exposure of a particular formation in its
+region. About 180 people come on guided visits every year, and each
+visit is valued at 70 dollars.
 
-The direct educational value is $180 \times 30 \times 70 = 378,000$ dollars over 30 years.
+Over 30 years the visits are worth $180 \times 30 \times 70 = 378{,}000$
+dollars.
 
-The replacement cost.
+A fence, a sign and a little maintenance cost about 3,000 dollars a
+year, which is 90,000 dollars over the same 30 years.
 
-The teaching facility.
+Protection costs about a quarter of what the visits are worth, before
+the scientific value is counted at all.
 
-The comparison is then stark.
+### How long does an eroding site have?
 
-### How do you calculate the erosion clock?
+Divide the distance that the feature reaches inland by the speed at
+which the cliff retreats.
 
-The second calculation is the one that sets the deadline.
+Suppose a bed of fossils lies in a cliff of loose sand and clay that
+retreats 1 meter per year, and the bed reaches 25 meters inland. It has
+25 years left.
 
-Take a sea cliff of unconsolidated material 25 meters high, retreating at 1 meter per year.
+The height of the cliff plays no part, because a cliff keeps its height
+as it moves back.
 
-The time to lose the cliff is 25 years.
+In a hard sandstone cliff that retreats 5 millimeters per year, the same
+bed would be safe for much longer.
 
-Take a bedded sandstone cliff of the same height, retreating at 5 millimeters per year.
+It would last $\frac{25}{0.005} = 5{,}000$ years.
 
-The time to lose it is $25/0.005 = 5,000$ years.
+The two sites need different plans. In the hard cliff the danger comes
+from people, so a fence and a sign are worth paying for.
 
-Now the difference that matters. A protected site, with a fence, a sign and a small amount of maintenance, costs around 3,000 dollars a year over 25 years, so 75,000 dollars in total.
-
-The survey and documentation that could preserve the record of the eroding cliff costs about 24,000 dollars, and it must be done in the next few years, because after that there is nothing left to survey.
-
-The arithmetic is: spend 24,000 dollars now to record a site that will be gone in 25 years, or spend 75,000 dollars over 25 years to keep a site that will last 5,000 years.
+In the soft cliff a fence would change nothing. A detailed survey, at
+perhaps 24,000 dollars, saves the information, and it has to be done
+while the bed is still there.
 
 ## Your turn
 
-**Why is geological heritage protected more weakly than archaeological heritage?** Because it is often perceived as renewable, when an exposure of rock is a product of 4.5 billion years and cannot be remade.
+**Why is the title of UNESCO Global Geopark not enough to protect a
+site?** Because the title brings no new laws with it, so the key sites
+inside the geopark still depend on national or local protection.
 
-**What is the replacement cost argument?** It is the argument that the value of a site is what it would cost to replace the information it holds, which is the cost of the survey plus the cost of an equivalent facility.
+**Why is the cost of a replacement only a lower limit for the value of a
+site?** Because a survey or a museum display can save what is known
+today, but only the real site can answer questions that nobody has asked
+yet.
 
-**A course of 120 students visits a site annually for 20 years, valued at 50 dollars per student. What is the total value?** 120 times 20 times 50, which is 120,000 dollars.
+**A site gets 120 visitors a year, each visit is valued at 50 dollars,
+and protection costs 2,000 dollars a year. How do value and cost
+compare?** The visits are worth $120 \times 50 = 6{,}000$ dollars a
+year, three times the cost of protection.
 
-**A 40-meter cliff of soft rock erodes at 2 meters per year. How long does it last, and what is the documentation cost worth?** 20 years, and about 24,000 dollars for a survey of 2 square kilometers is well spent because the alternative is nothing.
+**A fossil bed reaches 40 meters inland from a cliff that retreats 2
+meters per year. How long does it have, and what should be done?** It
+has 20 years. A fence cannot stop the erosion, so the bed should be
+surveyed, photographed and sampled while it is still there.
 
-**Name the four values used to assess a geological site?** Scientific, educational, aesthetic and economic.
+**What are the four kinds of value used to assess a geological site?**
+Its scientific value, its educational value, its aesthetic value and its
+economic value.
 
 ## What to take away
 
-Geological heritage is heritage in a stricter sense than most, because an exposure of rock cannot be remade, and that is why it is protected by designation rather than by statute far more often than archaeology is. The instruments run from UNESCO Global Geoparks through national law to the local site, and the assessment is made against scientific, educational, aesthetic and economic value. The economic value cuts both ways, because the aggregate usually beats the exposure in the negotiation, and the right response is to record the economic value explicitly so the trade-off is visible. Protection runs through planning frameworks, development control, managed retreat and documentation before the site goes. The arithmetic is that a site worth 120,000 dollars over 20 years costs 3,000 dollars a year to protect, and the survey that records an eroding cliff costs about 24,000 dollars and has to be done before the cliff is gone.
+A geological site cannot be made again, so its loss is permanent. Sites
+are assessed for their scientific, educational, aesthetic and economic
+value, and protection runs from UNESCO Global Geoparks and the World
+Heritage list through national law to local agreements. Each threat
+needs its own response: permits for quarrying, maps for building, paths
+and signs for visitors, and recording for anything that cannot be saved.
+Erosion keeps many cliffs fresh, but a single bed lasts only as long as
+its reach inland divided by the rate of retreat. In the example,
+protection costs about a quarter of what the visits alone are worth.

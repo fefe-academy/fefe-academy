@@ -5,62 +5,66 @@ subject: physics
 unit: "C"
 order: 30
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Where all of this shows up: the forces in a sprint, in a corner, in a bike, and in a crash."
 ---
-How do forces act in these examples? A cyclist leans into a corner, a sprinter drives their arms forward, a car crash is over in a fraction of a second, and a plane takes off.
+What do a cyclist leaning into a corner, a sprinter leaving the blocks,
+a car crash and a plane taking off have in common?
 
-All of these are the same three laws, and this is where they come
-together, applied to the things you actually do.
+All of them run on the same three laws, and this is where those laws
+come together, applied to the things you actually do.
 
 ## How does a sprinter move forward?
 
-Watch a sprinter at the start of a race. The blocks push backwards
-on the track, and the track pushes forwards on the blocks. By the
-third law, the sprinter goes forwards.
+Watch a sprinter at the start of a race. The sprinter pushes backward
+on the blocks, and by the third law the blocks push forward on the
+sprinter. That forward push is what gets them moving.
 
-Their arms drive forward and down, driving the blocks backwards
-harder and pulling the body forwards over them.
+The arms swing hard as well, each one in time with the opposite leg. As
+the left knee drives forward, the right arm drives forward with it, and
+that keeps the body from twisting from side to side.
 
-Then the arms come through and swing back, and now the arms are the
-thing being pushed backwards, so the body is pushed forwards. **The
-arms are a propulsion system.** They change their own momentum, and
-the body's counter-momentum moves it.
+**Every push that moves a sprinter forward comes from the ground or from
+the blocks.** The arms add nothing to it directly. They keep the body
+straight so that the legs can push as hard as possible.
 
-The block does the same job for the legs: a fixed point to push
-against. Without the blocks a sprinter would have nothing solid to
-push against, and would run much more slowly.
+The blocks give the feet something steep and solid to push against,
+which helps with the first strides. After that the sprinter pushes on
+the track itself, and the spikes on the shoes keep each foot from
+slipping.
 
 ## How does a cyclist turn a corner?
 
-Now a cyclist going round a bend. The speed may stay exactly the
+Now a cyclist going around a bend. The speed may stay exactly the
 same through the corner, but the direction changes, so the velocity
 changes, so there is an acceleration.
 
-Where does that acceleration come from? **From the lean.** The
-cyclist leans inwards so that the resultant of the two forces on them —
-weight down, and the road's push up — points towards the center of the
-corner.
+Where does that acceleration come from? **From the road.** The tires
+grip the surface, and friction pushes them sideways, toward the center
+of the corner. That sideways push is the resultant force on the cyclist,
+because the weight and the road's upward push cancel.
 
-That road push is at an angle because the cyclist is tilted, and the
-tilted push is what turns them.
+The lean is what keeps the cyclist from toppling. The sideways push acts
+right at the bottom of the wheels, so a rider sitting upright would be
+tipped over toward the outside of the bend. Leaning inward lines the
+body up with the total push from the road.
 
-Lean too little and the bike washes out and you go over the outside.
-Lean too much and you tip inwards. There is one correct lean
-angle, and it depends on your speed and the radius of the corner.
+Lean too little and you topple toward the outside. Lean too much and
+you tip inward. There is one correct lean angle, and it depends on your
+speed and the radius of the corner.
 
 ### How does a bicycle move forward?
 
 The bicycle is a beautiful piece of mechanics. The chain
 transfers force from the pedals to the back wheel. The back wheel
-pushes **backwards** on the ground, and that drives the bike forwards.
+pushes **backward** on the ground, and that drives the bike forward.
 
-Without that push, the wheel would just spin. It is the
-friction between tire and road, pointing backwards, that pushes the bike
-forwards. The third law again, and the same principle as the
-sprinter's blocks.
+Without that grip, the wheel would just spin. Friction is what pushes
+the bike along: the tire pushes backward on the road, and the road
+pushes forward on the tire. The third law again, and the same principle
+as the sprinter's blocks.
 
 ## What forces act on a car?
 
@@ -69,17 +73,16 @@ has four forces on it, and they balance:
 
 - Weight down
 - The road's push up
-- The engine's drive forwards, through the tires
-- Drag and rolling resistance backwards
+- The engine's drive forward, through the tires
+- Drag and rolling resistance backward
 
-When the car brakes, the balance breaks. The brakes add a force
-backwards, and the car decelerates. **The brakes do not slow the car
-down. They make the resultant force backwards, and that resultant force is
-what changes the velocity.**
+When the car brakes, the balance breaks. The brakes grip the wheels, the
+tires push forward on the road, and the road pushes backward on the
+tires. **That backward push gives the car a resultant force, and the
+resultant force is what changes its velocity.**
 
-That is a subtle point. Nothing about a force directly "slows"
-anything. Forces change velocity, and a backwards force changes it
-backwards.
+Any resultant force changes a velocity. When it points against the
+motion, the change is a slowing down.
 
 The size of that force comes from the second law: a force of a given
 size on a given mass gives that acceleration:
@@ -104,23 +107,26 @@ and the time four seconds.
 force is $F = ma$.
 
 *Step four, substitute:* $a = (0 - 25)/4 = -6.25$ m/s², so
-$F = 1500 \times 6.25 = 9375$ N, acting backwards.
+$F = 1500 \times 6.25 = 9375$ N, acting backward.
 
-*Step five, the check:* 9375 N is about 950 kilograms of force pushing
-back on the car, which is a reasonable number for the brakes of a
-one-and-a-half-tonne car. The minus sign matters: the force acts
-backwards, because the velocity is being reduced.
+*Step five, the check:* 9375 N is about the weight of 960 kilograms
+pushing back on the car, which is a reasonable number for the brakes of
+a 1,500 kg car. The minus sign matters: the force acts
+backward, because the velocity is being reduced.
 
 ## How does a plane take off?
 
-A plane takes off because of lift, a force from the air upwards,
-generated by the shape of the wing and the speed of the airflow.
+A plane takes off because of lift, a force from the air upward,
+generated by the shape of the wing, the angle at which it meets the air
+and the speed of the airflow.
 
-Before liftoff, that lift is less than the weight, so the resultant
-force is downwards and the plane accelerates down the runway. Once
-the lift exceeds the weight, the resultant is upwards and it lifts off.
+On the runway the lift is still smaller than the weight, and the ground
+holds up the rest. The engines push the plane forward harder than the
+air and the wheels hold it back, so it gains speed. The faster it goes,
+the greater the lift, and once the lift exceeds the weight the plane
+leaves the ground.
 
-The wings push air downwards, and the air pushes the wings upwards.
+The wings push air downward, and the air pushes the wings upward.
 The third law, in the air.
 
 ## What happens during a car crash?
@@ -133,42 +139,51 @@ It keeps going, at thirteen meters per second, until the seatbelt, the
 airbag or the dashboard stops it.
 
 That is a force acting on you, a large one, over a very short
-distance. Which is exactly why it hurts: the same change in velocity,
+distance. That is exactly why it hurts: the same change in velocity,
 with much less time and distance to do it in.
 
-## Why are seat belts about time, not distance?
-The distance a car travels while stopping goes as the square of the time. Halving the time to stop quarters the distance, and doubling it quadruples it.
+## Why does a longer stop hurt less?
 
-The extra hundredths of a second do the damage. A body still
-moving at thirteen meters per second covers one and a half meters in an
-extra tenth of a second, and nearly three meters in an extra fifth of a
-second. The front of a car is not three meters long. 
-so the difference between 0.1 s and 0.2 s of extra crash time is the
-difference between a graze and a fatality.
+A body moving at thirteen meters per second has to lose all of that
+speed, one way or another. What can be changed is how long the stop
+takes. Make it last twice as long and the average force is half as big.
 
-This is why the belt does not have to stop you. It only has to
-slow you enough that the dashboard, the airbag or the door does the rest,
-which is easier.
+Put numbers on it. A sixty-kilogram person who stops from thirteen
+meters per second in a tenth of a second needs an average force of
+$60 \times 13/0.1 = 7800$ N, about thirteen times their own weight. Hit
+a hard dashboard and stop in a hundredth of a second, and the force is
+ten times bigger still.
 
-The same square law is why the crumple zones of a modern car are
-built to squash. A car that crumples over half a meter gives the
-people inside it half a meter to stop in. The car that stops your
-body is the car that stops it.
+That is the job of a seat belt. It holds you to the seat, so you slow
+down together with the car and never reach the dashboard, and it
+stretches a little to make the stop last longer. An airbag does the same
+for your head.
+
+The crumple zones at the front of a modern car are built to squash for
+the same reason. With steady braking, the distance covered while
+stopping is half the starting speed multiplied by the time. A car that
+crumples over half a meter takes longer to stop than a stiff one, and
+everybody strapped inside gets that extra time too.
 
 ## Your turn
 
-**What forces act on a sprinter at the start of a race?** The runner pushes the ground backwards and the ground pushes the runner forwards, and that is friction doing the work. There is the weight downward and the normal force upward, and those two balance.
+**What forces act on a sprinter at the start of a race?** The runner pushes the ground backward and the ground pushes the runner forward, and that is friction doing the work. There is the weight downward and the normal force upward, and those two balance.
 
-**What extra force acts on a cyclist going round a bend?** The sideways friction from the tires. That friction is what turns the cyclist's direction of travel, and without it the cyclist would carry on in a straight line and leave the road.
+**What extra force acts on a cyclist going around a bend?** The sideways friction from the tires. That friction is what turns the cyclist's direction of travel, and without it the cyclist would carry on in a straight line and leave the road.
 
 **What forces act on a car moving in a straight line at a steady speed on a level road?** Weight down, the road's push up, the engine's drive forward and the resistance back. All four balance, which is exactly why the car is not accelerating.
 
 **Why does a plane take off?** Because of lift: a force from the air, upward, generated by the shape of the wing and the speed of the airflow over it. The wing pushes the air down and the air pushes the wing up.
 
-**Why is a car crash dangerous, if it is the stopping that hurts?** Because of how fast the velocity changes. The damage comes from the change in velocity and not from the speed itself, and that is why a crash at a low speed does far less harm than the same crash at twice the speed.
+**Why is a car crash dangerous, if it is the stopping that hurts?**
+Because of how quickly the velocity changes. A large change in a very
+short time needs a very large force, and that force acts on your body. A
+seat belt and a crumple zone make the stop last longer, so the force is
+smaller.
 
 ## What to take away
 
-Sport and transport are the three laws in the wild: propelling yourself by
-pushing something else, leaning to change a direction, and balancing four
-forces to keep going. A crash is the second law with nowhere to go.
+Sport and transport are the three laws in the wild: propelling yourself
+by pushing something else, leaning to change a direction, and balancing
+four forces to keep going. A crash is the second law again: stopping in
+less time takes a bigger force.

@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 49
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Three ways heat crosses a boundary, and the one that works even through a vacuum."
@@ -30,10 +30,10 @@ mobile electrons that carry energy along very quickly. That is why a
 metal spoon in a mug heats up in seconds while a wooden spoon barely
 changes.
 
-**Liquids and gases conduct poorly.** There are far fewer collisions per
-second across a gap, because the particles are far apart. Water
-conducts about four hundred times better than air, but nowhere near as
-well as a metal.
+**Liquids and gases conduct poorly.** Most liquids have no free
+electrons to carry the energy, and in a gas the particles are so far
+apart that collisions are rare. Water conducts more than twenty times
+better than air, but nowhere near as well as a metal.
 
 ### What is convection?
 
@@ -74,13 +74,13 @@ at all. Everything else needs something to pass the energy along.
 
 In practice they overlap, often in the same system at once.
 
-**A pan of water on a gas hob.** Conduction from the flame to the base
-of the pan. Convection in the water — the hot water rises and circulates.
-Radiation from the flame and from the side of the pan, warming your
-face.
+**A pan of water on a gas stove.** Conduction from the flame to the base
+of the pan. Convection in the water — the hot water rises and
+circulates. Radiation from the flame and from the side of the pan,
+warming your face.
 
 **A room heated by a radiator.** Convection carries the warm air up and
-round. Radiation warms anything in line of sight — which is why you can
+around. Radiation warms anything in line of sight — which is why you can
 feel the heat from a radiator on your face even though the air in the
 room is not very warm at all.
 
@@ -100,9 +100,10 @@ thermodynamics requires.
 It continues until the two reach the same temperature, at which
 point they are in **thermal equilibrium** and no further heat flows.
 
-You can heat a cold spoon in a mug, and it will warm up — but it will
-never become warmer than the tea. The tea will cool down until it
-matches the spoon. They meet in the middle.
+You can put a cold spoon into a mug of tea and it will warm up, but it
+will never become warmer than the tea. The spoon warms up a lot and the
+tea cools down a little until the two match, at a temperature close to
+the tea's, because there is far more tea than spoon.
 
 ## Why is heat transfer a path quantity?
 
@@ -157,8 +158,8 @@ at twice the absolute temperature radiates sixteen times as much.
 
 This is the whole of insulation. A vacuum flask removes the air
 between two walls, which kills conduction and convection at once, and
-the silvered surfaces cut the radiation as well. Double glazing puts
-a still layer of air between two panes, and air conducts poorly, so the
+the silvered surfaces cut the radiation as well. A double-pane window
+keeps a still layer of air between two sheets of glass, and air conducts poorly, so the
 heat must cross a material that does not want to pass it on.
 
 ## Your turn
@@ -171,7 +172,9 @@ heat must cross a material that does not want to pass it on.
 
 **Why is heat called a path quantity?** Because the amount of heat transferred depends on how you did it, and not only on the initial and the final states. That is different from energy, which is a state quantity.
 
-**Which mechanism can cross a vacuum?** Radiation, and only radiation. That is why a fire in a room can warm you through a closed window, and why the Sun can warm the Earth across 150 million kilometers of empty space.
+**Which mechanism can cross a vacuum?** Radiation, and only radiation.
+That is why sunshine can warm you through a closed window, and why the
+Sun can warm the Earth across 150 million kilometers of empty space.
 
 ## What to take away
 

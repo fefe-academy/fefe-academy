@@ -5,24 +5,35 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
-cover: "Four and a half billion years, and the last 538 million of them are the only part with a good fossil record. Here is the scale, and the machinery for measuring it."
+cover: "Four and a half billion years, and only the last 539 million have a rich fossil record. Here is the scale, and how it is measured."
 ---
-What is geological time like? It is not slow, not fast either, and not like time at all, because the units we use for it are chosen to make the numbers readable.
+How long is geological time, and how do we measure it? The Earth is
+about 4.54 billion years old, so geologists count in millions and
+billions of years. They read the order of events from the layers of
+rock, and they put numbers on that order with radioactive clocks.
 
-The standard division runs like this: a million years, a billion years, and then the whole of human history as a rounding error.
+On this scale the whole of human history, about 300,000 years, is far
+smaller than the uncertainty in the Earth's age, which is 50 million
+years either way.
 
 ## What is the scale of geological time?
 
-The Earth's history spans about 4.54 plus or minus 0.05 billion years.
+The Earth's history spans about 4.54 billion years, give or take 0.05
+billion.
 
-The formal division of that is into four **eons**: the Hadean, the Archean, the Proterozoic and the Phanerozoic.
+It is formally divided into four **eons**: the Hadean, the Archean, the
+Proterozoic and the Phanerozoic.
 
-The **Phanerozoic** is the last 538.8 million years, and it is about 11.8 percent of the Earth's history, and the other three eons together span about 4,028.2 million years, which is 88.2 percent.
+The **Phanerozoic** covers the last 538.8 million years, about 11.9
+percent of the Earth's history. The other three eons together span about
+4,001 million years, which is 88.1 percent.
 
-That proportion is worth holding on to, because it is the single most important fact about the history of life. Everything from the first animals to the first humans sits inside the last 12 percent of the record, and everything before that is the story of microbes, oceans, atmosphere and rock.
+Nearly every fossil animal, from the first trilobites to the first
+humans, comes from that last 12 percent. The 88 percent before it is
+mostly a story of microbes, oceans, atmosphere and rock.
 
 There are ten defined **eras**: the Eoarchean, Paleoarchean, Mesoarchean, Neoarchean, Paleoproterozoic, Mesoproterozoic, Neoproterozoic, Paleozoic, Mesozoic and Cenozoic.
 
@@ -30,7 +41,9 @@ The names of the Phanerozoic eras were chosen to reflect major changes in the hi
 
 ## What units are used for geological time?
 
-The units are worth learning precisely, because they are the difference between an understandable sentence and an unreadable one.
+Geologists use a small set of units built on the year. Its symbol is
+**a**, from the Latin *annus*, and prefixes turn it into thousands,
+millions and billions of years.
 
 | Unit | Symbol | Equivalent |
 |---|---|---|
@@ -40,29 +53,55 @@ The units are worth learning precisely, because they are the difference between 
 | Million years | Ma | 10⁶ a |
 | Billion years | Ga | 10⁹ a |
 
-The convention is worth knowing: **Ma means million years ago**, and **a** means simply years, and **ka** means thousand years ago. A figure written "125 Ma" means 125 million years before the present, and it does not mean a duration of 125 million years.
+In geological writing **Ma** marks a date: "125 Ma" is read as 125
+million years ago. **ka** works the same way for thousands of years ago,
+and **Ga** for billions. Many geologists keep these symbols for dates
+only and write a length of time in words, as 125 million years.
 
-That distinction matters more than it sounds, because the whole of the Phanerozoic is 538.8 Ma long, and the Cenozoic, which is the era we are in, is only about 66 Ma long, and the Holocene, which is the epoch we are in, is only about 11,700 years.
+The difference shows up as soon as you subtract. The Phanerozoic began
+at 538.8 Ma, so it is 538.8 million years long. The Cenozoic, the era we
+are in, began at 66 Ma, and the Holocene, the epoch we are in, began at
+11.7 ka, so it is about 11,700 years long. The Mesozoic began at 251.9
+Ma and ended at 66 Ma, so it lasted about 186 million years.
 
-## How is the geological time scale measured?
+## How is the geologic time scale measured?
 
-The measurement comes from three directions.
+The scale is measured in three ways.
 
-**Radiometric dating** gives absolute ages, and it is the anchor, and it works because of the half-life.
+**Radiometric dating** gives ages in years. A radioactive isotope inside
+a mineral decays with a fixed half-life, so the amount left, compared
+with the amount of the decay product, tells how long ago the mineral
+formed.
 
-**Relative dating** gives the order, using the principles of superposition and cross-cutting, and then the fossils tie the order to the absolute scale.
+**Relative dating** gives the order of events, using the principles of
+superposition and cross-cutting. Fossils then match layers of the same
+age from one place to another.
 
-**Astronomical and cyclostratigraphic methods** give the third kind of constraint. The orbital cycles of the Earth are known with great precision from the rock record, and the sedimentary cycles they produce can be counted, and those counts have been used to calibrate the radiometric scale over the last 600 million years.
+**Astronomical dating**, also called cyclostratigraphy, counts the
+cycles that slow changes in the Earth's orbit leave in the sediment. The
+orbit can be calculated reliably for about the last 50 million years.
+One of its cycles, 405,000 years long, has been steady for at least 215
+million years, so counting it in older rocks shows how much time they
+took to form.
 
-The practical workflow is standard. You date the volcanic rock above and below a sedimentary layer, and you date the layer indirectly, and the layer is bracketed between the two.
+Most sedimentary rock cannot be dated directly, because its grains are
+older than the layer they ended up in. Geologists date a volcanic layer
+below it and another above it, and the age of the sediment lies between
+the two.
 
-## How do you place a human on the scale?
+The record has gaps, and it is biased. What is left is whatever was
+buried before erosion could remove it, so marine basins are far better
+represented than mountains, and young rocks far better than old ones.
 
-Human history is about one fifteen-thousandth of Earth's history.
+## How do you picture a number that large?
+
+Divide it by something you know, or shrink the whole of it to a familiar
+length.
 
 ### How does human history compare with the Earth's history?
 
-The whole of human history, from about 300,000 years ago to now, is 300,000 years, or $3 \times 10^5$ years.
+Our species appeared about 300,000 years ago, which is $3 \times 10^5$
+years.
 
 The Earth is $4.54 \times 10^9$ years old. The ratio is
 
@@ -70,48 +109,97 @@ $$
 \frac{4.54 \times 10^9}{3 \times 10^5} \approx 1.5 \times 10^4
 $$
 
-Human history occupies about one fifteen-thousandth of the Earth's history.
+Human history takes up about one fifteen-thousandth of the Earth's
+history.
 
-Now the more useful version. If the whole of Earth's history were compressed into one year, then one day would be 12.4 million years, one hour would be about 518,000 years, and one minute would be about 8,600 years.
+Shrinking the scale makes that easier to see. If the whole of the
+Earth's history were compressed into one year, one day would stand for
+12.4 million years, one hour for about 518,000 years, and one minute for
+about 8,600 years.
 
-The entire human species would appear in the last 26 seconds of the year, and the modern geological era, the Cenozoic, would occupy the last 43 days.
+On that calendar the Phanerozoic fills the last 43 days, starting in the
+middle of November. The Cenozoic era fills the last 5.3 days, and our
+species appears about 35 minutes before midnight on December 31.
 
-Now try the version that goes the other way, and it is the one that makes the case for geology as a science.
+A stack of paper gives the same picture as a height. Let one sheet, 0.1
+millimeters thick, stand for the 300,000 years of our species.
 
-Take the thickness of the rock record, about 6 kilometers of sedimentary strata in a typical basin. Compress that to the thickness of a sheet of paper, 0.1 millimeters, and you are compressing 6,000 meters into 0.0001 meters, which is a factor of 60 million.
+The Earth's history then takes about 15,000 sheets, a stack 1.5 meters
+tall. The Phanerozoic is the top 18 centimeters, and the Cenozoic is the
+top 2.2 centimeters.
 
-In that compressed record, the last 11,700 years of the Holocene occupy $0.1 \times (11700/4.54 \times 10^9)$ millimeters, which is about 0.0000003 millimeters, which is a third of a nanometer, which is the thickness of a single atom layer.
+All of human history is the last sheet, and the 11,700 years of the
+Holocene are about 4 percent of its thickness.
 
-### How do you date a layer with brackets?
+### How do two volcanic layers bracket a date?
 
-Suppose a layer of ash lies between a volcanic flow dated at 250 Ma and another dated at 240 Ma, and the ash itself gives 246 Ma on a potassium-argon analysis.
+Suppose a layer of volcanic ash lies above a lava flow dated at 250 Ma
+and below another dated at 240 Ma, and a potassium-argon analysis of the
+ash itself gives 246 Ma.
 
-The check is immediate. The 246 Ma must fall between 250 and 240, and it does, and the date is consistent.
+The ash must be younger than the flow below it and older than the flow
+above it, so its age has to fall between 250 and 240 Ma. The result
+does, so the three dates are consistent.
 
-Now suppose the same ash gave 260 Ma on a second laboratory. That is outside the bracket, and something is wrong: either the analytical error is far larger than claimed, or the sample has been contaminated, or one of the two flows has been misidentified.
+Now suppose a second laboratory dates the same ash at 260 Ma. That is
+outside the bracket, so something is wrong: the analytical error is far
+larger than claimed, the sample contains older grains, or one of the two
+flows has been misidentified.
 
-That is the whole point of bracketing. It is a consistency check that costs nothing and catches a great deal.
+A bracket is a cheap check on any date, because it only compares the new
+result with ages that have already been measured.
 
-## What is the geological time scale for?
+## What is the geologic time scale for?
 
-Geological time is not just a curiosity. It is what makes geology a quantitative science, and it is what allows a process measured today to be extrapolated over millions of years.
+It puts events from all over the world in one order, and it turns rocks
+into rates. A plate that moves 5 centimeters a year travels 50
+kilometers in a million years, and a basin that fills by 0.1 millimeters
+a year gains 100 meters of sediment in the same time.
 
-The two most useful habits are worth naming. The first is **always write the number in scientific notation when you compare it**, because $10^6$ and $4 \times 10^6$ look similar and differ by a factor of four, and a factor of four in an age estimate is the difference between a Precambrian and a Paleozoic rock.
+Two habits prevent most mistakes with numbers this large. The first is
+to **write ages in scientific notation before you compare them**. In
+words, 250 million and 2.5 billion look alike. Written as
+$2.5 \times 10^8$ and $2.5 \times 10^9$, they are plainly a factor of
+ten apart, about the distance between the end of the Permian and the
+start of the Proterozoic.
 
-The second is **check the order of magnitude against something known**. If you compute a sedimentation rate of 10 kilometers per year, you have made an error, and no subsequent careful work will rescue it.
+The second is to **check the size of the answer against something
+known**. Even a fast-growing river delta adds no more than tens of
+centimeters of sediment a year, so a calculated rate of 10 kilometers a
+year means that a unit has slipped somewhere.
 
 ## Your turn
 
-**What does "125 Ma" mean, and how does it differ from "125 million years"?** It means 125 million years before the present, whereas "125 million years" would normally mean a duration.
+**What does "125 Ma" mean, and how does it differ from "125 million
+years"?** It is a date, 125 million years before the present, while "125
+million years" is a length of time, such as how long an era lasted.
 
-**What fraction of Earth's history is the Phanerozoic?** About 11.8 percent, since the Phanerozoic spans 538.8 Ma out of about 4,570 Ma.
+**What fraction of Earth's history is the Phanerozoic?** About 11.9
+percent, since the Phanerozoic is 538.8 million years long and the Earth
+is about 4,540 million years old.
 
-**If Earth's whole history were one year, how long would human history last?** About 26 seconds, since 300,000 years out of 4.54 billion is about one fifteen-thousandth.
+**If Earth's whole history were one year, how long would human history
+last?** About 35 minutes, since 300,000 years out of 4.54 billion is
+about one fifteen-thousandth, and a year has about 526,000 minutes.
 
-**A layer is bracketed between a flow dated at 250 Ma and one dated at 240 Ma. Is a date of 246 Ma acceptable?** Yes, because it falls between the two brackets, and a date outside them indicates an analytical or identification error.
+**A layer of ash lies between lava flows dated at 90 Ma and 84 Ma. Is a
+date of 93 Ma for the ash acceptable?** It falls outside the bracket,
+which allows only ages between 90 and 84 Ma, so one of the three dates
+is wrong or one of the flows has been misidentified.
 
-**Why is the rock record described as a "biased" sample of Earth's history?** Because the record is made of what survived erosion and burial, so it is heavily weighted toward environments that preserve, such as marine basins, and toward times with abundant life.
+**Why is the rock record described as a "biased" sample of Earth's
+history?** Because it holds only what was buried before erosion could
+remove it, so marine basins are far better represented than mountains,
+and young rocks far better than old ones.
 
 ## What to take away
 
-Earth's history spans about 4.54 billion years, divided into four eons, and the Phanerozoic, the last 538.8 million years, is only about 11.8 percent of it, so everything with a good fossil record sits in the final eighth of the story. The units are Ma for millions of years before the present, a for years and ka for thousands, and the convention matters when you compare numbers. Measurement combines radiometric anchoring, relative ordering from the stratigraphic principles, and astronomical calibration. Compressed to a year, human history occupies the last 26 seconds, and a bracketed date is only accepted if it falls between the two volcanic flows that bound it.
+Earth's history spans about 4.54 billion years and is divided into four
+eons. The last of them, the Phanerozoic, is 538.8 million years long,
+about 12 percent of the total, and it holds nearly all the fossils of
+animals and plants. Dates are written in ka, Ma and Ga, for thousands,
+millions and billions of years ago. The scale combines radiometric ages,
+the order of the layers and the orbital cycles counted in sediment, and
+the age of a sedimentary layer is bracketed by the volcanic layers below
+and above it. Compressed to one year, the whole of human history fills
+the last 35 minutes.

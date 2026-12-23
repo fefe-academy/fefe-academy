@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: "JfDMJDBiueE"
 videoPublished: "2026-12-11"
 duration: "4 min 38 s"
@@ -30,8 +30,8 @@ thousand years, and it is wrong.
 
 ## What did Aristotle say, and why?
 
-The reason the answer feels right is that it is what happens to
-everything you have ever dropped in air.
+The answer feels right because it matches so much of what you have
+dropped in air.
 
 A sheet of paper and a brick do not land together. A coin and a
 leaf do not land together. The experience is so consistent that it
@@ -39,33 +39,32 @@ seemed to be a law, and Aristotle wrote it down: a heavier body falls
 faster, in proportion to its weight. Under his account a ten times
 heavier object should fall ten times faster.
 
-He had a reason for it that felt sound. The reason is that a
-heavy object has more "weight" to pull it down, and a light object has
-less, and the pull is what sets the speed. On his picture the two
-balls should land at noticeably different times, and a big one more
-noticeably than a small one.
+He had a reason for it that felt sound. A heavy object has more weight
+to carry it down, a light object has less, and on his account the weight
+is what sets the speed. On that picture the two balls should land at
+noticeably different times.
 
 ## How does removing the air change the answer?
 
 The way to test a claim like that is to take away everything that
 could be muddling it, and the thing muddling this one is the air.
 
-The first laboratory vacuum was made by Evangelista Torricelli in
-1643, and the trick was a tube of mercury stood upside down in a basin
-of mercury, with the space above the mercury in the tube emptied of air.
-The mercury stood about 760 millimeters high in the tube, and it
-stayed there, and that column of mercury was the atmosphere pressing
-down on the basin and holding it up.
+Evangelista Torricelli made one of the first laboratory vacuums in 1643.
+He filled a glass tube with mercury and stood it upside down in a basin
+of mercury. The mercury dropped until about 760 millimeters of it was
+left standing in the tube, with empty space above it, and it stayed
+there. What held that column up was the atmosphere, pressing down on the
+mercury in the basin.
 
-Once you can make a vacuum, you can drop things into one. 
-Otto von Guericke built a pump that could empty a large copper sphere,
-and in 1654 he took two joined hemispheres to the Imperial Diet in
-Regensburg, pumped the air out of them, sealed them, and tried to pull
-them apart. Thirty horses, in two teams of fifteen, could not. 
-in 1656 he repeated it at home in Magdeburg with sixteen horses. 
-that was not a stunt: it was a demonstration that the air pressing on
-the outside of two closed copper shells was holding them together with
-a force you could measure in horses.
+Once you can make a vacuum, you can drop things into one. Otto von
+Guericke built a pump that could empty a large copper sphere, and in
+1654 he took two joined hemispheres to the Imperial Diet in Regensburg,
+pumped the air out of them, sealed them, and tried to pull them apart.
+Thirty horses, in two teams of fifteen, could not. In 1656 he repeated
+it at home in Magdeburg with sixteen horses. It was more than a stunt:
+it showed that the air pressing on the outside of two closed copper
+shells was holding them together with a force you could measure in
+horses.
 
 With the air gone, the two balls land together. Galileo had
 predicted that, and the prediction was the whole point.
@@ -97,31 +96,31 @@ not appear in the formula at all.
 
 ## What did the Moon drop show?
 
-There is a piece of it that has been carried out, in a place where
-there is no air to muddy the answer.
+That prediction has been tested in a place where there is no air to
+muddy the answer.
 
-On Apollo 15, in July 1971, David Scott stood on the Moon and
-dropped a hammer and a feather at the same time, from the same height.
-They landed at the same moment, and the television pictures of it
-are still one of the most-watched science moments ever filmed. The
-Moon has no atmosphere, so there was no air resistance at all, and the
-prediction held exactly.
+On Apollo 15, in August 1971, David Scott stood on the Moon and dropped
+a hammer and a feather at the same time, from the same height. They
+landed together, and you can still watch the television pictures of it.
+The Moon has almost no atmosphere, so there was no air resistance to
+speak of, and the prediction held.
 
-This is what a good prediction feels like. It was not just
-"probably right". It was a specific number, written down centuries
-earlier, and it held on a world sixty times further from the Sun than
-you are.
+This is what a good prediction feels like. It was a definite claim,
+written down more than three hundred years earlier, and it held on
+another world almost four hundred thousand kilometers away.
 
 ## What is the objection that survives?
-The heavy ball still hits the ground first in ordinary air. It
-is not because Aristotle was right about the reason. It is because
-of air resistance, and drag depends on the shape of the object far more
-than on its weight, and the heavy ball is usually the more compact one.
 
-A sheet of paper and a brick land at wildly different times for
-exactly that reason. Galileo knew this too, and said so: in a
-vacuum, the fall would be the same, and in air, the one that "falls
-slowest" is the one whose shape lets the air get out of the way least.
+The heavy ball still tends to hit the ground first in ordinary air,
+though not for Aristotle's reason. The cause is air resistance. At a
+given speed, the drag depends on an object's size and shape and not on
+its weight, so the same drag holds back a light ball more than a heavy
+one.
+
+A sheet of paper and a brick land at wildly different times for exactly
+that reason. Galileo knew this too. He argued that in a vacuum
+everything would fall together, and that in air the lightest things for
+their size are held back the most.
 
 The physics of falling bodies does not throw away Aristotle's
 observation. It explains when it holds and when it does not, and it
@@ -141,23 +140,21 @@ that is the part that makes physics a single subject rather than five.
 be a way of talking about momentum changing.
 
 Almost every question in physics comes down to which of those four
-you are asking about. Why a thrown ball curves, and why a bridge
-falls down, and why the sky is blue, and how a phone knows your
-location, and why a star shines, are all the same four questions asked
-in different clothes.
+you are asking about. Why a thrown ball curves, why a bridge falls
+down, why the sky is blue, how a phone knows your location and why a star shines are all the same four questions asked in different clothes.
 
 ## What can you expect?
 
-This course is free, and it is in five levels, and it goes from
-here to the quantum picture and the chemistry of carbon. You are not
+This course is free. It has five levels, and it goes from here to
+the quantum picture and the chemistry of carbon. You are not
 expected to arrive knowing any mathematics beyond arithmetic. Every
 lesson ends with questions for you to answer yourself, because the point
 of a lesson is not that you read it, it is that you can then use it.
 
 ## Your turn
 
-**Why did the heavy ball land first in Aristotle's account?** Because
-he thought the weight was what pulled the body down, and a heavier body
+**Why did the heavy ball land first in Aristotle's account?** Because he
+thought the weight was what carried the body down, and a heavier body
 had more of it, so it should fall faster in proportion.
 
 **What did Guericke's thirty horses actually demonstrate?** That the
@@ -168,9 +165,10 @@ together with a force you could measure in horses.
 seconds, from $t = \sqrt{2h/g} = \sqrt{4.0/9.8}$, and the mass does not
 enter into it.
 
-**Why does a sheet of paper land later than a brick?** Not because it
-is lighter, but because its shape gives the air a lot more to fight.
-Both are falling at the same acceleration until the air gets in the way.
+**Why does a sheet of paper land later than a brick?** The sheet is wide
+and weighs very little, so the air's drag on it soon balances almost all
+of its weight. The brick weighs far more for its size, and the same air
+hardly slows it.
 
 **Why does the Moon matter to this story?** It has no atmosphere, so
 the hammer and the feather dropped there had nothing to slow them down,

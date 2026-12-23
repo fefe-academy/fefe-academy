@@ -5,28 +5,38 @@ subject: biology
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "A good experiment is a machine for eliminating explanations other than yours. Here is how to build one, and the mistakes that ruin it."
 ---
-What is the difference between an experiment and a demonstration? An experiment is not a demonstration: a demonstration shows you that something happens, and an experiment shows you that this specific thing, and not something else, is what is going on.
+What is the difference between an experiment and a demonstration? A
+demonstration shows you that something happens. An experiment goes
+further and shows which one of the possible causes made it happen.
 
-The difference between the two is entirely in the controls.
+The difference between the two is in the controls.
 
 ## What do you change, measure, and keep the same?
 
 Every experiment has three kinds of variable, and getting them straight is most of the work.
 
-The **independent variable** is the one you deliberately change, and it is also called the explanatory variable or the manipulated variable, and it is the thing you are testing.
+The **independent variable** is the one you deliberately change, and it
+is the thing you are testing. It is also called the explanatory variable
+or the manipulated variable.
 
-The **dependent variable** is the one you measure, and it is also called the response variable or the outcome, and it should change as a consequence of the independent variable.
+The **dependent variable** is the one you measure, and it should change
+as a consequence of the independent variable. It is also called the
+response variable or the outcome.
 
 The **controlled variables** are everything else, and these are the ones that are held constant so that they cannot be an alternative explanation for your result.
 
-Here is the rule that catches people. **If you change it, you must measure it, and if you measure it, you must control it or account for it**. Any variable that differs between your two groups and that could plausibly affect the outcome is a **confound**, and a confound is an alternative explanation you failed to eliminate.
+Here is the rule that trips people up. **Change one variable, measure the
+outcome, and keep everything else the same**. If something cannot be
+kept the same, record it. Any other variable that differs between your
+two groups and could plausibly affect the outcome is a **confound**, and
+a confound is an alternative explanation you failed to eliminate.
 
-A classroom experiment on plant growth might have these variables.
+An experiment on plant growth might have these variables.
 
 | Type | Example |
 | --- | --- |
@@ -34,59 +44,86 @@ A classroom experiment on plant growth might have these variables.
 | Dependent | Mean height after four weeks |
 | Controlled | Species and age of the plants, soil type and volume, watering amount, temperature, pot size, how the height was measured |
 
-Every entry in the controlled row is there for a reason, and if you cannot say what a variable is doing there, it does not belong there.
+Every entry in the controlled row is there because it could change the
+height of a plant on its own.
 
 ## What is a control group?
 
-The **control group** is the group that receives no treatment, and it gives you a baseline to compare against, and without it you have no way of knowing whether your result means anything.
+The **control group** is the group that does not get the treatment. It
+gives you a baseline to compare against, and without it you have no way
+of knowing whether your result means anything.
 
 There are two kinds of control and they do different jobs.
 
-A **negative control** is a group that gets the treatment minus the active ingredient, and it tells you whether the result is caused by the ingredient or by something else in the procedure. If you are testing whether a fertilizer works, the negative control gets the same soil and the same watering with plain water, and if you are testing a new sunscreen, the negative control gets a cream with no active filter.
+A **negative control** is expected to show no effect, and an untreated
+group is the simplest one. A stricter one goes through the same
+procedure with the active ingredient left out. If you are testing a
+fertilizer dissolved in water, it gets the same amount of plain water.
+If you are testing a sunscreen, it gets the same cream without the
+active filter. In a medical trial, a pill with no drug in it does this
+job and is called a placebo.
 
 A **positive control** is a group given something known to work, and it tells you whether the experiment could have detected the effect at all. If the positive control shows nothing, then something is wrong with the setup, and you learn that before you waste a month of data.
 
-This is the part people leave out, and it is the part that makes an experiment trustworthy.
+Many experiments leave the positive control out, and then a result of
+"no effect" is hard to trust.
 
 ## What are replication, randomization, and blinding?
 
 Three more design decisions separate a good experiment from a bad one.
 
-**Replication** means repeating each condition on several separate subjects, and you need more than one because living things vary, and one plant per condition tells you about one plant, and not about the treatment.
+**Replication** means repeating each condition on several separate subjects. You need more than one because living things vary, and a single plant tells you more about that plant than about the treatment.
 
 **Randomization** means deciding which subject goes into which group by chance rather than by choice, and it matters because if you put the biggest plants in the light group, you have built your result into the design.
 
-**Blinding** means that the person taking the measurements does not know which group each subject is in, and it works because expectation changes what you measure. If you know which plant got the fertilizer, you will measure that plant very carefully, and you will measure the other one carelessly, and the difference will show up in your data as a treatment effect that is not one.
+**Blinding** means that the person taking the measurements does not know
+which group each subject is in. It matters because expectation changes
+what you measure. If you know which plant got the fertilizer, you may
+read the ruler a little generously for that plant, and the difference
+will show up in your data as a treatment effect.
 
-A **double-blind** design blinds both the person setting up the experiment and the person measuring it.
+In a trial with people, a **double-blind** design means that neither the
+volunteers nor the researchers who treat and assess them know who got
+what. Plants do not have expectations, so in a plant experiment the
+measuring is the step to blind.
 
 ### How do you calculate the effect size to detect?
 
-Suppose you are testing a fertilizer, and you expect it to increase mean height by **2 centimeters**, and you have measured heights in a previous class and found the standard deviation is **3 centimeters**.
+Suppose you are testing a fertilizer, and you expect it to increase mean
+height by **2 centimeters**. In earlier measurements of the same kind of
+plant, the standard deviation of the heights was **3 centimeters**.
 
-The rule of thumb for the number of plants per group is:
-
-$$
-n = \left(\frac{2 \times s}{d}\right)^2
-$$
-
-Where $s$ is the standard deviation and $d$ is the smallest difference worth detecting. With $s = 3$ and $d = 2$:
+A rule of thumb for the number of plants per group is:
 
 $$
-n = \left(\frac{2 \times 3}{2}\right)^2 = 3^2 = 9
+n = \left(\frac{4s}{d}\right)^2
 $$
 
-About 9 plants per group, and 18 plants in total, and that is a manageable experiment.
-
-Now look at what happens if the effect is smaller, and if you only care about a 1 centimeter difference:
+Here $s$ is the standard deviation and $d$ is the smallest difference
+worth detecting. This number gives you about an 80 percent chance of
+spotting a real difference of that size. With $s = 3$ and $d = 2$:
 
 $$
-n = \left(\frac{2 \times 3}{1}\right)^2 = 6^2 = 36
+n = \left(\frac{4 \times 3}{2}\right)^2 = 6^2 = 36
 $$
 
-A 1 centimeter effect needs 36 plants per group, four times as many, and a half centimeter effect needs 144 per group.
+That is about 36 plants per group, 72 in total, which is a lot of pots
+but still manageable.
 
-The lesson is that **halving the effect you hope to detect quadruples the work**. This is why a study that finds nothing may have simply been too small, and it is the reason that the same experiment done twice with different sample sizes can give different answers.
+Now look at what happens if you want to detect a difference of only 1
+centimeter:
+
+$$
+n = \left(\frac{4 \times 3}{1}\right)^2 = 12^2 = 144
+$$
+
+A 1 centimeter effect needs 144 plants per group, four times as many,
+and a half centimeter effect needs 576 per group.
+
+The rule to remember is that **halving the effect you hope to detect
+quadruples the work**. A study that finds nothing may simply have been
+too small, and the same experiment done with different sample sizes can
+give different answers.
 
 ## What makes an experiment a fair test?
 
@@ -98,22 +135,39 @@ The measurement must be the same for every subject, and a measuring protocol wri
 
 The measurements should be **blind** and, where possible, made by more than one person, because two people measuring the same thing often disagree.
 
-You should **randomize the order** as well as the assignment, and if you measure all the light plants first and then all the dark ones, then time-of-day drift gets mixed in with the treatment.
+You should **randomize the order** as well as the assignment. If you measure all the light plants first and then all the dark ones, any drift through the day gets mixed in with the treatment.
 
-You must **record everything**, including the things that went wrong, and a lab notebook that records the tube that cracked is more useful than one that does not.
+You must **record everything**, including the things that went wrong. A lab notebook that records the tube that cracked is more useful than one that does not.
 
 ## How should you report the result honestly?
-The result is not just the number, it is the number **with its uncertainty attached**, and a mean without a spread is not a result.
 
-You must be honest about what the experiment can and cannot support, and the classic errors are claiming causation from a comparison that did not control something, and generalizing from 12 plants in one classroom to all plants everywhere, and stopping when the numbers look good.
+A result is a number **with its uncertainty attached**, so a mean always
+comes with a spread.
 
-The honest sentence sounds like this. "Adding fertilizer increased mean height in this class of plants from 14.2 to 16.8 centimeters, and the difference is larger than the variation within the groups." It does not say that fertilizer always works, because 12 plants in one room cannot tell you that.
+You must be honest about what the experiment can and cannot support.
+Three errors are common. One is claiming a cause from a comparison that
+did not control something. Another is generalizing from 12 plants in one
+room to all plants everywhere. The third is stopping the experiment as
+soon as the numbers look good.
+
+The honest sentence sounds like this. "Mean height was 14.2 centimeters
+without fertilizer and 16.8 centimeters with it, and the difference is
+larger than the variation within the groups." It does not say that
+fertilizer always works, because 12 plants in one room cannot tell you
+that.
 
 ## Your turn
 
-**You are testing whether a new fertilizer increases plant growth. Name one independent variable, one dependent variable and two controlled variables.** Independent: the fertilizer. Dependent: mean plant height after four weeks. Controlled: the plant species, the soil volume, and the watering schedule.
+**You are testing whether a new fertilizer increases plant growth. Which
+variables are independent, dependent and controlled?** The independent
+variable is whether a plant gets the fertilizer. The dependent variable
+is the mean height after four weeks. The controlled variables include
+the plant species, the soil volume and the watering schedule.
 
-**Why do you need a negative control as well as a control group?** The negative control tells you whether any effect comes from the active ingredient rather than from the procedure, and without it you cannot rule out the procedure as the cause.
+**Why should the plants without fertilizer get the same amount of plain
+water?** Because the fertilizer is dissolved in water, and the extra
+water alone could make plants grow. Matching the water leaves the
+fertilizer as the only difference.
 
 **What is a confound, and what does it do to your conclusion?** Any variable that differs between the groups and could affect the outcome, and it is an alternative explanation for your result that you failed to eliminate.
 

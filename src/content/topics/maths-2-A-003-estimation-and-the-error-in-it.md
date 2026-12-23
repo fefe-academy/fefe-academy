@@ -5,39 +5,63 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Every number you compute carries an error, and knowing how big that error is turns a rough answer into a defensible one."
 ---
 
-The answer is 47.3 kilograms. How far off is that? If you measured with a scale that reads to the nearest kilogram, then the true value is somewhere between 46.5 and 47.5, and saying "47.3 kilograms" without saying that is claiming a precision you do not have.
+How far off is an answer of 47 kilograms? If the scale reads to the
+nearest kilogram, the true value is somewhere between 46.5 and 47.5.
+Writing 47.3 would claim a precision that the scale does not have.
 
-How far off is an answer of 47.3 kilograms? If you measured with a scale that reads to the nearest kilogram, then the true value is somewhere between 46.5 and 47.5, and saying "47.3 kilograms" without saying that is claiming a precision you do not have.
+This lesson is about saying how large an error can be, following it
+through a calculation, and making a useful estimate when you have no
+measurement at all.
 
 ## What are absolute and relative error?
 
-The **absolute error** in a measurement is the size of the gap between the measured value and the true value. The **relative error** is that gap divided by the true value, which makes it a fraction, and which is the more useful of the two, because it says how good the measurement is compared with the size of the thing measured.
+The **absolute error** of a measurement is the size of the gap between
+the measured value and the true one. You rarely know the true value, so
+in practice you use the uncertainty, the largest gap you expect. The
+**relative error** is the absolute error divided by the size of the
+quantity. It is a fraction or a percentage, and it says how good the
+measurement is compared with the size of the thing measured.
 
-### How do you compare errors in two measurements?
+### How do you compare the errors of two measurements?
 
-A ruler measures a length as 24.0 centimeters with an uncertainty of 0.1 centimeters, and a caliper measures the same length as 24.03 centimeters with an uncertainty of 0.01 centimeters. The absolute errors are 0.1 and 0.01 centimeters, and the relative errors are 0.1 over 24, which is about 0.42 percent, and 0.01 over 24, which is about 0.04 percent.
+You measure a table with a ruler and get 120.0 centimeters, and you
+measure a book with the same ruler and get 2.4 centimeters. Each reading
+is uncertain by 0.1 centimeters. The absolute errors are the same, and
+the relative errors are very different.
 
 $$
-\delta_{\text{rel}} = \frac{0.1}{24} \approx 0.0042 = 0.42\%, \qquad \frac{0.01}{24} \approx 0.04\%
+\frac{0.1}{120} \approx 0.0008 = 0.08\%, \qquad \frac{0.1}{2.4} \approx 0.042 = 4.2\%
 $$
 
-The caliper is ten times better in absolute terms and ten times better in relative terms, and here the two measures happen to agree. When a cheap instrument and an expensive one give different answers, the relative error is what tells you which to trust for which purpose.
+The ruler is good enough for the table and rather poor for the book. To
+measure the book as well as the table, you would need an instrument that
+is uncertain by only about 0.002 centimeters, such as a micrometer.
 
 ## How do errors combine when you do arithmetic?
 
-Errors do not stay put when you do arithmetic. They combine according to rules that are worth knowing, because they tell you how careful you need to be at each stage.
+Errors carry through a calculation, and two simple rules tell you how.
 
-When you **add** or **subtract** two measurements, the absolute errors add, because the worst case is when both are wrong in the same direction. Adding 30.0 plus 12.0 gives a result whose absolute error is the sum of the two, which is 0.5 plus 0.2, that is, 0.7. This is the rule that catches people, because the sum is given to one decimal place but its error now spans more than one.
+When you **add** or **subtract** two measurements, the absolute errors
+add in the worst case, which is when both of them push the result the
+same way. Suppose one length is 30.0 centimeters, plus or minus 0.5, and
+another is 12.0 centimeters, plus or minus 0.2. Their sum is 42.0
+centimeters, plus or minus 0.7. The error of the sum is larger than the
+error of either part.
 
-When you **multiply** or **divide**, the relative errors add instead. If one factor is 3 percent uncertain and the other is 2 percent uncertain, the product is about 5 percent uncertain. This is why a chain of many multiplications accumulates error quickly, and why the worst-determined measurement in a chain tends to set the accuracy of the whole.
+When you **multiply** or **divide**, the relative errors add instead. If
+one factor is 3 percent too large and the other is 2 percent too large,
+the product is too large by a factor of $1.03 \times 1.02 = 1.0506$,
+which is about 5 percent. A long chain of multiplications builds up
+error quickly, and the least certain measurement in it usually sets the
+accuracy of the result.
 
-### How do you calculate the error in a product?
+### How do you calculate the error of a product?
 
 You measure a rectangle as 12.0 centimeters by 8.0 centimeters, each with an uncertainty of 0.1 centimeters. The area is 96.0 square centimeters. The relative uncertainty of the length is 0.1 over 12, which is 0.83 percent, and of the width 0.1 over 8, which is 1.25 percent. These add, giving 2.08 percent, and the absolute error in the area is 2.08 percent of 96, which is about 2.0 square centimeters.
 
@@ -49,40 +73,82 @@ $$
 
 There are two ways to give an answer when you do not know the exact value, and they are called the **point estimate** and the **interval estimate**.
 
-A point estimate is a single number you believe to be close, and it is what you get when you take the mean of repeated measurements. An interval estimate is a range, and it says how confident you are.
+A point estimate is a single number, such as the mean of repeated
+measurements. An interval estimate is a range that is likely to contain
+the true value.
 
-The reason the interval is usually the better answer is that it carries information the point does not. "The length is 24.0 centimeters" and "the length is between 23.5 and 24.5 centimeters" are not equally informative, and the second one is honest about what you know.
+The interval is usually the better answer, because it carries
+information that the point does not. "The length is 24.0 centimeters"
+gives no idea of how far off it might be. "The length is between 23.8
+and 24.2 centimeters" does.
 
-### How do you calculate a range from repeated readings?
+### How do you find a range from repeated readings?
 
-You measure a length five times and get 23.9, 24.1, 24.0, 23.8 and 24.2 centimeters. The mean is the total, which is 120.0, divided by 5, which is 24.0 centimeters. The readings spread from 23.8 to 24.2, so a sensible interval estimate is 24.0 plus or minus 0.2 centimeters, and that is much more defensible than the bare mean.
+You measure a length five times and get 23.9, 24.1, 24.0, 23.8 and 24.2
+centimeters. The total is 120.0, so the mean is 24.0 centimeters. The
+readings spread from 23.8 to 24.2, and a sensible interval estimate is
+24.0 plus or minus 0.2 centimeters.
 
-## How do you estimate when you have nothing?
+## How do you estimate when you have no measurements?
 
-Sometimes you have no measurements at all, and you need a number anyway, and that is a **Fermi problem**: an estimate made from the fewest possible facts, each one rounded to something friendly.
+Sometimes you have nothing to measure and you need a number anyway. An
+estimate built from a few rough facts, each rounded to something easy,
+is called a **Fermi estimate**, after the physicist Enrico Fermi, who
+was famous for them.
 
-### How do you calculate a Fermi problem?
+### How do you make a Fermi estimate?
 
-Estimate the mass of a human. You know a typical human is roughly a box 1.7 meters tall, 0.4 meters wide and 0.2 meters deep, and treating the body as that box gives a volume of 1.7 times 0.4 times 0.2, which is 0.136 cubic meters. The density of the body is close to that of water, which is 1,000 kilograms per cubic meter. The mass is about 0.136 times 1,000, which is about 140 kilograms, and the real answer for an adult is in the 60 to 100 kilogram range, so the estimate is the right order of magnitude and about a factor of two too big.
+Estimate the mass of an adult. Picture the body as a box 1.7 meters
+tall, 0.4 meters wide and 0.2 meters deep. The volume of the box is 1.7
+times 0.4 times 0.2, or 0.136 cubic meters. A body barely floats in
+water, so its density is close to that of water, 1,000 kilograms per
+cubic meter, and the mass comes out at about 140 kilograms. Most adults
+are between 50 and 100 kilograms. The box is too big, because a body
+does not fill its corners, but the estimate has the right order of
+magnitude and is only about a factor of two too high.
 
-That is the point of a Fermi estimate. It does not need to be accurate. It needs to be right in its order of magnitude and fast enough to do in your head, and then the exact calculation becomes a check rather than a source of truth.
+A Fermi estimate does not have to be accurate. It has to be quick and of
+roughly the right size, and then it can catch a large mistake in a more
+careful calculation.
 
 ## What is overconfidence?
 
-One warning is worth including. Human estimators are systematically **overconfident**, which means they routinely believe their rough guesses are better than they are, and the studies of this show that people consistently overestimate how often their estimates land within a factor of two. The fix is not to stop estimating but to give a range, and to check the range against reality afterwards, because the estimate that never gets checked is the one that goes wrong.
+Most people are **overconfident**, which means that they trust their
+estimates too much. In well-known experiments, people answered questions
+with a range that they were 90 percent sure was right, and the true
+value fell outside the range far more often than 1 time in 10. The
+remedy is to make your ranges wider than feels natural, and to check
+them against the facts afterward, so that you learn how far off you tend
+to be.
 
 ## Your turn
 
-**A value is 25.4 with an uncertainty of 0.5. What is the relative error?** $0.5/25.4$, which is about 2 percent.
+**A value is 25.4 with an uncertainty of 0.5. What is its relative
+error?** It is $\frac{0.5}{25.4}$, which is about 0.02, or 2 percent.
 
-**Two measurements of 5.0 and 12.0 have uncertainties of 0.2 and 0.5. What is the uncertainty in their sum?** The absolute errors add, so $0.2 + 0.5 = 0.7$, giving 17.0 plus or minus 0.7.
+**Two measurements, $5.0 \pm 0.2$ and $12.0 \pm 0.5$, are added. What is
+the uncertainty of the sum?** In the worst case the absolute errors add,
+so it is $0.2 + 0.5 = 0.7$, and the sum is $17.0 \pm 0.7$.
 
-**Why do relative errors add when you multiply?** Because the fractional error in a product is roughly the sum of the fractional errors in the factors.
+**Why do relative errors add when you multiply?** Because
+$(1 + a)(1 + b) = 1 + a + b + ab$. When $a$ and $b$ are small, $ab$ is
+tiny, so the product is off by about $a + b$.
 
-**What is the advantage of an interval estimate over a point estimate?** It states how much you know, so a reader can judge whether the estimate is good enough for their purpose.
+**What does an interval estimate tell you that a point estimate does
+not?** It tells you how far off the answer might be, so you can judge
+whether it is good enough for your purpose.
 
-**A Fermi estimate of the number of grains of sand on a beach is a million times too large. Is it useless?** No, if it is right to within an order of magnitude it tells you the scale, and it can be used as a sanity check on a more careful calculation.
+**A Fermi estimate turns out to be a million times too large. What does
+that tell you?** It is six orders of magnitude off, so at least one of
+its steps is badly wrong, and you have to check them one by one.
 
 ## What to take away
 
-Absolute error is a gap in the units of the measurement and relative error is that gap as a fraction. Errors add when you add or subtract and their relative versions add when you multiply or divide. A point estimate is a single number while an interval estimate is a range, and the range is usually the more honest answer. Overconfidence is the normal failure mode, so estimates should be ranges and should be checked.
+Absolute error has the unit of the measurement, and relative error
+compares it with the size of the thing measured. In the worst case,
+absolute errors add when you add or subtract, and relative errors add
+when you multiply or divide. A point estimate is a single number and an
+interval estimate is a range, which is usually the more honest answer. A
+Fermi estimate gives the right order of magnitude from a few rough
+facts. Most people trust their estimates too much, so give a range and
+check it.

@@ -5,16 +5,24 @@ subject: chemistry
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "Spectroscopy and chromatography answer different questions about a molecule, and each answers its own exactly."
 ---
-Which instrument answers which question about the flask? The question "what is in this flask?" used to be answered by wet chemical tests, by watching for a colored precipitate; now it is answered by four instruments, and each one answers a different question. Knowing which question each instrument answers is the whole skill.
+How do chemists find out what is in a flask? They used to rely on wet
+chemical tests and watch for a colored precipitate. Now instruments do
+most of the work, and each one answers a different question. Knowing
+which one to reach for is most of the skill.
 
 ## What does each technique actually measure?
 
-**Nuclear magnetic resonance is the most used, and it often permits the complete assignment of atom connectivity and even stereochemistry.** A nucleus with a nonzero spin behaves like a tiny magnet, and a proton in a magnetic field precesses at a frequency set by the field and by its electronic environment, which differs for every chemically distinct proton.
+**Nuclear magnetic resonance is the one organic chemists use most, and
+it often permits the complete assignment of atom connectivity and even
+stereochemistry.** A nucleus with a nonzero spin behaves like a tiny
+magnet, and a proton in a magnetic field precesses at a frequency set by
+the field and by its electronic environment, which differs for every
+chemically distinct proton.
 
 **Infrared spectroscopy measures the interaction of infrared radiation with matter by absorption.** It is vibrational spectroscopy, because it excites the vibrations of bonds, and it is used to study and identify chemical substances or functional groups in solid, liquid, or gaseous form. The mid-infrared region from 4000 to 400 reciprocal centimeters is the one that carries the fundamental vibrations.
 
@@ -27,12 +35,21 @@ Which instrument answers which question about the flask? The question "what is i
 **The UV-visible instrument measures absorbance, and the absorbance follows the Beer-Lambert law,**
 
 $$
-A = -\log_{10}T = \varepsilon cl = OD
+A = -\log_{10}T = \varepsilon cl
 $$
 
-**$A$ is the absorbance, $T$ is the transmittance as a fraction, $\varepsilon$ is the molar absorptivity, $c$ is the concentration in moles per liter, and $l$ is the path length in centimeters.** The spectrophotometer was invented by Arnold O. Beckman and the company he founded, and the instrument became a routine piece of laboratory equipment within a decade.
+**$A$ is the absorbance, $T$ is the transmittance as a fraction,
+$\varepsilon$ is the molar absorptivity, $c$ is the concentration in
+moles per liter, and $l$ is the path length in centimeters.** The
+instrument that made this measurement routine was the DU
+spectrophotometer, which Arnold O. Beckman's company brought out in 1941.
 
-**NMR reports its answer in parts per million.** The chemical shift is the shift in resonance frequency caused by the coupling of the nuclear magnetic moment to the electronic molecular orbitals, and a nucleus surrounded by more electron density is more shielded and appears at a lower chemical shift, upfield, while one in an electron-poor environment appears downfield at a higher shift.
+**NMR reports its answer in parts per million.** The chemical shift is a
+small change in the resonance frequency, caused by the electrons around
+the nucleus, which shield it from part of the magnetic field. A nucleus
+surrounded by more electron density is more shielded and appears at a
+lower chemical shift, upfield, while one in an electron-poor environment
+appears downfield at a higher shift.
 
 **Infrared spectroscopy reports wavenumbers.** The standard division is into a functional group region above 1500 reciprocal centimeters, where each functional group gives one or a few troughs, and a fingerprint region below 1500, where many troughs form a pattern used like a fingerprint to identify the compound.
 
@@ -40,16 +57,16 @@ $$
 
 ## How do you calculate concentration from absorbance?
 
-**The Beer-Lambert law is the one that turns an instrument reading into a number.** Suppose a solution of a dye has a molar absorptivity of 25000 L mol⁻¹ cm⁻¹ at 505 nm, and it is measured in a cuvette with a path length of 1.00 cm, and the recorded absorbance is 0.600.
+**The Beer-Lambert law is the one that turns an instrument reading into a number.** Suppose a solution of a dye has a molar absorptivity of 25,000 L mol⁻¹ cm⁻¹ at 505 nm. It is measured in a cuvette with a path length of 1.00 cm, and the recorded absorbance is 0.600.
 
 **The concentration follows from $A = \varepsilon cl$, rearranged so that**
 
 $$
-c = \frac{A}{\varepsilon l} = \frac{0.600}{(25000\ \mathrm{L\,mol^{-1}\,cm^{-1}})(1.00\ \mathrm{cm})}
+c = \frac{A}{\varepsilon l} = \frac{0.600}{(25{,}000\ \mathrm{L\,mol^{-1}\,cm^{-1}})(1.00\ \mathrm{cm})}
 $$
 
 $$
-c = \frac{0.600}{25000} = 2.40 \times 10^{-5}\ \mathrm{mol\,L^{-1}}
+c = \frac{0.600}{25{,}000} = 2.40 \times 10^{-5}\ \mathrm{mol\,L^{-1}}
 $$
 
 **The transmittance comes from the other half of the equation, and since $A = -\log_{10}T$, then**
@@ -67,31 +84,54 @@ $$
 **The mass-to-charge ratio is then**
 
 $$
-\frac{m}{z} = \frac{6100}{2} = 3050
+\frac{m}{z} = \frac{6100 + 2(1.007)}{2} = 3051
 $$
 
-**A peak at m/z 3050 with a doubly charged species means the neutral molecule had a mass of 6100 Da, not 3050.** The isotope spacing in the peak tells you which charge state you are looking at, since a singly charged ion shows peaks spaced 1 apart and a doubly charged one shows peaks spaced 0.5 apart.
+**A peak at m/z 3051 from a doubly charged ion therefore means a neutral
+mass of 6100 Da: multiply by two, then take off the two protons.** The
+isotope spacing in the peak tells you which charge state you are looking
+at, since a singly charged ion shows peaks spaced 1 apart and a doubly
+charged one shows peaks spaced 0.5 apart.
 
 ## How is chromatography used in practice?
 
-**The method was invented to separate colors.** The botanist Mikhail Tsvet developed it between 1901 and 1905 at the universities of Kazan and Warsaw, separating plant pigments such as chlorophyll, carotenes, and xanthophylls, and since the components separated into bands of different colors, the name chromatography was inspired by the technique.
+**The method was invented to separate colors.** The botanist Mikhail
+Tsvet first described it in 1901. He was separating plant pigments such
+as chlorophylls, carotenes and xanthophylls, and because they came apart
+into bands of different colors he called the method chromatography, from
+the Greek words for color and writing.
 
-**The same technique that separates the mixture can measure it.** Size-exclusion chromatography, also called gel permeation, gives the number-average molecular weight, the weight-average molecular weight, and the dispersity of a polymer, and the ratio of the two averages is the dispersity, which expresses the width of the molecular weight distribution.
+**The same technique that separates the mixture can measure it.** Size-exclusion chromatography, also called gel permeation, gives the number-average molecular weight, the weight-average molecular weight, and the dispersity of a polymer. The dispersity is the ratio of the two averages, and it expresses the width of the molecular weight distribution.
 
-**The stationary phase decides which way it runs.** If the matrix support is polar, such as cellulose or silica, it is forward phase chromatography, and otherwise, with a nonpolar stationary phase such as a C18 derivative, it is reversed phase, which is the standard for the high-performance liquid chromatography that dominates modern analytical work.
+**The stationary phase decides which way it runs.** If the matrix
+support is polar, such as cellulose or silica, it is normal phase
+chromatography, and otherwise, with a nonpolar stationary phase such as
+a C18 derivative, it is reversed phase, which is the standard for the
+high-performance liquid chromatography that dominates modern analytical
+work.
 
 ## Your turn
 
-**A solution has an absorbance of 0.350 at 400 nm, with a molar absorptivity of 14000 L mol⁻¹ cm⁻¹ and a path length of 1.00 cm.** What is the concentration? $c = 0.350/14000 = 2.50 \times 10^{-5}\ \mathrm{mol\,L^{-1}}$.
+**A solution has an absorbance of 0.350 at 400 nm, with a molar
+absorptivity of 14,000 L mol⁻¹ cm⁻¹ and a path length of 1.00 cm. What is
+its concentration?**
+$c = 0.350/14{,}000 = 2.50 \times 10^{-5}\ \mathrm{mol\,L^{-1}}$.
 
 **What transmittance goes with an absorbance of 0.350?** $T = 10^{-0.350} = 0.447$, so 44.7% of the light passes through.
 
 **Why does NMR need a nucleus with a nonzero spin?** Because the resonance requires an intrinsic angular momentum and a magnetic dipole moment, and a nuclide with an odd number of protons and/or neutrons has a nonzero spin while one with even numbers of both is not NMR-active.
 
-**A mass spectrum shows a peak at m/z 3050 with isotope peaks spaced 1 apart.** Is the ion singly or doubly charged? Singly, because the isotope spacing of 1 corresponds to a charge of 1.
+**A mass spectrum shows a peak at m/z 3050 with isotope peaks spaced 1
+apart. Is the ion singly or doubly charged?** Singly, because a doubly
+charged ion would show its isotope peaks 0.5 apart.
 
 **Which region of an infrared spectrum identifies the compound rather than the functional group?** The fingerprint region below 1500 reciprocal centimeters, where the many troughs form a pattern used like a fingerprint.
 
 ## What to take away
 
-Each of these instruments answers one question and is bad at the others. NMR tells you which atom is next to which, infrared tells you which bonds are present, mass spectrometry tells you how heavy the molecule is and how it falls apart, and chromatography tells you how many things are in the mixture and how much of each.
+Each of these instruments answers one question and is bad at the others.
+NMR tells you which atom is next to which, infrared tells you which
+bonds are present, mass spectrometry tells you how heavy the molecule is
+and how it falls apart, chromatography tells you how many things are in
+the mixture and how much of each, and an absorbance reading tells you
+how concentrated a solution is.

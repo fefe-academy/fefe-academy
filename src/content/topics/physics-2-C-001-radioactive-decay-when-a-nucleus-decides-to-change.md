@@ -5,18 +5,18 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-19"
+updated: "2026-12-23"
 video: null
 duration: null
 cover: "You can never predict when a single atom will decay. You can predict, exactly, how long it takes for half of them to go."
 ---
-What makes radioactive decay random yet predictable? **You cannot predict when any particular atom will decay.** You can predict, precisely, how long it takes for half of a large number of them to decay—a strange fact worth sitting with before any arithmetic.
+What makes radioactive decay random yet predictable? **You cannot
+predict when any particular atom will decay.** You can predict,
+precisely, how long it takes for half of a large number of them to
+decay. That is a strange fact, and it is worth sitting with before any
+arithmetic.
 
-**You cannot predict when any particular atom will decay.** You
-can predict, precisely, how long it takes for half of a large number of
-them to decay.
-
-This is about radioactive decay, and what it means for something
+This lesson is about radioactive decay, and about what it means for something
 random to be predictable.
 
 ## What is radioactive decay?
@@ -37,10 +37,12 @@ decay is a nuclear transmutation resulting in a daughter with a
 different number of protons or neutrons (or both). When the protons
 change, a different element is created.
 
-**Radioactive decay is chemistry in disguise.** A uranium atom
-decays and the daughter is thorium, and the element has changed.
+**Radioactive decay can turn one element into another, which no chemical
+reaction can do.** A uranium atom decays and the daughter is thorium,
+because the change happens inside the nucleus.
 
 ## Why is radioactive decay random?
+
 **Radioactive decay is a random process at the level of single
 atoms.** According to quantum theory, it is impossible to predict
 when a particular atom will decay, however long it has existed.
@@ -52,10 +54,10 @@ when.
 **Yet, for a significant number of identical atoms, the decay rate
 can be expressed as a decay constant or a half-life.**
 
-**Here is the resolution: the randomness is in the individual case
-and the law is in the collective.** You cannot say which half decays
-first, and you can say with great precision how many will have decayed
-by a given time.
+**Here is the resolution: the randomness is in the individual case and
+the law is in the collective.** You cannot say which atom will go next,
+and you can say with great precision how many will have decayed by a
+given time.
 
 ## What is a half-life?
 
@@ -72,10 +74,10 @@ nearly instantaneous to far longer than the age of the universe.**
 half.** Wait one half-life and you have half left, wait a second and
 you have a quarter.
 
-**This is how you date things.** You measure how much is left,
-work back through the half-lives, and that is the age. **Carbon-14
-has a half-life of about 5,730 years, which is why it dates wood a few
-thousand years old but not an oil well.**
+**This is how you date things.** You measure how much is left, work back
+through the half-lives, and that is the age. **Carbon-14 has a half-life
+of about 5,700 years, which is why it can date wood a few thousand years
+old but not the oil in an oil well, which is millions of years old.**
 
 The same law can be written as one smooth formula, and it is the one
 to use when the time is not a whole half-life:
@@ -84,16 +86,15 @@ $$
 N = N_0 e^{-\lambda t}
 $$
 
-$N$ is the number of atoms left, $N_0$ the number you started
-with, $t$ the time passed, and $\lambda$ the decay constant, which is
-the half-life the other way up:
+$N$ is the number of atoms left, $N_0$ the number you started with, $t$
+the time passed, and $\lambda$ the decay constant, which is large when
+the half-life is short:
 
 $$
 A = \lambda N, \qquad t_{1/2} = \frac{\ln 2}{\lambda}
 $$
 
-$A$ is the activity, the number of decays each second, so a short
-half-life means a large $\lambda$.
+$A$ is the activity, the number of decays each second.
 
 ### How do you work through a half-life example?
 
@@ -139,15 +140,15 @@ Solar System.** These 35 are the primordial radionuclides.
 **Well-known examples are uranium and thorium, and also naturally
 occurring long-lived radioisotopes such as potassium-40.**
 
-**The radioactivity is all around you and has always been there.**
-The potassium in your muscles is decaying right now, which is why a
-banana is slightly radioactive, and why the informal unit of dose is the
-"banana equivalent dose".
+**The radioactivity is all around you and has always been there.** A
+tiny fraction of the potassium in your muscles is decaying right now.
+Bananas contain potassium too, so they are slightly radioactive, and
+that is where the informal "banana equivalent dose" comes from.
 
-**Each of the heavy primordial radionuclides sits in one of the four
-decay chains**, so a uranium atom is not the end of the story: it decays
-into a chain of daughters, each with its own half-life, ending in stable
-lead.
+**Uranium-238, uranium-235 and thorium-232 each sit at the top of a long
+decay chain**, so the decay of a uranium atom is not the end of the
+story: it leads through a chain of daughters, each with its own
+half-life, ending in stable lead.
 
 ## What are background radiation and dose?
 
@@ -159,27 +160,36 @@ Dose depends on the energy absorbed by the mass of tissue that takes
 it, so the same activity in a small mass does more harm than in a large
 one.
 
-The units keep that straight. The activity is counted in
-becquerels, one per decay per second, the energy absorbed by the tissue
-in grays, and the damage in sieverts. Only the last one says how bad
-something is.
+The units keep that straight. The activity is counted in becquerels, and
+one becquerel is one decay per second. The energy absorbed by each
+kilogram of tissue is given in grays, and the likely harm in sieverts.
+Only the last one says how bad something is.
 
 ## Your turn
 
 **A sample has 800 atoms of a substance with a half-life of 4 days. How many are left after 12 days?** Three half-lives: 800 → 400 → 200 → 100. **100 atoms.**
 
-**Why is carbon-14 useful for dating and uranium-238 not, for the same task?** Carbon-14's half-life is about 5,730 years, so it is useful for material up to tens of thousands of years old. Uranium-238's is about 4.5 billion years, so by the time you have measurable decay, the sample is geologically old.
+**Why can carbon-14 date old wood when uranium-238 cannot?** Carbon-14's
+half-life is about 5,700 years, so a measurable share of it disappears
+over a few thousand years. Uranium-238's is about 4.5 billion years, so
+over the same time almost none of it decays and there is nothing to
+measure. Uranium is the clock for rocks.
 
-**A bone has 25% of the carbon-14 it had when the animal died. How long has it been?** Two half-lives: 100% → 50% → 25%. **About 11,460 years.**
+**A bone has 25% of the carbon-14 it had when the animal died. How long has it been?** Two half-lives: 100% → 50% → 25%. **About 11,400 years.**
 
-**Why does radioactive decay change the element?** Because the number of protons in the nucleus changes, and the number of protons is what defines the element.
+**Why does alpha or beta decay change the element?** Because the number
+of protons in the nucleus changes, and the number of protons is what
+defines the element.
 
-**A rock contains uranium and lead. Is that evidence of decay?** Yes. Uranium decays into lead through a chain, so lead in old rock is partly radiogenic.
+**A rock contains uranium and lead. Is that evidence of decay?** Yes, in
+part. Uranium decays into lead through a chain, so some of the lead in
+an old rock was made that way. Some may have been there from the start,
+and the mix of lead isotopes tells the two apart.
 
 ## What to take away
 
 Radioactive decay is a random process at the level of the single atom
-and a precise law at the level of a sample. The half-life is the
-number: after each one, half of what remained is gone. Because the
-protons change, decay is also a change of element — which is what makes
-it a dating tool and what makes it a hazard.
+and a precise law at the level of a sample. The half-life is the number:
+after each one, half of what remained is gone. That steady law is what
+makes decay a dating tool. When the number of protons changes, the atom
+becomes a different element.

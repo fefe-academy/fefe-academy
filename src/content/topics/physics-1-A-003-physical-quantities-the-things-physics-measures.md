@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-18"
+updated: "2026-12-23"
 video: "rXnxpz_Mxak"
 videoPublished: "2026-12-12"
 duration: "4 min 53 s"
@@ -34,18 +34,20 @@ much charge it is carrying.
 
 Here is the part that trips people up. A physical quantity never has a
 value on its own. Its value is a pair: a number, and a unit, together.
-Always. A number on its own is just a number. Pair it with a unit and it
-becomes a measurement — fifteen centimeters, two kilograms, nine point
-eight seconds.
+The only exceptions are quantities that compare two things of the same
+kind, such as a ratio of two lengths, where the units cancel. A number
+on its own is just a number. Pair it with a unit and it becomes a
+measurement — fifteen centimeters, two kilograms, nine point eight
+seconds.
 
 The answer to a physics question always has two halves. If one of
-them is missing, you have not finished answering. You have got halfway.
+them is missing, you have not finished answering. You are only halfway there.
 
 Some quantities need a little more than a number and a unit. **Speed**
 is a good example: 30 meters per second tells you how fast, but not
 which way. When direction matters as well, the quantity is a **vector**,
 and a vector needs a magnitude and a direction. Mass and temperature are
-**scalars** — a single number describes them completely.
+**scalars**: a number and a unit describe them completely.
 
 ## What are the base units?
 
@@ -56,7 +58,7 @@ seven of them.
 
 Three of them do most of the heavy lifting in this whole course:
 
-| the quantity | the unit | the symbol |
+| The quantity | The unit | The symbol |
 |---|---|---|
 | length | the meter | m |
 | mass | the kilogram | kg |
@@ -73,35 +75,35 @@ other's work.
 
 ### How are length, mass and time defined?
 
-**Length.** The meter. That is the unit on a ruler, and it is a bit wider
-than a standard doorway. Since 2019 the meter has not been defined by
-anything physical at all. It is defined by light: the distance light
-travels in a vacuum in one 299 792 458th of a second.
+**Length.** The meter. That is the unit on a ruler, and it is a little
+wider than a standard doorway. Since 1983 the meter has been defined by
+light: it is the distance light travels in a vacuum in one 299,792,458th
+of a second.
 
 **Mass.** The kilogram. That is what a kitchen scale is measuring, and a
 tenth of a kilogram is a hundred grams. The kilogram was the odd one out
 among the base units, because it was the only one defined by a physical
-object: a cylinder of platinum and iridium kept in Paris, which was the
-official kilogram from 1889 until 2019.
+object: a cylinder of platinum and iridium kept just outside Paris,
+which was the official kilogram from 1889 until 2019.
 
 **Time.** The second. A stopwatch is not the official second, though it
 tries its best. Since 1967 the second has been defined by cesium atoms.
-About nine point two billion wiggles of one atom make exactly one second,
-and laboratories all over the world keep clocks that are checked against
-it.
+The radiation from a cesium atom goes through about 9.2 billion wiggles
+in one second, and laboratories all over the world keep clocks that are
+checked against it.
 
 Length, mass, time. Almost every formula you will ever meet is built
-out of these three, plus whatever else the problem happens to need. Which
+out of these three, plus whatever else the problem happens to need. That
 is why we start here.
 
 ## How do you check numbers against what you know?
 
 Before you trust a number, look at it. Here are five objects. Rank them
-from lightest to heaviest. You have got ten seconds.
+from lightest to heaviest. You have ten seconds.
 
 > A paperclip, about half a gram. A cat, about four kilos. A car, about
 > a thousand. A blue whale, up to two hundred thousand. An oil
-> tanker, up to a hundred million kilos.
+> tanker with its cargo, about a hundred million kilos.
 
 The whale is heavier than the car. The tanker beats the whale.
 
@@ -112,10 +114,10 @@ a speck you could not even see. This is exactly why physics likes powers
 of ten, and they get their own lesson shortly.
 
 Let's use that instinct on a real number. Somebody writes: *the area of a
-football pitch is four and a half million square meters.* Is that right?
+soccer field is four and a half million square meters.* Is that right?
 
-First we need the truth. For international matches, the laws of football
-say the pitch is between 100 and 110 meters long, and between 64 and 75
+First we need the truth. For international matches, the laws of soccer
+say the field is between 100 and 110 meters long, and between 64 and 75
 meters wide. Let's take the middle of both: 105 by 68.
 
 $105 \times 68 = 7{,}140 \text{ m}^2$.
@@ -126,11 +128,11 @@ hundred and thirty times too big.
 
 Here is another way to see it. If four and a half million square
 meters were a perfect square, each side would be about two thousand one
-hundred meters — over two kilometers. That is around twenty football
-pitches laid end to end.
+hundred meters — over two kilometers. That is around twenty soccer
+fields laid end to end.
 
-No. That is not a football pitch. That is a park. Catching that
-took about five seconds, because you already know what a football pitch
+No. That is not a soccer field. That is a park. Catching that
+took about five seconds, because you already know what a soccer field
 looks like. Your brain is a measuring instrument. Physics just teaches it
 to read carefully.
 
@@ -142,7 +144,7 @@ to read carefully.
 
 **How many base units are there, and why so few?** Seven. They are few because physicists chose them so that every other quantity can be built out of them, rather than making you learn a hundred separate units and the conversions between them.
 
-**How do you check a number before you trust it?** Look at it. Check the magnitude against what you already know of the thing, and check the units, and check the order of magnitude. A number whose magnitude is wildly out of line with what you know is telling you something went wrong, even if the arithmetic is perfect.
+**How do you check a number before you trust it?** Look at it. Check the size of the answer against what you already know of the thing, then check the units and the power of ten. A number whose magnitude is wildly out of line with what you know is telling you something went wrong, even if the arithmetic is perfect.
 
 **Why does a quantity need a unit rather than a bare number?** Because the number only means something together with what it is measuring. 15 what? 15 centimeters is a length you could put a ruler against, and 15 of something nobody has measured yet is not a fact at all.
 
