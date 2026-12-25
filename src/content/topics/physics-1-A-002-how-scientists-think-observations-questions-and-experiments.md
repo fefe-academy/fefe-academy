@@ -6,9 +6,9 @@ unit: "A"
 order: 2
 status: "available"
 updated: "2026-12-23"
-video: "UVxnPRpMgt0"
-videoPublished: "2026-12-12"
-duration: "3 min 48 s"
+video: "35DQ0xIPS28"
+videoPublished: "2026-12-25"
+duration: "4 min 14 s"
 exerciseSheet: "/exercises/episode-002-how-scientists-think-observations-questions-and-experiments.pdf"
 cover: "How scientists actually think: what you observed, what you concluded, and how to tell the two apart."
 ---

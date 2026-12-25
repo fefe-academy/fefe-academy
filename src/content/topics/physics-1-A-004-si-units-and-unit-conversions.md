@@ -6,9 +6,9 @@ unit: "A"
 order: 4
 status: "available"
 updated: "2026-12-23"
-video: "oUbOs8MpBkk"
-videoPublished: "2026-12-12"
-duration: "4 min 29 s"
+video: "Y7Os9HlClkA"
+videoPublished: "2026-12-25"
+duration: "4 min 23 s"
 exerciseSheet: "/exercises/episode-004-si-units-and-unit-conversions.pdf"
 cover: "The seven base units, the metric prefix ladder, and how to convert between them without a calculator."
 ---

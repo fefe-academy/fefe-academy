@@ -6,9 +6,9 @@ unit: "A"
 order: 1
 status: "available"
 updated: "2026-12-23"
-video: "JfDMJDBiueE"
-videoPublished: "2026-12-11"
-duration: "4 min 38 s"
+video: "KK5YL1D7Ovs"
+videoPublished: "2026-12-25"
+duration: "4 min 34 s"
 exerciseSheet: "/exercises/episode-001-what-is-physics-and-why-should-you-care.pdf"
 cover: "What physics is, why it is worth your time, and what you are allowed to expect from the course."
 ---

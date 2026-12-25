@@ -6,9 +6,9 @@ unit: "A"
 order: 5
 status: "available"
 updated: "2026-12-23"
-video: "0ztOQAA4Thw"
-videoPublished: "2026-12-20"
-duration: "6 min 33 s"
+video: "QJMGlFay3U4"
+videoPublished: "2026-12-25"
+duration: "6 min 13 s"
 exerciseSheet: "/exercises/episode-005-measuring-instruments-precision-and-mistakes.pdf"
 cover: "Which instrument to use, the difference between accuracy and precision, and how to report a measurement honestly."
 ---

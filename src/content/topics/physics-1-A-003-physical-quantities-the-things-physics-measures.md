@@ -6,9 +6,9 @@ unit: "A"
 order: 3
 status: "available"
 updated: "2026-12-23"
-video: "rXnxpz_Mxak"
-videoPublished: "2026-12-12"
-duration: "4 min 53 s"
+video: "XfNmcGq1HDM"
+videoPublished: "2026-12-25"
+duration: "4 min 49 s"
 exerciseSheet: "/exercises/episode-003-physical-quantities-the-things-physics-measures.pdf"
 cover: "The quantities physics measures, what each one means, and the units that go with them."
 ---
