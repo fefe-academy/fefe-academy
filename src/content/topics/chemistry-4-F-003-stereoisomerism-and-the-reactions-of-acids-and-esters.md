@@ -2,10 +2,10 @@
 title: "Stereoisomerism and the Reactions of Acids and Esters"
 level: 4
 subject: chemistry
-unit: "F"
-order: 3
+unit: "E"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two molecules can share every atom and every bond and still be different substances, and the difference is three-dimensional."

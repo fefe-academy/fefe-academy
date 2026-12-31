@@ -2,10 +2,10 @@
 title: "The Coordinates of a Solid and How to Describe It"
 level: 2
 subject: maths
-unit: "C"
-order: 3
+unit: "F"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three numbers name a point in space, and three numbers can also describe a whole solid. This lesson is about coordinates in three dimensions."

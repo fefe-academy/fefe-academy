@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Splitting one uranium atom releases about fifty million times the energy of burning one carbon atom."

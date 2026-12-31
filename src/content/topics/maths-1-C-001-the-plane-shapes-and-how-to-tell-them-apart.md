@@ -2,10 +2,10 @@
 title: "Plane Shapes and How to Tell Them Apart"
 level: 1
 subject: maths
-unit: "C"
+unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Most of the flat shapes around you belong to a handful of families. Learn the families and you can name almost any outline you meet."

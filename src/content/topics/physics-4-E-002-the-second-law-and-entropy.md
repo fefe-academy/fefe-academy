@@ -2,10 +2,10 @@
 title: "The Second Law and Entropy"
 level: 4
 subject: physics
-unit: "E"
-order: 2
+unit: "F"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Some processes run one way and not the other. Entropy is the quantity that picks the direction, and it counts the arrangements behind what you can see."

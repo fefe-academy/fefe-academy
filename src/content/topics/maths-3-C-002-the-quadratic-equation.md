@@ -2,10 +2,10 @@
 title: "The Quadratic Equation"
 level: 3
 subject: maths
-unit: "C"
-order: 2
+unit: "B"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One formula solves every quadratic equation, and it is worth understanding as well as memorizing. It turns up in every branch of the sciences."

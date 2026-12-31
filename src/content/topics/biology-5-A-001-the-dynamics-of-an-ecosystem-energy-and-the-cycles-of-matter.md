@@ -1,11 +1,11 @@
 ---
 title: "Ecosystem Dynamics: Energy Flow and Matter Cycles"
-level: 5
+level: 4
 subject: biology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Energy passes through an ecosystem once and leaves as heat. Matter stays and is used again and again, so the two flows follow completely different rules."

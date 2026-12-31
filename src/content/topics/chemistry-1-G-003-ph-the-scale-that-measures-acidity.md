@@ -2,10 +2,10 @@
 title: "pH: The Scale That Measures Acidity"
 level: 1
 subject: chemistry
-unit: "G"
+unit: "H"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A logarithmic scale that runs backwards, and the number that tells you how acidic a solution is."

@@ -2,10 +2,10 @@
 title: "Bond Strength: Strong Bonds and Weak Forces"
 level: 1
 subject: chemistry
-unit: "H"
+unit: "I"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Strong bonds and weak bonds, and why the weak ones decide the shape of everything around you."

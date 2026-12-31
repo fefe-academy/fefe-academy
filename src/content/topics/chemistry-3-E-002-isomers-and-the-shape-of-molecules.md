@@ -1,11 +1,11 @@
 ---
 title: "Isomers and the Shape of Molecules"
-level: 3
+level: 5
 subject: chemistry
-unit: "E"
-order: 2
+unit: "I"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two molecules can have the same formula and the same bonds and still be different substances, and the difference is three-dimensional."

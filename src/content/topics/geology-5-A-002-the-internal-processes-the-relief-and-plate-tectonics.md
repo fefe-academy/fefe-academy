@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Relief is what stands when the forces that raise the land outrun the ones that wear it down. Here is the full argument, from mantle convection to the mountains on the horizon."

@@ -2,10 +2,10 @@
 title: "Reading Tables and Charts, and the Average"
 level: 1
 subject: maths
-unit: "E"
+unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A chart is a picture of data, and every picture leaves something out. This lesson is about reading charts accurately, and about what the average does and does not tell you."

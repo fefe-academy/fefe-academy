@@ -1,11 +1,11 @@
 ---
 title: "From Combustion Data to a Molecular Formula"
-level: 3
+level: 4
 subject: chemistry
 unit: "B"
-order: 3
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Burn a pinch of an unknown substance and weigh the gases it gives off. From those masses and one molar mass you can work out the formula of the molecule."

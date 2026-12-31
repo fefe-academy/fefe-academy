@@ -3,7 +3,7 @@
  * Generate the Level 1 physics topic files from the verified roadmap.
  *
  * The roadmap in the production repository
- * (14_DOCUMENTATION/PHYSICS_COURSE_ROADMAP.md) is the authority for the
+ * (05_DOCUMENTATION/PHYSICS_COURSE_ROADMAP.md) is the authority for the
  * 72 lessons of Level 1 physics. This script writes one Markdown file
  * per lesson, with the front matter the site renders from and a first
  * line of theory, so that the navigation is complete from the first
@@ -24,7 +24,7 @@ const ROOT = join(HERE, "..");
 const OUT = join(ROOT, "src/content/topics");
 const ROADMAP = join(
   ROOT,
-  "../../Downloads/Youtube/free-education-for-everyone/14_DOCUMENTATION/PHYSICS_COURSE_ROADMAP.md",
+  "../../Downloads/Youtube/free-education-for-everyone/05_DOCUMENTATION/PHYSICS_COURSE_ROADMAP.md",
 );
 
 const FORCE = process.argv.includes("--force");

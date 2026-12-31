@@ -1,11 +1,11 @@
 ---
 title: "Climate Change and the Carbon Cycle"
-level: 5
+level: 4
 subject: biology
 unit: "A"
-order: 2
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The greenhouse effect is old, the extra greenhouse gas is new, and the carbon cycle is the plumbing that decides how much of it stays."

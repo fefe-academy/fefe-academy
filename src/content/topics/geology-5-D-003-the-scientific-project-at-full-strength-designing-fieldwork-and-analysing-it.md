@@ -2,10 +2,10 @@
 title: "The Scientific Project: Designing Fieldwork and Analyzing It"
 level: 5
 subject: geology
-unit: "D"
-order: 3
+unit: "G"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Here is the whole method from end to end, from a question that can be answered to a conclusion that can be defended."

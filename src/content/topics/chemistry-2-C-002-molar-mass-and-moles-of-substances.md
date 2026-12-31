@@ -3,9 +3,9 @@ title: "Molar Mass and Moles of Substances"
 level: 2
 subject: chemistry
 unit: "C"
-order: 2
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The mole is the bridge between a number you can count and a mass you can weigh, and molar mass is how you cross it."

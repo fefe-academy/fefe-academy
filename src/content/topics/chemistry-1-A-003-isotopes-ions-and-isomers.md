@@ -3,9 +3,9 @@ title: "Isotopes, Ions and Isomers"
 level: 1
 subject: chemistry
 unit: "A"
-order: 3
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three ways atoms that look alike are not the same, and why carbon-14 is a clock that dates the dead."

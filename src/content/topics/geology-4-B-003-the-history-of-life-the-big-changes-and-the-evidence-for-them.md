@@ -3,9 +3,9 @@ title: "The History of Life: Big Changes and the Evidence"
 level: 4
 subject: geology
 unit: "B"
-order: 3
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Five mass extinctions, one great oxidation, and the arrival of nearly every animal body plan. Here is what happened, and how we know."

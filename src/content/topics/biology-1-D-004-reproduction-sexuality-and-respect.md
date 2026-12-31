@@ -3,9 +3,9 @@ title: "Reproduction, Sexuality and Respect"
 level: 1
 subject: biology
 unit: "D"
-order: 4
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Reproduction is one of the body's big jobs. Here is what it actually involves, and two ideas about it that many people get wrong."

@@ -2,10 +2,10 @@
 title: "From the Laboratory to the Plant"
 level: 5
 subject: chemistry
-unit: "H"
+unit: "K"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A reaction that works in a flask has to survive a plant, and the plant decides whether it is worth building."

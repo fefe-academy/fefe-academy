@@ -3,9 +3,9 @@ title: "Metamorphic Rock and the Rock Cycle"
 level: 2
 subject: geology
 unit: "A"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Metamorphic rock changed while it stayed solid, and the minerals that grew in it show how hot it got and how hard it was squeezed."

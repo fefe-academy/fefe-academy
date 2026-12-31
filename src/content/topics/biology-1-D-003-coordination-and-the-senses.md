@@ -3,9 +3,9 @@ title: "Coordination and the Senses"
 level: 1
 subject: biology
 unit: "D"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Your body runs on electrical signals and chemical messengers, and everything you know about the world arrives through five doors. Here is how both halves work."

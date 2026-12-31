@@ -3,9 +3,9 @@ title: "What an Element Is, and How Many There Are"
 level: 1
 subject: chemistry
 unit: "A"
-order: 2
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "118 elements, arranged so that the table tells you what an element will do before you have met it."

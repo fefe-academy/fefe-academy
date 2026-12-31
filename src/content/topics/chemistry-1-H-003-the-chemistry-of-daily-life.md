@@ -2,10 +2,10 @@
 title: "The Chemistry of Daily Life"
 level: 1
 subject: chemistry
-unit: "H"
+unit: "I"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The substances you handle every day, and what they are actually doing at the atomic level."

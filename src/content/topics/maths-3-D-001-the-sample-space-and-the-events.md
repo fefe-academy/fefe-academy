@@ -2,10 +2,10 @@
 title: "The Sample Space and Its Events"
 level: 3
 subject: maths
-unit: "D"
-order: 1
+unit: "F"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every probability problem starts by listing what could possibly happen. Once you have that list, most of the work is done."

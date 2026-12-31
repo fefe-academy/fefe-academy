@@ -1,11 +1,11 @@
 ---
 title: "Archimedes' Principle, Buoyancy and Surface Tension"
-level: 4
+level: 3
 subject: physics
-unit: "D"
-order: 2
+unit: "C"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The upward force on a submerged body equals the weight of the water pushed aside. It is not magic; it is an imbalance of pressures."

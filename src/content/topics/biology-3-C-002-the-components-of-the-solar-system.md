@@ -2,10 +2,10 @@
 title: "The Components of the Solar System"
 level: 3
 subject: biology
-unit: "C"
+unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One star, eight planets, two belts of leftovers and a vast halo of icy debris: the solar system is mostly empty space, and nearly all of its mass sits in the middle."

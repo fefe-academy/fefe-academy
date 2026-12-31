@@ -2,10 +2,10 @@
 title: "How Science Is Done: The Collective, Historical Work"
 level: 3
 subject: biology
-unit: "D"
+unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Almost no scientific result is one person's work, and the checks that make a result trustworthy are social, institutional and spread over decades."

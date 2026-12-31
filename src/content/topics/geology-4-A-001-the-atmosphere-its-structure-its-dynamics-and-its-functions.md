@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The air comes in layers, and each one does a different job for the planet below it."

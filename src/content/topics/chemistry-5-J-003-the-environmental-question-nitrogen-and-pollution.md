@@ -2,10 +2,10 @@
 title: "Nitrogen, Pollution and What Chemistry Does Next"
 level: 5
 subject: chemistry
-unit: "J"
+unit: "M"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One reaction that takes nitrogen out of the air helps feed about half the planet, and it uses about a fiftieth of the world's energy."

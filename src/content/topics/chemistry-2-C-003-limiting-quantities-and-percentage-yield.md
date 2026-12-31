@@ -3,9 +3,9 @@ title: "Limiting Quantities and Percentage Yield"
 level: 2
 subject: chemistry
 unit: "C"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "In a reaction, one ingredient runs out before the others do, and the one that runs out is the one that decides how much product you actually get."

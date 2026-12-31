@@ -2,10 +2,10 @@
 title: "Alchemy, Phlogiston, and the Birth of the Atomic Theory"
 level: 5
 subject: chemistry
-unit: "J"
+unit: "M"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The alchemists never made gold, but they left chemistry its furnaces, its flasks and many of its methods. In 1774 Lavoisier sealed the vessel and weighed it, and the balance did the rest."

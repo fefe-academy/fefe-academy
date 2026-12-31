@@ -216,25 +216,11 @@ export async function getEarnedBadges() {
 let _shapeCache = null;
 export async function getLessonShapes() {
   if (_shapeCache) return _shapeCache;
-  const sb = getSupabase();
-  if (!sb) return [];
   try {
-    const out = [];
-    // PostgREST caps a response at 1000 rows by default; 454 fits, but
-    // page anyway so a bigger course never silently truncates.
-    for (let from = 0; ; from += 1000) {
-      const { data, error } = await sb
-        .from("lessons")
-        .select("slug, subject, level, unit")
-        .eq("status", "available")
-        .order("slug")
-        .range(from, from + 999);
-      if (error || !data || !data.length) break;
-      out.push(...data);
-      if (data.length < 1000) break;
-    }
-    _shapeCache = out;
-    return out;
+    const response = await fetch("/course.json");
+    if (!response.ok) return [];
+    _shapeCache = await response.json();
+    return _shapeCache;
   } catch {
     return [];
   }

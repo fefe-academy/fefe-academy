@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Meiosis is the reason every child is different from its parents. It halves the number of chromosomes and shuffles the genes on the way."

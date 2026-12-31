@@ -2,10 +2,10 @@
 title: "The Pendulum and the Damping of Oscillations"
 level: 5
 subject: physics
-unit: "A"
-order: 2
+unit: "E"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A pendulum's period depends on its length and on gravity, and on almost nothing else. Damping decides how it finally stops."

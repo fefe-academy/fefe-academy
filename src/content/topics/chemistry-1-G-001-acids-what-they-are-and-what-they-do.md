@@ -2,10 +2,10 @@
 title: "Acids: What They Are and What They Do"
 level: 1
 subject: chemistry
-unit: "G"
+unit: "H"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three definitions of an acid, and the one that matters when the definitions disagree."

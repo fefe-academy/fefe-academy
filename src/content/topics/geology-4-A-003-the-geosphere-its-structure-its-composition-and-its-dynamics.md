@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The geosphere is the rock and metal body of the Earth. It is the slowest and the densest of the four spheres, and it shapes the other three."

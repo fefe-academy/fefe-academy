@@ -2,10 +2,10 @@
 title: "The Titration Curve and the Buffer Region"
 level: 5
 subject: chemistry
-unit: "D"
-order: 2
+unit: "G"
+order: 9
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Halfway through a titration the pH of the solution is the pKa of the acid, and that single point helps you work out which acid it is."

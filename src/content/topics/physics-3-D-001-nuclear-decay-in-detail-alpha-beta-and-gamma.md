@@ -1,11 +1,11 @@
 ---
 title: "Nuclear Decay in Detail: Alpha, Beta and Gamma"
-level: 3
+level: 5
 subject: physics
-unit: "D"
+unit: "J"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A heavy nucleus does not decay just once. It moves down a chain, and the chain has a name, a start and an end."

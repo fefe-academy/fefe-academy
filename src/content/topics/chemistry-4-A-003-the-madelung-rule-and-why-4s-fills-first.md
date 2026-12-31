@@ -1,11 +1,11 @@
 ---
 title: "The Madelung Rule and Why 4s Fills Before 3d"
-level: 4
+level: 5
 subject: chemistry
 unit: "A"
-order: 3
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The filling order of the periodic table follows one short rule, and the twenty elements that break it are the most interesting part."

@@ -1,11 +1,11 @@
 ---
 title: "Reproduction in the Animal Body"
-level: 5
+level: 4
 subject: biology
-unit: "B"
-order: 3
+unit: "C"
+order: 8
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "From the first division of the germ cell to the milk in the mammary gland, animal reproduction is a sequence of hormonal cycles layered on top of cell division."

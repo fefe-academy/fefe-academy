@@ -1,11 +1,11 @@
 ---
 title: "Metabolism, Anabolism and Catabolism"
-level: 4
+level: 5
 subject: biology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The chemical reactions in a cell either build molecules up or break them down, and the two are coupled so that the energy of one pays for the other."

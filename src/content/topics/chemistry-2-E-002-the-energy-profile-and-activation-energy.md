@@ -3,9 +3,9 @@ title: "The Energy Profile and the Activation Energy"
 level: 2
 subject: chemistry
 unit: "E"
-order: 2
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every reaction has a hill to climb, and the height of that hill decides how fast it runs."

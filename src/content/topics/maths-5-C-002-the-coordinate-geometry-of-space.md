@@ -2,10 +2,10 @@
 title: "The Coordinate Geometry of Space"
 level: 5
 subject: maths
-unit: "C"
+unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Add one more axis and the plane becomes space. Distances, angles, planes and spheres can then all be described with equations."

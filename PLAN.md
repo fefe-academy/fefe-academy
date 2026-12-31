@@ -520,7 +520,7 @@ matter are the list and the topic page.
 
 ### 8.1 Level 1 · Physics — **verified, 72 lessons**
 
-This already exists and is checked: `14_DOCUMENTATION/PHYSICS_COURSE_ROADMAP.md`,
+This already exists and is checked: `05_DOCUMENTATION/PHYSICS_COURSE_ROADMAP.md`,
 cross-checked against `course-map.md` on 2026-11-22 — 72 headings, 001
 to 072, no gaps, no duplicates.
 

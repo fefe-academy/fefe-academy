@@ -2,10 +2,10 @@
 title: "Bases and Neutralization"
 level: 1
 subject: chemistry
-unit: "G"
+unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The opposite of an acid, and the reaction that undoes it."

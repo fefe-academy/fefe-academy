@@ -1,11 +1,11 @@
 ---
 title: "Wave Speed in Strings: Where the Wave Equation Comes From"
-level: 3
+level: 5
 subject: physics
-unit: "A"
+unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A wave on a string moves at the square root of tension over mass per meter, and you can derive that from scratch."

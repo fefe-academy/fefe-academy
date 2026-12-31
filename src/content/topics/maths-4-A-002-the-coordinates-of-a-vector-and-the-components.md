@@ -2,10 +2,10 @@
 title: "The Coordinates and Components of a Vector"
 level: 4
 subject: maths
-unit: "A"
+unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every vector can be written as a column of numbers, and that form makes vectors easy to add, to subtract and to put into a computer."
@@ -44,10 +44,10 @@ vector the other way is therefore $\overrightarrow{BA} = (-4, -7)$.
 
 ## What are magnitude, direction and unit vectors?
 
-The **magnitude** of a vector $\mathbf{v} = (v_1, v_2, v_3)$ is:
+The **magnitude** of a vector $\vec{v} = (v_1, v_2, v_3)$ is:
 
 $$
-|\mathbf{v}| = \sqrt{v_1^2 + v_2^2 + v_3^2}
+|\vec{v}| = \sqrt{v_1^2 + v_2^2 + v_3^2}
 $$
 
 The **direction** is given by the **direction cosines**, the cosines of
@@ -55,20 +55,20 @@ the angles that the vector makes with the coordinate axes. They are the
 components divided by the magnitude:
 
 $$
-\cos\alpha = \frac{v_1}{|\mathbf{v}|}, \qquad \cos\beta = \frac{v_2}{|\mathbf{v}|}, \qquad \cos\gamma = \frac{v_3}{|\mathbf{v}|}
+\cos\alpha = \frac{v_1}{|\vec{v}|}, \qquad \cos\beta = \frac{v_2}{|\vec{v}|}, \qquad \cos\gamma = \frac{v_3}{|\vec{v}|}
 $$
 
 A **unit vector** has a magnitude of 1, and it is written with a hat,
-$\hat{\mathbf{v}}$. You get the unit vector in the direction of
-$\mathbf{v}$ by dividing $\mathbf{v}$ by its magnitude.
+$\hat{v}$. You get the unit vector in the direction of
+$\vec{v}$ by dividing $\vec{v}$ by its magnitude.
 
 ### How do you calculate a unit vector and direction?
 
-The vector is $\mathbf{v} = (3, 4)$. Its magnitude is 5, so the unit
+The vector is $\vec{v} = (3, 4)$. Its magnitude is 5, so the unit
 vector is
-$\hat{\mathbf{v}} = \left(\frac{3}{5}, \frac{4}{5}\right) = (0.6, 0.8)$.
+$\hat{v} = \left(\frac{3}{5}, \frac{4}{5}\right) = (0.6, 0.8)$.
 The direction cosines are 0.6 and 0.8, and the angle from the horizontal
-is $\arctan\frac{4}{3} = 53.1$ degrees.
+is $\tan^{-1}\frac{4}{3} = 53.1$ degrees.
 
 You can check that the unit vector really has a magnitude of 1, because
 $0.6^2 + 0.8^2 = 0.36 + 0.64 = 1$.
@@ -94,29 +94,29 @@ the sideways pull is $30\sin 25^\circ = 12.7$ N.
 In components the dot product is plain arithmetic. You multiply the
 corresponding components and add the results.
 
-The **projection** of $\mathbf{a}$ onto $\mathbf{b}$ is the length of
-$\mathbf{a}$ measured along the direction of $\mathbf{b}$. You find it
-by dividing the dot product by the magnitude of $\mathbf{b}$, which
-gives $\frac{\mathbf{a}\cdot\mathbf{b}}{|\mathbf{b}|}$.
+The **projection** of $\vec{a}$ onto $\vec{b}$ is the length of
+$\vec{a}$ measured along the direction of $\vec{b}$. You find it
+by dividing the dot product by the magnitude of $\vec{b}$, which
+gives $\frac{\vec{a}\cdot\vec{b}}{|\vec{b}|}$.
 
 ### How do you calculate the projection of a vector?
 
-Take $\mathbf{a} = (3, 4)$ and $\mathbf{b} = (1, 0)$. The dot product is
-3 and the magnitude of $\mathbf{b}$ is 1, so the projection of
-$\mathbf{a}$ onto $\mathbf{b}$ is 3. That makes sense, because
-$\mathbf{b}$ points along the horizontal axis and the horizontal
-component of $\mathbf{a}$ is 3.
+Take $\vec{a} = (3, 4)$ and $\vec{b} = (1, 0)$. The dot product is
+3 and the magnitude of $\vec{b}$ is 1, so the projection of
+$\vec{a}$ onto $\vec{b}$ is 3. That makes sense, because
+$\vec{b}$ points along the horizontal axis and the horizontal
+component of $\vec{a}$ is 3.
 
 ## How do you add and subtract in components?
 
-To add $\mathbf{a} = (a_1, a_2)$ and $\mathbf{b} = (b_1, b_2)$, you add
+To add $\vec{a} = (a_1, a_2)$ and $\vec{b} = (b_1, b_2)$, you add
 the first components to each other and the second components to each
 other. To subtract, you subtract them in the same way. To scale a vector
 by a number $k$, you multiply every component by $k$.
 
 ### How do you calculate vector addition and subtraction?
 
-Take $\mathbf{a} = (5, -2)$ and $\mathbf{b} = (-1, 4)$. The sum is
+Take $\vec{a} = (5, -2)$ and $\vec{b} = (-1, 4)$. The sum is
 $(5 - 1, -2 + 4) = (4, 2)$, and the difference is
 $(5 + 1, -2 - 4) = (6, -6)$. Their magnitudes are $\sqrt{20} = 4.47$ and
 $\sqrt{72} = 8.49$.
@@ -125,10 +125,10 @@ $\sqrt{72} = 8.49$.
 
 The sides of a triangle can be written as vectors, and that gives you a
 short proof of the cosine rule. If two sides leave the same corner as
-the vectors $\mathbf{a}$ and $\mathbf{b}$, the third side is the vector
-$\mathbf{a} - \mathbf{b}$, which runs from the tip of $\mathbf{b}$ to
-the tip of $\mathbf{a}$. The square of its length is the dot product of
-$\mathbf{a} - \mathbf{b}$ with itself.
+the vectors $\vec{a}$ and $\vec{b}$, the third side is the vector
+$\vec{a} - \vec{b}$, which runs from the tip of $\vec{b}$ to
+the tip of $\vec{a}$. The square of its length is the dot product of
+$\vec{a} - \vec{b}$ with itself.
 
 ### How do you obtain the cosine rule from vectors?
 
@@ -136,7 +136,7 @@ Two sides of a triangle have lengths 3 and 4, and they meet at an angle
 of 60 degrees. The square of the third side is:
 
 $$
-|\mathbf{a} - \mathbf{b}|^2 = |\mathbf{a}|^2 + |\mathbf{b}|^2 - 2\mathbf{a}\cdot\mathbf{b} = 9 + 16 - 2(3)(4)\cos 60^\circ = 25 - 12 = 13
+|\vec{a} - \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 - 2\vec{a}\cdot\vec{b} = 9 + 16 - 2(3)(4)\cos 60^\circ = 25 - 12 = 13
 $$
 
 The third side is $\sqrt{13} = 3.61$. The cosine rule,

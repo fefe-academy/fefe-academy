@@ -2,10 +2,10 @@
 title: "The Origin of Life on Earth and the Search for It Elsewhere"
 level: 3
 subject: biology
-unit: "C"
+unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Life was on Earth within about a billion years of the planet's formation. Whether it also began elsewhere is now a question for telescopes and spacecraft."

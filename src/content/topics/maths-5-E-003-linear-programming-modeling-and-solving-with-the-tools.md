@@ -2,10 +2,10 @@
 title: "Linear Programming: Modeling and Solving with the Tools"
 level: 5
 subject: maths
-unit: "E"
-order: 3
+unit: "H"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You want the best result you can get within a set of limits, and every relationship is a straight line. If there is a best answer, you can find it at a corner."

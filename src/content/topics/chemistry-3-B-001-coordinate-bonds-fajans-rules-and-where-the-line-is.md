@@ -1,11 +1,11 @@
 ---
 title: "Coordinate Bonds, Fajans' Rules, and Where the Line Is"
-level: 3
+level: 5
 subject: chemistry
 unit: "B"
-order: 1
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The three kinds of bond are a convenience, not a law. Here is what happens when you look closely at where the boundaries actually fall."

@@ -2,10 +2,10 @@
 title: "Laboratory Safety: The Rules and the Reasons"
 level: 1
 subject: chemistry
-unit: "I"
+unit: "J"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every rule in a chemistry laboratory exists because something went wrong without it."

@@ -2,10 +2,10 @@
 title: "The Origin of the Universe and of the Solar System"
 level: 3
 subject: biology
-unit: "C"
+unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Everything that exists came from one very hot, very dense beginning, and the first billion years turned a soup of particles into the chemistry that life would later use."

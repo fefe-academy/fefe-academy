@@ -1,11 +1,11 @@
 ---
 title: "The Arrhenius Equation and How Catalysts Work"
-level: 4
+level: 5
 subject: chemistry
-unit: "C"
-order: 2
+unit: "E"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Almost every rate constant depends on temperature in the same way, and that dependence is a straight line you can draw."

@@ -3,9 +3,9 @@ title: "Estimation and the Error in It"
 level: 2
 subject: maths
 unit: "A"
-order: 3
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every number you compute carries an error, and knowing how big that error is turns a rough answer into a defensible one."

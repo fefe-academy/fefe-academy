@@ -3,9 +3,9 @@ title: "Circular Motion and Centripetal Acceleration"
 level: 4
 subject: physics
 unit: "A"
-order: 2
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Constant speed is not constant velocity. That single fact is why a stone on a string, a car on a roundabout and a space station are all accelerating."

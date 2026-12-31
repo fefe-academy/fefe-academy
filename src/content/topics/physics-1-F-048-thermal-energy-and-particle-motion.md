@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 48
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "What thermal energy actually is at the smallest scale, and the three things a higher temperature changes."
@@ -105,7 +105,7 @@ The model gives a formula that ties temperature straight to energy.
 The average kinetic energy of a molecule is proportional to the absolute temperature:
 
 $$
-E_k = \frac{3}{2} k_B T
+K = \frac{3}{2} k_B T
 $$
 
 where $k_B$ is the **Boltzmann constant**, $1.38 \times 10^{-23}$ J/K, and $T$ is the absolute temperature in kelvin.
@@ -135,11 +135,11 @@ its speed.
 is $1.38 \times 10^{-23}$ J/K, and one nitrogen molecule has a mass of
 $4.65 \times 10^{-26}$ kg.
 
-*Step three, the equation:* $E_k = \frac{3}{2}k_BT$, and then
+*Step three, the equation:* $K = \frac{3}{2}k_BT$, and then
 $v_{\text{rms}} = \sqrt{3k_BT/m}$.
 
 *Step four, the arithmetic:*
-$E_k = 1.5 \times 1.38 \times 10^{-23} \times 293 = 6.07 \times 10^{-21}$
+$K = 1.5 \times 1.38 \times 10^{-23} \times 293 = 6.07 \times 10^{-21}$
 J.
 $v_{\text{rms}} = \sqrt{3 \times 1.38 \times 10^{-23} \times 293 / (4.65 \times 10^{-26})} = 511$
 m/s, to the nearest meter per second.

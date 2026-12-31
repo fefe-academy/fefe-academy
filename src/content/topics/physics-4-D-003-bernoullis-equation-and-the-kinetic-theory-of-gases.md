@@ -2,10 +2,10 @@
 title: "Bernoulli's Equation and the Kinetic Theory of Gases"
 level: 4
 subject: physics
-unit: "D"
-order: 3
+unit: "F"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Water speeds up in a narrow pipe and the pressure there drops. That one fact helps to explain the carburetor, the wing and the curveball."

@@ -3,9 +3,9 @@ title: "Metallic Bonding and the Sea of Electrons"
 level: 2
 subject: chemistry
 unit: "B"
-order: 3
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A metal is a lattice of positive ions in a cloud of free electrons, and that is why copper wires work."

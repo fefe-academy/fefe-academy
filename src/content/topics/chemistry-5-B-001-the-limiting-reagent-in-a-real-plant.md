@@ -2,10 +2,10 @@
 title: "The Limiting Reagent in a Real Plant"
 level: 5
 subject: chemistry
-unit: "B"
+unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An ammonia plant can take all the nitrogen it wants from the air. Hydrogen is the ingredient that costs money, and the one that runs out."

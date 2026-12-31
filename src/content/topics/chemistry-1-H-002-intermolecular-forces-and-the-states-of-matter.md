@@ -2,10 +2,10 @@
 title: "Intermolecular Forces and the States of Matter"
 level: 1
 subject: chemistry
-unit: "H"
+unit: "I"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Why one substance is a gas at room temperature and another is a solid, and how to tell the forces apart."

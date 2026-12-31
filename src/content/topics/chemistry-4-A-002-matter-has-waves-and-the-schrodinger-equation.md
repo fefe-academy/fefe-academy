@@ -1,11 +1,11 @@
 ---
 title: "Matter Has Waves: De Broglie and the Schrödinger Equation"
-level: 4
+level: 5
 subject: chemistry
 unit: "A"
-order: 2
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Electrons are not little planets circling a nucleus. They are standing waves, and the equation that describes them is one line long."
@@ -102,7 +102,7 @@ accelerated through 54 volts, as in Davisson and Germer's experiment?**
 
 **Step one, the momentum.** The electron's kinetic energy is 54 eV,
 which is $8.65 \times 10^{-18}$ J, and momentum follows from
-$p = \sqrt{2mE_k}$ with $m = 9.109 \times 10^{-31}$ kg:
+$p = \sqrt{2mK}$ with $m = 9.109 \times 10^{-31}$ kg:
 
 $$
 p = \sqrt{2(9.109 \times 10^{-31})(8.65 \times 10^{-18})} = 3.97 \times 10^{-24}\ \text{kg m s}^{-1}

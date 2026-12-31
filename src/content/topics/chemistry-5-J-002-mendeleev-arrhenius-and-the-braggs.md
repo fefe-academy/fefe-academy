@@ -2,10 +2,10 @@
 title: "Mendeleev, Arrhenius and the Braggs"
 level: 5
 subject: chemistry
-unit: "J"
+unit: "M"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Mendeleev left holes in his table and dared the world to fill them. Arrhenius said the salt was already split before the current ever flowed. The Braggs turned a beam of X-rays into a ruler for the atom."

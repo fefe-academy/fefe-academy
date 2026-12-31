@@ -1,11 +1,11 @@
 ---
 title: "Interference, Diffraction and Polarization"
-level: 4
+level: 5
 subject: physics
 unit: "F"
-order: 2
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Light through two slits makes stripes. Electrons through two slits make the same kind of stripes, and that is how we know that matter behaves like a wave too."

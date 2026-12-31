@@ -2,10 +2,10 @@
 title: "The Moment of Inertia and Precession"
 level: 5
 subject: physics
-unit: "A"
-order: 3
+unit: "E"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Why a hoop is harder to spin than a disk of the same mass, and why a spinning wheel walks its axis around instead of falling over."
@@ -24,7 +24,7 @@ one moves with speed $\omega r_i$, so the kinetic energy of the whole
 assembly is
 
 $$
-E_k = \sum_i \frac{1}{2}m_i(\omega r_i)^2 = \frac{1}{2}\omega^2 \sum_i m_i r_i^2
+K = \sum_i \frac{1}{2}m_i(\omega r_i)^2 = \frac{1}{2}\omega^2 \sum_i m_i r_i^2
 $$
 
 The sum on the right is a property of the body and the axis, and it is

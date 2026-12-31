@@ -1,11 +1,11 @@
 ---
 title: "Resonance, Harmonics and How Instruments Make Sound"
-level: 3
+level: 5
 subject: physics
-unit: "A"
-order: 3
+unit: "F"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A flute, a violin and a trumpet can all play the same note. They get there by completely different routes."

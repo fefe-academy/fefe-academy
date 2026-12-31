@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A landscape is a set of clues, and each one was left by a process. Here is how to read them."

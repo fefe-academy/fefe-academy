@@ -2,10 +2,10 @@
 title: "Functional Groups and Their Reactions"
 level: 4
 subject: chemistry
-unit: "F"
-order: 1
+unit: "E"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A molecule's chemistry comes from one small part of it. Find that part and you can predict what it will do."

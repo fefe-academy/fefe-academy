@@ -2,10 +2,10 @@
 title: "The Habits That Make a Problem Solvable"
 level: 1
 subject: maths
-unit: "F"
+unit: "H"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Many problems are hard to start and easy to finish. Six habits of reading, drawing, estimating and checking get you past the start. Here they are."

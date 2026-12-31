@@ -1,11 +1,11 @@
 ---
 title: "The Compton Effect, Matter Waves and the Nucleus"
-level: 4
+level: 5
 subject: physics
-unit: "G"
-order: 3
+unit: "I"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Light scattered off an electron comes out with a longer wavelength, and the amount tells you how much energy the electron took."

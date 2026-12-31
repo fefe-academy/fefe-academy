@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 8
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-008-how-to-solve-a-physics-problem-a-system-you-can-repeat.pdf"
@@ -128,10 +128,10 @@ The speed formula has a sibling, and it is the one to reach for when the
 speed itself is changing.
 
 $$
-a = \frac{v - u}{t}
+a = \frac{v - v_0}{t}
 $$
 
-The numerator is the change in speed from $u$ to $v$, and the denominator
+The numerator is the change in speed from $v_0$ to $v$, and the denominator
 is the time $t$ it took. The units come out as meters per second divided
 by seconds, which is the unit of acceleration that caught the wrong answer
 earlier.
@@ -146,7 +146,7 @@ traveling at 30 meters per second.
 *Step two, the givens:* the starting speed is 10 m/s, the final speed is
 30 m/s, and the time is 8 s.
 
-*Step three, the equation:* $a = (v - u)/t$.
+*Step three, the equation:* $a = (v - v_0)/t$.
 
 *Step four, the arithmetic:* $a = (30 - 10)/8 = 20/8 = 2.5$ m/s².
 

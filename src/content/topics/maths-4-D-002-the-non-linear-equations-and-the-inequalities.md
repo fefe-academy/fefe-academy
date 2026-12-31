@@ -2,10 +2,10 @@
 title: "Nonlinear Equations and Inequalities"
 level: 4
 subject: maths
-unit: "D"
-order: 2
+unit: "C"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An inequality describes a whole range of values instead of a single one, and solving it means finding where one graph lies above or below another."

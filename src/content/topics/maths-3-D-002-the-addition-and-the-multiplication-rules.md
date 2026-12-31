@@ -2,10 +2,10 @@
 title: "The Addition and the Multiplication Rules"
 level: 3
 subject: maths
-unit: "D"
-order: 2
+unit: "F"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two rules do most of the work in probability: add when you want at least one of two things, and multiply when you want both."

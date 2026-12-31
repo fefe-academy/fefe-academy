@@ -2,10 +2,10 @@
 title: "Solving a System with a Matrix"
 level: 5
 subject: maths
-unit: "A"
-order: 2
+unit: "B"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You can write a whole system of equations as one matrix equation, and three simple operations on the rows are enough to solve it."
@@ -19,11 +19,11 @@ the solution, however many equations there are.
 The standard form is:
 
 $$
-A\mathbf{x} = \mathbf{b}
+A\vec{x} = \vec{b}
 $$
 
-$A$ is the matrix of **coefficients**, $\mathbf{x}$ is the column of
-unknowns, and $\mathbf{b}$ is the column of constants. Written this way
+$A$ is the matrix of **coefficients**, $\vec{x}$ is the column of
+unknowns, and $\vec{b}$ is the column of constants. Written this way
 the system is a single equation, and you can work on all of it at once.
 
 ## How do you write a system as a matrix?
@@ -93,10 +93,10 @@ There is another route, and it is useful when you have to solve the same
 system again and again with different constants on the right.
 
 If $A$ has an inverse $A^{-1}$, multiplying both sides of
-$A\mathbf{x} = \mathbf{b}$ by $A^{-1}$ gives:
+$A\vec{x} = \vec{b}$ by $A^{-1}$ gives:
 
 $$
-\mathbf{x} = A^{-1}\mathbf{b}
+\vec{x} = A^{-1}\vec{b}
 $$
 
 The **inverse** is the matrix that undoes $A$, so that
@@ -119,8 +119,8 @@ A^{-1} = -\frac{1}{7}\begin{pmatrix} -3 & -1 \\ -1 & 2 \end{pmatrix} = \frac{1}{
 $$
 
 Multiplying it by the constants
-$\mathbf{b} = \begin{pmatrix} 5 \\ -1 \end{pmatrix}$ gives
-$\mathbf{x} = \frac{1}{7}\begin{pmatrix} 15 - 1 \\ 5 + 2 \end{pmatrix} = \frac{1}{7}\begin{pmatrix} 14 \\ 7 \end{pmatrix} = \begin{pmatrix} 2 \\ 1 \end{pmatrix}$.
+$\vec{b} = \begin{pmatrix} 5 \\ -1 \end{pmatrix}$ gives
+$\vec{x} = \frac{1}{7}\begin{pmatrix} 15 - 1 \\ 5 + 2 \end{pmatrix} = \frac{1}{7}\begin{pmatrix} 14 \\ 7 \end{pmatrix} = \begin{pmatrix} 2 \\ 1 \end{pmatrix}$.
 
 That is $x = 2$ and $y = 1$, the same solution that elimination gave.
 
@@ -179,8 +179,8 @@ something you can do to equations without changing their solutions.
 ## What to take away
 
 You can write a system of linear equations as
-$A\mathbf{x} = \mathbf{b}$. Gaussian elimination turns the augmented
+$A\vec{x} = \vec{b}$. Gaussian elimination turns the augmented
 matrix into upper triangular form, and back substitution then gives you
 the unknowns one by one. If $A$ has an inverse, multiplying it by
-$\mathbf{b}$ gives the same solution. The rows that are left at the end
+$\vec{b}$ gives the same solution. The rows that are left at the end
 tell you whether there is one solution, none, or infinitely many.

@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three kinds of plate boundary, and each one has its own relief, its own earthquakes and its own volcanoes."

@@ -1,11 +1,11 @@
 ---
 title: "Escape Velocity, Tides and the Roche Limit"
-level: 4
+level: 5
 subject: physics
-unit: "B"
-order: 3
+unit: "A"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How fast you must go to get away, why the Moon raises bigger tides than the Sun when the Sun pulls about 180 times harder, and how close a moon can come before it breaks up."

@@ -1,11 +1,11 @@
 ---
 title: "Newton's Law of Universal Gravitation"
-level: 4
+level: 5
 subject: physics
-unit: "B"
+unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One rule for the whole universe: an inverse-square pull between every pair of masses, so weak that two kilogram weights a meter apart attract each other less than a grain of fine dust weighs."

@@ -2,10 +2,10 @@
 title: "Balancing Redox Equations by Half-Reactions"
 level: 4
 subject: chemistry
-unit: "B"
-order: 1
+unit: "C"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A redox equation balances itself if you split it in two, give each half its electrons, and put them back together."

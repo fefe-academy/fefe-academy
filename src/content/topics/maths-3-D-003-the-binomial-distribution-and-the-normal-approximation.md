@@ -2,10 +2,10 @@
 title: "The Binomial Distribution and the Normal Approximation"
 level: 3
 subject: maths
-unit: "D"
-order: 3
+unit: "F"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "When an experiment is a sequence of yes-or-no trials, the number of successes has a distribution with a name and a formula. For large numbers of trials, a smooth bell curve takes over."

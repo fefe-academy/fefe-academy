@@ -2,10 +2,10 @@
 title: "Asking a Question the Mathematics Can Answer"
 level: 1
 subject: maths
-unit: "F"
+unit: "H"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A lot of bad mathematics starts with a vague question. This lesson is about turning a broad worry into a question that a number can answer."

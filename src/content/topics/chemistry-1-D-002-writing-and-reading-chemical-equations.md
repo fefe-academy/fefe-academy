@@ -2,10 +2,10 @@
 title: "Writing and Reading Chemical Equations"
 level: 1
 subject: chemistry
-unit: "D"
-order: 2
+unit: "E"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The equation is a recipe, and a recipe only works if everything is accounted for."

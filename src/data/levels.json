@@ -13,7 +13,7 @@
       "id": 2,
       "name": "Core",
       "tagline": "The ideas that everything else is built on",
-      "blurb": "The ideas that every later level uses: sound and light, the atom and the mole, forces and energy, the cell and the rock, and the mathematics the other subjects assume.",
+      "blurb": "The ideas that every later level uses: sound and light, the nucleus, forces and energy, the atom and the mole, the cell and the body, the rock cycle, and the algebra, geometry and functions that the sciences are written in.",
       "accent": "green",
       "assumes": "You can measure, calculate with units, and solve a problem step by step, as in Level 1."
     },
@@ -21,7 +21,7 @@
       "id": 3,
       "name": "Advanced",
       "tagline": "When the simple models start to break",
-      "blurb": "Optics and waves, relativity, the nucleus, equilibrium and pH, organic chemistry, genetics and evolution, plate tectonics, and the mathematics of functions and trigonometry. This is where the picture gets more accurate and more interesting, and where the calculations get longer.",
+      "blurb": "Motion, forces and heat with equations, gases, solutions and reactions, genes, inheritance and evolution, plate tectonics and deep time. In mathematics you get logarithms, trigonometry, vectors in the plane and functions. The calculations get longer here, and the picture gets more accurate.",
       "accent": "yellow",
       "assumes": "You know the core ideas of the subject from Levels 1 and 2, and you can rearrange a simple formula."
     },
@@ -29,7 +29,7 @@
       "id": 4,
       "name": "Specialized",
       "tagline": "Each subject in depth",
-      "blurb": "The sciences in depth: mechanics and gravitation, fluids and thermodynamics, quantum ideas, chemical equilibrium, electrochemistry, the chemistry of carbon, molecular biology, the history of the Earth, and the calculus that the sciences are written in.",
+      "blurb": "The sciences in depth: vectors, dynamics, momentum, statics and thermodynamics, the structure of the atom, stoichiometry and the chemistry of carbon, the diversity of life and how animals and plants work, the systems of the Earth, and the start of calculus.",
       "accent": "pink",
       "assumes": "You can use the ideas and equations of Levels 1 to 3 without needing them explained again."
     },
@@ -37,7 +37,7 @@
       "id": 5,
       "name": "Pathways",
       "tagline": "A common core, then your own direction",
-      "blurb": "The final level starts with a common core that everyone takes. Physics and chemistry then split into four directions, and you choose one and go deeper into it.",
+      "blurb": "The longest level. A common core takes each subject to the top: fields, waves, relativity and quantum physics, equilibrium, acids and electrochemistry, the molecules of life, the whole Earth, and matrices, integrals and probability. Physics and chemistry then add four directions, and you choose one and go deeper into it.",
       "accent": "blue",
       "assumes": "You have finished the four levels below. In physics and chemistry, it also helps to know which direction you want to take."
     }

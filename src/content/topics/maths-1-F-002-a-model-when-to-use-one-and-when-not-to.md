@@ -2,10 +2,10 @@
 title: "A Model: When to Use One and When Not To"
 level: 1
 subject: maths
-unit: "F"
+unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A model is a set of assumptions written down so that you can predict. This lesson is about building one, and about the moment it stops being useful."

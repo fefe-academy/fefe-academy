@@ -1,11 +1,11 @@
 ---
 title: "Galvanic Cells and How a Battery Works"
-level: 4
+level: 5
 subject: chemistry
-unit: "E"
-order: 2
+unit: "H"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two half-reactions, a wire that carries the electrons, and a bridge that lets the ions through. That is the whole of a battery."

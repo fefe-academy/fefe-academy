@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The Sun joins hydrogen nuclei into helium, and every second it turns about four million metric tons of its own mass into energy."

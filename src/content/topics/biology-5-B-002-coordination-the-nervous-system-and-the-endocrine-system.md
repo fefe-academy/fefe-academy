@@ -1,11 +1,11 @@
 ---
 title: "Coordination: The Nervous System and the Endocrine System"
-level: 5
+level: 4
 subject: biology
-unit: "B"
-order: 2
+unit: "C"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The nervous system is fast and exact, the endocrine system is slower and reaches the whole body, and the two share the work of keeping it in order."

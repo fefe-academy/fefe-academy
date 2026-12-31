@@ -2,10 +2,10 @@
 title: "Nuclear Binding Energy and the Nuclear Engine"
 level: 5
 subject: physics
-unit: "D"
-order: 3
+unit: "J"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One curve of binding energy per nucleon explains why iron is common in planet cores, why uranium splits, and why the Sun has been shining for 4.6 billion years."

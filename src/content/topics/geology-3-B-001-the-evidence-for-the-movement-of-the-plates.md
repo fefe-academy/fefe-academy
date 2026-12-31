@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The continents move. The evidence is in fossils on two shores, in the magnetism of the seafloor and in GPS receivers that measure the drift every day."

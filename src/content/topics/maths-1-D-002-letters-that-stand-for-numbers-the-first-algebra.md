@@ -2,10 +2,10 @@
 title: "Letters That Stand for Numbers: The First Algebra"
 level: 1
 subject: maths
-unit: "D"
+unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Sometimes you do not know a number, but you know how it is related to others. Give it a letter, and you can write the relation down and calculate with it."

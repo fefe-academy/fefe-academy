@@ -1,11 +1,11 @@
 ---
 title: "Light as Packets: The Photon and the Photoelectric Effect"
-level: 4
+level: 5
 subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A dim lamp and a bright lamp of the same color knock electrons out of a metal at the same top speed. Change the color and the speed changes."
@@ -71,14 +71,14 @@ Gilbert N. Lewis gave these packets their name: photons.
 content of the idea in one line:
 
 $$
-E = h\nu = \frac{hc}{\lambda}
+E = hf = \frac{hc}{\lambda}
 $$
 
 ## What was Einstein's explanation?
 
 **Einstein applied the photon idea to the photoelectric effect, and
 the results fell out exactly.** If light is a stream of photons, and each
-photon carries energy $h\nu$, then an electron absorbs one photon — all of
+photon carries energy $hf$, then an electron absorbs one photon — all of
 it or none of it — and if that energy exceeds the binding that holds the
 electron in the metal, the electron is ejected.
 
@@ -86,7 +86,7 @@ electron in the metal, the electron is ejected.
 straight subtraction:**
 
 $$
-K_{\text{max}} = h\nu - W
+K_{\text{max}} = hf - W
 $$
 
 **$W$ is the work function of the surface, the minimum energy required
@@ -96,9 +96,9 @@ says the energy of the outgoing electron is set by the incoming photon
 and the metal, and the brightness of the light does not appear in it at
 all.
 
-**If the work function is written as $W = h\nu_0$, the formula becomes
-$K_{\text{max}} = h(\nu - \nu_0)$, where $\nu_0$ is the threshold frequency for
-the given material.** Kinetic energy is positive, and $\nu > \nu_0$ is
+**If the work function is written as $W = hf_0$, the formula becomes
+$K_{\text{max}} = h(f - f_0)$, where $f_0$ is the threshold frequency for
+the given material.** Kinetic energy is positive, and $f > f_0$ is
 required for the photoelectric effect to occur at all. Above that
 frequency, the maximum kinetic energy of the photoelectrons and the
 stopping voltage both rise linearly with frequency.
@@ -115,7 +115,7 @@ work done by the retarding potential in stopping an electron of charge $e$
 is $eV_0$:
 
 $$
-eV_0 = K_{\text{max}} = h\nu - W
+eV_0 = K_{\text{max}} = hf - W
 $$
 
 **The units are worth pausing on.** The energy of one photon is utterly
@@ -181,7 +181,7 @@ $1240/400 = 3.10$ eV, which exceeds 2.00 eV, so yes.
 
 **What happens to the stopping potential if you double the frequency of
 the light?** It more than doubles. The stopping potential is
-$V_0 = (h\nu - W)/e$, so doubling $\nu$ doubles the $h\nu$ part while
+$V_0 = (hf - W)/e$, so doubling $f$ doubles the $hf$ part while
 the work function $W$ stays the same.
 
 **Why does the photoelectric effect rule out a purely classical
@@ -190,7 +190,7 @@ continuously, so a weak beam given long enough should work. It does not.
 
 ## What to take away
 
-Light is delivered as photons, each carrying energy $h\nu$, and an
+Light is delivered as photons, each carrying energy $hf$, and an
 electron absorbs one photon whole or not at all. The photoelectric effect
 shows this because the energy of the ejected electrons depends on the
 frequency of the light and not on its brightness: brightness sets how many

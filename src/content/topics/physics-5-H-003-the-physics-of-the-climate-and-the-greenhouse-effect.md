@@ -2,10 +2,10 @@
 title: "The Physics of the Climate and the Greenhouse Effect"
 level: 5
 subject: physics
-unit: "H"
+unit: "O"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Sunlight alone would leave the Earth at −18 °C. The greenhouse gases in the air hold back 159 watts per square meter, and that brings the average up to about 15 °C."

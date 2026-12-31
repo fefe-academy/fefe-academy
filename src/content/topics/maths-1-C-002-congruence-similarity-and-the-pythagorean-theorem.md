@@ -2,10 +2,10 @@
 title: "Congruence, Similarity and the Pythagorean Theorem"
 level: 1
 subject: maths
-unit: "C"
-order: 2
+unit: "E"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two triangles can match exactly, or match after one is enlarged, and the two situations have different names. Triangles with a right angle add one of the most useful formulas in geometry."

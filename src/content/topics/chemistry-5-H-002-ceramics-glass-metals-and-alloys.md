@@ -2,10 +2,10 @@
 title: "Ceramics, Glass, Metals and Alloys"
 level: 5
 subject: chemistry
-unit: "H"
+unit: "K"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A material is chosen for what it does under load, under heat, and under water."

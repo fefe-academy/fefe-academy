@@ -2,10 +2,10 @@
 title: "Atomic Spectra and the Bohr Model"
 level: 5
 subject: physics
-unit: "E"
-order: 1
+unit: "I"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Sharp lines at specific wavelengths and nothing in between, which is the first hard evidence that atomic energy comes in discrete amounts."
@@ -48,7 +48,7 @@ fall back down, energy is re-emitted as a photon, and the wavelength is
 fixed by the difference in energy between the two states:
 
 $$
-E_{\text{photon}} = h\nu = \frac{hc}{\lambda}
+E_{\text{photon}} = hf = \frac{hc}{\lambda}
 $$
 
 Because only certain transitions are possible, only certain

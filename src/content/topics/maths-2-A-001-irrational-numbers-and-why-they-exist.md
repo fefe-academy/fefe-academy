@@ -3,9 +3,9 @@ title: "Irrational Numbers and Why They Exist"
 level: 2
 subject: maths
 unit: "A"
-order: 1
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The square root of 2 cannot be written as a fraction. The ancient Greeks proved it, and the proof opened up a whole family of numbers."

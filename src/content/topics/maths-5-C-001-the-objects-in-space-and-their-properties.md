@@ -2,10 +2,10 @@
 title: "Objects in Space and Their Properties"
 level: 5
 subject: maths
-unit: "C"
+unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Flat shapes have an area, and solid ones have a volume and a surface as well. A handful of formulas covers most of the solids you will ever need."

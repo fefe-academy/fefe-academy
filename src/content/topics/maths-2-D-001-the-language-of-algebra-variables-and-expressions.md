@@ -2,10 +2,10 @@
 title: "The Language of Algebra: Variables and Expressions"
 level: 2
 subject: maths
-unit: "D"
+unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Algebra is a language with rules about what you may write down and what you may do to it. Learn those rules and a page of symbols becomes a set of instructions."

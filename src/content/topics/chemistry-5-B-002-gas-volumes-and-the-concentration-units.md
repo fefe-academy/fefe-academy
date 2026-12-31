@@ -2,10 +2,10 @@
 title: "Gas Volumes and the Concentration Units"
 level: 5
 subject: chemistry
-unit: "B"
+unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "At 0 °C and 1 atm, one mole of any ideal gas takes up 22.414 liters. Molarity and molality are not the same number."

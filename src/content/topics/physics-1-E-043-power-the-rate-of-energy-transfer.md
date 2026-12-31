@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 43
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two machines doing the same job, and the one that finishes first is the more powerful."
@@ -125,11 +125,11 @@ One more form belongs here, because the worked calculation needs it. The
 energy of a moving body is its **kinetic energy**:
 
 $$
-E_k = \tfrac{1}{2}mv^2
+K = \tfrac{1}{2}mv^2
 $$
 
 $m$ is the mass in kilograms, $v$ is the speed in meters per second, and
-$E_k$ comes out in joules.
+$K$ comes out in joules.
 
 ### How do you calculate a car's average power?
 
@@ -141,10 +141,10 @@ is the average power the engine delivers?
 *Step two, the givens:* the mass is 1000 kg, the final speed is 20 m/s,
 and the time is 5 s.
 
-*Step three, the formulas:* $E_k = \tfrac{1}{2}mv^2$ and $P = E/t$.
+*Step three, the formulas:* $K = \tfrac{1}{2}mv^2$ and $P = E/t$.
 
 *Step four, substitute:*
-$E_k = \tfrac{1}{2} \times 1000 \times 400 = 200{,}000$ J, so
+$K = \tfrac{1}{2} \times 1000 \times 400 = 200{,}000$ J, so
 $P = 200{,}000/5 = 40{,}000$ W.
 
 *Step five, the check:* 40 kW is a realistic figure for a small car

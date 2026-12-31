@@ -2,10 +2,10 @@
 title: "The Plastics Problem: Making, Degrading, and What Is Left"
 level: 5
 subject: chemistry
-unit: "I"
+unit: "L"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "More than 400 million metric tons of plastic were made in 2023 alone. Almost none of it biodegrades, and the bonds in its chains explain why."

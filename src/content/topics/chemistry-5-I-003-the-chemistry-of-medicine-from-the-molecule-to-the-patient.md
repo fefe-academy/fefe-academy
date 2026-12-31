@@ -2,10 +2,10 @@
 title: "The Chemistry of Medicine: From the Molecule to the Patient"
 level: 5
 subject: chemistry
-unit: "I"
+unit: "L"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A drug has to be absorbed, survive the liver, reach one receptor among billions, and stay long enough to work. Almost every failure in that chain is a chemical problem."

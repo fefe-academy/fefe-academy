@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 17
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-017-what-is-a-force.pdf"
@@ -150,7 +150,7 @@ a ball does it: the kick changes the ball's speed, changes the way it is
 heading, and squashes it for an instant before it springs back. One
 action, three jobs.
 
-**What does it mean that a force can change an object's shape?** That a force can deform something, and not only move it. That is the link to the next lesson, where we find out what happens to the energy when you squash or stretch something.
+**What does it mean that a force can change an object's shape?** That a force can deform something, and not only move it. Later on in the course you find out what happens to the energy when you squash or stretch something.
 
 ## What to take away
 

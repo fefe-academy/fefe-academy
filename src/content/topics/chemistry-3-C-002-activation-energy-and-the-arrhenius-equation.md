@@ -1,11 +1,11 @@
 ---
 title: "Activation Energy and the Arrhenius Equation"
-level: 3
+level: 5
 subject: chemistry
-unit: "C"
-order: 2
+unit: "E"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A reaction that takes ten years in a cold flask can take ten minutes in a hot one. The reason is one number, and it sits inside an exponential."

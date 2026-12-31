@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The hydrosphere is all the water on Earth. It moves through the air in days, stays in the ocean for thousands of years, and does most of the work of shaping the land."

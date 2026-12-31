@@ -1,11 +1,11 @@
 ---
 title: "Photosynthesis and the Transport of Sap"
-level: 5
+level: 4
 subject: biology
-unit: "C"
+unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Light is turned into sugar in two linked stages inside the chloroplast, and all the wood on Earth was made by that arrangement."

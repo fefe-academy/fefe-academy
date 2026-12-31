@@ -2,10 +2,10 @@
 title: "Carbon and Its Four Bonds"
 level: 2
 subject: chemistry
-unit: "G"
+unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One element builds more molecules than all the others put together, and the reason is a single number: four."

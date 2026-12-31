@@ -2,10 +2,10 @@
 title: "Diodes, Transistors and Integrated Circuits"
 level: 5
 subject: physics
-unit: "F"
+unit: "M"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One-way valves, control valves, and the printing press that put billions of them on a piece of silicon the size of a fingernail."

@@ -2,10 +2,10 @@
 title: "Salts: The Products of Neutralization"
 level: 1
 subject: chemistry
-unit: "G"
+unit: "H"
 order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A crystal you can build out of a metal and an acid, and what its shape tells you about it."

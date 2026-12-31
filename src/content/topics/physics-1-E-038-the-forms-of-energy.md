@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 38
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Kinetic, potential, and everything else — and the fact that the labels are a convenience, not a law of nature."
@@ -95,7 +95,7 @@ two ways of moving the same quantity.
 
 Joule's result is an equation, and it is the moment two subjects
 became one. The energy a falling weight starts with is its
-gravitational potential energy, $E_p = mgh$, and the heat a flask of
+gravitational potential energy, $U = mgh$, and the heat a flask of
 water takes in is $mc\Delta T$. Joule's claim is that those two
 numbers are the same:
 

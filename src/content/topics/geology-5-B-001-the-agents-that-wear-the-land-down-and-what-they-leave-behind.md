@@ -2,10 +2,10 @@
 title: "What Wears the Land Down, and What It Leaves Behind"
 level: 5
 subject: geology
-unit: "B"
+unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Water, ice, wind, waves and gravity each work in their own way and leave their own signature. Here is how to tell them apart in the field."

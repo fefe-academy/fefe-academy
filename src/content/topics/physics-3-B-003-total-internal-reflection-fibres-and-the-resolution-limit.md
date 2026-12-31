@@ -1,11 +1,11 @@
 ---
 title: "Total Internal Reflection and Optical Fibers"
-level: 3
+level: 5
 subject: physics
-unit: "B"
-order: 3
+unit: "G"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A fiber optic cable is a glass thread that carries light by refusing to let it out."

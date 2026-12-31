@@ -2,10 +2,10 @@
 title: "Solubility and the Preparation of Salts"
 level: 2
 subject: chemistry
-unit: "F"
-order: 3
+unit: "E"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How much dissolves, why some things will not dissolve at all, and the four ways to make the solid you need."

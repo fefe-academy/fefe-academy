@@ -2,10 +2,10 @@
 title: "Conjectures, and Proving Them"
 level: 4
 subject: maths
-unit: "C"
-order: 3
+unit: "B"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You see a pattern, you guess that it holds, and then you have to prove it. The step from a good guess to a proof is where mathematics really happens."
@@ -140,8 +140,8 @@ function, closely tied to the prime numbers, is equal to zero. Computers
 have checked more than ten trillion of these zeros, and all of them are
 where the hypothesis says they should be.
 
-In November 2026 the mathematician Levent Alpöge announced a proof that
-had been found with the help of an AI model and written so that a
+In November 2026 the mathematician Levent Alpöge announced a proof of
+the hypothesis, found with the help of an AI model and written so that a
 computer could check it line by line. It passed that check, and at the
 end of the year mathematicians were still working to understand why the
 argument holds. The Clay Mathematics Institute, which offers a million

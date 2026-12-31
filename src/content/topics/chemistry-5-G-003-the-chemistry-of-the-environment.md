@@ -2,10 +2,10 @@
 title: "The Chemistry of the Environment"
 level: 5
 subject: chemistry
-unit: "G"
+unit: "J"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The atmosphere, the rain, and the water supply are all chemistry, and all of them are changing."

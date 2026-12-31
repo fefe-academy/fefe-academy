@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Divergent, convergent and transform are the three kinds of plate boundary, and each one builds a different landscape and a different set of hazards."

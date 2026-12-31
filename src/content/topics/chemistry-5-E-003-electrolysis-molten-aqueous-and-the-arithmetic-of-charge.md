@@ -2,10 +2,10 @@
 title: "Electrolysis: Molten, Aqueous, and the Arithmetic of Charge"
 level: 5
 subject: chemistry
-unit: "E"
-order: 3
+unit: "H"
+order: 9
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Molten salt gives you sodium metal. The same salt dissolved in water gives you hydrogen. The difference is what the water does at the electrodes."

@@ -3,9 +3,9 @@ title: "The Real Numbers as One System"
 level: 2
 subject: maths
 unit: "A"
-order: 2
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Rationals and irrationals together make one complete system, with no gaps in it. This lesson is about the number line as a continuous whole and what that buys us."

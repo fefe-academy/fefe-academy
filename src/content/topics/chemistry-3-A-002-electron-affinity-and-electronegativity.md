@@ -1,11 +1,11 @@
 ---
 title: "Electron Affinity and Electronegativity"
-level: 3
+level: 4
 subject: chemistry
 unit: "A"
-order: 2
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One number says how easily an atom loses an electron, and another says how eagerly it takes one. Together they explain most of the table."

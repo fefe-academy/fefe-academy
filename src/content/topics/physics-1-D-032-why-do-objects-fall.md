@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 32
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The heaviest thing and the lightest thing fall at the same rate, and it took the world two thousand years to be sure."
@@ -100,15 +100,15 @@ whatever its mass. Once it is known, the rest is bookkeeping. For
 constant acceleration, the distance covered in time $t$ is:
 
 $$
-s = ut + \tfrac{1}{2}at^2
+s = v_0t + \tfrac{1}{2}at^2
 $$
 
-The speed it has reached is $v = u + at$. If you are given a
+The speed it has reached is $v = v_0 + at$. If you are given a
 distance and asked for a speed, there is a third form that gets there
 without the time:
 
 $$
-v^2 = u^2 + 2as
+v^2 = v_0^2 + 2as
 $$
 
 ### How do you calculate fall time and landing speed?
@@ -119,13 +119,13 @@ it take to reach the ground, and how fast is it going when it lands?
 *Step one, find the question:* the fall time, in seconds, and the landing
 speed, in meters per second.
 
-*Step two, the givens:* $u = 0$, $a = 9.81$ m/s², and $s = 45$ m.
+*Step two, the givens:* $v_0 = 0$, $a = 9.81$ m/s², and $s = 45$ m.
 
-*Step three, the formula:* $s = ut + \tfrac{1}{2}at^2$ and $v = u + at$.
+*Step three, the formula:* $s = v_0t + \tfrac{1}{2}at^2$ and $v = v_0 + at$.
 
 *Step four, substitute:* $45 = \tfrac{1}{2}(9.81)t^2$, so $t^2 = 45/4.905 = 9.17$ and $t = 3.03$ s. Then $v = 0 + 9.81 \times 3.03 = 29.7$ m/s.
 
-*Step five, the check:* $v^2 = 883$, and $u^2 + 2as = 0 + 2 \times 9.81 \times 45 = 883$. A fall of 45 m takes a little over three seconds, which sounds right.
+*Step five, the check:* $v^2 = 883$, and $v_0^2 + 2as = 0 + 2 \times 9.81 \times 45 = 883$. A fall of 45 m takes a little over three seconds, which sounds right.
 
 ## Why does a feather fall slowly in air?
 
@@ -187,5 +187,5 @@ and everything falls at the same rate — about $9.8$ m/s². Aristotle was
 wrong for two thousand years, and Stevin's lead balls and Galileo's
 inclined plane were what showed it.
 
-The numbers for a fall come out of $s = ut + \tfrac{1}{2}at^2$ and
-$v^2 = u^2 + 2as$, with $g = 9.81$ m/s².
+The numbers for a fall come out of $s = v_0t + \tfrac{1}{2}at^2$ and
+$v^2 = v_0^2 + 2as$, with $g = 9.81$ m/s².

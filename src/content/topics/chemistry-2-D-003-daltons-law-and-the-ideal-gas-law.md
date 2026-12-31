@@ -3,9 +3,9 @@ title: "Dalton's Law and the Ideal Gas Law"
 level: 2
 subject: chemistry
 unit: "D"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Air is not one gas but a mixture, and each gas in the mixture pushes on the walls as if it were the only one there."

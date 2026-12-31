@@ -2,10 +2,10 @@
 title: "Relativistic Momentum and Energy"
 level: 5
 subject: physics
-unit: "D"
-order: 2
+unit: "H"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Mass is a measure of energy and energy is a measure of mass, and the conversion factor is the speed of light squared."
@@ -21,7 +21,7 @@ $c^2 = 9.0\times10^{16}$ joules per kilogram.
 
 ## Why does momentum have to change?
 
-The problem starts in collisions. If momentum were simply $m\mathbf{v}$,
+The problem starts in collisions. If momentum were simply $m\vec{v}$,
 two observers moving past each other would not agree on whether it was
 conserved, and the form $F = ma$ would not survive a Lorentz
 transformation.
@@ -36,13 +36,13 @@ With $m_0$ the mass the object has in its own rest frame, called the
 invariant mass, the momentum is
 
 $$
-\mathbf{p} = \gamma m_0 \mathbf{v}
+\vec{p} = \gamma m_0 \vec{v}
 $$
 
 With that definition, Newton's second law keeps a familiar form:
 
 $$
-\mathbf{F} = \frac{d\mathbf{p}}{dt}
+\vec{F} = \frac{d\vec{p}}{dt}
 $$
 
 At low velocity $\gamma m_0 v$ is very close to $m_0 v$, the Newtonian

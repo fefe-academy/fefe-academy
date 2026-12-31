@@ -2,10 +2,10 @@
 title: "The Sine, the Cosine and the Tangent"
 level: 3
 subject: maths
-unit: "A"
+unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three ratios connect an angle with the sides of a triangle. Once you know them, you can work out how tall a tower is from the length of its shadow and the angle of the sun."
@@ -115,17 +115,16 @@ angle setting is the first thing to check.
 
 Each of the three functions has an inverse, and the inverse answers the
 opposite question. The sine answers "what is the ratio for this angle",
-and its inverse, written $\arcsin$, answers "what angle gives this
-ratio".
+and its inverse, written $\sin^{-1}$ or $\arcsin$, answers
+"what angle gives this ratio".
 
-Calculators often label it $\sin^{-1}$, which looks like a reciprocal
-and is not one. The reciprocal, $\frac{1}{\sin\theta}$, is a different
+That $-1$ looks like a reciprocal and is not one. The reciprocal, $\frac{1}{\sin\theta}$, is a different
 function called the cosecant.
 
 An inverse function has to choose one angle, because two different
 angles in a full turn usually have the same sine. By convention
-$\arcsin$ and $\arctan$ return an angle between $-90$ and $90$ degrees,
-and $\arccos$ returns one between 0 and 180 degrees.
+$\sin^{-1}$ and $\tan^{-1}$ return an angle between $-90$ and $90$ degrees,
+and $\cos^{-1}$ returns one between 0 and 180 degrees.
 
 ## How do you find the sides of a triangle from an angle?
 
@@ -146,7 +145,7 @@ d = 6.0 \cos 40^\circ = 6.0 \times 0.766 = 4.6 \text{ m}
 $$
 
 If you had measured the height instead, the inverse function would give
-you back the angle, because $\arcsin\frac{3.86}{6.0} = 40^\circ$.
+you back the angle, because $\sin^{-1}\frac{3.86}{6.0} = 40^\circ$.
 
 ## Where does this show up in the sciences?
 

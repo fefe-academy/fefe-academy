@@ -1,11 +1,11 @@
 ---
 title: "Respiration: Glycolysis, Fermentation and the Rest"
-level: 4
+level: 5
 subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Splitting glucose into pyruvate is one of the oldest parts of metabolism. It needs no oxygen, and the rest of respiration builds on it."

@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A matrix is a table of numbers that you can treat as a single object. You can add two of them, multiply them, and use one to turn or stretch the whole plane."
@@ -137,7 +137,7 @@ can have an **inverse**, which is a matrix that undoes it.
 An **eigenvector** of a matrix $A$ is a nonzero vector that the matrix
 only stretches, shrinks or flips, and the number it is multiplied by is
 its **eigenvalue** $\lambda$. In symbols,
-$A\mathbf{v} = \lambda \mathbf{v}$. The matrix for the two regions has
+$A\vec{v} = \lambda \vec{v}$. The matrix for the two regions has
 the eigenvector $(200, 100)$, because
 $0.9 \times 200 + 0.2 \times 100 = 200$ and
 $0.1 \times 200 + 0.8 \times 100 = 100$. Its eigenvalue is 1, so with

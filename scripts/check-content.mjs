@@ -159,9 +159,12 @@ for (const file of files) {
       fail(`${file}: a question says "this lesson" instead of asking about the lesson`);
   }
 
-  // A lesson has to be a lesson. This is the house floor: under 5,500
-  // characters a lesson is too thin to teach from.
-  if (body.trim().length < 5500)
+  // A lesson has to be a lesson. This is the house floor: a page under
+  // 5,500 characters is too thin to teach from. The worked problems are on
+  // the same page, so they count, but the explanation needs 4,500 of its own.
+  const own = join(PROBLEMS, file);
+  const worked = existsSync(own) ? readFileSync(own, "utf8").length : 0;
+  if (body.trim().length < 4500 || body.trim().length + worked < 5500)
     fail(`${file}: the lesson is too thin to teach from`);
 
   // The printable exercise sheet must actually exist, or the link on
@@ -289,6 +292,12 @@ for (const file of readdirSync(EXERCISES).filter((f) => f.endsWith(".json"))) {
 const { inputHash: exerciseHash } = await import("./build-exercise-sheets.mjs");
 if (read(join(ROOT, "public/exercises/manifest.json")).inputHash !== exerciseHash())
   fail("the exercise sheets are out of date: run `npm run exercises` and commit the PDFs");
+
+/* --- the problem sets have to match the problems --------------------- */
+const { outOfDate } = await import("./build-problem-sets.mjs");
+const stale = outOfDate();
+if (stale.length)
+  fail(`the problem sets are out of date (${stale.slice(0, 3).join(", ")}${stale.length > 3 ? ", …" : ""}): run \`npm run problems\` and commit the PDFs`);
 
 /* --- a topic that has problems must be marked as available ----------- */
 for (const file of problemFiles) {

@@ -2,10 +2,10 @@
 title: "The Right Triangle and the Ratios That Come from It"
 level: 3
 subject: maths
-unit: "A"
+unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every right triangle gives you three ratios and one rule about squares. With those you can find a hidden length, a hidden angle, and the height of a tower from its shadow."
@@ -109,7 +109,7 @@ adjacent side at 3.0 m, so the cosine of the angle is the adjacent side
 divided by the hypotenuse:
 
 $$
-\cos\theta = \frac{3.0}{5.0} = 0.60 \quad \Rightarrow \quad \theta = \arccos(0.60) = 53.1^\circ
+\cos\theta = \frac{3.0}{5.0} = 0.60 \quad \Rightarrow \quad \theta = \cos^{-1}(0.60) = 53.1^\circ
 $$
 
 The two sides you know decide which ratio to use. Here they were the

@@ -1,11 +1,11 @@
 ---
 title: "Tissues and Organs"
-level: 5
+level: 4
 subject: biology
-unit: "B"
+unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Four kinds of tissue build the human body and the bodies of most other animals, and histology is the study of how those four are arranged."

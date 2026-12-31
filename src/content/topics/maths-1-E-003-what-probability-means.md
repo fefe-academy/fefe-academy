@@ -2,10 +2,10 @@
 title: "What Probability Means"
 level: 1
 subject: maths
-unit: "E"
-order: 3
+unit: "G"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Probability is a number between 0 and 1 that says how likely an event is, and it can be worked out exactly. Here is how to calculate it and how to read it."

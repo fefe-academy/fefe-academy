@@ -2,10 +2,10 @@
 title: "The Straight Line and the Slope"
 level: 3
 subject: maths
-unit: "B"
+unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two points fix a line, and the slope says how fast it climbs. That single number is the beginning of nearly all of the mathematics of change."

@@ -2,10 +2,10 @@
 title: "The Carnot Cycle and the Efficiency of Heat Engines"
 level: 4
 subject: physics
-unit: "E"
-order: 3
+unit: "F"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Most power stations that run on heat throw away more than half of it, and that is not bad engineering. It is the second law, and the ceiling has a formula."

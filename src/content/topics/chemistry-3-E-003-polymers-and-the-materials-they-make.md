@@ -1,11 +1,11 @@
 ---
 title: "Polymers and the Materials They Make"
-level: 3
+level: 5
 subject: chemistry
-unit: "E"
-order: 3
+unit: "I"
+order: 9
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every plastic bottle, every nylon rope and every Kevlar vest is made of long chains that repeat one small unit hundreds or thousands of times. How long the chains are is a choice."

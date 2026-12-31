@@ -1,11 +1,11 @@
 ---
 title: "Oxidation States and Half-Equations"
-level: 4
+level: 5
 subject: chemistry
-unit: "E"
+unit: "H"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Oxidation state is a bookkeeping trick. Half-equations are where the bookkeeping turns into real chemistry."

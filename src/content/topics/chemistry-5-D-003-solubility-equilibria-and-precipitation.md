@@ -2,10 +2,10 @@
 title: "Solubility Equilibria and Precipitation"
 level: 5
 subject: chemistry
-unit: "D"
-order: 3
+unit: "F"
+order: 9
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A pinch of salt can pull a solid back out of a saturated solution. One equilibrium constant explains why the amount left in solution falls by a factor of 750."

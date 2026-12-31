@@ -2,10 +2,10 @@
 title: "How Power Stations Work"
 level: 5
 subject: physics
-unit: "G"
+unit: "N"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "About half of the world's electricity is still made by boiling water, and the second law of thermodynamics decides how much of the heat can become power."

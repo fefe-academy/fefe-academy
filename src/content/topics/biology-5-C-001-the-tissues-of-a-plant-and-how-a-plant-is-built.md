@@ -1,11 +1,11 @@
 ---
 title: "The Tissues of a Plant and How a Plant Is Built"
-level: 5
+level: 4
 subject: biology
-unit: "C"
+unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A plant has to lift water, spread sugar and catch light while standing in one place, and its three tissue systems are built for those jobs."

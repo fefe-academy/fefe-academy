@@ -1,11 +1,11 @@
 ---
 title: "The Ways a Cell Moves Substances Across the Membrane"
-level: 4
+level: 5
 subject: biology
 unit: "C"
-order: 2
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Diffusion, facilitated diffusion, active transport and bulk transport are four different answers to one question, and the cell uses all four at once."

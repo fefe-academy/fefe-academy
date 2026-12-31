@@ -1,11 +1,11 @@
 ---
 title: "Kepler's Laws and the Orbits of Planets"
-level: 4
+level: 5
 subject: physics
-unit: "B"
-order: 2
+unit: "A"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three patterns in the planetary data, and all three turn out to be one force law seen from three angles. That law led astronomers to Neptune."

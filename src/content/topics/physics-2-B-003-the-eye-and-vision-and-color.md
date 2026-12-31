@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Your eye is a living optical instrument with about a hundred million light detectors in it, and it shows you no color in the dark because the color detectors need more light than that to work."

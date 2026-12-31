@@ -2,10 +2,10 @@
 title: "Polymers: Chains That Repeat"
 level: 5
 subject: chemistry
-unit: "H"
+unit: "K"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Addition and condensation polymerization both build long chains, and the route decides the properties."

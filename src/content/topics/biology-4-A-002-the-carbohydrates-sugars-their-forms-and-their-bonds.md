@@ -1,11 +1,11 @@
 ---
 title: "Carbohydrates: Sugars, Their Forms and Their Bonds"
-level: 4
+level: 5
 subject: biology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Carbohydrates are the simplest of the four great classes of biomolecule, and one small difference in how their sugars are joined decides whether a chain becomes food or wood."

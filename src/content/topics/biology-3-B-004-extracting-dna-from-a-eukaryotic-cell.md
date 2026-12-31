@@ -3,9 +3,9 @@ title: "Extracting DNA from a Eukaryotic Cell"
 level: 3
 subject: biology
 unit: "B"
-order: 4
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "DNA is a chemical, and like any chemical it can be taken out of a mixture and cleaned up. The difficulty is that the cell was carefully built to keep it in."

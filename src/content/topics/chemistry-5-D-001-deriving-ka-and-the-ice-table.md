@@ -2,10 +2,10 @@
 title: "Deriving Ka and the ICE Table"
 level: 5
 subject: chemistry
-unit: "D"
-order: 1
+unit: "G"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The acid constant is a free energy in disguise, and the ICE table is the bridge between that number and a pH you can measure."

@@ -2,10 +2,10 @@
 title: "The Hall Effect and Superconductivity"
 level: 5
 subject: physics
-unit: "F"
+unit: "M"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A voltage that appears across a conductor for no reason other than a magnetic field, and a metal that loses its resistance entirely below 4.2 kelvin."
@@ -49,7 +49,7 @@ charge flows.
 The charges feel the Lorentz force
 
 $$
-\mathbf{F}_L = q(\mathbf{v} \times \mathbf{B})
+\vec{F}_L = q(\vec{v} \times \vec{B})
 $$
 
 With the field in the $z$ direction and the current in the $x$
@@ -60,7 +60,7 @@ $$
 q(E_y - v_x B_z) = 0
 $$
 
-The current density is $\mathbf{j} = nq\mathbf{v}$, with $n$ the
+The current density is $\hat{\jmath} = nq\vec{v}$, with $n$ the
 carrier density, and substituting gives
 
 $$

@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Almost everything in a modern building was dug out of the ground somewhere, and the cost of moving it explains where it came from."

@@ -2,10 +2,10 @@
 title: "The Zeroth and First Laws of Thermodynamics"
 level: 4
 subject: physics
-unit: "E"
-order: 1
+unit: "F"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Energy cannot be created or destroyed, only moved from one place to another and changed from one form to another. The first law is the accounting."
@@ -86,17 +86,20 @@ against, so it does no work and an ideal gas keeps its temperature.
 out of a system, as work, heat or matter, the system's internal energy
 changes in accordance with the law of conservation of energy.**
 
-With the convention that heat entering the system is positive and
-work done by the system is positive:
+Count everything that enters the system as positive, both the heat and
+the work done on it:
 
 $$
-\Delta U = Q - W
+\Delta U = Q + W
 $$
 
-**$W$ here is the work done by the system on its surroundings**, and
-that sign convention is where most confusion comes from, so it is worth
-being explicit. $W = P \Delta V$ for a gas doing work by pushing
-its surroundings apart.
+**$W$ here is the work done on the system**, and that sign is where most
+confusion comes from. A gas that expands against a pressure $P$ does work
+on its surroundings, so energy leaves it and $W = -P\,\Delta V$ is negative.
+When it is compressed, $\Delta V$ is negative and $W$ is positive. Some
+books count the work done by the gas instead and write
+$\Delta U = Q - W$. The physics is the same, so check which one a book
+uses before you put numbers in.
 
 **A worked example.** Here is one that touches every term. Consider 1.0
 mol of ideal monatomic gas in a cylinder with a movable piston, at 300 K
@@ -108,14 +111,14 @@ doubles.** The temperature is unchanged, so for an ideal gas
 $\Delta U = 0$. Therefore:
 
 $$
-0 = Q - W \quad\Rightarrow\quad Q = W
+0 = Q + W \quad\Rightarrow\quad Q = -W
 $$
 
-The work done by the gas is the pressure times the change in
-volume, and for an isothermal expansion of an ideal gas:
+The pressure falls as the gas expands, so the work is an integral, and
+for an isothermal expansion of an ideal gas:
 
 $$
-W = nRT \ln\left(\frac{V_2}{V_1}\right) = 1.0 \times 8.314 \times 300 \times \ln 2 = 1729 \text{ J}
+W = -\int_{V_1}^{V_2} P\,dV = -nRT \ln\left(\frac{V_2}{V_1}\right) = -1.0 \times 8.314 \times 300 \times \ln 2 = -1729 \text{ J}
 $$
 
 **1729 J of heat went in, 1729 J of work came out, and the
@@ -129,7 +132,7 @@ constant volume, so that no work is done at all, since the piston does
 not move:
 
 $$
-W = P \Delta V = 0
+W = -P\,\Delta V = 0
 $$
 
 $$
@@ -175,7 +178,7 @@ turbine extracts.
 
 **500 J of heat is added to a gas and the gas does 200 J of work on
 its surroundings. What happens to the internal energy?** It increases
-by 300 J, since $\Delta U = Q - W = 500 - 200 = 300$ J.
+by 300 J, since $\Delta U = Q + W = 500 + (-200) = 300$ J.
 
 **A gas is compressed quickly in an insulated cylinder. What happens to
 its temperature?** It rises. The piston does work on the gas, no heat
@@ -197,7 +200,7 @@ of freedom.
 
 The zeroth law defines temperature through thermal equilibrium, and the
 first law says that the internal energy of a system changes by the heat
-added minus the work done. For an ideal gas the internal energy
+added plus the work done on it. For an ideal gas the internal energy
 depends only on temperature, which is why an isothermal expansion
 converts heat entirely into work. Enthalpy is the bookkeeping
 convenience that makes constant-pressure processes as easy to handle

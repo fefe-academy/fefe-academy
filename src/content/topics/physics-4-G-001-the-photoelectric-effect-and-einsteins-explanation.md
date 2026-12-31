@@ -1,11 +1,11 @@
 ---
 title: "The Photoelectric Effect and Einstein's Explanation"
-level: 4
+level: 5
 subject: physics
-unit: "G"
-order: 1
+unit: "I"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Light ejects electrons from a metal. The wave picture of light cannot explain that, and the explanation that can gave us photons."
@@ -56,7 +56,7 @@ discrete packets of energy, now called photons, and that the energy of
 each photon is proportional to the frequency of the light:**
 
 $$
-E = h\nu
+E = hf
 $$
 
 where $h$ is the Planck constant, $h = 6.62607015 \times 10^{-34}$ J·s,
@@ -81,7 +81,7 @@ Einstein wrote the whole thing as one equation, the photoelectric
 equation:
 
 $$
-K_{\text{max}} = h\nu - \Phi
+K_{\text{max}} = hf - \Phi
 $$
 
 ## How do you work through a photoelectric calculation?
@@ -92,14 +92,14 @@ on a cesium surface, whose work function is 2.14 eV.
 **Step one, find the frequency of the light.**
 
 $$
-\nu = \frac{c}{\lambda} = \frac{2.998 \times 10^8 \text{ m/s}}{300 \times 10^{-9} \text{ m}} = 9.99 \times 10^{14} \text{ Hz}
+f = \frac{c}{\lambda} = \frac{2.998 \times 10^8 \text{ m/s}}{300 \times 10^{-9} \text{ m}} = 9.99 \times 10^{14} \text{ Hz}
 $$
 
 **Step two, find the energy of one photon.** It is easier in
 electronvolts, because 1 eV is $1.602 \times 10^{-19}$ J:
 
 $$
-E = h\nu = 6.62607015 \times 10^{-34} \times 9.99 \times 10^{14} = 6.62 \times 10^{-19} \text{ J}
+E = hf = 6.62607015 \times 10^{-34} \times 9.99 \times 10^{14} = 6.62 \times 10^{-19} \text{ J}
 $$
 
 $$
@@ -141,7 +141,7 @@ frequency is just the frequency at which the photon's energy equals the
 work function**, so:
 
 $$
-\nu_0 = \frac{\Phi}{h}
+f_0 = \frac{\Phi}{h}
 $$
 
 For cesium that is $2.14$ eV over $4.136 \times 10^{-15}$ eV·s, which is
@@ -202,9 +202,9 @@ and each one still has too little energy to free an electron.
 
 ## What to take away
 
-Light is delivered in quanta, each carrying energy $h\nu$, and that
+Light is delivered in quanta, each carrying energy $hf$, and that
 single assumption explains the threshold frequency, the independence of
 electron energy from light intensity, and the absence of any delay.
-The photoelectric equation $K_{\text{max}} = h\nu - \Phi$ gives the
+The photoelectric equation $K_{\text{max}} = hf - \Phi$ gives the
 energy of the fastest electrons, and the stopping potential measures it
 directly.

@@ -2,10 +2,10 @@
 title: "The Spread of the Data: Dispersion and the Range"
 level: 2
 subject: maths
-unit: "E"
+unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two sets of data can share the same average and still be nothing alike. This lesson is about measuring how spread out a set of numbers really is."

@@ -1,11 +1,11 @@
 ---
 title: "The Equilibrium Constant and Le Chatelier"
-level: 4
+level: 5
 subject: chemistry
-unit: "C"
-order: 3
+unit: "F"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An equilibrium constant is a number that does not depend on how much you put in. That makes it the most useful quantity in equilibrium chemistry."

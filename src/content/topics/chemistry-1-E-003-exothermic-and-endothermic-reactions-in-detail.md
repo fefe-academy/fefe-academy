@@ -2,10 +2,10 @@
 title: "Exothermic and Endothermic Reactions in Detail"
 level: 1
 subject: chemistry
-unit: "E"
+unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Measuring the heat of a reaction, and what the numbers actually mean."

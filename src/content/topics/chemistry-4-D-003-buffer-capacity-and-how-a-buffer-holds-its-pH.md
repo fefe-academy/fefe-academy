@@ -1,11 +1,11 @@
 ---
 title: "Buffer Capacity: How a Buffer Holds Its pH"
-level: 4
+level: 5
 subject: chemistry
-unit: "D"
-order: 3
+unit: "G"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A buffer resists a change of pH by spending itself, and it can run out."

@@ -2,10 +2,10 @@
 title: "Transformations: Translation, Rotation, Reflection"
 level: 2
 subject: maths
-unit: "C"
-order: 2
+unit: "F"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Slide a shape, turn it or flip it, and its size and its angles stay the same. Knowing the rule for each move turns a pile of coordinates into a short calculation."

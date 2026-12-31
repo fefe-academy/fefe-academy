@@ -2,10 +2,10 @@
 title: "The Hertzsprung-Russell Diagram"
 level: 5
 subject: physics
-unit: "H"
+unit: "O"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two astronomers plotted the same thing independently in 1911 and 1913, and the map they drew turned out to be the story of how stars live."

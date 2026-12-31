@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You can see mitosis with an ordinary light microscope, and every stage of it tells you something about how a cell builds and repairs."

@@ -2,10 +2,10 @@
 title: "The Derivative and the Rate of Change"
 level: 4
 subject: maths
-unit: "B"
-order: 3
+unit: "E"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The derivative is the slope of a curve at a single point, and it works like the speedometer in a car. A few rules let you find it for almost any formula."

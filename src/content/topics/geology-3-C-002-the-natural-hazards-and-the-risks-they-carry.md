@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A hazard is something dangerous that the Earth can do. A disaster is what happens when it strikes people who aren't ready for it."

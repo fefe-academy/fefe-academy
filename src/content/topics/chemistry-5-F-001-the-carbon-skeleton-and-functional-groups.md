@@ -2,10 +2,10 @@
 title: "The Carbon Skeleton and the Functional Groups"
 level: 5
 subject: chemistry
-unit: "F"
+unit: "I"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Carbon forms four bonds and strings them into chains and rings. A functional group decides what those bonds will do."

@@ -1,11 +1,11 @@
 ---
 title: "The Wave Equation and the Superposition Principle"
-level: 4
+level: 5
 subject: physics
 unit: "F"
-order: 1
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A wave carries energy across a medium and leaves the medium where it found it. Because waves add rather than collide, much follows from one rule."

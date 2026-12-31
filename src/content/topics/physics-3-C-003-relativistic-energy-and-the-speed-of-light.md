@@ -1,11 +1,11 @@
 ---
 title: "Relativistic Energy, Mass and the Speed of Light"
-level: 3
+level: 5
 subject: physics
-unit: "C"
+unit: "H"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A kilogram of matter, just sitting there, holds about 90 quadrillion joules. Einstein showed it in a paper three pages long."

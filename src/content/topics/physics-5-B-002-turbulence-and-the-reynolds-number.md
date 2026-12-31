@@ -2,10 +2,10 @@
 title: "Turbulence and the Reynolds Number"
 level: 5
 subject: physics
-unit: "B"
+unit: "K"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One dimensionless number decides whether a fluid flows smoothly or churns, and it lets engineers learn about a full-size aircraft from a small model."
@@ -24,15 +24,15 @@ predict the behavior of a flow without solving any equations.
 **The Reynolds number is the ratio of inertial forces to viscous forces
 in a moving fluid.**
 
-In symbols, with $\rho$ the density of the fluid, $u$ a characteristic
+In symbols, with $\rho$ the density of the fluid, $v$ a characteristic
 flow speed, $L$ a characteristic length and $\mu$ the dynamic viscosity:
 
 $$
-Re = \frac{\rho u L}{\mu}
+Re = \frac{\rho v L}{\mu}
 $$
 
 You can also write it with the kinematic viscosity $\nu = \mu/\rho$, in
-which case $Re = uL/\nu$. All the units cancel, so the Reynolds number
+which case $Re = vL/\nu$. All the units cancel, so the Reynolds number
 is dimensionless, which is exactly what you want from a number whose job
 is to compare one situation with another.
 
@@ -101,7 +101,7 @@ at 20 °C has $\rho = 998$ kg/m³ and $\nu = 1.00\times10^{-6}$ m²/s.
 The Reynolds number is
 
 $$
-Re = \frac{uL}{\nu} = \frac{(2.0)(0.010)}{1.00\times10^{-6}} = 2.0\times10^{4}
+Re = \frac{vL}{\nu} = \frac{(2.0)(0.010)}{1.00\times10^{-6}} = 2.0\times10^{4}
 $$
 
 $2 \times 10^4$ is well above 2900, so this flow is fully turbulent.
@@ -130,7 +130,7 @@ To match that with a half-size model, 2.0 m long, you would need a speed
 of
 
 $$
-u = \frac{Re \cdot \nu}{L} = \frac{(8.0\times10^{6})(1.5\times10^{-5})}{2.0} = 60 \text{ m/s}
+v = \frac{Re \cdot \nu}{L} = \frac{(8.0\times10^{6})(1.5\times10^{-5})}{2.0} = 60 \text{ m/s}
 $$
 
 A good wind tunnel can reach that. A one-tenth model would need 300 m/s,
@@ -160,7 +160,7 @@ attached at high angles of attack.
 ## Your turn
 
 **What happens to the Reynolds number if you double the flow speed?**
-It doubles, because $Re$ is linear in $u$.
+It doubles, because $Re$ is linear in $v$.
 
 **A flow has $Re = 2500$ in a pipe. Is it definitely laminar?** No.
 That is in the intermittent band between 2300 and 2900, where the flow
@@ -168,13 +168,13 @@ switches between the two regimes.
 
 **Why does the Reynolds number have no units?** Density, speed and
 length multiplied together have the same units as viscosity, so in
-$\rho uL/\mu$ everything cancels. That is what lets you compare a
+$\rho vL/\mu$ everything cancels. That is what lets you compare a
 bacterium with a ship.
 
 **A model aircraft in a tunnel must match the Reynolds number of the
 full-size aircraft. What happens to the tunnel speed if the model is made
-smaller?** It has to increase, because $Re = uL/\nu$ and a smaller $L$
-needs a larger $u$ to compensate.
+smaller?** It has to increase, because $Re = vL/\nu$ and a smaller $L$
+needs a larger $v$ to compensate.
 
 **Why do dimples on a golf ball help it go further?** They make the
 boundary layer turbulent, so it stays attached longer and leaves a

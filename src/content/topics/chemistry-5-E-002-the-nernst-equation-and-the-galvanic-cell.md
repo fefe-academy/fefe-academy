@@ -2,10 +2,10 @@
 title: "The Nernst Equation and the Galvanic Cell"
 level: 5
 subject: chemistry
-unit: "E"
-order: 2
+unit: "H"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two half-reactions held apart by a wall, with the electrons forced to travel around the outside. The voltage that comes out can be calculated before the cell is built."

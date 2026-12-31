@@ -3,9 +3,9 @@ title: "Geological Cross-Sections and How to Read Them"
 level: 3
 subject: geology
 unit: "D"
-order: 1
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A map shows the rocks from above. A cross-section cuts the ground open and shows them from the side."

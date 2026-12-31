@@ -2,10 +2,10 @@
 title: "Where Things Are: Coordinates and Maps"
 level: 1
 subject: maths
-unit: "C"
-order: 3
+unit: "E"
+order: 8
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A pair of numbers can name an exact spot on a flat surface, and a grid on a map turns that spot into something you can find. This lesson is about locating things precisely."

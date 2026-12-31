@@ -2,10 +2,10 @@
 title: "Objects in the Plane and Their Properties"
 level: 4
 subject: maths
-unit: "C"
-order: 1
+unit: "B"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A point, a line, an angle, a circle. Each has properties that let you prove things about the others, and that is where geometry gets its power."

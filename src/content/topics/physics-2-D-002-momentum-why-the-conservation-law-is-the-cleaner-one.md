@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "In a crash the speeds change and the forces are hard to follow, and the total momentum stays exactly the same. That is why collisions are solved with momentum."

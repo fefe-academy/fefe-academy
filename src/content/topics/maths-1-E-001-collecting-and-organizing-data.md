@@ -2,10 +2,10 @@
 title: "Collecting and Organizing Data"
 level: 1
 subject: maths
-unit: "E"
+unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Numbers do not arrive in a neat pile. This lesson is about how to gather them honestly and how to arrange them so that the shape of the answer starts to show."

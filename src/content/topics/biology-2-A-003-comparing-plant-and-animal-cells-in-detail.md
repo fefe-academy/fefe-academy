@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Same basic plan, different parts. Here is the structural difference between plant and animal cells, and what each structure actually buys the organism."

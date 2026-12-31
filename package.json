@@ -16,6 +16,7 @@
     "prebuild": "node scripts/check-content.mjs",
     "cheatsheets": "node scripts/build-cheatsheets.mjs",
     "exercises": "node scripts/build-exercise-sheets.mjs",
+    "problems": "node scripts/build-problem-sets.mjs",
     "catalog": "node scripts/build-lesson-catalog.mjs",
     "quizzes": "node scripts/build-quizzes.mjs",
     "test": "node scripts/test-progress.mjs"

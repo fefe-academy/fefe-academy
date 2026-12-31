@@ -1,11 +1,11 @@
 ---
 title: "Weak Acids and Bases, Quantitatively"
-level: 3
+level: 5
 subject: chemistry
-unit: "D"
+unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How strong a weak acid is comes down to one number, and that number decides the pH of every solution you make with it."

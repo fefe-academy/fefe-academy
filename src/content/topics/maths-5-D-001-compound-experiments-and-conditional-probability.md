@@ -2,10 +2,10 @@
 title: "Compound Experiments and Conditional Probability"
 level: 5
 subject: maths
-unit: "D"
+unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "When one thing has already happened, the chances of the next one can change. Conditional probability is how you keep track of that."

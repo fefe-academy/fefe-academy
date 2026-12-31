@@ -2,10 +2,10 @@
 title: "Solids and Their Properties"
 level: 2
 subject: maths
-unit: "C"
-order: 1
+unit: "F"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A cube, a cylinder and a pyramid are built from the same handful of numbers: faces, edges, vertices, surface area and volume. Here is how they work."

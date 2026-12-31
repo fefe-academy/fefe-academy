@@ -2,10 +2,10 @@
 title: "Two Variables at Once: The Joint Distribution"
 level: 4
 subject: maths
-unit: "E"
-order: 1
+unit: "F"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One variable fills a single column. Two variables fill a table, and the table carries information that neither variable has on its own."

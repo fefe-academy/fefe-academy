@@ -1,11 +1,11 @@
 ---
 title: "Viruses, Viroids and Prions"
-level: 5
+level: 4
 subject: biology
-unit: "D"
-order: 3
+unit: "B"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three kinds of infectious agent aren't cells. A virus is a packaged genome, a viroid is a bare loop of RNA, and a prion is a misfolded protein."

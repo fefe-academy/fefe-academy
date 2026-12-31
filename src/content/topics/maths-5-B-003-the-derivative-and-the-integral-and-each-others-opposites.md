@@ -2,10 +2,10 @@
 title: "The Derivative and the Integral as Opposites"
 level: 5
 subject: maths
-unit: "B"
-order: 3
+unit: "E"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Differentiating and integrating look like two separate subjects, and each one undoes the other. The theorem that says so is the most important one in calculus."

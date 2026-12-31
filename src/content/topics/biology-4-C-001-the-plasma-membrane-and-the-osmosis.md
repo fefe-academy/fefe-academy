@@ -1,11 +1,11 @@
 ---
 title: "The Plasma Membrane and Osmosis"
-level: 4
+level: 5
 subject: biology
 unit: "C"
-order: 1
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The membrane is a film a few nanometers thick that controls what gets into the cell and what gets out. Osmosis decides which way the water goes."

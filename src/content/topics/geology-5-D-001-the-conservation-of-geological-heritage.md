@@ -2,10 +2,10 @@
 title: "The Conservation of Geological Heritage"
 level: 5
 subject: geology
-unit: "D"
-order: 1
+unit: "G"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An exposure of rock can be lost in a day and never made again. Here is how sites are valued, how they are protected, and what to do when one cannot be saved."

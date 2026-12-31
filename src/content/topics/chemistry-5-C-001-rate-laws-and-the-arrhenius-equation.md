@@ -2,10 +2,10 @@
 title: "Rate Laws and the Arrhenius Equation"
 level: 5
 subject: chemistry
-unit: "C"
-order: 1
+unit: "E"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Warm a reaction by 10 degrees and its rate roughly doubles. Warm it by 60 and it can run a hundred times faster. One equation explains both."

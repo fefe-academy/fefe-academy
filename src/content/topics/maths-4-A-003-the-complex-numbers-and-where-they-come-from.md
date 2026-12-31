@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The square root of minus one looked impossible, and then it turned out to be useful. The complex numbers make the whole of algebra cleaner, and a little stranger."
@@ -184,7 +184,7 @@ times its conjugate is the sum of the squares of its two parts.
 $1 + 2i + i^2 = 1 + 2i - 1$, which is $2i$.
 
 **What are the modulus and the argument of $3 + 4i$?** The modulus is
-$\sqrt{3^2 + 4^2} = 5$, and the argument is $\arctan\frac{4}{3} = 53.1$
+$\sqrt{3^2 + 4^2} = 5$, and the argument is $\tan^{-1}\frac{4}{3} = 53.1$
 degrees.
 
 **Why does multiplying by $i$ rotate a point in the complex plane?**

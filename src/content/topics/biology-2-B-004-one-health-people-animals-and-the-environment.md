@@ -3,9 +3,9 @@ title: "One Health: People, Animals and the Environment"
 level: 2
 subject: biology
 unit: "B"
-order: 4
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A disease on a poultry farm, an antibiotic in a river and a drought that empties a reservoir look like three separate problems. One Health treats them as one."

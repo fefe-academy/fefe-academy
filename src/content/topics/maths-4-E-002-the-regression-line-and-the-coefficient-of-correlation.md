@@ -2,10 +2,10 @@
 title: "The Regression Line and the Correlation Coefficient"
 level: 4
 subject: maths
-unit: "E"
-order: 2
+unit: "F"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A number and a line summarize the relationship between two measurements. The number says how strong it is, and the line says where the trend goes."

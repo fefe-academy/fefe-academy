@@ -2,10 +2,10 @@
 title: "Quantum Numbers and Orbitals"
 level: 5
 subject: physics
-unit: "E"
-order: 2
+unit: "L"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Four numbers describe every electron in an atom, and the rule for filling the orbitals is why the periodic table looks the way it does."

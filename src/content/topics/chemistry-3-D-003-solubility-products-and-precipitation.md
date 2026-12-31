@@ -1,11 +1,11 @@
 ---
 title: "Solubility Products and Precipitation"
-level: 3
+level: 5
 subject: chemistry
-unit: "D"
-order: 3
+unit: "F"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Whether a precipitate forms is decided by one comparison, and getting that comparison right is worth more than memorizing ten solubility rules."

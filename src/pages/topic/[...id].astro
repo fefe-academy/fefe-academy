@@ -8,7 +8,7 @@ import AnimationBlock from "../../components/AnimationBlock.astro";
 import LessonProgress from "../../components/LessonProgress.astro";
 import UnitQuiz from "../../components/UnitQuiz.astro";
 import { getStaticQuiz } from "../../lib/quizzes.js";
-import { levelById, subjectById, unitById, formulasFor, animationsFor, readingOrder, PATHS } from "../../lib/course";
+import { levelById, subjectById, unitById, formulasFor, problemSetFor, animationsFor, readingOrder, PATHS } from "../../lib/course";
 import { getCollection } from "astro:content";
 
 export async function getStaticPaths() {
@@ -78,6 +78,8 @@ const lessonTotal = inLevel.length;
 const problemFiles = await getCollection("problems");
 const problemEntry = problemFiles.find((p) => p.data.topic === topic.id);
 const Problems = problemEntry ? (await render(problemEntry)).Content : null;
+
+const problemSet = Problems ? problemSetFor(d.subject, d.level, d.unit) : null;
 
 const formulas = formulasFor(topic.id);
 const animations = animationsFor(topic.id);
@@ -162,6 +164,22 @@ const quizUnitTitle = unit?.title ?? null;
               <div class="prose-fefe max-w-none">
                 <Problems />
               </div>
+              {problemSet && (
+                <div class="mt-6">
+                  <a
+                    href={problemSet}
+                    class="inline-flex min-h-[44px] items-center gap-2 rounded-full border px-4 font-semibold"
+                    style="border-color: var(--border)"
+                    download
+                  >
+                    <span aria-hidden="true">↓</span>
+                    All the problems of Unit {d.unit} (PDF)
+                  </a>
+                  <p class="mt-2 text-sm" style="color: var(--faint)">
+                    To print and work on paper. The solutions are at the back.
+                  </p>
+                </div>
+              )}
             </section>
           )
         }

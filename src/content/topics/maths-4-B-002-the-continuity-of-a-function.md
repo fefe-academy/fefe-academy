@@ -2,10 +2,10 @@
 title: "The Continuity of a Function"
 level: 4
 subject: maths
-unit: "B"
-order: 2
+unit: "D"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A function is continuous when its graph has no jumps, no holes and no infinite spikes. Most of the functions you will meet in the sciences are."

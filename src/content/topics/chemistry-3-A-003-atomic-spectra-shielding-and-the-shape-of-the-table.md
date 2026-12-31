@@ -1,11 +1,11 @@
 ---
 title: "Atomic Spectra, Shielding, and the Shape of the Table"
-level: 3
+level: 4
 subject: chemistry
 unit: "A"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every element has a spectral fingerprint, and the reason two elements break the ionization energy trend is hiding in the same quantum numbers."
@@ -25,7 +25,7 @@ and it is how we know what stars are made of.
 **The energy of a photon depends only on the frequency of the light:**
 
 $$
-E_{\text{photon}} = h\nu
+E_{\text{photon}} = hf
 $$
 
 **This is the key observation, and it is the experimental fact that rules out the old atomic models entirely.** When an element is excited, only certain frequencies come out. A hot solid gives off a continuous spread of colors, but the separate atoms in a gas give a set of sharp lines. That forces the conclusion that bound electrons have only certain, specific amounts of energy.

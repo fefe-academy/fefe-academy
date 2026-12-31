@@ -3,9 +3,9 @@ title: "How the Age of a Rock Is Worked Out"
 level: 3
 subject: geology
 unit: "D"
-order: 3
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Radioactive decay turns some rocks into clocks. Here is how the clock works, and how a measurement becomes an age."

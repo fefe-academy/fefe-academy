@@ -3,9 +3,9 @@ title: "Mining, and the Responsibility That Comes with It"
 level: 4
 subject: geology
 unit: "C"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Mining moves more rock than any other industry on Earth. Here is the geology of it, and the arithmetic of what it costs and what it leaves behind."

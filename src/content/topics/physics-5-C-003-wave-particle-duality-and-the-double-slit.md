@@ -2,10 +2,10 @@
 title: "Wave-Particle Duality and the Double Slit"
 level: 5
 subject: physics
-unit: "C"
-order: 3
+unit: "I"
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Fire electrons one at a time through a pair of slits and the interference pattern still appears. No everyday idea of a particle can explain it."

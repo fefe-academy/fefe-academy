@@ -3,9 +3,9 @@ title: "The Mole: Counting What You Cannot See"
 level: 2
 subject: chemistry
 unit: "C"
-order: 1
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A dozen is 12 of anything. A mole is 602,214,076,000,000,000,000,000 of anything."

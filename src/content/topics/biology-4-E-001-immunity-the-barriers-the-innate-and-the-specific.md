@@ -1,11 +1,11 @@
 ---
 title: "Immunity: The Barriers, the Innate and the Specific"
-level: 4
+level: 5
 subject: biology
-unit: "E"
+unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The immune system works in layers. Barriers and fast, general defenses come first, and slower cells aimed at one invader back them up and remember it."

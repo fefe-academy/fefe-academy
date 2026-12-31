@@ -1,11 +1,11 @@
 ---
 title: "Time Dilation and Length Contraction"
-level: 3
+level: 5
 subject: physics
-unit: "C"
+unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A muon made high in the atmosphere lives for about two millionths of a second, and a good share of them still reach the ground. Their fast-moving clocks are the reason."

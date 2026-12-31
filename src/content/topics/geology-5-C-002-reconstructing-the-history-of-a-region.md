@@ -2,10 +2,10 @@
 title: "Reconstructing the History of a Region"
 level: 5
 subject: geology
-unit: "C"
+unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Putting a region back together is a detective story with a method. Here are the steps, and the reasoning that goes with each one."

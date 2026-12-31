@@ -3,6 +3,7 @@ import subjects from "../data/subjects.json";
 import units from "../data/units.json";
 import formulas from "../data/formulas.json";
 import animations from "../data/animations.json";
+import problemSets from "../../public/problem-sets/manifest.json";
 
 export const LEVELS = levels.levels;
 export const SUBJECTS = subjects.subjects;
@@ -12,6 +13,12 @@ export const PATHS = units.paths;
 export const PATH_DETAIL: Record<string, string> = (units as any).pathDetail ?? {};
 export const FORMULAS = formulas.formulas;
 export const ANIMATIONS = animations.animations;
+
+/** The printable problem set of a unit, when the unit has problems. */
+export const problemSetFor = (subject: string, level: number, letter: string): string | null => {
+  const id = `${subject}-${level}-${letter}`.toLowerCase();
+  return id in problemSets.sets ? `/problem-sets/${id}.pdf` : null;
+};
 
 export const levelById = (id: number) => LEVELS.find((l) => l.id === id)!;
 export const subjectById = (id: string) => SUBJECTS.find((s) => s.id === id)!;

@@ -3,9 +3,9 @@ title: "Classifying and Identifying Rocks by Origin and Composition"
 level: 4
 subject: geology
 unit: "C"
-order: 1
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Rocks are classified by how they formed and what they are made of, and the name of a rock sums up both."

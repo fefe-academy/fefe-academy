@@ -2,10 +2,10 @@
 title: "Vectors: The Sum, the Product and the Geometry"
 level: 4
 subject: maths
-unit: "A"
+unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A vector is a quantity with a size and a direction, and once you can add and multiply them, forces, velocities and fields all become simple."
@@ -52,7 +52,7 @@ $40\cos 60^\circ = 20.0$ N east and $40\sin 60^\circ = 34.6$ N north.
 
 Adding the components gives 46.0 N east and 49.6 N north. The magnitude
 of the resultant is $\sqrt{46.0^2 + 49.6^2}$, which is about 68 N, and
-its direction is $\arctan\frac{49.6}{46.0}$, which is about 47 degrees
+its direction is $\tan^{-1}\frac{49.6}{46.0}$, which is about 47 degrees
 north of east.
 
 ## What is the dot product?
@@ -60,7 +60,7 @@ north of east.
 The **dot product** of two vectors is the sum of the products of corresponding components:
 
 $$
-\mathbf{a} \cdot \mathbf{b} = a_1b_1 + a_2b_2 + a_3b_3
+\vec{a} \cdot \vec{b} = a_1b_1 + a_2b_2 + a_3b_3
 $$
 
 The dot product has a second formula, which is often more useful. It is
@@ -68,7 +68,7 @@ the product of the two magnitudes and the cosine of the angle between
 the vectors:
 
 $$
-\mathbf{a} \cdot \mathbf{b} = |\mathbf{a}||\mathbf{b}|\cos\theta
+\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos\theta
 $$
 
 Because the two formulas give the same number, you can find an angle
@@ -79,9 +79,9 @@ finding the angle.
 
 ### How does the dot product give the angle?
 
-Take $\mathbf{a} = (3, 4)$ and $\mathbf{b} = (-2, 5)$. The dot product
-is $3(-2) + 4(5) = -6 + 20 = 14$. The magnitudes are $|\mathbf{a}| = 5$
-and $|\mathbf{b}| = \sqrt{29} = 5.39$, so
+Take $\vec{a} = (3, 4)$ and $\vec{b} = (-2, 5)$. The dot product
+is $3(-2) + 4(5) = -6 + 20 = 14$. The magnitudes are $|\vec{a}| = 5$
+and $|\vec{b}| = \sqrt{29} = 5.39$, so
 $\cos\theta = \frac{14}{5 \times 5.39} = 0.520$, and the angle is 58.7
 degrees.
 
@@ -93,16 +93,16 @@ you multiplied, and its magnitude is the area of the parallelogram they
 span.
 
 $$
-\mathbf{a} \times \mathbf{b} = (a_2b_3 - a_3b_2,\; a_3b_1 - a_1b_3,\; a_1b_2 - a_2b_1)
+\vec{a} \times \vec{b} = (a_2b_3 - a_3b_2,\; a_3b_1 - a_1b_3,\; a_1b_2 - a_2b_1)
 $$
 
-Its magnitude is $|\mathbf{a}||\mathbf{b}|\sin\theta$. The cross product
+Its magnitude is $|\vec{a}||\vec{b}|\sin\theta$. The cross product
 is therefore zero when the vectors are parallel, which gives you a test
 for parallel vectors too.
 
 ### How do you calculate a cross product?
 
-Take $\mathbf{a} = (1, 0, 0)$ and $\mathbf{b} = (0, 1, 0)$. The cross
+Take $\vec{a} = (1, 0, 0)$ and $\vec{b} = (0, 1, 0)$. The cross
 product is
 $(0 \times 0 - 0 \times 1,\; 0 \times 0 - 1 \times 0,\; 1 \times 1 - 0 \times 0) = (0, 0, 1)$.
 Its magnitude is 1, the area of the unit square that the two vectors
@@ -113,8 +113,8 @@ first vector to the second, your thumb points along the cross product.
 ## What do the two products mean geometrically?
 
 The dot product gives the **projection** of one vector onto another,
-because $\mathbf{a}\cdot\hat{\mathbf{b}}$ is the length of the shadow
-that $\mathbf{a}$ casts along the direction of $\mathbf{b}$. The cross
+because $\vec{a}\cdot\hat{b}$ is the length of the shadow
+that $\vec{a}$ casts along the direction of $\vec{b}$. The cross
 product gives a **normal**, a vector perpendicular to the plane that
 contains the other two. Half the length of the cross product is the area
 of the triangle that has the two vectors as sides.
@@ -126,11 +126,11 @@ dot product. The projection then points the opposite way.
 ## Where are vectors unavoidable?
 
 In mechanics, forces and accelerations are vectors, and Newton's second
-law $\mathbf{F} = m\mathbf{a}$ is a vector equation. In three dimensions
+law $\vec{F} = m\vec{a}$ is a vector equation. In three dimensions
 it stands for three equations, one for each component.
 
 In electricity, the electric field gives a vector at every point of
-space. The force on a charge $q$ is $q\mathbf{E}$, so the direction of
+space. The force on a charge $q$ is $q\vec{E}$, so the direction of
 the field decides which way the charge is pushed.
 
 In optics, the polarization of light is described by a vector. A

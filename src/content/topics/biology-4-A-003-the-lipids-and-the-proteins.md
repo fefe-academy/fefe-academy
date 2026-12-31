@@ -1,11 +1,11 @@
 ---
 title: "Lipids and Proteins"
-level: 4
+level: 5
 subject: biology
 unit: "A"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Lipids keep away from water and proteins do most of the work. Between them they build every cell membrane, nearly every enzyme and many of the body's signals."

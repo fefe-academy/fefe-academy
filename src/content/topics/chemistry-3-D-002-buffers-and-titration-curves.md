@@ -1,11 +1,11 @@
 ---
 title: "Buffers and Titration Curves"
-level: 3
+level: 5
 subject: chemistry
-unit: "D"
-order: 2
+unit: "G"
+order: 8
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A buffer holds a weak acid and its partner base together, so it barely changes pH when a little acid or alkali is added. One short equation says by how much."

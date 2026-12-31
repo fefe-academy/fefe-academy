@@ -2,10 +2,10 @@
 title: "The Quadratic and Its Parabola"
 level: 3
 subject: maths
-unit: "B"
+unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Replace the straight line with a curve and the algebra gets a little harder, but the picture gets much better. The parabola is the path that a thrown ball follows."

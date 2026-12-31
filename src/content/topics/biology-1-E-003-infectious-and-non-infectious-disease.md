@@ -3,9 +3,9 @@ title: "Infectious and Non-Infectious Disease"
 level: 1
 subject: biology
 unit: "E"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Some diseases come from a pathogen and pass between people, and some come from how a body lives. Here is how the two kinds differ and what they have in common."

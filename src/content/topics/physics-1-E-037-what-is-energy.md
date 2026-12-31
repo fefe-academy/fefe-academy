@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 37
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "What energy is, and why it is the most useful idea in physics."
@@ -85,13 +85,13 @@ energies before and after, and that constrains the answer enormously.
 The energy it has because of where it is:
 
 $$
-E_p = m g h
+U = m g h
 $$
 
 The energy it has because of how fast it is moving:
 
 $$
-E_k = \frac{1}{2} m v^2
+K = \frac{1}{2} m v^2
 $$
 
 $m$ is the mass in kilograms and $h$ is the height in meters. $g$ is the
@@ -109,10 +109,10 @@ its speed at the floor.
 *Step two, the givens:* the mass is 1.5 kg, the height is 1.2 m, and the
 field strength is 9.8 m/s².
 
-*Step three, the equation:* $E_p = mgh$ on the shelf, and on the way
+*Step three, the equation:* $U = mgh$ on the shelf, and on the way
 down it becomes kinetic energy, so $\frac{1}{2}mv^2 = mgh$.
 
-*Step four, the arithmetic:* $E_p = 1.5 \times 9.8 \times 1.2 = 17.64$
+*Step four, the arithmetic:* $U = 1.5 \times 9.8 \times 1.2 = 17.64$
 J, about 17.6 J. The mass cancels out of the second equation, leaving
 $v = \sqrt{2gh} = \sqrt{23.52} = 4.85$ m/s.
 

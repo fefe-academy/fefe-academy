@@ -2,10 +2,10 @@
 title: "The Methods and Principles of the Geological Record"
 level: 5
 subject: geology
-unit: "C"
+unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The rock record is a physical archive. Here is how it is read, what it can and cannot tell you, and how the confidence in a date is assessed."

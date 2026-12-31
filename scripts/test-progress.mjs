@@ -37,7 +37,7 @@ function ok(name, cond, extra = "") {
 
 // Build the shapes exactly as the site sees them, then check that
 // orderShapes() reproduces readingOrder() — subject rank, level, unit
-// order, lesson number — for every one of the 454 lessons.
+// order, lesson order — for every lesson.
 const units = JSON.parse(readFileSync(join(ROOT, "src/data/units.json"), "utf8")).units;
 const subjects = JSON.parse(readFileSync(join(ROOT, "src/data/subjects.json"), "utf8")).subjects;
 const unitRank = new Map(units.map((u) => [`${u.subject}|${u.level}|${u.letter ?? u.unit}`, u.order]));
@@ -71,7 +71,7 @@ const siteOrder = [...topics]
   )
   .map((t) => t.slug.toLowerCase());
 
-const shapes = topics.map(({ slug, subject, level, unit }) => ({ slug, subject, level, unit }));
+const shapes = topics.map(({ slug, subject, level, unit, order }) => ({ slug, subject, level, unit, order }));
 const ordered = orderShapes(shapes).map((s) => s.slug);
 
 console.log("the course order");
@@ -83,8 +83,8 @@ ok("every unit is contiguous in the order",
    (() => {
      const seen = new Map();
      let last = "";
-     for (const s of ordered) {
-       const u = s.split("-").slice(0, 3).join("-");
+     for (const s of orderShapes(shapes)) {
+       const u = `${s.subject}-${s.level}-${s.unit}`;
        if (u !== last) {
          if (seen.has(u)) return false; // came back to a unit we left
          seen.set(u, true);

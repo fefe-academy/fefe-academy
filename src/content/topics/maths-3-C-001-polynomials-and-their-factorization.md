@@ -2,10 +2,10 @@
 title: "Polynomials and Their Factorization"
 level: 3
 subject: maths
-unit: "C"
-order: 1
+unit: "A"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A polynomial is a sum of powers of one letter, and breaking one into factors is like taking a machine apart to see how it is built."

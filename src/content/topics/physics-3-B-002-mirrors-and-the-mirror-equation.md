@@ -1,11 +1,11 @@
 ---
 title: "Mirrors and the Mirror Equation"
-level: 3
+level: 5
 subject: physics
-unit: "B"
-order: 2
+unit: "G"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A concave mirror can make an image ten times the size of the object and five meters in front of the glass. One equation tells you where it lands and how big it is."

@@ -1,11 +1,11 @@
 ---
 title: "Binding Energy and the Curve of Nuclear Stability"
-level: 3
+level: 5
 subject: physics
-unit: "D"
-order: 3
+unit: "J"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every nucleus has an energy per nucleon, and the shape of that curve decides whether fusion or fission releases energy."

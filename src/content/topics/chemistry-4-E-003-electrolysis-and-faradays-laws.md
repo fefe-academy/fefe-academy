@@ -1,11 +1,11 @@
 ---
 title: "Electrolysis and Faraday's Laws"
-level: 4
+level: 5
 subject: chemistry
-unit: "E"
-order: 3
+unit: "H"
+order: 8
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Push a current through a solution and you can make a metal, a gas, or a bleach. How much you get depends on one number: the charge."

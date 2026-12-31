@@ -2,10 +2,10 @@
 title: "Choosing the Right Unit and the Right Operation"
 level: 1
 subject: maths
-unit: "B"
+unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Many wrong answers come from two small decisions made before any arithmetic: which unit to use, and which operation to perform. Both can be made deliberately."

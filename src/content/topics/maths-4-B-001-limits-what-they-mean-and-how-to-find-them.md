@@ -2,10 +2,10 @@
 title: "Limits: What They Mean and How to Find Them"
 level: 4
 subject: maths
-unit: "B"
-order: 1
+unit: "D"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A limit is the value a function closes in on as you get as near as you like to a point without quite arriving. It is the idea that makes calculus possible."

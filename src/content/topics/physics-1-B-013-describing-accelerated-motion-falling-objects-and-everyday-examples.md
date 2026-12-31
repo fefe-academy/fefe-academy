@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 13
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Falling objects, parachutists, and the everyday moments where your motion changes without you noticing."
@@ -77,14 +77,16 @@ equations for a fall at constant acceleration. The first gives the speed
 after a time:
 
 $$
-v = u + at
+v = v_0 + at
 $$
 
-$u$ is the speed at the start, $v$ is the speed after time $t$, and
-$a$ is the acceleration. The second gives the distance:
+$v_0$ is the speed at the start, $v$ is the speed after time $t$, and
+$a$ is the acceleration. The small zero means "at time zero". You will
+also see the starting speed written as $u$, and it is the same thing. The
+second formula gives the distance:
 
 $$
-s = ut + \tfrac{1}{2}at^2
+s = v_0t + \tfrac{1}{2}at^2
 $$
 
 The first term is what you would have covered at the starting speed,
@@ -105,10 +107,10 @@ high does it get?
 *Step one, find the question:* the total time in the air, and the maximum
 height.
 
-*Step two, the givens:* $u = 20$ m/s, $a = -9.8$ m/s², and $v = 0$ at
+*Step two, the givens:* $v_0 = 20$ m/s, $a = -9.8$ m/s², and $v = 0$ at
 the top.
 
-*Step three, the formulas:* $v = u + at$ and $s = ut + \tfrac{1}{2}at^2$.
+*Step three, the formulas:* $v = v_0 + at$ and $s = v_0t + \tfrac{1}{2}at^2$.
 
 *Step four, substitute:* at the top the velocity is zero, so
 $0 = 20 + (-9.8)t$, which gives $t = 2.04$ s to reach the top. The

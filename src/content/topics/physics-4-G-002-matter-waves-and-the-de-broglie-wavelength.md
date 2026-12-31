@@ -1,11 +1,11 @@
 ---
 title: "Matter Waves and the de Broglie Wavelength"
-level: 4
+level: 5
 subject: physics
-unit: "G"
-order: 2
+unit: "I"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every particle has a wavelength, and for an electron in a microscope it is far smaller than an atom. That single line of algebra gave us the electron microscope."
@@ -31,16 +31,16 @@ that nobody had put together.
 
 **The first piece is that light is a wave with a wavelength**
 $\lambda = h/p$, if the photon picture is right, because a photon
-with energy $E = h\nu$ and momentum $p = E/c$ has
-$\lambda = c/\nu = hc/E = h/p$.
+with energy $E = hf$ and momentum $p = E/c$ has
+$\lambda = c/f = hc/E = h/p$.
 
 **The second piece is that if light can behave like particles, then
 particles might behave like waves.** De Broglie gave the wave of a
-particle a frequency from the same Planck relation, $E = h\nu$, so its
+particle a frequency from the same Planck relation, $E = hf$, so its
 phase velocity is:
 
 $$
-v_{\text{phase}} = \nu\lambda = \frac{E}{h} \cdot \frac{h}{p} = \frac{E}{p}
+v_{\text{phase}} = f\lambda = \frac{E}{h} \cdot \frac{h}{p} = \frac{E}{p}
 $$
 
 For a non-relativistic particle, $E = p^2/(2m)$, so

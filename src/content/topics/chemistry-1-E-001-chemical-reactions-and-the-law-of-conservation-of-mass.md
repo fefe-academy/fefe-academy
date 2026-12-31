@@ -2,10 +2,10 @@
 title: "Chemical Reactions and the Law of Conservation of Mass"
 level: 1
 subject: chemistry
-unit: "E"
+unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Why nothing is ever created or destroyed in a reaction, and the man who insisted on weighing it."

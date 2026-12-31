@@ -2,10 +2,10 @@
 title: "Techniques for Finding an Antiderivative"
 level: 5
 subject: maths
-unit: "B"
+unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Most integrals are not obvious. Three standard techniques between them take care of a large share of the ones you will meet."

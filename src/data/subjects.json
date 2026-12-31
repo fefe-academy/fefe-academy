@@ -1,50 +1,50 @@
 {
- "$comment": "The subject axis. It is data, not a branch in the code: adding a subject is a new entry here and a new set of topic files, and every page that lists subjects picks it up.",
- "subjects": [
-  {
-   "id": "physics",
-   "name": "Physics",
-   "order": 1,
-   "status": "available",
-   "blurb": "How the universe behaves, and how you can test what you think it does.",
-   "accent": "blue",
-   "long": "The subject runs from measurement and motion to quantum physics, the nucleus and the physics of the climate. Level 1 works with arithmetic and simple formulas. Calculus becomes part of the working from Level 3 on, and Level 5 relies on it. Along the way the same question comes up in a different form each time: what is the system, what acts on it, and what is conserved. The worked examples are chosen so that the arithmetic can be followed with a calculator, and the formulas from every lesson are collected on the formulas page."
-  },
-  {
-   "id": "chemistry",
-   "name": "Chemistry",
-   "order": 2,
-   "status": "available",
-   "blurb": "What matter is made of, how it rearranges itself, and how to work with it safely.",
-   "accent": "green",
-   "long": "From the atom and the periodic table to kinetics, equilibrium, electrochemistry and the chemistry of carbon. Counting is the thread: moles, stoichiometry and concentration come first, and everything after uses them. The subject is also the most practical of the five, with lessons on laboratory measurement, safety and the arithmetic of yields, so that the numbers in a problem mean what they say. If a lesson assumes a reaction or a quantity, the lesson that introduced it comes earlier in the course."
-  },
-  {
-   "id": "biology",
-   "name": "Biology",
-   "order": 3,
-   "status": "available",
-   "blurb": "Life, from the cell to the ecosystem: how it works, how it changes, and how it is measured.",
-   "accent": "yellow",
-   "long": "From the cell to the ecosystem. The early levels are descriptive. Level 3 introduces genetics and evolution, and Level 4 goes down to the molecular detail. The subject is built around a smaller number of large ideas than the others, and each level returns to them at a different scale: the cell at Level 1, the organ at Level 2, the molecule at Level 4, the ecosystem at Level 5. The first levels ask for nothing beyond reading a graph and following a ratio."
-  },
-  {
-   "id": "geology",
-   "name": "Geology",
-   "order": 4,
-   "status": "available",
-   "blurb": "The Earth as a system: its materials, its interior, and the very long story of its surface.",
-   "accent": "pink",
-   "long": "The Earth as a system: minerals and rocks, the interior, plate tectonics, deep time, and the surface processes that shape a landscape. It is the most visual of the five subjects, and the one that most rewards looking at the world outdoors. The early levels teach you to identify what you are standing on; the later ones explain how it got there and how long it took."
-  },
-  {
-   "id": "maths",
-   "name": "Mathematics",
-   "order": 5,
-   "status": "available",
-   "blurb": "The tool that physics and chemistry assume: algebra, geometry, trigonometry, functions, calculus, statistics and probability.",
-   "accent": "blue",
-   "long": "The algebra, geometry, trigonometry, functions, calculus, probability and statistics the other four subjects use. If a physics lesson assumes a technique, the lesson that teaches it is here. The subject runs in parallel with the science subjects rather than before them, so you can study a topic when you first need it. The rules are worked through on numbers as well as stated in letters."
-  }
- ]
+  "$comment": "The subject axis. It is data, not a branch in the code: adding a subject is a new entry here and a new set of topic files, and every page that lists subjects picks it up.",
+  "subjects": [
+    {
+      "id": "physics",
+      "name": "Physics",
+      "order": 1,
+      "status": "available",
+      "blurb": "How the universe behaves, and how you can test what you think it does.",
+      "accent": "blue",
+      "long": "The subject runs from measurement and motion to quantum physics, the nucleus and the physics of the climate. Level 1 works with arithmetic and simple formulas. Vectors arrive in Level 3, derivatives in Level 4, and Level 5 relies on integrals too. Along the way the same questions come up in a different form each time: what is the system, what acts on it, and what is conserved? From Level 2 on, every lesson has problems worked out line by line, and the last ones are hard on purpose. The formulas from every lesson are collected on the formulas page."
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "order": 2,
+      "status": "available",
+      "blurb": "What matter is made of, how it rearranges itself, and how to work with it safely.",
+      "accent": "green",
+      "long": "From the atom and the periodic table to kinetics, equilibrium, electrochemistry and the chemistry of carbon. Counting is the thread: moles, stoichiometry and concentration come first, and everything after uses them. The subject is also the most practical of the five, with lessons on laboratory measurement, safety and yields, so that the numbers in a problem mean what they say. Each lesson has worked problems, from a first easy one to one that takes several steps."
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "order": 3,
+      "status": "available",
+      "blurb": "Life, from the cell to the ecosystem: how it works, how it changes, and how it is measured.",
+      "accent": "yellow",
+      "long": "From the cell to the ecosystem, and back down to the molecule. The first two levels describe the cell, the body and the living world. Level 3 introduces genetics and evolution, Level 4 looks at ecosystems, the great groups of living things and how animals and plants work, and Level 5 goes down to the molecules: proteins, DNA, metabolism and immunity. Each level returns to the same few large ideas at a different scale. The problems ask you to read a graph, follow a cross through a family or explain an experiment."
+    },
+    {
+      "id": "geology",
+      "name": "Geology",
+      "order": 4,
+      "status": "available",
+      "blurb": "The Earth as a system: its materials, its interior, and the very long story of its surface.",
+      "accent": "pink",
+      "long": "The Earth as a system: minerals and rocks, the interior, plate tectonics, deep time, and the surface processes that shape a landscape. It is the most visual of the five subjects, and the one that most rewards looking at the world outdoors. The early levels teach you to identify what you are standing on; the later ones explain how it got there and how long it took."
+    },
+    {
+      "id": "maths",
+      "name": "Mathematics",
+      "order": 5,
+      "status": "available",
+      "blurb": "The tool that physics and chemistry assume: algebra, geometry, trigonometry, functions, calculus, statistics and probability.",
+      "accent": "blue",
+      "long": "The algebra, geometry, trigonometry, functions, calculus, probability and statistics the other four subjects use. If a physics lesson needs a technique, the lesson that teaches it is here. The subject runs in parallel with the science subjects rather than before them, so you can study a topic when you first need it. The rules are worked through on numbers as well as stated in letters, and each lesson has problems with the whole solution written out."
+    }
+  ]
 }

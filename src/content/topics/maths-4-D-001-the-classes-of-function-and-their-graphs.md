@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Most of the functions you will ever graph belong to one of a small number of families. Once you know the families, you can read a graph like a sentence."

@@ -1,11 +1,11 @@
 ---
 title: "Finding the Order of a Reaction"
-level: 4
+level: 5
 subject: chemistry
-unit: "C"
-order: 1
+unit: "E"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The coefficients in the equation cannot tell you the order of a reaction. You have to change the concentrations and measure how the rate responds."

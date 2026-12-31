@@ -2,10 +2,10 @@
 title: "The Energy Transition and Its Physics"
 level: 5
 subject: physics
-unit: "G"
+unit: "N"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Square-law transmission losses, the coefficient of performance of a heat pump, and the falling price of a solar module: the physics of the transition."

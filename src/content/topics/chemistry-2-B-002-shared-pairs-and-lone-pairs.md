@@ -3,9 +3,9 @@ title: "Shared Pairs and Lone Pairs"
 level: 2
 subject: chemistry
 unit: "B"
-order: 2
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Count the electron regions around the central atom and the shape of the molecule stops being a guess."

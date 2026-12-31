@@ -2,10 +2,10 @@
 title: "Reversible Reactions and Chemical Equilibrium"
 level: 1
 subject: chemistry
-unit: "F"
+unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The point where the forward and backward reactions run at the same speed, and how to move it deliberately."

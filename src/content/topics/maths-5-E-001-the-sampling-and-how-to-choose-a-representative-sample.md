@@ -2,10 +2,10 @@
 title: "Sampling and How to Choose a Representative Sample"
 level: 5
 subject: maths
-unit: "E"
+unit: "H"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You usually cannot measure everybody, so you measure a few. How you choose them decides whether the answer means anything."

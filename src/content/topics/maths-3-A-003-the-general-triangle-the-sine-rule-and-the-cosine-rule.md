@@ -2,10 +2,10 @@
 title: "The General Triangle: The Sine Rule and the Cosine Rule"
 level: 3
 subject: maths
-unit: "A"
-order: 3
+unit: "C"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Most triangles in the world are not right triangles. Two rules, one built on the sine and one built on the cosine, find their missing sides and angles."

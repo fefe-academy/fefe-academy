@@ -3,9 +3,9 @@ title: "Motion in Two Dimensions: The Parabola of a Thrown Ball"
 level: 4
 subject: physics
 unit: "A"
-order: 1
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A thrown ball traces a parabola. Split the flight into two straight-line problems and the curve becomes arithmetic you can do in your head."

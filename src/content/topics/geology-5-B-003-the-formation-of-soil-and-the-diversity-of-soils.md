@@ -2,10 +2,10 @@
 title: "The Formation of Soil, and the Diversity of Soils"
 level: 5
 subject: geology
-unit: "B"
+unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A centimeter of soil takes centuries to form and can be lost in a few years. Here is what sets the pace, and what follows from it."

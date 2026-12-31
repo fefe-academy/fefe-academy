@@ -1,11 +1,11 @@
 ---
 title: "Pressure, Hydrostatics and Pascal's Principle"
-level: 4
+level: 3
 subject: physics
-unit: "D"
+unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Pressure is not a property of a material. It is what the surrounding material does to a surface, and it grows by ρg for every meter you go down."

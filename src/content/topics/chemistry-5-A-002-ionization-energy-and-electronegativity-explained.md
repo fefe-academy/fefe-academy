@@ -3,9 +3,9 @@ title: "Ionization Energy and Electronegativity, Explained"
 level: 5
 subject: chemistry
 unit: "A"
-order: 2
+order: 7
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Nitrogen has a higher ionization energy than oxygen, and boron a lower one than beryllium. Both surprises are the electron configuration talking."
@@ -24,7 +24,7 @@ configurations showing through.
 
 **The general trend is simple: moving left to right within a period, or
 upward within a group, the first ionization energy generally
-increases.** The reason is the one from the previous lesson: across a
+increases.** The reason is the effective nuclear charge: across a
 period the nuclear charge rises while the shielding barely moves, so the
 effective charge on the valence electron climbs about fourfold, from 1.3
 in lithium to 5.2 in fluorine by Slater's rules. Down a group it changes

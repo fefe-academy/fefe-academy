@@ -2,10 +2,10 @@
 title: "Proteins: From Sequence to Shape"
 level: 5
 subject: chemistry
-unit: "F"
-order: 2
+unit: "I"
+order: 10
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Twenty amino acids, one chain, one shape. Everything a protein does follows from the fold it takes."

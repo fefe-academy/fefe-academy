@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Relief is the difference in height between the highest and lowest points of an area. Landscape is the whole shape of the ground. Here is why the difference matters."

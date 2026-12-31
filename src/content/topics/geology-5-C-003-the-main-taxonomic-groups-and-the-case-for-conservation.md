@@ -2,10 +2,10 @@
 title: "The Main Taxonomic Groups and the Case for Conservation"
 level: 5
 subject: geology
-unit: "C"
+unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Geology and biology share a record. Here is how life is classified, how much of it we have named, and what the rocks add to the case for protecting it."

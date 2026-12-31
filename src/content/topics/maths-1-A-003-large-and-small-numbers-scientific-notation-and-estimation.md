@@ -3,9 +3,9 @@ title: "Large and Small Numbers: Scientific Notation and Estimation"
 level: 1
 subject: maths
 unit: "A"
-order: 3
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Some numbers are too big to write out and some are too small to see, so we learn two shortcuts: a way to write them compactly and a way to judge them roughly."

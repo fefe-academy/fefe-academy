@@ -2,10 +2,10 @@
 title: "The Total Probability Theorem and Bayes' Theorem"
 level: 5
 subject: maths
-unit: "D"
+unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A test comes back positive. What is the chance that the person is really ill? Bayes' theorem answers that, and the answer is often a surprise."

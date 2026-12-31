@@ -2,10 +2,10 @@
 title: "Chemical Reactions: What Actually Happens"
 level: 1
 subject: chemistry
-unit: "E"
+unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Bonds breaking and bonds forming, and the two numbers that decide whether the reaction gives out heat or takes it in."

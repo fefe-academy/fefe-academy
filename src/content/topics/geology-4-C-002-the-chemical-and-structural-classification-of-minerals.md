@@ -3,9 +3,9 @@ title: "The Chemical and Structural Classification of Minerals"
 level: 4
 subject: geology
 unit: "C"
-order: 2
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "More than six thousand minerals, sorted into a handful of chemical families and seven crystal systems. Here is the system that makes the catalog usable."

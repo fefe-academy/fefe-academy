@@ -2,10 +2,10 @@
 title: "Mole Calculations: The Workhorse of Chemistry"
 level: 1
 subject: chemistry
-unit: "D"
+unit: "E"
 order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How to get from grams to molecules to liters of gas, and back again, without losing your place."

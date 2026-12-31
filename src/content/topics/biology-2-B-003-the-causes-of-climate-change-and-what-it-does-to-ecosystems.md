@@ -3,9 +3,9 @@ title: "The Causes of Climate Change and What It Does to Ecosystems"
 level: 2
 subject: biology
 unit: "B"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Why the planet is warming, how the physics works, and what it is already doing to the living world. With the numbers."

@@ -2,10 +2,10 @@
 title: "Simultaneous Equations and the Graph of the Solution"
 level: 3
 subject: maths
-unit: "C"
-order: 3
+unit: "B"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two equations at once, two unknowns, and one point where the lines cross. The graph shows you what the algebra is doing."

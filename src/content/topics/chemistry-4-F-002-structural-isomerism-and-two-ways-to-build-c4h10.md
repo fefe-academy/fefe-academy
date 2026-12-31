@@ -2,10 +2,10 @@
 title: "Structural Isomerism: Two Ways to Build C₄H₁₀"
 level: 4
 subject: chemistry
-unit: "F"
-order: 2
+unit: "E"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Four carbons and ten hydrogens make two completely different molecules. The formula does not tell you which one you have."

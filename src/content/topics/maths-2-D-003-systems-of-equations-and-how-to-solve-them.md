@@ -2,10 +2,10 @@
 title: "Systems of Equations and How to Solve Them"
 level: 2
 subject: maths
-unit: "D"
-order: 3
+unit: "C"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two questions, two unknowns, and one answer that satisfies both at once. This lesson is about finding it, and about knowing when there is no answer at all."

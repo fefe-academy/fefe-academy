@@ -2,10 +2,10 @@
 title: "Oxidation States and Balancing Redox Equations"
 level: 5
 subject: chemistry
-unit: "E"
-order: 1
+unit: "H"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The oxidation state of an atom is the charge it would have if every bond were ionic. Get that number right and half of chemistry becomes arithmetic."

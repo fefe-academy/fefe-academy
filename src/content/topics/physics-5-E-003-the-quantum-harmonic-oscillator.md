@@ -2,10 +2,10 @@
 title: "The Quantum Harmonic Oscillator"
 level: 5
 subject: physics
-unit: "E"
-order: 3
+unit: "L"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Almost every potential looks like a spring near equilibrium, which is why one exactly solvable system describes molecules, crystals and nuclei alike."

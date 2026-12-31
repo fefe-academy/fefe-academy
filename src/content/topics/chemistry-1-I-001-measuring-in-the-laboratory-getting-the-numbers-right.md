@@ -2,10 +2,10 @@
 title: "Measuring in the Laboratory: Getting the Numbers Right"
 level: 1
 subject: chemistry
-unit: "I"
+unit: "J"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The difference between a graduated cylinder and a volumetric flask is the difference between a rough measurement and a precise one."

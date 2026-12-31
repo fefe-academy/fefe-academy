@@ -1,11 +1,11 @@
 ---
 title: "Lenses and the Lens Equation"
-level: 3
+level: 5
 subject: physics
-unit: "B"
-order: 1
+unit: "G"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One equation, 1/f = 1/d_o + 1/d_i, decides where a lens puts the image and how big it is."

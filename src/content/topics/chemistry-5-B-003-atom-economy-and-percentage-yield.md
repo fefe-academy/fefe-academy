@@ -2,10 +2,10 @@
 title: "Atom Economy and Percentage Yield"
 level: 5
 subject: chemistry
-unit: "B"
+unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Atom economy is a property of the equation. Percentage yield is a property of the afternoon. They answer different questions."

@@ -1,11 +1,11 @@
 ---
 title: "Enthalpy of Reaction and Hess's Law"
-level: 2
+level: 4
 subject: chemistry
-unit: "E"
-order: 1
+unit: "D"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The heat of a reaction can be calculated from tables, even when nobody has ever run that reaction."

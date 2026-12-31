@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Four and a half billion years, and only the last 539 million have a rich fossil record. Here is the scale, and how it is measured."

@@ -1,11 +1,11 @@
 ---
 title: "Humoral and Cellular Immunity, and the Artificial Kinds"
-level: 4
+level: 5
 subject: biology
-unit: "E"
+unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Specific immunity comes in two kinds, one that works with antibodies and one that kills infected cells. Vaccines and ready-made antibodies put them to use."

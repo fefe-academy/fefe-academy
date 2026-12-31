@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Work and energy are two accounts of the same ledger. Knowing how to check the books in either currency is the whole point."
@@ -66,7 +66,7 @@ rest.**
 done on the object, stored.**
 
 $$
-E_k = \frac{1}{2} m v^2
+K = \frac{1}{2} m v^2
 $$
 
 **The word has a long history.** *Kinetic* comes from the Greek
@@ -79,7 +79,7 @@ and integrate the acceleration over the distance — which, as the momentum
 lesson said, is messy. Or you can use the work-energy theorem, which
 tells you the answer directly.**
 
-**Because $E_k = \frac{1}{2}mv^2$, and work done on the object equals
+**Because $K = \frac{1}{2}mv^2$, and work done on the object equals
 the change in its kinetic energy, a problem that asks "how fast will it
 be at the bottom of the slope?" becomes: work done by gravity minus work
 done against friction equals the final kinetic energy. Solve for $v$.**
@@ -93,7 +93,7 @@ anything took, or what the forces were at each instant.**
 is the equation that makes the energy route the short one.**
 
 $$
-W_{\text{net}} = \Delta E_k = \frac{1}{2} m v^2 - \frac{1}{2} m u^2
+W_{\text{net}} = \Delta K = \frac{1}{2} m v^2 - \frac{1}{2} m v_0^2
 $$
 
 **The net work is the work done by every force added up, with the

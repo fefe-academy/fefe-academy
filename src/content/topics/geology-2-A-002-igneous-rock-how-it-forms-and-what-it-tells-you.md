@@ -3,9 +3,9 @@ title: "Igneous Rock: How It Forms and What It Tells You"
 level: 2
 subject: geology
 unit: "A"
-order: 2
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every igneous rock keeps a record of how it cooled. The size of its grains shows how fast that happened, and where."

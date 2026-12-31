@@ -3,9 +3,9 @@ title: "The Principles: Actualism, Horizontality and Superposition"
 level: 3
 subject: geology
 unit: "D"
-order: 2
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Six rules let a geologist read a stack of rocks and put events in order, without dating any of them."

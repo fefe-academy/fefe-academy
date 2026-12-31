@@ -1,11 +1,11 @@
 ---
 title: "Ionization Energy: What It Is and How It Is Measured"
-level: 3
+level: 4
 subject: chemistry
 unit: "A"
-order: 1
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every atom has a price for losing an electron, and that price is the reason one element reacts while another sits still."

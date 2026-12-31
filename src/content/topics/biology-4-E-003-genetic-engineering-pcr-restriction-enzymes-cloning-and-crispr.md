@@ -1,11 +1,11 @@
 ---
 title: "Genetic Engineering: PCR, Enzymes, Cloning, CRISPR"
-level: 4
+level: 5
 subject: biology
 unit: "E"
-order: 3
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Four tools that let you copy, cut, carry and rewrite DNA. The fourth, CRISPR, made it possible to aim a change at almost any gene."

@@ -2,10 +2,10 @@
 title: "The Spring-Mass Oscillator"
 level: 5
 subject: physics
-unit: "A"
+unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A mass on a spring is the simplest oscillator there is, and its period depends on the mass and the spring, and on nothing else."
@@ -110,13 +110,13 @@ The energy of a mass on a spring is easy to write down and easy to
 picture. The kinetic energy is
 
 $$
-E_k = \frac{1}{2}mv^2
+K = \frac{1}{2}mv^2
 $$
 
 The elastic potential energy stored in the spring is
 
 $$
-E_p = \frac{1}{2}kx^2
+U = \frac{1}{2}kx^2
 $$
 
 When you add them together, using the fact that the speed at

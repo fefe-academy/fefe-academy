@@ -1,11 +1,11 @@
 ---
 title: "The Replication of DNA"
-level: 4
+level: 5
 subject: biology
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A dividing human cell copies about 6.4 billion base pairs and gets only a few of them wrong. The enzymes that do it check their own work as they go."

@@ -2,10 +2,10 @@
 title: "DNA, Carbohydrates and Lipids"
 level: 5
 subject: chemistry
-unit: "F"
-order: 3
+unit: "I"
+order: 11
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A double helix that stores information, and the sugars and fats that store energy. All three do their jobs because of their shape."

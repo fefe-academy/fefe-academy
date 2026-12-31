@@ -3,9 +3,9 @@ title: "The Center of Mass and Conservation in Many-Body Systems"
 level: 4
 subject: physics
 unit: "C"
-order: 2
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Replace a sprawling tangle of bodies with one point, and a problem that looked impossible becomes a single line of arithmetic."
@@ -182,8 +182,8 @@ $100 \times (2 - d) = 500 \times d$, and $d = 0.33$ m.
 
 **A 1500 kg truck rolls into the back of a 1000 kg car that is standing
 still, and the two move off locked together at 4 m/s. What was the
-truck's speed before?** Momentum: $1500 \times u = 2500 \times 4$, so
-$u = 6.7$ m/s.
+truck's speed before?** Momentum: $1500 \times v_1 = 2500 \times 4$, so
+$v_1 = 6.7$ m/s.
 
 **A firework bursts in mid-air. What path does the center of mass of the
 pieces follow?** The parabola the firework was already on. The burst is

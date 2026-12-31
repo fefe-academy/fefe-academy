@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A defense that learns the shape of its invaders, remembers them, and can raise a specific response in days. Here is how the immune system works."

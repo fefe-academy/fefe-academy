@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 12
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 exerciseSheet: "/exercises/episode-012-acceleration-a-change-in-velocity.pdf"
@@ -44,11 +44,11 @@ $$
 a = \frac{\Delta v}{\Delta t}
 $$
 
-The same thing written with the two speeds named, where $u$ is the
+The same thing written with the two speeds named, where $v_0$ is the
 speed at the start and $v$ is the speed at the end:
 
 $$
-a = \frac{v - u}{t}
+a = \frac{v - v_0}{t}
 $$
 
 The sign matters. If your velocity is going up, the acceleration
@@ -73,7 +73,7 @@ second squared.
 *Step two, the givens:* the final speed is 20 meters per second, the
 initial speed is 0 meters per second, and the time is 5 seconds.
 
-*Step three, the formula:* $a = (v - u)/t$.
+*Step three, the formula:* $a = (v - v_0)/t$.
 
 *Step four, substitute:* $a = (20 - 0)/5 = 4$ meters per second squared.
 
@@ -96,7 +96,7 @@ per second over 8 seconds.
 *Step two, the givens:* the speed starts at 30 meters per second and ends
 at 10 meters per second, and the time is 8 seconds.
 
-*Step three, the formula:* $a = (v - u)/t$.
+*Step three, the formula:* $a = (v - v_0)/t$.
 
 *Step four, substitute:* the change in velocity is 10 minus 30, which is
 minus 20 meters per second, and so $a = (10 - 30)/8 = -2.5$ meters per
@@ -169,5 +169,5 @@ Acceleration is the change in velocity divided by the time taken, in
 meters per second squared. Positive means speeding up, negative means
 slowing down, and changing direction counts as acceleration too. Zero
 acceleration means steady speed and a straight line. The same
-relationship written out is $a = (v - u)/t$, where $u$ is the starting
+relationship written out is $a = (v - v_0)/t$, where $v_0$ is the starting
 speed and $v$ is the finishing speed.

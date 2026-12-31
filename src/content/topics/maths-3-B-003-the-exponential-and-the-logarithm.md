@@ -2,10 +2,10 @@
 title: "The Exponential and the Logarithm"
 level: 3
 subject: maths
-unit: "B"
-order: 3
+unit: "E"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Some things grow by a factor instead of an amount, and their curves get steeper and steeper. The logarithm is the question you ask when you want to undo that growth."

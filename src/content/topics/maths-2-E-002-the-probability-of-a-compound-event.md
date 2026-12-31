@@ -2,10 +2,10 @@
 title: "The Probability of a Compound Event"
 level: 2
 subject: maths
-unit: "E"
-order: 2
+unit: "G"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Getting a head and then a tail is one event with two parts, and combining the parts is what probability is mostly made of."

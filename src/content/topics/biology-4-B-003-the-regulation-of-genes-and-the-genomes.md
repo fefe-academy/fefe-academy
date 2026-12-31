@@ -1,11 +1,11 @@
 ---
 title: "Gene Regulation and Genomes"
-level: 4
+level: 5
 subject: biology
 unit: "B"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Nearly every cell in your body has the same genome. The difference between a neuron and a skin cell lies almost entirely in which genes are read, and how much."

@@ -2,10 +2,10 @@
 title: "Phenotype, Genotype and the Inheritance of Traits"
 level: 3
 subject: biology
-unit: "B"
-order: 2
+unit: "C"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Mendel's peas started the science of inheritance, and the ideas of genotype and phenotype still organize almost every genetic result you will meet."

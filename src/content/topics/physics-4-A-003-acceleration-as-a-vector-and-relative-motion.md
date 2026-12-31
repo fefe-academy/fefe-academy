@@ -3,9 +3,9 @@ title: "Acceleration as a Vector: Tangential, Normal and Relative"
 level: 4
 subject: physics
 unit: "A"
-order: 3
+order: 8
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A steady speed on a dial hides everything that matters. Acceleration is the change of a vector, and a vector has two ways to change."

@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One number calculated from a matrix tells you whether it can be inverted, how much it stretches the plane, and whether a system of equations has exactly one solution."
@@ -48,7 +48,7 @@ The most important fact about determinants is this: **a square matrix
 has an inverse if and only if its determinant is not zero**.
 
 That also decides how many solutions a system has.
-$A\mathbf{x} = \mathbf{b}$ has exactly one solution when $\det A \ne 0$,
+$A\vec{x} = \vec{b}$ has exactly one solution when $\det A \ne 0$,
 and it has either none or infinitely many when $\det A = 0$.
 
 The determinant also measures **area**. When a matrix transforms the
@@ -102,8 +102,8 @@ three vectors lie in one plane.
 
 ### How do you calculate the volume of a parallelepiped?
 
-The vectors are $\mathbf{u} = (1, 0, 0)$, $\mathbf{v} = (0, 1, 0)$ and
-$\mathbf{w} = (1, 1, 1)$. The determinant of the matrix with those rows
+The vectors are $\vec{u} = (1, 0, 0)$, $\vec{v} = (0, 1, 0)$ and
+$\vec{w} = (1, 1, 1)$. The determinant of the matrix with those rows
 is 1, so the volume is 1 cubic unit. That makes sense, because the box
 is a unit cube whose top has been slid sideways, and sliding the top
 does not change the volume.
@@ -113,7 +113,7 @@ does not change the volume.
 When the determinant is not zero, you can solve a system with
 determinants alone. The method is called **Cramer's rule**.
 
-For a system of two equations, $A\mathbf{x} = \mathbf{b}$, the first
+For a system of two equations, $A\vec{x} = \vec{b}$, the first
 unknown is:
 
 $$
@@ -121,7 +121,7 @@ x = \frac{\det A_1}{\det A}
 $$
 
 Here $A_1$ is the matrix $A$ with its first column replaced by
-$\mathbf{b}$. The second unknown is $y = \frac{\det A_2}{\det A}$, where
+$\vec{b}$. The second unknown is $y = \frac{\det A_2}{\det A}$, where
 $A_2$ has its second column replaced instead.
 
 ### How do you use Cramer's rule?

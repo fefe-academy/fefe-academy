@@ -1,11 +1,11 @@
 ---
 title: "Weak Acids and the Acid Dissociation Constant"
-level: 4
+level: 5
 subject: chemistry
-unit: "D"
-order: 1
+unit: "G"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Only a few of the molecules of a weak acid come apart in water, and how many is a number you can look up."

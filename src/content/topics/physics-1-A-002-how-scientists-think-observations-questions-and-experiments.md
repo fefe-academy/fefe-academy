@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: "35DQ0xIPS28"
 videoPublished: "2026-12-25"
 duration: "4 min 14 s"

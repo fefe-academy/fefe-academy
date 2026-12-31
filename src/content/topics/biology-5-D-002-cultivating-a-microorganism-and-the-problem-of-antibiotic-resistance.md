@@ -1,11 +1,11 @@
 ---
 title: "Culturing Microbes and Antibiotic Resistance"
-level: 5
+level: 4
 subject: biology
-unit: "D"
-order: 2
+unit: "B"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Growing a bacterium in the laboratory is a chain of procedures, and every one of them can fail in a way that looks like success."

@@ -1,11 +1,11 @@
 ---
 title: "Limiting Reagents, Percentage Yield, and Purity"
-level: 3
+level: 4
 subject: chemistry
-unit: "B"
+unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The most common mistake in stoichiometry is assuming the amounts you weighed all get used. Here is the method that never goes wrong."

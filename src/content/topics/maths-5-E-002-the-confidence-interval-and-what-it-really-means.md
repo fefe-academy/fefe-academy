@@ -2,10 +2,10 @@
 title: "The Confidence Interval and What It Really Means"
 level: 5
 subject: maths
-unit: "E"
+unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A confidence interval gives you a range of plausible values instead of a single number. What the 95% means is subtler than most people think."

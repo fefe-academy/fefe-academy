@@ -1,11 +1,11 @@
 ---
 title: "Superposition, Interference and Diffraction"
-level: 3
+level: 5
 subject: physics
-unit: "A"
-order: 2
+unit: "F"
+order: 5
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two waves crossing in a pond do not bounce off each other. They pass through, and where they overlap they add."

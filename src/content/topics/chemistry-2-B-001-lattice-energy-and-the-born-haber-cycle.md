@@ -1,11 +1,11 @@
 ---
 title: "Lattice Energy and the Born-Haber Cycle"
-level: 2
+level: 5
 subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The strength of the pull between ions, and the clever route to a number that cannot be measured directly."

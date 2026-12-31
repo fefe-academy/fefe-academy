@@ -2,10 +2,10 @@
 title: "Functional Groups and the Giant Molecules Made from Them"
 level: 2
 subject: chemistry
-unit: "G"
+unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A small group of atoms decides what a molecule does, and a few thousand of those molecules in a row give you a bucket."

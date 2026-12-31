@@ -2,10 +2,10 @@
 title: "Reading Molecules with Instruments"
 level: 5
 subject: chemistry
-unit: "G"
+unit: "J"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Spectroscopy and chromatography answer different questions about a molecule, and each answers its own exactly."

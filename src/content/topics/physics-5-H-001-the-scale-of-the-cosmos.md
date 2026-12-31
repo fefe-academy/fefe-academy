@@ -2,10 +2,10 @@
 title: "The Scale of the Cosmos"
 level: 5
 subject: physics
-unit: "H"
+unit: "O"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An observable universe 93 billion light-years across, a galaxy 100,000 light-years wide, and a Sun that holds 99.86% of the mass of its solar system."

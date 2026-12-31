@@ -2,10 +2,10 @@
 title: "The Mole: Counting Atoms You Cannot See"
 level: 1
 subject: chemistry
-unit: "D"
+unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The unit that lets you count things too small to count, and why a dozen was not enough."

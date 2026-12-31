@@ -2,10 +2,10 @@
 title: "Real Gases and the van der Waals Equation"
 level: 5
 subject: physics
-unit: "B"
+unit: "K"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The ideal gas law works almost everywhere. Two corrections to it explain why gases turn into liquids, what the critical point is, and how a gas can cool itself by expanding through a narrow gap."

@@ -2,10 +2,10 @@
 title: "Equilibrium Constants and the Shift of an Equilibrium"
 level: 5
 subject: chemistry
-unit: "C"
-order: 2
+unit: "F"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A reaction that has run for an hour has not stopped. It runs forward and backward at the same speed, and one number says where it settles."

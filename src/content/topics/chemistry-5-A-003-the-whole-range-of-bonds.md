@@ -2,10 +2,10 @@
 title: "The Whole Range of Bonds, Weakest to Strongest"
 level: 5
 subject: chemistry
-unit: "A"
-order: 3
+unit: "B"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Hydrogen bonds are about 20 kJ/mol. Covalent bonds are about 400. The ionic lattice of sodium chloride is 786. Chemistry is mostly about which one you get."

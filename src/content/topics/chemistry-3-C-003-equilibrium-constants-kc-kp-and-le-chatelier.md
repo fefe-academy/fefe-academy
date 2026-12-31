@@ -1,11 +1,11 @@
 ---
 title: "Equilibrium Constants: Kc, Kp, and Le Chatelier"
-level: 3
+level: 5
 subject: chemistry
-unit: "C"
-order: 3
+unit: "F"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A flask can look finished while both of its reactions are still running. The equilibrium constant says where the two directions balance."

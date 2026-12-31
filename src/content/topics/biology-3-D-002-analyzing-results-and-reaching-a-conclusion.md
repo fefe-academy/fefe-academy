@@ -2,10 +2,10 @@
 title: "Analyzing Results and Reaching a Conclusion"
 level: 3
 subject: biology
-unit: "D"
+unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The step from numbers to meaning is where many scientific mistakes are made, and it can be done well if you know what the numbers are allowed to say."

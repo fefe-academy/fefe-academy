@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 41
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The two energies of a swinging pendulum, and the equation that ties them together."
@@ -23,7 +23,7 @@ them together.
 **Kinetic energy** is the energy of motion.
 
 $$
-E_k = \frac{1}{2}mv^2
+K = \frac{1}{2}mv^2
 $$
 
 An object's kinetic energy is the work needed to accelerate it from rest
@@ -33,7 +33,7 @@ rest.
 **Gravitational potential energy** is the energy stored because of height.
 
 $$
-E_p = mgh
+U = mgh
 $$
 
 Here $h$ is the height above some chosen reference point, $g$ is the
@@ -48,7 +48,7 @@ picked, and the number changes and the physics does not.
 Now here is the thing that makes it more than two formulas:
 
 $$
-E_k + E_p = \text{constant}
+K + U = \text{constant}
 $$
 
 **The total mechanical energy of an object is the same at every point
@@ -113,9 +113,9 @@ matches it.
 *Step two, the givens:* the mass is 2.0 kg, the speed is 10 m/s, and
 $g = 9.81$ m/s².
 
-*Step three, the formulas:* $E_k = \tfrac{1}{2}mv^2$ and $E_p = mgh$.
+*Step three, the formulas:* $K = \tfrac{1}{2}mv^2$ and $U = mgh$.
 
-*Step four, substitute:* $E_k = \tfrac{1}{2} \times 2.0 \times 10^2 = 100$ J. For the height, $100 = 2.0 \times 9.81 \times h$, so $h = 100/19.62 = 5.1$ m.
+*Step four, substitute:* $K = \tfrac{1}{2} \times 2.0 \times 10^2 = 100$ J. For the height, $100 = 2.0 \times 9.81 \times h$, so $h = 100/19.62 = 5.1$ m.
 
 *Step five, the check:* a 5.1 m fall and a 10 m/s speed are about right for each other, since $v^2 = 2gh$ gives $100 = 2 \times 9.81 \times 5.1$, which is 100.
 

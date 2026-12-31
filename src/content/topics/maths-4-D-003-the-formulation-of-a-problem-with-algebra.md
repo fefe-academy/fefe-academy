@@ -2,10 +2,10 @@
 title: "Formulating a Problem with Algebra"
 level: 4
 subject: maths
-unit: "D"
-order: 3
+unit: "C"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Most of the hard work in a word problem happens before any algebra starts. It happens in deciding what the letters mean."

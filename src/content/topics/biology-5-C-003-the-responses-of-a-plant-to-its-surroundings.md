@@ -1,11 +1,11 @@
 ---
 title: "The Responses of a Plant to Its Surroundings"
-level: 5
+level: 4
 subject: biology
-unit: "C"
+unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A plant can't walk away from trouble, so it answers with chemistry, and a handful of hormones control most of what it does."

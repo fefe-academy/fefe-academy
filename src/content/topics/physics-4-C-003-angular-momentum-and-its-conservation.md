@@ -1,11 +1,11 @@
 ---
 title: "Angular Momentum and Its Conservation"
-level: 4
+level: 5
 subject: physics
-unit: "C"
-order: 3
+unit: "A"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Pull your arms in while you are spinning and you speed up. The quantity that stays the same while you do it is also the reason the Moon is drifting away."

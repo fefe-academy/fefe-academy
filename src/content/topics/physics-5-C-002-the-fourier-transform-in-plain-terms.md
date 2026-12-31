@@ -2,10 +2,10 @@
 title: "The Fourier Transform in Plain Terms"
 level: 5
 subject: physics
-unit: "C"
+unit: "L"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The mathematical prism that takes a chord apart into its pitches, and turns a stubborn integral into a multiplication."

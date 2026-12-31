@@ -2,10 +2,10 @@
 title: "The Coordinate Geometry of the Plane"
 level: 4
 subject: maths
-unit: "C"
-order: 2
+unit: "B"
+order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Descartes put numbers on the plane and turned shapes into algebra. Since then, a line or a circle can be written down as an equation."

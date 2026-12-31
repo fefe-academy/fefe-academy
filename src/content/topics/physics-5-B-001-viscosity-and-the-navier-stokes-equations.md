@@ -2,10 +2,10 @@
 title: "Viscosity and the Navier-Stokes Equations"
 level: 5
 subject: physics
-unit: "B"
+unit: "K"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every drop of water swirling down a drain is described by one line of mathematics, and the ingredient most people have never met is viscosity."
@@ -73,23 +73,23 @@ small element of fluid. In their most common form for an incompressible
 fluid of constant density $\rho$ and constant viscosity $\mu$:
 
 $$
-\rho\left(\frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v}\cdot\nabla)\mathbf{v}\right) = -\nabla p + \mu\nabla^2\mathbf{v} + \rho \mathbf{g}
+\rho\left(\frac{\partial \vec{v}}{\partial t} + (\vec{v}\cdot\nabla)\vec{v}\right) = -\nabla p + \mu\nabla^2\vec{v} + \rho \vec{g}
 $$
 
-Every term has a meaning. $\rho \frac{\partial \mathbf{v}}{\partial
+Every term has a meaning. $\rho \frac{\partial \vec{v}}{\partial
 t}$ is the rate of change of momentum, the inertia of the fluid. 
-$\rho(\mathbf{v}\cdot\nabla)\mathbf{v}$ is the advection of momentum by the
+$\rho(\vec{v}\cdot\nabla)\vec{v}$ is the advection of momentum by the
 fluid's own motion, and it is the term that makes the equations
 nonlinear, because the velocity appears inside a derivative of itself.
 
 $-\nabla p$ is the pressure gradient, the push that drives the flow.
-$\mu\nabla^2\mathbf{v}$ is the viscous force, which smooths out
-differences in velocity. $\rho\mathbf{g}$ is the body force of
+$\mu\nabla^2\vec{v}$ is the viscous force, which smooths out
+differences in velocity. $\rho\vec{g}$ is the body force of
 gravity.
 
 A compressible fluid, such as air close to the speed of sound, needs
 more: the full continuity equation for the density,
-$\partial\rho/\partial t + \nabla\cdot(\rho\mathbf{v}) = 0$, an extra
+$\partial\rho/\partial t + \nabla\cdot(\rho\vec{v}) = 0$, an extra
 viscous term, and usually an equation for the energy. The set is
 strictly harder.
 

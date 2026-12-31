@@ -2,10 +2,10 @@
 title: "Wave Packets and Dispersion"
 level: 5
 subject: physics
-unit: "C"
+unit: "L"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A pulse is a mixture of frequencies, and the mixture does not always travel at the speed of any one of its parts."
@@ -103,7 +103,7 @@ $$
 
 $v_g = v_p/2$. That ratio has a visible consequence: the Kelvin wake
 behind a ship. The two arms of the wake meet the direction of travel at
-an angle of $\arcsin(1/3) = 19.47^\circ$, and the angle is the same for a
+an angle of $\sin^{-1}(1/3) = 19.47^\circ$, and the angle is the same for a
 slow dinghy and a big container ship. It fails for boats that go very
 fast for their length. A study published in 2013 showed that their wakes
 are narrower, because a short hull hardly raises the longest waves.

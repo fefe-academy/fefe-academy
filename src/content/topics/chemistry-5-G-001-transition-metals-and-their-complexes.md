@@ -2,10 +2,10 @@
 title: "Transition Metals and Their Complexes"
 level: 5
 subject: chemistry
-unit: "G"
+unit: "J"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Surround a metal ion with ligands and its d electrons start making color."

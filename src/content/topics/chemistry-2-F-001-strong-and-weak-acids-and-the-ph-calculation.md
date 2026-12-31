@@ -2,10 +2,10 @@
 title: "Strong and Weak Acids, and the pH You Get"
 level: 2
 subject: chemistry
-unit: "F"
-order: 1
+unit: "E"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Acid strength is a number, and once you have it you can work out the pH of anything you like."

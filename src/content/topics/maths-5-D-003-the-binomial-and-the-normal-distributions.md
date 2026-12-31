@@ -2,10 +2,10 @@
 title: "The Binomial and the Normal Distributions"
 level: 5
 subject: maths
-unit: "D"
-order: 3
+unit: "G"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two distributions turn up again and again in statistics. One of them counts successes, and the other is the bell curve."

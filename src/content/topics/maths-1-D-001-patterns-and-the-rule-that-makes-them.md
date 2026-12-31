@@ -2,10 +2,10 @@
 title: "Patterns and the Rule That Makes Them"
 level: 1
 subject: maths
-unit: "D"
+unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Behind a pattern in numbers there is usually a rule. This lesson is about finding that rule, running it forward and backward, and testing it."

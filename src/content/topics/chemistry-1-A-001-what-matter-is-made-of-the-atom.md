@@ -3,9 +3,9 @@ title: "What Matter Is Made Of: The Atom"
 level: 1
 subject: chemistry
 unit: "A"
-order: 1
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Everything you touch is made of atoms that are mostly nothing, and the force that holds them together."

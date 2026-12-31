@@ -2,10 +2,10 @@
 title: "The Limiting Reagent and Percentage Yield"
 level: 4
 subject: chemistry
-unit: "B"
-order: 2
+unit: "C"
+order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One of your reactants runs out first. Which one, and how much product do you actually have?"

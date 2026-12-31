@@ -3,9 +3,9 @@ title: "Nutrition and the Digestive System"
 level: 1
 subject: biology
 unit: "D"
-order: 1
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Food is fuel, building material, and a set of instructions, and your body has to take it apart to get at any of it. Here is how the journey works."

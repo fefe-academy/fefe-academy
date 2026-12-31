@@ -1,11 +1,11 @@
 ---
 title: "Bacteria and Archaea, and How They Differ"
-level: 5
+level: 4
 subject: biology
-unit: "D"
-order: 1
+unit: "B"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Bacteria and archaea look alike under a microscope, yet archaea are more closely related to you than they are to bacteria."

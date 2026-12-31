@@ -1,11 +1,11 @@
 ---
 title: "The Loss of Biodiversity and the Problem of Waste"
-level: 5
+level: 4
 subject: biology
 unit: "A"
-order: 3
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An ecosystem works through its many species and by recycling its matter. Losing species weakens the first, and waste overloads the second."

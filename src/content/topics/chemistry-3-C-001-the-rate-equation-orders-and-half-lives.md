@@ -1,11 +1,11 @@
 ---
 title: "The Rate Equation, Orders, and Half-Lives"
-level: 3
+level: 5
 subject: chemistry
-unit: "C"
-order: 1
+unit: "E"
+order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The order of a reaction is something you measure, because the equation cannot tell you. It says how the speed responds when you change a concentration."

@@ -2,10 +2,10 @@
 title: "Reaction Rates: What Makes a Reaction Faster"
 level: 1
 subject: chemistry
-unit: "F"
+unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Why a reaction speeds up when you warm it, and what a catalyst actually does."

@@ -2,10 +2,10 @@
 title: "The Integral and the Area Under a Curve"
 level: 5
 subject: maths
-unit: "B"
+unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An integral is the area under a curve, and it is also a way of adding up countless tiny contributions. The second meaning is the one the sciences use most."

@@ -1,11 +1,11 @@
 ---
 title: "The Cell Cycle, Mitosis and Meiosis in Depth"
-level: 4
+level: 5
 subject: biology
 unit: "C"
-order: 3
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The same machinery, run with different settings, produces two daughter cells that are identical or four that are all different."

@@ -2,10 +2,10 @@
 title: "The Haber Process, Worked End to End"
 level: 5
 subject: chemistry
-unit: "C"
-order: 3
+unit: "F"
+order: 6
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Fifteen percent of the nitrogen converts on each pass, and 97% converts overall. The gap between those two numbers is the whole plant."

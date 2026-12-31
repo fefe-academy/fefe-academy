@@ -3,9 +3,9 @@ title: "The Main Events in the History of the Earth"
 level: 4
 subject: geology
 unit: "B"
-order: 2
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "From a molten planet to the ice ages to an industrial atmosphere, here is the sequence of events that produced the world we live in."

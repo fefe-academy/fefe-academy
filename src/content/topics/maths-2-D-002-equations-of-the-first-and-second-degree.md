@@ -2,10 +2,10 @@
 title: "Equations of the First and Second Degree"
 level: 2
 subject: maths
-unit: "D"
-order: 2
+unit: "C"
+order: 4
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A linear equation has one answer and a quadratic can have two, one or none. This lesson is about solving both, and about the formula that settles every quadratic."
@@ -139,7 +139,7 @@ Writing every equation in the same form means that a single formula can
 solve all of them.
 
 An equation with two unknowns, such as $y = 2x + 1$, describes a whole
-line or curve. The next lesson is about finding the points that two of
+line or curve. A later lesson is about finding the points that two of
 them have in common.
 
 ## What are the sum and product of the roots?

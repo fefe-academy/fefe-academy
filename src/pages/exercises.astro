@@ -1,10 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
-import { readingOrder, subjectById, levelById, accentOf } from "../lib/course";
+import { readingOrder, subjectById, levelById, accentOf, SUBJECTS, LEVELS, unitsFor, problemSetFor } from "../lib/course";
 import { getCollection } from "astro:content";
 
 /**
- * The exercise sheets.
+ * The printable pages: the problem sets, one per unit, and the exercise
+ * sheets, one per lesson.
  *
  * A sheet is a printable PDF: the questions with room to work, and the
  * answer key at the back. Only the lessons that have one are listed, so
@@ -23,19 +24,73 @@ const numberInLevel = (t: (typeof topics)[number]) => {
   const inLevel = topics.filter((x) => x.data.subject === t.data.subject && x.data.level === t.data.level);
   return inLevel.findIndex((x) => x.id === t.id) + 1;
 };
+
+// The problem sets, by subject and level. Only a unit with a PDF is listed.
+const sets = [...SUBJECTS]
+  .sort((a, b) => a.order - b.order)
+  .map((subject) => ({
+    subject,
+    levels: LEVELS.map((level) => ({
+      level,
+      units: unitsFor(level.id, subject.id)
+        .map((u) => ({ letter: u.letter, title: u.title, pdf: problemSetFor(subject.id, level.id, u.letter) }))
+        .filter((u) => u.pdf),
+    })).filter((l) => l.units.length > 0),
+  }))
+  .filter((s) => s.levels.length > 0);
 ---
 
 <Base
-  title="Exercise sheets"
-  description="The exercise sheets that go with the FEFE Academy lessons. Print one and work through it alongside the lesson it belongs to."
+  title="Problems and exercise sheets"
+  description="Printable problem sets for every unit of the FEFE Academy course, with worked solutions at the back, and exercise sheets with room to work."
 >
   <div class="mx-auto max-w-4xl px-4 pt-12">
-    <h1 class="text-3xl sm:text-4xl">Exercise sheets</h1>
+    <h1 class="text-3xl sm:text-4xl">Problems and exercise sheets</h1>
     <p class="mt-3 max-w-2xl" style="color: var(--muted)">
-      The lessons below have a printable sheet: questions with room to work, and an answer key at
+      Everything here is made to be printed. A problem set collects all the problems of a unit,
+      from the first easy ones to the hard ones, with the worked solutions at the back.
+    </p>
+
+    <h2 class="mt-10 text-2xl" id="problem-sets">Problem sets</h2>
+    <div class="mt-4 space-y-3">
+      {
+        sets.map(({ subject, levels }) => (
+          <details class="tile">
+            <summary class="cursor-pointer font-semibold">
+              {subject.name}
+              <span class="ml-2 text-sm font-normal" style="color: var(--muted)">
+                {levels.reduce((n, l) => n + l.units.length, 0)} sets
+              </span>
+            </summary>
+            {levels.map(({ level, units }) => (
+              <div class="mt-5">
+                <h3 class="text-sm font-black tracking-widest" style="color: var(--faint)">
+                  LEVEL {level.id} · {level.name.toUpperCase()}
+                </h3>
+                <ul class="mt-2">
+                  {units.map((u) => (
+                    <li>
+                      <a href={u.pdf} download class="inline-flex min-h-[44px] items-center gap-2">
+                        <span aria-hidden="true">↓</span>
+                        <span>Unit {u.letter}: {u.title}</span>
+                        <span class="sr-only">(PDF)</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </details>
+        ))
+      }
+    </div>
+
+    <h2 class="mt-12 text-2xl" id="exercise-sheets">Exercise sheets</h2>
+    <p class="mt-3 max-w-2xl" style="color: var(--muted)">
+      These lessons have a sheet of their own: questions with room to work, and an answer key at
       the back. Every lesson also has five questions, with their answers, on its own page.
     </p>
-    <div class="mt-8 space-y-3">
+    <div class="mt-4 space-y-3">
       {
         withSheet.map((t) => {
           const s = subjectById(t.data.subject);

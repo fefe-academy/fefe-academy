@@ -2,10 +2,10 @@
 title: "The Attributes You Can Measure"
 level: 1
 subject: maths
-unit: "B"
+unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every measurement comes down to a short list of basic quantities. Here they are, with their units and the honest way to say how sure you are."

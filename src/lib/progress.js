@@ -9,9 +9,9 @@
  * THE ORDER. The course is read subject, then level, then unit, then
  * lesson inside the unit. `readingOrder()` in course.ts is the one
  * definition of that order and every page uses it; this file must not
- * invent a second one. The server's `lessons` table carries the same
- * four fields (subject, level, unit) and the slugs contain the lesson
- * number, so the order below matches it exactly.
+ * invent a second one. /course.json carries the same four fields
+ * (subject, level, unit, order), taken from the lesson files. The slug
+ * says nothing about the order: a lesson keeps its address when it moves.
  */
 
 /** The subject order the site uses (subjects.json order field). */
@@ -19,17 +19,12 @@ export const SUBJECT_RANK = ["physics", "chemistry", "biology", "geology", "math
 
 /**
  * Sort the shapes into reading order.
- * @param shapes rows of {slug, subject, level, unit}
+ * @param shapes rows of {slug, subject, level, unit, order}
  */
 export function orderShapes(shapes) {
   const sRank = (s) => {
     const i = SUBJECT_RANK.indexOf(s);
     return i < 0 ? 99 : i;
-  };
-  // the lesson number is the tail of the slug: ...-A-003-title
-  const lessonNo = (slug) => {
-    const m = /-(\d{3})-/.exec(slug);
-    return m ? Number(m[1]) : 0;
   };
   const unitRank = (u) => (u || "A").charCodeAt(0) - 64;
   return [...shapes].sort(
@@ -37,7 +32,7 @@ export function orderShapes(shapes) {
       sRank(a.subject) - sRank(b.subject) ||
       a.level - b.level ||
       unitRank(a.unit) - unitRank(b.unit) ||
-      lessonNo(a.slug) - lessonNo(b.slug),
+      (a.order ?? 0) - (b.order ?? 0),
   );
 }
 

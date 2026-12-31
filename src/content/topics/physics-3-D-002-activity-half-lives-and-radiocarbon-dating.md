@@ -1,11 +1,11 @@
 ---
 title: "Activity, Half-Lives and Radiocarbon Dating"
-level: 3
+level: 5
 subject: physics
-unit: "D"
+unit: "J"
 order: 2
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A gram of carbon from living wood gives about fourteen decays a minute. As its carbon-14 runs out the count falls, and the count tells you the age."

@@ -2,10 +2,10 @@
 title: "Equations and How to Solve Them"
 level: 1
 subject: maths
-unit: "D"
+unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-23"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An equation is a claim that two things are equal, and solving one means finding the values that make the claim true. Here is how to do that without guessing."
