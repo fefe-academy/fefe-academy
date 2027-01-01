@@ -912,6 +912,15 @@
    "status": "verified"
   },
   {
+   "id": "biology-2-B",
+   "level": 2,
+   "subject": "biology",
+   "letter": "B",
+   "title": "Food and Diet",
+   "order": 2,
+   "status": "verified"
+  },
+  {
    "id": "biology-2-C",
    "level": 2,
    "subject": "biology",
@@ -936,6 +945,24 @@
    "letter": "E",
    "title": "Nerves and Hormones",
    "order": 5,
+   "status": "verified"
+  },
+  {
+   "id": "biology-2-F",
+   "level": 2,
+   "subject": "biology",
+   "letter": "F",
+   "title": "Senses and Movement",
+   "order": 6,
+   "status": "verified"
+  },
+  {
+   "id": "biology-2-G",
+   "level": 2,
+   "subject": "biology",
+   "letter": "G",
+   "title": "Reproduction",
+   "order": 7,
    "status": "verified"
   },
   {

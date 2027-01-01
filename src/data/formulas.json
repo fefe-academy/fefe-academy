@@ -6866,6 +6866,62 @@
       "when": "from 1 m/s (dull pain) to 100 m/s (muscles)"
     },
     {
+      "topic": "biology-how-much-energy-is-in-your-food",
+      "symbol": "E",
+      "latex": "E = m \\cdot c \\cdot \\Delta T",
+      "meaning": "energy that goes into the water, c = 1 kcal per kg and °C",
+      "units": "kcal",
+      "when": "when you heat water with burning food"
+    },
+    {
+      "topic": "biology-how-much-energy-is-in-your-food",
+      "symbol": "E",
+      "latex": "E = 4\\,m_C + 4\\,m_P + 9\\,m_F",
+      "meaning": "energy; m_C, m_P, m_F are the grams of carbohydrate, protein and fat",
+      "units": "kcal",
+      "when": "for any food with a label"
+    },
+    {
+      "topic": "biology-how-we-breathe-lungs-pressure-and-volumes",
+      "symbol": "\\dot V",
+      "latex": "\\dot V = V_t \\cdot f",
+      "meaning": "air per minute; V_t is the volume of one breath and f the number of breaths per minute",
+      "units": "L/min",
+      "when": "at rest and during exercise"
+    },
+    {
+      "topic": "biology-the-heart-in-numbers",
+      "symbol": "Q",
+      "latex": "Q = V_s \\cdot f",
+      "meaning": "cardiac output; V_s is the stroke volume and f the heart rate",
+      "units": "L/min",
+      "when": "for the heart at rest and during exercise"
+    },
+    {
+      "topic": "biology-reflexes-and-voluntary-movements",
+      "symbol": "t",
+      "latex": "t = \\sqrt{\\frac{2d}{g}}",
+      "meaning": "reaction time; d is the distance fallen, g = 9.8 m/s²",
+      "units": "s",
+      "when": "for an object that's dropped from rest"
+    },
+    {
+      "topic": "biology-how-muscles-work-in-pairs",
+      "symbol": "F_m",
+      "latex": "F_m \\cdot d_m = F_l \\cdot d_l",
+      "meaning": "force of the muscle; d_m its distance from the joint; F_l and d_l the load and its distance",
+      "units": "N, m",
+      "when": "when a limb is held still"
+    },
+    {
+      "topic": "biology-the-menstrual-cycle",
+      "symbol": "D",
+      "latex": "D = L - 14",
+      "meaning": "day of ovulation, counted from the first day of the period; L is the length of the cycle",
+      "units": "days",
+      "when": "as an estimate for regular cycles"
+    },
+    {
       "topic": "biology-from-gene-to-protein",
       "symbol": "DNA → RNA → protein",
       "latex": "\\text{DNA} \\to \\text{RNA} \\to \\text{protein}",
