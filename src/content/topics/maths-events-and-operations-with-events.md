@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "And, or, not: put the outcomes of an experiment into sets and work with them. With a Venn diagram, messy questions suddenly become easy."

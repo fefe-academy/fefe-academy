@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two lines pass each other without meeting, and there's one shortest gap between them. Learn the formula with the triple product, where it comes from, and two other ways to check it."

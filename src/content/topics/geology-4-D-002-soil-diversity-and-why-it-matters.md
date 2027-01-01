@@ -2,7 +2,7 @@
 title: "Soil Diversity and Why It Matters"
 level: 4
 subject: geology
-unit: "D"
+unit: "F"
 order: 2
 status: "available"
 updated: "2026-12-31"

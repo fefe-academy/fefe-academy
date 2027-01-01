@@ -2,10 +2,10 @@
 title: "Bacteria at Work, Zoonoses and Epidemics"
 level: 4
 subject: biology
-unit: "B"
-order: 3
+unit: "C"
+order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "They make your cheese, clean your sewage and swallow oil spills. And from time to time, one of the bad ones jumps from an animal to us. Learn to follow it with numbers."

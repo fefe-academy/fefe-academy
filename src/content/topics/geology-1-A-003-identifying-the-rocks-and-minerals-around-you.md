@@ -2,7 +2,7 @@
 title: "Identifying the Rocks and Minerals Around You"
 level: 1
 subject: geology
-unit: "A"
+unit: "B"
 order: 3
 status: "available"
 updated: "2026-12-23"

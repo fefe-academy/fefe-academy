@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Turn a heap of numbers into a table and a picture. Choose classes, count, draw a histogram, and see what its shape tells you."

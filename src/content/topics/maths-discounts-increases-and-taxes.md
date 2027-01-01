@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One multiplication is enough to raise or lower a price by a percentage, and one division takes you back to the original. Learn to use the multiplier and never fall for a false offer."

@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "To get rid of a root, put it alone on one side and square. But squaring has a price, and it is that wrong solutions can sneak in."

@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A ball has the surface of four of its own shadows, and two thirds of the can it just fits into. Archimedes was so proud of it that he wanted it on his grave."

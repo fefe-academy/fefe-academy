@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Give a triangle three pairs of coordinates and you can find everything about it: sides, angles, area, heights and centers. Then discover a surprise that Euler found."

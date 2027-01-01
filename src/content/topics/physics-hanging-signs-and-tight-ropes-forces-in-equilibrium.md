@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A traffic light, a picture on the wall and a tightrope walker are all at rest, and yet strong forces pull on them. Find each of those forces with two short equations."

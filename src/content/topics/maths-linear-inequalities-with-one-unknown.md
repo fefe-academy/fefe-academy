@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Solve an inequality like an equation, with one dangerous moment: multiply by a negative number, and the sign turns around. Then draw the answer."

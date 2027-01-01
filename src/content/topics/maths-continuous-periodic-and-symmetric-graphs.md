@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Some graphs jump, some repeat forever, and some look the same in the mirror. Learn to spot these habits, and save half of the work."

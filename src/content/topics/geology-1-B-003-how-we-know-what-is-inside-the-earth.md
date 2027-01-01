@@ -2,8 +2,8 @@
 title: "How We Know What Is Inside the Earth"
 level: 1
 subject: geology
-unit: "B"
-order: 3
+unit: "C"
+order: 2
 status: "available"
 updated: "2026-12-23"
 video: null

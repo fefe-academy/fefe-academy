@@ -2,10 +2,10 @@
 title: "Glycolysis and Fermentation, Step by Step"
 level: 5
 subject: biology
-unit: "D"
+unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Ten steps that every living cell on Earth knows by heart. You invest two and get four back. And what do you do when there's no oxygen?"

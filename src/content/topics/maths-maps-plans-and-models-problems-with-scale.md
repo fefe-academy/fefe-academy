@@ -5,7 +5,7 @@ subject: maths
 unit: "P"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "On a map, a whole country fits into your pocket. Learn to go from the map to the world and back, why areas play by another rule, and how to build a model without getting lost in zeros."

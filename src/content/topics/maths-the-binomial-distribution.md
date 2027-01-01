@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Repeat the same yes-or-no trial many times and count the successes. One formula gives the probability of each count, along with its mean and its spread."

@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two points fix a line. Find its equation from two points, or from one point and the slope, and check it in one step."

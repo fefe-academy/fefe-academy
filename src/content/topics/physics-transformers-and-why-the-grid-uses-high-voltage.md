@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two coils and a piece of iron change voltages with almost no loss. Without them there would be no power lines, and the light would stop a few streets from the plant."

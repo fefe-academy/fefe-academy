@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Far away from the origin, many curves turn into straight lines. Learn to find slanted asymptotes, to say on which side the curve runs, and what happens when there's no line at all."

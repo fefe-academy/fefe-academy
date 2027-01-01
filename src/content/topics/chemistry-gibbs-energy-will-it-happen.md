@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One number that says yes, no or it depends on the temperature. Learn to find it, to read its sign and to look for the temperature where the answer changes."

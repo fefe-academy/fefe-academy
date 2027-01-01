@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two small numbers next to a symbol tell you everything that's inside an atom. Learn to read them, and to do it with ions and isotopes too."

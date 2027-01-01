@@ -5,7 +5,7 @@ subject: maths
 unit: "P"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Everyone can say that a squared plus b squared is c squared. Few can say why. With four paper triangles on a table, you can see it in half a minute, and you'll never doubt it again."

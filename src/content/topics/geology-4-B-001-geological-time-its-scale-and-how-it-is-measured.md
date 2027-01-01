@@ -2,7 +2,7 @@
 title: "Geological Time: Its Scale and How It Is Measured"
 level: 4
 subject: geology
-unit: "B"
+unit: "G"
 order: 1
 status: "available"
 updated: "2026-12-31"

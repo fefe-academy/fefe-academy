@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "All the points that obey a rule form a curve. Learn to turn a rule into an equation, and to read the center and the radius from any circle."

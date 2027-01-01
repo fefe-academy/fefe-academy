@@ -2,10 +2,10 @@
 title: "Air Pollution and Temperature Inversions"
 level: 5
 subject: geology
-unit: "D"
+unit: "H"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Twelve thousand people died in London in a few days because of fog, and it wasn't fog. What we throw into the air, what it turns into up there, and why some days it won't leave."

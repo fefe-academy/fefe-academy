@@ -2,7 +2,7 @@
 title: "Ecosystem Dynamics: Energy Flow and Matter Cycles"
 level: 4
 subject: biology
-unit: "A"
+unit: "H"
 order: 1
 status: "available"
 updated: "2026-12-31"

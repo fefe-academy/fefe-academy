@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A circle and a line, a parabola and a hyperbola: systems with squares and products, solved with algebra and understood with a picture."

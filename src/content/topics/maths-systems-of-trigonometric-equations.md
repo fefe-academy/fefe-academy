@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 11
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two angles, two equations. Substitute, add, or square, and keep track of all the turns. From simple pairs to a robot arm."

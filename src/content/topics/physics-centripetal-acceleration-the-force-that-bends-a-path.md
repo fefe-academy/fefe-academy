@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 11
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A car that takes a bend at constant speed is accelerating all the time. Find out which way the acceleration points, how large it is, and which force has to supply it."

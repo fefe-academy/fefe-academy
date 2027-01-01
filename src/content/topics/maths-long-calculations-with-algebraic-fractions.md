@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Fractions inside fractions, four operations in one line, and letters everywhere. With a good order, each of these monsters shrinks to something small."

@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Receipts, exchange rates, phone plans and discounts: money is where decimals live. Work through the problems you'll really meet, and learn to find the catch in an offer."

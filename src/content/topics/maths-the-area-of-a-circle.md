@@ -5,7 +5,7 @@ subject: maths
 unit: "O"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Cut a pizza into many thin slices, lay them side by side, and suddenly you're looking at a rectangle. That's where pi times r squared comes from, and why big pizzas are a bargain."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A decision chart, twelve worked examples and a few traps. After this lesson, a compound of two elements will hold no secrets for you."

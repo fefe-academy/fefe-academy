@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A graph can be unbroken and still have a corner. Check continuity first, then the slopes on both sides, and find the parameters that make a smooth join."

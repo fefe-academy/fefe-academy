@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One method solves every linear system and tells you how many solutions it has. Practice it with one solution, with infinitely many, with none, and with more unknowns than equations."

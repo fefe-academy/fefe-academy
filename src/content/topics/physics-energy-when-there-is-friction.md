@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Friction doesn't destroy energy, it collects a toll for each meter. Write one balance that includes slopes, springs, motors and rough floors."

@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Coffee blends, acid and gold rings: whatever you mix, one thing stays the same. Solve every mixture problem with one table."

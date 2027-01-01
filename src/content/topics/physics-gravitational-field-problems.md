@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Five complete problems, from planets with unknown data to spacecraft that change orbit. Everything about gravity together, solved with the order of a blackboard."

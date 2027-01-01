@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 11
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A third of the cake, then half of the rest. Three small words send most people the wrong way. Learn to draw a bar, keep an eye on the whole, and solve fraction stories step by step."

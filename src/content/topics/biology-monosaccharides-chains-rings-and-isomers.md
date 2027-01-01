@@ -2,10 +2,10 @@
 title: "Monosaccharides: Chains, Rings and Isomers"
 level: 5
 subject: biology
-unit: "A"
-order: 3
+unit: "B"
+order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Learn to draw sugars the way a biochemist does: from the straight chain to the ring, and from one ring to the next. One bond pointing up or down decides whether you can eat it."

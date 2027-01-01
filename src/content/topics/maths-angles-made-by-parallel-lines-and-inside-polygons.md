@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One angle at a railroad crossing gives you seven more. From there, you can prove why a triangle has 180 degrees, and find the angles of every polygon."

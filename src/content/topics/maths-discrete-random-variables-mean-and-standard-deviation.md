@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Turn chance into numbers: what you win on average, how much it varies, and why the insurance company sleeps well at night."

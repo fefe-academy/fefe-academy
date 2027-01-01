@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "At the top of a hill, the ground is flat. That simple thought turns the derivative into the best tool there is for finding the largest, the cheapest or the strongest."

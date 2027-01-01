@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Use the table backward to find a limit, a mean or a standard deviation. Learn to set up one or two equations from percentages."

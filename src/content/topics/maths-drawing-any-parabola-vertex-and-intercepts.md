@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 11
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "y = ax² + bx + c in four steps: which way it opens, the vertex, the intercepts and a mirror point. Then read what the drawing tells you."

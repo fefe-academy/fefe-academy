@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Problems that hide their equations well. Digits that swap places, people who were once as old as somebody else, and metals melted together."

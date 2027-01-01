@@ -2,10 +2,10 @@
 title: "Excretion Compared"
 level: 4
 subject: biology
-unit: "C"
-order: 5
+unit: "E"
+order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "What do you do with leftover nitrogen? A fish throws it into the sea, a bird leaves it on your car, and you take it to the bathroom. It all depends on the water you have."

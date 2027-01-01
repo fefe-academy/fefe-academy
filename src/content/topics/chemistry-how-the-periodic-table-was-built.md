@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Triads, octaves, a deck of cards and a teacher who left gaps for elements that nobody had seen. The story of a table, and the number that finally gave it its order."

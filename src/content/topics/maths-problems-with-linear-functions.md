@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Break-even points, candles, meeting trains and prices with steps: set up lines from stories and read the answers from where they cross."

@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Degrees come from ancient astronomers. Radians come from the circle itself, and with them the formulas for arcs and sectors become as simple as possible."

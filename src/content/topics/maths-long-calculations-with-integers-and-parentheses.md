@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A long line of numbers, signs and parentheses looks like a tangle. Learn in which order to untie it, how to write it down so that nothing gets lost, and where most people slip."

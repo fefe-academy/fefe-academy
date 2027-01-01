@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "If you save the same amount every month, each payment grows for a different time. One neat trick adds them all up in a single line."

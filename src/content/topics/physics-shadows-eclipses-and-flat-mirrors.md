@@ -5,7 +5,7 @@ subject: physics
 unit: "H"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A shadow can measure a tree, the Moon can hide the Sun, and a mirror can show you a person who isn't there. All of it follows from one fact: light goes straight."

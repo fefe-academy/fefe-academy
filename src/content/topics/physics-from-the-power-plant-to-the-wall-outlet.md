@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Behind every switch there is a machine turning, maybe hundreds of kilometers away. Follow the electricity home, and find out why it travels at 400,000 volts."

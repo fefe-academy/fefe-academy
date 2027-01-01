@@ -2,7 +2,7 @@
 title: "Humoral and Cellular Immunity, and the Artificial Kinds"
 level: 5
 subject: biology
-unit: "F"
+unit: "M"
 order: 2
 status: "available"
 updated: "2026-12-31"

@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Where does the money go when you pay back a loan? See why the first payments are nearly all interest, and work out the monthly payment yourself."

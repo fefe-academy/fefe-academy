@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A line can be written in four different ways, and every problem has its favorite. Learn to change between them without getting lost, even when a component of the direction is zero."

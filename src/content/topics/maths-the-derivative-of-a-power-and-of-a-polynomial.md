@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One simple rule finds the slope of every polynomial at every point: bring the exponent down and lower it by one. See where it comes from, and what it is good for."

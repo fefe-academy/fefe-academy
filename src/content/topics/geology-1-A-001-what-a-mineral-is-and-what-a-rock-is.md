@@ -2,7 +2,7 @@
 title: "What a Mineral Is and What a Rock Is"
 level: 1
 subject: geology
-unit: "A"
+unit: "B"
 order: 1
 status: "available"
 updated: "2026-12-23"

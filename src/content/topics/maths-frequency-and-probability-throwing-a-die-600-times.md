@@ -5,7 +5,7 @@ subject: maths
 unit: "S"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Throw a die six times, and anything can happen. Throw it 600 times, and it becomes almost predictable. Learn what chance does in the long run, and how to measure a chance that nobody can calculate."

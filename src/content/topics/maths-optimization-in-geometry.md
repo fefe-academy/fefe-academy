@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The largest rectangle under a curve, the closest point, the cone in a sphere. Learn to set up geometric problems with one variable and to recognize when symmetry gives the answer away."

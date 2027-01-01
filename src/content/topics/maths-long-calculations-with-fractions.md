@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Parentheses, powers and all four operations, with fractions everywhere. There's nothing new to learn, only a good way of writing it down and the patience to go one line at a time."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One element has more compounds than most of the others put together. See what makes carbon special, the three ways it bonds, and how to read and draw the formulas of its molecules."

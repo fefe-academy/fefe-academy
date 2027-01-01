@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Put two equations under each other and add them, and with a bit of luck one unknown just vanishes. Learn how to help luck along, and when this method beats all the others."

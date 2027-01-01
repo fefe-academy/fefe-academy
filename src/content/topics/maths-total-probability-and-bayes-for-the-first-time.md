@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Several roads lead to the same result. How likely is the result, and if it happens, which road was it? Two formulas, one tree."

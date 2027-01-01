@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The coefficients of a quadratic already know the sum and the product of its solutions. Use it to solve in your head, to check, and to build equations to order."

@@ -5,7 +5,7 @@ subject: maths
 unit: "O"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Every area formula is the area of a rectangle in disguise. See where each one comes from, then break complicated shapes into pieces you know."

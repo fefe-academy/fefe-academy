@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Fractions in an equation scare a lot of people, and there's no reason to keep them. Multiply everything by the right number, and they're gone in a single line."

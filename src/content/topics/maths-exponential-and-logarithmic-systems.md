@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two unknowns, hidden in exponents and logarithms. One good substitution or one law of logarithms turns the whole thing into a system you already know."

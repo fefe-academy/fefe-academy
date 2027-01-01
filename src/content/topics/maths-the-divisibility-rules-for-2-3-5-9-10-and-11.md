@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Does 9 go into 12,345,678? You can find out in five seconds without dividing. Learn the quick tests, and see why adding up digits works like magic but isn't."

@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "If you know how to multiply with signs, you already know how to divide with them. See why minus divided by minus is plus, and learn the quick way to find the sign of a long product."

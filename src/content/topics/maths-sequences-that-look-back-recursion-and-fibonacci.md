@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Some rules don't tell you the value, only how to get from one term to the next. Meet recursion, and the most famous sequence of all."

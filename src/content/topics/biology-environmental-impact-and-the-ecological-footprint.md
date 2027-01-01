@@ -2,10 +2,10 @@
 title: "Environmental Impact and the Ecological Footprint"
 level: 4
 subject: biology
-unit: "A"
+unit: "H"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How many Earths would we need if everyone lived like you? Learn to measure your mark on the planet, and how it's decided whether a dam or a road gets built."

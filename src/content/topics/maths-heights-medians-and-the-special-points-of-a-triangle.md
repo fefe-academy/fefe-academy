@@ -5,7 +5,7 @@ subject: maths
 unit: "N"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Balance a cardboard triangle on a pencil, or find the spot that's fair for all its corners. Every triangle has four special points, and each of them is good for something."

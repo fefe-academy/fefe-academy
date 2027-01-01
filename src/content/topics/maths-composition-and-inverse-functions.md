@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Put one machine behind another, or run a machine backward. Learn to compose functions, to find the inverse, and to tell when there isn't any."

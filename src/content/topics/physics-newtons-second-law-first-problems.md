@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One equation tells you how hard to push, how fast something will speed up and how heavy it is. Solve it step by step, with one force, with two and with a rope."

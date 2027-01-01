@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Expand (a + b) to any power without multiplying parentheses. A triangle of numbers does the work, and it is worth knowing where those numbers come from."

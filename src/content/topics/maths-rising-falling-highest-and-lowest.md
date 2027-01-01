@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Where does a graph climb, where does it fall, and how fast? Learn to describe a curve, find its peaks and valleys, and measure its average rate of change."

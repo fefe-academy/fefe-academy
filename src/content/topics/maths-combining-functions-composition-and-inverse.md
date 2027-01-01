@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 12
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Put one machine behind another, and you get a new function. Put it into reverse, and you get the inverse. Learn when that works, and what the two graphs have to do with each other."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Fill the electrons in order and the address of an element in the periodic table appears by itself. So does the way it will behave."

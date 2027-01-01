@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How many license plates, menus, and passwords are there? One multiplication answers all of them, if you ask the right question at each step."

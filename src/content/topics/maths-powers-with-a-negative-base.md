@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A tiny pair of parentheses decides whether the answer is plus nine or minus nine. Learn how signs behave in powers, and why even and odd exponents make all the difference."

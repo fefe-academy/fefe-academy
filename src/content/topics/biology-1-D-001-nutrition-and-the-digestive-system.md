@@ -2,7 +2,7 @@
 title: "Nutrition and the Digestive System"
 level: 1
 subject: biology
-unit: "D"
+unit: "G"
 order: 2
 status: "available"
 updated: "2026-12-31"

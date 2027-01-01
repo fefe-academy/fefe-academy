@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A mountain you can't climb, a river you can't cross, a course in the fog: measure what you can't reach, with two angles and one length."

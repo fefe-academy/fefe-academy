@@ -2,10 +2,10 @@
 title: "Radiometric Dating"
 level: 4
 subject: geology
-unit: "B"
+unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Atoms that go off like popcorn at a rate nobody can hurry or slow down. With them we know the age of a mummy, of a volcano and of the Earth. Learn to do the sums."

@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 14
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Tables of prices, moves and ages turn into matrix products. Learn to set up the tables so that the multiplication means something, and read the answer in words."

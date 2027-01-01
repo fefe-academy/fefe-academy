@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Squeeze it, heat it, let it out. Five kinds of problems about gases, each solved with one formula and a thermometer in kelvins."

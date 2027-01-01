@@ -2,8 +2,8 @@
 title: "Coordination: The Nervous System and the Endocrine System"
 level: 4
 subject: biology
-unit: "C"
-order: 6
+unit: "F"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

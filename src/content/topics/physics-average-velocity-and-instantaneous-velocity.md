@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A trip at an average of 80 km/h can include a stop for lunch and a speeding ticket. Learn what an average hides, and why you can't average two speeds just like that."

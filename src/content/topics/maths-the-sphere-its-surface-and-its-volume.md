@@ -5,7 +5,7 @@ subject: maths
 unit: "Q"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A ball has exactly as much surface as four of its own shadows, and it fills two thirds of the can around it. Learn both formulas, and why soap bubbles, planets and hot soup all know them."

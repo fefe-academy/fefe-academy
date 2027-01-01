@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three small laws let you change the order, regroup and split numbers in a multiplication. They turn 25 × 36 into something you can do while tying your shoes."

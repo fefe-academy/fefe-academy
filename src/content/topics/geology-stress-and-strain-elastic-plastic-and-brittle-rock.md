@@ -2,10 +2,10 @@
 title: "Stress and Strain: Elastic, Plastic and Brittle Rock"
 level: 5
 subject: geology
-unit: "A"
-order: 5
+unit: "B"
+order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "You can bend a rock. All you need is heat, pressure and ten million years. Learn why the same limestone breaks above and flows like toffee below."

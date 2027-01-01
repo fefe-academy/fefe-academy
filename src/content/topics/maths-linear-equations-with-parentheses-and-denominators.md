@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Long linear equations with brackets, minus signs and fractions. One fixed order of work turns every one of them into x equals something."

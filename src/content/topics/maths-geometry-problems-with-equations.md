@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The angles of a triangle, a fence around a garden, a strip of paper folded into a box: shapes are full of equations. Learn to find the one that's hiding in the drawing."

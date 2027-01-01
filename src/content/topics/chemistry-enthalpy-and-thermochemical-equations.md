@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Most reactions happen in open air, and there the heat has a name of its own. Learn to read it, to draw it and to calculate with it."

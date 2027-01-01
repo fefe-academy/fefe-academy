@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Find the middle of a segment, cut it in any ratio, mirror a point, and find out whether three points lie on one line, all with simple vectors."

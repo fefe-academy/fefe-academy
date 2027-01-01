@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Read a graph like a hiker reads a mountain: where it goes up, where it goes down, where the peaks are, and how steep it is on average between two points."

@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Twice as much in, twice as much out: that's the simplest function there is, and its graph is a straight line through the origin. Learn to recognize it and to read its one number."

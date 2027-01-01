@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A steel ship floats and a steel nail sinks. Find out what really decides it, how to measure it in your kitchen, and how a king's crown was put to the test."

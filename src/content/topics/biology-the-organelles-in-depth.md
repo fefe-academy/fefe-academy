@@ -2,10 +2,10 @@
 title: "The Organelles in Depth"
 level: 5
 subject: biology
-unit: "C"
-order: 1
+unit: "E"
+order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Follow a protein from the moment it's written until it leaves the cell with its stamp on. Post office, power plant, recycling center: who does what, and how we know."

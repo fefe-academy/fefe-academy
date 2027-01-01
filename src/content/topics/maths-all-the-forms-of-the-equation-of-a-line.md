@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One line can be written in six ways. Learn what each form shows you at a glance, and how to change one into another without learning six formulas."

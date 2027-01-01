@@ -5,7 +5,7 @@ subject: physics
 unit: "J"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Only four forces run the universe, from the fall of an apple to the heart of a star. Compare them, and see how giant machines take matter apart to study them."

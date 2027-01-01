@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Prove that an equation has a solution, or exactly one, without solving it. Continuity does the first job and the derivative the second."

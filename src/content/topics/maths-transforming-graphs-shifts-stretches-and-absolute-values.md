@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "You know ten graphs by heart, and with a few simple moves, they become ten thousand. Learn to shift, stretch, mirror and fold them."

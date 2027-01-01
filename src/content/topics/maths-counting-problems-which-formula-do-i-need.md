@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Arrangement, permutation, combination? Two questions are enough to find out. And then, a whole set of problems where the trick is not the formula."

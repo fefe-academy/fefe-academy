@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How many ways can you arrange the letters of BANANA? Fewer than you think, because swapping two A's changes nothing. Here's how to count without counting double."

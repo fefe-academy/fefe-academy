@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Add, multiply and divide polynomials as surely as you do with whole numbers, and learn to keep everything in its column so that nothing gets lost."

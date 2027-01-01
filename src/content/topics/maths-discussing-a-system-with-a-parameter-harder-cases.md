@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two parameters, a parameter on the right side, or a system that isn't square. Learn to keep the discussion tidy when there are many cases."

@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Which plan, which gym, which printer is cheaper? It always depends. Learn to turn offers into lines, to find the point where it flips, and to give somebody good advice."

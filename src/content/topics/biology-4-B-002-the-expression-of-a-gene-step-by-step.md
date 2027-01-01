@@ -2,7 +2,7 @@
 title: "The Expression of a Gene, Step by Step"
 level: 5
 subject: biology
-unit: "B"
+unit: "J"
 order: 2
 status: "available"
 updated: "2026-12-31"

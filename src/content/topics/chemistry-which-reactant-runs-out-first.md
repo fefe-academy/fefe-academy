@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two reactants rarely arrive in the right proportion. Learn to find the one that stops the reaction, to calculate what you really get, and what's left in the flask at the end."

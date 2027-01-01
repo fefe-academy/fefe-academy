@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How do you calculate the hundredth power of a matrix by hand? Look for a pattern, prove it, or split the matrix into two easy pieces."

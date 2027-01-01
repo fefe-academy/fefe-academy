@@ -2,10 +2,10 @@
 title: "Ecological Pyramids and Energy"
 level: 4
 subject: biology
-unit: "A"
+unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Why are there so few lions and so much grass? Follow a day of sunlight up the food chain, count what is lost at each step and find out how many people a field can feed."

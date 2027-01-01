@@ -2,10 +2,10 @@
 title: "Types of Eruption and Volcanic Landforms"
 level: 5
 subject: geology
-unit: "B"
-order: 4
+unit: "D"
+order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "From a river of lava that you can walk next to, to a cloud that runs at 300 km/h. What decides which one it's going to be, and what's left on the landscape afterward."

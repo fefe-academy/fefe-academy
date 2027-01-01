@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The shadow of one arrow on another, and the quickest way to turn an arrow by 90 degrees. Two small tools that solve half of plane geometry."

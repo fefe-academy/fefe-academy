@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Through this line, parallel to that one, at a distance of five: conditions tell you which plane is meant. Learn to turn every sentence into a vector or an equation."

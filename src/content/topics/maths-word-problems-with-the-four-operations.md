@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The arithmetic is usually the easy part. Learn a way of reading a problem that tells you what to add, what to multiply and what to leave alone, with worked examples and a few traps."

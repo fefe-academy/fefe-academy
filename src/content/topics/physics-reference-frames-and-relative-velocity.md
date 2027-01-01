@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "You are sitting still and flying around the Sun at 30 km/s, both at once. Motion only makes sense when you say with respect to what, and then velocities can be added and subtracted."

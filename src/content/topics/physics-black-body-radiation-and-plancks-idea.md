@@ -5,7 +5,7 @@ subject: physics
 unit: "I"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Heat a piece of iron and it glows red, then orange, then white. Explaining those colors broke classical physics, and one desperate formula started the quantum age."

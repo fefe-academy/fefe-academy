@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "From a cubic with a secret root to an equation with six solutions: how to take any polynomial apart, and what its factors tell you."

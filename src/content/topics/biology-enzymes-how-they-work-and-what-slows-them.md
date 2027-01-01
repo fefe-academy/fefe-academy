@@ -2,10 +2,10 @@
 title: "Enzymes: How They Work and What Slows Them"
 level: 5
 subject: biology
-unit: "A"
-order: 7
+unit: "C"
+order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Without them, digesting lunch would take you fifty years. Learn how they hurry things up, how to read their graph and how a poison or a medicine jams them."

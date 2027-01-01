@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When the unknown is squared, there can be two answers, one, or none at all. Learn to solve the easy kinds with a square root, a common factor and a little riddle about two numbers."

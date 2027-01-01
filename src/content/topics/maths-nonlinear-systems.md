@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A line can miss a parabola, touch it or cut it twice. Solve the system by substitution, elimination or a change of variable, and let the drawing check you."

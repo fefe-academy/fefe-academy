@@ -5,7 +5,7 @@ subject: chemistry
 unit: "H"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One table, sorted by strength, tells you who steals electrons from whom. Build a battery on paper, find its voltage and predict what acid will do to a coin."

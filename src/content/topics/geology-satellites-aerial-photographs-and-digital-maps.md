@@ -2,10 +2,10 @@
 title: "Satellites, Aerial Photographs and Digital Maps"
 level: 5
 subject: geology
-unit: "G"
+unit: "K"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How can you see from 700 kilometers up that a field is thirsty, that a volcano has swelled by three centimeters or that a glacier is leaving? Eyes that see colors you don't, and maps made of layers."

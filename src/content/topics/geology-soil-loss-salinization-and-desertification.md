@@ -2,10 +2,10 @@
 title: "Soil Loss, Salinization and Desertification"
 level: 5
 subject: geology
-unit: "E"
+unit: "I"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The Sahara isn't on the march. We're making desert right where we are, and we can also undo it. How much soil goes with each storm, and the best tricks for stopping it."

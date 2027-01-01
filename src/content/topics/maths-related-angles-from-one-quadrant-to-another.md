@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The calculator gives you one angle, but the unit circle always has a second one. Mirror the acute angle to the other quadrants, and you know all the values."

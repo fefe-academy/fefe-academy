@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Do tall people have big feet? Turn a cloud of points into one number between −1 and 1, and learn what it says and what it will never say."

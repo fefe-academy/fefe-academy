@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One small piece repeated forever: border patterns, tiled walls and why five-cornered tiles don't fit. Learn to find the motif and the movements behind a pattern."

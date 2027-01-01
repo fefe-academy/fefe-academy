@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The same force holds the Moon up there and your shoes down here. Learn what happens to it when masses double or distances triple, without touching a calculator."

@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Science measures things from the nucleus of an atom to the whole universe. Powers of ten keep the zeros under control and let you check any result in your head."

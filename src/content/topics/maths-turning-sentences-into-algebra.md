@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Five less than twice a number: it sounds like a riddle, and it's only three symbols long. Learn to translate from English into algebra, including the sentences that set a trap for you."

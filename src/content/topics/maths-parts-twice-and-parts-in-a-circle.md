@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Some products need integration by parts twice, and with others you end up at the same integral again. Learn to organize the work in a table and to solve for the unknown integral."

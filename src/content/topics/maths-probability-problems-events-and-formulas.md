@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Urns, tests, factories and games: a collection of problems that use every rule at once. Learn to choose between a tree, a table and a formula."

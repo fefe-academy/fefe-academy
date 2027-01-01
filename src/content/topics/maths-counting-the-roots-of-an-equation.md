@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "You often can't solve an equation, but you can say exactly how many solutions it has. Combine Bolzano, Rolle and the sign of the derivative into one clean argument."

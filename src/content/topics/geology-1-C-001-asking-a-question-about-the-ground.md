@@ -2,7 +2,7 @@
 title: "Asking a Question About the Ground"
 level: 1
 subject: geology
-unit: "C"
+unit: "F"
 order: 1
 status: "available"
 updated: "2026-12-23"

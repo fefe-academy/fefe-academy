@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Multiply by the common denominator and the fractions are gone. Then check every solution, because some of them were never there to begin with."

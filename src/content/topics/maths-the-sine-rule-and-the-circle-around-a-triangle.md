@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "In every triangle, each side divided by the sine of its opposite angle gives the same number. Find out which number that is, and when there are two triangles."

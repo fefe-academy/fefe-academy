@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The same checklist as for polynomials, but with domains that bite, one-sided limits and vertical tangents. Work through five functions from start to finish."

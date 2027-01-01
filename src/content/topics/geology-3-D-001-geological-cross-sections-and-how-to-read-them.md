@@ -2,7 +2,7 @@
 title: "Geological Cross-Sections and How to Read Them"
 level: 3
 subject: geology
-unit: "D"
+unit: "F"
 order: 2
 status: "available"
 updated: "2026-12-31"

@@ -5,7 +5,7 @@ subject: maths
 unit: "O"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two trapezoids make a parallelogram, and a rhombus sits exactly in the middle of a rectangle. Two small ideas, and you can find the area of almost anything with four sides."

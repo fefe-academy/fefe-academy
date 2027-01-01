@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "An equation is a pair of scales that hangs perfectly level. Whatever you do to one side, you do to the other. Learn to peel away the numbers until the unknown stands there alone."

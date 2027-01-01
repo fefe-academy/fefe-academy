@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Amines smell of fish, amides make nylon and your muscles, and nitriles hold up a sweater. What a single nitrogen can do to a carbon chain."

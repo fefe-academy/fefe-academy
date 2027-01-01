@@ -5,7 +5,7 @@ subject: maths
 unit: "R"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The same numbers can be a clear picture or a mess. Learn which chart answers which question, how to draw it, and how to turn a percentage into a slice of exactly the right size."

@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Out of all the lines through a cloud of dots, one fits best. Learn to find it, to predict with it, and to tell how far you can trust the prediction."

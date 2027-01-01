@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Round and square brackets, infinity and absolute values: a short way to write everything from here to there, with the ends or without them."

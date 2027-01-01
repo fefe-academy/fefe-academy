@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "With the derivative, you can write the equation of the line that just touches a curve. It takes three steps, and the hard problems only change the order of them."

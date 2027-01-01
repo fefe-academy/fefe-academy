@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Draw any line through a point and a circle, multiply two lengths, and you always get the same number. What this number can do for you."

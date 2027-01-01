@@ -5,12 +5,12 @@ subject: maths
 unit: "A"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A few rules let you find most determinants with hardly any calculation. See what happens when you swap rows, pull out a factor or add one row to another."
 ---
-A determinant of order 3 has six products. One of order 10 would have over three million, and for order 25, all the computers in the world wouldn't finish before the Sun burns out. Nobody calculates them that way. People use a handful of properties instead, which turn a horrible determinant into one where nearly everything's zero. They're also what the trickiest questions about matrices are made of.
+A determinant of order 3 has six products. One of order 10 would have over three million, and for order 30, a fast laptop wouldn't finish before the Sun burns out. Nobody calculates them that way. People use a handful of properties instead, which turn a horrible determinant into one where nearly everything's zero. They're also what the trickiest questions about matrices are made of.
 
 ## The properties, one by one
 

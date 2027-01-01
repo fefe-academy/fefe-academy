@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Find a line through a point that touches two given lines, or the one that's perpendicular to both. Learn two methods that always work: two planes, or two unknown points."

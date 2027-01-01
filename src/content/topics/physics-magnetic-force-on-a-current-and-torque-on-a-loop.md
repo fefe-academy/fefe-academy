@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "If a magnetic field pushes moving charges, it pushes wires too. From that push come electric motors, speakers and the needle of a compass."

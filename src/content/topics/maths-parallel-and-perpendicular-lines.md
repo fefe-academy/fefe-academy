@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Equal slopes mean parallel, and slopes that multiply to minus one mean a right angle. With these two facts, you can find feet, heights and mirror images."

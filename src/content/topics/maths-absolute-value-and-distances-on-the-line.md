@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two bars that measure distance. With that one picture, you can solve equations and inequalities with absolute values without getting lost in cases."

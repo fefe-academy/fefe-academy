@@ -2,10 +2,10 @@
 title: "Puberty and Adolescence"
 level: 1
 subject: biology
-unit: "D"
+unit: "G"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Your body has decided to rebuild itself without asking you. What is changing, why it happens to each person at a different time and why your head feels like that."

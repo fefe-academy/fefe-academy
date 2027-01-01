@@ -5,7 +5,7 @@ subject: maths
 unit: "N"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Give someone three pieces of information over the phone, and they can build exactly your triangle. But only if you choose the right three. Learn the three recipes, and the one that fails."

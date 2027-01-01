@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "An angle isn't a length and isn't an area. It's how far you've turned. Learn to read a protractor without falling for its second scale, and to draw any angle you like."

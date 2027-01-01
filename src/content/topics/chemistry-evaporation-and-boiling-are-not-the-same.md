@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Wet clothes dry at 15 °C, although water boils at 100. See how a liquid can become a gas without boiling, why sweat cools you down, and why it's hard to cook beans on a mountain."

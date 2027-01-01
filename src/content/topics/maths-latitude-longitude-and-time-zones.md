@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two angles are enough to find any place on Earth. Learn how they work, how far apart places are, and what time it is on the other side."

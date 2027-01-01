@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Multiply along the branches, add the paths. Two-step experiments become easy once you draw the tree, and it matters whether the first marble goes back."

@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When all outcomes are equally likely, probability is counting. Learn to count with combinations and permutations, and to check the answer with a tree."

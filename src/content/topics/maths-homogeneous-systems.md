@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When every right side is zero, there's always a solution. The question is whether there's another one, and a single determinant decides it."

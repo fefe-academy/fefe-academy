@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Join arrows tip to tail, or simply add their components. Learn what stretching does, when two vectors are parallel, and how to build any vector out of two others."

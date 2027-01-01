@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 11
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Rust, breath, bleach and batteries are one kind of reaction: electrons change owners. Learn to follow them with oxidation numbers, and to predict which metal wins."

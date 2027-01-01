@@ -2,7 +2,7 @@
 title: "Coordination and the Senses"
 level: 1
 subject: biology
-unit: "D"
+unit: "G"
 order: 4
 status: "available"
 updated: "2026-12-31"

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Is it strong or weak? That is the only decision. After it, one line or one quadratic equation. Fifteen cases, from battery acid to bleach."

@@ -2,7 +2,7 @@
 title: "How the Internal and the External Processes Differ"
 level: 3
 subject: geology
-unit: "C"
+unit: "E"
 order: 1
 status: "available"
 updated: "2026-12-31"

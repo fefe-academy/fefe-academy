@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "You live at the bottom of an ocean of air, and it presses on you with the weight of a car. See how it was weighed and how it announces the rain."

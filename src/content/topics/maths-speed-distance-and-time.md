@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 11
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How fast, how far, how long? With two of them you can always find the third. Learn to do it without a magic triangle, and don't fall for the average speed trap."

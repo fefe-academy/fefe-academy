@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A pin, a second pin, and a loop of string: that's how you draw the path of a planet. The equation of the ellipse, its foci, and what they can do."

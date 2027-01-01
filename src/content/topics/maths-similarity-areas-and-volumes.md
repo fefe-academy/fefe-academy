@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Double the size of something, and its area grows four times and its volume eight times. That one fact explains pizzas, maps, ants and giants."

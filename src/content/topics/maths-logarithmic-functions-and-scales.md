@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A logarithm grows, but so slowly that you can hardly see it. That makes it the perfect ruler for sounds, earthquakes and acids."

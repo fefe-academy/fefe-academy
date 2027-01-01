@@ -2,7 +2,7 @@
 title: "Metabolism, Anabolism and Catabolism"
 level: 5
 subject: biology
-unit: "D"
+unit: "G"
 order: 1
 status: "available"
 updated: "2026-12-31"

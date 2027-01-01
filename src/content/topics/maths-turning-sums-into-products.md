@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two sounds of almost the same pitch make a beat. Behind it there's a formula that turns a sum of sines into a product, and it also solves equations."

@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A taxi costs money before it even moves. Learn what the second number in y = mx + b does, and how to write down the equation of any line you see."

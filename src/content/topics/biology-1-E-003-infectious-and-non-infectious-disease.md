@@ -2,7 +2,7 @@
 title: "Infectious and Non-Infectious Disease"
 level: 1
 subject: biology
-unit: "E"
+unit: "H"
 order: 4
 status: "available"
 updated: "2026-12-31"

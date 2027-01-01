@@ -5,7 +5,7 @@ subject: maths
 unit: "Q"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Cut a cardboard box along its edges and unfold it. The flat shape is called a net, and it shows you in one look how much material you need. Learn to draw one and to calculate with it."

@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One trip gives three graphs, and each can be drawn from another. The slope takes you down the chain and the area takes you back up."

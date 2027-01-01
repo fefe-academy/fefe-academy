@@ -5,7 +5,7 @@ subject: maths
 unit: "S"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two dice, two draws from a bag, two chances in a game show. As soon as something happens in two steps, a picture saves you. Learn when to multiply, when to add, and when to go around the back."

@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Find the point where the whole weight seems to act, and predict whether an object will stand, lean or fall."

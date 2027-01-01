@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The average height of a function, and the proof that a continuous function really takes it somewhere. Learn to calculate it and to use it for temperatures, currents and speeds."

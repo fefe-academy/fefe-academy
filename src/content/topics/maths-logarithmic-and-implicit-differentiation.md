@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "For x to the x, and for curves that don't let you solve for y, there are two elegant tricks. Both of them rest on the chain rule."

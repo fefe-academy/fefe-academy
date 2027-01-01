@@ -2,7 +2,7 @@
 title: "Natural Hazards and the Risks They Carry"
 level: 3
 subject: geology
-unit: "C"
+unit: "E"
 order: 2
 status: "available"
 updated: "2026-12-31"

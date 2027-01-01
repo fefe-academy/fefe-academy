@@ -2,10 +2,10 @@
 title: "Chemosynthesis and Building Molecules"
 level: 5
 subject: biology
-unit: "D"
-order: 8
+unit: "H"
+order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A world without the Sun at the bottom of the sea, and the other half of metabolism: how a cell builds sugars, fats and proteins from almost nothing."

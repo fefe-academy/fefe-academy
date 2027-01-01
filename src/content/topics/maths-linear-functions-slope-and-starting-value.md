@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "y = mx + b says it all: where you start and how fast you go. Learn to read the slope and the starting value from graphs, tables and stories."

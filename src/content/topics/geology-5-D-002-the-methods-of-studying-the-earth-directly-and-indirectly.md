@@ -2,7 +2,7 @@
 title: "The Methods of Studying the Earth, Directly and Indirectly"
 level: 5
 subject: geology
-unit: "G"
+unit: "K"
 order: 1
 status: "available"
 updated: "2026-12-31"

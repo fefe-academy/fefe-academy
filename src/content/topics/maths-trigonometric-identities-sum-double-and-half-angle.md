@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The sine of a sum isn't the sum of the sines. Learn the formulas that are true, where they come from, and how to use them to prove identities."

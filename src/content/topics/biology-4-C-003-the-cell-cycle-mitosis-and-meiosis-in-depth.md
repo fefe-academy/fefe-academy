@@ -2,8 +2,8 @@
 title: "The Cell Cycle, Mitosis and Meiosis in Depth"
 level: 5
 subject: biology
-unit: "C"
-order: 4
+unit: "F"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

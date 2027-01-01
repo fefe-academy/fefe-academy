@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The square of a sum, the square of a difference, and sum times difference. Three pictures that you will use for the rest of your life in algebra."

@@ -2,7 +2,7 @@
 title: "The Methods and Principles of the Geological Record"
 level: 5
 subject: geology
-unit: "F"
+unit: "J"
 order: 1
 status: "available"
 updated: "2026-12-31"

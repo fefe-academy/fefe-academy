@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Which x may you put in, and which y can come out? Read the domain and the range from a graph, a formula and a story."

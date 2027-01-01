@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three pieces of a triangle are given, and the other three are wanted. One table tells you which rule to use, and where a second solution hides."

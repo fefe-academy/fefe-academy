@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "An inequality has whole ranges of solutions. Factor, mark the critical points on a line, and test the sign in each interval."

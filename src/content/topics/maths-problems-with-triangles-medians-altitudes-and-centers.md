@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One triangle, three corners, and everything about it: with coordinates, you can find each of its famous points and see the line that holds three of them."

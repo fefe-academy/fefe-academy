@@ -2,7 +2,7 @@
 title: "The People Who Do Science"
 level: 2
 subject: biology
-unit: "E"
+unit: "J"
 order: 3
 status: "available"
 updated: "2026-12-31"

@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A sequence that grows by equal steps can be predicted as far as you like. Find any term in one line, and add up a hundred of them the way a boy named Gauss did."

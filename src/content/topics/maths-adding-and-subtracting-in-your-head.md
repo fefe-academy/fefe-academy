@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Nobody who's quick at arithmetic carries the one in their head. They take numbers apart and put them together again in an easier way. Learn five of their tricks."

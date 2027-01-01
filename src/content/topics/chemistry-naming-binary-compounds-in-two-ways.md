@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Dihydrogen monoxide sounds dangerous until you find out what it is. Learn the two systems that chemists use to name compounds of two elements, and when to choose each."

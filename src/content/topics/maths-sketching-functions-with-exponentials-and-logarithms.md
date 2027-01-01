@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 12
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A medicine in your blood, a bell, a dying vibration: how to draw functions with e and ln, from the domain to the last inflection point."

@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "All the rules for roots and logarithms on one page, with the traps, the proofs in one line each, and problems that mix everything together."

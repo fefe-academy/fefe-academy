@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two clear liquids meet and a solid falls, or a color changes with a single drop. Count what happens in millimoles, ion by ion."

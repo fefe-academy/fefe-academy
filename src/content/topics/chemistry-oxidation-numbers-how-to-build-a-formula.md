@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Why is it H₂O and not HO, and Al₂O₃ and not AlO? A small number for each element, and the rule that they add up to zero, lets you build and check any simple formula."

@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "From a picture or a few facts to the formula. Pick the right one of three forms, and a parabola gives you its equation in two lines."

@@ -5,7 +5,7 @@ subject: maths
 unit: "R"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Thirty answers in a heap tell you nothing. Put them in a table with the right columns, and they start to talk. Learn to count, to compare groups of different sizes, and to sort numbers into classes."

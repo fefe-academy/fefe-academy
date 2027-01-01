@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Some determinants are zero and you can show it in one line. Others fall apart into factors. Learn the tricks that replace a page of calculation."

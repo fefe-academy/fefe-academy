@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Favorable over possible, but now both numbers are gigantic. With combinations, you can work out the lottery, poker and a bag of marbles in two lines."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two atoms rarely share fairly. Learn to spot a polar bond, to add up the little arrows of a molecule, and to see why water bends toward a comb while oil takes no notice."

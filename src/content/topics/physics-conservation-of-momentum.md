@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Skaters who push each other, cannons that recoil, cars that crash. If nobody pushes from outside, the total momentum at the end is the one there was at the beginning."

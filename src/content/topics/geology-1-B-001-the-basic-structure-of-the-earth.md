@@ -2,7 +2,7 @@
 title: "The Basic Structure of the Earth"
 level: 1
 subject: geology
-unit: "B"
+unit: "C"
 order: 1
 status: "available"
 updated: "2026-12-23"

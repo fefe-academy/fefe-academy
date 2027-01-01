@@ -2,10 +2,10 @@
 title: "The Greenhouse Effect and Climate Change"
 level: 5
 subject: geology
-unit: "D"
+unit: "H"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Without the greenhouse effect you'd be frozen. With too much of it, we're in trouble. The physics on one page, the evidence, and what can be done, with numbers instead of shouting."

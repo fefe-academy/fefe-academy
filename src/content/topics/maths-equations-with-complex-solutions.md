@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Quadratic equations that had no solution suddenly have two, and every polynomial of degree n has exactly n roots. Learn to find them all."

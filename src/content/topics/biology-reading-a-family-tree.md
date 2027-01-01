@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Circles, squares and lines. In a drawing of three generations is the answer to whether a disease is dominant, recessive or linked to the X. Learn to see it."

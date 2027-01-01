@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three numbers are given, and the fourth one is missing. The easiest way to find it is to ask about just one: one apple, one kilometer, one person. Learn a method that never lets you down."

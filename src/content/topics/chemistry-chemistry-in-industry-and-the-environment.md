@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The same chemistry that feeds half the world can also kill a forest from hundreds of kilometers away. Look at both sides, with the reactions in your hand."

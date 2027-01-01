@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Sand, salt, iron filings and sawdust in one jar, all mixed. Get each of them back, clean and dry, by choosing the right property at the right moment."

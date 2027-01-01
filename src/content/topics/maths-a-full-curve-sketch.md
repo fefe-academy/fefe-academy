@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One hard function, studied from beginning to end as on a blackboard: domain, crossings, asymptotes, slopes, curvature and the final drawing."

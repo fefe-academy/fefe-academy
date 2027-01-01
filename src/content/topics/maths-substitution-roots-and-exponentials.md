@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Replace the annoying part by a new letter, and change dx as well. Learn which substitution helps with roots and exponentials, and how to come back."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A plastic bag, a rubber band, a silk scarf and a potato have one thing in common: molecules with thousands of links. Learn how the links join, and why length and shape decide what a plastic can do."

@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "More hands, less time. Some quantities pull in opposite directions, and if you treat them like shopping you'll get nonsense. Learn to spot them and to work with the product that never changes."

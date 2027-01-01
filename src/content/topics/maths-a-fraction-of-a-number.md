@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two thirds of 24, three fifths of a class, seven eighths of a mile: divide, then multiply. Learn to take a fraction of anything, and to go back from a part to the whole."

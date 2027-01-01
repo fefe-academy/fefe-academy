@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Zero over zero, infinity minus infinity, one to the infinity: seven forms that could be anything. Here is the map that shows you the way out of each."

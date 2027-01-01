@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Between two plates, a charge moves like a stone in the air. Reuse everything about falls and throws to aim an electron beam."

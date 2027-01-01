@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "If the upper limit moves, the area becomes a function, and its derivative is the curve itself. Learn to differentiate integrals, even with complicated limits."

@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Given a few numbers in a row, find the rule, write it with an n, and jump straight to the hundredth term."

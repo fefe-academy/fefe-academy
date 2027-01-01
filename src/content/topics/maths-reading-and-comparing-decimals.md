@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A tiny dot decides between a good deal and a disaster. Learn what the places behind the point are worth, why 0.5 is more than 0.35, and what zeros at the end do."

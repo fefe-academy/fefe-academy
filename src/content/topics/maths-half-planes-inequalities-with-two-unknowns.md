@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One inequality colors half of the plane. Several of them cut out a region, and that region shows every possible plan at a single glance."

@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Hot dogs come in packs of ten and buns in packs of eight. Meet multiples and divisors, two names for one relationship, and learn when things come out even."

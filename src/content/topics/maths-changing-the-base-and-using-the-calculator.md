@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Your calculator may only know two logarithms, base 10 and base e. One short formula gives you all the others, and a few estimates keep you safe."

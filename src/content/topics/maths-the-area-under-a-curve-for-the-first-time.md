@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Cut an area into thin strips, add them up, and make them thinner and thinner. Then discover the shortcut that connects areas with derivatives."

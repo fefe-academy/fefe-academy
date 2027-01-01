@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three families that break the simple naming rules. Learn to spot the O₂ that travels as a pair, the positive ion made of nonmetals, and the salts that keep a hydrogen."

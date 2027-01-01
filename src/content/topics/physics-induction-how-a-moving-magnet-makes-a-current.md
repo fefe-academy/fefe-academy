@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Push a magnet into a coil of wire and a lamp lights up, with no battery anywhere. Meet the idea that fills every plug in your house."

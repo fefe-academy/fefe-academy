@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "What does a function do in the long run? Compare the strongest terms on top and below, and you can see where the graph is heading without plotting a single point."

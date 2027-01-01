@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Averages wobble much less than single values, and they always form a bell. Learn the square-root law and the central limit theorem, and use them for elevators, dice and measurements."

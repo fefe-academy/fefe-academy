@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Shared birthdays, unfair games, medical tests and lotteries: problems where your gut is usually wrong and a tree or a table puts it right."

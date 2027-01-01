@@ -2,10 +2,10 @@
 title: "Antibodies and the Immune Response"
 level: 5
 subject: biology
-unit: "F"
+unit: "M"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Your body makes a hundred million different keys without knowing which locks will come. How it recognizes what it's never seen, and how it remembers it for decades."

@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "For three famous angles, sine, cosine and tangent are exact numbers with a root. They come from half a square and half a triangle, so you never have to memorize them."

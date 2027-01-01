@@ -2,7 +2,7 @@
 title: "What an Ecosystem Is Made Of"
 level: 1
 subject: biology
-unit: "C"
+unit: "F"
 order: 1
 status: "available"
 updated: "2026-12-23"

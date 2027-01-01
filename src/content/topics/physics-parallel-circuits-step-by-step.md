@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Turn off the kitchen light and the fridge keeps running. See why every home is wired this way, and why adding one more path makes things easier and not harder."

@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Multiply two vectors in space and get a number that knows about angles and shadows. Learn to test for right angles, to calculate projections and to find unknown components."

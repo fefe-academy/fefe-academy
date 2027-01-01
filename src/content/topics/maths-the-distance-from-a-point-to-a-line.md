@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The shortest way from a point to a line is the perpendicular. One formula gives you its length, and from it follow distances, areas and angle bisectors."

@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Equations of degree three, four or more look hopeless until you take them apart. Zero on one side, factors on the other, and read off the solutions."

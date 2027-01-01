@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 14
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Solids are full of right triangles that you can't see at first. Find them, pull them out, draw them flat, and the whole problem becomes easy."

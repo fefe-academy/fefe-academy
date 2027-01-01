@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Change one number, and a line swings from crossing a plane to lying in it. Learn to discuss every case with ranks and dot products, without missing one."

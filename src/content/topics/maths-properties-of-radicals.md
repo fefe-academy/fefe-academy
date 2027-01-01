@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Roots multiply, divide, sit inside each other and change their index, but they never add up the way you'd like. Here are all the rules, with reasons."

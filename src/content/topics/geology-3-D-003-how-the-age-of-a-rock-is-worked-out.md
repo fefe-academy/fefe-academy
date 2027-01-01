@@ -2,7 +2,7 @@
 title: "How the Age of a Rock Is Worked Out"
 level: 3
 subject: geology
-unit: "D"
+unit: "F"
 order: 5
 status: "available"
 updated: "2026-12-31"

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Every element shines in its own set of colors, like a barcode. Learn where the lines come from, how to calculate their wavelength, and how helium was found in the Sun before anyone had seen it on Earth."

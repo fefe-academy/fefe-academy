@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Find the line behind a pair of numbers, understand what its slope and its start mean in real life, and learn how far you may trust it."

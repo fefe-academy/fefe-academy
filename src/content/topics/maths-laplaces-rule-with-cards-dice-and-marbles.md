@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Favorable over possible: the simplest formula in probability, when it's allowed, and how to count without forgetting anything."

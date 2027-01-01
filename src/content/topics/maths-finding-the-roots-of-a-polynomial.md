@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Where is a polynomial zero? A short list of candidates, quick division and the quadratic formula will find the roots, and the graph shows what they mean."

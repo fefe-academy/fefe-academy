@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A battery says 9 V and a static shock can have 10,000 V, yet only one of them can run a radio. Find out what a volt really measures and why both numbers make sense."

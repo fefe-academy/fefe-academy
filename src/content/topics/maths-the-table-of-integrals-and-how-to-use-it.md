@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The full table of basic integrals, and the small adjustments that make a function fit it. Learn to see the derivative of the inside and to repair a missing number."

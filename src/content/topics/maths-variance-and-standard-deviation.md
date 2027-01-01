@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two classes with the same average can be worlds apart. Measure how far the values spread, step by step, and learn what one standard deviation means."

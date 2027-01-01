@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Tangents from a point outside, tangents to two curves at once, and tangents that cut out a triangle. Learn to start with an unknown point of contact."

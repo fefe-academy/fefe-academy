@@ -2,7 +2,7 @@
 title: "Reproduction, Sexuality and Respect"
 level: 1
 subject: biology
-unit: "D"
+unit: "G"
 order: 6
 status: "available"
 updated: "2026-12-31"

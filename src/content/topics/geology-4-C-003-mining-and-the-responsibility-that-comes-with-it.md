@@ -2,7 +2,7 @@
 title: "Mining, and the Responsibility That Comes with It"
 level: 4
 subject: geology
-unit: "C"
+unit: "E"
 order: 4
 status: "available"
 updated: "2026-12-31"

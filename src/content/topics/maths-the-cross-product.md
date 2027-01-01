@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Multiply two vectors and get a third one that stands perpendicular on both. Learn to calculate it without sign errors and to use it for areas, normals and distances."

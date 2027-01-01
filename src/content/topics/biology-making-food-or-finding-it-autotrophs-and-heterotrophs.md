@@ -3,9 +3,9 @@ title: "Making Food or Finding It: Autotrophs and Heterotrophs"
 level: 1
 subject: biology
 unit: "A"
-order: 4
+order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "An oak has never had lunch, and you can't skip it. Living things get their food in two very different ways, and one of them feeds everybody."

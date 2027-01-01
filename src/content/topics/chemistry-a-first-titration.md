@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Find out how much acid is in a bottle without opening a book: drop by drop, until a single drop changes the color. Learn the setup, the calculation and the shape of the curve."

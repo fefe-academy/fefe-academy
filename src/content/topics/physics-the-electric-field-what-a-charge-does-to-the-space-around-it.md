@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How can a charge pull on something it doesn't touch? It changes the space around it. Learn to draw that change, to measure it and to use it to find a force."

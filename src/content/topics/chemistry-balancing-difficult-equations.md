@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When guessing stops working, method takes over. Learn the order in which to balance, how to handle groups and fractions, and how to let algebra do the job when nothing else will."

@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three products come up so often that you should know them on sight. Read them backward and they become the fastest way to factor."

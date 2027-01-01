@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The full table of derivatives and all the rules, with examples that use three of them at once. Practice until you can see the structure of a function at a glance."

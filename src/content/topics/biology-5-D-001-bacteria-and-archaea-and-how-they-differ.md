@@ -2,8 +2,8 @@
 title: "Bacteria and Archaea, and How They Differ"
 level: 4
 subject: biology
-unit: "B"
-order: 2
+unit: "C"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

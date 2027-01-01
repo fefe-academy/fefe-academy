@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The same push can leave a mark or go right through. Find out what makes the difference, calculate the pressure of your own feet, and see why snowshoes work."

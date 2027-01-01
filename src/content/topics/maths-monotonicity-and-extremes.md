@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The sign of the derivative says where a function rises and falls, and every change of sign is a peak or a valley. Learn the careful version, with domains, corners and ends."

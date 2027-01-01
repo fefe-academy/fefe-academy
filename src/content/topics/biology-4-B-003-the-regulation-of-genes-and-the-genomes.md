@@ -2,7 +2,7 @@
 title: "Gene Regulation and Genomes"
 level: 5
 subject: biology
-unit: "B"
+unit: "J"
 order: 4
 status: "available"
 updated: "2026-12-31"

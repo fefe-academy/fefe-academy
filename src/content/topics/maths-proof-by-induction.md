@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How do you prove something for infinitely many numbers at once? Knock over the first domino, and show that each one knocks over the next."

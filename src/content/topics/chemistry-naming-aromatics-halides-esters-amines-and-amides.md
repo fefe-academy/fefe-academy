@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The names that go wrong most often, with their numbers, their italics and the old names that refuse to die. Forty compounds and one way of thinking."

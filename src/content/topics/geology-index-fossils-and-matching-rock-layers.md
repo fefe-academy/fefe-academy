@@ -2,10 +2,10 @@
 title: "Index Fossils and Matching Rock Layers"
 level: 3
 subject: geology
-unit: "D"
+unit: "F"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How do you know that a cliff in Spain and another in Argentina are the same age? By asking those who are buried in them. Learn to match layers like the pages of a torn book."

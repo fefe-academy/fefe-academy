@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Cost, time, profit and risk. Learn to build the function from a story, to handle whole numbers and limits, and to say what the answer means."

@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Same shape, different size. Learn three quick ways to know that two triangles are similar, and use the scale factor to find every missing side."

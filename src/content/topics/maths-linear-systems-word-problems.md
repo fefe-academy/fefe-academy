@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Turn a story into two equations. Choose the unknowns well, build a small table, solve, and read the answer back to the story."

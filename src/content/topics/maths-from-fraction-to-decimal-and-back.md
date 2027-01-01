@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One half is 0.5, but one third never ends. Learn to change fractions into decimals and back, and to tell from the denominator whether a decimal will ever stop."

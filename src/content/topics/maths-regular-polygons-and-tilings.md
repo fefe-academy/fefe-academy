@@ -5,7 +5,7 @@ subject: maths
 unit: "N"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Why do bees build hexagons, and why have you never seen a bathroom with pentagons on the floor? The answer is in the angles around a single point."

@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The Eiffel Tower is taller in summer than in winter. Find out how much things grow when they get warm, and why engineers leave gaps everywhere."

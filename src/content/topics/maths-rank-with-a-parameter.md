@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 13
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A letter in a matrix decides how much information it holds. Learn to find the critical values, treat them one by one and never divide by something that could be zero."

@@ -2,8 +2,8 @@
 title: "Excretion and the Kidneys"
 level: 2
 subject: biology
-unit: "C"
-order: 3
+unit: "D"
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

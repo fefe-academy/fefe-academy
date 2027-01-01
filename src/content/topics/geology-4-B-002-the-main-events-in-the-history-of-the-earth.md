@@ -2,7 +2,7 @@
 title: "The Main Events in the History of the Earth"
 level: 4
 subject: geology
-unit: "B"
+unit: "G"
 order: 4
 status: "available"
 updated: "2026-12-31"

@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A glass tube and some liquid are enough to weigh the air, check a tire or find a leak. Learn to read barometers and U-tubes with one rule: same liquid, same level, same pressure."

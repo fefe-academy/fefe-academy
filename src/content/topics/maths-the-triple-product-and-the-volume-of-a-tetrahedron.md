@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One determinant gives the volume of a slanted box, and a sixth of it is a tetrahedron. Learn to calculate volumes, heights and whether four points lie in one plane."

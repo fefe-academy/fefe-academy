@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Once you know one graph, you know a thousand. Learn what a number does outside the function and inside it, and why the inside always seems to work backward."

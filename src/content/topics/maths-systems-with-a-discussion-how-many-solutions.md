@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One solution, none, or infinitely many: when a system has a letter in it, the answer depends on the letter. Learn to discuss every case."

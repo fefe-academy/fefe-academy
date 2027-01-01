@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "You keep heating ice, and for minutes the thermometer refuses to move. Where does all that heat go? Learn to read the graph that shows it, step by step."

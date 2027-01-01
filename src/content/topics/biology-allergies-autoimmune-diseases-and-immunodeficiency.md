@@ -2,10 +2,10 @@
 title: "Allergies, Autoimmune Diseases and Immunodeficiency"
 level: 5
 subject: biology
-unit: "F"
+unit: "M"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "What happens when the defense overreacts, shoots at its own side or doesn't turn up. Peanuts, transplants, diabetes and HIV, with the same characters each time."

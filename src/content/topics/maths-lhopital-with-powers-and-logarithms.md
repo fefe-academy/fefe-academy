@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The rule only works on quotients, but products, differences and powers can be turned into one. Learn how, and which of the two factors should go downstairs."

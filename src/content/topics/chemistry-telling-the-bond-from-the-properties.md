@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Four white or shiny solids and no labels. With a hammer, a glass of water, a flame and a small lamp you can find out how their atoms are joined. Play detective."

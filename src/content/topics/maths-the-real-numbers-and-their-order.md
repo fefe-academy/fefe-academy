@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The number line has no holes, and that is a stronger statement than it sounds. See what real numbers are, how their order works, and what a bound is."

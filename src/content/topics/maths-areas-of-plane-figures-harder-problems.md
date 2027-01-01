@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Cut, complete, subtract. Learn how to attack crooked fields, flower-shaped figures and shaded rings, when no single formula fits."

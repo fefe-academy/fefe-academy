@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 12
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Discounts, recipes, mixtures and a few numbers that lie. Real questions rarely say which method you need. Learn to read them, to sort them and to solve them step by step."

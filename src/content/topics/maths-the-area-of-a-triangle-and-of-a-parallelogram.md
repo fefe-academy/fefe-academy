@@ -5,7 +5,7 @@ subject: maths
 unit: "O"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Cut off one corner of a slanted shape, push it over to the other side, and you've got a rectangle. That one cut gives you two formulas that you'll use for the rest of your life."

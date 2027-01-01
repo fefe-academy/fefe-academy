@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A circle is a distance written as an equation. Read off its center and radius, rebuild them from a messy form, and find where a line cuts it."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three properties follow simple trends across the periodic table, and one idea explains them all. Learn to predict which atom is bigger, which lets go of an electron and which pulls harder."

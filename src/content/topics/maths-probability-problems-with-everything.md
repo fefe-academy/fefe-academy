@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Venn diagrams, two-way tables, trees, combinations: a mixed bag. The hardest part is seeing which tool you need, and that is what we practice here."

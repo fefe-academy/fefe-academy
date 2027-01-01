@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three functions that are only reciprocals, but that make some formulas much shorter. Where they live in the circle, and how to use them."

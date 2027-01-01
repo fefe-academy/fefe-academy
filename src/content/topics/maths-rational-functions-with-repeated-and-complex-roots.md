@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Divide, factor the denominator, and split the fraction into simple pieces. Learn what the pieces look like when a root is repeated or when a quadratic has no real roots."

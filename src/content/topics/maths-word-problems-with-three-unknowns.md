@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Ages, prices, alloys, digits and trains with three things you don't know. Learn to choose the unknowns, translate each sentence and check the answer in the story."

@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How fast is something changing right now? Start with an average between two moments, let them come together, and you have met the derivative."

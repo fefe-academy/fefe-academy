@@ -2,8 +2,8 @@
 title: "The Earth in the Solar System"
 level: 1
 subject: geology
-unit: "B"
-order: 2
+unit: "A"
+order: 1
 status: "available"
 updated: "2026-12-23"
 video: null

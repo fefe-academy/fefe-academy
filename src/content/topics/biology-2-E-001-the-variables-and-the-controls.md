@@ -2,7 +2,7 @@
 title: "Variables and Controls"
 level: 2
 subject: biology
-unit: "E"
+unit: "J"
 order: 1
 status: "available"
 updated: "2026-12-31"

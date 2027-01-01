@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Breaking bonds costs energy and making them gives it back. Learn to estimate the heat of a reaction from a short table, to read an energy diagram, and to measure a reaction with a thermometer and a cup."

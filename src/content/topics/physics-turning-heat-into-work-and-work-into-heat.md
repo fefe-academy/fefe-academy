@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Rub your hands and they get warm. Can heat give you the motion back? See how engines do it, and why they always throw most of it away."

@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Drop one line in a right triangle and you get three similar triangles for the price of one. Two short formulas come out, and so does Pythagoras."

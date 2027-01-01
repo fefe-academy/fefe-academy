@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A street lamp turns on by itself at dusk, and a phone makes billions of decisions per second. Meet the small parts that let a circuit sense, decide and remember."

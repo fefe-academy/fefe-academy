@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three small rules are enough for the whole theory of probability. Build everything from them, and see how new information changes what is likely."

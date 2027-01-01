@@ -2,7 +2,7 @@
 title: "The Chemical and Structural Classification of Minerals"
 level: 4
 subject: geology
-unit: "C"
+unit: "E"
 order: 1
 status: "available"
 updated: "2026-12-31"

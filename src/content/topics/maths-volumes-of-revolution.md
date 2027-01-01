@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Spin a region around an axis and it becomes a vase, a ball or a ring. Slice it into disks and one integral gives the volume."

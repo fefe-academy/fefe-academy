@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How far is a number from zero, whichever side it's on? That's its absolute value. Meet the two straight bars, the mirror in the middle of the number line and the distance between any two numbers."

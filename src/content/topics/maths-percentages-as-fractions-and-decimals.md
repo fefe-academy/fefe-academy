@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "25%, a quarter and 0.25 are the same number in three sets of clothes. Once you can change between them, most percentages can be worked out in your head, even the ones that look awful."

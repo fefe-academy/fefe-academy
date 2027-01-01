@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One step on the pH scale means ten times more acid. Learn what an acid does to water, how to calculate the pH of a strong acid or base, and what happens when you dilute it."

@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A wave carries energy across an ocean without carrying the water. Learn to describe any wave with four numbers and to connect them with a single formula."

@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "If you know just one of sine, cosine and tangent, you know all three. Two short identities are enough, and one of them is simply Pythagoras."

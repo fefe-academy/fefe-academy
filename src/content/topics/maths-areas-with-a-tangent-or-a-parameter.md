@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The region between a curve and its tangent, and areas that depend on a number you have to find. Learn to combine derivatives and integrals in one problem."

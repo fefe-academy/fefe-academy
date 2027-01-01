@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 11
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three unknowns, three equations, and one tidy method. Clear one unknown after the other until the system looks like a staircase, then climb back up."

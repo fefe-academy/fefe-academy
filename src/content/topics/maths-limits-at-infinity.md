@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "For very large x, the fastest term wins and the rest is noise. Compare orders of growth, handle differences of roots and meet the number e again."

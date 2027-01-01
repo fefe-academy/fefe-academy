@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Heat leaves your house in three ways at once. Learn to put a number on each of them, and to see where a little insulation saves the most."

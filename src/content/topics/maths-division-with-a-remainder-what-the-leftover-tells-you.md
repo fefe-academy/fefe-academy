@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Some divisions don't come out even, and the leftover is often the most interesting part. Use remainders to check a division, to find the weekday of your birthday and to pack eggs."

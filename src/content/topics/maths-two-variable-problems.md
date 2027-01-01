@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "From raw data to a prediction, with judgment: complete problems with tables, regression lines and the questions that the calculator never asks."

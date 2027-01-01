@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When one part of a quadratic is missing, you don't need any big formula. Take a root, or take out an x, and never divide by something that could be zero."

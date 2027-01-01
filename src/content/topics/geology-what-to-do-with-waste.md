@@ -2,10 +2,10 @@
 title: "What to Do with Waste"
 level: 5
 subject: geology
-unit: "E"
+unit: "I"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "There's no such place as away. Every bag that you throw out goes somewhere. Where it goes, how long it lasts, how much energy is hidden in it and why the best waste is the one that isn't made."

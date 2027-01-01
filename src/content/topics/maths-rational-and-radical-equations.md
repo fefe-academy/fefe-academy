@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Equations with an unknown in the denominator or under a root, where solutions can appear out of nowhere. Learn to solve them and to catch the false ones."

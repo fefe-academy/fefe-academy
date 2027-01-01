@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Only the outermost electrons do chemistry. Find them from the group number, predict the ion an atom will form, and see why lithium, sodium and potassium all act alike."

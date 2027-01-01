@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Find the zeros, integrate piece by piece, and take the absolute value of each. Learn to set up areas cleanly and to check them with a rough drawing."

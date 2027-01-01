@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Every term shakes hands with every term. A simple table makes sure that nobody gets forgotten, even with big polynomials."

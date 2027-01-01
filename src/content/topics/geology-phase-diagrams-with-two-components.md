@@ -2,10 +2,10 @@
 title: "Phase Diagrams with Two Components"
 level: 5
 subject: geology
-unit: "B"
+unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Why does salt melt the ice on a road, and why does granite have quartz between its crystals and never on the edges? One drawing explains both. Learn to follow a magma as it cools."

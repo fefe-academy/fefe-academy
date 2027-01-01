@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When angles sit next to each other or face each other, you often need to measure only one of them to know them all. Learn three pairs that do half the work for you."

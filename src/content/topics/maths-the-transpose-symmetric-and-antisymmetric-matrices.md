@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Turn the rows into columns, and you get the transpose. It reverses products, it finds hidden symmetry, and it splits every square matrix into two simple parts."

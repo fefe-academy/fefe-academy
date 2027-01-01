@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The definite integral as a signed area, its rules, and the shortcut that makes it easy to calculate. Learn to use symmetry, to split at the corners and to avoid the classic traps."

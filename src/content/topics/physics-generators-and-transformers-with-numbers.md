@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A turning coil makes an alternating voltage, and a block of iron with two coils changes it into any other you like. Learn the two rules that carry electricity into your home."

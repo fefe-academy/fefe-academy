@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "All the points at the same distance from a center. Learn to read its equation, to find tangent planes and to cut it with planes and lines."

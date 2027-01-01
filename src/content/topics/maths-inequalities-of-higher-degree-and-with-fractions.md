@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Factor, mark the roots on a line, and find the sign in each piece. One table solves every inequality with products and quotients."

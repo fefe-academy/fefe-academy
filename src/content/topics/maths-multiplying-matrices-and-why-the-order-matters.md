@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Rows times columns looks like a strange way to multiply, until you see what it does. Learn when two matrices can be multiplied, why AB isn't BA, and which rules survive."

@@ -5,7 +5,7 @@ subject: physics
 unit: "J"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Half-lives, constants, activities and the age of a piece of wood. Work through decay with exponentials and logarithms until it comes without thinking."

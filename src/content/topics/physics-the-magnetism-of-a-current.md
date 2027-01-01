@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A compass needle moved when it shouldn't have, and two sciences became one. See how a wire turns into a magnet, and how a magnet makes a wire jump and a motor turn."

@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Add up a hundred numbers in ten seconds. Pair them from both ends, see it as a staircase, and use it on real problems."

@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Six complete problems with trees, tables and letters. Learn to recognize the question behind the words, which is where most people go wrong."

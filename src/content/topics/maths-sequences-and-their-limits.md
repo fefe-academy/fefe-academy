@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Where is an endless list of numbers heading? Learn to find limits of sequences, what the definition really demands, and when a sequence has to have one."

@@ -2,10 +2,10 @@
 title: "Soil Horizons, Texture and Fertility"
 level: 5
 subject: geology
-unit: "E"
+unit: "I"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Under your feet there's a layer cake that takes a thousand years to bake. Dig a hole, rub some earth between your fingers and find out what would grow there."

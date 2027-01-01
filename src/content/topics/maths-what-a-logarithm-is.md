@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A logarithm answers one simple question: to what power? Learn to read it, to solve with it, and to see why it is the exponential turned around."

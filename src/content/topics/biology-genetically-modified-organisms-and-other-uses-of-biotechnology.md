@@ -2,10 +2,10 @@
 title: "Genetically Modified Organisms and Other Uses of Biotechnology"
 level: 5
 subject: biology
-unit: "E"
+unit: "L"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Insulin from bacteria, rice with vitamins and a baby cured with its own edited cells. What can be done, how it's done, and how to think about it without shouting."

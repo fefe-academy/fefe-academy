@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One grows faster than anything, the other slower than anything, and they are mirror images of each other. Get to know the two, and use them as models."

@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three quantities live in every circuit, and if you know two of them you have the third. Learn the law that ties them together, and when a wire refuses to obey it."

@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When the unknown is upstairs or inside a logarithm, three tricks solve nearly everything. Practice them on equations that look frightening."

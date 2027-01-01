@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A continuous function can't skip a value, and on a closed interval it always has a highest and a lowest point. Learn to use both theorems and to check their conditions."

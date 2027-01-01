@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The largest area, the cheapest can, the shortest way: turn the question into a function, and look for the place where its derivative is zero."

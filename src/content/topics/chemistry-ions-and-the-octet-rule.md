@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Sodium explodes in water and chlorine is a poison, and together they season your fries. See what atoms are looking for, and predict the charge of almost any ion from its place in the table."

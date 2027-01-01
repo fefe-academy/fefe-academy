@@ -2,8 +2,8 @@
 title: "Do Animals Feel Something? Sentience and the Evidence"
 level: 1
 subject: biology
-unit: "B"
-order: 8
+unit: "E"
+order: 6
 status: "available"
 updated: "2026-12-31"
 video: null

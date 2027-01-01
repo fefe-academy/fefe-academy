@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When do two buses meet again, and what is the largest tile that fits a floor exactly? Two numbers answer both questions, and prime factors find them."

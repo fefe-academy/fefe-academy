@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Pythagoras for every triangle, not only for right ones, and a formula nearly two thousand years old that finds the area from the three sides alone."

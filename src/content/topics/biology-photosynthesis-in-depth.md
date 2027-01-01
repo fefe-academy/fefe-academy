@@ -2,10 +2,10 @@
 title: "Photosynthesis in Depth"
 level: 5
 subject: biology
-unit: "D"
-order: 7
+unit: "H"
+order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two photosystems, one broken water molecule and an enzyme that makes mistakes. How a leaf turns light into sugar, seen from inside."

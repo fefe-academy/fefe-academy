@@ -2,10 +2,10 @@
 title: "Nerves and Hormones Working Together"
 level: 2
 subject: biology
-unit: "C"
-order: 4
+unit: "E"
+order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One sends messages at a hundred meters a second, and the other drops letters into the blood. See how they share the job when a dog barks at you."

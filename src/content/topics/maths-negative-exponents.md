@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "What could 2 to the power of negative three possibly mean? Follow a simple pattern downward and the answer finds you."

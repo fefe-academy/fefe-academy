@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two wires side by side attract or repel each other. Work through the force, the points with zero field, and the definition that the ampere had for seventy years."

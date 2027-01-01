@@ -5,7 +5,7 @@ subject: maths
 unit: "P"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two equal angles, and you know that one triangle is an enlarged copy of the other. Learn the three tests for similar triangles and how to find a missing side with them."

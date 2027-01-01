@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "An expression is like a machine with a slot for a number. Put one in, turn the handle, and out comes a value. Learn to do it safely, even with negative numbers and fractions."

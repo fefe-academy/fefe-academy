@@ -2,10 +2,10 @@
 title: "Burning Fats: Beta-Oxidation and the Energy Balance"
 level: 5
 subject: biology
-unit: "D"
+unit: "G"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How does the body take apart a fat of sixteen carbons? Two by two, like someone cutting slices of salami. Learn to do the accounts of any fatty acid, and of an amino acid too."

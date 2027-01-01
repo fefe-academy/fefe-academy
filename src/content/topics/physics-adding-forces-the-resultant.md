@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three people push a broken car and only one arrow matters in the end. Learn to replace many forces by a single one, in line, at right angles and at any angle."

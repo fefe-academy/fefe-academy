@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Divide polynomials just like you divided numbers in elementary school: how many times does it fit, multiply, subtract, bring down."

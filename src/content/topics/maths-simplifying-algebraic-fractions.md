@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Fractions with letters follow the same rules as fractions with numbers, but only factors may be crossed out. Learn to cancel safely and to say which values are forbidden."

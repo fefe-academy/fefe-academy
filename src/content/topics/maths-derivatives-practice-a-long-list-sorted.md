@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "From warm-up to hard: more than forty derivatives, sorted by rule, with the traps marked. Cover the answers, and go."

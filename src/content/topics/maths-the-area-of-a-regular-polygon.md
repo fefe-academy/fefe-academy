@@ -5,7 +5,7 @@ subject: maths
 unit: "O"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A stop sign, a honeycomb cell, a pentagonal tower. Cut a regular polygon like a pizza, and its area comes down to one small triangle. With many sides, it turns into a circle."

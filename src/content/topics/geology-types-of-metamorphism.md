@@ -2,10 +2,10 @@
 title: "Types of Metamorphism"
 level: 5
 subject: geology
-unit: "B"
-order: 6
+unit: "E"
+order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A mud that went down 20 kilometers and came back to tell the story. How heat and pressure rewrite a rock without melting it, and how to read what it's been through."

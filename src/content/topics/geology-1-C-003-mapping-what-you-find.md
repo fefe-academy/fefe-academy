@@ -2,7 +2,7 @@
 title: "Mapping What You Find"
 level: 1
 subject: geology
-unit: "C"
+unit: "F"
 order: 3
 status: "available"
 updated: "2026-12-23"

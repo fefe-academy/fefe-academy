@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Ellipse, hyperbola, parabola, circle: recognize them from their equation, complete the squares, and solve the kind of problem that mixes them all."

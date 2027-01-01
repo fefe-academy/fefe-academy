@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Every rule in one ranking and two dozen molecules to name, from lighter gas to a painkiller. Learn to draw what you read and to read what you draw."

@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A wheel, a satellite, the hands of a clock. Describe any steady turn with a few quantities, and find out why it has acceleration although its speed never changes."

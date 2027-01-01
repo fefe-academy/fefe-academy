@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three short rules, and all of probability follows from them. Learn to translate words into unions, intersections and complements, and to prove things with them."

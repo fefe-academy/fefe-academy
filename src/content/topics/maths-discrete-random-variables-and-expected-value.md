@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Turn outcomes into numbers, and calculate what you get on average and how much it varies. Learn to judge games, insurance and decisions."

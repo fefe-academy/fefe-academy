@@ -2,7 +2,7 @@
 title: "How Organisms Affect Each Other"
 level: 1
 subject: biology
-unit: "C"
+unit: "F"
 order: 2
 status: "available"
 updated: "2026-12-23"

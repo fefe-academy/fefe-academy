@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Position, velocity, acceleration, phase and energy of anything that swings back and forth. Write the equation from the data, and read the data from the equation."

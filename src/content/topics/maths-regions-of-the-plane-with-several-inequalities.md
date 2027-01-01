@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 9
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One inequality is half a plane. Several together cut out a shape, and at its corners hide the best decisions. A first taste of planning with lines."

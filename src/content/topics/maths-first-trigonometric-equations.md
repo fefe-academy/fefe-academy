@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 13
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When is the sine equal to one half? Infinitely often. Learn to find all the solutions, first in one turn, then in all of them."

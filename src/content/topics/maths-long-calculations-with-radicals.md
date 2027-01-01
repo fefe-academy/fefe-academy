@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Long expressions with roots look frightening, but they fall apart in small steps. Learn an order that works, and how to check yourself in ten seconds."

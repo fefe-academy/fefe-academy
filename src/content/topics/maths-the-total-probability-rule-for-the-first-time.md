@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When something can happen in several ways, work out each way and add them up. And then turn the question around: it happened, so which way was it?"

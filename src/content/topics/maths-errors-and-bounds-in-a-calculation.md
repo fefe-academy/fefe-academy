@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Every measured number is an interval in disguise. Find out how large the mistake can be, and how it grows when you add, multiply and divide."

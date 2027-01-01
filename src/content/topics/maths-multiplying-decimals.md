@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Forget the points, multiply, and put the point back at the end. Learn how to count the places, why 0.3 × 0.2 is so small, and how to move the point by powers of ten."

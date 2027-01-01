@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Take the hydrogen off an acid and you have an ion. Join it to a metal and you have chalk, gunpowder, bleach or plaster. One change of ending names them all."

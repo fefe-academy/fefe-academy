@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Choose a team, a hand of cards or a pizza when the order doesn't matter. The same numbers build Pascal's triangle and expand any power of a sum."

@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Why do you bend your knees when you land, and why does an egg survive a fall onto a pillow? Force and time are two sides of the same bill."

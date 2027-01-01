@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Before any calculation with forces comes a drawing. Learn Newton's three laws as tools and the method for drawing every force on a body, with none missing and none invented."

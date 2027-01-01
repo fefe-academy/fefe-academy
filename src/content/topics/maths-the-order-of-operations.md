@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One agreement about what to calculate first keeps everybody's answers the same. Learn it, then use it on long expressions with powers, fractions and nested parentheses."

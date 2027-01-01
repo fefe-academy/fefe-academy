@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Slide a figure without turning it: an arrow tells you how far and which way. Learn to give vectors, add them and use them to move whole shapes."

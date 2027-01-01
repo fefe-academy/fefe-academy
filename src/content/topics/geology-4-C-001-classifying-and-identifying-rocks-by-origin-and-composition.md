@@ -2,7 +2,7 @@
 title: "Classifying and Identifying Rocks by Origin and Composition"
 level: 4
 subject: geology
-unit: "C"
+unit: "E"
 order: 3
 status: "available"
 updated: "2026-12-31"

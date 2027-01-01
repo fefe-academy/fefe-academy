@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A percentage is a fraction out of 100, which makes any two parts easy to compare. Learn to find a percentage, the whole behind it and the rate itself."

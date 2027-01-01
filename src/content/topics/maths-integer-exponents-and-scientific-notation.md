@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Negative exponents mean dividing instead of multiplying. With them, scientific notation handles the mass of an electron as easily as the distance to a star."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The compounds of three elements that open drains, fizz in soda and eat metals. Two families, and a trick with endings that never fails."

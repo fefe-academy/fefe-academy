@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Multiply two arrows and get a number that says how much they agree. With it, you can find any angle without a protractor."

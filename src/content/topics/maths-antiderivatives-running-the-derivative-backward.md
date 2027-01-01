@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "You know the speed and want the position. You know the slope and want the curve. Learn to undo a derivative, and find out what the C is good for."

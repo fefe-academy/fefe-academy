@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Is −10 more or less than −2? Most mistakes with negative numbers begin right here. Learn to put integers in order with the line, and to use the signs for less and greater."

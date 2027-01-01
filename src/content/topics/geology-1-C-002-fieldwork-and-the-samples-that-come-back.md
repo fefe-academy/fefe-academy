@@ -2,7 +2,7 @@
 title: "Fieldwork and the Samples That Come Back"
 level: 1
 subject: geology
-unit: "C"
+unit: "F"
 order: 2
 status: "available"
 updated: "2026-12-23"

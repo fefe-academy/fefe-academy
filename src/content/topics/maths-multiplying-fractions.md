@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Top times top, bottom times bottom: the easiest rule in the whole chapter. See why it's true with a brownie pan, and learn to cross out before you multiply."

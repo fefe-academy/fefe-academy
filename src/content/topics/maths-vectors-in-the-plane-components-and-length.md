@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "An arrow with a length and a direction can be written as two numbers. Learn to go back and forth between the arrow and its components."

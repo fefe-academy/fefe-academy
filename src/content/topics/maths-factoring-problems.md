@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A mixed bag of polynomials to take apart. Learn to recognize at a glance which tool fits, and to work with factors when the numbers turn into letters."

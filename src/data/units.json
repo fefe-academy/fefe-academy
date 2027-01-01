@@ -844,7 +844,7 @@
    "level": 1,
    "subject": "biology",
    "letter": "C",
-   "title": "Ecosystems: How Life Holds Together",
+   "title": "The World of Plants",
    "order": 3,
    "status": "verified"
   },
@@ -853,7 +853,7 @@
    "level": 1,
    "subject": "biology",
    "letter": "D",
-   "title": "The Human Body: Systems and How They Work",
+   "title": "Animals Without a Backbone",
    "order": 4,
    "status": "verified"
   },
@@ -862,7 +862,7 @@
    "level": 1,
    "subject": "biology",
    "letter": "E",
-   "title": "Health, Disease and Healthy Habits",
+   "title": "Animals with a Backbone",
    "order": 5,
    "status": "verified"
   },
@@ -871,8 +871,35 @@
    "level": 1,
    "subject": "biology",
    "letter": "F",
-   "title": "The Scientific Project: Asking and Answering Questions",
+   "title": "Ecosystems: How Life Holds Together",
    "order": 6,
+   "status": "verified"
+  },
+  {
+   "id": "biology-1-G",
+   "level": 1,
+   "subject": "biology",
+   "letter": "G",
+   "title": "The Human Body: Systems and How They Work",
+   "order": 7,
+   "status": "verified"
+  },
+  {
+   "id": "biology-1-H",
+   "level": 1,
+   "subject": "biology",
+   "letter": "H",
+   "title": "Health, Disease and Healthy Habits",
+   "order": 8,
+   "status": "verified"
+  },
+  {
+   "id": "biology-1-I",
+   "level": 1,
+   "subject": "biology",
+   "letter": "I",
+   "title": "The Scientific Project: Asking and Answering Questions",
+   "order": 9,
    "status": "verified"
   },
   {
@@ -880,17 +907,8 @@
    "level": 2,
    "subject": "biology",
    "letter": "A",
-   "title": "The Cell in Detail: Organelles and the Microscope",
+   "title": "The Cell and the Organization of the Body",
    "order": 1,
-   "status": "verified"
-  },
-  {
-   "id": "biology-2-B",
-   "level": 2,
-   "subject": "biology",
-   "letter": "B",
-   "title": "Ecosystems, Sustainability and the Climate",
-   "order": 2,
    "status": "verified"
   },
   {
@@ -898,7 +916,7 @@
    "level": 2,
    "subject": "biology",
    "letter": "C",
-   "title": "The Human Body at Work",
+   "title": "Digestion and Breathing",
    "order": 3,
    "status": "verified"
   },
@@ -907,7 +925,7 @@
    "level": 2,
    "subject": "biology",
    "letter": "D",
-   "title": "Disease and the Body's Defenses",
+   "title": "Blood, Heart and Kidneys",
    "order": 4,
    "status": "verified"
   },
@@ -916,8 +934,35 @@
    "level": 2,
    "subject": "biology",
    "letter": "E",
-   "title": "The Scientific Project: Controls, Data and Conclusions",
+   "title": "Nerves and Hormones",
    "order": 5,
+   "status": "verified"
+  },
+  {
+   "id": "biology-2-H",
+   "level": 2,
+   "subject": "biology",
+   "letter": "H",
+   "title": "Disease and the Body's Defenses",
+   "order": 8,
+   "status": "verified"
+  },
+  {
+   "id": "biology-2-I",
+   "level": 2,
+   "subject": "biology",
+   "letter": "I",
+   "title": "Ecosystems, Sustainability and the Climate",
+   "order": 9,
+   "status": "verified"
+  },
+  {
+   "id": "biology-2-J",
+   "level": 2,
+   "subject": "biology",
+   "letter": "J",
+   "title": "The Scientific Project: Controls, Data and Conclusions",
+   "order": 10,
    "status": "verified"
   },
   {
@@ -925,7 +970,7 @@
    "level": 3,
    "subject": "biology",
    "letter": "A",
-   "title": "The Cell Cycle, Mitosis and Meiosis",
+   "title": "The Cell and How It Divides",
    "order": 1,
    "status": "verified"
   },
@@ -966,12 +1011,12 @@
    "status": "verified"
   },
   {
-   "id": "biology-3-F",
+   "id": "biology-3-H",
    "level": 3,
    "subject": "biology",
-   "letter": "F",
+   "letter": "H",
    "title": "The Scientific Project at Full Strength",
-   "order": 6,
+   "order": 8,
    "status": "verified"
   },
   {
@@ -979,7 +1024,7 @@
    "level": 4,
    "subject": "biology",
    "letter": "A",
-   "title": "Ecology and Sustainability",
+   "title": "Cells and Tissues",
    "order": 1,
    "status": "verified"
   },
@@ -988,7 +1033,7 @@
    "level": 4,
    "subject": "biology",
    "letter": "B",
-   "title": "The Diversity of Life",
+   "title": "Evolution and the Diversity of Life",
    "order": 2,
    "status": "verified"
   },
@@ -997,7 +1042,7 @@
    "level": 4,
    "subject": "biology",
    "letter": "C",
-   "title": "Animal Physiology and Histology",
+   "title": "The World of Microbes",
    "order": 3,
    "status": "verified"
   },
@@ -1006,8 +1051,44 @@
    "level": 4,
    "subject": "biology",
    "letter": "D",
-   "title": "Plant Physiology and Histology",
+   "title": "How Plants Live",
    "order": 4,
+   "status": "verified"
+  },
+  {
+   "id": "biology-4-E",
+   "level": 4,
+   "subject": "biology",
+   "letter": "E",
+   "title": "Animal Nutrition",
+   "order": 5,
+   "status": "verified"
+  },
+  {
+   "id": "biology-4-F",
+   "level": 4,
+   "subject": "biology",
+   "letter": "F",
+   "title": "Nerves, Hormones and Behavior",
+   "order": 6,
+   "status": "verified"
+  },
+  {
+   "id": "biology-4-G",
+   "level": 4,
+   "subject": "biology",
+   "letter": "G",
+   "title": "Animal Reproduction and Development",
+   "order": 7,
+   "status": "verified"
+  },
+  {
+   "id": "biology-4-H",
+   "level": 4,
+   "subject": "biology",
+   "letter": "H",
+   "title": "Ecology and Sustainability",
+   "order": 8,
    "status": "verified"
   },
   {
@@ -1015,7 +1096,7 @@
    "level": 5,
    "subject": "biology",
    "letter": "A",
-   "title": "The Biomolecules: The Molecules of Life",
+   "title": "Water, Salts and the Elements of Life",
    "order": 1,
    "status": "verified",
    "path": "core"
@@ -1025,7 +1106,7 @@
    "level": 5,
    "subject": "biology",
    "letter": "B",
-   "title": "Molecular Genetics",
+   "title": "Carbohydrates and Lipids",
    "order": 2,
    "status": "verified",
    "path": "core"
@@ -1035,7 +1116,7 @@
    "level": 5,
    "subject": "biology",
    "letter": "C",
-   "title": "Cell Biology: Membranes, Transport and Division",
+   "title": "Proteins and Enzymes",
    "order": 3,
    "status": "verified",
    "path": "core"
@@ -1045,7 +1126,7 @@
    "level": 5,
    "subject": "biology",
    "letter": "D",
-   "title": "Metabolism: How Cells Release and Store Energy",
+   "title": "Nucleic Acids",
    "order": 4,
    "status": "verified",
    "path": "core"
@@ -1055,7 +1136,7 @@
    "level": 5,
    "subject": "biology",
    "letter": "E",
-   "title": "Biotechnology",
+   "title": "The Cell and Its Parts",
    "order": 5,
    "status": "verified",
    "path": "core"
@@ -1065,8 +1146,68 @@
    "level": 5,
    "subject": "biology",
    "letter": "F",
-   "title": "Immunology",
+   "title": "Cell Division and Life Cycles",
    "order": 6,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "biology-5-G",
+   "level": 5,
+   "subject": "biology",
+   "letter": "G",
+   "title": "Catabolism: How Cells Release Energy",
+   "order": 7,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "biology-5-H",
+   "level": 5,
+   "subject": "biology",
+   "letter": "H",
+   "title": "Anabolism: How Cells Build",
+   "order": 8,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "biology-5-J",
+   "level": 5,
+   "subject": "biology",
+   "letter": "J",
+   "title": "Molecular Genetics",
+   "order": 10,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "biology-5-K",
+   "level": 5,
+   "subject": "biology",
+   "letter": "K",
+   "title": "Mutation and Evolution",
+   "order": 11,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "biology-5-L",
+   "level": 5,
+   "subject": "biology",
+   "letter": "L",
+   "title": "Microbes and Biotechnology",
+   "order": 12,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "biology-5-M",
+   "level": 5,
+   "subject": "biology",
+   "letter": "M",
+   "title": "Immunology",
+   "order": 13,
    "status": "verified",
    "path": "core"
   },
@@ -1075,7 +1216,7 @@
    "level": 1,
    "subject": "geology",
    "letter": "A",
-   "title": "Rocks and Minerals: What the Ground Is Made Of",
+   "title": "The Earth in Space",
    "order": 1,
    "status": "verified"
   },
@@ -1084,7 +1225,7 @@
    "level": 1,
    "subject": "geology",
    "letter": "B",
-   "title": "The Earth's Layers and Its Place in the Solar System",
+   "title": "Rocks and Minerals: What the Ground Is Made Of",
    "order": 2,
    "status": "verified"
   },
@@ -1093,8 +1234,17 @@
    "level": 1,
    "subject": "geology",
    "letter": "C",
-   "title": "The Scientific Project: How Geologists Find Out",
+   "title": "The Restless Earth",
    "order": 3,
+   "status": "verified"
+  },
+  {
+   "id": "geology-1-F",
+   "level": 1,
+   "subject": "geology",
+   "letter": "F",
+   "title": "The Scientific Project: How Geologists Find Out",
+   "order": 6,
    "status": "verified"
   },
   {
@@ -1111,17 +1261,17 @@
    "level": 2,
    "subject": "geology",
    "letter": "B",
-   "title": "Landscapes and Relief: Reading the Earth's Surface",
+   "title": "What Shapes the Land",
    "order": 2,
    "status": "verified"
   },
   {
-   "id": "geology-3-A",
-   "level": 3,
+   "id": "geology-2-D",
+   "level": 2,
    "subject": "geology",
-   "letter": "A",
-   "title": "Relief and Landscape: How the Earth's Surface Is Shaped",
-   "order": 1,
+   "letter": "D",
+   "title": "Reading and Using the Land",
+   "order": 4,
    "status": "verified"
   },
   {
@@ -1134,21 +1284,30 @@
    "status": "verified"
   },
   {
-   "id": "geology-3-C",
-   "level": 3,
-   "subject": "geology",
-   "letter": "C",
-   "title": "Internal and External Processes: Natural Hazards",
-   "order": 3,
-   "status": "verified"
-  },
-  {
    "id": "geology-3-D",
    "level": 3,
    "subject": "geology",
    "letter": "D",
-   "title": "Reading the Earth's History: Rock Columns and Dating",
+   "title": "Relief and Landscape: How the Earth's Surface Is Shaped",
    "order": 4,
+   "status": "verified"
+  },
+  {
+   "id": "geology-3-E",
+   "level": 3,
+   "subject": "geology",
+   "letter": "E",
+   "title": "Natural Hazards",
+   "order": 5,
+   "status": "verified"
+  },
+  {
+   "id": "geology-3-F",
+   "level": 3,
+   "subject": "geology",
+   "letter": "F",
+   "title": "Reading the Earth's History: Rock Columns and Dating",
+   "order": 6,
    "status": "verified"
   },
   {
@@ -1156,7 +1315,7 @@
    "level": 4,
    "subject": "geology",
    "letter": "A",
-   "title": "Earth Systems: The Atmosphere, the Hydrosphere and the Geosphere",
+   "title": "Earth Systems and the Earth's Interior",
    "order": 1,
    "status": "verified"
   },
@@ -1165,26 +1324,35 @@
    "level": 4,
    "subject": "geology",
    "letter": "B",
-   "title": "Geologic Time and the Record of the Earth",
+   "title": "Plate Tectonics",
    "order": 2,
    "status": "verified"
   },
   {
-   "id": "geology-4-C",
+   "id": "geology-4-E",
    "level": 4,
    "subject": "geology",
-   "letter": "C",
+   "letter": "E",
    "title": "Rocks and Minerals in Detail: Their Uses and Their Exploitation",
-   "order": 3,
+   "order": 5,
    "status": "verified"
   },
   {
-   "id": "geology-4-D",
+   "id": "geology-4-F",
    "level": 4,
    "subject": "geology",
-   "letter": "D",
+   "letter": "F",
    "title": "Soil and Geological Heritage",
-   "order": 4,
+   "order": 6,
+   "status": "verified"
+  },
+  {
+   "id": "geology-4-G",
+   "level": 4,
+   "subject": "geology",
+   "letter": "G",
+   "title": "Geologic Time and the Record of the Earth",
+   "order": 7,
    "status": "verified"
   },
   {
@@ -1192,7 +1360,7 @@
    "level": 5,
    "subject": "geology",
    "letter": "A",
-   "title": "Plate Tectonics and Deformation",
+   "title": "The Earth's Interior and Plate Tectonics",
    "order": 1,
    "status": "verified",
    "path": "core"
@@ -1202,7 +1370,7 @@
    "level": 5,
    "subject": "geology",
    "letter": "B",
-   "title": "Minerals, Magmas and Rocks",
+   "title": "Deformation",
    "order": 2,
    "status": "verified",
    "path": "core"
@@ -1212,7 +1380,7 @@
    "level": 5,
    "subject": "geology",
    "letter": "C",
-   "title": "External Processes, Landscape and Risk",
+   "title": "Crystals and Minerals",
    "order": 3,
    "status": "verified",
    "path": "core"
@@ -1222,7 +1390,7 @@
    "level": 5,
    "subject": "geology",
    "letter": "D",
-   "title": "Air, Water and Climate",
+   "title": "Magmas and Igneous Rocks",
    "order": 4,
    "status": "verified",
    "path": "core"
@@ -1232,7 +1400,7 @@
    "level": 5,
    "subject": "geology",
    "letter": "E",
-   "title": "Resources, Soil and Waste",
+   "title": "Sedimentary and Metamorphic Rocks",
    "order": 5,
    "status": "verified",
    "path": "core"
@@ -1242,7 +1410,7 @@
    "level": 5,
    "subject": "geology",
    "letter": "F",
-   "title": "Geological Time and the History of Life",
+   "title": "External Processes and Landscape",
    "order": 6,
    "status": "verified",
    "path": "core"
@@ -1252,8 +1420,48 @@
    "level": 5,
    "subject": "geology",
    "letter": "G",
-   "title": "Maps, Methods and Fieldwork",
+   "title": "Geological Risks",
    "order": 7,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "geology-5-H",
+   "level": 5,
+   "subject": "geology",
+   "letter": "H",
+   "title": "Air, Water and Climate",
+   "order": 8,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "geology-5-I",
+   "level": 5,
+   "subject": "geology",
+   "letter": "I",
+   "title": "Resources, Soil and Waste",
+   "order": 9,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "geology-5-J",
+   "level": 5,
+   "subject": "geology",
+   "letter": "J",
+   "title": "Geological Time and the History of Life",
+   "order": 10,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "geology-5-K",
+   "level": 5,
+   "subject": "geology",
+   "letter": "K",
+   "title": "Maps, Methods and Fieldwork",
+   "order": 11,
    "status": "verified",
    "path": "core"
   },

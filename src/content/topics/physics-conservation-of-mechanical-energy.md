@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Forget forces and times. Compare the energy at the start with the energy at the end, and the speed appears in one line."

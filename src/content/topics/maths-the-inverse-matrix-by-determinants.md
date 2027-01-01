@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The inverse undoes a matrix. Find it with cofactors, check it in one product, and learn which matrices have none."

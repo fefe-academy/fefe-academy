@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The curve of a ball and of a satellite dish has a hidden point inside. See why every ray that comes in straight gets to this point."

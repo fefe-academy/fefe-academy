@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Find where the curves cross, decide which one is on top, and integrate the difference. Handle regions with several pieces, parameters and tangents."

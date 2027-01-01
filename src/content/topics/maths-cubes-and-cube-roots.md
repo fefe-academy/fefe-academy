@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Build a cube from little cubes, and you'll need far more than you think. Learn to cube a number, to find the side of a box from its volume, and why ants are so strong and giants can't exist."

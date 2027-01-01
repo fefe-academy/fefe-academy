@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The slope of a curve at one single point: how can you calculate that, if a slope needs two points? With a limit, and here it is, step by step."
