@@ -9274,6 +9274,54 @@
       "when": "s = 0 isolated, 2 single chain, 2.5 double chain, 3 sheet, 4 framework"
     },
     {
+      "topic": "geology-rivers-and-the-valleys-they-carve",
+      "symbol": "i",
+      "latex": "i = \\frac{\\Delta h}{L}",
+      "meaning": "gradient; Δh is the drop in height and L the length of the river",
+      "units": "m/km",
+      "when": "for a stretch of river"
+    },
+    {
+      "topic": "geology-rivers-and-the-valleys-they-carve",
+      "symbol": "Q",
+      "latex": "Q = A \\cdot v",
+      "meaning": "discharge; A is the cross-section and v the average speed",
+      "units": "m³/s",
+      "when": "at one point of a river"
+    },
+    {
+      "topic": "geology-groundwater-and-caves",
+      "symbol": "n",
+      "latex": "n = \\frac{V_p}{V}",
+      "meaning": "porosity; V_p is the volume of the pores and V the total volume",
+      "units": "%",
+      "when": "for rock or soil"
+    },
+    {
+      "topic": "geology-the-sea-and-the-coast",
+      "symbol": "v",
+      "latex": "v = \\frac{\\lambda}{T}",
+      "meaning": "speed of a wave; λ is the wavelength and T the period",
+      "units": "m/s",
+      "when": "for waves at sea"
+    },
+    {
+      "topic": "geology-earthquakes-waves-magnitude-and-danger",
+      "symbol": "d",
+      "latex": "d = 8.4 \\cdot \\Delta t",
+      "meaning": "distance to the focus; Δt is the time between P and S",
+      "units": "km, s",
+      "when": "as a rule of thumb for nearby quakes with 6 and 3.5 km/s"
+    },
+    {
+      "topic": "geology-earthquakes-waves-magnitude-and-danger",
+      "symbol": "E_2/E_1",
+      "latex": "\\frac{E_2}{E_1} = 10^{1.5\\,(M_2 - M_1)}",
+      "meaning": "ratio of the energies; M_1 and M_2 are the magnitudes",
+      "units": "no unit",
+      "when": "when you compare two earthquakes"
+    },
+    {
       "topic": "geology-the-wilson-cycle",
       "symbol": "t = L/(v₁ + v₂)",
       "latex": "t = \\frac{L}{v_1+v_2}",

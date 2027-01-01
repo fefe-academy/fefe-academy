@@ -1311,6 +1311,15 @@
    "status": "verified"
   },
   {
+   "id": "geology-2-C",
+   "level": 2,
+   "subject": "geology",
+   "letter": "C",
+   "title": "Energy from Inside the Earth",
+   "order": 3,
+   "status": "verified"
+  },
+  {
    "id": "geology-2-D",
    "level": 2,
    "subject": "geology",
