@@ -3,7 +3,7 @@ title: "What to Do with Waste"
 level: 5
 subject: geology
 unit: "I"
-order: 6
+order: 9
 status: "available"
 updated: "2027-01-01"
 video: null

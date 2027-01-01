@@ -3,7 +3,7 @@ title: "Satellites, Aerial Photographs and Digital Maps"
 level: 5
 subject: geology
 unit: "K"
-order: 3
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null

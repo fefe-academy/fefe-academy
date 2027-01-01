@@ -3,7 +3,7 @@ title: "The Wilson Cycle"
 level: 5
 subject: geology
 unit: "A"
-order: 4
+order: 8
 status: "available"
 updated: "2027-01-01"
 video: null

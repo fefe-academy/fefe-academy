@@ -3,7 +3,7 @@ title: "Mining and Energy: What Extraction Costs the Environment"
 level: 5
 subject: geology
 unit: "I"
-order: 2
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

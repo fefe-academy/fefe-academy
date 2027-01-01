@@ -3,7 +3,7 @@ title: "Internal Processes, Relief and Plate Tectonics"
 level: 5
 subject: geology
 unit: "A"
-order: 2
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

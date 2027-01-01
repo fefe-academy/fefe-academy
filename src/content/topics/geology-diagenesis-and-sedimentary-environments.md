@@ -3,7 +3,7 @@ title: "Diagenesis and Sedimentary Environments"
 level: 5
 subject: geology
 unit: "E"
-order: 1
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null

@@ -11282,6 +11282,950 @@
       "when": "n is the number of fringes and λ the radar wavelength, 5.6 cm in Sentinel-1"
     },
     {
+      "topic": "geology-travel-times-and-the-layers-of-the-earth",
+      "symbol": "t",
+      "latex": "t_1 = \\frac{x}{v_1},\\qquad t_2 = \\frac{x}{v_2} + \\frac{2h\\sqrt{v_2^2-v_1^2}}{v_1 v_2}",
+      "meaning": "travel times; x is the distance, h the thickness of the crust, v₁ and v₂ the speeds in crust and mantle",
+      "units": "s",
+      "when": "quake near the surface, flat layers"
+    },
+    {
+      "topic": "geology-travel-times-and-the-layers-of-the-earth",
+      "symbol": "x_c",
+      "latex": "x_c = 2h\\,\\sqrt{\\frac{v_2+v_1}{v_2-v_1}}",
+      "meaning": "distance from which the mantle wave comes first",
+      "units": "km",
+      "when": "h in km"
+    },
+    {
+      "topic": "geology-travel-times-and-the-layers-of-the-earth",
+      "symbol": "p",
+      "latex": "p = \\frac{r\\sin i}{v}",
+      "meaning": "ray parameter, the same all along a ray; r is the distance from the center, i the angle to the vertical",
+      "units": "s (r in km, v in km/s)",
+      "when": "layers in the shape of shells"
+    },
+    {
+      "topic": "geology-travel-times-and-the-layers-of-the-earth",
+      "symbol": "v_P, v_S",
+      "latex": "v_P = \\sqrt{\\frac{K+\\tfrac{4}{3}\\mu}{\\rho}},\\qquad v_S = \\sqrt{\\frac{\\mu}{\\rho}}",
+      "meaning": "speed of P and S waves; K is the resistance to squeezing, μ the resistance to shearing and ρ the density",
+      "units": "m/s",
+      "when": "in a liquid μ = 0, so there are no S waves"
+    },
+    {
+      "topic": "geology-gravity-anomalies-and-isostatic-balance",
+      "symbol": "Δg_FA",
+      "latex": "\\Delta g_{FA} = g_{obs} - g_{normal} + 0.3086\\,h",
+      "meaning": "free-air anomaly; h is the height in m",
+      "units": "mGal",
+      "when": "shows whether there's too much or too little mass in all"
+    },
+    {
+      "topic": "geology-gravity-anomalies-and-isostatic-balance",
+      "symbol": "Δg_B",
+      "latex": "\\Delta g_B = \\Delta g_{FA} - 2\\pi G\\rho h",
+      "meaning": "Bouguer anomaly",
+      "units": "mGal",
+      "when": "shows what's unusual below sea level"
+    },
+    {
+      "topic": "geology-gravity-anomalies-and-isostatic-balance",
+      "symbol": "r",
+      "latex": "r = \\frac{\\rho_c\\,h}{\\rho_m-\\rho_c}",
+      "meaning": "depth of the root below the normal crust; ρ_c is the density of the crust, ρ_m that of the mantle and h the height of the mountain",
+      "units": "m (if h is in m)",
+      "when": "mountains such as the Andes, the Himalaya"
+    },
+    {
+      "topic": "geology-gravity-anomalies-and-isostatic-balance",
+      "symbol": "ρ",
+      "latex": "\\rho = \\rho_0\\,\\frac{D}{D+h}",
+      "meaning": "density of a block that's h higher than normal; ρ₀ is the density at h = 0",
+      "units": "kg/m³",
+      "when": "mid-ocean ridges: hot rock is lighter"
+    },
+    {
+      "topic": "geology-paleomagnetism-and-the-speed-of-plates",
+      "symbol": "I",
+      "latex": "\\tan I = 2\\tan\\lambda",
+      "meaning": "inclination; λ is the latitude at which the rock formed",
+      "units": "degrees",
+      "when": "averaged over some thousands of years, the field is that of a bar magnet along the axis"
+    },
+    {
+      "topic": "geology-heat-flow-convection-and-mantle-plumes",
+      "symbol": "q",
+      "latex": "q = k\\,\\frac{\\Delta T}{\\Delta z}",
+      "meaning": "heat flow; k is the thermal conductivity (2 to 4 W/(m·K) for rock) and ΔT/Δz the gradient",
+      "units": "W/m²",
+      "when": "solid rock, no water flowing through it"
+    },
+    {
+      "topic": "geology-heat-flow-convection-and-mantle-plumes",
+      "symbol": "T",
+      "latex": "T(z) = T_0 + \\frac{q_0}{k}z - \\frac{A}{2k}z^2",
+      "meaning": "temperature at depth z; q₀ is the heat flow at the surface and A the heat production",
+      "units": "°C",
+      "when": "inside the layer with constant A"
+    },
+    {
+      "topic": "geology-heat-flow-convection-and-mantle-plumes",
+      "symbol": "t",
+      "latex": "t \\approx \\frac{L^2}{\\kappa}",
+      "meaning": "time that heat needs to cross a thickness L; κ ≈ 10⁻⁶ m²/s for rock",
+      "units": "s",
+      "when": "estimate"
+    },
+    {
+      "topic": "geology-heat-flow-convection-and-mantle-plumes",
+      "symbol": "Ra",
+      "latex": "Ra = \\frac{\\rho g\\alpha\\,\\Delta T\\,d^3}{\\kappa\\,\\eta}",
+      "meaning": "Rayleigh number; α is the expansion, ΔT the temperature difference, d the thickness and η the viscosity",
+      "units": "no unit",
+      "when": "above about 1,000 it flows"
+    },
+    {
+      "topic": "geology-how-an-orogen-is-built",
+      "symbol": "e",
+      "latex": "e = \\frac{L_0-L_1}{L_0}",
+      "meaning": "shortening; L₀ is the length of the layer before and L₁ the width of the belt today",
+      "units": "no unit (or %)",
+      "when": "the layer is neither stretched nor lost"
+    },
+    {
+      "topic": "geology-why-faults-form-at-certain-angles",
+      "symbol": "σ_n",
+      "latex": "\\sigma_n = \\frac{\\sigma_1+\\sigma_3}{2} + \\frac{\\sigma_1-\\sigma_3}{2}\\cos 2\\theta",
+      "meaning": "normal stress on the plane",
+      "units": "MPa",
+      "when": "pressing counts as positive"
+    },
+    {
+      "topic": "geology-why-faults-form-at-certain-angles",
+      "symbol": "τ",
+      "latex": "\\tau = \\frac{\\sigma_1-\\sigma_3}{2}\\sin 2\\theta",
+      "meaning": "shear stress on the plane",
+      "units": "MPa",
+      "when": "largest at θ = 45°"
+    },
+    {
+      "topic": "geology-why-faults-form-at-certain-angles",
+      "symbol": "τ",
+      "latex": "\\tau = c + \\sigma_n\\tan\\varphi",
+      "meaning": "shear stress at which the rock breaks; c is the cohesion and φ the friction angle (about 30° for most rocks)",
+      "units": "MPa",
+      "when": "Coulomb's law"
+    },
+    {
+      "topic": "geology-why-faults-form-at-certain-angles",
+      "symbol": "θ",
+      "latex": "\\theta = 45° + \\frac{\\varphi}{2}",
+      "meaning": "angle between σ₁ and the normal of the fault; the fault itself makes an angle of 45° − φ/2 with σ₁",
+      "units": "degrees",
+      "when": "fresh rock"
+    },
+    {
+      "topic": "geology-why-faults-form-at-certain-angles",
+      "symbol": "σ′",
+      "latex": "\\sigma' = \\sigma - p",
+      "meaning": "effective normal stress; p is the pressure of the water in the pores",
+      "units": "MPa",
+      "when": "the shear stress stays the same"
+    },
+    {
+      "topic": "geology-dip-apparent-dip-and-true-thickness",
+      "symbol": "δ_a",
+      "latex": "\\tan\\delta_a = \\tan\\delta\\,\\sin\\beta",
+      "meaning": "apparent dip in the cut; β is the angle between the cut and the strike",
+      "units": "degrees",
+      "when": "vertical wall"
+    },
+    {
+      "topic": "geology-dip-apparent-dip-and-true-thickness",
+      "symbol": "t",
+      "latex": "t = w\\,\\sin\\delta",
+      "meaning": "true thickness; w is the width on flat ground, measured in the direction of the dip",
+      "units": "m",
+      "when": "horizontal ground"
+    },
+    {
+      "topic": "geology-dip-apparent-dip-and-true-thickness",
+      "symbol": "t",
+      "latex": "t = L\\,\\cos\\delta",
+      "meaning": "true thickness; L is the length in a vertical borehole",
+      "units": "m",
+      "when": "vertical borehole"
+    },
+    {
+      "topic": "geology-crystal-systems-and-unit-cells",
+      "symbol": "ρ",
+      "latex": "\\rho = \\frac{Z\\,M}{N_A\\,V}",
+      "meaning": "density; Z is the number of formula units in the cell, M the molar mass and V the volume of the cell",
+      "units": "g/cm³ (M in g/mol, V in cm³)",
+      "when": "a perfect crystal"
+    },
+    {
+      "topic": "geology-crystal-systems-and-unit-cells",
+      "symbol": "d",
+      "latex": "d_{hkl} = \\frac{a}{\\sqrt{h^2+k^2+l^2}}",
+      "meaning": "distance between neighboring planes (hkl)",
+      "units": "pm",
+      "when": "only for cubic crystals"
+    },
+    {
+      "topic": "geology-crystal-systems-and-unit-cells",
+      "symbol": "θ",
+      "latex": "n\\lambda = 2d\\sin\\theta",
+      "meaning": "angle between the ray and the planes; d is their distance, λ the wavelength and n = 1, 2, 3 …",
+      "units": "degrees",
+      "when": "Bragg's law"
+    },
+    {
+      "topic": "geology-the-structures-of-the-silicates",
+      "symbol": "SiO₄",
+      "latex": "[\\text{SiO}_4]^{4-}",
+      "meaning": "tetrahedron; its charge is 4 − 4·2 = −4",
+      "units": "no unit",
+      "when": "the building block of nine tenths of the crust"
+    },
+    {
+      "topic": "geology-identifying-minerals-density-cleavage-and-optics",
+      "symbol": "ρ",
+      "latex": "\\rho = \\frac{m_{air}}{m_{air}-m_{water}}\\cdot\\rho_w",
+      "meaning": "density of the sample; m_air and m_water are what the scale shows in air and hanging in water",
+      "units": "g/cm³",
+      "when": "no cracks with air in them"
+    },
+    {
+      "topic": "geology-identifying-minerals-density-cleavage-and-optics",
+      "symbol": "n",
+      "latex": "n = \\frac{c}{v},\\qquad \\sin\\theta_c = \\frac{1}{n}",
+      "meaning": "refractive index; θ_c is the angle from which light can't get out into the air anymore",
+      "units": "no unit",
+      "when": "going from a mineral into air"
+    },
+    {
+      "topic": "geology-identifying-minerals-density-cleavage-and-optics",
+      "symbol": "Γ",
+      "latex": "\\Gamma = d\\,(n_2-n_1)",
+      "meaning": "path difference; d is the thickness and n₂ − n₁ the birefringence of the mineral",
+      "units": "nm",
+      "when": "crossed polarizers"
+    },
+    {
+      "topic": "geology-classifying-igneous-rocks-by-their-minerals",
+      "symbol": "Q′",
+      "latex": "Q' = \\frac{Q}{Q+A+P}\\cdot 100",
+      "meaning": "share of quartz among the light minerals; A′ and P′ in the same way",
+      "units": "%",
+      "when": "if there's less than 90% of dark minerals"
+    },
+    {
+      "topic": "geology-classifying-igneous-rocks-by-their-minerals",
+      "symbol": "R",
+      "latex": "R = \\frac{P}{A+P}\\cdot 100",
+      "meaning": "share of plagioclase among the feldspars",
+      "units": "%",
+      "when": "tells you how far to the right you are in the triangle"
+    },
+    {
+      "topic": "geology-plutons-dikes-and-sills",
+      "symbol": "Δp",
+      "latex": "\\Delta p = (\\rho_r-\\rho_m)\\,g\\,h",
+      "meaning": "excess pressure of the magma at the top of the column; ρ_r is the density of the rock, ρ_m that of the magma",
+      "units": "Pa",
+      "when": "magma column connected from bottom to top"
+    },
+    {
+      "topic": "geology-plutons-dikes-and-sills",
+      "symbol": "t",
+      "latex": "t \\approx \\frac{w^2}{4\\kappa}",
+      "meaning": "time to cool right through; w is the thickness, κ ≈ 10⁻⁶ m²/s",
+      "units": "s",
+      "when": "no water flowing"
+    },
+    {
+      "topic": "geology-pegmatites-and-hydrothermal-veins",
+      "symbol": "C",
+      "latex": "C = C_0\\,F^{\\,D-1}",
+      "meaning": "concentration in the remaining melt; C₀ at the beginning, F the fraction of melt that's left, D how well it fits into the crystals (0 = not at all)",
+      "units": "same as C₀",
+      "when": "crystals are removed continuously"
+    },
+    {
+      "topic": "geology-grain-size-and-the-classification-of-sandstones",
+      "symbol": "φ",
+      "latex": "\\varphi = -\\log_2 d",
+      "meaning": "grain size number; d is the diameter in mm",
+      "units": "no unit",
+      "when": "the larger φ is, the finer the grain"
+    },
+    {
+      "topic": "geology-grain-size-and-the-classification-of-sandstones",
+      "symbol": "M, σ",
+      "latex": "M = \\frac{\\varphi_{16}+\\varphi_{50}+\\varphi_{84}}{3},\\qquad \\sigma = \\frac{\\varphi_{84}-\\varphi_{16}}{2}",
+      "meaning": "mean grain size and sorting",
+      "units": "φ units",
+      "when": "curve without large gaps"
+    },
+    {
+      "topic": "geology-grain-size-and-the-classification-of-sandstones",
+      "symbol": "v",
+      "latex": "v = \\frac{(\\rho_s-\\rho_w)\\,g\\,d^2}{18\\,\\eta}",
+      "meaning": "settling speed; ρ_s is the density of the grain, η the viscosity of water, about 0.001 Pa·s",
+      "units": "m/s",
+      "when": "grains under about 0.1 mm (Stokes)"
+    },
+    {
+      "topic": "geology-sedimentary-structures-which-way-is-up",
+      "symbol": "θ̄, R",
+      "latex": "\\tan\\bar\\theta = \\frac{\\sum\\sin\\theta_i}{\\sum\\cos\\theta_i},\\qquad R = \\frac{\\sqrt{(\\sum\\sin\\theta_i)^2+(\\sum\\cos\\theta_i)^2}}{n}",
+      "meaning": "mean direction and how well they agree (1 = perfectly, 0 = not at all)",
+      "units": "degrees; no unit",
+      "when": "watch which quadrant it's in"
+    },
+    {
+      "topic": "geology-index-minerals-and-metamorphic-facies",
+      "symbol": "p",
+      "latex": "p = \\rho\\,g\\,z",
+      "meaning": "pressure at depth z; ρ ≈ 2,800 kg/m³ in the crust",
+      "units": "Pa",
+      "when": "the rock above rests on it; 1 GPa ≈ 36 km"
+    },
+    {
+      "topic": "geology-index-minerals-and-metamorphic-facies",
+      "symbol": "Δp/ΔT",
+      "latex": "\\frac{\\Delta p}{\\Delta T} = \\frac{\\Delta S}{\\Delta V}",
+      "meaning": "slope of the boundary; ΔS and ΔV are the differences in entropy and volume",
+      "units": "Pa/K",
+      "when": "two states in balance"
+    },
+    {
+      "topic": "geology-the-chemistry-of-weathering",
+      "symbol": "k",
+      "latex": "k = A\\,e^{-E_a/(RT)}",
+      "meaning": "reaction rate; E_a is the activation energy (about 60 kJ/mol for feldspar), T the temperature in K",
+      "units": "depends on the reaction",
+      "when": "Arrhenius"
+    },
+    {
+      "topic": "geology-the-chemistry-of-weathering",
+      "symbol": "CIA",
+      "latex": "CIA = \\frac{\\text{Al}_2\\text{O}_3}{\\text{Al}_2\\text{O}_3+\\text{CaO}+\\text{Na}_2\\text{O}+\\text{K}_2\\text{O}}\\cdot 100",
+      "meaning": "index of alteration; the oxides in moles",
+      "units": "%",
+      "when": "fresh granite about 50, kaolinite 100"
+    },
+    {
+      "topic": "geology-river-discharge-and-sediment",
+      "symbol": "Q",
+      "latex": "Q = A\\,v",
+      "meaning": "discharge; A is the cross-section and v the mean speed",
+      "units": "m³/s",
+      "when": "at right angles to the current"
+    },
+    {
+      "topic": "geology-river-discharge-and-sediment",
+      "symbol": "v",
+      "latex": "v = \\frac{1}{n}\\,R^{2/3}\\,S^{1/2}",
+      "meaning": "mean speed; n is the roughness (0.03 smooth, 0.05 stones), R = A/P the hydraulic radius in m, S the slope",
+      "units": "m/s",
+      "when": "Manning's formula, steady flow"
+    },
+    {
+      "topic": "geology-river-discharge-and-sediment",
+      "symbol": "τ",
+      "latex": "\\tau = \\rho_w\\,g\\,h\\,S",
+      "meaning": "shear stress on the bed; h is the depth and S the slope",
+      "units": "N/m²",
+      "when": "wide river"
+    },
+    {
+      "topic": "geology-river-discharge-and-sediment",
+      "symbol": "τ_c",
+      "latex": "\\tau_c = 0.045\\,(\\rho_s-\\rho_w)\\,g\\,d",
+      "meaning": "critical shear stress for a grain of diameter d",
+      "units": "N/m²",
+      "when": "gravel and coarse sand"
+    },
+    {
+      "topic": "geology-river-discharge-and-sediment",
+      "symbol": "L",
+      "latex": "L = Q\\,C",
+      "meaning": "sediment load; C is the concentration",
+      "units": "g/s (Q in m³/s and C in g/m³)",
+      "when": "well mixed"
+    },
+    {
+      "topic": "geology-river-discharge-and-sediment",
+      "symbol": "D",
+      "latex": "D = \\frac{M}{\\rho\\,A_b}",
+      "meaning": "lowering of the land; M is the mass carried away per year, ρ the density of the rock and A_b the basin area",
+      "units": "m/year",
+      "when": "averaged over the whole basin"
+    },
+    {
+      "topic": "geology-the-mass-balance-of-a-glacier",
+      "symbol": "b",
+      "latex": "b = \\frac{\\rho}{\\rho_w}\\,h",
+      "meaning": "balance at one spot; h is the thickness of the layer gained or lost, ρ its density",
+      "units": "m w.e.",
+      "when": "ice 900, old snow 500–600 kg/m³"
+    },
+    {
+      "topic": "geology-the-mass-balance-of-a-glacier",
+      "symbol": "B",
+      "latex": "B = \\frac{\\sum b_i\\,A_i}{\\sum A_i}",
+      "meaning": "mean balance; A_i is the area of each altitude band",
+      "units": "m w.e. per year",
+      "when": "all bands measured"
+    },
+    {
+      "topic": "geology-the-mass-balance-of-a-glacier",
+      "symbol": "τ_b",
+      "latex": "\\tau_b = \\rho\\,g\\,h\\,\\sin\\alpha",
+      "meaning": "shear stress at the bottom; h is the thickness of the ice, α the slope of its surface",
+      "units": "Pa",
+      "when": "typical 50,000–150,000 Pa"
+    },
+    {
+      "topic": "geology-the-mass-balance-of-a-glacier",
+      "symbol": "t",
+      "latex": "t \\approx \\frac{h}{-b_t}",
+      "meaning": "response time; h is the largest thickness, b_t the balance at the tongue (negative)",
+      "units": "years",
+      "when": "valley glaciers"
+    },
+    {
+      "topic": "geology-the-sediment-budget-of-a-beach",
+      "symbol": "Q",
+      "latex": "Q = C\\,H_b^{5/2}\\,\\sin(2\\alpha_b)",
+      "meaning": "sand moved per year; H_b is the height of the breaking waves, α_b their angle to the beach, C a constant measured on the spot",
+      "units": "m³/year",
+      "when": "open sandy beach"
+    },
+    {
+      "topic": "geology-the-sediment-budget-of-a-beach",
+      "symbol": "Δx/Δt",
+      "latex": "\\frac{\\Delta x}{\\Delta t} = \\frac{Q_{in}-Q_{out}}{L\\,(D_c+B)}",
+      "meaning": "how fast the shoreline moves; L is the length of the beach, D_c the depth down to which waves move sand, B the height of the beach above the water",
+      "units": "m/year",
+      "when": "the profile keeps its shape"
+    },
+    {
+      "topic": "geology-the-sediment-budget-of-a-beach",
+      "symbol": "R",
+      "latex": "R = \\frac{L_*\\,S}{D_c+B}",
+      "meaning": "how far the shoreline retreats; S is the rise of the sea, L_* the distance from the beach out to depth D_c",
+      "units": "m",
+      "when": "sandy beach, no income or loss along the coast"
+    },
+    {
+      "topic": "geology-dunes-loess-and-desertification-by-wind",
+      "symbol": "q",
+      "latex": "q = C\\,(v-v_t)^3",
+      "meaning": "sand moved per meter of width; v is the wind speed, v_t the threshold (about 6 m/s at a height of 10 m)",
+      "units": "kg per m and s",
+      "when": "dry, loose sand"
+    },
+    {
+      "topic": "geology-dunes-loess-and-desertification-by-wind",
+      "symbol": "c",
+      "latex": "c = \\frac{q}{\\rho_b\\,H}",
+      "meaning": "speed of the dune; q is the sand that crosses the crest per year, ρ_b the bulk density (1,600 kg/m³), H the height",
+      "units": "m/year",
+      "when": "barchan"
+    },
+    {
+      "topic": "geology-darcys-law-and-groundwater",
+      "symbol": "Q",
+      "latex": "Q = K\\,A\\,\\frac{\\Delta h}{L}",
+      "meaning": "flow; K is the hydraulic conductivity, A the cross-section, Δh/L the gradient (how much the water table drops over the distance L)",
+      "units": "m³/s",
+      "when": "slow flow through sand, gravel or cracks"
+    },
+    {
+      "topic": "geology-darcys-law-and-groundwater",
+      "symbol": "v",
+      "latex": "v = \\frac{K}{n_e}\\cdot\\frac{\\Delta h}{L}",
+      "meaning": "real speed of the water; n_e is the share of connected pores (0.1–0.3)",
+      "units": "m/s",
+      "when": "the same conditions as Darcy's law"
+    },
+    {
+      "topic": "geology-darcys-law-and-groundwater",
+      "symbol": "K",
+      "latex": "K_{\\parallel} = \\frac{\\sum K_i d_i}{\\sum d_i},\\qquad K_{\\perp} = \\frac{\\sum d_i}{\\sum d_i/K_i}",
+      "meaning": "conductivity along and across layers of thickness d_i",
+      "units": "m/s",
+      "when": "horizontal layers"
+    },
+    {
+      "topic": "geology-darcys-law-and-groundwater",
+      "symbol": "Q",
+      "latex": "Q = \\frac{\\pi K\\,(h_2^2-h_1^2)}{\\ln(r_2/r_1)}",
+      "meaning": "what the well yields; h₁ and h₂ are the heights of the water at the distances r₁ and r₂",
+      "units": "m³/s",
+      "when": "pumped for a long time, horizontal base"
+    },
+    {
+      "topic": "geology-landscapes-and-climate-zones",
+      "symbol": "AI",
+      "latex": "AI = \\frac{P}{PET}",
+      "meaning": "aridity index; P is the rainfall and PET the potential evaporation, both per year",
+      "units": "no unit",
+      "when": "under 0.05 hyperarid, 0.05–0.2 arid, 0.2–0.5 semiarid, over 0.65 humid"
+    },
+    {
+      "topic": "geology-landscapes-and-climate-zones",
+      "symbol": "λ",
+      "latex": "\\lambda \\approx 33\\,\\sqrt{Q}",
+      "meaning": "distance from one bend to the next of the same kind; Q is the discharge when the river is full to its banks, in m³/s",
+      "units": "m",
+      "when": "meandering rivers, rough estimate"
+    },
+    {
+      "topic": "geology-will-the-slope-hold-the-safety-factor",
+      "symbol": "FS",
+      "latex": "FS = \\frac{\\text{holding}}{\\text{pulling}} = \\frac{c\\,A + (F_g\\cos\\beta - u\\,A)\\tan\\phi}{F_g\\sin\\beta}",
+      "meaning": "safety factor; c is the cohesion in Pa, A the area of the surface, F_g the weight, β the slope, u the water pressure in Pa, φ the friction angle",
+      "units": "no unit",
+      "when": "FS < 1: it slides"
+    },
+    {
+      "topic": "geology-will-the-slope-hold-the-safety-factor",
+      "symbol": "γ",
+      "latex": "FS = \\frac{c + (\\gamma\\,z\\cos^2\\beta - u)\\tan\\phi}{\\gamma\\,z\\sin\\beta\\cos\\beta}",
+      "meaning": "weight of the soil per m³, about 19,000 N/m³; z is the vertical thickness of the layer",
+      "units": "N/m³",
+      "when": "long, even slope"
+    },
+    {
+      "topic": "geology-floods-and-return-periods",
+      "symbol": "T, P_n",
+      "latex": "T = \\frac{1}{p},\\qquad P_n = 1-\\left(1-\\frac{1}{T}\\right)^n",
+      "meaning": "return period and the chance that it happens at least once in n years; p is the chance each year",
+      "units": "years; no unit",
+      "when": "every year independent, climate unchanged"
+    },
+    {
+      "topic": "geology-floods-and-return-periods",
+      "symbol": "T",
+      "latex": "T = \\frac{n+1}{m}",
+      "meaning": "return period of the value with rank m among n years",
+      "units": "years",
+      "when": "long, complete record (Weibull)"
+    },
+    {
+      "topic": "geology-floods-and-return-periods",
+      "symbol": "Q_T",
+      "latex": "Q_T = \\bar Q + K\\,s,\\qquad K = -\\frac{\\sqrt 6}{\\pi}\\left[0.577+\\ln\\left(\\ln\\frac{T}{T-1}\\right)\\right]",
+      "meaning": "discharge with return period T; Q̄ is the mean and s the standard deviation of the yearly maximums",
+      "units": "m³/s",
+      "when": "no trend"
+    },
+    {
+      "topic": "geology-floods-and-return-periods",
+      "symbol": "Q",
+      "latex": "Q = \\frac{c\\,i\\,A}{3.6}",
+      "meaning": "peak discharge; c is the runoff coefficient (forest 0.1–0.2, lawn 0.25, asphalt 0.9), i the intensity of the rain in mm/h, A the area in km²",
+      "units": "m³/s",
+      "when": "small basin, under about 1 km²"
+    },
+    {
+      "topic": "geology-magnitude-intensity-and-seismic-risk",
+      "symbol": "M₀, M_w",
+      "latex": "M_0 = \\mu\\,A\\,D,\\qquad M_w = \\frac{2}{3}\\,(\\log_{10} M_0 - 9.1)",
+      "meaning": "seismic moment and moment magnitude; μ is the stiffness of the rock (3·10¹⁰ Pa), A the area that broke, D how far it slipped",
+      "units": "N·m; no unit",
+      "when": "M₀ in N·m"
+    },
+    {
+      "topic": "geology-magnitude-intensity-and-seismic-risk",
+      "symbol": "E₂/E₁",
+      "latex": "\\frac{E_2}{E_1} = 10^{1.5\\,(M_2-M_1)}",
+      "meaning": "ratio of the energies",
+      "units": "no unit",
+      "when": "moment magnitude"
+    },
+    {
+      "topic": "geology-magnitude-intensity-and-seismic-risk",
+      "symbol": "T",
+      "latex": "T = \\frac{4H}{v_s}",
+      "meaning": "natural period of the ground; H is the thickness of the soft layer, v_s the speed of S-waves in it",
+      "units": "s",
+      "when": "soft layer on hard rock"
+    },
+    {
+      "topic": "geology-magnitude-intensity-and-seismic-risk",
+      "symbol": "N",
+      "latex": "\\log_{10} N = a - b\\,M",
+      "meaning": "number of earthquakes per year of magnitude M or more; a and b (about 1) depend on the region",
+      "units": "per year",
+      "when": "Gutenberg–Richter, large region"
+    },
+    {
+      "topic": "geology-magnitude-intensity-and-seismic-risk",
+      "symbol": "risk",
+      "latex": "\\text{risk} = \\text{hazard}\\times\\text{exposure}\\times\\text{vulnerability}",
+      "meaning": "expected damage per year; the three factors: how likely the shaking is, what's there, and how easily it breaks",
+      "units": "dollars or people per year",
+      "when": "averaged over many years"
+    },
+    {
+      "topic": "geology-volcanic-risk-and-its-warning-signs",
+      "symbol": "u_z",
+      "latex": "u_z = \\frac{3\\,\\Delta V}{4\\pi\\,d^2}",
+      "meaning": "uplift right above the chamber; ΔV is the volume added, d the depth",
+      "units": "m",
+      "when": "Mogi's model, small round chamber"
+    },
+    {
+      "topic": "geology-humidity-and-the-dew-point",
+      "symbol": "e_s",
+      "latex": "e_s = 6.11\\cdot 10^{\\,7.5\\,T/(237.3+T)}",
+      "meaning": "saturation vapor pressure; T is the temperature in °C",
+      "units": "hPa",
+      "when": "over water, −35 to 50 °C"
+    },
+    {
+      "topic": "geology-humidity-and-the-dew-point",
+      "symbol": "RH",
+      "latex": "RH = \\frac{e}{e_s(T)}\\cdot 100",
+      "meaning": "relative humidity; e is the actual vapor pressure",
+      "units": "%",
+      "when": "at the air's temperature"
+    },
+    {
+      "topic": "geology-humidity-and-the-dew-point",
+      "symbol": "T_d",
+      "latex": "T_d = \\frac{237.3\\,x}{7.5-x},\\quad x = \\log_{10}\\frac{e}{6.11}",
+      "meaning": "dew point; e is the vapor pressure in hPa",
+      "units": "°C",
+      "when": "the pressure stays the same"
+    },
+    {
+      "topic": "geology-humidity-and-the-dew-point",
+      "symbol": "ρ_v",
+      "latex": "\\rho_v = \\frac{216.7\\,e}{T+273.15}",
+      "meaning": "absolute humidity; e in hPa and T in °C",
+      "units": "g/m³",
+      "when": "water vapor as an ideal gas"
+    },
+    {
+      "topic": "geology-humidity-and-the-dew-point",
+      "symbol": "h",
+      "latex": "h \\approx 125\\,(T-T_d)",
+      "meaning": "height of the cloud base above the ground; T and T_d at the ground",
+      "units": "m",
+      "when": "air rising from the ground, cumulus clouds"
+    },
+    {
+      "topic": "geology-stable-and-unstable-air-lapse-rates",
+      "symbol": "Γ_d",
+      "latex": "\\Gamma_d = \\frac{g}{c_p}",
+      "meaning": "dry adiabatic lapse rate; c_p is the specific heat of air, 1,005 J/(kg·K)",
+      "units": "K/m",
+      "when": "as long as no water condenses"
+    },
+    {
+      "topic": "geology-stable-and-unstable-air-lapse-rates",
+      "symbol": "a",
+      "latex": "a = g\\,\\frac{T_b-T}{T}",
+      "meaning": "acceleration of the bubble; T_b is its temperature and T that of the surroundings, both in K",
+      "units": "m/s²",
+      "when": "no friction, no mixing"
+    },
+    {
+      "topic": "geology-pressure-systems-and-fronts",
+      "symbol": "a_p",
+      "latex": "a_p = \\frac{1}{\\rho}\\,\\frac{\\Delta p}{d}",
+      "meaning": "acceleration from the pressure gradient; ρ is the air density (1.25 kg/m³), Δp the difference over the distance d",
+      "units": "m/s²",
+      "when": "at right angles to the isobars"
+    },
+    {
+      "topic": "geology-pressure-systems-and-fronts",
+      "symbol": "a_C",
+      "latex": "a_C = 2\\,\\omega\\,v\\,\\sin\\varphi",
+      "meaning": "Coriolis acceleration; ω = 7.29·10⁻⁵ rad/s, v the speed and φ the latitude",
+      "units": "m/s²",
+      "when": "horizontal motion"
+    },
+    {
+      "topic": "geology-pressure-systems-and-fronts",
+      "symbol": "v",
+      "latex": "v = \\frac{\\Delta p}{\\rho\\,d\\,2\\omega\\sin\\varphi}",
+      "meaning": "geostrophic wind",
+      "units": "m/s",
+      "when": "above about 1 km, isobars nearly straight"
+    },
+    {
+      "topic": "geology-ocean-currents-and-el-nino",
+      "symbol": "P",
+      "latex": "P = \\rho\\,Q\\,c\\,\\Delta T",
+      "meaning": "heat transported; ρ is the density of seawater (1,025 kg/m³), Q the flow, c = 3,990 J/(kg·K)",
+      "units": "W",
+      "when": "ΔT between the water going and coming back"
+    },
+    {
+      "topic": "geology-ocean-currents-and-el-nino",
+      "symbol": "M",
+      "latex": "M = \\frac{\\tau}{2\\,\\omega\\,\\sin\\varphi}",
+      "meaning": "water moved per meter of coast; τ is the push of the wind, in N/m², φ the latitude",
+      "units": "kg/(s·m)",
+      "when": "steady wind, away from the equator"
+    },
+    {
+      "topic": "geology-the-water-budget-of-a-river-basin",
+      "symbol": "P",
+      "latex": "P = Q + E + \\Delta S",
+      "meaning": "precipitation; Q is the runoff, E evaporation including plants, ΔS what storage gains (positive) or loses",
+      "units": "mm/year",
+      "when": "whole basin, no water from outside"
+    },
+    {
+      "topic": "geology-the-water-budget-of-a-river-basin",
+      "symbol": "Q_mm",
+      "latex": "Q_{mm} = \\frac{Q\\cdot 31{,}536}{A}",
+      "meaning": "runoff as a depth; Q is the mean discharge in m³/s and A the area in km²",
+      "units": "mm/year",
+      "when": "31,536,000 s per year"
+    },
+    {
+      "topic": "geology-the-water-budget-of-a-river-basin",
+      "symbol": "Q_t",
+      "latex": "Q_t = Q_0\\,e^{-kt}",
+      "meaning": "discharge t days after the last rain; k describes how fast the ground empties",
+      "units": "m³/s",
+      "when": "no rain, no snow"
+    },
+    {
+      "topic": "geology-cleaning-wastewater",
+      "symbol": "BOD_t",
+      "latex": "BOD_t = L_0\\,(1-e^{-kt})",
+      "meaning": "oxygen used after t days; L₀ is the total demand, k the rate (about 0.23 per day for sewage)",
+      "units": "mg/L",
+      "when": "constant temperature, bacteria present"
+    },
+    {
+      "topic": "geology-cleaning-wastewater",
+      "symbol": "t, v₀",
+      "latex": "t = \\frac{V}{Q},\\qquad v_0 = \\frac{Q}{A}",
+      "meaning": "time in the tank and overflow rate; V is the volume, A the surface area",
+      "units": "h; m/h",
+      "when": "everything that sinks faster than v₀ stays there"
+    },
+    {
+      "topic": "geology-climates-of-the-past-orbits-ice-and-isotopes",
+      "symbol": "δ¹⁸O",
+      "latex": "\\delta^{18}\\text{O} = \\left(\\frac{R_{\\text{sample}}}{R_{\\text{standard}}}-1\\right)\\cdot 1000",
+      "meaning": "deviation from seawater in thousandths; R is the ratio ¹⁸O/¹⁶O",
+      "units": "‰",
+      "when": "standard: average seawater"
+    },
+    {
+      "topic": "geology-climates-of-the-past-orbits-ice-and-isotopes",
+      "symbol": "R/R₀",
+      "latex": "\\frac{R}{R_0} = f^{\\,\\alpha-1}",
+      "meaning": "ratio in what's left of the vapor; f is the remaining fraction, α ≈ 1.010",
+      "units": "no unit",
+      "when": "rain leaves the cloud at once (Rayleigh)"
+    },
+    {
+      "topic": "geology-climates-of-the-past-orbits-ice-and-isotopes",
+      "symbol": "t",
+      "latex": "t = \\frac{H}{a}\\,\\ln\\frac{H}{H-z}",
+      "meaning": "age; H is the thickness of the ice sheet, a the snowfall per year in meters of ice",
+      "units": "years",
+      "when": "the same snowfall at all times (Nye)"
+    },
+    {
+      "topic": "geology-ore-grades-and-whether-a-mine-pays",
+      "symbol": "CF",
+      "latex": "CF = \\frac{g}{g_c}",
+      "meaning": "enrichment factor; g is the grade in the deposit, g_c the average in the Earth's crust",
+      "units": "no unit",
+      "when": "same unit for both"
+    },
+    {
+      "topic": "geology-ore-grades-and-whether-a-mine-pays",
+      "symbol": "V",
+      "latex": "V = g\\cdot r\\cdot p",
+      "meaning": "value of a tonne of ore; g is the grade (fraction), r the share that you can recover, p the price per tonne of metal",
+      "units": "\\$/t",
+      "when": "price at the mine, after refining costs"
+    },
+    {
+      "topic": "geology-ore-grades-and-whether-a-mine-pays",
+      "symbol": "SR",
+      "latex": "SR = \\frac{\\text{waste}}{\\text{ore}}",
+      "meaning": "stripping ratio",
+      "units": "t/t",
+      "when": "open-pit mine"
+    },
+    {
+      "topic": "geology-ore-grades-and-whether-a-mine-pays",
+      "symbol": "g_cut",
+      "latex": "g_{\\text{cut}} = \\frac{c}{r\\,p}",
+      "meaning": "cut-off grade; c is the cost of processing a tonne that's already been dug out",
+      "units": "no unit",
+      "when": "otherwise it goes on the waste heap"
+    },
+    {
+      "topic": "geology-ore-grades-and-whether-a-mine-pays",
+      "symbol": "NPV",
+      "latex": "NPV = -I+\\sum_{t=1}^{n}\\frac{C_t}{(1+i)^t}",
+      "meaning": "net present value; I is the investment, C_t the profit in year t, i the interest rate (8–10% for mines)",
+      "units": "\\$",
+      "when": "positive: worth it"
+    },
+    {
+      "topic": "geology-how-coal-oil-and-gas-form",
+      "symbol": "TTI",
+      "latex": "TTI = \\sum \\Delta t_i\\cdot 2^{\\,n_i},\\qquad n_i = \\frac{T_i-105}{10}",
+      "meaning": "maturity index; Δt is the time in millions of years spent in a 10° interval with mean temperature T",
+      "units": "million years",
+      "when": "oil: about 15 to 160 (Lopatin)"
+    },
+    {
+      "topic": "geology-how-coal-oil-and-gas-form",
+      "symbol": "N",
+      "latex": "N = A\\,h\\,\\phi\\,(1-S_w)\\,RF",
+      "meaning": "oil that can be produced; A is the area, h the thickness, φ the porosity, S_w the share of the pores filled with water, RF the recovery factor (0.3–0.5)",
+      "units": "m³",
+      "when": "volume in the ground (at the surface about 20% less)"
+    },
+    {
+      "topic": "geology-geothermal-and-other-energy-from-the-earth",
+      "symbol": "Q",
+      "latex": "Q = V\\,\\rho\\,c\\,\\Delta T",
+      "meaning": "heat stored in rock; V is its volume, ρ its density, c its specific heat (about 850 J/(kg·K)), ΔT how much you cool it",
+      "units": "J",
+      "when": "no melting"
+    },
+    {
+      "topic": "geology-geothermal-and-other-energy-from-the-earth",
+      "symbol": "η_max",
+      "latex": "\\eta_{max} = 1-\\frac{T_c}{T_h}",
+      "meaning": "highest possible efficiency; T_c and T_h are the temperatures of the cold and hot sides in K",
+      "units": "no unit",
+      "when": "any heat engine (Carnot)"
+    },
+    {
+      "topic": "geology-geothermal-and-other-energy-from-the-earth",
+      "symbol": "P",
+      "latex": "P = \\eta\\,\\dot m\\,c_w\\,\\Delta T",
+      "meaning": "electrical power; ṁ is the mass of water per second, c_w = 4,190 J/(kg·K)",
+      "units": "W",
+      "when": "water that's pumped back down afterward"
+    },
+    {
+      "topic": "geology-geothermal-and-other-energy-from-the-earth",
+      "symbol": "COP",
+      "latex": "COP_{max} = \\frac{T_h}{T_h-T_c}",
+      "meaning": "heat delivered per electricity used",
+      "units": "no unit",
+      "when": "temperatures in K"
+    },
+    {
+      "topic": "geology-columns-facies-and-correlation",
+      "symbol": "A",
+      "latex": "A = S + E",
+      "meaning": "space that becomes available for sediment; S is how far the ground sinks and E how far the sea rises",
+      "units": "m",
+      "when": "if sediment S_ed > A, the coast moves out; if S_ed < A, the sea comes in"
+    },
+    {
+      "topic": "geology-radiometric-dating-with-isochrons",
+      "symbol": "D",
+      "latex": "D = D_0 + P\\,(e^{\\lambda t}-1)",
+      "meaning": "daughter atoms today; D₀ is what was there at the start, P the parents left today, λ the decay constant, t the age",
+      "units": "atoms or moles",
+      "when": "nothing gets in or out"
+    },
+    {
+      "topic": "geology-radiometric-dating-with-isochrons",
+      "symbol": "⁸⁷Sr/⁸⁶Sr",
+      "latex": "\\frac{^{87}\\text{Sr}}{^{86}\\text{Sr}} = \\left(\\frac{^{87}\\text{Sr}}{^{86}\\text{Sr}}\\right)_0 + \\frac{^{87}\\text{Rb}}{^{86}\\text{Sr}}\\,(e^{\\lambda t}-1)",
+      "meaning": "ratio measured today; λ(⁸⁷Rb) = 1.39·10⁻¹¹ per year",
+      "units": "no unit",
+      "when": "all minerals from the same magma"
+    },
+    {
+      "topic": "geology-radiometric-dating-with-isochrons",
+      "symbol": "λ",
+      "latex": "\\lambda = \\frac{\\ln 2}{T_{1/2}}",
+      "meaning": "decay constant; T_1/2 is the half-life",
+      "units": "1/year",
+      "when": "any radioactive decay"
+    },
+    {
+      "topic": "geology-microfossils-and-biozones",
+      "symbol": "D",
+      "latex": "D = e^{\\,3.58718+0.03534\\,\\%P}",
+      "meaning": "water depth; %P is the percentage of planktonic foraminifera",
+      "units": "m",
+      "when": "36 to 1,250 m, shells not dissolved"
+    },
+    {
+      "topic": "geology-microfossils-and-biozones",
+      "symbol": "Mg/Ca",
+      "latex": "\\frac{\\text{Mg}}{\\text{Ca}} = 0.38\\,e^{0.09\\,T}",
+      "meaning": "ratio in the shell in mmol/mol; T is the temperature of the water",
+      "units": "mmol/mol",
+      "when": "planktonic foraminifera"
+    },
+    {
+      "topic": "geology-the-precambrian-record",
+      "symbol": "T",
+      "latex": "T = \\left(\\frac{S\\,(1-A)}{4\\,\\sigma}\\right)^{1/4}",
+      "meaning": "temperature of a planet without a greenhouse effect; S is the solar constant, A the albedo, σ = 5.67·10⁻⁸ W/(m²·K⁴)",
+      "units": "K",
+      "when": "balance between what comes in and what goes out"
+    },
+    {
+      "topic": "geology-the-phanerozoic-and-the-mass-extinctions",
+      "symbol": "p",
+      "latex": "p = s^{\\,n}",
+      "meaning": "chance that a family with n species dies out; s is the share of species that die",
+      "units": "no unit",
+      "when": "random choice"
+    },
+    {
+      "topic": "geology-the-phanerozoic-and-the-mass-extinctions",
+      "symbol": "r",
+      "latex": "r = \\frac{N}{S\\,t}\\cdot 10^6",
+      "meaning": "extinction rate; N is the number of species that died out, S the number observed, t the time in years",
+      "units": "E/MSY",
+      "when": "the group is well known"
+    },
+    {
+      "topic": "geology-outcrop-patterns-and-the-three-point-problem",
+      "symbol": "w",
+      "latex": "w = \\frac{T}{\\sin(\\delta\\pm\\beta)}",
+      "meaning": "width of the outcrop along the slope; T is the thickness, δ the dip, β the slope of the ground; + if they slope in opposite directions, − if in the same",
+      "units": "m",
+      "when": "measured in the direction of dip"
+    },
+    {
+      "topic": "geology-outcrop-patterns-and-the-three-point-problem",
+      "symbol": "δ",
+      "latex": "\\tan\\delta = \\frac{\\Delta h}{s}",
+      "meaning": "dip; Δh is the difference in height between two structure contours, s their horizontal distance on the map",
+      "units": "degrees",
+      "when": "measured at right angles to the contours"
+    },
+    {
+      "topic": "geology-outcrop-patterns-and-the-three-point-problem",
+      "symbol": "z",
+      "latex": "z = a\\,x+b\\,y+c,\\qquad \\tan\\delta = \\sqrt{a^2+b^2}",
+      "meaning": "height of the layer; a and b are its slopes to the east and the north; the dip direction is that of the vector (−a, −b)",
+      "units": "m",
+      "when": "flat layer"
+    },
+    {
       "topic": "maths-powers-and-their-rules",
       "symbol": "aᵐ × aⁿ = aᵐ⁺ⁿ",
       "latex": "a^m \\times a^n = a^{m+n}",

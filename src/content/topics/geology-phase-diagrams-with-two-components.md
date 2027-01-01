@@ -3,7 +3,7 @@ title: "Phase Diagrams with Two Components"
 level: 5
 subject: geology
 unit: "C"
-order: 2
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

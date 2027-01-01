@@ -3,7 +3,7 @@ title: "Reconstructing the History of a Region"
 level: 5
 subject: geology
 unit: "J"
-order: 2
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

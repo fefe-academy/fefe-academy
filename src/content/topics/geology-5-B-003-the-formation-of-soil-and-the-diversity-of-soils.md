@@ -3,7 +3,7 @@ title: "The Formation of Soil, and the Diversity of Soils"
 level: 5
 subject: geology
 unit: "I"
-order: 3
+order: 6
 status: "available"
 updated: "2026-12-31"
 video: null

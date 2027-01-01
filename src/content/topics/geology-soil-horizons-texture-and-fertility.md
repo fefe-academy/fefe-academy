@@ -3,7 +3,7 @@ title: "Soil Horizons, Texture and Fertility"
 level: 5
 subject: geology
 unit: "I"
-order: 4
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

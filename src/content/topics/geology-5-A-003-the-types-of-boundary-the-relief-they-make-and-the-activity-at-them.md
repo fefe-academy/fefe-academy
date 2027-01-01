@@ -3,7 +3,7 @@ title: "Boundary Types, the Relief They Make, and Their Activity"
 level: 5
 subject: geology
 unit: "A"
-order: 3
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null
