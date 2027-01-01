@@ -2,7 +2,7 @@
 title: "Collecting and Organizing Data"
 level: 1
 subject: maths
-unit: "G"
+unit: "R"
 order: 1
 status: "available"
 updated: "2026-12-31"

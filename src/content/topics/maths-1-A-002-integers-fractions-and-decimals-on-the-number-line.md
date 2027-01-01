@@ -2,8 +2,8 @@
 title: "Integers, Fractions and Decimals on the Number Line"
 level: 1
 subject: maths
-unit: "A"
-order: 2
+unit: "E"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

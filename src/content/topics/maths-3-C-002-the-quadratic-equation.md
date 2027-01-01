@@ -2,7 +2,7 @@
 title: "The Quadratic Equation"
 level: 3
 subject: maths
-unit: "B"
+unit: "D"
 order: 1
 status: "available"
 updated: "2026-12-31"

@@ -2,8 +2,8 @@
 title: "Equations of Lines and Planes"
 level: 5
 subject: maths
-unit: "F"
-order: 6
+unit: "I"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

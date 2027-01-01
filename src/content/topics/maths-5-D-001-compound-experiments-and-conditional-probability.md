@@ -2,7 +2,7 @@
 title: "Compound Experiments and Conditional Probability"
 level: 5
 subject: maths
-unit: "G"
+unit: "J"
 order: 1
 status: "available"
 updated: "2026-12-31"

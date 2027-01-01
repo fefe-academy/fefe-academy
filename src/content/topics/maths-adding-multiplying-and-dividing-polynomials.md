@@ -2,7 +2,7 @@
 title: "Adding, Multiplying and Dividing Polynomials"
 level: 2
 subject: maths
-unit: "C"
+unit: "E"
 order: 2
 status: "available"
 updated: "2027-01-01"

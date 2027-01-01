@@ -2,7 +2,7 @@
 title: "Asking a Question the Mathematics Can Answer"
 level: 1
 subject: maths
-unit: "H"
+unit: "T"
 order: 1
 status: "available"
 updated: "2026-12-31"

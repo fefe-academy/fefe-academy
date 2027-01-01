@@ -2,7 +2,7 @@
 title: "Increasing, Decreasing, Maximum and Minimum"
 level: 4
 subject: maths
-unit: "E"
+unit: "I"
 order: 5
 status: "available"
 updated: "2027-01-01"

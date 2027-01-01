@@ -2,7 +2,7 @@
 title: "Mean, Median, Mode and Range"
 level: 1
 subject: maths
-unit: "G"
+unit: "R"
 order: 3
 status: "available"
 updated: "2027-01-01"

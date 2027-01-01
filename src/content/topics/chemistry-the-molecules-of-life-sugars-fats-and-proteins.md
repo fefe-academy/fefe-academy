@@ -31,6 +31,8 @@ Glucose and fructose make **sucrose**, table sugar. Glucose and galactose make *
 
 Both are made of nothing but glucose. Only the *way* they're joined is different, and your enzymes can open one joint and not the other. You can eat a potato, and you can't eat a pencil.
 
+![Three panels. A glucose ring with its OH groups. A fat, with glycerol on the left and three long zigzag chains on the right. Two amino acids joining with a peptide bond while a water molecule leaves.](/figures/biomolecules.svg)
+
 ## Fats: three long tails
 
 A fat (**triglyceride**) is an **ester**: one molecule of glycerol, with three O–H groups, joined to three **fatty acids**, chains of 12 to 22 carbons with a COOH at the end. Three waters leave.

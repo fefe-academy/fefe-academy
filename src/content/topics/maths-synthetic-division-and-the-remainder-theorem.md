@@ -2,8 +2,8 @@
 title: "Synthetic Division and the Remainder Theorem"
 level: 3
 subject: maths
-unit: "A"
-order: 3
+unit: "C"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

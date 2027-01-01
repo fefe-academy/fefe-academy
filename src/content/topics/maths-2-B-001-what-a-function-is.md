@@ -2,7 +2,7 @@
 title: "What a Function Is"
 level: 2
 subject: maths
-unit: "E"
+unit: "H"
 order: 1
 status: "available"
 updated: "2026-12-31"

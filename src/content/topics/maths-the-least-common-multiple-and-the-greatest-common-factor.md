@@ -3,7 +3,7 @@ title: "The Least Common Multiple and the Greatest Common Factor"
 level: 1
 subject: maths
 unit: "B"
-order: 2
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

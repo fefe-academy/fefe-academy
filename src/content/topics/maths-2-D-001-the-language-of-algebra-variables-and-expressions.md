@@ -2,7 +2,7 @@
 title: "The Language of Algebra: Variables and Expressions"
 level: 2
 subject: maths
-unit: "C"
+unit: "E"
 order: 1
 status: "available"
 updated: "2026-12-31"

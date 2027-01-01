@@ -2,8 +2,8 @@
 title: "The Binomial and the Normal Distributions"
 level: 5
 subject: maths
-unit: "G"
-order: 4
+unit: "K"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

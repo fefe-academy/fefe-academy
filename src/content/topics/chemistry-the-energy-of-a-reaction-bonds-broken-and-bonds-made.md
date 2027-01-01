@@ -53,6 +53,8 @@ Draw every molecule with all its bonds. Then count.
 
 That's the secret of every fuel. Its bonds and those of oxygen are rather weak. The bonds in carbon dioxide and water are very strong. The fire's heat is the difference.
 
+![An energy diagram. From the reactants a curve climbs to a peak labeled activation energy and then drops to the products, which lie lower. An arrow on the side from reactants down to products is labeled ΔH less than zero. Beside it, small drawings of bonds being broken and formed.](/figures/energybonds.svg)
+
 ## Why doesn't the gas burn by itself?
 
 If burning pays so well, why can methane and air sit together in a kitchen for hours? Because you have to pay *first*. Before new bonds can form, some of the old ones must be loosened. That first payment is the **activation energy**. A spark is enough for a few molecules, and the heat they give pays for the next ones.

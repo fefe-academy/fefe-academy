@@ -2,7 +2,7 @@
 title: "The Quadratic and Its Parabola"
 level: 3
 subject: maths
-unit: "E"
+unit: "H"
 order: 2
 status: "available"
 updated: "2026-12-31"

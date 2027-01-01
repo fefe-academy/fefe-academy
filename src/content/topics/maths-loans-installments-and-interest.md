@@ -2,7 +2,7 @@
 title: "Loans, Installments and Interest"
 level: 4
 subject: maths
-unit: "F"
+unit: "A"
 order: 1
 status: "available"
 updated: "2027-01-01"

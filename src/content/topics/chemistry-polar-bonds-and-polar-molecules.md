@@ -30,6 +30,8 @@ The limits are soft. Nature doesn't draw lines there.
 
 Give each polar bond an arrow that points to the more negative atom. That's its **dipole**. Then add up the arrows like forces. What counts is the **shape**.
 
+![Carbon dioxide drawn as a straight line with two equal arrows pointing outward in opposite directions, total zero. Water drawn bent, with two arrows toward the oxygen and one larger arrow as their total. Ammonia as a low pyramid with a total arrow toward the nitrogen.](/figures/polarmols.svg)
+
 **Carbon dioxide**, $\text{O=C=O}$, is a straight line. Two strong arrows pull in opposite directions, and the total is **zero**. The bonds are polar and the molecule isn't.
 
 **Water** has two pairs of electrons left on the oxygen, and they push the hydrogens down. The molecule is bent at 104.5°, so the two arrows can't cancel. Water is very **polar**.

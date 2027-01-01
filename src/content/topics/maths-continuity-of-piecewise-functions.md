@@ -2,8 +2,8 @@
 title: "Continuity of Piecewise Functions"
 level: 4
 subject: maths
-unit: "D"
-order: 8
+unit: "H"
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

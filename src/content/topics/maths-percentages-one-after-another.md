@@ -2,8 +2,8 @@
 title: "Percentages One After Another"
 level: 2
 subject: maths
-unit: "B"
-order: 1
+unit: "C"
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

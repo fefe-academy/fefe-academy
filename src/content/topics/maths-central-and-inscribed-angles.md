@@ -2,7 +2,7 @@
 title: "Central and Inscribed Angles"
 level: 2
 subject: maths
-unit: "F"
+unit: "I"
 order: 1
 status: "available"
 updated: "2027-01-01"

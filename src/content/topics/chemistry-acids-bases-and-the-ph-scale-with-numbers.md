@@ -45,6 +45,8 @@ $$
 
 The **logarithm** is just the question "ten to the power of what?". $\log 1{,}000 = 3$, and $\log 0.01 = -2$. Because of the minus sign, **more acid means a lower pH**.
 
+![A vertical scale from 0 to 14. On the left is the concentration of hydrogen ions, from 1 down to ten to the minus 14. On the right are lemon juice at 2, cola at 2.5, coffee at 5, pure water at 7, soap at 10 and drain cleaner at 14.](/figures/phladder.svg)
+
 | pH | $[\text{H}^+]$ | The solution is |
 | --- | --- | --- |
 | less than 7 | more than $10^{-7}$ | acidic |

@@ -2,8 +2,8 @@
 title: "Similar Figures, Scale and Thales's Theorem"
 level: 1
 subject: maths
-unit: "E"
-order: 6
+unit: "P"
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

@@ -2,7 +2,7 @@
 title: "The General Triangle: The Sine Rule and the Cosine Rule"
 level: 3
 subject: maths
-unit: "C"
+unit: "F"
 order: 4
 status: "available"
 updated: "2026-12-31"

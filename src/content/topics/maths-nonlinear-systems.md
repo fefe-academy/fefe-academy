@@ -2,7 +2,7 @@
 title: "Nonlinear Systems"
 level: 3
 subject: maths
-unit: "B"
+unit: "D"
 order: 6
 status: "available"
 updated: "2027-01-01"

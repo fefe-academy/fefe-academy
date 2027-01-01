@@ -2,7 +2,7 @@
 title: "Vectors and the Equations of a Line"
 level: 3
 subject: maths
-unit: "D"
+unit: "G"
 order: 2
 status: "available"
 updated: "2027-01-01"

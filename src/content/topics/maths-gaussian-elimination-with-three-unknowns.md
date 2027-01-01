@@ -2,7 +2,7 @@
 title: "Gaussian Elimination with Three Unknowns"
 level: 4
 subject: maths
-unit: "C"
+unit: "B"
 order: 2
 status: "available"
 updated: "2027-01-01"

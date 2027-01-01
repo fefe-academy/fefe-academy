@@ -2,7 +2,7 @@
 title: "Trigonometric Equations"
 level: 4
 subject: maths
-unit: "A"
+unit: "C"
 order: 2
 status: "available"
 updated: "2027-01-01"

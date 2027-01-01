@@ -2,7 +2,7 @@
 title: "Special Products and Common Factors"
 level: 2
 subject: maths
-unit: "C"
+unit: "E"
 order: 3
 status: "available"
 updated: "2027-01-01"

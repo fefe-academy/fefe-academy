@@ -2,7 +2,7 @@
 title: "Permutations and Arrangements"
 level: 3
 subject: maths
-unit: "F"
+unit: "K"
 order: 1
 status: "available"
 updated: "2027-01-01"

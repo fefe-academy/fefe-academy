@@ -2,7 +2,7 @@
 title: "Two Lines in the Plane: Intersections and Distances"
 level: 3
 subject: maths
-unit: "D"
+unit: "G"
 order: 3
 status: "available"
 updated: "2027-01-01"

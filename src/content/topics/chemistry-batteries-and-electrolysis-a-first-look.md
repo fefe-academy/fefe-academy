@@ -18,6 +18,8 @@ When you drop zinc into copper sulfate, the zinc gives its electrons straight to
 
 The trick is to **keep them apart**. Zinc sits in one beaker and copper in the other, and the only way for the electrons to get across is through a **wire**. Now they have to run past your light bulb, and there they do some work on their way.
 
+![Two beakers. On the left a zinc bar in zinc sulfate, labeled anode, on the right a copper bar in copper sulfate, labeled cathode. Electrons move through a wire with a light bulb from left to right. A salt bridge joins the two beakers.](/figures/daniellcell.svg)
+
 - At the **zinc** bar, atoms lose electrons and go into the water: $\text{Zn} \to \text{Zn}^{2+} + 2e^-$. That's oxidation, and the electrode where it happens is the **anode**. It's the negative pole.
 - At the **copper** bar, ions catch electrons and settle: $\text{Cu}^{2+} + 2e^- \to \text{Cu}$. That's reduction, and it happens at the **cathode**, the positive pole.
 - The **salt bridge** lets ions move over, so that neither beaker builds up a charge. Without it the current stops at once.

@@ -2,8 +2,8 @@
 title: "The Sample Space and Its Events"
 level: 3
 subject: maths
-unit: "F"
-order: 3
+unit: "L"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -18,6 +18,8 @@ When sodium meets chlorine, each sodium atom gives an electron away and each chl
 
 The result is a giant structure that repeats in three dimensions: an **ionic crystal**, or lattice. In table salt, every ion has six neighbors of the other kind: left, right, front, back, above and below. That's its **coordination number**.
 
+![On the left, rows of small positive and large negative ions alternating like a chessboard. On the right the top layer has been pushed by one place, so equal charges face each other, with arrows driving the two halves apart.](/figures/saltlattice.svg)
+
 So there's no "molecule of salt". The formula $\text{NaCl}$ only gives the proportion: one to one. In calcium fluoride it's one to two, and the formula is $\text{CaF}_2$.
 
 **Example 1.** How many ions are there in a grain of salt of 0.060 mg? ($M = 58.5$ g/mol)

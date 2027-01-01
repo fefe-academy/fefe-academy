@@ -2,7 +2,7 @@
 title: "Total Probability and Bayes: The Problems"
 level: 5
 subject: maths
-unit: "G"
+unit: "J"
 order: 3
 status: "available"
 updated: "2027-01-01"

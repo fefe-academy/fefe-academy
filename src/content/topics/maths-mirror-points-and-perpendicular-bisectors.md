@@ -2,7 +2,7 @@
 title: "Mirror Points and Perpendicular Bisectors"
 level: 4
 subject: maths
-unit: "B"
+unit: "E"
 order: 5
 status: "available"
 updated: "2027-01-01"

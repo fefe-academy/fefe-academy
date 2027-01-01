@@ -25,6 +25,8 @@ Everything you can make is decided by the limiting one. It doesn't help to have 
 3. Divide each by its **coefficient**. The smaller result is the limiting one.
 4. Calculate everything else from the limiting reactant.
 
+![Above, ten bicycle frames and sixteen wheels make eight bicycles and leave two frames. Below, bars for moles of iron and sulfur before the reaction and for iron sulfide and leftover iron after it.](/figures/limitbikes.svg)
+
 **Example 1.** You heat 14 g of iron with 6.4 g of sulfur: $\text{Fe} + \text{S} \to \text{FeS}$. How much iron sulfide do you get, and what's left? (Fe 56, S 32, FeS 88)
 
 1. Fe: $\frac{14}{56} = 0.25$ mol. S: $\frac{6.4}{32} = 0.20$ mol.

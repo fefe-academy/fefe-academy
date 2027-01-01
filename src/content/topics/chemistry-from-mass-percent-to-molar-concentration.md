@@ -30,6 +30,8 @@ The first compares mass with mass. The third compares moles with volume. To get 
 
 You can choose any amount you like, because concentration doesn't depend on it. So choose **one liter of solution**. Then the moles you find *are* the molar concentration.
 
+![A chain of four boxes joined by arrows: 1 liter of solution, its mass in grams with the density, the mass of the solute with the percentage, and its moles with the molar mass.](/figures/percentbridge.svg)
+
 **Example 1.** What's the molar concentration of hydrochloric acid of 37% and 1.19 g/mL? ($M = 36.5$)
 
 1. One liter of solution: $1{,}000 \text{ mL} \times 1.19 = 1{,}190$ g.

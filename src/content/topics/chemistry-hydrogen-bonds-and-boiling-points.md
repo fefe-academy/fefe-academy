@@ -31,6 +31,8 @@ It needs two partners:
 
 Since hydrogen is so small, they can get very close. A hydrogen bond has about 10 to 40 kJ/mol. That's roughly a twentieth of a real bond, and ten times more than an ordinary dispersion force between small molecules.
 
+![A graph of boiling points against the period. The line for the hydrides of carbon rises steadily from methane to tin. The line for the hydrides of oxygen rises from sulfur to tellurium, but water stands far above it at 100 degrees, with a dashed line pointing to minus 80 where it should be.](/figures/boilinghydrides.svg)
+
 | Boiling point (°C) | Period 2 | Period 3 | Period 4 | Period 5 |
 | --- | --- | --- | --- | --- |
 | group 14 | $\text{CH}_4$ −162 | $\text{SiH}_4$ −112 | $\text{GeH}_4$ −88 | $\text{SnH}_4$ −52 |

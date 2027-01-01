@@ -2,7 +2,7 @@
 title: "The Total Probability Theorem and Bayes' Theorem"
 level: 5
 subject: maths
-unit: "G"
+unit: "J"
 order: 2
 status: "available"
 updated: "2026-12-31"

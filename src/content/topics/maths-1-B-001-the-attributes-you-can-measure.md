@@ -2,7 +2,7 @@
 title: "The Attributes You Can Measure"
 level: 1
 subject: maths
-unit: "D"
+unit: "G"
 order: 1
 status: "available"
 updated: "2026-12-31"

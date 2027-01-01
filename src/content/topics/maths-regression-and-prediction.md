@@ -2,8 +2,8 @@
 title: "Regression and Prediction"
 level: 4
 subject: maths
-unit: "F"
-order: 4
+unit: "K"
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

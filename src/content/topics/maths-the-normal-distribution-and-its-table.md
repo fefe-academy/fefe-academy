@@ -2,8 +2,8 @@
 title: "The Normal Distribution and Its Table"
 level: 4
 subject: maths
-unit: "F"
-order: 7
+unit: "L"
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

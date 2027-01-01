@@ -2,8 +2,8 @@
 title: "The Derivative and the Integral as Opposites"
 level: 5
 subject: maths
-unit: "E"
-order: 6
+unit: "G"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -3,7 +3,7 @@ title: "Factors, Multiples and Prime Numbers"
 level: 1
 subject: maths
 unit: "B"
-order: 1
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

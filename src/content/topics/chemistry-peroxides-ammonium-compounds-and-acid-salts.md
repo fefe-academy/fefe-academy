@@ -25,6 +25,8 @@ So the 2 under the oxygen means "one pair". You can't divide it. $\text{Na}_2\te
 | $\text{BaO}_2$ | Ba²⁺, one $\text{O}_2^{2-}$ | barium peroxide |
 | $\text{CaO}_2$ | Ca²⁺, one $\text{O}_2^{2-}$ | calcium peroxide |
 
+![Three ions drawn with their bonds. Peroxide, two oxygens joined, with charge 2−. Ammonium, a nitrogen with four hydrogens around it, charge 1+. Hydrogen carbonate, a carbon with three oxygens, one of them holding a hydrogen, charge 1−.](/figures/oddions.svg)
+
 **Example 1.** $\text{BaO}_2$ and $\text{TiO}_2$ look alike. Is either a peroxide?
 
 - Barium is in group 2, so it can only be $+2$. Two normal oxides would need $+4$. So the two oxygens must be a pair: **barium peroxide**.

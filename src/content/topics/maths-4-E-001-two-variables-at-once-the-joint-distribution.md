@@ -2,8 +2,8 @@
 title: "Two Variables at Once: The Joint Distribution"
 level: 4
 subject: maths
-unit: "F"
-order: 2
+unit: "K"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

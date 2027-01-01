@@ -2,8 +2,8 @@
 title: "Powers and Their Rules"
 level: 1
 subject: maths
-unit: "B"
-order: 3
+unit: "F"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

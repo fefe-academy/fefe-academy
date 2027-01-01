@@ -2,8 +2,8 @@
 title: "Counting Outcomes: Laplace's Rule"
 level: 1
 subject: maths
-unit: "G"
-order: 5
+unit: "S"
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

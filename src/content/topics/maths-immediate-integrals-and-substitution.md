@@ -2,7 +2,7 @@
 title: "Immediate Integrals and Substitution"
 level: 5
 subject: maths
-unit: "E"
+unit: "F"
 order: 3
 status: "available"
 updated: "2027-01-01"

@@ -2,7 +2,7 @@
 title: "Equations with Radicals and Fractions"
 level: 3
 subject: maths
-unit: "B"
+unit: "D"
 order: 3
 status: "available"
 updated: "2027-01-01"

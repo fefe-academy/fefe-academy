@@ -2,8 +2,8 @@
 title: "Simple and Compound Interest"
 level: 2
 subject: maths
-unit: "B"
-order: 2
+unit: "C"
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

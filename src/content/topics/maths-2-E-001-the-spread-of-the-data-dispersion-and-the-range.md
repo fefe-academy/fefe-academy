@@ -2,7 +2,7 @@
 title: "The Spread of the Data: Dispersion and the Range"
 level: 2
 subject: maths
-unit: "G"
+unit: "L"
 order: 1
 status: "available"
 updated: "2026-12-31"

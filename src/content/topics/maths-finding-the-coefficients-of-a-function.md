@@ -2,7 +2,7 @@
 title: "Finding the Coefficients of a Function"
 level: 5
 subject: maths
-unit: "D"
+unit: "E"
 order: 1
 status: "available"
 updated: "2027-01-01"

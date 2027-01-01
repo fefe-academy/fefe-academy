@@ -31,6 +31,8 @@ $R$ is the **gas constant**, and it's the same for every gas. What does change i
 
 Choose one row and stay in it. Temperature is **always** in kelvins.
 
+![A box with a few flying molecules, labeled with pressure, volume, temperature and moles. Beside it the equation, and below it the four forms, each solved for one of the letters.](/figures/idealgas.svg)
+
 ## How do you use it?
 
 Four letters change, and you're given three of them.

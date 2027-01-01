@@ -20,6 +20,8 @@ $$
 
 Only the **pure** part takes part in the reaction. The rest just lies there. So the percentage always works **between the sample and the moles**.
 
+![A lump of ore of 200 grams divided into a large pure part of 160 grams that goes on through an arrow into the reaction, and a small part of 40 grams of sand that goes to the trash.](/figures/purity.svg)
+
 - From the sample to the product: **first** multiply by the purity, then calculate.
 - From the product back to the sample: calculate the pure mass, and **at the end** divide by the purity.
 

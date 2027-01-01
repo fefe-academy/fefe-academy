@@ -2,7 +2,7 @@
 title: "Conjectures, and Proving Them"
 level: 4
 subject: maths
-unit: "B"
+unit: "E"
 order: 7
 status: "available"
 updated: "2026-12-31"

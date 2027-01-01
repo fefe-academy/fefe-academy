@@ -2,8 +2,8 @@
 title: "Problems with the Pythagorean Theorem"
 level: 1
 subject: maths
-unit: "E"
-order: 7
+unit: "P"
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

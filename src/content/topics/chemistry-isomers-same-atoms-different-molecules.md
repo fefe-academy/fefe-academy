@@ -25,6 +25,8 @@ They come in several kinds:
 | functional group | which group it is | ethanol and dimethyl ether |
 | *cis–trans* | which side of a double bond | *cis*- and *trans*-2-butene |
 
+![Four pairs of skeletal formulas. Butane beside methylpropane, 1-propanol beside 2-propanol, ethanol beside dimethyl ether, and cis- beside trans-2-butene.](/figures/isomers.svg)
+
 ## How do you find them all?
 
 Take $\text{C}_5\text{H}_{12}$. It has all the hydrogens it can hold, so there are no double bonds and no rings. Now work in order, or you'll get lost:

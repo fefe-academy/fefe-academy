@@ -20,6 +20,8 @@ Now do it with a glass tube of hydrogen gas and a high voltage. Instead of a ban
 
 And if you send white light through a cool gas, you get the full rainbow with thin **dark** lines missing. Those are at exactly the places where the same gas would shine. That's an **absorption spectrum**.
 
+![Three bars, one above the other. A continuous band of colors, a black bar with a red, a blue-green and two violet lines marked emission, and a band of colors with dark lines at the same four places marked absorption.](/figures/spectra.svg)
+
 ## Where do the lines come from?
 
 In an atom, the electrons can only be in certain energy levels. When an electron drops from one to another, the atom gives out one **photon** with exactly the difference. Few levels mean few differences, and so only a few colors.

@@ -1262,7 +1262,7 @@
    "level": 1,
    "subject": "maths",
    "letter": "A",
-   "title": "Numbers and the Number Line",
+   "title": "Counting Numbers and How We Write Them",
    "order": 1,
    "status": "verified"
   },
@@ -1271,7 +1271,7 @@
    "level": 1,
    "subject": "maths",
    "letter": "B",
-   "title": "Factors, Powers and the Order of Operations",
+   "title": "Divisibility",
    "order": 2,
    "status": "verified"
   },
@@ -1280,7 +1280,7 @@
    "level": 1,
    "subject": "maths",
    "letter": "C",
-   "title": "Ratios, Proportion and Percentages",
+   "title": "Integers",
    "order": 3,
    "status": "verified"
   },
@@ -1289,7 +1289,7 @@
    "level": 1,
    "subject": "maths",
    "letter": "D",
-   "title": "Measuring and Units",
+   "title": "Fractions",
    "order": 4,
    "status": "verified"
   },
@@ -1298,7 +1298,7 @@
    "level": 1,
    "subject": "maths",
    "letter": "E",
-   "title": "Shapes and Space",
+   "title": "Decimals",
    "order": 5,
    "status": "verified"
   },
@@ -1307,7 +1307,7 @@
    "level": 1,
    "subject": "maths",
    "letter": "F",
-   "title": "Patterns and Algebra",
+   "title": "Powers, Roots and the Order of Operations",
    "order": 6,
    "status": "verified"
   },
@@ -1316,7 +1316,7 @@
    "level": 1,
    "subject": "maths",
    "letter": "G",
-   "title": "Data and Probability",
+   "title": "Measuring and Units",
    "order": 7,
    "status": "verified"
   },
@@ -1325,8 +1325,89 @@
    "level": 1,
    "subject": "maths",
    "letter": "H",
-   "title": "Thinking Like a Mathematician",
+   "title": "Ratios, Proportion and Percentages",
    "order": 8,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-I",
+   "level": 1,
+   "subject": "maths",
+   "letter": "I",
+   "title": "A First Course in Algebra",
+   "order": 9,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-J",
+   "level": 1,
+   "subject": "maths",
+   "letter": "J",
+   "title": "Equations",
+   "order": 10,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-L",
+   "level": 1,
+   "subject": "maths",
+   "letter": "L",
+   "title": "Coordinates and Functions",
+   "order": 12,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-N",
+   "level": 1,
+   "subject": "maths",
+   "letter": "N",
+   "title": "Triangles and Polygons",
+   "order": 14,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-O",
+   "level": 1,
+   "subject": "maths",
+   "letter": "O",
+   "title": "Areas and Circles",
+   "order": 15,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-P",
+   "level": 1,
+   "subject": "maths",
+   "letter": "P",
+   "title": "Pythagoras and Similar Figures",
+   "order": 16,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-R",
+   "level": 1,
+   "subject": "maths",
+   "letter": "R",
+   "title": "Data",
+   "order": 18,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-S",
+   "level": 1,
+   "subject": "maths",
+   "letter": "S",
+   "title": "Chance",
+   "order": 19,
+   "status": "verified"
+  },
+  {
+   "id": "maths-1-T",
+   "level": 1,
+   "subject": "maths",
+   "letter": "T",
+   "title": "Thinking Like a Mathematician",
+   "order": 20,
    "status": "verified"
   },
   {
@@ -1334,7 +1415,7 @@
    "level": 2,
    "subject": "maths",
    "letter": "A",
-   "title": "Real Numbers and Estimation",
+   "title": "Rational and Real Numbers",
    "order": 1,
    "status": "verified"
   },
@@ -1343,7 +1424,7 @@
    "level": 2,
    "subject": "maths",
    "letter": "B",
-   "title": "Percentages, Interest and Shares",
+   "title": "Powers and Roots",
    "order": 2,
    "status": "verified"
   },
@@ -1352,7 +1433,7 @@
    "level": 2,
    "subject": "maths",
    "letter": "C",
-   "title": "Algebra and Equations",
+   "title": "Percentages, Interest and Shares",
    "order": 3,
    "status": "verified"
   },
@@ -1370,7 +1451,7 @@
    "level": 2,
    "subject": "maths",
    "letter": "E",
-   "title": "Functions and Change",
+   "title": "Polynomials",
    "order": 5,
    "status": "verified"
   },
@@ -1379,7 +1460,7 @@
    "level": 2,
    "subject": "maths",
    "letter": "F",
-   "title": "Geometry in Two and Three Dimensions",
+   "title": "Equations",
    "order": 6,
    "status": "verified"
   },
@@ -1388,8 +1469,62 @@
    "level": 2,
    "subject": "maths",
    "letter": "G",
-   "title": "Statistics and Probability",
+   "title": "Systems of Equations",
    "order": 7,
+   "status": "verified"
+  },
+  {
+   "id": "maths-2-H",
+   "level": 2,
+   "subject": "maths",
+   "letter": "H",
+   "title": "Functions",
+   "order": 8,
+   "status": "verified"
+  },
+  {
+   "id": "maths-2-I",
+   "level": 2,
+   "subject": "maths",
+   "letter": "I",
+   "title": "Plane Geometry",
+   "order": 9,
+   "status": "verified"
+  },
+  {
+   "id": "maths-2-J",
+   "level": 2,
+   "subject": "maths",
+   "letter": "J",
+   "title": "Solids and the Earth",
+   "order": 10,
+   "status": "verified"
+  },
+  {
+   "id": "maths-2-K",
+   "level": 2,
+   "subject": "maths",
+   "letter": "K",
+   "title": "Movements in the Plane",
+   "order": 11,
+   "status": "verified"
+  },
+  {
+   "id": "maths-2-L",
+   "level": 2,
+   "subject": "maths",
+   "letter": "L",
+   "title": "Statistics",
+   "order": 12,
+   "status": "verified"
+  },
+  {
+   "id": "maths-2-M",
+   "level": 2,
+   "subject": "maths",
+   "letter": "M",
+   "title": "Counting and Chance",
+   "order": 13,
    "status": "verified"
   },
   {
@@ -1397,7 +1532,7 @@
    "level": 3,
    "subject": "maths",
    "letter": "A",
-   "title": "Radicals, Logarithms and Polynomials",
+   "title": "Real Numbers and Radicals",
    "order": 1,
    "status": "verified"
   },
@@ -1406,7 +1541,7 @@
    "level": 3,
    "subject": "maths",
    "letter": "B",
-   "title": "Equations, Systems and Inequalities",
+   "title": "Logarithms and Finance",
    "order": 2,
    "status": "verified"
   },
@@ -1415,7 +1550,7 @@
    "level": 3,
    "subject": "maths",
    "letter": "C",
-   "title": "Trigonometry",
+   "title": "Polynomials and Algebraic Fractions",
    "order": 3,
    "status": "verified"
   },
@@ -1424,7 +1559,7 @@
    "level": 3,
    "subject": "maths",
    "letter": "D",
-   "title": "Lines and Vectors in the Plane",
+   "title": "Equations and Systems",
    "order": 4,
    "status": "verified"
   },
@@ -1433,7 +1568,7 @@
    "level": 3,
    "subject": "maths",
    "letter": "E",
-   "title": "Functions in Depth",
+   "title": "Inequalities",
    "order": 5,
    "status": "verified"
   },
@@ -1442,8 +1577,53 @@
    "level": 3,
    "subject": "maths",
    "letter": "F",
-   "title": "Counting and Probability",
+   "title": "Similarity and Trigonometry",
    "order": 6,
+   "status": "verified"
+  },
+  {
+   "id": "maths-3-G",
+   "level": 3,
+   "subject": "maths",
+   "letter": "G",
+   "title": "Vectors and Lines",
+   "order": 7,
+   "status": "verified"
+  },
+  {
+   "id": "maths-3-H",
+   "level": 3,
+   "subject": "maths",
+   "letter": "H",
+   "title": "Functions",
+   "order": 8,
+   "status": "verified"
+  },
+  {
+   "id": "maths-3-I",
+   "level": 3,
+   "subject": "maths",
+   "letter": "I",
+   "title": "Limits and Derivatives: A First Meeting",
+   "order": 9,
+   "status": "verified"
+  },
+  {
+   "id": "maths-3-K",
+   "level": 3,
+   "subject": "maths",
+   "letter": "K",
+   "title": "Counting",
+   "order": 11,
+   "status": "verified"
+  },
+  {
+   "id": "maths-3-L",
+   "level": 3,
+   "subject": "maths",
+   "letter": "L",
+   "title": "Probability",
+   "order": 12,
    "status": "verified"
   },
   {
@@ -1451,7 +1631,7 @@
    "level": 4,
    "subject": "maths",
    "letter": "A",
-   "title": "Trigonometry and Complex Numbers",
+   "title": "Real Numbers, Sequences and Algebra",
    "order": 1,
    "status": "verified"
   },
@@ -1460,7 +1640,7 @@
    "level": 4,
    "subject": "maths",
    "letter": "B",
-   "title": "Vectors and Geometry in the Plane",
+   "title": "Equations, Systems and Inequalities",
    "order": 2,
    "status": "verified"
   },
@@ -1469,7 +1649,7 @@
    "level": 4,
    "subject": "maths",
    "letter": "C",
-   "title": "Equations, Systems and Inequalities",
+   "title": "Trigonometry",
    "order": 3,
    "status": "verified"
   },
@@ -1478,7 +1658,7 @@
    "level": 4,
    "subject": "maths",
    "letter": "D",
-   "title": "Functions, Limits and Continuity",
+   "title": "Complex Numbers",
    "order": 4,
    "status": "verified"
   },
@@ -1487,17 +1667,53 @@
    "level": 4,
    "subject": "maths",
    "letter": "E",
-   "title": "Derivatives",
+   "title": "Vectors and Lines in the Plane",
    "order": 5,
    "status": "verified"
   },
   {
-   "id": "maths-4-F",
+   "id": "maths-4-G",
    "level": 4,
    "subject": "maths",
-   "letter": "F",
-   "title": "Statistics, Probability and Finance",
-   "order": 6,
+   "letter": "G",
+   "title": "Functions",
+   "order": 7,
+   "status": "verified"
+  },
+  {
+   "id": "maths-4-H",
+   "level": 4,
+   "subject": "maths",
+   "letter": "H",
+   "title": "Limits and Continuity",
+   "order": 8,
+   "status": "verified"
+  },
+  {
+   "id": "maths-4-I",
+   "level": 4,
+   "subject": "maths",
+   "letter": "I",
+   "title": "Derivatives",
+   "order": 9,
+   "status": "verified"
+  },
+  {
+   "id": "maths-4-K",
+   "level": 4,
+   "subject": "maths",
+   "letter": "K",
+   "title": "Statistics",
+   "order": 11,
+   "status": "verified"
+  },
+  {
+   "id": "maths-4-L",
+   "level": 4,
+   "subject": "maths",
+   "letter": "L",
+   "title": "Probability",
+   "order": 12,
    "status": "verified"
   },
   {
@@ -1525,7 +1741,7 @@
    "level": 5,
    "subject": "maths",
    "letter": "C",
-   "title": "Limits, Continuity and the Theorems of Calculus",
+   "title": "Limits and Continuity",
    "order": 3,
    "status": "verified",
    "path": "core"
@@ -1535,7 +1751,7 @@
    "level": 5,
    "subject": "maths",
    "letter": "D",
-   "title": "Applications of the Derivative",
+   "title": "Derivatives",
    "order": 4,
    "status": "verified",
    "path": "core"
@@ -1545,7 +1761,7 @@
    "level": 5,
    "subject": "maths",
    "letter": "E",
-   "title": "Integrals",
+   "title": "Applications of the Derivative",
    "order": 5,
    "status": "verified",
    "path": "core"
@@ -1555,7 +1771,7 @@
    "level": 5,
    "subject": "maths",
    "letter": "F",
-   "title": "Geometry in Space",
+   "title": "Indefinite Integrals",
    "order": 6,
    "status": "verified",
    "path": "core"
@@ -1565,7 +1781,7 @@
    "level": 5,
    "subject": "maths",
    "letter": "G",
-   "title": "Probability Distributions",
+   "title": "Definite Integrals",
    "order": 7,
    "status": "verified",
    "path": "core"
@@ -1575,8 +1791,48 @@
    "level": 5,
    "subject": "maths",
    "letter": "H",
-   "title": "Sampling, Confidence Intervals and Linear Programming",
+   "title": "Vectors in Space",
    "order": 8,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "maths-5-I",
+   "level": 5,
+   "subject": "maths",
+   "letter": "I",
+   "title": "Lines and Planes",
+   "order": 9,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "maths-5-J",
+   "level": 5,
+   "subject": "maths",
+   "letter": "J",
+   "title": "Probability",
+   "order": 10,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "maths-5-K",
+   "level": 5,
+   "subject": "maths",
+   "letter": "K",
+   "title": "Random Variables",
+   "order": 11,
+   "status": "verified",
+   "path": "core"
+  },
+  {
+   "id": "maths-5-L",
+   "level": 5,
+   "subject": "maths",
+   "letter": "L",
+   "title": "Sampling, Confidence Intervals and Linear Programming",
+   "order": 12,
    "status": "verified",
    "path": "core"
   }

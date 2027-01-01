@@ -2,8 +2,8 @@
 title: "Is a Piecewise Function Differentiable?"
 level: 5
 subject: maths
-unit: "C"
-order: 3
+unit: "D"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

@@ -2,8 +2,8 @@
 title: "Complex Numbers: Powers and Roots"
 level: 4
 subject: maths
-unit: "A"
-order: 4
+unit: "D"
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

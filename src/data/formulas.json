@@ -9986,6 +9986,102 @@
       "when": "when the opposite event is easier to count"
     },
     {
+      "topic": "maths-the-laws-that-make-multiplying-easy",
+      "symbol": "a·(b + c) = a·b + a·c",
+      "latex": "a\\,(b + c) = a\\,b + a\\,c",
+      "meaning": "distributive law",
+      "units": "any numbers",
+      "when": "it also works with a minus: a·(b − c) = a·b − a·c"
+    },
+    {
+      "topic": "maths-division-with-a-remainder-what-the-leftover-tells-you",
+      "symbol": "D = d × q + r",
+      "latex": "D = d \\times q + r",
+      "meaning": "division with a remainder (D dividend, d divisor, q quotient, r remainder)",
+      "units": "whole numbers, r is at least 0 and smaller than d",
+      "when": "every division of whole numbers"
+    },
+    {
+      "topic": "maths-finding-all-the-divisors-of-a-number",
+      "symbol": "(a + 1)(b + 1)(c + 1)",
+      "latex": "(a+1)\\,(b+1)\\,(c+1)",
+      "meaning": "number of divisors of 2^a · 3^b · 5^c (or other primes)",
+      "units": "a, b, c are the exponents",
+      "when": "the number is written as a product of powers of different primes"
+    },
+    {
+      "topic": "maths-absolute-value-and-opposites",
+      "symbol": "d = |a − b|",
+      "latex": "d = |a - b|",
+      "meaning": "distance between two numbers on the line",
+      "units": "the same unit as the numbers",
+      "when": "always; it doesn't matter which one comes first"
+    },
+    {
+      "topic": "maths-subtracting-integers-two-minuses-side-by-side",
+      "symbol": "a − (−b) = a + b",
+      "latex": "a - (-b) = a + b",
+      "meaning": "subtracting a negative number is adding its opposite",
+      "units": "any numbers",
+      "when": "always"
+    },
+    {
+      "topic": "maths-a-fraction-of-a-number",
+      "symbol": "a/b of N = N ÷ b × a",
+      "latex": "\\frac{a}{b} \\text{ of } N = N \\div b \\times a",
+      "meaning": "a fraction of a number",
+      "units": "the same unit as N",
+      "when": "always; the order of dividing and multiplying doesn't matter"
+    },
+    {
+      "topic": "maths-equivalent-fractions-and-the-simplest-form",
+      "symbol": "a/b = (a × k)/(b × k)",
+      "latex": "\\frac{a}{b} = \\frac{a \\times k}{b \\times k}",
+      "meaning": "equivalent fractions",
+      "units": "k is any number except 0",
+      "when": "also works backward, by dividing both by k"
+    },
+    {
+      "topic": "maths-multiplying-fractions",
+      "symbol": "a/b × c/d = (a × c)/(b × d)",
+      "latex": "\\frac{a}{b} \\times \\frac{c}{d} = \\frac{a \\times c}{b \\times d}",
+      "meaning": "product of two fractions",
+      "units": "any numbers; b and d are not 0",
+      "when": "no common denominator is needed"
+    },
+    {
+      "topic": "maths-dividing-fractions-why-you-flip-the-second-one",
+      "symbol": "a/b ÷ c/d = (a × d)/(b × c)",
+      "latex": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a \\times d}{b \\times c}",
+      "meaning": "quotient of two fractions",
+      "units": "any numbers; b, c and d are not 0",
+      "when": "only the second fraction is turned upside down"
+    },
+    {
+      "topic": "maths-multiplying-decimals",
+      "symbol": "a places and b places give a + b places",
+      "latex": "10^{-a} \\times 10^{-b} = 10^{-(a+b)}",
+      "meaning": "decimal places of a product",
+      "units": "a and b are the numbers of decimal places",
+      "when": "before zeros at the end are dropped"
+    },
+    {
+      "topic": "maths-multiplying-and-dividing-powers",
+      "symbol": "a^m × a^n = a^(m+n)",
+      "latex": "a^m \\times a^n = a^{m+n}",
+      "meaning": "product of powers with the same base",
+      "units": "any base a; m and n count factors",
+      "when": "only if the bases are the same"
+    },
+    {
+      "topic": "maths-square-roots-by-trial-and-by-hand",
+      "symbol": "new guess = ½ (x + N/x)",
+      "latex": "x_{\\text{new}} = \\frac{1}{2}\\left(x + \\frac{N}{x}\\right)",
+      "meaning": "a better guess for the square root of N",
+      "units": "x is your old guess",
+      "when": "repeat until nothing changes"
+    },
+    {
       "topic": "maths-integer-exponents-and-scientific-notation",
       "symbol": "a⁻ⁿ = 1/aⁿ",
       "latex": "a^{-n} = \\frac{1}{a^n}",

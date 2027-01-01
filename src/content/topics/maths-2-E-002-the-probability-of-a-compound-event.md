@@ -2,8 +2,8 @@
 title: "The Probability of a Compound Event"
 level: 2
 subject: maths
-unit: "G"
-order: 4
+unit: "M"
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

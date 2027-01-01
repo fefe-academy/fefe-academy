@@ -2,8 +2,8 @@
 title: "The Addition and the Multiplication Rules"
 level: 3
 subject: maths
-unit: "F"
-order: 4
+unit: "L"
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -2,7 +2,7 @@
 title: "Patterns and the Rule That Makes Them"
 level: 1
 subject: maths
-unit: "F"
+unit: "I"
 order: 1
 status: "available"
 updated: "2026-12-31"

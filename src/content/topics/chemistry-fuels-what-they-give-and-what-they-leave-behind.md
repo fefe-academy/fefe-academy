@@ -40,6 +40,8 @@ $$
 | ethanol | $\text{C}_2\text{H}_6\text{O}$ | 29.7 | 1.91 |
 | dry wood | cellulose | 16 | 1.6 |
 
+![Two bar charts side by side for hydrogen, natural gas, gasoline, coal and wood. The left one shows megajoules per kilogram, with hydrogen far ahead. The right one shows grams of carbon dioxide per megajoule, with coal and wood highest and hydrogen at zero.](/figures/fuelbars.svg)
+
 Notice ethanol and wood. They already have oxygen in their molecules, so they're "partly burned" before you light them, and they give less.
 
 **Example 1.** Check the 2.75 for methane. One mole of $\text{CH}_4$ (16 g) gives one mole of $\text{CO}_2$ (44 g): $\frac{44}{16} = 2.75$.

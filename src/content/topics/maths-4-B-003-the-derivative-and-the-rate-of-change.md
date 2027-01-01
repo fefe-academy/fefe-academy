@@ -2,7 +2,7 @@
 title: "The Derivative and the Rate of Change"
 level: 4
 subject: maths
-unit: "E"
+unit: "I"
 order: 1
 status: "available"
 updated: "2026-12-31"

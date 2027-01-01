@@ -2,7 +2,7 @@
 title: "Confidence Intervals and Sample Size"
 level: 5
 subject: maths
-unit: "H"
+unit: "L"
 order: 3
 status: "available"
 updated: "2027-01-01"

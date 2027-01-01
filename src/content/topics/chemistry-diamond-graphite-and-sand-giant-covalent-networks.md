@@ -18,6 +18,8 @@ Most covalent substances are made of small molecules: water, sugar, carbon dioxi
 
 In a **covalent network** there are no small molecules. Every atom is bonded to its neighbors, those to theirs, and so on to the edge of the crystal. To melt it you have to break real covalent bonds, and there are as many of them as there are atoms. These solids are very hard, melt at thousands of degrees and dissolve in nothing.
 
+![Left, a piece of diamond with every carbon bonded to four others. Middle, graphite as flat layers of hexagons with wide gaps between them. Right, quartz with silicon atoms joined through oxygen atoms.](/figures/networks.svg)
+
 ## Diamond: four bonds in every direction
 
 Each carbon is bonded to **four** others, at the corners of a tetrahedron. All the bonds are alike: 154 pm long and about 350 kJ/mol each.

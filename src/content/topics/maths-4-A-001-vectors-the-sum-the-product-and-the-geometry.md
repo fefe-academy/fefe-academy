@@ -2,7 +2,7 @@
 title: "Vectors: The Sum, the Product and the Geometry"
 level: 4
 subject: maths
-unit: "B"
+unit: "E"
 order: 1
 status: "available"
 updated: "2026-12-31"

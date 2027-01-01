@@ -2,8 +2,8 @@
 title: "Binomial, Normal and the Continuity Correction"
 level: 5
 subject: maths
-unit: "G"
-order: 5
+unit: "K"
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

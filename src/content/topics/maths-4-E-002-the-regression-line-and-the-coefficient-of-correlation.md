@@ -2,8 +2,8 @@
 title: "The Regression Line and the Correlation Coefficient"
 level: 4
 subject: maths
-unit: "F"
-order: 3
+unit: "K"
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

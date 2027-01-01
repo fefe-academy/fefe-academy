@@ -2,7 +2,7 @@
 title: "The Coordinates and Components of a Vector"
 level: 4
 subject: maths
-unit: "B"
+unit: "E"
 order: 2
 status: "available"
 updated: "2026-12-31"

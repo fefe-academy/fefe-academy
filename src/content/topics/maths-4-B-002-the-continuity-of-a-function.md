@@ -2,8 +2,8 @@
 title: "The Continuity of a Function"
 level: 4
 subject: maths
-unit: "D"
-order: 7
+unit: "H"
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

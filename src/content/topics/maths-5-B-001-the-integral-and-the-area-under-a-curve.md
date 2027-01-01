@@ -2,7 +2,7 @@
 title: "The Integral and the Area Under a Curve"
 level: 5
 subject: maths
-unit: "E"
+unit: "F"
 order: 1
 status: "available"
 updated: "2026-12-31"

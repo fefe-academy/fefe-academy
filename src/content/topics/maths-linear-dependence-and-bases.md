@@ -2,7 +2,7 @@
 title: "Linear Dependence and Bases"
 level: 5
 subject: maths
-unit: "F"
+unit: "H"
 order: 3
 status: "available"
 updated: "2027-01-01"

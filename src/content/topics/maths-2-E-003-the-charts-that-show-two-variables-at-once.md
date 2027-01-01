@@ -2,8 +2,8 @@
 title: "The Charts That Show Two Variables at Once"
 level: 2
 subject: maths
-unit: "G"
-order: 5
+unit: "L"
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

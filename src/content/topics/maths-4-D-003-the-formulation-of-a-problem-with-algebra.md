@@ -2,7 +2,7 @@
 title: "Formulating a Problem with Algebra"
 level: 4
 subject: maths
-unit: "C"
+unit: "B"
 order: 4
 status: "available"
 updated: "2026-12-31"

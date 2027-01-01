@@ -2,8 +2,8 @@
 title: "The Coordinates of a Solid and How to Describe It"
 level: 2
 subject: maths
-unit: "F"
-order: 6
+unit: "J"
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

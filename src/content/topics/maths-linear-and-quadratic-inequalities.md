@@ -2,8 +2,8 @@
 title: "Linear and Quadratic Inequalities"
 level: 3
 subject: maths
-unit: "B"
-order: 7
+unit: "E"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

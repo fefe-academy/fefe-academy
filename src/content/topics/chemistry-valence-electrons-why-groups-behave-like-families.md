@@ -25,6 +25,8 @@ When two atoms meet, they touch with their outsides. The electrons deep inside n
 
 There's the family secret. Lithium, sodium and potassium look different inside, and from the outside they all look the same.
 
+![A periodic table with only the main groups. Above each column is its number of valence electrons, from 1 to 8, and below it the usual ion, from 1+ to 1−, with the noble gases marked as full.](/figures/valencetable.svg)
+
 For the main groups you don't even have to write the configuration. The **last digit of the group number** gives you the valence electrons: group 1 has one, group 2 has two, group 13 has three, group 17 has seven. (Helium, with two, is the exception.)
 
 The **period**, the row, tells you which shell they're in.

@@ -2,7 +2,7 @@
 title: "Combinations and the Binomial Theorem"
 level: 3
 subject: maths
-unit: "F"
+unit: "K"
 order: 2
 status: "available"
 updated: "2027-01-01"

@@ -18,6 +18,8 @@ You don't know how much acid there is. So you add a base that you *do* know, a b
 
 It's like finding out how many people are in a dark room by handing in one coat at a time until somebody says, "We've all got one".
 
+![On the left, a burette with sodium hydroxide above a flask with acid and indicator. On the right, a graph of pH against the volume of base: nearly flat at first, then almost vertical through 7 at 25 milliliters, then flat again at the top.](/figures/titration.svg)
+
 You need:
 
 - a **burette**, a long tube with marks every 0.1 mL and a tap, filled with the base of known concentration;

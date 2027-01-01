@@ -2,7 +2,7 @@
 title: "A First Look at Logarithms"
 level: 2
 subject: maths
-unit: "E"
+unit: "H"
 order: 4
 status: "available"
 updated: "2027-01-01"

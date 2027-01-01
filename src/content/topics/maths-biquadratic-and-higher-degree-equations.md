@@ -2,7 +2,7 @@
 title: "Biquadratic and Higher-Degree Equations"
 level: 3
 subject: maths
-unit: "B"
+unit: "D"
 order: 2
 status: "available"
 updated: "2027-01-01"

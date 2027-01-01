@@ -2,8 +2,8 @@
 title: "The Binomial Distribution"
 level: 4
 subject: maths
-unit: "F"
-order: 6
+unit: "L"
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

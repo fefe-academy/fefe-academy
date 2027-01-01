@@ -2,7 +2,7 @@
 title: "Classes of Functions and Their Graphs"
 level: 4
 subject: maths
-unit: "D"
+unit: "G"
 order: 1
 status: "available"
 updated: "2026-12-31"

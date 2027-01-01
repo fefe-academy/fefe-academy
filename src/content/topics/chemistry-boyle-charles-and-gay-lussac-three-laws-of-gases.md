@@ -32,6 +32,8 @@ $$
 
 $V_2 = \frac{4.0 \times 10}{1.0} = 40$ mL. That's why a diver must never hold their breath on the way up.
 
+![Three small graphs side by side. Pressure against volume, a curve that falls steeply and then flattens. Volume against temperature, a straight line whose dashed continuation reaches zero at −273 °C. Pressure against temperature, another straight line doing the same.](/figures/gaslaws3.svg)
+
 ## Charles's law: constant pressure
 
 Heat a balloon and it grows. Jacques Charles, one of the first people to fly in a hydrogen balloon, found around 1787 that all gases expand in the same way. If you draw volume against temperature, you get a straight line. And for every gas, when you carry the line on, it reaches zero volume at the same point: **−273 °C**.

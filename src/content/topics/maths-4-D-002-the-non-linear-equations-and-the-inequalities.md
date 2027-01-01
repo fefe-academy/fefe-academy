@@ -2,7 +2,7 @@
 title: "Nonlinear Equations and Inequalities"
 level: 4
 subject: maths
-unit: "C"
+unit: "B"
 order: 1
 status: "available"
 updated: "2026-12-31"

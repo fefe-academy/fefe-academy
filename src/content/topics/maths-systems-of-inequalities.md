@@ -2,8 +2,8 @@
 title: "Systems of Inequalities"
 level: 3
 subject: maths
-unit: "B"
-order: 8
+unit: "E"
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

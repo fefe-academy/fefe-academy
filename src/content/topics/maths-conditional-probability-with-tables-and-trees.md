@@ -2,8 +2,8 @@
 title: "Conditional Probability with Tables and Trees"
 level: 3
 subject: maths
-unit: "F"
-order: 5
+unit: "L"
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

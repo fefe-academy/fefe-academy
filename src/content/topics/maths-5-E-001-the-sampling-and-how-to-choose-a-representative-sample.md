@@ -2,7 +2,7 @@
 title: "Sampling and How to Choose a Representative Sample"
 level: 5
 subject: maths
-unit: "H"
+unit: "L"
 order: 1
 status: "available"
 updated: "2026-12-31"

@@ -2,7 +2,7 @@
 title: "Domain, Range and Symmetry"
 level: 3
 subject: maths
-unit: "E"
+unit: "H"
 order: 1
 status: "available"
 updated: "2027-01-01"

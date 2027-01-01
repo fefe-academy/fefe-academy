@@ -2,7 +2,7 @@
 title: "A Full Curve Sketch"
 level: 5
 subject: maths
-unit: "D"
+unit: "E"
 order: 4
 status: "available"
 updated: "2027-01-01"

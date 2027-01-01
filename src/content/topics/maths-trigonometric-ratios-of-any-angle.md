@@ -2,7 +2,7 @@
 title: "Trigonometric Ratios of Any Angle"
 level: 3
 subject: maths
-unit: "C"
+unit: "F"
 order: 3
 status: "available"
 updated: "2027-01-01"

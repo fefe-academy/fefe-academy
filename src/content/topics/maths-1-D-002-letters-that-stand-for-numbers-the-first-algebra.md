@@ -2,7 +2,7 @@
 title: "Letters That Stand for Numbers: The First Algebra"
 level: 1
 subject: maths
-unit: "F"
+unit: "I"
 order: 2
 status: "available"
 updated: "2026-12-31"

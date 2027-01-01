@@ -2,8 +2,8 @@
 title: "Adding, Subtracting and Multiplying Negative Numbers"
 level: 1
 subject: maths
-unit: "A"
-order: 3
+unit: "C"
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

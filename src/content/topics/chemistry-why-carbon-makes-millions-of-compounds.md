@@ -23,6 +23,8 @@ Carbon is in group 14, with **four valence electrons**. It's halfway to eight, s
 
 Silicon, one row below, also makes four bonds. But Si–Si is weaker (226 kJ/mol), and Si–O is so strong that sooner or later every silicon chain in air turns to sand.
 
+![Three molecules: methane as a tetrahedron with single bonds and angles of 109.5 degrees, ethylene flat with a double bond and angles of 120 degrees, acetylene in a straight line with a triple bond. Below them, a straight chain, a branched chain and a ring.](/figures/carbonbonds.svg)
+
 ## Three ways to share
 
 | Kind | Shape | Angle | C–C length | Energy |
@@ -47,6 +49,8 @@ There are several ways to write the same molecule. Here's butane:
 | skeletal | a zigzag line | only the C–C bonds |
 
 In a **skeletal** formula, every end and every corner is a carbon. Hydrogens aren't drawn: you add as many as it takes to make four bonds for each carbon.
+
+![The same molecule, 2-methylbutane, drawn in three ways: with all its atoms, in condensed form and as a zigzag line with one branch. Dots mark the carbons at the corners and ends.](/figures/skeletal.svg)
 
 **Example 1.** A skeletal formula is a zigzag with five corners and ends in all, without double bonds. What's its formula? Five carbons. The two at the ends have one bond each, so three hydrogens each. The three in the middle have two bonds, so two hydrogens each. $2 \times 3 + 3 \times 2 = 12$: $\text{C}_5\text{H}_{12}$.
 

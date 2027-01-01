@@ -2,8 +2,8 @@
 title: "What Probability Means"
 level: 1
 subject: maths
-unit: "G"
-order: 4
+unit: "S"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

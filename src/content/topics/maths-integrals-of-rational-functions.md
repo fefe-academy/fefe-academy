@@ -2,7 +2,7 @@
 title: "Integrals of Rational Functions"
 level: 5
 subject: maths
-unit: "E"
+unit: "F"
 order: 5
 status: "available"
 updated: "2027-01-01"

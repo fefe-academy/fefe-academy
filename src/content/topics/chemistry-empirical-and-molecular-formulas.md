@@ -33,6 +33,8 @@ Look at the first two rows. One is a welding gas, the other a liquid that causes
 
 ## The recipe
 
+![A staircase of four steps: percent to grams, grams to moles, divide by the smallest, multiply to whole numbers. At the end an arrow with the molar mass leads from the empirical to the molecular formula.](/figures/formulasteps.svg)
+
 1. Imagine **100 g**. Then the percentages are grams.
 2. Divide each by its **atomic mass** to get moles.
 3. Divide them all by the **smallest**.

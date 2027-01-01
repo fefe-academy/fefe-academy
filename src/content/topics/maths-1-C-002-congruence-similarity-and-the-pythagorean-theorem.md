@@ -2,8 +2,8 @@
 title: "Congruence, Similarity and the Pythagorean Theorem"
 level: 1
 subject: maths
-unit: "E"
-order: 5
+unit: "P"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

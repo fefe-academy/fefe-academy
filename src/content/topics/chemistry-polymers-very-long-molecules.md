@@ -26,6 +26,8 @@ $$
 
 ## How do the links join?
 
+![Above, three ethylene molecules with double bonds open up and join into a chain of single bonds. Below, two different molecules with groups at both ends join, and a small water molecule leaves at each joint.](/figures/polymerize.svg)
+
 **Addition.** The monomer has a **double bond**. It opens, and each half reaches out to a neighbor. Nothing's lost.
 
 $$

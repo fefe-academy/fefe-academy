@@ -2,8 +2,8 @@
 title: "Perimeter and Area of Plane Figures"
 level: 1
 subject: maths
-unit: "E"
-order: 3
+unit: "O"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

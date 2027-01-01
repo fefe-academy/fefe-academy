@@ -2,8 +2,8 @@
 title: "Integer Exponents and Scientific Notation"
 level: 2
 subject: maths
-unit: "A"
-order: 4
+unit: "B"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

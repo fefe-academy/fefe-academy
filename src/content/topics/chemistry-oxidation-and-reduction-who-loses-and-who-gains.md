@@ -32,6 +32,8 @@ There's another pair of names, and it confuses everybody at first:
 - The one that *takes* the electrons is the **oxidizing agent**. It makes the other one lose them, and it's reduced itself.
 - The one that *gives* them is the **reducing agent**. It's oxidized itself.
 
+![An iron atom hands two electrons to a copper ion. Below the iron it says loses, oxidized, reducing agent. Below the copper it says gains, reduced, oxidizing agent.](/figures/redoxtrade.svg)
+
 ## How do you find them when there are no ions?
 
 When carbon burns to $\text{CO}_2$, there are no ions anywhere, but the electrons have still moved closer to the oxygen. To keep track, chemists give each atom an **oxidation number**: the charge it would have if all its shared electrons belonged to the more electronegative atom.

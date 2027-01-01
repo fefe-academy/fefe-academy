@@ -2,8 +2,8 @@
 title: "Systems of Equations: Three Methods"
 level: 2
 subject: maths
-unit: "C"
-order: 7
+unit: "G"
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

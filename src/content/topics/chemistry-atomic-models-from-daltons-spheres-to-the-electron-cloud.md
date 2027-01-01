@@ -16,6 +16,8 @@ Ask ten people to draw an atom and nine will draw the same thing: a nucleus in t
 
 Nobody has ever looked inside an atom the way you look inside a watch. What we can do is throw things at atoms, heat them, give them electric shocks and watch what comes out. A **model** is a picture that explains all those results. It lives until an experiment gives a result that the picture forbids.
 
+![Four drawings in a row. A plain solid ball, a positive ball with electrons stuck in it, a small nucleus with electrons on rings, and a small nucleus inside a cloud that is densest near the middle.](/figures/atommodels.svg)
+
 | Model | Year | What it explained | What broke it |
 | --- | --- | --- | --- |
 | Dalton: a solid ball that can't be cut | 1808 | fixed proportions in compounds | the electron, 1897 |

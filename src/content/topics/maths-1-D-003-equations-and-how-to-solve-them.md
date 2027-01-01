@@ -2,8 +2,8 @@
 title: "Equations and How to Solve Them"
 level: 1
 subject: maths
-unit: "F"
-order: 3
+unit: "J"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

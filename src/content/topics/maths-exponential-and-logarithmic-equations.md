@@ -2,7 +2,7 @@
 title: "Exponential and Logarithmic Equations"
 level: 3
 subject: maths
-unit: "B"
+unit: "D"
 order: 4
 status: "available"
 updated: "2027-01-01"

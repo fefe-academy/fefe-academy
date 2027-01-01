@@ -2,7 +2,7 @@
 title: "The Product and Quotient Rules"
 level: 4
 subject: maths
-unit: "E"
+unit: "I"
 order: 2
 status: "available"
 updated: "2027-01-01"

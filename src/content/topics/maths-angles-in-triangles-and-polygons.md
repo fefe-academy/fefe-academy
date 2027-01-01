@@ -2,7 +2,7 @@
 title: "Angles in Triangles and Polygons"
 level: 1
 subject: maths
-unit: "E"
+unit: "N"
 order: 2
 status: "available"
 updated: "2027-01-01"

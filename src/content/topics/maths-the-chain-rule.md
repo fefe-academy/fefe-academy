@@ -2,7 +2,7 @@
 title: "The Chain Rule"
 level: 4
 subject: maths
-unit: "E"
+unit: "I"
 order: 3
 status: "available"
 updated: "2027-01-01"

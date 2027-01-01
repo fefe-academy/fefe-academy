@@ -24,6 +24,8 @@ Atoms are neither made nor lost, so there must be the same number of each on bot
 4. Leave **oxygen** and everything that stands alone as an element ($\text{O}_2$, Fe, $\text{Cl}_2$) for the **end**. You can change those without spoiling anything else.
 5. If you get a fraction, multiply everything by it at the end.
 
+![A balance with propane and oxygen on the left pan and carbon dioxide and water on the right. Below it a small table counts carbon, hydrogen and oxygen on both sides after each step.](/figures/balancetable.svg)
+
 **Example 1.** Burning propane: $\text{C}_3\text{H}_8 + \text{O}_2 \to \text{CO}_2 + \text{H}_2\text{O}$
 
 - C: 3 on the left, so $3\,\text{CO}_2$.

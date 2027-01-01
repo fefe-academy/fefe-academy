@@ -2,7 +2,7 @@
 title: "The Graphs of Sine, Cosine and Tangent"
 level: 3
 subject: maths
-unit: "E"
+unit: "H"
 order: 6
 status: "available"
 updated: "2027-01-01"

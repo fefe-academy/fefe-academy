@@ -18,6 +18,8 @@ Metal atoms have few valence electrons, and they hold them loosely. When billion
 
 It isn't a bond between two atoms. Everybody shares with everybody.
 
+![Left, rows of positive ions in a shaded sea with many small moving electrons. Middle, the top rows pushed one place to the right and everything still held together. Right, an alloy in which larger atoms sit in some of the places and block the sliding.](/figures/metalbond.svg)
+
 ## What does the sea explain?
 
 | Property | Reason |

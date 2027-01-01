@@ -2,7 +2,7 @@
 title: "Plane Shapes and How to Tell Them Apart"
 level: 1
 subject: maths
-unit: "E"
+unit: "N"
 order: 1
 status: "available"
 updated: "2026-12-31"

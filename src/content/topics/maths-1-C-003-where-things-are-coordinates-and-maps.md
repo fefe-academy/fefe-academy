@@ -2,8 +2,8 @@
 title: "Where Things Are: Coordinates and Maps"
 level: 1
 subject: maths
-unit: "E"
-order: 8
+unit: "L"
+order: 1
 status: "available"
 updated: "2026-12-31"
 video: null

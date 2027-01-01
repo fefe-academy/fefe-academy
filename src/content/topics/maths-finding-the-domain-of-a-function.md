@@ -2,7 +2,7 @@
 title: "Finding the Domain of a Function"
 level: 4
 subject: maths
-unit: "D"
+unit: "G"
 order: 2
 status: "available"
 updated: "2027-01-01"

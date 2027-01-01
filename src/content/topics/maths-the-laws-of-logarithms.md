@@ -2,8 +2,8 @@
 title: "The Laws of Logarithms"
 level: 3
 subject: maths
-unit: "A"
-order: 2
+unit: "B"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

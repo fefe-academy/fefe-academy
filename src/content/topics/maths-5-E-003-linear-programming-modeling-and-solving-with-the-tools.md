@@ -2,7 +2,7 @@
 title: "Linear Programming: Modeling and Solving with the Tools"
 level: 5
 subject: maths
-unit: "H"
+unit: "L"
 order: 4
 status: "available"
 updated: "2026-12-31"

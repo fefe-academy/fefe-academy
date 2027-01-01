@@ -2,7 +2,7 @@
 title: "The Habits That Make a Problem Solvable"
 level: 1
 subject: maths
-unit: "H"
+unit: "T"
 order: 3
 status: "available"
 updated: "2026-12-31"

@@ -2,8 +2,8 @@
 title: "Average Rate of Change and a First Derivative"
 level: 3
 subject: maths
-unit: "E"
-order: 7
+unit: "I"
+order: 1
 status: "available"
 updated: "2027-01-01"
 video: null

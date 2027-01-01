@@ -2,7 +2,7 @@
 title: "Measuring What You Cannot Reach: Triangle Problems"
 level: 3
 subject: maths
-unit: "C"
+unit: "F"
 order: 5
 status: "available"
 updated: "2027-01-01"

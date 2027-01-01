@@ -2,8 +2,8 @@
 title: "Polynomials and Their Factorization"
 level: 3
 subject: maths
-unit: "A"
-order: 4
+unit: "C"
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null
