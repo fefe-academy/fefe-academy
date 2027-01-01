@@ -3,7 +3,7 @@ title: "Conjectures, and Proving Them"
 level: 4
 subject: maths
 unit: "E"
-order: 7
+order: 11
 status: "available"
 updated: "2026-12-31"
 video: null

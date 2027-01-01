@@ -3,7 +3,7 @@ title: "Objects in the Plane and Their Properties"
 level: 4
 subject: maths
 unit: "E"
-order: 6
+order: 10
 status: "available"
 updated: "2026-12-31"
 video: null

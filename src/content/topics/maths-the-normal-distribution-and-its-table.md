@@ -3,7 +3,7 @@ title: "The Normal Distribution and Its Table"
 level: 4
 subject: maths
 unit: "L"
-order: 3
+order: 8
 status: "available"
 updated: "2026-12-31"
 video: null

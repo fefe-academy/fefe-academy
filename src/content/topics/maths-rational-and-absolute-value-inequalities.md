@@ -3,7 +3,7 @@ title: "Rational and Absolute-Value Inequalities"
 level: 4
 subject: maths
 unit: "B"
-order: 3
+order: 8
 status: "available"
 updated: "2026-12-31"
 video: null

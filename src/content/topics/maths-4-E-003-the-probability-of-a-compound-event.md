@@ -3,7 +3,7 @@ title: "Compound Events: Sequences and Dependence"
 level: 4
 subject: maths
 unit: "L"
-order: 1
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -3,7 +3,7 @@ title: "Lines, Angles and Distances"
 level: 4
 subject: maths
 unit: "E"
-order: 4
+order: 6
 status: "available"
 updated: "2026-12-31"
 video: null

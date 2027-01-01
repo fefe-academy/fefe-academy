@@ -1708,6 +1708,15 @@
    "status": "verified"
   },
   {
+   "id": "maths-4-F",
+   "level": 4,
+   "subject": "maths",
+   "letter": "F",
+   "title": "Conics",
+   "order": 6,
+   "status": "verified"
+  },
+  {
    "id": "maths-4-G",
    "level": 4,
    "subject": "maths",
@@ -1732,6 +1741,15 @@
    "letter": "I",
    "title": "Derivatives",
    "order": 9,
+   "status": "verified"
+  },
+  {
+   "id": "maths-4-J",
+   "level": 4,
+   "subject": "maths",
+   "letter": "J",
+   "title": "A First Look at Integrals",
+   "order": 10,
    "status": "verified"
   },
   {

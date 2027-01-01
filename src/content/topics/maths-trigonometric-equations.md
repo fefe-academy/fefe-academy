@@ -3,7 +3,7 @@ title: "Trigonometric Equations"
 level: 4
 subject: maths
 unit: "C"
-order: 2
+order: 10
 status: "available"
 updated: "2026-12-31"
 video: null

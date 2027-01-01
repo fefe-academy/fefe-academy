@@ -3,7 +3,7 @@ title: "Regression and Prediction"
 level: 4
 subject: maths
 unit: "K"
-order: 3
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

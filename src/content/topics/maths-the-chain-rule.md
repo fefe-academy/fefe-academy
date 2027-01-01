@@ -3,7 +3,7 @@ title: "The Chain Rule"
 level: 4
 subject: maths
 unit: "I"
-order: 3
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -3,7 +3,7 @@ title: "The Product and Quotient Rules"
 level: 4
 subject: maths
 unit: "I"
-order: 2
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

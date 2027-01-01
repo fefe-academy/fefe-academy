@@ -3,7 +3,7 @@ title: "The Binomial Distribution"
 level: 4
 subject: maths
 unit: "L"
-order: 2
+order: 6
 status: "available"
 updated: "2026-12-31"
 video: null

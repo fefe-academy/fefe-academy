@@ -3,7 +3,7 @@ title: "Sketching Polynomial and Rational Functions"
 level: 4
 subject: maths
 unit: "I"
-order: 6
+order: 11
 status: "available"
 updated: "2026-12-31"
 video: null

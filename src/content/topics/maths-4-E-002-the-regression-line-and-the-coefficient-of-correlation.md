@@ -3,7 +3,7 @@ title: "The Regression Line and the Correlation Coefficient"
 level: 4
 subject: maths
 unit: "K"
-order: 2
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

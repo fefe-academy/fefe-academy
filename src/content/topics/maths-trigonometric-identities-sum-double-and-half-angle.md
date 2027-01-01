@@ -3,7 +3,7 @@ title: "Trigonometric Identities: Sum, Double and Half Angle"
 level: 4
 subject: maths
 unit: "C"
-order: 1
+order: 8
 status: "available"
 updated: "2026-12-31"
 video: null
