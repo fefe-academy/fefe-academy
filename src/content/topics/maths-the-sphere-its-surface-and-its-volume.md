@@ -20,6 +20,8 @@ $$
  V = \frac{4}{3} \pi r^3 
 $$
 
+![A sphere that just fits into a cylinder. Next to it, a cone, a sphere and a cylinder of the same width and height stand in a row, with their volumes in the ratio 1 to 2 to 3.](/figures/spherecan.svg)
+
 Now put a cone into the same can, as wide and as high. It fills a third. So we have the nicest row in all of geometry:
 
 $$

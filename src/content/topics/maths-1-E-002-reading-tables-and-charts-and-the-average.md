@@ -3,7 +3,7 @@ title: "Reading Tables and Charts, and the Average"
 level: 1
 subject: maths
 unit: "R"
-order: 2
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

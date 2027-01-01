@@ -14,6 +14,8 @@ Glue a small paper flag to a stick, and spin the stick between your palms. The f
 
 ## What are the three main ones?
 
+![A rectangle, a right triangle and a half circle on a vertical axis, and below them the solids that appear when they turn: a cylinder with the radius r and the height h, a cone with the slant height l, and a sphere.](/figures/roundsolids.svg)
+
 | Solid | Made by turning | Flat parts | Curved parts |
 | --- | --- | --- | --- |
 | cylinder | a rectangle around one side | 2 circles | 1 |
@@ -51,6 +53,8 @@ Cut the cone open along $\ell$ and press it flat. You get a **sector**, a slice 
 $$
  S_L = \pi r \ell 
 $$
+
+![A cone with the radius 3, the height 4 and the slant height 5. Next to it, its curved surface is unrolled into a sector of a circle with the radius 5 and an angle of 216 degrees, with the base circle below.](/figures/conenet.svg)
 
 **Example 5.** A cone with $r = 3$ cm and $h = 4$ cm: $\ell = 5$ cm. Curved surface: $3.1416 \times 3 \times 5 \approx 47.1$ cm². Base: 28.3 cm². $S \approx 75.4$ cm².
 

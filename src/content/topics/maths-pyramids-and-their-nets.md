@@ -16,6 +16,8 @@ The Great Pyramid of Giza was about 147 m high when it was new, and each side of
 
 A **base**, which can be any polygon, and a tip, the **apex**. Triangles lead from the edges of the base to the apex. If the base is a regular polygon and the apex is exactly above its center, it's a **regular pyramid**. Then all the triangles are equal and isosceles.
 
+![A pyramid with a square base. The height h goes from the center of the base to the tip, the slant height goes up along the middle of a wall, and together with half of a side they make a right triangle. Next to it is the net: a square with four triangles.](/figures/pyramidparts.svg)
+
 There are two heights, and you have to keep them apart.
 
 | Name | Where | For |

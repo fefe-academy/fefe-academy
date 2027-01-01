@@ -20,6 +20,8 @@ $$
  V = \frac{B \cdot h}{3} \qquad \text{cone: } V = \frac{\pi r^2 h}{3} 
 $$
 
+![A cone next to a cylinder with the same base and the same height. Three cones of water fill the cylinder, whose thirds are marked. Below, a cube is split into three equal pyramids.](/figures/conethird.svg)
+
 The height $h$ is the one **inside**, straight up, and not the slant height.
 
 **Example 1.** A pyramid with a square base of 6 cm and a height of 4 cm: $V = \frac{36 \times 4}{3} = 48$ cm³.

@@ -3,7 +3,7 @@ title: "Counting Outcomes: Laplace's Rule"
 level: 1
 subject: maths
 unit: "S"
-order: 2
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

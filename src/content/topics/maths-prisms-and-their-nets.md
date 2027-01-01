@@ -22,6 +22,8 @@ The name comes from the base: a **triangular prism**, a **hexagonal prism**. A b
 
 If you unfold a solid, you get its **net**.
 
+![A box with the edges 5, 3 and 2 centimeters, and next to it its net: a row of four rectangles with the top and the bottom attached to it above and below.](/figures/prismnet.svg)
+
 For a prism, it always looks the same. There's a long strip, and on it, at the top and at the bottom, hang the two bases. The strip is as high as the prism. And its length is the whole way around the base, the **perimeter** $P$.
 
 So the **lateral area** (everything except for the bases) is $P \cdot h$, and the whole **surface area** is

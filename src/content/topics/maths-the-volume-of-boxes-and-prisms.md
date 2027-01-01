@@ -34,6 +34,8 @@ $$
  V = B \cdot h 
 $$
 
+![A box with its bottom layer of little cubes colored, and beside it a triangular prism and a hexagonal prism with their bases colored, each with the formula base times height.](/figures/prismlayers.svg)
+
 The base $B$ can be any shape. First find its area, and then multiply by the height. The base is where the two equal, parallel faces are. It doesn't have to be at the bottom!
 
 **Example 3.** A tent is 3 m long, and its front is a triangle, 2 m wide and 1.6 m high. $B = \frac{2 \times 1.6}{2} = 1.6$ m². $V = 1.6 \times 3 = 4.8$ m³. The "height" of the prism is the 3 m here, although it lies on the ground.

@@ -30,6 +30,8 @@ Somebody asks you how much paint a silo needs, and how much grain it holds. Thos
 
 ## Can you put them together?
 
+![A silo made of a cylinder with a radius of 3 meters and a height of 10 meters, with a cone of 4 meters in height on top. Beside it, the pieces are drawn separately with their formulas.](/figures/silo.svg)
+
 **Example 1.** *The silo.* A cylinder with $r = 3$ m and $h = 10$ m, with a cone on top that's 4 m high. **Grain:** $\pi \times 9 \times 10 + \frac{\pi \times 9 \times 4}{3} = 90\pi + 12\pi = 102\pi \approx 320$ m³.
 
 **Paint:** the cylinder's side is $2\pi \times 3 \times 10 = 60\pi$. The cone's slant height is $\sqrt{9 + 16} = 5$ m, so its surface is $\pi \times 3 \times 5 = 15\pi$. Together, $75\pi \approx 236$ m². The circle between the two parts doesn't count. Nobody can paint it, because it's inside.

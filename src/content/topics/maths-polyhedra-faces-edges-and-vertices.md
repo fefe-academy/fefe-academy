@@ -16,6 +16,8 @@ Take a die and count. It has 6 faces, 8 corners and 12 edges. Now calculate $6 +
 
 A **polyhedron** is a solid whose surface consists only of flat polygons. A die is one, and so is a brick, a tent, a house with a pointed roof. A ball isn't, and a can isn't either, because they have curved surfaces.
 
+![A cube and a pyramid with their parts labeled: a face is one of the flat surfaces, an edge is where two faces meet, and a vertex is a corner where edges meet.](/figures/polyhedronparts.svg)
+
 - A **face** is one of the flat surfaces.
 - An **edge** is where two faces meet.
 - A **vertex** is a corner. The plural is *vertices*.
@@ -49,6 +51,8 @@ Leonhard Euler wrote it in a letter in 1750. It's true for every polyhedron with
 ## Which are the perfect ones?
 
 A polyhedron is **regular** if all its faces are the same regular polygon, and equally many of them meet at each vertex. Of regular *polygons* there are infinitely many. So how many regular polyhedra should there be? **Five.** Not one more.
+
+![The five regular polyhedra: the tetrahedron with 4 triangles, the cube with 6 squares, the octahedron with 8 triangles, the dodecahedron with 12 pentagons and the icosahedron with 20 triangles.](/figures/platonic.svg)
 
 | Name | Faces | Vertices | Edges |
 | --- | --- | --- | --- |

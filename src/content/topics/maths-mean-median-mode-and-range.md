@@ -3,7 +3,7 @@ title: "Mean, Median, Mode and Range"
 level: 1
 subject: maths
 unit: "R"
-order: 3
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null
