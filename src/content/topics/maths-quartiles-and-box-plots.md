@@ -3,7 +3,7 @@ title: "Quartiles and Box Plots"
 level: 2
 subject: maths
 unit: "L"
-order: 2
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

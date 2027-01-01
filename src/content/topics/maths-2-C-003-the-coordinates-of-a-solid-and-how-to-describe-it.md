@@ -3,7 +3,7 @@ title: "The Coordinates of a Solid and How to Describe It"
 level: 2
 subject: maths
 unit: "J"
-order: 3
+order: 8
 status: "available"
 updated: "2026-12-31"
 video: null

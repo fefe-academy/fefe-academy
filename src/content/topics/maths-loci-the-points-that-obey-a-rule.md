@@ -3,7 +3,7 @@ title: "Loci: The Points That Obey a Rule"
 level: 2
 subject: maths
 unit: "I"
-order: 2
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

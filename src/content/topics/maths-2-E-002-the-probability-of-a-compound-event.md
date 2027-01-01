@@ -3,7 +3,7 @@ title: "The Probability of a Compound Event"
 level: 2
 subject: maths
 unit: "M"
-order: 2
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null
