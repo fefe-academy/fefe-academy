@@ -3,7 +3,7 @@ title: "Rock-Forming Minerals and How Crystals Grow"
 level: 4
 subject: geology
 unit: "E"
-order: 2
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

@@ -1428,6 +1428,24 @@
    "status": "verified"
   },
   {
+   "id": "geology-4-C",
+   "level": 4,
+   "subject": "geology",
+   "letter": "C",
+   "title": "Magma, Heat and Pressure",
+   "order": 3,
+   "status": "verified"
+  },
+  {
+   "id": "geology-4-D",
+   "level": 4,
+   "subject": "geology",
+   "letter": "D",
+   "title": "What Shapes the Surface",
+   "order": 4,
+   "status": "verified"
+  },
+  {
    "id": "geology-4-E",
    "level": 4,
    "subject": "geology",

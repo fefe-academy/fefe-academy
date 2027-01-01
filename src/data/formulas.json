@@ -9842,6 +9842,310 @@
       "when": "estimate for running and walking animals"
     },
     {
+      "topic": "geology-seismic-waves-and-discontinuities",
+      "symbol": "v_P",
+      "latex": "v_P = \\sqrt{\\frac{K+\\tfrac43\\mu}{\\rho}}",
+      "meaning": "speed of a P wave; K is the bulk modulus, μ the shear modulus and ρ the density",
+      "units": "m/s",
+      "when": "for any material"
+    },
+    {
+      "topic": "geology-seismic-waves-and-discontinuities",
+      "symbol": "v_S",
+      "latex": "v_S = \\sqrt{\\frac{\\mu}{\\rho}}",
+      "meaning": "speed of an S wave",
+      "units": "m/s",
+      "when": "only in solids; in liquids μ = 0"
+    },
+    {
+      "topic": "geology-seismic-waves-and-discontinuities",
+      "symbol": "i, r",
+      "latex": "\\frac{\\sin i}{v_1} = \\frac{\\sin r}{v_2}",
+      "meaning": "angles to the vertical, before and after the boundary",
+      "units": "degrees",
+      "when": "at any sharp boundary"
+    },
+    {
+      "topic": "geology-seismic-waves-and-discontinuities",
+      "symbol": "x_c",
+      "latex": "x_c = 2h\\sqrt{\\frac{v_2+v_1}{v_2-v_1}}",
+      "meaning": "crossover distance; h is the thickness of the crust, v₁ and v₂ the speeds in the crust and the mantle",
+      "units": "km",
+      "when": "flat layers, source at the surface"
+    },
+    {
+      "topic": "geology-the-earths-heat-and-magnetism",
+      "symbol": "q",
+      "latex": "q = k\\cdot\\frac{\\Delta T}{\\Delta z}",
+      "meaning": "heat flow through each square meter; k is the conductivity of the rock (about 3 W/(m·K)), ΔT/Δz the gradient",
+      "units": "W/m²",
+      "when": "where heat is conducted"
+    },
+    {
+      "topic": "geology-the-earths-heat-and-magnetism",
+      "symbol": "t",
+      "latex": "t \\approx \\frac{L^2}{\\kappa}",
+      "meaning": "time for heat to get through a layer of thickness L; κ ≈ 10⁻⁶ m²/s for rock",
+      "units": "s",
+      "when": "rough estimate for conduction"
+    },
+    {
+      "topic": "geology-the-earths-heat-and-magnetism",
+      "symbol": "I, λ",
+      "latex": "\\tan I = 2\\tan\\lambda",
+      "meaning": "I is the inclination of the field, λ the magnetic latitude",
+      "units": "degrees",
+      "when": "for the field of a bar magnet at the center"
+    },
+    {
+      "topic": "geology-isostasy-with-numbers",
+      "symbol": "ρ, h",
+      "latex": "\\rho_1 h_1 + \\rho_2 h_2 + \\dots = \\text{the same everywhere}",
+      "meaning": "density and thickness of each layer in a column down to the compensation depth",
+      "units": "kg/m²",
+      "when": "when the balance has been reached"
+    },
+    {
+      "topic": "geology-isostasy-with-numbers",
+      "symbol": "r",
+      "latex": "r = \\frac{\\rho_c}{\\rho_m-\\rho_c}\\,h",
+      "meaning": "depth of the root; h is the height of the mountain, ρ_c and ρ_m the densities of crust and mantle",
+      "units": "km",
+      "when": "mountains in balance (Airy's model)"
+    },
+    {
+      "topic": "geology-isostasy-with-numbers",
+      "symbol": "s",
+      "latex": "s = \\frac{\\rho_{\\text{load}}}{\\rho_m}\\,h",
+      "meaning": "how far the crust sinks under a load of thickness h",
+      "units": "m",
+      "when": "wide loads that stay long enough"
+    },
+    {
+      "topic": "geology-where-plates-separate",
+      "symbol": "d",
+      "latex": "d = 2.6 + 0.35\\sqrt{t}",
+      "meaning": "depth of the seafloor; t is its age in millions of years",
+      "units": "km",
+      "when": "ocean floor up to about 80 million years old"
+    },
+    {
+      "topic": "geology-how-fast-do-the-plates-move",
+      "symbol": "v",
+      "latex": "v = \\frac{\\Delta x}{\\Delta t}",
+      "meaning": "speed; Δx is the distance and Δt the time",
+      "units": "mm/year (the same number as km per million years)",
+      "when": "for all three methods"
+    },
+    {
+      "topic": "geology-how-fast-do-the-plates-move",
+      "symbol": "v_AB",
+      "latex": "\\vec v_{AB} = \\vec v_A - \\vec v_B",
+      "meaning": "velocity of plate A as seen from plate B",
+      "units": "mm/year",
+      "when": "both measured against the same reference"
+    },
+    {
+      "topic": "geology-how-fast-do-the-plates-move",
+      "symbol": "v",
+      "latex": "v = \\omega\\,R\\,\\sin\\theta",
+      "meaning": "speed at a point of the plate; ω is the angular velocity in radians, R = 6,371 km and θ the angle between the point and the Euler pole",
+      "units": "km per million years",
+      "when": "rigid plates"
+    },
+    {
+      "topic": "geology-magma-how-it-forms-and-how-it-rises",
+      "symbol": "v",
+      "latex": "v = \\frac{2\\,\\Delta\\rho\\,g\\,r^2}{9\\,\\eta}",
+      "meaning": "speed at which a crystal sinks; Δρ is the difference in density, r the radius and η the viscosity of the melt",
+      "units": "m/s",
+      "when": "small round grains that sink slowly"
+    },
+    {
+      "topic": "geology-volcanic-eruptions-and-their-risks",
+      "symbol": "R",
+      "latex": "R = P\\cdot E\\cdot V",
+      "meaning": "expected loss per year; P is the probability of an eruption per year, E what's exposed (people or value), V the share that would be lost",
+      "units": "people or dollars per year",
+      "when": "to compare risks"
+    },
+    {
+      "topic": "geology-metamorphism-heat-pressure-and-fluids",
+      "symbol": "P",
+      "latex": "P = \\rho\\,g\\,h",
+      "meaning": "pressure; ρ is the average density of the rock and h the depth",
+      "units": "Pa (1 GPa = 10⁹ Pa)",
+      "when": "for the pressure from all sides"
+    },
+    {
+      "topic": "geology-how-rocks-deform",
+      "symbol": "σ, ε",
+      "latex": "\\sigma = \\frac{F}{A}\\qquad \\varepsilon = \\frac{\\Delta L}{L}",
+      "meaning": "stress and strain",
+      "units": "Pa; strain has no unit",
+      "when": "for any material"
+    },
+    {
+      "topic": "geology-how-rocks-deform",
+      "symbol": "E",
+      "latex": "\\sigma = E\\,\\varepsilon",
+      "meaning": "modulus of elasticity, about 50 GPa for granite",
+      "units": "Pa",
+      "when": "elastic range"
+    },
+    {
+      "topic": "geology-strike-dip-folds-and-faults",
+      "symbol": "t",
+      "latex": "t = w\\,\\sin\\delta",
+      "meaning": "true thickness; w is the width across the strike on flat ground, δ the dip",
+      "units": "m",
+      "when": "flat ground, measured at right angles to the strike"
+    },
+    {
+      "topic": "geology-strike-dip-folds-and-faults",
+      "symbol": "t",
+      "latex": "t = d\\,\\cos\\delta",
+      "meaning": "true thickness; d is the length in a vertical borehole",
+      "units": "m",
+      "when": "vertical borehole"
+    },
+    {
+      "topic": "geology-strike-dip-folds-and-faults",
+      "symbol": "α",
+      "latex": "\\tan\\alpha = \\tan\\delta\\cdot\\sin\\beta",
+      "meaning": "apparent dip in a cut; δ is the true dip and β the angle between the cut and the strike",
+      "units": "degrees",
+      "when": "vertical cuts"
+    },
+    {
+      "topic": "geology-locating-an-earthquake",
+      "symbol": "d",
+      "latex": "d = \\frac{v_P\\,v_S}{v_P-v_S}\\cdot\\Delta t",
+      "meaning": "distance to the quake; Δt is the time between the arrival of P and S",
+      "units": "km",
+      "when": "nearby quakes, with constant speeds"
+    },
+    {
+      "topic": "geology-locating-an-earthquake",
+      "symbol": "M_L",
+      "latex": "M_L = \\log A + 3\\log(8\\Delta t) - 2.92",
+      "meaning": "local magnitude; A is the largest swing in mm (on a standard seismograph) and Δt the S minus P gap in s",
+      "units": "no unit",
+      "when": "nearby quakes, Richter's formula"
+    },
+    {
+      "topic": "geology-landslides-and-the-stability-of-slopes",
+      "symbol": "F_s",
+      "latex": "F_s = \\frac{\\text{holding}}{\\text{pulling}} = \\frac{\\tan\\varphi}{\\tan\\alpha}",
+      "meaning": "safety factor; φ is the angle of friction and α the slope",
+      "units": "no unit",
+      "when": "dry, loose material without cohesion"
+    },
+    {
+      "topic": "geology-landslides-and-the-stability-of-slopes",
+      "symbol": "ρ_s, ρ_w",
+      "latex": "F_s = \\frac{\\rho_s-\\rho_w}{\\rho_s}\\cdot\\frac{\\tan\\varphi}{\\tan\\alpha}",
+      "meaning": "density of the wet soil (about 2.0 g/cm³) and of water (1.0)",
+      "units": "g/cm³",
+      "when": "soil soaked up to the surface"
+    },
+    {
+      "topic": "geology-landslides-and-the-stability-of-slopes",
+      "symbol": "c",
+      "latex": "F_s = \\frac{c + \\rho g z\\cos^2\\alpha\\,\\tan\\varphi}{\\rho g z\\sin\\alpha\\cos\\alpha}",
+      "meaning": "cohesion; z is the thickness of the layer (vertical) and ρ its density",
+      "units": "Pa",
+      "when": "dry soil with cohesion on a long slope"
+    },
+    {
+      "topic": "geology-rivers-flow-erosion-and-deposits",
+      "symbol": "Q",
+      "latex": "Q = A\\cdot v",
+      "meaning": "discharge; A is the cross-section and v the average speed of the water",
+      "units": "m³/s",
+      "when": "for every river, pipe and ditch"
+    },
+    {
+      "topic": "geology-rivers-flow-erosion-and-deposits",
+      "symbol": "v",
+      "latex": "v = \\frac{1}{n}\\,h^{2/3}\\,S^{1/2}",
+      "meaning": "average speed; h is the depth, S the slope (m per m) and n the roughness (0.03 smooth, 0.05 with boulders)",
+      "units": "m/s",
+      "when": "wide rivers, Manning's formula"
+    },
+    {
+      "topic": "geology-rivers-flow-erosion-and-deposits",
+      "symbol": "τ",
+      "latex": "\\tau = \\rho_w\\,g\\,h\\,S",
+      "meaning": "force of the water per square meter of riverbed; h is the depth and S the slope",
+      "units": "Pa",
+      "when": "steady flow"
+    },
+    {
+      "topic": "geology-karst-and-groundwater",
+      "symbol": "q",
+      "latex": "q = K\\cdot\\frac{\\Delta h}{L}",
+      "meaning": "water per square meter of cross-section; K is the conductivity of the ground and Δh/L the slope of the water table",
+      "units": "m/day",
+      "when": "slow flow through pores"
+    },
+    {
+      "topic": "geology-glaciers-and-glacial-landscapes",
+      "symbol": "v",
+      "latex": "v = \\frac{d}{t}",
+      "meaning": "speed of the ice; typically 10 to 200 m a year, and up to 15 km a year for the fastest",
+      "units": "m/year",
+      "when": "average over the distance d"
+    },
+    {
+      "topic": "geology-coasts-waves-cliffs-and-beaches",
+      "symbol": "P",
+      "latex": "P = \\frac{\\rho g^2 H^2 T}{64\\pi}",
+      "meaning": "power per meter of coast; H is the wave height and T the period, ρ the density of seawater (1,030 kg/m³)",
+      "units": "W/m",
+      "when": "deep water, irregular sea"
+    },
+    {
+      "topic": "geology-deserts-and-the-work-of-the-wind",
+      "symbol": "q",
+      "latex": "q = C\\,(v-v_t)^3",
+      "meaning": "sand per meter of width and time; v is the wind speed, v_t the threshold (about 5 m/s at a height of 1 m) and C depends on the sand",
+      "units": "kg/(m·s)",
+      "when": "dry sand, wind above the threshold"
+    },
+    {
+      "topic": "geology-deserts-and-the-work-of-the-wind",
+      "symbol": "c",
+      "latex": "c = \\frac{q}{\\rho\\,H}",
+      "meaning": "speed of the dune; q is the sand that reaches the crest per meter of width, ρ the density of loose sand (1,600 kg/m³) and H the height",
+      "units": "m/year",
+      "when": "dunes that keep their shape"
+    },
+    {
+      "topic": "geology-sedimentary-environments-and-how-mud-becomes-rock",
+      "symbol": "φ",
+      "latex": "\\phi = \\phi_0\\,e^{-z/\\lambda}",
+      "meaning": "porosity at depth z; φ₀ is the porosity at the surface and λ a depth that depends on the material (about 2 km for clay, 3.7 km for sand)",
+      "units": "no unit",
+      "when": "sediment that's being buried"
+    },
+    {
+      "topic": "geology-crystals-and-symmetry",
+      "symbol": "ρ",
+      "latex": "\\rho = \\frac{Z\\,M}{N_A\\,a^3}",
+      "meaning": "density; Z is the number of formula units per cell, M the molar mass, N_A = 6.022·10²³ and a the edge of the cell",
+      "units": "g/cm³",
+      "when": "cubic crystals"
+    },
+    {
+      "topic": "geology-fossils-and-fossilization",
+      "symbol": "v",
+      "latex": "v = 0.25\\,\\sqrt g\\,\\frac{s^{1.67}}{h^{1.17}}",
+      "meaning": "speed; s is the stride (from one footprint to the next of the same foot) and h the height of the hip",
+      "units": "m/s, with s and h in m",
+      "when": "animals walking on legs; Alexander's formula"
+    },
+    {
       "topic": "geology-the-wilson-cycle",
       "symbol": "t = L/(v₁ + v₂)",
       "latex": "t = \\frac{L}{v_1+v_2}",

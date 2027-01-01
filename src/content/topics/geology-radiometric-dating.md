@@ -3,7 +3,7 @@ title: "Radiometric Dating"
 level: 4
 subject: geology
 unit: "G"
-order: 2
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null
