@@ -3,7 +3,7 @@ title: "Angles in Triangles and Polygons"
 level: 1
 subject: maths
 unit: "N"
-order: 2
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null
