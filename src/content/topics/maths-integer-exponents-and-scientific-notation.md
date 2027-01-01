@@ -3,7 +3,7 @@ title: "Integer Exponents and Scientific Notation"
 level: 2
 subject: maths
 unit: "B"
-order: 1
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

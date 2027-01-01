@@ -3,7 +3,7 @@ title: "Geometric Sequences and Their Sums"
 level: 2
 subject: maths
 unit: "D"
-order: 2
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

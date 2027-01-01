@@ -3,7 +3,7 @@ title: "Growth and Decay: Functions in the Real World"
 level: 2
 subject: maths
 unit: "H"
-order: 3
+order: 13
 status: "available"
 updated: "2026-12-31"
 video: null

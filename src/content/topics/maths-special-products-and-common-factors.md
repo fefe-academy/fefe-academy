@@ -3,7 +3,7 @@ title: "Special Products and Common Factors"
 level: 2
 subject: maths
 unit: "E"
-order: 3
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

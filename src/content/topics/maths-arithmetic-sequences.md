@@ -3,7 +3,7 @@ title: "Arithmetic Sequences"
 level: 2
 subject: maths
 unit: "D"
-order: 1
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

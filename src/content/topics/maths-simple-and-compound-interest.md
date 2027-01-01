@@ -3,7 +3,7 @@ title: "Simple and Compound Interest"
 level: 2
 subject: maths
 unit: "C"
-order: 3
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

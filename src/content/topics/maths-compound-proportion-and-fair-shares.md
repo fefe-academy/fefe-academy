@@ -3,7 +3,7 @@ title: "Compound Proportion and Fair Shares"
 level: 2
 subject: maths
 unit: "C"
-order: 1
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null
