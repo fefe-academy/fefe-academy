@@ -3,7 +3,7 @@ title: "Problems with the Pythagorean Theorem"
 level: 1
 subject: maths
 unit: "P"
-order: 2
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null
