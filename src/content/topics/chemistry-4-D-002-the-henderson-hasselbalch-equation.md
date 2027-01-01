@@ -3,7 +3,7 @@ title: "The Henderson-Hasselbalch Equation"
 level: 5
 subject: chemistry
 unit: "G"
-order: 6
+order: 7
 status: "available"
 updated: "2026-12-31"
 video: null

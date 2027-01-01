@@ -15,11 +15,11 @@ The cation is smaller and more charged each time, and pulls more on the cloud of
 
 ### 2. Find the coordinate bond
 
-Where is there a coordinate bond in $\mathrm{H_3O^{+}}$, $\mathrm{BF_3*NH_3}$ and CO?
+Where is there a coordinate bond in $\mathrm{H_3O^{+}}$, $\mathrm{BF_3\cdot NH_3}$ and CO?
 
 <details>
 <summary>Solution</summary>
 
-In $\mathrm{H_3O^{+}}$, oxygen gives a lone pair to $\mathrm{H^{+}}$. In $\mathrm{BF_3*NH_3}$, nitrogen gives its pair to boron, which had only six electrons. In CO, one of the three bonds comes entirely from oxygen.
+In $\mathrm{H_3O^{+}}$, oxygen gives a lone pair to $\mathrm{H^{+}}$. In $\mathrm{BF_3\cdot NH_3}$, nitrogen gives its pair to boron, which had only six electrons. In CO, one of the three bonds comes entirely from oxygen.
 
 </details>

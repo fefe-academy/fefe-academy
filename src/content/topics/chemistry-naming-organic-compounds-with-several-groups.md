@@ -3,7 +3,7 @@ title: "Naming Organic Compounds with Several Groups"
 level: 4
 subject: chemistry
 unit: "E"
-order: 5
+order: 8
 status: "available"
 updated: "2027-01-01"
 video: null

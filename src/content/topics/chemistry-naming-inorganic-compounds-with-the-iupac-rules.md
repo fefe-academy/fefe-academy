@@ -3,7 +3,7 @@ title: "Naming Inorganic Compounds with the IUPAC Rules"
 level: 4
 subject: chemistry
 unit: "A"
-order: 8
+order: 12
 status: "available"
 updated: "2027-01-01"
 video: null

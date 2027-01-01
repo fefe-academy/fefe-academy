@@ -3,7 +3,7 @@ title: "What Matter Is Made Of: The Atom"
 level: 1
 subject: chemistry
 unit: "A"
-order: 4
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -3,7 +3,7 @@ title: "Stoichiometry in Solution"
 level: 4
 subject: chemistry
 unit: "C"
-order: 4
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

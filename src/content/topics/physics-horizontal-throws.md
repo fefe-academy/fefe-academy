@@ -3,7 +3,7 @@ title: "Horizontal Throws"
 level: 4
 subject: physics
 unit: "A"
-order: 5
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

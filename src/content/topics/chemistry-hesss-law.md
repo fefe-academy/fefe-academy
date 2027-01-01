@@ -3,7 +3,7 @@ title: "Hess's Law"
 level: 4
 subject: chemistry
 unit: "D"
-order: 5
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

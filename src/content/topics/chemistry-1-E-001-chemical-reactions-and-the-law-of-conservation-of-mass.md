@@ -3,7 +3,7 @@ title: "Chemical Reactions and the Law of Conservation of Mass"
 level: 1
 subject: chemistry
 unit: "F"
-order: 1
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

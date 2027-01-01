@@ -3,7 +3,7 @@ title: "Ionization Energy: What It Is and How It Is Measured"
 level: 4
 subject: chemistry
 unit: "A"
-order: 2
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

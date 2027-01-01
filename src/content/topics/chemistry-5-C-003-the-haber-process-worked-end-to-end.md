@@ -3,7 +3,7 @@ title: "The Haber Process, Worked End to End"
 level: 5
 subject: chemistry
 unit: "F"
-order: 6
+order: 7
 status: "available"
 updated: "2026-12-31"
 video: null

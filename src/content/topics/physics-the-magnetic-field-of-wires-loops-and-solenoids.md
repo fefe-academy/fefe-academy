@@ -3,7 +3,7 @@ title: "The Magnetic Field of Wires, Loops and Solenoids"
 level: 5
 subject: physics
 unit: "C"
-order: 4
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

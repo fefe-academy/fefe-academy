@@ -3,7 +3,7 @@ title: "Valence Bond Theory and Hybridization"
 level: 5
 subject: chemistry
 unit: "B"
-order: 4
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

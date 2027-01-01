@@ -3,7 +3,7 @@ title: "Motion in Two Dimensions: The Parabola of a Thrown Ball"
 level: 4
 subject: physics
 unit: "A"
-order: 4
+order: 6
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -3,7 +3,7 @@ title: "Nitrogen Compounds"
 level: 4
 subject: chemistry
 unit: "E"
-order: 3
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

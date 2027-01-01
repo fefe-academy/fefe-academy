@@ -3,7 +3,7 @@ title: "Two Parallel Wires"
 level: 5
 subject: physics
 unit: "C"
-order: 6
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

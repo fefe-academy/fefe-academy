@@ -3,7 +3,7 @@ title: "From the Bond to the Properties of a Substance"
 level: 4
 subject: chemistry
 unit: "A"
-order: 7
+order: 11
 status: "available"
 updated: "2027-01-01"
 video: null

@@ -3,7 +3,7 @@ title: "Acceleration as a Vector: Tangential, Normal and Relative"
 level: 4
 subject: physics
 unit: "A"
-order: 8
+order: 12
 status: "available"
 updated: "2026-12-31"
 video: null

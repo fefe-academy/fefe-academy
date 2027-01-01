@@ -3,7 +3,7 @@ title: "Solubility Equilibria and Precipitation"
 level: 5
 subject: chemistry
 unit: "F"
-order: 9
+order: 11
 status: "available"
 updated: "2026-12-31"
 video: null

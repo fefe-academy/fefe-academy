@@ -3,7 +3,7 @@ title: "Equilibrium Constants and the Shift of an Equilibrium"
 level: 5
 subject: chemistry
 unit: "F"
-order: 4
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -3,7 +3,7 @@ title: "Bernoulli's Equation and the Kinetic Theory of Gases"
 level: 4
 subject: physics
 unit: "F"
-order: 1
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -26,7 +26,7 @@ Both have two N, 28.0 g. $\frac{28.0}{80.0} = 35\%$ and $\frac{28.0}{60.1} = 46.
 
 ### 3. The water in the crystal
 
-2.50 g of blue copper sulfate, $\mathrm{CuSO_4*xH_2O}$, leave 1.60 g when heated. Find $x$. ($\mathrm{CuSO_4}$: 159.6 g/mol.)
+2.50 g of blue copper sulfate, $\mathrm{CuSO_4\cdot xH_2O}$, leave 1.60 g when heated. Find $x$. ($\mathrm{CuSO_4}$: 159.6 g/mol.)
 
 <details>
 <summary>Solution</summary>

@@ -3,7 +3,7 @@ title: "Predicting Atomic Radius, Ionization Energy and Electron Affinity"
 level: 4
 subject: chemistry
 unit: "A"
-order: 5
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

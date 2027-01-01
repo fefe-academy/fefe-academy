@@ -3,7 +3,7 @@ title: "Isotopes, Ions and Isomers"
 level: 1
 subject: chemistry
 unit: "A"
-order: 6
+order: 7
 status: "available"
 updated: "2026-12-31"
 video: null

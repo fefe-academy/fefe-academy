@@ -3,7 +3,7 @@ title: "How to Separate a Mixture"
 level: 1
 subject: chemistry
 unit: "A"
-order: 2
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

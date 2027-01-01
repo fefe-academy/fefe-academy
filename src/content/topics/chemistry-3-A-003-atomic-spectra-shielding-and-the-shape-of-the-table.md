@@ -3,7 +3,7 @@ title: "Atomic Spectra, Shielding, and the Shape of the Table"
 level: 4
 subject: chemistry
 unit: "A"
-order: 4
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

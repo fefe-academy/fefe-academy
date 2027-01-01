@@ -3,7 +3,7 @@ title: "Limiting Reagents, Percentage Yield, and Purity"
 level: 4
 subject: chemistry
 unit: "C"
-order: 2
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

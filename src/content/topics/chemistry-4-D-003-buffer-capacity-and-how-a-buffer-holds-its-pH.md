@@ -3,7 +3,7 @@ title: "Buffer Capacity: How a Buffer Holds Its pH"
 level: 5
 subject: chemistry
 unit: "G"
-order: 7
+order: 8
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -3,7 +3,7 @@ title: "Electron Affinity and Electronegativity"
 level: 4
 subject: chemistry
 unit: "A"
-order: 3
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

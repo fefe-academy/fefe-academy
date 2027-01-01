@@ -3,7 +3,7 @@ title: "Angled Throws"
 level: 4
 subject: physics
 unit: "A"
-order: 6
+order: 8
 status: "available"
 updated: "2027-01-01"
 video: null

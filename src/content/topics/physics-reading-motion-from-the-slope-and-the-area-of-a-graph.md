@@ -3,7 +3,7 @@ title: "Reading Motion from the Slope and the Area of a Graph"
 level: 4
 subject: physics
 unit: "A"
-order: 3
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null

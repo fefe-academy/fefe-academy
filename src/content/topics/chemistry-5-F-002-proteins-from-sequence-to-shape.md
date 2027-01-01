@@ -3,7 +3,7 @@ title: "Proteins: From Sequence to Shape"
 level: 5
 subject: chemistry
 unit: "I"
-order: 10
+order: 12
 status: "available"
 updated: "2026-12-31"
 video: null

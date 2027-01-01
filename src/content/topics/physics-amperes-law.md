@@ -3,7 +3,7 @@ title: "Ampère's Law"
 level: 5
 subject: physics
 unit: "C"
-order: 5
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

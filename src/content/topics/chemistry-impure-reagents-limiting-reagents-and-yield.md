@@ -3,7 +3,7 @@ title: "Impure Reagents, Limiting Reagents and Yield"
 level: 4
 subject: chemistry
 unit: "C"
-order: 3
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

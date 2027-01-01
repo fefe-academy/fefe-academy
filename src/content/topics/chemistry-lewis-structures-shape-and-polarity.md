@@ -3,7 +3,7 @@ title: "Lewis Structures, Shape and Polarity"
 level: 4
 subject: chemistry
 unit: "A"
-order: 6
+order: 8
 status: "available"
 updated: "2027-01-01"
 video: null
