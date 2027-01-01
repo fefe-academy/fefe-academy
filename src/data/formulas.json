@@ -7130,6 +7130,150 @@
       "when": "about 7 in humans, 2.5 in chimpanzees, 1 in an average mammal"
     },
     {
+      "topic": "biology-mitosis-and-meiosis-compared",
+      "symbol": "N",
+      "latex": "N = 2^n",
+      "meaning": "number of different combinations; n is the number of chromosome pairs",
+      "units": "no unit",
+      "when": "for gametes, without crossing over"
+    },
+    {
+      "topic": "biology-how-dna-copies-itself",
+      "symbol": "t",
+      "latex": "t = \\frac{N}{v \\cdot k}",
+      "meaning": "time; N is the number of base pairs, v the speed of one fork and k the number of forks",
+      "units": "s",
+      "when": "for copying a whole genome"
+    },
+    {
+      "topic": "biology-test-crosses-and-probability",
+      "symbol": "P",
+      "latex": "P = \\left(\\frac{1}{2}\\right)^n",
+      "meaning": "probability that a carrier has only dominant offspring; n is the number of offspring",
+      "units": "no unit",
+      "when": "in a test cross with a recessive partner"
+    },
+    {
+      "topic": "biology-natural-selection-with-numbers",
+      "symbol": "R",
+      "latex": "R = h^2 \\cdot S",
+      "meaning": "change in the average from one generation to the next; h² is the heritability and S how far the parents are from the average",
+      "units": "same as the trait",
+      "when": "for traits such as size, when only some reproduce"
+    },
+    {
+      "topic": "biology-populations-counting-growth-and-density",
+      "symbol": "D",
+      "latex": "D = \\frac{N}{A}",
+      "meaning": "population density; N is the number of individuals and A the area",
+      "units": "1/km² or 1/m²",
+      "when": "for plants and animals"
+    },
+    {
+      "topic": "biology-populations-counting-growth-and-density",
+      "symbol": "N",
+      "latex": "N = \\frac{M \\cdot C}{R}",
+      "meaning": "estimated population; M marked, C caught the second time, R marked ones among them",
+      "units": "no unit",
+      "when": "for mobile animals"
+    },
+    {
+      "topic": "biology-populations-counting-growth-and-density",
+      "symbol": "ΔN",
+      "latex": "\\Delta N = r \\cdot N \\cdot \\left(1 - \\frac{N}{K}\\right)",
+      "meaning": "growth per unit of time; r is the growth rate, N the number, K the carrying capacity",
+      "units": "no unit",
+      "when": "when resources are limited"
+    },
+    {
+      "topic": "biology-trophic-levels-and-food-webs",
+      "symbol": "T",
+      "latex": "T = 1 + \\sum p_i \\cdot T_i",
+      "meaning": "trophic level; p_i is the share of food i in the diet and T_i the level of that food",
+      "units": "no unit",
+      "when": "for animals with a mixed diet"
+    },
+    {
+      "topic": "biology-energy-flow-and-the-ten-percent-rule",
+      "symbol": "E",
+      "latex": "E = \\frac{P_{n+1}}{P_n}\\cdot 100\\%",
+      "meaning": "efficiency; P_n is the production of one level, P_{n+1} that of the next",
+      "units": "%",
+      "when": "between two levels of a food chain"
+    },
+    {
+      "topic": "biology-energy-flow-and-the-ten-percent-rule",
+      "symbol": "P_N",
+      "latex": "P_N = P_G - R",
+      "meaning": "net production: what's left for others; P_G is everything from photosynthesis and R what the plant respires itself",
+      "units": "kJ/(m²·year) or g/(m²·year)",
+      "when": "for producers"
+    },
+    {
+      "topic": "biology-pyramids-of-numbers-biomass-and-energy",
+      "symbol": "t",
+      "latex": "t = \\frac{B}{P}",
+      "meaning": "turnover time: how long it takes to renew the whole biomass; B is the biomass and P the net production",
+      "units": "years or days",
+      "when": "for any trophic level"
+    },
+    {
+      "topic": "biology-the-water-cycle-and-the-carbon-cycle",
+      "symbol": "t",
+      "latex": "t = \\frac{m}{F}",
+      "meaning": "residence time: how long a particle stays on average; m is the amount in the reservoir and F the flux in or out",
+      "units": "years",
+      "when": "when what comes in equals what goes out"
+    },
+    {
+      "topic": "biology-how-an-ecosystem-changes-over-time",
+      "symbol": "D",
+      "latex": "D = 1 - \\sum p_i^2",
+      "meaning": "Simpson's diversity index; p_i is the share of each species",
+      "units": "no unit",
+      "when": "from 0 (only one species) to almost 1"
+    },
+    {
+      "topic": "biology-our-impact-on-the-planet",
+      "symbol": "I",
+      "latex": "I = P \\cdot A \\cdot T",
+      "meaning": "impact on the environment; P is the population, A the consumption per person and T the impact per unit of consumption",
+      "units": "depends on what's measured, such as t of CO₂",
+      "when": "for comparing countries and years"
+    },
+    {
+      "topic": "biology-overused-resources-fish-forests-and-water",
+      "symbol": "MSY",
+      "latex": "MSY = \\frac{r \\cdot K}{4}",
+      "meaning": "maximum sustainable yield; r is the growth rate per year and K the carrying capacity",
+      "units": "t/year",
+      "when": "for fish or game that grow logistically"
+    },
+    {
+      "topic": "biology-pollution-of-air-water-and-soil",
+      "symbol": "c",
+      "latex": "c = \\frac{m}{V}",
+      "meaning": "concentration; m is the mass of the pollutant and V the volume of air or water",
+      "units": "µg/m³ or mg/L",
+      "when": "for comparing with limits"
+    },
+    {
+      "topic": "biology-protected-areas-and-species-on-the-edge",
+      "symbol": "S",
+      "latex": "S = c \\cdot A^z",
+      "meaning": "number of species; A is the area, c a constant for the region, and z about 0.25",
+      "units": "no unit",
+      "when": "for islands and for pieces of habitat"
+    },
+    {
+      "topic": "biology-renewable-energy-and-better-choices",
+      "symbol": "E",
+      "latex": "E = A \\cdot H \\cdot \\eta",
+      "meaning": "energy per year; A is the area, H the sunlight per square meter and year, and η the efficiency",
+      "units": "kWh/year",
+      "when": "for solar panels"
+    },
+    {
       "topic": "biology-ecological-pyramids-and-energy",
       "symbol": "NPP = GPP − R",
       "latex": "\\text{NPP} = \\text{GPP} - R",

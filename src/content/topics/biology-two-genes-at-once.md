@@ -3,7 +3,7 @@ title: "Two Genes at Once"
 level: 3
 subject: biology
 unit: "C"
-order: 3
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null

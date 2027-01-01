@@ -3,7 +3,7 @@ title: "Meiosis: How One Cell Makes Four Gametes"
 level: 3
 subject: biology
 unit: "A"
-order: 3
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

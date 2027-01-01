@@ -1038,6 +1038,24 @@
    "status": "verified"
   },
   {
+   "id": "biology-3-F",
+   "level": 3,
+   "subject": "biology",
+   "letter": "F",
+   "title": "How Ecosystems Work",
+   "order": 6,
+   "status": "verified"
+  },
+  {
+   "id": "biology-3-G",
+   "level": 3,
+   "subject": "biology",
+   "letter": "G",
+   "title": "People and the Environment",
+   "order": 7,
+   "status": "verified"
+  },
+  {
    "id": "biology-3-H",
    "level": 3,
    "subject": "biology",

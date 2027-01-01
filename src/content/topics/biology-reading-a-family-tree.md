@@ -3,7 +3,7 @@ title: "Reading a Family Tree"
 level: 3
 subject: biology
 unit: "C"
-order: 6
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

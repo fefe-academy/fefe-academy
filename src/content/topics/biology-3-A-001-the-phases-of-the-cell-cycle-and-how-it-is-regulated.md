@@ -3,7 +3,7 @@ title: "The Phases of the Cell Cycle and How It Is Regulated"
 level: 3
 subject: biology
 unit: "A"
-order: 1
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

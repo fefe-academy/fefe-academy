@@ -3,7 +3,7 @@ title: "Sex-Linked Inheritance"
 level: 3
 subject: biology
 unit: "C"
-order: 5
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null
