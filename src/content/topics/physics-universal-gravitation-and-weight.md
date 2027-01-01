@@ -2,8 +2,8 @@
 title: "Universal Gravitation and Weight"
 level: 3
 subject: physics
-unit: "B"
-order: 4
+unit: "C"
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

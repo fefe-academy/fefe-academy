@@ -3,7 +3,7 @@ title: "Newton's Second Law with Friction"
 level: 3
 subject: physics
 unit: "B"
-order: 2
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null

@@ -2,8 +2,8 @@
 title: "Inorganic Naming from Start to Finish"
 level: 3
 subject: chemistry
-unit: "A"
-order: 5
+unit: "C"
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null

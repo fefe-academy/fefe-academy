@@ -10,7 +10,7 @@ video: null
 duration: null
 cover: "Why is it H₂O and not HO, and Al₂O₃ and not AlO? A small number for each element, and the rule that they add up to zero, lets you build and check any simple formula."
 ---
-Somebody writes $\mathrm{NaCl_2}$ on an exam. It looks perfectly fine: two real symbols and a neat little number. But no bottle in the world contains it. How could you have known? There is a kind of bookkeeping that tells the possible formulas from the impossible ones in five seconds.
+Somebody writes $\mathrm{NaCl_2}$ on a label. It looks perfectly fine: two real symbols and a neat little number. But no bottle in the world contains it. How could you have known? There is a kind of bookkeeping that tells the possible formulas from the impossible ones in five seconds.
 
 ## What is an oxidation number?
 

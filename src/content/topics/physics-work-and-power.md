@@ -2,7 +2,7 @@
 title: "Work and Power"
 level: 3
 subject: physics
-unit: "D"
+unit: "F"
 order: 1
 status: "available"
 updated: "2027-01-01"

@@ -3,7 +3,7 @@ title: "Finding the Resultant by Components"
 level: 3
 subject: physics
 unit: "B"
-order: 1
+order: 2
 status: "available"
 updated: "2027-01-01"
 video: null

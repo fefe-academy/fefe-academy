@@ -186,7 +186,7 @@
    "level": 3,
    "subject": "physics",
    "letter": "C",
-   "title": "Pressure and Fluids",
+   "title": "Gravity and the Solar System",
    "order": 3,
    "status": "verified"
   },
@@ -195,8 +195,35 @@
    "level": 3,
    "subject": "physics",
    "letter": "D",
-   "title": "Energy, Work and Heat",
+   "title": "Electric and Magnetic Fields",
    "order": 4,
+   "status": "verified"
+  },
+  {
+   "id": "physics-3-E",
+   "level": 3,
+   "subject": "physics",
+   "letter": "E",
+   "title": "Pressure and Fluids",
+   "order": 5,
+   "status": "verified"
+  },
+  {
+   "id": "physics-3-F",
+   "level": 3,
+   "subject": "physics",
+   "letter": "F",
+   "title": "Energy, Work and Heat",
+   "order": 6,
+   "status": "verified"
+  },
+  {
+   "id": "physics-3-G",
+   "level": 3,
+   "subject": "physics",
+   "letter": "G",
+   "title": "Waves and Light",
+   "order": 7,
    "status": "verified"
   },
   {
@@ -570,7 +597,7 @@
    "level": 3,
    "subject": "chemistry",
    "letter": "A",
-   "title": "Atoms, Bonds and Names",
+   "title": "The Atom and the Periodic Table",
    "order": 1,
    "status": "verified"
   },
@@ -579,7 +606,7 @@
    "level": 3,
    "subject": "chemistry",
    "letter": "B",
-   "title": "Moles, Gases and Solutions",
+   "title": "How Atoms Join",
    "order": 2,
    "status": "verified"
   },
@@ -588,7 +615,7 @@
    "level": 3,
    "subject": "chemistry",
    "letter": "C",
-   "title": "Chemical Reactions",
+   "title": "The Names of Inorganic Compounds",
    "order": 3,
    "status": "verified"
   },
@@ -597,8 +624,26 @@
    "level": 3,
    "subject": "chemistry",
    "letter": "D",
-   "title": "The Chemistry of Carbon",
+   "title": "Moles, Gases and Solutions",
    "order": 4,
+   "status": "verified"
+  },
+  {
+   "id": "chemistry-3-E",
+   "level": 3,
+   "subject": "chemistry",
+   "letter": "E",
+   "title": "Chemical Reactions",
+   "order": 5,
+   "status": "verified"
+  },
+  {
+   "id": "chemistry-3-F",
+   "level": 3,
+   "subject": "chemistry",
+   "letter": "F",
+   "title": "The Chemistry of Carbon",
+   "order": 6,
    "status": "verified"
   },
   {

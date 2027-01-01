@@ -2,7 +2,7 @@
 title: "Atmospheric Pressure and the Weather"
 level: 3
 subject: physics
-unit: "C"
+unit: "E"
 order: 2
 status: "available"
 updated: "2027-01-01"

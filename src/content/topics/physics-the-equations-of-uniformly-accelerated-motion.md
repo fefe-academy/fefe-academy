@@ -3,7 +3,7 @@ title: "The Equations of Uniformly Accelerated Motion"
 level: 3
 subject: physics
 unit: "A"
-order: 4
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

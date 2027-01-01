@@ -8066,6 +8066,230 @@
       "when": "for C_c H_h N_n O_o with x halogens; oxygen doesn't count"
     },
     {
+      "topic": "chemistry-atomic-models-from-daltons-spheres-to-the-electron-cloud",
+      "symbol": "Eₙ = −13.6/n²",
+      "latex": "E_n = -\\frac{13.6}{n^2}",
+      "meaning": "energy of level n in a hydrogen atom",
+      "units": "E in eV, n = 1, 2, 3…",
+      "when": "only for hydrogen (one electron, one proton)"
+    },
+    {
+      "topic": "chemistry-atomic-spectra-the-light-that-gives-an-element-away",
+      "symbol": "E = h·f = h·c/λ",
+      "latex": "E = h\\,f = \\frac{h\\,c}{\\lambda}",
+      "meaning": "energy of one photon",
+      "units": "E in J, f in Hz, λ in m, h = 6.63 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s",
+      "when": "for light of any kind"
+    },
+    {
+      "topic": "chemistry-atomic-spectra-the-light-that-gives-an-element-away",
+      "symbol": "E = 1240/λ",
+      "latex": "E = \\frac{1240}{\\lambda}",
+      "meaning": "the same law in the units of atoms",
+      "units": "E in eV, λ in nm",
+      "when": "a shortcut for photons"
+    },
+    {
+      "topic": "chemistry-size-ionization-energy-and-electronegativity-across-the-table",
+      "symbol": "Z_net ≈ Z − inner electrons",
+      "latex": "Z_{net} \\approx Z - \\text{inner electrons}",
+      "meaning": "net charge that an outer electron feels",
+      "units": "charges in units of the proton's charge",
+      "when": "a first estimate for the main groups"
+    },
+    {
+      "topic": "chemistry-ionic-crystals-hard-brittle-and-full-of-charges",
+      "symbol": "F = k·|q₁·q₂|/d²",
+      "latex": "F = k\\,\\frac{|q_1\\,q_2|}{d^2}",
+      "meaning": "force between two ions",
+      "units": "charges in C, d between the centers in m",
+      "when": "compare salts: bigger charges and smaller ions attract more"
+    },
+    {
+      "topic": "chemistry-empirical-and-molecular-formulas",
+      "symbol": "n = M / M_emp",
+      "latex": "n = \\frac{M}{M_{emp}}",
+      "meaning": "how many empirical units there are in the molecule",
+      "units": "M in g/mol, n a whole number",
+      "when": "for substances made of molecules"
+    },
+    {
+      "topic": "chemistry-boyle-charles-and-gay-lussac-three-laws-of-gases",
+      "symbol": "p₁·V₁ = p₂·V₂",
+      "latex": "p_1\\,V_1 = p_2\\,V_2",
+      "meaning": "Boyle's law",
+      "units": "any unit of pressure and volume, the same on both sides",
+      "when": "same amount of gas, constant temperature"
+    },
+    {
+      "topic": "chemistry-boyle-charles-and-gay-lussac-three-laws-of-gases",
+      "symbol": "T = t + 273",
+      "latex": "T = t + 273",
+      "meaning": "from Celsius to kelvins",
+      "units": "T in K, t in °C",
+      "when": "in all gas laws"
+    },
+    {
+      "topic": "chemistry-boyle-charles-and-gay-lussac-three-laws-of-gases",
+      "symbol": "V₁/T₁ = V₂/T₂",
+      "latex": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}",
+      "meaning": "Charles's law",
+      "units": "T in K",
+      "when": "same amount of gas, constant pressure"
+    },
+    {
+      "topic": "chemistry-boyle-charles-and-gay-lussac-three-laws-of-gases",
+      "symbol": "p₁/T₁ = p₂/T₂",
+      "latex": "\\frac{p_1}{T_1} = \\frac{p_2}{T_2}",
+      "meaning": "Gay-Lussac's law",
+      "units": "T in K, p absolute",
+      "when": "same amount of gas, constant volume"
+    },
+    {
+      "topic": "chemistry-the-ideal-gas-equation-first-problems",
+      "symbol": "p·V = n·R·T",
+      "latex": "p\\,V = n\\,R\\,T",
+      "meaning": "ideal gas equation",
+      "units": "p in atm, V in L, n in mol, T in K, with R = 0.082 atm·L/(mol·K); or p in Pa, V in m³, with R = 8.31 J/(mol·K)",
+      "when": "gases at ordinary pressures, far from turning liquid"
+    },
+    {
+      "topic": "chemistry-the-ideal-gas-equation-first-problems",
+      "symbol": "M = m·R·T/(p·V)",
+      "latex": "M = \\frac{m\\,R\\,T}{p\\,V}",
+      "meaning": "molar mass of a gas from a weighing",
+      "units": "m in g, M in g/mol, p in atm, V in L, T in K, R = 0.082",
+      "when": "ideal gas equation with n = m/M"
+    },
+    {
+      "topic": "chemistry-the-ideal-gas-equation-first-problems",
+      "symbol": "ρ = p·M/(R·T)",
+      "latex": "\\rho = \\frac{p\\,M}{R\\,T}",
+      "meaning": "density of a gas",
+      "units": "ρ in g/L, p in atm, M in g/mol, T in K, R = 0.082",
+      "when": "ideal gas"
+    },
+    {
+      "topic": "chemistry-from-mass-percent-to-molar-concentration",
+      "symbol": "c = 10·ρ·%/M",
+      "latex": "c = \\frac{10\\,\\rho\\,\\%}{M}",
+      "meaning": "molar concentration from the mass percent",
+      "units": "ρ in g/mL, % the number on the label, M in g/mol, c in mol/L",
+      "when": "any solution of known density"
+    },
+    {
+      "topic": "chemistry-from-mass-percent-to-molar-concentration",
+      "symbol": "c₁·V₁ = c₂·V₂",
+      "latex": "c_1\\,V_1 = c_2\\,V_2",
+      "meaning": "dilution: the moles of solute don't change",
+      "units": "the same unit of volume on both sides",
+      "when": "when you only add solvent"
+    },
+    {
+      "topic": "chemistry-which-reactant-runs-out-first",
+      "symbol": "compare n_A/a with n_B/b",
+      "latex": "\\frac{n_A}{a} \\;\\text{vs}\\; \\frac{n_B}{b}",
+      "meaning": "the smaller quotient belongs to the limiting reactant",
+      "units": "n in mol, a and b are the coefficients of the balanced equation",
+      "when": "any reaction with known amounts of two reactants"
+    },
+    {
+      "topic": "chemistry-impure-samples-how-much-is-really-there",
+      "symbol": "purity = m_pure / m_sample × 100",
+      "latex": "\\text{purity} = \\frac{m_{pure}}{m_{sample}} \\times 100",
+      "meaning": "how much of a sample is the substance you want",
+      "units": "both masses in the same unit, purity in %",
+      "when": "ores, minerals, technical chemicals"
+    },
+    {
+      "topic": "chemistry-the-energy-of-a-reaction-bonds-broken-and-bonds-made",
+      "symbol": "ΔH ≈ sum of bonds broken − sum of bonds formed",
+      "latex": "\\Delta H \\approx \\sum E_{broken} - \\sum E_{formed}",
+      "meaning": "heat of a reaction estimated from bond energies",
+      "units": "kJ/mol",
+      "when": "reactions between gases; the values are averages, so it's an estimate"
+    },
+    {
+      "topic": "chemistry-the-energy-of-a-reaction-bonds-broken-and-bonds-made",
+      "symbol": "Q = m·c·ΔT",
+      "latex": "Q = m\\,c\\,\\Delta T",
+      "meaning": "heat taken up by the water of the solution",
+      "units": "m in kg, c = 4,180 J/(kg·°C), ΔT in °C, Q in J",
+      "when": "little heat is lost to the cup and the air"
+    },
+    {
+      "topic": "chemistry-acids-bases-and-the-ph-scale-with-numbers",
+      "symbol": "[H⁺]·[OH⁻] = 10⁻¹⁴",
+      "latex": "[\\text{H}^+]\\,[\\text{OH}^-] = 10^{-14}",
+      "meaning": "product of the two ions in any water solution",
+      "units": "mol/L",
+      "when": "at 25 °C"
+    },
+    {
+      "topic": "chemistry-acids-bases-and-the-ph-scale-with-numbers",
+      "symbol": "pH = −log[H⁺]",
+      "latex": "\\text{pH} = -\\log\\,[\\text{H}^+]",
+      "meaning": "acidity of a solution",
+      "units": "[H⁺] in mol/L, pH has no unit",
+      "when": "dilute solutions in water"
+    },
+    {
+      "topic": "chemistry-acids-bases-and-the-ph-scale-with-numbers",
+      "symbol": "pH + pOH = 14",
+      "latex": "\\text{pH} + \\text{pOH} = 14",
+      "meaning": "the two scales together",
+      "units": "no units",
+      "when": "in water at 25 °C"
+    },
+    {
+      "topic": "chemistry-a-first-titration",
+      "symbol": "a·c_a·V_a = b·c_b·V_b",
+      "latex": "a\\,c_a\\,V_a = b\\,c_b\\,V_b",
+      "meaning": "equivalence point of a titration",
+      "units": "c in mol/L, the same unit for both volumes, a = number of H⁺ that each acid gives, b = number of OH⁻ of each base",
+      "when": "when the reaction is complete"
+    },
+    {
+      "topic": "chemistry-batteries-and-electrolysis-a-first-look",
+      "symbol": "E_cell = E_cathode − E_anode",
+      "latex": "E_{cell} = E_{cathode} - E_{anode}",
+      "meaning": "voltage of a battery",
+      "units": "V, both values from the table of reduction potentials",
+      "when": "solutions of 1 mol/L at 25 °C"
+    },
+    {
+      "topic": "chemistry-batteries-and-electrolysis-a-first-look",
+      "symbol": "n(e⁻) = I·t/96 500",
+      "latex": "n(e^-) = \\frac{I\\,t}{96500}",
+      "meaning": "moles of electrons that pass",
+      "units": "I in A, t in s, 96 500 C for each mole",
+      "when": "electrolysis and batteries"
+    },
+    {
+      "topic": "chemistry-why-carbon-makes-millions-of-compounds",
+      "symbol": "DU = (2C + 2 − H)/2",
+      "latex": "DU = \\frac{2C + 2 - H}{2}",
+      "meaning": "number of rings plus double bonds (a triple bond counts as two)",
+      "units": "C and H are the numbers of atoms",
+      "when": "compounds with C, H and O only; for each N add one, and count halogens as H"
+    },
+    {
+      "topic": "chemistry-fuels-what-they-give-and-what-they-leave-behind",
+      "symbol": "Q = m·q",
+      "latex": "Q = m\\,q",
+      "meaning": "heat given by a fuel",
+      "units": "m in kg, q is the heating value in MJ/kg, Q in MJ",
+      "when": "complete combustion"
+    },
+    {
+      "topic": "chemistry-polymers-very-long-molecules",
+      "symbol": "n = M_polymer / M_unit",
+      "latex": "n = \\frac{M_{polymer}}{M_{unit}}",
+      "meaning": "number of links in a chain (degree of polymerization)",
+      "units": "both molar masses in g/mol",
+      "when": "average value, since the chains aren't all the same length"
+    },
+    {
       "topic": "chemistry-how-the-periodic-table-was-built",
       "symbol": "√f = a(Z − b)",
       "latex": "\\sqrt{f} = a(Z - b)",
@@ -11600,6 +11824,350 @@
       "meaning": "maximum efficiency of an engine between two temperatures",
       "units": "no units, T in kelvins",
       "when": "no real engine reaches it"
+    },
+    {
+      "topic": "physics-reference-frames-and-relative-velocity",
+      "symbol": "v_b = v′ + v_f",
+      "latex": "v_b = v' + v_f",
+      "meaning": "velocity with respect to the ground, from the one measured in a moving frame and the velocity of the frame",
+      "units": "all in m/s, with their signs",
+      "when": "for speeds far below that of light; in two dimensions, add them as vectors"
+    },
+    {
+      "topic": "physics-reference-frames-and-relative-velocity",
+      "symbol": "v_BA = v_B − v_A",
+      "latex": "v_{BA} = v_B - v_A",
+      "meaning": "velocity of B seen from A",
+      "units": "all in m/s, measured from the same frame and with signs",
+      "when": "on a line or as vectors"
+    },
+    {
+      "topic": "physics-position-velocity-and-acceleration-graphs-together",
+      "symbol": "Δv = a·Δt",
+      "latex": "\\Delta v = a\\,\\Delta t",
+      "meaning": "change of velocity: the area under an acceleration–time graph",
+      "units": "v in m/s, a in m/s², t in s",
+      "when": "for constant acceleration; otherwise add up the areas of the pieces"
+    },
+    {
+      "topic": "physics-centripetal-acceleration-the-force-that-bends-a-path",
+      "symbol": "a_c = v²/r",
+      "latex": "a_c = \\frac{v^2}{r}",
+      "meaning": "centripetal acceleration, toward the center",
+      "units": "a_c in m/s², v in m/s, r in m",
+      "when": "for motion along a circle or a curve of radius r"
+    },
+    {
+      "topic": "physics-centripetal-acceleration-the-force-that-bends-a-path",
+      "symbol": "F_c = m·v²/r",
+      "latex": "F_c = m\\,\\frac{v^2}{r}",
+      "meaning": "resultant force toward the center that a circular motion needs",
+      "units": "F_c in N, m in kg, v in m/s, r in m",
+      "when": "whenever a body moves along a circle"
+    },
+    {
+      "topic": "physics-inertia-interaction-and-free-body-diagrams",
+      "symbol": "ΣF = m·a",
+      "latex": "\\vec{F}_{net} = m\\,\\vec{a}",
+      "meaning": "Newton's second law: the resultant of all the forces on a body",
+      "units": "F in N, m in kg, a in m/s²",
+      "when": "for a constant mass, in an inertial frame"
+    },
+    {
+      "topic": "physics-hanging-signs-and-tight-ropes-forces-in-equilibrium",
+      "symbol": "ΣF_x = 0, ΣF_y = 0",
+      "latex": "\\sum F_x = 0,\\;\\sum F_y = 0",
+      "meaning": "equilibrium: what pulls right equals what pulls left, and what pulls up equals what pulls down",
+      "units": "F in N",
+      "when": "for a body at rest or at constant velocity; if it can also turn, the torques must cancel as well"
+    },
+    {
+      "topic": "physics-two-bodies-joined-by-a-rope",
+      "symbol": "a = F_ext/(m₁ + m₂)",
+      "latex": "a = \\frac{F_{ext}}{m_1 + m_2}",
+      "meaning": "acceleration of two bodies that move together",
+      "units": "a in m/s², F in N, m in kg",
+      "when": "when a rope that doesn't stretch joins them; count only the forces from outside along the motion"
+    },
+    {
+      "topic": "physics-from-an-earth-at-the-center-to-keplers-ellipses",
+      "symbol": "T²/a³ = k",
+      "latex": "\\frac{T^2}{a^3} = k",
+      "meaning": "Kepler's third law: the same constant for all bodies that go around the same center",
+      "units": "T in years and a in AU give k = 1 for the Sun",
+      "when": "a is the average distance (half the long axis of the ellipse)"
+    },
+    {
+      "topic": "physics-keplers-third-law-with-numbers",
+      "symbol": "T₁²/a₁³ = T₂²/a₂³",
+      "latex": "\\frac{T_1^2}{a_1^3} = \\frac{T_2^2}{a_2^3}",
+      "meaning": "Kepler's third law for two bodies around the same center",
+      "units": "any units, as long as they are the same for both",
+      "when": "the same Sun, or the same planet; never mix moons of different planets"
+    },
+    {
+      "topic": "physics-keplers-third-law-with-numbers",
+      "symbol": "T²/r³ = 4π²/(G·M)",
+      "latex": "\\frac{T^2}{r^3} = \\frac{4\\pi^2}{G\\,M}",
+      "meaning": "the constant of Kepler's third law in terms of the mass at the center",
+      "units": "T in s, r in m, M in kg, G = 6.67·10⁻¹¹ N·m²/kg²",
+      "when": "for a small body around a much heavier one"
+    },
+    {
+      "topic": "physics-satellites-falling-around-the-earth",
+      "symbol": "g = G·M/r²",
+      "latex": "g = G\\,\\frac{M}{r^2}",
+      "meaning": "acceleration of gravity at a distance r from the center",
+      "units": "g in m/s², M in kg, r in m, G = 6.67·10⁻¹¹ N·m²/kg²",
+      "when": "outside the body"
+    },
+    {
+      "topic": "physics-satellites-falling-around-the-earth",
+      "symbol": "v = √(G·M/r)",
+      "latex": "v = \\sqrt{\\frac{G\\,M}{r}}",
+      "meaning": "speed of a satellite in a circular orbit of radius r",
+      "units": "v in m/s, M in kg (the body at the center), r in m from the center",
+      "when": "for a circular orbit without engines"
+    },
+    {
+      "topic": "physics-the-electric-field-what-a-charge-does-to-the-space-around-it",
+      "symbol": "E = F/q",
+      "latex": "E = \\frac{F}{q}",
+      "meaning": "electric field: force on each coulomb placed at that point",
+      "units": "E in N/C, F in N, q in C",
+      "when": "for a small test charge that doesn't disturb the others"
+    },
+    {
+      "topic": "physics-the-electric-field-what-a-charge-does-to-the-space-around-it",
+      "symbol": "E = k·|Q|/r²",
+      "latex": "E = k\\,\\frac{|Q|}{r^2}",
+      "meaning": "electric field of a point charge Q at a distance r",
+      "units": "E in N/C, Q in C, r in m, k = 9·10⁹ N·m²/C²",
+      "when": "outside the charge, in air or vacuum; away from a positive Q, toward a negative Q"
+    },
+    {
+      "topic": "physics-voltage-energy-for-each-charge",
+      "symbol": "V = W/q",
+      "latex": "V = \\frac{W}{q}",
+      "meaning": "voltage: energy gained or given up by each coulomb between two points",
+      "units": "V in V, W in J, q in C",
+      "when": "always between two points"
+    },
+    {
+      "topic": "physics-voltage-energy-for-each-charge",
+      "symbol": "E = V/d",
+      "latex": "E = \\frac{V}{d}",
+      "meaning": "uniform electric field between two parallel plates",
+      "units": "E in V/m (the same as N/C), V in V, d in m",
+      "when": "for a uniform field"
+    },
+    {
+      "topic": "physics-voltage-energy-for-each-charge",
+      "symbol": "q·V = ½·m·v²",
+      "latex": "q\\,V = \\frac{1}{2}\\,m\\,v^2",
+      "meaning": "speed of a charge accelerated from rest by a voltage",
+      "units": "q in C, V in V, m in kg, v in m/s",
+      "when": "in vacuum, and at speeds far below that of light"
+    },
+    {
+      "topic": "physics-generators-and-transformers-with-numbers",
+      "symbol": "Φ = B·S",
+      "latex": "\\Phi = B\\,S",
+      "meaning": "magnetic flux through a coil that faces the field",
+      "units": "Φ in Wb (weber), B in T, S in m²",
+      "when": "when the field is at right angles to the plane of the coil; if the coil lies along the field, the flux is zero"
+    },
+    {
+      "topic": "physics-generators-and-transformers-with-numbers",
+      "symbol": "ε = N·ΔΦ/Δt",
+      "latex": "\\mathcal{E} = N\\,\\frac{\\Delta\\Phi}{\\Delta t}",
+      "meaning": "average voltage induced in a coil of N turns",
+      "units": "ε in V, Φ in Wb, t in s",
+      "when": "while the flux changes; its direction always opposes the change"
+    },
+    {
+      "topic": "physics-generators-and-transformers-with-numbers",
+      "symbol": "V₁/V₂ = N₁/N₂",
+      "latex": "\\frac{V_1}{V_2} = \\frac{N_1}{N_2}",
+      "meaning": "voltages and turns of a transformer",
+      "units": "V in V, N is the number of turns",
+      "when": "for alternating current and an ideal transformer"
+    },
+    {
+      "topic": "physics-generators-and-transformers-with-numbers",
+      "symbol": "V₁·I₁ = V₂·I₂",
+      "latex": "V_1\\,I_1 = V_2\\,I_2",
+      "meaning": "the power that goes in equals the power that comes out",
+      "units": "V in V, I in A",
+      "when": "for an ideal transformer; good real ones pass on 98% or more"
+    },
+    {
+      "topic": "physics-measuring-pressure-with-columns-of-liquid",
+      "symbol": "Δp = ρ·g·h",
+      "latex": "\\Delta p = \\rho\\,g\\,h",
+      "meaning": "difference of pressure between two levels of a liquid at rest",
+      "units": "p in Pa, ρ in kg/m³, g in m/s², h in m",
+      "when": "for a liquid of constant density"
+    },
+    {
+      "topic": "physics-measuring-pressure-with-columns-of-liquid",
+      "symbol": "p_gas = p_air + ρ·g·h",
+      "latex": "p_{gas} = p_{air} + \\rho\\,g\\,h",
+      "meaning": "pressure of a gas measured with an open U-tube",
+      "units": "p in Pa, ρ of the liquid in the tube in kg/m³, h in m",
+      "when": "when the open arm is the higher one; if it's lower, subtract"
+    },
+    {
+      "topic": "physics-ships-submarines-and-balloons",
+      "symbol": "F_b = ρ_fluid·g·V_under",
+      "latex": "F_b = \\rho_{fluid}\\,g\\,V_{under}",
+      "meaning": "buoyant force: the weight of the displaced fluid",
+      "units": "F_b in N, ρ of the fluid in kg/m³, V only of the part that is under the surface, in m³",
+      "when": "in any liquid or gas at rest"
+    },
+    {
+      "topic": "physics-ships-submarines-and-balloons",
+      "symbol": "V_under/V_total = ρ_body/ρ_fluid",
+      "latex": "\\frac{V_{under}}{V_{total}} = \\frac{\\rho_{body}}{\\rho_{fluid}}",
+      "meaning": "fraction of a floating body that is below the surface",
+      "units": "densities in the same unit",
+      "when": "only for a body that floats at rest"
+    },
+    {
+      "topic": "physics-work-at-an-angle-when-a-force-only-partly-helps",
+      "symbol": "W = F·d·cos θ",
+      "latex": "W = F\\,d\\,\\cos\\theta",
+      "meaning": "work done by a constant force",
+      "units": "W in J, F in N, d in m, θ between the force and the displacement",
+      "when": "for a constant force along a straight path"
+    },
+    {
+      "topic": "physics-work-at-an-angle-when-a-force-only-partly-helps",
+      "symbol": "W_net = ΔK",
+      "latex": "W_{net} = \\Delta K",
+      "meaning": "work–energy theorem: the net work changes the kinetic energy",
+      "units": "in J",
+      "when": "always, if you count the work of all the forces"
+    },
+    {
+      "topic": "physics-where-friction-takes-the-energy",
+      "symbol": "K₂ + U₂ = K₁ + U₁ − f·d",
+      "latex": "K_2 + U_2 = K_1 + U_1 - f\\,d",
+      "meaning": "mechanical energy at the end: what there was, minus what friction took",
+      "units": "energies in J, f in N, d the length of the path in m",
+      "when": "when friction is the only force that takes energy out; add the work of a motor if there is one"
+    },
+    {
+      "topic": "physics-where-friction-takes-the-energy",
+      "symbol": "d = v²/(2·μ_k·g)",
+      "latex": "d = \\frac{v^2}{2\\,\\mu_k\\,g}",
+      "meaning": "skidding distance on a level road until the car stops",
+      "units": "d in m, v in m/s",
+      "when": "with locked wheels on level ground"
+    },
+    {
+      "topic": "physics-melting-and-boiling-with-numbers-latent-heat",
+      "symbol": "Q = m·L",
+      "latex": "Q = m\\,L",
+      "meaning": "heat needed to change the state of a mass m",
+      "units": "Q in J, m in kg, L in J/kg",
+      "when": "while the substance melts, freezes, boils or condenses, at constant temperature"
+    },
+    {
+      "topic": "physics-thermal-expansion-bridges-rails-and-gaps",
+      "symbol": "ΔL = α·L₀·ΔT",
+      "latex": "\\Delta L = \\alpha\\,L_0\\,\\Delta T",
+      "meaning": "change of length when the temperature changes",
+      "units": "ΔL and L₀ in the same unit, α in 1/°C, ΔT in °C or K",
+      "when": "for solids and moderate changes of temperature"
+    },
+    {
+      "topic": "physics-thermal-expansion-bridges-rails-and-gaps",
+      "symbol": "ΔV = 3·α·V₀·ΔT",
+      "latex": "\\Delta V = 3\\,\\alpha\\,V_0\\,\\Delta T",
+      "meaning": "change of volume of a solid; for a liquid use its own coefficient β instead of 3α",
+      "units": "V in any unit, ΔT in °C",
+      "when": "for moderate changes of temperature"
+    },
+    {
+      "topic": "physics-conduction-convection-and-radiation-with-numbers",
+      "symbol": "P = k·A·ΔT/d",
+      "latex": "P = k\\,A\\,\\frac{\\Delta T}{d}",
+      "meaning": "heat that crosses a flat layer each second",
+      "units": "P in W, k in W/(m·K), A in m², ΔT in °C, d (thickness) in m",
+      "when": "when the temperatures on both sides stay constant"
+    },
+    {
+      "topic": "physics-conduction-convection-and-radiation-with-numbers",
+      "symbol": "P = σ·A·T⁴",
+      "latex": "P = \\sigma\\,A\\,T^4",
+      "meaning": "power radiated by a dark surface",
+      "units": "P in W, A in m², T in K (never in °C), σ = 5.67·10⁻⁸ W/(m²·K⁴)",
+      "when": "for a surface that radiates perfectly; shiny surfaces radiate less"
+    },
+    {
+      "topic": "physics-waves-wavelength-frequency-and-speed",
+      "symbol": "f = 1/T",
+      "latex": "f = \\frac{1}{T}",
+      "meaning": "frequency from the period",
+      "units": "f in Hz, T in s",
+      "when": "always"
+    },
+    {
+      "topic": "physics-waves-wavelength-frequency-and-speed",
+      "symbol": "v = λ·f",
+      "latex": "v = \\lambda\\,f",
+      "meaning": "speed of any wave",
+      "units": "v in m/s, λ in m, f in Hz",
+      "when": "for every wave, in any material"
+    },
+    {
+      "topic": "physics-the-law-of-refraction-with-numbers",
+      "symbol": "n = c/v",
+      "latex": "n = \\frac{c}{v}",
+      "meaning": "index of refraction of a material",
+      "units": "no unit; c = 3.00·10⁸ m/s, v is the speed of light in the material",
+      "when": "always 1 or more"
+    },
+    {
+      "topic": "physics-the-law-of-refraction-with-numbers",
+      "symbol": "n₁·sin θ₁ = n₂·sin θ₂",
+      "latex": "n_1\\,\\sin\\theta_1 = n_2\\,\\sin\\theta_2",
+      "meaning": "Snell's law of refraction",
+      "units": "angles measured from the normal",
+      "when": "when light goes from material 1 into material 2"
+    },
+    {
+      "topic": "physics-the-law-of-refraction-with-numbers",
+      "symbol": "sin θ_c = n₂/n₁",
+      "latex": "\\sin\\theta_c = \\frac{n_2}{n_1}",
+      "meaning": "critical angle: beyond it, all the light is reflected",
+      "units": "n₁ > n₂",
+      "when": "only from a slower material into a faster one"
+    },
+    {
+      "topic": "physics-drawing-the-image-made-by-a-lens",
+      "symbol": "P = 1/f",
+      "latex": "P = \\frac{1}{f}",
+      "meaning": "power of a lens",
+      "units": "P in diopters, f in m",
+      "when": "positive for converging lenses and negative for diverging ones"
+    },
+    {
+      "topic": "physics-drawing-the-image-made-by-a-lens",
+      "symbol": "1/d_o + 1/d_i = 1/f",
+      "latex": "\\frac{1}{d_o} + \\frac{1}{d_i} = \\frac{1}{f}",
+      "meaning": "position of the image made by a thin lens",
+      "units": "all in the same unit; d_i is negative for a virtual image, f is negative for a diverging lens",
+      "when": "for thin lenses"
+    },
+    {
+      "topic": "physics-drawing-the-image-made-by-a-lens",
+      "symbol": "M = h_i/h_o = −d_i/d_o",
+      "latex": "M = -\\frac{d_i}{d_o}",
+      "meaning": "magnification of a lens",
+      "units": "no unit",
+      "when": "negative means upside down, and a value beyond 1 means enlarged"
     },
     {
       "topic": "physics-position-velocity-and-acceleration-as-vectors",

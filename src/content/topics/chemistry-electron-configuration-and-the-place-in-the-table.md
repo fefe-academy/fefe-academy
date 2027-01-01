@@ -3,7 +3,7 @@ title: "Electron Configuration and the Place in the Table"
 level: 3
 subject: chemistry
 unit: "A"
-order: 1
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

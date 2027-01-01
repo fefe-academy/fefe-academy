@@ -2,7 +2,7 @@
 title: "Types of Reaction: Combustion, Neutralization and Redox"
 level: 3
 subject: chemistry
-unit: "C"
+unit: "E"
 order: 1
 status: "available"
 updated: "2027-01-01"

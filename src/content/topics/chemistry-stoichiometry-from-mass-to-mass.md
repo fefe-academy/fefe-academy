@@ -2,8 +2,8 @@
 title: "Stoichiometry: From Mass to Mass"
 level: 3
 subject: chemistry
-unit: "C"
-order: 2
+unit: "E"
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

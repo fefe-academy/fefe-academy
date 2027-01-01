@@ -2,7 +2,7 @@
 title: "Pressure, Hydrostatics and Pascal's Principle"
 level: 3
 subject: physics
-unit: "C"
+unit: "E"
 order: 1
 status: "available"
 updated: "2026-12-31"

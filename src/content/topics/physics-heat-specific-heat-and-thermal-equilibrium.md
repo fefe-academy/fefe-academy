@@ -2,8 +2,8 @@
 title: "Heat, Specific Heat and Thermal Equilibrium"
 level: 3
 subject: physics
-unit: "D"
-order: 3
+unit: "F"
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

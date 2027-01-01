@@ -2,8 +2,8 @@
 title: "Conservation of Mechanical Energy"
 level: 3
 subject: physics
-unit: "D"
-order: 2
+unit: "F"
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

@@ -2,8 +2,8 @@
 title: "Archimedes' Principle, Buoyancy and Surface Tension"
 level: 3
 subject: physics
-unit: "C"
-order: 3
+unit: "E"
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null
