@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Real circuits mix both kinds of connection and look like a tangle. Learn to shrink them piece by piece until one resistor is left, and then to walk the whole way back."

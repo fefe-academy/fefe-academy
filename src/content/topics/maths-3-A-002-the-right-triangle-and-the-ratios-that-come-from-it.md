@@ -3,7 +3,7 @@ title: "The Right Triangle and the Ratios That Come from It"
 level: 3
 subject: maths
 unit: "F"
-order: 2
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

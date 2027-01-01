@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Ax + By = C is another coat for the same line. Switch between the forms, and find parallels, perpendiculars and crossing points."

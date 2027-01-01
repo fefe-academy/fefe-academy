@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Grams and liters follow the same staircase as meters, and water ties them together. Learn to change between them and to tell a kilogram from a ton without lifting either."

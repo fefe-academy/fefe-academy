@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two lenses in a tube opened up the very small and the very far. See how each forms its image and calculate how much it magnifies."

@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Engines, elevators, cyclists and wind turbines. How fast energy is delivered, how much is lost on the way, and what limits the top speed."

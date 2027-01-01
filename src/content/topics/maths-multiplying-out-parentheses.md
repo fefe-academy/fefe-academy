@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Everybody inside the parentheses gets their share. Learn what to do with a number or a minus sign that's waiting outside, and why one picture of a rectangle explains it all."

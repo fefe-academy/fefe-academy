@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "At minus forty, two thermometers that never agree finally show the same number. Learn to change from one scale to another, and why science starts counting at the coldest cold."

@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A cow with four rooms, a starfish that takes its stomach out for dinner and a spider that drinks its prey. The same problem, solved in twenty ways."

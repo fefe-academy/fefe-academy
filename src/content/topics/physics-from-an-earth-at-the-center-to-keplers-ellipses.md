@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "For two thousand years everybody could see that the Earth stands still. Follow the clues that moved it out of the center, from a planet that walks backward to an ellipse."

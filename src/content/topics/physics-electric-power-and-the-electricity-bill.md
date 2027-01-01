@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "What costs more, a hair dryer for ten minutes or a lamp all night? Learn to read a label and a bill, and to work out the price of anything you plug in."

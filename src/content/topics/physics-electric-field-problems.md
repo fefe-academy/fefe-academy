@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Five complete problems that mix fields, potentials, work and motion. Learn to plan each one before you touch the calculator."

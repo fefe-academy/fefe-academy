@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Point under point, and the rest is easy. Learn to line up decimals, to fill the gaps with zeros and to check the cash register in your head."

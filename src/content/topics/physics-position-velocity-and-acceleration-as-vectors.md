@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three arrows describe any motion. Get velocity and acceleration from the position with derivatives, and split the acceleration into the part that changes the speed and the part that turns."

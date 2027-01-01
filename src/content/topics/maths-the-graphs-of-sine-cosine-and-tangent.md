@@ -3,9 +3,9 @@ title: "The Graphs of Sine, Cosine and Tangent"
 level: 3
 subject: maths
 unit: "H"
-order: 6
+order: 11
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Unroll the unit circle and you get a wave. Learn to read and to write its height, its length and its starting point."

@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Choose the fastest route for each quadratic equation, read the discriminant before you calculate, and use both solutions wisely in real problems."

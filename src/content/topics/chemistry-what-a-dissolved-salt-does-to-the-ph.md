@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Table salt leaves water neutral, baking soda makes it basic and a fertilizer makes it acidic. See what the ions do once they are loose."

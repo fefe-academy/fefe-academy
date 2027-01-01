@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The sign of the derivative tells you where a function climbs and falls. Use it to find peaks, valleys and the best possible design."

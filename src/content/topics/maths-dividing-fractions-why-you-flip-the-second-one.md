@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Flip the second one and multiply. Everybody knows the rule, and hardly anybody knows why. Count some glasses of juice, and it will make sense for good."

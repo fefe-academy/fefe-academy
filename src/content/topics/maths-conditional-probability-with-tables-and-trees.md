@@ -3,9 +3,9 @@ title: "Conditional Probability with Tables and Trees"
 level: 3
 subject: maths
 unit: "L"
-order: 3
+order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "New information changes a probability. Tables and trees show how, and they reveal why a positive medical test may be less alarming than it looks."

@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "No extra force pushes you outward. Find which real forces point to the center, and solve curves, loops, conical pendulums and tilted roads."

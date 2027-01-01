@@ -3,9 +3,9 @@ title: "Nonlinear Systems"
 level: 3
 subject: maths
 unit: "D"
-order: 6
+order: 9
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A line can miss a parabola, touch it or cut it twice. Solve the system by substitution, elimination or a change of variable, and let the drawing check you."

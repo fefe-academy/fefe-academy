@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Turn a coil in a magnetic field and the voltage rises and falls like a sine. That is the current of your outlets, and this is how you calculate it."

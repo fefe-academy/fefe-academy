@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Bottles say 37%, equations want moles per liter. Learn the bridge between them, which always goes over one liter of solution, and how to dilute a strong acid to the strength you need."

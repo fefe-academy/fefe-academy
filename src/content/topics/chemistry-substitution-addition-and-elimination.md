@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three moves explain most of organic chemistry: swap, open and add, take away and close. And a Russian who noticed where the hydrogen always goes."

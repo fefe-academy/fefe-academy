@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Rust, sand, laughing gas and the bubbles in your soda belong to one family. Learn to write their formulas and to call them by their names."

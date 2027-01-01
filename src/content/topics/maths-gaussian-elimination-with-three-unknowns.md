@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Turn any system into a staircase and solve it from the bottom up. The last row also tells you when there is no solution or infinitely many."

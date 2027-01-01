@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Beyond the tetrahedron: molecules with five and six pairs, ions with odd shapes and comparisons where every word counts."

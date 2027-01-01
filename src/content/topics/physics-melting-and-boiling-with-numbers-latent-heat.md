@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Ice at zero degrees and water at zero degrees are equally cold, and yet one of them cools your drink far better. Learn to calculate the heat hidden in a change of state."

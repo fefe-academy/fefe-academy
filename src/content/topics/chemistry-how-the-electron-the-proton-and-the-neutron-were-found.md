@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Nobody has ever held an electron, and yet we know its mass. Follow four experiments, one of them with a shell that bounced off tissue paper, and see how the inside of the atom came to light."

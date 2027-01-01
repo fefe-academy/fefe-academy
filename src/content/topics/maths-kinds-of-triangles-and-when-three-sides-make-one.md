@@ -5,7 +5,7 @@ subject: maths
 unit: "N"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Triangles have two names, one for their sides and one for their angles. And not every three sticks make a triangle. Learn the rule that tells you in advance."

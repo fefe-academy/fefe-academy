@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Your calculator shows ten digits, but your ruler only gave you two. Learn which digits mean something, and how to round a result so that it tells the truth."

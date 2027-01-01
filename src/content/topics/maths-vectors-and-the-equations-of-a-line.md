@@ -3,9 +3,9 @@ title: "Vectors and the Equations of a Line"
 level: 3
 subject: maths
 unit: "G"
-order: 2
+order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A point and a direction are enough to describe a line. From that idea come its vector, parametric, point-slope and general equations, and you can move between them."

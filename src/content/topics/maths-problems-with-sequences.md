@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Savings, bacteria, swinging pendulums and chess tournaments. Decide whether something grows by adding or by multiplying, and the rest follows."

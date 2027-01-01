@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How steep is steep? Divide how far you go up by how far you go along, and you've got a single number for every hill, ramp and line. Learn to find it and what its sign means."

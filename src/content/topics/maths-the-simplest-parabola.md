@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 10
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Square every number and draw it: you get a curve that shows up in fountains, bridges and dishes. Learn what a does in y = ax², and how to move the curve around."

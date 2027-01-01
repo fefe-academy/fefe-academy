@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 12
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Make electrons take the long way around and you have a battery. Push them backward and you can take water apart or coat a spoon with silver. With voltages, a table and first calculations."

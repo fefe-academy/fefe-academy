@@ -5,7 +5,7 @@ subject: chemistry
 unit: "H"
 order: 10
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Count electrons with a clock and an ammeter. How long to chrome a faucet, how much aluminum for a can and who arrives first at the electrode."

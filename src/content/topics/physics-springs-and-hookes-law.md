@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Stretch a spring twice as much and it pulls twice as hard. Measure forces with it, combine several and find the energy they hide."

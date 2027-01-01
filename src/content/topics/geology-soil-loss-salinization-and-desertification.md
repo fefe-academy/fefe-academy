@@ -5,7 +5,7 @@ subject: geology
 unit: "E"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The Sahara isn't on the march. We're making desert right where we are, and we can also undo it. How much soil goes with each storm, and the best tricks for stopping it."

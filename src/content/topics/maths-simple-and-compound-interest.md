@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Simple interest grows in a straight line, while compound interest feeds on itself. Work out savings, loans and doubling times, and see why time matters more than the rate."

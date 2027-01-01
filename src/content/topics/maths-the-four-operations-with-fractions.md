@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 9
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Add, subtract, multiply and divide fractions with methods that make sense, then use them in problems where a mistake would leave somebody without pizza."

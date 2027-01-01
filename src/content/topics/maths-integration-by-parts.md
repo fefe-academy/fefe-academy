@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The product rule read backward. Choose well which part to differentiate, and integrals with logarithms, exponentials and sines give in."

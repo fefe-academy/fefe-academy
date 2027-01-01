@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Add one oxygen and gasoline turns into wine, vinegar or the smell of a banana. Six families, and a hydrogen bond that explains almost everything."

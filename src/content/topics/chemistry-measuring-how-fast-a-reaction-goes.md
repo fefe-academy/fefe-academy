@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A match is over in seconds and a rusty gate takes years. Give the speed of a reaction a number, read it from a graph, and learn to make it faster or slower on purpose."

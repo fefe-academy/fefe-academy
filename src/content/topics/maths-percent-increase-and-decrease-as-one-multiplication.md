@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "25% more means times 1.25. Once you think in factors, you can go forward, backward and sideways through any percent problem."

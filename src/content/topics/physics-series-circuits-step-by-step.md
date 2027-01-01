@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One wire, one path, and one broken bulb that switches off all the others. Learn to solve any series circuit, and to know how the battery's volts are shared out."

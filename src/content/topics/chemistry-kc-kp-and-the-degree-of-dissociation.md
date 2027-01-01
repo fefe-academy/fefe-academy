@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One table with three rows solves almost every equilibrium problem. Fill it in with moles, with x or with alpha, and pass from concentrations to pressures and back."

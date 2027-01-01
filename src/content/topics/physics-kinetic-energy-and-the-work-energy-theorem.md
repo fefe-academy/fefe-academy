@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Add the work of all the forces and you know how the speed changes. One theorem replaces the acceleration and the time in many problems."

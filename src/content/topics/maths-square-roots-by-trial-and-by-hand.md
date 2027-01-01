@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Before there were calculators, people found square roots by squeezing them between two numbers, or with a trick 4,000 years old. Learn both, and you'll never be helpless when the battery dies."

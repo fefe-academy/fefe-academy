@@ -3,9 +3,9 @@ title: "The Laws of Logarithms"
 level: 3
 subject: maths
 unit: "B"
-order: 1
+order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three laws break any logarithm into pieces or glue the pieces back together. Practice them in both directions, with the mistakes that everybody makes marked in red."

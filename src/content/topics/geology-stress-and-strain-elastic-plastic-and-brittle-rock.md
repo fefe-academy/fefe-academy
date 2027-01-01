@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You can bend a rock. All you need is heat, pressure and ten million years. Learn why the same limestone breaks above and flows like toffee below."

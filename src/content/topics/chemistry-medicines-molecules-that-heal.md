@@ -5,7 +5,7 @@ subject: chemistry
 unit: "H"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A pill of half a gram finds its way to your headache through 37 trillion cells. Learn what's in it, why the dose matters so much, and why antibiotics don't cure the flu."

@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A plane speeds up on the runway, a car brakes at a light. Two equations describe both, and you can see where they come from in a simple graph."

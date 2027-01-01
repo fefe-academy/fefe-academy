@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Twelve thousand people died in London in a few days because of fog, and it wasn't fog. What we throw into the air, what it turns into up there, and why some days it won't leave."

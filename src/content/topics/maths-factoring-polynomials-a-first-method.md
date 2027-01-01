@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 10
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Take a polynomial apart into the smallest pieces: common factor first, then the special products, then hunt for whole-number roots."

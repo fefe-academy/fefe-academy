@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You can't measure it directly? Go around. Add up reactions as if they were equations in algebra and find the heat of one that nobody could light."

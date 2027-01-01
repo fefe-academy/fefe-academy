@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A table hides its secret and a graph shouts it. Learn to draw a good graph, to run a line through points that don't quite agree, and to read a law of nature from its slope."

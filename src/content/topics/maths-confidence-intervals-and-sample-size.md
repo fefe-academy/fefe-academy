@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Build an interval for a mean or a proportion, read it correctly, and decide how many people you need to ask before you spend any money."

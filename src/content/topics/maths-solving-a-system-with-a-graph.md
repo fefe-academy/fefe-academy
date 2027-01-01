@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two equations, two lines, and one point where they meet. Learn to find the answer with a ruler, and to see at a glance when there isn't one."

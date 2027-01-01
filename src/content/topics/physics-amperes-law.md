@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Walk around a closed path, add up the magnetic field along the way, and you know how much current passes through it. Then use it backward to find fields."

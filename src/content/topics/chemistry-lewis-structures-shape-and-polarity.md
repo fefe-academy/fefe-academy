@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "From the dots on paper to the molecule in space, and from its shape to why oil and water don't mix. One method, ten molecules."

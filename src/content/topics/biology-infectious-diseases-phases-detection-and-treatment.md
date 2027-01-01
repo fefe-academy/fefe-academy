@@ -5,7 +5,7 @@ subject: biology
 unit: "F"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "From the first cough to getting better. The phases of an infection, how a test works and when to trust it, and why an antibiotic is no use for a cold."

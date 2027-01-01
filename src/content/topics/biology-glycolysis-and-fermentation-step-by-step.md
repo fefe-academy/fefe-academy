@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Ten steps that every living cell on Earth knows by heart. You invest two and get four back. And what do you do when there's no oxygen?"

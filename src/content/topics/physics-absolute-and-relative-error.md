@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A mistake of one centimeter is nothing on a road and a disaster in a shoe. See how to put a number on the doubt in a measurement, and how to compare two measurements fairly."

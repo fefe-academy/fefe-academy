@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Work out what to weigh, choose the right glassware and dilute what comes too strong. Seven problems straight from the lab bench."

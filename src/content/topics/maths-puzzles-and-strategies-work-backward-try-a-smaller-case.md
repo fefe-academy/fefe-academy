@@ -5,7 +5,7 @@ subject: maths
 unit: "T"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "What do you do when you don't know what to do? Good problem solvers have a small box of tricks. Here are six of them, and a puzzle for each one to try it on."

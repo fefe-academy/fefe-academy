@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A graph of velocity tells you the acceleration by its slope and the distance by its area. Learn to move between the three graphs without equations."

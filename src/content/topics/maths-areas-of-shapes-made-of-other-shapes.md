@@ -5,7 +5,7 @@ subject: maths
 unit: "O"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Nobody gives you a formula for the floor plan of a real apartment or for a leaf between two arcs. You cut it up, or you take something away. Learn to see the simple shapes inside."

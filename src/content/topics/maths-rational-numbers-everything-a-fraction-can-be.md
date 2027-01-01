@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A fraction can be a share, a division, a ratio or a point on a line. Learn to compare fractions, fit a new one between any two, and place them exactly."

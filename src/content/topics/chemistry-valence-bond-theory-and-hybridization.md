@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Why does carbon make four equal bonds if its orbitals are different? Mix them. And meet the two kinds of bond, the one that turns and the one that doesn't."

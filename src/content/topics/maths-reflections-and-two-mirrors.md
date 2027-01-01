@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A mirror swaps left and right, and two mirrors make a turn or a slide. Learn the rules for reflected points and use them to find the shortest way."

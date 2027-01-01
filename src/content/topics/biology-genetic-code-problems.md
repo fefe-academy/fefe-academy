@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "DNA to RNA, RNA to protein, and back again, with gels, mutations and counting. A whole lesson of problems worked out step by step."

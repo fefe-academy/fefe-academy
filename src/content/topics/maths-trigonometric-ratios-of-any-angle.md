@@ -3,9 +3,9 @@ title: "Trigonometric Ratios of Any Angle"
 level: 3
 subject: maths
 unit: "F"
-order: 3
+order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Leave the right triangle behind. On a circle of radius 1, sine and cosine become coordinates, and every angle gets its ratios, even 200 or minus 45 degrees."

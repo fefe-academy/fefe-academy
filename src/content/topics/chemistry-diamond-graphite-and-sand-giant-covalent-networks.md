@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Some crystals are a single giant molecule. See how the same carbon atoms make the hardest gem and the softest pencil, why sand won't melt in a fire, and how structure decides everything."

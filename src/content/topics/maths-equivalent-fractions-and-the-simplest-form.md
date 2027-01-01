@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A half, two quarters, fifty hundredths: many names, one amount. Learn to change a fraction's clothes without changing its value, and to write it as simply as possible."

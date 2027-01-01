@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The Earth isn't a ball of lava with a crust on top. So where does the lava come from? Three ways of melting a rock, and why some volcanoes flow and others explode."

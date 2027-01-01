@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Only carbon and hydrogen, and yet they give gas for the stove, wax for candles and the smell of an orange. What changes is the shape of the skeleton."

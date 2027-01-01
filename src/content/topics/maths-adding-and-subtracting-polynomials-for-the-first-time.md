@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Long names for simple things: a polynomial is just a row of terms with powers of x. Learn to put them in order, to write them under each other and to subtract without losing a sign."

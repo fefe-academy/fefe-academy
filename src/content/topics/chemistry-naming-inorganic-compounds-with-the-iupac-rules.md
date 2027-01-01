@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three systems, one compound. Learn to pass from one to another, to name what you have never seen, and to spot a wrong formula at a glance."

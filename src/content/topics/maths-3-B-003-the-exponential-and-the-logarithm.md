@@ -3,7 +3,7 @@ title: "The Exponential and the Logarithm"
 level: 3
 subject: maths
 unit: "H"
-order: 5
+order: 9
 status: "available"
 updated: "2026-12-31"
 video: null

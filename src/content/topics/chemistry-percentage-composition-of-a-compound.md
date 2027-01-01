@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How much of your salt is sodium, and how much iron can you get from a ton of ore? Turn any formula into percentages, and then run the film backward, from percentages to a formula."

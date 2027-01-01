@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One equation links the pressure, volume, temperature and number of moles of any gas. Learn to use it with the right units, to find a molar mass from a weighing, and to know how much air is in a room."

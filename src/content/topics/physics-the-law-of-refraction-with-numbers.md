@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Light bends when it enters water or glass, and always by the same rule. Learn Snell's law, find out why pools look shallow, and trap light inside a thread of glass."

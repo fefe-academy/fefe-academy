@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three friends buy a lottery ticket together, but they didn't all pay the same. And then they win. Learn how to share something fairly when fair doesn't mean equal."

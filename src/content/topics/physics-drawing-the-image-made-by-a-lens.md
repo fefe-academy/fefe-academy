@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three simple rays tell you where the image of a lens is, how big it is and which way up. Draw them for a camera, a projector and a magnifying glass, and check them with a formula."

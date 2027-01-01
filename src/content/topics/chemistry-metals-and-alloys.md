@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A metal is a crystal of positive ions in a sea of shared electrons. That one picture explains wires, mirrors, hammered gold and why a pinch of carbon turns soft iron into steel."

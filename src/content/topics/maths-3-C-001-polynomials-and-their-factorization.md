@@ -3,7 +3,7 @@ title: "Polynomials and Their Factorization"
 level: 3
 subject: maths
 unit: "C"
-order: 2
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

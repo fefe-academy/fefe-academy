@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A line on paper can tell you that someone walked to a store, waited, forgot their wallet and ran home. Learn to read that story, and to find every speed in it."

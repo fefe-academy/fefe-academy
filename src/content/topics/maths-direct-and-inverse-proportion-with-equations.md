@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two quantities can rise together or seesaw against each other. Write each kind as a short equation with one constant, and every question answers itself."

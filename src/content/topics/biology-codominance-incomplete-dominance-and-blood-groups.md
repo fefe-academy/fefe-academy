@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Red and white give pink, or red and white in patches. And why a wrong bag of blood can kill you in minutes, while a single letter tells who can give to whom."

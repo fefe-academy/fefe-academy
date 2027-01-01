@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three symmetries, three surfaces, three results that you will use again and again. Obtain each field in two lines, inside and outside."

@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Why are there far more color-blind men than women? The X chromosome carries hundreds of genes and the Y almost none, and that changes the rules."

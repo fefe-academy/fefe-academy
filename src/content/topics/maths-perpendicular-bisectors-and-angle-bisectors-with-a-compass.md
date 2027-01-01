@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "With a compass and a ruler without any numbers, you can halve a segment or an angle exactly. Learn the two classic constructions, and use them to find fair places on a map."

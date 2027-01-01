@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Read the table of derivatives backward and you have the first integrals. When something is inside something else, look for its derivative and substitute."

@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two parallel lines and one that crosses them make eight angles, but only two different sizes. Learn to find them all from one, and use it to prove why every triangle has 180 degrees."

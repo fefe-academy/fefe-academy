@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A gene is a recipe, and the cell cooks it in two steps. Follow a message from the nucleus to the finished protein, letter by letter."

@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Add up infinitely many numbers and get exactly 2. How that can be, when it works, and how to do it in one line."

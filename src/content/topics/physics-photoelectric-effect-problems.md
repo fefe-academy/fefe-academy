@@ -5,7 +5,7 @@ subject: physics
 unit: "I"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Light knocks electrons out of a metal, one photon for each electron. Six worked problems with work functions, stopping voltages and the graph that measured Planck's constant."

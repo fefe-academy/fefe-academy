@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Units aren't decoration. They tell you if an equation can be right, help you remember it and sometimes let you guess it."

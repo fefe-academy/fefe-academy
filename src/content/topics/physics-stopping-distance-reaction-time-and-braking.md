@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A ball rolls into the street and the driver brakes at once. How far does the car go before it stops? Work out both parts of the answer, and see why double the speed is four times the trouble."

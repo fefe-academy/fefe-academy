@@ -5,7 +5,7 @@ subject: physics
 unit: "I"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The better you know where an electron is, the worse you can know how it moves. It isn't a fault of the instruments. It is how nature works."

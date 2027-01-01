@@ -5,7 +5,7 @@ subject: geology
 unit: "G"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How can you see from 700 kilometers up that a field is thirsty, that a volcano has swelled by three centimeters or that a glacier is leaving? Eyes that see colors you don't, and maps made of layers."

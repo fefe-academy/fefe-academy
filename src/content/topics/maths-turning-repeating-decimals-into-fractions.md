@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A decimal that repeats forever is hiding a fraction. A short trick with powers of ten brings it out, and it also settles the question of whether 0.999... is really 1."

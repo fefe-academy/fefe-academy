@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Divide if you must, factor the denominator and split the fraction. Every quotient of polynomials ends in powers, logarithms and inverse tangents."

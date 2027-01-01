@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Sailors with bleeding gums, chickens that couldn't stand and a word that turned out to be a mistake. What vitamins are really for, one enzyme at a time."

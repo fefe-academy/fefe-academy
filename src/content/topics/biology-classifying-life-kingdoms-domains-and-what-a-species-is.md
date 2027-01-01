@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two million names, eight boxes and a surprise: you're closer to a mushroom than a mushroom is to a plant. How biologists put the living world in order."

@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Some problems mix three or four quantities that all affect each other. Compare them one at a time, and even a prize shared by work and by need becomes simple."

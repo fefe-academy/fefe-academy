@@ -3,9 +3,9 @@ title: "Synthetic Division and the Remainder Theorem"
 level: 3
 subject: maths
 unit: "C"
-order: 1
+order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Divide a polynomial by x minus a in three lines, get its value for free, and use both tricks to factor polynomials of any degree."

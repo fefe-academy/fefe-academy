@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A tube of hydrogen glows pink, and a prism turns it into four sharp lines. With one formula you can predict all of them, and those that no eye can see."

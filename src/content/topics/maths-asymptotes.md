@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three kinds of straight lines guide a curve as it goes to infinity. Find them with limits, and see on which side the curve approaches them."

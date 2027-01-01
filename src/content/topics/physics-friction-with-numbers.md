@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Without friction you couldn't walk, and with too much of it you couldn't move a sofa. Learn to calculate the force that holds things back, and to find out whether something will slide."

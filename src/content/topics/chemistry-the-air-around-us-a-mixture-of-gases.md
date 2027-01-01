@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You breathe it twenty thousand times a day and hardly know what's in it. Take the air apart, gas by gas, and see what a tiny part of it can do."

@@ -3,9 +3,9 @@ title: "Inverse Proportion and the Hyperbola"
 level: 3
 subject: maths
 unit: "H"
-order: 4
+order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Double one quantity and the other is cut in half. That rule draws a hyperbola, with two branches that approach the axes and never touch them."

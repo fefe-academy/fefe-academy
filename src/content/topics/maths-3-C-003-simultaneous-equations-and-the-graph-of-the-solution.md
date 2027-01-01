@@ -3,7 +3,7 @@ title: "Simultaneous Equations and the Graph of the Solution"
 level: 3
 subject: maths
 unit: "D"
-order: 5
+order: 7
 status: "available"
 updated: "2026-12-31"
 video: null

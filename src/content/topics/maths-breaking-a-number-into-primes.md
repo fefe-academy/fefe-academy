@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every number is built from prime numbers in exactly one way, like a word from letters. Learn to take numbers apart with a tree and with a ladder, and see what you can read from the pieces."

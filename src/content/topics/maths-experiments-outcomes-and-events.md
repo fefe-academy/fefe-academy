@@ -5,7 +5,7 @@ subject: maths
 unit: "S"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Will it be heads or tails? Before you can work out a chance, you need to know everything that could happen. Learn to list it all, without forgetting anything and without counting anything twice."

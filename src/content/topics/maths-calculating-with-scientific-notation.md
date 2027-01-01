@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Multiply the mass of a planet by the size of an atom and never count a zero. Worked problems with very large and very small numbers."

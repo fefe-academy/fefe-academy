@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Charges push and pull like masses, but with two signs and an enormous constant. Add the forces of several charges in a plane without losing a sign."

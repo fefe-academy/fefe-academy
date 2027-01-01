@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "When a limit gives zero over zero or infinity over infinity, differentiate the top and the bottom and try again. Six stubborn forms fall with the same tool."

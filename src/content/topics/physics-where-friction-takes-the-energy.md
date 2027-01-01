@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Real roller coasters never climb back to the height they started from. Learn to keep the accounts when friction takes its share, and to find out exactly where it went."

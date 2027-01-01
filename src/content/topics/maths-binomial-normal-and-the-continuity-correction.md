@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Complete problems that mix both distributions: from one item to a thousand, from exact counts to a bell, and back from a probability to a limit."

@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Polynomials behave a lot like whole numbers. You add like terms, multiply every term by every term, and divide with the same long division you already know."

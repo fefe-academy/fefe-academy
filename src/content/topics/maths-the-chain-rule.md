@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Functions inside functions are differentiated from the outside in, like peeling an onion. One rule covers powers, roots, exponentials, logarithms and sines."

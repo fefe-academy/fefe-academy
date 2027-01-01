@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 10
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Everything you've learned about numbers comes together in one line: signs, fractions, powers, roots and brackets. Learn to climb down it step by step, and to find your own mistakes."

@@ -5,7 +5,7 @@ subject: maths
 unit: "Q"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Pour water from a pointed cup into a can of the same width and height. You'll have to do it exactly three times. Learn why it's a third, and what it's good for."

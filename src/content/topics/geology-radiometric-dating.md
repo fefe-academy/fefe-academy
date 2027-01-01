@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Atoms that go off like popcorn at a rate nobody can hurry or slow down. With them we know the age of a mummy, of a volcano and of the Earth. Learn to do the sums."

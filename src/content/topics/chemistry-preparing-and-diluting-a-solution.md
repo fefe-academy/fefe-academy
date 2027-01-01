@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Anyone can throw salt into water. Making exactly 250 mL of a solution that you can trust takes a flask, a balance and five careful steps. Learn both ways to do it."

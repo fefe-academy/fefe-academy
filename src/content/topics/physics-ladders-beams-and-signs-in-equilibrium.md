@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Something doesn't move when neither the forces nor the torques win. Choose the right point, and one equation gives you the answer to problems with three unknowns."

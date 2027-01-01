@@ -5,7 +5,7 @@ subject: maths
 unit: "R"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "If 11 friends have one sibling, you don't have to write down the number 1 eleven times. Learn to find the mean, the median and the mode straight from a table or a bar chart."

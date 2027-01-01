@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An exponent of one half is a square root in disguise. Turn roots into powers, and all the old laws work for them as well."

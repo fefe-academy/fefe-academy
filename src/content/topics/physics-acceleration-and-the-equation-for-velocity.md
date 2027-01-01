@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Ads boast that a car goes from zero to a hundred in six seconds. Find out what that number means, why braking is acceleration too, and how to know the speed of a car at any moment."

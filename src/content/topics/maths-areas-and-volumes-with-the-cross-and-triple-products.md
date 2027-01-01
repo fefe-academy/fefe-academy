@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two vectors make a parallelogram and three make a slanted box. The cross product and the triple product measure them, without a single angle."

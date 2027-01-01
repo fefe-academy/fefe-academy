@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The derivative of a product isn't the product of the derivatives. Learn the two rules, the table of basic derivatives, and how to simplify what comes out."

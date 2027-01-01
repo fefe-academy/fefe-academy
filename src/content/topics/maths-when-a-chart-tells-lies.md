@@ -5,7 +5,7 @@ subject: maths
 unit: "R"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A chart can contain only true numbers and still fool you completely. Learn the most popular tricks, from axes without a bottom to pictures that grow in two directions, and how to see through them in ten seconds."

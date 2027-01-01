@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Gardens, flying balls, right triangles and groups of friends. Set up the equation, solve it, and decide which of the two answers belongs to the story."

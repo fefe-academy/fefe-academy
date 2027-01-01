@@ -3,9 +3,9 @@ title: "Permutations and Arrangements"
 level: 3
 subject: maths
 unit: "K"
-order: 1
+order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How many ways can you order the songs of a playlist or hand out medals? Factorials count every ordered choice, with or without repeated objects."

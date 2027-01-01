@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An egg breaks and never puts itself back together. The energy would allow it. What forbids it is something else, and you can calculate it."

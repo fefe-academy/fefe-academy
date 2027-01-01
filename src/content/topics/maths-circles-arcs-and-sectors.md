@@ -5,7 +5,7 @@ subject: maths
 unit: "O"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The number pi connects the width of any circle with its edge and its surface. Use it for wheels, pizza slices and running tracks."

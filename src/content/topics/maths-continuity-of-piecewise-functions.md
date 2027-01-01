@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Match the pieces so that the graph has no jump. Classify the breaks, find the parameters, and use continuity to prove that a solution exists."

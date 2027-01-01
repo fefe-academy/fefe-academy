@@ -3,9 +3,9 @@ title: "Two Lines in the Plane: Intersections and Distances"
 level: 3
 subject: maths
 unit: "G"
-order: 3
+order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Do two lines cross, and where? How far is a point from a line? Work with slopes, vectors and one compact formula."

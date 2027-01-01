@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A bullet fired horizontally and one that is dropped reach the ground together. Separate the two motions and solve cliffs, planes and tables."

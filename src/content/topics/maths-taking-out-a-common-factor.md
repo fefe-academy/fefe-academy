@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Multiplying out, played backward. Learn to spot what all the terms have in common, to pull it out in front, and to see why that makes hard sums easy."

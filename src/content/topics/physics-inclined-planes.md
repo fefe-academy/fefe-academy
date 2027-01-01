@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Turn your axes and a slope becomes easy. Split the weight in two, one part that pulls downhill and another that presses against the surface."

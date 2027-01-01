@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A solid ball, a pudding, a tiny solar system, a cloud. See which experiment broke each model of the atom, what each one still explains, and why the electron has no orbit at all."

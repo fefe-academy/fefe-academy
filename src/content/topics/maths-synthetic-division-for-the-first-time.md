@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 9
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The same division with only the numbers, in three short lines. And the remainder turns out to be a secret message."

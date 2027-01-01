@@ -3,9 +3,9 @@ title: "Systems of Inequalities"
 level: 3
 subject: maths
 unit: "E"
-order: 2
+order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Several conditions at once cut the plane into regions. Draw each border, shade the right side, and the points that survive are your answer."

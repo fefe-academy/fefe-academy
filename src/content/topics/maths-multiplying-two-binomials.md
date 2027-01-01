@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 9
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two parentheses next to each other, and everybody has to shake hands with everybody. Learn the four small products, the rectangle behind them, and a trick for multiplying in your head."

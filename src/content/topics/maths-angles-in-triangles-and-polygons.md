@@ -5,7 +5,7 @@ subject: maths
 unit: "N"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Tear the corners off any paper triangle and they fit together into a straight line. From that one fact you can find the angles of every polygon."

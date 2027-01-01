@@ -5,7 +5,7 @@ subject: maths
 unit: "N"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A square is a rectangle, and it's a rhombus too. Shapes with four sides belong to a family, and everything that's true for the parents is true for the children."

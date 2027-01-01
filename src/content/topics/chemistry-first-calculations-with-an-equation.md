@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An equation is a recipe that counts molecules, while your balance weighs grams. Learn the three steps that join the two, and find out how much product you'll get before you light the flame."

@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Taste one spoonful and judge the whole pot. Learn how samples are chosen, why big ones can still be wrong, and which kinds of data there are."

@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Find the foot of a perpendicular and you can solve shadows, reflections and shortest paths. The same three steps work for points, lines and planes."

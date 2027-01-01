@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "They're the classics, and behind all of them is the same plan. Learn to name one thing, describe the rest with it, and find the sentence that turns into an equation."

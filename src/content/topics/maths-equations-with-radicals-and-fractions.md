@@ -3,9 +3,9 @@ title: "Equations with Radicals and Fractions"
 level: 3
 subject: maths
 unit: "D"
-order: 3
+order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Square both sides or clear the denominators, and the equation becomes easy. Both moves can invent false solutions, so checking is part of the method."

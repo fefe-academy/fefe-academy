@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How do you measure something that you can't see? With a spring and a ruler. See how stretching became a law, and where the law breaks."

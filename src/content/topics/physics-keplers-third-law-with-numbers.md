@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "If you know how long a planet takes to go around, you know how far away it is. One short formula measures the solar system, weighs planets and finds worlds around other stars."

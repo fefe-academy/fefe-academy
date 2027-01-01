@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Plants lead a double life: one generation with one set of chromosomes, and the next with two. Follow a moss, a fern, a pine and an apple tree, and see how one of them hides inside the other."

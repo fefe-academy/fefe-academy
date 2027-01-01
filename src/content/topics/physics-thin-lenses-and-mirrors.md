@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Where is the image, how large is it, and is it upside down? Two formulas and three rays answer for any lens and any curved mirror."

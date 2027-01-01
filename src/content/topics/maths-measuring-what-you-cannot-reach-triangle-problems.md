@@ -3,9 +3,9 @@ title: "Measuring What You Cannot Reach: Triangle Problems"
 level: 3
 subject: maths
 unit: "F"
-order: 5
+order: 12
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The height of a cliff, the width of a river, the distance to a ship. With one length and two angles you can find them all without leaving the ground."

@@ -5,7 +5,7 @@ subject: maths
 unit: "Q"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A pyramid has one base and a tip, and its walls are triangles. The height inside isn't the same as the height along the wall. Learn to tell them apart, and to unfold the whole thing."

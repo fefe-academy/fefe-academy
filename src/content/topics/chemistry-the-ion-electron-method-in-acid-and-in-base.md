@@ -5,7 +5,7 @@ subject: chemistry
 unit: "H"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Some equations can't be balanced by trying. Split them into two halves, count electrons, and any redox reaction gives in, in five steps."

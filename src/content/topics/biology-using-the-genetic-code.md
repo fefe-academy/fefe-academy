@@ -5,7 +5,7 @@ subject: biology
 unit: "B"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Sixty-four words and one table. Learn to read a gene, to write it backward and to say what will happen if one letter changes."

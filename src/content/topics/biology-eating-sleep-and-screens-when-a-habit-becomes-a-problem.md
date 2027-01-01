@@ -5,7 +5,7 @@ subject: biology
 unit: "E"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How do you know if you control something or it controls you? Eating, sleeping, gaming and scrolling, seen with facts and without a scolding."

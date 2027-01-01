@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Twelve gigabytes have been downloaded, and the bar says 30%. How big is the whole thing? Learn to go backward, from the part to everything."

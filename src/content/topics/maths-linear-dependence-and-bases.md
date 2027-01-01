@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "When does a new vector really add something new? Learn to detect dependence, build bases and find the coordinates of a vector in any of them."

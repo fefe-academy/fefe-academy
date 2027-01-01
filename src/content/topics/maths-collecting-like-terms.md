@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three apples and two bananas aren't five of anything, and it's the same with x and y. Learn to sort an expression until it fits on half a line."

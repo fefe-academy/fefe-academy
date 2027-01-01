@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Unfold a box to see its surface, fill it with layers to see its volume, and learn why a pyramid takes exactly a third."

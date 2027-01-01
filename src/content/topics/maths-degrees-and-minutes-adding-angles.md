@@ -5,7 +5,7 @@ subject: maths
 unit: "M"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One degree is small, but for a ship it's more than a hundred kilometers. So degrees have minutes and seconds, just like hours. Learn to add, subtract, multiply and divide with them."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "In a mixture, each gas acts as if it were alone in the room. That idea lets you dive deeper, breathe on Everest and measure a gas collected over water."

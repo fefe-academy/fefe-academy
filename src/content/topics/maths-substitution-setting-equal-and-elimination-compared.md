@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three roads lead to the same solution. Solve one system in all three ways, and learn to see at a glance which road is the shortest."

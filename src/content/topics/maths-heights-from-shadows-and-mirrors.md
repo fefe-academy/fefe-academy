@@ -5,7 +5,7 @@ subject: maths
 unit: "P"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "How high is that tree? You don't need to climb it. A stick, a shadow, a mirror on the ground or just your own thumb will do, because the light draws similar triangles for you."

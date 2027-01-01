@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A rule, a table and a graph are three ways of saying the same thing. Learn to change from one to the next, and back, and to see which one you need when."

@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "What do you do with a point in the divisor? Chase it away. Learn to divide decimals by moving both points, and to go on dividing after the last digit."

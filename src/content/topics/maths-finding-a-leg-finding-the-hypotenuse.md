@@ -5,7 +5,7 @@ subject: maths
 unit: "P"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Add when you're looking for the longest side, subtract when you're looking for a short one. Learn to tell which is which before you calculate, and to check the result with a single look."

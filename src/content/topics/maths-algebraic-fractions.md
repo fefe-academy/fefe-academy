@@ -3,9 +3,9 @@ title: "Algebraic Fractions"
 level: 3
 subject: maths
 unit: "C"
-order: 3
+order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Fractions with polynomials follow the same rules as fractions with numbers. Factor first, cancel only factors, and keep an eye on the values that would divide by zero."

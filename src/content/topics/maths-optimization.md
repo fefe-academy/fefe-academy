@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The best shape, the shortest path, the largest profit. Five worked problems, from boxes to light rays, with the method that solves all of them."

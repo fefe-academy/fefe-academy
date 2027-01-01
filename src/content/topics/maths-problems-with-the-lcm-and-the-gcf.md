@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two buses, two lighthouses, a floor full of tiles and a bag of candy. Learn to recognize which problems want the least common multiple and which want the greatest common factor."

@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two lines can cross, run side by side or lie on top of each other. The numbers in the equations tell you which, before you solve anything."

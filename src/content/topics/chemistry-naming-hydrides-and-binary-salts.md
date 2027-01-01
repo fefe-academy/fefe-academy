@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Hydrogen can go first or last, and salt is far more than what you put on fries. Name every compound of two elements that isn't an oxide."

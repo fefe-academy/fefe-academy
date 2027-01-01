@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The question is always the same: which one boils higher, and why. Four forces, a way of comparing and the sentences that leave no doubt."

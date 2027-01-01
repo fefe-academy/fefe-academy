@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Divide, multiply, subtract, bring down. Four small steps repeated until nothing is left. See what each one means with piles of money, and learn to divide by two-digit numbers without fear."

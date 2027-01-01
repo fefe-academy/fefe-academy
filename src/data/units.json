@@ -1636,6 +1636,15 @@
    "status": "verified"
   },
   {
+   "id": "maths-3-J",
+   "level": 3,
+   "subject": "maths",
+   "letter": "J",
+   "title": "Statistics",
+   "order": 10,
+   "status": "verified"
+  },
+  {
    "id": "maths-3-K",
    "level": 3,
    "subject": "maths",

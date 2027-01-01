@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A ball falls, a slide warms your pants, a pendulum never climbs higher than it started. Follow the joules from one form to another, and never lose a single one."

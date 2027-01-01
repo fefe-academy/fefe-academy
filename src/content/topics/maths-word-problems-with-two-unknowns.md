@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Boats against the current, tickets at the fair, numbers that hide behind two clues. Learn to write two equations from one story, and to choose the quickest way through."

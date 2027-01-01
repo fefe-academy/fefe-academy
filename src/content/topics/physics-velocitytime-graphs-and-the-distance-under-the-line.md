@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Here is a small piece of magic: draw the speed of a car against time, measure an area, and you get the distance it has traveled. See why it works, and get an equation for free."

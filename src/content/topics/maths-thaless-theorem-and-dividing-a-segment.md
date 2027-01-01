@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Parallel lines cut two roads into pieces with the same proportion. Use it to divide any length into equal parts, and to find lengths you can't reach."

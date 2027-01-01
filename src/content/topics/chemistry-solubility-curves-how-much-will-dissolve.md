@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Hot tea swallows six spoons of sugar and iced tea gives up after three. Learn to read the curves that tell you how much dissolves, and grow a crystal with them."

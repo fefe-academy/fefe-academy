@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Real reactants come as liquids with a label or as gases in a tank, and real reactions lose some on the way. Add three doors to the same calculation."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "In a salt crystal there are no molecules, only charges stacked in perfect order. See why that makes salts hard, brittle and hard to melt, and when they let electricity through."

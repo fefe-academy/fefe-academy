@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 10
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The price is the same, but the bag has gotten smaller. By how much? Learn to turn any change into a percentage, and find out why 20% up and 20% down doesn't bring you back home."

@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two unknowns need two equations. Learn substitution, equating and elimination, see what the lines are doing, and decide in seconds which method is shortest."

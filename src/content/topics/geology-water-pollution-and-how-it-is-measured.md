@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A river can be clear and poisonous, or brown and healthy. BOD, coliforms, insects that act as detectives: how you find out what's going on in the water, and how a treatment plant works."

@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Holding a heavy bag tires you, and yet you do no work. Learn what work means in physics, how the angle matters and why power is what you pay for."

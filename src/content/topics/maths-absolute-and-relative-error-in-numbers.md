@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 10
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Ten meters too far is a disaster in archery and nothing at all on a trip to the Moon. Learn to measure how wrong a number is."

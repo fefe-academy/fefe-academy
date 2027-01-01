@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Ten little signs are enough to write any number, because each one is worth more the farther left it stands. See how place value works, why zero matters and how to take a number apart."

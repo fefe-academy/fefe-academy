@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A calculator gives you ten digits, and most of them mean nothing. Learn to round decimals, to choose how many digits are worth keeping and to spot an impossible answer in seconds."

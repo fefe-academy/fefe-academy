@@ -5,7 +5,7 @@ subject: physics
 unit: "J"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Weigh the nuclei before and after, and the missing mass tells you the energy. Work it out for fission, for fusion and for the Sun."

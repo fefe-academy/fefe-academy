@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "√2 plus √8 isn't √10. Learn to pull numbers out of roots, collect what belongs together, and clear the root from a denominator."

@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "You pull a suitcase by its handle, and part of your effort lifts it instead of moving it. Find out which part of a force does work, and when it does none at all."

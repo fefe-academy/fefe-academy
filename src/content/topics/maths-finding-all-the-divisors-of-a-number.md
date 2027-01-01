@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A prime factorization is like a box of bricks. Every divisor is something you can build from them. Learn to list all the divisors without missing any, and to count them without writing them down."

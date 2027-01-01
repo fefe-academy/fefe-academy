@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Before you draw a function, ask which inputs it accepts, which outputs it can give, and whether it looks the same in a mirror."

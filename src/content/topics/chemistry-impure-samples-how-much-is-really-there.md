@@ -5,7 +5,7 @@ subject: chemistry
 unit: "E"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Ores, rocks and bottles are never 100% pure. Learn where the percentage goes in a calculation, how a reaction can measure the purity, and how it combines with the yield."

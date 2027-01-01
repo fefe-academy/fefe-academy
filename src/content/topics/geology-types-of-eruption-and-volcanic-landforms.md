@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "From a river of lava that you can walk next to, to a cloud that runs at 300 km/h. What decides which one it's going to be, and what's left on the landscape afterward."

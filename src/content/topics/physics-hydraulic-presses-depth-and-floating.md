@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three groups of problems about liquids: lift a car with one hand, find the force on a dam and predict how much of an iceberg is hidden."

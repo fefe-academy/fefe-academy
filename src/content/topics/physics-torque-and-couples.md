@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Pushing a door near the hinges is hard, and pushing it at the edge is easy. Torque measures how well a force can turn something, with a vector product behind it."

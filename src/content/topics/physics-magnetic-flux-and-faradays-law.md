@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Move a magnet near a coil and a current appears with no battery. Learn to calculate it from the only thing that matters, how fast the flux changes."

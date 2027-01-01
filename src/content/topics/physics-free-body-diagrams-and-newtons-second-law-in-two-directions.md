@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The drawing is half of the solution. Isolate one object, draw only the forces that act on it, choose the axes and let two equations do the rest."

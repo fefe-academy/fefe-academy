@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Four numbers are the address of an electron. Learn which addresses exist, count how many electrons fit in each building, and find the ones that are made up."

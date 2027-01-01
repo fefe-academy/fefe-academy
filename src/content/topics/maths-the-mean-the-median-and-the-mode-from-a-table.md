@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three ways to say what is typical. Work them out from tables and classes, and learn which one to trust when a millionaire walks into the room."

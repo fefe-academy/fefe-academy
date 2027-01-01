@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Squeeze a gas, heat it, or lock it in. Three simple laws tell you what happens each time, and one picture of flying molecules explains all three. With graphs, worked problems and the reason for kelvins."

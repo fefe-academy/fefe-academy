@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "With gases you can leave the balance in the closet and work with liters. See why equal volumes hold the same number of molecules, whatever the gas, and how much easier that makes everything."

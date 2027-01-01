@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Worked problems in the plane with vectors: angles from dot products, distances from normal vectors, and complete triangles from three points."

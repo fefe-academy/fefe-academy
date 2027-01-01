@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A magnet ignores a charge at rest and pushes a moving one sideways. Use the vector product to find the size and the direction of that strange force."

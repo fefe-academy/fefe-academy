@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A constant sideways push makes a circle. With its radius you can weigh atoms one by one, and with its period you can build an accelerator."

@@ -5,7 +5,7 @@ subject: maths
 unit: "R"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three ways to describe the center of a set of data and one to describe its width. Learn to calculate them, even from a table, and to choose the one that tells the truth."

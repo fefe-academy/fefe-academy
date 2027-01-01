@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Count how many field lines leave a closed surface and you know the charge inside. A law with one line that says the same as Coulomb's and often says it faster."

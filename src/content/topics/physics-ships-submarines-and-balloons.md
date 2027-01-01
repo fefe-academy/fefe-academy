@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One law decides how much of a ship is under water, when a submarine dives and how much a balloon can carry. Learn to solve floating problems by balancing two forces."

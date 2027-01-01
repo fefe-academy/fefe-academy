@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Fit a line through a cloud of points, measure how good it is, and learn when a prediction can be trusted and when it can't."

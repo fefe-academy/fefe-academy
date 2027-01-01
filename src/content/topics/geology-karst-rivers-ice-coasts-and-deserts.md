@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Five sculptors with very different tools. Learn to sign for them: whose is this valley, this cave, this dune? And measure how fast they work."

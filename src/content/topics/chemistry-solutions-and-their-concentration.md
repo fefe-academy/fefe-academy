@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two spoons of sugar in a cup aren't the same as two spoons in a jug. Learn to say exactly how strong a solution is, and how much more it can take."

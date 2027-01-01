@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "In polar form, multiplying is turning and stretching. That makes high powers easy, and it shows why every number has n different nth roots."

@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The derivative gives the slope, the function gives the point, and together they give the tangent. Solve every version of the problem, including tangents from outside."

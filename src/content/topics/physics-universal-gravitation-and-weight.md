@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The same formula describes a falling apple and the Moon in its orbit. Use it to weigh planets, to find g anywhere and to discover why astronauts float."

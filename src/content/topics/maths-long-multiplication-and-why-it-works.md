@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The little zero, the step to the left, the carried digit: long multiplication is full of rules. See the rectangle behind them, and you'll never have to learn them by heart."

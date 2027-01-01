@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One basalt goes into the chamber and out come ten different rocks. Take crystals away, swallow the walls, mix with a neighbor: the recipes of a volcano's kitchen."

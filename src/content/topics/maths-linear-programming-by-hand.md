@@ -5,7 +5,7 @@ subject: maths
 unit: "L"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Limited flour, limited hours and the wish to earn as much as possible. Draw the region, test its corners and find the best plan."

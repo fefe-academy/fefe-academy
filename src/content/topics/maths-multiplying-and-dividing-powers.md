@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Fold a paper in half again and again, and powers start growing in your hands. Learn the three short rules that let you multiply and divide powers without working them out."

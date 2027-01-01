@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Seven letters that still sit on clocks, movies and kings. Learn to read and write Roman numerals, see why nobody multiplies with them, and meet people who counted with knots and with sixties."

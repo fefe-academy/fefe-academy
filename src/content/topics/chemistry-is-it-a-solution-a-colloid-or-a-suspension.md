@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Milk looks like one single thing, and under the microscope it's full of floating drops. Sort every mixture in your kitchen with a flashlight and a little patience."

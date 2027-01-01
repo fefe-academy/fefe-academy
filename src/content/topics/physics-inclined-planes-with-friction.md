@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Horizontal pushes on a slope, blocks that go up and come back down, ramps that end in a wall. The complete set of slope problems, solved on the board."

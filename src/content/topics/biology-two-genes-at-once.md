@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Color and shape, both at the same time. Sixteen squares, or two multiplications: choose the quick road, and find out when Mendel's third law fails."

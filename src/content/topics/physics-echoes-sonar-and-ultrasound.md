@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A bat catches a moth in total darkness, and a doctor sees a baby before it's born. Both of them shout and listen. Learn to turn the time of an echo into a distance."

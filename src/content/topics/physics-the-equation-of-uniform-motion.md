@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "With one short equation you can say where a train will be at any moment, and when it was at a certain place. Learn to write it, to read its two numbers and to solve it for anything."

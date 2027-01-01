@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Equations with a fourth power, a sixth power or a long string of terms look frightening. A change of variable or a good factorization brings them back to quadratics."

@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One equation, two unknowns, and not one answer but a whole crowd of them, standing in a straight line. Learn to find them, to draw them, and to pick the ones that make sense."

@@ -5,7 +5,7 @@ subject: maths
 unit: "H"
 order: 14
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A logarithm answers one question: which exponent do I need? That is enough to handle doubling times, earthquakes, sound and acidity."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "By every rule, water should boil at about −80 °C. Find out what holds it together, compare the forces between molecules, and learn to predict which liquid boils first."

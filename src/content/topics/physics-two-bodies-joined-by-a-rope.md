@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 6
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A train, a tow truck, two weights over a pulley: when a rope joins two bodies, they share one acceleration and one tension. Two equations are all you need."

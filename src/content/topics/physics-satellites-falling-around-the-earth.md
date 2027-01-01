@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The space station is only 400 km up, and gravity is almost as strong there as here. So why don't the astronauts fall? They do, all the time, and that is the secret of an orbit."

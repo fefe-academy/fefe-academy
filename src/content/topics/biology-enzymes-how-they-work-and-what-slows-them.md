@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Without them, digesting lunch would take you fifty years. Learn how they hurry things up, how to read their graph and how a poison or a medicine jams them."

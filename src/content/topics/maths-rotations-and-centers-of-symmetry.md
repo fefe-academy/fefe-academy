@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Turn a figure around a point. Find the picture of a point after 90 and 180 degrees, find the center of a rotation, and see which shapes look the same upside down."

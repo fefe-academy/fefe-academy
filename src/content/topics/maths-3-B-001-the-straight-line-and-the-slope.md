@@ -3,7 +3,7 @@ title: "The Straight Line and the Slope"
 level: 3
 subject: maths
 unit: "G"
-order: 1
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

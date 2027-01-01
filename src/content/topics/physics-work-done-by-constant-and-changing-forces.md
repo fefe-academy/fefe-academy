@@ -5,7 +5,7 @@ subject: physics
 unit: "E"
 order: 1
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "From a dot product to an integral. Calculate the work of any force, the constant ones and those that change as you move."

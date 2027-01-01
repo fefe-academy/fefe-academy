@@ -5,7 +5,7 @@ subject: physics
 unit: "C"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "With a long enough bar you can lift a car with one hand. See why, and learn to calculate the force you need on a seesaw, a wheelbarrow or a pair of scissors."

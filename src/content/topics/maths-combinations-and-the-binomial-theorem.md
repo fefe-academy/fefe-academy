@@ -3,9 +3,9 @@ title: "Combinations and the Binomial Theorem"
 level: 3
 subject: maths
 unit: "K"
-order: 2
+order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Choose a team, a hand of cards or a pizza when the order doesn't matter. The same numbers build Pascal's triangle and expand any power of a sum."

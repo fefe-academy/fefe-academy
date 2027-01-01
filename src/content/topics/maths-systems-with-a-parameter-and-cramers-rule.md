@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "One letter in the system, and everything may depend on it. Discuss all the cases, and solve the good ones with Cramer's rule."

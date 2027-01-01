@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Two feet, a large brain, fire and a story to tell. Meet your family, from seven million years ago to the night when there were four kinds of humans on Earth."

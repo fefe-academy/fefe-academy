@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Walk along the line, or let money and debts cancel each other out. Two pictures make adding positive and negative numbers easy, and a shortcut helps with long lists."

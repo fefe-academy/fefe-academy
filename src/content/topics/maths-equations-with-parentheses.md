@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Open the parentheses first, mind the minus signs, and then it's an equation you already know. Learn the safe order, and a shortcut for when everything can be divided."

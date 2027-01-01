@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Three families of molecules build and feed every living thing. See which groups of atoms they carry, how they join by losing water, and how much energy each one gives."

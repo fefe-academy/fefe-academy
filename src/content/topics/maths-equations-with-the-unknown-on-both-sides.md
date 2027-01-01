@@ -5,7 +5,7 @@ subject: maths
 unit: "J"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "There are boxes on both pans of the scales. Learn to clear one side first, and find out why some equations have no solution at all while others are true for every number."

@@ -5,7 +5,7 @@ subject: geology
 unit: "G"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Colors, curves and little symbols on a sheet of paper, and with them you can see what's inside a mountain. Learn to draw what nobody has ever seen, step by step."

@@ -5,7 +5,7 @@ subject: maths
 unit: "K"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "If you know that one thing is the same as another, you can put it in its place. Learn to turn two unknowns into one, and then solve it as you always have."

@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 5
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A hundred centimeters make a meter, so a hundred square centimeters make a square meter? Almost everybody thinks so at first. Draw it once, and you'll never forget why it's ten thousand."

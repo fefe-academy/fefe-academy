@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "An oak has never had lunch, and you can't skip it. Living things get their food in two very different ways, and one of them feeds everybody."

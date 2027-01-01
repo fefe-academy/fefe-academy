@@ -3,7 +3,7 @@ title: "The Binomial Distribution and the Normal Approximation"
 level: 3
 subject: maths
 unit: "L"
-order: 4
+order: 6
 status: "available"
 updated: "2026-12-31"
 video: null

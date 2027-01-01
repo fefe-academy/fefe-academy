@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 7
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Will the car stop before the dog? Will the police car catch the thief? Solve complete problems with reaction time, two bodies and several stages."

@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Drop a stone, throw a ball upward, let something fall from a balloon. One acceleration, one direction and careful signs solve them all."

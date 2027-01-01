@@ -5,7 +5,7 @@ subject: maths
 unit: "N"
 order: 8
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "A butterfly, a pinwheel and a playing card are all symmetric, but not in the same way. Learn to find mirror lines and turning points, and to draw the missing half."

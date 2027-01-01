@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Does hot water freeze faster? Do bigger sails move a boat faster? Learn to ask a question that an experiment can answer, to change one thing at a time, and to tell others what you found."

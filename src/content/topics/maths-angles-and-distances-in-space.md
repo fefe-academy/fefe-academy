@@ -5,7 +5,7 @@ subject: maths
 unit: "I"
 order: 3
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Every angle comes from a dot product and every distance from a perpendicular. Learn the formulas, where they come from and how to do without them."

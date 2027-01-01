@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 4
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "The same atoms can be put together in different ways, and the result can be a drink or a spray can gas. Learn to find all the isomers of a formula without forgetting or repeating any."

@@ -5,7 +5,7 @@ subject: biology
 unit: "C"
 order: 2
 status: "available"
-updated: "2027-01-01"
+updated: "2026-12-31"
 video: null
 duration: null
 cover: "Peas, a monk and a grid of four squares. Learn to predict what the children will be like, and to work out what the parents were hiding."
