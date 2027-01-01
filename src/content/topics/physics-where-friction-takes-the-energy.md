@@ -34,7 +34,7 @@ No. It turns into **thermal energy**. Both surfaces get a little warmer, and the
 
 But it's spread out among billions of billions of atoms, and you can't gather it up again to push the train. So we say that the energy is **degraded**. It's still there. It just isn't good for much anymore.
 
-![Bars of energy for a skater on a ramp at four moments. The potential part shrinks, the kinetic part grows, and a third part, the thermal energy, grows all the time. The total height of each bar is the same.](/figures/energybars.svg)
+![Bars of energy for a skater on a ramp at four moments. The potential part shrinks, the kinetic part grows, and a third part, the thermal energy, grows all the time. The total height of each bar is the same.](/figures/skaterbars.svg)
 
 ## How do you solve a problem?
 

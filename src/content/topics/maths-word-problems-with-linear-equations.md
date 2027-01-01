@@ -3,7 +3,7 @@ title: "Word Problems with Linear Equations"
 level: 1
 subject: maths
 unit: "J"
-order: 2
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null
