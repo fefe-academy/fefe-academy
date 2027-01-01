@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two objects, two clocks and accelerations of different signs. Learn to solve the demanding versions of the chase, and to ask whether the answer is possible."

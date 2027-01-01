@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The second derivative tells you how a curve bends. Learn where bad news begins to improve, where growth starts to slow, and how to find those points."

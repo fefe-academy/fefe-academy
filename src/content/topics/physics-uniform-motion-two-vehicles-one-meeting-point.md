@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two trains, two runners, a police car and a thief. One equation for each and a single idea: at the meeting point, both are in the same place at the same time."

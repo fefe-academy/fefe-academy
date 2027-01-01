@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The same atoms, a different molecule. Find them all without repeating any, name the type of each pair and spot the carbon that has a left hand and a right hand."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "They give you a molecule and a reagent. What comes out? A method in four questions, a map of the whole of organic chemistry and a good handful of detective stories."

@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A power is a short way to write a repeated product. Five rules, all of them easy to rebuild from scratch, let you calculate with enormous numbers in your head."

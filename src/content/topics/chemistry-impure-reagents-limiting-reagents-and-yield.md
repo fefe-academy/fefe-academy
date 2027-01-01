@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The ore is dirty, one reactant runs out and part of the product is lost. Put all three into one calculation, in the right order."

@@ -2,8 +2,8 @@
 title: "The Periodic Table: Why It Has That Shape"
 level: 2
 subject: chemistry
-unit: "A"
-order: 2
+unit: "D"
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

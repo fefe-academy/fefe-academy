@@ -2,8 +2,8 @@
 title: "Limiting Quantities and Percentage Yield"
 level: 2
 subject: chemistry
-unit: "C"
-order: 4
+unit: "F"
+order: 7
 status: "available"
 updated: "2026-12-31"
 video: null

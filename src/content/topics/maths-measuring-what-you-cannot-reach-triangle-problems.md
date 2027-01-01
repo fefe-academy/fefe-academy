@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The height of a cliff, the width of a river, the distance to a ship. With one length and two angles you can find them all without leaving the ground."

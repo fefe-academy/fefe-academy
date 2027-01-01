@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Negative numbers follow a few rules that all come from one picture: a walk along the number line. Once you see the walk, the signs stop being a guessing game."

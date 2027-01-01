@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Thirty trillion cells, and not one of them is in charge. See how they specialize, join in teams and end up being you."

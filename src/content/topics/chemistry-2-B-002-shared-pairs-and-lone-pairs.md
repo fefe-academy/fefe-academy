@@ -2,7 +2,7 @@
 title: "Shared Pairs and Lone Pairs"
 level: 2
 subject: chemistry
-unit: "B"
+unit: "E"
 order: 1
 status: "available"
 updated: "2026-12-31"

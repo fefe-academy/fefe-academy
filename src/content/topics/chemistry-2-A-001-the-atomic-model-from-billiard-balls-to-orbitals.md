@@ -2,8 +2,8 @@
 title: "The Atomic Model, From Billiard Balls to Orbitals"
 level: 2
 subject: chemistry
-unit: "A"
-order: 1
+unit: "D"
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

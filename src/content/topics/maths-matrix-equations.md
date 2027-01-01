@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Solve for a whole matrix at once. The algebra is almost the usual one, except that you can't divide and the order matters."

@@ -5,7 +5,7 @@ subject: maths
 unit: "D"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Where does a function exist? Combine the three forbidden operations, study signs, and solve the harder domains that come before every graph."

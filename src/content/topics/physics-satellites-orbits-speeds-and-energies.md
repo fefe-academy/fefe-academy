@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One equation gives you the speed, the period and the energy of any satellite. Put one in orbit, change its height and keep it above the same city."

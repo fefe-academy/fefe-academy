@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three laws found with nothing but a balance proved that atoms exist. Follow the reasoning, and learn to tell which law a set of data is showing."

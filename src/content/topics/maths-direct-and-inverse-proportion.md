@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When one quantity doubles, does the other double or get cut in half? Answering that question first turns a whole family of problems into one or two lines."

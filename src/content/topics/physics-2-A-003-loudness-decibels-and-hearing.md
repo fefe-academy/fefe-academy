@@ -2,7 +2,7 @@
 title: "Loudness, Decibels and Hearing"
 level: 2
 subject: physics
-unit: "A"
+unit: "G"
 order: 3
 status: "available"
 updated: "2026-12-31"

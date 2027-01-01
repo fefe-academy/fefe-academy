@@ -5,7 +5,7 @@ subject: biology
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Leave a field alone for a hundred years and you'll find a forest. Who arrives first, who takes over and why a fire isn't always the end."

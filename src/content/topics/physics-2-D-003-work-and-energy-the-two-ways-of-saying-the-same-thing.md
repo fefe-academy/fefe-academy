@@ -2,8 +2,8 @@
 title: "Work and Energy: Two Ways of Saying the Same Thing"
 level: 2
 subject: physics
-unit: "D"
-order: 3
+unit: "F"
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

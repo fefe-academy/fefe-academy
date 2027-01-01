@@ -2,8 +2,8 @@
 title: "Light and the Electromagnetic Spectrum"
 level: 2
 subject: physics
-unit: "B"
-order: 1
+unit: "H"
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

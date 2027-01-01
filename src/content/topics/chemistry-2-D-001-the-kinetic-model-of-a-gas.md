@@ -2,7 +2,7 @@
 title: "The Kinetic Model of a Gas"
 level: 2
 subject: chemistry
-unit: "D"
+unit: "B"
 order: 1
 status: "available"
 updated: "2026-12-31"

@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two shapes are similar when one is a scaled copy of the other. That is enough to measure a tree with its shadow or a country with a ruler."

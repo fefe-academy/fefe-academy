@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Every whole number is built from primes in exactly one way. Learn to find its factors quickly, test it for divisibility, and break it into its prime building blocks."

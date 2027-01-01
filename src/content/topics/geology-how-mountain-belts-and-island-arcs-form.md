@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Why is there a line of volcanoes in Japan and a wall of rock in the Himalayas? Three crashes in slow motion, and how a mountain can weigh so much without sinking."

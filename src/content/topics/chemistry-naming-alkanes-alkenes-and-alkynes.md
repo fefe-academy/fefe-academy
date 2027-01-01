@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Number the chain, name the branches, mark the double bonds. With a short list of prefixes you can name thousands of carbon compounds."

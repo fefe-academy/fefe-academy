@@ -5,7 +5,7 @@ subject: physics
 unit: "G"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Light enters a piece of glass, bends, crosses it and bends again. Follow the ray angle by angle through windows, prisms and fibers."

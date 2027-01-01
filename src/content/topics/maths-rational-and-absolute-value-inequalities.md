@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Signs on a number line solve every inequality with fractions, and distances solve those with bars. Work through the traps one by one."

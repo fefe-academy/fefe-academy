@@ -2,8 +2,8 @@
 title: "Strong and Weak Acids, and the pH You Get"
 level: 2
 subject: chemistry
-unit: "E"
-order: 2
+unit: "G"
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

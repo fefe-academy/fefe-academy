@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A radical is a power with a fraction for an exponent. Use that to simplify roots, combine them and clear them out of a denominator."

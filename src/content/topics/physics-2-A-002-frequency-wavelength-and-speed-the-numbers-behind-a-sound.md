@@ -2,7 +2,7 @@
 title: "Frequency, Wavelength and Speed: The Numbers Behind a Sound"
 level: 2
 subject: physics
-unit: "A"
+unit: "G"
 order: 2
 status: "available"
 updated: "2026-12-31"

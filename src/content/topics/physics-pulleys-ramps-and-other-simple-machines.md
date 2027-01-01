@@ -2,10 +2,10 @@
 title: "Pulleys, Ramps and Other Simple Machines"
 level: 2
 subject: physics
-unit: "D"
-order: 5
+unit: "C"
+order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Pulleys, ramps, wedges, screws and wheels all play the same trick: less force along a longer path. Learn how much each one helps you."

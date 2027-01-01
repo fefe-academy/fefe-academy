@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Fit a line through a cloud of points, measure how good it is, and learn when a prediction can be trusted and when it can't."

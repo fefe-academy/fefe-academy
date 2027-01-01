@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A strong earthquake killed a few people in one country and 200,000 in another. The ground wasn't what made the difference. Learn to calculate a risk, to draw it on a map and to ask before you buy a house."

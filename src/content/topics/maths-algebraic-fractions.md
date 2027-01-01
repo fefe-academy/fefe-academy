@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Fractions with polynomials follow the same rules as fractions with numbers. Factor first, cancel only factors, and keep an eye on the values that would divide by zero."

@@ -2,7 +2,7 @@
 title: "Metallic Bonding and the Sea of Electrons"
 level: 2
 subject: chemistry
-unit: "B"
+unit: "E"
 order: 2
 status: "available"
 updated: "2026-12-31"

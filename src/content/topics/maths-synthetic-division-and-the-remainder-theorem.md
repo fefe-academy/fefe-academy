@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Divide a polynomial by x minus a in three lines, get its value for free, and use both tricks to factor polynomials of any degree."

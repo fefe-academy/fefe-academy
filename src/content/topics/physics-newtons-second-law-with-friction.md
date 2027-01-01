@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "You push a box and it doesn't move. You push harder and suddenly it slides. Put friction into Newton's second law and calculate what happens."

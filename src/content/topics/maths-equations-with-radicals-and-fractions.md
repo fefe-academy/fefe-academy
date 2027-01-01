@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Square both sides or clear the denominators, and the equation becomes easy. Both moves can invent false solutions, so checking is part of the method."

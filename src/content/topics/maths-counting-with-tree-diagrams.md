@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How many passwords, menus or teams are possible? Draw a tree, multiply along the branches, and you can count far more things than you could ever list."

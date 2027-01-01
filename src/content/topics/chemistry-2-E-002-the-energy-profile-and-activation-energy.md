@@ -2,7 +2,7 @@
 title: "The Energy Profile and the Activation Energy"
 level: 2
 subject: chemistry
-unit: "E"
+unit: "G"
 order: 1
 status: "available"
 updated: "2026-12-31"

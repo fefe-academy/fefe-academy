@@ -2,10 +2,10 @@
 title: "The Laws of Lavoisier and Proust"
 level: 2
 subject: chemistry
-unit: "C"
+unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Weigh everything before and after a reaction and you find two laws that never fail. Use them to predict how much you need and how much you get."

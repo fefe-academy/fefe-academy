@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Basketball, long jump, fountains and penalty kicks. Split the initial velocity, find height and range, and discover why 45° isn't always the best angle."

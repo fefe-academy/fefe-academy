@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The same detective's game, now with difficult cases: layers bent, broken, baked and turned upside down. Solve them step by step and draw your own section from a map."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three tables, three methods, and one answer. Learn which one to use, where the signs go and why two of them don't quite agree."

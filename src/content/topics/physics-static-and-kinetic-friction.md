@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Friction is the only force that adapts itself. Learn to decide whether something moves before you calculate how, and to treat walls, stacks and tires."

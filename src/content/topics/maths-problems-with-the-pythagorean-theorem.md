@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Ladders, screens, boxes and shortcuts across a park all hide a right triangle. Learn to find it, draw it and let the theorem do the rest."

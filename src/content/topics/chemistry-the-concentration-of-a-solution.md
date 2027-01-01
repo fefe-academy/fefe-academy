@@ -2,10 +2,10 @@
 title: "The Concentration of a Solution"
 level: 2
 subject: chemistry
-unit: "D"
-order: 5
+unit: "C"
+order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Grams per liter, percentages and moles per liter. Learn to say how strong a solution is, to prepare one and to dilute it without spoiling it."

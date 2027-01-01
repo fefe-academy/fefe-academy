@@ -5,7 +5,7 @@ subject: physics
 unit: "B"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A volt is a joule per coulomb. Add potentials without vectors, find how much energy a charge gains, and see why the field points downhill."

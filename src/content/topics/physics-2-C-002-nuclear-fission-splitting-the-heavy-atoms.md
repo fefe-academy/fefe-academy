@@ -2,7 +2,7 @@
 title: "Nuclear Fission: Splitting the Heavy Atoms"
 level: 2
 subject: physics
-unit: "C"
+unit: "I"
 order: 2
 status: "available"
 updated: "2026-12-31"

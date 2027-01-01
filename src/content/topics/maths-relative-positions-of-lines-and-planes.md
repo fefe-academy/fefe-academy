@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Do they cross, run parallel or pass each other in space without touching? Compare directions and ranks, and discuss the cases with a parameter."

@@ -2,7 +2,7 @@
 title: "Sound: A Wave That Carries Energy Through a Material"
 level: 2
 subject: physics
-unit: "A"
+unit: "G"
 order: 1
 status: "available"
 updated: "2026-12-31"

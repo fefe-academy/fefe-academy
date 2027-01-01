@@ -5,7 +5,7 @@ subject: geology
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Of six thousand minerals, about ten make up nearly all the ground you walk on. How they're built, how to recognize them, and how to grow a crystal the size of a house."

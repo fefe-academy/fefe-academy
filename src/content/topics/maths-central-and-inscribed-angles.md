@@ -5,7 +5,7 @@ subject: maths
 unit: "F"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Stand anywhere on a circle and look at a fixed chord, and you always see it under the same angle. That small miracle solves many problems about circles."

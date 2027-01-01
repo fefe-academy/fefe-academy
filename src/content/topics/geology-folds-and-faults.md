@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 6
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Name them, measure them and use them. How to describe a fold with four words, how to tell which way a fault has moved and what it's doing with your oil and your water."

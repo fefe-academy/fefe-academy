@@ -5,7 +5,7 @@ subject: geology
 unit: "B"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How does sand turn into a building and mud into slate for a roof? And how do you know, by looking at a rock, that there was a beach there, or a desert, or a river?"

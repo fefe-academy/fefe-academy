@@ -5,7 +5,7 @@ subject: physics
 unit: "D"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Coils, bars, solenoids and graphs. Six problems worked from start to finish, with the sign, the current, the force and the energy of each."

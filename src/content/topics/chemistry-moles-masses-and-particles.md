@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Grams on the scale, molecules in the reaction, and the mole as the bridge between them. Cross it in both directions until you can do it asleep."

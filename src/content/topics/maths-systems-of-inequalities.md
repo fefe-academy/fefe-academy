@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Several conditions at once cut the plane into regions. Draw each border, shade the right side, and the points that survive are your answer."

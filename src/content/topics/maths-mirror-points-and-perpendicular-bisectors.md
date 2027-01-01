@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Reflections and equal distances solve shortest-path problems, find the centers of triangles, and turn hard questions into straight lines."

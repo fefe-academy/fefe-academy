@@ -5,7 +5,7 @@ subject: maths
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Sarrus for order three, and zeros plus cofactors for anything larger. Know the properties and you will rarely multiply big numbers."

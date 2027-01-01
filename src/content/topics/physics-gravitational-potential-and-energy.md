@@ -5,7 +5,7 @@ subject: physics
 unit: "A"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A number at each point of space tells you how much energy it takes to be there. With it you calculate escape speeds and trips between planets without a single vector."

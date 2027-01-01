@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Dots for electrons, lines for pairs. In five steps you can draw how the atoms of a molecule share, and see its double bonds appear."

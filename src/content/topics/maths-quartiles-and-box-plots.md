@@ -5,7 +5,7 @@ subject: maths
 unit: "G"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Three numbers cut your data into quarters, and a simple drawing shows the center, the spread and the odd values at a glance."

@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When pressure, volume and temperature all change at once, one equation keeps the accounts. Add the moles to it and you can weigh a gas without seeing it."

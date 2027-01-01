@@ -5,7 +5,7 @@ subject: chemistry
 unit: "C"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "How much flour for so many cakes? The equation gives the recipe in moles, and your scale works in grams. Three steps join them."

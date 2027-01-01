@@ -5,7 +5,7 @@ subject: chemistry
 unit: "A"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One page that sorts every inorganic formula you will meet, and forty of them to try. Read it once, practice, and never fear a label again."

@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Somewhere along the trip, your speed was exactly your average speed. A simple idea about tangents and secants that supports most of calculus."

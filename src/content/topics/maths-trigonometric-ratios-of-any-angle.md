@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Leave the right triangle behind. On a circle of radius 1, sine and cosine become coordinates, and every angle gets its ratios, even 200 or minus 45 degrees."

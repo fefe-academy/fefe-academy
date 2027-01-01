@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One line of symbols holds the amplitude, the period, the wavelength, the speed and the direction. Learn to read it and to write your own."

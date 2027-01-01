@@ -2,7 +2,7 @@
 title: "The Mole: Counting What You Cannot See"
 level: 2
 subject: chemistry
-unit: "C"
+unit: "F"
 order: 2
 status: "available"
 updated: "2026-12-31"

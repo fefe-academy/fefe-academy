@@ -5,7 +5,7 @@ subject: chemistry
 unit: "F"
 order: 5
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Squeeze it, heat it, add something, take something away. Predict what an equilibrium will do, prove it with Q and choose the conditions of a factory."

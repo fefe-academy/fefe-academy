@@ -5,7 +5,7 @@ subject: geology
 unit: "E"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Nothing comes for free, not even the wind. What a mine leaves behind, what each kilowatt-hour costs in carbon, land and lives, and how to compare fairly."

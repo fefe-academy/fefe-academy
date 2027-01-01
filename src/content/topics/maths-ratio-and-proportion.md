@@ -5,7 +5,7 @@ subject: maths
 unit: "C"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A ratio compares two quantities by dividing them, and a proportion says that two ratios are equal. With one cross product you can scale recipes, mix paint and read maps."

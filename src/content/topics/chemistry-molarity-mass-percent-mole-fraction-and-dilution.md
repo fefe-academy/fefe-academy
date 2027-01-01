@@ -5,7 +5,7 @@ subject: chemistry
 unit: "B"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "The same bottle can say 98%, 18 M or 0.90. Learn to translate between them without memorizing a formula for each pair."

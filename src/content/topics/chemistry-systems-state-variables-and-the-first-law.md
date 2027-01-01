@@ -5,7 +5,7 @@ subject: chemistry
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Energy goes in and out of a reaction by two doors, heat and work. Before you open them, learn to draw the line around what you are studying."

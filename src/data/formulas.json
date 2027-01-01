@@ -7762,6 +7762,70 @@
       "when": "for very dilute solutions"
     },
     {
+      "topic": "chemistry-density-why-some-things-float",
+      "symbol": "ρ = m/V",
+      "latex": "\\rho = \\frac{m}{V}",
+      "meaning": "density: the mass in each unit of volume",
+      "units": "m in g, V in cm³, ρ in g/cm³ (or kg and m³)",
+      "when": "for a pure substance or an even mixture"
+    },
+    {
+      "topic": "chemistry-heating-curves-when-the-temperature-stands-still",
+      "symbol": "Q = m·L",
+      "latex": "Q = m\\,L",
+      "meaning": "heat needed to change the state of a mass m, with no change of temperature",
+      "units": "Q in J, m in kg, L in J/kg",
+      "when": "only during the change of state"
+    },
+    {
+      "topic": "chemistry-preparing-and-diluting-a-solution",
+      "symbol": "c = m(solute)/V(solution)",
+      "latex": "c = \\frac{m_{\\text{solute}}}{V_{\\text{solution}}}",
+      "meaning": "mass concentration: grams of solute in each liter of solution",
+      "units": "m in g, V in L, c in g/L",
+      "when": "with the final volume of the whole solution, and not that of the water added"
+    },
+    {
+      "topic": "chemistry-preparing-and-diluting-a-solution",
+      "symbol": "c₁·V₁ = c₂·V₂",
+      "latex": "c_1\\,V_1 = c_2\\,V_2",
+      "meaning": "dilution: the amount of solute is the same before and after adding solvent",
+      "units": "c in the same unit on both sides, V too",
+      "when": "when you only add solvent"
+    },
+    {
+      "topic": "chemistry-counting-protons-neutrons-and-electrons",
+      "symbol": "N = A − Z",
+      "latex": "N = A - Z",
+      "meaning": "number of neutrons: the mass number minus the atomic number",
+      "units": "whole numbers, no unit",
+      "when": "for any atom or ion"
+    },
+    {
+      "topic": "chemistry-percentage-composition-of-a-compound",
+      "symbol": "% element = n·M(element)/M(compound) × 100",
+      "latex": "\\%\\,\\text{element} = \\frac{n \\cdot M_{\\text{element}}}{M_{\\text{compound}}} \\times 100",
+      "meaning": "part of the mass of a compound that belongs to one element; n is its number of atoms in the formula",
+      "units": "M in g/mol, result in %",
+      "when": "for any pure compound with a known formula"
+    },
+    {
+      "topic": "chemistry-reactions-between-gases-and-their-volumes",
+      "symbol": "V = n·22.4",
+      "latex": "V = n \\cdot 22.4",
+      "meaning": "volume of a gas at 0 °C and 1 atm from its number of moles",
+      "units": "V in L, n in mol",
+      "when": "only for gases, and only at 0 °C and 1 atm"
+    },
+    {
+      "topic": "chemistry-measuring-how-fast-a-reaction-goes",
+      "symbol": "rate = Δamount/Δt",
+      "latex": "\\text{rate} = \\frac{\\Delta(\\text{amount})}{\\Delta t}",
+      "meaning": "average rate of a reaction: what appears or disappears in each unit of time",
+      "units": "mL/s, g/min or mol/s",
+      "when": "for a product that forms or a reactant that is used up, as a positive number"
+    },
+    {
       "topic": "chemistry-electron-configuration-and-the-place-in-the-table",
       "symbol": "electrons in shell n: 2n²",
       "latex": "\\text{electrons in shell } n = 2n^2",
@@ -10832,6 +10896,278 @@
       "meaning": "mechanical advantage: how many times a machine multiplies your force",
       "units": "no units",
       "when": "for a ramp without friction it is L/h, and for a lever d₁/d₂"
+    },
+    {
+      "topic": "physics-absolute-and-relative-error",
+      "symbol": "Eₐ = ❘x − x₀❘",
+      "latex": "E_a = |x - x_0|",
+      "meaning": "absolute error: how far the measurement is from the value taken as true",
+      "units": "the unit of the measurement",
+      "when": "for one measurement compared with the best value"
+    },
+    {
+      "topic": "physics-absolute-and-relative-error",
+      "symbol": "Eᵣ = Eₐ/x₀ × 100%",
+      "latex": "E_r = \\frac{E_a}{x_0} \\times 100\\,\\%",
+      "meaning": "relative error: the absolute error as a percentage of the true value",
+      "units": "no unit, %",
+      "when": "to compare the quality of two measurements"
+    },
+    {
+      "topic": "physics-from-a-table-to-a-graph-the-best-fit-line",
+      "symbol": "y = mx + b",
+      "latex": "y = mx + b",
+      "meaning": "straight line: m is the slope and b is the value of y when x is zero",
+      "units": "depends on the graph",
+      "when": "when the points of a graph lie along a straight line"
+    },
+    {
+      "topic": "physics-scalars-and-vectors-when-direction-matters",
+      "symbol": "R = √(A² + B²)",
+      "latex": "R = \\sqrt{A^2 + B^2}",
+      "meaning": "size of the sum of two perpendicular vectors",
+      "units": "the same unit as A and B",
+      "when": "only when the two vectors are at right angles"
+    },
+    {
+      "topic": "physics-average-velocity-and-instantaneous-velocity",
+      "symbol": "v̄ = Δx/Δt",
+      "latex": "\\bar{v} = \\frac{\\Delta x}{\\Delta t}",
+      "meaning": "average velocity: change of position divided by the time it took",
+      "units": "x in m, t in s, v in m/s",
+      "when": "for any motion along a line, steady or not"
+    },
+    {
+      "topic": "physics-the-equation-of-uniform-motion",
+      "symbol": "x = x₀ + v·t",
+      "latex": "x = x_0 + v\\,t",
+      "meaning": "position in uniform motion: where it started plus what it has traveled since",
+      "units": "x in m, v in m/s, t in s",
+      "when": "when the velocity is constant and the clock starts at zero"
+    },
+    {
+      "topic": "physics-reading-and-drawing-positiontime-graphs",
+      "symbol": "v = (x₂ − x₁)/(t₂ − t₁)",
+      "latex": "v = \\frac{x_2 - x_1}{t_2 - t_1}",
+      "meaning": "velocity as the slope of the position–time graph",
+      "units": "x in m, t in s, v in m/s",
+      "when": "on a straight piece of the graph"
+    },
+    {
+      "topic": "physics-acceleration-and-the-equation-for-velocity",
+      "symbol": "a = (v − v₀)/t",
+      "latex": "a = \\frac{v - v_0}{t}",
+      "meaning": "acceleration: change in velocity divided by the time it takes",
+      "units": "v in m/s, t in s, a in m/s²",
+      "when": "when the velocity changes at a steady rate"
+    },
+    {
+      "topic": "physics-acceleration-and-the-equation-for-velocity",
+      "symbol": "v = v₀ + a·t",
+      "latex": "v = v_0 + a\\,t",
+      "meaning": "velocity at any time: the initial one plus what the acceleration has added",
+      "units": "v in m/s, a in m/s², t in s",
+      "when": "when the acceleration is constant"
+    },
+    {
+      "topic": "physics-velocitytime-graphs-and-the-distance-under-the-line",
+      "symbol": "Δx = v₀·t + ½·a·t²",
+      "latex": "\\Delta x = v_0\\,t + \\frac{1}{2}\\,a\\,t^2",
+      "meaning": "displacement with constant acceleration: the area under the velocity–time graph",
+      "units": "x in m, v in m/s, a in m/s², t in s",
+      "when": "when the acceleration is constant"
+    },
+    {
+      "topic": "physics-stopping-distance-reaction-time-and-braking",
+      "symbol": "d_b = v²/(2a)",
+      "latex": "d_b = \\frac{v^2}{2a}",
+      "meaning": "braking distance from speed v until the car stops",
+      "units": "v in m/s, a in m/s², d in m",
+      "when": "for a steady braking, with a as a positive number"
+    },
+    {
+      "topic": "physics-hookes-law-measuring-a-force-with-a-spring",
+      "symbol": "F = k·Δx",
+      "latex": "F = k\\,\\Delta x",
+      "meaning": "Hooke's law: the force needed to stretch or compress a spring",
+      "units": "F in N, Δx in m, k in N/m",
+      "when": "as long as the spring isn't stretched beyond its elastic limit"
+    },
+    {
+      "topic": "physics-newtons-second-law-first-problems",
+      "symbol": "ΣF = m·a",
+      "latex": "\\sum F = m\\,a",
+      "meaning": "Newton's second law: the net force equals the mass times the acceleration",
+      "units": "F in N, m in kg, a in m/s²",
+      "when": "with the resultant of all the forces, in the same direction as the acceleration"
+    },
+    {
+      "topic": "physics-friction-with-numbers",
+      "symbol": "f_k = μ_k·F_N",
+      "latex": "f_k = \\mu_k\\,F_N",
+      "meaning": "kinetic friction: the force that holds back a body that slides",
+      "units": "f and F_N in N, μ has no unit",
+      "when": "while the surfaces slide over each other"
+    },
+    {
+      "topic": "physics-friction-with-numbers",
+      "symbol": "f_s ≤ μ_s·F_N",
+      "latex": "f_s \\leq \\mu_s\\,F_N",
+      "meaning": "static friction: it matches your push up to this limit",
+      "units": "f and F_N in N, μ has no unit",
+      "when": "while the body doesn't slide"
+    },
+    {
+      "topic": "physics-pressure-why-a-nail-goes-in",
+      "symbol": "p = F/A",
+      "latex": "p = \\frac{F}{A}",
+      "meaning": "pressure: the force on each unit of area",
+      "units": "F in N, A in m², p in Pa",
+      "when": "when the force acts at right angles to the surface and is spread evenly"
+    },
+    {
+      "topic": "physics-the-law-of-universal-gravitation-in-ratios",
+      "symbol": "F = G·m₁·m₂/r²",
+      "latex": "F = G\\,\\frac{m_1\\,m_2}{r^2}",
+      "meaning": "law of universal gravitation: attraction between two masses",
+      "units": "F in N, m in kg, r in m, G = 6.67 × 10⁻¹¹ N·m²/kg²",
+      "when": "with r measured between the centers of the two bodies"
+    },
+    {
+      "topic": "physics-the-law-of-universal-gravitation-in-ratios",
+      "symbol": "g = G·M/R²",
+      "latex": "g = G\\,\\frac{M}{R^2}",
+      "meaning": "acceleration due to gravity on the surface of a planet",
+      "units": "M in kg, R in m, g in m/s²",
+      "when": "at the surface; higher up, use the distance to the center"
+    },
+    {
+      "topic": "physics-coulombs-law-the-force-between-charges",
+      "symbol": "F = k·❘q₁❘·❘q₂❘/r²",
+      "latex": "F = k\\,\\frac{|q_1|\\,|q_2|}{r^2}",
+      "meaning": "Coulomb's law: force between two charges",
+      "units": "F in N, q in C, r in m, k = 9 × 10⁹ N·m²/C²",
+      "when": "for two small charges in air or empty space"
+    },
+    {
+      "topic": "physics-the-magnetism-of-a-current",
+      "symbol": "F = B·I·L",
+      "latex": "F = B\\,I\\,L",
+      "meaning": "force of a magnetic field on a straight wire with a current",
+      "units": "F in N, B in T, I in A, L in m",
+      "when": "when the wire is perpendicular to the field"
+    },
+    {
+      "topic": "physics-ohms-law",
+      "symbol": "V = I·R",
+      "latex": "V = I\\,R",
+      "meaning": "Ohm's law: voltage equals current times resistance",
+      "units": "V in V, I in A, R in Ω",
+      "when": "for metals and resistors at a constant temperature"
+    },
+    {
+      "topic": "physics-what-the-resistance-of-a-wire-depends-on",
+      "symbol": "R = ρ·L/A",
+      "latex": "R = \\rho\\,\\frac{L}{A}",
+      "meaning": "resistance of a wire: grows with its length and shrinks with its cross section",
+      "units": "R in Ω, ρ in Ω·m, L in m, A in m²",
+      "when": "for a wire of even thickness, at a fixed temperature"
+    },
+    {
+      "topic": "physics-series-circuits-step-by-step",
+      "symbol": "R_eq = R₁ + R₂ + R₃",
+      "latex": "R_{eq} = R_1 + R_2 + R_3",
+      "meaning": "equivalent resistance in series: one resistor that could replace them all",
+      "units": "R in Ω",
+      "when": "when all of them are on a single path"
+    },
+    {
+      "topic": "physics-parallel-circuits-step-by-step",
+      "symbol": "1/R_eq = 1/R₁ + 1/R₂",
+      "latex": "\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2}",
+      "meaning": "equivalent resistance in parallel",
+      "units": "R in Ω",
+      "when": "when both ends of every component are joined to the same two points"
+    },
+    {
+      "topic": "physics-electric-power-and-the-electricity-bill",
+      "symbol": "P = V·I",
+      "latex": "P = V\\,I",
+      "meaning": "electric power: energy used each second",
+      "units": "P in W, V in V, I in A",
+      "when": "for any device; in a resistor also P = I²·R = V²/R"
+    },
+    {
+      "topic": "physics-electric-power-and-the-electricity-bill",
+      "symbol": "E = P·t",
+      "latex": "E = P\\,t",
+      "meaning": "electrical energy used in a time t",
+      "units": "E in J with P in W and t in s; E in kWh with P in kW and t in h",
+      "when": "for a device that works at a constant power"
+    },
+    {
+      "topic": "physics-from-the-power-plant-to-the-wall-outlet",
+      "symbol": "V₁/V₂ = N₁/N₂",
+      "latex": "\\frac{V_1}{V_2} = \\frac{N_1}{N_2}",
+      "meaning": "transformer: the voltages are in the same ratio as the turns of the coils",
+      "units": "V in V, N is a number",
+      "when": "with alternating current, and without losses"
+    },
+    {
+      "topic": "physics-energy-changes-with-numbers",
+      "symbol": "K = ½·m·v²",
+      "latex": "K = \\frac{1}{2}\\,m\\,v^2",
+      "meaning": "kinetic energy: the energy of a body that moves",
+      "units": "K in J, m in kg, v in m/s",
+      "when": "at speeds far below that of light"
+    },
+    {
+      "topic": "physics-energy-changes-with-numbers",
+      "symbol": "U = m·g·h",
+      "latex": "U = m\\,g\\,h",
+      "meaning": "gravitational potential energy: what you stored by lifting the body",
+      "units": "U in J, m in kg, g in m/s², h in m",
+      "when": "near the ground, with h measured from the level you choose as zero"
+    },
+    {
+      "topic": "physics-energy-changes-with-numbers",
+      "symbol": "K₁ + U₁ = K₂ + U₂",
+      "latex": "K_1 + U_1 = K_2 + U_2",
+      "meaning": "conservation of mechanical energy between two moments",
+      "units": "all in J",
+      "when": "when friction and air resistance are so small that you can ignore them"
+    },
+    {
+      "topic": "physics-temperature-scales-celsius-kelvin-and-fahrenheit",
+      "symbol": "T(K) = T(°C) + 273",
+      "latex": "T_K = T_C + 273",
+      "meaning": "from Celsius to kelvin",
+      "units": "K and °C",
+      "when": "always; use 273.15 if you need more precision"
+    },
+    {
+      "topic": "physics-temperature-scales-celsius-kelvin-and-fahrenheit",
+      "symbol": "T(°F) = 1.8·T(°C) + 32",
+      "latex": "T_F = 1.8\\,T_C + 32",
+      "meaning": "from Celsius to Fahrenheit",
+      "units": "°F and °C",
+      "when": "always; the other way, subtract 32 and then divide by 1.8"
+    },
+    {
+      "topic": "physics-echoes-sonar-and-ultrasound",
+      "symbol": "d = v·t/2",
+      "latex": "d = \\frac{v\\,t}{2}",
+      "meaning": "distance to an obstacle from the time of its echo",
+      "units": "v in m/s, t in s, d in m",
+      "when": "when t is the time there and back, and the source doesn't move"
+    },
+    {
+      "topic": "physics-shadows-eclipses-and-flat-mirrors",
+      "symbol": "θᵢ = θᵣ",
+      "latex": "\\theta_i = \\theta_r",
+      "meaning": "law of reflection: the angle of incidence equals the angle of reflection",
+      "units": "degrees",
+      "when": "with both angles measured from the normal and not from the mirror"
     },
     {
       "topic": "physics-checking-an-equation-by-its-units-dimensional-analysis",

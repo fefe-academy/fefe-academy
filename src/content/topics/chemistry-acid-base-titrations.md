@@ -5,7 +5,7 @@ subject: chemistry
 unit: "G"
 order: 10
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "One drop turns the flask pink, and you know the concentration to three figures. Follow the whole curve, choose the indicator and avoid the classic mistakes."

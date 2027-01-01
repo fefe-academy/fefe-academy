@@ -5,7 +5,7 @@ subject: biology
 unit: "D"
 order: 8
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Clear facts about how a pregnancy begins, how it can be avoided and how to protect yourself from infections. No scares, no myths and no embarrassment."

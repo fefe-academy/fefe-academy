@@ -5,7 +5,7 @@ subject: chemistry
 unit: "I"
 order: 7
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Two molecules join and a drop of water falls out. An alcohol climbs the staircase of oxidation. With these two ideas you have perfume, polyester and a rusty apple."

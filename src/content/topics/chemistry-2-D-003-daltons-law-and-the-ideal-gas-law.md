@@ -2,7 +2,7 @@
 title: "Dalton's Law and the Ideal Gas Law"
 level: 2
 subject: chemistry
-unit: "D"
+unit: "B"
 order: 4
 status: "available"
 updated: "2026-12-31"

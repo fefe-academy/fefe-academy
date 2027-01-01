@@ -2,7 +2,7 @@
 title: "Newton's Three Laws, Seen Again"
 level: 2
 subject: physics
-unit: "D"
+unit: "C"
 order: 1
 status: "available"
 updated: "2026-12-31"

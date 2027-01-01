@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 3
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "A cliff is a detective story with the pages in order, if you know how to read it. Learn the rules and solve your first cases."

@@ -2,7 +2,7 @@
 title: "Functional Groups and the Giant Molecules Made from Them"
 level: 2
 subject: chemistry
-unit: "F"
+unit: "H"
 order: 3
 status: "available"
 updated: "2026-12-31"

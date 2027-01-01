@@ -2,7 +2,7 @@
 title: "Molar Mass and Moles of Substances"
 level: 2
 subject: chemistry
-unit: "C"
+unit: "F"
 order: 3
 status: "available"
 updated: "2026-12-31"

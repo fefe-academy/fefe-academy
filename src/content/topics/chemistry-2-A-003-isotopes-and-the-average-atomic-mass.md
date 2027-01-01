@@ -2,8 +2,8 @@
 title: "Isotopes and the Average Atomic Mass"
 level: 2
 subject: chemistry
-unit: "A"
-order: 3
+unit: "D"
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -5,7 +5,7 @@ subject: maths
 unit: "B"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "When the unknown is an exponent, make the bases equal or take logarithms. When it is inside a logarithm, join everything into one and check that it exists."

@@ -5,7 +5,7 @@ subject: geology
 unit: "D"
 order: 1
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Why there are deserts at 30° north, why hurricanes spin and why it rains on one side of the mountains and not on the other. A machine with one engine, the Sun, and one complication: that the Earth turns."

@@ -5,7 +5,7 @@ subject: geology
 unit: "A"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Oceans are born, grow old and close, and continents meet up again every 500 million years. The biography of an ocean in six chapters, all of them open for visits today."

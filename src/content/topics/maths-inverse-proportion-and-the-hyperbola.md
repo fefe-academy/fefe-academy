@@ -5,7 +5,7 @@ subject: maths
 unit: "E"
 order: 4
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Double one quantity and the other is cut in half. That rule draws a hyperbola, with two branches that approach the axes and never touch them."

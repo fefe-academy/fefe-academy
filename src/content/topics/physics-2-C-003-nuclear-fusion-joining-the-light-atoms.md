@@ -2,7 +2,7 @@
 title: "Nuclear Fusion: Joining the Light Atoms"
 level: 2
 subject: physics
-unit: "C"
+unit: "I"
 order: 3
 status: "available"
 updated: "2026-12-31"

@@ -2,7 +2,7 @@
 title: "Radioactive Decay: When a Nucleus Decides to Change"
 level: 2
 subject: physics
-unit: "C"
+unit: "I"
 order: 1
 status: "available"
 updated: "2026-12-31"

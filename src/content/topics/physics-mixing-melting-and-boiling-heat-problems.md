@@ -5,7 +5,7 @@ subject: physics
 unit: "F"
 order: 2
 status: "available"
-updated: "2026-12-31"
+updated: "2027-01-01"
 video: null
 duration: null
 cover: "Ice in warm water, steam in cold water, metals in calorimeters. Calculate the final state when there is a change of state in the middle, and decide first which state it is."
