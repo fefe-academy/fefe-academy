@@ -3,7 +3,7 @@ title: "The Types of Plate Boundary and What Each One Makes"
 level: 3
 subject: geology
 unit: "B"
-order: 2
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

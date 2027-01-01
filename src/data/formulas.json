@@ -9466,6 +9466,110 @@
       "when": "when you compare two earthquakes"
     },
     {
+      "topic": "geology-seismic-waves-and-the-earths-interior",
+      "symbol": "d",
+      "latex": "d = \\frac{v \\cdot t}{2}",
+      "meaning": "depth of a boundary; v is the speed and t the time for the way down and back",
+      "units": "km",
+      "when": "for reflections straight up and down"
+    },
+    {
+      "topic": "geology-isostasy-why-mountains-float",
+      "symbol": "r",
+      "latex": "r = \\frac{\\rho_c}{\\rho_m - \\rho_c}\\cdot h",
+      "meaning": "depth of the root; ρ_c is the density of the crust, ρ_m that of the mantle and h the height of the mountains",
+      "units": "km",
+      "when": "for large mountain ranges in balance"
+    },
+    {
+      "topic": "geology-the-ocean-floor-that-spreads",
+      "symbol": "v",
+      "latex": "v = \\frac{d}{t}",
+      "meaning": "half the spreading rate; d is the distance of a stripe from the ridge and t its age",
+      "units": "km/Myr = mm/year",
+      "when": "for one side; the whole ocean widens by 2v"
+    },
+    {
+      "topic": "geology-the-ocean-floor-that-spreads",
+      "symbol": "h",
+      "latex": "h = 2500 + 350\\cdot\\sqrt{t}",
+      "meaning": "depth of the ocean floor; t is its age in millions of years",
+      "units": "m",
+      "when": "for ocean floor younger than about 80 million years"
+    },
+    {
+      "topic": "geology-folds-when-rock-bends",
+      "symbol": "h",
+      "latex": "h = s \\cdot \\sin\\alpha",
+      "meaning": "true thickness of a layer; s is the width of the outcrop on flat ground and α the dip",
+      "units": "m",
+      "when": "for tilted layers on level ground"
+    },
+    {
+      "topic": "geology-folds-when-rock-bends",
+      "symbol": "e",
+      "latex": "e = \\frac{l_0 - l}{l_0}\\cdot 100\\%",
+      "meaning": "shortening; l₀ is the length of the folded layer and l the width of the region today",
+      "units": "%",
+      "when": "for fold mountains"
+    },
+    {
+      "topic": "geology-faults-when-rock-breaks",
+      "symbol": "s",
+      "latex": "s = \\frac{h}{\\sin\\delta}",
+      "meaning": "slip along the fault; h is the vertical offset and δ the dip of the fault",
+      "units": "m",
+      "when": "for normal and reverse faults"
+    },
+    {
+      "topic": "geology-faults-when-rock-breaks",
+      "symbol": "M₀",
+      "latex": "M_0 = \\mu \\cdot A \\cdot s",
+      "meaning": "seismic moment; μ is the stiffness of the rock (about 3·10¹⁰ Pa), A the area of the break and s the slip",
+      "units": "N·m",
+      "when": "for any earthquake"
+    },
+    {
+      "topic": "geology-faults-when-rock-breaks",
+      "symbol": "M",
+      "latex": "M = \\frac{2}{3}\\cdot\\left(\\log M_0 - 9.1\\right)",
+      "meaning": "magnitude from the seismic moment",
+      "units": "no unit",
+      "when": "moment magnitude"
+    },
+    {
+      "topic": "geology-topographic-maps-and-profiles",
+      "symbol": "d",
+      "latex": "d = m \\cdot M",
+      "meaning": "real distance; m is the distance on the map and M the scale number",
+      "units": "same as on the map, then convert",
+      "when": "for any map"
+    },
+    {
+      "topic": "geology-topographic-maps-and-profiles",
+      "symbol": "g",
+      "latex": "g = \\frac{\\Delta h}{d}\\cdot 100\\%",
+      "meaning": "gradient; Δh is the difference in height and d the horizontal distance",
+      "units": "%",
+      "when": "for trails, roads and slopes"
+    },
+    {
+      "topic": "geology-topographic-maps-and-profiles",
+      "symbol": "V",
+      "latex": "V = \\frac{M_h}{M_v}",
+      "meaning": "vertical exaggeration; M_h is the scale number of the horizontal axis and M_v that of the vertical axis",
+      "units": "no unit",
+      "when": "for profiles and cross-sections"
+    },
+    {
+      "topic": "geology-the-mesozoic-the-time-of-the-dinosaurs",
+      "symbol": "v",
+      "latex": "v = 0.25\\cdot\\sqrt{g}\\cdot s^{1.67}\\cdot h^{-1.17}",
+      "meaning": "speed; s is the length of a stride (the same foot twice) and h the height of the hip",
+      "units": "m/s",
+      "when": "estimate for running and walking animals"
+    },
+    {
       "topic": "geology-the-wilson-cycle",
       "symbol": "t = L/(v₁ + v₂)",
       "latex": "t = \\frac{L}{v_1+v_2}",

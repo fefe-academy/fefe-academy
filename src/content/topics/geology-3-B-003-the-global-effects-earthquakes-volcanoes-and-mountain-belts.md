@@ -3,7 +3,7 @@ title: "Global Effects: Earthquakes, Volcanoes, Mountain Belts"
 level: 3
 subject: geology
 unit: "B"
-order: 3
+order: 7
 status: "available"
 updated: "2026-12-31"
 video: null

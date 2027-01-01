@@ -1347,12 +1347,30 @@
    "status": "verified"
   },
   {
+   "id": "geology-3-A",
+   "level": 3,
+   "subject": "geology",
+   "letter": "A",
+   "title": "Inside the Earth",
+   "order": 1,
+   "status": "verified"
+  },
+  {
    "id": "geology-3-B",
    "level": 3,
    "subject": "geology",
    "letter": "B",
    "title": "Plate Tectonics and the Shaping of the Continents",
    "order": 2,
+   "status": "verified"
+  },
+  {
+   "id": "geology-3-C",
+   "level": 3,
+   "subject": "geology",
+   "letter": "C",
+   "title": "Rocks Under Pressure",
+   "order": 3,
    "status": "verified"
   },
   {
@@ -1380,6 +1398,15 @@
    "letter": "F",
    "title": "Reading the Earth's History: Rock Columns and Dating",
    "order": 6,
+   "status": "verified"
+  },
+  {
+   "id": "geology-3-G",
+   "level": 3,
+   "subject": "geology",
+   "letter": "G",
+   "title": "The Story of the Earth",
+   "order": 7,
    "status": "verified"
   },
   {
