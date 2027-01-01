@@ -71,7 +71,7 @@ If a function's periodic, you draw one period and copy it. If it's even or odd, 
 
 **Is x⁴ + 7 even or odd?** Even. Only even powers, and the 7 counts as an even one, too.
 
-**f is odd and f(4) = −9. What's f(−4)?** 9. The sign flips.
+**The function f is odd and f(4) = −9. What's f(−4)?** 9. The sign flips.
 
 **How do you measure the period on a graph?** From one peak to the next peak, or between any two matching points next to each other.
 

@@ -21,7 +21,7 @@ $$
 - $b$ is the **y-intercept**, the starting value. It's what you've got at $x = 0$.
 - $m$ is the **slope**: how much $y$ changes when $x$ grows by 1.
 
-**Example 1.** The taxi: $y = 1.8x + 3.5$. For 10 km, that's $18 + 3.50 = \$21.50$. And how far can you go with \$30? $1.8x = 26.5$, so about 14.7 km.
+**Example 1.** The taxi: $y = 1.8x + 3.5$. For 10 km, that's $18 + 3.50 = \text{\textdollar}21.50$. And how far can you go with \$30? $1.8x = 26.5$, so about 14.7 km.
 
 ## Drawing it in ten seconds
 

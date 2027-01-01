@@ -20,7 +20,7 @@ You roll two dice. For a double, you get \$10, for a sum of 7 you get \$5, other
 <details>
 <summary>Solution</summary>
 
-$\frac16\cdot10 + \frac16\cdot5 = \$2.50$.
+$\frac16\cdot10 + \frac16\cdot5 = \text{\textdollar}2.50$.
 
 </details>
 

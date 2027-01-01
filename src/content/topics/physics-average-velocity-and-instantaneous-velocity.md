@@ -69,7 +69,7 @@ $$
 
 To go from km/h to m/s, divide by 3.6. To go back, multiply by 3.6. So 90 km/h is 25 m/s. In one second of looking at your phone, a car on the highway travels the length of a swimming pool.
 
-Think of it with money. If you buy three sandwiches at $2 and one at $6, the average price isn't $4. You paid $12 for four sandwiches, so it's $3. The hours on the road do the same job as the sandwiches: you have to count how many there are of each.
+Think of it with money. If you buy three sandwiches at \$2 and one at \$6, the average price isn't \$4. You paid \$12 for four sandwiches, so it's \$3. The hours on the road do the same job as the sandwiches: you have to count how many there are of each.
 
 ## Your turn
 

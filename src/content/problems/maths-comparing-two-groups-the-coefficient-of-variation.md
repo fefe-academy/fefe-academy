@@ -37,7 +37,7 @@ Tom 1.5, Kim $\frac{13}{6} \approx 2.17$, Joy 1.2. Kim, Tom, Joy. Tom would've n
 
 ### 4. Everybody gets a raise
 
-In a company, the mean salary's \$2,000 and $\sigma = \$400$. The boss can give everybody \$200 more, or everybody 10% more. Both cost the same. What happens to $\bar{x}$, $\sigma$ and CV? Which one makes salaries more equal?
+In a company, the mean salary's \$2,000 and $\sigma = \text{\textdollar}400$. The boss can give everybody \$200 more, or everybody 10% more. Both cost the same. What happens to $\bar{x}$, $\sigma$ and CV? Which one makes salaries more equal?
 
 <details>
 <summary>Solution</summary>

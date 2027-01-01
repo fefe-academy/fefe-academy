@@ -100,7 +100,7 @@ The $C$ cancels out, so you can leave it away here.
 
 **What sign does an area below the axis get?** A minus.
 
-**What's the area under the graph of the speed?** The distance.
+**What's the area under the graph of the speed?** The distance covered between the two moments.
 
 ## What to take away
 

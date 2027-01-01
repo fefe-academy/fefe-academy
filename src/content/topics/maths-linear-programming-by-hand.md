@@ -36,7 +36,7 @@ The points where $F$ has a given value form a straight line. All those lines are
 | --- | --- | --- | --- |
 | Carpentry (h) | 4 | 3 | 240 |
 | Painting (h) | 2 | 1 | 100 |
-| Profit ($) | 70 | 50 | |
+| Profit (\$) | 70 | 50 | |
 
 $$
 \begin{cases} 4x + 3y \leq 240 \\ 2x + y \leq 100 \\ y \leq 60 \\ x \geq 0, \ y \geq 0 \end{cases} \qquad F = 70x + 50y

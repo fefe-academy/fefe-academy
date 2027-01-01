@@ -72,7 +72,7 @@ One more thing that a drawing can tell you. How often does $f(x) = 350$ happen o
 
 **Can a relative maximum be lower than a relative minimum?** Yes, if they're in different places. A hill in a deep valley can be lower than a hollow high in the mountains.
 
-**f(2) = 7 and f(6) = 15. What's the average rate of change?** 2. That's 8 divided by 4.
+**A function has f(2) = 7 and f(6) = 15. What's the average rate of change?** 2. That's 8 divided by 4.
 
 **What does a negative rate of change mean?** At the end, the value's smaller than it was at the start.
 

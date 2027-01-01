@@ -76,7 +76,7 @@ Look at the sign at the end. If a diver comes out at $+30$ m, something's gone w
 
 **How do you calculate a change?** New position minus old position.
 
-**An account loses $30 a month. What does −3 × (−30) mean?** Three months ago there was \$90 more in it.
+**An account loses \$30 a month. What does −3 × (−30) mean?** Three months ago there was \$90 more in it.
 
 **A diver at −18 m comes up 7 m. Where are they?** At −11 m: $-18 + 7 = -11$.
 

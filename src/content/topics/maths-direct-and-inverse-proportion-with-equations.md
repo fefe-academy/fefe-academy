@@ -80,7 +80,7 @@ Sometimes a quantity isn't proportional to $x$, but to $x^2$. The area of a pizz
 
 **How do you recognize an inverse proportion?** All the products x · y are equal. If one gets three times as big, the other drops to a third.
 
-**y is proportional to x, and y = 12 for x = 8. What's y for x = 20?** k = 12/8 = 1.5, so y = 1.5 · 20 = 30.
+**The amount y is proportional to x, and y = 12 for x = 8. What's y for x = 20?** k = 12/8 = 1.5, so y = 1.5 · 20 = 30.
 
 **5 pumps empty a pool in 6 hours. How long do 3 pumps take?** k = 5 · 6 = 30 hours of pumping, and 30/3 = 10 hours.
 

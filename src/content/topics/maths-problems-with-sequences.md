@@ -82,7 +82,7 @@ The other solution of the equation is $-20$, and nobody reads for negative twent
 
 **"Every month 20 percent more." Arithmetic or geometric?** Geometric, with the ratio 1.2. The amount that's added keeps growing.
 
-**a₁ = 6, d = 5. What's the sum of the first 20 terms?** a₂₀ = 101, so the sum is 20 · 107 / 2 = 1,070.
+**A sequence has a₁ = 6, d = 5. What's the sum of the first 20 terms?** a₂₀ = 101, so the sum is 20 · 107 / 2 = 1,070.
 
 **In a geometric sequence a₁ = 4 and a₄ = 108. What's r?** 3, because three steps multiply by 27.
 

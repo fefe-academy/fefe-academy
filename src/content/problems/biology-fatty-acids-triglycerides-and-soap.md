@@ -48,11 +48,11 @@ A ruby-throated hummingbird (3.0 g) puts on 2.0 g of fat before it flies 900 km 
 
 ### 5. The oil dealer
 
-A sample is sold as olive oil (iodine number 84). Sunflower oil has 130, and palm oil 52. The sample has 98. (a) If it's olive oil with sunflower oil, how much of it is there? (b) A clever cheat mixes sunflower and palm oil so that the number comes out at 84. What's the ratio? (c) How many degrees does such a mixture still give away when it's cooled? (d) The dealer now uses *high-oleic* sunflower oil with the iodine number 85. What could the lab look at instead? (e) 1,000 L of olive oil cost $9,000, sunflower oil $1,500. What does a cheat earn per liter at 30%?
+A sample is sold as olive oil (iodine number 84). Sunflower oil has 130, and palm oil 52. The sample has 98. (a) If it's olive oil with sunflower oil, how much of it is there? (b) A clever cheat mixes sunflower and palm oil so that the number comes out at 84. What's the ratio? (c) How many degrees does such a mixture still give away when it's cooled? (d) The dealer now uses *high-oleic* sunflower oil with the iodine number 85. What could the lab look at instead? (e) 1,000 L of olive oil cost \$9,000, sunflower oil \$1,500. What does a cheat earn per liter at 30%?
 
 <details>
 <summary>Solution</summary>
 
-(a) $84 + 46x = 98$, $x = 30\%$. (b) $130x + 52(1-x) = 84$, $x = 0.41$: 41% sunflower, 59% palm. (c) Palm oil contains a lot of palmitic acid and turns cloudy in the refrigerator much earlier and thicker. One number doesn't show everything. (d) Small companions such as sterols, the isotopes of carbon, or exactly where the fatty acids sit on the glycerol. (e) $0.30\cdot7.50 = \$2.25$.
+(a) $84 + 46x = 98$, $x = 30\%$. (b) $130x + 52(1-x) = 84$, $x = 0.41$: 41% sunflower, 59% palm. (c) Palm oil contains a lot of palmitic acid and turns cloudy in the refrigerator much earlier and thicker. One number doesn't show everything. (d) Small companions such as sterols, the isotopes of carbon, or exactly where the fatty acids sit on the glycerol. (e) $0.30\cdot7.50 = \text{\textdollar}2.25$.
 
 </details>

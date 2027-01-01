@@ -51,7 +51,7 @@ The law of large numbers is about the **long run**. About the next throw, it say
 
 ## Where the numbers come from
 
-**Example 4.** In a region, 2,300 of 92,000 houses had a burst pipe in ten years. So the chance per house and year is about $\frac{2300}{92000 \cdot 10} = 0.25\%$. If the average damage is \$6,000, the insurance has to take at least $0.0025 \cdot 6000 = \$15$ per house and year, just for that. For one house, nobody can say what'll happen. For 92,000 houses, they can say it pretty exactly.
+**Example 4.** In a region, 2,300 of 92,000 houses had a burst pipe in ten years. So the chance per house and year is about $\frac{2300}{92000 \cdot 10} = 0.25\%$. If the average damage is \$6,000, the insurance has to take at least $0.0025 \cdot 6000 = \text{\textdollar}15$ per house and year, just for that. For one house, nobody can say what'll happen. For 92,000 houses, they can say it pretty exactly.
 
 **Example 5. Simulation.** How likely is it that among 5 people, two are born on the same day of the week? You could calculate it. Or you let a computer draw five numbers from 1 to 7, ten thousand times, and count how often two are the same. It'd say something like 0.85. The exact value is $1 - \frac{7 \cdot 6 \cdot 5 \cdot 4 \cdot 3}{7^5} \approx 0.850$. Engineers, doctors and weather services do it like that every day, when a formula would be too complicated.
 

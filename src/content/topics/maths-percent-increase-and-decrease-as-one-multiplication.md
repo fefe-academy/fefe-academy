@@ -100,7 +100,7 @@ So before you calculate, write down which of the three you've got. It takes five
 
 **What does the factor 1.3 mean?** 30% more. 130% of the old value.
 
-**After a rise of 20%, something costs $60. What did it cost before?** 60 ÷ 1.2 = 50 dollars.
+**After a rise of 20%, something costs \$60. What did it cost before?** 60 ÷ 1.2 = 50 dollars.
 
 **From 80 to 100: how many percent is that?** 25% more, since 100/80 = 1.25.
 

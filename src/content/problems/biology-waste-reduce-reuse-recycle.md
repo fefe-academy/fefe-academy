@@ -64,6 +64,6 @@ In a country without a deposit, 40% of the bottles come back, and with one, it's
 <details>
 <summary>Solution</summary>
 
-(a) 75,000 t and 10,000 t. (b) 1.7 and 12.5 times. (c) 2.6% and 71.6%. (d) Collecting: $4.6\cdot 10^9\cdot 0.02 = \$92$ million. Savings: $115{,}000\text{ t}\cdot 400 = \$46$ million. No, not by itself. What's missing: cleaning up streets and beaches, damage at sea, CO₂, and deposits that nobody claims.
+(a) 75,000 t and 10,000 t. (b) 1.7 and 12.5 times. (c) 2.6% and 71.6%. (d) Collecting: $4.6\cdot 10^9\cdot 0.02 = \text{\textdollar}92$ million. Savings: $115{,}000\text{ t}\cdot 400 = \text{\textdollar}46$ million. No, not by itself. What's missing: cleaning up streets and beaches, damage at sea, CO₂, and deposits that nobody claims.
 
 </details>

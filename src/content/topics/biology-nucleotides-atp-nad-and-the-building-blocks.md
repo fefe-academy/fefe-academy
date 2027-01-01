@@ -44,7 +44,7 @@ In a cell, there's much more ATP than ADP, so it's even about −50 kJ/mol.
 
 ![A wheel: on the left, ADP and phosphate are joined with energy from food or light; on the right, ATP is split and drives movement, pumping, building and light.](/figures/atp-wheel.svg)
 
-Why doesn't the cell simply burn glucose directly? Glucose is a $100 bill. For an enzyme that only needs a quarter's worth, that's too much. ATP is small change that every machine takes.
+Why doesn't the cell simply burn glucose directly? Glucose is a \$100 bill. For an enzyme that only needs a quarter's worth, that's too much. ATP is small change that every machine takes.
 
 ## The electron taxis: NAD⁺ and FAD
 

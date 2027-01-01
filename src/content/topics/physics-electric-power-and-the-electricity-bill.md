@@ -49,10 +49,10 @@ $$
 
 Don't be fooled by the name. It's kilowatts **times** hours and not "per hour".
 
-**Example.** Let's settle the contest, at $0.20 per kilowatt-hour.
+**Example.** Let's settle the contest, at \$0.20 per kilowatt-hour.
 
-- Dryer: 2 kW for 5 min a day. In 30 days: $2 \times \frac{5}{60} \times 30 = 5$ kWh, which costs $1.00.
-- Lamp: 0.008 kW for 5 h a day. In 30 days: $0.008 \times 5 \times 30 = 1.2$ kWh, which costs $0.24.
+- Dryer: 2 kW for 5 min a day. In 30 days: $2 \times \frac{5}{60} \times 30 = 5$ kWh, which costs \$1.00.
+- Lamp: 0.008 kW for 5 h a day. In 30 days: $0.008 \times 5 \times 30 = 1.2$ kWh, which costs \$0.24.
 
 The dryer wins, but what about the router, 10 W, that nobody ever switches off? $0.010 \times 24 \times 30 = 7.2$ kWh. It costs more than the dryer. Small things that never rest add up.
 

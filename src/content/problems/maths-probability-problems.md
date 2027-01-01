@@ -9,7 +9,7 @@ At a school fair, you pay \$2 and draw one of 50 slips. 1 wins \$20, 4 win \$5, 
 <details>
 <summary>Solution</summary>
 
-$\frac{20 + 20 + 20}{50} = \$1.20$. The school earns $100 - 60 = \$40$. Fair would be \$1.20.
+$\frac{20 + 20 + 20}{50} = \text{\textdollar}1.20$. The school earns $100 - 60 = \text{\textdollar}40$. Fair would be \$1.20.
 
 </details>
 

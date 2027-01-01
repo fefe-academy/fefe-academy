@@ -80,7 +80,7 @@ You can use it to find the **middle** as well. Between $-3$ and 5 there are 8 st
 
 **For tug-of-war with numbers.** When you add a positive and a negative number, the one with the bigger absolute value wins. In $-12 + 5$, the 12 is stronger than the 5, so the result is negative. You'll need that in a moment, when you learn to add integers.
 
-**For comparing sizes.** A bill of $-\$500$ is a bigger deal than one of $-\$5$. As a number, $-500$ is smaller. But its absolute value is bigger, and that's the one that hurts.
+**For comparing sizes.** A bill of $-\text{\textdollar}500$ is a bigger deal than one of $-\text{\textdollar}5$. As a number, $-500$ is smaller. But its absolute value is bigger, and that's the one that hurts.
 
 ## Your turn
 

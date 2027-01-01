@@ -30,7 +30,7 @@ Why so few? Because it's about **pairs**, and not about people. With 23 people, 
 
 Multiply what you win by its probability, and add everything up. That's the **expected value**, what you get on average in the long run. A game's fair if that's as much as you pay.
 
-**Example 2.** You pay \$1 and throw two dice. For a sum of 7 you get \$4, for a double six \$10, and otherwise nothing. $4 \cdot \frac{6}{36} + 10 \cdot \frac{1}{36} = \frac{34}{36} \approx \$0.94$. On average, you lose 6 cents a game. In a single evening, anything can happen. In a thousand games, you'll have lost about \$56.
+**Example 2.** You pay \$1 and throw two dice. For a sum of 7 you get \$4, for a double six \$10, and otherwise nothing. $4 \cdot \frac{6}{36} + 10 \cdot \frac{1}{36} = \frac{34}{36} \approx \text{\textdollar}0.94$. On average, you lose 6 cents a game. In a single evening, anything can happen. In a thousand games, you'll have lost about \$56.
 
 **Example 3.** Choosing 6 numbers out of 49: $\frac{6}{49} \cdot \frac{5}{48} \cdot \frac{4}{47} \cdot \frac{3}{46} \cdot \frac{2}{45} \cdot \frac{1}{44} = \frac{1}{13{,}983{,}816}$. If you played once a week, you'd have to wait 270,000 years on average. That's nearly as long as there have been people like us.
 
@@ -66,7 +66,7 @@ Of 2,097 people with a positive test, only 99 are really sick: **4.7%**. The hea
 
 **When is a game fair?** When the expected value of what you win is as much as what you pay.
 
-**You win $12 with a probability of 1/4. What's a fair price?** $3.
+**You win \$12 with a probability of 1/4. What's a fair price?** \$3.
 
 **Why can a positive test for a rare disease still mean that you're probably healthy?** There are so many healthy people that their few false alarms are more than all the real cases.
 

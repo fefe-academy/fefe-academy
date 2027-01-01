@@ -94,7 +94,7 @@ Sensitive scales notice if there's more or less mass beneath them. Today, **sate
 
 **Why do mountains have roots?** Their weight has to be balanced by light crust that reaches down into the heavy mantle.
 
-**Why does land rise when it's eroded?** It gets lighter, so it floats higher.
+**Why does land rise when it's eroded?** It gets lighter, so it floats higher on the mantle.
 
 **Why is Scandinavia rising?** The ice that pressed it down has melted, and the mantle is slowly flowing back.
 

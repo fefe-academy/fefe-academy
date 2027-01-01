@@ -48,7 +48,7 @@ An amylopectin has 6,000 glucoses. On average, one in 25 starts a branch. (a) Ho
 
 ### 5. Ethanol from straw
 
-Straw is 40% cellulose. Enzymes split it into glucose, and yeast turns it into ethanol (C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂). (a) How much cellulose is in 1.0 t of straw? (b) How much glucose does it give? (Each unit of 162 takes up a water.) (c) How much ethanol at 85% of the theoretical yield ($M = 46$)? (d) How many liters is that (0.79 kg/L)? (e) The enzymes cost $0.15 per liter of ethanol, and corn starch needs ten times less enzyme. Explain this with the structure. (f) Why is it still worth trying?
+Straw is 40% cellulose. Enzymes split it into glucose, and yeast turns it into ethanol (C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂). (a) How much cellulose is in 1.0 t of straw? (b) How much glucose does it give? (Each unit of 162 takes up a water.) (c) How much ethanol at 85% of the theoretical yield ($M = 46$)? (d) How many liters is that (0.79 kg/L)? (e) The enzymes cost \$0.15 per liter of ethanol, and corn starch needs ten times less enzyme. Explain this with the structure. (f) Why is it still worth trying?
 
 <details>
 <summary>Solution</summary>

@@ -15,25 +15,25 @@ $I = \frac{2{,}200}{230} = 9.6$ A. $R = \frac{230^2}{2{,}200} = 24\ \Omega$.
 
 ### 2. A month of a fridge
 
-A fridge has a 120 W motor that runs 8 h a day in total. How much does it cost in 30 days at $0.20 per kWh?
+A fridge has a 120 W motor that runs 8 h a day in total. How much does it cost in 30 days at \$0.20 per kWh?
 
 <details>
 <summary>Solution</summary>
 
-$0.120 \times 8 \times 30 = 28.8$ kWh. Cost: $5.76.
+$0.120 \times 8 \times 30 = 28.8$ kWh. Cost: \$5.76.
 
 </details>
 
 ### 3. Is it worth changing?
 
-A house has 10 old bulbs of 60 W, used 4 h a day. Each can be replaced by an 8 W LED that costs $3. With electricity at $0.20 per kWh, how long until the change pays for itself?
+A house has 10 old bulbs of 60 W, used 4 h a day. Each can be replaced by an 8 W LED that costs \$3. With electricity at \$0.20 per kWh, how long until the change pays for itself?
 
 <details>
 <summary>Solution</summary>
 
-Each day it saves $10 \times 0.052 \times 4 = 2.08$ kWh, which is $0.416.
+Each day it saves $10 \times 0.052 \times 4 = 2.08$ kWh, which is \$0.416.
 
-The bulbs cost $30, so it takes $\frac{30}{0.416} = 72$ days. After that, it's all savings.
+The bulbs cost \$30, so it takes $\frac{30}{0.416} = 72$ days. After that, it's all savings.
 
 </details>
 
@@ -54,7 +54,7 @@ The weaker lamp shines more! The label is only true at its own voltage.
 
 ### 5. How long for the tea?
 
-A 2,000 W kettle warms 1.0 kg of water from 20 °C to 100 °C. Each kilogram needs 4,180 J for each degree. How long does it take, without losses? What does it cost at $0.20 per kWh?
+A 2,000 W kettle warms 1.0 kg of water from 20 °C to 100 °C. Each kilogram needs 4,180 J for each degree. How long does it take, without losses? What does it cost at \$0.20 per kWh?
 
 <details>
 <summary>Solution</summary>

@@ -43,7 +43,7 @@ $$
 P(x) = \begin{cases} 1.5x & 0 \leq x \leq 20 \\ 30 + 4(x - 20) & x > 20 \end{cases}
 $$
 
-For 26 m³: $30 + 24 = \$54$. You don't pay \$4 for all 26, only for the last 6. Lots of people get that wrong when they talk about taxes, too. If you get into a higher bracket, only the part above the limit is taxed more, so nobody loses money by earning a dollar more.
+For 26 m³: $30 + 24 = \text{\textdollar}54$. You don't pay \$4 for all 26, only for the last 6. Lots of people get that wrong when they talk about taxes, too. If you get into a higher bracket, only the part above the limit is taxed more, so nobody loses money by earning a dollar more.
 
 **Example 6.** And backward: a bill's \$82. How much water was it? That's more than \$30, so we're on the second piece: $30 + 4(x - 20) = 82$, $x - 20 = 13$, 33 m³.
 

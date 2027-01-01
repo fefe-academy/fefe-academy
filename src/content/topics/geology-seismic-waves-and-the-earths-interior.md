@@ -84,7 +84,7 @@ Why's the inner core solid although it's over 5,000 °C? Because of the pressure
 
 **What's the Moho?** The boundary between the crust and the mantle.
 
-**What did Inge Lehmann discover?** The solid inner core.
+**What did Inge Lehmann discover?** The solid inner core, in the middle of the liquid outer core.
 
 **Why must the core be very dense?** The Earth's average density is about twice that of the rocks at the surface.
 

@@ -42,7 +42,7 @@ A school collects 1,200 aluminum cans. Each one saves 2.0 MJ. a) How much energy
 <details>
 <summary>Solution</summary>
 
-a) $2{,}400$ MJ. b) $\frac{2{,}400}{3.6} = 667$ kWh, and $\frac{667}{0.5} = 1{,}333$ days. That's more than seven school years.
+a) $2{,}400$ MJ. b) $\frac{2{,}400}{3.6} = 667$ kWh, and $\frac{667}{0.5} = 1{,}333$ days. That's more than seven years of school days.
 
 </details>
 

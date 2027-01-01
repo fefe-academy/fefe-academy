@@ -53,6 +53,6 @@ A rod's length is $N(\mu, 0.5)$ mm. If it's shorter than 100 mm, it's scrap (los
 <details>
 <summary>Solution</summary>
 
-$\mu = 101$: $z = \mp2$: $0.0228(4 + 1) = \$0.114$. $\mu = 101.3$: short: $z = -2.6$: 0.0047; long: $z = 1.4$: 0.0808: $0.0188 + 0.0808 = \$0.0996$. The second.
+$\mu = 101$: $z = \mp2$: $0.0228(4 + 1) = \text{\textdollar}0.114$. $\mu = 101.3$: short: $z = -2.6$: 0.0047; long: $z = 1.4$: 0.0808: $0.0188 + 0.0808 = \text{\textdollar}0.0996$. The second.
 
 </details>

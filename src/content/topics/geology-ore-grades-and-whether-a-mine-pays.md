@@ -30,13 +30,13 @@ How does nature do that? Hot water in cracks, crystals that sink in magma, river
 
 ## What's a tonne worth?
 
-**Example 2.** Ore with 0.6% copper, 88% recovered, \$9,000 per tonne: $0.006\cdot 0.88\cdot 9000 = \$47.5$. With \$18 for mining and processing, \$29.5 are left. Looks great. But we've forgotten something.
+**Example 2.** Ore with 0.6% copper, 88% recovered, \$9,000 per tonne: $0.006\cdot 0.88\cdot 9000 = \text{\textdollar}47.5$. With \$18 for mining and processing, \$29.5 are left. Looks great. But we've forgotten something.
 
 ## The rock on top
 
 You have to take away the **waste** before you get to the ore.
 
-**Example 3.** $SR = 3$: for each tonne of ore, there are 3 tonnes of waste, at \$3 each. Costs: $4\cdot 3+15 = \$27$. Profit: \$20.5 per tonne of ore. At what ratio does it break even? $47.5-15-3-3\,SR = 0$, so $SR = 9.8$. Beyond that, people go underground or stop.
+**Example 3.** $SR = 3$: for each tonne of ore, there are 3 tonnes of waste, at \$3 each. Costs: $4\cdot 3+15 = \text{\textdollar}27$. Profit: \$20.5 per tonne of ore. At what ratio does it break even? $47.5-15-3-3\,SR = 0$, so $SR = 9.8$. Beyond that, people go underground or stop.
 
 ![An open pit in steps. The ore body slopes downward, and the deeper the pit gets, the more waste has to be removed on both sides.](/figures/pit-section.svg)
 
@@ -64,7 +64,7 @@ A mine costs billions before the first tonne comes out. \$100 in ten years aren'
 
 If the yearly profit is always the same: $NPV = -I+C\,\frac{1-(1+i)^{-n}}{i}$.
 
-**Example 5.** Investment: \$900 million. 8 million tonnes of ore a year at \$20.5: 164 million. Over 15 years at 8%: $164\cdot 8.56-900 = \$504$ million. It pays. If the copper price falls to \$7,000: 47.5 becomes 37.0, the profit \$10 per tonne, 80 million a year, and $NPV = -\$215$ million. Same mountain.
+**Example 5.** Investment: \$900 million. 8 million tonnes of ore a year at \$20.5: 164 million. Over 15 years at 8%: $164\cdot 8.56-900 = \text{\textdollar}504$ million. It pays. If the copper price falls to \$7,000: 47.5 becomes 37.0, the profit \$10 per tonne, 80 million a year, and $NPV = -\text{\textdollar}215$ million. Same mountain.
 
 ## What isn't in the bill
 

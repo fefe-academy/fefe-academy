@@ -47,7 +47,7 @@ $$
 
 Zeros: $x = -8$ and $x = 10$. So the vertex is in the middle, at $x = 1$: a price of \$4.50, 180 slices, and \$810. That's only \$10 more than before. The parabola's flat at the top, so near the best price it hardly matters.
 
-**Example 4.** But each slice costs the school \$1.50 to make. Now it's the profit that counts: $P(x) = (2.5 + 0.5x)(200 - 20x)$. Zeros: $-5$ and 10, so the middle's 2.5. Price \$5.25, 150 slices, and $3.75 \cdot 150 = \$562.50$. Before, it was $2.5 \cdot 200 = \$500$. With costs, the best price is always higher.
+**Example 4.** But each slice costs the school \$1.50 to make. Now it's the profit that counts: $P(x) = (2.5 + 0.5x)(200 - 20x)$. Zeros: $-5$ and 10, so the middle's 2.5. Price \$5.25, 150 slices, and $3.75 \cdot 150 = \text{\textdollar}562.50$. Before, it was $2.5 \cdot 200 = \text{\textdollar}500$. With costs, the best price is always higher.
 
 ## Numbers
 

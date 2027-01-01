@@ -79,7 +79,7 @@ It swings back and forth, and settles down at about 1.618034. That's the **golde
 
 **What two things does a recursive rule need?** A start, and a step that tells you how to get each term from the one before.
 
-**a₁ = 3, a_n = 2a_{n−1}. What's a₄?** 24. The terms are 3, 6, 12, 24.
+**A sequence has a₁ = 3, a_n = 2a_{n−1}. What's a₄?** 24. The terms are 3, 6, 12, 24.
 
 **What comes after 89 in the Fibonacci sequence?** 144, because 55 + 89 = 144.
 

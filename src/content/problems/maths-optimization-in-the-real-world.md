@@ -53,6 +53,6 @@ A project takes $\frac{900}n + 2n$ days with $n$ people (the more people there a
 <details>
 <summary>Solution</summary>
 
-Fastest: $n = \sqrt{450} = 21.2$: 21: 84.86 days. Cost of people: $200n\left(\frac{900}n + 2n\right) = 180{,}000 + 400n^2$: one person, who needs 902 days. With rent: $K = 180{,}000 + 400n^2 + \frac{7{,}200{,}000}n + 16{,}000n$: $K' = 800n + 16{,}000 - \frac{7{,}200{,}000}{n^2} = 0$: $n = 15.9$, so 16 people: $K = \$988{,}400$.
+Fastest: $n = \sqrt{450} = 21.2$: 21: 84.86 days. Cost of people: $200n\left(\frac{900}n + 2n\right) = 180{,}000 + 400n^2$: one person, who needs 902 days. With rent: $K = 180{,}000 + 400n^2 + \frac{7{,}200{,}000}n + 16{,}000n$: $K' = 800n + 16{,}000 - \frac{7{,}200{,}000}{n^2} = 0$: $n = 15.9$, so 16 people: $K = \text{\textdollar}988{,}400$.
 
 </details>

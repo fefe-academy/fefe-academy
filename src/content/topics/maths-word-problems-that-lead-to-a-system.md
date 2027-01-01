@@ -88,7 +88,7 @@ Ask yourself three things. What are the two unknowns, **with units**? What are t
 
 **How many equations do you need for two unknowns?** Two, and they have to say different things.
 
-**20 coins, dimes and quarters, are worth $3.20. What are the equations?** d + q = 20 for the number, and 10d + 25q = 320 for the cents.
+**20 coins, dimes and quarters, are worth \$3.20. What are the equations?** d + q = 20 for the number, and 10d + 25q = 320 for the cents.
 
 **A boat does 15 km/h and the river flows at 3 km/h. How fast is it upstream?** 12 km/h. Against the current, you subtract.
 

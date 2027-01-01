@@ -48,7 +48,7 @@ $$
 
 A family uses 3,500 kWh a year. That sounds like more than enough. But at noon they're at work, and in the evening it's dark.
 
-**Example 2. When's it paid for?** The system costs \$9,000. Of the 7,650 kWh, the family uses 2,000 itself (saves \$0.25 each) and sells 5,650 at \$0.06. That's $500 + 339 = \$839$ a year: 10.7 years. The panels last for 30.
+**Example 2. When's it paid for?** The system costs \$9,000. Of the 7,650 kWh, the family uses 2,000 itself (saves \$0.25 each) and sells 5,650 at \$0.06. That's $500 + 339 = \text{\textdollar}839$ a year: 10.7 years. The panels last for 30.
 
 ## Wind
 

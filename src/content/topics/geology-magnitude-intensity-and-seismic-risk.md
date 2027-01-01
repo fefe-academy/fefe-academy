@@ -58,7 +58,7 @@ Nobody can say "next Tuesday at four." Nobody has ever been able to. What you *c
 
 ## Risk isn't the same as hazard
 
-**Example 6.** Strong shaking: 0.3% per year. In the city, there are 50,000 apartments at \$150,000 each. In old brick buildings, 40% of the value would be lost, and in reinforced ones 5%. Old: $0.003\cdot 7.5\cdot 10^9\cdot 0.4 = \$9$ million a year. Reinforced: 1.1 million. You can't change the hazard. But you can change the other two.
+**Example 6.** Strong shaking: 0.3% per year. In the city, there are 50,000 apartments at \$150,000 each. In old brick buildings, 40% of the value would be lost, and in reinforced ones 5%. Old: $0.003\cdot 7.5\cdot 10^9\cdot 0.4 = \text{\textdollar}9$ million a year. Reinforced: 1.1 million. You can't change the hazard. But you can change the other two.
 
 **What saves lives:** steel in the walls, tall furniture screwed to the wall, rubber bearings under hospitals. And if it shakes: **drop, cover, hold on**. An early warning system gives you a few seconds, because P-waves and radio are faster than the S-waves that do the damage.
 

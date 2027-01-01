@@ -83,7 +83,7 @@ And if $k = 1$? Then the triangles have the same size, too. They're called **con
 
 **Where must the angle be for SAS?** Between the two sides that you compare.
 
-**k = 3. How much bigger are the angles?** Not at all. Angles don't change, only lengths do.
+**Two triangles are similar with k = 3. How much bigger are the angles?** Not at all. Angles don't change, only lengths do.
 
 **The height onto the hypotenuse cuts it into 2 and 8. How long is it?** 4, because 2 · 8 = 16.
 

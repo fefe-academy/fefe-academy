@@ -80,7 +80,7 @@ Some do neither. The sequence $d_n = (-1)^n \cdot n$ jumps up and down forever. 
 
 **What does a₇ mean?** The seventh term of the sequence, so the number at the seventh place.
 
-**a_n = 5n − 2. What's a₁₀?** 48. Put in 10 for n: 50 − 2.
+**A sequence has a_n = 5n − 2. What's a₁₀?** 48. Put in 10 for n: 50 − 2.
 
 **Find the rule: 9, 14, 19, 24…** a_n = 5n + 4. The difference is 5, and 5n is always 4 too small.
 

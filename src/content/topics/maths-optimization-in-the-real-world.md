@@ -26,11 +26,11 @@ But each loaf costs \$1.20 to make. So look at the **profit**: $P = (1.80 + 0.1x
 
 **Look at the limits.** If the café were only 2 km away, 2.68 wouldn't be allowed. Then the best way would be at the end of the interval: row straight to it. The derivative doesn't know anything about cafés.
 
-**Example 3.** A truck uses $\left(8 + \frac{v^2}{200}\right)$ liters per hour at a speed of $v$ km/h, fuel costs \$1.50 per liter and the driver earns \$30 an hour. What's the cheapest speed for 300 km? Cost per hour: $42 + 0.0075v^2$. Hours: $\frac{300}v$. $C = \frac{12{,}600}v + 2.25v$. $C' = 0$: $v^2 = 5600$: $v = 74.8$ km/h. $C = \$337$. Without the driver, it'd be 40 km/h. Time is money, and here you can see how much.
+**Example 3.** A truck uses $\left(8 + \frac{v^2}{200}\right)$ liters per hour at a speed of $v$ km/h, fuel costs \$1.50 per liter and the driver earns \$30 an hour. What's the cheapest speed for 300 km? Cost per hour: $42 + 0.0075v^2$. Hours: $\frac{300}v$. $C = \frac{12{,}600}v + 2.25v$. $C' = 0$: $v^2 = 5600$: $v = 74.8$ km/h. $C = \text{\textdollar}337$. Without the driver, it'd be 40 km/h. Time is money, and here you can see how much.
 
 ## Material and cost
 
-**Example 4.** A box with a square base and no lid should hold 4 m³. The bottom costs \$20 per square meter, the sides cost \$10. $h = \frac4{x^2}$: $C = 20x^2 + 40xh = 20x^2 + \frac{160}x$. $C' = 40x - \frac{160}{x^2} = 0$: $x = \sqrt[3]4 = 1.59$ m, $h = 1.59$ m, $C = \$151$.
+**Example 4.** A box with a square base and no lid should hold 4 m³. The bottom costs \$20 per square meter, the sides cost \$10. $h = \frac4{x^2}$: $C = 20x^2 + 40xh = 20x^2 + \frac{160}x$. $C' = 40x - \frac{160}{x^2} = 0$: $x = \sqrt[3]4 = 1.59$ m, $h = 1.59$ m, $C = \text{\textdollar}151$.
 
 There's a pattern here. In functions like $ax^2 + \frac bx$ or $ax + \frac bx$, one part grows and the other one shrinks. For $ax + \frac bx$, they're **equal** at the best point: $x = \sqrt{\frac ba}$. In Example 3: $12{,}600/74.8 = 168.4$ and $2.25\cdot74.8 = 168.4$ ✓. That's a quick check.
 
