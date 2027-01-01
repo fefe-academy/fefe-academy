@@ -3,7 +3,7 @@ title: "Environmental Impact and the Ecological Footprint"
 level: 4
 subject: biology
 unit: "H"
-order: 7
+order: 9
 status: "available"
 updated: "2027-01-01"
 video: null

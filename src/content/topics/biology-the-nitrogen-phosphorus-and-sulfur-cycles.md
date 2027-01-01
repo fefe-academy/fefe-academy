@@ -3,7 +3,7 @@ title: "The Nitrogen, Phosphorus and Sulfur Cycles"
 level: 4
 subject: biology
 unit: "H"
-order: 4
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

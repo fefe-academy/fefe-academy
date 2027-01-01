@@ -3,7 +3,7 @@ title: "The Loss of Biodiversity and the Problem of Waste"
 level: 4
 subject: biology
 unit: "H"
-order: 6
+order: 8
 status: "available"
 updated: "2026-12-31"
 video: null

@@ -3,7 +3,7 @@ title: "Ecological Pyramids and Energy"
 level: 4
 subject: biology
 unit: "H"
-order: 2
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

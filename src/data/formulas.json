@@ -7522,6 +7522,278 @@
       "when": "water moves toward the lower (more negative) Ψ; Ψ_p is the pressure inside the cell"
     },
     {
+      "topic": "biology-the-molecules-of-life-an-overview",
+      "symbol": "pH",
+      "latex": "pH = -\\log_{10}[H^+]",
+      "meaning": "acidity; [H⁺] is the concentration of hydrogen ions in mol/L",
+      "units": "no unit",
+      "when": "for any watery solution"
+    },
+    {
+      "topic": "biology-from-single-cells-to-multicellular-life",
+      "symbol": "S/V",
+      "latex": "\\frac{S}{V} = \\frac{6a^2}{a^3} = \\frac{6}{a}",
+      "meaning": "surface per volume; a is the side of the cube",
+      "units": "1/µm",
+      "when": "for cubes; for a sphere it's 3/r"
+    },
+    {
+      "topic": "biology-identifying-tissues-under-the-microscope",
+      "symbol": "size",
+      "latex": "\\text{size} = \\frac{\\text{diameter of the field}}{\\text{number that fit across}}",
+      "meaning": "real size of one cell; the field shrinks as the magnification grows",
+      "units": "µm",
+      "when": "for quick estimates at the microscope"
+    },
+    {
+      "topic": "biology-evolution-evidence-and-mechanisms",
+      "symbol": "p′",
+      "latex": "p' = \\frac{p\\,w_A}{p\\,w_A + q\\,w_a}",
+      "meaning": "frequency of variant A after one generation; w is the average number of young, q = 1 − p",
+      "units": "no unit",
+      "when": "when carriers have only one copy, as in bacteria"
+    },
+    {
+      "topic": "biology-phylogenetic-trees-and-how-to-read-them",
+      "symbol": "t",
+      "latex": "t = T\\cdot\\frac{d}{D}",
+      "meaning": "age of a node; d is its distance, D and T the distance and age of the calibrated node",
+      "units": "million years",
+      "when": "when mutations add up at an even rate"
+    },
+    {
+      "topic": "biology-how-bacteria-multiply-the-growth-curve",
+      "symbol": "N",
+      "latex": "N = N_0\\cdot 2^{t/g}",
+      "meaning": "number of bacteria after time t; N₀ at the start, g generation time",
+      "units": "cells (or cells/mL)",
+      "when": "while growth is exponential"
+    },
+    {
+      "topic": "biology-how-bacteria-multiply-the-growth-curve",
+      "symbol": "g",
+      "latex": "g = \\frac{t\\cdot \\log 2}{\\log N - \\log N_0}",
+      "meaning": "generation time; N₀ and N are counts at the beginning and the end of time t",
+      "units": "min",
+      "when": "only during exponential growth"
+    },
+    {
+      "topic": "biology-how-bacteria-multiply-the-growth-curve",
+      "symbol": "μ",
+      "latex": "\\mu = \\frac{\\ln 2}{g}",
+      "meaning": "specific growth rate",
+      "units": "1/h",
+      "when": "for comparing conditions; N = N₀·e^(μt)"
+    },
+    {
+      "topic": "biology-how-bacteria-multiply-the-growth-curve",
+      "symbol": "N",
+      "latex": "N = N_0\\cdot 10^{-t/D}",
+      "meaning": "survivors after heating for time t; D is the time that kills 90%",
+      "units": "cells",
+      "when": "at a constant temperature"
+    },
+    {
+      "topic": "biology-how-water-climbs-a-tree",
+      "symbol": "h",
+      "latex": "h = \\frac{2\\gamma}{\\rho g r}",
+      "meaning": "height to which water climbs in a tube of radius r; γ = 0.073 N/m is its surface tension",
+      "units": "m",
+      "when": "for narrow tubes that water wets"
+    },
+    {
+      "topic": "biology-how-water-climbs-a-tree",
+      "symbol": "Ψ",
+      "latex": "\\Psi = \\Psi_s + \\Psi_p",
+      "meaning": "water potential; Ψₛ comes from dissolved substances (negative), Ψₚ from pressure or pull",
+      "units": "MPa",
+      "when": "to find out which way water flows"
+    },
+    {
+      "topic": "biology-how-water-climbs-a-tree",
+      "symbol": "Q",
+      "latex": "Q \\propto r^4",
+      "meaning": "flow through a pipe of radius r, at the same pull and length",
+      "units": "no unit",
+      "when": "to compare pipes"
+    },
+    {
+      "topic": "biology-what-makes-photosynthesis-faster-or-slower",
+      "symbol": "P_net",
+      "latex": "P_{net} = P_{gross} - R",
+      "meaning": "net photosynthesis, what you can measure from outside; R is respiration",
+      "units": "µmol CO₂/(m²·s)",
+      "when": "always; the compensation point is where P_net = 0"
+    },
+    {
+      "topic": "biology-what-makes-photosynthesis-faster-or-slower",
+      "symbol": "Q₁₀",
+      "latex": "Q_{10} = \\left(\\frac{R_2}{R_1}\\right)^{10/(T_2-T_1)}",
+      "meaning": "by what factor a rate grows when it gets 10 °C warmer",
+      "units": "no unit",
+      "when": "for enzyme-controlled processes below their optimum"
+    },
+    {
+      "topic": "biology-hemoglobin-and-the-transport-of-gases",
+      "symbol": "C",
+      "latex": "C_{O_2} = 1.34\\cdot Hb\\cdot S",
+      "meaning": "oxygen carried per liter of blood; Hb in g/L, S is the saturation (0 to 1)",
+      "units": "mL/L",
+      "when": "for hemoglobin; the dissolved part adds only 1.5%"
+    },
+    {
+      "topic": "biology-hemoglobin-and-the-transport-of-gases",
+      "symbol": "S",
+      "latex": "S = \\frac{p^{n}}{p^{n}+P_{50}^{n}}",
+      "meaning": "saturation; p is the oxygen pressure, P₅₀ = 3.5 kPa the pressure at which half is full, n = 2.7",
+      "units": "no unit",
+      "when": "Hill's formula for hemoglobin"
+    },
+    {
+      "topic": "biology-the-heart-and-the-cardiac-cycle",
+      "symbol": "CO",
+      "latex": "CO = HR\\cdot SV",
+      "meaning": "cardiac output; HR is heart rate, SV = EDV − ESV is the stroke volume",
+      "units": "L/min",
+      "when": "for each half of the heart"
+    },
+    {
+      "topic": "biology-the-heart-and-the-cardiac-cycle",
+      "symbol": "EF",
+      "latex": "EF = \\frac{SV}{EDV}",
+      "meaning": "ejection fraction; EDV is the volume when full, ESV when emptied",
+      "units": "no unit",
+      "when": "to judge how strong a heart is; healthy is above 0.55"
+    },
+    {
+      "topic": "biology-the-heart-and-the-cardiac-cycle",
+      "symbol": "MAP",
+      "latex": "MAP = p_{dia}+\\frac{p_{sys}-p_{dia}}{3}",
+      "meaning": "mean arterial pressure",
+      "units": "mmHg",
+      "when": "because diastole lasts about twice as long as systole"
+    },
+    {
+      "topic": "biology-blood-lymph-and-clotting",
+      "symbol": "p_net",
+      "latex": "p_{net} = (p_c - p_i) - (\\pi_c - \\pi_i)",
+      "meaning": "net pressure outward; p are blood and tissue pressure, π the pulls of their proteins",
+      "units": "kPa",
+      "when": "for a capillary wall"
+    },
+    {
+      "topic": "biology-the-nephron-how-urine-forms",
+      "symbol": "E",
+      "latex": "E = F - R + S",
+      "meaning": "amount excreted; F filtered, R reabsorbed, S secreted",
+      "units": "mmol/min or mg/min",
+      "when": "for any substance in the urine"
+    },
+    {
+      "topic": "biology-the-nephron-how-urine-forms",
+      "symbol": "C",
+      "latex": "C = \\frac{U\\cdot \\dot V}{P}",
+      "meaning": "clearance, the volume of plasma cleaned per minute; U and P are the concentrations in urine and plasma, V̇ the urine flow",
+      "units": "mL/min",
+      "when": "with creatinine, it equals the filtration rate"
+    },
+    {
+      "topic": "biology-living-with-salt-water-balance-in-animals",
+      "symbol": "π",
+      "latex": "\\pi = c\\,R\\,T",
+      "meaning": "osmotic pressure; c is the total concentration of dissolved particles",
+      "units": "Pa",
+      "when": "for thin solutions, with c in mol/m³"
+    },
+    {
+      "topic": "biology-the-nerve-impulse-resting-and-action-potentials",
+      "symbol": "E",
+      "latex": "E = \\frac{61.5\\text{ mV}}{z}\\cdot\\log_{10}\\frac{c_{out}}{c_{in}}",
+      "meaning": "equilibrium voltage of an ion with charge z (Nernst)",
+      "units": "mV",
+      "when": "at 37 °C"
+    },
+    {
+      "topic": "biology-nervous-systems-across-the-animal-kingdom",
+      "symbol": "EQ",
+      "latex": "EQ = \\frac{m_{brain}}{0.12\\cdot m_{body}^{2/3}}",
+      "meaning": "encephalization quotient: how many times larger a brain is than expected for a mammal of this size; masses in grams",
+      "units": "no unit",
+      "when": "for mammals"
+    },
+    {
+      "topic": "biology-how-a-muscle-contracts",
+      "symbol": "F",
+      "latex": "F = \\sigma\\cdot A",
+      "meaning": "greatest force of a muscle; σ ≈ 30 N/cm² is the pull per area, A its cross section",
+      "units": "N",
+      "when": "for any skeletal muscle; length doesn't matter for force"
+    },
+    {
+      "topic": "biology-animal-behavior",
+      "symbol": "r",
+      "latex": "r\\,B > C",
+      "meaning": "kinship (parent and child 0.5, siblings 0.5, cousins 0.125); B the gain for the other, C the cost to the helper, in numbers of young",
+      "units": "no unit",
+      "when": "Hamilton's rule: helping relatives spreads if this is true"
+    },
+    {
+      "topic": "biology-how-an-embryo-develops",
+      "symbol": "c",
+      "latex": "c(x) = c_0\\,e^{-x/\\lambda}",
+      "meaning": "concentration at distance x from the source; λ is the distance over which it falls to 37%",
+      "units": "nmol/L",
+      "when": "for a morphogen that spreads and is broken down"
+    },
+    {
+      "topic": "biology-biomes-climate-and-life",
+      "symbol": "T",
+      "latex": "T(h) = T_0 - 6.5\\cdot h",
+      "meaning": "temperature at height h above the starting point, h in km",
+      "units": "°C",
+      "when": "on average, in the lower atmosphere"
+    },
+    {
+      "topic": "biology-population-growth-exponential-and-logistic",
+      "symbol": "N",
+      "latex": "\\frac{dN}{dt} = r\\,N \\;\\Rightarrow\\; N = N_0\\,e^{rt}",
+      "meaning": "number after time t; r is the growth rate per head",
+      "units": "individuals",
+      "when": "with unlimited resources: new habitats, bacteria at the start"
+    },
+    {
+      "topic": "biology-population-growth-exponential-and-logistic",
+      "symbol": "t₂",
+      "latex": "t_2 = \\frac{\\ln 2}{r}",
+      "meaning": "doubling time",
+      "units": "years (or days, hours)",
+      "when": "for exponential growth"
+    },
+    {
+      "topic": "biology-population-growth-exponential-and-logistic",
+      "symbol": "dN/dt",
+      "latex": "\\frac{dN}{dt} = r\\,N\\left(1-\\frac{N}{K}\\right)",
+      "meaning": "growth of the population; K is the carrying capacity",
+      "units": "individuals per year",
+      "when": "when resources are limited"
+    },
+    {
+      "topic": "biology-population-growth-exponential-and-logistic",
+      "symbol": "N",
+      "latex": "N(t) = \\frac{K}{1+\\frac{K-N_0}{N_0}\\,e^{-rt}}",
+      "meaning": "population after time t",
+      "units": "individuals",
+      "when": "for logistic growth"
+    },
+    {
+      "topic": "biology-population-growth-exponential-and-logistic",
+      "symbol": "N",
+      "latex": "N = \\frac{M\\cdot C}{R}",
+      "meaning": "estimated size; M marked in the first catch, C caught in the second, R of those with a mark",
+      "units": "individuals",
+      "when": "if marks stay on and the animals mix"
+    },
+    {
       "topic": "biology-monosaccharides-chains-rings-and-isomers",
       "symbol": "N = 2ⁿ",
       "latex": "N = 2^n",

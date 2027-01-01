@@ -3,7 +3,7 @@ title: "Climate Change and the Carbon Cycle"
 level: 4
 subject: biology
 unit: "H"
-order: 5
+order: 7
 status: "available"
 updated: "2026-12-31"
 video: null

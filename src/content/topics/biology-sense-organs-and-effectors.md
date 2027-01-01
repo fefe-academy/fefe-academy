@@ -3,7 +3,7 @@ title: "Sense Organs and Effectors"
 level: 4
 subject: biology
 unit: "F"
-order: 2
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null

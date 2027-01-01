@@ -3,7 +3,7 @@ title: "Ecological Succession"
 level: 4
 subject: biology
 unit: "H"
-order: 3
+order: 5
 status: "available"
 updated: "2027-01-01"
 video: null
