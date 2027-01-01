@@ -3,7 +3,7 @@ title: "Continuity and Bolzano's Theorem"
 level: 5
 subject: maths
 unit: "C"
-order: 2
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

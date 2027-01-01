@@ -3,7 +3,7 @@ title: "Matrix Equations"
 level: 5
 subject: maths
 unit: "A"
-order: 6
+order: 11
 status: "available"
 updated: "2026-12-31"
 video: null

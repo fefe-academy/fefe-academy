@@ -3,7 +3,7 @@ title: "Systems with a Parameter and Cramer's Rule"
 level: 5
 subject: maths
 unit: "B"
-order: 3
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

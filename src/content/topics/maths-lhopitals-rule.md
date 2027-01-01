@@ -3,7 +3,7 @@ title: "L'Hôpital's Rule"
 level: 5
 subject: maths
 unit: "C"
-order: 1
+order: 2
 status: "available"
 updated: "2026-12-31"
 video: null

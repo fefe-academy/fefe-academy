@@ -3,7 +3,7 @@ title: "Integration by Parts"
 level: 5
 subject: maths
 unit: "F"
-order: 4
+order: 6
 status: "available"
 updated: "2026-12-31"
 video: null

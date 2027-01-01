@@ -3,7 +3,7 @@ title: "The Confidence Interval and What It Really Means"
 level: 5
 subject: maths
 unit: "L"
-order: 2
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

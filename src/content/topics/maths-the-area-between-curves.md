@@ -3,7 +3,7 @@ title: "The Area Between Curves"
 level: 5
 subject: maths
 unit: "G"
-order: 2
+order: 6
 status: "available"
 updated: "2026-12-31"
 video: null

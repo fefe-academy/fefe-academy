@@ -3,7 +3,7 @@ title: "Relative Positions of Lines and Planes"
 level: 5
 subject: maths
 unit: "I"
-order: 2
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

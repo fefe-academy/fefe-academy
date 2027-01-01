@@ -3,7 +3,7 @@ title: "A Full Curve Sketch"
 level: 5
 subject: maths
 unit: "E"
-order: 4
+order: 8
 status: "available"
 updated: "2026-12-31"
 video: null

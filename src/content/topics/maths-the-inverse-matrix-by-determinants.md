@@ -3,7 +3,7 @@ title: "The Inverse Matrix by Determinants"
 level: 5
 subject: maths
 unit: "A"
-order: 5
+order: 10
 status: "available"
 updated: "2026-12-31"
 video: null

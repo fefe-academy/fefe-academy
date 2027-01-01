@@ -3,7 +3,7 @@ title: "Determinants up to Order Four"
 level: 5
 subject: maths
 unit: "A"
-order: 4
+order: 9
 status: "available"
 updated: "2026-12-31"
 video: null

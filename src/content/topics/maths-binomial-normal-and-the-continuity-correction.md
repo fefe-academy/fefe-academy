@@ -3,7 +3,7 @@ title: "Binomial, Normal and the Continuity Correction"
 level: 5
 subject: maths
 unit: "K"
-order: 2
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null
