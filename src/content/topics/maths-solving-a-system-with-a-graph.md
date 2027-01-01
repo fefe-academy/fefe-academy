@@ -28,6 +28,8 @@ For the first one alone, there are infinitely many pairs. For the second one, to
 
 Each equation is a line. A pair that solves the first one lies on the first line. A pair that solves the second one lies on the second line. So a pair that solves both must lie on **both lines**. And that's only possible where they cross.
 
+![Two lines in a coordinate plane, one for y equals x plus 4 and one for y equals 2x. They cross at the point 4 and 8.](/figures/crossinglines.svg)
+
 ## How do you do it?
 
 1. Get $y$ alone in both equations.

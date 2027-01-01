@@ -34,6 +34,8 @@ $$
 
 Now go back to the first one: $d = 3 \cdot 6 = 18$. Check in the second one: $18 + 6 = 24$ ✓
 
+![A scale with a dog and a cat against 24. The dog is lifted off and three cats take its place, so that there are four cats against 24.](/figures/substitute.svg)
+
 ## What's the recipe?
 
 1. Get **one letter alone** in one of the equations. Pick the easiest one.

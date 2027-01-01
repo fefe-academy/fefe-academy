@@ -29,6 +29,8 @@ A boat goes 30 km down a river in two hours. The way back takes three hours. The
 
 Add: $2b = 25$, so $b = 12.5$ and $r = 2.5$. The boat does 12.5 km/h, and the river does 2.5 km/h. Check: $12.5 + 2.5 = 15$ ✓, $12.5 - 2.5 = 10$ ✓
 
+![A boat on a river twice. Going down the river, the arrows of boat and river point the same way, together 15. Going up, they point against each other and 10 is left.](/figures/riverboat.svg)
+
 Planes in the wind work in the same way, and so do people on escalators.
 
 **Example 2.** *With the wind, a plane takes 4 hours for 3,360 km. Against the wind, it takes 4.8 hours.* $p + w = 840$ and $p - w = 700$. So $p = 770$ and $w = 70$ km/h.

@@ -36,6 +36,8 @@ If the signs are **opposite**, you add instead:
 
 **Example 1.** $x + y = 20$ and $x - y = 6$. Add: $2x = 26$, so $x = 13$. Then $y = 7$. Check: $13 - 7 = 6$ ✓
 
+![Two equations under each other, 3x plus 2y equals 16 and 5x minus 2y equals 8. The terms plus 2y and minus 2y are crossed out. Below the line stands 8x equals 24.](/figures/eliminate.svg)
+
 **Example 2.** $3x + 2y = 16$ and $5x - 2y = 8$. The $+2y$ and $-2y$ cancel: $8x = 24$, so $x = 3$. Then $9 + 2y = 16$ and $y = 3.5$. Check: $15 - 7 = 8$ ✓
 
 ## What if nothing cancels?

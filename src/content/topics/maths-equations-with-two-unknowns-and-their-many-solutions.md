@@ -57,6 +57,8 @@ It goes faster if you first get one letter alone. Here $x = 10 - 2y$. In $3x + y
 
 Draw each solution as a point: $x$ to the right, $y$ up. For $x + y = 6$, there are $(0, 6), (1, 5), (2, 4), (3, 3), (6, 0)$…
 
+![The points 0 and 6, 1 and 5, 2 and 4, 3 and 3, 4 and 2, 5 and 1, 6 and 0 in a coordinate plane. They lie on a straight line labeled x plus y equals 6.](/figures/lineofsolutions.svg)
+
 They're standing in a **straight line**! It's always like that when $x$ and $y$ have no squares and aren't multiplied by each other. Such an equation is called **linear**, and its graph is a line. Every point on the line is a solution, and every solution lies on the line.
 
 That's how you draw it quickly. Two points are enough for a line. Take $x = 0$, then take $y = 0$.
