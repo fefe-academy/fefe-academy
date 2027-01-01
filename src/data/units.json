@@ -1239,6 +1239,24 @@
    "status": "verified"
   },
   {
+   "id": "geology-1-D",
+   "level": 1,
+   "subject": "geology",
+   "letter": "D",
+   "title": "The Air Around Us",
+   "order": 4,
+   "status": "verified"
+  },
+  {
+   "id": "geology-1-E",
+   "level": 1,
+   "subject": "geology",
+   "letter": "E",
+   "title": "Water on Earth",
+   "order": 5,
+   "status": "verified"
+  },
+  {
    "id": "geology-1-F",
    "level": 1,
    "subject": "geology",

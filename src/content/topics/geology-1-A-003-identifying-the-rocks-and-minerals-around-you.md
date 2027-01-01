@@ -3,7 +3,7 @@ title: "Identifying the Rocks and Minerals Around You"
 level: 1
 subject: geology
 unit: "B"
-order: 3
+order: 4
 status: "available"
 updated: "2026-12-23"
 video: null
