@@ -3,7 +3,7 @@ title: "The Plasma Membrane and Osmosis"
 level: 5
 subject: biology
 unit: "E"
-order: 1
+order: 3
 status: "available"
 updated: "2026-12-31"
 video: null

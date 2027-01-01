@@ -3,7 +3,7 @@ title: "Genetically Modified Organisms and Other Uses of Biotechnology"
 level: 5
 subject: biology
 unit: "L"
-order: 2
+order: 9
 status: "available"
 updated: "2027-01-01"
 video: null

@@ -8122,6 +8122,574 @@
       "when": "the dose is repeated before C falls below the minimum that stops the microbe"
     },
     {
+      "topic": "biology-why-water-is-so-special",
+      "symbol": "h",
+      "latex": "h = \\frac{2\\gamma\\cos\\theta}{\\rho g r}",
+      "meaning": "how high water climbs in a narrow tube of radius r; γ is the surface tension, θ the contact angle",
+      "units": "m",
+      "when": "for narrow tubes"
+    },
+    {
+      "topic": "biology-mineral-salts-ph-and-buffers",
+      "symbol": "pH",
+      "latex": "\\text{pH} = -\\log_{10}[\\text{H}^+]",
+      "meaning": "measure of acidity; one step means ten times as many H⁺",
+      "units": "no unit",
+      "when": "with the concentration in mol/L"
+    },
+    {
+      "topic": "biology-mineral-salts-ph-and-buffers",
+      "symbol": "pH",
+      "latex": "\\text{pH} = \\text{p}K_a + \\log_{10}\\frac{[\\text{A}^-]}{[\\text{HA}]}",
+      "meaning": "pH of a buffer with the weak acid HA and its partner A⁻",
+      "units": "no unit",
+      "when": "works best within ±1 of pK_a"
+    },
+    {
+      "topic": "biology-osmosis-problems-turgor-and-plasmolysis",
+      "symbol": "π",
+      "latex": "\\pi = i\\,c\\,R\\,T",
+      "meaning": "osmotic pressure of a solution; i counts the particles that each unit breaks into",
+      "units": "kPa",
+      "when": "dilute solutions, with c in mol/L and R = 8.31"
+    },
+    {
+      "topic": "biology-osmosis-problems-turgor-and-plasmolysis",
+      "symbol": "Ψ",
+      "latex": "\\Psi = \\Psi_s + \\Psi_p = -\\pi + p",
+      "meaning": "water potential; water flows from the higher to the lower one",
+      "units": "MPa",
+      "when": "pure water at normal pressure has Ψ = 0"
+    },
+    {
+      "topic": "biology-amino-acids-and-their-charge",
+      "symbol": "pI",
+      "latex": "\\text{pI} = \\frac{\\text{p}K_1+\\text{p}K_2}{2}",
+      "meaning": "isoelectric point: the pH at which the average charge is zero",
+      "units": "no unit",
+      "when": "the two pK values on either side of the neutral form"
+    },
+    {
+      "topic": "biology-recognizing-biomolecules-in-the-lab",
+      "symbol": "A",
+      "latex": "A = \\varepsilon\\,c\\,l",
+      "meaning": "absorbance; ε tells how strongly the substance absorbs, l is the path through the tube",
+      "units": "no unit",
+      "when": "for dilute, clear solutions"
+    },
+    {
+      "topic": "biology-enzyme-kinetics-the-michaelismenten-curve",
+      "symbol": "v",
+      "latex": "v = \\frac{V_{\\max}\\,[\\text{S}]}{K_m+[\\text{S}]}",
+      "meaning": "starting rate of an enzyme reaction; V_max is the top speed, K_m the substrate concentration at half of it",
+      "units": "µmol/min",
+      "when": "fixed amount of enzyme, at the beginning of the reaction"
+    },
+    {
+      "topic": "biology-enzyme-kinetics-the-michaelismenten-curve",
+      "symbol": "k_cat",
+      "latex": "k_{\\text{cat}} = \\frac{V_{\\max}}{[\\text{E}]}",
+      "meaning": "turnover number: how many substrate molecules one enzyme converts per second when it's fully busy",
+      "units": "1/s",
+      "when": "V_max and [E] in the same units"
+    },
+    {
+      "topic": "biology-inhibitors-and-allosteric-control",
+      "symbol": "K_m′",
+      "latex": "K_m' = K_m\\left(1+\\frac{[\\text{I}]}{K_i}\\right)",
+      "meaning": "apparent K_m with a competitive inhibitor of concentration [I]; K_i tells how firmly it binds",
+      "units": "mM",
+      "when": "competitive inhibition only"
+    },
+    {
+      "topic": "biology-inhibitors-and-allosteric-control",
+      "symbol": "v",
+      "latex": "v = \\frac{V_{\\max}\\,[\\text{S}]^n}{K^n+[\\text{S}]^n}",
+      "meaning": "rate of an allosteric enzyme; n tells how strongly the subunits help each other",
+      "units": "µmol/min",
+      "when": "n = 1 gives the ordinary curve"
+    },
+    {
+      "topic": "biology-nucleotides-atp-nad-and-the-building-blocks",
+      "symbol": "ΔG",
+      "latex": "\\Delta G = \\Delta G^{\\circ\\prime} + RT\\ln\\frac{[\\text{ADP}][\\text{P}_i]}{[\\text{ATP}]}",
+      "meaning": "energy actually available from splitting ATP in a cell",
+      "units": "kJ/mol",
+      "when": "concentrations in mol/L"
+    },
+    {
+      "topic": "biology-the-double-helix-the-evidence-and-the-numbers",
+      "symbol": "L",
+      "latex": "L = 0.34\\ \\text{nm}\\cdot N",
+      "meaning": "length of a stretched DNA with N base pairs",
+      "units": "nm",
+      "when": "the normal (B) form"
+    },
+    {
+      "topic": "biology-the-double-helix-the-evidence-and-the-numbers",
+      "symbol": "m",
+      "latex": "m = N\\cdot 650\\ \\text{g/mol}",
+      "meaning": "molar mass of a double strand with N base pairs",
+      "units": "g/mol",
+      "when": "on average for all four bases"
+    },
+    {
+      "topic": "biology-the-double-helix-the-evidence-and-the-numbers",
+      "symbol": "T_m",
+      "latex": "T_m = 69.3 + 0.41\\cdot(\\%\\text{GC})",
+      "meaning": "melting temperature of long DNA in normal salt",
+      "units": "°C",
+      "when": "pieces longer than about 50 base pairs"
+    },
+    {
+      "topic": "biology-cell-theory-and-the-electron-microscope",
+      "symbol": "d",
+      "latex": "d = \\frac{0.61\\,\\lambda}{\\text{NA}}",
+      "meaning": "resolution: the smallest distance at which two points can still be told apart; λ is the wavelength, NA the numerical aperture of the lens",
+      "units": "nm",
+      "when": "light and electron microscopes"
+    },
+    {
+      "topic": "biology-cell-theory-and-the-electron-microscope",
+      "symbol": "M",
+      "latex": "M = \\frac{\\text{size in the picture}}{\\text{real size}}",
+      "meaning": "magnification",
+      "units": "no unit",
+      "when": "both sizes in the same unit"
+    },
+    {
+      "topic": "biology-reading-electron-micrographs",
+      "symbol": "V_V",
+      "latex": "V_V = \\frac{\\text{points on the structure}}{\\text{points on the cell}}",
+      "meaning": "share of the volume that a structure takes up, estimated by counting points of a grid",
+      "units": "no unit",
+      "when": "many random slices"
+    },
+    {
+      "topic": "biology-meiosis-crossing-over-and-variation",
+      "symbol": "N",
+      "latex": "N = 2^{n}",
+      "meaning": "number of possible combinations of chromosomes in the gametes, without crossing over",
+      "units": "no unit",
+      "when": "n pairs of chromosomes"
+    },
+    {
+      "topic": "biology-atp-and-the-electron-carriers",
+      "symbol": "ΔG°′",
+      "latex": "\\Delta G^{\\circ\\prime} = -nF\\,\\Delta E^{\\circ\\prime}",
+      "meaning": "energy released when n moles of electrons fall through a voltage ΔE°′; F = 96.5 kJ/(V·mol)",
+      "units": "kJ/mol",
+      "when": "at pH 7"
+    },
+    {
+      "topic": "biology-chemiosmosis-how-a-gradient-makes-atp",
+      "symbol": "Δp",
+      "latex": "\\Delta p = \\Delta\\psi + 59\\ \\text{mV}\\cdot\\Delta\\text{pH}",
+      "meaning": "proton-motive force: the total push on the H⁺",
+      "units": "mV",
+      "when": "at 25 °C; ΔpH = pH inside minus outside"
+    },
+    {
+      "topic": "biology-counting-atp-the-energy-balance-of-glucose",
+      "symbol": "N_ATP",
+      "latex": "N_{\\text{ATP}} = N_{\\text{direct}} + 2.5\\,N_{\\text{NADH}} + 1.5\\,N_{\\text{FADH}_2}",
+      "meaning": "ATP from complete burning",
+      "units": "no unit",
+      "when": "NADH inside the mitochondrion"
+    },
+    {
+      "topic": "biology-counting-atp-the-energy-balance-of-glucose",
+      "symbol": "η",
+      "latex": "\\eta = \\frac{N_{\\text{ATP}}\\cdot 50\\ \\text{kJ/mol}}{2{,}870\\ \\text{kJ/mol}}",
+      "meaning": "efficiency of respiration",
+      "units": "no unit",
+      "when": "under the conditions in a cell"
+    },
+    {
+      "topic": "biology-breaking-down-proteins",
+      "symbol": "N",
+      "latex": "\\text{N balance} = \\text{N eaten} - \\text{N excreted}",
+      "meaning": "nitrogen balance: positive when growing, negative when starving or ill",
+      "units": "g/day",
+      "when": "protein is 16% nitrogen, so 1 g of N means 6.25 g of protein"
+    },
+    {
+      "topic": "biology-the-light-reactions",
+      "symbol": "E",
+      "latex": "E = \\frac{N_A h c}{\\lambda} = \\frac{119{,}600}{\\lambda}",
+      "meaning": "energy of one mole of photons; λ in nm",
+      "units": "kJ/mol",
+      "when": "light of one wavelength"
+    },
+    {
+      "topic": "biology-respiration-and-photosynthesis-compared",
+      "symbol": "P_net",
+      "latex": "P_{\\text{net}} = P_{\\text{gross}} - R",
+      "meaning": "what can be measured from outside: real photosynthesis minus respiration",
+      "units": "µmol CO₂/(m²·s)",
+      "when": "the same leaf and time"
+    },
+    {
+      "topic": "biology-respiration-and-photosynthesis-compared",
+      "symbol": "RQ",
+      "latex": "RQ = \\frac{\\text{CO}_2\\ \\text{given off}}{\\text{O}_2\\ \\text{taken up}}",
+      "meaning": "respiratory quotient",
+      "units": "no unit",
+      "when": "steady state, without fermentation"
+    },
+    {
+      "topic": "biology-mendelian-genetics-harder-problems",
+      "symbol": "P",
+      "latex": "P(\\text{A and B}) = P(\\text{A})\\cdot P(\\text{B})",
+      "meaning": "probability that independent events happen together",
+      "units": "no unit",
+      "when": "genes on different chromosomes"
+    },
+    {
+      "topic": "biology-mendelian-genetics-harder-problems",
+      "symbol": "P(k)",
+      "latex": "P(k) = \\binom{n}{k}p^k(1-p)^{n-k}",
+      "meaning": "probability of exactly k successes in n independent tries",
+      "units": "no unit",
+      "when": "the same p each time"
+    },
+    {
+      "topic": "biology-mendelian-genetics-harder-problems",
+      "symbol": "χ²",
+      "latex": "\\chi^2 = \\sum\\frac{(O-E)^2}{E}",
+      "meaning": "measure of how far the counts O are from the expected E",
+      "units": "no unit",
+      "when": "real counts (not percentages), E at least 5"
+    },
+    {
+      "topic": "biology-linked-genes-and-gene-maps",
+      "symbol": "RF",
+      "latex": "RF = \\frac{\\text{recombinants}}{\\text{all}}\\cdot 100\\%",
+      "meaning": "recombination frequency; 1% is one map unit, 1 cM (centimorgan)",
+      "units": "%",
+      "when": "test cross, short distances"
+    },
+    {
+      "topic": "biology-sex-linkage-and-pedigrees-harder-problems",
+      "symbol": "q",
+      "latex": "\\text{women} = q^2,\\qquad \\text{men} = q",
+      "meaning": "frequency of an X-linked recessive allele, equal to the share of affected men",
+      "units": "no unit",
+      "when": "large population, random mating"
+    },
+    {
+      "topic": "biology-sex-linkage-and-pedigrees-harder-problems",
+      "symbol": "P(H given D)",
+      "latex": "P(H|D) = \\frac{P(H)\\,P(D|H)}{P(H)\\,P(D|H)+P(\\bar H)\\,P(D|\\bar H)}",
+      "meaning": "probability of a hypothesis H after seeing the data D (Bayes)",
+      "units": "no unit",
+      "when": "all the alternatives are counted"
+    },
+    {
+      "topic": "biology-gene-interaction-and-quantitative-traits",
+      "symbol": "P(k)",
+      "latex": "P(k) = \\binom{2n}{k}\\left(\\tfrac12\\right)^{2n}",
+      "meaning": "share of grandchildren with k \"plus\" alleles in n genes",
+      "units": "no unit",
+      "when": "all of them equally strong, parents heterozygous for all"
+    },
+    {
+      "topic": "biology-gene-interaction-and-quantitative-traits",
+      "symbol": "h²",
+      "latex": "h^2 = \\frac{V_G}{V_P}",
+      "meaning": "heritability: share of the *differences* in a group that comes from differences in genes",
+      "units": "no unit",
+      "when": "one population in one environment"
+    },
+    {
+      "topic": "biology-the-proof-that-dna-carries-the-genes",
+      "symbol": "N",
+      "latex": "N = N_0\\cdot 0.5^{\\,t/T}",
+      "meaning": "radioactive atoms left after time t, with half-life T",
+      "units": "no unit",
+      "when": "t and T in the same unit"
+    },
+    {
+      "topic": "biology-replication-problems-meselson-and-stahl",
+      "symbol": "n",
+      "latex": "\\text{hybrid} = \\frac{2}{2^n},\\qquad \\text{light} = 1-\\frac{2}{2^n}",
+      "meaning": "number of rounds of copying in light nitrogen",
+      "units": "no unit",
+      "when": "start with fully heavy DNA; n at least 1"
+    },
+    {
+      "topic": "biology-replication-problems-meselson-and-stahl",
+      "symbol": "t",
+      "latex": "t = \\frac{L}{2\\,v\\,n}",
+      "meaning": "time to copy a DNA of length L with n origins",
+      "units": "s",
+      "when": "two forks per origin, each at speed v; all origins start together"
+    },
+    {
+      "topic": "biology-transcription-and-the-processing-of-rna",
+      "symbol": "L",
+      "latex": "L_{\\text{mRNA}} = L_{\\text{pre}} - \\sum L_{\\text{introns}} + L_{\\text{tail}}",
+      "meaning": "length of the mature message from the pre-mRNA, without the introns and with the tail",
+      "units": "letters",
+      "when": "the cap adds only one letter"
+    },
+    {
+      "topic": "biology-translation-how-a-ribosome-works",
+      "symbol": "C",
+      "latex": "C \\approx 4n",
+      "meaning": "high-energy phosphate bonds for a protein of n amino acids",
+      "units": "bonds (ATP equivalents)",
+      "when": "2 for loading, 1 for arrival, 1 for the step"
+    },
+    {
+      "topic": "biology-the-lac-operon-and-epigenetics",
+      "symbol": "N",
+      "latex": "N = N_0\\cdot 2^{\\,t/g}",
+      "meaning": "number of cells after time t, with doubling time g",
+      "units": "no unit",
+      "when": "enough food and space"
+    },
+    {
+      "topic": "biology-gene-mutations-and-what-they-do-to-a-protein",
+      "symbol": "Δn",
+      "latex": "\\Delta n = \\frac{\\Delta b}{3}",
+      "meaning": "change in the number of amino acids when Δb letters are added or lost",
+      "units": "amino acids",
+      "when": "only if Δb is a multiple of 3; otherwise the frame shifts"
+    },
+    {
+      "topic": "biology-chromosome-mutations-and-aneuploidy",
+      "symbol": "x",
+      "latex": "x = \\frac{N}{p}",
+      "meaning": "number of chromosomes in one basic set, from the total N and the number of sets p",
+      "units": "chromosomes",
+      "when": "a polyploid is fertile when each chromosome has a partner, so with an even number of sets"
+    },
+    {
+      "topic": "biology-mutagens-and-dna-repair",
+      "symbol": "p",
+      "latex": "p = p_1\\cdot p_2\\cdot p_3",
+      "meaning": "probability that an error survives several independent checks",
+      "units": "no unit",
+      "when": "each check lets through the share p₁, p₂, p₃"
+    },
+    {
+      "topic": "biology-evolution-from-darwin-to-the-modern-synthesis",
+      "symbol": "V",
+      "latex": "V_n = V_0\\left(\\frac12\\right)^{n}",
+      "meaning": "variation left after n generations if inheritance were blending",
+      "units": "share of the first",
+      "when": "random mating; it's what Jenkin's objection amounts to"
+    },
+    {
+      "topic": "biology-evolution-from-darwin-to-the-modern-synthesis",
+      "symbol": "t",
+      "latex": "t = \\frac{d}{2\\mu}",
+      "meaning": "time since two lines split, from the share d of letters that differ",
+      "units": "years",
+      "when": "neutral letters, constant rate μ per letter and year; 2 because both lines change"
+    },
+    {
+      "topic": "biology-the-hardyweinberg-equilibrium",
+      "symbol": "p, q",
+      "latex": "p+q=1,\\qquad p^2+2pq+q^2=1",
+      "meaning": "frequencies of the alleles A and a; p², 2pq and q² are the frequencies of AA, Aa and aa",
+      "units": "no unit",
+      "when": "large population, random mating, no mutation, migration or selection"
+    },
+    {
+      "topic": "biology-the-hardyweinberg-equilibrium",
+      "symbol": "p",
+      "latex": "p = \\frac{2N_{AA}+N_{Aa}}{2N}",
+      "meaning": "frequency of allele A from counts of the genotypes",
+      "units": "no unit",
+      "when": "always valid, in equilibrium or not"
+    },
+    {
+      "topic": "biology-the-hardyweinberg-equilibrium",
+      "symbol": "F",
+      "latex": "F = 1-\\frac{H_{\\text{seen}}}{2pq}",
+      "meaning": "how much the heterozygotes fall short of what's expected (inbreeding coefficient)",
+      "units": "no unit",
+      "when": "0 with random mating, 1 when there are none left"
+    },
+    {
+      "topic": "biology-selection-drift-and-migration",
+      "symbol": "q'",
+      "latex": "q' = \\frac{q - s\\,q^2}{1 - s\\,q^2}",
+      "meaning": "frequency of a recessive allele after one generation of selection s against aa",
+      "units": "no unit",
+      "when": "large population, random mating"
+    },
+    {
+      "topic": "biology-selection-drift-and-migration",
+      "symbol": "q̂",
+      "latex": "\\hat q = \\frac{s}{s+t}",
+      "meaning": "stable frequency of a when Aa is fittest; s is the disadvantage of AA, t that of aa",
+      "units": "no unit",
+      "when": "heterozygote advantage"
+    },
+    {
+      "topic": "biology-selection-drift-and-migration",
+      "symbol": "σ, H",
+      "latex": "\\sigma = \\sqrt{\\frac{pq}{2N}},\\qquad H_t = H_0\\left(1-\\frac1{2N}\\right)^{t}",
+      "meaning": "typical jump of p in one generation; heterozygosity left after t generations",
+      "units": "no unit",
+      "when": "N breeding individuals, without selection"
+    },
+    {
+      "topic": "biology-selection-drift-and-migration",
+      "symbol": "q'",
+      "latex": "q' = (1-m)\\,q + m\\,q_m",
+      "meaning": "frequency after newcomers, a share m, arrive with frequency q_m",
+      "units": "no unit",
+      "when": "newcomers mate at random with the rest"
+    },
+    {
+      "topic": "biology-how-species-form-isolation-and-speciation",
+      "symbol": "RI",
+      "latex": "RI = 1-\\prod_i (1-r_i)",
+      "meaning": "total isolation of two species with several barriers in a row, each keeping back a share rᵢ",
+      "units": "no unit",
+      "when": "barriers act one after the other, independently"
+    },
+    {
+      "topic": "biology-inflammation-and-phagocytes",
+      "symbol": "Q",
+      "latex": "Q = \\frac{\\pi r^4\\,\\Delta P}{8\\eta L}",
+      "meaning": "blood flow through a vessel of radius r and length L",
+      "units": "m³/s",
+      "when": "smooth flow; η is the viscosity of blood, ΔP the pressure difference"
+    },
+    {
+      "topic": "biology-primary-and-secondary-responses-vaccines-and-serums",
+      "symbol": "N",
+      "latex": "N = N_0\\cdot 2^{\\,t/g}",
+      "meaning": "cells of a clone after time t, with doubling time g",
+      "units": "cells",
+      "when": "as long as the antigen is there and food lasts"
+    },
+    {
+      "topic": "biology-primary-and-secondary-responses-vaccines-and-serums",
+      "symbol": "p_c",
+      "latex": "p_c = \\frac{1-\\dfrac1{R_0}}{E}",
+      "meaning": "share to be vaccinated so that a disease can't spread",
+      "units": "no unit",
+      "when": "R₀: people infected by one, if nobody is immune; E: effectiveness of the vaccine"
+    },
+    {
+      "topic": "biology-hiv-and-aids",
+      "symbol": "m",
+      "latex": "m = \\mu L",
+      "meaning": "average number of new mutations per copy of a genome of length L",
+      "units": "mutations",
+      "when": "μ: errors per letter copied"
+    },
+    {
+      "topic": "biology-transplants-rejection-and-blood-groups",
+      "symbol": "P",
+      "latex": "P = 1-\\left(\\frac34\\right)^{n}",
+      "meaning": "probability that at least one of n siblings matches completely",
+      "units": "no unit",
+      "when": "full siblings, no twins, no crossover within the packet"
+    },
+    {
+      "topic": "biology-growing-and-counting-bacteria",
+      "symbol": "N, μ",
+      "latex": "N = N_0\\cdot 2^{\\,t/g},\\qquad \\mu = \\frac{\\ln2}{g}",
+      "meaning": "cells after time t; growth rate",
+      "units": "no unit, 1/h",
+      "when": "only in the exponential phase; g is the doubling time"
+    },
+    {
+      "topic": "biology-growing-and-counting-bacteria",
+      "symbol": "g",
+      "latex": "g = \\frac{t\\,\\log 2}{\\log N-\\log N_0}",
+      "meaning": "doubling time from two counts a time t apart",
+      "units": "min",
+      "when": "both counts in the exponential phase"
+    },
+    {
+      "topic": "biology-growing-and-counting-bacteria",
+      "symbol": "C",
+      "latex": "C = \\frac{n}{V\\cdot d}",
+      "meaning": "living cells per mL in the original, from n colonies",
+      "units": "CFU/mL",
+      "when": "V: volume on the dish in mL; d: dilution, such as 10⁻⁵; use dishes with 30 to 300 colonies"
+    },
+    {
+      "topic": "biology-growing-and-counting-bacteria",
+      "symbol": "D",
+      "latex": "\\log N = \\log N_0-\\frac tD",
+      "meaning": "time at a given temperature in which 90% die",
+      "units": "min",
+      "when": "straight line in the logarithmic plot"
+    },
+    {
+      "topic": "biology-viruses-the-lytic-and-the-lysogenic-cycle",
+      "symbol": "N",
+      "latex": "N = N_0\\cdot b^{\\,k}",
+      "meaning": "number of viruses after k rounds with a burst size b",
+      "units": "no unit",
+      "when": "each one finds a new host; only at the beginning"
+    },
+    {
+      "topic": "biology-microbes-in-food-medicine-and-industry",
+      "symbol": "P",
+      "latex": "P = X\\cdot q\\cdot t",
+      "meaning": "product per liter",
+      "units": "g/L",
+      "when": "X: density of cells in g/L; q: grams of product per gram of cells and hour; t: hours of production"
+    },
+    {
+      "topic": "biology-restriction-enzymes-plasmids-and-cloning-a-gene",
+      "symbol": "L, N",
+      "latex": "L = 4^n,\\qquad N = \\frac{G}{4^n}",
+      "meaning": "average distance between cuts; expected number in DNA of G letters",
+      "units": "pairs; cuts",
+      "when": "n: length of the word; all four letters equally common"
+    },
+    {
+      "topic": "biology-restriction-enzymes-plasmids-and-cloning-a-gene",
+      "symbol": "N",
+      "latex": "N = \\frac{\\ln(1-P)}{\\ln(1-f)}",
+      "meaning": "clones needed so that a certain piece is in there with probability P",
+      "units": "clones",
+      "when": "f: length of a piece divided by the genome"
+    },
+    {
+      "topic": "biology-pcr-electrophoresis-and-sequencing",
+      "symbol": "N",
+      "latex": "N = N_0\\,(1+e)^{n}",
+      "meaning": "number of copies after n rounds with efficiency e (0 to 1)",
+      "units": "copies",
+      "when": "e = 1 is perfect doubling; primers and letters still plentiful"
+    },
+    {
+      "topic": "biology-pcr-electrophoresis-and-sequencing",
+      "symbol": "L",
+      "latex": "\\log L = a - b\\,d",
+      "meaning": "length of a piece of DNA that has moved a distance d",
+      "units": "pairs",
+      "when": "a and b from a ladder with known sizes on the same gel"
+    },
+    {
+      "topic": "biology-pcr-electrophoresis-and-sequencing",
+      "symbol": "c",
+      "latex": "c = \\frac{n\\cdot l}{G}",
+      "meaning": "coverage: how many times each letter is read on average",
+      "units": "no unit",
+      "when": "n reads of length l, genome of G letters"
+    },
+    {
+      "topic": "biology-crispr-and-gene-therapy",
+      "symbol": "E",
+      "latex": "E = \\frac{2G}{4^{n}}",
+      "meaning": "expected number of random matches of a word of n letters in a genome of G pairs",
+      "units": "places",
+      "when": "both strands; random sequence, which real DNA isn't exactly"
+    },
+    {
       "topic": "chemistry-solutions-and-their-concentration",
       "symbol": "% by mass = m(solute)/m(solution) × 100",
       "latex": "\\%\\ \\text{by mass} = \\frac{m_{\\text{solute}}}{m_{\\text{solution}}}\\times 100",

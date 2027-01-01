@@ -3,7 +3,7 @@ title: "Genetic Code Problems"
 level: 5
 subject: biology
 unit: "J"
-order: 3
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

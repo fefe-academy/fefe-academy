@@ -3,7 +3,7 @@ title: "Chemosynthesis and Building Molecules"
 level: 5
 subject: biology
 unit: "H"
-order: 3
+order: 6
 status: "available"
 updated: "2027-01-01"
 video: null

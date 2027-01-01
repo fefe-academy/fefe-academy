@@ -1217,6 +1217,16 @@
    "path": "core"
   },
   {
+   "id": "biology-5-I",
+   "level": 5,
+   "subject": "biology",
+   "letter": "I",
+   "title": "Inheritance",
+   "order": 9,
+   "status": "verified",
+   "path": "core"
+  },
+  {
    "id": "biology-5-J",
    "level": 5,
    "subject": "biology",

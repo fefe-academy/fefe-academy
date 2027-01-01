@@ -3,7 +3,7 @@ title: "The Organelles in Depth"
 level: 5
 subject: biology
 unit: "E"
-order: 3
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

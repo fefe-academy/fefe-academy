@@ -3,7 +3,7 @@ title: "Glycolysis and Fermentation, Step by Step"
 level: 5
 subject: biology
 unit: "G"
-order: 3
+order: 4
 status: "available"
 updated: "2027-01-01"
 video: null

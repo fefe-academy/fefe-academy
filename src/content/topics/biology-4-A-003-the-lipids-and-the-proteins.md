@@ -3,7 +3,7 @@ title: "Lipids and Proteins"
 level: 5
 subject: biology
 unit: "B"
-order: 3
+order: 5
 status: "available"
 updated: "2026-12-31"
 video: null

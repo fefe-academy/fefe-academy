@@ -3,7 +3,7 @@ title: "Proteins: Four Levels of Structure"
 level: 5
 subject: biology
 unit: "C"
-order: 1
+order: 3
 status: "available"
 updated: "2027-01-01"
 video: null

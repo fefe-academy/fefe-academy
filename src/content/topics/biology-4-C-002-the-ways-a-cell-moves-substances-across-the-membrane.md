@@ -3,7 +3,7 @@ title: "The Ways a Cell Moves Substances Across the Membrane"
 level: 5
 subject: biology
 unit: "E"
-order: 2
+order: 4
 status: "available"
 updated: "2026-12-31"
 video: null

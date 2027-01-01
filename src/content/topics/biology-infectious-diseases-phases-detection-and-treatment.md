@@ -3,7 +3,7 @@ title: "Infectious Diseases: Phases, Detection and Treatment"
 level: 5
 subject: biology
 unit: "M"
-order: 5
+order: 9
 status: "available"
 updated: "2027-01-01"
 video: null
