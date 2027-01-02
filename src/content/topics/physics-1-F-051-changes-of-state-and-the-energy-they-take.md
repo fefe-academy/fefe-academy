@@ -3,7 +3,7 @@ title: "Changes of State and the Energy They Take"
 level: 1
 subject: physics
 unit: "F"
-order: 51
+order: 52
 status: "available"
 updated: "2026-12-23"
 video: null

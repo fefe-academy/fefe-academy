@@ -3,7 +3,7 @@ title: "Gravity Is a Two-Way Interaction"
 level: 1
 subject: physics
 unit: "D"
-order: 31
+order: 32
 status: "available"
 updated: "2026-12-23"
 video: null

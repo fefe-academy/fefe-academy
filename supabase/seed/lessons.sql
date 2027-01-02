@@ -1600,7 +1600,7 @@ values
   ('physics-the-four-interactions-and-particle-accelerators', 'The Four Interactions and Particle Accelerators', 'physics', 5, 'J', 'available'),
   ('physics-the-gravitational-field-of-one-mass-and-of-several', 'The Gravitational Field of One Mass and of Several', 'physics', 5, 'A', 'available'),
   ('physics-the-law-of-refraction-with-numbers', 'The Law of Refraction with Numbers', 'physics', 3, 'G', 'available'),
-  ('physics-the-law-of-the-lever', 'The Law of the Lever', 'physics', 2, 'C', 'available'),
+  ('physics-the-law-of-the-lever', 'The Law of the Lever', 'physics', 1, 'C', 'available'),
   ('physics-the-law-of-universal-gravitation-in-ratios', 'The Law of Universal Gravitation in Ratios', 'physics', 2, 'D', 'available'),
   ('physics-the-lorentz-force-on-a-moving-charge', 'The Lorentz Force on a Moving Charge', 'physics', 5, 'C', 'available'),
   ('physics-the-magnetic-field-of-wires-loops-and-solenoids', 'The Magnetic Field of Wires, Loops and Solenoids', 'physics', 5, 'C', 'available'),

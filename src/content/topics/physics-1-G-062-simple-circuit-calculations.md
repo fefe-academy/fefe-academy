@@ -3,7 +3,7 @@ title: "Simple Circuit Calculations"
 level: 1
 subject: physics
 unit: "G"
-order: 62
+order: 63
 status: "available"
 updated: "2026-12-23"
 video: null

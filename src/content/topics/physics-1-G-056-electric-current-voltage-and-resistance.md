@@ -3,7 +3,7 @@ title: "Electric Current, Voltage and Resistance"
 level: 1
 subject: physics
 unit: "G"
-order: 56
+order: 57
 status: "available"
 updated: "2026-12-23"
 video: null

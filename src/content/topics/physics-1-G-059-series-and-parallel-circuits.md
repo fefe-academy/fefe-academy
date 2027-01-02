@@ -3,7 +3,7 @@ title: "Series and Parallel Circuits"
 level: 1
 subject: physics
 unit: "G"
-order: 59
+order: 60
 status: "available"
 updated: "2026-12-23"
 video: null

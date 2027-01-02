@@ -3,7 +3,7 @@ title: "How Electricity Is Generated and Delivered to Your Home"
 level: 1
 subject: physics
 unit: "G"
-order: 60
+order: 61
 status: "available"
 updated: "2026-12-23"
 video: null

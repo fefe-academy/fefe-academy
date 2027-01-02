@@ -3,7 +3,7 @@ title: "Motors and Generators: The Same Idea, Run Backwards"
 level: 1
 subject: physics
 unit: "H"
-order: 67
+order: 68
 status: "available"
 updated: "2026-12-23"
 video: null

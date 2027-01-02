@@ -3,7 +3,7 @@ title: "Magnetic Fields and How to Draw Them"
 level: 1
 subject: physics
 unit: "H"
-order: 64
+order: 65
 status: "available"
 updated: "2026-12-23"
 video: null

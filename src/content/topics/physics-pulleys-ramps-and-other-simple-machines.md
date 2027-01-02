@@ -3,7 +3,7 @@ title: "Pulleys, Ramps and Other Simple Machines"
 level: 2
 subject: physics
 unit: "C"
-order: 8
+order: 7
 status: "available"
 updated: "2027-01-01"
 video: null

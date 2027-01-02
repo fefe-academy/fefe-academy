@@ -3,7 +3,7 @@ title: "Why Weight Depends on Where You Are"
 level: 1
 subject: physics
 unit: "D"
-order: 33
+order: 34
 status: "available"
 updated: "2026-12-23"
 video: null

@@ -3,7 +3,7 @@ title: "Where Our Energy Comes From: Renewables and Efficiency"
 level: 1
 subject: physics
 unit: "E"
-order: 45
+order: 46
 status: "available"
 updated: "2026-12-23"
 video: null

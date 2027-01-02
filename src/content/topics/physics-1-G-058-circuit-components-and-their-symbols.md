@@ -3,7 +3,7 @@ title: "Circuit Components and Their Symbols"
 level: 1
 subject: physics
 unit: "G"
-order: 58
+order: 59
 status: "available"
 updated: "2026-12-23"
 video: null

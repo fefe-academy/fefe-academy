@@ -61,7 +61,7 @@ Every line of the brief is answered by a specific part of the plan.
 | the brief | where it is answered |
 |---|---|
 | A webpage in the FEFE theme | §7, the design system: the banner's own palette, navy ground, the four letter colours used categorically |
-| Explaining all the topics we will make videos about | §8, the course map: 5 levels × 2 subjects, Level 1 physics already verified at 72 lessons |
+| Explaining all the topics we will make videos about | §8, the course map: 5 levels × 2 subjects, Level 1 physics already verified at 73 lessons |
 | Starting where a lot of people start, without telling anybody | §1: Level 1, and nothing but the level names |
 | Level 1 physics **and** Level 1 chemistry | §8.1 and §8.2 |
 | A roadmap for Level 2 physics and chemistry | §8.3 |
@@ -518,7 +518,7 @@ matter are the list and the topic page.
 
 ## 8. The course map
 
-### 8.1 Level 1 · Physics — **verified, 72 lessons**
+### 8.1 Level 1 · Physics — **verified, 73 lessons**
 
 This already exists and is checked: `05_DOCUMENTATION/PHYSICS_COURSE_ROADMAP.md`,
 cross-checked against `course-map.md` on 2026-11-22 — 72 headings, 001

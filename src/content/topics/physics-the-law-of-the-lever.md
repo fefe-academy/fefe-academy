@@ -1,11 +1,11 @@
 ---
 title: "The Law of the Lever"
-level: 2
+level: 1
 subject: physics
 unit: "C"
-order: 7
+order: 31
 status: "available"
-updated: "2027-01-01"
+updated: "2027-01-02"
 video: null
 duration: null
 cover: "With a long enough bar you can lift a car with one hand. See why, and learn to calculate the force you need on a seesaw, a wheelbarrow or a pair of scissors."
@@ -51,7 +51,7 @@ That is the weight of about 30 kg. You couldn't lift the stone with your hands, 
 
 You use less force, but look at the ends of the bar. To raise the stone 10 cm, your end has to go down 40 cm. Your arm is four times as long, so your hand travels four times as far.
 
-You push with a quarter of the force along four times the distance. The product of the two is the same on both sides. That product is called **work**, and a machine never gives you more work than you put in. What it gives you is a force that your body can handle.
+You push with a quarter of the force along four times the distance. If you multiply the two, you get the same number on both sides, so what you save in force, you pay for in distance. No machine gets around that. What it gives you is a force that your body can handle.
 
 ## Are there different kinds of lever?
 

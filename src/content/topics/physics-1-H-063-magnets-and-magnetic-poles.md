@@ -3,7 +3,7 @@ title: "Magnets and Magnetic Poles"
 level: 1
 subject: physics
 unit: "H"
-order: 63
+order: 64
 status: "available"
 updated: "2026-12-23"
 video: null

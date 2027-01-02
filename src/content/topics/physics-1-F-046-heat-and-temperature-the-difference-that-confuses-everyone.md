@@ -3,7 +3,7 @@ title: "Heat and Temperature: The Difference That Confuses Everyone"
 level: 1
 subject: physics
 unit: "F"
-order: 46
+order: 47
 status: "available"
 updated: "2026-12-23"
 video: null
