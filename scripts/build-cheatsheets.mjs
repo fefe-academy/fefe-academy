@@ -41,7 +41,9 @@ for (const file of readdirSync(join(ROOT, "src/content/topics"))) {
   const title = (m[1].match(/^title:\s*"([^"]*)"/m) || [])[1] || "";
   const level = Number((m[1].match(/^level:\s*(\d+)/m) || [])[1]);
   const subject = (m[1].match(/^subject:\s*"?([\w-]+)"?/m) || [])[1];
-  topicTitles.set(id.toLowerCase(), { id, title, level, subject });
+  const unit = (m[1].match(/^unit:\s*"?([\w-]+)"?/m) || [])[1];
+  const order = Number((m[1].match(/^order:\s*(\d+)/m) || [])[1]);
+  topicTitles.set(id.toLowerCase(), { id, title, level, subject, unit, order });
 }
 
 const unitTitle = (id) => units.find((u) => u.id === id)?.title ?? "";
@@ -175,31 +177,27 @@ ${body}
 
 /* --- the grouping ----------------------------------------------------- */
 function rowsFor(topicIds) {
-  const wanted = new Set(topicIds.map((t) => t.toLowerCase()));
+  const place = new Map(topicIds.map((t, i) => [t.toLowerCase(), i]));
   return formulas
-    .filter((f) => wanted.has(f.topic.toLowerCase()))
+    .filter((f) => place.has(f.topic.toLowerCase()))
+    .sort((a, b) => place.get(a.topic.toLowerCase()) - place.get(b.topic.toLowerCase()))
     .map((f) => ({ ...f, latexHtml: render(f.latex) }));
 }
 
 /** The lessons of one level, in reading order. */
 function topicsOfLevel(level) {
-  const out = [];
-  for (const u of units.filter((u) => u.level === level)) {
-    const prefix = `${u.subject}-${level}-${u.letter}-`.toLowerCase();
-    for (const [id, t] of topicTitles) {
-      if (t.level === level && t.subject === u.subject && id.startsWith(prefix))
-        out.push({ id, ...t });
-    }
-  }
-  return out;
+  return units.filter((u) => u.level === level).flatMap(topicsOfUnit);
 }
 
-/** The lessons of one unit. */
+/**
+ * The lessons of one unit, in reading order. The unit comes from the front
+ * matter and never from the file name: most lessons don't have it there, and
+ * a lesson that moved keeps its old name.
+ */
 function topicsOfUnit(u) {
-  const prefix = `${u.subject}-${u.level}-${u.letter}-`.toLowerCase();
-  return [...topicTitles.entries()]
-    .filter(([id, t]) => t.level === u.level && t.subject === u.subject && id.startsWith(prefix))
-    .map(([id, t]) => ({ id, ...t }));
+  return [...topicTitles.values()]
+    .filter((t) => t.level === u.level && t.subject === u.subject && t.unit === u.letter)
+    .sort((a, b) => a.order - b.order);
 }
 
 function build() {
